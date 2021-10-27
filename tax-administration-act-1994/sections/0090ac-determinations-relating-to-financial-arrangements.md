@@ -42,6 +42,12 @@
 
   - **(c)** correct a typographical or minor error without cancelling the determination and making a new determination, provided that the correction does not change the meaning of the determination.
 
+- **(7)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless they relate only to 1 or more named persons:
+
+  - **(a)** a determination under subsection (1) or (6)﻿(a):
+
+  - **(b)** a notice under subsection (6)﻿(b).
+
 ## History
 
 - Section 90AC: inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 74(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
@@ -76,3 +82,4 @@
 - Section 90AC(6): replaced, on 21 December 2004, by section 105 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 90AC(6)﻿(b): amended, on 2 June 2016, by section 135(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 90AC(6)﻿(c): inserted, on 2 June 2016, by section 135(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 90AC(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

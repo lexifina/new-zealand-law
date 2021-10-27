@@ -37,8 +37,11 @@
 
 - **(6)** For a tax type in relation to which an order is made under subsection (5), this section applies to a new assessment for the tax type or an increased assessment for the tax type and section 142A does not apply for that tax type.
 
+- **(7)** An order under subsection (5) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 142AB: inserted, on 1 April 2018, by section 359 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 142AB: so far as it relates to income tax (within the meaning of section YA 1 of the Income Tax Act 2007), brought into force, on 18 July 2019, by clause 2 of the Taxation (New Due Date for New and Increased Assessments) Commencement Order 2019 (LI 2019/21).
 - Section 142AB: so far as it relates to goods and services tax, brought into force, on 18 June 2018, by clause 2 of the Taxation (New Due Date for New and Increased Assessments) Commencement Order 2018 (LI 2018/73).
+- Section 142AB(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

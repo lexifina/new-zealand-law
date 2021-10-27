@@ -22,6 +22,8 @@
 
     - **(ii)** the taxpayer has an amount of reportable unpaid tax that has been unpaid for a year, and, in the Commissioner’s judgement, the proportion of the unpaid amount to the taxpayer’s assessable income for that year is 30% or more.
 
+- **(3B)** An order under subclause (3)﻿(d)﻿(i) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(4)** Subclauses (5), (6), and (7) also apply when—
 
   - **(a)** a taxpayer has an amount of reportable unpaid tax; and
@@ -89,3 +91,4 @@
 ## History
 
 - Schedule 7 clause 33: inserted, on 18 March 2019, by section 111(a) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 7 clause 33(3B): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

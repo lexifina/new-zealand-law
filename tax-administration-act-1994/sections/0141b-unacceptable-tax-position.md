@@ -80,6 +80,8 @@
 
 - **(9)** The amounts or the percentage specified in subsection (2) may be varied from time to time by the Governor-General by Order in Council.
 
+- **(10)** An order under subsection (9) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 141B: inserted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -107,3 +109,4 @@
 - Section 141B(8)﻿(a)﻿(ii): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 475(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 141B(8)﻿(b): amended, on 1 April 2011, by section 158(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 141B(8)﻿(b): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 475(4) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 141B(10): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

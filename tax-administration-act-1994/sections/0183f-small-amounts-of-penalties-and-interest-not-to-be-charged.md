@@ -12,6 +12,8 @@
 
 - **(2)** An amount specified in subsection (1) may be varied from time to time by the Governor-General by Order in Council.
 
+- **(3)** An order under subsection (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 183F: inserted, on 26 July 1996, by section 62 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -19,3 +21,4 @@
 - Section 183F(1)﻿(a): amended (with effect on 6 October 2009), on 29 March 2018, by section 366(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 183F(1)﻿(b): amended (with effect on 6 October 2009), on 29 March 2018, by section 366(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 183F(1)﻿(c): amended, on 1 April 2019, by section 367 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 183F(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

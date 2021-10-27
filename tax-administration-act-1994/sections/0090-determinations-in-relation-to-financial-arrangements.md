@@ -54,19 +54,29 @@
 
   - **(b)** issue a notice that cancels a determination made under this section.
 
-- **(6B)** A person who acquires or issues a financial arrangement before the date of notification or publication of a determination, or notice, that is authorised by subsection (6) is not required to apply the determination to the financial arrangement, or treat the notice as affecting the financial arrangement, until the date that is 4 years after that date of notification or publication.
+- **(6B)** A person who acquires or issues a financial arrangement before a determination or notice under subsection (6) comes into force is not required to apply the determination to the financial arrangement, or treat the notice as affecting the financial arrangement, until the date that is 4 years after the determination or notice comes into force.
 
-- **(7)** All determinations made by the Commissioner under subsection (1) and notices issued by the Commissioner under subsection (6)﻿(b) shall be published within 30 days of the making of the determination or notice, in a publication chosen by the Commissioner and in such form as may be specified by regulations made under this Act.
+- **(7)** If the Commissioner makes a determination or notice under subsection (1) or (6) that is not secondary legislation,—
 
-- **(8)** For the purposes of this section a determination or notice shall be deemed to be made when it is signed by the Commissioner.
+  - **(a)** it comes into force when it is signed by the Commissioner; and
+
+  - **(b)** the Commissioner must give notice of it to the person to whom it applies as soon as is convenient.
+
+- **(8)**
 
 - **(9)** If a person has applied a determination under subsection (1), an assessment made in respect of the person must be in accordance with the determination.
 
 - **(10)** Subsection (9) does not apply if—
 
-  - **(a)** since the date of the determination, the legislation on which the determination was based has been repealed or amended to the detriment of the person relying on the determination; or
+  - **(a)** since the determination came into force, the legislation on which the determination was based has been repealed or amended to the detriment of the person relying on the determination; or
 
   - **(b)** there was a material misrepresentation or omission in the application for the determination, whether intentional or not.
+
+- **(11)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless they relate only to 1 or more named persons:
+
+  - **(a)** a determination under subsection (1) or (6)﻿(a):
+
+  - **(b)** a notice under subsection (6)﻿(b).
 
 ## History
 
@@ -93,9 +103,10 @@
 - Section 90(5): repealed, on 1 October 1996, by section 12 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 90(6): replaced, on 21 December 2004, by section 104(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 90(6B): inserted, on 21 December 2004, by section 104(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 90(7): amended, on 7 September 2010, by section 139(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 90(7): amended, on 7 September 2010, by section 139(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 90(7): amended, on 21 December 2004, by section 104(2)﻿(a) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 90(8): amended, on 21 December 2004, by section 104(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 90(6B): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 90(7): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 90(8): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 90(9): replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 205(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 90(10): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 205(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 90(10)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 90(11): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -36,7 +36,10 @@
 
   - **(c)** may be renewed or replaced from time to time by an Order in Council made before or after the date on which the order would otherwise expire.
 
+- **(6)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 183ABA: replaced, on 6 October 2009, by section 698 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 183ABA(1)﻿(a): amended, on 24 February 2016, by section 269 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 183ABA(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -70,10 +70,18 @@
 
   - **(h)** making the modification will not, in substance, have the effect of extending the period for which a modification previously made under this section, or an exemption previously granted under section 6E, applies.
 
+### Secondary legislation
+
+- **(6)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ### Publication of modifications
 
-- **(6)** The Minister’s reasons for recommending a modification, and an explanation of the way in which the modification complies with this section, must be published together with the modification.
+- **(7)** The Minister of Revenue’s reasons for recommending a modification, and an explanation of the way in which the modification complies with this section, must be published together with an order under this section.
 
 ## History
 
 - Section 6D: inserted, on 26 June 2019, by section 85 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 6D(6) heading: replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6D(6): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6D(7) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6D(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

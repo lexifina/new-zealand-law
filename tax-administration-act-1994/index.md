@@ -12,6 +12,7 @@
 - [Section 3: Interpretation](sections/0003-interpretation.md)
 - [Section 4: Construction of statutory references](sections/0004-construction-of-statutory-references.md)
 - [Section 4A: Construction of certain provisions](sections/0004a-construction-of-certain-provisions.md)
+- [Section 4AB: Status of examples](sections/0004ab-status-of-examples.md)
 - [Section 4B: Application of Act in relation to Australian wine producer rebate](sections/0004b-application-of-act-in-relation-to-australian-wine-producer-rebate.md)
 
 ### Part 2: Commissioner and department
@@ -713,7 +714,7 @@
 - [Section 91AAH: Commissioner may decline to issue special rate or provisional rate](sections/0091aah-commissioner-may-decline-to-issue-special-rate-or-provisional-rate.md)
 - [Section 91AAI: Effect on special rate of change in circumstances](sections/0091aai-effect-on-special-rate-of-change-in-circumstances.md)
 - [Section 91AAJ: Disputing or challenging determination](sections/0091aaj-disputing-or-challenging-determination.md)
-- [Section 91AAK: Notice of setting of economic rate](sections/0091aak-notice-of-setting-of-economic-rate.md)
+- [Section 91AAK: Notice of setting of economic rate](sections/0091aak-notice-of-setting-of-economic-rate.md) *(repealed)*
 - [Section 91AAL: Determination on maximum pooling value](sections/0091aal-determination-on-maximum-pooling-value.md)
 - [Section 91AAM: Applications for determinations](sections/0091aam-applications-for-determinations.md)
 
@@ -1437,7 +1438,7 @@
 - [Section 225ABA: Orders in Council: periods for purposes of certain provisions of Income Tax Act 2007 relating to disposals of trading stock](sections/0225aba-orders-in-council-periods-for-purposes-of-certain-provisions-of-income.md)
 - [Section 225AB: Order in Council amending schedule 18B of Income Tax Act 2007](sections/0225ab-order-in-council-amending-schedule-18b-of-income-tax-act-2007.md)
 - [Section 225B: Order in Council amending Schedule 27](sections/0225b-order-in-council-amending-schedule-27.md)
-- [Section 225BA: Order under section 225B is confirmable instrument](sections/0225ba-order-under-section-225b-is-confirmable-instrument.md)
+- [Section 225BA: Order under section 225B is confirmable instrument](sections/0225ba-order-under-section-225b-is-confirmable-instrument.md) *(repealed)*
 - [Section 225C: Order in Council amending Schedule 38 of Income Tax Act 2007](sections/0225c-order-in-council-amending-schedule-38-of-income-tax-act-2007.md)
 - [Section 225D: Regulations: community housing trusts and companies](sections/0225d-regulations-community-housing-trusts-and-companies.md)
 - [Section 226: Power to extend time for doing anything under Act](sections/0226-power-to-extend-time-for-doing-anything-under-act.md)

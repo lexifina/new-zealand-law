@@ -24,9 +24,7 @@
 
 - **(4)** In making an exemption under this section, the Commissioner may set a time limit on the exemption, stating a start date and an end date, as applicable, for the exemption and the reason for setting a time limit.
 
-### Legislative treatment
-
-- **(5)** An exemption under this section is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act.
+- **(5)**
 
 ## History
 
@@ -35,4 +33,5 @@
 - Section 25P(2) heading: inserted, on 1 April 2020, by section 26 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 25P(3) heading: inserted, on 1 April 2020, by section 26 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 25P(4) heading: inserted, on 1 April 2020, by section 26 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 25P(5) heading: inserted, on 1 April 2020, by section 26 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 25P(5) heading: repealed, on 28 October 2021, pursuant to section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 25P(5): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

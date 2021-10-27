@@ -8,7 +8,7 @@
 
   - **(c)** enters into a loan contract with the Commissioner.
 
-- **(2)** For the purposes of subsection (1)﻿(b), the Commissioner must publish the eligibility requirements for a loan under the scheme on an internet site administered by the Commissioner.
+- **(2)**
 
 - **(3)** The person in whose name the loan application is made—
 
@@ -36,10 +36,14 @@
 
   **wage subsidy scheme** means a subsidy scheme that is established as part of the Government’s COVID-19 response measures and which the Ministry administers on behalf of the Government.
 
+- **(7)** Eligibility requirements under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 7AA: inserted, on 30 April 2020, by section 19 of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 7AA(2): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 7AA(4B): inserted (with effect on 30 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section 7AA(4C): inserted (with effect on 30 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section 7AA(6) *small business cashflow scheme*: replaced (with effect on 30 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section 7AA(6) *wage subsidy scheme*: inserted (with effect on 30 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 7AA(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

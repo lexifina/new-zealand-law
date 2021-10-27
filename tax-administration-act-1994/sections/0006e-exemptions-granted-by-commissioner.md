@@ -66,14 +66,18 @@
 
   - **(b)** only if the person chooses to apply it.
 
+### Secondary legislation
+
+- **(6)** An exemption under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ### Publication of exemptions
 
-- **(6)** The Commissioner’s reasons for granting an exemption, and an explanation of the way in which the exemption complies with this section, must be published together with the exemption.
-
-### Status of exemptions
-
-- **(7)** An exemption is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012, and must be presented to the House of Representatives under section 41 of that Act.
+- **(7)** The Commissioner’s reasons for granting an exemption, and an explanation of the way in which the exemption complies with this section, must be published together with the exemption.
 
 ## History
 
 - Section 6E: inserted, on 26 June 2019, by section 85 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 6E(6) heading: replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6E(6): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6E(7) heading: replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6E(7): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

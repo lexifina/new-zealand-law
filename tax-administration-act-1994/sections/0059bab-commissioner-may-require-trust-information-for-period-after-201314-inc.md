@@ -16,8 +16,9 @@
 
 - **(3)** If the trustee of a trust is a non-resident, a settlor of the trust who is a New Zealand resident is responsible for ensuring the performance of the obligations imposed on the trustee by this section.
 
-- **(4)** A notice under subsection (2) is secondary legislation under the Legislation Act 2019.
+- **(4)** A notice under subsection (2) is secondary legislation under the Legislation Act 2019 (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 59BAB: inserted, on 7 December 2020, by section 35(1) (and see section 35(2) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+- Section 59BAB(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

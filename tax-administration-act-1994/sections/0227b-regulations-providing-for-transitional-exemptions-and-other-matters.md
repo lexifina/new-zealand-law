@@ -78,9 +78,12 @@
 
     - **(ii)** provides a period of consultation of at least 4 weeks.
 
+- **(5B)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(6)** This section and any unexpired regulations made under this section expire and are repealed on 31 December 2021.
 
 ## History
 
 - Section 227B: inserted, on 21 February 2017, by section 129 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 227B(3)﻿(b)﻿(ii): amended, on 18 March 2019, by section 113 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 227B(5B): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

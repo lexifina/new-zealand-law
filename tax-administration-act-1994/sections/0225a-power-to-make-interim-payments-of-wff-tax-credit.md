@@ -20,7 +20,7 @@
 
     - **(iv)** any amount used or calculated by the chief executive of that department in determining the amount of the WFF tax credit to which a person may be entitled.
 
-- **(3)** An Order in Council made under subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(3)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
@@ -39,4 +39,4 @@
 - Section 225A(2)﻿(b)﻿(iii): amended, on 1 April 2008, by section 267(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 225A(2)﻿(b)﻿(iv): amended (with effect on 1 April 2008), on 6 October 2009, by section 702(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 225A(2)﻿(b)﻿(iv): amended, on 1 April 2008, by section 267(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 225A(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 225A(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

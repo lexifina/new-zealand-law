@@ -22,7 +22,13 @@
 
 - **(5)** For the purpose of this section and section 6I, Inland Revenue Acts includes the Unclaimed Money Act 1971.
 
+### Secondary legislation
+
+- **(6)** An order under subsection (4) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 6H: inserted (with effect on 17 March 2020), on 30 April 2020, by section 18 of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 6H(1): amended (with effect on 17 March 2020), on 6 August 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Section 6H(6) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6H(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

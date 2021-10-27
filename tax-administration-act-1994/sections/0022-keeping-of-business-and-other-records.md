@@ -126,11 +126,13 @@
 
   - **(b)** the Commissioner intends to conduct such an audit or investigation before the expiry of the retention period as so extended, or is actively considering any such audit or investigation.
 
-- **(6)** The Commissioner may, by notice published in the *Gazette*, dispense any class of taxpayers from the need to retain the records, or any class of records, specified in subsection (2) or (2B), for more than 12 months following the end of the income year or tax year to which they relate where—
+- **(6)** The Commissioner may, by notice, dispense any class of taxpayers from the need to retain the records, or any class of records, specified in subsection (2) or (2B), for more than 12 months following the end of the income year or tax year to which they relate where—
 
   - **(a)** the taxpayers are not provisional taxpayers; and
 
   - **(b)** the records relate to payments from which tax has been withheld or deducted at source.
+
+- **(6B)** A notice under subsection (6) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 - **(7)** In this section, **records** includes—
 
@@ -259,10 +261,12 @@
 - Section 22(4)﻿(c): inserted, on 1 April 2008 (for a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, applying for income years starting on and after 1 April 2008), by section 28(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section 22(5): amended (with effect on 1 April 2005), on 1 October 2006, by section 211(7) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22(6): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 22(6): amended (with effect on 1 April 2005), on 1 October 2006, by section 211(8)﻿(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(6): amended (with effect on 1 April 2005), on 1 October 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 211(8)﻿(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(6): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 22(6)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 22(6B): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 22(7)﻿(c): replaced, on 1 April 2017, by section 302(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 22(7)﻿(d): inserted, on 1 October 2006, by section 211(9) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(7)﻿(d): amended, on 21 February 2017, by section 10(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

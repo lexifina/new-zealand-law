@@ -6,12 +6,9 @@
 
 - **(3)** A determination may provide for the change, extension, limitation, suspension, or cancellation of an earlier determination.
 
-- **(4)** Within 30 days of issuing, changing, extending, limiting, suspending, or cancelling a determination under this section, the Commissioner must publish in a publication chosen by the Commissioner—
-
-  - **(a)** the determination:
-
-  - **(b)** details of a changed, extended, limited, suspended, or cancelled determination.
+- **(4)** A determination under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 91AAU: inserted, on 21 February 2017, by section 14 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 91AAU(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

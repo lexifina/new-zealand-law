@@ -1,29 +1,33 @@
 # Tax Administration Act 1994: reprint notes
 
-### Reprints notes
+### Notes
 
 ### 1: General
 
-This is a reprint of the Tax Administration Act 1994 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Tax Administration Act 1994 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2: Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment.
-Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under section 17 of that Act.
-A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments.
+This presumption applies unless the contrary is shown.
+
+Section 78 of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version.
+A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3: Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under sections 24 to 26 of the Legislation Act 2012.
-See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under subpart 2 of Part 3 of the Legislation Act 2019.
+See also PCO editorial conventions for consolidations.
 
-### 4: Amendments incorporated in this reprint
+### 4: Amendments incorporated in this consolidation
 
 Tax Administration (COVID-19 Response Variations) Order 2021 (LI 2021/234): clause 3
 
 Overseas Investment Amendment Act 2021 (2021 No 17): section 40
 
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): sections 142, 144–180
+
+Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1):
 Part 1
@@ -124,8 +128,6 @@ Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 201
 State Sector Amendment Act 2013 (2013 No 49): section 61
 
 Student Loan Scheme Amendment Act 2013 (2013 No 10): section 52
-
-Legislation Act 2012 (2012 No 119): section 77(3)
 
 Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88):
 Part 3

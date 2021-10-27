@@ -44,7 +44,7 @@
 
 - **(6)** The Minister of Revenue may recommend the making of an Order in Council under subsection (4) or (5) to extend the time limit only if satisfied that the ability of taxpayers to pay tax on time is likely to continue, beyond the expiry of the existing time limit, to be significantly adversely affected by COVID-19.
 
-- **(7)** An Order in Council made under subsection (4) or (5) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012, and must be presented to the House of Representatives under section 41 of that Act.
+- **(7)** An Order in Council under subsection (4) or (5) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
@@ -52,3 +52,4 @@
 - Section 183ABAB heading: replaced, on 7 August 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Section 183ABAB(1)﻿(c): amended (with effect on 15 April 2020), on 30 April 2020, by section 22(1)﻿(a) (and see section 22(2) for application) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 183ABAB(1)﻿(d): inserted (with effect on 15 April 2020), on 30 April 2020, by section 22(1)﻿(b) (and see section 22(2) for application) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 183ABAB(7): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

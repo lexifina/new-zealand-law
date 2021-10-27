@@ -35,9 +35,9 @@
 - **(4)** Despite subsection (3), a person to whom a variation is available may choose whether or not to apply the variation by taking a tax position, *for example*, in a return of income, or by informing the Commissioner of their election.
   If the person chooses not to apply a variation, the law applies as if the variation did not apply in relation to the person.
 
-### Publication
+### Secondary legislation
 
-- **(5)** The Commissioner must publish a variation made under this section in a manner chosen by the Commissioner.
+- **(5)** A variation under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
@@ -46,3 +46,5 @@
 - Section 6I(1)﻿(a): amended (with effect on 17 March 2020), on 6 August 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Section 6I(1B) heading: inserted (with effect on 17 March 2020), on 6 August 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Section 6I(1B): inserted (with effect on 17 March 2020), on 6 August 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Section 6I(5) heading: replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6I(5): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

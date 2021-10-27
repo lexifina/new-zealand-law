@@ -43,7 +43,12 @@
 - **(5)** A determination made under this section may apply to an item of depreciable property to which section EE 27, EE 28, or EE 30 of the Income Tax Act 2007 applies if the item is acquired or used by a person before the commencement of this section.
 
 - **(6)** The Commissioner may revoke a determination setting an economic rate.
-  The revocation takes effect on the day after the date of publication of the *Gazette* in which notification under section 91AAK is made.
+
+- **(7)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** a determination under this section:
+
+  - **(b)** a revocation of a determination under this section.
 
 ## History
 
@@ -54,3 +59,5 @@
 - Section 91AAF(5): inserted, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 238(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 91AAF(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAF(6): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 646(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAF(6): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 91AAF(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

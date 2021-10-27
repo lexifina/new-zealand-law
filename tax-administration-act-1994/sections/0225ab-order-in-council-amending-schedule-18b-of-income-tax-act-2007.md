@@ -30,6 +30,9 @@
 
   - **(b)** be satisfied that consultation has been undertaken on the proposed amendment that is appropriate and reasonable for the purposes of this section.
 
+- **(5)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 225AB: inserted (with effect on 1 January 2019), on 18 March 2019, by section 104 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 225AB(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

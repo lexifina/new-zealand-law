@@ -14,8 +14,12 @@
 
   - **(f)** their tax file number in New Zealand, if applicable.
 
-- **(2)** The Commissioner may add to or change the list of information requirements set out in subsection (1) from time to time.
+- **(2)** The Commissioner may, by notice, add to or change the list of information requirements set out in subsection (1) from time to time.
+
+- **(3)** A notice under subsection (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 28D: inserted, on 29 August 2011, by section 157 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 28D(2): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 28D(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -56,6 +56,8 @@
 
 - **(5)** The Commissioner may not, before 1 April 1996 or such other date as may be specified by the Governor-General by Order in Council for the purposes of this subsection, make a private ruling on an arrangement if that arrangement was entered into before the date on which the Commissioner received the application for the ruling.
 
+- **(6)** An order under subsection (5) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(6)**
 
 ## History
@@ -89,4 +91,5 @@
 - Section 91E(4A): amended (with effect on 1 July 2018), on 18 March 2019, by section 57(4) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91E(4A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 91E(4B): inserted, on 18 March 2019, by section 57(5) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91E(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 91E(6): repealed, on 21 June 2005, by section 141 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).

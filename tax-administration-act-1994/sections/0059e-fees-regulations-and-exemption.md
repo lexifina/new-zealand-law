@@ -22,6 +22,9 @@
 
   - **(b)** is not in the business of providing trustee services.
 
+- **(6)** Regulations under subsection (1) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 59E: inserted, on 21 February 2017, by section 11 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 59E(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

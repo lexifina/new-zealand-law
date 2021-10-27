@@ -28,6 +28,9 @@
 
 - **(8)** The amounts specified in subsection (3)﻿(a) and (b) may be varied from time to time by the Governor-General by Order in Council.
 
+- **(9)** An order under subsection (8) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 91EL: inserted, on 1 October 2019, by section 63 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91EL(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

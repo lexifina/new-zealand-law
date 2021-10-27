@@ -22,8 +22,9 @@
 
   - **(b)** may be renewed or replaced by an Order in Council made on the recommendation of the Minister of Revenue before the date on which the order would otherwise expire.
 
-- **(3)** An Order in Council made under subsection (1) or (2)﻿(b) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012, and must be presented to the House of Representatives under section 41 of that Act.
+- **(3)** An Order in Council made under subsection (1) or (2)﻿(b) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 7AAC: inserted, on 18 February 2021, by section 5 of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
+- Section 7AAC(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

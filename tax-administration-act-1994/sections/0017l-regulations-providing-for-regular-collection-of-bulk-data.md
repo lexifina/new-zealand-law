@@ -28,6 +28,10 @@
 
   - **(e)** prescribing how provisions of this Act or another Inland Revenue Act must be applied or modified for the purpose set out in section 17B.
 
+### Secondary legislation
+
+- **(2B)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ### Requirements
 
 - **(3)** The Minister may recommend the making of regulations under this section only if satisfied that—
@@ -73,3 +77,5 @@
 ## History
 
 - Section 17L: inserted, on 18 March 2019, by section 10 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 17L(2B) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 17L(2B): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
