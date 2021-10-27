@@ -23,3 +23,9 @@
   - **(b)** the Commissioner of Crown Lands; or
 
   - **(c)** any other responsible official.
+
+- **(5)** The Minister of Conservation must ensure that an order under this section is published in the *Gazette*.
+
+## History
+
+- Section 99(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
