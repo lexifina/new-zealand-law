@@ -20,6 +20,8 @@
 
 - **(4A)** The NAIT organisation may, if it thinks fit, waive the fee payable for an application, in whole or in part, or in any particular case or class of cases.
 
+- **(4B)** A waiver under subsection (4A) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to a particular case.
+
 - **(5)** The NAIT organisation must, within 20 working days of the date on which the application was submitted,—
 
   - **(a)** determine the application; and
@@ -70,3 +72,4 @@
 
 - Section 20(3)﻿(c): amended, on 14 December 2019, by section 10(1) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
 - Section 20(4A): inserted, on 14 December 2019, by section 10(2) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Section 20(4B): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

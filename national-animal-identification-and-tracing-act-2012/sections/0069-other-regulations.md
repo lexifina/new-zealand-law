@@ -55,3 +55,9 @@
   - **(q)** prescribing an infringement fee no greater than $1,000 payable for each infringement offence:
 
   - **(r)** providing for matters that are contemplated by this Act or necessary to give it full effect or necessary for its administration.
+
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 69(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

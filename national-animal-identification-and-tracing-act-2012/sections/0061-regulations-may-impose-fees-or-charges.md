@@ -12,6 +12,9 @@
 
 - **(2)** If an exemption is provided under subsection (1)﻿(c), the reasons for it must be set out in the regulations' explanatory note.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 61(1)﻿(aa): inserted, on 14 December 2019, by section 22 of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Section 61(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

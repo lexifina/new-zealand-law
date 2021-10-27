@@ -12,6 +12,10 @@
 
   - **(b)** removing a species or sub-group of species of animal.
 
+- **(2A)** An order under subsection (1) or (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(2B)** An order under subsection (2) must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
+
 - **(3)** The Minister must take the following steps to consult on the Minister's proposal to make the recommendation, before making it:
 
   - **(a)** for the NAIT organisation, current NAIT participants, the industry concerned, and persons affected by the addition or removal,—
@@ -101,3 +105,8 @@
     - **(i)** at least 5 years have passed since the species or sub-group of species was added to the schedule; and
 
     - **(ii)** the presence of the species or sub-group of species in the schedule is no longer necessary to meet any of the purposes specified in section 3.
+
+## History
+
+- Section 67(2A): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 67(2B): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

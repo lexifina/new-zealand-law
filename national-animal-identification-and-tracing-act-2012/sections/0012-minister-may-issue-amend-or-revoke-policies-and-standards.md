@@ -10,7 +10,7 @@
 
   - **(b)** the amendment to the policy or standard is minor and will not adversely affect the substantial interests of any person.
 
-- **(4)** If the Minister issues, amends, or revokes a policy or standard, the Minister must give notice of the issue, amendment, or revocation—
+- **(4)** If the Minister issues, amends, or revokes a policy, the Minister must give notice of the issue, amendment, or revocation—
 
   - **(a)** in the *Gazette*; and
 
@@ -18,6 +18,15 @@
 
 - **(5)** The notice must—
 
-  - **(a)** give a general indication of the nature of the policy or standard; and
+  - **(a)** give a general indication of the nature of the policy; and
 
-  - **(b)** specify where a copy of the policy or standard may be obtained.
+  - **(b)** specify where a copy of the policy may be obtained.
+
+- **(6)** A standard under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 12(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 12(5)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 12(5)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 12(6): insterted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

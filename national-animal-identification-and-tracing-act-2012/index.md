@@ -137,14 +137,14 @@
 - [Section 61: Regulations may impose fees or charges](sections/0061-regulations-may-impose-fees-or-charges.md)
 - [Section 62: Regulations may impose levies](sections/0062-regulations-may-impose-levies.md)
 - [Section 63: NAIT organisation to account for levy](sections/0063-nait-organisation-to-account-for-levy.md)
-- [Section 64: Levy regulations are confirmable instruments](sections/0064-levy-regulations-are-confirmable-instruments.md)
+- [Section 64: Levy regulations are confirmable instruments](sections/0064-levy-regulations-are-confirmable-instruments.md) *(repealed)*
 - [Section 65: Failure to pay](sections/0065-failure-to-pay.md)
 - [Section 66: Charges for services outside this Act](sections/0066-charges-for-services-outside-this-act.md)
 
 *Other regulation-making powers*
 
 - [Section 67: Regulations affecting Schedule 1](sections/0067-regulations-affecting-schedule-1.md)
-- [Section 68: Orders are confirmable instruments](sections/0068-orders-are-confirmable-instruments.md)
+- [Section 68: Orders are confirmable instruments](sections/0068-orders-are-confirmable-instruments.md) *(repealed)*
 - [Section 69: Other regulations](sections/0069-other-regulations.md)
 - [Section 70: Incorporation of material by reference](sections/0070-incorporation-of-material-by-reference.md)
 

@@ -59,3 +59,13 @@
   - **(d)** a requirement for the funds from which the collectors of levy payments are to make payments to the NAIT organisation to be held on trust in a separate account.
 
 - **(4)** If an exemption is provided under subsection (2)﻿(g), the reasons for it must be set out in the regulations' explanatory note.
+
+- **(5)** Regulations under this section—
+
+  - **(a)** are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
+
+## History
+
+- Section 62(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

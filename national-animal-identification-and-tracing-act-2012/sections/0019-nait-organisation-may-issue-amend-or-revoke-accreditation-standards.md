@@ -18,8 +18,8 @@
 
 - **(5)** Any consultation undertaken by NAIT Limited before the commencement of subsection (3)﻿(a) in respect of an accreditation standard is to be treated as consultation by the NAIT organisation for the purposes of subsection (3)﻿(a).
 
-- **(6)** If the NAIT organisation issues, amends, or revokes an accreditation standard, the NAIT organisation must give notice of the issue, amendment, or revocation—
+- **(6)** An accreditation standard under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-  - **(a)** in the *Gazette*; and
+## History
 
-  - **(b)** anywhere else that the NAIT organisation considers appropriate, including on (but not limited to) an Internet site maintained by or on behalf of the NAIT organisation.
+- Section 19(6): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
