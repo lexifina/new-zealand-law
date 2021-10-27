@@ -58,7 +58,7 @@
 - [Section 25: Powers conferred on Police employee authorised to perform policing role](sections/0025-powers-conferred-on-police-employee-authorised-to-perform-policing-rol.md)
 - [Section 26: Provisions relating to powers conferred on authorised officers](sections/0026-provisions-relating-to-powers-conferred-on-authorised-officers.md)
 - [Section 27: Power to amend Schedule 1 by Order in Council](sections/0027-power-to-amend-schedule-1-by-order-in-council.md)
-- [Section 27A: Orders are confirmable instruments](sections/0027a-orders-are-confirmable-instruments.md)
+- [Section 27A: Orders are confirmable instruments](sections/0027a-orders-are-confirmable-instruments.md) *(repealed)*
 
 #### Subpart 4: General instructions
 
