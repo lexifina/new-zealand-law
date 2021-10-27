@@ -40,9 +40,12 @@
 
 - **(2)** In subsection (1)﻿(a) and (g), **prescribing the form** includes specifying the content, means of communication, or any other requirement of an application without necessarily specifying the use of a particular form.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 116(1)﻿(ga): inserted, on 1 September 2014, by section 15 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 116(1)﻿(gb): inserted, on 1 September 2014, by section 15 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 116(1)﻿(gc): inserted, on 1 September 2014, by section 15 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 116(1)﻿(gd): inserted, on 1 September 2014, by section 15 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 116(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

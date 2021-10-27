@@ -30,6 +30,9 @@
 
 - **(5)** On the commencement of section 13 of the Insolvency (Cross-Border) Act 2006, the Governor-General may, by Order in Council, amend subsection (1) to omit the words the assets in New Zealand of.
 
+- **(6)** An order made under subsection (5) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 114(1): amended, on 24 July 2008, by clause 3 of the Limited Partnerships Act Amendment Order 2008 (SR 2008/172).
+- Section 114(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
