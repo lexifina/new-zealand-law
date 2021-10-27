@@ -10,7 +10,7 @@
 
   - **(a)** the declaration may be made only if the Minister believes that the declaration is necessary to better meet the purpose of this Act:
 
-  - **(b)** the declaration must be made by notice in the *Gazette*.
+  - **(b)** the declaration must be made by notice published under the Legislation Act 2019.
 
 - **(2)** A notice under subsection (1A)﻿(b)—
 
@@ -24,26 +24,33 @@
 
     - **(i)** the period specified in the notice:
 
-    - **(ii)** 3 years from the date on which the notice is published in the *Gazette*.
+    - **(ii)** 3 years from the date on which the notice is published.
 
 - **(3)** The Minister must not accept a permit application that is contrary to a notice under subsection (1A)﻿(b) while the notice has effect, unless the application relates to a subsequent permit referred to in subsection (4)﻿(c).
 
 - **(4)** A notice under subsection (1A)﻿(b) does not affect any—
 
-  - **(a)** application received by the Minister before the notice is published in the *Gazette*; or
+  - **(a)** application received by the Minister before the notice is published; or
 
-  - **(b)** permit granted before the notice is published in the *Gazette*; or
+  - **(b)** permit granted before the notice is published; or
 
   - **(ba)** power to extend the duration of a permit; or
 
   - **(c)** right under section 32 of the holder of a permit described in paragraph (b) to be granted a subsequent permit.
+
+- **(5)** A notice under subsection (1A)﻿(b) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 28A: inserted, on 24 May 2013, by section 23 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 28A(1): replaced, on 19 February 2019, by section 6(1) of the Crown Minerals Amendment Act 2019 (2019 No 2).
 - Section 28A(1A): inserted, on 19 February 2019, by section 6(1) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 28A(1A)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 28A(2): amended, on 19 February 2019, by section 6(2) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 28A(2)﻿(d)﻿(ii): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 28A(3): amended, on 19 February 2019, by section 6(2) of the Crown Minerals Amendment Act 2019 (2019 No 2).
 - Section 28A(4): amended, on 19 February 2019, by section 6(2) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 28A(4)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 28A(4)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 28A(4)﻿(ba): inserted, on 19 February 2019, by section 6(3) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 28A(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

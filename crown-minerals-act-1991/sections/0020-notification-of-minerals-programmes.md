@@ -1,15 +1,20 @@
 # Section 20: Notification of minerals programmes
 
-The Minister must—
+The Minister must notify every person who made a submission on the draft programme under section 18 that the minerals programme has been issued and where it is available.
 
-- **(a)** make each minerals programme issued in accordance with section 19 available on an Internet site maintained by or on behalf of the chief executive; and
+- **(a)**
 
-- **(b)** notify every person who made a submission on the draft programme under section 18 of the issuing of the minerals programme and where it may be inspected; and
+- **(b)**
 
-- **(c)** give public notice, and notice in the *Gazette*, that the programme has been issued and of the places where it is available for inspection; and
+- **(c)**
 
-- **(d)** make the programme available for public inspection at those places.
+- **(d)**
 
 ## History
 
 - Section 20: replaced, on 24 May 2013, by section 18 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 20: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 20(a): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 20(b): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 20(c): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 20(d): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

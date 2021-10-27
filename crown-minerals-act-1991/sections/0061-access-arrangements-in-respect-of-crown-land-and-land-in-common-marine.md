@@ -94,6 +94,8 @@
 
   - **(b)** any action taken under a provision of any other enactment that has the effect of excluding land from clauses 1 to 8 of Schedule 4.
 
+- **(11)** An order under subsection (4) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 61 heading: amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -125,3 +127,4 @@
 - Section 61(8): added, on 26 November 1997, by section 2(2) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
 - Section 61(9): inserted, on 24 May 2013, by section 41(13) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 61(10): inserted, on 24 May 2013, by section 41(13) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 61(11): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -26,6 +26,9 @@
 
 - **(4)** Despite subsection (3), the period in relation to which the royalty calculations are made must be that specified in the current regulations.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 105A: inserted, on 24 May 2013, by section 58 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 105A(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

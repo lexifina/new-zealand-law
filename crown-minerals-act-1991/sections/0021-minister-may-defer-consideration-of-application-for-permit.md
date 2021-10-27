@@ -8,10 +8,11 @@
 
 - **(2)** The Minister may defer his or her consideration of the application until—
 
-  - **(a)** the date on which the proposed change takes effect (as specified in the relevant Order in Council made under section 19(1)); or
+  - **(a)** the date on which the proposed change takes effect (in accordance with the Legislation Act 2019); or
 
   - **(b)** if the Minister decides not to proceed with the change, the date on which the Minister publicly notifies his or her decision under section 16(5).
 
 ## History
 
 - Section 21: replaced, on 24 May 2013, by section 18 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 21(2)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

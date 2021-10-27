@@ -51,6 +51,8 @@
 - **(3)** Any regulations made under this section may apply generally throughout New Zealand or within any specified part or parts thereof.
   All regulations made under this section shall, unless otherwise specified in the regulations, apply generally throughout New Zealand and the continental shelf.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 105(1)﻿(a): replaced, on 24 May 2013, by section 57(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -63,3 +65,4 @@
 - Section 105(1)﻿(gb): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 105(1)﻿(p): amended, on 24 May 2013, by section 57(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 105(1)﻿(r): amended, on 24 May 2013, by section 57(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 105(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

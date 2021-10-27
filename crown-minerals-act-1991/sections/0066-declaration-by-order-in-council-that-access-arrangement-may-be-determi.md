@@ -30,6 +30,8 @@
 
 - **(6)** A consent given or declaration made under this section shall entitle an arbitrator to proceed to determine an access arrangement between the applicant under this section and the owner and occupier of the land concerned; and any such arrangement shall be effective in respect of the land to which it relates.
 
+- **(7)** An order under subsection (5) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 66(1): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -37,3 +39,4 @@
 - Section 66(2): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 66(3): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 66(5): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 66(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

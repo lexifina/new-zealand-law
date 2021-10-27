@@ -50,21 +50,17 @@
 
 - **(10)** A failure to comply with subsection (9) does not invalidate regulations that incorporate any material incorporated by reference in regulations made under section 105 or 105A.
 
-- **(11)** Part 2 of the Legislation Act 2012 does not apply to—
+- **(11)** Subpart 1 of Part 3 and section 114 of the Legislation Act 2019 do not apply to material that is incorporated by reference in regulations merely because it is incorporated.
 
-  - **(a)** standards or terms incorporated by reference in regulations made under this section; or
+- **(12)**
 
-  - **(b)** an amendment to or replacement of those standards or terms.
-
-- **(12)** Subpart 1 of Part 3 of the Legislation Act 2012 applies to regulations made under this section that incorporate standards or terms by reference.
-
-- **(13)** However, nothing in section 41 of the Legislation Act 2012 requires material that is incorporated by reference in regulations made under this section to be presented to the House of Representatives.
+- **(13)**
 
 ## History
 
 - Section 105C: inserted, on 24 May 2013, by section 58 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 105C(1)﻿(a): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 105C(4): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 105C(11): replaced, on 5 August 2013, by section 63(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 105C(12): replaced, on 5 August 2013, by section 63(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 105C(13): replaced, on 5 August 2013, by section 63(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 105C(11): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 105C(12): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 105C(13): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

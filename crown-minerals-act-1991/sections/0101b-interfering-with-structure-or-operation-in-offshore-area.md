@@ -24,7 +24,9 @@
 
 - **(5)** A person who commits an offence against subsection (2) is liable on conviction to a fine not exceeding $10,000.
 
-- **(6)** For the purposes of subsection (2), the chief executive may specify a non-interference zone by notice published in a fortnightly edition of the *New Zealand Notices to Mariners* (under Part 25 of the Maritime Rules).
+- **(6)** For the purposes of subsection (2), the chief executive may specify a non-interference zone by notice.
+
+- **(6A)** In addition to complying with the Legislation Act 2019, the chief executive must publish the notice in a fortnightly edition of *New Zealand Notices to Mariners* (under Part 25 of the Maritime Rules).
 
 - **(7)** A notice must specify—
 
@@ -40,8 +42,13 @@
 
 - **(9)** No proceedings for an offence against this section may be brought in a New Zealand court in respect of a contravention of this section on board, or by a person leaving, a foreign ship without the consent of the Attorney-General.
 
+- **(10)** A notice under subsection (6) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 101B: inserted, on 24 May 2013, by section 55 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 101B(4): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Section 101B(5): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+- Section 101B(6): replaced, on 28 October 2021, by regulation 45 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 101B(6A): inserted, on 28 October 2021, by regulation 45 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 101B(10): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
