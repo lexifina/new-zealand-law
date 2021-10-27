@@ -12,4 +12,4 @@
 - [Clause 3: Costs incurred after repeal of Act](0003-costs-incurred-after-repeal-of-act.md)
 - [Clause 4: Role of EPA continues after repeal of Act](0004-role-of-epa-continues-after-repeal-of-act.md)
 - [Clause 5: Role of local authorities and iwi authorities continues after repeal of Act](0005-role-of-local-authorities-and-iwi-authorities-continues-after-repeal-o.md)
-- [Clause 6: Relationship with Interpretation Act 1999](0006-relationship-with-interpretation-act-1999.md)
+- [Clause 6: Relationship with Legislation Act 2019](0006-relationship-with-legislation-act-2019.md)

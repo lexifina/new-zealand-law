@@ -23,3 +23,9 @@
   - **(c)** specify any activities, in addition to those listed in section 32, that are excluded from being permitted activities for the agency; and
 
   - **(d)** specify the permitted activity standards that apply to the agency.
+
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 34(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
