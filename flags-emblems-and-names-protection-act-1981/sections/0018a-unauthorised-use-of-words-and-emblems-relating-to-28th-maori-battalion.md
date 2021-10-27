@@ -46,6 +46,9 @@
 
     - **(iv)** a person or class of persons or an association that has been approved in writing for the purposes of this section by the successor of the 28th Maori Battalion (NZ) Association Incorporated referred to in subparagraph (iii).
 
+- **(4)** An order under subsection (3)﻿(a) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 18A: inserted, on 5 December 2013, by section 4 of the Flags, Emblems, and Names Protection Amendment Act 2013 (2013 No 117).
+- Section 18A(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

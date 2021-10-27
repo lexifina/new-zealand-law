@@ -21,3 +21,9 @@
   - **(a)** amend either or both of the orders referred to in Part D of Schedule 2, by adding to or deleting from the order any name, designation, uniform, or badge; or
 
   - **(b)** revoke either or both of those orders, with or without making another order in substitution therefor.
+
+- **(5)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 19(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

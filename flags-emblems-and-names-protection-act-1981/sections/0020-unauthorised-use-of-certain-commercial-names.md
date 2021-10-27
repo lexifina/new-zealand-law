@@ -68,8 +68,11 @@
 
 - **(6)** Nothing in this section shall prohibit or affect the use by any person of any name, title, style, designation, or word if, immediately before the commencement of this section, that use was expressly authorised by any consent, permission, approval, or authority given by any person lawfully entitled to give it.
 
+- **(7)** An order under subsection (4) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 20: replaced, on 1 July 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).
 - Section 20(3)﻿(r): added, on 7 July 2010, by section 4 of the Flags, Emblems, and Names Protection Amendment Act 2010 (2010 No 66).
 - Section 20(3)﻿(s): added, on 7 July 2010, by section 4 of the Flags, Emblems, and Names Protection Amendment Act 2010 (2010 No 66).
+- Section 20(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
