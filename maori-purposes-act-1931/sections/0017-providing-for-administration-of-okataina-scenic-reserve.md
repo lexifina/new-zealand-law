@@ -5,7 +5,10 @@
 
 - **(2)** Notwithstanding the cession to His Majesty of any lands affected by this section, the former Maori owners thereof shall have at all times free right of access to any ancestral burial grounds that may be included therein, and shall also have the right to bury deceased Maori in any such burial grounds.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 17(1): amended, on 27 November 1947, pursuant to section 9(1)﻿(d) of the Maori Purposes Act 1947 (1947 No 59).
 - Section 17(2): amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
+- Section 17(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
