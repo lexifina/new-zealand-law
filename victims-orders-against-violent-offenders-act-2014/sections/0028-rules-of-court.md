@@ -14,9 +14,15 @@
 
 - **(3)** In the absence of any rules under this section or in any situation not covered by such rules, the District Court Rules 2014 apply, with all necessary modifications, to proceedings under this Act.
 
+- **(4)** Rules under subsection (1)﻿(b) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(5)** *See* section 228 of the District Court Act 2016, which provides that court rules are secondary legislation.
+
 ## History
 
 - Section 28(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 28(1)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 28(2)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 28(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 28(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 28(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
