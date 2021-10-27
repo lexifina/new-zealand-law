@@ -14,12 +14,8 @@
 
     - **(ii)** for a continuing offence, an additional amount not exceeding $50 for every day during which the offence continues.
 
-- **(2)** Bylaws made under this section—
-
-  - **(a)** are a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012; and
-
-  - **(b)** must be presented to the House of Representatives under section 41 of that Act.
+- **(2)** Bylaws under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
-- Section 54(2): replaced, on 5 August 2013, by section 55.
+- Section 54(2): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
