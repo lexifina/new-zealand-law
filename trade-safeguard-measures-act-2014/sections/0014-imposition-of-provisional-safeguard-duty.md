@@ -12,4 +12,12 @@
 
   - **(b)** will further New Zealand's international relations or trade goals.
 
-- **(3)** An order under subsection (1) and an exemption under subsection (2) are legislative instruments and disallowable instruments for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(3)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** an order under subsection (1):
+
+  - **(b)** an exemption under subsection (2).
+
+## History
+
+- Section 14(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -40,4 +40,14 @@
 
     - **(ii)** other information that the chief executive would be likely to withhold if it were requested under the Official Information Act 1982.
 
-- **(5)** An order under subsection (2)﻿(a) and an exemption under subsection (3) are legislative instruments and disallowable instruments for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(5)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** an order under subsection (2)﻿(a):
+
+  - **(b)** an Order in Council under subsection (2)﻿(b):
+
+  - **(c)** an exemption under subsection (3).
+
+## History
+
+- Section 19(5): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
