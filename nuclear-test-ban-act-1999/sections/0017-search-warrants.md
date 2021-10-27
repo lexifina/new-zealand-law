@@ -14,7 +14,7 @@
 
   - **(c)** must include a copy of relevant provisions of the Treaty and a copy of the inspection mandate.
 
-- **(3)** For the purposes of subsection (2)(a), **consent** means consent to an international inspector, and any person accompanying or assisting the inspector, entering the place to exercise any function contemplated, or any power provided for, in the Treaty.
+- **(3)** For the purposes of subsection (2)﻿(a), **consent** means consent to an international inspector, and any person accompanying or assisting the inspector, entering the place to exercise any function contemplated, or any power provided for, in the Treaty.
 
 - **(4)** A warrant issued under subsection (1)—
 
@@ -26,6 +26,6 @@
 
 ## History
 
-- Section 17(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 17(2)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 17(4)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 17(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 17(2)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 17(4)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

@@ -1,25 +1,28 @@
 # Nuclear-Test-Ban Act 1999: reprint notes
 
-### Reprints notes
+### Notes
 
 ### 1: General
 
-This is a reprint of the Nuclear-Test-Ban Act 1999 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Nuclear-Test-Ban Act 1999 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2: Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment.
-Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under section 17(1) of that Act.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments.
+This presumption applies unless the contrary is shown.
+
+Section 78 of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version.
+A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3: Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under sections 24 to 26 of the Legislation Act 2012.
-See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under subpart 2 of Part 3 of the Legislation Act 2019.
+See also PCO editorial conventions for consolidations.
 
-### 4: Amendments incorporated in this reprint
+### 4: Amendments incorporated in this consolidation
 
-Legislation Act 2012 (2012 No 119): section 77(3)
+Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)

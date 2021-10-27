@@ -10,4 +10,4 @@ To facilitate on-site inspections, an international inspector may be accompanied
 
 ## History
 
-- Section 13(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 13(c): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
