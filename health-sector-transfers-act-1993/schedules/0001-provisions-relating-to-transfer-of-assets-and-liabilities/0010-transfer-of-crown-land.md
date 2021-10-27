@@ -16,6 +16,9 @@
 
 - **(3)** Nothing in this Act or in any transfer of land to a transferee under this Act shall derogate from the provisions of section 10 or section 11 of the Crown Minerals Act 1991.
 
+- **(4)** An order under subclause (1)﻿(b)﻿(ii) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Schedule 1 clause 10(1): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Schedule 1 clause 10(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

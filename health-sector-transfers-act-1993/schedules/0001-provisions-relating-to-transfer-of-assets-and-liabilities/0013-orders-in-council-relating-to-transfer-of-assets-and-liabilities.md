@@ -13,3 +13,9 @@
   - **(e)** direct any authority or other person to register or record any such declaration.
 
 - **(2)** Every Order in Council made for the purposes of this clause may be made on such terms and conditios as the Governor-General thinks fit, and shall have effect according to its tenor.
+
+- **(3)** An order under this clause is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Schedule 1 clause 13(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

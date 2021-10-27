@@ -21,3 +21,9 @@
   - **(b)** revoke any such term or condition, and substitute another term or condition for it—
 
   made between the owner for the time being of the land and the holder for the time being of the lease, licence, permit, or right.
+
+- **(5)** An order under this clause is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Schedule 1 clause 2(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

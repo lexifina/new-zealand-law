@@ -140,6 +140,8 @@
 
 - **(6)** The Governor-General may, by Order in Council made on the recommendation of the Minister, declare any person to be a transferee for the purposes of this Act.
 
+- **(7)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 2(1) *assets* paragraph (c): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -164,3 +166,4 @@
 - Section 2(1) *transferor*: substituted, on 1 January 2001, by section 5(1) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(2): substituted, on 1 January 2001, by section 5(4) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(6): added, on 1 January 2001, by section 5(5) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 2(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
