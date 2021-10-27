@@ -410,7 +410,7 @@
 - [Section 229: Review of service contracts](sections/0229-review-of-service-contracts.md)
 - [Section 230: Principal units consisting of open spaces: deposit of unit plans](sections/0230-principal-units-consisting-of-open-spaces-deposit-of-unit-plans.md)
 - [Section 231: Principal units consisting of open spaces: amendment to unit plan](sections/0231-principal-units-consisting-of-open-spaces-amendment-to-unit-plan.md)
-- [Section 232: Application of Interpretation Act 1999](sections/0232-application-of-interpretation-act-1999.md)
+- [Section 232: Application of Part 2 of Legislation Act 2019](sections/0232-application-of-part-2-of-legislation-act-2019.md)
 - [Section 233: Consequential amendments to other enactments](sections/0233-consequential-amendments-to-other-enactments.md)
 
 ### Schedules
