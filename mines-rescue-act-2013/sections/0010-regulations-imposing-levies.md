@@ -58,4 +58,8 @@
 
 - **(9)** Before determining the expected costs under subsection (5)﻿(a), the board must consult the persons responsible for paying the levy.
 
-- **(10)** A notice under subsection (5)﻿(b) is not a disallowable instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act.
+- **(10)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 10(10): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
