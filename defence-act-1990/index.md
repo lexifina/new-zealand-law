@@ -44,6 +44,7 @@
 - [Section 25: Chief of Defence Force](sections/0025-chief-of-defence-force.md)
 - [Section 26: Chief of Defence Force may be relieved of particular responsibilities in time of war or other like emergency](sections/0026-chief-of-defence-force-may-be-relieved-of-particular-responsibilities.md)
 - [Section 27: Defence Force Orders](sections/0027-defence-force-orders.md)
+- [Section 27A: Application of Legislation Act 2019 to Defence Force Orders](sections/0027a-application-of-legislation-act-2019-to-defence-force-orders.md)
 - [Section 28: Chiefs of Service](sections/0028-chiefs-of-service.md)
 - [Section 29: Chiefs of Service Committee](sections/0029-chiefs-of-service-committee.md)
 - [Section 30: Delegation of functions, duties, and powers](sections/0030-delegation-of-functions-duties-and-powers.md)

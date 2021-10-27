@@ -46,6 +46,12 @@
 
 - **(3)** Any such regulations may relate to the Defence Force generally or to any specified part of the Defence Force.
 
+- **(4)** Regulations under this section—
+
+  - **(a)** are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); but
+
+  - **(b)** commence in accordance with subsection (2), even if they are not yet published.
+
 ## History
 
 - Section 101(1)﻿(b): substituted, on 28 July 1997, by section 21 of the Defence Amendment Act 1997 (1997 No 41).
@@ -55,3 +61,4 @@
 - Section 101(1)﻿(gb): inserted, on 3 June 1998, by section 7 of the Defence Amendment Act 1998 (1998 No 39).
 - Section 101(1)﻿(gc): inserted, on 15 December 2005, by section 5 of the Defence Amendment Act (No 2) 2005 (2005 No 100).
 - Section 101(1)﻿(gc): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 101(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

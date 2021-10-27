@@ -46,7 +46,7 @@
 
   - **(b)** any arsenal and any other place used for the purpose of building, repairing, making, or storing munitions or equipment for or belonging to the Defence Force:
 
-  - **(c)** any land, or any building or part of a building, declared by Order in Council or Defence Force Order to be a defence area for the purposes of this Act
+  - **(c)** any land, or any building or part of a building, declared by Order in Council (*see* subsection (5)) or Defence Force Order to be a defence area for the purposes of this Act
 
   **Defence Force** means the New Zealand Defence Force constituted by section 11(1)
 
@@ -196,11 +196,15 @@
 
 - **(4)** For the purposes of this Act, unless the context otherwise requires, a member of any component of a Service is discharged from the Service when, otherwise than by release, that member leaves that component in accordance with Defence Force Orders.
 
+- **(5)** An Order in Council under paragraph (c) of the definition of defence area in subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 2(1) *Civil Staff*: amended, on 28 July 1997, by section 3(2)﻿(a) of the Defence Amendment Act 1997 (1997 No 41).
 - Section 2(1) *defence area*: amended, on 28 July 1997, by section 2(1) of the Defence Amendment Act 1997 (1997 No 41).
+- Section 2(1) *defence area* paragraph (c): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *intellectual property*: inserted, on 28 July 1997, by section 2(2) of the Defence Amendment Act 1997 (1997 No 41).
 - Section 2(1) *New Zealand force*: inserted, on 1 July 2004, by section 26 of the Visiting Forces Act 2004 (2004 No 59).
 - Section 2(1) *relative rank*: inserted, on 1 July 2004, by section 26 of the Visiting Forces Act 2004 (2004 No 59).
 - Section 2(1) *ship*: amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 2(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
