@@ -43,3 +43,9 @@
   - **(e)** refundable or non-refundable deposits paid before any monitoring of an accredited scheme.
 
 - **(4)** However, if more than 1 charging method is provided, the Secretary must use the method that he or she believes on reasonable grounds to be the most suitable and equitable in the circumstances concerned.
+
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 22(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

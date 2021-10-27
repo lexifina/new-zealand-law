@@ -11,3 +11,9 @@
 - **(3)** A territorial authority must, as soon as practicable, amend its waste management and minimisation plan to give effect to a direction given to it under subsection (1).
 
 - **(4)** Section 44 does not apply to an amendment to a waste management and minimisation plan made under this section.
+
+- **(5)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 48(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

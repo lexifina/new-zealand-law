@@ -61,3 +61,9 @@
     - **(ii)** the benefits expected from implementing the regulations exceed the costs expected from implementing the regulations; and
 
     - **(iii)** the regulations are consistent with New Zealand’s international obligations.
+
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 23(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

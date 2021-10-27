@@ -87,7 +87,7 @@
 *Regulations in relation to waste disposal levy and related matters*
 
 - [Section 41: Regulations in relation to waste disposal levy and related matters](sections/0041-regulations-in-relation-to-waste-disposal-levy-and-related-matters.md)
-- [Section 41A: Regulations under section 41(1)﻿(e) are confirmable instruments](sections/0041a-regulations-under-section-41-1-e-are-confirmable-instruments.md)
+- [Section 41A: Regulations under section 41(1)﻿(e) are confirmable instruments](sections/0041a-regulations-under-section-41-1-e-are-confirmable-instruments.md) *(repealed)*
 
 ### Part 4: Responsibilities of territorial authorities in relation to waste management and minimisation
 
