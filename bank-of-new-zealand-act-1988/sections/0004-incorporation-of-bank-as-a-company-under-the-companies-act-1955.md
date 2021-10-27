@@ -27,3 +27,9 @@
   - **(a)** nothing in subsection (4) of that section shall be construed to require the return containing the particulars of the directors and secretary to have endorsed on it or be accompanied by, a written consent to act as a director by any person who holds office as a director of the Bank on the appointed day by virtue of this Act; and
 
   - **(b)** subsection (5)﻿(a) of that section shall apply as if those directors had been appointed as directors of the Bank on the appointed day.
+
+- **(10)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 4(10): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
