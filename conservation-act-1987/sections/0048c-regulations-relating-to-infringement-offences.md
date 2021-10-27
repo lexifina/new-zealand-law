@@ -22,6 +22,9 @@
 
 - **(4)** In the circumstances described in subsection (2), the infringement offence does not prevent the prosecution of, and conviction for, the offence referred to in subsection (2)﻿(a).
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 48C: inserted, on 21 December 2018, by section 12 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 48C(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

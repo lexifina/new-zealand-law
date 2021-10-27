@@ -22,6 +22,9 @@
 
   - **(h)** prescribe offences for the breach of the regulations and for the imposition of fines not exceeding $10,000, including the imposition of different fines in respect of a first offence, a second offence, and subsequent offences.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 48B: inserted, on 22 October 1998, by section 305(2) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 48B(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

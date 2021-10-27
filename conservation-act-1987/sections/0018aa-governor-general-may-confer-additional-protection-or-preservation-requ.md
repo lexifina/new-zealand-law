@@ -20,6 +20,9 @@
 
 - **(6)** Before making a recommendation under subsection (5), the Minister must give public notice of the intention to recommend the making of the order, and section 49 applies with the necessary modifications.
 
+- **(7)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 18AA: inserted, on 24 May 2013, by section 6 of the Conservation Amendment Act 2013 (2013 No 15).
+- Section 18AA(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

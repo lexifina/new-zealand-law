@@ -16,6 +16,9 @@
 
 - **(2)** In this section, **prescribed time limit** means a time limit prescribed by regulations made under this section.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 48AA: inserted, on 31 August 2012, by section 5 of the Conservation Amendment Act 2012 (2012 No 61).
+- Section 48AA(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

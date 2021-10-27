@@ -1,6 +1,6 @@
 # Section 26ZL: Restrictions on fishing
 
-- **(1)** The Director-General, by a notice published on at least 2 consecutive Saturdays in 1 or more daily newspapers circulating in the area concerned, for such period as may be specified in the notice, may, notwithstanding that it is otherwise lawful under this Act,—
+- **(1)** The Director-General, may, by notice, for such period as may be specified in the notice and notwithstanding that it is otherwise lawful under this Act,—
 
   - **(a)**
 
@@ -16,11 +16,21 @@
 
 - **(3)** Notwithstanding subsection (1), the Director-General shall not impose any prohibition, restriction, or other condition that relates to the taking of sports fish from any waters in any area within the jurisdiction of a Fish and Game Council without prior consultation with that Council, nor restrict entry to any area without prior consultation with the appropriate regional council or any government agency that has statutory control over the land involved.
 
+- **(4)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(5)** A notice does not take effect until—
+
+  - **(a)** the notice has been published under the Legislation Act 2019; and
+
+  - **(b)** 2 consecutive Saturdays (including the day it is published if that is a Saturday) have passed since the notice was first published.
+
 ## History
 
 - Section 26ZL: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 26ZL(1): amended, on 3 June 1998, by section 3(1) of the Conservation Amendment Act 1998 (1998 No 33).
+- Section 26ZL(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 26ZL(1)﻿(a): repealed, on 22 October 2019, by section 10 of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 26ZL(2): amended, on 15 November 2000, by section 3 of the Conservation Amendment Act 2000 (2000 No 56).
 - Section 26ZL(2A): inserted, on 3 June 1998, by section 3(2) of the Conservation Amendment Act 1998 (1998 No 33).
 - Section 26ZL(3): amended, on 13 March 1996, by section 25 of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26ZL(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 26ZL(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -14,7 +14,7 @@
 
   - **(c)** the New Zealand Fish and Game Council shall, if satisfied as to the form of the notice, submit it for the Minister's approval:
 
-  - **(d)** as soon as practicable after a notice is approved by the Minister, the New Zealand Fish and Game Council shall publish the notice in the *Gazette*:
+  - **(d)** as soon as practicable after a notice is approved by the Minister, the New Zealand Fish and Game Council must arrange for it to be published under the Legislation Act 2019:
 
   - **(e)** Fish and Game Councils shall make copies of notices available for sale to the public.
 
@@ -34,12 +34,23 @@
 
 - **(6)** Every person commits an offence and is liable to a fine not exceeding $5,000 who takes any sports fish from any waters at any time or place, or with any device or in any manner, if such taking is not permitted by any Anglers Notice in force in respect of those waters.
 
+- **(7)** An Anglers Notice is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(8)** The Legislation Act 2019 applies as if—
+
+  - **(a)** the Minister were the maker of the notice; and
+
+  - **(b)** the notice were made by the Minister approving it.
+
 ## History
 
 - Section 26R: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26R(2): amended, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 26R(2A): inserted, on 21 December 2018, by section 7 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 26R(3): substituted, on 13 March 1996, by section 18(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26R(3)﻿(d): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 26R(4): amended, on 13 March 1996, by section 18(2)﻿(a) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 26R(5): amended, on 13 March 1996, by section 18(2)﻿(a) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 26R(6): amended, on 13 March 1996, by section 18(2)﻿(b) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26R(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 26R(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

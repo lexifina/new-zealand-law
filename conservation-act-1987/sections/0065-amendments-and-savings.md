@@ -62,6 +62,8 @@
 
   provided that any change in requirements as to any consent, renewal, amendment, or any other such matter relating thereto and either provided for by this Act or occurring on or after 1 April 1987 shall be deemed to apply to such licences, permits, approvals, or consents under the Marine Farming Act 1971 as appropriate.
 
+- **(15)** An order under subsection (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 65(2)﻿(c): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
@@ -69,3 +71,4 @@
 - Section 65(7)﻿(b): repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 65(12): substituted, on 10 April 1990, by section 35(2) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 65(14): added (with effect on 1 April 1987), on 2 July 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 65(15): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

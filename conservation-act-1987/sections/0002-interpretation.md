@@ -8,7 +8,7 @@
 
   **amend**, in relation to any conservation management strategy, conservation management plan, freshwater fisheries management plan, or sports fish and game management plan, means any change that does not affect the objectives of the strategy or plan
 
-  **Anglers Notice** means a notice published in the *Gazette* by a Fish and Game Council under section 26R
+  **Anglers Notice** means a notice made under section 26R
 
   **animal** means any member of the animal kingdom other than a human being
 
@@ -72,7 +72,7 @@
 
   **contaminant** has the same meaning as it has in the Resource Management Act 1991
 
-  **controlled dog area** means any area declared, by notice published in the *Gazette* under section 26ZS, to be a controlled dog area
+  **controlled dog area** means any area declared, by notice published under section 26ZS, to be a controlled dog area
 
   **Crown land** has the same meaning as in the Land Act 1948
 
@@ -206,7 +206,7 @@
 
   and **licensee** has a corresponding meaning
 
-  **livestock** means any ass, cattle, or other browsing animal (not being a deer or goat or a marine mammal, fish, or shellfish), horse, mule, sheep, or swine, of whatever age or sex and whether or not neutered; and includes any animal, of whatever age or sex and whether or not neutered, of a class declared to be livestock for the purposes of this Act by the Governor-General by Order in Council
+  **livestock** means any ass, cattle, or other browsing animal (not being a deer or goat or a marine mammal, fish, or shellfish), horse, mule, sheep, or swine, of whatever age or sex and whether or not neutered; and includes any animal, of whatever age or sex and whether or not neutered, of a class declared to be livestock for the purposes of this Act by the Governor-General by Order in Council (*see* subsection (4))
 
   **manawhenua** means customary authority exercised by an iwi or hapu or individual in an identified area
 
@@ -242,7 +242,7 @@
 
   **Nga Whenua Rahui kawenata** means an agreement entered into under section 27A
 
-  **open dog area** means any area declared, by notice published in the *Gazette* under section 26ZS, to be an open dog area
+  **open dog area** means any area declared, by notice published under section 26ZS, to be an open dog area
 
   **operational work plan** means an annual operational work plan having effect under section 26Q(3)
 
@@ -316,7 +316,7 @@
 
   **ship** means a ship, boat, hovercraft, raft, or vessel of any other description used, or designed to be used, in navigation
 
-  **sports fish** means every species of freshwater fish that the Governor-General may declare, by Order in Council, to be sports fish for the purposes of this Act; and any such Order in Council may be expressed to apply to freshwater fish in any specified freshwater or other waters
+  **sports fish** means every species of freshwater fish that the Governor-General may declare, by Order in Council, to be sports fish for the purposes of this Act; and any such Order in Council may be expressed to apply to freshwater fish in any specified freshwater or other waters (*see* subsections (3) and (4))
 
   **sports fish and game management plan** means a sports fish and game management plan approved under section 17M
 
@@ -348,7 +348,7 @@
 
   **Taupo Fishery** means the fishery to which section 14 of the Maori Land Amendment and Maori Land Claims Adjustment Act 1926 relates
 
-  **Treaty settlement legislation** means an Act that settles the historical claims of iwi or other Māori groups under the Treaty of Waitangi and includes any regulations, bylaws, or other legislative instruments made under that Act
+  **Treaty settlement legislation** means an Act that settles the historical claims of iwi or other Māori groups under the Treaty of Waitangi and includes any secondary legislation made under that Act
 
   **vehicle** has the same meaning as in the Land Transport Act 1998; but includes any vehicle from which any wheels have been removed
 
@@ -380,12 +380,19 @@
 
 - **(3)** For the purposes of this Act, the Governor-General may from time to time, by Order in Council, declare any species to be included in or excluded from the definitions of the terms aquatic life, freshwater fish, or sports fish in subsection (1); and any such declaration may be expressed to apply to any species in any specified areas or waters, or generally throughout New Zealand.
 
+- **(4)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** an order under the definition of livestock in subsection (1); and
+
+  - **(b)** an order under subsection (3).
+
 ## History
 
 - Section 2(1) *activity*: inserted, on 13 March 1996, by section 2(4) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) *aircraft*: amended, on 1 September 1990, pursuant to section 101(1) of the Civil Aviation Act 1990 (1990 No 98).
 - Section 2(1) *amend*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *Anglers Notice*: inserted, on 13 March 1996, by section 2(3) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(1) *Anglers Notice*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *aquatic life*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *bed*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *certified aerodrome*: inserted, on 13 March 1996, by section 2(4) of the Conservation Amendment Act 1996 (1996 No 1).
@@ -399,6 +406,7 @@
 - Section 2(1) *conservation management strategy*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *contaminant*: inserted, on 13 March 1996, by section 2(3) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) *controlled dog area*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 2(1) *controlled dog area*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *customary marine title area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) *day*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) *declared spawning area*: inserted, on 22 October 2019, by section 4(3) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
@@ -427,6 +435,7 @@
 - Section 2(1) *lake*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *lease*: substituted, on 1 July 1996, by section 2(2) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) *licence*: substituted, on 1 July 1996, by section 2(2) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(1) *livestock*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *livestock*: amended, on 25 November 1994, by section 2(3) of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 2(1) *management plan*: repealed, on 27 September 2001, by section 3(b) of the Conservation Amendment Act 2001 (2001 No 59).
 - Section 2(1) *manawhenua*: inserted, on 24 March 1993, by section 2 of the Conservation Amendment Act 1993 (1993 No 9).
@@ -439,6 +448,7 @@
 - Section 2(1) *New Zealand Fish and Game Council*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *Nga Whenua Rahui kawenata*: inserted, on 24 March 1993, by section 2 of the Conservation Amendment Act 1993 (1993 No 9).
 - Section 2(1) *open dog area*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 2(1) *open dog area*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *operational work plan*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *owner*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) *owner*: amended, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
@@ -454,11 +464,13 @@
 - Section 2(1) *sale*: amended, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 2(1) *ship*: substituted (with effect on 1 April 1987), on 2 July 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
 - Section 2(1) *sports fish*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *sports fish*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *sports fish and game management plan*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *sports fishing guide*: inserted, on 13 March 1996, by section 2(3) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) *taking*: substituted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *Taupo Fishery*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *Treaty settlement legislation*: inserted, on 22 October 2019, by section 4(3) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 2(1) *Treaty settlement legislation*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *vehicle*: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
 - Section 2(1) *walkway*: repealed, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
 - Section 2(1) *warranted officer*: substituted, on 2 May 1996, by section 2(2) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
@@ -467,3 +479,4 @@
 - Section 2(1) *working day* paragraph (c): amended, on 18 October 2017, by section 200 of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 2(2): amended, on 24 May 2013, by section 4(2) of the Conservation Amendment Act 2013 (2013 No 15).
 - Section 2(3): added, on 10 April 1990, by section 3(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

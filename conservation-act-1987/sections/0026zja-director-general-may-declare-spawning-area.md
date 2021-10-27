@@ -1,6 +1,6 @@
 # Section 26ZJA: Director-General may declare spawning area
 
-- **(1)** The Director-General may, by notice in the *Gazette*, declare an area to be a spawning area if the Director-General has reasonable grounds to believe that the area—
+- **(1)** The Director-General may, by notice, declare an area to be a spawning area if the Director-General has reasonable grounds to believe that the area—
 
   - **(a)** is being used for the spawning of freshwater fish; or
 
@@ -14,7 +14,7 @@
 
   - **(b)** the person complies with any conditions or restrictions specified in the authorisation.
 
-- **(4)** The Director-General may, by notice in the *Gazette*, give authorisation for a specified activity to be carried out in a declared spawning area that disturbs or is reasonably likely to disturb the area, if the Director-General is satisfied that—
+- **(4)** The Director-General may, by notice, give authorisation for a specified activity to be carried out in a declared spawning area that disturbs or is reasonably likely to disturb the area, if the Director-General is satisfied that—
 
   - **(a)** the activity would have no more than a minor effect on the suitability of the area for the spawning of freshwater fish; or
 
@@ -36,8 +36,11 @@
 
   - **(b)** makes the area less suitable for the spawning of freshwater fish in the area.
 
-- **(8)** A notice under subsection (4) is a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(8)** A notice under subsection (1) or (4) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 26ZJA: inserted, on 22 October 2019, by section 9 of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 26ZJA(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 26ZJA(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 26ZJA(8): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

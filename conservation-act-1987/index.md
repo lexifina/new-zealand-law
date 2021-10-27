@@ -257,7 +257,7 @@
 - [Section 26ZHA: Approval under specified Acts to access public land is not approval for recreational fishing of indigenous freshwater fish](sections/0026zha-approval-under-specified-acts-to-access-public-land-is-not-approval-fo.md)
 - [Section 26ZHB: Prohibitions and restrictions on taking of indigenous freshwater fish](sections/0026zhb-prohibitions-and-restrictions-on-taking-of-indigenous-freshwater-fish.md)
 - [Section 26ZHC: Director-General may authorise taking of indigenous fish on application](sections/0026zhc-director-general-may-authorise-taking-of-indigenous-fish-on-applicatio.md)
-- [Section 26ZHD: Director-General may authorise taking of indigenous fish by *Gazette* notice](sections/0026zhd-director-general-may-authorise-taking-of-indigenous-fish-by-gazette-no.md)
+- [Section 26ZHD: Director-General may authorise taking of indigenous fish by notice](sections/0026zhd-director-general-may-authorise-taking-of-indigenous-fish-by-notice.md)
 
 *Sports fisheries*
 

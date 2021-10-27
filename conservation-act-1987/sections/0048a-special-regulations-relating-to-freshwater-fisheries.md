@@ -18,7 +18,7 @@
 
     - **(ii)** the use, possession, or sale of any specified freshwater fish:
 
-  - **(g)** providing for the issue, refusal, renewal, suspension, revocation, modification, and imposition by the regulations or the Director-General of conditions on licences for persons who wish to acquire or be in possession in prescribed circumstances of fish taken for the purposes of sale:
+  - **(g)** providing for the issue, refusal, renewal, suspension, revocation, modification, and imposition by the regulations or the Director-General (by notice) of conditions on licences for persons who wish to acquire or be in possession in prescribed circumstances of fish taken for the purposes of sale:
 
   - **(h)** providing for the recognition of licences granted under any other Act as licences for the purposes of this Act:
 
@@ -54,7 +54,7 @@
 
   - **(p)** to prohibit or impose conditions and restrictions on the possession, or the retention in captivity, or the transfer to or release into any waters, of any live aquatic life:
 
-  - **(q)** prescribing conditions and rentals payable in respect of fishing competitions generally; and authorising the Director-General to prescribe such conditions and rentals in respect of the Taupo Fishery; and authorising Fish and Game Councils to prescribe such conditions and rentals in respect of waters under their respective jurisdictions:
+  - **(q)** prescribing conditions and rentals payable in respect of fishing competitions generally; and authorising the Director-General to, by notice, prescribe such conditions and rentals in respect of the Taupo Fishery; and authorising Fish and Game Councils to, by notice, prescribe such conditions and rentals in respect of waters under their respective jurisdictions:
 
   - **(r)** in relation to indigenous freshwater fish,—
 
@@ -80,7 +80,7 @@
 
   - **(b)** may apply special conditions or confer special rights in relation to fishing by specified communities.
 
-- **(2A)** Notwithstanding anything in section 48(1)﻿(k) or section 48A(1)﻿(c) or (e), the Minister may by notice in the *Gazette*,—
+- **(2A)** Notwithstanding anything in section 48(1)﻿(k) or section 48A(1)﻿(c) or (e), the Minister may by notice,—
 
   - **(a)** fix the forms and classes of licences to fish for sports fish:
 
@@ -90,7 +90,7 @@
 
   - **(d)** fix the fees payable for any licence to fish for sports fish.
 
-- **(2B)** A notice in the *Gazette* made under subsection (2A) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(2B)**
 
 - **(3)** Subject to subsection (4), for the purpose of ensuring compliance with the requirements of any regulations made under subsection (1)﻿(j), any person authorised in that behalf by the Controller and Auditor-General may, during the usual working hours of the Council, enter upon the premises of any Fish and Game Council and there inspect any books or papers belonging to or in the possession of the Council.
 
@@ -104,6 +104,30 @@
 
 - **(6)** If this subsection applies, a provision described in subsection (5)﻿(b) prevails over a provision described in subsection (5)﻿(a).
 
+- **(7)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** regulations under subsection (1):
+
+  - **(b)** a notice under subsection (2A).
+
+- **(8)** If regulations under subsection (1)﻿(g) provide for the Director-General to impose conditions on licences,—
+
+  - **(a)** the notice imposing the conditions is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless the notice applies only to 1 or more named persons; and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
+- **(8A)** If regulations authorise a person to grant exemptions referred to in subsection (1)﻿(l)﻿(i),—
+
+  - **(a)** an exemption is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
+- **(9)** If regulations under subsection (1)﻿(q) authorise the Director-General or Fish and Game Councils to prescribe conditions or rentals payable,—
+
+  - **(a)** the notice prescribing the conditions or rentals payable is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
 ## History
 
 - Section 48A: inserted, on 10 April 1990, by section 27 of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -112,10 +136,12 @@
 - Section 48A(1)﻿(d): amended, on 13 March 1996, by section 36(1)﻿(b) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 48A(1)﻿(e): amended, on 13 March 1996, by section 36(1)﻿(c) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 48A(1)﻿(f): replaced, on 22 October 2019, by section 15(2) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 48A(1)﻿(g): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 48A(1)﻿(i): amended, on 13 March 1996, by section 36(1)﻿(e) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 48A(1)﻿(l): substituted, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 - Section 48A(1)﻿(l)﻿(iv): substituted, on 25 November 1994, by section 23 of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 48A(1)﻿(q): substituted, on 13 March 1996, by section 36(2) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 48A(1)﻿(q): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 48A(1)﻿(na): inserted, on 22 October 2019, by section 15(3) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 48A(1)﻿(r): inserted, on 22 October 2019, by section 15(4) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 48A(1)﻿(s): inserted, on 22 October 2019, by section 15(4) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
@@ -124,6 +150,11 @@
 - Section 48A(1)﻿(v): inserted, on 22 October 2019, by section 15(4) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 48A(1A): inserted, on 22 October 2019, by section 15(5) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 48A(2A): inserted, on 2 September 1996, by section 2 of the Conservation Amendment Act (No 3) 1996 (1996 No 116).
-- Section 48A(2B): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 48A(2A): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 48A(2B): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 48A(5): inserted, on 22 October 2019, by section 15(6) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 48A(6): inserted, on 22 October 2019, by section 15(6) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 48A(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 48A(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 48A(8A): inserted, on 28 October 2021, by regulation 5 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 48A(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

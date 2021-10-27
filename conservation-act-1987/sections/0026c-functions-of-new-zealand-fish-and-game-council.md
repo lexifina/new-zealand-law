@@ -6,7 +6,13 @@
 
   - **(b)** to advise the Minister on issues relating to sports fish and game:
 
-  - **(ba)** to co-ordinate the preparation and recommendation, for the Minister's approval, of Anglers Notices and notices for game seasons; to advise the Minister in relation to such matters; and to publish in the *Gazette* Anglers Notices and notices for game seasons:.
+  - **(ba)** in relation to Anglers Notices and notices for game seasons (under section 15 of the Wildlife Act 1953),—
+
+    - **(i)** to co-ordinate their preparation and recommendation to the Minister for approval:
+
+    - **(ii)** to advise the Minister:
+
+    - **(iii)** to arrange for their publication under the Legislation Act 2019:
 
   - **(c)** to participate, with the Director-General and other interested parties, in the development of a research programme promoting the management of sports fish and game:
 
@@ -43,7 +49,7 @@
 ## History
 
 - Section 26C: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 26C(1)﻿(ba): inserted, on 13 March 1996, by section 16(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26C(1)﻿(ba): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 26C(1)﻿(ea): inserted, on 13 March 1996, by section 16(2) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 26C(1)﻿(ja): inserted, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 26C(1)﻿(jb): inserted, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).

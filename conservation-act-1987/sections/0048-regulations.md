@@ -46,6 +46,14 @@
 
 - **(4)** For the purposes of this section, the term **conservation organisation** includes the New Zealand Conservation Authority, any Conservation Board, the New Zealand Fish and Game Council, and any Fish and Game Council.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(6)** If regulations authorise the Minister or the Director-General to grant refunds or waivers referred to in subsection (2)﻿(d),—
+
+  - **(a)** an instrument granting a refund or waiver is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
 ## History
 
 - Section 48: substituted, on 10 April 1990, by section 27 of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -55,3 +63,5 @@
 - Section 48(1)﻿(n): amended, on 25 October 2013, by section 8 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 48(2): amended, on 25 November 1994, by section 22 of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 48(3): amended, on 22 October 2019, by section 14(3) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 48(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 48(6): inserted, on 28 October 2021, by regulation 4 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
