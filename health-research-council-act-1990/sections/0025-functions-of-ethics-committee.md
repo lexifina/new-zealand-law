@@ -26,11 +26,11 @@
 
     - **(ii)** authorised to perform by the Minister, by written notice to the Health Research Council after consultation with it.
 
-- **(1A)** The Minister must, as soon as practicable after giving a notice to the Health Research Council under subsection (1)(h)(ii), publish a copy in the *Gazette* and present a copy to the House of Representatives.
+- **(1A)** The Minister must, as soon as practicable after giving a notice to the Health Research Council under subsection (1)﻿(h)﻿(ii), publish a copy in the *Gazette* and present a copy to the House of Representatives.
 
-- **(2)** The Ethics Committee or any ethics committee approved under subsection (1)(c) may, in carrying out an independent ethical assessment under paragraph (c) or paragraph (d) of subsection (1), consult, as it thinks fit, with other persons or bodies.
+- **(2)** The Ethics Committee or any ethics committee approved under subsection (1)﻿(c) may, in carrying out an independent ethical assessment under paragraph (c) or paragraph (d) of subsection (1), consult, as it thinks fit, with other persons or bodies.
 
 ## History
 
-- Section 25(1)(h): added, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 25(1)﻿(h): added, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 25(1A): inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).

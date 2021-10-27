@@ -4,10 +4,10 @@
 
 - **(2)** Information made available pursuant to a requirement under subsection (1) shall be referred by the Council to—
 
-  - **(a)** the research committee that made, in respect of the health research, the scientific assessment required by section 31(1)(a); and
+  - **(a)** the research committee that made, in respect of the health research, the scientific assessment required by section 31(1)﻿(a); and
 
   - **(b)** the Ethics Committee; and
 
-  - **(c)** any committee that made, in respect of the health research, the independent ethical assessment required by section 31(1)(b).
+  - **(c)** any committee that made, in respect of the health research, the independent ethical assessment required by section 31(1)﻿(b).
 
 - **(3)** Those evaluations shall be taken into consideration when any future application by the grantee to the Council for a grant for the purposes of health research is being considered.

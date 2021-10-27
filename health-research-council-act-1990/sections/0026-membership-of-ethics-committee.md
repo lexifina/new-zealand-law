@@ -8,6 +8,6 @@
 
   - **(c)** 4 other persons, not being members of the Council, to be appointed from time to time by the Council.
 
-- **(2)** In appointing persons under subsection (1)(b) or subsection (1)(c), the Council shall have regard to the need among the members of the Ethics Committee for a diversity of knowledge and experience in relation to ethics, philosophy, law, theology, nursing, women's health, patient advocacy, and tikanga Maori.
+- **(2)** In appointing persons under subsection (1)﻿(b) or subsection (1)﻿(c), the Council shall have regard to the need among the members of the Ethics Committee for a diversity of knowledge and experience in relation to ethics, philosophy, law, theology, nursing, women's health, patient advocacy, and tikanga Maori.
 
 - **(3)** The Ethics Committee shall from time to time appoint one of its members to be the chairperson of the Ethics Committee.

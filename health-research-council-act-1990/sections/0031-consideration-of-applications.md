@@ -6,7 +6,7 @@
 
   - **(b)** shall refer that application to the Ethics Committee so that that Committee may make, or arrange for the making of, an independent ethical assessment of the health research.
 
-- **(2)** No application shall be granted unless the Council considers, after having regard to the scientific assessment made by the research committee to which the application was referred under subsection (1)(a) and to the independent ethical assessment made pursuant to subsection (1)(b), that—
+- **(2)** No application shall be granted unless the Council considers, after having regard to the scientific assessment made by the research committee to which the application was referred under subsection (1)﻿(a) and to the independent ethical assessment made pursuant to subsection (1)﻿(b), that—
 
   - **(a)** the scientific design of the proposed research is sound; and
 

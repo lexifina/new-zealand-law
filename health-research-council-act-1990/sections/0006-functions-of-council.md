@@ -42,7 +42,7 @@
 
 ## History
 
-- Section 6(1)(g)(ii): substituted, on 1 July 1993, by section 32 of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- Section 6(1)(g)(iii): repealed, on 1 July 1993, by section 32 of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- Section 6(1)(m): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(1)﻿(g)﻿(ii): substituted, on 1 July 1993, by section 32 of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Section 6(1)﻿(g)﻿(iii): repealed, on 1 July 1993, by section 32 of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Section 6(1)﻿(m): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
