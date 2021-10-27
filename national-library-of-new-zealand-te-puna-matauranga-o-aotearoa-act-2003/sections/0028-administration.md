@@ -4,4 +4,4 @@ The department must provide administrative services for the Commission and any a
 
 ## History
 
-- Section 28: amended, on 1 February 2011, by section 15 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 28: amended, on 1 February 2011, by section 15 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).

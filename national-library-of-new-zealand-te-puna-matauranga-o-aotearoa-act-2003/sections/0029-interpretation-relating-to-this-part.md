@@ -2,7 +2,7 @@
 
 - **(1)** In this Part, unless the context otherwise requires,—
 
-  **authorisation**, in relation to an Internet document, means an authorisation notified under section 31(3)
+  **authorisation**, in relation to an Internet document, means an authorisation under section 31(3)
 
   **electronic document** means a public document in which information is stored or displayed by means of an electronic recording device, computer, or other electronic medium, and includes an Internet document
 
@@ -28,7 +28,7 @@
 
   - **(d)** does not include—
 
-    - **(i)** a public record within the meaning of section 4 of the Public Records Act 2005, except public records made available to the public (for example, public records that have an ISBN or ISSN number); or
+    - **(i)** a public record within the meaning of section 4 of the Public Records Act 2005, except public records made available to the public (for example, public records that have an ISBN or ISSN number); or
 
     - **(ii)** a reprint of a document whose content and form are identical to the content and form of a document already given to the National Librarian under this Act or any previous Act
 
@@ -42,11 +42,11 @@
 
   - **(c)** in relation to an Internet document, the person who has control over the content of the website, or part of the website, on which the document is located
 
-  **requirement** means a requirement notified by the Minister under section 31(1); and includes—
+  **requirement** means a requirement under section 31(1); and includes—
 
-  - **(a)** an authorisation notified under section 31(3); and
+  - **(a)** an authorisation under section 31(3); and
 
-  - **(b)** an amendment notified under section 31(4)
+  - **(b)** an amendment under section 31(4)
 
   **restriction**, in relation to the acquisition, use, or availability of, or access to, a public document of any kind,—
 
@@ -56,4 +56,12 @@
 
 - **(2)** For the avoidance of doubt, a public document that has been made available on the Internet is the document at a particular time and, if that document is changed in any respect, it becomes a different public document for the purposes of this Part.
 
-> Section 29(1) *public document* paragraph (d)(i): amended, on 21 April 2005, by section 67(1) of the Public Records Act 2005 (2005 No 40).
+> Section 29(1) *authorisation*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+
+> Section 29(1) *public document* paragraph (d)﻿(i): amended, on 21 April 2005, by section 67(1) of the Public Records Act 2005 (2005 No 40).
+
+> Section 29(1) *requirement*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+
+> Section 29(1) *requirement* paragraph (a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+
+> Section 29(1) *requirement* paragraph (b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

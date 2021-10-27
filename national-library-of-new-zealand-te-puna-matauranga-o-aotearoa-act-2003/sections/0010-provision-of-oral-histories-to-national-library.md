@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 10(3)(b): amended, on 21 April 2005, by section 67(1) of the Public Records Act 2005 (2005 No 40).
+- Section 10(3)﻿(b): amended, on 21 April 2005, by section 67(1) of the Public Records Act 2005 (2005 No 40).

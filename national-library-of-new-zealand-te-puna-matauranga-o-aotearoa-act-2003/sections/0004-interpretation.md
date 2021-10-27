@@ -40,7 +40,7 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
-- Section 4 *chief executive*: inserted, on 1 February 2011, by section 5(3) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
-- Section 4 *department*: inserted, on 1 February 2011, by section 5(3) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
-- Section 4 *Minister*: substituted, on 1 February 2011, by section 5(1) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
-- Section 4 *National Library*: amended, on 1 February 2011, by section 5(2) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 4 *chief executive*: inserted, on 1 February 2011, by section 5(3) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 4 *department*: inserted, on 1 February 2011, by section 5(3) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 4 *Minister*: substituted, on 1 February 2011, by section 5(1) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 4 *National Library*: amended, on 1 February 2011, by section 5(2) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).

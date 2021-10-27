@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 8(2): substituted, on 1 February 2011, by section 6 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
-- Section 8(3): repealed, on 1 February 2011, by section 6 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 8(2): substituted, on 1 February 2011, by section 6 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 8(3): repealed, on 1 February 2011, by section 6 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).

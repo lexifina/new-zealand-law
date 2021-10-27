@@ -34,7 +34,7 @@
 
 ## History
 
-- Section 9(1AA): inserted, on 1 February 2011, by section 7(1) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
-- Section 9(2)(b): repealed, on 1 February 2011, by section 7(2) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
-- Section 9(3): substituted, on 1 February 2011, by section 7(3) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
-- Section 9(4)(a): amended, on 21 April 2005, by section 67(1) of the Public Records Act 2005 (2005 No 40).
+- Section 9(1AA): inserted, on 1 February 2011, by section 7(1) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 9(2)﻿(b): repealed, on 1 February 2011, by section 7(2) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 9(3): substituted, on 1 February 2011, by section 7(3) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 9(4)﻿(a): amended, on 21 April 2005, by section 67(1) of the Public Records Act 2005 (2005 No 40).

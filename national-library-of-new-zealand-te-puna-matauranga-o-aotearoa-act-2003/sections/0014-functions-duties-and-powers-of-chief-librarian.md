@@ -4,4 +4,4 @@ The Chief Librarian must perform any functions or duties, and exercise any power
 
 ## History
 
-- Section 14: substituted, on 1 February 2011, by section 11 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 14: substituted, on 1 February 2011, by section 11 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).

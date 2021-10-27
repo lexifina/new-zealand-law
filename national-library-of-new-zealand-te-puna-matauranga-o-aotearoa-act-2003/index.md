@@ -66,7 +66,7 @@
 - [Section 32: Contents of requirement](sections/0032-contents-of-requirement.md)
 - [Section 33: Publishers to assist National Librarian to store and use documents](sections/0033-publishers-to-assist-national-librarian-to-store-and-use-documents.md)
 - [Section 34: Use of public documents in National Library](sections/0034-use-of-public-documents-in-national-library.md)
-- [Section 35: Application of Legislation Act 2012 to requirements](sections/0035-application-of-legislation-act-2012-to-requirements.md)
+- [Section 35: Application of Legislation Act 2012 to requirements](sections/0035-application-of-legislation-act-2012-to-requirements.md) *(repealed)*
 - [Section 36: Consultation](sections/0036-consultation.md)
 - [Section 37: Copies of document](sections/0037-copies-of-document.md)
 - [Section 38: Exemption from requirement](sections/0038-exemption-from-requirement.md)

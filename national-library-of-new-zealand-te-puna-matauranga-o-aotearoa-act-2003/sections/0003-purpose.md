@@ -22,4 +22,4 @@ The purpose of this Act is to provide for the preservation, protection, developm
 
 ## History
 
-- Section 3(c): substituted, on 1 February 2011, by section 4 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 3(c): substituted, on 1 February 2011, by section 4 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).

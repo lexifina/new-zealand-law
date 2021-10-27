@@ -14,8 +14,8 @@
 
 ## History
 
-- Section 13(2): amended, on 1 February 2011, by section 10(1) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
-- Section 13(3)(b): amended, on 1 February 2011, by section 10(2)(a) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
-- Section 13(3)(b): amended, on 1 February 2011, by section 10(2)(b) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
-- Section 13(3)(b): amended, on 1 February 2011, by section 10(2)(c) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
-- Section 13(4): substituted, on 1 February 2011, by section 10(3) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 13(2): amended, on 1 February 2011, by section 10(1) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 13(3)﻿(b): amended, on 1 February 2011, by section 10(2)﻿(a) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 13(3)﻿(b): amended, on 1 February 2011, by section 10(2)﻿(b) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 13(3)﻿(b): amended, on 1 February 2011, by section 10(2)﻿(c) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 13(4): substituted, on 1 February 2011, by section 10(3) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).

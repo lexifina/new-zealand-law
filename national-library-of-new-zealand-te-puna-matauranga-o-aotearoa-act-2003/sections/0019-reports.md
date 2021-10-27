@@ -20,6 +20,6 @@
 
 ## History
 
-- Section 19(1): amended, on 1 February 2011, by section 13 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
-- Section 19(2)(a): amended, on 1 February 2011, by section 13 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 19(1): amended, on 1 February 2011, by section 13 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 19(2)﻿(a): amended, on 1 February 2011, by section 13 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
 - Section 19(5): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

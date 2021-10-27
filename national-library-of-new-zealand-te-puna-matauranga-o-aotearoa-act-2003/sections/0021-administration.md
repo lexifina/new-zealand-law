@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 21(2): amended, on 1 February 2011, by section 14 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 21(2): amended, on 1 February 2011, by section 14 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).

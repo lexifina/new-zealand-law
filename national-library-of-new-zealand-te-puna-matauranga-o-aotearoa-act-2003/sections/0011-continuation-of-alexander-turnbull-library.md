@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 11(2A): inserted, on 1 February 2011, by section 9 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 11(2A): inserted, on 1 February 2011, by section 9 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
 - Section 11(4): substituted, on 21 April 2005, by section 67(1) of the Public Records Act 2005 (2005 No 40).
