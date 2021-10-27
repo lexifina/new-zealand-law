@@ -2,7 +2,7 @@
 
 (*Extension of Lyndhurst Street.*)
 
-A BLOCK of land containing two (2) roods and twenty (20) perches.
+A block of land containing two (2) roods and twenty (20) perches.
 Bounded on the North-eastward by Russell Street, one hundred and twenty-five (125) links; on the South-eastward by part of Government reserve, five hundred (500) links; on the South-westward by Palmerston Street, one hundred and twenty-five (125) links; and on the North-westward by part of Government reserve, five hundred (500) links: be all the aforesaid distances more or less; as the same are delineated on the plans deposited in the District Survey Office, Nelson.
 For a public street.
 
