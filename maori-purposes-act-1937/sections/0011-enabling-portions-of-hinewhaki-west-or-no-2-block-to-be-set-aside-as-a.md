@@ -27,15 +27,18 @@ Be it therefore enacted as follows:
 
 - **(9)** *Amendment(s) incorporated in the Act(s).*
 
+- **(10)** An order under subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 11 heading: amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
 - Section 11: amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
-- Section 11: amended, on 27 November 1947, pursuant to section 9(2)(a) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 11: amended, on 27 November 1947, pursuant to section 9(2)﻿(a) of the Maori Purposes Act 1947 (1947 No 59).
 - Section 11(2): amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
 - Section 11(3): amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
 - Section 11(3): amended, on 27 November 1947, pursuant to section 3(2) of the Maori Purposes Act 1947 (1947 No 59).
 - Section 11(5): amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
-- Section 11(6): amended, on 27 November 1947, pursuant to section 9(2)(a) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 11(6): amended, on 27 November 1947, pursuant to section 9(2)﻿(a) of the Maori Purposes Act 1947 (1947 No 59).
 - Section 11(7): amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
-- Section 11(8): amended, on 27 November 1947, pursuant to section 9(2)(a) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 11(8): amended, on 27 November 1947, pursuant to section 9(2)﻿(a) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 11(10): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

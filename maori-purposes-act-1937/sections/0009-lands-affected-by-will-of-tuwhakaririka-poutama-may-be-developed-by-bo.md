@@ -5,6 +5,6 @@ Any charge imposed on any such land pursuant to the said Part 1 may be enforced 
 
 ## History
 
-- Section 9 heading: amended, on 27 November 1947, pursuant to section 9(2)(a) of the Maori Purposes Act 1947 (1947 No 59).
-- Section 9: amended, on 27 November 1947, pursuant to section 9(1)(a) of the Maori Purposes Act 1947 (1947 No 59).
-- Section 9: amended, on 27 November 1947, pursuant to section 9(2)(a) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 9 heading: amended, on 27 November 1947, pursuant to section 9(2)﻿(a) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 9: amended, on 27 November 1947, pursuant to section 9(1)﻿(a) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 9: amended, on 27 November 1947, pursuant to section 9(2)﻿(a) of the Maori Purposes Act 1947 (1947 No 59).
