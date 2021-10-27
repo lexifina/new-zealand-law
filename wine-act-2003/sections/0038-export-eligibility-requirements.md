@@ -18,6 +18,8 @@
 
 - **(6)** The Director-General may issue an export eligibility certificate for any wine if satisfied that the relevant export eligibility requirements and any supplementary notices have been met for that wine.
 
+- **(7)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 38(3): repealed, on 2 March 2018, by section 206(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
@@ -25,3 +27,4 @@
 - Section 38(4)﻿(c): replaced, on 2 March 2018, by section 206(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 38(5): repealed, on 2 March 2018, by section 206(4) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 38(6): amended, on 2 March 2018, by section 206(5) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 38(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

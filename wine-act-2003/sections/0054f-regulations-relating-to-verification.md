@@ -22,6 +22,9 @@
 
   - **(f)** set out requirements relating to the exercise, carrying out, and managing of verification functions and activities (*see* sections 82G and 82H).
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 54F: inserted, on 2 March 2018, by section 217 of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 54F(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

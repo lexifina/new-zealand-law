@@ -30,7 +30,14 @@
 
 - **(5)** Nothing in this section or in this subpart affects the power of persons within the winemaking industry to determine to introduce and impose a levy on wine in accordance with section 111.
 
+- **(6)** Regulations under this section—
+
+  - **(a)** are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
+
 ## History
 
 - Section 89(1): replaced, on 2 March 2018, by section 234(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 89(4A): inserted, on 2 March 2018, by section 234(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 89(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

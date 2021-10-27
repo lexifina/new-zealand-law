@@ -15,3 +15,9 @@
 
 - **(5)** The Governor-General may by Order in Council, on the recommendation of the Minister after consultation in accordance with section 115, make regulations that specify a shorter transition period than that provided for in subsection (3) or subsection (4).
   The shorter transition period may apply to all wine businesses or operations or some classes only of wine businesses or operations.
+
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 130(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

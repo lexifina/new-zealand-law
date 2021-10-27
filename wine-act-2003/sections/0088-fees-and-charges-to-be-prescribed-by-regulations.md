@@ -26,7 +26,10 @@
 
 - **(6)** The Minister may not recommend the making of regulations under this section unless satisfied that, to the extent appropriate in the circumstances, the requirements of sections 84 and 86 have been met.
 
+- **(7)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 88(1): replaced, on 2 March 2018, by section 233(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 88(5): amended, on 2 March 2018, by section 233(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 88(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

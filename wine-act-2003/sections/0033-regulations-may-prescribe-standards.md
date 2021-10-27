@@ -24,6 +24,8 @@
 
 - **(6)** No standard may be prescribed that conflicts with any New Zealand food standard.
 
+- **(7)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(7)**
 
 ## History
@@ -33,4 +35,5 @@
 - Section 33(3): repealed, on 2 March 2018, by section 202(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 33(4): repealed, on 2 March 2018, by section 202(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 33(5): repealed, on 2 March 2018, by section 202(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 33(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 33(7): repealed, on 2 March 2018, by section 202(3) of the Food Safety Law Reform Act 2018 (2018 No 3).

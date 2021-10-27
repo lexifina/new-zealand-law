@@ -52,7 +52,7 @@
 
   - **(c)**
 
-  - **(d)** any other body specified as an industry organisation for the purposes of this definition by the Minister by notice in the *Gazette*:
+  - **(d)** any other body specified as an industry organisation for the purposes of this definition by the Minister by notice (*see* subsection (5)):
 
   - **(e)** the successors in title of any of those bodies
 
@@ -230,6 +230,12 @@
 
 - **(4)** Nothing in the definitions of fruit wine or vegetable wine, grape wine, mead, or wine product prevents the addition of any foods, food additives, or processing aids to such products if that addition to the particular product is permitted under the Food Act 2014.
 
+- **(5)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** a notice under paragraph (d) of the definition of industry organisation:
+
+  - **(b)** an order under subsection (3).
+
 ## History
 
 - Section 4(1) *automated electronic system*: inserted, on 2 March 2018, by section 169(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
@@ -240,6 +246,7 @@
 - Section 4(1) *food safety programme*: repealed, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 4(1) *industry organisation* paragraph (a): replaced, on 2 March 2018, by section 169(4) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *industry organisation* paragraph (c): repealed, on 2 March 2018, by section 169(5) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) *industry organisation* paragraph (d): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 4(1) *infringement fee*: inserted, on 2 March 2018, by section 169(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *infringement offence*: inserted, on 2 March 2018, by section 169(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *national programme*: inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
@@ -268,3 +275,4 @@
 - Section 4(1) *wine standard*: replaced, on 2 March 2018, by section 169(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(2): amended, on 2 March 2018, by section 169(10) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(4): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 4(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

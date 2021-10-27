@@ -9,3 +9,9 @@
   - **(b)** under which the notice could be made.
 
 - **(3)** An Order in Council cannot be made under this clause on or after the 4-year date.
+
+- **(4)** An order under this clause is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Schedule 1 clause 5(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

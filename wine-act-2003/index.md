@@ -267,7 +267,7 @@
 - [Section 93: Fees, levies, and charges to constitute debt due to Director-General](sections/0093-fees-levies-and-charges-to-constitute-debt-due-to-director-general.md)
 - [Section 94: Penalties for failure to pay fee, levy, or charge](sections/0094-penalties-for-failure-to-pay-fee-levy-or-charge.md)
 - [Section 95: Obligation to pay fee, levy, or charge not suspended by dispute](sections/0095-obligation-to-pay-fee-levy-or-charge-not-suspended-by-dispute.md)
-- [Section 96: Levy regulations are confirmable instruments](sections/0096-levy-regulations-are-confirmable-instruments.md)
+- [Section 96: Levy regulations are confirmable instruments](sections/0096-levy-regulations-are-confirmable-instruments.md) *(repealed)*
 
 ### Part 4: Offences, penalties, and miscellaneous provisions
 
@@ -346,7 +346,7 @@
 *Consultation, notification, etc*
 
 - [Section 115: Consultation requirements for making of Orders in Council, regulations, and notices](sections/0115-consultation-requirements-for-making-of-orders-in-council-regulations.md)
-- [Section 116: Notification of notices under section 120](sections/0116-notification-of-notices-under-section-120.md)
+- [Section 116: Notification of notices under section 120](sections/0116-notification-of-notices-under-section-120.md) *(repealed)*
 - [Section 117: Service of individual notices, etc](sections/0117-service-of-individual-notices-etc.md)
 - [Section 118: Directions, etc, to non-Ministry persons with functions under Act](sections/0118-directions-etc-to-non-ministry-persons-with-functions-under-act.md)
 
@@ -360,7 +360,7 @@
 - [Section 119: Regulations](sections/0119-regulations.md)
 - [Section 119A: Scope of regulations](sections/0119a-scope-of-regulations.md)
 - [Section 120: Notices](sections/0120-notices.md)
-- [Section 120A: Application of Legislation Act 2012 to notices](sections/0120a-application-of-legislation-act-2012-to-notices.md)
+- [Section 120A: Notification of notices under section 120](sections/0120a-notification-of-notices-under-section-120.md)
 - [Section 121: Incorporation of material by reference into regulations, notices, and orders](sections/0121-incorporation-of-material-by-reference-into-regulations-notices-and-or.md)
 - [Section 121A: Availability and proof of material incorporated by reference](sections/0121a-availability-and-proof-of-material-incorporated-by-reference.md)
 - [Section 121B: Application of Legislation Act 2012 to incorporating instrument and incorporated material](sections/0121b-application-of-legislation-act-2012-to-incorporating-instrument-and-in.md)

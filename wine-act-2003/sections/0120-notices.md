@@ -30,8 +30,16 @@
 
 - **(6)** If a notice issued under this section is inconsistent with the regulations, the regulations prevail to the extent of the inconsistency.
 
-- **(7)** A notice issued under this section must be notified in accordance with section 116.
+- **(7)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless the notice—
+
+  - **(a)** is issued for the purposes of section 11, 21, 39, or 82Y; and
+
+  - **(b)** applies only to a particular named person.
+
+- **(8)** A notice for the purposes of section 11 that is secondary legislation may have effect in accordance with section 11(3) even if it is not yet published.
 
 ## History
 
 - Section 120: replaced, on 2 March 2018, by section 249 of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 120(7): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 120(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

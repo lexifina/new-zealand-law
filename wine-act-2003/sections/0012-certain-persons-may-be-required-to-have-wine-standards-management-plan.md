@@ -32,6 +32,8 @@
 
 - **(5)** If an order under this section requires a wine standards management plan in respect of operations relating to commodities, wine products, extension products, or partial process products, this Act (including the regulations and any notices under section 120) applies to the commodities, wine products, extension products, or partial process products as if they were wine unless the order provides otherwise.
 
+- **(6)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 12(1)﻿(d): amended, on 2 March 2018, by section 177(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
@@ -42,3 +44,4 @@
 - Section 12(3): replaced, on 2 March 2018, by section 177(6) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 12(4): replaced, on 2 March 2018, by section 177(6) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 12(5): inserted, on 2 March 2018, by section 177(6) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 12(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
