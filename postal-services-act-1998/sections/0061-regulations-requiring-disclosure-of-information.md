@@ -18,6 +18,9 @@
 
   - **(e)** prescribing time limits within which the information disclosure required by any regulations made under this section must be made.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 61(2)﻿(a): substituted, on 27 September 2001, by section 3 of the Postal Services Amendment Act 2001 (2001 No 77).
+- Section 61(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
