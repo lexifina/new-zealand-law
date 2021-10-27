@@ -28,6 +28,9 @@
 
     - **(ii)** be satisfied that the declaration is necessary or desirable in order to uphold the integrity of the register.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 37(1)﻿(g): repealed, on 6 June 2019, by section 8 of the New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25).
+- Section 37(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

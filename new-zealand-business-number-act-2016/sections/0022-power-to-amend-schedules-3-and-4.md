@@ -11,3 +11,9 @@
     - **(ii)** have regard to the advantages and disadvantages of the information or type of information being included in the NZBN register:
 
   - **(b)** amend Schedule 4, have regard to the advantages and disadvantages of the information or type of information being included in the register.
+
+- **(3)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 22(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

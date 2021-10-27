@@ -11,3 +11,9 @@
     - **(i)** the advantages and disadvantages, for eligible entities, of the authorisation; and
 
     - **(ii)** the potential effects of the authorisation on the government agency’s costs.
+
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 29(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

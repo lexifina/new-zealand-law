@@ -36,6 +36,9 @@
 
 - **(7)** The amount of any unpaid levy is recoverable in any court of competent jurisdiction as a debt due to the Registrar, or to any other person prescribed for the purposes of this subsection, on behalf of the Crown.
 
+- **(8)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 37B: inserted, on 6 June 2019, by section 9 of the New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25).
+- Section 37B(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
