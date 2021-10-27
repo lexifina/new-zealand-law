@@ -14,6 +14,8 @@
 
 - **(2)** Every Order in Council made under subsection (1) shall have effect according to its tenor.
 
+- **(3)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 13 heading: amended, on 8 December 2009, by section 7(1) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
@@ -21,3 +23,4 @@
 - Section 13(1)﻿(c): repealed, on 1 November 1989, by section 2(2) of the Higher Salaries Commission Amendment Act 1989 (1989 No 35).
 - Section 13(1)﻿(e): amended, on 8 December 2009, by section 7(3) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
 - Section 13(1)﻿(e): amended, on 1 November 1989, by section 2(3) of the Higher Salaries Commission Amendment Act 1989 (1989 No 35).
+- Section 13(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
