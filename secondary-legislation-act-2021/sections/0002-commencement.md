@@ -13,3 +13,7 @@
 - **(4)** One or more Orders in Council may set different dates for different provisions (and, for that purpose, may commence a provision only for the purpose of giving effect to some, but not other, parts of this Act).
 
 - **(5)** An Order in Council under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 2(1): section 3 and Schedules 1 to 32 (except the items listed in the Schedule of the Secondary Legislation Act Commencement Order 2021) brought into force, on 28 October 2021, by clause 2 of the Secondary Legislation Act Commencement Order 2021 (LI 2021/250).
