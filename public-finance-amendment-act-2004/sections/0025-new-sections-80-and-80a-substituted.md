@@ -4,7 +4,7 @@ The principal Act is amended by repealing section 80, and substituting the follo
 
 ## 80: Treasury instructions
 
-- **(1)** Subject to the provisions of this Act and of any regulations made under this Act, the Treasury may issue instructions to departments for all or any of the purposes specified in section 81(1)(a), (ab), (b), (bc), (bd), or (c) to (e).
+- **(1)** Subject to the provisions of this Act and of any regulations made under this Act, the Treasury may issue instructions to departments for all or any of the purposes specified in section 81(1)﻿(a), (ab), (b), (bc), (bd), or (c) to (e).
 
 - **(2)** A chief executive of a department must comply with any instructions issued under this section to the extent that the instructions apply to that department.
 
@@ -30,7 +30,7 @@ The principal Act is amended by repealing section 80, and substituting the follo
 
 - **(3)** The Minister may issue instructions,—
 
-  - **(a)** for all or any of the purposes specified in section 81(1)(ac) or (ba), to—
+  - **(a)** for all or any of the purposes specified in section 81(1)﻿(ac) or (ba), to—
 
     - **(i)** a department; or
 
@@ -38,11 +38,11 @@ The principal Act is amended by repealing section 80, and substituting the follo
 
     - **(iii)** an organisation named or described in Schedule 4; and
 
-  - **(b)** for all or any of the purposes specified in section 81(1)(a), (b), or (c), to an entity referred to in section 27(3)(a) to (f).
+  - **(b)** for all or any of the purposes specified in section 81(1)﻿(a), (b), or (c), to an entity referred to in section 27(3)﻿(a) to (f).
 
-- **(4)** A chief executive of a department, an Office of Parliament, an organisation named or described in Schedule 4, or an entity referred to in section 27(3)(a) to (f) must comply with any instructions issued under this section to the extent that the instructions apply to that department, Office, organisation, or entity.
+- **(4)** A chief executive of a department, an Office of Parliament, an organisation named or described in Schedule 4, or an entity referred to in section 27(3)﻿(a) to (f) must comply with any instructions issued under this section to the extent that the instructions apply to that department, Office, organisation, or entity.
 
-- **(5)** Any instructions issued under this section for the purposes of section 81(1)(ba) must be consistent, in the opinion of the Minister, with generally accepted accounting practice and any reporting standard imposed by or under any other Act, to the extent that those matters are relevant to those instructions.
+- **(5)** Any instructions issued under this section for the purposes of section 81(1)﻿(ba) must be consistent, in the opinion of the Minister, with generally accepted accounting practice and any reporting standard imposed by or under any other Act, to the extent that those matters are relevant to those instructions.
 
 - **(6)** Any instructions issued under this section—
 

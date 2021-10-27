@@ -38,7 +38,7 @@ The chief executive of a department is not responsible for the outputs or financ
 
   - **(b)** may state the date by which, and the manner in which, the information requested must be provided.
 
-- **(3)** If a date is stated under subsection (2)(b), that date must be reasonable, having regard to the time limits prescribed by this Act or any other Act for the department to discharge its reporting obligations.
+- **(3)** If a date is stated under subsection (2)﻿(b), that date must be reasonable, having regard to the time limits prescribed by this Act or any other Act for the department to discharge its reporting obligations.
 
 - **(4)** A specified person to whom the request is made must comply with the request.
 
@@ -134,7 +134,7 @@ The information required under section 38 must set out and explain for the perio
 
   - **(f)** any other measures and standards necessary to assess the department's performance at the end of the financial year.
 
-- **(2)** The information for each class of outputs that is included in a statement of forecast service performance in accordance with subsection (1)(e) must be agreed by the Minister responsible for the appropriation that includes that class of outputs.
+- **(2)** The information for each class of outputs that is included in a statement of forecast service performance in accordance with subsection (1)﻿(e) must be agreed by the Minister responsible for the appropriation that includes that class of outputs.
 
 ## 42: Information on future operating intentions must include statement of responsibility
 
@@ -260,11 +260,11 @@ A department's statement of service performance must—
 
   - **(a)** its annual financial statements, statement of service performance, and any other information that the Auditor-General has agreed, or is required, to audit within 2 months after the end of each financial year; and
 
-  - **(b)** its annual report in a timely manner to enable the Auditor-General to review that report before providing the audit report required under subsection (2)(b).
+  - **(b)** its annual report in a timely manner to enable the Auditor-General to review that report before providing the audit report required under subsection (2)﻿(b).
 
 - **(2)** The Auditor-General must—
 
-  - **(a)** audit the statements referred to in subsection (1)(a); and
+  - **(a)** audit the statements referred to in subsection (1)﻿(a); and
 
   - **(b)** provide an audit report on them to the department within 3 months after the end of each financial year.
 
@@ -274,9 +274,9 @@ A department's statement of service performance must—
 
 - **(1)** This Part applies to an intelligence and security department, subject to subsection (2) and with the following (and any other necessary) modifications:
 
-  - **(a)** section 40 must be read as if section 40(e)(ii) did not include a reference to the Minister; and
+  - **(a)** section 40 must be read as if section 40(e)﻿(ii) did not include a reference to the Minister; and
 
-  - **(b)** sections 41 and 45B(1) and (2)(a) and (b) must be read as if those sections referred to the forecast or actual financial statements, prepared in accordance with generally accepted accounting practice, that, in the opinion of the Responsible Minister, will fairly reflect the department's forecast or actual financial operations and financial position for that financial year; and
+  - **(b)** sections 41 and 45B(1) and (2)﻿(a) and (b) must be read as if those sections referred to the forecast or actual financial statements, prepared in accordance with generally accepted accounting practice, that, in the opinion of the Responsible Minister, will fairly reflect the department's forecast or actual financial operations and financial position for that financial year; and
 
   - **(c)** section 4J of the New Zealand Security Intelligence Service Act 1969 or, as the case may be, section 12 of the Government Communications Security Bureau Act 2003 is substituted (subject to all necessary modifications) for sections 43 and 44, except that—
 
@@ -290,11 +290,11 @@ A department's statement of service performance must—
 
   - **(a)** section 39 (which requires information provided by a department on its future operating intentions to be presented to the House of Representatives and to be published):
 
-  - **(b)** section 41(1)(e) (which requires the information on future operating intentions to include a statement of forecast service performance):
+  - **(b)** section 41(1)﻿(e) (which requires the information on future operating intentions to include a statement of forecast service performance):
 
   - **(c)** section 41(2) (which provides that the information included in a statement of forecast service performance must be agreed by the Minister responsible for the appropriation):
 
-  - **(d)** section 45(1)(b) (which requires a department's annual report to contain a statement of service performance):
+  - **(d)** section 45(1)﻿(b) (which requires a department's annual report to contain a statement of service performance):
 
   - **(e)** section 45A (which relates to the statement of service performance).
 
@@ -310,11 +310,11 @@ A department's statement of service performance must—
 
   - **(d)** section 40(e) must be read as if an Office of Parliament were not required to comply with the requirement for the report on future operating intentions to set out and explain any other matters that may be specified by the Minister or Responsible Minister, but were instead required to have regard to those matters in the preparation of that report.
 
-- **(2)** Section 39(2)(b) (which requires the information on future operating intentions to be accompanied by a statement that the information is consistent with the policy and performance expectations of the Government) does not apply to an Office of Parliament.
+- **(2)** Section 39(2)﻿(b) (which requires the information on future operating intentions to be accompanied by a statement that the information is consistent with the policy and performance expectations of the Government) does not apply to an Office of Parliament.
 
 ## 45G: This Part modified for purpose of applying Part to Offices of Parliament
 
-- **(1)** For the purposes of section 45F(1)(c), this Part must be read as if, for section 38(1), there were substituted the following subsection:
+- **(1)** For the purposes of section 45F(1)﻿(c), this Part must be read as if, for section 38(1), there were substituted the following subsection:
 
   - **(1)** An Office of Parliament must,—
 
@@ -326,7 +326,7 @@ A department's statement of service performance must—
 
       - **(ii)** prepare final information about its future operating intentions after complying with subparagraph (i).
 
-- **(2)** For the purposes of section 45F(1)(c), this Part must be read as if, for section 38(4), there were substituted the following subsection:
+- **(2)** For the purposes of section 45F(1)﻿(c), this Part must be read as if, for section 38(4), there were substituted the following subsection:
 
   - **(4)** An Office of Parliament must provide the final information to the Speaker, who must arrange for the final information to be presented to the House of Representatives, as required by section 39.
 
@@ -342,7 +342,7 @@ A department's statement of service performance must—
 
   - **(b)** an entity that must provide audited annual financial statements (rather than an annual report) for presentation to the House of Representatives.
 
-- **(2)** For the purposes of subsection (1)(b), this subpart must be read as if, with all necessary modifications, every reference to an annual report were a reference to audited financial statements.
+- **(2)** For the purposes of subsection (1)﻿(b), this subpart must be read as if, with all necessary modifications, every reference to an annual report were a reference to audited financial statements.
 
 - **(3)** In this section and sections 45I to 45K, *provide*, in relation to a report or set of statements, means to comply with the requirements of an Act (including this Act) for the report or, as the case may be, the set of statements to be—
 
@@ -358,7 +358,7 @@ A department's statement of service performance must—
 
 - **(2)** Despite subsection (1), an entity that administers an appropriation must, as soon as practicable after the end of that financial year, provide—
 
-  - **(a)** the statements required by section 45B(2)(c) and (d) (which comprise the statement of actual expenses and capital expenditure against appropriations and the statement of unappropriated expenses and capital expenditure); and
+  - **(a)** the statements required by section 45B(2)﻿(c) and (d) (which comprise the statement of actual expenses and capital expenditure against appropriations and the statement of unappropriated expenses and capital expenditure); and
 
   - **(b)** an audit report on those statements.
 
@@ -412,11 +412,11 @@ A department's statement of service performance must—
 
   - **(a)** on the condition that—
 
-    - **(i)** the information referred to in subsection (2)(a) and (b) is subsequently included, at the end of that financial year, in the annual report of the entity to whom the operations are transferred; and
+    - **(i)** the information referred to in subsection (2)﻿(a) and (b) is subsequently included, at the end of that financial year, in the annual report of the entity to whom the operations are transferred; and
 
     - **(ii)** the entity to whom those operations are transferred has not been exempted under section 45I; and
 
-  - **(b)** only if the Minister is satisfied that the inclusion of that information in the other entity's annual report in accordance with paragraph (a)(i) does not unreasonably compromise accountability for the performance of those operations during that financial year.
+  - **(b)** only if the Minister is satisfied that the inclusion of that information in the other entity's annual report in accordance with paragraph (a)﻿(i) does not unreasonably compromise accountability for the performance of those operations during that financial year.
 
 ### 2: Application of provisions of Crown Entities Act 2004 to organisations named or described in Schedule 4
 
@@ -430,9 +430,9 @@ A department's statement of service performance must—
 
   - **(c)** section 158 (which relates to bank accounts).
 
-- **(2)** Section 150 of the Crown Entities Act 2004 applies to an organisation that is named or described in Schedule 4 and that is not required to produce an annual report as if the annual financial statements required under subsection (1)(b) were an annual report.
+- **(2)** Section 150 of the Crown Entities Act 2004 applies to an organisation that is named or described in Schedule 4 and that is not required to produce an annual report as if the annual financial statements required under subsection (1)﻿(b) were an annual report.
 
-- **(3)** An organisation named or described in Schedule 4 that is required to produce a statement of service performance must present that statement to the House of Representatives with the annual financial statements required under subsection (1)(b).
+- **(3)** An organisation named or described in Schedule 4 that is required to produce a statement of service performance must present that statement to the House of Representatives with the annual financial statements required under subsection (1)﻿(b).
 
 - **(4)** The provisions applied by this section apply to the organisation subject to any negation or modification of the provision in the entity's Act.
 
@@ -1068,7 +1068,7 @@ A bank at which public money is kept must send to the Treasury or the Auditor-Ge
 
 - **(3)** If the Minister is of the opinion that there has not been a breach, the report—
 
-  - **(a)** must set out the details specified in subsection (2)(a) and (b); and
+  - **(a)** must set out the details specified in subsection (2)﻿(a) and (b); and
 
   - **(b)** must also state—
 
@@ -1112,7 +1112,7 @@ A bank at which public money is kept must send to the Treasury or the Auditor-Ge
 
   - **(a)** references to a department were references to an Office of Parliament; and
 
-  - **(b)** the money disbursed by the Treasury under section 65U(2)(a) were disbursed on a basis agreed between the chief executive of the Office concerned and the Secretary; and
+  - **(b)** the money disbursed by the Treasury under section 65U(2)﻿(a) were disbursed on a basis agreed between the chief executive of the Office concerned and the Secretary; and
 
   - **(c)** the powers of the Minister or the Treasury under section 65W in respect of a Departmental Bank Account were to be exercised on a basis agreed between the Minister and the Speaker; and
 

@@ -46,7 +46,7 @@ Repeal the definition of *Crown entity* in section 4 and substitute:
 
 - **(b)** includes an organisation named or described in Schedule 4 of the Public Finance Act 1989.
 
-Repeal section 10(1)(b)(v) and substitute:
+Repeal section 10(1)﻿(b)﻿(v) and substitute:
 
 - **(v)** section 133 of the Crown Entities Act 2004; or.
 
@@ -68,7 +68,7 @@ As soon as practicable after the end of each financial year, the Chief of Defenc
 
 ### Earthquake Commission Act 1993 (1993 No 84)
 
-Omit from section 12(1A)(b) the words section 27(3)(a) to (d) and substitute the words section 27(3)(a) to (f).
+Omit from section 12(1A)﻿(b) the words section 27(3)﻿(a) to (d) and substitute the words section 27(3)﻿(a) to (f).
 
 ### Education Act 1989 (1989 No 80)
 
@@ -110,9 +110,9 @@ Repeal section 116Z(2) and substitute:
 
 Add to section 12(1) the words as if it were an annual report under the Public Finance Act 1989.
 
-Repeal section 12(3)(a).
+Repeal section 12(3)﻿(a).
 
-Omit from section 12(4) the words subsection (3)(a) to (d) and substitute the words section 45E(1)(c)(i) of the Public Finance Act 1989 and subsection (3)(b) to (d).
+Omit from section 12(4) the words subsection (3)﻿(a) to (d) and substitute the words section 45E(1)﻿(c)﻿(i) of the Public Finance Act 1989 and subsection (3)﻿(b) to (d).
 
 ### Hazardous Substances and New Organisms Act 1996 (1996 No 30)
 
@@ -126,9 +126,9 @@ Insert in section 2(1), after the definition of *craft*:
 
 Omit from section 26(2) the words listed in Schedule 4 to the Public Finance Act 1989.
 
-Omit from section 53(4)(b) the words listed in Schedule 4 to the Public Finance Act 1989.
+Omit from section 53(4)﻿(b) the words listed in Schedule 4 to the Public Finance Act 1989.
 
-Omit from section 99(3)(b)(ii) the words specified in Schedule 4 to the Public Finance Act 1989.
+Omit from section 99(3)﻿(b)﻿(ii) the words specified in Schedule 4 to the Public Finance Act 1989.
 
 ### Health Act 1956 (1956 No 65)
 
@@ -184,15 +184,15 @@ Omit from section 3(4) the words shall be a Crown entity for the purposes of the
 
 Omit from section 18(1) the words shall be a Crown entity for the purposes of the Public Finance Act 1989 and substitute the words is, for the purposes of subpart 2 of Part 5 of the Public Finance Act 1989, an organisation named or described in Schedule 4 of that Act.
 
-Repeal section 19(1)(c).
+Repeal section 19(1)﻿(c).
 
 ### New Zealand Security Intelligence Service Act 1969 (1969 No 24)
 
 Add to section 4J(1) the words as if it were an annual report under the Public Finance Act 1989.
 
-Repeal section 4J(3)(c).
+Repeal section 4J(3)﻿(c).
 
-Omit from section 4J(4) the expression (3)(c) and substitute the words section 45E(1)(c)(i) of the Public Finance Act 1989.
+Omit from section 4J(4) the expression (3)﻿(c) and substitute the words section 45E(1)﻿(c)﻿(i) of the Public Finance Act 1989.
 
 ### New Zealand Superannuation Act 2001 (2001 No 84)
 
@@ -248,21 +248,21 @@ Repeal section 65(1) and (2) and substitute:
 
 ### Public Audit Act 2001 (2001 No 10)
 
-Omit from section 5(1)(b) the expression section 40(b) and substitute the expression section 45F(1)(b).
+Omit from section 5(1)﻿(b) the expression section 40(b) and substitute the expression section 45F(1)﻿(b).
 
 Add to section 15, as subsection (2):
 
 - **(2)** In the case of an audit of a department (within the meaning of section 2(1) of the Public Finance Act 1989) or an Office of Parliament, the Auditor-General must also audit the appropriations administered by the department or Office.
 
-Repeal section 36(1)(b).
+Repeal section 36(1)﻿(b).
 
 Add to section 36:
 
-- **(5)** If the annual plan is completed in time, the Auditor-General may include it with the final information about the Auditor-General's future operating intentions that the Auditor-General must provide to the Speaker under section 45G(1)(c) of the Public Finance Act 1989.
+- **(5)** If the annual plan is completed in time, the Auditor-General may include it with the final information about the Auditor-General's future operating intentions that the Auditor-General must provide to the Speaker under section 45G(1)﻿(c) of the Public Finance Act 1989.
 
 Add to section 37(1) the words in accordance with section 43 of the Public Finance Act 1989.
 
-Repeal section 37(2)(a).
+Repeal section 37(2)﻿(a).
 
 Insert in Schedule 1, in its appropriate alphabetical order, the item Organisations named or described in Schedule 4 of the Public Finance Act 1989.
 
@@ -282,7 +282,7 @@ Repeal section 31(2) and substitute:
 
 ### Racing Act 2003 (2003 No 3)
 
-Omit from section 68(2)(b) the expression section 59 and substitute the expression section 65ZD.
+Omit from section 68(2)﻿(b) the expression section 59 and substitute the expression section 65ZD.
 
 ### Reserve Bank of New Zealand Act 1989 (1989 No 157)
 
@@ -394,7 +394,7 @@ To provide a statement of intent under section 162A, the Bank must—
 
 ## 162D: Amendments by Bank to statement of intent
 
-- **(1)** The Bank must amend its statement of intent if any matters arise that significantly affect or alter the information contained in the statement that relates to section 162B(1)(b), (d), or (e).
+- **(1)** The Bank must amend its statement of intent if any matters arise that significantly affect or alter the information contained in the statement that relates to section 162B(1)﻿(b), (d), or (e).
 
 - **(2)** To amend its statement of intent, the Bank must—
 

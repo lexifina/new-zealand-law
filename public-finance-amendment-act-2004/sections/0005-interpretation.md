@@ -82,7 +82,7 @@
 
     - **(ii)** is a forward, swap, future, option, or other derivative on 1 or more rates, currencies, commodities, equity securities or other equity instruments, debt securities or other debt instruments, economic indices or measures of economic risk or value, environmental or climatic variable, or other benchmarks against which payments or deliveries are to be made.
 
-- **(12)** Section 2(1) of the principal Act is amended by repealing the definition of *Estimates*, and substituting the following definition:
+- **(12)** Section 2(1) of the principal Acts is amended by repealing the definition of *Estimates*, and substituting the following definition:
 
   **Estimates** means a statement in any form that—
 
@@ -128,7 +128,7 @@
 
 - **(17)** Section 2(1) of the principal Act is amended by inserting, before the definition of *Office of Parliament*, the following definition:
 
-  **multi-class output expense appropriation** has the meaning given to it by section 7(3)(b).
+  **multi-class output expense appropriation** has the meaning given to it by section 7(3)﻿(b).
 
 - **(18)** The definition of *Office of Parliament* in section 2(1) of the principal Act is amended by omitting the words as defined in section 4 of the Public Audit Act 2001.
 

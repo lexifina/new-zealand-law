@@ -2,7 +2,7 @@
 
 - **(1)** Section 81(1) of the principal Act is amended by inserting, after the word Council, the words made on the recommendation of the Minister.
 
-- **(2)** Section 81(1)(a) of the principal Act is amended by omitting the words departments, Offices of Parliament, and Crown entities, and substituting the words departments and any entities referred to in section 27(3)(a) to (f).
+- **(2)** Section 81(1)﻿(a) of the principal Act is amended by omitting the words departments, Offices of Parliament, and Crown entities, and substituting the words departments and any entities referred to in section 27(3)﻿(a) to (f).
 
 - **(3)** Section 81(1) of the principal Act is amended by inserting, after paragraph (a), the following paragraphs:
 

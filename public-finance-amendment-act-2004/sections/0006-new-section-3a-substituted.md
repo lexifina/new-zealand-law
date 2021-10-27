@@ -32,6 +32,6 @@ The principal Act is amended by repealing section 3A, and substituting the follo
 
   - **(e)** to omit from column 2 the application of any provision of the Crown Entities Act 2004 to any 1 or more organisations named in column 1.
 
-- **(2)** An Order in Council may be made under subsection (1)(a)(iv) only if the Governor-General in Council is satisfied, at the time of the making of the Order in Council, that more than 50% of the issued ordinary shares in the capital of the company to which the order relates are held by Ministers of the Crown on behalf of the Crown.
+- **(2)** An Order in Council may be made under subsection (1)﻿(a)﻿(iv) only if the Governor-General in Council is satisfied, at the time of the making of the Order in Council, that more than 50% of the issued ordinary shares in the capital of the company to which the order relates are held by Ministers of the Crown on behalf of the Crown.
 
-- **(3)** An Order in Council may be made under subsection (1)(c)(ii) only if the Governor-General in Council is satisfied, at the time of the making of the Order in Council, that at least 50% of the issued ordinary shares in the capital of the company to which the order relates are no longer held by Ministers of the Crown on behalf of the Crown.
+- **(3)** An Order in Council may be made under subsection (1)﻿(c)﻿(ii) only if the Governor-General in Council is satisfied, at the time of the making of the Order in Council, that at least 50% of the issued ordinary shares in the capital of the company to which the order relates are no longer held by Ministers of the Crown on behalf of the Crown.

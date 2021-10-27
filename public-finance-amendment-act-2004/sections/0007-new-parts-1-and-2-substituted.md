@@ -60,7 +60,7 @@ Public money may be spent, without further authority than this section, for the 
 
 - **(2)** All expenses or capital expenditure to be incurred in any financial year must be allocated to 1 of the types of appropriation set out in subsection (1) within a Vote specified in an Appropriation Act.
 
-- **(3)** An output expense appropriation referred to in subsection (1)(a) must consist of—
+- **(3)** An output expense appropriation referred to in subsection (1)﻿(a) must consist of—
 
   - **(a)** a class of outputs to be supplied—
 
@@ -74,7 +74,7 @@ Public money may be spent, without further authority than this section, for the 
 
     - **(ii)** to or on behalf of the Crown (other than by a department).
 
-- **(4)** However, if subsection (3)(b) applies, the Estimates or other supporting information that must be presented with the Appropriation Bill in which the multi-class output expense appropriation is sought must,—
+- **(4)** However, if subsection (3)﻿(b) applies, the Estimates or other supporting information that must be presented with the Appropriation Bill in which the multi-class output expense appropriation is sought must,—
 
   - **(a)** to the extent required by section 14 or, as the case may be, section 15, relate to each class of outputs in that appropriation; and
 
@@ -100,7 +100,7 @@ The authority to incur expenses or capital expenditure provided by an appropriat
 
   - **(a)** the scope of a multi-class output expense appropriation is the scope of each of the individual classes of outputs included in that appropriation; and
 
-  - **(b)** any variation made by the Minister of the terms and conditions of a capital injection to any entity referred to in section 27(3)(a) to (f) does not change the scope or purpose of that capital injection.
+  - **(b)** any variation made by the Minister of the terms and conditions of a capital injection to any entity referred to in section 27(3)﻿(a) to (f) does not change the scope or purpose of that capital injection.
 
 ## 10: Appropriation limited by period
 
@@ -154,7 +154,7 @@ Except as otherwise provided by a resolution of the House of Representatives, th
 
   - **(b)** for each department, the Responsible Minister for the department; and
 
-  - **(c)** for each department other than an intelligence and security department, the projected balance of net assets for the department at the end of the financial year (in terms of section 23(1)(c)).
+  - **(c)** for each department other than an intelligence and security department, the projected balance of net assets for the department at the end of the financial year (in terms of section 23(1)﻿(c)).
 
 - **(2)** The Minister may, in addition to the information referred to in this section, include in the Estimates any further information that the Minister considers necessary or desirable.
 
@@ -178,13 +178,13 @@ Except as otherwise provided by a resolution of the House of Representatives, th
 
 - **(3)** The other supporting information must also include, for each category of expense or capital expenditure that is proposed to be incurred in accordance with an appropriation by an Act (other than an Appropriation Act),—
 
-  - **(a)** the information required, under subsection (1) and section 14 for each appropriation (except that the reference in section 14(1)(a)(v) to the amount of each expense or capital expenditure authorised by the appropriation must be read as a reference to the amount of each expense or capital expenditure forecast to be incurred under the appropriation); and
+  - **(a)** the information required, under subsection (1) and section 14 for each appropriation (except that the reference in section 14(1)﻿(a)﻿(v) to the amount of each expense or capital expenditure authorised by the appropriation must be read as a reference to the amount of each expense or capital expenditure forecast to be incurred under the appropriation); and
 
   - **(b)** the authority for that expense or capital expenditure.
 
 - **(4)** The Minister may, in addition to the information referred to in this section, present any further information that the Minister considers necessary or desirable.
 
-- **(5)** Subsections (1)(a) and (b) and (2)(b) do not apply to an appropriation made in accordance with section 7(1)(f).
+- **(5)** Subsections (1)﻿(a) and (b) and (2)﻿(b) do not apply to an appropriation made in accordance with section 7(1)﻿(f).
 
 ## 16: Supplementary Estimates must be presented with Supplementary Appropriation Bill
 
@@ -206,7 +206,7 @@ The Minister must present to the House of Representatives the Supplementary Esti
 
   - **(b)** if information about an appropriation or department was not provided in the Estimates or previous Supplementary Estimates for the same financial year, state the information about that appropriation or department that is required under section 14.
 
-- **(2)** If subsection (1)(b) applies, the Minister must also present the information about the appropriation that is required under section 15(1)(a) to (c).
+- **(2)** If subsection (1)﻿(b) applies, the Minister must also present the information about the appropriation that is required under section 15(1)﻿(a) to (c).
 
 ## 18: Minister must consult on proposal to change format or content of information presented with Appropriation Bills
 
@@ -230,7 +230,7 @@ The Minister must present to the House of Representatives the Supplementary Esti
 
 ## 19: Power of Secretary to obtain information
 
-- **(1)** The Secretary may request a department or an entity referred to in section 27(3)(a) to (f), or an entity that manages an asset or liability of the Crown, to supply to the Secretary any information that is necessary to enable the preparation of—
+- **(1)** The Secretary may request a department or an entity referred to in section 27(3)﻿(a) to (f), or an entity that manages an asset or liability of the Crown, to supply to the Secretary any information that is necessary to enable the preparation of—
 
   - **(a)** the Estimates; and
 
@@ -244,7 +244,7 @@ The Minister must present to the House of Representatives the Supplementary Esti
 
   - **(b)** may state the date by which, and the manner in which, the information requested must be provided.
 
-- **(3)** If a date is specified under subsection (2)(b), that date must be reasonable having regard to the time limits prescribed by this Act for presenting to the House of Representatives—
+- **(3)** If a date is specified under subsection (2)﻿(b), that date must be reasonable having regard to the time limits prescribed by this Act for presenting to the House of Representatives—
 
   - **(a)** the Estimates or other supporting information referred to in section 15; and
 
@@ -286,7 +286,7 @@ The Minister must present to the House of Representatives the Supplementary Esti
 
 - **(2)** The reported net asset holding of a department may increase as a result of a remeasurement without further authority than this section.
 
-- **(3)** The amount of net asset holding in a department must not exceed the most recent projected balance of net assets for that department at the end of the financial year, as set out in an Appropriation Act in accordance with section 23(1)(c).
+- **(3)** The amount of net asset holding in a department must not exceed the most recent projected balance of net assets for that department at the end of the financial year, as set out in an Appropriation Act in accordance with section 23(1)﻿(c).
 
 - **(4)** Subsection (3) is subject to subsections (1) and (2).
 
@@ -304,7 +304,7 @@ The Minister must present to the House of Representatives the Supplementary Esti
 
   - **(c)** the projected balance of net assets at the end of that financial year.
 
-- **(2)** The projected movements in net assets referred to in subsection (1)(b) must include as separate items—
+- **(2)** The projected movements in net assets referred to in subsection (1)﻿(b) must include as separate items—
 
   - **(a)** any projected capital injections and withdrawals; and
 
@@ -342,11 +342,11 @@ The Minister must present to the House of Representatives the Supplementary Esti
 
 - **(1)** The Minister, after consultation with the Minister responsible for an entity, may—
 
-  - **(a)** determine the terms and conditions under which any capital injection authorised by an appropriation under section 7(1)(e) or any other authority is to be made to that entity; and
+  - **(a)** determine the terms and conditions under which any capital injection authorised by an appropriation under section 7(1)﻿(e) or any other authority is to be made to that entity; and
 
   - **(b)** vary those terms and conditions at any time.
 
-- **(2)** However, subsection (1)(b) does not apply in respect of a State enterprise named in the Schedule 1 of the State-Owned Enterprises Act 1986.
+- **(2)** However, subsection (1)﻿(b) does not apply in respect of a State enterprise named in the Schedule 1 of the State-Owned Enterprises Act 1986.
 
 ## 26A: Transfer of resources between output expense appropriations
 
@@ -404,7 +404,7 @@ The Minister must present to the House of Representatives the Supplementary Esti
 
   - **(a)** the annual financial statements of the Government for the financial year; and
 
-  - **(b)** the annual financial statements of the administering department for the financial year in accordance with section 45B(2)(d).
+  - **(b)** the annual financial statements of the administering department for the financial year in accordance with section 45B(2)﻿(d).
 
 ### Application of this Part to Offices of Parliament
 
@@ -418,11 +418,11 @@ The Minister must present to the House of Representatives the Supplementary Esti
 
     - **(ii)** each class of outputs within an appropriation; and
 
-  - **(b)** the projected balance of net assets (in terms of section 23(1)(c)); and
+  - **(b)** the projected balance of net assets (in terms of section 23(1)﻿(c)); and
 
   - **(c)** the revenue of the Office (including the revenue associated with each proposed expenses appropriation and each output class).
 
-- **(2)** The House of Representatives, after considering the information provided under subsection (1), may for each Office of Parliament commend to the Governor-General, by way of an address, the estimates for each of the matters set out in subsection (1)(a) to (c).
+- **(2)** The House of Representatives, after considering the information provided under subsection (1), may for each Office of Parliament commend to the Governor-General, by way of an address, the estimates for each of the matters set out in subsection (1)﻿(a) to (c).
 
 - **(3)** The House of Representatives may, in that address, request that the estimates referred to in subsection (2) be included as a Vote in an Appropriation Bill for that year.
 
@@ -500,17 +500,17 @@ All financial statements and forecast financial statements included in reports a
 
 - **(2)** The fiscal strategy report must also—
 
-  - **(a)** assess the consistency of the long-term objectives referred to in subsection (1)(a)—
+  - **(a)** assess the consistency of the long-term objectives referred to in subsection (1)﻿(a)—
 
     - **(i)** with the long-term objectives in the most recent fiscal strategy report; or
 
     - **(ii)** if the long-term objectives in the most recent fiscal strategy report were amended in the budget policy statement most recently prepared under section 26M, with the long-term objectives stated in the statement; and
 
-  - **(b)** if the long-term objectives referred to in subsection (1)(a) are not consistent with the long-term objectives in the most recent fiscal strategy report or in the budget policy statement most recently prepared under section 26M, justify the departure of the long-term objectives referred to in subsection (1)(a) from the long-term objectives in the most recent fiscal strategy report or in the statement.
+  - **(b)** if the long-term objectives referred to in subsection (1)﻿(a) are not consistent with the long-term objectives in the most recent fiscal strategy report or in the budget policy statement most recently prepared under section 26M, justify the departure of the long-term objectives referred to in subsection (1)﻿(a) from the long-term objectives in the most recent fiscal strategy report or in the statement.
 
 ## 26K: Contents of fiscal strategy report: short-term intentions
 
-- **(1)** The fiscal strategy report must, for the financial year to which the report relates and at least the next 2 financial years, indicate explicitly, by the use of ranges, ratios, or other means, the Government's short-term intentions for each of the variables specified in section 26J(1)(a).
+- **(1)** The fiscal strategy report must, for the financial year to which the report relates and at least the next 2 financial years, indicate explicitly, by the use of ranges, ratios, or other means, the Government's short-term intentions for each of the variables specified in section 26J(1)﻿(a).
 
 - **(2)** The fiscal strategy report must—
 
@@ -518,9 +518,9 @@ All financial statements and forecast financial statements included in reports a
 
     - **(i)** the principles of responsible fiscal management; and
 
-    - **(ii)** the long-term objectives referred to in section 26J(1)(a); and
+    - **(ii)** the long-term objectives referred to in section 26J(1)﻿(a); and
 
-  - **(b)** if those short-term intentions are not consistent with the principles of responsible fiscal management or with the long-term objectives referred to in section 26J(1)(a) or with both, state—
+  - **(b)** if those short-term intentions are not consistent with the principles of responsible fiscal management or with the long-term objectives referred to in section 26J(1)﻿(a) or with both, state—
 
     - **(i)** the reasons for the departure of those short-term intentions from those principles or from those long-term objectives or from both; and
 
@@ -550,15 +550,15 @@ All financial statements and forecast financial statements included in reports a
 
   - **(a)** scenarios that—
 
-    - **(i)** contain projections of trends in the variables specified in section 26J(1)(a) (which projections must illustrate, for stated significant assumptions, likely future progress towards achieving the long-term objectives referred to in that section); and
+    - **(i)** contain projections of trends in the variables specified in section 26J(1)﻿(a) (which projections must illustrate, for stated significant assumptions, likely future progress towards achieving the long-term objectives referred to in that section); and
 
     - **(ii)** explain the reasons for any significant differences from previous scenarios; and
 
-  - **(b)** an assessment of the consistency of the scenarios with the long-term objectives referred to in section 26J(1)(a); and
+  - **(b)** an assessment of the consistency of the scenarios with the long-term objectives referred to in section 26J(1)﻿(a); and
 
-  - **(c)** if the scenarios depart from the long-term objectives referred to in section 26J(1)(a), an explanation of the reasons for the departure.
+  - **(c)** if the scenarios depart from the long-term objectives referred to in section 26J(1)﻿(a), an explanation of the reasons for the departure.
 
-- **(3)** The projections required by subsection (2)(a)(i) must relate to the period to which the long-term objectives referred to in section 26J(1)(a) relate (which must be a period of 10 or more consecutive financial years commencing with the financial year to which the fiscal strategy report relates).
+- **(3)** The projections required by subsection (2)﻿(a)﻿(i) must relate to the period to which the long-term objectives referred to in section 26J(1)﻿(a) relate (which must be a period of 10 or more consecutive financial years commencing with the financial year to which the fiscal strategy report relates).
 
 ### Budget policy statement
 
@@ -580,7 +580,7 @@ All financial statements and forecast financial statements included in reports a
 
 - **(3)** The budget policy statement must,—
 
-  - **(a)** if the long-term objectives referred to in section 26J(1)(a) have changed from those stated in the most recent fiscal strategy report, indicate those amended long-term objectives and explain how they accord with the principles of responsible fiscal management; and
+  - **(a)** if the long-term objectives referred to in section 26J(1)﻿(a) have changed from those stated in the most recent fiscal strategy report, indicate those amended long-term objectives and explain how they accord with the principles of responsible fiscal management; and
 
   - **(b)** if the short-term intentions referred to in section 26K(1) have changed from those indicated in the most recent fiscal strategy report, indicate those amended short-term intentions and explain how they accord with the principles of responsible fiscal management and the long-term objectives in the most recent fiscal strategy report or the amended long-term objectives under paragraph (a).
 
@@ -674,7 +674,7 @@ All financial statements and forecast financial statements included in reports a
 
   - **(c)** a statement of all significant accounting policies (including any changes from the accounting policies contained in the annual financial statements of the Government most recently presented to the House of Representatives or published under section 31); and
 
-  - **(d)** in relation to each forecast financial statement required by subsections (1) and (2)(a) and, if appropriate, subsection (2)(b),—
+  - **(d)** in relation to each forecast financial statement required by subsections (1) and (2)﻿(a) and, if appropriate, subsection (2)﻿(b),—
 
     - **(i)** comparative budgeted and estimated actual figures for the financial year immediately before the first of the financial years to which the fiscal forecasts relate; and
 
@@ -712,11 +712,11 @@ All financial statements and forecast financial statements included in reports a
 
 - **(3)** The half-year economic and fiscal update must—
 
-  - **(a)** include the information required by sections 26O(3)(a) and (4), 26P, 26Q, and 26U to be included in the economic and fiscal update prepared under section 26O, except that—
+  - **(a)** include the information required by sections 26O(3)﻿(a) and (4), 26P, 26Q, and 26U to be included in the economic and fiscal update prepared under section 26O, except that—
 
-    - **(i)** the reference to estimated actual figures in section 26Q(3)(d)(i) must be read as if it were a reference to actual figures; and
+    - **(i)** the reference to estimated actual figures in section 26Q(3)﻿(d)﻿(i) must be read as if it were a reference to actual figures; and
 
-    - **(ii)** the actual figures required by section 26Q(3)(d)(ii) are not required; and
+    - **(ii)** the actual figures required by section 26Q(3)﻿(d)﻿(ii) are not required; and
 
   - **(b)** be accompanied by a statement of responsibility.
 
@@ -732,15 +732,15 @@ All financial statements and forecast financial statements included in reports a
 
 - **(2)** The pre-election economic and fiscal update must,—
 
-  - **(a)** except as provided in subsection (3), include the information required by sections 26O(3)(a) and (4), 26P, 26Q, and 26U to be included in the economic and fiscal update prepared under section 26O; and
+  - **(a)** except as provided in subsection (3), include the information required by sections 26O(3)﻿(a) and (4), 26P, 26Q, and 26U to be included in the economic and fiscal update prepared under section 26O; and
 
   - **(b)** be accompanied by a statement of responsibility.
 
 - **(3)** If, before the day on which a pre-election economic and fiscal update is required to be published under this section, the annual financial statements of the Government for the financial year immediately before the first of the financial years to which the fiscal forecasts relate have been presented to the House of Representatives or published under section 31,—
 
-  - **(a)** the reference to estimated actual figures in section 26Q(3)(d)(i) must be read as if it were a reference to actual figures; and
+  - **(a)** the reference to estimated actual figures in section 26Q(3)﻿(d)﻿(i) must be read as if it were a reference to actual figures; and
 
-  - **(b)** the actual figures required by section 26Q(3)(d)(ii) are not required.
+  - **(b)** the actual figures required by section 26Q(3)﻿(d)﻿(ii) are not required.
 
 - **(4)** If the day of the dissolution of Parliament is less than 30 working days before the day appointed as polling day in relation to the general election of members of the House of Representatives, the Minister must arrange for the pre-election economic and fiscal update required under this section to be published not later than 10 working days after the day of the dissolution of Parliament.
 
@@ -754,11 +754,11 @@ All financial statements and forecast financial statements included in reports a
 
 - **(2)** If the fiscal implications of Government decisions and other circumstances referred to in subsection (1) can be quantified for particular years with reasonable certainty by the day on which the forecast financial statements are finalised, the quantified fiscal implications of those Government decisions and other circumstances must be included in the forecast financial statements.
 
-- **(3)** If the fiscal implications of Government decisions and other circumstances referred to in subsection (1) cannot be quantified for or assigned to particular years with reasonable certainty by the day on which the forecast financial statements are finalised, those Government decisions and other circumstances must be disclosed in the statement of specific fiscal risks of the Government required by section 26Q(3)(b).
+- **(3)** If the fiscal implications of Government decisions and other circumstances referred to in subsection (1) cannot be quantified for or assigned to particular years with reasonable certainty by the day on which the forecast financial statements are finalised, those Government decisions and other circumstances must be disclosed in the statement of specific fiscal risks of the Government required by section 26Q(3)﻿(b).
 
 ## 26V: Limits on disclosure requirements
 
-Sections 26Q(2)(b) and 26U(1) do not apply to a decision, circumstance, or statement if the Minister, together with any other Minister designated for the purpose of this section, determines that—
+Sections 26Q(2)﻿(b) and 26U(1) do not apply to a decision, circumstance, or statement if the Minister, together with any other Minister designated for the purpose of this section, determines that—
 
 - **(a)** to incorporate that decision, circumstance, or statement in an economic and fiscal update is likely—
 
@@ -786,7 +786,7 @@ Sections 26Q(2)(b) and 26U(1) do not apply to a decision, circumstance, or state
 
   - **(a)** the Minister; and
 
-  - **(b)** any other Minister designated for all or any of the purposes of subsection (2)(a) to (c); and
+  - **(b)** any other Minister designated for all or any of the purposes of subsection (2)﻿(a) to (c); and
 
   - **(c)** the Secretary.
 
@@ -812,7 +812,7 @@ Sections 26Q(2)(b) and 26U(1) do not apply to a decision, circumstance, or state
 
     - **(iii)** for the omission from the update under section 26V of any decision, circumstance, or statement.
 
-- **(3)** The statement referred to in subsection (2)(b) must be accompanied by a statement that the economic and fiscal update has been prepared by the Treasury—
+- **(3)** The statement referred to in subsection (2)﻿(b) must be accompanied by a statement that the economic and fiscal update has been prepared by the Treasury—
 
   - **(a)** using its best professional judgments; and
 
@@ -864,7 +864,7 @@ The Minister may arrange for the following to be published in advance of their b
 
 ## 26Z: Power of Secretary to obtain information
 
-- **(1)** The Secretary may request any department or any entity referred to in section 27(3)(a) to (f), or any entity that manages an asset or liability of the Government, to supply to the Secretary any information that is necessary to enable the preparation of any fiscal forecasts and projections referred to in sections 26L, 26N, 26O, 26Q, 26S, and 26T.
+- **(1)** The Secretary may request any department or any entity referred to in section 27(3)﻿(a) to (f), or any entity that manages an asset or liability of the Government, to supply to the Secretary any information that is necessary to enable the preparation of any fiscal forecasts and projections referred to in sections 26L, 26N, 26O, 26Q, 26S, and 26T.
 
 - **(2)** A request under subsection (1)—
 
@@ -872,6 +872,6 @@ The Minister may arrange for the following to be published in advance of their b
 
   - **(b)** may state the date by which, and the manner in which, the information requested must be provided.
 
-- **(3)** If a date is stated under subsection (2)(b), that date must be reasonable having regard to the time limits prescribed by this Act for presenting to the House of Representatives, or for publishing, the report or update for which the information is being requested.
+- **(3)** If a date is stated under subsection (2)﻿(b), that date must be reasonable having regard to the time limits prescribed by this Act for presenting to the House of Representatives, or for publishing, the report or update for which the information is being requested.
 
 - **(4)** A department or entity to whom the request is made must comply with the request.

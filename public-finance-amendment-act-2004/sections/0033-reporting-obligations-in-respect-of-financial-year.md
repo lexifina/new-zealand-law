@@ -8,7 +8,7 @@
 
   - **(a)** the financial year ending on 30 June 2005; or
 
-  - **(b)** if a later financial year is specified by the Governor-General by Order in Council made under section 32(1)(a)(ii), that financial year.
+  - **(b)** if a later financial year is specified by the Governor-General by Order in Council made under section 32(1)﻿(a)﻿(ii), that financial year.
 
 - **(4)** To avoid doubt, this section does not limit section 32.
 
