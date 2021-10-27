@@ -20,9 +20,12 @@
 
 - **(5)** Subsections (1)﻿(a) and (2) are subject to section 139J(4) of the Reserve Bank of New Zealand Act 1989.
 
+- **(8)** An Order in Council under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 38(1): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 38(3): added, on 26 April 1999, by section 2 of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
 - Section 38(4): added, on 26 April 1999, by section 2 of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
 - Section 38(5): inserted, on 10 December 2013, by section 12 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+- Section 38(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

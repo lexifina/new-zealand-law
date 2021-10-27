@@ -21,3 +21,9 @@
     - **(i)** section 38(1) (which enables an associated person of a corporation to be declared to be subject to statutory management):
 
     - **(ii)** section 38(2) (which provides that every subsidiary of a corporation declared to be subject to statutory management shall also be subject to statutory management).
+
+- **(3)** An Order in Council under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 75(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

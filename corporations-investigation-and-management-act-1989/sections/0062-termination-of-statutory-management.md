@@ -34,6 +34,8 @@
 
   - **(c)** the appointment of any person appointed as a member of an advisory committee under section 60 in relation to the statutory management of that subsidiary shall terminate on the date and at the time referred to in paragraph (a).
 
+- **(6)** An Order in Council under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 62(1): amended, on 26 April 1999, by section 7(a) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
@@ -49,3 +51,4 @@
 - Section 62(5)﻿(a): amended, on 26 April 1999, by section 7(e) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
 - Section 62(5)﻿(b): amended, on 26 April 1999, by section 7(f) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
 - Section 62(5)﻿(c): amended, on 26 April 1999, by section 7(f) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
+- Section 62(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
