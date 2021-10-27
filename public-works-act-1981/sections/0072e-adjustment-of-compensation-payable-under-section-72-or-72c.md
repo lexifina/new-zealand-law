@@ -32,6 +32,9 @@
 
   - **(b)** more frequently than once every 5 years.
 
+- **(5)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 72E: inserted, on 19 April 2017, by section 195 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 72E(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

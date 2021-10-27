@@ -152,7 +152,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *Registrar-General of Land*: inserted, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 2 *responsible infrastructure authority*: inserted, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 2 *SPV*: inserted, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
-- Section 2 *State highway*: amended, on 13 June 2013, by section 72 of the Land Transport Management Amendment act 2013 (2013 No 35).
+- Section 2 *State highway*: amended, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 2 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2 *Transit New Zealand*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2 *urban area*: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

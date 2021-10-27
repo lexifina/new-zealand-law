@@ -28,6 +28,5 @@
 
 - Section 107A: inserted, on 16 December 1983, by section 5 of the Public Works Amendment Act 1983 (1983 No 150).
 - Section 107A(1)﻿(a): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
-- 
 - Section 107A(5)﻿(a): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
 - Section 107A(6): amended, on 1 February 1990, pursuant to section 9(2) of the Survey Amendment Act (No 3) 1989 (1989 No 139).

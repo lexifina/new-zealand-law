@@ -10,8 +10,15 @@
 
 - **(5)** In setting a charge in substitution for the charges payable under sections 214 and 216, the Minister may have regard to any of the matters specified in those sections.
 
+- **(6)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** a charge set under this section:
+
+  - **(b)** a variation of a charge set under this section.
+
 ## History
 
 - Section 212A: inserted, on 30 March 1987, by section 2(1) of the Public Works Amendment Act 1987 (1987 No 62).
 - Section 212A(1): amended, on 1 April 1988, by section 62(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 212A(5): amended, on 1 April 1988, by section 62(2) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 212A(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

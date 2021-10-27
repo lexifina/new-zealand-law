@@ -16,7 +16,7 @@
 
   - **(c)** prescribing fines, not exceeding $500 in any case, for the breach of any regulations made under this section.
 
-- **(4)** Any regulations made under subsection (3)﻿(b) shall not permit the discharge or placing of any matter into or in the lake in contravention of any Act, regulation, or bylaw.
+- **(4)** Any regulations made under subsection (3)﻿(b) shall not permit the discharge or placing of any matter into or in the lake in contravention of any legislation.
 
 - **(5)** Regulations under this section may be made generally in respect of all artificial lakes, or in respect of any 1 or more of such lakes.
 
@@ -32,6 +32,10 @@
 
 - **(8)** The provisions of Part 2 of the Fisheries Act 1908 shall apply to any artificial lake as if its waters were not private waters.
 
+- **(9)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 190(3): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 190(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 190(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

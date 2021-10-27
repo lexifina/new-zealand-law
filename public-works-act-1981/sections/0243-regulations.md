@@ -26,6 +26,8 @@
 
 - **(2)** Regulations made under this Act may be made so as to apply generally throughout New Zealand or within any specified part or parts of New Zealand, or within the whole of New Zealand except such part or parts as may be specified in the regulations, and may be made so as to apply to all motorways or to any class or classes of motorways or to any motorway or part of it, and may provide for the exemption of any class or classes of motorways or of any motorway or part of it.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 243(1)﻿(b): repealed, on 16 December 1983, by section 15(1) of the Public Works Amendment Act 1983 (1983 No 150).
@@ -34,3 +36,4 @@
 - Section 243(1)﻿(e)﻿(ii): substituted, on 1 April 1988, by section 83 of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 243(1)﻿(e)﻿(iii): repealed, on 1 April 1988, by section 83 of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 243(1)﻿(f): amended, on 16 December 1983, by section 15(2) of the Public Works Amendment Act 1983 (1983 No 150).
+- Section 243(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

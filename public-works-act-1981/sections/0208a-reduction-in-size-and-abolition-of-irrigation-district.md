@@ -18,7 +18,10 @@
 
 - **(5)** Every claim for such reimbursement shall be made, determined, and paid in accordance with Part 5 as if it were a claim for compensation; and the provisions of that Part, so far as they are applicable and with the necessary modifications, shall apply accordingly.
 
+- **(6)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 208A: inserted, on 16 December 1983, by section 10 of the Public Works Amendment Act 1983 (1983 No 150).
 - Section 208A(1): amended, on 1 April 1988, by section 59 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 208A(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

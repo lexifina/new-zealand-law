@@ -18,6 +18,9 @@
 
 - **(3)** No recommendation shall be made to the Governor-General under subsection (2) without the consent of the same percentage of the occupiers of the land to be excluded or included as was specified in the notice given under section 202(1)﻿(a)﻿(xiii) as the minimum percentage required to be in favour of the proposed irrigation scheme as a prerequisite to its construction.
 
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 208(2): amended, on 1 April 1988, by section 58 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 208(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
