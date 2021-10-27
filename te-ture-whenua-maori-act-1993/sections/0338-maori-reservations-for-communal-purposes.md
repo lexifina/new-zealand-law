@@ -54,6 +54,8 @@
 
 - **(16)** Any such regulations may apply to any specified Maori reservation or to any specified class of Maori reservations, or to Maori reservations generally.
 
+- **(16A)** Regulations under subsection (15) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(17)** Where any Maori reservation (set apart under any Act repealed by this Act or the corresponding provisions of any former Act) is subsisting at the commencement of this Act, this Act, and any regulations made under this Act, have effect,—
 
   - **(a)** in relation to the Maori reservation, as if it were a Maori reservation set apart under this section; and
@@ -74,4 +76,5 @@
 - Section 338(12): amended, on 6 February 2021, by section 78(6) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 338(12): amended, on 11 April 2001, by section 16(1) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
 - Section 338(14): replaced, on 6 February 2021, by section 78(7) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 338(16A): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 338(17): substituted, on 11 April 2001, by section 17(2) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).

@@ -46,6 +46,8 @@
 
 - **(4)** Rules of court made under this section shall take effect from the date specified in that behalf by the Order in Council by which the rules are made.
 
+- **(5)** Rules of court under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 95(3)﻿(b): substituted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
@@ -55,3 +57,4 @@
 - Section 95(3)﻿(ka): inserted, on 6 February 2021, by section 20(3) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 95(3)﻿(m): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 95(3)﻿(m): amended, on 20 May 1999, by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 95(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

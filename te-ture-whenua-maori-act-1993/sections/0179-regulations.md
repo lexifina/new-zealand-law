@@ -24,6 +24,9 @@
 
 - **(2)** The provisions of any regulations made under this section that prescribe quorum and voting requirements in relation to resolutions authorising the sale or lease of Maori freehold land shall not apply where the land to which the resolution relates is vested in a Maori incorporation within the meaning of section 4.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 179(2): added, on 1 July 1994, by section 10(2) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 179(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
