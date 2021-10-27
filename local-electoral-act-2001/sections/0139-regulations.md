@@ -36,8 +36,11 @@
 
 - **(3)** The Minister may not give the advice referred to in subsection (2) unless he or she has first consulted with those organisations or bodies that the Minister considers to be representative of organisations or persons likely to be substantially affected by the regulations.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 139(1)﻿(c): amended, on 9 April 2019, by section 11 of the Local Electoral Matters Act 2019 (2019 No 7).
 - Section 139(1)﻿(ha): inserted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 139(1)﻿(la): inserted, on 25 December 2002, by section 45 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 139(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

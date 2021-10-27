@@ -54,6 +54,9 @@
 
 - **(10)** In subsections (3)﻿(b) and (4), **the date that would otherwise have applied**, for a further order relating to a matter that has been the subject of an earlier order, means the date that was specified in that earlier order.
 
+- **(11)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 73AB: inserted, on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 73AB(11): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
