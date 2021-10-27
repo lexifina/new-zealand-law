@@ -1,6 +1,6 @@
 # Section 3: Meaning of approved unit trust
 
-- **(1)** In this Act **approved unit trust** means a unit trust (within the meaning of section YA 1 of the Income Tax Act 2007, but ignoring paragraph (b)﻿(x) of the definition of **unit trust**) of which the Bank is the manager under which net income is distributed among the unit holders, in whole or in part, by prizes determined by ballot and which is approved for the purposes of this Act by the Minister by notice in the *Gazette*.
+- **(1)** In this Act **approved unit trust** means a unit trust (within the meaning of section YA 1 of the Income Tax Act 2007, but ignoring paragraph (b)﻿(x) of the definition of **unit trust**) of which the Bank is the manager under which net income is distributed among the unit holders, in whole or in part, by prizes determined by ballot and which is approved for the purposes of this Act by the Minister by notice in the *Gazette*.
 
 - **(2)** The Minister shall not approve, under subsection (1), a unit trust that makes provision for interests to be held by persons who become unit holders by reason only of having been the holders of bonus bonds or Post Office bonus bonds unless—
 
