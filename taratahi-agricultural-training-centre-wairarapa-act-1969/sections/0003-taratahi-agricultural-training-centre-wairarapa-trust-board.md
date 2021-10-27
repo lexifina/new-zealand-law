@@ -22,11 +22,13 @@
 
 - **(2A)** The Governor-General may from time to time, by Order in Council, amend any of paragraphs (a) to (d) of subsection (2) to provide for a change of name of any organisation referred to in those paragraphs or for another organisation to be a nominating organisation if the Governor-General considers that the other organisation is a clear successor to the first-mentioned organisation.
 
-- **(2B)** An Order in Council made under subsection (2A) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(2B)**
 
 - **(3)** The members of the trust board other than the chief executive of the new Ministry shall be appointed by the Minister, they shall be appointed for a term of 4 years, and shall be eligible for reappointment:
 
   provided that the members of the committee of trustees referred to in the Preamble holding office at the commencement of this Act shall be members of the trust board as if they had been appointed under this section, and, subject to section 4, shall hold office for the remainder of the term for which they were appointed to be members of that committee.
+
+- **(4)** An order under subsection (2A) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 - **(4)**
 
@@ -40,6 +42,7 @@
 - Section 3(2)﻿(g): amended, on 1 March 1998, pursuant to section 5(1)﻿(a) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Section 3(2)﻿(h): substituted, on 2 September 1996, by section 2(1)﻿(c) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1996 (1996 No 148).
 - Section 3(2A): inserted, on 2 September 1996, by section 2(2) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1996 (1996 No 148).
-- Section 3(2B): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 3(2B): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 3(3): amended, on 1 March 1998, pursuant to section 5(1)﻿(a) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
+- Section 3(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 3(4): repealed, on 12 December 2000, by section 3(2) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 2000 (2000 No 83).
