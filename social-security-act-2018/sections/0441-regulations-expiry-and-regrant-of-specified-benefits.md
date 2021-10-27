@@ -25,3 +25,9 @@
   - **(a)** that benefit as granted on only 1 or more specified available eligibility grounds:
 
   - **(b)** that benefit as granted to only 1 or more specified categories, classes, or kinds of beneficiaries.
+
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 441(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

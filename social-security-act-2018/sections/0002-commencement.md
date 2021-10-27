@@ -45,3 +45,9 @@
   - **(e)** clauses 69 to 76 of Schedule 1.
 
 - **(7)** One or more orders may be made under subsection (6) bringing different provisions into force on different dates.
+
+- **(8)** An order under subsection (6) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 2(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

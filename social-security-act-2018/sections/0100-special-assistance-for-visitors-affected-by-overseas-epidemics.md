@@ -17,3 +17,9 @@
 - **(3)** The programme, and the matters stated in the notice establishing it, override every other provision of this Act.
 
 - **(4)** The Crown may incur, without further appropriation than this subsection, expenses or capital expenditure for the purpose of providing special assistance under this section.
+
+- **(5)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 100(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

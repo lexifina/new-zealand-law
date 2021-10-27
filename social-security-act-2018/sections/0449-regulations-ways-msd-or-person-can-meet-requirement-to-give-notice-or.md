@@ -15,3 +15,9 @@
   - **(b)** provide when documents given in different prescribed ways are, in the absence of evidence to the contrary, taken to have been received.
 
 - **(3)** This section is subject to section 254 (how notice of sanction may be given), and regulations made under this section operate under sections 392(2), 400(2), and 412(2).
+
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 449(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

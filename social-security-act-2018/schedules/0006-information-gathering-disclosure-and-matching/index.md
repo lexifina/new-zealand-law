@@ -23,7 +23,7 @@
 - [Clause 8: General](0008-general.md)
 - [Clause 9: Matters to be included](0009-matters-to-be-included.md)
 - [Clause 10: Relationship with Privacy Act 2020 code of practice](0010-relationship-with-privacy-act-2020-code-of-practice.md)
-- [Clause 11: Availability, and application of Legislation Act 2012](0011-availability-and-application-of-legislation-act-2012.md)
+- [Clause 11: Availability](0011-availability.md)
 - [Clause 12: Complaints of breach](0012-complaints-of-breach.md)
 
 *Information disclosure*

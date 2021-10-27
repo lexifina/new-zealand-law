@@ -29,3 +29,13 @@
     - **(ii)** a single person who has a dependent child or children; and
 
   - **(b)** every $100 of cash assets over $2,700 held by any other person.
+
+- **(4)** Regulations under this section—
+
+  - **(a)** are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** if they are made under subsection (1)﻿(c), must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
+
+## History
+
+- Section 423(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

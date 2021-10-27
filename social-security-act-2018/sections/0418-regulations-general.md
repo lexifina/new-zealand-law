@@ -52,7 +52,10 @@
 
 - **(2)** The Governor-General may, by Order in Council, make regulations providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 418(1)﻿(i): repealed, on 1 April 2020, by section 7 of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Section 418(1)﻿(p): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
+- Section 418(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

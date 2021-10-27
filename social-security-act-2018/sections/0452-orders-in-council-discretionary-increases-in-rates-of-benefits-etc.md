@@ -61,3 +61,16 @@
 - **(5)** Subsection (4) does not authorise any payment to be made before the date on which the Order is made.
 
 - **(6)** In this section, **subsidy rate** means a figure that is the first percentage figure in a particular clause of Part 7 of Schedule 4.
+
+- **(7)** An order under this section—
+
+  - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); but
+
+  - **(b)** commences in accordance with subsections (4) and (5), even if it is not yet published.
+
+- **(8)** An order under this section must also be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
+
+## History
+
+- Section 452(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 452(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -45,3 +45,9 @@
   - **(a)** have regard to the purpose and principles specified in sections 3 and 4, to the purposes of the obligations concerned, and to the purpose of the regulations; and
 
   - **(b)** be satisfied that each exemption provided for in them is not broader than is reasonably necessary to address the matters that gave rise to the regulations.
+
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 431(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

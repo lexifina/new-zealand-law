@@ -30,8 +30,15 @@
 
 - **(6)** In this section, **CPI** means the Consumers Price Index (All Groups) published by Statistics New Zealand.
 
+- **(7)** An order under this section—
+
+  - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); but
+
+  - **(b)** commences in accordance with subsection (5), even if it is not yet published.
+
 ## History
 
 - Section 453 heading: amended, on 6 June 2019, by section 9(1) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Section 453(2): replaced, on 6 June 2019, by section 9(2) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Section 453(4): amended, on 6 June 2019, by section 9(3) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Section 453(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

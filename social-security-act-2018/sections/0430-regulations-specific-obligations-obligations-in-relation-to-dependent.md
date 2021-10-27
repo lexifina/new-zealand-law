@@ -8,22 +8,15 @@
 
 - **(2)** Regulations made under subsection (1)﻿(a) may, without limitation, define an approved early childhood education programme to be or include an early childhood education programme approved by MSD having regard to all relevant approval criteria (if any) prescribed by the Minister by a written notice.
 
-- **(3)** A notice referred to in subsection (2)—
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-  - **(a)** must, as soon as practicable after it is given, be—
+- **(4)** If the regulations authorise the Minister to prescribe criteria by notice as referred to in subsection (2),—
 
-    - **(i)** published on an Internet site administered by or on behalf of MSD; and
+  - **(a)** a notice made under those regulations is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
 
-    - **(ii)** notified in the *Gazette*; and
+  - **(b)** the regulations must contain a statement to that effect.
 
-  - **(b)** must, each time it is amended without also being replaced, also as soon as practicable after it is amended, be published—
+## History
 
-    - **(i)** on an Internet site administered by or on behalf of MSD; and
-
-    - **(ii)** current as at a stated date; and
-
-    - **(iii)** incorporating amendments up to that date; and
-
-  - **(c)** is not a legislative instrument, but is a disallowable instrument, for the purposes of the Legislation Act 2012, and must be presented to the House of Representatives under section 41 of that Act.
-
-- **(4)** A notification in the *Gazette* for the purpose of subsection (3)﻿(a)﻿(ii) does not have to include the text of the notice.
+- Section 430(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 430(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

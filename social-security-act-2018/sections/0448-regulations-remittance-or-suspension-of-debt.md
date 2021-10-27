@@ -23,3 +23,9 @@
   - **(c)** provide a positive incentive for beneficiaries to enter employment or stay in employment; or
 
   - **(d)** achieve more than 1 of the objectives set out in paragraphs (a) to (c).
+
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 448(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

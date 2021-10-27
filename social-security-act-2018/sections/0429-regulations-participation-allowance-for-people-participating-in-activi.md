@@ -17,3 +17,9 @@
     - **(iii)** a total allowance made up of separate allowances granted for different reasons, or in respect of different activities or purposes, and a method or methods of calculating it:
 
   - **(d)** set all or any of the periods for payment of allowances.
+
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 429(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

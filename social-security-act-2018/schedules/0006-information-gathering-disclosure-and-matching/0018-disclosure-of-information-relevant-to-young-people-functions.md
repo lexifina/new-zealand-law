@@ -27,3 +27,9 @@
   - **(c)** has left or finished education, and is not or may not be in employment or training; or
 
   - **(d)** has left or finished training, and is not or may not be in employment.
+
+- **(4)** An order under this clause is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Schedule 6 clause 18(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

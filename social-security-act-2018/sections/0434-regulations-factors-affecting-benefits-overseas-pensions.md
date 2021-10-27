@@ -39,3 +39,9 @@
   - **(a)** the regulations prevail over the arrangements to the extent that there is any inconsistency between the regulations and the arrangements; and
 
   - **(b)** the arrangements are taken to be modified to the extent necessary to give effect to the regulations.
+
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 434(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

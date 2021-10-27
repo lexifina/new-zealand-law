@@ -168,7 +168,7 @@
 - [Section 99: Overseas epidemics affecting visitors to New Zealand: Minister may give overseas epidemic management notice](sections/0099-overseas-epidemics-affecting-visitors-to-new-zealand-minister-may-give.md)
 - [Section 100: Special assistance for visitors affected by overseas epidemics](sections/0100-special-assistance-for-visitors-affected-by-overseas-epidemics.md)
 - [Section 101: Approved special assistance programmes](sections/0101-approved-special-assistance-programmes.md)
-- [Section 102: Special assistance: status of, and access to, notices](sections/0102-special-assistance-status-of-and-access-to-notices.md)
+- [Section 102: Special assistance: status of, and access to, notices](sections/0102-special-assistance-status-of-and-access-to-notices.md) *(repealed)*
 
 #### Subpart 18: Extended payment of benefits for children aged 18 years or over who continue education
 
@@ -892,7 +892,7 @@
 
 *Confirmable instruments*
 
-- [Section 454: Certain orders are confirmable instruments](sections/0454-certain-orders-are-confirmable-instruments.md)
+- [Section 454: Certain orders are confirmable instruments](sections/0454-certain-orders-are-confirmable-instruments.md) *(repealed)*
 
 *Repeals and revocations*
 

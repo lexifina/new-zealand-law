@@ -10,26 +10,11 @@
 
 - **(3)** MSD must, in performing or exercising a duty, function, or power, comply with all relevant current directions given under this section.
 
-- **(4)** A direction given under this section—
+- **(4)** A direction under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-  - **(a)** must, as soon as practicable after it is given, be—
+- **(5)**
 
-    - **(i)** published on an Internet site administered by or on behalf of MSD; and
+## History
 
-    - **(ii)** notified in the *Gazette*; and
-
-  - **(b)** must, each time it is amended without also being replaced, as soon as practicable after it is amended, be published—
-
-    - **(i)** on an Internet site administered by or on behalf of MSD; and
-
-    - **(ii)** as at a stated date; and
-
-    - **(iii)** incorporating amendments up to that date; and
-
-  - **(c)** is not a legislative instrument, but is a disallowable instrument, for the purposes of the Legislation Act 2012, and must be presented to the House of Representatives not only—
-
-    - **(i)** as soon as practicable; but also
-
-    - **(ii)** under section 41 of that Act.
-
-- **(5)** A notification in the *Gazette* for the purpose of subsection (4)﻿(a)﻿(ii) does not have to include the text of the direction.
+- Section 7(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 7(5): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -33,3 +33,9 @@
   - **(a)** a date that is specified in the regulations; and
 
   - **(b)** a date before, on, or after the date on which the regulations are made.
+
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 428(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

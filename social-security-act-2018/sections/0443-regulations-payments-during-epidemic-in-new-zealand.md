@@ -1,6 +1,6 @@
 # Section 443: Regulations: payments during epidemic in New Zealand
 
-- **(1)** The Governor-General may, by Order in Council, make regulations authorising MSD, when a domestic epidemic management notice is in force, and for a period after the notice expires that the Minister thinks reasonable in the circumstances, to do all or any of the following, with the written approval of the Minister and within any limits stated in the approval (and despite contrary provisions in this Act):
+- **(1)** The Governor-General may, by Order in Council, make regulations authorising MSD, when a domestic epidemic management notice is in force, and for any further period notified by the Minister under section 64(3A), to do all or any of the following, with the written approval of the Minister and within any limits stated in the approval (and despite contrary provisions in this Act):
 
   - **(a)** cause benefits to be paid to people otherwise disentitled to them because of stand-down periods or suspensions of benefits:
 
@@ -13,3 +13,10 @@
   - **(e)** refrain from exercising a power, or from meeting a requirement in this Act, to cancel, suspend, or vary benefits or payments of benefits, in circumstances where the holders satisfy the normal criteria for, or the requirement in this Act applies and requires, cancellation, suspension, or variation of benefits or payments.
 
 - **(2)** Regulations made under this section override every provision of this Act to the contrary.
+
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 443(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 443(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -27,3 +27,9 @@
   - **(b)** a supported living payment that, under section 38(2) or (3), is not apportioned; or
 
   - **(c)** a youth support payment, or of any other benefit payable to a person receiving a youth support payment.
+
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 442(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

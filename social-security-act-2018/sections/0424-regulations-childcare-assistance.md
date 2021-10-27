@@ -60,6 +60,8 @@
 
   - **(b)** a date before, on, or after the date on which the regulations are made.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 424(2)﻿(c): amended, on 1 July 2021, by section 8 of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
@@ -67,3 +69,4 @@
 - Section 424(3)﻿(a): replaced, on 1 July 2021, by section 8 of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Section 424(3)﻿(c): replaced, on 1 July 2021, by section 8 of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Section 424(3)﻿(e): amended, on 1 July 2021, by section 8 of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Section 424(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

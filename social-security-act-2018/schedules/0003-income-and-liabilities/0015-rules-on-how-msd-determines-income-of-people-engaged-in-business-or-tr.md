@@ -73,3 +73,9 @@
   - **(a)** specified in the rules; and
 
   - **(b)** earlier than, the same as, or later than, the date on which the rules are made.
+
+- **(6)** Rules under this clause are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Schedule 3 clause 15(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

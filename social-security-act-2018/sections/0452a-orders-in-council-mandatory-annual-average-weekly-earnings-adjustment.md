@@ -30,6 +30,12 @@
 
   - **(b)** applies to benefits payable on and after that date.
 
+- **(5A)** An order under this section—
+
+  - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); but
+
+  - **(b)** commences in accordance with subsection (5), even if it is not yet published.
+
 - **(6)** In this section,—
 
   **average ordinary time weekly earnings** means average ordinary time weekly earnings (per full-time equivalent) as determined by the Quarterly Employment Survey of wages published (as original, or revised, statistics) by Statistics New Zealand (after the deduction of standard tax, and the earner levies, payable as at 1 April of the following year, on those earnings)
@@ -41,3 +47,4 @@
 ## History
 
 - Section 452A: inserted, on 6 June 2019, by section 8 of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Section 452A(5A): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

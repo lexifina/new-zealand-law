@@ -26,22 +26,18 @@
 
   - **(g)** provide for MSD to issue a deduction notice requiring a debtor’s payer to deduct, and pay MSD, an amount due.
 
-- **(3)** Ministerial debt recovery directions given in writing under the regulations, and referred to in subsection (2)﻿(c),—
+- **(3)** Regulations made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-  - **(a)** must, as soon as practicable after they are given, be—
+- **(4)** If the regulations authorise the Minister to give debt recovery directions referred to in subsection (2)﻿(c),—
 
-    - **(i)** published on an Internet site administered by or on behalf of MSD; and
+  - **(a)** a debt recovery direction made under those regulations is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
 
-    - **(ii)** notified in the *Gazette*; and
+  - **(b)** the regulations must contain a statement to that effect.
 
-  - **(b)** must, each time they are amended without also being replaced, also as soon as practicable after they are amended, be published—
+- **(4)**
 
-    - **(i)** on an Internet site administered by or on behalf of MSD; and
+## History
 
-    - **(ii)** current as at a stated date; and
-
-    - **(iii)** incorporating amendments up to that date; and
-
-  - **(c)** are not a legislative instrument, but are a disallowable instrument, for the purposes of the Legislation Act 2012, and must be presented to the House of Representatives under section 41 of that Act.
-
-- **(4)** A notification in the *Gazette* for the purpose of subsection (3)﻿(a)﻿(ii) does not have to include the text of the direction.
+- Section 444(3): replaced, on 28 October 2021, by regulation 87 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 444(4): inserted, on 28 October 2021, by regulation 87 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 444(4): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

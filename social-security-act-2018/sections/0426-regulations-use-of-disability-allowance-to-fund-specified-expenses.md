@@ -20,18 +20,15 @@
 
   - **(b)** separate transitional or savings provisions for all or any specified expenses to which the regulations apply (when they, or any regulations amending them or made under subsection (2)﻿(b), come into force):
 
-  - **(c)** specified transitional or savings provisions to have effect at a time, or on the occurrence of an event (for example, at the end of any existing contractual arrangements), specified by the Minister by a written notice published on an Internet site administered by or on behalf of MSD.
+  - **(c)** specified transitional or savings provisions to have effect at a time, or on the occurrence of an event (for example, at the end of any existing contractual arrangements), specified by the Minister by a written notice.
 
-- **(5)** A notice referred to in subsection (4)﻿(c)—
+- **(5)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
 
-  - **(a)** must state the date on which it takes effect, and cannot take effect before it is published; and
+  - **(a)** regulations under this section:
 
-  - **(b)** must, each time it is amended without also being replaced, also as soon as practicable after it is amended, be published—
+  - **(b)** a notice under subsection (4)﻿(c).
 
-    - **(i)** on an Internet site administered by or on behalf of MSD; and
+## History
 
-    - **(ii)** current as at a stated date; and
-
-    - **(iii)** incorporating amendments up to that date; and
-
-  - **(c)** is not a legislative instrument, but is a disallowable instrument, for the purposes of the Legislation Act 2012, and must be presented to the House of Representatives under section 41 of that Act.
+- Section 426(4)﻿(c): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 426(5): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

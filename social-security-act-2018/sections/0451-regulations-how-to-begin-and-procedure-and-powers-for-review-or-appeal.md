@@ -19,3 +19,9 @@
   - **(g)** provide for the procedure for appeals to the High Court by way of case stated:
 
   - **(h)** require an appeal to the High Court by way of case stated to be dealt with and determined (in particular, require the High Court to hear and determine the question of law in the case stated), in accordance with rules of court that are applicable and not inconsistent with this Act and the regulations.
+
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 451(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

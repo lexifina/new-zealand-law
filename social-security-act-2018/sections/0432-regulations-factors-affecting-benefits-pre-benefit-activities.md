@@ -25,3 +25,9 @@
 - **(4)** The consequences referred to in subsection (3)﻿(e) may be or include lapse of an application for the benefit concerned, or a specified reduction of not more than half of the rate of the benefit concerned or of any other specified benefit to which the applicant and the applicant's spouse or partner would, apart from the regulations, be entitled.
 
 - **(5)** Subsection (4) overrides any contrary provision of this Act.
+
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 432(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

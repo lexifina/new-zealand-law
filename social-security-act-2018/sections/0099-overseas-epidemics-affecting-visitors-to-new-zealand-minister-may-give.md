@@ -15,3 +15,9 @@
 - **(4)** The Minister must not give the notice except on, and after considering, the written recommendation of the chief executive of the Ministry of Health.
 
 - **(5)** In subsection (1), **quarantinable disease** has the same meaning as in section 2(1) of the Health Act 1956.
+
+- **(6)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 99(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

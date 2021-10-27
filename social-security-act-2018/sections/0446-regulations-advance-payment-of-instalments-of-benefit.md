@@ -9,3 +9,9 @@
   - **(a)** advance payment under section 347 of instalments of a benefit:
 
   - **(b)** special assistance under section 101.
+
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 446(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

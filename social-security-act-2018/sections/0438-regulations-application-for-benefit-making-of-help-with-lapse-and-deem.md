@@ -40,6 +40,9 @@
 
   - **(n)** provide for receipt and deadline requirements for claims for refunds, and allow MSD to extend the deadline in any special circumstances.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 438(2)﻿(f): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 438(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

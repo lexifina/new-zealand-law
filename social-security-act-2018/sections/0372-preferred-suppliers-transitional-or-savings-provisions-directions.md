@@ -8,24 +8,15 @@
 
 - **(2)** A direction given under this section—
 
-  - **(a)** overrides sections 347, 367(2)﻿(b), and 368 to 370; and
+  - **(a)** overrides sections 347, 367(2)﻿(b), and 368 to 370; and
 
   - **(b)** must be complied with by MSD; and
 
-  - **(c)** must, as soon as practicable after it is given, be—
+  - **(c)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-    - **(i)** published on an Internet site administered by or on behalf of MSD; and
+- **(3)**
 
-    - **(ii)** notified in the *Gazette*; and
+## History
 
-  - **(d)** must, each time it is amended without also being replaced, also as soon as practicable after it is amended, be published—
-
-    - **(i)** on an Internet site administered by or on behalf of MSD; and
-
-    - **(ii)** current as at a stated date; and
-
-    - **(iii)** incorporating amendments up to that date; and
-
-  - **(e)** is not a legislative instrument, but is a disallowable instrument, for the purposes of the Legislation Act 2012, and must be presented to the House of Representatives under section 41 of that Act.
-
-- **(3)** A notification in the *Gazette* for the purpose of subsection (2)﻿(c)﻿(ii) does not have to include the text of the direction.
+- Section 372(2): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 372(3): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -20,4 +20,10 @@
 
   - **(c)** provide for any other matter necessary for either or both of the purposes in subclause (1)﻿(a) and (b).
 
+- **(3A)** Regulations under this clause are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(4)** Regulations made under this clause cannot be made after, and are revoked by this clause on, the beginning of 26 November 2021.
+
+## History
+
+- Schedule 1 clause 68(3A): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

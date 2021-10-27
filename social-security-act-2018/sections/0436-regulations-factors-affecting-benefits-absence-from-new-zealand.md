@@ -27,3 +27,9 @@
   - **(c)** sections 176 to 196 of the Veterans' Support Act 2014; or
 
   - **(d)** any reciprocity agreement with another country adopted by an order made under section 380.
+
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 436(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
