@@ -28,9 +28,12 @@
 
 - **(5)** A licence or permit authorising the importation of goods may be granted before or after the goods have been imported.
 
+- **(6)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 3 heading: substituted, on 8 July 2003, by section 8(1) of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
 - Section 3(3): substituted, on 1 July 2011, by section 5 of the Imports and Exports (Restrictions) Amendment Act 2011 (2011 No 17).
 - Section 3(4): substituted, on 1 July 2011, by section 5 of the Imports and Exports (Restrictions) Amendment Act 2011 (2011 No 17).
 - Section 3(5): substituted, on 1 July 2011, by section 5 of the Imports and Exports (Restrictions) Amendment Act 2011 (2011 No 17).
+- Section 3(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
