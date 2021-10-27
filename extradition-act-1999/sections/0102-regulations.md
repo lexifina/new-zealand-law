@@ -26,6 +26,9 @@
 
 - **(2)** Regulations made under subsection (1)﻿(e) may provide for different practice and procedure in relation to proceedings under Part 3 than in relation to proceedings under Part 4.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 102(1)﻿(e): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 102(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
