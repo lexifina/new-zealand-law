@@ -14,7 +14,7 @@
 
   and, where a contract does so provide, the relevant cost recovery regime applies to operations at the double-regime plant in accordance with this section despite anything in this Act, the Animal Products Act 1999, or the Meat Act 1981.
 
-- **(3)** Where under subsection (2)(a) the contract applies the cost recovery regime of the Animal Products Act 1999 to all the animal product business operations of a double-regime plant,—
+- **(3)** Where under subsection (2)﻿(a) the contract applies the cost recovery regime of the Animal Products Act 1999 to all the animal product business operations of a double-regime plant,—
 
   - **(a)** that fact must be noted in the contract; and
 
@@ -24,7 +24,7 @@
 
   - **(d)** the contract then has effect according to its tenor, and the fees, charges, and levies concerned (including any amendments of those fees, charges, and levies) apply in relation to the plant (with the necessary modifications) as if it were subject to the cost recovery provisions of the Animal Products Act 1999.
 
-- **(4)** Where under subsection (2)(b) the contract applies the cost recovery regime of Part 3A of the Meat Act 1981 to all the animal product business operations of a double-regime plant,—
+- **(4)** Where under subsection (2)﻿(b) the contract applies the cost recovery regime of Part 3A of the Meat Act 1981 to all the animal product business operations of a double-regime plant,—
 
   - **(a)** that fact must be noted in the contract; and
 
@@ -58,4 +58,4 @@
 
 ## History
 
-- Section 24(8)(b): substituted, on 26 September 2002, by section 12 of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2002 (2002 No 30).
+- Section 24(8)﻿(b): substituted, on 26 September 2002, by section 12 of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2002 (2002 No 30).

@@ -31,5 +31,5 @@
 ## History
 
 - Section 4(1) *existing business* or *existing animal product business*: substituted, on 1 June 2005, by section 4(1) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
-- Section 4(1) *new business* or *new animal product business*: amended, on 1 June 2005, by section 4(2)(a) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
-- Section 4(1) *new business* or *new animal product business* paragraph (c): amended, on 1 June 2005, by section 4(2)(b) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+- Section 4(1) *new business* or *new animal product business*: amended, on 1 June 2005, by section 4(2)﻿(a) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+- Section 4(1) *new business* or *new animal product business* paragraph (c): amended, on 1 June 2005, by section 4(2)﻿(b) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).

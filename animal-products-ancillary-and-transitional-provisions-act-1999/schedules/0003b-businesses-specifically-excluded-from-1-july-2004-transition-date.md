@@ -1,6 +1,6 @@
 # Schedule 3B: Businesses specifically excluded from 1 July 2004 transition date
 
-*Made under s 9(1)(b), (d)*
+*Made under s 9(1)﻿(b), (d)*
 
 | *Business* |  | *Premises* |
 | --- | --- | --- |

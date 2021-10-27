@@ -29,4 +29,4 @@ In general terms, this Act—
 ## History
 
 - Section 2(a): amended, on 26 September 2002, by section 4(1) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2002 (2002 No 30).
-- Section 2(d)(iii): substituted, on 26 September 2002, by section 4(2) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2002 (2002 No 30).
+- Section 2(d)﻿(iii): substituted, on 26 September 2002, by section 4(2) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2002 (2002 No 30).

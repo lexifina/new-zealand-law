@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 19(1)(a): amended, on 26 September 2002, by section 8 of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2002 (2002 No 30).
+- Section 19(1)﻿(a): amended, on 26 September 2002, by section 8 of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2002 (2002 No 30).
 - Section 19(2): amended, on 26 September 2002, by section 8 of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2002 (2002 No 30).

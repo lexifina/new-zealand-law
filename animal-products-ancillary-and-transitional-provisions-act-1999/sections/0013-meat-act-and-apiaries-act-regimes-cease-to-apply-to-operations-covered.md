@@ -10,4 +10,4 @@ Where any operation of an animal product business subject to the Meat Act regime
 
 - **(b)** the Animal Products Act 1999 applies in respect of the operation accordingly; and
 
-- **(c)** as specified in section 9(2)(b), an operation may not revert to being subject to the Meat Act regime or the Apiaries Act regime once it has been subject to a registered risk management programme.
+- **(c)** as specified in section 9(2)﻿(b), an operation may not revert to being subject to the Meat Act regime or the Apiaries Act regime once it has been subject to a registered risk management programme.

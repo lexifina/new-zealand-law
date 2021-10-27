@@ -23,4 +23,4 @@
 ## History
 
 - Section 25(1): amended, on 26 September 2002, by section 13(1) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2002 (2002 No 30).
-- Section 25(3)(a): substituted, on 26 September 2002, by section 13(2) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2002 (2002 No 30).
+- Section 25(3)﻿(a): substituted, on 26 September 2002, by section 13(2) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2002 (2002 No 30).

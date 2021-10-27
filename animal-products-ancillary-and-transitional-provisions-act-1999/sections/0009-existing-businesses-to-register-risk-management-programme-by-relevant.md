@@ -16,7 +16,7 @@
 
     - **(ii)** all primary processors of ostriches, emus, and possums; and
 
-    - **(iii)** all renderers licensed under section 20(1)(b) of the Meat Act 1981; and
+    - **(iii)** all renderers licensed under section 20(1)﻿(b) of the Meat Act 1981; and
 
     - **(iv)** all poultry meat primary processors; and
 
@@ -24,15 +24,15 @@
 
   - **(c)** 1 July 2005, in the case of operations carried out by—
 
-    - **(i)** all primary producers of eggs to whom paragraph (b)(v) does not apply; and
+    - **(i)** all primary producers of eggs to whom paragraph (b)﻿(v) does not apply; and
 
     - **(ii)** all dual operator butchers; and
 
-    - **(iia)** all renderers to whom paragraph (b)(iii) does not apply; and
+    - **(iia)** all renderers to whom paragraph (b)﻿(iii) does not apply; and
 
-    - **(iii)** all petfood processors (whether or not licensed under section 20(1)(b) of the Meat Act 1981); and
+    - **(iii)** all petfood processors (whether or not licensed under section 20(1)﻿(b) of the Meat Act 1981); and
 
-    - **(iv)** all processors of by-products licensed under section 20(1)(c) of the Meat Act 1981:
+    - **(iv)** all processors of by-products licensed under section 20(1)﻿(c) of the Meat Act 1981:
 
   - **(d)** 1 July 2006, in the case of all other existing animal product businesses (including those specified in Schedule 3B) of a kind required to have a risk management programme.
 
@@ -47,5 +47,5 @@
 ## History
 
 - Section 9: substituted, on 26 September 2002, by section 7 of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2002 (2002 No 30).
-- Section 9(1)(c)(iia): inserted, on 1 June 2005, by section 5 of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
-- Section 9(1)(c)(iii): substituted, on 1 June 2005, by section 5 of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+- Section 9(1)﻿(c)﻿(iia): inserted, on 1 June 2005, by section 5 of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+- Section 9(1)﻿(c)﻿(iii): substituted, on 1 June 2005, by section 5 of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).

@@ -17,3 +17,9 @@
 - **(6)** The Director-General may grant an exemption from, or waive or refund, any fee, charge, or levy specified in Schedule 4 or Schedule 5, in whole or in part, in any particular case or class of cases.
 
 - **(7)** Except as otherwise specifically provided in those schedules in relation to fees and levies determined on an hourly basis or on the basis of the number of animals involved in a relevant activity, the amounts specified in Schedules 4 and 5 are inclusive of goods and services tax.
+
+- **(8)** An exemption under subsection (6) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to a particular case.
+
+## History
+
+- Section 22(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
