@@ -22,10 +22,13 @@
 
   - **(f)** Schedule 2 of the International Finance Agreements Amendment Act 1966 (which sets out the text of the Articles of Agreement of the International Development Association).
 
+- **(3)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(3)**
 
 ## History
 
 - Section 10: inserted, on 27 February 2013, by section 4 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 - Section 10(2)﻿(da): inserted, on 11 December 2015, by section 10(1) of the International Finance Agreements Amendment Act 2015 (2015 No 110).
+- Section 10(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 10(3): repealed, on 11 December 2015, by section 10(2) of the International Finance Agreements Amendment Act 2015 (2015 No 110).
