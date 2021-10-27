@@ -12,7 +12,10 @@
 
   - **(b)** whether Te Uri o Hau governance entity may be adversely affected under those sections.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 64(2)﻿(a): amended, on 1 August 2003, by section 107(2)﻿(a) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 64(2)﻿(b): amended, on 1 August 2003, by section 107(2)﻿(b) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 64(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
