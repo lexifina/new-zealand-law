@@ -15,3 +15,9 @@
   - **(a)** subsection (2)﻿(c) applies; or
 
   - **(b)** there is a change in the statutory management regime that applies to all or part of the overlay area.
+
+- **(4)** The Minister of Conservation must ensure that an order under this section is published in the *Gazette*.
+
+## History
+
+- Section 54(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
