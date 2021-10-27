@@ -22,10 +22,18 @@
 
   - **(j)** providing for such matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
-- **(2)** Any regulations made under this section may apply generally, or may apply or be applied from time to time by the Minister, by notice in the *Gazette*, in respect of any particular hospital or other place or any particular class of patient; and any such notice may be revoked or varied at any time in like manner.
+- **(2)** Any regulations made under this section may apply generally, or may apply or be applied from time to time by the Minister, by notice, in respect of any particular hospital or other place or any particular class of patient; and any such notice may be revoked or varied at any time in like manner.
 
 - **(3)** The operation of any regulations made under this section may, if so provided in the regulations, be wholly suspended until they are applied by the Minister by notice pursuant to subsection (2).
+
+- **(4)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** regulations under this section:
+
+  - **(b)** a notice under subsection (2).
 
 ## History
 
 - Section 135(1)﻿(f): replaced, on 22 August 2017, by section 48 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+- Section 135(2): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 135(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
