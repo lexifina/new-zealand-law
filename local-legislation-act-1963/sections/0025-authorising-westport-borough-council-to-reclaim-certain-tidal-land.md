@@ -13,3 +13,9 @@ Be it therefore enacted as follows:
 - **(3)** For the purposes aforesaid the Corporation may enter into any contract with any person for the execution of all or any works which may be necessary or expedient in or about the reclamation of the land aforesaid upon such terms and subject to such conditions as may seem proper and reasonable to the Corporation.
 
 - **(4)** The Governor-General may, by Order in Council, vest in the Corporation for municipal purposes, such portions of the land shown coloured blue on the said plan as are from time to time reclaimed from the sea, and upon such vesting any trusts, reservations, and restrictions theretofore affecting the land vested shall be deemed to be cancelled.
+
+- **(5)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 25(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
