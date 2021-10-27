@@ -56,9 +56,12 @@
 
 - **(4)** The rules must be consistent with this Act.
 
+- **(5)** The rules are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 40(1)﻿(a): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
 - Section 40(1)﻿(b): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
 - Section 40(2)﻿(ba) heading: inserted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
 - Section 40(2)﻿(ba): inserted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 40(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

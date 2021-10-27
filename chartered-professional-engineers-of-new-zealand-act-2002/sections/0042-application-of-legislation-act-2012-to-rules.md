@@ -1,7 +1,7 @@
 # Section 42: Application of Legislation Act 2012 to rules
 
-The rules are a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+*[repealed]*
 
 ## History
 
-- Section 42: replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 42: repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

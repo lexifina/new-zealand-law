@@ -78,7 +78,7 @@
 - [Section 39: Functions of Registration Authority](sections/0039-functions-of-registration-authority.md)
 - [Section 40: Rules relating to chartered professional engineers](sections/0040-rules-relating-to-chartered-professional-engineers.md)
 - [Section 41: Particular requirements for preparation and approval of rules containing CPEng standards](sections/0041-particular-requirements-for-preparation-and-approval-of-rules-containi.md)
-- [Section 42: Application of Legislation Act 2012 to rules](sections/0042-application-of-legislation-act-2012-to-rules.md)
+- [Section 42: Application of Legislation Act 2012 to rules](sections/0042-application-of-legislation-act-2012-to-rules.md) *(repealed)*
 - [Section 43: Registration Authority may delegate functions](sections/0043-registration-authority-may-delegate-functions.md)
 
 *Chartered Professional Engineers Council*
