@@ -15,3 +15,9 @@
 - **(5)** The proceeds of any levy imposed under subsection (1) must be paid by the New Zealand Law Society to the Council.
 
 - **(6)** The amount of any levy imposed under subsection (1) is payable in such manner as the resolution prescribes or authorises and is recoverable on behalf of the New Zealand Law Society as a debt due to it.
+
+- **(7)** A resolution under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 277(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -6,7 +6,7 @@
 
   - **(b)** any person from appearing as an advocate, or representing any other person before any court or tribunal if the appearance or representation is allowed or required—
 
-    - **(i)** by any Act or regulations; or
+    - **(i)** by any legislation; or
 
     - **(ii)** by the court or tribunal; or
 
@@ -41,3 +41,7 @@
   - **(b)** from doing any thing that is intended to facilitate, or is conducive or incidental to, the discharge of the functions conferred on the statutory officer or Crown organisation by any enactment.
 
 - **(5)** Section 24 does not prevent a conveyancing practitioner from providing conveyancing services.
+
+## History
+
+- Section 27(1)﻿(b)﻿(i): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -15,3 +15,9 @@
   **document** does not include any special document or class of document that is declared by the Governor-General by Order in Council to be a document or class of document to which subsection (1) does not apply.
 
 - **(3)** This section is subject to the exceptions set out in section 27.
+
+- **(4)** An order under subsection (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 26(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

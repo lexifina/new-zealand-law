@@ -120,7 +120,7 @@
 - [Section 69: Power to borrow](sections/0069-power-to-borrow.md)
 - [Section 70: Constitution of New Zealand Law Society](sections/0070-constitution-of-new-zealand-law-society.md)
 - [Section 71: Registration of constitution and amendments to constitution](sections/0071-registration-of-constitution-and-amendments-to-constitution.md)
-- [Section 72: Application of Legislation Act 2012 to constitution of New Zealand Law Society](sections/0072-application-of-legislation-act-2012-to-constitution-of-new-zealand-law.md)
+- [Section 72: Application of Legislation Act 2019 to constitution of New Zealand Law Society](sections/0072-application-of-legislation-act-2019-to-constitution-of-new-zealand-law.md)
 - [Section 73: Practising fees](sections/0073-practising-fees.md)
 - [Section 74: Levies](sections/0074-levies.md)
 - [Section 75: Subscriptions](sections/0075-subscriptions.md)
@@ -146,7 +146,7 @@
 - [Section 86: Power to borrow](sections/0086-power-to-borrow.md)
 - [Section 87: Constitution of New Zealand Society of Conveyancers](sections/0087-constitution-of-new-zealand-society-of-conveyancers.md)
 - [Section 88: Registration of constitution and amendments to constitution](sections/0088-registration-of-constitution-and-amendments-to-constitution.md)
-- [Section 89: Application of Legislation Act 2012 to constitution of New Zealand Society of Conveyancers](sections/0089-application-of-legislation-act-2012-to-constitution-of-new-zealand-soc.md)
+- [Section 89: Application of Legislation Act 2019 to constitution of New Zealand Society of Conveyancers](sections/0089-application-of-legislation-act-2019-to-constitution-of-new-zealand-soc.md)
 - [Section 90: Practising fees](sections/0090-practising-fees.md)
 - [Section 91: Levies](sections/0091-levies.md)
 - [Section 92: Subscriptions](sections/0092-subscriptions.md)
@@ -171,7 +171,7 @@
 - [Section 103: Amendment of rules](sections/0103-amendment-of-rules.md)
 - [Section 104: Power of Minister to amend rules](sections/0104-power-of-minister-to-amend-rules.md)
 - [Section 105: Registration of amendments to rules](sections/0105-registration-of-amendments-to-rules.md)
-- [Section 106: Application of Legislation Act 2012 to rules](sections/0106-application-of-legislation-act-2012-to-rules.md)
+- [Section 106: Application of Legislation Act 2012 to rules](sections/0106-application-of-legislation-act-2012-to-rules.md) *(repealed)*
 - [Section 107: Effect of practice rules](sections/0107-effect-of-practice-rules.md)
 - [Section 108: Regulations in relation to practitioners](sections/0108-regulations-in-relation-to-practitioners.md)
 

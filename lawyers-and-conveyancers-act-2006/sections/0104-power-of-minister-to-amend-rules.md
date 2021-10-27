@@ -9,3 +9,9 @@
   - **(a)** must consult the council by which the rules were made; and
 
   - **(b)** may consult such other persons or groups as the Minister thinks fit.
+
+- **(4)** An instrument that amends rules under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 104(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

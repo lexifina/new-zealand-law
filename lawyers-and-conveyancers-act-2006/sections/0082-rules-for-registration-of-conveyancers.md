@@ -35,3 +35,9 @@
   - **(d)** provide for the delegation of functions, duties, and powers:
 
   - **(e)** confer rights of appeal against any decision or determination made, or any requirement or condition imposed, under the rules.
+
+- **(5)** The rules are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 82(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

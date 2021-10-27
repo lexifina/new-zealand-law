@@ -25,3 +25,9 @@
 - **(3)** The proceeds of any levy imposed under subsection (1) must not be used by the Society in the performance and exercise of its representative functions and powers or to meet any debt or liability incurred by the Society in respect of its representative functions and powers.
 
 - **(4)** The amount of any levy imposed under subsection (1) is payable in such manner as the practice rules prescribe or authorise, and is recoverable on behalf of the New Zealand Society of Conveyancers as a debt due to it.
+
+- **(5)** A resolution under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 91(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

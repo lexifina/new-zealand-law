@@ -23,3 +23,9 @@
 - **(5)** The Minister must, within 1 month after receiving a report under subsection (3), decide whether to recommend the making, under subsection (1), of an Order in Council in relation to the fidelity fund to which the report relates.
 
 - **(6)** Subject to subsections (2) to (5), the Minister, on receiving a report made under subsection (3), has an absolute discretion to decide whether to recommend the making, under subsection (1), of an Order in Council in relation to the fidelity fund to which the report relates.
+
+- **(7)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 329(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

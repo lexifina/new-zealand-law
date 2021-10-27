@@ -16,4 +16,8 @@
 
 - **(5)** The Minister may, on receiving that report and those accounts, recommend to the Governor-General the making of an Order in Council declaring that the Solicitors' Fidelity Guarantee Fund is deemed to be wound up.
 
-- **(6)** The Order in Council made under subsection (5) must specify the date on which it comes into force.
+- **(6)** An order under subsection (5) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 367(6): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

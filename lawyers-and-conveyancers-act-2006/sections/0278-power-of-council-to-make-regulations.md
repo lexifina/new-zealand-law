@@ -20,10 +20,17 @@
 
   - **(f)** provide for the expiry, cancellation, or withdrawal of licences issued under the regulations.
 
-- **(3)** All such regulations have effect according to their tenor, and must be published by the Council.
+- **(3)** The Council may not make regulations under this section unless the Minister has approved the proposed regulations.
 
-- **(4)** A copy of any such regulation certified by the chairperson of the Council is sufficient evidence of it in all courts.
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-- **(5)** For the purposes of this section, notice is to be taken judicially, without further proof, of the appointment or right to the office of the chairperson and his or her signature.
+- **(5)**
 
-- **(6)** Regulations made under subsection (1) must be made with the approval of the Minister.
+- **(6)**
+
+## History
+
+- Section 278(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 278(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 278(5): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 278(6): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
