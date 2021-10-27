@@ -4,6 +4,6 @@
 
 - **(2)** Unless the Attorney-General is satisfied that there are special circumstances that would make it unjust or otherwise inappropriate to surrender the person, the Attorney-General shall determine that the person is to be surrendered to the Tribunal.
 
-- **(3)** The determination shall be made as soon as is reasonably practicable, having regard to the circumstances, after the person is first remanded under section 9.
+- **(3)** The determination shall be made as soon as is reasonably practicable, having regard to the circumstances, after the person is first remanded under section 9.
 
-- **(4)** Notwithstanding subsection (3), every determination required to be made under this section shall be made within 6 months of the date on which the person was first remanded under section 9.
+- **(4)** Notwithstanding subsection (3), every determination required to be made under this section shall be made within 6 months of the date on which the person was first remanded under section 9.
