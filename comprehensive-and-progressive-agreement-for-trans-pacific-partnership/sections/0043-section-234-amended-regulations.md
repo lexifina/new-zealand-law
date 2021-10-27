@@ -38,13 +38,9 @@
 
   - **(5)** A failure to comply with subsection (2)﻿(a) or (b) does not affect the validity of any regulations made under subsection (1)﻿(qa) or (qb).
 
-  - **(6)** The explanatory note of regulations made under subsection (1)﻿(qa) or (qb) must indicate that—
+  - **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-    - **(a)** they are a confirmable instrument under section 47B of the Legislation Act 2012; and
-
-    - **(b)** they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-
-    - **(c)** the stated time is the applicable deadline under section 47C(1)﻿(a) or (b) of that Act.
+  - **(7)** Regulations under subsection (1)﻿(﻿qa) or (qb) must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
 
 - **(3)** Subsection (4) consequentially amends the Legislation Act 2019.
 
@@ -55,5 +51,6 @@
 
 ## History
 
+- Section 43(2): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 43(3): inserted, on 29 October 2019, by section 4 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 - Section 43(4): inserted, on 29 October 2019, by section 4 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).

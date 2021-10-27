@@ -70,6 +70,8 @@ In Part 3, after subpart 10, insert:
 
   - **(c)** 2 years.
 
+- **(5)** Regulations under subsection (3) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 > Example
 >
 > A patent application is made on 1 December 2025, the complete specification is filed on 1 April 2026, the request for examination is made on 1 April 2029, and the patent is granted following opposition proceedings under section 92 on 1 October 2033 with a patent date of 1 April 2026.
@@ -294,3 +296,7 @@ If a patentee makes a request for an extension of the term of a patent under thi
   - **(b)** the term of the patent of addition is not extended under this subpart,—
 
   the term of the patent of addition expires at the end of the unextended term of the patent for the main invention.
+
+## History
+
+- Section 75: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
