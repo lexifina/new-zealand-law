@@ -28,6 +28,9 @@
 
   - **(g)** whether the applicant is, or is not, under the age of 16 years.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 40: replaced, on 30 November 2015, by section 34 of the Passports Amendment Act 2015 (2015 No 89).
+- Section 40(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
