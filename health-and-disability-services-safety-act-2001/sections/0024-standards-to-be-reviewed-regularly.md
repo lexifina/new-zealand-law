@@ -12,8 +12,13 @@
 
 - **(2)** The Minister must consult no later than 4 years after the most recent of the following days:
 
-  - **(a)** the day the approval of the standards came into force:
+  - **(a)** the day the approved standards came into force:
 
-  - **(b)** the day the approval of the most recent amendment of the standards came into force:
+  - **(b)** the day the most recent approved amendment of the standards came into force:
 
   - **(c)** the day the most recent consultation on the standards under this section was begun.
+
+## History
+
+- Section 24(2)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 24(2)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

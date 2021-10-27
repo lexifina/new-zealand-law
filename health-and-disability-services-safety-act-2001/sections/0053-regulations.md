@@ -13,3 +13,9 @@
   - **(c)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
 - **(2)** While there are in force service standards for providing health care services of any kind that state minimum levels of staffing in premises in which services of that kind are being provided, regulations under subsection (1)﻿(a) do not apply in respect of services of that kind.
+
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 53(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

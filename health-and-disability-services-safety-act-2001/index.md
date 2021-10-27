@@ -28,13 +28,13 @@
 - [Section 13: Minister may approve service standards](sections/0013-minister-may-approve-service-standards.md)
 - [Section 14: Amendments and revocations](sections/0014-amendments-and-revocations.md)
 - [Section 15: Power not to be delegated](sections/0015-power-not-to-be-delegated.md)
-- [Section 16: Status of notices](sections/0016-status-of-notices.md)
-- [Section 17: Copies of standards to be available](sections/0017-copies-of-standards-to-be-available.md)
+- [Section 16: Status of notices](sections/0016-status-of-notices.md) *(repealed)*
+- [Section 17: Copies of standards to be available](sections/0017-copies-of-standards-to-be-available.md) *(repealed)*
 - [Section 18: Criteria for approval of standards](sections/0018-criteria-for-approval-of-standards.md)
 - [Section 19: Criteria for approval of amendments](sections/0019-criteria-for-approval-of-amendments.md)
 - [Section 20: Consultation](sections/0020-consultation.md)
 - [Section 21: Contents of standards](sections/0021-contents-of-standards.md)
-- [Section 22: Commencement of approvals and revocations](sections/0022-commencement-of-approvals-and-revocations.md)
+- [Section 22: Commencement of service standards](sections/0022-commencement-of-service-standards.md)
 - [Section 23: Minister may grant exemptions](sections/0023-minister-may-grant-exemptions.md)
 - [Section 24: Standards to be reviewed regularly](sections/0024-standards-to-be-reviewed-regularly.md)
 - [Section 25: Previous consultation sufficient for certain initial standards](sections/0025-previous-consultation-sufficient-for-certain-initial-standards.md)
