@@ -177,7 +177,7 @@
 
 - [Section 74A: Rules about drug and alcohol testing and monitoring](sections/0074a-rules-about-drug-and-alcohol-testing-and-monitoring.md)
 - [Section 74B: Further provisions concerning rules about drug and alcohol testing and monitoring](sections/0074b-further-provisions-concerning-rules-about-drug-and-alcohol-testing-and.md)
-- [Section 74C: Availability of rules about drug and alcohol testing and monitoring, and status under Legislation Act 2012](sections/0074c-availability-of-rules-about-drug-and-alcohol-testing-and-monitoring-an.md)
+- [Section 74C: Availability of rules about drug and alcohol testing and monitoring, and status under Legislation Act 2012](sections/0074c-availability-of-rules-about-drug-and-alcohol-testing-and-monitoring-an.md) *(repealed)*
 
 #### Subpart 3: Sentence calculation
 
