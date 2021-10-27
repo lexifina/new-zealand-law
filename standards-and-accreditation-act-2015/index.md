@@ -18,6 +18,8 @@
 
 #### Subpart 2: New Zealand Standards
 
+> Heading: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+
 
 *NZ Standards Executive*
 
@@ -57,11 +59,11 @@
 - [Section 27: Cost arrangements for developing standards](sections/0027-cost-arrangements-for-developing-standards.md)
 - [Section 28: Principles of cost recovery](sections/0028-principles-of-cost-recovery.md)
 
-*New Zealand Standards and other Acts, regulations, and bylaws*
+*New Zealand Standards and other legislation*
 
 - [Section 29: Citation of New Zealand Standards](sections/0029-citation-of-new-zealand-standards.md)
-- [Section 30: Regulations or bylaws may be made by referring to or incorporating New Zealand Standards](sections/0030-regulations-or-bylaws-may-be-made-by-referring-to-or-incorporating-new.md)
-- [Section 31: References to New Zealand Standards in other enactments](sections/0031-references-to-new-zealand-standards-in-other-enactments.md)
+- [Section 30: Secondary legislation may be made by referring to or incorporating New Zealand Standards](sections/0030-secondary-legislation-may-be-made-by-referring-to-or-incorporating-new.md)
+- [Section 31: References to New Zealand Standards in other legislation](sections/0031-references-to-new-zealand-standards-in-other-legislation.md)
 
 *Proof of New Zealand Standards*
 
