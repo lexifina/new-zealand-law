@@ -41,3 +41,9 @@
   - **(f)** differ depending on the amount of service required or the components of the service required for the particular person or class of persons.
 
 - **(5)** Despite subsections (3) and (4), the charges prescribed may be set at a level or in a way that is determined by calculations that involve an averaging of costs or potential costs.
+
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 11(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
