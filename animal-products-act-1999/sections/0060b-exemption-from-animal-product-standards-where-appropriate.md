@@ -8,6 +8,9 @@
 
 - **(4)** The Minister may not recommend the making of regulations under subsection (3) unless satisfied that it is appropriate to do so having regard to the requirements of the relevant overseas market.
 
+- **(5)** Regulations under subsection (3) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 60B: replaced, on 2 March 2018, by section 108 of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 60B(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

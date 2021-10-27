@@ -20,9 +20,12 @@
 
   - **(b)** for the purpose of facilitating access to overseas markets.
 
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 15(1): amended, on 1 June 2005, by section 9(a) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 15(1): amended, on 1 June 2005, by section 9(b) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 15(1): amended, on 26 September 2002, by section 11 of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 15(3): replaced, on 2 March 2018, by section 67 of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 15(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

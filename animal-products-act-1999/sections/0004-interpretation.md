@@ -6,7 +6,7 @@
 
   - **(a)** any mammal, bird, finfish, shellfish, reptile, amphibian, insect, or invertebrate:
 
-  - **(b)** any other creature or entity that is declared by the Minister by notice in the *Gazette* to be an animal for the purposes of this Act;—
+  - **(b)** any other creature or entity that is declared by the Minister (*see* subsection (4)) to be an animal for the purposes of this Act;—
 
   but does not include a human being
 
@@ -226,7 +226,7 @@
 
     - **(iii)** any other animal, or animal material derived from any other animal,—
 
-    processes those animals or that animal material to the extent specified by the Minister by notice in the *Gazette* after consultation in accordance with section 163 and after having regard to the following matters:
+    processes those animals or that animal material to the extent specified by the Minister by notice (*see* subsection (4)) after consultation in accordance with section 163 and after having regard to the following matters:
 
     - **(iv)** industry practice in relation to the animal material concerned:
 
@@ -380,7 +380,11 @@
 
 - **(3)** The categorisation of any person as a primary producer, a primary processor, a secondary processor, an exporter, or a homekill or recreational catch service provider relates to the identification of the person in that capacity only, and does not prevent the person from being identified also, and accordingly treated as being, a person in any of the other categories.
 
-- **(4)** A notice in the *Gazette* made for the purposes of paragraph (d) of the definition of **primary processor** in subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(4)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** a declaration under paragraph (b) of the definition of animal in subsection (1):
+
+  - **(b)** a notice under paragraph (d) of the definition of primary processor in subsection (1).
 
 - **(5)** Unless the context otherwise requires, parts of speech and grammatical forms of terms defined in this section have corresponding meanings in this Act.
 
@@ -389,6 +393,7 @@
 - Section 4(1) *accredited person*: repealed, on 2 March 2018, by section 58(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *accredited risk management programme verifier*: repealed, on 2 March 2018, by section 58(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *accredited verifier*: repealed, on 26 September 2002, by section 5(1) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 4(1) *animal* paragraph (b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 4(1) *animal product standard*: replaced, on 2 March 2018, by section 58(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *automated electronic system*: inserted, on 2 March 2018, by section 58(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *client hunter*: inserted, on 26 September 2002, by section 5(2) of the Animal Products Amendment Act 2002 (2002 No 29).
@@ -417,6 +422,7 @@
 - Section 4(1) *primary processor* paragraph (b): substituted, on 26 September 2002, by section 5(3) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) *primary processor* paragraph (ca): inserted, on 1 June 2005, by section 5(6) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) *primary processor* paragraph (d): substituted, on 26 September 2002, by section 5(4) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 4(1) *primary processor* paragraph (d): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 4(1) *primary processor* paragraph (d): amended, on 2 March 2018, by section 58(7) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *public register*: inserted, on 31 August 2012, by section 4(2) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) *recognised agency*: replaced, on 31 August 2012, by section 4(1) of the Animal Products Amendment Act 2012 (2012 No 59).
@@ -439,4 +445,4 @@
 - Section 4(1) *verifying agency*: inserted, on 2 March 2018, by section 58(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(2)﻿(a): amended, on 2 March 2018, by section 58(8) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(2)﻿(b): amended, on 2 March 2018, by section 58(9) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 4(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 4(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

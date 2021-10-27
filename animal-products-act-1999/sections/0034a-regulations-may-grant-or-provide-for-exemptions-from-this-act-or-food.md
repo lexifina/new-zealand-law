@@ -14,6 +14,16 @@
 
   - **(b)** the extent of the exemption is not broader than is reasonably necessary for that purpose.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(5)** If the regulations provide for the granting of exemptions under this section,—
+
+  - **(a)** the instrument granting an exemption is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
 ## History
 
 - Section 34A: inserted, on 2 March 2018, by section 87 of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 34A(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 34A(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

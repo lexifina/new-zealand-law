@@ -20,6 +20,9 @@
 
   - **(g)** any other matters the Minister considers relevant.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 40: replaced, on 2 March 2018, by section 91 of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 40(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

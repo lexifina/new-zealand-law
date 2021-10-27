@@ -22,6 +22,9 @@
 
   - **(c)** to protect the integrity or reputation of New Zealand exports of animal material and products.
 
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 49: replaced, on 2 March 2018, by section 100 of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 49(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

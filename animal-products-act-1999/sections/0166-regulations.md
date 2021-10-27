@@ -110,7 +110,15 @@
 
   - **(p)** providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
+- **(2)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(2)**
+
+- **(3)** If the regulations permit the making of supplementary notices under subsection (1)﻿(ob),—
+
+  - **(a)** those supplementary notices are secondary legislation because of section 167(6); and
+
+  - **(b)** the regulations must contain a statement to that effect.
 
 ## History
 
@@ -137,4 +145,6 @@
 - Section 166(1)﻿(ka): inserted, on 26 September 2002, by section 47 of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 166(1)﻿(oa): inserted, on 2 March 2018, by section 163(5) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 166(1)﻿(ob): inserted, on 2 March 2018, by section 163(5) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(2): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 166(2): repealed, on 2 March 2018, by section 163(6) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

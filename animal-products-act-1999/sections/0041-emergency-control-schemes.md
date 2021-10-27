@@ -20,21 +20,17 @@
 
 - **(3)** Any such order must as soon as practicable be—
 
-  - **(a)** either published or notified in the *Gazette*; and
+  - **(a)**
 
   - **(b)** to the extent practicable, brought to the attention of all persons likely to be affected by it.
 
-- **(4)** If the order is notified only, and not published, in the *Gazette*,—
-
-  - **(a)** the Director-General must make copies of the order available for inspection free of charge, and for purchase at a reasonable cost, at the head office of the Ministry and at such other places as the Director-General determines as necessary or appropriate; and
-
-  - **(b)** the *Gazette* notice must specify where a copy of the order may be inspected or obtained.
+- **(4)**
 
 - **(5)** A Ministerial order under this section—
 
-  - **(a)** takes effect on such day as may be specified in the order (which may not be earlier than the day it is notified or published in the *Gazette*, except in the case of any person affected who has been supplied with a copy of the order at any earlier time); and
+  - **(a)** takes effect on such day as may be specified in the order (which may not be earlier than the day it is published under the Legislation Act 2019, except in the case of any person affected who has been supplied with a copy of the order at any earlier time); and
 
-  - **(b)** unless sooner revoked, expires at the end of 6 months after the date of its publication or notification in the *Gazette*, unless extended by the Minister by notice in the *Gazette* for a further period not exceeding 6 months (at the end of which period it expires).
+  - **(b)** unless sooner revoked, expires at the end of 6 months after the date of its publication under the Legislation Act 2019, unless extended by the Minister by notice for a further period not exceeding 6 months (at the end of which period it expires).
 
 - **(6)** Before making an order under this section, the Minister must ensure that such consultation as is reasonable and practicable in the circumstances has been undertaken, but section 163 does not apply to an order under this section.
 
@@ -44,12 +40,20 @@
 
 - **(9)** Despite anything in clause 5 of Schedule 6 of the Public Service Act 2020, the Minister may not delegate to any other person the power to make orders under this section, or to extend or revoke such orders.
 
-- **(10)** An order made under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(10)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** an order under this section:
+
+  - **(b)** a notice under subsection (5)﻿(b).
 
 ## History
 
 - Section 41(1)﻿(b)﻿(i): replaced, on 2 March 2018, by section 92(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 41(2): amended, on 2 March 2018, by section 92(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 41(3)﻿(a): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 41(4): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 41(5)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 41(5)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 41(8): amended, on 2 March 2018, by section 92(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 41(9): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
-- Section 41(10): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 41(10): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

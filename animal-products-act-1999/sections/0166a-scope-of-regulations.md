@@ -28,6 +28,14 @@
 
 - **(3)** If a provision of this Act permits regulations to prescribe requirements, the regulations may prescribe requirements, specifications, criteria, procedures, conditions, or other matters of a similar kind.
 
+- **(4)** If regulations under this Act authorise a person to exercise any of the powers described in subsection (1)—
+
+  - **(a)** the instrument by which the power is exercised is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless the instrument applies only to 1 or more named persons; and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
 ## History
 
 - Section 166A: inserted, on 2 March 2018, by section 164 of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166A(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 166A(4): amended, on 28 October 2021, by regulation 15 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).

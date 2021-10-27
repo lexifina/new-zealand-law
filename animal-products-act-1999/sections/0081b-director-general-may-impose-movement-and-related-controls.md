@@ -46,11 +46,27 @@
 
 - **(7)** A notice may be amended or revoked in the same manner as that in which it was issued.
 
-- **(8)** Section 164(2) to (4) applies to the issue of notices under this section as if—
+- **(8)** If a notice under this section affects only 1 person or a small number of persons and the identity of the person or persons is known, the Director-General must—
 
-  - **(a)** they were notices made under section 167(1); and
+  - **(a)** notify the person or persons of the matter individually in accordance with section 165; and
 
-  - **(b)** section 164(3) applied in cases where it was not possible, reasonable, or practical to notify a matter in accordance with section 164(2).
+  - **(b)** either—
+
+    - **(i)** supply them with a copy of the notice; or
+
+    - **(ii)** notify them where they may inspect a copy free of charge (which may include inspection by electronic means) or obtain a copy on payment of a reasonable charge.
+
+- **(8A)** If it is not possible, reasonable, or practical to give notice in accordance with subsection (8), the Director-General must—
+
+  - **(a)** publish the notice, or notification that it has been issued, in the *Gazette*; and
+
+  - **(b)** where the Director-General considers it practicable, cause the notice to be brought to the attention of persons likely to be affected by it by notice or publication in any newspaper or trade journal or by any other practicable means (including electronic means).
+
+- **(8B)** If the notice is not published in full in the *Gazette*,—
+
+  - **(a)** the Director-General must make copies available for inspection free of charge, and for purchase at a reasonable cost, at the head office of the Ministry and at any other places that the Director-General determines; and
+
+  - **(b)** the *Gazette* notice must specify where a copy may be inspected or obtained.
 
 - **(9)** For the purposes of this section,—
 
@@ -62,4 +78,6 @@
 
 - Section 81B: inserted, on 26 September 2002, by section 36 of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 81B(7): amended, on 2 March 2018, by section 126(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 81B(8)﻿(a): amended, on 2 March 2018, by section 126(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 81B(8): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 81B(8A): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 81B(8B): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

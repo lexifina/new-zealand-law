@@ -113,7 +113,7 @@
 
 - [Section 59A: Director-General to notify general requirements for animal product or material for export](sections/0059a-director-general-to-notify-general-requirements-for-animal-product-or.md) *(repealed)*
 - [Section 60: Export requirements](sections/0060-export-requirements.md)
-- [Section 60A: Director-General to notify or make available export requirements](sections/0060a-director-general-to-notify-or-make-available-export-requirements.md)
+- [Section 60A: Publication, etc, of notices specifying export requirements](sections/0060a-publication-etc-of-notices-specifying-export-requirements.md)
 - [Section 60B: Exemption from animal product standards where appropriate](sections/0060b-exemption-from-animal-product-standards-where-appropriate.md)
 - [Section 61: Director-General may issue official assurances](sections/0061-director-general-may-issue-official-assurances.md)
 - [Section 61A: No Crown liability](sections/0061a-no-crown-liability.md)
@@ -337,7 +337,7 @@
 - [Section 122: Fees, levies, and charges to constitute debt due to Director-General](sections/0122-fees-levies-and-charges-to-constitute-debt-due-to-director-general.md)
 - [Section 123: Penalties for failure to pay fee, levy, or charge](sections/0123-penalties-for-failure-to-pay-fee-levy-or-charge.md)
 - [Section 124: Obligation to pay fee, levy, or charge not suspended by dispute](sections/0124-obligation-to-pay-fee-levy-or-charge-not-suspended-by-dispute.md)
-- [Section 125: Levy regulations are confirmable instruments](sections/0125-levy-regulations-are-confirmable-instruments.md)
+- [Section 125: Levy regulations are confirmable instruments](sections/0125-levy-regulations-are-confirmable-instruments.md) *(repealed)*
 
 ### Part 10: Offences, penalties, and proceedings
 
@@ -425,8 +425,8 @@
 *Consultation, notification, etc*
 
 - [Section 163: Consultation requirements for making of certain Orders in Council, regulations, and notices](sections/0163-consultation-requirements-for-making-of-certain-orders-in-council-regu.md)
-- [Section 164: Notification of notices under section 167](sections/0164-notification-of-notices-under-section-167.md)
-- [Section 165: Service of individual notices, etc](sections/0165-service-of-individual-notices-etc.md)
+- [Section 164: Notification of notices under section 167](sections/0164-notification-of-notices-under-section-167.md) *(repealed)*
+- [Section 165: Service of individual notices, etc, that are not secondary legislation](sections/0165-service-of-individual-notices-etc-that-are-not-secondary-legislation.md)
 - [Section 165A: Directions, etc, to non-Ministry persons with functions under Act](sections/0165a-directions-etc-to-non-ministry-persons-with-functions-under-act.md)
 
 *Automated electronic systems*
@@ -439,10 +439,10 @@
 - [Section 166: Regulations](sections/0166-regulations.md)
 - [Section 166A: Scope of regulations](sections/0166a-scope-of-regulations.md)
 - [Section 167: Notices](sections/0167-notices.md)
-- [Section 167A: Application of Legislation Act 2012 to notices](sections/0167a-application-of-legislation-act-2012-to-notices.md)
+- [Section 167A: Notification of notices under section 167](sections/0167a-notification-of-notices-under-section-167.md)
 - [Section 168: Incorporation of material by reference into regulations, notices, and orders](sections/0168-incorporation-of-material-by-reference-into-regulations-notices-and-or.md)
 - [Section 168A: Availability and proof of material incorporated by reference](sections/0168a-availability-and-proof-of-material-incorporated-by-reference.md)
-- [Section 168B: Application of Legislation Act 2012 to incorporating instruments and incorporated material](sections/0168b-application-of-legislation-act-2012-to-incorporating-instruments-and-i.md)
+- [Section 168B: Application of Legislation Act 2019 to material incorporated by reference](sections/0168b-application-of-legislation-act-2019-to-material-incorporated-by-refere.md)
 
 *Repeals, amendments, and transitional provisions*
 
