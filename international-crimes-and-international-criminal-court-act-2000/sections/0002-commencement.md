@@ -4,6 +4,9 @@
 
 - **(2)** The rest of this Act comes into force on 1 October 2000.
 
+- **(3)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 2(1): sections 6, 7, 14 to 23, Parts 3 to 10, sections 178 to 180, 183, 184, 186, 187, and the Schedule brought into force, on 1 July 2002, by section 2 of the International Crimes and International Criminal Court Act Commencement Order 2002 (SR 2002/131).
+- Section 2(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
