@@ -1,6 +1,6 @@
 # Section 14: Operation of Parts 3 and 4
 
-Neither this subpart nor the Bill of Rights 1688 prevents or restricts proceedings in Parliament being used for the purposes of Parts 3 and 4.
+Neither this subpart nor the Bill of Rights 1688 prevents or restricts proceedings in Parliament being used for the purposes of Parts 3 and 4.
 
 > Examples
 >

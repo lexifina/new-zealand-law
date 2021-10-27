@@ -62,11 +62,11 @@
 
   **House** means the House of Representatives continued by section 10 of the Constitution Act 1986
 
-  **member** means a member of the House known, in accordance with section 10(4) of the Constitution Act 1986 and section 27 of the Electoral Act 1993, as a member of Parliament
+  **member** means a member of the House known, in accordance with section 10(4) of the Constitution Act 1986 and section 27 of the Electoral Act 1993, as a member of Parliament
 
   **officer**,—
 
-  - **(a)** in subpart 4 of Part 4 (members' and certain officers' participation in court or tribunal proceedings), means only an officer of the House who is any of the following:
+  - **(a)** in subpart 4 of Part 4 (members' and certain officers' participation in court or tribunal proceedings), means only an officer of the House who is any of the following:
 
     - **(i)** the Clerk, or the Deputy Clerk, of the House; or
 
@@ -76,7 +76,7 @@
 
   - **(b)** in the rest of this Act, means any officer of the House (including, without limitation, an officer referred to in paragraph (a)﻿(i), (ii), or (iii), or a person authorised by the Clerk of the House to perform or exercise any of the Clerk’s functions or powers under the House’s Standing Orders or to be a clerk of a committee)
 
-  **proceedings in Parliament** has the meaning given to it by section 10
+  **proceedings in Parliament** has the meaning given to it by section 10
 
   **report** includes—
 
@@ -86,7 +86,7 @@
 
   **Speaker** means—
 
-  - **(a)** every person who is the Speaker of the House (as chosen and confirmed, and continuing in office, under sections 12 and 13 of the Constitution Act 1986) or a Deputy Speaker of the House; or
+  - **(a)** every person who is the Speaker of the House (as chosen and confirmed, and continuing in office, under sections 12 and 13 of the Constitution Act 1986) or a Deputy Speaker of the House; or
 
   - **(b)** in relation to the period commencing immediately after the close of any polling day at a general election and ending with the first meeting of the House after the general election, every person who held on that polling day the office of Speaker of the House or Deputy Speaker of the House
 
@@ -96,17 +96,17 @@
 
   - **(b)** that requires attendance at the court or tribunal
 
-  **tribunal** means any person or body (other than the House, a committee, or a court, but including, without limitation, an inquiry to which section 6 of the Inquiries Act 2013 applies) with power to summons witnesses and take evidence on oath or affirmation, or with power to require (by, or without, a summons) the giving or supply (on, or without, oath or affirmation) of any kind or form of evidence or information
+  **tribunal** means any person or body (other than the House, a committee, or a court, but including, without limitation, an inquiry to which section 6 of the Inquiries Act 2013 applies) with power to summons witnesses and take evidence on oath or affirmation, or with power to require (by, or without, a summons) the giving or supply (on, or without, oath or affirmation) of any kind or form of evidence or information
 
   **under the House's or a committee's authority** includes, without limitation, by, or by order of, the House or the committee.
 
-- **(2)** The examples provided in subsection (1), or in section 14, of the operation of that provision—
+- **(2)** The examples provided in subsection (1), or in section 14, of the operation of that provision—
 
   - **(a)** do not limit that provision; and
 
   - **(b)** may extend the operation of that provision.
 
-- **(3)** A reference in this Act or in an enactment it amends to article 9 of the Bill of Rights 1688 is a reference to the ninth article of section 1 of the Bill of Rights 1688 so far as that article is part of the laws of New Zealand under section 3(1) and Schedule 1 of the Imperial Laws Application Act 1988.
+- **(3)** A reference in this Act or in an enactment it amends to article 9 of the Bill of Rights 1688 is a reference to the ninth article of section 1 of the Bill of Rights 1688 so far as that article is part of the laws of New Zealand under section 3(1) and Schedule 1 of the Imperial Laws Application Act 1988.
 
 ## History
 

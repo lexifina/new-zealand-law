@@ -6,7 +6,7 @@
 
 ### Enforcement
 
-- **(2)** A fine imposed on a person under subsection (1) is payable and enforceable under Part 3 (and all other relevant provisions) of the Summary Proceedings Act 1957 as if it were a fine (as defined in section 79(1) of that Act) that is, or is a part of, an amount of money that the person is obliged to pay under an order imposed by a court for a contempt of court.
+- **(2)** A fine imposed on a person under subsection (1) is payable and enforceable under Part 3 (and all other relevant provisions) of the Summary Proceedings Act 1957 as if it were a fine (as defined in section 79(1) of that Act) that is, or is a part of, an amount of money that the person is obliged to pay under an order imposed by a court for a contempt of court.
 
 - **(3)** The Clerk of the House must ensure a copy of a resolution under subsection (1) is sent to the Registrar of the District Court at Wellington—
 
@@ -20,4 +20,4 @@
 
 ### Power to fine is for avoidance of doubt
 
-- **(5)** Subsection (1) (except for the $1,000 maximum) declares and enacts, for the avoidance of doubt, part of the effect that section 242 of the Legislature Act 1908 had, on its true construction, before this Act's commencement.
+- **(5)** Subsection (1) (except for the $1,000 maximum) declares and enacts, for the avoidance of doubt, part of the effect that section 242 of the Legislature Act 1908 had, on its true construction, before this Act's commencement.

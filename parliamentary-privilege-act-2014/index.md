@@ -87,6 +87,12 @@
 
 - [Section 31: Judicial notice must be taken of Speaker's signature](sections/0031-judicial-notice-must-be-taken-of-speaker-s-signature.md)
 
+#### Subpart 6: Evidence of parliamentary journals
+
+> Subpart 6: inserted, on 28 October 2021, by section 16 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+
+- [Section 31A: Copies of parliamentary journals to be evidence](sections/0031a-copies-of-parliamentary-journals-to-be-evidence.md)
+
 ### Part 5: Savings provision, related amendments, and repeals
 
 
