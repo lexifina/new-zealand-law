@@ -44,6 +44,9 @@
 
   - **(b)** property, rights, assets, or liabilities proposed to be transferred under the scheme vest in the trustees of the community trusts in any manner proposed in subsection (2)﻿(f), and are held by them on and subject to the trusts contained in the trust deeds.
 
+- **(7)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 16A: inserted, on 17 December 2016, by section 22 of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 16A(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
