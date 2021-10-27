@@ -1,23 +1,27 @@
 # Trans-Tasman Mutual Recognition Act 1997: reprint notes
 
-### Reprints notes
+### Notes
 
 ### 1: General
 
-This is a reprint of the Trans-Tasman Mutual Recognition Act 1997 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Trans-Tasman Mutual Recognition Act 1997 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2: Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment.
-Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under section 17 of that Act.
-A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments.
+This presumption applies unless the contrary is shown.
+
+Section 78 of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version.
+A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3: Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under sections 24 to 26 of the Legislation Act 2012.
-See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under subpart 2 of Part 3 of the Legislation Act 2019.
+See also PCO editorial conventions for consolidations.
 
-### 4: Amendments incorporated in this reprint
+### 4: Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Privacy Act 2020 (2020 No 31): section 217
 
@@ -36,8 +40,6 @@ Trade (Safeguard Measures) Act 2014 (2014 No 66): section 31
 Patents Act 2013 (2013 No 68): section 249
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
-
-Legislation Act 2012 (2012 No 119): section 77(3)
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
@@ -66,7 +68,5 @@ Lawyers and Conveyancers Act 2006 (2006 No 1): sections 348, 349
 Gambling Act 2003 (2003 No 51): section 374
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): section 175(1)
-
-Interpretation Act 1999 (1999 No 85): section 38(1)
 
 Trans-Tasman Mutual Recognition Act Commencement Order 1998

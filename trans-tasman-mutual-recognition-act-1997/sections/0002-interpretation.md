@@ -179,12 +179,15 @@
   - **(b)** a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
 - **(2)** A reference to or citation of any Act in this Act includes the citation of all subsequent enactments passed in amendment or substitution of the Act so referred to or cited, unless it is otherwise manifested by the context.
-  This subsection applies despite anything in the Interpretation Act 1999, but is subject to section 76(1) and (2).
+  This subsection applies despite anything in Part 2 of the Legislation Act 2019, but is subject to section 76(1) and (2).
 
 - **(3)** The Governor-General may, from time to time, by Order in Council, declare an entity to be an organism for the purposes of paragraph (e) of the definition of law relating to quarantine in subsection (1).
+
+- **(4)** An order under subsection (3) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 2(1) *local registration authority* paragraph (b)﻿(ii): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
-- Section 2(2): amended, on 1 November 1999, pursuant to section 38(1) of the Interpretation Act 1999 (1999 No 85).
+- Section 2(2): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

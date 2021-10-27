@@ -33,3 +33,9 @@
     - **(ii)** provide that the exemption does not apply in relation to particular goods if certain standards or conditions are complied with in relation to the goods.
 
 - **(5)** No exemption may be continued or revived under regulations made under subsection (1)﻿(a) for a period exceeding 12 months in total, whether the exemption is continued or revived in 1 set of regulations or in more than 1 set of regulations.
+
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 87(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

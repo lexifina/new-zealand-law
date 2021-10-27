@@ -15,3 +15,9 @@
 - **(4)** The Minister must not make a recommendation under subsection (3) unless the Minister has given notice in the *Gazette* of his or her intention to do so.
 
 - **(5)** The Governor-General may, from time to time, on the recommendation of the Minister, by Order in Council, make regulations amending Schedule 1 by omitting a law or a provision of a law.
+
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 78(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
