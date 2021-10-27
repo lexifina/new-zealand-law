@@ -1,6 +1,6 @@
 # Section 73AA: Rules about drug and alcohol testing and monitoring
 
-- **(1)** The Commissioner may, by notice in the *Gazette*, make rules for all or any of the following purposes:
+- **(1)** The Commissioner may make rules for all or any of the following purposes:
 
   - **(a)** prescribing, for the purposes of section 30T(1)﻿(a) and (c), 1 or more types of testing procedure that defendants on bail with a drug or alcohol condition may be required to undergo:
 
@@ -26,6 +26,10 @@
 
 - **(2)** In this section and in sections 73AAB and 73AAC, **Commissioner** means the Commissioner of Police.
 
+- **(3)** Rules under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 73AA: inserted, on 15 May 2017, by section 11 of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
+- Section 73AA(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 73AA(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

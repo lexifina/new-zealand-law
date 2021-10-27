@@ -199,7 +199,7 @@
 - [Section 73: Rules relating to practice and procedure of courts](sections/0073-rules-relating-to-practice-and-procedure-of-courts.md)
 - [Section 73AA: Rules about drug and alcohol testing and monitoring](sections/0073aa-rules-about-drug-and-alcohol-testing-and-monitoring.md)
 - [Section 73AAB: Further provisions concerning rules about drug and alcohol testing and monitoring](sections/0073aab-further-provisions-concerning-rules-about-drug-and-alcohol-testing-and.md)
-- [Section 73AAC: Availability of rules about drug and alcohol testing and monitoring, and status under Legislation Act 2012](sections/0073aac-availability-of-rules-about-drug-and-alcohol-testing-and-monitoring-an.md)
+- [Section 73AAC: Availability of rules about drug and alcohol testing and monitoring, and status under Legislation Act 2012](sections/0073aac-availability-of-rules-about-drug-and-alcohol-testing-and-monitoring-an.md) *(repealed)*
 - [Section 73A: Authentication of documents](sections/0073a-authentication-of-documents.md)
 - [Section 74: Repeal and enactments amended](sections/0074-repeal-and-enactments-amended.md)
 - [Section 75: Savings](sections/0075-savings.md)
