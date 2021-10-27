@@ -14,12 +14,11 @@
 
 - **(2)** The chief executive must ensure that guidelines are provided, under subsection (1), relating to the exercise of coercive powers.
 
-- **(3)** All guidelines and instructions provided under subsection (1) are disallowable instruments for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(3)** Guidelines and instructions under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-- **(4)** The chief executive must—
+- **(4)**
 
-  - **(a)** publish all instructions provided under subsection (1) on the Internet site maintained by the department; and
+## History
 
-  - **(b)** make sufficient copies of any instructions provided under subsection (1) available for public inspection, free of charge, at the head office of the department during normal office hours; and
-
-  - **(c)** make sufficient copies of those instructions available either for distribution free of charge or for purchase at a reasonable price during normal office hours at the head office of the department.
+- Section 120(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 120(4): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

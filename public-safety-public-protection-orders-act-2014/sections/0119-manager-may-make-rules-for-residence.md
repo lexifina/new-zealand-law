@@ -10,6 +10,10 @@
 
 - **(5)** Any rules made under subsection (1) must not be inconsistent with this Act or any regulations made under this Act.
 
-- **(6)** Rules made under subsection (1) are not disallowable instruments for the purposes of the Legislation Act 2012 and do not have to be presented to the House of Representatives under section 41 of that Act.
+- **(6)** Rules under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 - **(7)** Rules made under subsection (1) may regulate the exercise of coercive powers conferred by this Act, but may not confer any additional coercive powers.
+
+## History
+
+- Section 119(6): replaced on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

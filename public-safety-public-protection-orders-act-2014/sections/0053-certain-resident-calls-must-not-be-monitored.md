@@ -39,3 +39,9 @@
     - **(ii)** is acting for a purpose specified in the order; or
 
   - **(f)** a call between a resident and a person (other than a resident) for the time being exempted from monitoring under this Act by the chief executive.
+
+- **(3)** An order under subsection (2)﻿(e)﻿(i) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 53(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

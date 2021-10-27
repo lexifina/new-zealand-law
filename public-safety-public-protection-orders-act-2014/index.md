@@ -217,7 +217,7 @@
 
 - [Section 103C: Rules about testing and monitoring of persons with drug or alcohol requirements](sections/0103c-rules-about-testing-and-monitoring-of-persons-with-drug-or-alcohol-req.md)
 - [Section 103D: Further provisions concerning rules made under section 103C](sections/0103d-further-provisions-concerning-rules-made-under-section-103c.md)
-- [Section 103E: Availability of rules made under section 103C and status under Legislation Act 2012](sections/0103e-availability-of-rules-made-under-section-103c-and-status-under-legisla.md)
+- [Section 103E: Availability of rules made under section 103C and status under Legislation Act 2012](sections/0103e-availability-of-rules-made-under-section-103c-and-status-under-legisla.md) *(repealed)*
 
 ### Part 2: Procedural, administrative, and miscellaneous matters
 
