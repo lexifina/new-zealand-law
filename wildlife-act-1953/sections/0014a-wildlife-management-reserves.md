@@ -22,6 +22,14 @@
 
 - **(4)** Every person commits an offence against this Act and is liable on conviction to the penalty set out in section 67F(5) who does any act that is prohibited by a Proclamation issued under this section, or fails to comply in any respect with any condition imposed in any such Proclamation.
 
+- **(5)** A Proclamation under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(6)** If a Proclamation authorises under subsection (3) the granting of exemptions,—
+
+  - **(a)** the instrument granting an exemption is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+
+  - **(b)** the Proclamation must contain a statement to that effect.
+
 ## History
 
 - Section 14A: inserted, on 19 September 1980, by section 6(1) of the Wildlife Amendment Act 1980 (1980 No 17).
@@ -35,3 +43,5 @@
 - Section 14A(3): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 14A(4): amended, on 25 October 2013, by section 21 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 14A(4): amended, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 14A(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 14A(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

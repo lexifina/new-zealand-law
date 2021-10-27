@@ -48,6 +48,18 @@
 
 - **(5)** Every sanctuary constituted at the commencement of this Act by a warrant under section 6 of the Animals Protection and Game Act 1921–22 shall be deemed to be a wildlife refuge for the purposes of this Act.
 
+- **(6)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** a Proclamation under subsection (1) that includes a prohibition or restriction described in subsection (1A):
+
+  - **(b)** a Proclamation under subsection (1A).
+
+- **(7)** If a Proclamation authorises under subsection (1B) the granting of exemptions,—
+
+  - **(a)** the instrument granting an exemption is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named boats or persons; and
+
+  - **(b)** the Proclamation must contain a statement to that effect.
+
 ## History
 
 - Section 14(1): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
@@ -78,3 +90,5 @@
 - Section 14(3): amended, on 21 October 1959, by section 4(4) of the Wildlife Amendment Act 1959 (1959 No 49).
 - Section 14(3A): inserted, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 14(3A): amended, on 25 October 2013, by section 20(2) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 14(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 14(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

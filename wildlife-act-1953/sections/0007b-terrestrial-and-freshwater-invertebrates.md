@@ -10,6 +10,9 @@
 
 - **(3)** Any such Order in Council may be expressed to operate throughout New Zealand or in such part or parts of New Zealand and for such period or periods as may be specified.
 
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 7B: inserted, on 19 September 1980, by section 3(1) of the Wildlife Amendment Act 1980 (1980 No 17).
+- Section 7B(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

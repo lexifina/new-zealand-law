@@ -55,6 +55,14 @@
 - **(5)** Every person having any estate or interest in any land included without his consent in any wildlife sanctuary which is injuriously affected or damaged or reduced in value by its inclusion in the sanctuary shall be entitled to full compensation for the same from the Minister.
   All such claims for compensation shall, unless settled by agreement, be determined within the time and in the manner provided by the Public Works Act 1928, as in the case of land injuriously affected by a public work, and, subject to this section, the provisions of that Act relating to compensation shall, as far as they are applicable and with the necessary modifications, apply accordingly.
 
+- **(6)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(7)** If an order authorises under subsection (3) the granting of exemptions,—
+
+  - **(a)** the instrument granting an exemption is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements) unless it applies only to 1 or more named persons, animals, vehicles, or aircraft; and
+
+  - **(b)** the order must contain a statement to that effect.
+
 ## History
 
 - Section 9(1): amended, on 24 May 2013, by section 4(1) of the Wildlife Amendment Act 2013 (2013 No 18).
@@ -85,3 +93,5 @@
 - Section 9(4): amended, on 25 October 2013, by section 19 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 9(4): amended, on 24 May 2013, by section 4(3) of the Wildlife Amendment Act 2013 (2013 No 18).
 - Section 9(4): amended, on 24 May 2013, by section 4(6) of the Wildlife Amendment Act 2013 (2013 No 18).
+- Section 9(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 9(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

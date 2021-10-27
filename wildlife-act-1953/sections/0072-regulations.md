@@ -88,7 +88,7 @@
 
 - **(3)** Regulations made under this section may apply generally throughout New Zealand or within any specified district or in any specified part or parts thereof.
 
-- **(3A)** Notwithstanding anything in section 72(1) or (2), the Minister may by notice in the *Gazette*,—
+- **(3A)** Notwithstanding anything in section 72(1) or (2), the Minister may by notice,—
 
   - **(a)** fix the forms (including electronic forms) and classes of game licences:
 
@@ -100,7 +100,19 @@
 
   - **(e)** fix the fees payable in respect of game bird habitat stamps, the basis on which such fees are payable, and the persons or bodies to whom such fees are payable.
 
-- **(3B)** A notice in the *Gazette* made under subsection (3A) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(3B)**
+
+- **(4)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** regulations under this section:
+
+  - **(b)** a notice under subsection (3A).
+
+- **(5)** If regulations under subsection (2)﻿(u) authorise the Director-General to grant consents,—
+
+  - **(a)** a consent under the regulations is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+
+  - **(b)** the regulations must contain a statement to that effect.
 
 - **(4)**
 
@@ -138,6 +150,7 @@
 - Section 72(2A)﻿(b)﻿(ii): amended, on 25 October 2013, by section 34(3) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 72(2B): inserted, on 6 December 1983, by section 14(2) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 72(3A): inserted, on 2 September 1996, by section 2 of the Wildlife Amendment Act (No 2) 1996 (1996 No 151).
+- Section 72(3A): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 72(3A)﻿(a): amended, on 16 December 2017, by section 95(1) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 72(3A)﻿(a): amended, on 16 December 2017, by section 95(2) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 72(3A)﻿(b): amended, on 16 December 2017, by section 95(1) of the Electronic Interactions Reform Act 2017 (2017 No 50).
@@ -145,6 +158,8 @@
 - Section 72(3A)﻿(c): amended, on 16 December 2017, by section 95(4)﻿(a) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 72(3A)﻿(c): amended, on 16 December 2017, by section 95(4)﻿(b) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 72(3A)﻿(d): amended, on 16 December 2017, by section 95(5) of the Electronic Interactions Reform Act 2017 (2017 No 50).
-- Section 72(3B): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 72(3B): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 72(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 72(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 72(4): repealed, on 10 April 1990, by section 86(b) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 72(5): repealed, on 19 December 1989, by section 11 of the Regulations (Disallowance) Act 1989 (1989 No 143).

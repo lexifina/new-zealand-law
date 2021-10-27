@@ -158,7 +158,7 @@
 
   **New Zealand Game Bird Habitat Trust Board** or **Board** means the New Zealand Game Bird Habitat Trust Board established by section 44B
 
-  **notification** means a notice published in the *Gazette*
+  **notification** means a notice under this Act that is secondary legislation
 
   **occupier** means,—
 
@@ -196,7 +196,9 @@
 
   **wildlife sanctuary** or **sanctuary** means a wildlife sanctuary declared under section 9; and includes any reserve under the Reserves Act 1977 classified as a Government purpose reserve for a wildlife sanctuary.
 
-- **(1A)** The Minister, after having regard to any relevant international standards and any relevant standards applying within New Zealand, may from time to time, by notice in the *Gazette*, declare any species of marine wildlife to be a threatened species for the purposes of this Act.
+- **(1A)** The Minister, after having regard to any relevant international standards and any relevant standards applying within New Zealand, may from time to time, by notice, declare any species of marine wildlife to be a threatened species for the purposes of this Act.
+
+- **(2)** A declaration under subsection (1A) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 - **(2)**
 
@@ -238,6 +240,7 @@
 - Section 2(1) *New Zealand Fish and Game Council*: inserted, on 17 May 1993, by section 2(2) of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 2(1) *New Zealand fisheries waters*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) *New Zealand Game Bird Habitat Trust Board* or *Board*: inserted, on 17 May 1993, by section 2(2) of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 2(1) *notification*: replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *open season*: replaced, on 13 March 1996, by section 2(2) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 2(1) *permit*: inserted, on 1 July 1996, by section 2(1) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 2(1) *population management plan*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
@@ -251,4 +254,6 @@
 - Section 2(1) *wildlife refuge*: replaced, on 19 September 1980, by section 2(4) of the Wildlife Amendment Act 1980 (1980 No 17).
 - Section 2(1) *wildlife sanctuary* or *sanctuary*: replaced, on 19 September 1980, by section 2(4) of the Wildlife Amendment Act 1980 (1980 No 17).
 - Section 2(1A): inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 2(1A): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(2): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(2): repealed, on 17 November 1964, by section 2(2)﻿(a) of the Wildlife Amendment Act 1964 (1964 No 63).
