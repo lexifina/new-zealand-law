@@ -6,7 +6,7 @@
 
   - **(b)** to administer the licensing regime for immigration advisers:
 
-  - **(c)** to develop and maintain competency standards and a code of conduct for immigration advisers:
+  - **(c)** to develop, make, and maintain competency standards and a code of conduct for immigration advisers:
 
   - **(d)** to facilitate the education and professional development of immigration advisers:
 
@@ -21,3 +21,7 @@
   - **(i)** to carry out any functions that are incidental and related to, or consequential on, the functions referred to in paragraphs (a) to (h).
 
 - **(2)** The Registrar is responsible to the chief executive for carrying out the functions of the Authority.
+
+## History
+
+- Section 35(1)﻿(c): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

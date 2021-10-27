@@ -25,3 +25,9 @@
 - **(6)** A lawyer or a category 2 exemptee may neither apply for, nor hold, a licence.
 
 - **(7)** A removal of the exemption provided for in section 11(h) by regulations made under subsection (1) may be in respect of all or any 1 or more classes of person to whom the exemption relates, and the removal or retention of the exemption may be subject to any terms and conditions specified in the regulations.
+
+- **(8)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 12(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

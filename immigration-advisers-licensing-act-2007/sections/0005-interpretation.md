@@ -18,11 +18,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** recording information on any form, application, request, or claim on behalf and under the direction of another person
 
-**code of conduct** means a code of conduct approved by the Minister under section 37 and published or notified in accordance with section 38(1)﻿(a)
+**code of conduct** means a code of conduct made under section 37
 
 **company** has the meaning given to it by section 2(1) of the Companies Act 1993; and includes companies or bodies corporate registered or formed outside New Zealand
 
-**competency standards** means the competency standards approved by the Minister under section 36 and published or notified in accordance with section 38(1)﻿(a)
+**competency standards** means the competency standards made under section 36
 
 **Department** means the Department of Labour, or such other department of State that has, with the authority of the Prime Minister, assumed responsibility for the administration of this Act
 
@@ -82,6 +82,8 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 5 *code of conduct*: replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 5 *competency standards*: replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 5 *immigration application or request*: substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 5 *immigration matter*: substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 5 *permit*: repealed, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

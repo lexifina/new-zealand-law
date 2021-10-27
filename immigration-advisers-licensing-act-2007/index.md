@@ -60,7 +60,7 @@
 - [Section 36: Registrar to develop competency standards](sections/0036-registrar-to-develop-competency-standards.md)
 - [Section 37: Registrar to develop code of conduct](sections/0037-registrar-to-develop-code-of-conduct.md)
 - [Section 38: Publication of code of conduct and competency standards](sections/0038-publication-of-code-of-conduct-and-competency-standards.md)
-- [Section 39: Application of Legislation Act 2012 to code and standards](sections/0039-application-of-legislation-act-2012-to-code-and-standards.md)
+- [Section 39: Application of Legislation Act 2012 to code and standards](sections/0039-application-of-legislation-act-2012-to-code-and-standards.md) *(repealed)*
 
 *Immigration Advisers Complaints and Disciplinary Tribunal*
 
