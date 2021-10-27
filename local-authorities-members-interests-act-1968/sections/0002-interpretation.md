@@ -20,7 +20,10 @@
 
 - **(3)** The Governor-General may from time to time, by Order in Council, amend Schedule 1 by including therein the name of any class of local authorities or public bodies or the name of any specified local authority or public body.
 
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 2(1) *incorporated company*: amended, on 1 July 1997, pursuant to section 2(1) of the Companies Act Repeal Act 1993 (1993 No 126).
 - Section 2(1) *partner*: inserted, on 13 October 2007, by section 4(1) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

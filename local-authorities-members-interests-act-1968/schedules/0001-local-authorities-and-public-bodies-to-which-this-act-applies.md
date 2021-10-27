@@ -198,7 +198,7 @@
 |  |  |  |
 | The New Zealand Wheat Board |  | Wheat Board Act 1965 (1965 No 60) |
 |  |  |  |
-| The Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Board |  | Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Act 1945 (1945 No 33) |
+| The Ngarimu VC and 28th (Māori) Battalion Memorial Scholarship Fund Board |  | Ngarimu VC and 28th (Māori) Battalion Memorial Scholarship Fund Act 1945 (1945 No 33) |
 |  |  |  |
 | The North Shore Drainage Board |  | North Shore Drainage Act 1963 (1963 No 15 (L)) |
 |  |  |  |
@@ -305,7 +305,7 @@
 
 > Schedule 1 Part 2: amended, on 13 January 1981, by section 3(2) of the New Zealand Film Commission Amendment Act 1980 (1980 No 125).
 
-> Schedule 1 Part 2: amended, on 1 December 1978, by section 4(8)﻿(h) of the New Zealand Airways Corporation Dissolution Act 1978 (1978 No 48).
+> Schedule 1 Part 2: amended, on 1 December 1978, by section 4(8)﻿(h) of the New Zealand National Airways Corporation Dissolution Act 1978 (1978 No 48).
 
 > Schedule 1 Part 2: amended, on 12 October 1978, by section 16 of the Queen Elizabeth the Second Arts Council of New Zealand Amendment Act 1978 (1978 No 29).
 
