@@ -142,6 +142,8 @@
 
 - **(10)** All regulations made under subsection (1)﻿(v) that are still in force on the day that is 3 years after the commencement of this section expire at the close of that day.
 
+- **(11)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 114(1)﻿(ca): inserted, on 2 September 2013, by section 24(1) of the Legal Services Amendment Act 2013 (2013 No 43).
@@ -160,3 +162,4 @@
 - Section 114(5): repealed, on 2 September 2013, by section 24(8) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 114(6): repealed, on 2 September 2013, by section 24(8) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 114(7): repealed, on 2 September 2013, by section 24(8) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(11): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

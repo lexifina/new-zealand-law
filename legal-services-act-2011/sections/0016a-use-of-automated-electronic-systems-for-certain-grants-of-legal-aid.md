@@ -16,10 +16,12 @@
 
 - **(6)** Every grant made in the manner authorised by subsection (1) must state a maximum grant, which must be the amount prescribed under subsection (7).
 
-- **(7)** The Commissioner may from time to time, by notice in the *Gazette*, specify the amount of the maximum grant for any grant made in the manner authorised by subsection (1).
+- **(7)** The Commissioner may from time to time, by notice, specify the amount of the maximum grant for any grant made in the manner authorised by subsection (1).
 
-- **(8)** A notice under subsection (7) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(8)** A notice under subsection (7) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 16A: inserted, on 2 September 2013, by section 8 of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 16A(7): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 16A(8): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
