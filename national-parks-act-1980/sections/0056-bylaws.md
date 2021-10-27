@@ -1,6 +1,6 @@
 # Section 56: Bylaws
 
-- **(1)** The Minister may from time to time, by notice in the *Gazette*, make bylaws that are not inconsistent with the management plan for any park for all or any of the following purposes:
+- **(1)** The Minister may from time to time make bylaws that are not inconsistent with the management plan for any park for all or any of the following purposes:
 
   - **(a)** the management, safety, and preservation of any park, and the safety and preservation of the native plants and animals in the park:
 
@@ -32,10 +32,16 @@
 
 - **(2)** Bylaws may be made under subsection (1) in respect of parks generally, or in respect of any 1 or more of those parks.
 
-- **(3)** The publication in the *Gazette* of any bylaws purporting to have been made under this section shall be conclusive evidence that the bylaws have been made under this section.
+- **(3)** Publication of the bylaws in accordance with subsection (4) is conclusive evidence that the bylaws have been made under this section.
+
+- **(4)** Bylaws under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
+- Section 56(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 56(1)﻿(d): replaced, on 10 April 1990, by section 124 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 56(1)﻿(m): replaced, on 25 October 2013, by section 10 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 56(1)﻿(n): replaced, on 25 October 2013, by section 10 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 56(3): amended, on 28 October 2021, by regulation 9 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 56(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 56(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
