@@ -5,4 +5,4 @@ On any land that is for the time being subject to this Part, the chief executive
 ## History
 
 - Section 25 heading: amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
-- Section 25: amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 25: amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).

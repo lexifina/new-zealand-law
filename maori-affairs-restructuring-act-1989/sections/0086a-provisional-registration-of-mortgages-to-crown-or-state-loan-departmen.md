@@ -1,6 +1,6 @@
 # Section 86A: Provisional registration of mortgages to Crown or State Loan Department
 
-- **(1)** This section shall apply in any case where a memorandum of mortgage to Her Majesty or to a State Loan Department affecting any area of Maori freehold land, or a memorandum of lease or other disposition of any such land, cannot be immediately registered under the Land Transfer Act 2017 by reason of the fact that any order of the court constituting the title to that land has not been so registered.
+- **(1)** This section shall apply in any case where a memorandum of mortgage to the Sovereign or to a State Loan Department affecting any area of Maori freehold land, or a memorandum of lease or other disposition of any such land, cannot be immediately registered under the Land Transfer Act 2017 by reason of the fact that any order of the court constituting the title to that land has not been so registered.
 
 - **(2)** In any case to which this section applies, the Registrar of the court, on request made by or on behalf of the mortgagee, shall forward to the Registrar-General of Land a certificate under his or her hand setting forth with respect to the land the following particulars:
 
@@ -22,9 +22,9 @@
 
 - **(6)** On the registration of a certificate under this section, no instrument in respect of the land referred to in the certificate shall thereafter be registered except—
 
-  - **(a)** a mortgage or memorial of charge in favour of Her Majesty or of a State Loan Department; or
+  - **(a)** a mortgage or memorial of charge in favour of the Sovereign or of a State Loan Department; or
 
-  - **(b)** an order made by the court creating or evidencing a charge in favour of Her Majesty or of a State Loan Department; or
+  - **(b)** an order made by the court creating or evidencing a charge in favour of the Sovereign or of a State Loan Department; or
 
   - **(c)** an order of the court or other instrument (including a lease instrument) transferring, transmitting, or otherwise conferring title to or on any person who has executed any such mortgage or whose interest in the land is subject to any such charge; or
 
@@ -43,11 +43,14 @@
 ## History
 
 - Section 86A: inserted, on 20 June 1991, by section 4 of the Maori Affairs Restructuring Amendment Act 1991 (1991 No 42).
+- Section 86A(1): editorial change made by the PCO, on 31 October 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 86A(1): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 86A(2): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 86A(3): replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 86A(4): replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 86A(5): replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 86A(6)﻿(a): editorial change made by the PCO, on 31 October 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
+- Section 86A(6)﻿(b): editorial change made by the PCO, on 31 October 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 86A(6)﻿(c): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 86A(7): replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 86A(8)﻿(a): substituted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

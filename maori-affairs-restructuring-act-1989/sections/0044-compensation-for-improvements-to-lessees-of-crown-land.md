@@ -12,7 +12,7 @@
 
 - **(6)** All money received by the chief executive from a lessee in respect of improvements, not exceeding in any case the value of those improvements as assessed by the special valuation made by the registered valuer, shall be paid by the chief executive to the outgoing lessee or other person entitled to it in satisfaction of the lessee's claim for compensation.
 
-- **(7)** No person shall have any right of action against Her Majesty or any other person in respect of any delay on the part of the chief executive in disposing of the land comprised in an expired lease, or for failure or delay in collecting from an incoming tenant the value of any improvements, or for its failure to dispose of the land comprised in a lease to the best advantage of an outgoing lessee.
+- **(7)** No person shall have any right of action against the Sovereign or any other person in respect of any delay on the part of the chief executive in disposing of the land comprised in an expired lease, or for failure or delay in collecting from an incoming tenant the value of any improvements, or for its failure to dispose of the land comprised in a lease to the best advantage of an outgoing lessee.
 
 ## History
 
@@ -23,4 +23,5 @@
 - Section 44(5): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 44(6): amended, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 44(6): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 44(7): editorial change made by the PCO, on 31 October 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 44(7): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
