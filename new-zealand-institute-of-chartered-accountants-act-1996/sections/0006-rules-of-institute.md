@@ -6,6 +6,8 @@
 
   - **(b)** the admission of members of the Institute and the cessation of membership; and
 
+  - **(ba)** the entitlement of members to use the designation chartered accountant; and
+
   - **(c)** the summoning and holding of general meetings of the Institute, and the method of voting at those meetings; and
 
   - **(d)**
@@ -34,9 +36,13 @@
 
 - **(4)** The Executive Board must, no later than 14 days after the passing of any amendment to the rules or replacing the rules, deliver to the Registrar for registration a copy of the amendment or the new rules.
 
+- **(5)** Rules under this section (except for rules under subsection (1)﻿(c), (e), or (jb)) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
+- Section 6(1)﻿(ba): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 6(1)﻿(d): repealed, on 25 November 2014, by section 8(1) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
 - Section 6(1)﻿(ja): inserted, on 1 July 2015, by section 8(2) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
 - Section 6(1)﻿(jb): inserted, on 1 July 2015, by section 8(2) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
 - Section 6(4): amended, on 25 November 2014, by section 8(3) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+- Section 6(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
