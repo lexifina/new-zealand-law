@@ -19,3 +19,9 @@
   - **(f)** providing for such matters as are contemplated by, or necessary for giving full effect to, any bylaws made pursuant to this provision, and their due administration.
 
 - **(4)** For the avoidance of doubt, Te Rūnanga o Ngāi Tahu is an occupier of the bed of Te Waihora for the purposes of the Trespass Act 1980.
+
+- **(5)** Bylaws under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 182(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

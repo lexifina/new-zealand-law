@@ -33,3 +33,9 @@
 - **(5)** For the avoidance of doubt, Te Rūnanga o Ngāi Tahu is an occupier of the bed of Muriwai (Coopers Lagoon) for the purposes of the Trespass Act 1980.
 
 - **(6)** If Te Rūnanga o Ngāi Tahu and the Crown agree pursuant to section 177(2)﻿(e) that the bed of Muriwai (Coopers Lagoon) is to be an area managed pursuant to a joint management plan, section 182 will apply to the bed of Muriwai (Coopers Lagoon), and this section will not apply for so long as it is so managed.
+
+- **(7)** Bylaws under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 188(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

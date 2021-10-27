@@ -1,4 +1,4 @@
-# Schedule 105: Clauses 12.17.3 and 12.17.4 of deed of settlementRight to purchase authorisations in respect of coastal tendering
+# Schedule 105: Clauses 12.17.3 and 12.17.4 of deed of settlement Right to purchase authorisations in respect of coastal tendering
 
 *Made under s 317*
 

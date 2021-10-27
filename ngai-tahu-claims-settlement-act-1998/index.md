@@ -824,7 +824,7 @@
 - [Schedule 102: Statutory acknowledgement for Te Mimi o Tū Te Rakiwhānoa (Fiordland Coastal Marine Area)](schedules/0102-statutory-acknowledgement-for-te-mimi-o-tu-te-rakiwhanoa-fiordland-coa.md)
 - [Schedule 103: Statutory acknowledgement for Te Tai o Arai Te Uru (Otago Coastal Marine Area)](schedules/0103-statutory-acknowledgement-for-te-tai-o-arai-te-uru-otago-coastal-marin.md)
 - [Schedule 104: Statutory acknowledgement for Rakiura/Te Ara a Kiwa (Rakiura/Foveaux Strait Coastal Marine Area)](schedules/0104-statutory-acknowledgement-for-rakiura-te-ara-a-kiwa-rakiura-foveaux-st.md)
-- [Schedule 105: Clauses 12.17.3 and 12.17.4 of deed of settlementRight to purchase authorisations in respect of coastal tendering](schedules/0105-clauses-12-17-3-and-12-17-4-of-deed-of-settlementright-to-purchase-aut.md)
+- [Schedule 105: Clauses 12.17.3 and 12.17.4 of deed of settlement Right to purchase authorisations in respect of coastal tendering](schedules/0105-clauses-12-17-3-and-12-17-4-of-deed-of-settlement-right-to-purchase-au.md)
 - [Schedule 106: Specific sites](schedules/0106-specific-sites.md)
 - [Schedule 107: Attachment 13.1 of deed of settlement Special conditions and restrictions subject to which Waitaiki Historic Reserve is vested](schedules/0107-attachment-13-1-of-deed-of-settlement-special-conditions-and-restricti.md)
 - [Schedule 108: Statutory acknowledgement for Whenua Hou](schedules/0108-statutory-acknowledgement-for-whenua-hou.md)

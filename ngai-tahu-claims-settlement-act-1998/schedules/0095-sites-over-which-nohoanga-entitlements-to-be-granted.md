@@ -80,5 +80,6 @@
 | 69 |  | Waita River and Māori Lakes |  | Waita River and Māori Lakes |  | 1 hectare, approximately, being Part Reserve 328. Subject to survey, as shown on Allocation Plan MS 250 (SO 12482). |  |  |
 | 70 |  | Waiatoto Lagoon |  | South Bank |  | 1 hectare, approximately, being Part Reserve 662. Subject to survey, as shown on Allocation Plan MN 252 (SO 12484). |  |  |
 | 71 |  | Waiatoto Lagoon |  | North Bank |  | 1 hectare, approximately, being Crown Land. Subject to survey, as shown on Allocation Plan MN 498 (SO 12491). |  |  |
+|  |  |  |  |  |  |  |  |  |
 | *Nelson* |  |  |  |  |  |  |  |  |
 | 72 |  | Pororari River |  | Pororari River |  | 1 hectare, approximately, being Part Seabed. Subject to survey, as shown on Allocation Plan MN 185 (SO 15491). |  | No domestic animals. |

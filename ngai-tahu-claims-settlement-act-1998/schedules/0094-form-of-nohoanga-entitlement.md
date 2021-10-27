@@ -189,6 +189,7 @@ The Crown hereby creates and grants in favour of Te Rūnanga an entitlement to o
 | ______ |  |
 | Address |  |
 |  |  |
+|  |  |
 | THE SEAL of TE RŪNANGA O NGĀI TAHU | ) |
 | was affixed to this document in the presence of: | ) |
 | ______ |  |

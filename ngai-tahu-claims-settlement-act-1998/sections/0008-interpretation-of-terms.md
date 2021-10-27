@@ -56,7 +56,7 @@ In this Act, unless the context otherwise requires,—
 
 **committee**, for the purposes of Part 13, has the meaning given to it in section 328
 
-**concession** means a concession granted pursuant to either the Conservation Act 1987 or the National Parks Act 1989 or the Reserves Act 1977 or the Wildlife Act 1953
+**concession** means a concession granted pursuant to either the Conservation Act 1987 or the National Parks Act 1980 or the Reserves Act 1977 or the Wildlife Act 1953
 
 **consent authority** has the meaning given to it in section 205
 
