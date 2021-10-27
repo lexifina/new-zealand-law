@@ -14,7 +14,7 @@
 
   provided that nothing in this subsection shall apply with respect to persons to whom section 5 applies.
 
-- **(4)** In subsection (2), the expression **persons connected with any consular post** includes any person in respect of whom an Order in Council has been made for the purposes of section 7.
+- **(4)** In subsection (2), the expression **persons connected with any consular post** includes any person in respect of whom an Order in Council has been made for the purposes of section 7.
 
 - **(5)** In subsections (2) and (3), the expression **treatment more favourable** includes the according of privileges or immunities, as the case may be, to persons who under the Convention may enjoy privileges and immunities only if and so far as these are granted to them by the receiving State.
 
@@ -36,7 +36,7 @@
 
   - **(g)** Articles 50 to 52, 54, 62, and 67 shall be construed as granting the privileges or immunities that those Articles require to be granted:
 
-  - **(h)** the reference in paragraph 1 of Article 50 and in Article 62 to such laws and regulations as the receiving State may adopt shall be construed as including a reference to any law in force in New Zealand relating to the quarantine, or the prohibition or restriction of the importation into, or the exportation from, New Zealand of animals, plants, or goods:
+  - **(h)** the reference in paragraph 1 of Article 50 and in Article 62 to such laws and regulations as the receiving State may adopt shall be construed as including a reference to any law in force in New Zealand relating to the quarantine, or the prohibition or restriction of the importation into, or the exportation from, New Zealand of animals, plants, or goods:
 
     provided that any immunity from jurisdiction that a person may possess or enjoy by virtue of subsection (1) shall not be prejudiced:
 
@@ -45,3 +45,9 @@
   - **(j)** the reference in paragraph 4 of Article 70 to the rules of international law concerning diplomatic relations shall be construed as a reference to the provisions of Part 1 of the Diplomatic Privileges and Immunities Act 1968:
 
   - **(k)** the reference in paragraph 1 of Article 71 to any additional privileges and immunities that may be granted by the receiving State, and the reference in paragraph 2 of Article 71 to privileges and immunities so far as these are granted by the receiving State, shall, so far as they relate to fiscal privileges, be construed as references to such determinations as may be made by the Minister pursuant to subsection (2), and, so far as they relate to immunities, be construed as references to such immunities as may be conferred by an Order in Council under subsection (3).
+
+- **(8)** An order under subsection (3) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 4(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

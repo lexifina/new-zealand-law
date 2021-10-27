@@ -45,7 +45,7 @@ HAVE AGREED as follows:
   - **(*k*)** “consular archives” includes all the papers, documents, correspondence, books, films, tapes and registers of the consular post, together with the ciphers and codes, the card-indexes and any article of furniture intended for their protection or safekeeping.
 
 - **(2.)** Consular officers are of two categories, namely career consular officers and honorary consular officers.
-  The provisions of Chapter II of the present Convention apply to consular posts headed by career consular officers; the provisions of Chapter III govern consular posts headed by honorary consular officers.
+  The provisions of Chapter II of the present Convention apply to consular posts headed by career consular officers; the provisions of Chapter III govern consular posts headed by honorary consular officers.
 
 - **(3.)** The particular status of members of the consular posts who are nationals or permanent residents of the receiving State is governed by Article 71 of the present Convention.
 
