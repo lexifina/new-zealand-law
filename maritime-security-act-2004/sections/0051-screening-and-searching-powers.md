@@ -22,7 +22,7 @@
 
     - **(iv)** any person (including that person's personal effects) or vehicle entering, or within, a port security area; and
 
-    - **(v)** any ship or class of ship specified in a *Gazette* notice issued under section 47 or section 48.
+    - **(v)** any ship or class of ship specified in a notice issued under section 47 or section 48.
 
 - **(2)** Despite subsection (1), a maritime security officer may only exercise the powers in subsection (1) if that maritime security officer is employed by a maritime security organisation that is directed by the Minister under section 47 or by the chief executive under section 48.
 
@@ -92,6 +92,7 @@
 
 ## History
 
+- Section 51(1)﻿(b)﻿(v): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 51(4): amended, on 1 October 2012, by section 277(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 51(5): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 51(6A): inserted, on 1 October 2012, by section 277(3) of the Search and Surveillance Act 2012 (2012 No 24).

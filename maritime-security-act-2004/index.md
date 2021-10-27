@@ -123,7 +123,7 @@
 - [Section 76: Regulations](sections/0076-regulations.md)
 - [Section 77: Exemptions from regulations](sections/0077-exemptions-from-regulations.md)
 - [Section 78: Minister may extend application of Act](sections/0078-minister-may-extend-application-of-act.md)
-- [Section 78A: Orders are confirmable instruments](sections/0078a-orders-are-confirmable-instruments.md)
+- [Section 78A: Orders are confirmable instruments](sections/0078a-orders-are-confirmable-instruments.md) *(repealed)*
 
 *Miscellaneous*
 

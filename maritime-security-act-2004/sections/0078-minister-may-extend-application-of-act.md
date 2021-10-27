@@ -16,13 +16,13 @@
 
 - **(4)** Following a recommendation by the Designated Authority under subsection (3),—
 
-  - **(a)** in an emergency, the Minister may extend the application of this Act to a ship or port facility by notice in the *Gazette*; and
+  - **(a)** in an emergency, the Minister may extend the application of this Act to a ship or port facility by notice; and
 
   - **(b)** in any other case, the Governor-General, on the recommendation of the Minister, may extend the application of this Act to a ship or port facility by Order in Council.
 
 - **(5)** For the purposes of subsection (4)﻿(b), the Minister must consult with the affected ship (if any) and the affected port facility (if any).
 
-- **(6)** A *Gazette* notice or Order in Council under subsection (4)—
+- **(6)** A notice or an Order in Council under subsection (4)—
 
   - **(a)** must—
 
@@ -38,15 +38,19 @@
 
     - **(ii)** any combination of ships and port facilities.
 
-- **(7)** A *Gazette* notice issued under subsection (4)﻿(a)—
+- **(6A)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
 
-  - **(a)** is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act; and
+  - **(a)** a notice under subsection (4)﻿(a):
 
-  - **(b)** expires 90 days after the day on which it is published in the *Gazette*.
+  - **(b)** an order under subsection (4)﻿(b).
+
+- **(6B)** Secondary legislation referred to in subsection (6A)﻿(b) must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
+
+- **(7)** A notice under subsection (4)﻿(a) expires 90 days after the day on which it is published under the Legislation Act 2019.
 
 - **(8)**
 
-- **(9)** A *Gazette* notice issued under subsection (4)﻿(a) may be replaced by an Order in Council made under subsection (4)﻿(b).
+- **(9)** A notice issued under subsection (4)﻿(a) may be replaced by an Order in Council made under subsection (4)﻿(b).
 
 - **(10)** For the purposes of subsections (1) to (6),—
 
@@ -70,5 +74,10 @@
 
 ## History
 
-- Section 78(7)﻿(a): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 78(4)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 78(6): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 78(6A): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 78(6B): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 78(7): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 78(8): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 78(9): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
