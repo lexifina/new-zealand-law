@@ -12,6 +12,8 @@
 
 - **(2)** A maximum amount of liability fixed by this section applies to the total liability incurred on each distinct occasion, and applies in respect of each distinct occasion without regard to any liability incurred on another occasion.
 
+- **(3)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 373 heading: amended, on 15 June 2018, by section 16(1) of the Maritime Transport Amendment Act 2017 (2017 No 48).
@@ -23,3 +25,4 @@
 - Section 373(2): amended, on 15 June 2018, by section 16(4)﻿(a) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 373(2): amended, on 15 June 2018, by section 16(4)﻿(b) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 373(2): amended, on 15 June 2018, by section 16(4)﻿(c) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 373(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

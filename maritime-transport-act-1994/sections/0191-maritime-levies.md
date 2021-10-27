@@ -34,6 +34,8 @@
 
 - **(4)** Nothing in this section limits the provisions of section 201 or section 204.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 191 heading: replaced, on 23 October 2013, by section 35(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
@@ -46,3 +48,4 @@
 - Section 191(3)﻿(c): amended, on 23 October 2013, by section 35(4) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 191(3)﻿(d): amended, on 23 October 2013, by section 35(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 191(3A): inserted, on 23 October 2013, by section 35(5) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 191(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

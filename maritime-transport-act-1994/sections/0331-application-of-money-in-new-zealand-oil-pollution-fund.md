@@ -38,9 +38,12 @@
 
   - **(c)** payments may be made on an interim or periodic basis; and each time it recovers money from the person who caused the oil spill, the recipient must pay the Fund a proportionate amount.
 
+- **(3)** An order under subsection (1)﻿(i) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 331(1)﻿(c): substituted, on 9 June 1999, by section 33(1) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 331(1)﻿(ca): inserted, on 9 June 1999, by section 33(1) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 331(1)﻿(e): substituted, on 9 June 1999, by section 33(2) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 331(2): added, on 9 June 1999, by section 33(3) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 331(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -1081,7 +1081,7 @@
 - [Section 446A: Procedure for making of rules by Governor-General](sections/0446a-procedure-for-making-of-rules-by-governor-general.md)
 - [Section 447: Procedure for making of emergency rules by Director](sections/0447-procedure-for-making-of-emergency-rules-by-director.md)
 - [Section 448: Provisions in respect of rules generally](sections/0448-provisions-in-respect-of-rules-generally.md)
-- [Section 449: Notification of emergency rules in certain circumstances](sections/0449-notification-of-emergency-rules-in-certain-circumstances.md)
+- [Section 449: Notification of emergency rules in certain circumstances](sections/0449-notification-of-emergency-rules-in-certain-circumstances.md) *(repealed)*
 - [Section 450: Other provisions in respect of emergency rules](sections/0450-other-provisions-in-respect-of-emergency-rules.md)
 - [Section 451: Further general provisions in respect of rules](sections/0451-further-general-provisions-in-respect-of-rules.md)
 - [Section 452: Incorporation by reference](sections/0452-incorporation-by-reference.md)

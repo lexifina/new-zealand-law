@@ -1,6 +1,6 @@
 # Section 33F: Harbourmasters' general powers
 
-- **(1)** For the purposes of ensuring maritime safety, or enforcing navigation bylaws or regulations and rules made under this Act relating to maritime safety, a harbourmaster may, in relation to the areas for which he or she has been appointed as a harbourmaster by the regional council,—
+- **(1)** For the purposes of ensuring maritime safety, or enforcing secondary legislation (including bylaws) made under this Act relating to maritime safety, a harbourmaster may, in relation to the areas for which he or she has been appointed as a harbourmaster by the regional council,—
 
   - **(a)** enter and remain on any ship in waters within the region:
 
@@ -28,9 +28,9 @@
 
   - **(g)** require any person appearing to be in charge of any ship or seaplane to stop, and to give his or her name and address:
 
-  - **(h)** require any person found committing an offence against this Act (or any regulations, rules, or navigation bylaws made under this Act) to give his or her name and address:
+  - **(h)** require any person found committing an offence against this Act (or any secondary legislation (including bylaws) made under this Act) to give his or her name and address:
 
-  - **(i)** on informing the owner of a ship or seaplane of an alleged offence against this Act (or any regulations, rules, or navigation bylaws made under this Act) involving that ship or seaplane, require the owner to give all information in the owner's possession or obtainable by the owner that may lead to the identification of the person (not being the owner) who it is alleged committed the offence:
+  - **(i)** on informing the owner of a ship or seaplane of an alleged offence against this Act (or any secondary legislation (including bylaws) made under this Act) involving that ship or seaplane, require the owner to give all information in the owner's possession or obtainable by the owner that may lead to the identification of the person (not being the owner) who it is alleged committed the offence:
 
   - **(j)** regulate and control traffic and navigation on the occasion of unusual or extraordinary maritime traffic.
 
@@ -77,4 +77,7 @@
 ## History
 
 - Section 33F: inserted, on 23 October 2013, by section 7 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 33F(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 33F(1)﻿(h): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 33F(1)﻿(i): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 33F(7): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

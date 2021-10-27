@@ -26,6 +26,8 @@
 
   - **(g)** prescribe any returns, and the conditions relating to such returns, to be made by persons by whom any fees or charges are payable.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 445(1)﻿(b): amended, on 14 November 2018, by section 161 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
@@ -34,3 +36,4 @@
 - Section 445(3)﻿(e): amended, on 23 October 2013, by section 76(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 445(3)﻿(f): amended, on 23 October 2013, by section 76(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 445(3)﻿(g): amended, on 23 October 2013, by section 76(4) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 445(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

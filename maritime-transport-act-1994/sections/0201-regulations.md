@@ -22,6 +22,8 @@
 
 - **(2)** Any regulations made under this Act may be so made that different regulations shall apply with respect to different classes of persons, ships, or maritime products, or with respect to the same class of person, ship, or maritime product in different circumstances.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 201(1)﻿(a): amended, on 23 October 2013, by section 40 of the Maritime Transport Amendment Act 2013 (2013 No 84).
@@ -31,3 +33,4 @@
 - Section 201(1)﻿(d): amended, on 19 December 1998, by section 3 of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).
 - Section 201(1)﻿(d)﻿(i): amended, on 16 December 2017, by section 35(1) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 201(1)﻿(d)﻿(ii): amended, on 16 December 2017, by section 35(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 201(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

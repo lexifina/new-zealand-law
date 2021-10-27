@@ -66,7 +66,7 @@
 
   **regulated New Zealand ship** means a regulated oil tanker or a regulated ship that is a New Zealand ship
 
-  **regulated oil tanker** means an oil tanker, wherever registered and of whatever nationality, carrying a quantity of oil in bulk in excess of 2 000 tonnes or such other quantity as may be fixed for the purpose from time to time by the Governor-General by Order in Council
+  **regulated oil tanker** means an oil tanker, wherever registered and of whatever nationality, carrying a quantity of oil in bulk in excess of 2 000 tonnes or such other quantity as may be fixed for the purpose from time to time by the Governor-General by Order in Council (*see* subsection (3))
 
   **regulated ship** means a New Zealand or foreign ship of 400 gross tonnage or more other than a regulated oil tanker
 
@@ -77,6 +77,8 @@
   - **(b)** where the tonnage cannot be ascertained under paragraph (a), means the gross tonnage calculated in accordance with the tonnage measurement regulations contained in Annex I of the International Convention on Tonnage Measurement of Ships, 1969.
 
 - **(2)** In the Civil Liability Convention, **ship** means any sea-going vessel and seaborne craft of any type whatsoever constructed or adapted for the carriage of oil in bulk as cargo, provided that a ship capable of carrying oil and other cargoes shall be regarded as a ship only when it is actually carrying oil in bulk as cargo and during any voyage following such carriage unless it is proved that it has no residues of such carriage of oil in bulk aboard.
+
+- **(3)** An order made for the purpose of the definition of regulated oil tanker in subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
@@ -91,6 +93,8 @@
 - Section 342(1) *pollution damage*: substituted, on 25 June 1999, by section 3(4) of the Maritime Transport Amendment Act 1998 (1998 No 53).
 - Section 342(1) *pollution damage*: amended, on 23 October 2013, by section 54(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 342(1) *regulated offshore installation*: repealed, on 23 October 2013, by section 54(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342(1) *regulated oil tanker*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 342(1) *regulated ship*: replaced, on 23 October 2013, by section 54(4) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 342(1) *tonnage* paragraph (b): substituted, on 25 June 1999, by section 3(5) of the Maritime Transport Amendment Act 1998 (1998 No 53).
 - Section 342(2): inserted, on 15 June 2018, by section 10(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 342(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

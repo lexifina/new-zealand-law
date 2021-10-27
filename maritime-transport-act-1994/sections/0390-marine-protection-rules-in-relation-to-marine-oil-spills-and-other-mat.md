@@ -20,7 +20,10 @@
 
 - **(2)** The Minister may from time to time make marine protection rules to provide for such other matters as are contemplated by or necessary for giving full effect to the provisions of Parts 18 to 26A and for the due administration thereof.
 
+- **(3)** Marine protection rules under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 390(1)﻿(c): amended, on 1 October 2014, by section 99 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 390(2): amended, on 23 October 2013, by section 65(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 390(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

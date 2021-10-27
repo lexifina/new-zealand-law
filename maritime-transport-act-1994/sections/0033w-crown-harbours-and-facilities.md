@@ -48,6 +48,17 @@
 
   - **(c)** other launching facilities.
 
+- **(7)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** bylaws under subsection (4):
+
+  - **(b)** regulations under subsection (5).
+
+- **(8)** However, section 161A(4) of the Local Government Act 2002 applies if the bylaws are made by the Minister of Local Government and the Minister is the territorial authority for the part of New Zealand to which the bylaws apply.
+
 ## History
 
 - Section 33W: inserted, on 23 October 2013, by section 7 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 33W(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 33W(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 33W(8): amended, on 28 October 2021, by regulation 47 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).

@@ -22,6 +22,8 @@
 
 - **(6)** The liability limits for pollution damage, other than oil pollution damage from CLC ships, are specified in Part 7.
 
+- **(7)** An order under subsection (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 347 heading: replaced, on 23 October 2013, by section 55(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
@@ -33,3 +35,4 @@
 - Section 347(5): substituted, on 25 June 1999, by section 4(2) of the Maritime Transport Amendment Act 1998 (1998 No 53).
 - Section 347(5): amended, on 23 October 2013, by section 55(4) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 347(6): replaced, on 23 October 2013, by section 55(5) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 347(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

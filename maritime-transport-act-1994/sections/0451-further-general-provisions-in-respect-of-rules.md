@@ -12,7 +12,7 @@
 
 - **(2A)** Except as otherwise expressly provided, where a rule applies to ships, it applies to New Zealand ships wherever they may be.
 
-- **(3)** The commencement of any rule may be wholly suspended until it is applied by the Minister by notice in the *Gazette*.
+- **(3)** The commencement of any rule may be wholly suspended until it is applied by the Minister by notice (*see* subsection (9)).
 
 - **(4)** A rule made under this Act may—
 
@@ -24,24 +24,24 @@
 
 - **(5A)**
 
-- **(6)** A rule made under this Act (except for a rule made by an Order in Council under section 36A(1) or 390A(1))—
-
-  - **(a)** is a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act; but
-
-  - **(b)** is not a legislative instrument for the purposes of the Legislation Act 2012 (*see* sections 448(2) and 449 of this Act).
+- **(6)**
 
 - **(7)** So far as the bylaws of any local authority are inconsistent with or repugnant to any rule in force in the same locality, the bylaws shall be construed subject to the rule.
 
 - **(8)** Notwithstanding clause 5 of Schedule 6 of the Public Service Act 2020, the Minister shall not delegate his or her power to make rules under this Act.
+
+- **(9)** A notice under subsection (3) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 451(1): amended, on 23 October 2013, by section 81(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 451(2): replaced, on 23 October 2013, by section 81(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 451(2A): inserted, on 23 October 2013, by section 81(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 451(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 451(4): replaced, on 23 October 2013, by section 81(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 451(4)﻿(b): amended, on 1 April 2021, by section 44 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 451(5): amended, on 9 June 1999, by section 36(2) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 451(5A): repealed, on 29 October 2019, by section 4 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
-- Section 451(6): replaced, on 29 October 2019, by section 4 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 451(6): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 451(8): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 451(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

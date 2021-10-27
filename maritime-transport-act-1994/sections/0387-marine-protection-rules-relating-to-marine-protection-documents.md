@@ -46,6 +46,8 @@
 
 - **(6)** Any person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under section 424.
 
+- **(7)** Marine protection rules under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 387(1)﻿(d): repealed, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
@@ -53,3 +55,4 @@
 - Section 387(4): amended, on 1 October 2014, by section 98 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 387(4A): inserted, on 1 January 2020, by section 6(2) of the Maritime Transport (Offshore Installations) Amendment Act 2019 (2019 No 80).
 - Section 387(6): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 387(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

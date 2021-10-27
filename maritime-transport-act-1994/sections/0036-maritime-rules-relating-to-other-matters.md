@@ -108,6 +108,8 @@
 
   - **(d)** the operators, crew, and passengers of river rafts, other manually powered water craft, and water craft solely powered by sail.
 
+- **(3)** Maritime rules under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 36(1): amended, on 16 December 2017, by section 33(1) of the Maritime Transport Amendment Act 2017 (2017 No 48).
@@ -150,3 +152,4 @@
 - Section 36(1)﻿(za): added, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 36(1)﻿(zb): added, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 36(2): replaced, on 23 October 2013, by section 9(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 36(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

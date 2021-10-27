@@ -344,6 +344,8 @@
 
   - **(b)** that any specified amendment to any such convention shall form part of that convention for any such purposes.
 
+- **(3)** An order under subsection (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 2(1) *all practicable steps*: repealed, on 5 May 2003, by section 35(1)﻿(b) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
@@ -369,3 +371,4 @@
 - Section 2(1) *significant hazard*: repealed, on 5 May 2003, by section 35(1)﻿(b) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(1) *territorial sea of New Zealand* or *territorial sea*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) *transport instrument*: inserted, on 1 April 2021, by section 31 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 2(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

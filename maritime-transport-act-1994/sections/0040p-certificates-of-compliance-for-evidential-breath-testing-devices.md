@@ -12,7 +12,7 @@
 
   - **(b)** is conclusive evidence of the sufficiency of the authority of the person who signed the document.
 
-- **(5)** After consultation with the Minister and the Minister of Justice, the Minister of Police must, by notice in the *Gazette*, specify for each kind of evidential breath-testing device the matters that are required to be stated in a certificate of compliance.
+- **(5)** After consultation with the Minister and the Minister of Justice, the Minister of Police must, by notice, specify for each kind of evidential breath-testing device the matters that are required to be stated in a certificate of compliance.
 
 - **(6)** Without limiting subsection (5), the notice given under subsection (5) must—
 
@@ -24,6 +24,10 @@
 
   - **(d)** require a certificate of compliance to include a statement to the effect that the device is being maintained in accordance with the manufacturer's specifications.
 
+- **(7)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 40P: inserted, on 23 October 2013, by section 12 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 40P(5): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 40P(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

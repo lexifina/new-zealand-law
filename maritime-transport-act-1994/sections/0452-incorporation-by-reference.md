@@ -48,9 +48,9 @@
 
   - **(f)** if copies of the material are available in other ways, the details of where or how the material can be accessed or obtained.
 
-- **(7)** Part 2 of the Legislation Act 2012 does not apply to material incorporated by reference in a rule or to an amendment to, or a replacement of, that material.
+- **(7)** Part 3 of the Legislation Act 2019 does not apply to material incorporated by reference in a rule or to an amendment to, or a replacement of, that material.
 
-- **(8)** Nothing in section 41 of the Legislation Act 2012 requires material that is incorporated by reference in a rule to be presented to the House of Representatives.
+- **(8)** Nothing in section 114 of the Legislation Act 2019 requires material that is incorporated by reference in a rule to be presented to the House of Representatives.
 
 - **(9)** Subsections (1) to (8) do not affect the application of sections 29 to 32 of the Standards and Accreditation Act 2015.
 
@@ -59,4 +59,6 @@
 - Section 452: replaced, on 23 October 2013, by section 82 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 452(1)﻿(c)﻿(iii): amended, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Section 452(5): amended, on 16 December 2017, by section 38 of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 452(7): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 452(8): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 452(9): amended, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).

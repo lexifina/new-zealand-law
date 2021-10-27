@@ -36,9 +36,12 @@
 
 - **(3)** Any regulations made under this Act may be so made that different regulations shall apply with respect to different classes of persons, ships, offshore installations, pipelines, marine protection products, or other property or with respect to the same class of person, ship, offshore installation, pipeline, marine protection product, or other property in different circumstances.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 394(1)﻿(f)﻿(i): amended, on 1 April 2021, by section 39(1) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 394(1)﻿(f)﻿(ii): amended, on 1 April 2021, by section 39(2) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 394(1)﻿(h)﻿(i): amended, on 1 April 2021, by section 39(3) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 394(1)﻿(h)﻿(ii): amended, on 1 April 2021, by section 39(4) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 394(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
