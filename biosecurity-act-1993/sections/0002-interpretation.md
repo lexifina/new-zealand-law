@@ -442,6 +442,8 @@
 
   **written** or **in writing** means printed, typewritten, or otherwise visibly represented, copied, or reproduced, including by fax, email, or other electronic means.
 
+- **(2)** An order under paragraph (d) of the definition of organism in subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(2)**
 
 - **(3)**
@@ -533,6 +535,7 @@
 - Section 2(1) *working day* paragraph (ab): inserted, on 26 November 1997, by section 2(6) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) *working day* paragraph (ac): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) *written* or *in writing*: inserted, on 18 September 2012, by section 4(16) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 2(2): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(2): repealed, on 18 September 2012, by section 4(17) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(3): repealed, on 18 September 2012, by section 4(17) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(4): repealed, on 8 July 2003, by section 3 of the Biosecurity Amendment Act 2003 (2003 No 38).

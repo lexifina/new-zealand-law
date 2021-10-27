@@ -22,9 +22,17 @@
 
   - **(f)** prescribe procedures for arbitration or resolution of disputes.
 
-- **(4)** A biosecurity emergency regulation comes into force at the time at which the regulation is made, or the time specified in the regulation, whichever is the later.
+- **(4)** The following apply to biosecurity emergency regulations:
 
-- **(5)** The responsible Minister shall lay all biosecurity emergency regulations before the House of Representatives not later than the second sitting day after they are made.
+  - **(a)** they are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(b)** they commence when the regulations are made or at a later time specified in the regulations, even if they are not yet published:
+
+  - **(c)** they must be presented to the House of Representatives no later than the second sitting day after they are made:
+
+  - **(d)** they must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
+
+- **(5)**
 
 ## History
 
@@ -35,3 +43,5 @@
 - Section 150(3)﻿(c): repealed, on 1 October 1998, by section 106(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 150(3)﻿(d): repealed, on 1 October 1998, by section 106(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 150(3)﻿(e): repealed, on 1 October 1998, by section 106(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 150(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 150(5): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

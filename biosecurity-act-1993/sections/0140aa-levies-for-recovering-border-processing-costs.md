@@ -18,14 +18,11 @@
 
 - **(5)** A levy order must not be made in respect of the costs that are otherwise recovered or otherwise to be recovered under this Act or the Airports (Cost Recovery for Processing of International Travellers) Act 2014.
 
-- **(6)** A levy order made under this section—
-
-  - **(a)** is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012; and
-
-  - **(b)** must be presented to the House of Representatives under section 41 of that Act.
+- **(6)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 - **(7)** To avoid doubt, this section does not limit section 135 or 137.
 
 ## History
 
 - Section 140AA: inserted, on 28 May 2015, by section 5 of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).
+- Section 140AA(6): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

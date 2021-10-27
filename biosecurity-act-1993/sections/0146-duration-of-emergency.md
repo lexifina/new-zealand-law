@@ -20,9 +20,10 @@
 
 - **(6)** A resolution revoking a declaration has effect from the time of the resolution or a later time specified in the resolution.
 
-- **(7)** An extension under subsection (2)﻿(b) or a revocation under subsection (5)﻿(b) must be published as provided in section 47 of the Legislation Act 2012.
+- **(7)** An extension under subsection (2)﻿(b) or a revocation under subsection (5)﻿(b) must be published under Part 3 of the Legislation Act 2019 (and section 120(2) of that Act applies to the extension or revocation for that purpose).
 
 ## History
 
 - Section 146: replaced, on 18 September 2012, by section 63 of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 146(7): replaced, on 1 February 2014, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 146(7): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

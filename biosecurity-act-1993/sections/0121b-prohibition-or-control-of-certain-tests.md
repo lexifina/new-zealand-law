@@ -16,11 +16,11 @@
 
 - **(4)** For the purposes of this section **a test** means a test carried out for any of the purposes specified in section 121(1A).
 
-- **(5)** An order made under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(5)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 121B: inserted, on 26 November 1997, by section 82 of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 121B(1)﻿(a): amended, on 18 September 2012, by section 51(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 121B(4): amended, on 18 September 2012, by section 51(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 121B(5): replaced, on 1 February 2014, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 121B(5): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

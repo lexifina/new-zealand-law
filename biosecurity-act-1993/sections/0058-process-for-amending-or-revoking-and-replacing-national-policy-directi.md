@@ -10,17 +10,23 @@
 
   - **(a)** approve the amendment; and
 
-  - **(b)** publish a notice in the *Gazette* stating that the amendment has been approved; and
+  - **(b)**
 
-  - **(c)** publicly notify the amendment in whatever form he or she thinks appropriate; and
+  - **(c)**
 
   - **(d)** send a copy of the amendment to every management agency and regional council.
 
 - **(3)** If the national policy direction is to be revoked and replaced, the Minister must follow the process in section 57(1) to (8).
 
-- **(4)** An amendment under subsection (1) or (2) or a replacement direction under subsection (3) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(4)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** an amendment under subsection (1) or (2):
+
+  - **(b)** a replacement direction under subsection (3).
 
 ## History
 
 - Section 58: replaced, on 18 September 2012, by section 39 of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 58(4): replaced, on 1 February 2014, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 58(2)﻿(b): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 58(2)﻿(c): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 58(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

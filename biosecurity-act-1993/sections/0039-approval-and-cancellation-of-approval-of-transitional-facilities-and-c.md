@@ -1,8 +1,8 @@
 # Section 39: Approval and cancellation of approval of transitional facilities and containment facilities
 
-- **(1)** The Director-General may approve standards for building, maintaining, or operating transitional facilities.
+- **(1)**
 
-- **(1A)** The Director-General must consult the persons the Director-General considers representative of the classes of persons likely to have an interest in a proposed standard before approving the standard.
+- **(1A)**
 
 - **(2)** Any person may apply in an approved form and manner to the Director-General for the approval of any place as a transitional facility or a containment facility.
 
@@ -18,7 +18,7 @@
 
   - **(a)** if the application complies with the requirements of this Act; and
 
-  - **(b)** if the place meets the relevant standards approved under subsection (1),—
+  - **(b)** if the place meets the relevant standards approved under subsection (10),—
 
   the Director-General may approve the place as a transitional facility for the purpose specified in the approval.
 
@@ -42,17 +42,41 @@
 
 - **(9)** The Director-General may, if he or she thinks fit and without an application from any person, declare specified parts of ports approved as places of first arrival to be transitional facilities.
 
+### Standards for transitional facilities
+
+- **(10)** The Director-General may approve standards for building, maintaining, or operating transitional facilities.
+
+- **(11)** The Director-General must consult the persons the Director-General considers representative of the classes of persons likely to have an interest in a proposed standard before approving the standard.
+
+- **(12)** If the Director-General approves a standard, the Director-General must—
+
+  - **(a)** decide on the date on which the standard is to come into force; and
+
+  - **(b)** approve the standard with the date in it.
+
+- **(13)** A standard under subsection (10)—
+
+  - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); but
+
+  - **(b)** commences in accordance with subsection (12), even if it is not yet published.
+
 ## History
 
 - Section 39: replaced, on 26 November 1997, by section 20 of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 39 heading: replaced, on 18 September 2012, by section 33(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 39(1): replaced, on 18 September 2012, by section 33(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 39(1A): inserted, on 18 September 2012, by section 33(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 39(1): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 39(1A): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 39(2): amended, on 18 September 2012, by section 33(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 39(2A): inserted, on 29 July 1998, by section 131(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 39(3): amended, on 29 July 1998, by section 131(1)﻿(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 39(3): amended, on 29 July 1998, by section 131(1)﻿(c) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 39(3)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 39(3A): inserted, on 18 September 2012, by section 33(4) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 39(3A): amended, on 8 September 2018, by section 17 of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 39(3B): inserted, on 18 September 2012, by section 33(4) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 39(7): amended, on 18 September 2012, by section 33(5) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 39(10) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 39(10): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 39(11): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 39(12): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 39(13): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

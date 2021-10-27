@@ -56,13 +56,7 @@
 
 - **(8)** The Minister must determine the period of an exemption that the Minister grants.
 
-- **(9)** As soon as practicable after granting an exemption, the Minister must publish a notice in the *Gazette* giving—
-
-  - **(a)** a description of the exemption; and
-
-  - **(b)** the reasons for the exemption; and
-
-  - **(c)** the period of the exemption.
+- **(9)**
 
 - **(10)** The following apply to the extension of the period of an exemption:
 
@@ -72,11 +66,15 @@
 
   - **(c)** the extended period becomes the period of the exemption; and
 
-  - **(d)** the Minister may exercise the power in paragraph (a) more than once; and
+  - **(d)** the Minister may exercise the power in paragraph (a) more than once.
 
-  - **(e)** extensions of the period of an exemption must be notified in the *Gazette*.
+  - **(e)**
 
-- **(11)** An exemption is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(11)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** an exemption under subsection (3) or (5) (which must specify the period of the exemption and be published together with the reasons):
+
+  - **(b)** an extension under subsection (10).
 
 ## History
 
@@ -84,4 +82,6 @@
 - Section 87(1)﻿(d): replaced, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 87(1)﻿(e): repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 87(1)﻿(f): repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
-- Section 87(11): replaced, on 1 February 2014, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 87(9): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 87(10)﻿(e): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 86(11): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

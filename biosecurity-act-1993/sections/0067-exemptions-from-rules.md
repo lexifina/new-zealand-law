@@ -24,13 +24,7 @@
 
 - **(6)** The Minister must determine the period of an exemption that the Minister grants.
 
-- **(7)** As soon as practicable after granting an exemption, the Minister must publish a notice in the *Gazette* giving—
-
-  - **(a)** a description of the exemption; and
-
-  - **(b)** the reasons for the exemption; and
-
-  - **(c)** the period of the exemption.
+- **(7)**
 
 - **(8)** The following apply to the extension of the period of an exemption:
 
@@ -40,13 +34,19 @@
 
   - **(c)** the extended period becomes the period of the exemption; and
 
-  - **(d)** the Minister may exercise the power in paragraph (a) more than once; and
+  - **(d)** the Minister may exercise the power in paragraph (a) more than once.
 
-  - **(e)** extensions of the period of an exemption must be notified in the *Gazette*.
+  - **(e)**
 
-- **(9)** An exemption is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(9)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** an exemption under subsection (1) or (3) (which must specify the period of the exemption and be published together with the reasons):
+
+  - **(b)** an extension under subsection (8).
 
 ## History
 
 - Section 67: replaced, on 18 September 2012, by section 39 of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 67(9): replaced, on 1 February 2014, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 67(7): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 67(8)﻿(e): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 67(9): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

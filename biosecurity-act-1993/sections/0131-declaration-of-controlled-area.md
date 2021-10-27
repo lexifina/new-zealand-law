@@ -20,9 +20,22 @@
 
   - **(b)** the organisms, organic material, risk goods, or other goods within the controlled area that are specified in the notice, must be subject to such treatment and procedures as are specified in the notice.
 
-- **(4)** A notice given under subsection (3) may be revoked or may from time to time be replaced or amended.
+- **(4)** A notice given under subsection (2) or (3) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+  (However, section 161A(4) of the Local Government Act 2002 applies if the notice is given by a management agency that is a council or territorial authority.)
+
+- **(5)** If, under the Legislation Act 2019, the notice is not required to be published,—
+
+  - **(a)** the chief technical officer or management agency may serve a copy of it on the persons (if any) whom the chief technical officer or management agency considers appropriate; and
+
+  - **(b)** it comes into force in relation to that person immediately after it is served on that person or at a later time specified in the notice (even though it is not published).
+
+- **(6)** Service may be done in any way the chief technical officer or management agency considers effective and appropriate.
 
 ## History
 
 - Section 131(2): amended, on 8 July 2003, by section 23 of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 131(3)﻿(b): replaced, on 26 November 1997, by section 90 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 131(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 131(4): amended, on 28 October 2021, by regulation 17 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 131(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 131(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

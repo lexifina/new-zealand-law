@@ -1,13 +1,7 @@
 # Section 24I: Publication
 
-- **(1)** The Director-General must maintain a register of current craft risk management standards.
-
-- **(2)** The register must be available for the public to read free of charge—
-
-  - **(a)** at the office of the Director-General during normal office hours; or
-
-  - **(b)** on an Internet site maintained by or on behalf of the Ministry.
+*[repealed]*
 
 ## History
 
-- Section 24I: inserted, on 18 September 2012, by section 20 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 24I: repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

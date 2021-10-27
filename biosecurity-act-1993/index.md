@@ -83,7 +83,7 @@
 - [Section 24: Review](sections/0024-review.md)
 - [Section 24A: Issue](sections/0024a-issue.md)
 - [Section 24B: Amendment, revocation, suspension, and reinstatement](sections/0024b-amendment-revocation-suspension-and-reinstatement.md)
-- [Section 24C: Publication](sections/0024c-publication.md)
+- [Section 24C: Publication](sections/0024c-publication.md) *(repealed)*
 - [Section 24D: Compliance](sections/0024d-compliance.md)
 
 *Craft risk management standards*
@@ -92,7 +92,7 @@
 - [Section 24F: From draft to recommendation](sections/0024f-from-draft-to-recommendation.md)
 - [Section 24G: Issue](sections/0024g-issue.md)
 - [Section 24H: Amendment, revocation, suspension, and reinstatement](sections/0024h-amendment-revocation-suspension-and-reinstatement.md)
-- [Section 24I: Publication](sections/0024i-publication.md)
+- [Section 24I: Publication](sections/0024i-publication.md) *(repealed)*
 - [Section 24J: Compliance](sections/0024j-compliance.md)
 - [Section 24K: Craft risk management plans](sections/0024k-craft-risk-management-plans.md)
 
@@ -297,7 +297,7 @@
 - [Section 100P: Compliance audits for levy](sections/0100p-compliance-audits-for-levy.md)
 - [Section 100Q: Power of auditors to require production of documents](sections/0100q-power-of-auditors-to-require-production-of-documents.md)
 - [Section 100R: Management agency to account for levy](sections/0100r-management-agency-to-account-for-levy.md)
-- [Section 100S: Orders are confirmable instruments](sections/0100s-orders-are-confirmable-instruments.md)
+- [Section 100S: Orders are confirmable instruments](sections/0100s-orders-are-confirmable-instruments.md) *(repealed)*
 
 *Funding from rates*
 
@@ -323,7 +323,7 @@
 - [Section 100ZE: Trust accounts for levy money](sections/0100ze-trust-accounts-for-levy-money.md)
 - [Section 100ZF: Compliance audits for levy](sections/0100zf-compliance-audits-for-levy.md)
 - [Section 100ZG: Power of auditors to require production of documents](sections/0100zg-power-of-auditors-to-require-production-of-documents.md)
-- [Section 100ZH: Orders are confirmable instruments](sections/0100zh-orders-are-confirmable-instruments.md)
+- [Section 100ZH: Orders are confirmable instruments](sections/0100zh-orders-are-confirmable-instruments.md) *(repealed)*
 
 ### Part 6: Administrative provisions
 
@@ -399,7 +399,7 @@
 - [Section 135: Options for cost recovery](sections/0135-options-for-cost-recovery.md)
 - [Section 136: Failure to pay](sections/0136-failure-to-pay.md)
 - [Section 137: Levies](sections/0137-levies.md)
-- [Section 138: Orders are confirmable instruments](sections/0138-orders-are-confirmable-instruments.md)
+- [Section 138: Orders are confirmable instruments](sections/0138-orders-are-confirmable-instruments.md) *(repealed)*
 - [Section 139: Restrictions on levies](sections/0139-restrictions-on-levies.md)
 - [Section 140: Contents of levy order](sections/0140-contents-of-levy-order.md)
 - [Section 140AA: Levies for recovering border processing costs](sections/0140aa-levies-for-recovering-border-processing-costs.md)
@@ -456,7 +456,7 @@
 - [Section 148: Revocation by House of Representatives of biosecurity emergency](sections/0148-revocation-by-house-of-representatives-of-biosecurity-emergency.md) *(repealed)*
 - [Section 149: Compensation](sections/0149-compensation.md) *(repealed)*
 - [Section 150: Biosecurity emergency regulations](sections/0150-biosecurity-emergency-regulations.md)
-- [Section 151: Emergency regulations are confirmable instruments](sections/0151-emergency-regulations-are-confirmable-instruments.md)
+- [Section 151: Emergency regulations are confirmable instruments](sections/0151-emergency-regulations-are-confirmable-instruments.md) *(repealed)*
 - [Section 152: Provisional control action](sections/0152-provisional-control-action.md)
 - [Section 153: Compensation following investigation of pests](sections/0153-compensation-following-investigation-of-pests.md) *(repealed)*
 

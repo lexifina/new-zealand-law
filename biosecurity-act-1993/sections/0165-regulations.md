@@ -256,8 +256,22 @@
 
 - **(24)** The Governor-General may from time to time, by Order in Council, make regulations providing for matters that are contemplated by this Act or necessary to give it full effect or necessary for its administration.
 
+### Regulations are secondary legislation
+
+- **(25)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(26)** If regulations under subsection (12)﻿(e) authorise a person to waive or remit costs, in whole or in part,—
+
+  - **(a)** the instrument by which the power is exercised is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless the instrument applies only to 1 or more named persons; and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
 ## History
 
 - Section 165: replaced, on 18 September 2012, by section 78 of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 165(1A): inserted, on 24 June 2014, by section 14 of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 - Section 165(12A): inserted, on 15 February 2014, by section 21(1) of the Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3).
+- Section 165(25) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 165(25): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 165(26): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 165(26): amended, on 28 October 2021, by regulation 18 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).

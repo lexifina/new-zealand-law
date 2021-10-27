@@ -34,7 +34,21 @@
 
   - **(b)** must, before approving the standard, consult the persons that the Director-General considers representative of the classes of persons likely to have an interest in a proposed standard.
 
+- **(11)** If the Director-General approves a standard under subsection (10)﻿(a), the Director-General must—
+
+  - **(a)** decide on the date on which the standard is to come into force; and
+
+  - **(b)** approve the standard with the date in it.
+
+- **(12)** A standard under subsection (10)﻿(a)—
+
+  - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); but
+
+  - **(b)** commences in accordance with subsection (11), even if it is not yet published.
+
 ## History
 
 - Section 37: replaced, on 26 November 1997, by section 19 of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 37(10): inserted, on 8 September 2018, by section 16 of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 37(11): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 37(12): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -26,18 +26,12 @@
 
 - **(7)** The Governor-General in Council may approve the national policy direction.
 
-- **(8)** As soon as practicable after the Governor-General in Council has approved the national policy direction, the Minister must—
+- **(8)** As soon as practicable after the Governor-General in Council has approved the national policy direction, the Minister must send a copy of the direction to every management agency and regional council.
 
-  - **(a)** publish in the *Gazette* the Order in Council approving the direction; and
-
-  - **(b)** publicly notify the direction in whatever form he or she thinks appropriate; and
-
-  - **(c)** send a copy of the direction to every management agency and regional council.
-
-- **(9)** The national policy direction is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(9)** A national policy direction approved under subsection (7) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 57: replaced, on 18 September 2012, by section 39 of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 57(8)﻿(a): replaced, on 29 October 2019, by section 4 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
-- Section 57(9): replaced, on 1 February 2014, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 57(8): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 57(9): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
