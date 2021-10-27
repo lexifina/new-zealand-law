@@ -17,3 +17,9 @@
   - **(a)** taken account of the matters set out in section 36(3) and (4); and
 
   - **(b)** consulted the responsible Ministers and the Minister for Communications and Information Technology.
+
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 37(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

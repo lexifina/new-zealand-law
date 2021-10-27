@@ -8,8 +8,8 @@
 
 - **(4)** The Director may give a notice under this section relating to a network operator directly to the network operator concerned.
 
-- **(5)** A notice under this section that relates to a class of network operators—
+- **(5)** An exemption, variation, or revocation under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named network operators.
 
-  - **(a)** must be published on an Internet site operated by the Government Communications Security Bureau; and
+## History
 
-  - **(b)** is not a disallowable instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act.
+- Section 49(5): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

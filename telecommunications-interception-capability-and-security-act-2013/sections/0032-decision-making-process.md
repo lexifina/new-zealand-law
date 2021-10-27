@@ -20,4 +20,8 @@
 
 - **(5)** The designated officer must issue a written notice of the decision to the applicant or, in the case of a class exemption, to the class of network operators who are affected by the decision.
 
-- **(6)** An exemption applying to a class of network operators that is granted, varied, or revoked under section 29 is not a disallowable instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act.
+- **(6)**
+
+## History
+
+- Section 32(6): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

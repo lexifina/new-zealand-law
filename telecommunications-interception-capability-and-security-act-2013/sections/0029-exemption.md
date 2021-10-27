@@ -19,3 +19,9 @@
   - **(b)** may be subject to any terms and conditions specified by the designated officer.
 
 - **(4)** The designated officer may grant an exemption under subsection (1) with or without application from a network operator.
+
+- **(5)** An exemption, revocation, or variation under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named network operators.
+
+## History
+
+- Section 29(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

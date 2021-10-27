@@ -43,3 +43,9 @@
   **authentication credentials** means any information (for example, passwords or usernames) used to ascertain the identity of a user, process, or device
 
   **privileged user** means a person who has authorisations that enable the person to, among other things, alter, bypass, or circumvent network security protections.
+
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 47(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
