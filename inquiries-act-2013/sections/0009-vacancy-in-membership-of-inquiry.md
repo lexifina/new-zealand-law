@@ -15,3 +15,9 @@
     - **(ii)** in the case of a government inquiry, by the appointing Minister, by notice in the *Gazette*.
 
 - **(3)** The power under subsection (2)﻿(a) or (b) must not be exercised if to do so would be contrary to the principles of natural justice.
+
+- **(4)** An order under subsection (2)﻿(c)﻿(i) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 9(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
