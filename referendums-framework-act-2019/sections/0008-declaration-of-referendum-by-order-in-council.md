@@ -7,3 +7,9 @@
   - **(a)** the wording of the question, or each question, to be put to electors and the wording of the options for which electors may vote in response to the question:
 
   - **(b)** the proposal or issue, as it is to be put to electors in the referendum, and the wording of the options for which electors may vote in response.
+
+- **(3)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 8(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

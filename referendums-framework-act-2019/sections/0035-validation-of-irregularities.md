@@ -17,3 +17,9 @@
   - **(c)** validate anything irregularly done in manner or form.
 
 - **(3)** However, this section does not apply to any matter described in subsection (1) if the High Court finds that the irregularity has materially affected the result of the referendum.
+
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 35(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
