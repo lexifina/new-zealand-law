@@ -72,7 +72,7 @@
 
   - **(a)** the reference in paragraph (d) of the definition of the term eligible person in subsection (1) to a body corporate incorporated in an eligible country must be read as a reference to a body corporate incorporated under the rules of the entity:
 
-  - **(b)** the reference in section 37(2)(b) to the law of an eligible country must be read as a reference to the rules of the entity.
+  - **(b)** the reference in section 37(2)﻿(b) to the law of an eligible country must be read as a reference to the rules of the entity.
 
 ## History
 

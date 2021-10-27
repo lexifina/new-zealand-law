@@ -12,6 +12,9 @@
 
     - **(ii)** first commercially exploited in New Zealand.
 
+- **(3)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 37: substituted, on 14 October 1999, by section 2(1) of the Layout Designs Amendment Act 1999 (1999 No 123).
+- Section 37(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
