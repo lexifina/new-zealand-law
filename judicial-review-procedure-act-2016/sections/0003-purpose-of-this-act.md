@@ -1,6 +1,6 @@
 # Section 3: Purpose of this Act
 
-- **(1)** The purpose of this Act is to re-enact Part 1 of the Judicature Amendment Act 1972, which sets out procedural provisions for the judicial review of—
+- **(1)** The purpose of this Act is to re-enact Part 1 of the Judicature Amendment Act 1972, which sets out procedural provisions for the judicial review of—
 
   - **(a)** the exercise of a statutory power:
 
