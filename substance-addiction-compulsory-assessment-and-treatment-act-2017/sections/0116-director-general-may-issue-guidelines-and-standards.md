@@ -8,4 +8,8 @@
 
 - **(2)** The Director-General of Health must ensure that guidelines are issued, under subsection (1), relating to the prescribing of medication for patients.
 
-- **(3)** Guidelines or standards issued under subsection (1) are not disallowable instruments for the purposes of the Legislation Act 2012 and do not have to be presented to the House of Representatives under section 41 of that Act.
+- **(3)**
+
+## History
+
+- Section 116(3): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
