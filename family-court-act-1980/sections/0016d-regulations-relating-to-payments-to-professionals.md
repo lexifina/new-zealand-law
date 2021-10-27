@@ -140,6 +140,8 @@
 
   - **(c)** the circumstances in which expenses may be reimbursed.
 
+- **(11)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 16D: inserted, on 31 March 2014, by section 7 of the Family Courts Amendment Act 2013 (2013 No 78).
@@ -157,3 +159,4 @@
 - Section 16D(1)﻿(b)﻿(viii): inserted, on 14 August 2018, by section 32(3) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 16D(6) heading: replaced, on 14 August 2018, by section 32(4) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 16D(6)﻿(a): replaced, on 14 August 2018, by section 32(5) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+- Section 16D(11): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

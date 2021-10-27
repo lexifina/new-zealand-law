@@ -34,6 +34,8 @@
 
 - **(2)** No fee is payable for an application for the exercise of a power specified in subsection (1)﻿(b) or (d).
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 16B: inserted, on 18 May 2009, by section 9 of the Family Courts Amendment Act 2008 (2008 No 78).
@@ -42,3 +44,4 @@
 - Section 16B(1)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 16B(1)﻿(d): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 16B(1)﻿(g): repealed, on 31 March 2014, by section 6(2) of the Family Courts Amendment Act 2013 (2013 No 78).
+- Section 16B(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

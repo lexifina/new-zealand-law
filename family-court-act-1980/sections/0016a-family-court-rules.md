@@ -56,6 +56,12 @@
 
   - **(m)** the Protection of Personal and Property Rights Act 1988.
 
+- **(5)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** rules under this section:
+
+  - **(b)** rules of practice and procedure for the Family Court under any other enactment.
+
 ## History
 
 - Section 16A: inserted, on 13 September 2002, by section 5 of the Family Courts Amendment Act 2000 (2000 No 65).
@@ -72,3 +78,4 @@
 - Section 16A(4)﻿(ha): inserted, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).
 - Section 16A(4)﻿(i): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
 - Section 16A(4)﻿(l): amended, on 13 September 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 16A(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
