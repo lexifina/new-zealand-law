@@ -58,6 +58,8 @@
 
   - **(b)** the length of the notice to be given to the Crown before proceedings to which the Crown is a party may be heard.
 
+- **(4)** Rules under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 60(1)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
@@ -70,3 +72,4 @@
 - Section 60(2)﻿(k): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 60(2)﻿(l): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 60(2)﻿(m): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 60(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

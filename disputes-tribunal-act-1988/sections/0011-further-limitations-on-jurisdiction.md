@@ -44,7 +44,7 @@
 
 - **(7)** Without limiting section 10(1A) or (2), nothing in subsection (1) of that section in so far as it confers jurisdiction in quasi-contract on the Tribunal shall be construed as authorising a claim in respect of money due under any enactment.
 
-- **(8)** In subsection (7) **enactment** means a provision of any Act or of any other instrument that has legislative effect and that is authorised by or pursuant to any Act.
+- **(8)** In subsection (7) **enactment** means a provision of any Act or of any secondary legislation.
 
 - **(9)** The Tribunal may hear and determine a claim in the nature of a counterclaim to which subsection (1)﻿(b) applies notwithstanding that the original claim is withdrawn, abandoned, or struck out.
 
@@ -60,4 +60,5 @@
 - Section 11(5): amended, on 19 December 2002, by section 4(1) of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
 - Section 11(7): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 11(7): amended, on 19 December 2002, by section 4(2) of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
+- Section 11(8): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 11(9): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
