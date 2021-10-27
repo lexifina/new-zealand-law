@@ -4,8 +4,11 @@
 
 - **(2)** In the application of the foregoing provisions of this Act to agreements of any such class, references therein to the terms and conditions set out in the Schedule shall be read as references to the standard terms and conditions agreed to or recommended as aforesaid with respect to agreements of that class.
 
+- **(3)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 5(1): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
 - Section 5(1): amended, on 7 December 1945, by section 75(6)﻿(a) of the Statutes Amendment Act 1945 (1945 No 40).
 - Section 5(2): amended, on 7 December 1945, by section 75(6)﻿(b) of the Statutes Amendment Act 1945 (1945 No 40).
+- Section 5(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

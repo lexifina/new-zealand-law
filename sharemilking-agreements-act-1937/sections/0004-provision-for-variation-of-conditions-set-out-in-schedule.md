@@ -8,9 +8,12 @@
 
 - **(4)** Every Order in Council under this section shall operate as from a date to be specified therein in that behalf, being not earlier than a date agreed to by the organisations concerned or recommended by the Arbitration Court (which may be before or after the date of the Order in Council).
 
+- **(5)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 4(1): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
 - Section 4(1): amended, on 7 December 1945, by section 75(5)﻿(a) of the Statutes Amendment Act 1945 (1945 No 40).
 - Section 4(4): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
 - Section 4(4): amended, on 7 December 1945, by section 75(5)﻿(b) of the Statutes Amendment Act 1945 (1945 No 40).
+- Section 4(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
