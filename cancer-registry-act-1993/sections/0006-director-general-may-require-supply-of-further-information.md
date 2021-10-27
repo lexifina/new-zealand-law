@@ -4,7 +4,7 @@
 
 - **(2)** Every person to whom a notice is given under this section and who has any of the information specified in that notice shall provide that information within such time, and in such form and manner, as may be specified in the notice.
 
-- **(3)** In subsection (1), **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
+- **(3)** In subsection (1), **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
 
 ## History
 
