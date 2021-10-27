@@ -12,9 +12,19 @@
 
 - **(4)** A failure to comply with subsection (2) does not affect the validity of a notice issued under this section.
 
-- **(5)** Where a notice under this section affects only 1 person or a small number of persons, and the identity of those persons is known, the Director-General must—
+### Secondary legislation
 
-  - **(a)** notify the persons individually in writing, whether personally by post or facsimile addressed to the person, or by electronic means acceptable to the person; and
+- **(4A)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless the notice applies only to 1 or more named persons.
+
+- **(4B)** In addition to complying with the Legislation Act 2019, the Director-General must, if the Director-General considers it practicable, cause a notice that is secondary legislation to be brought to the attention of persons likely to be affected by it by notice or publication in any newspaper or trade journal, or by any other practicable means (including electronic means).
+
+### Other notices
+
+- **(4C)** Subsections (5) to (7) apply if a notice is not secondary legislation.
+
+- **(5)** The Director-General must—
+
+  - **(a)** notify the persons affected by the notice individually in writing, whether personally by post or facsimile addressed to the person, or by electronic means acceptable to the person; and
 
   - **(b)** either—
 
@@ -38,3 +48,10 @@
 
 - Section 76A: inserted, on 18 October 2007, by section 45 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 76A(2): amended, on 31 August 2012, by section 17 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 76A(4A) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 76A(4A): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 76A(4B): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 76A(4C) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 76A(4C): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 76A(5): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 76A(5)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

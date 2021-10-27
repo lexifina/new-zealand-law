@@ -283,7 +283,7 @@
 - [Section 81I: Fees, levies, and charges to constitute debt due to Director-General](sections/0081i-fees-levies-and-charges-to-constitute-debt-due-to-director-general.md)
 - [Section 81J: Penalties for failure to pay fee, levy, or charge](sections/0081j-penalties-for-failure-to-pay-fee-levy-or-charge.md)
 - [Section 81K: Obligation to pay fee, levy, or charge not suspended by dispute](sections/0081k-obligation-to-pay-fee-levy-or-charge-not-suspended-by-dispute.md)
-- [Section 81L: Levy regulations are confirmable instruments](sections/0081l-levy-regulations-are-confirmable-instruments.md)
+- [Section 81L: Levy regulations are confirmable instruments](sections/0081l-levy-regulations-are-confirmable-instruments.md) *(repealed)*
 - [Section 82: Prohibition of importation or manufacture by registrant for non-payment of fees](sections/0082-prohibition-of-importation-or-manufacture-by-registrant-for-non-paymen.md) *(repealed)*
 - [Section 83: Debt due to the Crown](sections/0083-debt-due-to-the-crown.md) *(repealed)*
 

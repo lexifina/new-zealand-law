@@ -17,8 +17,9 @@
 
   - **(b)** copies can be taken on payment of a reasonable charge (if any).
 
-- **(5)** The Director-General must by notice in the *Gazette* notify the making of any addition or amendment to, or deletion from, the list, but the substances concerned need not be specified in the notice.
+- **(5)** A determination under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 8B: inserted, on 18 October 2007, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 8B(5): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

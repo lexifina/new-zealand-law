@@ -82,6 +82,14 @@
 
   - **(b)** consistently and significantly below the contents described in consumer information.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(6)** If the regulations authorise the issuing or imposing of any specifications or other requirements under subsection (1A)﻿(b),—
+
+  - **(a)** an instrument issuing or imposing those specifications or requirements is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
 ## History
 
 - Section 75(1)﻿(a): amended, on 18 October 2007, by section 44(1)﻿(a) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
@@ -99,3 +107,5 @@
 - Section 75(1)﻿(i): amended, on 8 November 2016, by section 10 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 75(1A): inserted, on 18 October 2007, by section 44(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 75(3A): inserted, on 18 October 2007, by section 44(4) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 75(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 75(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -14,10 +14,12 @@
 
   - **(c)** performance standards or other requirements that must be met by a recognised agency when it is managing or carrying out, or a recognised person or recognised class when it is carrying out, its specified functions and activities.
 
-- **(2)** Notices must be issued in accordance with the process set out in section 76A(2) to (7) (applied with all necessary modifications).
+- **(2)** Notices must be issued in accordance with the process set out in section 76A(2) to (4B) (applied with all necessary modifications).
 
-- **(3)** Notices that are issued under this section are not regulations for the purposes of the Acts and Regulations Publication Act 1989 or the Regulations (Disallowance) Act 1989.
+- **(3)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 44ZN: inserted, on 31 August 2012, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 44ZN(2): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 44ZN(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
