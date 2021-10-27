@@ -9,3 +9,9 @@
 - **(2)** *Amendment(s) incorporated in the Act(s).*
 
 - **(3)** All determinations, payments, and credits made or purported to be made by the Board under section 67A of the National Provident Fund Act 1950 before the date on which this section comes into force are hereby validated and deemed to have been lawfully made.
+
+- **(4)** A determination under subsection (1)﻿(a) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 82(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -24,7 +24,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** who does not, as a result of those contributions, personally become eligible to receive a benefit
 
-**Crown** means Her Majesty the Queen in right of New Zealand
+**Crown** means the Sovereign in right of New Zealand
 
 **DBP annuitants scheme** means the scheme to be established under section 41(2)﻿(a)
 
@@ -177,6 +177,7 @@ and **manage** and **manager** have corresponding meanings
 - Section 2 *actuary*: substituted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2 *debt security*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2 *equity security*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2 *Crown*: editorial change made by the PCO, on 14 August 2024 under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 2 *existing scheme* or *scheme* paragraph (b): amended, on 29 October 1997, by section 3 of the National Provident Fund Restructuring Amendment Act 1997 (1997 No 83).
 - Section 2 *Government Actuary*: repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2 *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
