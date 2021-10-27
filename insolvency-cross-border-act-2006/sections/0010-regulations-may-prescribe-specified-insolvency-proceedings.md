@@ -11,3 +11,9 @@
 - **(3)** A regulation made under subsection (1) may specifically modify or vary Schedule 1 in its application to a specified insolvency proceeding.
 
 - **(4)** Subsection (3) prevails over section 7.
+
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 10(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
