@@ -27,6 +27,8 @@
 
   in order to provide for the application of management policies to protect the values of national or international significance and for the co-ordination of management with other national reserves.
 
+- **(6)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 13: replaced, on 1 January 1980, by section 3(1) of the Reserves Amendment Act 1979 (1979 No 63).
@@ -34,3 +36,4 @@
 - Section 13(2): amended, on 13 January 1981, by section 2 of the Reserves Amendment Act (No 2) 1980 (1980 No 139).
 - Section 13(4): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 13(5)﻿(a): amended, on 13 January 1981, by section 2 of the Reserves Amendment Act (No 2) 1980 (1980 No 139).
+- Section 13(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

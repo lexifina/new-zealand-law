@@ -26,8 +26,14 @@
 
 - **(10)** The powers conferred on administering bodies by paragraph (a) of subsection (9) shall not be exercised without the consent of the Minister, which shall not be given unless the Minister is satisfied that the residences, buildings, or structures are necessary for the purposes specified in that paragraph, and cannot readily be provided outside and in close proximity to the reserve.
 
+- **(11)** A notice under subsection (2) that is made by the Minister is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(12)** A notice under subsection (2) that is made by an administering body is secondary legislation for the purposes of the Legislation Act 2019, but section 161A of the Local Government Act 2002 applies as if the notice were made by a local authority.
+
 ## History
 
 - Section 57: replaced, on 27 December 1983, by section 6(1) of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 57(5): amended, on 1 October 2002, by section 5(3) of the Fishing Industry Board Repeal Act 2001 (2001 No 34).
 - Section 57(8): amended, on 10 April 1990, by section 100 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 57(11): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 57(12): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

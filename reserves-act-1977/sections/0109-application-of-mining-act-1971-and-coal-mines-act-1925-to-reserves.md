@@ -10,6 +10,9 @@
 
 - **(3)** No coal mining right under the Coal Mines Act 1925 may be granted over any reserve for soil conservation or river control or other like purposes except with the prior consent in writing of the Minister for the Environment.
 
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 109(3): amended, on 1 April 1988, pursuant to section 52(1) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 109(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

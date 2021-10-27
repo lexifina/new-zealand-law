@@ -8,7 +8,10 @@
 
 - **(2)** Without limiting the general authority to make regulations conferred by subsection (1), regulations may be made under that subsection providing for the expulsion from reserves of persons acting thereon in contravention of any Act relating to betting or gaming.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 123(1)﻿(b): amended, on 25 October 2013, by section 17(a) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 123(1)﻿(b): amended, on 25 October 2013, by section 17(b) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 123(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

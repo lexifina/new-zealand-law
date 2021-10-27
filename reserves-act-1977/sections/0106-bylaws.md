@@ -26,10 +26,17 @@
 
 - **(2A)** For the avoidance of doubt it is hereby declared that the power to make bylaws conferred on administering bodies by this section is in addition to and not in substitution for any power to make bylaws relating to the reserve under any other Act.
 
-- **(3)** The Minister may from time to time, by notice in the *Gazette*, make bylaws with respect to any reserve that is not under the administration and control of an administering body, and those bylaws may provide for all or any of the matters specified in subsection (1) with such variations of or additions as the Minister considers necessary for the proper administration and control of the reserve.
+- **(3)** The Minister may from time to time, by notice, make bylaws with respect to any reserve that is not under the administration and control of an administering body, and those bylaws may provide for all or any of the matters specified in subsection (1) with such variations of or additions as the Minister considers necessary for the proper administration and control of the reserve.
+
+- **(4)** Bylaws under subsection (3) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(5)** *See* section 108(3) for the status under the Legislation Act 2019 of bylaws made under subsection (2).
 
 ## History
 
 - Section 106(1)﻿(c): replaced, on 10 April 1990, by section 104 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 106(1)﻿(f): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 106(2A): inserted, on 27 December 1983, by section 13 of the Reserves Amendment Act 1983 (1983 No 43).
+- Section 106(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 106(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 106(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

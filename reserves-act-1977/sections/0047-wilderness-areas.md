@@ -42,9 +42,12 @@
 
 - **(7)** Nothing in subsection (4) prevents the doing of anything necessary for any person's protection or because of some emergency involving any person's property.
 
+- **(8)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 47: replaced, on 25 November 1994, by section 3 of the Reserves Amendment Act 1994 (1994 No 110).
 - Section 47(1): replaced, on 24 May 2013, by section 9(1) of the Reserves Amendment Act 2013 (2013 No 17).
 - Section 47(2)﻿(a): amended, on 24 May 2013, by section 9(2) of the Reserves Amendment Act 2013 (2013 No 17).
 - Section 47(2)﻿(a)﻿(ii): amended, on 24 May 2013, by section 9(3) of the Reserves Amendment Act 2013 (2013 No 17).
+- Section 47(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

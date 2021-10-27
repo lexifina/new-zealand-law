@@ -16,7 +16,19 @@
 
   - **(b)** declare that a reserve must be held for the purpose of a nature reserve or a scientific reserve, according to the terms of the order.
 
-- **(3)** Where in any notice issued in the *Gazette* under this Act or under any Act repealed by this Act there has been made any error of description (whether with respect to the boundaries or area of the land to which the notice relates or with respect to classification or nomenclature, or otherwise howsoever), the Minister may revoke the notice, and may thereafter issue in its place a fresh notice with amended particulars and descriptions, or may by notice amend the original notice.
+- **(2C)** An order under subsection (2B) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+### Errors of description
+
+- **(2D)** Subsection (3) applies to notices that are—
+
+  - **(a)** issued in the *Gazette* under this Act or any Act repealed by this Act; or
+
+  - **(b)** made under this Act and published under the Legislation Act 2019.
+
+- **(3)** If there is an error of description in a notice (whether with respect to the boundaries or area of the land to which the notice relates or with respect to classification or nomenclature, or otherwise howsoever), the Minister may revoke the notice, and may thereafter issue in its place a fresh notice with amended particulars and descriptions, or may by notice amend the original notice.
+
+- **(3A)** A notice under subsection (3) that revokes, replaces, or amends secondary legislation is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 - **(4)** Every notice of revocation or amendment issued under subsection (3) shall, according to its tenor, take effect as from the date on which the original notice was intended to take effect or as from such other date as may be therein specified in that behalf.
 
@@ -24,3 +36,8 @@
 
 - Section 6(2A): inserted, on 24 May 2013, by section 5 of the Reserves Amendment Act 2013 (2013 No 17).
 - Section 6(2B): inserted, on 24 May 2013, by section 5 of the Reserves Amendment Act 2013 (2013 No 17).
+- Section 6(2C): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6(2D) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6(2D): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6(3A): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

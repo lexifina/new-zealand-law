@@ -16,4 +16,10 @@
 
 - **(2)** All bylaws made under subsection (1) shall be notified once by advertisement as to the nature thereof in 1 or more newspapers circulating in the locality in which the reserve is situate, and by being posted on some conspicuous place on the reserve so that they may be easily read.
 
+- **(2A)** Bylaws made under this section are secondary legislation for the purposes of the Legislation Act 2019, but section 161A of the Local Government Act 2002 applies as if they were made by a local authority.
+
 - **(3)** In this section and in sections 66 to 70 the expression *recreation reserve set apart for racecourse purposes* includes a reserve which immediately before the commencement of this Act was a reserve set apart for racecourse purposes.
+
+## History
+
+- Section 65(2A): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

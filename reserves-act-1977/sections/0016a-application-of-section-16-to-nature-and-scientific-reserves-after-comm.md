@@ -22,6 +22,9 @@
 
 - **(5)** When classified under this section, each reserve must be held and administered for the purpose or purposes for which it is classified and for no other purpose.
 
+- **(6)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 16A: inserted, on 24 May 2013, by section 7 of the Reserves Amendment Act 2013 (2013 No 17).
+- Section 16A(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

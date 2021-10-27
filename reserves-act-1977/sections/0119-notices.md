@@ -27,7 +27,10 @@
 
 - **(3)** Every notice by the Minister under this Act shall come into force on the day of the date thereof or on such later date as may be specified in the notice.
 
+- **(4)** However, if the notice is published under the Legislation Act 2019, section 26 of that Act applies instead of subsection (3).
+
 ## History
 
 - Section 119(1): replaced, on 1 January 1980, by section 27 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 119(2): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 119(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

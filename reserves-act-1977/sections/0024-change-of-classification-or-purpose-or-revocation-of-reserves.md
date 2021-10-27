@@ -59,6 +59,8 @@
 
   - **(b)** scientific reserve to nature reserve or scenic reserve.
 
+- **(12)** An order under subsection (9) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 24(1): amended, on 1 January 1980, by section 3(2) of the Reserves Amendment Act 1979 (1979 No 63).
@@ -73,3 +75,4 @@
 - Section 24(9): inserted, on 24 May 2013, by section 8(2) of the Reserves Amendment Act 2013 (2013 No 17).
 - Section 24(10): inserted, on 24 May 2013, by section 8(2) of the Reserves Amendment Act 2013 (2013 No 17).
 - Section 24(11): inserted, on 24 May 2013, by section 8(2) of the Reserves Amendment Act 2013 (2013 No 17).
+- Section 24(12): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
