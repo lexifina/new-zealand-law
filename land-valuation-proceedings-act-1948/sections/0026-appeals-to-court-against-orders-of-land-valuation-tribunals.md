@@ -1,6 +1,6 @@
 # Section 26: Appeals to court against orders of Land Valuation Tribunals
 
-- **(1)** Within the prescribed time after the making of any final order of a Land Valuation Tribunal or within such further time as may be allowed by the court, Her Majesty (acting by any Minister or by a Crown representative appointed under section 36) or any person affected by the order may, in accordance with the rules of the court, appeal to the court from the order or from any part thereof.
+- **(1)** Within the prescribed time after the making of any final order of a Land Valuation Tribunal or within such further time as may be allowed by the court, the Sovereign (acting by any Minister or by a Crown representative appointed under section 36) or any person affected by the order may, in accordance with the rules of the court, appeal to the court from the order or from any part thereof.
   Every such appeal shall be by way of rehearing.
 
 - **(2)** The prescribed time for the purposes of this section shall be—
@@ -25,6 +25,7 @@
 
 - Section 26 heading: replaced, on 1 April 1969, by section 11 of the Land Valuation Proceedings Amendment Act 1968 (1968 No 42).
 - Section 26 heading: amended, on 1 September 1977, pursuant to section 6(7) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
+- Section 26(1): editorial change, made by the PCO, on 1 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 26(1): amended, on 1 September 1977, by section 6(1) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
 - Section 26(2): replaced, on 1 April 1969, by section 11(1) of the Land Valuation Proceedings Amendment Act 1968 (1968 No 42).
 - Section 26(2)﻿(a): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).

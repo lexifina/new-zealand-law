@@ -10,6 +10,8 @@
 
 - **(5)** Subject to the provisions of any Order in Council under subsection (1), or of any agreement between the parties to any proceedings referred to a Tribunal under subsection (2) or subsection (3), the Tribunal may make such order as it thinks fit as to the costs of any proceedings heard by the Tribunal under this section.
 
+- **(6)** An Order in Council under subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 33 heading: amended, on 1 September 1977, pursuant to section 6(1) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
@@ -19,3 +21,4 @@
 - Section 33(3): amended, on 1 September 1977, by section 6(1) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
 - Section 33(4): replaced, on 1 September 1977, by section 6(1) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
 - Section 33(5): amended on 1 September 1977, by section 6(1) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
+- Section 33(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
