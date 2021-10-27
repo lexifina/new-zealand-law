@@ -12,9 +12,9 @@
 
     - **(ii)** the board has resolved that the surrender of the shares is in the best interests of the company.
 
-- **(2)** A resolution under subsection (1)(c)(ii) must set out in full the reasons for the board's conclusions.
+- **(2)** A resolution under subsection (1)﻿(c)﻿(ii) must set out in full the reasons for the board's conclusions.
 
-- **(3)** The directors who vote in favour of a resolution required under subsection (1)(c)(ii) must sign a certificate stating that the surrender is in the best interests of the company and may combine it with the certificate required under section 18.
+- **(3)** The directors who vote in favour of a resolution required under subsection (1)﻿(c)﻿(ii) must sign a certificate stating that the surrender is in the best interests of the company and may combine it with the certificate required under section 18.
 
 - **(4)** Subject to section 18, the board of a company registered under this Act may, at any time, require a shareholder who has not been a transacting shareholder throughout the immediately preceding period of 12 months to surrender to the company all or any shares in the company having a nominal value and held by that shareholder.
 

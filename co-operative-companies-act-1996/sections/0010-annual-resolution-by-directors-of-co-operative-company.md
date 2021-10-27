@@ -26,7 +26,7 @@
 
   - **(b)** if the board passed the resolution but did not comply with paragraphs (a) and (b) of subsection (4), send a statement that complies with those paragraphs to the Registrar.
 
-- **(7)** Subsections (2) and (3) apply in relation to a resolution referred to in subsection (6)(a).
+- **(7)** Subsections (2) and (3) apply in relation to a resolution referred to in subsection (6)﻿(a).
 
 - **(8)** Every director who, without reasonable excuse, fails to comply with subsection (3) commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
@@ -42,8 +42,8 @@
 
 ## History
 
-- Section 10(1)(a): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 10(1)(b): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 10(1)﻿(a): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 10(1)﻿(b): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 10(4): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 10(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 10(9): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

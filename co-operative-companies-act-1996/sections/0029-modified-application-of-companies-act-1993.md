@@ -6,13 +6,13 @@ The application of the Companies Act 1993 to a company registered under this Act
 
 - **(b)** section 50 does not apply in relation to the issue of shares having a nominal value if the shares are, in accordance with the constitution of the company, issued to a person who already holds shares in the company having a nominal value:
 
-- **(c)** for the purposes of section 55(2)(b), transacting shareholders are shareholders of the same class:
+- **(c)** for the purposes of section 55(2)﻿(b), transacting shareholders are shareholders of the same class:
 
 - **(d)** section 55 does not apply to discounts offered to transacting shareholders in respect of goods or services if discounts are, or are likely to be, offered in respect of like goods or services in the ordinary course of business by other persons:
 
 - **(e)** section 95 shall not apply:
 
-- **(f)** where the board of a company agrees, under section 111(2)(a), to the purchase of shares having a nominal value by the company, or arranges under section 111(2)(b) for some other person to agree to purchase the shares, as the case may be, not being an agreement or arrangement that results from an alteration of the constitution of the company removing a power to register as a co-operative company under this Act, the price for the shares shall be determined in accordance with section 22 of this Act and sections 112 to 113 shall not apply:
+- **(f)** where the board of a company agrees, under section 111(2)﻿(a), to the purchase of shares having a nominal value by the company, or arranges under section 111(2)﻿(b) for some other person to agree to purchase the shares, as the case may be, not being an agreement or arrangement that results from an alteration of the constitution of the company removing a power to register as a co-operative company under this Act, the price for the shares shall be determined in accordance with section 22 of this Act and sections 112 to 113 shall not apply:
 
 - **(g)** sections 140 and 141 shall not apply in relation to a transaction or proposed transaction in the ordinary course of business between—
 

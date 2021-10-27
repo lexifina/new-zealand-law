@@ -10,4 +10,4 @@
 
 - **(2)** For the purposes of subsection (1), rebates may be calculated by reference to the number or value or volume of, or the profit derived by the company from, transactions by the shareholders with the company.
 
-- **(3)** A rebate to which subsection (1) applies that is a distribution may be given by the company notwithstanding sections 36(1)(b) and 53(2)(b) of the Companies Act 1993.
+- **(3)** A rebate to which subsection (1) applies that is a distribution may be given by the company notwithstanding sections 36(1)﻿(b) and 53(2)﻿(b) of the Companies Act 1993.

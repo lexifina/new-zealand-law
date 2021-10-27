@@ -28,7 +28,7 @@
 
   - **(d)** that it is the intention of the company to forfeit the shares held by the shareholder after the date specified in the notice, not being a date that is earlier than 3 months after the first publication of the notice, unless, before that date, the shareholder, or his or her personal representatives or agent, or any other person who establishes on reasonable grounds that that person is entitled to the shares, notifies the company that the shares should not be forfeited.
 
-- **(5)** If no person gives notice to the company under subsection (4)(d) within the time specified in the notice under that subsection, the board of the company may, by resolution, forfeit the shares.
+- **(5)** If no person gives notice to the company under subsection (4)﻿(d) within the time specified in the notice under that subsection, the board of the company may, by resolution, forfeit the shares.
 
 - **(6)** Any shares forfeited under this section shall be deemed to be cancelled on the date the resolution is passed.
 

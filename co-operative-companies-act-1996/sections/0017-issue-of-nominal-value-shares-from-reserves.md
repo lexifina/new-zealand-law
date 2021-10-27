@@ -6,4 +6,4 @@
 
   - **(b)** the shares are issued to shareholders in the same class in proportions calculated by reference to transactions by those shareholders with the company.
 
-- **(2)** For the purposes of subsection (1)(b), shares may be issued by reference to the number or value or volume of, or the profit derived by the company from, transactions by the shareholders with the company during a period determined by the board of the company.
+- **(2)** For the purposes of subsection (1)﻿(b), shares may be issued by reference to the number or value or volume of, or the profit derived by the company from, transactions by the shareholders with the company during a period determined by the board of the company.

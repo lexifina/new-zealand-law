@@ -6,7 +6,7 @@
 
 - **(3)** A company must not grant an option to acquire a share it holds in itself or enter into any obligations to transfer such a share if—
 
-  - **(a)** the company has received notice in writing of a takeover offer made under the Takeovers Code in force under the Takeovers Act 1993; or
+  - **(a)** the company has received notice in writing of a takeover offer made under the Takeovers Code in force under the Takeovers Act 1993; or
 
   - **(b)** in the case of shares that are quoted on a stock exchange, the stock exchange makes a public release that a takeover offer for more than 20% of the quoted shares is to be made.
 
