@@ -10,7 +10,7 @@
 
 - **(2)** In this section **official document** means a document issued by or with the authority of—
 
-  - **(a)** Her Majesty; or
+  - **(a)** the Sovereign; or
 
   - **(b)** the Governor-General; or
 
@@ -21,3 +21,7 @@
   - **(e)** any local or public authority; or
 
   - **(f)** any member or officer of any local or public authority in his capacity as such.
+
+## History
+
+- Section 19(2)﻿(a): editorial change made by the PCO, on 1 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
