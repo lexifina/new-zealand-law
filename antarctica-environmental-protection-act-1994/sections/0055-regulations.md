@@ -30,7 +30,17 @@
 
 - **(5)** No Order in Council shall be made under subsection (1)﻿(g) except on the advice of the Minister given after consultation by that Minister with the Minister for the Environment and the Minister of Conservation and such other Ministers and persons as the Minister considers appropriate.
 
+- **(6)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** regulations under subsection (1):
+
+  - **(b)** an order under subsection (2).
+
+- **(7)** An order under subsection (2) must also be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
+
 ## History
 
 - Section 55(3): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 - Section 55(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 55(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 55(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

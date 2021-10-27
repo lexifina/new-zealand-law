@@ -22,6 +22,9 @@
 
   **territorial sea** means the territorial sea of New Zealand as provided for in section 3 of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977.
 
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 54(3) *territorial sea*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Section 54(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

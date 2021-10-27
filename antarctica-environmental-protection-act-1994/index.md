@@ -86,7 +86,7 @@
 - [Section 53: No derogation from certain enactments](sections/0053-no-derogation-from-certain-enactments.md)
 - [Section 54: Application of Maritime Transport Act 1994](sections/0054-application-of-maritime-transport-act-1994.md)
 - [Section 55: Regulations](sections/0055-regulations.md)
-- [Section 55A: Regulations under section 55(2) are confirmable instruments](sections/0055a-regulations-under-section-55-2-are-confirmable-instruments.md)
+- [Section 55A: Regulations under section 55(2) are confirmable instruments](sections/0055a-regulations-under-section-55-2-are-confirmable-instruments.md) *(repealed)*
 - [Section 56: Amendments to other Acts](sections/0056-amendments-to-other-acts.md)
 - [Section 57: Repeal and revocations](sections/0057-repeal-and-revocations.md)
 
