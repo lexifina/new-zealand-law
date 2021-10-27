@@ -22,7 +22,7 @@
 
     - **(i)** any Act of Parliament; or
 
-    - **(ii)** any legislative instrument within the meaning of the Legislation Act 2012 made by Order in Council; and
+    - **(ii)** any secondary legislation, within the meaning of the Legislation Act 2019, that is made by Order in Council; and
 
   - **(b)** in relation to section 54, includes any bylaw, standing order, or rule of procedure of any local authority
 
@@ -110,7 +110,7 @@
 
 ## History
 
-- Section 2(1) *enactment* paragraph (a)﻿(ii): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 2(1) *enactment* paragraph (a)﻿(ii): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *Internet site*: inserted, on 21 March 2019, by section 29(1) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 2(1) *official information* paragraph (b): amended, on 1 July 1993, by section 2(1) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
 - Section 2(1) *official information* paragraph (c): added, on 1 July 1993, by section 2(2) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
