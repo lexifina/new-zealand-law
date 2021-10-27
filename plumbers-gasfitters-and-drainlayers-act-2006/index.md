@@ -72,9 +72,9 @@
 - [Section 30: Board may prescribe other registration and licensing matters](sections/0030-board-may-prescribe-other-registration-and-licensing-matters.md)
 - [Section 31: Minimum standards for registration](sections/0031-minimum-standards-for-registration.md)
 - [Section 32: Principles guiding prescribing of registration and licensing matters](sections/0032-principles-guiding-prescribing-of-registration-and-licensing-matters.md)
-- [Section 33: Board must consult before publishing notices](sections/0033-board-must-consult-before-publishing-notices.md)
-- [Section 34: Notices published under sections 28 and 30 must be approved by Minister](sections/0034-notices-published-under-sections-28-and-30-must-be-approved-by-ministe.md)
-- [Section 35: Other provisions relating to notices under sections 28 and 30](sections/0035-other-provisions-relating-to-notices-under-sections-28-and-30.md)
+- [Section 33: Board must consult before making notices](sections/0033-board-must-consult-before-making-notices.md)
+- [Section 34: Notices under sections 28 and 30 must be approved by Minister](sections/0034-notices-under-sections-28-and-30-must-be-approved-by-minister.md)
+- [Section 35: Status of notices under sections 28 and 30](sections/0035-status-of-notices-under-sections-28-and-30.md)
 
 *How to become registered*
 

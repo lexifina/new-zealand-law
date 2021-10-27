@@ -49,3 +49,9 @@
 - **(3)** Any transitional or savings provisions prescribed in regulations made under subsection (1)﻿(l) are in addition to the provisions of sections 173 to 184.
 
 - **(4)** All regulations made under subsection (1)﻿(l) that are still in force on the day that is 3 years after the commencement of this section expire at the close of that day.
+
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 172(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

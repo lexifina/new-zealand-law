@@ -1,8 +1,14 @@
 # Section 145: Further provisions relating to fees, levy, and forms
 
-- **(1)** Every notice under sections 142 to 144 comes into force on a date specified in the notice, being not less than 28 days after the date of publication of the notice in the *Gazette*.
+- **(1AAA)** A notice under section 142 or 143—
 
-- **(2)** A notice under sections 142 to 144 is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+  - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** despite section 26 of that Act, comes into force on a date specified in it, being not less than 28 days after the notice is published.
+
+- **(1)** Every notice under section 144 comes into force on a date specified in the notice, being not less than 28 days after the date of publication of the notice in the *Gazette*.
+
+- **(2)**
 
 - **(3)** Every fee prescribed under section 142, and every levy imposed under section 143, is payable, and recoverable as a debt due, to the Board.
 
@@ -14,4 +20,6 @@
 
 ## History
 
-- Section 145(2): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 145(1AAA): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 145(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 145(2): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

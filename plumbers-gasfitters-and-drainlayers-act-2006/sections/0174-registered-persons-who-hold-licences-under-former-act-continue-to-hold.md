@@ -22,7 +22,7 @@
 
     - **(ii)** a person authorised by the Board for the purposes of this paragraph by written notice to the authorised person; or
 
-    - **(iii)** a person, or a member of a class of persons, authorised by the Board for the purposes of this paragraph by notice in the *Gazette*:
+    - **(iii)** a person, or a member of a class of persons, authorised by the Board for the purposes of this paragraph by notice (*see* subsection (9)):
 
   - **(b)** gasfitting under the direction of a craftsman gasfitter, that work may be done under the direction of—
 
@@ -30,7 +30,7 @@
 
     - **(ii)** a person authorised by the Board for the purposes of this paragraph by written notice to the authorised person; or
 
-    - **(iii)** a person, or a member of a class of persons, authorised by the Board for the purposes of this paragraph by notice in the *Gazette*.
+    - **(iii)** a person, or a member of a class of persons, authorised by the Board for the purposes of this paragraph by notice (*see* subsection (9)).
 
 - **(5)** The practising licence that a person is deemed to hold under subsection (1) may be renewed if the Board is satisfied that—
 
@@ -47,3 +47,11 @@
   - **(a)** cancelling or suspending the registration or practising licence of a person who is deemed to be a registered person who holds a practising licence issued under subpart 1 of Part 2; or
 
   - **(b)** exercising any other power in relation to that registration or licence under this Act.
+
+- **(9)** A notice under subsection (4) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 174(4)﻿(a)﻿(iii): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 174(4)﻿(b)﻿(iii): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 174(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

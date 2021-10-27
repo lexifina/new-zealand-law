@@ -32,7 +32,7 @@ The functions of the Board are—
 
 - **(o)** to hear complaints about, and discipline, persons to whom subpart 1 of Part 3 applies:
 
-- **(p)** to institute prosecutions against persons for the breach of any Act or regulation relating to sanitary plumbing, gasfitting, or drainlaying:
+- **(p)** to institute prosecutions against persons for the breach of any legislation relating to sanitary plumbing, gasfitting, or drainlaying:
 
 - **(q)** to make recommendations to the Minister with respect to the making of regulations, or the making of regulations controlling sanitary plumbing or drainlaying under the Health Act 1956:
 
@@ -41,3 +41,7 @@ The functions of the Board are—
 - **(s)** to do any other things as may, in the Board’s opinion, be necessary for the effective administration of this Act:
 
 - **(t)** to carry out any functions that are incidental and related to, or consequential on, its functions stated in this section.
+
+## History
+
+- Section 137(p): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

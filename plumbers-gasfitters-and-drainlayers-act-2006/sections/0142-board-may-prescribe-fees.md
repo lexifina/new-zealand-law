@@ -1,6 +1,6 @@
 # Section 142: Board may prescribe fees
 
-- **(1)** The Board may, by notice in the *Gazette*, prescribe the fees payable in respect of the following matters:
+- **(1)** The Board may, by notice, prescribe the fees payable in respect of the following matters:
 
   - **(a)** an application for registration or the issue of any licence under Part 2:
 
@@ -32,4 +32,5 @@
 
 ## History
 
+- Section 142(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 142(1)﻿(ea): inserted, on 8 September 2018, by section 74 of the Statutes Amendment Act 2018 (2018 No 27).

@@ -1,6 +1,6 @@
 # Section 30: Board may prescribe other registration and licensing matters
 
-- **(1)** The Board may, by notice in the *Gazette*,—
+- **(1)** The Board may, by notice,—
 
   - **(a)** prescribe for each class of registration the minimum standards for registration (including standards relating to required competence, qualifications, and experience) that persons must meet in order to be registered as registered persons and to be issued with practising licences; and
 
@@ -33,3 +33,7 @@
   - **(e)** a condition that imposes limits on the work that the person may do, or assist in doing, under the practising licence.
 
 - **(3)** The Board may make arrangements with the appropriate authorities controlling the registration, licensing, or recognition of sanitary plumbers, gasfitters, or drainlayers outside New Zealand for the reciprocal recognition of registration, licences, certificates, or other evidence of proficiency in sanitary plumbing, gasfitting, or drainlaying.
+
+## History
+
+- Section 30(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -35,3 +35,13 @@
 - **(5)** The Board may specify a period within which the person to whom a competence programme applies must comply with the requirements of the programme.
 
 - **(6)** The Board may exempt any person or class of persons from all or any of the requirements of a competence programme.
+
+- **(7)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless they apply only to 1 or more named persons:
+
+  - **(a)** a competence programme set or recognised under this section:
+
+  - **(b)** an exemption under subsection (6).
+
+## History
+
+- Section 55(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

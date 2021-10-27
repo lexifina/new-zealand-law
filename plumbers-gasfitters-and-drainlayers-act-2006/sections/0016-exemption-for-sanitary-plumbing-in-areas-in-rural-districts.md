@@ -1,6 +1,6 @@
 # Section 16: Exemption for sanitary plumbing in areas in rural districts
 
-- **(1)** The Minister may, by notice in the *Gazette*, designate any area, other than an area that forms part of a city, a borough, or a town district, as an area where sanitary plumbing may be done by any person.
+- **(1)** The Minister may, by notice, designate any area, other than an area that forms part of a city, a borough, or a town district, as an area where sanitary plumbing may be done by any person.
 
 - **(2)** A person may do any sanitary plumbing in any area in respect of which a notice given under subsection (1) is in force.
 
@@ -15,3 +15,10 @@
   - **(a)** the variation or revocation of a notice under this section; or
 
   - **(b)** section 17.
+
+- **(5)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 16(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 16(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

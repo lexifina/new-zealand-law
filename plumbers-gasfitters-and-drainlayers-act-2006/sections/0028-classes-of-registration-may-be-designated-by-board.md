@@ -1,6 +1,6 @@
 # Section 28: Classes of registration may be designated by Board
 
-- **(1)** The Board may, by notice in the *Gazette*,—
+- **(1)** The Board may, by notice,—
 
   - **(a)** designate classes of registration for the purposes of this subpart; and
 
@@ -17,3 +17,7 @@
 - **(3)** In specifying the work that may be carried out by registered persons who hold current practising licences, the Board may impose limitations on the circumstances in which a registered person may do, or assist in doing, that work.
 
 - **(4)** For the purposes of this section and sections 29 to 35 and 142 to 145, **Board** means the Plumbers, Gasfitters, and Drainlayers Board (whether constituted under the former Act or continued under Part 4).
+
+## History
+
+- Section 28(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
