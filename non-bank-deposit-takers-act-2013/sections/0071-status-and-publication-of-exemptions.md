@@ -6,18 +6,14 @@
 
   - **(b)** include a statement of the Bank's reasons for granting the exemption (including why the exemption is appropriate).
 
-- **(2)** An exemption that applies to a class of licensed NBDTs (a **class exemption**) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(2)** An exemption under section 70 is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-- **(3)** An exemption that is not a class exemption is not a legislative instrument but is a disallowable instrument for the purposes of the Legislation Act 2012 and—
+- **(3)**
 
-  - **(a)** must be presented to the House of Representatives under section 41 of that Act; and
+- **(4)**
 
-  - **(b)** must, as soon as practicable after it is granted,—
+## History
 
-    - **(i)** be published on an Internet site maintained by or on behalf of the Bank; and
-
-    - **(ii)** be notified in the *Gazette*; and
-
-    - **(iii)** be made available in printed form on request by members of the public.
-
-- **(4)** A notification in the *Gazette* for the purpose of subsection (3)﻿(b)﻿(ii) does not have to include the text of the exemption.
+- Section 71(2): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 71(3): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 71(4): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

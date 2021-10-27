@@ -13,3 +13,9 @@
   - **(d)** requirements in respect of a licensed NBDT that require the liquidity of the borrowing group of which it is part to be taken into account:
 
   - **(e)** other measures relating to liquidity management, including the management of stress situations.
+
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 39(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

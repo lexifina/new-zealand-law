@@ -28,4 +28,8 @@
 
   - **(f)** liquidity.
 
-- **(4)** The Bank may amend or revoke an exemption in the same way as an exemption may be granted, and section 71 applies to any amendment or revocation as if it were an exemption.
+- **(4)**
+
+## History
+
+- Section 70(4): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

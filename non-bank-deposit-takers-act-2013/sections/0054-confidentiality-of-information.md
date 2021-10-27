@@ -6,7 +6,7 @@
 
     - **(i)** the Bank, under or for the purposes of, or in connection with, the exercise of powers conferred by this Act; and
 
-    - **(ii)** any person appointed by the Bank under section 51(1)﻿(b) to enter and search a place under warrant:
+    - **(ii)** any person appointed by the Bank under section 51(1)﻿(b) to enter and search a place under warrant:
 
   - **(b)** information derived from, or based on, information referred to in paragraph (a):
 

@@ -39,3 +39,9 @@
   - **(c)** any other matters the Minister or the Bank considers relevant.
 
 - **(3)** The Bank must not recommend the making of regulations under subsection (1)﻿(e), declaring certain securities to be debt securities, unless it is satisfied that the securities are similar in substance to debt securities.
+
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 73(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

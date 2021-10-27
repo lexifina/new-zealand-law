@@ -24,7 +24,7 @@
 
   - **(a)** the issue of, or the obligation to comply with, a notice under section 51(1)﻿(a) in respect of a document to which this subsection applies; or
 
-  - **(b)** the admissibility, in a criminal proceeding under this Act, of any evidence that relates to the contents of a document obtained as a result of a notice under section 51(1)﻿(a).
+  - **(b)** the admissibility, in a criminal proceeding under this Act, of any evidence that relates to the contents of a document obtained as a result of a notice under section 51(1)﻿(a).
 
 - **(7)** Section 65 of the Evidence Act 2006 (which relates to waiver of privilege) applies in respect of any privilege under this section.
 
