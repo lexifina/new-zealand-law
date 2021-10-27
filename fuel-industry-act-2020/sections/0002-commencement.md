@@ -11,3 +11,9 @@
   - **(b)** subparts 3 (consumer information standards) and 4 (disclosure of information) of Part 2 come into force 18 months after the date on which this Act receives the Royal assent.
 
 - **(4)** In this section, **provision** includes any item, or any part of an item, in Schedule 1.
+
+- **(5)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 2(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

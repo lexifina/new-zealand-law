@@ -43,3 +43,9 @@
     - **(ii)** the Minister is satisfied that a significant proportion of the relevant engine fuel is used by motor vehicles (as defined in section 2(1) of the Land Transport Act 1998); and
 
     - **(iii)** the Minister is satisfied that the regulations are necessary or desirable after having regard to the purpose of this Act.
+
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 13(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

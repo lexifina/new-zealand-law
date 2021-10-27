@@ -15,3 +15,9 @@
   - **(a)** the Minister has consulted any fuel industry participants that the Minister considers are likely to be significantly affected by the regulations; and
 
   - **(b)** the Minister is satisfied that the regulations are necessary or desirable after having regard to the purpose of this Act.
+
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 20(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
