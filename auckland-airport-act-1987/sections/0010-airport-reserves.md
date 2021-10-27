@@ -36,5 +36,5 @@
 
 ## History
 
-- Section 10(4)(b): substituted, on 28 March 1988, by section 4(1) of the Auckland Airport Amendment Act 1988 (1988 No 18).
-- Section 10(5)(b): substituted, on 28 March 1988, by section 4(2) of the Auckland Airport Amendment Act 1988 (1988 No 18).
+- Section 10(4)﻿(b): substituted, on 28 March 1988, by section 4(1) of the Auckland Airport Amendment Act 1988 (1988 No 18).
+- Section 10(5)﻿(b): substituted, on 28 March 1988, by section 4(2) of the Auckland Airport Amendment Act 1988 (1988 No 18).

@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 7(4A): inserted, on 10 August 1992, by section 39 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 7(4A): inserted, on 10 August 1992, by section 39 of the Civil Aviation Amendment Act 1992 (1992 No 75).

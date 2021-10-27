@@ -6,7 +6,7 @@
 
   - **(a)** section 41, as to carrying on business when the number of members is reduced below the legal minimum:
 
-  - **(b)** section 211(4)(c), as to the appointment of a liquidator by the court if the company is not a private company and the number of members is reduced below the legal minimum.
+  - **(b)** section 211(4)﻿(c), as to the appointment of a liquidator by the court if the company is not a private company and the number of members is reduced below the legal minimum.
 
   - **(c)**
 
@@ -22,7 +22,7 @@
 
 ## History
 
-- Section 4B: inserted, on 10 August 1992, by section 39 of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 4B(2)(b): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 4B(2)(c): repealed, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 4B(3)(b): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 4B: inserted, on 10 August 1992, by section 39 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 4B(2)﻿(b): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 4B(2)﻿(c): repealed, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 4B(3)﻿(b): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

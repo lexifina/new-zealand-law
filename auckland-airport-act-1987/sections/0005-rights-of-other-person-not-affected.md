@@ -4,4 +4,4 @@ Nothing in section 4 limits the persons who may subscribe for, hold, acquire, or
 
 ## History
 
-- Section 5: substituted, on 12 September 1990, by section 28(2) of the Finance Act (No 2) 1988 (1988 No 128).
+- Section 5: substituted, on 12 September 1990, by section 28(2) of the Finance Act (No 2) 1988 (1988 No 128).

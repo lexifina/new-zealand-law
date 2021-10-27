@@ -51,6 +51,6 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 2 *contributing percentage*: inserted, on 28 March 1988, by section 2(1) of the Auckland Airport Amendment Act 1988 (1988 No 18).
-- Section 2 *Ministers*: substituted, on 1 February 1998, by section 2 of the Auckland Airport Amendment Act 1996 (1996 No 94).
+- Section 2 *Ministers*: substituted, on 1 February 1998, by section 2 of the Auckland Airport Amendment Act 1996 (1996 No 94).
 - Section 2 *shareholding percentage*: inserted, on 28 March 1988, by section 2(2) of the Auckland Airport Amendment Act 1988 (1988 No 18).
 - Section 2 *specified percentage*: repealed, on 28 March 1988, by section 2(2) of the Auckland Airport Amendment Act 1988 (1988 No 18).
