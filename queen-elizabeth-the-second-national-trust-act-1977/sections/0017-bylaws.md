@@ -22,14 +22,12 @@
 
 - **(4)** Notice in writing of every proposed resolution to make bylaws under this section or for the amendment or revocation of any bylaw so made (including a copy of the proposed bylaws, amendment, or revocation) shall be given to every director for the time being in New Zealand, not less than 21 days before the meeting at which the proposal is to be moved, but an inadvertent failure to comply with this subsection shall not invalidate the making, amendment, or revocation of any bylaw at that meeting.
 
-- **(5)** No bylaws made under this section shall come into effect unless—
+- **(5)** The board may not make bylaws under this section unless the Minister has approved the proposed bylaws.
 
-  - **(a)** they have been approved by the Minister; and
-
-  - **(b)** the bylaws, as approved by the Minister, have been published by the board in the *Gazette*.
-
-- **(6)** All bylaws made under this section shall, after they have been approved by the Minister, be notified by an advertisement as to their nature in at least 2 newspapers circulating in every locality in which any Trust land to which they relate is situated.
+- **(6)** Bylaws under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 17(1)﻿(f): amended, on 12 June 1991, by section 10 of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 17(5): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 17(6): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

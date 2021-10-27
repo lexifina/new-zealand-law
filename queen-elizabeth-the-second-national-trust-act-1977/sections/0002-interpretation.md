@@ -24,7 +24,7 @@ In this Act, unless the context otherwise requires,—
 
 **owner**, in relation to any private land, includes any person having any interest in that land
 
-**private land** means any land that is for the time being held in fee simple by any person other than Her Majesty the Queen; and also means Maori land
+**private land** means any land that is for the time being held in fee simple by any person other than the Sovereign; and also means Maori land
 
 **reserve** means a public reserve as defined in section 2(1) of the Reserves Act 1977
 
@@ -42,4 +42,5 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *deputy chairman*: repealed, on 12 June 1991, by section 2(3) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
 - Section 2 *Maori land*: amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 2 *Minister*: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 2 *private land*: editorial change made by the PCO, on 1 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 2 *reserve*: amended, on 1 April 1978, pursuant to section 125(1) of the Reserves Act 1977 (1977 No 66).
