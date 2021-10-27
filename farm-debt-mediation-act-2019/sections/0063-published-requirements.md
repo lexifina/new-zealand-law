@@ -16,4 +16,8 @@
 
   - **(b)** the notice is published on an Internet site that is maintained by or on behalf of the Ministry.
 
-- **(3)** Notices under this section are not disallowable instruments for the purposes of the Legislation Act 2012 and do not have to be presented to the House of Representatives under section 41 of that Act.
+- **(3)**
+
+## History
+
+- Section 63(3): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

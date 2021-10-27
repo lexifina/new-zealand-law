@@ -12,10 +12,11 @@
 
 - **(2)** The qualification requirements under subsection (1)﻿(d) may include matters that disqualify a person from being authorised as a mediator.
 
-- **(3)** If a notice is made under subsection (1), the chief executive must ensure that—
+- **(3)** A notice under subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-  - **(a)** a notice is published in the *Gazette* stating that the notice has been made and giving details of where it is published; and
+- **(4)**
 
-  - **(b)** the notice is published on an Internet site that is maintained by or on behalf of the Ministry.
+## History
 
-- **(4)** A notice under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- Section 49(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 49(4): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

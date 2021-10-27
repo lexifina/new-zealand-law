@@ -25,3 +25,9 @@
 - **(3)** The chief executive may refuse to perform or exercise a function, power, or duty until the prescribed fee, charge, or cost is paid.
 
 - **(4)** Any fee or charge payable to the Ministry under the regulations is recoverable by the Ministry in any court of competent jurisdiction as a debt due to the Ministry.
+
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 64(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
