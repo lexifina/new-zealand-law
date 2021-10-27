@@ -52,6 +52,8 @@
 
 - **(8)** The provisions of this section (as in force before the commencement of the Company Law Reform (Transitional Provisions) Act 1994) shall continue to apply in relation to every association constituted before the commencement of that Act.
 
+- **(9)** An order under subsection (3) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 50A: inserted, on 26 November 1953, by section 3 of the Land Amendment Act 1953 (1953 No 67).
@@ -67,3 +69,4 @@
 - Section 50A(7) *member* paragraph (c): amended, on 1 April 1970, pursuant to section 129(7) of the Mental Health Act 1969 (1969 No 16).
 - Section 50A(7) *member* paragraph (d): amended, on 1 October 1988, pursuant to section 117(3) of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
 - Section 50A(8): inserted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 50A(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

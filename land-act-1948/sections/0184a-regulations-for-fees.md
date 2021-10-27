@@ -20,6 +20,13 @@
 
   - **(b)** may be amended or revoked as if they had been made under subsection (1).
 
+- **(4)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** regulations under this section:
+
+  - **(b)** an amendment or a revocation under subsection (3)﻿(b).
+
 ## History
 
 - Section 184A: inserted, on 1 June 2002, by section 68(1) of the Cadastral Survey Act 2002 (2002 No 12).
+- Section 184A(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

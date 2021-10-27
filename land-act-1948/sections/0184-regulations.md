@@ -44,6 +44,8 @@
 
 - **(2A)** Regulations made under this section may prescribe fines, not exceeding $200, for offences against the regulations.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(3)**
 
 ## History
@@ -51,4 +53,5 @@
 - Section 184(2)﻿(a): amended, on 1 June 2002, by section 68(1) of the Cadastral Survey Act 2002 (2002 No 12).
 - Section 184(2)﻿(aa): repealed, on 1 April 1987, by section 81(3) of the Survey Act 1986 (1986 No 123).
 - Section 184(2A): inserted, on 23 October 1963, by section 3 of the Land Amendment Act 1963 (1963 No 93).
+- Section 184(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 184(3): repealed, on 19 December 1989, by section 11 of the Regulations (Disallowance) Act 1989 (1989 No 143).

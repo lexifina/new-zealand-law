@@ -21,7 +21,7 @@
 
   provided that so long as the agreement continues in force the condition as to residence (expressed or implied) in the lease or licence shall be deemed to be complied with if performed by the purchaser under the agreement for sale and purchase.
 
-- **(5)** With every application for consent to transfer, sublease, or otherwise dispose of an interest there shall be paid such fee as may be prescribed.
+- **(5)** With every application for consent to transfer, sublease, or otherwise dispose of an interest there shall be paid such fee as may be prescribed (*see* section 184A).
 
 ## History
 
@@ -31,4 +31,5 @@
 - Section 89(3B): inserted, on 14 October 1981, by section 3(1) of the Land Amendment Act 1981 (1981 No 44).
 - Section 89(4): replaced, on 2 October 1958, by section 2 of the Land Amendment Act 1958 (1958 No 72).
 - Section 89(4A): inserted, on 2 October 1958, by section 2 of the Land Amendment Act 1958 (1958 No 72).
+- Section 89(5): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 89(5): amended, on 1 December 1961, by section 3(2)﻿(d) of the Land Amendment Act 1961 (1961 No 86).
