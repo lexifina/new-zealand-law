@@ -9,3 +9,9 @@
   - **(b)** rules as to the application of the money towards the development or implementation of any measures relating to or arising directly or indirectly from the matters dealt with in this Act that are agreed between the Minister and such persons or organisations as the Minister considers are representative of the commercial fishing industry:
 
   - **(c)** rules that specify the proportion or maximum proportion of the money to be allocated in respect of the resolution of issues or of a particular issue relating to any particular type or class of affected person or measure.
+
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 9(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

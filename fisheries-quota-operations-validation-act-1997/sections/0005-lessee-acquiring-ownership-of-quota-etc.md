@@ -26,4 +26,4 @@
 
 - **(3)** This section applies throughout the period from 1 August 1986 to the appointed date (both dates inclusive) to any lease or sublease registered on the quota register at any time during that period.
 
-- **(4)** Subsections (1) and (2) also apply on and after the appointed date in respect of any quota and any lease or sublease (whenever registered) for so long as the quota or lease or sublease is held by the Crown as forfeit quota under section 107B of the Act, but as if subsections (1)(a)(ii) and (2)(a)(ii) were omitted.
+- **(4)** Subsections (1) and (2) also apply on and after the appointed date in respect of any quota and any lease or sublease (whenever registered) for so long as the quota or lease or sublease is held by the Crown as forfeit quota under section 107B of the Act, but as if subsections (1)﻿(a)﻿(ii) and (2)﻿(a)﻿(ii) were omitted.
