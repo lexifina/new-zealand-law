@@ -57,6 +57,8 @@
 
 ### Part 3: Exemption powers and power to grant relief
 
+> Heading: replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+
 
 *Purpose and application*
 
@@ -81,13 +83,13 @@
 
 - [Section 34: Breach of exemption conditions](sections/0034-breach-of-exemption-conditions.md)
 
-*Status and publication of exemptions*
+*Drafting of exemptions*
 
-- [Section 35: Responsible Registrar or Minister must consider whether exemption notice should be legislative instrument and drafted by PCO](sections/0035-responsible-registrar-or-minister-must-consider-whether-exemption-noti.md)
-- [Section 36: Exemption is legislative instrument if notice is given](sections/0036-exemption-is-legislative-instrument-if-notice-is-given.md)
-- [Section 37: All exemptions are disallowable instruments](sections/0037-all-exemptions-are-disallowable-instruments.md)
-- [Section 38: Publication of exemptions that are not legislative instruments](sections/0038-publication-of-exemptions-that-are-not-legislative-instruments.md)
-- [Section 39: Exemptions must contain reasons](sections/0039-exemptions-must-contain-reasons.md)
+- [Section 35: Drafting of exemptions](sections/0035-drafting-of-exemptions.md)
+- [Section 36: Exemption is legislative instrument if notice is given](sections/0036-exemption-is-legislative-instrument-if-notice-is-given.md) *(repealed)*
+- [Section 37: All exemptions are disallowable instruments](sections/0037-all-exemptions-are-disallowable-instruments.md) *(repealed)*
+- [Section 38: Publication of exemptions that are not legislative instruments](sections/0038-publication-of-exemptions-that-are-not-legislative-instruments.md) *(repealed)*
+- [Section 39: Exemptions must contain reasons](sections/0039-exemptions-must-contain-reasons.md) *(repealed)*
 
 *Variation and revocation*
 

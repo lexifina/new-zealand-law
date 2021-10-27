@@ -1,7 +1,7 @@
 # Section 37: All exemptions are disallowable instruments
 
-Every exemption under this Part—
+*[repealed]*
 
-- **(a)** is a disallowable instrument for the purposes of the Legislation Act 2012; and
+## History
 
-- **(b)** must be presented to the House of Representatives under section 41 of that Act.
+- Section 37: repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

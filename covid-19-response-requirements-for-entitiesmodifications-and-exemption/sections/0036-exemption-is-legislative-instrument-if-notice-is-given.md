@@ -1,5 +1,7 @@
 # Section 36: Exemption is legislative instrument if notice is given
 
-- **(1)** An exemption under this Part is a legislative instrument for the purposes of the Legislation Act 2012 (and must be drafted by the PCO) only if, before the exemption is issued, the responsible Registrar or Minister notifies the Chief Parliamentary Counsel in writing that the exemption will be a legislative instrument.
+*[repealed]*
 
-- **(2)** All other exemptions under this Part are not legislative instruments.
+## History
+
+- Section 36: repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
