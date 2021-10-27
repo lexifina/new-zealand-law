@@ -36,3 +36,9 @@
 - **(12)** The area described in subsection (11), together with the area described in section 7(1), is named the Moutere Ihupuku / Campbell Island Marine Reserve.
 
 - **(13)** For reference, the area declared to be a marine reserve is indicated on the map in Schedule 3, but the Survey Office plan overrides the map if they conflict.
+
+- **(14)** An order under subsection (10) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 8(14): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

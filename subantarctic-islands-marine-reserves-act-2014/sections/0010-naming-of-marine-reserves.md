@@ -10,13 +10,13 @@
 
 - **(3)** The Board must—
 
-  - **(a)** give notice of the name only in accordance with section 21(2)(b) of the NZGB Act; and
+  - **(a)** give notice of the name only in accordance with section 21(2)﻿(b) of the NZGB Act; and
 
   - **(b)** state in the notice the date on which the name took effect, which is the date on which the name was assigned by the relevant subsection of this Act.
 
 - **(4)** The Minister of Conservation may alter the name of a marine reserve declared by this Act by giving notice of the name in the *Gazette*, despite anything in the NZGB Act.
 
-- **(5)** The Board must then give notice of the name only in accordance with section 21(2)(b) of the NZGB Act.
+- **(5)** The Board must then give notice of the name only in accordance with section 21(2)﻿(b) of the NZGB Act.
 
 - **(6)** The name of a marine reserve notified under subsection (4)—
 
