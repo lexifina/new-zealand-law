@@ -281,7 +281,7 @@
 *Exemptions and regulations*
 
 - [Section 45: Panel may grant exemptions](sections/0045-panel-may-grant-exemptions.md)
-- [Section 45A: Deferral of obligations, and variation or revocation of exemptions](sections/0045a-deferral-of-obligations-and-variation-or-revocation-of-exemptions.md)
+- [Section 45A: Variation and revocation of exemptions](sections/0045a-variation-and-revocation-of-exemptions.md)
 - [Section 46: Regulations](sections/0046-regulations.md)
 
 *Reimbursement of expenses incurred in connection with offer or takeover notice*

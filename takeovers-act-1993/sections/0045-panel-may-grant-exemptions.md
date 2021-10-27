@@ -10,26 +10,25 @@
 
 - **(2)** An exemption may be granted in respect of past acts or omissions only under subsection (1)﻿(a).
 
-- **(3)** An exemption under this section is a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(3)**
 
-- **(4)** An exemption under subsection (1)﻿(a) or (b) must, as soon as practicable after being granted, be—
+- **(4)**
 
-  - **(a)** published on an Internet site maintained by or on behalf of the Panel; and
+- **(5)** An exemption under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-  - **(b)** notified (without incorporating the exemption) in the *Gazette*; and
-
-  - **(c)** made available in printed form for purchase on request by members of the public.
-
-- **(5)** An exemption under subsection (1)﻿(c) is of general application and must be published under section 6 of the Legislation Act 2012.
-
-- **(6)** The Panel’s reasons for granting an exemption under this section must be published together with the exemption, and the reasons must include—
+- **(6)** The Panel’s reasons for granting an exemption under this section must be published, and presented to the House of Representatives, together with the exemption, and the reasons must include—
 
   - **(a)** why it is appropriate that the exemption is granted; and
 
   - **(b)** how the exemption is consistent with the objectives of the takeovers code.
 
-- **(7)** Subsections (4) and (6) are subject to section 45A.
+- **(7)** Subsections (4) to (6) are subject to section 45A.
 
 ## History
 
 - Section 45: replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 45(3): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 45(4): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 45(5): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 45(6): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 45(7): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
