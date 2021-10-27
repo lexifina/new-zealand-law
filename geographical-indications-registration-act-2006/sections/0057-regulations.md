@@ -34,9 +34,12 @@
 
   - **(b)** recover those costs at a level that provides an incentive to allow registrations of geographical indications to expire if persons interested in the registration no longer find registration beneficial.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 57(1)﻿(ea): inserted, on 26 November 2016, by section 34(1) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
 - Section 57(1)﻿(eb): inserted, on 26 November 2016, by section 34(1) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
 - Section 57(2): inserted, on 26 November 2016, by section 34(2) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 57(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 57 compare note: inserted, on 26 November 2016, by section 34(2) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
