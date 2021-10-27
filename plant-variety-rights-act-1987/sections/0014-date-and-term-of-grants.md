@@ -11,3 +11,9 @@
   and, unless sooner cancelled, shall then expire.
 
 - **(3)** The Commissioner shall keep a register, and record in it the date and other prescribed particulars (if any) of every grant.
+
+- **(4)** An order under subsection (2)﻿(a) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 14(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

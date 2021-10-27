@@ -4,7 +4,7 @@
 
   - **(a)** to produce for sale, and to sell, reproductive material of the variety concerned:
 
-  - **(b)** if that variety is a plant of a type specified by the Governor-General by Order in Council for the purposes of this paragraph, to propagate that variety for the purposes of the commercial production of fruit, flowers, or other products, of that variety:
+  - **(b)** if that variety is a plant of a type specified by the Governor-General by Order in Council for the purposes of this paragraph (*see* subsection (10)), to propagate that variety for the purposes of the commercial production of fruit, flowers, or other products, of that variety:
 
   - **(c)** subject to any terms and conditions that grantee specifies, to authorise any other person or persons to do any of the things described in paragraph (a) or paragraph (b).
 
@@ -42,8 +42,12 @@
 
 - **(9)** Nothing in subsection (8) affects any entitlement of a grantee to any relief in respect of the infringement of that grantee's rights under this section other than damages.
 
+- **(10)** An order under subsection (1)﻿(b) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
+- Section 17(1)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 17(2): amended, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
 - Section 17(6)﻿(a): amended, on 14 October 1999, by section 2(4) of the Plant Variety Rights Amendment Act 1999 (1999 No 122).
 - Section 17(6)﻿(b): amended, on 14 October 1999, by section 2(4) of the Plant Variety Rights Amendment Act 1999 (1999 No 122).
+- Section 17(10): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
