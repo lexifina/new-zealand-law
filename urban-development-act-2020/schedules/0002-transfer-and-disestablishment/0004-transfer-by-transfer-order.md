@@ -21,3 +21,9 @@
   - **(e)** the reasons why the proposed transferee did not agree to the transfer.
 
 - **(4)** A transfer order must not transfer monetary debts of Kāinga Ora to a transferee without the transferee’s prior consent.
+
+- **(5)** An order under this clause is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Schedule 2 clause 4(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

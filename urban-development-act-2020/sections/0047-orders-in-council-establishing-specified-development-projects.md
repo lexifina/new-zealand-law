@@ -8,4 +8,11 @@
 
 - **(4)** For the purpose of setting out the boundaries of the project area, the order may incorporate by reference a map, plan, or similar document prepared or issued by any person or body.
 
-- **(5)** Sections 52 to 55 of the Legislation Act 2012 apply in relation to material incorporated by reference under subsection (4) as if it were incorporated under section 49 of that Act.
+- **(5)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(6)** Sections 63 to 66 and Schedule 2 of the Legislation Act 2019 apply in relation to material incorporated under subsection (4) as if it were incorporated under section 64 of that Act.
+
+## History
+
+- Section 47(5): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 47(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

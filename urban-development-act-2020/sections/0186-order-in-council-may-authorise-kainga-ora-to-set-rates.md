@@ -39,3 +39,9 @@
   - **(a)** means a requirement imposed by or under an enactment on 1 or more persons, or classes of person, to pay money for the purpose of funding matters that are specified in or under an enactment; and
 
   - **(b)** does not include a requirement to pay a fee to fund the cost of providing a good or service to the person paying the fee.
+
+- **(5)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 186(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

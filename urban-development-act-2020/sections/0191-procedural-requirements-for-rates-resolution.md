@@ -1,9 +1,7 @@
 # Section 191: Procedural requirements for rates resolution
 
-- **(1)** A resolution under section 189 must be—
+*[repealed]*
 
-  - **(a)** notified in the *Gazette*; and
+## History
 
-  - **(b)** published on the Kāinga Ora Internet site.
-
-- **(2)** A resolution is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- Section 191: repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

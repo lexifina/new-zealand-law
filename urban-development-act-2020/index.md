@@ -397,7 +397,7 @@
 
 - [Section 189: Procedure for setting rates](sections/0189-procedure-for-setting-rates.md)
 - [Section 190: Kāinga Ora may set rates again within same financial year](sections/0190-kainga-ora-may-set-rates-again-within-same-financial-year.md)
-- [Section 191: Procedural requirements for rates resolution](sections/0191-procedural-requirements-for-rates-resolution.md)
+- [Section 191: Procedural requirements for rates resolution](sections/0191-procedural-requirements-for-rates-resolution.md) *(repealed)*
 - [Section 192: Due date or dates for payment](sections/0192-due-date-or-dates-for-payment.md)
 
 *How are rates spent?*

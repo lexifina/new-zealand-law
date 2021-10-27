@@ -1,9 +1,7 @@
 # Section 30: Status of ministerial direction
 
-A direction for the purposes of section 29(b) is not—
+A direction for the purposes of section 29(b) is not a direction for the purposes of Part 3 of the Crown Entities Act 2004.
 
-- **(a)** a direction for the purposes of Part 3 of the Crown Entities Act 2004; or
+## History
 
-- **(b)** a legislative instrument for the purposes of the Legislation Act 2012; or
-
-- **(c)** a disallowable instrument for the purposes of the Legislation Act 2012.
+- Section 30: replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

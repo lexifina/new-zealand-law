@@ -36,6 +36,12 @@
 
 - **(7)** For the purposes of subsection (5)﻿(b), section 73 of the Local Government (Auckland Council) Act 2009 applies as if a targeted rate set under this section were set under section 16 of the Local Government (Rating) Act 2002.
 
+### Secondary legislation
+
+- **(8)** A resolution under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 189(5)﻿(a): replaced, on 1 July 2021, by section 86 of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 189(8) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 189(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
