@@ -14,7 +14,10 @@
 
 - **(2)** No regulation made under the principal Act shall be deemed invalid on the ground that it delegates to or confers on the Governor-General or any other person or body any discretionary authority.
 
+- **(3)** *See* section 14(2) of the principal Act, which provides that regulations made in reliance on this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Subsection (1)﻿(d) was amended, as from 30 July 1985, by section 3(2) Maori Housing Amendment Act 1985 (1985 No 115) by inserting the words (not being fees in respect of advances).
 - Subsection (1)﻿(e) was amended, as from 30 July 1985, by section 3(2) Maori Housing Amendment Act 1985 (1985 No 115) by inserting the words (not being fees in respect of advances).
+- Section 31(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
