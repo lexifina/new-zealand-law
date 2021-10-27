@@ -16,7 +16,7 @@
 
   - **(c)** the prescribed fee.
 
-- **(2)** The signature of a person signing for the purposes of subsection (1)(a) must be—
+- **(2)** The signature of a person signing for the purposes of subsection (1)﻿(a) must be—
 
   - **(a)** witnessed by a person who has not signed the rules; and
 
