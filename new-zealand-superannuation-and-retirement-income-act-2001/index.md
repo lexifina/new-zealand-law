@@ -44,7 +44,7 @@
 *Annual adjustment of New Zealand superannuation*
 
 - [Section 15: Annual adjustment of rates](sections/0015-annual-adjustment-of-rates.md)
-- [Section 15A: Orders are confirmable instruments](sections/0015a-orders-are-confirmable-instruments.md)
+- [Section 15A: Orders are confirmable instruments](sections/0015a-orders-are-confirmable-instruments.md) *(repealed)*
 - [Section 16: Annual adjustment of New Zealand superannuation: relationship to net average wage](sections/0016-annual-adjustment-of-new-zealand-superannuation-relationship-to-net-av.md)
 
 *Effect of long-term residential care or hospitalisation*
@@ -68,7 +68,7 @@
 - [Section 28: Date of commencement of payment overseas](sections/0028-date-of-commencement-of-payment-overseas.md)
 - [Section 29: Relationship with other benefit provisions](sections/0029-relationship-with-other-benefit-provisions.md)
 - [Section 30: Specified Pacific country](sections/0030-specified-pacific-country.md)
-- [Section 30A: Orders are confirmable instruments](sections/0030a-orders-are-confirmable-instruments.md)
+- [Section 30A: Orders are confirmable instruments](sections/0030a-orders-are-confirmable-instruments.md) *(repealed)*
 - [Section 31: Entitlement to be paid New Zealand superannuation in specified Pacific country](sections/0031-entitlement-to-be-paid-new-zealand-superannuation-in-specified-pacific.md)
 - [Section 32: Rates of payment of New Zealand superannuation payable to people resident in specified Pacific countries](sections/0032-rates-of-payment-of-new-zealand-superannuation-payable-to-people-resid.md)
 - [Section 33: Commencement and termination of payments](sections/0033-commencement-and-termination-of-payments.md)

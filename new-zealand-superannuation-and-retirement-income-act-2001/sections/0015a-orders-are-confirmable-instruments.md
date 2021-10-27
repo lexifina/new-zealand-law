@@ -1,13 +1,7 @@
 # Section 15A: Orders are confirmable instruments
 
-The explanatory note of an Order in Council made under section 15(2) must indicate that—
-
-- **(a)** it is a confirmable instrument, and an annual confirmable instrument, under section 47B of the Legislation Act 2012; and
-
-- **(b)** it is revoked, or taken to have been invalid for past operation, at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-
-- **(c)** the stated time is the applicable deadline under section 47C(1)﻿(a) or (b) of that Act.
+*[repealed]*
 
 ## History
 
-- Section 15A: inserted, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 15A: repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

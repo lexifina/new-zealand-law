@@ -28,6 +28,14 @@
 
 - **(7)** *See* section 452 of the Social Security Act 2018, under which rates of New Zealand superannuation may be adjusted by Order in Council (including rates not required to be adjusted under this section).
 
+- **(8)** An order under this section—
+
+  - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** comes into force in accordance with subsection (6), even if it is not yet published.
+
+- **(9)** An order under subsection (2) must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
+
 ## History
 
 - Section 15 heading: replaced, on 9 November 2020, by section 13(1) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
@@ -42,3 +50,5 @@
 - Section 15(3)﻿(b): replaced, on 9 November 2020, by section 13(3) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 15(5): replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 15(7): inserted, on 9 November 2020, by section 13(4) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 15(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 15(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

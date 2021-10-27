@@ -14,6 +14,9 @@
 
 - **(5)** In this section, a reference to Part 2 is a reference to Part 2 to the extent that it relates to the Fund (rather than to the VCF).
 
+- **(6)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 72(5): inserted, on 14 December 2019, by section 13 of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+- Section 72(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

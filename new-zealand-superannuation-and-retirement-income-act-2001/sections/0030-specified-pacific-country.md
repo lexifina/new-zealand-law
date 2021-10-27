@@ -18,7 +18,17 @@
 
 - **(5)** Every Order in Council made under subsection (2)﻿(a) has the force of law as if it was enacted by this Act.
 
+- **(6)** An order under this section—
+
+  - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** comes into force in accordance with subsection (3), even if it is not yet published.
+
+- **(7)** An order under subsection (2) must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
+
 ## History
 
 - Section 30(1)﻿(b): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 30(5): replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 30(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 30(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
