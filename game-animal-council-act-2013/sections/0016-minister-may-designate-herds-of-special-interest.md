@@ -1,6 +1,6 @@
 # Section 16: Minister may designate herds of special interest
 
-- **(1)** The Minister may, by notice in the *Gazette*, designate any species of game animal in a specified area on public conservation land to be a herd of special interest if—
+- **(1)** The Minister may, by notice, designate any species of game animal in a specified area on public conservation land to be a herd of special interest if—
 
   - **(a)** the Minister considers that—
 
@@ -47,3 +47,10 @@
   - **(d)** the reasons why the Minister considers the animals to be of special interest to hunters; and
 
   - **(e)** the expected benefits to be gained by managing the animals for hunting purposes.
+
+- **(4)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 16(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 16(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

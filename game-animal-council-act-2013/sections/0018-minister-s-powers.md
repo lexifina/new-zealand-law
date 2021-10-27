@@ -8,7 +8,7 @@
 
   - **(c)** cancel or suspend authorisations (for breaches of the terms or conditions of hunting, or otherwise):
 
-  - **(d)** specify the conditions under which the animals may be hunted, including the periods and times at which they may be hunted:
+  - **(d)** specify, by notice, the conditions under which the animals may be hunted, including the periods and times at which they may be hunted:
 
   - **(e)** capture, convey, or liberate the animals:
 
@@ -24,8 +24,13 @@
 
 - **(2)** The Minister must not specify a condition under subsection (1)﻿(d) without first consulting with the Director-General and any persons or representative organisations that the Minister considers appropriate.
 
-- **(3)** A condition specified under subsection (1)﻿(d)—
+- **(3)** A notice under subsection (1)﻿(d)—
 
-  - **(a)** must be notified in the *Gazette*; and
+  - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); but
 
-  - **(b)** takes effect 28 days after the date of the notice or on a later date (if any) specified in the notice.
+  - **(b)** despite section 26 of that Act, takes effect 28 days after the publication of the notice or on a later date (if any) specified in the notice.
+
+## History
+
+- Section 18(1)﻿(d): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 18(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
