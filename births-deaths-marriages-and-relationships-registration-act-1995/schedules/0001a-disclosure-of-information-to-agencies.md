@@ -37,7 +37,7 @@
 
 > Schedule 1A: amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 
-> Schedule 1A: amended, on 24 January 2009, pursuant to section 50(1) of the Transport Management Amendment Act 2008 (2008 No 47).
+> Schedule 1A: amended, on 24 January 2009, pursuant to section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 ## History
 

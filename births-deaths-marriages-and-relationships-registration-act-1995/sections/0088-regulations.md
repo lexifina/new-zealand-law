@@ -22,9 +22,12 @@
 
 - **(2)** Regulations made under subsection (1) may require the giving and collection of information for the purpose of statistics, including matters to be notified, matters to be registered, or both.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 88(1)﻿(ab): inserted, on 24 January 2009, by section 38 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 88(1)﻿(ac): inserted, on 24 January 2009, by section 38 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 88(1)﻿(ad): inserted, on 24 January 2009, by section 38 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 88(1)﻿(ae): inserted, on 16 December 2017, by section 11 of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 88(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
