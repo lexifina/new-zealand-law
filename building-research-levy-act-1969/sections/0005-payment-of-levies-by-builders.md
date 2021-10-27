@@ -30,8 +30,8 @@
 
 ## History
 
-- Section 5(2)(a): substituted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
-- Section 5(2)(b): substituted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 5(2)﻿(a): substituted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 5(2)﻿(b): substituted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 - Section 5(3): substituted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
-- Section 5(4)(a): amended, on 1 April 1988, by section 8(2) of the Finance Act 1987 (1987 No 200).
-- Section 5(4)(b): amended, on 1 April 1988, by section 8(2) of the Finance Act 1987 (1987 No 200).
+- Section 5(4)﻿(a): amended, on 1 April 1988, by section 8(2) of the Finance Act 1987 (1987 No 200).
+- Section 5(4)﻿(b): amended, on 1 April 1988, by section 8(2) of the Finance Act 1987 (1987 No 200).

@@ -38,7 +38,7 @@ In this Act, unless the context otherwise requires,—
 
 **owner** means the person to whom the land in respect of which any construction work is to be, is being, or has been performed belongs; and includes a person having a leasehold or other limited estate or interest in the land
 
-**prescribed**, in relation to any levy imposed under this Act, means the rate of levy for the time being prescribed by the Minister by notice in the *Gazette*.
+**prescribed**, in relation to any levy imposed under this Act, means the rate of levy for the time being prescribed by the Minister under section 4.
 
 ## History
 
@@ -55,3 +55,4 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *generally accepted accounting practice*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2 *Minister*: substituted, on 2 August 1990, by section 14(1) of the Foundation for Research, Science, and Technology Act 1990 (1990 No 72).
+- Section 2 *prescribed*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
