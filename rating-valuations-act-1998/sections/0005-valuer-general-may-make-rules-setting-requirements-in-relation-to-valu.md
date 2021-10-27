@@ -42,11 +42,11 @@
 
   - **(c)** consult with such persons or groups representative of valuers, local authorities, and other interested persons as the Valuer-General thinks appropriate having regard in each case to the content and effect of the proposed rules.
 
-- **(4)** As soon as practicable after making any rules under this section, the Valuer-General must notify their making in the *Gazette*.
+- **(4)**
 
-- **(5)** The *Gazette* notice must specify where copies of the rules may be inspected and obtained.
+- **(5)**
 
-- **(6)** Rules made under this section are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(6)** Rules under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
@@ -54,4 +54,6 @@
 - Section 5(1)﻿(ca): inserted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 5(1)﻿(e): repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 5(1)﻿(f): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 5(6): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 5(4): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 5(5): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 5(6): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

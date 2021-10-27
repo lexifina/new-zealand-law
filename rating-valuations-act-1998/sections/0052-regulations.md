@@ -28,6 +28,9 @@
 
 - **(4)** The Minister may not recommend the making of an Order in Council that imposes or increases a fee or charge unless the Minister has previously consulted the New Zealand Local Government Association Incorporated on the matter.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 52(1)﻿(f): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 52(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
