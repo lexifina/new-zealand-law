@@ -167,7 +167,7 @@
 - [Section 95: Prohibition on importation and exportation of objectionable publications, other indecent or obscene articles, and goods for dishonest purpose](sections/0095-prohibition-on-importation-and-exportation-of-objectionable-publicatio.md)
 - [Section 95A: Prohibition on importation of tobacco and certain tobacco products](sections/0095a-prohibition-on-importation-of-tobacco-and-certain-tobacco-products.md)
 - [Section 96: Prohibition on other imports or exports by Order in Council](sections/0096-prohibition-on-other-imports-or-exports-by-order-in-council.md)
-- [Section 97: Prohibition on exports by *Gazette* notice: nuclear, biological, and chemical weapons, etc](sections/0097-prohibition-on-exports-by-gazette-notice-nuclear-biological-and-chemic.md)
+- [Section 97: Prohibition on exports by notice: nuclear, biological, and chemical weapons, etc](sections/0097-prohibition-on-exports-by-notice-nuclear-biological-and-chemical-weapo.md)
 - [Section 98: Production of licence, permit, or consent for goods](sections/0098-production-of-licence-permit-or-consent-for-goods.md)
 - [Section 99: Duty applies even if importation prohibited](sections/0099-duty-applies-even-if-importation-prohibited.md)
 
@@ -719,7 +719,7 @@
 *Chief executive’s rules, etc*
 
 - [Section 421: Chief executive’s rules](sections/0421-chief-executives-rules.md)
-- [Section 422: Interaction with subpart 1 of Part 3 of Legislation Act 2012](sections/0422-interaction-with-subpart-1-of-part-3-of-legislation-act-2012.md)
+- [Section 422: Interaction with subpart 1 of Part 3 of Legislation Act 2012](sections/0422-interaction-with-subpart-1-of-part-3-of-legislation-act-2012.md) *(repealed)*
 
 #### Subpart 4: Miscellaneous provisions
 
@@ -740,7 +740,7 @@
 
 - [Section 429: Burden of proof](sections/0429-burden-of-proof.md)
 - [Section 430: Documents made overseas](sections/0430-documents-made-overseas.md)
-- [Section 431: Proof of rules made by chief executive](sections/0431-proof-of-rules-made-by-chief-executive.md)
+- [Section 431: Proof of rules made by chief executive](sections/0431-proof-of-rules-made-by-chief-executive.md) *(repealed)*
 
 *Limitation*
 

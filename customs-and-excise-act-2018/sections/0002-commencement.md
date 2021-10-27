@@ -36,8 +36,11 @@
 
   - **(b)** an earlier date specified by the Governor-General by Order in Council.
 
+- **(6)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 2(2): sections 113(3)﻿(a), 114(6)﻿(a), 115(5)﻿(a), 116(6)﻿(a), 117(3)﻿(a), 138(6)﻿(a), and 139(6)﻿(a) brought into force, on 1 October 2018, by clause 2(1) of the Customs and Excise Act 2018 Commencement Order 2018 (LI 2018/148).
 - Section 2(3): subpart 3 of Part 5 brought into force, on 1 October 2018, by clause 2 of the Customs and Excise Act 2018 Commencement Order 2018 (LI 2018/148).
 - Section 2(4): the rest of this Act brought into force, on 1 October 2018, by clause 2(2) of the Customs and Excise Act 2018 Commencement Order 2018 (LI 2018/148).
+- Section 2(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -24,6 +24,8 @@
 
 - **(5)**
 
+- **(5A)** An order under this clause must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
+
 - **(6)** In this clause,—
 
   **alcoholic product** means any goods specified in—
@@ -41,3 +43,4 @@
 ## History
 
 - Schedule 3 clause 21(5): repealed, on 1 January 2020 (but without affecting any new rates imposed before or on that date by any Orders in Council to which it applies), by Schedule 1 clause 33(1).
+- Schedule 3 clause 21(5A): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

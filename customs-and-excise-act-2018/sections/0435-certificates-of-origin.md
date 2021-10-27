@@ -47,3 +47,9 @@
   - **(b)** in relation to AANZFTA, a specified AANZFTA party (*see* subsection (8)).
 
 - **(8)** The Governor-General may, by Order in Council, declare a country that is a party to AANZFTA to be a specified AANZFTA party for the purposes of this section.
+
+- **(9)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 435(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

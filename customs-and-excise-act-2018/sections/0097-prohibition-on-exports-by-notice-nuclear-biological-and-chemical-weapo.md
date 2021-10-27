@@ -1,6 +1,6 @@
-# Section 97: Prohibition on exports by *Gazette* notice: nuclear, biological, and chemical weapons, etc
+# Section 97: Prohibition on exports by notice: nuclear, biological, and chemical weapons, etc
 
-- **(1)** The Secretary may, by notice in the *Gazette* after consultation with the Minister, prohibit the exportation of goods described by any use to which they may be put, if the Secretary considers that the prohibition is necessary in the public interest.
+- **(1)** The Secretary may, by notice after consultation with the Minister, prohibit the exportation of goods described by any use to which they may be put, if the Secretary considers that the prohibition is necessary in the public interest.
 
 - **(2)** A notice under subsection (1) must describe goods by reference only to uses that relate (directly or indirectly) to 1 or more of the following purposes:
 
@@ -54,7 +54,7 @@
 
   - **(c)** the exportation of the goods is prohibited until the exporter receives the Secretary’s notification under paragraph (b)﻿(ii).
 
-- **(9)** A notice under subsection (1) is a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(9)** A notice under subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 - **(10)** In this section,—
 
@@ -77,3 +77,9 @@
   - **(a)** are goods for the purposes of the rest of this Act as it applies in relation to exported goods or the exportation of goods (including (without limitation) for the purposes of the definition of prohibited exports in section 5(1)); but
 
   - **(b)** are not goods for the purposes of section 12 of the Goods and Services Tax Act 1985.
+
+## History
+
+- Section 97 heading: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 97(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 97(9): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -8,6 +8,10 @@
 
   - **(c)** revoking, suspending, inserting, or amending a statistical unit in the Excise and Excise-equivalent Duties Table.
 
-- **(2)** The chief executive may also, by notice in the *Gazette*, revoke, suspend, insert, or amend a statistical unit in the Excise and Excise-equivalent Duties Table.
+- **(2)** The chief executive may also, by notice, revoke, suspend, insert, or amend a statistical unit in the Excise and Excise-equivalent Duties Table.
 
 - **(3)** No amendment made under this clause may alter the duties or exemptions from duty under this Act applicable to goods classified under an item or heading so amended.
+
+## History
+
+- Schedule 3 clause 25(2): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

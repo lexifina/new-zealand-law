@@ -33,3 +33,9 @@
 - **(8)** A power to prescribe a rate of interest includes the power to prescribe the way in which the rate is to be determined.
 
 - **(9)** This Act does not authorise the making of regulations prescribing fees and charges to recover the costs of processing travellers to which the Airports (Cost Recovery for Processing of International Travellers) Act 2014 applies.
+
+- **(10)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 403(10): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

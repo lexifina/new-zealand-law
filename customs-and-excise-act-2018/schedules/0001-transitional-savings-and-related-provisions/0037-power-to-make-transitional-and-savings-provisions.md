@@ -23,3 +23,9 @@
 - **(4)** An order cannot be made under this clause after the expiry of the 36-month period that starts with the specified date.
 
 - **(5)** An order made under this clause is revoked at the close of that 36-month period.
+
+- **(6)** An order under this clause is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Schedule 1 clause 37(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

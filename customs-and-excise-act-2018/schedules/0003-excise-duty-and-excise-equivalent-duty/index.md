@@ -43,6 +43,8 @@
 
 ### Part 3: Excise and Excise-equivalent Duties Table
 
+> Heading: replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+
 
 *Setting out, and access to, Table*
 
@@ -60,12 +62,12 @@
 - [Clause 21: Power to change rates of duty on alcoholic products and tobacco products](0021-power-to-change-rates-of-duty-on-alcoholic-products-and-tobacco-produc.md)
 - [Clause 22: Rates of duties for tobacco products increased by 10% if not indexed on 1 January in 2018 to 2020](0022-rates-of-duties-for-tobacco-products-increased-by-10-if-not-indexed-on.md) *(repealed)*
 - [Clause 23: Power to change rates of duty on motor spirits](0023-power-to-change-rates-of-duty-on-motor-spirits.md)
-- [Clause 24: Orders in Council under clauses 20, 21, and 23 are confirmable instruments, etc](0024-orders-in-council-under-clauses-20-21-and-23-are-confirmable-instrumen.md)
+- [Clause 24: Effect of disallowance or resolution to amend or replace Order in Council under clause 20, 21, or 23](0024-effect-of-disallowance-or-resolution-to-amend-or-replace-order-in-coun.md)
 - [Clause 25: Powers to amend Excise and Excise-equivalent Duties Table for other limited purposes](0025-powers-to-amend-excise-and-excise-equivalent-duties-table-for-other-li.md)
 
-*Legislation Act 2012, etc*
+*Legislation Act 2019*
 
-- [Clause 26: Application of Legislation Act 2012, etc](0026-application-of-legislation-act-2012-etc.md)
+- [Clause 26: Application of Legislation Act 2019 to Excise and Excise-equivalent Duties Order and related instruments](0026-application-of-legislation-act-2019-to-excise-and-excise-equivalent-du.md)
 
 ### Part 4: International organisations based in New Zealand, etc
 

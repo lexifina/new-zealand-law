@@ -21,3 +21,9 @@
 - **(4)** The Minister must, before recommending that a levy order be made under this section, consult the persons, representative groups, government departments, and Crown agencies that he or she considers reasonable and appropriate to consult in the circumstances.
 
 - **(5)** A levy order must not be made in respect of the costs that are otherwise recovered, or otherwise to be recovered, under this Act or the Airports (Cost Recovery for Processing of International Travellers) Act 2014.
+
+- **(6)** A levy order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 413(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

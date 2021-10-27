@@ -52,7 +52,7 @@
 
   - **(a)** the person owes—
 
-    - **(i)** an amount of $1,000 (or any other amount not exceeding $5,000 that may be fixed by the Governor-General by Order in Council) or more in relation to 1 or more unpaid fines (other than an amount of reparation); or
+    - **(i)** an amount of $1,000 (or any other amount not exceeding $5,000 that may be fixed by the Governor-General by Order in Council (*see* subsection (7))) or more in relation to 1 or more unpaid fines (other than an amount of reparation); or
 
     - **(ii)** any amount of reparation; and
 
@@ -60,6 +60,10 @@
 
   - **(c)** the warrant has not been withdrawn or executed.
 
+- **(7)** An order under paragraph (a)﻿(i) of the definition of serious default in subsection (6) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 310(5A): inserted, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).
+- Section 310(6) *serious default* paragraph (a)﻿(i): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 310(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

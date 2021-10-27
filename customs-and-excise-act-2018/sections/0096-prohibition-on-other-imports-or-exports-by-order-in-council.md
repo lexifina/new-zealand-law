@@ -46,13 +46,11 @@
 
 - **(9)** An Order in Council that prohibits the exportation of goods extends and applies to the shipment of the goods for use as stores by a craft, except as otherwise specified in the order.
 
-- **(10)** The explanatory note of an Order in Council under this section must indicate that—
+- **(10)** An order under this section—
 
-  - **(a)** it is a confirmable instrument under section 47B of the Legislation Act 2012; and
+  - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
 
-  - **(b)** it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-
-  - **(c)** the stated time is the applicable deadline under section 47C(1)﻿(a) or (b) of that Act.
+  - **(b)** must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
 
 - **(11)** In this section,—
 
@@ -71,3 +69,7 @@
     - **(ii)** exported goods or the exportation of goods (including (without limitation) for the purposes of the definition of prohibited exports in section 5(1)); but
 
   - **(b)** are not goods for the purposes of section 12 of the Goods and Services Tax Act 1985.
+
+## History
+
+- Section 96(10): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

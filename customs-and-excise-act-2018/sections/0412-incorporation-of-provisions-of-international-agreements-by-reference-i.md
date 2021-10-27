@@ -12,4 +12,8 @@
 
   - **(b)** with modifications, additions, or variations specified in the regulations.
 
-- **(3)** Sections 49(4) and 51 to 57 of the Legislation Act 2012 apply in relation to the incorporation in regulations of provisions under this section.
+- **(3)** Section 64(3) and Schedule 2 of the Legislation Act 2019 apply in relation to the incorporation in regulations of provisions under this section.
+
+## History
+
+- Section 412(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

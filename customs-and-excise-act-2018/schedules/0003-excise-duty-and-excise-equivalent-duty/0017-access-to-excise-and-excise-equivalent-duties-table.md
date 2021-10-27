@@ -2,7 +2,7 @@
 
 - **(1)** The chief executive must—
 
-  - **(a)** ensure that copies of the documents referred to in subclause (2) are published on an Internet site that is, so far as practicable, publicly available free of charge; and
+  - **(a)**
 
   - **(b)** ensure that copies of the documents referred to in subclause (2) are available for purchase at a reasonable price at the places specified in a notice given under subsection (5).
 
@@ -10,7 +10,9 @@
 
   - **(a)** the Excise and Excise-equivalent Duties Order as originally made:
 
-  - **(b)** any other Order in Council made under this Part of this schedule:
+  - **(b)** an order under clause 20, 21, 23, or 25(1):
+
+  - **(ba)** a notice under clause 25(2):
 
   - **(c)** the Excise and Excise-equivalent Duties Table as in force from time to time.
 
@@ -26,5 +28,8 @@
 
 ## History
 
+- Schedule 3 clause 17(1)﻿(a): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Schedule 3 clause 17(1)﻿(b): amended, on 29 October 2019, by section 4 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Schedule 3 clause 17(2)﻿(b): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 3 clause 17(2)﻿(ba): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Schedule 3 clause 17(5): inserted, on 29 October 2019, by section 4 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).

@@ -11,3 +11,9 @@
   - **(b)** are supplied solely for the use of persons temporarily resident in New Zealand for the purpose of serving as a member of an organisation, expedition, or other body to which paragraph (a) applies.
 
 - **(2)** The chief executive may impose conditions in respect of goods or a class of goods to which an order made under this clause relates.
+
+- **(3)** An order under subclause (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Schedule 3 clause 27(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
