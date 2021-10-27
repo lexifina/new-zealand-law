@@ -4,7 +4,7 @@ Section 9 is repealed and the following section substituted:
 
 ## 9: The Crown’s authority to incur certain land transport expenses and capital expenditure
 
-- **(1)** In accordance with any regulations made under section 109(b)(i), the Crown may, without further appropriation than this subsection, incur expenses or capital expenditure in a financial year up to an amount agreed by the responsible Minister and the Minister of Finance that is not more than the excise duty and excise-equivalent duty estimated to have been paid by users of pleasure craft (within the meaning of section 2(1) of the Maritime Transport Act 1994) in that financial year, for the following activities and services:
+- **(1)** In accordance with any regulations made under section 109(b)﻿(i), the Crown may, without further appropriation than this subsection, incur expenses or capital expenditure in a financial year up to an amount agreed by the responsible Minister and the Minister of Finance that is not more than the excise duty and excise-equivalent duty estimated to have been paid by users of pleasure craft (within the meaning of section 2(1) of the Maritime Transport Act 1994) in that financial year, for the following activities and services:
 
   - **(a)** search and rescue activities, whether in relation to pleasure craft or otherwise; and
 
@@ -20,13 +20,13 @@ Section 9 is repealed and the following section substituted:
 
   - **(a)** activities and combinations of activities approved under section 20; and
 
-  - **(b)** expenses resulting from, and repayment of, any borrowing in accordance with section 10(1)(b).
+  - **(b)** expenses resulting from, and repayment of, any borrowing in accordance with section 10(1)﻿(b).
 
 - **(4)** The Crown may, without further appropriation than this subsection, incur expenses or capital expenditure in any financial year up to any positive amount calculated under subsection (5) for—
 
   - **(a)** activities and combinations of activities approved under section 20; and
 
-  - **(b)** expenses resulting from, and repayment of, any borrowing in accordance with section 10(1)(b).
+  - **(b)** expenses resulting from, and repayment of, any borrowing in accordance with section 10(1)﻿(b).
 
 - **(5)** The amount referred to in subsection (4) is to be calculated in accordance with the following formula:
 

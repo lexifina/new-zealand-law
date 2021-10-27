@@ -26,7 +26,7 @@
 
 - **(2)** Despite anything in subclause (1), the board of the new Agency may appoint a new chief executive after 1 August 2008.
 
-- **(3)** The transfer of information from the former agencies to the new Agency under subclause (1)(c) does not constitute an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
+- **(3)** The transfer of information from the former agencies to the new Agency under subclause (1)﻿(c) does not constitute an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
 
 - **(4)** The dissolution of the former agencies does not, by itself, affect any of the following matters:
 

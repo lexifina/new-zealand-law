@@ -42,8 +42,6 @@
 
   - **(c)** for the purposes of regional land transport programmes, the national land transport programme, and any expenditures approved under section 20 by the Agency, a proposed State highway
 
-  .
-
 - **(4)** Section 5 is amended by inserting the following definitions in their appropriate alphabetical order:
 
   **combination of activities** means 2 or more activities from—
@@ -67,8 +65,6 @@
   **road** includes a motorway
 
   **unitary authority** has the same meaning as in section 5(1) of the Local Government Act 2002
-
-  .
 
 - **(5)** The definition of **administration** in section 5 is amended by omitting Authority and substituting Agency.
 

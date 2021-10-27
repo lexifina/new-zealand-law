@@ -38,6 +38,6 @@
 
   - **(a)** immediately before 1 August 2008, is employed by a former agency; and
 
-  - **(b)** is transferred to the new Agency under clause 26(1)(h).
+  - **(b)** is transferred to the new Agency under clause 26(1)﻿(h).
 
 - **(2)** Any term or expression that is defined in the Land Transport Management Act 2003 and used, but not defined, in this schedule has, unless the context otherwise requires, the same meaning as in that Act.

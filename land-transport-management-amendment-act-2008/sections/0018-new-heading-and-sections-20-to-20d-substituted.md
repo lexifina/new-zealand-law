@@ -50,7 +50,7 @@ Sections 20 and 20A are repealed and the following heading and sections substitu
 
   - **(b)** are necessary to effect immediate or temporary repair of damage caused by a sudden and unexpected event.
 
-- **(5)** When approving an activity or combination of activities as qualifying for payments from the national land transport fund, the Agency must be satisfied that the expenditure on the national land transport programme and any expenses associated with any borrowing undertaken in accordance with section 10(1)(b) in the relevant financial year will not exceed the lesser of—
+- **(5)** When approving an activity or combination of activities as qualifying for payments from the national land transport fund, the Agency must be satisfied that the expenditure on the national land transport programme and any expenses associated with any borrowing undertaken in accordance with section 10(1)﻿(b) in the relevant financial year will not exceed the lesser of—
 
   - **(a)** the maximum level of expenditure for the national land transport programme outlined in the relevant GPS for that financial year and the actual or anticipated amount of the closing balance of the national land transport fund at the end of the previous financial year; or
 
@@ -84,7 +84,7 @@ The Agency must set the rate of funding assistance from the national land transp
 
 - **(2)** After approving or declining funding for activities or combinations of activities, the Agency must place a copy of the decision, and the reasons for the decision, on its Internet site.
 
-- **(3)** In complying with subsection (2), the Agency may decide to withhold information if the disclosure of that information would be contrary to the interests specified in section 6 or 9(2)(a), (b), (ba), (h), (i), or (j) of the Official Information Act 1982.
+- **(3)** In complying with subsection (2), the Agency may decide to withhold information if the disclosure of that information would be contrary to the interests specified in section 6 or 9(2)﻿(a), (b), (ba), (h), (i), or (j) of the Official Information Act 1982.
 
 - **(4)** If the Agency decides to withhold information under subsection (3), it must provide its reasons for doing so on its Internet site.
 

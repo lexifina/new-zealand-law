@@ -180,7 +180,7 @@ ARTA must, in preparing an Auckland regional land transport programme,—
 
 - **(4)** For the purpose of the inclusion of activities or combinations of activities in a national land transport programme, a regional land transport programme must be in the form and contain the detail that the Agency may prescribe in writing to regional transport committees.
 
-- **(5)** The assessment under subsection (1)(d) must be in a form and contain the detail required by the regional transport committee, taking account of any prescription made by the Agency under subsection (4).
+- **(5)** The assessment under subsection (1)﻿(d) must be in a form and contain the detail required by the regional transport committee, taking account of any prescription made by the Agency under subsection (4).
 
 - **(6)** For the purposes of this section, **existing public transport services** means the level of public transport services in place in the financial year before the commencement of the regional land transport programme, and any minor changes to those services.
 
@@ -242,7 +242,7 @@ ARTA must, in preparing an Auckland regional land transport programme,—
 
 - **(4)** For the purpose of the inclusion of activities or combinations of activities in a national land transport programme, ARTA's regional land transport programme must be in the form and contain the detail that the Agency may prescribe in writing to ARTA.
 
-- **(5)** The assessment under subsection (1)(c) must be in a form and contain the detail required by ARTA, taking account of any prescription made by the Agency under subsection (4).
+- **(5)** The assessment under subsection (1)﻿(c) must be in a form and contain the detail required by ARTA, taking account of any prescription made by the Agency under subsection (4).
 
 ## 18: Consultation requirements
 
@@ -280,7 +280,7 @@ When preparing a regional land transport programme, a regional transport committ
 
   - **(a)** act in accordance with the consultation principles set out in section 82 of the Local Government Act 2002; and
 
-  - **(b)** use the special consultative procedure under sections 83, 87(2)(a), and 89 of the Local Government Act 2002.
+  - **(b)** use the special consultative procedure under sections 83, 87(2)﻿(a), and 89 of the Local Government Act 2002.
 
 - **(2)** A regional transport committee or ARTA complies with subsection (1) if the required consultation on the regional land transport programme is carried out in conjunction with the relevant regional council’s consultation on its long-term council community plan or its annual plan under the Local Government Act 2002.
 
@@ -304,7 +304,7 @@ When preparing a regional land transport programme, a regional transport committ
 
   - **(b)** any additional information that has been requested by the regional council or that the regional transport committee considers will help the regional council with its decision.
 
-- **(5)** Despite subsection (4)(a), a regional transport committee may forward an amended regional land transport programme to the regional council without consulting in accordance with sections 18 and 18A if the amendment or amendments to the regional land transport programme are not significant.
+- **(5)** Despite subsection (4)﻿(a), a regional transport committee may forward an amended regional land transport programme to the regional council without consulting in accordance with sections 18 and 18A if the amendment or amendments to the regional land transport programme are not significant.
 
 - **(6)** If a regional council receives an amended regional land transport programme, or a regional land transport programme with additional information, under subsection (4), it must—
 
@@ -312,7 +312,7 @@ When preparing a regional land transport programme, a regional transport committ
 
   - **(b)** forward the programme or amended programme to the Agency stating that it is not approved along with a statement of its reasons.
 
-- **(7)** If the Agency receives an amended regional land transport programme, or a regional land transport programme with additional information, under subsection (6)(b), the Agency must, when developing the national land transport programme,—
+- **(7)** If the Agency receives an amended regional land transport programme, or a regional land transport programme with additional information, under subsection (6)﻿(b), the Agency must, when developing the national land transport programme,—
 
   - **(a)** treat the regional land transport programme or amended regional land transport programme as approved; and
 
@@ -358,7 +358,7 @@ When forwarding its regional land transport programme to the Agency, ARTA must g
 
 ## 18E: Changes to certain activities or combinations of activities
 
-- **(1)** This section applies to any activities or combinations of activities that have been identified by an approved organisation under section 16(1)(a) and included in a regional land transport programme.
+- **(1)** This section applies to any activities or combinations of activities that have been identified by an approved organisation under section 16(1)﻿(a) and included in a regional land transport programme.
 
 - **(2)** If an approved organisation has good reason to change any activities or combinations of activities to which this section applies, it may request the Agency to vary the national land transport programme to take account of that change, and must inform the regional transport committee that it has made that request.
 
@@ -416,13 +416,13 @@ A regional council or ARTA (as the case may require) must, by a date or dates ap
 
 ## 18I: Recommendations for police activities or combinations of police activities
 
-Every 3 financial years the Agency must, by a date appointed by the Minister, prepare its recommendations for any police activities or combinations of police activities that are to be funded under section 10(3)(a) for the following 3 financial years.
+Every 3 financial years the Agency must, by a date appointed by the Minister, prepare its recommendations for any police activities or combinations of police activities that are to be funded under section 10(3)﻿(a) for the following 3 financial years.
 
 ## 18J: Requirements before recommending police activities or combinations of police activities
 
-- **(1)** Before recommending any police activities or combinations of police activities that are to be funded under section 10(3)(a), the Agency must consult the Commissioner and the Secretary.
+- **(1)** Before recommending any police activities or combinations of police activities that are to be funded under section 10(3)﻿(a), the Agency must consult the Commissioner and the Secretary.
 
-- **(2)** The Agency must, in recommending any police activities or combinations of police activities for funding under section 10(3)(a),—
+- **(2)** The Agency must, in recommending any police activities or combinations of police activities for funding under section 10(3)﻿(a),—
 
   - **(a)** be satisfied that those police activities or combinations of police activities—
 
@@ -456,9 +456,9 @@ Every 3 financial years the Agency must, by a date appointed by the Minister, pr
 
 The Agency must ensure that its recommendations under section 18I include—
 
-- **(a)** the recommended funding contribution under section 10(3)(a) for the proposed police activities or combinations of police activities; and
+- **(a)** the recommended funding contribution under section 10(3)﻿(a) for the proposed police activities or combinations of police activities; and
 
-- **(b)** a list of the police activities or combinations of police activities that are proposed to be funded under section 10(3)(a); and
+- **(b)** a list of the police activities or combinations of police activities that are proposed to be funded under section 10(3)﻿(a); and
 
 - **(c)** the performance measures associated with the delivery of those proposed police activities or combinations of police activities; and
 
@@ -468,7 +468,7 @@ The Agency must ensure that its recommendations under section 18I include—
 
 ## 18L: Approval of recommendations
 
-- **(1)** After considering the Agency’s recommendations under section 18I, the responsible Minister, in consultation with the Minister of Police, must approve or decline those recommendations for payment under section 10(3)(a).
+- **(1)** After considering the Agency’s recommendations under section 18I, the responsible Minister, in consultation with the Minister of Police, must approve or decline those recommendations for payment under section 10(3)﻿(a).
 
 - **(2)** The responsible Minister must notify the Agency and the Commissioner of the responsible Minister’s decision to approve or decline the Agency’s recommendations.
 

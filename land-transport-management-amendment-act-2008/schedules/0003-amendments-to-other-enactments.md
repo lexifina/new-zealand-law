@@ -20,31 +20,25 @@ Definition of **Board** in section 2: repeal and substitute:
 
 **Board** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Section 2(1): insert in its appropriate alphabetical order:
 
 **New Zealand Transport Agency** means the Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **Transit** in section 2: repeal.
 
 Section 5(1): omit Transit New Zealand and substitute New Zealand Transport Agency.
 
-Section 5(2)(b): omit Transit New Zealand and substitute New Zealand Transport Agency.
+Section 5(2)﻿(b): omit Transit New Zealand and substitute New Zealand Transport Agency.
 
 Section 6(2): omit , and with the prior approval of Transfund New Zealand,.
 
-Section 6(2)(a): omit Account and substitute balance of the fund within the meaning of the Land Transport Management Act 2003.
+Section 6(2)﻿(a): omit Account and substitute balance of the fund within the meaning of the Land Transport Management Act 2003.
 
-Section 6(2)(b): repeal and substitute:
+Section 6(2)﻿(b): repeal and substitute:
 
 - **(b)** all money payable to the Authority or the Board is payable to the New Zealand Transport Agency and is to be treated as land transport revenue for the purposes of the Land Transport Management Act 2003:
 
-.
-
-Section 6(2)(c): omit Transit New Zealand and substitute the New Zealand Transport Agency.
+Section 6(2)﻿(c): omit Transit New Zealand and substitute the New Zealand Transport Agency.
 
 Section 7: omit Transit New Zealand and substitute the New Zealand Transport Agency.
 
@@ -73,9 +67,9 @@ Item relating to Transit New Zealand in Part 1 of Schedule 1: omit.
 
 ### Electoral Act 1993 (1993 No 87)
 
-Section 263B(3)(c): omit Land Transport New Zealand and substitute the New Zealand Transport Agency.
+Section 263B(3)﻿(c): omit Land Transport New Zealand and substitute the New Zealand Transport Agency.
 
-Section 263B(4)(c): omit Land Transport New Zealand and substitute the New Zealand Transport Agency.
+Section 263B(4)﻿(c): omit Land Transport New Zealand and substitute the New Zealand Transport Agency.
 
 ### Electricity Act 1992 (1992 No 122)
 
@@ -137,7 +131,7 @@ Section 97(d): omit Director of Land Transport and substitute New Zealand Transp
 
 ### Health Act 1956 (1956 No 65)
 
-Section 22C(2)(i): omit Land Transport New Zealand and substitute the New Zealand Transport Agency.
+Section 22C(2)﻿(i): omit Land Transport New Zealand and substitute the New Zealand Transport Agency.
 
 ### Health and Safety in Employment Act 1992 (1992 No 96)
 
@@ -157,8 +151,6 @@ Schedule 1: insert in its appropriate alphabetical order:
 Section 2(1): insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **approved taxi organisation** in section 2(1): omit Director and substitute Agency.
 
@@ -182,7 +174,7 @@ Definition of **member** in section 2(1): omit Authority and substitute Agency.
 
 Paragraph (b) of the definition of **mobility device** in section 2(1): omit Director and substitute Agency.
 
-Paragraph (c)(vii) of the definition of *motor vehicle* in section 2(1): omit Director and substitute Agency.
+Paragraph (c)﻿(vii) of the definition of *motor vehicle* in section 2(1): omit Director and substitute Agency.
 
 Definition of **national land transport strategy** or **strategy** in section 2(1): repeal.
 
@@ -202,9 +194,9 @@ Heading to section 18: omit *Director* and substitute *Agency*.
 
 Section 18(2): omit Director and substitute Agency.
 
-Section 19(1)(a): omit Director of Land Transport and substitute Agency.
+Section 19(1)﻿(a): omit Director of Land Transport and substitute Agency.
 
-Section 19(3)(a): omit Director of Land Transport and substitute Agency.
+Section 19(3)﻿(a): omit Director of Land Transport and substitute Agency.
 
 Section 19(4): omit Director of Land Transport in each place where it appears and substitute in each case Agency.
 
@@ -236,7 +228,7 @@ Section 27: omit Director and substitute Agency.
 
 Section 28(5): omit Authority and substitute Agency.
 
-Section 29A(3)(b): omit Director and substitute Agency.
+Section 29A(3)﻿(b): omit Director and substitute Agency.
 
 Section 29B(1): omit Director and substitute Agency.
 
@@ -340,7 +332,7 @@ Heading to section 30Y: omit *Director’s* and substitute *Agency’s*.
 
 Section 30Y: omit Director in each place where it appears and substitute in each case Agency.
 
-Section 30Y(b)(i): omit Director's and substitute Agency's.
+Section 30Y(b)﻿(i): omit Director's and substitute Agency's.
 
 Heading to section 30ZA: omit *Director* and substitute *Agency*.
 
@@ -354,11 +346,11 @@ Heading to section 30ZG: omit *Director* and substitute *Agency*.
 
 Section 30ZG: omit Director and substitute Agency.
 
-Section 31(1)(d): omit Director in each place where it appears and substitute in each case Agency.
+Section 31(1)﻿(d): omit Director in each place where it appears and substitute in each case Agency.
 
-Section 32(2)(a): omit Director and substitute Agency.
+Section 32(2)﻿(a): omit Director and substitute Agency.
 
-Section 46(1)(a): omit Director and substitute Agency.
+Section 46(1)﻿(a): omit Director and substitute Agency.
 
 Section 65(2): omit Director and substitute Agency.
 
@@ -374,7 +366,7 @@ Section 79B: omit Director and substitute Agency.
 
 Section 79C(1): omit Director and substitute Agency.
 
-Section 79O(a)(ii): omit Director and substitute Agency.
+Section 79O(a)﻿(ii): omit Director and substitute Agency.
 
 Section 83(1): omit Director in each place where it appears and substitute in each case Agency.
 
@@ -434,7 +426,7 @@ Section 93(3): omit Director in each place where it appears and substitute in ea
 
 Section 93(6): omit Director and substitute Agency.
 
-Section 96(8)(b)(i): omit Director and substitute Agency.
+Section 96(8)﻿(b)﻿(i): omit Director and substitute Agency.
 
 Heading to section 99A: omit *Director* and substitute *Agency*.
 
@@ -476,13 +468,13 @@ Heading to section 109: omit *Director* and substitute *Agency*.
 
 Section 109(1): omit Director and substitute Agency.
 
-Section 109(3)(a): omit Director and substitute Agency.
+Section 109(3)﻿(a): omit Director and substitute Agency.
 
 Section 112(2): omit Director and substitute Agency.
 
 Section 112(3): omit Director and substitute Agency.
 
-Section 113(1)(a): omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
+Section 113(1)﻿(a): omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
 
 Section 115(1): omit Authority in each place where it appears and substitute in each case Agency.
 
@@ -498,7 +490,7 @@ Section 130(5): omit Director and substitute Agency.
 
 Section 131(4): omit Director and substitute Agency.
 
-Section 134(4)(a): omit Authority and substitute Agency.
+Section 134(4)﻿(a): omit Authority and substitute Agency.
 
 Section 135(1A): omit Director and substitute Agency.
 
@@ -506,7 +498,7 @@ Section 141(3A): omit Transit and substitute the Agency.
 
 Section 142(1): omit Authority and substitute Agency.
 
-Section 142(2)(a): omit Authority and substitute Agency.
+Section 142(2)﻿(a): omit Authority and substitute Agency.
 
 Section 143(2): omit Authority and substitute Agency.
 
@@ -532,15 +524,15 @@ Section 145A(d): omit Director to and substitute Agency to.
 
 Section 146(1): omit Director and substitute Agency.
 
-Section 147(2)(b)(i): omit Authority and substitute Agency.
+Section 147(2)﻿(b)﻿(i): omit Authority and substitute Agency.
 
 Section 149(1): omit Authority and substitute Agency.
 
 Section 149(1): omit Director and substitute Agency.
 
-Section 149(2)(b): omit Authority and substitute Agency.
+Section 149(2)﻿(b): omit Authority and substitute Agency.
 
-Section 149(2)(b): omit Director and substitute Agency.
+Section 149(2)﻿(b): omit Director and substitute Agency.
 
 Section 150(1): omit Director in each place where it appears and substitute in each case Agency.
 
@@ -562,25 +554,23 @@ Section 152(g): repeal and substitute:
 
   - **(iv)** the Agency’s functions under section 95 of the Land Transport Management Act 2003:
 
-.
-
 Section 154(h): omit Director and substitute Agency.
 
-Section 157(e)(ii): omit Director and substitute Agency.
+Section 157(e)﻿(ii): omit Director and substitute Agency.
 
-Section 158(b)(viii): omit Director and substitute Agency.
+Section 158(b)﻿(viii): omit Director and substitute Agency.
 
-Section 158(b)(ix): omit Director and substitute Agency.
+Section 158(b)﻿(ix): omit Director and substitute Agency.
 
 Section 159(3): omit Director and substitute Agency.
 
 Section 159(5): omit Director in each place where it appears and substitute in each case Agency.
 
-Section 160(4)(a): omit Authority in each place where it appears and substitute in each case Agency.
+Section 160(4)﻿(a): omit Authority in each place where it appears and substitute in each case Agency.
 
-Section 160(4)(a): omit , the Director,.
+Section 160(4)﻿(a): omit , the Director,.
 
-Section 160(4)(a): omit or Director.
+Section 160(4)﻿(a): omit or Director.
 
 Section 161(3): omit Authority and substitute Agency.
 
@@ -594,9 +584,9 @@ Section 163(1): omit Director in each place where it appears and substitute in e
 
 Section 163(2): omit Director and substitute Agency.
 
-Section 163(4)(a): omit Director in each place where it appears and substitute in each case Agency.
+Section 163(4)﻿(a): omit Director in each place where it appears and substitute in each case Agency.
 
-Section 163(4)(a): omit he or she and substitute the Agency.
+Section 163(4)﻿(a): omit he or she and substitute the Agency.
 
 Section 164(1): omit Director and substitute Agency.
 
@@ -620,11 +610,11 @@ Section 166(2): omit Director and substitute Agency.
 
 Section 166(4): omit Director’s and substitute Agency’s.
 
-Section 168(1)(a): omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
+Section 168(1)﻿(a): omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
 
-Section 168(1)(b): omit Authority and substitute Agency.
+Section 168(1)﻿(b): omit Authority and substitute Agency.
 
-Section 168(1)(b): omit , the Director,.
+Section 168(1)﻿(b): omit , the Director,.
 
 Heading to section 168A: omit *Director* and substitute *Agency*.
 
@@ -648,7 +638,7 @@ New section 168B: insert after section 168A:
 
   - **(b)** if made on or after 1 July in any year, expire on the close of 31 December in the following year except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
 
-- **(3)** If an Order in Council expires by virtue of subsection (2)(a) or (b), any fees and charges collected under that Order in Council in excess of the fees and charges otherwise payable must, except in so far as any other provision is made by an Act of Parliament, be refunded.
+- **(3)** If an Order in Council expires by virtue of subsection (2)﻿(a) or (b), any fees and charges collected under that Order in Council in excess of the fees and charges otherwise payable must, except in so far as any other provision is made by an Act of Parliament, be refunded.
 
 - **(4)** An Order in Council made under subsection (1) that the House of Representatives resolves should be revoked or varied is revoked or varied in accordance with the terms of the resolution, and any fees and charges collected under the Order in Council in excess of the fees and charges otherwise payable are, so far as that resolution provides, to be refunded.
 
@@ -670,27 +660,27 @@ Heading to section 199: omit *Authority* and substitute *Agency*.
 
 Section 199(1): omit Authority and substitute Agency.
 
-Section 199(2)(a): omit Director and substitute Agency.
+Section 199(2)﻿(a): omit Director and substitute Agency.
 
 Section 199(4): omit Director and substitute Agency.
 
 Section 199(6): omit Director and substitute Agency.
 
-Section 199(7)(b): omit Director and substitute Agency.
+Section 199(7)﻿(b): omit Director and substitute Agency.
 
 Section 199A(1): omit Authority and substitute Agency.
 
 Section 199A(4): omit Director and substitute Agency.
 
-Section 199A(5)(b): omit Director and substitute Agency.
+Section 199A(5)﻿(b): omit Director and substitute Agency.
 
 Section 200(1): omit Authority and substitute Agency.
 
 Section 200(2): omit Director and substitute Agency.
 
-Section 200(2A)(a): omit Director and substitute Agency.
+Section 200(2A)﻿(a): omit Director and substitute Agency.
 
-Section 200(2A)(b): omit Director and substitute Agency.
+Section 200(2A)﻿(b): omit Director and substitute Agency.
 
 Section 204: repeal.
 
@@ -734,11 +724,11 @@ Section 221(3): omit Authority and substitute Agency.
 
 Heading to section 223: omit *Authority* and substitute *Agency*.
 
-Section 223(1)(a): omit Authority and substitute Agency.
+Section 223(1)﻿(a): omit Authority and substitute Agency.
 
-Section 223(1)(a)(iii): omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
+Section 223(1)﻿(a)﻿(iii): omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
 
-Section 223(1)(a)(iv): omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
+Section 223(1)﻿(a)﻿(iv): omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
 
 Section 223(2): omit Authority in each place where it appears and substitute in each case Agency.
 
@@ -780,11 +770,11 @@ Section 356(6): omit Transit New Zealand in each place where it appears and subs
 
 Definition of **territorial authority** in section 356A(11): omit Transit New Zealand in each place where it appears and substitute in each case the New Zealand Transport Agency.
 
-Section 684(1)(41): omit Transit New Zealand and substitute the New Zealand Transport Agency.
+Section 684(1)﻿(41): omit Transit New Zealand and substitute the New Zealand Transport Agency.
 
-Section 684(1)(41): omit that Authority and substitute the Agency.
+Section 684(1)﻿(41): omit that Authority and substitute the Agency.
 
-Section 684(1)(41A): omit Transit New Zealand in each place where it appears and substitute in each case the New Zealand Transport Agency.
+Section 684(1)﻿(41A): omit Transit New Zealand in each place where it appears and substitute in each case the New Zealand Transport Agency.
 
 ### Local Government Amendment Act 1992 (1992 No 42)
 
@@ -794,7 +784,7 @@ Section 89(2): omit Transit New Zealand Act 1989 and substitute Government Roadi
 
 Section 89(3): omit Transit New Zealand and substitute New Zealand Transport Agency.
 
-Section 89(3)(a): omit Transit New Zealand in each place where it appears and substitute New Zealand Transport Agency in each case.
+Section 89(3)﻿(a): omit Transit New Zealand in each place where it appears and substitute New Zealand Transport Agency in each case.
 
 Section 89(8): omit Transit New Zealand and substitute New Zealand Transport Agency.
 
@@ -808,11 +798,11 @@ Section 4(2): omit *national land transport account*,.
 
 Section 4(2): omit *regional land transport strategy*, *Transfund*, and *Transit* and substitute and *regional land transport strategy*.
 
-Section 9(1)(c): repeal and substitute:
+Section 9(1)﻿(c): repeal and substitute:
 
 - **(c)** to prepare and approve a regional land transport programme for the Auckland land transport system that includes all of ARTA’s activities under this Act in accordance with the Land Transport Management Act 2003; and
 
-Section 9(1)(d): omit national land transport account and substitute national land transport fund.
+Section 9(1)﻿(d): omit national land transport account and substitute national land transport fund.
 
 Section 9(2): insert regional after in its.
 
@@ -820,17 +810,17 @@ Section 9(3): insert regional after its.
 
 Section 17(a): omit Transfund in each place where it appears and substitute in each case the New Zealand Transport Agency.
 
-Section 32(2)(a): omit sections 175 to 182 of the Land Transport Act 1998 and substitute Schedule 7 of the Land Transport Management Act 2003.
+Section 32(2)﻿(a): omit sections 175 to 182 of the Land Transport Act 1998 and substitute Schedule 7 of the Land Transport Management Act 2003.
 
-Section 32(2)(b): omit national land transport account and substitute national land transport fund.
+Section 32(2)﻿(b): omit national land transport account and substitute national land transport fund.
 
 Section 36: repeal.
 
-Section 37(1)(b): omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
+Section 37(1)﻿(b): omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
 
 ### Major Events Management Act 2007 (2007 No 35)
 
-Section 16(4)(b)(i): omit Transit New Zealand and substitute Government Roading Powers.
+Section 16(4)﻿(b)﻿(i): omit Transit New Zealand and substitute Government Roading Powers.
 
 ### Motor Vehicle Sales Act 2003 (2003 No 12)
 
@@ -838,7 +828,7 @@ Paragraph (b) of the definition of **motor cycle** in section 6(1): omit Directo
 
 ### Ngai Tahu Claims Settlement Act 1998 (1998 No 97)
 
-Paragraph (c)(vi) of the definition of **relevant land** in section 48(1): omit Transit New Zealand and substitute New Zealand Transport Agency.
+Paragraph (c)﻿(vi) of the definition of **relevant land** in section 48(1): omit Transit New Zealand and substitute New Zealand Transport Agency.
 
 Section 396(5): omit Transit New Zealand and substitute New Zealand Transport Agency.
 
@@ -848,7 +838,7 @@ Part B of Schedule 7: omit Transit New Zealand from column 3 of the item relatin
 
 ### Oaths and Declarations Act 1957 (1957 No 88)
 
-Section 9(1)(i): omit Land Transport New Zealand and substitute the New Zealand Transport Agency.
+Section 9(1)﻿(i): omit Land Transport New Zealand and substitute the New Zealand Transport Agency.
 
 ### Ombudsmen Act 1975 (1975 No 9)
 
@@ -861,8 +851,6 @@ Part 2 of Schedule 1: omit Transit New Zealand.
 Paragraph (gb) of the definition of **specified agency** in section 97: repeal and substitute:
 
 - **(gb)** the New Zealand Transport Agency:
-
-.
 
 Schedule 5: omit Land Transport New Zealand in each place where it appears and substitute in each case New Zealand Transport Agency.
 
@@ -878,15 +866,15 @@ Definition of **Transit New Zealand** in section 2: repeal.
 
 Section 61(2): omit Transit New Zealand and substitute the New Zealand Transport Agency.
 
-Section 62(1)(f): omit Transit New Zealand and substitute the New Zealand Transport Agency.
+Section 62(1)﻿(f): omit Transit New Zealand and substitute the New Zealand Transport Agency.
 
-Section 62(1)(f): omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
+Section 62(1)﻿(f): omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
 
-Section 62(2)(e): repeal.
+Section 62(2)﻿(e): repeal.
 
-Section 114(2)(g): omit Transit New Zealand and substitute the New Zealand Transport Agency.
+Section 114(2)﻿(g): omit Transit New Zealand and substitute the New Zealand Transport Agency.
 
-Section 116(2)(c): omit Transit New Zealand and substitute the New Zealand Transport Agency.
+Section 116(2)﻿(c): omit Transit New Zealand and substitute the New Zealand Transport Agency.
 
 Section 224(18): omit Transit New Zealand and substitute the New Zealand Transport Agency.
 
@@ -896,8 +884,6 @@ Section 4(1): insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **approved safety case** in section 4(1): omit Director and substitute Agency.
 
 Definition of **Authority** in section 4(1): repeal.
@@ -906,9 +892,9 @@ Definition of **Director** in section 4(1): repeal.
 
 Definition of **ordinary safety assessment** in section 4(1): omit Director and substitute Agency.
 
-Paragraph (a)(ii) of the definition of **road** in section 4(1): omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
+Paragraph (a)﻿(ii) of the definition of **road** in section 4(1): omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
 
-Paragraph (b)(ii) of the definition of **road** in section 4(1): omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
+Paragraph (b)﻿(ii) of the definition of **road** in section 4(1): omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
 
 Definition of **special safety assessment** in section 4(1): omit Director in each place where it appears and substitute in each case Agency.
 
@@ -934,29 +920,29 @@ Section 19(2): omit Director and substitute Agency.
 
 Section 20(1): omit Authority and substitute Agency.
 
-Section 20(2)(h): omit Director and substitute Agency.
+Section 20(2)﻿(h): omit Director and substitute Agency.
 
 Section 20(3): omit Director and substitute Agency.
 
-Section 21(1)(a): omit Director and substitute Agency.
+Section 21(1)﻿(a): omit Director and substitute Agency.
 
 Section 21(2): omit Authority in each place where it appears and substitute in each case Agency.
 
-Section 21(2)(c): omit Director in each place where it appears and substitute in each case Agency.
+Section 21(2)﻿(c): omit Director in each place where it appears and substitute in each case Agency.
 
-Section 21(3)(b): omit Director and substitute Agency.
+Section 21(3)﻿(b): omit Director and substitute Agency.
 
-Section 21(3)(d): omit Director and substitute Agency.
+Section 21(3)﻿(d): omit Director and substitute Agency.
 
-Section 21(4)(b): omit Director and substitute Agency.
+Section 21(4)﻿(b): omit Director and substitute Agency.
 
-Section 21(4)(d): omit Director and substitute Agency.
+Section 21(4)﻿(d): omit Director and substitute Agency.
 
 Section 21(5): omit Director and substitute Agency.
 
 Section 22(1): omit Director and substitute Agency.
 
-Section 22(2)(b): omit Director and substitute Agency.
+Section 22(2)﻿(b): omit Director and substitute Agency.
 
 Heading to section 23: omit *Director* and substitute *Agency*.
 
@@ -998,19 +984,19 @@ Heading to section 28: omit *Director* and substitute *Agency*.
 
 Section 28(1): omit Director in each place where it appears and substitute in each case Agency.
 
-Section 28(1)(b): omit he or she and substitute the Agency.
+Section 28(1)﻿(b): omit he or she and substitute the Agency.
 
 Section 28(2): omit Director and substitute Agency.
 
-Section 28(3)(b): omit Director in each place where it appears and substitute in each case Agency.
+Section 28(3)﻿(b): omit Director in each place where it appears and substitute in each case Agency.
 
-Section 30(1)(h)(ii): omit Director and substitute Agency.
+Section 30(1)﻿(h)﻿(ii): omit Director and substitute Agency.
 
-Section 30(1)(h)(iv): omit Director and substitute Agency.
+Section 30(1)﻿(h)﻿(iv): omit Director and substitute Agency.
 
-Section 30(1)(i): omit Director and substitute Agency.
+Section 30(1)﻿(i): omit Director and substitute Agency.
 
-Section 30(1)(n): omit Director and substitute Agency.
+Section 30(1)﻿(n): omit Director and substitute Agency.
 
 Section 31(1): omit Director in each place where it appears and substitute in each case Agency.
 
@@ -1048,7 +1034,7 @@ Section 35(1): omit Director in each place where it appears and substitute in ea
 
 Section 35(2): omit Director and substitute Agency.
 
-Section 35(2)(b): omit Director’s and substitute Agency’s.
+Section 35(2)﻿(b): omit Director’s and substitute Agency’s.
 
 Section 35(3): omit Director in each place where it appears and substitute in each case Agency.
 
@@ -1066,7 +1052,7 @@ Section 36(3): omit his or her and substitute the Agency’s.
 
 Section 36(4): omit Director in each place where it appears and substitute in each case Agency.
 
-Section 36(4)(c): omit Director’s and substitute Agency’s.
+Section 36(4)﻿(c): omit Director’s and substitute Agency’s.
 
 Section 37(1): omit Director and substitute Agency.
 
@@ -1110,15 +1096,15 @@ Section 47(3): omit Director and substitute Agency.
 
 Section 48(5): omit Director in each place where it appears and substitute in each case Agency.
 
-Section 53(1)(f): omit Director in each place where it appears and substitute in each case Agency.
+Section 53(1)﻿(f): omit Director in each place where it appears and substitute in each case Agency.
 
-Section 53(3)(b): omit Director and substitute Agency.
+Section 53(3)﻿(b): omit Director and substitute Agency.
 
 Section 53(4): omit Director in each place where it appears and substitute in each case Agency.
 
-Section 54(4)(a): omit Authority in each place where it appears and substitute in each case Agency.
+Section 54(4)﻿(a): omit Authority in each place where it appears and substitute in each case Agency.
 
-Section 54(4)(a): omit Director in each place where it appears and substitute in each case Agency.
+Section 54(4)﻿(a): omit Director in each place where it appears and substitute in each case Agency.
 
 Heading to section 56: omit *Director* and substitute *Agency*.
 
@@ -1132,17 +1118,17 @@ Section 60(1): omit Authority and substitute Agency.
 
 Section 60(1): omit , the Director,.
 
-Section 60(1)(a): omit Authority and substitute Agency.
+Section 60(1)﻿(a): omit Authority and substitute Agency.
 
 Section 67(1): omit Director and substitute Agency.
 
-Section 67(2)(b): omit Director and substitute Agency.
+Section 67(2)﻿(b): omit Director and substitute Agency.
 
 Section 68(1): omit Director and substitute Agency.
 
 Section 68(2): omit Director and substitute Agency.
 
-Section 69(2)(b): omit Director in each place where it appears and substitute in each case Agency.
+Section 69(2)﻿(b): omit Director in each place where it appears and substitute in each case Agency.
 
 Heading to section 70: omit *Director* and substitute *Agency*.
 
@@ -1164,15 +1150,15 @@ Section 102: omit Director and substitute Agency.
 
 Section 102: omit Authority and substitute Agency.
 
-Section 105(2)(a): omit Director and substitute Agency.
+Section 105(2)﻿(a): omit Director and substitute Agency.
 
 Section 105(4): omit Director and substitute Agency.
 
 Section 105(6): omit Director in each place where it appears and substitute in each case Agency.
 
-Section 105(8)(a): omit Director and substitute Agency.
+Section 105(8)﻿(a): omit Director and substitute Agency.
 
-Section 106(2)(a): omit Director and substitute Agency.
+Section 106(2)﻿(a): omit Director and substitute Agency.
 
 Section 106(3): omit Director and substitute Agency.
 
@@ -1180,7 +1166,7 @@ Heading to section 108: omit *Director* and substitute *Agency*.
 
 Section 108(1): omit Director and substitute Agency.
 
-Section 108(2)(a): omit Director and substitute Agency.
+Section 108(2)﻿(a): omit Director and substitute Agency.
 
 ### Resource Management Act 1991 (1991 No 69)
 
@@ -1206,9 +1192,9 @@ All road user charges (excluding applicable refunds, and goods and services tax 
 
 - **(4)** For the purposes of this section, **prescribed recipient** means the person who is specified in regulations made under this Act or any other enactment as the person to whom any amounts to which this section applies are payable.
 
-Section 23B(2)(a): omit Land Transport New Zealand and substitute New Zealand Transport Agency.
+Section 23B(2)﻿(a): omit Land Transport New Zealand and substitute New Zealand Transport Agency.
 
-Section 23B(2)(a): omit Director of that Authority and substitute Agency.
+Section 23B(2)﻿(a): omit Director of that Authority and substitute Agency.
 
 ### Sentencing Act 2002 (2002 No 9)
 
@@ -1218,7 +1204,7 @@ Section 126(f): omit Director of Land Transport and substitute New Zealand Trans
 
 Section 317(5): omit Transit New Zealand and substitute the New Zealand Transport Agency.
 
-Section 320(4)(a): omit Transit New Zealand and substitute the New Zealand Transport Agency.
+Section 320(4)﻿(a): omit Transit New Zealand and substitute the New Zealand Transport Agency.
 
 ### Transit New Zealand Act 1989 (1989 No 75)
 
@@ -1235,8 +1221,6 @@ Section 2(1): insert in their appropriate alphabetical order:
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
 **State highway** has the same meaning as in section 5 of the Land Transport Management Act 2003
-
-.
 
 Definitions of **Authority**, **Board**, **Director of Land Transport**, **Land Transport Authority**, **national land transport strategy** or**strategy**, and **regional land transport strategy** in section 2(1): repeal.
 
@@ -1274,11 +1258,11 @@ Section 51(4): omit Authority in each place where it appears and substitute in e
 
 Section 51(5): omit Authority and substitute Agency.
 
-Section 52(1)(a): omit Authority and substitute Agency.
+Section 52(1)﻿(a): omit Authority and substitute Agency.
 
 Section 52(2): omit Authority and substitute Agency.
 
-Section 53(2)(a): omit Director of Land Transport and substitute Agency.
+Section 53(2)﻿(a): omit Director of Land Transport and substitute Agency.
 
 Definition of **controlling authority** in section 54(1): omit Authority in each place where it appears and substitute in each case Agency.
 
@@ -1422,7 +1406,7 @@ Section 92: omit Authority in each place where it appears and substitute in each
 
 Section 93(1): omit Authority and substitute Agency.
 
-Section 93(2)(a): omit Authority and substitute Agency.
+Section 93(2)﻿(a): omit Authority and substitute Agency.
 
 Section 94: omit Authority in each place where it appears and substitute in each case Agency.
 
@@ -1458,7 +1442,7 @@ Section 114: repeal.
 
 Section 115: repeal.
 
-Section 116(3)(a): omit Authority and substitute Agency.
+Section 116(3)﻿(a): omit Authority and substitute Agency.
 
 ### Transport Accident Investigation Commission Act 1990 (1990 No 99)
 
@@ -1466,9 +1450,9 @@ Definition of **Land Transport Authority** in section 2: omit Land Transport New
 
 Definition of **Land Transport Authority** in section 2: omit section 66 and substitute section 93.
 
-Section 8(2)(f): omit Land Transport New Zealand and substitute the New Zealand Transport Agency.
+Section 8(2)﻿(f): omit Land Transport New Zealand and substitute the New Zealand Transport Agency.
 
-Section 9(1)(b): omit Land Transport New Zealand and substitute the New Zealand Transport Agency.
+Section 9(1)﻿(b): omit Land Transport New Zealand and substitute the New Zealand Transport Agency.
 
 Section 10: omit Land Transport New Zealand and substitute the New Zealand Transport Agency.
 
@@ -1482,15 +1466,13 @@ Section 2(1): insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **Authority** in section 2(1): repeal.
 
 Definition of **Director** in section 2(1): repeal.
 
 Definition of **Transit** in section 2(1): repeal.
 
-Section 52A(1)(b): omit Director and substitute Agency.
+Section 52A(1)﻿(b): omit Director and substitute Agency.
 
 Section 69D(1): repeal and substitute:
 
@@ -1504,61 +1486,59 @@ Section 72(7): omit Transit New Zealand and substitute the Agency.
 
 Section 74A: omit Transit New Zealand in each place where it appears and substitute in each case the Agency.
 
-Section 77(1)(ef): omit Director and substitute Agency.
+Section 77(1)﻿(ef): omit Director and substitute Agency.
 
-Section 77(1)(fb)(i): omit Director and substitute Agency.
+Section 77(1)﻿(fb)﻿(i): omit Director and substitute Agency.
 
-Section 77(1)(fb)(ii): omit Authority or Director and substitute Agency.
+Section 77(1)﻿(fb)﻿(ii): omit Authority or Director and substitute Agency.
 
-Section 77(1)(fc): omit Director in each place where it appears and substitute in each case Agency.
+Section 77(1)﻿(fc): omit Director in each place where it appears and substitute in each case Agency.
 
-Section 77(1)(fd): omit Director in each place where it appears and substitute in each case Agency.
+Section 77(1)﻿(fd): omit Director in each place where it appears and substitute in each case Agency.
 
-Section 77(1)(ff): omit Director and substitute Agency.
+Section 77(1)﻿(ff): omit Director and substitute Agency.
 
-Section 77(1)(g): omit Authority and substitute Agency.
+Section 77(1)﻿(g): omit Authority and substitute Agency.
 
-Section 77(1)(g): omit Director and substitute Agency.
+Section 77(1)﻿(g): omit Director and substitute Agency.
 
-Section 77(1)(ga): omit Director in each place where it appears and substitute in each case Agency.
+Section 77(1)﻿(ga): omit Director in each place where it appears and substitute in each case Agency.
 
-Section 77(1)(p)(iii): repeal and substitute:
+Section 77(1)﻿(p)﻿(iii): repeal and substitute:
 
 - **(iii)** authorising the Agency to grant exemptions relating to speed limits for specified heavy vehicles or classes of heavy vehicles and to impose conditions relating to such exemptions:
 
-.
+Section 77(1)﻿(za): omit Director in each place where it appears and substitute in each case Agency.
 
-Section 77(1)(za): omit Director in each place where it appears and substitute in each case Agency.
+Section 77(2)﻿(a): omit Director and substitute Agency.
 
-Section 77(2)(a): omit Director and substitute Agency.
+Section 77(2)﻿(b): omit Director and substitute Agency.
 
-Section 77(2)(b): omit Director and substitute Agency.
+Section 77(2)﻿(d): omit Director in each place where it appears and substitute in each case Agency.
 
-Section 77(2)(d): omit Director in each place where it appears and substitute in each case Agency.
+Section 77(2)﻿(e): omit Director in each place where it appears and substitute in each case Agency.
 
-Section 77(2)(e): omit Director in each place where it appears and substitute in each case Agency.
+Section 77(2)﻿(f): omit Director in each place where it appears and substitute in each case Agency.
 
-Section 77(2)(f): omit Director in each place where it appears and substitute in each case Agency.
+Section 77(2)﻿(g): omit Director and substitute Agency.
 
-Section 77(2)(g): omit Director and substitute Agency.
+Section 77(2)﻿(g): omit him and substitute the Agency.
 
-Section 77(2)(g): omit him and substitute the Agency.
+Section 77(3)﻿(b): omit Director and substitute Agency.
 
-Section 77(3)(b): omit Director and substitute Agency.
-
-Section 77(3)(b): omit Authority and substitute Agency.
+Section 77(3)﻿(b): omit Authority and substitute Agency.
 
 Heading to section 77B: omit *Director* and substitute *Agency*.
 
 Section 77B: omit Director and substitute Agency.
 
-Section 77C(1)(a): omit Authority or the Director and substitute Agency.
+Section 77C(1)﻿(a): omit Authority or the Director and substitute Agency.
 
 Section 77C(2): omit Director in each place where it appears and substitute in each case Agency.
 
 Section 78(1): omit Authority in each place where it appears and substitute in each case Agency.
 
-Section 78(2)(b): omit Authority and substitute Agency.
+Section 78(2)﻿(b): omit Authority and substitute Agency.
 
 Section 78A(1): omit Director and substitute Agency.
 
@@ -1566,7 +1546,7 @@ Section 80(1): omit Authority and substitute Agency.
 
 Section 80(1): omit Director and substitute Agency.
 
-Section 80(2)(a): omit Authority and substitute Agency.
+Section 80(2)﻿(a): omit Authority and substitute Agency.
 
 Heading to section 90O: omit *Director* and substitute *Agency*.
 
@@ -1580,19 +1560,19 @@ Section 90P(2): omit Director and substitute Agency.
 
 Section 90P(3): omit Director and substitute Agency.
 
-Section 90P(4A)(a): omit Director and substitute Agency.
+Section 90P(4A)﻿(a): omit Director and substitute Agency.
 
-Section 90P(4A)(b): omit Director, in his and substitute Agency, in its.
+Section 90P(4A)﻿(b): omit Director, in his and substitute Agency, in its.
 
 Heading to section 90Q: omit *Director* and substitute *Agency*.
 
 Section 90Q: omit Director in each place where it appears and substitute in each case Agency.
 
-Section 90S(1)(b): omit Director and substitute Agency.
+Section 90S(1)﻿(b): omit Director and substitute Agency.
 
-Section 196A(2)(b): omit Authority and substitute Agency.
+Section 196A(2)﻿(b): omit Authority and substitute Agency.
 
-Section 196A(2)(b): omit Director and substitute Agency.
+Section 196A(2)﻿(b): omit Director and substitute Agency.
 
 Section 196B(1): omit the Director, or an employee of the Authority authorised by the Director in each place where it appears and substitute in each case an employee of the Agency authorised by the Agency.
 
@@ -1616,8 +1596,6 @@ Section 2(1): insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **approved taxi organisation** in section 2(1): omit Director and substitute Agency.
 
 Definition of **Authority** in section 2(1): repeal.
@@ -1632,13 +1610,11 @@ Definition of **enforcement officer** in section 2(1): repeal and substitute:
 
 - **(b)** includes any officer of the Agency acting pursuant to a delegation from the Agency, and any person claiming or appearing to be acting pursuant to any such delegation is, in the absence of evidence to the contrary, presumed to be so acting
 
-.
-
 Definition of **Transit** in section 2(1): repeal.
 
 Paragraph (d) of definition of **vehicle recovery service**: omit Director and substitute Agency.
 
-Section 3(2)(d): omit Director and substitute Agency.
+Section 3(2)﻿(d): omit Director and substitute Agency.
 
 Section 48(1): omit Director and substitute Agency.
 
@@ -1708,15 +1684,13 @@ Regulation 1(4): insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **Authority** in regulation 1(4): revoke.
 
 Definition of **Director** in regulation 1(4): revoke.
 
 Definition of **vehicle inspector** in regulation 1(4): omit Director and substitute Agency.
 
-Regulation 1(7)(a): omit Director and substitute Agency.
+Regulation 1(7)﻿(a): omit Director and substitute Agency.
 
 ### Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001 (SR 2001/116)
 
@@ -1732,15 +1706,13 @@ Regulation 2(1): insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **Authority** in regulation 2(1): revoke.
 
 Definition of **Director** in regulation 2(1): revoke.
 
 Regulation 2(4): omit Transit New Zealand established under the Transit New Zealand Act 1989 and substitute the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003.
 
-Regulation 3(3)(b): omit Authority and substitute Agency.
+Regulation 3(3)﻿(b): omit Authority and substitute Agency.
 
 Regulation 3(4): omit Authority in each place where it appears and substitute in each case Agency.
 
@@ -1760,7 +1732,7 @@ Regulation 3(12): omit Authority and substitute Agency.
 
 Regulation 3(13): omit Authority and substitute Agency.
 
-Regulation 3(14)(a): omit Authority and substitute Agency.
+Regulation 3(14)﻿(a): omit Authority and substitute Agency.
 
 Regulation 3(17): omit Authority in each place where it appears and substitute in each case Agency.
 
@@ -1770,13 +1742,13 @@ Regulation 11(9): omit Authority and substitute Agency.
 
 Regulation 11(11): omit Authority and substitute Agency.
 
-Regulation 12(2)(b): omit Authority and substitute Agency.
+Regulation 12(2)﻿(b): omit Authority and substitute Agency.
 
-Regulation 12(2)(d): omit Authority and substitute Agency.
+Regulation 12(2)﻿(d): omit Authority and substitute Agency.
 
 Regulation 12(5): omit Authority and substitute Agency.
 
-Regulation 16A(1)(f): omit Authority and substitute Agency.
+Regulation 16A(1)﻿(f): omit Authority and substitute Agency.
 
 Regulation 16A(2): omit Authority and substitute Agency.
 
@@ -1789,8 +1761,6 @@ Definition of **Corporation's agent** in regulation 3: omit Land Transport of Ne
 Definition of **exempted vehicle** in regulation 3: revoke and substitute:
 
 **exempted vehicle** has the same meaning as in regulation 3(1) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004
-
-.
 
 ### Land Transport (Certification and Other Fees) Regulations 1999 (SR 1999/27)
 
@@ -1812,7 +1782,7 @@ Regulation 5: omit Director and substitute Agency.
 
 Regulation 6(1): omit Director and substitute Agency.
 
-Regulation 8(1)(b): omit Director and substitute Agency.
+Regulation 8(1)﻿(b): omit Director and substitute Agency.
 
 Regulation 8A(1): omit Director and substitute Agency.
 
@@ -1838,31 +1808,31 @@ Definition of **licensing agent** in clause 2(1): omit Director in each place wh
 
 Paragraph (b) of the definition of **mobility device** in clause 2(1): omit Director and substitute Agency.
 
-Paragraph (c)(vii) of the definition of **motor vehicle** in clause 2(1): omit Director and substitute Agency.
+Paragraph (c)﻿(vii) of the definition of **motor vehicle** in clause 2(1): omit Director and substitute Agency.
 
 Definition of **motorcycle** in clause 2(1): omit Director and substitute Agency.
 
 Paragraph (d) of the definition of **vehicle recovery service** in clause 2(1): omit Director and substitute Agency.
 
-Clause 5(1)(b): omit Director and substitute Agency.
+Clause 5(1)﻿(b): omit Director and substitute Agency.
 
-Clause 10(1A)(a): omit Director in each place where it appears and substitute in each case Agency.
+Clause 10(1A)﻿(a): omit Director in each place where it appears and substitute in each case Agency.
 
-Clause 10(4)(b): omit Director and substitute Agency.
+Clause 10(4)﻿(b): omit Director and substitute Agency.
 
 Clause 11(2): omit Director and substitute Agency.
 
-Clause 23(1)(g): omit Director and substitute Agency.
+Clause 23(1)﻿(g): omit Director and substitute Agency.
 
 Clause 25(b): omit Director and substitute Agency.
 
-Clause 27(1)(g): omit Director and substitute Agency.
+Clause 27(1)﻿(g): omit Director and substitute Agency.
 
 Clause 31(f): omit Director and substitute Agency.
 
 Clause 32(b): omit Director and substitute Agency.
 
-Clause 34(1)(g): omit Director and substitute Agency.
+Clause 34(1)﻿(g): omit Director and substitute Agency.
 
 Clause 35(1): omit Director may and substitute Agency may.
 
@@ -1886,7 +1856,7 @@ Clause 40(1): omit Director and substitute Agency.
 
 Clause 40(2): omit Director in each place where it appears and substitute in each case Agency.
 
-Clause 41(1)(b): omit Director and substitute Agency.
+Clause 41(1)﻿(b): omit Director and substitute Agency.
 
 Clause 41(2): omit Director in each place where it appears and substitute in each case Agency.
 
@@ -1900,7 +1870,7 @@ Clause 42: omit Director in each place where it appears and substitute in each c
 
 Clause 43: omit Director and substitute Agency.
 
-Clause 44(1)(a): omit Director and substitute Agency.
+Clause 44(1)﻿(a): omit Director and substitute Agency.
 
 Clause 44A(2): omit Director and substitute Agency.
 
@@ -1930,13 +1900,13 @@ Clause 67A(1): omit Director and substitute Agency.
 
 Clause 69: omit Director and substitute Agency.
 
-Clause 70(2)(d): omit Director and substitute Agency.
+Clause 70(2)﻿(d): omit Director and substitute Agency.
 
 Clause 73(1): omit Director and substitute Agency.
 
 Clause 74(1): omit Director and substitute Agency.
 
-Clause 74(2)(c): omit Director and substitute Agency.
+Clause 74(2)﻿(c): omit Director and substitute Agency.
 
 Clause 75(1): omit Director in each place where it appears and substitute in each case Agency.
 
@@ -1948,19 +1918,19 @@ Clause 77(1): omit Director may, if he or she and substitute Agency may, if it.
 
 Clause 77(1): omit Director in the second and third places where it appears and substitute in each case Agency.
 
-Clause 77(2)(b): omit Director and substitute Agency.
+Clause 77(2)﻿(b): omit Director and substitute Agency.
 
 Clause 77(3): omit The Director and substitute The Agency.
 
-Clause 77(3)(b): omit Director and substitute Agency.
+Clause 77(3)﻿(b): omit Director and substitute Agency.
 
 Clause 77(4): omit Director and substitute Agency.
 
 Clause 77(5): omit Director and substitute Agency.
 
-Clause 78(1)(b)(ii): omit Director and substitute Agency.
+Clause 78(1)﻿(b)﻿(ii): omit Director and substitute Agency.
 
-Clause 78(1)(c): omit Director’s requirement, the Director and substitute Agency’s requirement, the Agency.
+Clause 78(1)﻿(c): omit Director’s requirement, the Director and substitute Agency’s requirement, the Agency.
 
 Clause 79(2): omit Director in each place where it appears and substitute in each case Agency.
 
@@ -1994,23 +1964,23 @@ Clause 85A(6): omit Director and substitute Agency.
 
 Clause 85A(7): omit Director and substitute Agency.
 
-Clause 86(1)(a): omit Director and substitute Agency.
+Clause 86(1)﻿(a): omit Director and substitute Agency.
 
-Clause 86(1)(b): omit Director notifies the person that he or she and substitute Agency notifies the person that it.
+Clause 86(1)﻿(b): omit Director notifies the person that he or she and substitute Agency notifies the person that it.
 
-Clause 86(2)(c): omit Director and substitute Agency.
+Clause 86(2)﻿(c): omit Director and substitute Agency.
 
 Clause 86(3): omit Director and substitute Agency.
 
 Paragraph (c) of the definition of **accurate English translation** in clause 88(3): omit Director and substitute Agency.
 
-Clause 89A(1)(b): omit Director and substitute Agency.
+Clause 89A(1)﻿(b): omit Director and substitute Agency.
 
 Clause 89A(2): omit Director and substitute Agency.
 
 Clause 91(2): omit Director and substitute Agency.
 
-Clause 91(3)(b): omit Director and substitute Agency.
+Clause 91(3)﻿(b): omit Director and substitute Agency.
 
 Clause 92: omit Director and substitute Agency.
 
@@ -2018,7 +1988,7 @@ Heading to clause 93: omit *Director* and substitute *Agency*.
 
 Clause 93: omit Director and substitute Agency.
 
-Clause 95(2)(a): omit Director and substitute Agency.
+Clause 95(2)﻿(a): omit Director and substitute Agency.
 
 Clause 96(1): omit Director in each place where it appears and substitute in each case Agency.
 
@@ -2030,7 +2000,7 @@ Heading to clause 97: omit *Director* and substitute *Agency*.
 
 Clause 97(1): omit Director in each place where it appears and substitute in each case Agency.
 
-Clause 97(1)(b): omit Director’s and substitute Agency’s.
+Clause 97(1)﻿(b): omit Director’s and substitute Agency’s.
 
 Clause 97(2): omit Director in each place where it appears and substitute in each case Agency.
 
@@ -2050,7 +2020,7 @@ Clause 102(2): omit Director and substitute Agency.
 
 Clause 102(3): omit Director and substitute Agency.
 
-Clause 102(4)(c): omit Director and substitute Agency.
+Clause 102(4)﻿(c): omit Director and substitute Agency.
 
 Heading to clause 103: omit *Director* and substitute *Agency*.
 
@@ -2058,7 +2028,7 @@ Clause 103(1): omit Director in each place where it appears and substitute in ea
 
 Clause 108: omit Director and substitute Agency.
 
-Clause 114(1)(b): omit Director and substitute Agency.
+Clause 114(1)﻿(b): omit Director and substitute Agency.
 
 Clause 115(b): omit Director and substitute Agency.
 
@@ -2102,9 +2072,9 @@ Heading to clause 6: omit *Transit* and substitute *New Zealand Transport Agency
 
 Clause 6: omit Transit in each place where it appears and substitute in each case the New Zealand Transport Agency.
 
-Clause 6(2)(e): omit Land Transport New Zealand and substitute the New Zealand Transport Agency.
+Clause 6(2)﻿(e): omit Land Transport New Zealand and substitute the New Zealand Transport Agency.
 
-Clause 6(2)(f): omit Land Transport New Zealand and substitute the New Zealand Transport Agency.
+Clause 6(2)﻿(f): omit Land Transport New Zealand and substitute the New Zealand Transport Agency.
 
 Clause 7(2): omit Transit in each place where it appears and substitute in each case the New Zealand Transport Agency.
 
@@ -2184,7 +2154,7 @@ Paragraph (b) of the definition of **motorcycle** in clause 1.6: omit Director a
 
 Definition of **motorway** in clause 1.6: omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
 
-Clause 7.13(3)(a): omit Director and substitute Agency.
+Clause 7.13(3)﻿(a): omit Director and substitute Agency.
 
 Clause 7.14(1): omit Director in each place where it appears and substitute in each case Agency.
 
@@ -2208,8 +2178,6 @@ Part 2: insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **dangerous goods endorsement** in Part 2: omit Director and substitute Agency.
 
 Definition of **Director** in Part 2: revoke.
@@ -2221,8 +2189,6 @@ Paragraph (b) of the definition of **gross vehicle mass** in Part 2: omit Direct
 Part 2: insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **certifier** in Part 2: omit Director and substitute Agency.
 
@@ -2239,8 +2205,6 @@ Paragraph (g) of the definition of **motor vehicle** in Part 2: omit Director an
 Part 2: insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **certifier** in Part 2: omit Director and substitute Agency.
 
@@ -2270,8 +2234,6 @@ Part 2: insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **certifier** in Part 2: omit Director and substitute Agency.
 
 Definition of **Director** in Part 2: revoke.
@@ -2292,8 +2254,6 @@ Part 2: insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **Director** in Part 2: revoke.
 
 Paragraph (b) of the definition of **gross vehicle mass** in Part 2: omit Director and substitute Agency.
@@ -2307,8 +2267,6 @@ Paragraph (g) of the definition of **motor vehicle** in Part 2: omit Director an
 Part 2: insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **certifier** in Part 2: omit Director and substitute Agency.
 
@@ -2324,7 +2282,7 @@ Paragraph (g) of the definition of **motor vehicle** in Part 2: omit Director an
 
 Clause 5.4(3): omit Director and substitute Agency.
 
-Clause 5.5(2)(a): omit Director and substitute Agency.
+Clause 5.5(2)﻿(a): omit Director and substitute Agency.
 
 Heading to clause 8.6: omit *Director* and substitute *Agency*.
 
@@ -2342,8 +2300,6 @@ Part 2: insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **Bolster Attachment Code** in Part 2: omit Director and substitute Agency.
 
 Definition of **chassis rating** in Part 2: omit Director in each place where it appears and substitute in each case Agency.
@@ -2360,7 +2316,7 @@ Definition of **maximum towed mass** in Part 2: omit Director and substitute Age
 
 Clause 2.4(2): omit Director and substitute Agency.
 
-Clause 2.6(1)(c): omit Director and substitute Agency.
+Clause 2.6(1)﻿(c): omit Director and substitute Agency.
 
 Heading to clause 10.6: omit *Director* and substitute *Agency*.
 
@@ -2387,8 +2343,6 @@ Clause 10.6(8): omit Director and substitute Agency.
 Part 2: insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **Director** in Part 2: revoke.
 
@@ -2420,13 +2374,13 @@ Clause 4.1.5 of Schedule 4: omit Director and substitute Agency.
 
 Clause 5.2 of Schedule 4: omit Director and substitute Agency.
 
-Clause A.1.3 of Appendix A of Schedule 4: omit Director and substitute Agency.
+Clause A﻿.﻿1.3 of Appendix A of Schedule 4: omit Director and substitute Agency.
 
-Clause A.3.4(b) of Appendix A of Schedule 4: omit Director and substitute Agency.
+Clause A﻿.﻿3.4(b) of Appendix A of Schedule 4: omit Director and substitute Agency.
 
-Clause A.7.2 of Appendix A of Schedule 4: omit Director and substitute Agency.
+Clause A﻿.﻿7.2 of Appendix A of Schedule 4: omit Director and substitute Agency.
 
-Clause A.8.1 of Appendix A of Schedule 4: omit Director and substitute Agency.
+Clause A﻿.﻿8.1 of Appendix A of Schedule 4: omit Director and substitute Agency.
 
 Clause 7.2 of Schedule 5: omit Director and substitute Agency.
 
@@ -2439,8 +2393,6 @@ Description of Figure 3 of Schedule 5: omit Director and substitute Agency.
 Part 2: insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **certifier** in Part 2: omit Director and substitute Agency.
 
@@ -2467,8 +2419,6 @@ Clause 4.6(3): omit Director has reason to believe and substitute Agency is sati
 Part 2: insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **Director** in Part 2: revoke.
 
@@ -2510,7 +2460,7 @@ Clause 2.3(2): omit Director and substitute Agency.
 
 Clause 2.3(4): omit Director and substitute Agency.
 
-Clause 2.3(5)(b): omit Director and substitute Agency.
+Clause 2.3(5)﻿(b): omit Director and substitute Agency.
 
 Clause 2.5(1): omit Director in each place where it appears and substitute in each case Agency.
 
@@ -2520,9 +2470,9 @@ Clause 2.5(3): omit Director and substitute Agency.
 
 Clause 2.6: omit Director in each place where it appears and substitute in each case Agency.
 
-Clause 3.2(4)(b): omit Director in each place where it appears and substitute in each case Agency.
+Clause 3.2(4)﻿(b): omit Director in each place where it appears and substitute in each case Agency.
 
-Clause 3.2(4)(c): omit Director and substitute Agency.
+Clause 3.2(4)﻿(c): omit Director and substitute Agency.
 
 Clause 3.2(6): omit Director and substitute Agency.
 
@@ -2588,9 +2538,9 @@ Clause 5.4(5): omit Director and substitute Agency.
 
 Clause 5.5(1): omit Director and substitute Agency.
 
-Clause 5.5(5)(b): omit Director and substitute Agency.
+Clause 5.5(5)﻿(b): omit Director and substitute Agency.
 
-Clause 5.5(5)(c): omit Director and substitute Agency.
+Clause 5.5(5)﻿(c): omit Director and substitute Agency.
 
 Heading to clause 5.7: omit Director and substitute Agency.
 
@@ -2638,25 +2588,25 @@ Clause 8.4(1): omit Director's and substitute Agency's.
 
 Clause 8.4(2): omit Director and substitute Agency.
 
-Clause 8.5(1)(b)(i): omit Director and substitute Agency.
+Clause 8.5(1)﻿(b)﻿(i): omit Director and substitute Agency.
 
-Clause 8.5(1)(b)(ii): omit Director and substitute Agency.
+Clause 8.5(1)﻿(b)﻿(ii): omit Director and substitute Agency.
 
-Clause 8.5(1)(c): omit Director and substitute Agency.
+Clause 8.5(1)﻿(c): omit Director and substitute Agency.
 
-Clause 8.5(1)(j): omit Director and substitute Agency.
+Clause 8.5(1)﻿(j): omit Director and substitute Agency.
 
-Clause 8.5(1)(k): omit Director and substitute Agency.
+Clause 8.5(1)﻿(k): omit Director and substitute Agency.
 
-Clause 8.5(1)(l): omit Director and substitute Agency.
+Clause 8.5(1)﻿(l): omit Director and substitute Agency.
 
-Clause 8.5(1)(m): omit Director and substitute Agency.
+Clause 8.5(1)﻿(m): omit Director and substitute Agency.
 
-Clause 8.5(1)(n): omit Director in each place where it appears and substitute in each case Agency.
+Clause 8.5(1)﻿(n): omit Director in each place where it appears and substitute in each case Agency.
 
-Clause 8.5(1)(q): omit Director and substitute Agency.
+Clause 8.5(1)﻿(q): omit Director and substitute Agency.
 
-Clause 8.5(1)(s): omit Director and substitute Agency.
+Clause 8.5(1)﻿(s): omit Director and substitute Agency.
 
 Clause 8.5(2): omit Director and substitute Agency.
 
@@ -2668,23 +2618,23 @@ Clause 8.7(2): omit The Director may and substitute The Agency may.
 
 Clause 8.7(2): omit in the opinion of the Director and substitute the Agency is satisfied.
 
-Clause 8.7(3)(a): omit Director and substitute Agency.
+Clause 8.7(3)﻿(a): omit Director and substitute Agency.
 
-Clause 8.7(3)(b): omit Director and substitute Agency.
+Clause 8.7(3)﻿(b): omit Director and substitute Agency.
 
 Clause 9.1(2): omit Director and substitute Agency.
 
 Clause 10.1(1): omit Director and substitute Agency.
 
-Clause 10.3(4)(b): omit Director in each place where it appears and substitute in each case Agency.
+Clause 10.3(4)﻿(b): omit Director in each place where it appears and substitute in each case Agency.
 
-Clause 10.3(4)(c): omit Director and substitute Agency.
+Clause 10.3(4)﻿(c): omit Director and substitute Agency.
 
 Clause 10.3(5): omit Director and substitute Agency.
 
 Clause 10.9(2): omit Director and substitute Agency.
 
-Clause 10.13(3)(b): omit Director and substitute Agency.
+Clause 10.13(3)﻿(b): omit Director and substitute Agency.
 
 Clause 11.1(2): omit Director and substitute Agency.
 
@@ -2694,17 +2644,15 @@ Clause 11.2(2): omit Director and substitute Agency.
 
 Clause 11.2(4): omit Director in each place where it appears and substitute in each case Agency.
 
-Clause 11.3(5)(b): omit Director in each place where it appears and substitute in each case Agency.
+Clause 11.3(5)﻿(b): omit Director in each place where it appears and substitute in each case Agency.
 
-Clause 11.3(5)(c): omit Director and substitute Agency.
+Clause 11.3(5)﻿(c): omit Director and substitute Agency.
 
 Clause 11.3(6): omit Director and substitute Agency.
 
 Part 2: insert in its appropriate alphabetical order:
 
 **New Zealand Transport Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **approved taxi organisation** in Part 2: omit Director and substitute Agency.
 
@@ -2716,7 +2664,7 @@ Paragraph (b) of the definition of **gross vehicle mass**: omit Director and sub
 
 Definition of **licence or other document** in Part 2: omit Director and substitute Agency.
 
-Paragraph (b)(vii) of the definition of **vehicle recovery service** in Part 2: omit Director and substitute Agency.
+Paragraph (b)﻿(vii) of the definition of **vehicle recovery service** in Part 2: omit Director and substitute Agency.
 
 Clause 1(b) of Schedule 2: omit Director of Land Transport and substitute New Zealand Transport Agency.
 
@@ -2728,31 +2676,29 @@ Table in clause 3 of Schedule 2 of Part 3: omit *Land Transport New Zealand offi
 
 ### Land Transport Rule: Passenger Service Vehicles 1999 (31001)
 
-Clause 7.1(2)(g): omit Director and substitute Agency.
+Clause 7.1(2)﻿(g): omit Director and substitute Agency.
 
-Clause 7.3(3)(b): omit Director and substitute Agency.
+Clause 7.3(3)﻿(b): omit Director and substitute Agency.
 
-Clause 7.3(4)(d)(ii): omit Director and substitute Agency.
+Clause 7.3(4)﻿(d)﻿(ii): omit Director and substitute Agency.
 
 Clause 7.4: omit Director and substitute Agency.
 
-Clause 7.5(9)(c): omit Director and substitute Agency.
+Clause 7.5(9)﻿(c): omit Director and substitute Agency.
 
 Clause 7.5(13): omit Director and substitute Agency.
 
 Clause 7.5(14): omit Director and substitute Agency.
 
-Clause 8.2(2)(f)(iii): omit Director and substitute Agency.
+Clause 8.2(2)﻿(f)﻿(iii): omit Director and substitute Agency.
 
-Clause 8.4(1)(c)(vii): omit Director and substitute Agency.
+Clause 8.4(1)﻿(c)﻿(vii): omit Director and substitute Agency.
 
 Clause 10.4: omit Director and substitute Agency.
 
 Part 2: insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **chassis rating** in Part 2: omit Director and substitute Agency.
 
@@ -2768,13 +2714,13 @@ Definition of **rating** in Part 2: omit Director and substitute Agency.
 
 ### Land Transport Rule: Seatbelts and Seatbelt Anchorages 2002 (32011)
 
-Clause 2.4(4)(b): omit Director and substitute Agency.
+Clause 2.4(4)﻿(b): omit Director and substitute Agency.
 
-Clause 2.4(13)(b): omit Director and substitute Agency.
+Clause 2.4(13)﻿(b): omit Director and substitute Agency.
 
 Clause 3.4: omit Director and substitute Agency.
 
-Clause 4.1(9)(a): omit Director and substitute Agency.
+Clause 4.1(9)﻿(a): omit Director and substitute Agency.
 
 Heading to clause 5.6: omit *Director* and substitute *Agency*.
 
@@ -2783,8 +2729,6 @@ Clause 5.6: omit Director and substitute Agency.
 Part 2: insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **Director** in Part 2: revoke.
 
@@ -2799,8 +2743,6 @@ Paragraph (g) of the definition of **motor vehicle** in Part 2: omit Director an
 Part 2: insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of *Director* in Part 2: revoke.
 
@@ -2824,9 +2766,9 @@ Clause 2.8(3): omit Director in each place where it appears and substitute in ea
 
 Clause 2.8(4): omit Director and substitute Agency.
 
-Clause 3.2(7)(c): omit Director and substitute Agency.
+Clause 3.2(7)﻿(c): omit Director and substitute Agency.
 
-Clause 4.1(2)(n): omit Director and substitute Agency.
+Clause 4.1(2)﻿(n): omit Director and substitute Agency.
 
 Clause 4.1(4): omit Director and substitute Agency.
 
@@ -2834,23 +2776,23 @@ Clause 5.1(7): omit Director and substitute Agency.
 
 Clause 6.1(1): omit Director in each place where it appears and substitute in each case Agency.
 
-Clause 6.1(3)(b): omit Director and substitute Agency.
+Clause 6.1(3)﻿(b): omit Director and substitute Agency.
 
 Clause 6.1(4): omit Director and substitute Agency.
 
 Clause 6.2(1): omit Director in each place where it appears and substitute in each case Agency.
 
-Clause 6.2(2)(b): omit Director and substitute Agency.
+Clause 6.2(2)﻿(b): omit Director and substitute Agency.
 
 Clause 6.2(3): omit Director and substitute Agency.
 
 Clause 6.3(1): omit Director in each place where it appears and substitute in each case Agency.
 
-Clause 6.3(3)(b): omit Director and substitute Agency.
+Clause 6.3(3)﻿(b): omit Director and substitute Agency.
 
 Clause 6.3(4): omit Director and substitute Agency.
 
-Clause 7.1(2)(h): omit Director and substitute Agency.
+Clause 7.1(2)﻿(h): omit Director and substitute Agency.
 
 Clause 7.1(6): omit Director and substitute Agency.
 
@@ -2886,8 +2828,6 @@ Part 2: insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **Director** in Part 2: revoke.
 
 Clause 1.2 of Schedule 1: omit Director and substitute Agency.
@@ -2901,8 +2841,6 @@ Table SLNZ1 in clause 3.2 of Schedule 1: omit Director and substitute Agency.
 Part 2: insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **certifier** in Part 2: omit Director and substitute Agency.
 
@@ -2922,15 +2860,15 @@ Clause 3.2(3): omit Director and substitute Agency.
 
 Clause 3.2(4): omit Director in each place where it appears and substitute in each case Agency.
 
-Clause 3.2(6)(b)(ii): omit Director and substitute Agency.
+Clause 3.2(6)﻿(b)﻿(ii): omit Director and substitute Agency.
 
-Clause 3.3(a)(iii): omit Director and substitute Agency.
+Clause 3.3(a)﻿(iii): omit Director and substitute Agency.
 
 Clause 3.4(1): omit Director and substitute Agency.
 
 Clause 3.4(2): omit Director in each place where it appears and substitute in each case Agency.
 
-Clause 3.4(3)(b): omit Director and substitute Agency.
+Clause 3.4(3)﻿(b): omit Director and substitute Agency.
 
 Clause 3.4(4): omit Director and substitute Agency.
 
@@ -2948,7 +2886,7 @@ Clause 4.2(8): omit Director and substitute Agency.
 
 Clause 4.4(4): omit Director and substitute Agency.
 
-Clause 4.4(7)(a): omit Director and substitute Agency.
+Clause 4.4(7)﻿(a): omit Director and substitute Agency.
 
 Clause 8.2(2): omit Director and substitute Agency.
 
@@ -2986,13 +2924,11 @@ Part 2: insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **Director** in Part 2: revoke.
 
 ### Land Transport Rule: Tyres and Wheels 2001 (32013)
 
-Clause 2.3(8)(b): omit Director and substitute Agency.
+Clause 2.3(8)﻿(b): omit Director and substitute Agency.
 
 Clause 2.6(3): omit Director and substitute Agency.
 
@@ -3008,8 +2944,6 @@ Part 2: insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **Director** in Part 2: revoke.
 
 Paragraph (b) of the definition of **gross vehicle mass** in Part 2: omit Director and substitute Agency.
@@ -3022,7 +2956,7 @@ Paragraph (g) of the definition of **motor vehicle** in Part 2: omit Director an
 
 Clause 3.4: omit Director in each place where it appears and substitute in each case Agency.
 
-Clause 3.6(1)(b): omit Director and substitute Agency.
+Clause 3.6(1)﻿(b): omit Director and substitute Agency.
 
 Clause 5.1(11): omit Director in each place where it appears and substitute in each case Agency.
 
@@ -3060,8 +2994,6 @@ Part 2: insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **Director** in Part 2: revoke.
 
 Paragraph (b) of the definition of **gross vehicle mass** in Part 2: omit Director and substitute Agency.
@@ -3084,13 +3016,11 @@ Part 2: insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 ### Land Transport Rule: Vehicle Lighting 2004 (32005)
 
 Clause 1.4(4): omit Director and substitute Agency.
 
-Clause 2.1(14)(d): omit Director and substitute Agency.
+Clause 2.1(14)﻿(d): omit Director and substitute Agency.
 
 Heading to clause 13.7: omit *Director* and substitute *Agency*.
 
@@ -3099,8 +3029,6 @@ Clause 13.7: omit Director and substitute Agency.
 Part 2: insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **Director** in Part 2: revoke.
 
@@ -3120,8 +3048,6 @@ Part 2: insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of *Director* in Part 2: revoke.
 
 Paragraph (b) of the definition of **mobility device** in Part 2: omit Director and substitute Agency.
@@ -3130,7 +3056,7 @@ Paragraph (g) of the definition of **motor vehicle** in Part 2: omit Director an
 
 ### Land Transport Rule: Vehicle Standards Compliance 2002 (35001/1)
 
-Clause 1.2(1)(b): omit Director and substitute Agency.
+Clause 1.2(1)﻿(b): omit Director and substitute Agency.
 
 Clause 2.2(1): omit Director and substitute Agency.
 
@@ -3182,7 +3108,7 @@ Clause 3.2(5): omit Director in each place where it appears and substitute in ea
 
 Clause 3.2(6): omit Director and substitute Agency.
 
-Clause 3.2(6)(b)(i): omit Director’s and substitute Agency’s.
+Clause 3.2(6)﻿(b)﻿(i): omit Director’s and substitute Agency’s.
 
 Clause 3.2(7): omit Director and substitute Agency.
 
@@ -3202,7 +3128,7 @@ Clause 4.2: omit Director and substitute Agency.
 
 Clause 4.3: omit Director in each place where it appears and substitute in each case Agency.
 
-Clause 4.4(1)(b): omit Director and substitute Agency.
+Clause 4.4(1)﻿(b): omit Director and substitute Agency.
 
 Clause 4.4(2): omit Director and substitute Agency.
 
@@ -3214,7 +3140,7 @@ Clause 5.4(2): omit Director in each place where it appears and substitute in ea
 
 Clause 6.2(6): omit Director and substitute Agency.
 
-Clause 6.3(1A)(b): omit Director and substitute Agency.
+Clause 6.3(1A)﻿(b): omit Director and substitute Agency.
 
 Clause 6.3(1B): omit Director and substitute Agency.
 
@@ -3222,19 +3148,19 @@ Clause 6.3(2): omit Director and substitute Agency.
 
 Clause 6.3(4): omit Director in each place where it appears and substitute in each case Agency.
 
-Clause 6.3(5)(e): omit Director and substitute Agency.
+Clause 6.3(5)﻿(e): omit Director and substitute Agency.
 
 Clause 6.3(6): omit Director and substitute Agency.
 
-Clause 6.4(1)(d): omit Director and substitute Agency.
+Clause 6.4(1)﻿(d): omit Director and substitute Agency.
 
-Clause 6.5(1)(e): omit Director and substitute Agency.
+Clause 6.5(1)﻿(e): omit Director and substitute Agency.
 
-Clause 6.5(3)(a): omit Director and substitute Agency.
+Clause 6.5(3)﻿(a): omit Director and substitute Agency.
 
 Clause 6.5(4): omit Director and substitute Agency.
 
-Clause 6.5(5)(d): omit Director and substitute Agency.
+Clause 6.5(5)﻿(d): omit Director and substitute Agency.
 
 Clause 6.6(2): omit Director in each place where it appears and substitute in each case Agency.
 
@@ -3244,9 +3170,9 @@ Clause 6.7: omit Director in each place where it appears and substitute in each 
 
 Clause 7.3(3): omit Director and substitute Agency.
 
-Clause 7.5(1)(c): omit Director and substitute Agency.
+Clause 7.5(1)﻿(c): omit Director and substitute Agency.
 
-Clause 7.5(3)(a): omit Director and substitute Agency.
+Clause 7.5(3)﻿(a): omit Director and substitute Agency.
 
 Clause 7.5(4): omit Director and substitute Agency.
 
@@ -3258,7 +3184,7 @@ Clause 7.7: omit Director in each place where it appears and substitute in each 
 
 Clause 7.8(3): omit Director and substitute Agency.
 
-Clause 8.2(2)(c): omit Director and substitute Agency.
+Clause 8.2(2)﻿(c): omit Director and substitute Agency.
 
 Clause 8.3(2): omit Director and substitute Agency.
 
@@ -3270,9 +3196,9 @@ Clause 9.4(1): omit Director and substitute Agency.
 
 Clause 9.4(2): omit Director and substitute Agency.
 
-Clause 9.5(1)(b): omit Director and substitute Agency.
+Clause 9.5(1)﻿(b): omit Director and substitute Agency.
 
-Clause 9.5(2)(b): omit Director and substitute Agency.
+Clause 9.5(2)﻿(b): omit Director and substitute Agency.
 
 Clause 9.8(1): omit Director and substitute Agency.
 
@@ -3280,7 +3206,7 @@ Clause 9.9(c): omit Director and substitute Agency.
 
 Clause 9.10(2): omit Director and substitute Agency.
 
-Clause 10.3(1)(c): omit Director and substitute Agency.
+Clause 10.3(1)﻿(c): omit Director and substitute Agency.
 
 Clause 10.7: omit Director and substitute Agency.
 
@@ -3320,8 +3246,6 @@ Part 2: insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **Annex B conditional permit** in Part 2: omit Director and substitute Agency.
 
 Definition of **Annex C conditional permit** in Part 2: omit Director and substitute Agency.
@@ -3346,9 +3270,9 @@ Definition of **valid** in Part 2: omit Director and substitute Agency.
 
 Definition of **vehicle inspector** in Part 2: omit Director in each place where it appears and substitute in each case Agency.
 
-Paragraph (k)(ii) of Schedule 3: omit Director and substitute Agency.
+Paragraph (k)﻿(ii) of Schedule 3: omit Director and substitute Agency.
 
-Paragraph (k)(iii) of Schedule 3: omit Transit New Zealand and substitute the Agency.
+Paragraph (k)﻿(iii) of Schedule 3: omit Transit New Zealand and substitute the Agency.
 
 ### Land Transport Rule: Work Time and Logbooks 2007 (62001)
 
@@ -3360,7 +3284,7 @@ Note to clause 2.1(6): omit Director and substitute Agency.
 
 Clause 2.4(1): omit Director and substitute Agency.
 
-Clause 2.4(2)(a): omit Director and substitute Agency.
+Clause 2.4(2)﻿(a): omit Director and substitute Agency.
 
 Note to clause 2.5: omit Director and substitute Agency.
 
@@ -3406,7 +3330,7 @@ Clause 6.2(5): omit Director and substitute Agency.
 
 Clause 6.2(6): omit Director and substitute Agency.
 
-Clause 6.3(1)(a): omit Director and substitute Agency.
+Clause 6.3(1)﻿(a): omit Director and substitute Agency.
 
 Clause 6.3(2): omit Director’s and substitute Agency’s.
 
@@ -3424,7 +3348,7 @@ Clause 6.5(2): omit Director and substitute Agency.
 
 Clause 6.5(3): omit Director and substitute Agency.
 
-Clause 6.6(2)(c): omit Director and substitute Agency.
+Clause 6.6(2)﻿(c): omit Director and substitute Agency.
 
 Clause 6.6(7): omit Director and substitute Agency.
 
@@ -3432,17 +3356,15 @@ Clause 6.6(8): omit Director and substitute Agency.
 
 Clause 6.6(9): omit Director and substitute Agency.
 
-Clause 6.7(1)(a): omit Director and substitute Agency.
+Clause 6.7(1)﻿(a): omit Director and substitute Agency.
 
 Clause 6.7(2): omit Director and substitute Agency.
 
-Clause 8.1(6)(b): omit Director and substitute Agency.
+Clause 8.1(6)﻿(b): omit Director and substitute Agency.
 
 Part 2: insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **alternative fatigue management scheme** in Part 2: omit Director and substitute Agency.
 
@@ -3460,15 +3382,13 @@ Regulation 5(3): omit Director of Land Transport and substitute Agency.
 
 ### Maritime Security Regulations 2004 (SR 2004/153)
 
-Regulation 79(1)(c): omit Director of Land Transport Safety and substitute New Zealand Transport Agency.
+Regulation 79(1)﻿(c): omit Director of Land Transport Safety and substitute New Zealand Transport Agency.
 
 ### New Zealand Railways Corporation (General) Regulations 1982 (SR 1982/47)
 
 Section 2(1): insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Paragraph (b) of the definition of **motor vehicle** in regulation 2(1): omit Director and substitute Agency.
 
@@ -3490,8 +3410,6 @@ Regulation 2: insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-.
-
 Definition of **automotive surveyor** in regulation 2: omit Director and substitute Agency.
 
 Definition of **Director** in regulation 2: revoke.
@@ -3500,15 +3418,11 @@ Regulation 3(a): revoke and substitute:
 
 - **(a)** all motor vehicles that are exempted vehicles (as defined in regulation 3(1) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004):
 
-.
-
 ### Traffic Regulations 1976 (SR 1976/227)
 
 Regulation 2: insert in its appropriate alphabetical order:
 
 **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
-
-.
 
 Definition of **approved** in regulation 2: omit Authority in each place where it appears and substitute in each case Agency.
 
@@ -3564,8 +3478,6 @@ Clause 2: insert in its appropriate alphabetical order:
 
 **Agency** has the same meaning as it has in section 2(1) of the Act
 
-.
-
 Definition of **Director** in clause 2: revoke.
 
 Heading to clause 4: omit *Director* and substitute *Agency*.
@@ -3590,7 +3502,7 @@ Regulation 7A(1): omit Director and substitute Agency.
 
 ### Transport (Vehicle Registration and Licensing) Notice 1995 (SR 1995/136)
 
-Clause 8(3)(d): omit section 101(1) of the Transit New Zealand Act 1989 and substitute section 45 of the Land Transport Management Act 2003.
+Clause 8(3)﻿(d): omit section 101(1) of the Transit New Zealand Act 1989 and substitute section 45 of the Land Transport Management Act 2003.
 
 ### Transport (Vehicle Registration and Licensing) Regulations 1994 (SR 1994/244)
 

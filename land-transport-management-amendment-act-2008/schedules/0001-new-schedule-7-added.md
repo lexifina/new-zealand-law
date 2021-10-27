@@ -89,7 +89,7 @@ When preparing Auckland’s regional land transport strategy on behalf of the Au
 
 - **(d)** the views of land transport network providers; and
 
-- **(e)** the need to give early and full consideration to land transport options and alternatives in a way that contributes to the matters referred to in clause 3(a)(iv) and paragraph (c); and
+- **(e)** the need to give early and full consideration to land transport options and alternatives in a way that contributes to the matters referred to in clause 3(a)﻿(iv) and paragraph (c); and
 
 - **(f)** the need to provide early and full opportunities for persons and organisations listed in clause 6(1) to contribute to the development of its regional land transport strategy.
 
@@ -167,7 +167,7 @@ When preparing Auckland’s regional land transport strategy on behalf of the Au
 
   - **(a)** act in accordance with the consultation principles set out in section 82 of the Local Government Act 2002; and
 
-  - **(b)** use the special consultative procedure under sections 83, 87(2)(a), and 89 of the Local Government Act 2002.
+  - **(b)** use the special consultative procedure under sections 83, 87(2)﻿(a), and 89 of the Local Government Act 2002.
 
 - **(3)** The Auckland regional transport committee complies with subclause (2) if the required consultation on the regional land transport strategy is carried out in conjunction with the Auckland Regional Council’s consultation on its long-term council community plan or its annual plan under the Local Government Act 2002.
 
@@ -249,9 +249,9 @@ As soon as practicable after it has approved Auckland’s regional land transpor
 
   - **(e)** the Agency.
 
-- **(3)** The Auckland Regional Council must appoint a sufficient number of persons to enable all of the objectives specified in subclause (2)(a) to be adequately represented.
+- **(3)** The Auckland Regional Council must appoint a sufficient number of persons to enable all of the objectives specified in subclause (2)﻿(a) to be adequately represented.
 
-- **(4)** A person appointed with respect to subclause (2)(a) or (b)—
+- **(4)** A person appointed with respect to subclause (2)﻿(a) or (b)—
 
   - **(a)** must be from the wider regional community; and
 

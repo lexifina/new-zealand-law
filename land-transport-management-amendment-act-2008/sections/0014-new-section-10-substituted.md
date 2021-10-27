@@ -40,7 +40,7 @@ Section 10 is repealed and the following section substituted:
 
   - **(f)** approved public organisations’ activities or combinations of activities approved under section 20:
 
-  - **(g)** expenses resulting from, and repayment of, any borrowing in accordance with subsection (1)(b).
+  - **(g)** expenses resulting from, and repayment of, any borrowing in accordance with subsection (1)﻿(b).
 
 - **(4)** A local authority whose activities or combinations of activities are included in a regional land transport programme approved by ARTA is not entitled to receive funds directly from the Agency.
 

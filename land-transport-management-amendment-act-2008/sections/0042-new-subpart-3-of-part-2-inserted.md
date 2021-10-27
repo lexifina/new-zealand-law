@@ -90,7 +90,7 @@ In this subpart, unless the context otherwise requires,—
 
 - **(c)** in the case of a capital project for a State highway, the Agency:
 
-- **(d)** in the case of Auckland, and despite sections 9(1)(d) and 32(1)(a) of the Local Government (Auckland) Amendment Act 2004, includes the Auckland Regional Council
+- **(d)** in the case of Auckland, and despite sections 9(1)﻿(d) and 32(1)﻿(a) of the Local Government (Auckland) Amendment Act 2004, includes the Auckland Regional Council
 
 **regional fuel tax** means the regional fuel tax that is payable under this subpart exclusive of goods and services tax payable under the Goods and Services Tax Act 1985
 
@@ -142,7 +142,7 @@ In this subpart, unless the context otherwise requires,—
 
   - **(a)** all references to a regional transport committee in sections 65E to 65P are to be treated as references to the Auckland Regional Council, with all necessary modifications; and
 
-  - **(b)** sections 65K(1)(b) and (3) and 65N(2) do not apply.
+  - **(b)** sections 65K(1)﻿(b) and (3) and 65N(2) do not apply.
 
 ## 65F: Capital projects
 
@@ -190,11 +190,11 @@ A proposed regional fuel tax scheme must—
 
   - **(h)** include any other information or other matter that may be prescribed by regulations made under this subpart.
 
-- **(2)** The maximum duration of a regional fuel tax contribution referred to in subsection (1)(f) is 30 years.
+- **(2)** The maximum duration of a regional fuel tax contribution referred to in subsection (1)﻿(f) is 30 years.
 
 - **(3)** However, the maximum duration referred to in subsection (2) may be extended by 5 years, but only if the additional 5 years arises out of a material change in circumstances that results in a replacement of the scheme under section 65S.
 
-- **(4)** Despite subsection (1)(d),—
+- **(4)** Despite subsection (1)﻿(d),—
 
   - **(a)** in all cases no more than a maximum of 5 cents per litre of fuel may be used for carriageways for general traffic; and
 
@@ -238,7 +238,7 @@ When preparing a proposed regional fuel tax scheme, a regional transport committ
 
   - **(a)** act in accordance with the consultation principles set out in section 82 of the Local Government Act 2002; and
 
-  - **(b)** use the special consultative procedure under sections 83, 87(2)(a), and 89 of the Local Government Act 2002.
+  - **(b)** use the special consultative procedure under sections 83, 87(2)﻿(a), and 89 of the Local Government Act 2002.
 
 - **(2)** A regional transport committee complies with subsection (1) if the required consultation on its proposed regional fuel tax scheme is carried out in conjunction with—
 
@@ -326,7 +326,7 @@ The Agency’s functions under this subpart include—
 
   - **(c)** to decline to recommend the making of an Order in Council under section 65O(1).
 
-- **(2)** If the responsible Ministers refer the proposed regional fuel tax scheme back to the regional council, the regional council must refer the proposed scheme back to the relevant regional transport committee under section 65K(1)(b).
+- **(2)** If the responsible Ministers refer the proposed regional fuel tax scheme back to the regional council, the regional council must refer the proposed scheme back to the relevant regional transport committee under section 65K(1)﻿(b).
 
 ## 65O: Order in Council establishing regional fuel tax scheme
 
@@ -404,7 +404,7 @@ The Agency’s functions under this subpart include—
 
 ## 65S: Replacement of regional fuel tax scheme
 
-- **(1)** Subject to subsection (3), if the regional transport committee decides to replace a regional fuel tax scheme with a new scheme under section 65Q(2)(c), the regional transport committee must act in accordance with sections 65E to 65P.
+- **(1)** Subject to subsection (3), if the regional transport committee decides to replace a regional fuel tax scheme with a new scheme under section 65Q(2)﻿(c), the regional transport committee must act in accordance with sections 65E to 65P.
 
 - **(2)** The requirements of sections 65E to 65P that apply to a proposed regional fuel tax scheme apply, with all necessary modifications, to replacing a regional fuel tax scheme.
 

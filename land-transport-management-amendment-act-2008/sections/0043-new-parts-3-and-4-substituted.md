@@ -186,11 +186,11 @@ When preparing a regional land transport strategy on behalf of a regional counci
 
 - **(d)** the views of land transport network providers in the region; and
 
-- **(e)** the need to give early and full consideration to land transport options and alternatives in a way that contributes to the matters referred to in section 75(a)(iv), and paragraph (c); and
+- **(e)** the need to give early and full consideration to land transport options and alternatives in a way that contributes to the matters referred to in section 75(a)﻿(iv), and paragraph (c); and
 
 - **(f)** the need to provide early and full opportunities for persons and organisations listed in section 78(1) to contribute to the development of those regional land transport strategies; and
 
-- **(g)** the need to take account of the relevant regional council's function under section 30(1)(gb) of the Resource Management Act 1991 to consider the strategic integration of transport infrastructure with land use through objectives, policies, and methods.
+- **(g)** the need to take account of the relevant regional council's function under section 30(1)﻿(gb) of the Resource Management Act 1991 to consider the strategic integration of transport infrastructure with land use through objectives, policies, and methods.
 
 ## 77: Contents of regional land transport strategies
 
@@ -258,7 +258,7 @@ A regional land transport strategy must contain the following matters:
 
   - **(a)** act in accordance with the consultation principles set out in section 82 of the Local Government Act 2002; and
 
-  - **(b)** use the special consultative procedure under sections 83, 87(2)(a), and 89 of the Local Government Act 2002.
+  - **(b)** use the special consultative procedure under sections 83, 87(2)﻿(a), and 89 of the Local Government Act 2002.
 
 - **(3)** A regional transport committee complies with subsection (2) if the required consultation on the regional land transport strategy is carried out in conjunction with the relevant regional council’s consultation on its long-term council community plan or its annual plan under the Local Government Act 2002.
 
@@ -604,7 +604,7 @@ The objective of the Agency is to undertake its functions in a way that contribu
 
     - **(ii)** it gives, when making decisions in respect of land transport planning and funding under subpart 1 of Part 2, the same level of scrutiny to its own proposed activities and combinations of activities as it would give to those proposed by approved organisations.
 
-- **(2)** The Agency must have systems and procedures to enable it to give effect to the principle set out in subsection (1)(d)(ii), and must—
+- **(2)** The Agency must have systems and procedures to enable it to give effect to the principle set out in subsection (1)﻿(d)﻿(ii), and must—
 
   - **(a)** make information about those systems and procedures available on its Internet site; and
 
@@ -618,7 +618,7 @@ In the course of performing its functions and exercising its powers, the Agency 
 
 ## 98: Agency’s board
 
-- **(1)** The Agency’s board must have at least 6, but no more than 8, board members appointed in accordance with section 28(1)(a) of the Crown Entities Act 2004.
+- **(1)** The Agency’s board must have at least 6, but no more than 8, board members appointed in accordance with section 28(1)﻿(a) of the Crown Entities Act 2004.
 
 - **(2)** The responsible Minister must not appoint a board member unless he or she has consulted with the persons, representative groups within the land transport sector or elsewhere, government departments, and Crown entities that he or she considers appropriate.
 
@@ -650,7 +650,7 @@ In the course of performing its functions and exercising its powers, the Agency 
 
   - **(c)** the basis on which the Agency will approve procurement procedures under section 25:
 
-  - **(d)** any directions under section 95(1)(j) or under Part 3 of the Crown Entities Act 2004:
+  - **(d)** any directions under section 95(1)﻿(j) or under Part 3 of the Crown Entities Act 2004:
 
   - **(e)** a statement as to how the Agency will implement the principles, systems, and procedures in section 96:
 
@@ -804,9 +804,9 @@ In the course of performing its functions and exercising its powers, the Agency 
 
   - **(h)** 1 person to represent cultural interests.
 
-- **(4)** A person specified in subsection (2)(a) to (c) and (3)(a) and (b) may only be appointed on the nomination of the relevant entity.
+- **(4)** A person specified in subsection (2)﻿(a) to (c) and (3)﻿(a) and (b) may only be appointed on the nomination of the relevant entity.
 
-- **(5)** A person appointed under subsection (2)(d) to (i) or (3)(c) to (h)—
+- **(5)** A person appointed under subsection (2)﻿(d) to (i) or (3)﻿(c) to (h)—
 
   - **(a)** must be from the wider regional community; and
 
@@ -820,7 +820,7 @@ In the course of performing its functions and exercising its powers, the Agency 
 
   - **(b)** in the case of an equality of votes, does not have a casting vote (and therefore the act or question is defeated and the status quo is preserved).
 
-- **(8)** The Minister may issue guidelines to regional councils concerning the requisite knowledge and skills of those persons to be appointed under subsections (2)(d) to (i) and (3)(c) to (h).
+- **(8)** The Minister may issue guidelines to regional councils concerning the requisite knowledge and skills of those persons to be appointed under subsections (2)﻿(d) to (i) and (3)﻿(c) to (h).
 
 - **(9)** Despite subsection (1), 2 or more adjoining regional councils may establish a single regional transport committee under this section, in which case, subsections (2) to (8) apply with all necessary modifications.
 
@@ -856,7 +856,7 @@ In the course of performing its functions and exercising its powers, the Agency 
 
 ## 107: Procedure of committee
 
-- **(1)** The persons appointed under section 105(2)(d) to (i) and (3)(c) to (h) have full speaking rights but are not entitled to vote on matters related to regional land transport programmes.
+- **(1)** The persons appointed under section 105(2)﻿(d) to (i) and (3)﻿(c) to (h) have full speaking rights but are not entitled to vote on matters related to regional land transport programmes.
 
 - **(2)** The provisions of the Local Government Act 2002 and the Local Government Official Information and Meetings Act 1987 concerning the meetings of committees of regional councils, so far as they are applicable and with the necessary modifications, apply in respect of meetings of the regional transport committees.
 
