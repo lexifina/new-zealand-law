@@ -38,7 +38,7 @@ For the purpose of giving effect to an agreement entered into under the provisio
 
   - **(f)** All sums of money found to be due hereunder by the award of the Compensation Court shall be paid out of the Consolidated Account to the person entitled without further appropriation than this Act.
 
-- **(4A)** The Governor-General may from time to time, by Proclamation, define any area of land over which a right of way for the time being exists under subsection (3) or subsection (4)(b), being land which on 26 September 1926 was Maori customary land or Maori freehold land.
+- **(4A)** The Governor-General may from time to time, by Proclamation, define any area of land over which a right of way for the time being exists under subsection (3) or subsection (4)﻿(b), being land which on 26 September 1926 was Maori customary land or Maori freehold land.
   Every Proclamation under this subsection shall have effect according to its tenor.
 
 - **(5)** Any Proclamation made under this section shall be conclusive of its own validity, but may from time to time be amended, varied, or revoked as the Governor-General may think fit.
@@ -73,7 +73,7 @@ For the purpose of giving effect to an agreement entered into under the provisio
 
 - **(10)** With the exception of the provisions of subsection (9), none of the provisions of this section shall affect the rights of any owner of General land within the said district at the date of the passing of this Act, but any person hereafter acquiring any Maori land within the said district shall be deemed to acquire it subject to the rights reserved to the Crown by this section, and it shall be so subject.
 
-- **(11)** Notwithstanding anything in this section, the Minister of Conservation may with the concurrence of the Tuwharetoa Maori Trust Board, by notice in the *Gazette*,—
+- **(11)** Notwithstanding anything in this section, the Minister of Conservation may with the concurrence of the Tuwharetoa Maori Trust Board, by notice,—
 
   - **(a)** fix the forms and classes of fishing licences:
 
@@ -81,24 +81,31 @@ For the purpose of giving effect to an agreement entered into under the provisio
 
   - **(c)** fix the fees payable for any fishing licence.
 
-- **(12)** A notice made under subsection (11) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(12)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** orders under subsection (8):
+
+  - **(b)** regulations under subsection (9)﻿(d):
+
+  - **(c)** notices under subsection (11).
 
 ## History
 
 - Section 14(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 14(2): amended, on 23 October 1981, by section 10 of the Maori Purposes Act 1981 (1981 No 112).
-- Section 14(3): amended, on 8 November 1974, by section 11(3)(a) of the Maori Purposes Act 1974 (1974 No 144).
+- Section 14(3): amended, on 8 November 1974, by section 11(3)﻿(a) of the Maori Purposes Act 1974 (1974 No 144).
 - Section 14(3A): inserted, on 8 November 1974, by section 11(1) of the Maori Purposes Act 1974 (1974 No 144).
-- Section 14(4)(b): amended, on 8 November 1974, by section 11(3)(b) of the Maori Purposes Act 1974 (1974 No 144).
-- Section 14(4)(c): amended, on 12 October 1946, by section 8(1) of the Maori Purposes Act 1946 (1946 No 37).
-- Section 14(4)(d): amended, on 8 November 1974, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 14(4)(e): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
-- Section 14(4)(f): amended, on 1 April 1978, pursuant to section 114(6) of the Public Finance Act 1977 (1977 No 65).
+- Section 14(4)﻿(b): amended, on 8 November 1974, by section 11(3)﻿(b) of the Maori Purposes Act 1974 (1974 No 144).
+- Section 14(4)﻿(c): amended, on 12 October 1946, by section 8(1) of the Maori Purposes Act 1946 (1946 No 37).
+- Section 14(4)﻿(d): amended, on 8 November 1974, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 14(4)﻿(e): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
+- Section 14(4)﻿(f): amended, on 1 April 1978, pursuant to section 114(6) of the Public Finance Act 1977 (1977 No 65).
 - Section 14(4A): inserted, on 8 November 1974, by section 11(2) of the Maori Purposes Act 1974 (1974 No 144).
 - Section 14(6): amended, on 8 November 1974, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 14(9)(c): amended, on 10 April 2003, by section 3 of the Maori Land Adjustment and Maori Land Claims Adjustment Amendment Act 2003 (2003 No 15).
-- Section 14(9)(d): amended, on 1 September 1978, by section 86 of the Human Rights Commission Act 1977 (1977 No 49).
-- Section 14(9)(d): amended, on 15 October 1950, pursuant to section 269(1) of the Harbours Act 1950 (1950 No 34).
+- Section 14(9)﻿(c): amended, on 10 April 2003, by section 3 of the Maori Land Amendment and Maori Land Claims Adjustment Amendment Act 2003 (2003 No 15).
+- Section 14(9)﻿(d): amended, on 1 September 1978, by section 86 of the Human Rights Commission Act 1977 (1977 No 49).
+- Section 14(9)﻿(d): amended, on 15 October 1950, pursuant to section 269(1) of the Harbours Act 1950 (1950 No 34).
 - Section 14(10): amended, on 1 September 1978, pursuant to section 16(2) of the Maori Purposes Act 1975 (1975 No 135).
 - Section 14(11): inserted, on 2 September 1996, by section 2 of the Maori Land Amendment and Maori Land Claims Adjustment Amendment Act 1996 (1996 No 152).
-- Section 14(12): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 14(11): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 14(12): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
