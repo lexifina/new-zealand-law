@@ -19,3 +19,9 @@
 - **(6)** All money required to be paid by the Minister in respect of the subscription for, or other acquisition of, shares in the Commission (other than the share capital of $1,500,000,000 referred to in subsection (1)) shall be paid out of public money appropriated by Parliament for the purpose.
 
 - **(7)** All sums paid or deemed to be paid by the Minister in respect of the subscription for, or other acquisition of, shares in the Commission shall be deemed to form part of the Fund.
+
+- **(8)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 7(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

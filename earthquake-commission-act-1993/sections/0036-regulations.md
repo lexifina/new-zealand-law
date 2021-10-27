@@ -32,8 +32,11 @@
 
 - **(3)** The Minister shall not make a recommendation under subsection (2) in relation to any class of premises unless the Commission has advised the Minister that doubts have arisen as to whether that class of premises is a dwelling for the purposes of this Act and that an Order in Council is desirable to clarify the matter.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 36(1)﻿(a): amended, on 1 July 2019, by section 12 of the Earthquake Commission Amendment Act 2019 (2019 No 1).
 - Section 36(1)﻿(b): amended, on 1 July 2019, by section 12 of the Earthquake Commission Amendment Act 2019 (2019 No 1).
 - Section 36(1)﻿(e): amended, on 1 July 2019, by section 12 of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+- Section 36(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
