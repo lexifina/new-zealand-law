@@ -14,6 +14,9 @@
 
 - **(4)** For the purposes of implementing any international agreement, or the arbitral award of any international body, or the judgment of any international court, or for any other purpose in accordance with international law, the Governor-General may from time to time, by Order in Council, declare that the exclusive economic zone shall not extend to any specified area of the sea, seabed, or subsoil, that would otherwise be included within the exclusive economic zone by virtue of this section.
 
+- **(5)** An order under subsection (3) or (4) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 9(1): amended, on 1 August 1996, by section 3(1) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Section 9(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
