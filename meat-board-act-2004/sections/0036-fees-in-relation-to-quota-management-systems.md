@@ -6,7 +6,7 @@
 
   - **(b)** provide the Board with adequate funding to carry out its quota management function for the relevant quota management system, including general administration costs.
 
-- **(2)** The Board must publish any fees set under this section, and any changes to the fees, by notice in the *Gazette*.
+- **(2)** The Board must publish any fees set under this section, and any changes to the fees, by notice.
 
 - **(3)** The Board must take all reasonable steps to consult with registered exporters on the initial level of the fees, and on any increase in the fees.
 
@@ -17,10 +17,11 @@
 
 - **(6)** In subsection (1), **adequate funding** includes funding for and in relation to any liability or possible liability of the Board in respect of its quota management function arising from events occurring after the commencement of this Act.
 
-- **(7)** A notice under subsection (2) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(7)** A notice under subsection (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 36(1): amended (with effect on 1 July 2004), on 6 September 2006, by section 6(1) of the Meat Board Amendment Act 2006 (2006 No 39).
+- Section 36(2): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 36(3): amended (with effect on 1 July 2004), on 6 September 2006, by section 6(2) of the Meat Board Amendment Act 2006 (2006 No 39).
-- Section 36(7): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 36(7): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

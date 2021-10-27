@@ -58,7 +58,7 @@
 
   - **(a)** means animals that are cattle, goats, or sheep; and
 
-  - **(b)** includes animals of any other kind that are for the time being declared by the Governor-General by Order in Council to be livestock for the purposes of this Act
+  - **(b)** includes animals of any other kind that are for the time being declared by the Governor-General by Order in Council to be livestock for the purposes of this Act (*see* subsection (4))
 
   **livestock farmer** means person engaged in New Zealand in the business of farming livestock for the purpose of producing meat (whether in conjunction with any other business or not)
 
@@ -122,3 +122,10 @@
   - **(a)** that company has ceased to carry out substantially the functions relating to the meat industry for which it was set up; and
 
   - **(b)** the organisation is carrying out substantially the same functions relating to the meat industry as those for which the company was set up.
+
+- **(4)** An order under the definition of livestock in subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 4(1) *livestock* paragraph (b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 4(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -13,3 +13,9 @@
   - **(b)** subject to paragraph (a)﻿(i), does not revoke or otherwise affect any allocation already made or set aside under it; and
 
   - **(c)** does not affect the enforcement of any breach of the allocation mechanism occurring before its revocation.
+
+- **(3)** A revocation of an allocation mechanism under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 30(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
