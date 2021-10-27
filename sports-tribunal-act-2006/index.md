@@ -39,10 +39,10 @@
 - [Section 18: Effect of amendments to, or replacement of, material incorporated by reference in rules](sections/0018-effect-of-amendments-to-or-replacement-of-material-incorporated-by-ref.md)
 - [Section 19: Proof of material incorporated by reference](sections/0019-proof-of-material-incorporated-by-reference.md)
 - [Section 20: Effect of expiry of material incorporated by reference](sections/0020-effect-of-expiry-of-material-incorporated-by-reference.md)
-- [Section 21: Method of making rules](sections/0021-method-of-making-rules.md)
-- [Section 22: Public access to rules and material incorporated by reference](sections/0022-public-access-to-rules-and-material-incorporated-by-reference.md)
+- [Section 21: Application of Legislation Act 2019 to material incorporated by reference](sections/0021-application-of-legislation-act-2019-to-material-incorporated-by-refere.md)
+- [Section 22: Public access to material incorporated by reference](sections/0022-public-access-to-material-incorporated-by-reference.md)
 - [Section 23: Review of rules](sections/0023-review-of-rules.md)
-- [Section 24: Application of Legislation Act 2012 to rules](sections/0024-application-of-legislation-act-2012-to-rules.md)
+- [Section 24: Application of Legislation Act 2012 to rules](sections/0024-application-of-legislation-act-2012-to-rules.md) *(repealed)*
 - [Section 25: Application of Regulations (Disallowance) Act 1989](sections/0025-application-of-regulations-disallowance-act-1989.md) *(repealed)*
 - [Section 26: Application of Standards Act 1988 not affected](sections/0026-application-of-standards-act-1988-not-affected.md)
 
