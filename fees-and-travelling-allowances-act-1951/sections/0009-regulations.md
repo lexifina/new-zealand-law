@@ -12,8 +12,11 @@
 
   - **(d)** prescribing conditions to be observed before payments of remuneration or travelling allowances or travelling expenses are made to members of statutory Boards.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(3)**
 
 ## History
 
+- Section 9(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 9(3): repealed, on 19 December 1989, by section 11 of the Regulations (Disallowance) Act 1989 (1989 No 143).
