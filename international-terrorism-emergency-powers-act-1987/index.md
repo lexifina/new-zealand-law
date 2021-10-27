@@ -24,7 +24,7 @@
 - [Section 12: Members of Armed Forces assisting Police may exercise emergency powers](sections/0012-members-of-armed-forces-assisting-police-may-exercise-emergency-powers.md)
 - [Section 13: Compensation payable where property requisitioned or destroyed](sections/0013-compensation-payable-where-property-requisitioned-or-destroyed.md)
 - [Section 14: Prime Minister may prohibit publication or broadcasting of certain matters relating to international terrorist emergency](sections/0014-prime-minister-may-prohibit-publication-or-broadcasting-of-certain-mat.md)
-- [Section 15: Commencement, revocation, expiry, and renewal of notice issued under section 14](sections/0015-commencement-revocation-expiry-and-renewal-of-notice-issued-under-sect.md)
+- [Section 15: Commencement, revocation, expiry, and renewal of notice under section 14](sections/0015-commencement-revocation-expiry-and-renewal-of-notice-under-section-14.md)
 - [Section 16: Protection from liability](sections/0016-protection-from-liability.md)
 - [Section 17: Commissioner of Police to give information to House of Representatives](sections/0017-commissioner-of-police-to-give-information-to-house-of-representatives.md)
 

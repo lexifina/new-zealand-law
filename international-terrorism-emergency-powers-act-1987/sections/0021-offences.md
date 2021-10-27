@@ -22,7 +22,7 @@
 
 - **(3)** Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who acts in contravention of section 18.
 
-- **(4)** It is a defence to a charge under subsection (1)(a) if the court is satisfied that—
+- **(4)** It is a defence to a charge under subsection (1)﻿(a) if the court is satisfied that—
 
   - **(a)** the constable, or the member of the Armed Forces acting under section 12, as the case may require, did not have reasonable grounds for believing that in all the circumstances of the case the direction, requirement, prohibition, or restriction was necessary for the purposes of dealing with the emergency in respect of which the direction, requirement, prohibition, or restriction was given or imposed, or of preserving life or property threatened by that emergency; or
 
@@ -30,8 +30,8 @@
 
 ## History
 
-- Section 21(1)(a)(i): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 21(1)﻿(a)﻿(i): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 21(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 21(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 21(4)(a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 21(4)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 21(4)﻿(a): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 21(4)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

@@ -30,10 +30,10 @@
 
 ## History
 
-- Section 10(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 10(2)(e): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 10(2)(f): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 10(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 10(3)(a): amended, on 1 October 2003, by section 35 of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 10(3)(b): amended, on 1 October 2003, by section 35 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 10(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 10(2)﻿(e): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 10(2)﻿(f): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 10(3): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 10(3)﻿(a): amended, on 1 October 2003, by section 35 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 10(3)﻿(b): amended, on 1 October 2003, by section 35 of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 10(4): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).

@@ -24,6 +24,16 @@
 
 - **(3)** The Prime Minister may issue a notice under subsection (1) or subsection (2) notwithstanding that the emergency in respect of which the notice is issued has ended.
 
-- **(4)** Where any notice is issued under subsection (1) or subsection (2), the Prime Minister shall forthwith give public notice of the issue of that notice by such means as are practicable in the circumstances, and the notice shall be published in the *Gazette* as soon as practicable.
+- **(4)** The Prime Minister must immediately notify the public, by whatever means are practicable in the circumstances, that a notice under subsection (1) or (2) has been issued.
+
+- **(4A)** A notice under subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(4B)** A notice under subsection (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 - **(5)** Nothing in this section shall restrict the broadcasting or reporting of the proceedings of the House of Representatives.
+
+## History
+
+- Section 14(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 14(4A): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 14(4B): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
