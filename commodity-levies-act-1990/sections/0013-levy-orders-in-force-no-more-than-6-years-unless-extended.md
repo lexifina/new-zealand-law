@@ -12,6 +12,13 @@
 
 - **(4)** Section 12 applies to a levy order that is extended under subsection (2) as if the extension is the making of the order.
 
+- **(5)** An order under subsection (2)—
+
+  - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
+
 ## History
 
 - Section 13: replaced, on 17 December 2016, by section 18 of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 13(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
