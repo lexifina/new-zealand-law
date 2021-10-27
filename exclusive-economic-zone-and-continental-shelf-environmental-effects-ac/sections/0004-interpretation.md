@@ -84,7 +84,7 @@
 
   **existing interest** means, in relation to New Zealand, the exclusive economic zone, or the continental shelf (as applicable), the interest a person has in—
 
-  - **(a)** any lawfully established existing activity, whether or not authorised by or under any Act or regulations, including rights of access, navigation, and fishing:
+  - **(a)** any lawfully established existing activity, whether or not authorised by or under any legislation, including rights of access, navigation, and fishing:
 
   - **(b)** any activity that may be undertaken under the authority of an existing marine consent granted under section 62:
 
@@ -292,6 +292,7 @@
 - Section 4(1) *dumping*: replaced, on 1 June 2017, by section 210(2) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 4(1) *EEZ policy statement*: inserted, on 1 June 2017, by section 210(11) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 4(1) *emergency dumping consent*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) *existing interest* paragraph (a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 4(1) *harmful substance*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *incinerate at sea*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *London Convention*: inserted, on 1 June 2017, by section 210(11) of the Resource Legislation Amendment Act 2017 (2017 No 15).

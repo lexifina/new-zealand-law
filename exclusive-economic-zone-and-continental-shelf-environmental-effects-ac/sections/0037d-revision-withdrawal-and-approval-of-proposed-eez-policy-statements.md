@@ -8,16 +8,13 @@
 
 - **(4)** The Governor-General may, by Order in Council, on the recommendation of the Minister, approve an EEZ policy statement.
 
-- **(5)** The Minister must, as soon as practicable after an EEZ policy statement has been approved,—
+- **(5)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
 
-  - **(a)** issue the statement by notice in the *Gazette*; and
+  - **(a)** an Order in Council under subsection (4):
 
-  - **(b)** publicly notify the statement; and
-
-  - **(c)** send a copy of the statement to the EPA; and
-
-  - **(d)** provide every person who made a submission on the proposal with a copy of the approved statement.
+  - **(b)** the EEZ policy statement approved by that order.
 
 ## History
 
 - Section 37D: inserted, on 1 June 2017, by section 227 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 37D(5): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

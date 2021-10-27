@@ -60,6 +60,9 @@
 
 - **(8)** Section 29(2) and (3) applies to the regulations made under this section.
 
+- **(9)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 29A: inserted, on 28 February 2014, by section 15 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 29A(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

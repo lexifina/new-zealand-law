@@ -26,9 +26,12 @@
 
 - **(3)** However, the Minister must not recommend the making of regulations unless he or she is satisfied that the requirements of sections 32 to 34 have been met.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 27(1): amended, on 28 February 2014, by section 13(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 27(1)﻿(a): amended, on 31 October 2015, by section 13(2) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 27(1)﻿(b): replaced, on 31 October 2015, by section 13(3) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 27(2)﻿(d)﻿(i): amended, on 31 October 2015, by section 13(4) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 27(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
