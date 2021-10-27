@@ -1,6 +1,6 @@
 # Section 61: Setting aside registration
 
-- **(1)** This section specifies the only situations in which a New Zealand court in which an Australian judgment has been registered under section 57 may set aside the registration of the judgment.
+- **(1)** This section specifies the only situations in which a New Zealand court in which an Australian judgment has been registered under section 57 may set aside the registration of the judgment.
 
 - **(2)** The New Zealand court must, on application by a liable person within the applicable period under subsection (3), set aside the registration of the judgment if satisfied that—
 

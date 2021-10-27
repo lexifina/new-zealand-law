@@ -1,6 +1,6 @@
 # Section 47: Enforcement of orders of Australian courts and tribunals
 
-- **(1)** An order under section 46—
+- **(1)** An order under section 46—
 
   - **(a)** must be complied with; and
 

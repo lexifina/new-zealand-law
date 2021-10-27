@@ -24,4 +24,10 @@
 
   - **(b)** declare a civil proceeding in a New Zealand tribunal to be a proceeding to which this subpart does not apply.
 
-- **(4)** An order under subsection (3)﻿(a) must not declare a tribunal to be one to which this subpart applies unless, when the order is made, the tribunal is prescribed for the purposes of section 66(1)﻿(b)﻿(i) (which relates to enforcement in Australia of New Zealand judgments) of the Australian Act.
+- **(4)** An order under subsection (3)﻿(a) must not declare a tribunal to be one to which this subpart applies unless, when the order is made, the tribunal is prescribed for the purposes of section 66(1)﻿(b)﻿(i) (which relates to enforcement in Australia of New Zealand judgments) of the Australian Act.
+
+- **(5)** An order under subsection (3) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 12(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

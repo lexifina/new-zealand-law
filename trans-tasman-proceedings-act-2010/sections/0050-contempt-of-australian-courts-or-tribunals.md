@@ -10,7 +10,7 @@
 
     - **(ii)** a person appearing as a barrister, a solicitor, or both in the proceeding; or
 
-    - **(iii)** an officer of a New Zealand court or tribunal giving assistance under section 51.
+    - **(iii)** an officer of a New Zealand court or tribunal giving assistance under section 51.
 
 - **(2)** A person commits an offence if the person—
 

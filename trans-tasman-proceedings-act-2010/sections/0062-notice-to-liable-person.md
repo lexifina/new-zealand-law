@@ -1,6 +1,6 @@
 # Section 62: Notice to liable person
 
-- **(1)** If a New Zealand court registers an Australian judgment under section 57, the entitled person must give a notice of the registration to every liable person.
+- **(1)** If a New Zealand court registers an Australian judgment under section 57, the entitled person must give a notice of the registration to every liable person.
 
 - **(2)** The notice must—
 
@@ -19,3 +19,9 @@
   - **(a)** the form of notice to be given under subsection (1):
 
   - **(b)** the manner of giving notice under subsection (1).
+
+- **(5)** Regulations under subsection (4) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 62(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

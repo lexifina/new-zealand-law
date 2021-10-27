@@ -14,7 +14,7 @@
 
   - **(c)** the place where the subject matter of the proceeding is situated:
 
-  - **(d)** any agreement between the parties about the court or place in which those matters should be determined or the proceeding should be instituted (other than an exclusive choice of court agreement to which section 25(1) applies):
+  - **(d)** any agreement between the parties about the court or place in which those matters should be determined or the proceeding should be instituted (other than an exclusive choice of court agreement to which section 25(1) applies):
 
   - **(e)** the law that it would be most appropriate to apply in the proceeding:
 

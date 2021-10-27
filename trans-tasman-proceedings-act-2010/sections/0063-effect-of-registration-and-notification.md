@@ -2,7 +2,7 @@
 
 - **(1)** A registered Australian judgment has the same force and effect, and may give rise to the same proceedings for enforcement, as if it were a judgment given by the New Zealand court in which it is registered.
 
-- **(2)** However, if notice of the registration of the judgment has not been given to every liable person under section 62, then subsection (1) applies to the judgment only after 45 working days of the New Zealand court after the day of registration.
+- **(2)** However, if notice of the registration of the judgment has not been given to every liable person under section 62, then subsection (1) applies to the judgment only after 45 working days of the New Zealand court after the day of registration.
 
 - **(3)** Subsection (1) is subject to—
 

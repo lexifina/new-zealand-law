@@ -12,7 +12,7 @@
 
 - **(2)** **Appearance or response document** means a document that—
 
-  - **(a)** a defendant who has been served under section 13 with an initiating document files in the commencement New Zealand court or tribunal in response to the initiating document; and
+  - **(a)** a defendant who has been served under section 13 with an initiating document files in the commencement New Zealand court or tribunal in response to the initiating document; and
 
   - **(b)** states an address for service in New Zealand or Australia; and
 

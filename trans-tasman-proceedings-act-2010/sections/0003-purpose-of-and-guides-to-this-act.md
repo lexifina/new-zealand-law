@@ -32,13 +32,13 @@
 
 - **(4)** This Act also amends sections 150 to 162 of the Evidence Act 2006, which relate to subpoenas issued in civil proceedings in New Zealand courts being served and complied with in Australia, so that they also provide for—
 
-  - **(a)** leave to serve a New Zealand subpoena on a witness in Australia to be given by a New Zealand court that is not a superior New Zealand court if the subpoena is one issued by that court or is one issued by a tribunal declared to be a New Zealand court under section 152 of the Evidence Act 2006; and
+  - **(a)** leave to serve a New Zealand subpoena on a witness in Australia to be given by a New Zealand court that is not a superior New Zealand court if the subpoena is one issued by that court or is one issued by a tribunal declared to be a New Zealand court under section 152 of the Evidence Act 2006; and
 
   - **(b)** subpoenas issued in criminal proceedings in New Zealand courts to be served and complied with in Australia.
 
-- **(5)** **New Zealand court** and **New Zealand subpoena** have, in subsection (4), the meanings given to them by section 150 of the Evidence Act 2006.
+- **(5)** **New Zealand court** and **New Zealand subpoena** have, in subsection (4), the meanings given to them by section 150 of the Evidence Act 2006.
 
-- **(6)** Subsections (3) to (5), and the guides to subparts 1 to 8 of Part 2, are by way of explanation only.
+- **(6)** Subsections (3) to (5), and the guides to subparts 1 to 8 of Part 2, are by way of explanation only.
   They do not affect any section specified in them.
 
 - **(7)** Part 3 of this Act, which stands apart from Parts 1 and 2, sets out special provisions applying to certain proceedings in the High Court of New Zealand and the Federal Court of Australia.

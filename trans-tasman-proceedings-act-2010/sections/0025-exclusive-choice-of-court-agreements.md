@@ -1,6 +1,6 @@
 # Section 25: Exclusive choice of court agreements
 
-- **(1)** On an application under section 22 (and despite section 24) the New Zealand court—
+- **(1)** On an application under section 22 (and despite section 24) the New Zealand court—
 
   - **(a)** must, by order, stay the proceeding, if satisfied that an exclusive choice of court agreement designates an Australian court as the court to determine the matters in issue between the parties to the proceeding; and
 

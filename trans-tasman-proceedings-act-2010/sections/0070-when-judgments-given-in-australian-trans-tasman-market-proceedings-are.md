@@ -4,4 +4,4 @@ A judgment must be treated for the purposes of subpart 5 as a registrable Austra
 
 - **(a)** is given in an Australian trans-Tasman market proceeding; and
 
-- **(b)** does not impose a civil pecuniary penalty (but a judgment given in an Australian trans-Tasman market proceeding and that imposes a civil pecuniary penalty is a registrable Australian judgment for those purposes by virtue of subpart 7).
+- **(b)** does not impose a civil pecuniary penalty (but a judgment given in an Australian trans-Tasman market proceeding and that imposes a civil pecuniary penalty is a registrable Australian judgment for those purposes by virtue of subpart 7).

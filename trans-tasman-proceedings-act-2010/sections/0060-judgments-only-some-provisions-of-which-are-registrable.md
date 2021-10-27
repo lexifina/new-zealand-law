@@ -6,4 +6,4 @@
 
   - **(b)** some of the provisions of the judgment (the **registrable provisions**) would, if contained in a separate judgment, make that separate judgment a registrable Australian judgment.
 
-- **(2)** The judgment may be registered in the New Zealand court under section 57 in respect of the registrable provisions, but no other provisions.
+- **(2)** The judgment may be registered in the New Zealand court under section 57 in respect of the registrable provisions, but no other provisions.

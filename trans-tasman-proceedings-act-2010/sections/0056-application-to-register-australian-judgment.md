@@ -25,3 +25,9 @@
 - **(4)** Requirements prescribed under subsection (3) may be or include requirements that specified documents be lodged or filed in a specified way, and with, or within a specified time after the lodging or filing of, the application.
 
 - **(5)** Subsection (4) does not limit subsection (3).
+
+- **(6)** Regulations under subsection (3) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 56(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -14,6 +14,12 @@
 
   - **(c)** a warrant of arrest of property:
 
-  - **(d)** any action, assistance, order, or other relief under subpart 1 or 2 of Part 4 of the Evidence Act 2006.
+  - **(d)** any action, assistance, order, or other relief under subpart 1 or 2 of Part 4 of the Evidence Act 2006.
 
 - **(3)** The Governor-General may, by Order in Council, declare a New Zealand court (other than the High Court) to be a court to which subsection (1)﻿(b) applies.
+
+- **(4)** An order under subsection (3) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 31(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

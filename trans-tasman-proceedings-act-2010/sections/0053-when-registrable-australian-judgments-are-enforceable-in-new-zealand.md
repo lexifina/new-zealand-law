@@ -4,7 +4,7 @@
 
 - **(2)** By way of explanation, the judgment therefore cannot be enforced by way of—
 
-  - **(a)** a registration or other enforcement process under Part 1 of the Reciprocal Enforcement of Judgments Act 1934, section 172 of the Senior Courts Act 2016, or any other enactment in force in New Zealand; or
+  - **(a)** a registration or other enforcement process under Part 1 of the Reciprocal Enforcement of Judgments Act 1934, section 172 of the Senior Courts Act 2016, or any other enactment in force in New Zealand; or
 
   - **(b)** any common law, or other non-legislative, action or claim to enforce the judgment.
 

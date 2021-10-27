@@ -6,13 +6,13 @@
 
   **appear remotely**, in relation to a person and a hearing in or related to a proceeding in a court or tribunal in the territory of a party to the Trans-Tasman Agreement, means that the person participates in the hearing, from the territory of the other party to the Trans-Tasman Agreement, by remote appearance medium
 
-  **appearance or response document** has the meaning given to it by section 17(2)
+  **appearance or response document** has the meaning given to it by section 17(2)
 
   **audio link** means facilities (for example, telephone facilities) that enable audio communication between people in different places
 
   **audiovisual link** means facilities that enable audio and visual communication between people in different places
 
-  **Australian Act** has the meaning given to it by section 3(2)
+  **Australian Act** has the meaning given to it by section 3(2)
 
   **Australian law** means a law of the Commonwealth, a State, or a Territory, of Australia
 
@@ -78,7 +78,7 @@
 
   - **(d)** an arrangement or matter declared by an order under subsection (2)﻿(b) to be an arrangement or matter excluded from the operation of subpart 1 or 5, or subparts 1 and 5, of Part 2
 
-  **exclusive choice of court agreement** has the meaning given to it by section 25(4)
+  **exclusive choice of court agreement** has the meaning given to it by section 25(4)
 
   **given**, in relation to a judgment, includes entered, granted, or made
 
@@ -140,9 +140,9 @@
 
   - **(f)** the Criminal Proceeds (Recovery) Act 2009
 
-  **registered**, in relation to an Australian judgment, means registered in a New Zealand court under section 57
+  **registered**, in relation to an Australian judgment, means registered in a New Zealand court under section 57
 
-  **registrable Australian judgment** has the meaning given to it by section 54
+  **registrable Australian judgment** has the meaning given to it by section 54
 
   **Registrar**, in relation to a court or tribunal,—
 
@@ -186,7 +186,7 @@
 
   - **(a)** as in the court's or tribunal's procedural rules; or
 
-  - **(b)** if those rules do not define the term, as in section 29 of the Interpretation Act 1999.
+  - **(b)** if those rules do not define the term, as in section 13 of the Legislation Act 2019.
 
 - **(2)** The Governor-General may, by Order in Council,—
 
@@ -196,8 +196,12 @@
 
   - **(c)** specify any other Australian law for the purposes of paragraph (d) of the definition of proceeds of crime legislation in subsection (1).
 
+- **(3)** An order under subsection (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 4(1): amended, on 1 March 2017, by section 5(1) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
 - Section 4(1) *procedural rules*: amended, on 1 March 2017, by section 5(2) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+- Section 4(1) *working day* paragraph (b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 4(2)﻿(a): amended, on 1 March 2017, by section 5(3) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+- Section 4(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
