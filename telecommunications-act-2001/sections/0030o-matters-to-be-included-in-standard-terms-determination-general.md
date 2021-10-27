@@ -10,7 +10,7 @@
 
     - **(ii)** every person who becomes an access seeker after the standard terms determination is made; and
 
-  - **(c)** specify the reasons for the standard terms determination; and
+  - **(c)**
 
   - **(d)** specify the terms and conditions (if any) on which the standard terms determination is made; and
 
@@ -31,4 +31,5 @@
 ## History
 
 - Section 30O: inserted, on 22 December 2006, by section 13 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 30O(1)﻿(c): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 30O(3): repealed, on 13 November 2018, by section 38 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).

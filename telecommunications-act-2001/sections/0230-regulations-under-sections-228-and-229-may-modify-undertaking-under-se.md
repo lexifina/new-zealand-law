@@ -18,6 +18,9 @@
 
 - **(4)** In this section, **LFC** has the meaning given in section 156AB.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 230: inserted, on 13 November 2018, by section 24 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 230(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

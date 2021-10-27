@@ -1,10 +1,14 @@
 # Clause 9: Implementation date
 
-- **(1)** The Minister may, at any time before the implementation date, defer the implementation date by up to 2 years if the Commission makes a written request for a deferral.
+- **(1)** The Minister may, by notice at any time before the implementation date, defer the implementation date by up to 2 years if the Commission makes a written request for a deferral.
 
 - **(2)** However, the Minister may defer the implementation date only once.
 
-- **(3)** The Minister must notify a deferral, and specify the new implementation date, in the *Gazette*.
+- **(3)** A notice deferring the implementation date—
+
+  - **(a)** must specify a new implementation date; and
+
+  - **(b)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 - **(4)** Subclause (5) applies if the implementation date is deferred.
 
@@ -27,3 +31,8 @@
   **maximum price** means the maximum price a UFB partner or an LFC is able, under the terms of a specified contract, to charge for providing a service
 
   **specified contract** means a contract or deed (as in force immediately before 1 December 2019 and as amended from time to time) between Crown Infrastructure Partners Limited and a UFB partner or an LFC that was entered into as part of the UFB initiative.
+
+## History
+
+- Schedule 1AA clause 9(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1AA clause 9(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

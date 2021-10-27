@@ -26,8 +26,11 @@
 
   - **(e)** specify the criteria that must be met for the standard of the service to be supplied.
 
+- **(5)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(5)**
 
 ## History
 
+- Section 70(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 70(5): repealed, on 22 December 2006, by section 33 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

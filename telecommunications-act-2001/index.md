@@ -561,7 +561,7 @@
 - [Section 102: Persons declared to be network operators](sections/0102-persons-declared-to-be-network-operators.md)
 - [Section 103: Ministerial requirements for declaration](sections/0103-ministerial-requirements-for-declaration.md)
 - [Section 104: When declaration must be revoked](sections/0104-when-declaration-must-be-revoked.md)
-- [Section 105: Declaration made or revoked by notice in *Gazette*](sections/0105-declaration-made-or-revoked-by-notice-in-gazette.md)
+- [Section 105: Declaration made or revoked by notice](sections/0105-declaration-made-or-revoked-by-notice.md)
 
 *Connection to network*
 
@@ -862,7 +862,7 @@
 - [Section 156AD: Main requirements for undertakings](sections/0156ad-main-requirements-for-undertakings.md)
 - [Section 156AE: Minister may determine further requirements for undertakings](sections/0156ae-minister-may-determine-further-requirements-for-undertakings.md)
 - [Section 156AF: Minister must issue and consult on draft determination](sections/0156af-minister-must-issue-and-consult-on-draft-determination.md)
-- [Section 156AG: Procedural requirements for determination](sections/0156ag-procedural-requirements-for-determination.md)
+- [Section 156AG: Procedural requirements for determination](sections/0156ag-procedural-requirements-for-determination.md) *(repealed)*
 
 *Process for submission and consideration of undertakings*
 
@@ -1055,7 +1055,7 @@
 - [Section 177: Initial value of fibre assets](sections/0177-initial-value-of-fibre-assets.md)
 - [Section 178: When input methodologies must be determined](sections/0178-when-input-methodologies-must-be-determined.md)
 - [Section 179: Commission process for determining input methodologies](sections/0179-commission-process-for-determining-input-methodologies.md)
-- [Section 180: Publication of input methodologies](sections/0180-publication-of-input-methodologies.md)
+- [Section 180: Status of input methodologies, amendments, and revocations](sections/0180-status-of-input-methodologies-amendments-and-revocations.md)
 - [Section 181: Changes to input methodologies](sections/0181-changes-to-input-methodologies.md)
 - [Section 182: Review and date of publication of input methodologies](sections/0182-review-and-date-of-publication-of-input-methodologies.md)
 

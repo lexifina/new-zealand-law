@@ -76,6 +76,9 @@
 
 - **(5)** A failure to comply with this section does not affect the validity of the regulations made.
 
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 155ZO: inserted, on 9 June 2017, by section 13 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+- Section 155ZO(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

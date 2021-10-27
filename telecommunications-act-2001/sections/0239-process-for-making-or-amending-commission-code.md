@@ -26,8 +26,9 @@
 
 - **(6)** The same procedure that applies to making a code in subsections (1) to (4) must be followed to make an amendment or a revocation, with any necessary modifications.
 
-- **(7)** The Commission must give public notice of every code that is made and every amendment or revocation of those codes.
+- **(7)**
 
 ## History
 
 - Section 239: inserted, on 13 November 2018, by section 36 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 239(7): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

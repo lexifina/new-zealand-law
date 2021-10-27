@@ -4,7 +4,7 @@
 
   - **(a)** the terms on which the service must be supplied; and
 
-  - **(b)** the reasons for the determination; and
+  - **(b)**
 
   - **(c)** the terms and conditions (if any) on which the determination is made; and
 
@@ -24,4 +24,5 @@
 
 ## History
 
+- Section 30(1)﻿(b): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 30(2): added, on 22 December 2006, by section 12 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

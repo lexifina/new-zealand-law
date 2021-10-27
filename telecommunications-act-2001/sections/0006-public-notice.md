@@ -4,7 +4,7 @@
 
   - **(a)** notify the matter in the *Gazette*; and
 
-  - **(b)** at all reasonable times, ensure that the full text of the matter is available on an Internet site maintained by or on behalf of the Commission.
+  - **(b)** at all reasonable times, ensure that the full text of the matter is available on the Commission’s Internet site.
 
 - **(2)** A notification of a matter for the purpose of subsection (1)﻿(a) must include—
 
@@ -19,3 +19,4 @@
 ## History
 
 - Section 6: replaced, on 13 November 2018, by section 5 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 6(1)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

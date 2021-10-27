@@ -20,7 +20,7 @@
 
   - **(b)** is specified in a section 170 determination
 
-  **input methodology** means a description of any methodology, process, rule, or matter that includes any of the matters listed in section 176 and that is published by the Commission under section 180
+  **input methodology** means a description of any methodology, process, rule, or matter that includes any of the matters listed in section 176 and that is published as referred to in section 180
 
   **point-to-multipoint layer 1 service** has the meaning given in section 156AB
 
@@ -45,3 +45,4 @@
 ## History
 
 - Section 164: inserted, on 13 November 2018, by section 24 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 164(1) *input methodology*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

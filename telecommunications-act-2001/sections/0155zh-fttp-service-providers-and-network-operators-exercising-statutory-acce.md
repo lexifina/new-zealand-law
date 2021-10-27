@@ -34,8 +34,9 @@
 
 - **(6)** The Ministry must ensure that an up-to-date list of all exemptions is available at all reasonable times on an Internet site maintained by or on behalf of the Ministry.
 
-- **(7)** An exemption that is granted, amended, or revoked under this section is not a disallowable instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act.
+- **(7)**
 
 ## History
 
 - Section 155ZH: inserted, on 9 June 2017, by section 13 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+- Section 155ZH(7): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -12,6 +12,9 @@
 
 - **(6)** The Governor-General, in making regulations under this section, has the same powers as those set out in section 11(3).
 
+- **(7)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 155ZN: inserted, on 9 June 2017, by section 13 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+- Section 155ZN(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

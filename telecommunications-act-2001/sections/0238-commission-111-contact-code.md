@@ -40,6 +40,9 @@
 
   - **(b)** does not have a means for contacting the 111 emergency service that can be operated for the minimum period in the event of a power failure.
 
+- **(6)** A Commission 111 contact code, and any amendment to or revocation of the code, is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 238: inserted, on 13 November 2018, by section 36 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 238(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

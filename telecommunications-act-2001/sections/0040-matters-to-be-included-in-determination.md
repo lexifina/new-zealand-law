@@ -10,7 +10,7 @@
 
   - **(d)** the requirement that any party to the determination make payments to an access provider of amounts calculated in accordance with the formula set out in the determination; and
 
-  - **(e)** the reasons for the determination; and
+  - **(e)**
 
   - **(f)** the terms and conditions (if any) on which the determination is made; and
 
@@ -19,3 +19,7 @@
   - **(h)** the expiry date of the determination.
 
 - **(2)** Subsection (1)﻿(a) applies only to the extent that the matters referred to in that paragraph have not already been provided for in an approved code.
+
+## History
+
+- Section 40(1)﻿(e): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

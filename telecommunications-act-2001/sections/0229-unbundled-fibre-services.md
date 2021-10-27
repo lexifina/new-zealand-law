@@ -36,6 +36,9 @@
 
 - **(7)** *See* clause 16 of Schedule 1AA for requirements relating to the first regulations made under this section.
 
+- **(8)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 229: inserted, on 13 November 2018, by section 24 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 229(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

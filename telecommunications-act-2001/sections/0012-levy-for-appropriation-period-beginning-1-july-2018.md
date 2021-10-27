@@ -36,6 +36,8 @@
 
   - **(b)** the exercise of the Commission’s powers under Parts 2AA, 6, and 7.
 
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 12 heading: replaced, on 13 November 2018, by section 19(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
@@ -46,3 +48,4 @@
 - Section 12(3B): inserted, on 13 November 2018, by section 19(3) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 12(4)﻿(d): amended, on 13 November 2018, by section 19(4) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 12(5): inserted, on 13 November 2018, by section 19(5) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 12(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

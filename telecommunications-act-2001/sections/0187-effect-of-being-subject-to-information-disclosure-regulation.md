@@ -12,7 +12,7 @@
 
   - **(a)** may monitor and analyse all information disclosed in accordance with the information disclosure requirements; and
 
-  - **(b)** must, as soon as practicable after any information is publicly disclosed, publish (on an Internet site maintained by or on behalf of the Commission) a summary and an analysis of that information for the purpose of promoting greater understanding of the performance of individual regulated fibre service providers, their relative performance, changes in their performance over time, and their ability to extract excessive profits.
+  - **(b)** must, as soon as practicable after any information is publicly disclosed, publish (on the Commission’s Internet site) a summary and an analysis of that information for the purpose of promoting greater understanding of the performance of individual regulated fibre service providers, their relative performance, changes in their performance over time, and their ability to extract excessive profits.
 
 - **(3)** To avoid doubt, the Commission may, as part of a summary and an analysis, include an analysis of how effective the information disclosure requirements imposed on the regulated fibre service providers are in promoting the purpose in section 162.
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 187: inserted, on 13 November 2018, by section 24 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 187(2)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

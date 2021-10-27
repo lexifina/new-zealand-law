@@ -32,9 +32,9 @@
 
   - **(e)** the amount payable by the Crown to the TSO provider in relation to the TSO instrument for the loss of use of the amount referred to in paragraph (d), calculated at the 90-day bank bill rate (as at the date of the final determination) for the period commencing from the end of the financial year and ending with the date of the final TSO cost calculation determination; and
 
-  - **(f)** the methodology used by the Commission in preparing the determination; and
+  - **(f)** the methodology used by the Commission in preparing the determination.
 
-  - **(g)** the reasons for the determination.
+  - **(g)**
 
 - **(2)** To avoid doubt, if the calculation under subsection (1)﻿(a) or (b) results in a figure that is zero or less, the amount for the purposes of subsection (1)﻿(d) and (e), and that must be included in the determination, is zero.
 
@@ -44,3 +44,4 @@
 - Section 94K(1)﻿(ab): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 57(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 94K(1)﻿(d)﻿(i): amended, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 57(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 94K(1)﻿(d)﻿(ia): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 57(3) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 94K(1)﻿(g): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

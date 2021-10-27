@@ -1,10 +1,10 @@
 # Section 69SB: Other provisions relating to exemptions
 
-- **(1)** An exemption is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(1)** An exemption under section 69SA is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-- **(2)** The Commission must give public notice of the exemption as soon as practicable after the exemption is granted.
+- **(2)** When an exemption is published, the Commission must publish its reasons for granting the exemption, including why it is appropriate, on the Commission’s Internet site.
 
-- **(3)** The Commission’s reasons for granting an exemption (including why it is appropriate) must be published together with the exemption.
+- **(3)**
 
 - **(4)** The breach of a term or condition of an exemption is,—
 
@@ -17,3 +17,6 @@
 ## History
 
 - Section 69SB: inserted, on 13 November 2018, by section 27 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 69SB(1): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 69SB(2): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 69SB(3): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

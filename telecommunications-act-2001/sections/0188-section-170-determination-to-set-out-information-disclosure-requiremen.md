@@ -58,6 +58,13 @@
 
 - **(4)** The section 170 determination may not require a regulated fibre service provider to publicly disclose any provision of an existing contract that, immediately before the fibre fixed line access services became subject to information disclosure regulation, was not required by or under any other enactment to be publicly disclosed.
 
+- **(5)** If a section 170 determination authorises a person to grant exemptions referred to in subsection (3)﻿(d),—
+
+  - **(a)** an instrument granting or revoking an exemption is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
 ## History
 
 - Section 188: inserted, on 13 November 2018, by section 24 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 188(5): inserted, on 28 October 2021, by regulation 67 of the Legislation Act (Amendments to Legislation) Regulations 2021 (SL 2021/247).

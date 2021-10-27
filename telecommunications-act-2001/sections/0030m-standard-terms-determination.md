@@ -4,13 +4,17 @@
 
   - **(a)** prepare a standard terms determination; and
 
-  - **(b)** provide a copy of the standard terms determination to all parties to the determination; and
+  - **(b)** provide a copy of the standard terms determination to all parties to the determination.
 
-  - **(c)** give public notice of the standard terms determination.
+  - **(c)**
 
-- **(2)** A standard terms determination is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012 (and does not have to be presented to the House of Representatives under section 41 of that Act).
+- **(2)** A determination under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(3)** When a determination is published, the Commission must publish its reasons for making the determination on the Commission’s Internet site.
 
 ## History
 
 - Section 30M: inserted, on 22 December 2006, by section 13 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 30M(2): inserted, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 30M(1)﻿(c): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 30M(2): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 30M(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

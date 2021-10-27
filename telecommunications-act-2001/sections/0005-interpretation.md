@@ -64,6 +64,8 @@ In this Act, unless the context otherwise requires,—
 
 **Commission retail service quality code** or **Commission RSQ code** means a retail service quality code made by the Commission under Part 7
 
+**Commission’s Internet site** means an Internet site maintained by or on behalf of the Commission
+
 **computer record** has the meaning set out in section 116(2)
 
 **copper fixed line access services** means the following (as they are described in subpart 1 of Part 2 of Schedule 1):
@@ -389,6 +391,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *Commission 111 contact code*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 5 *Commission code*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 5 *Commission retail service quality code* or*Commission RSQ code*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 5 *Commission’s Internet site*: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 5 *constitution of Telecom*: repealed, on 1 July 2011, by section 4(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *copper fixed line access services*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 5 *CPI*: inserted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

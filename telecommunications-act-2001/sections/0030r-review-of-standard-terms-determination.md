@@ -22,7 +22,10 @@
 
   - **(d)** give public notice of the result of the review.
 
+- **(6)** Any replacement standard terms determination, or a variation, addition, or deletion of terms under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 30R: inserted, on 22 December 2006, by section 13 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 30R(3)﻿(b): repealed, on 13 November 2018, by section 38 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 30R(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

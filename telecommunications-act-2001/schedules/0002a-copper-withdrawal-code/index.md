@@ -8,7 +8,7 @@
 - [Clause 2: Consultation process on code](0002-consultation-process-on-code.md)
 - [Clause 3: Commission’s discretion to approve draft code](0003-commissions-discretion-to-approve-draft-code.md)
 - [Clause 4: Amendment of approved code initiated by Commission](0004-amendment-of-approved-code-initiated-by-commission.md)
-- [Clause 5: Public notice of approved code](0005-public-notice-of-approved-code.md)
+- [Clause 5: Status of approved code](0005-status-of-approved-code.md)
 
 ## History
 

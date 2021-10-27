@@ -27,7 +27,7 @@
 - [Clause 13: Amendment of approved codes](0013-amendment-of-approved-codes.md)
 - [Clause 14: Amendment of approved code initiated by Commission](0014-amendment-of-approved-code-initiated-by-commission.md)
 - [Clause 15: Consequences of not complying with Commission's request under clause 14(2)](0015-consequences-of-not-complying-with-commission-s-request-under-clause-1.md)
-- [Clause 16: Public notice of approved codes](0016-public-notice-of-approved-codes.md)
+- [Clause 16: Status of approved codes](0016-status-of-approved-codes.md)
 
 ### Part 2: Telecommunications access codes prepared by Commission
 
