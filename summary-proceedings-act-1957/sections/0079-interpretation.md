@@ -52,7 +52,7 @@
 
     - **(i)** requires the payment of any amount as compensation or restitution to the victim of an offence against any enactment; and
 
-    - **(ii)** is declared by the Governor-General, by Order in Council, to be an order of reparation for the purposes of this Part
+    - **(ii)** is declared by the Governor-General, by Order in Council (*see* subsection (6)), to be an order of reparation for the purposes of this Part
 
   **overdue**, in relation to a fine, means—
 
@@ -122,9 +122,9 @@
 
   **traffic offence** means—
 
-  - **(a)** any offence against the Transport Act 1962, the Road User Charges Act 1977, the Road User Charges Act 2012, the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Land Transport Act 1998, or the Land Transport Management Act 2003 or against any regulation, rule, or bylaw made under any of those Acts:
+  - **(a)** any offence against the Transport Act 1962, the Road User Charges Act 1977, the Road User Charges Act 2012, the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Land Transport Act 1998, or the Land Transport Management Act 2003 or against any secondary legislation made under any of those Acts:
 
-  - **(b)** any offence against any regulation, rule, or bylaw made under any other Act if the offence relates to the use of motor vehicles or parking places or transport stations
+  - **(b)** any offence against any secondary legislation made under any other Act if the offence relates to the use of motor vehicles or parking places or transport stations
 
   **use**, in relation to a motor vehicle, includes driving, drawing, towing, or propelling by means of another vehicle, and permitting to be on any road
 
@@ -152,11 +152,14 @@
 
   - **(b)** will, in relation to the motor vehicle, act on behalf of the defendant or a substitute for the defendant.
 
+- **(6)** An order under paragraph (d)﻿(ii) of the definition of order of reparation in subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 79: replaced, on 13 February 2012, by section 10 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 79(1) *order of reparation* paragraph (b): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 79(1) *order of reparation* paragraph (c): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 79(1) *order of reparation* paragraph (d)﻿(ii): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 79(1) *property*: replaced, on 14 November 2018, by section 55(1) of the Courts Matters Act 2018 (2018 No 50).
 - Section 79(1) *resolved* paragraph (a)﻿(i): amended, on 14 November 2018, by section 55(2) of the Courts Matters Act 2018 (2018 No 50).
 - Section 79(1) *resolved* paragraph (a)﻿(ii): amended, on 14 November 2018, by section 55(3) of the Courts Matters Act 2018 (2018 No 50).
@@ -165,4 +168,7 @@
 - Section 79(1) *secured party*: replaced, on 14 November 2018, by section 55(6) of the Courts Matters Act 2018 (2018 No 50).
 - Section 79(1) *security agreement*: replaced, on 14 November 2018, by section 55(6) of the Courts Matters Act 2018 (2018 No 50).
 - Section 79(1) *security interest*: replaced, on 14 November 2018, by section 55(6) of the Courts Matters Act 2018 (2018 No 50).
+- Section 79(1) *traffic offence* paragraph (a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 79(1) *traffic offence* paragraph (a): amended, on 26 March 2015, by section 6 of the Summary Proceedings Amendment Act 2015 (2015 No 35).
+- Section 79(1) *traffic offence* paragraph (b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 79(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

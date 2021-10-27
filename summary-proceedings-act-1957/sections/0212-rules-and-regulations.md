@@ -34,10 +34,13 @@
 
   - **(i)** providing for any other matters in respect of which rules or regulations are contemplated under this Act.
 
+- **(3)** Rules and regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(3)**
 
 ## History
 
 - Section 212(1): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 212(2): replaced, on 14 November 2018, by section 88 of the Courts Matters Act 2018 (2018 No 50).
+- Section 212(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 212(3): repealed, on 19 December 1989, by section 11 of the Regulations (Disallowance) Act 1989 (1989 No 143).

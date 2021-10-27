@@ -42,8 +42,11 @@
 
 - **(4)** This section does not limit section 212.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 92I: inserted, on 23 July 2011, by section 31 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 92I(1)﻿(n): amended, on 26 March 2015, by section 9(a) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
 - Section 92I(1)﻿(n): amended, on 26 March 2015, by section 9(b) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
+- Section 92I(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
