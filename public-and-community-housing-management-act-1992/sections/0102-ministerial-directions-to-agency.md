@@ -46,7 +46,7 @@
 
 - **(8)** If there is any inconsistency between the provisions of this Act and the Crown Entities Act 2004 relating to ministerial directions, the provisions of the Crown Entities Act 2004 prevail.
 
-- **(9)** As soon as practicable after giving a direction under this section, a Minister must publish it in the *Gazette* and present a copy of it to the House of Representatives.
+- **(9)** A direction under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
@@ -61,3 +61,4 @@
 - Section 102(1C): inserted, on 28 May 2015, by section 8(2) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 - Section 102(4): amended, on 28 May 2015, by section 8(3) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 - Section 102(6): replaced, on 28 May 2015, by section 8(4) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
+- Section 102(9): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

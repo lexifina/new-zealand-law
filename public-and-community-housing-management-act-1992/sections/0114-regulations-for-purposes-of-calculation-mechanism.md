@@ -32,7 +32,10 @@
 
 - **(5)** Nothing in this section affects the application of the New Zealand Bill of Rights Act 1990.
 
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 114: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 114(2)﻿(c): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 114(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
