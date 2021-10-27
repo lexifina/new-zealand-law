@@ -707,6 +707,7 @@
 
 - [Section 205: Regulations](sections/0205-regulations.md)
 - [Section 206: Defence Force Orders](sections/0206-defence-force-orders.md)
+- [Section 206A: Application of Legislation Act 2019 to Defence Force Orders](sections/0206a-application-of-legislation-act-2019-to-defence-force-orders.md)
 
 *Repeals, amendments, and savings*
 

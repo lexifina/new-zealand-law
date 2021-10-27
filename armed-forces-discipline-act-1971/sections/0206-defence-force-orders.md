@@ -1,6 +1,6 @@
 # Section 206: Defence Force Orders
 
-- **(1)** The Chief of Defence Force may from time to time make and issue orders, not inconsistent with this Act or the Defence Act 1990, for all or any of the following purposes:
+- **(1)** The Chief of Defence Force may from time to time issue orders, not inconsistent with this Act or the Defence Act 1990, for all or any of the following purposes:
 
   - **(a)** determining the nature and content of the punishments of stay of seniority, confinement to ship or barracks, extra work and drill, stoppage of leave, and extra duty:
 
@@ -54,6 +54,7 @@
 
 - Section 206 heading: amended, on 1 July 2009, by section 75(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 206 heading: amended, on 1 April 1990, pursuant to section 105(1) of the Defence Act 1990 (1990 No 28).
+- Section 206(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 206(1): amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 206(1): amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
 - Section 206(1)﻿(a): substituted, on 1 July 2009, by section 75(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

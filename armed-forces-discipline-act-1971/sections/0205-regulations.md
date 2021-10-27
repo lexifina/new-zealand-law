@@ -42,9 +42,11 @@
 
 - **(1B)** No regulations made under subsection (1) shall make any provision contrary to or inconsistent with section 92 of the Government Superannuation Fund Act 1956.
 
-- **(2)** All regulations made under this Act shall come into force on the date of their notification in the *Gazette*, or on such later date as may be specified in the regulations.
+- **(2)**
 
 - **(3)** Any such regulations may make different provision for different services, commands, branches, corps, formations, units, and ranks in the Armed Forces.
+
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
@@ -65,3 +67,5 @@
 - Section 205(1A): inserted, on 1 December 1983, by section 17 of the Armed Forces Discipline Amendment Act 1981 (1981 No 48).
 - Section 205(1B): inserted, as section 205(1A), on 1 December 1983, by section 21(2) of the Armed Forces Discipline Amendment Act 1980 (1980 No 37).
 - Section 205(1B) subsection number: substituted, on 1 December 1983, by section 17 of the Armed Forces Discipline Amendment Act 1981 (1981 No 48).
+- Section 205(2): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 205(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

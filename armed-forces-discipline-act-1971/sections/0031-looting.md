@@ -6,4 +6,8 @@ Every person subject to this Act commits the offence of looting, and is liable t
 
 - **(b)** steals any property which has been left exposed or unprotected in consequence of any such war or operations as are mentioned in paragraph (a); or
 
-- **(c)** appropriates, otherwise than on behalf of Her Majesty the Queen in right of New Zealand, any supplies of any description whatsoever captured from or abandoned by the enemy.
+- **(c)** appropriates, otherwise than on behalf of His Majesty the King in right of New Zealand, any supplies of any description whatsoever captured from or abandoned by the enemy.
+
+## History
+
+- Section 31(c): editorial change made by the PCO, on 30 October 2024, under sections 86(1) and 87(d) of the Legislation Act 2019 (2019 No 58).

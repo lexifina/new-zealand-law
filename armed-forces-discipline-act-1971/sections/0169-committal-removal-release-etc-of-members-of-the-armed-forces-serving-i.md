@@ -34,7 +34,7 @@
 
 ## History
 
-- Section 169 heading: amended, on 1 April 1990, pursuant to section 105(1) of the Defence Act 1990 (1990 No 28).
+- Section 169 heading: amended, on 1 April 1990, pursuant to section 105(1) of the Defence Act 1990 (1990 No 28).
 - Section 169(1): substituted, on 1 December 1983, by section 14 of the Armed Forces Discipline Amendment Act 1980 (1980 No 37).
 - Section 169(1)﻿(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 169(2): amended, on 1 July 2009, by section 46(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

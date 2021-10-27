@@ -4,5 +4,5 @@ A service prisoner or a service detainee may, until he is delivered to the priso
 
 ## History
 
-- Section 174 heading: amended, on 1 April 1990, pursuant to section 105(1) of the Defence Act 1990 (1990 No 28).
+- Section 174 heading: amended, on 1 April 1990, pursuant to section 105(1) of the Defence Act 1990 (1990 No 28).
 - Section 174: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

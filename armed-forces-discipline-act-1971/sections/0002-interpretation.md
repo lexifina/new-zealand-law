@@ -68,9 +68,9 @@
 
     - **(ii)** an officer who is named as a commanding officer under section 16:
 
-    - **(iii)** the officer who is in command of one of Her Majesty’s New Zealand ships in commission (other than a tender or a boat):
+    - **(iii)** the officer who is in command of one of His Majesty’s New Zealand ships in commission (other than a tender or a boat):
 
-    - **(iv)** the officer who is in command of one of Her Majesty’s New Zealand naval establishments in commission:
+    - **(iv)** the officer who is in command of one of His Majesty’s New Zealand naval establishments in commission:
 
     - **(v)** the officer who is in command of a ship declared by the Chief of Defence Force, the Chief of Navy, the Chief of Army, or the Chief of Air Force to be a service ship:
 
@@ -132,7 +132,7 @@
 
   **Discipline Committee** means the Armed Forces Discipline Committee established under section 160
 
-  **dismissed from Her Majesty’s Service**, in relation to a member of the Armed Forces sentenced for an offence against this Act, means that he is dismissed from the service to which he belongs; and **dismissal from Her Majesty’s Service** has a corresponding meaning
+  **dismissed from His Majesty’s Service**, in relation to a member of the Armed Forces sentenced for an offence against this Act, means that he is dismissed from the service to which he belongs; and **dismissal from His Majesty’s Service** has a corresponding meaning
 
   **enemy** has the meaning assigned to that term by section 2(1) of the Defence Act 1990
 
@@ -343,6 +343,8 @@
 - Section 2(1) *claim of right*: inserted, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) *colour of right*: repealed, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) *commanding officer*: substituted, on 1 July 2009, by section 4(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *commanding officer* paragraph (a)﻿(iii): editorial change made by the PCO, on 30 October 2024, under sections 86(1) and 87(d) of the Legislation Act 2019 (2019 No 58).
+- Section 2(1) *commanding officer* paragraph (a)﻿(iv): editorial change made by the PCO, on 30 October 2024, under sections 86(1) and 87(d) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) *Commonwealth force*: repealed, on 24 October 2019, by section 7(1) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 2(1) *competent service authority*: substituted, on 1 July 2009, by section 4(3) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 2(1) *competent service authority* paragraph (ab): inserted, on 7 July 2010, by section 4 of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
@@ -362,7 +364,8 @@
 - Section 2(1) *Director of Military Prosecutions*: inserted, on 1 July 2009, by section 4(13) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 2(1) *disciplinary officer*: inserted, on 1 July 2009, by section 4(13) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 2(1) *Discipline Committee*: inserted, on 1 July 2009, by section 4(13) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 2(1) *dismissed from Her Majesty’s Service*: amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
+- Section 2(1) *dismissed from His Majesty’s Service*: editorial change made by the PCO, on 30 October 2024, under sections 86(1) and 87(d) of the Legislation Act 2019 (2019 No 58).
+- Section 2(1) *dismissed from His Majesty’s Service*: amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
 - Section 2(1) *enemy*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 2(1) *is liable*: amended, on 1 July 2009, by section 4(7) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 2(1) *joint force*: inserted, on 27 May 1988, by section 2(2) of the Armed Forces Discipline Amendment Act 1988 (1988 No 89).

@@ -4,7 +4,7 @@
 
   provided that if—
 
-  - **(a)** he was enlisted in any territory administered by Her Majesty the Queen in right of New Zealand; and
+  - **(a)** he was enlisted in any territory administered by His Majesty the King in right of New Zealand; and
 
   - **(b)** he belongs to a class of persons enlisted from any such territory; and
 
@@ -30,6 +30,7 @@
 
 ## History
 
+- Section 171(1)﻿(a): editorial change made by the PCO, on 30 October 2024, under sections 86(1) and 87(d) of the Legislation Act 2019 (2019 No 58).
 - Section 171(3) proviso: amended, on 1 July 2009, by section 47 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 171(3) proviso: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 171(4)﻿(a) proviso: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

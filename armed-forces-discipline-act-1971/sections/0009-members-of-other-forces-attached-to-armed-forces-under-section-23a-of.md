@@ -8,7 +8,10 @@
 
   - **(b)** modify any of the provisions of this Act so far as they relate to all or any class of the persons specified in subsection (1).
 
+- **(3)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 9: substituted, on 1 July 2004, by section 26 of the Visiting Forces Act 2004 (2004 No 59).
 - Section 9(2): added, on 1 July 2009, by section 7 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 9(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
