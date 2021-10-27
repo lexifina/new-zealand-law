@@ -4,6 +4,9 @@
 
 - **(2)** This Act shall come into force on a date to be appointed by the Governor-General by Order in Council.
 
+- **(3)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
-- Section 1(2): Union Representatives Education Leave Act Repeal Act 1992 brought into force, on 4 December 1992, by the Union Representatives Education Leave Act Repeal Act Commencement Order 1992 (SR 1992/331).
+- Section 1(2): Union Representatives Education Leave Act Repeal Act 1992 brought into force, on 4 December 1992, by clause 2 of the Union Representatives Education Leave Act Repeal Act Commencement Order 1992 (SR 1992/331).
+- Section 1(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
