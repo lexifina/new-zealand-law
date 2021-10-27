@@ -22,6 +22,9 @@
 
   - **(b)** be subject to such limitations, conditions, exceptions, or qualifications as are necessary to give effect to a treaty between New Zealand and that country and relating (in whole or in part) to the provision of assistance in criminal matters, being a treaty a copy of which is set out in the regulations.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 65(1)﻿(a): substituted, on 1 March 1999, by section 7 of the Mutual Assistance in Criminal Matters Amendment Act 1998 (1998 No 15).
+- Section 65(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
