@@ -10,6 +10,9 @@
 
 - **(3)** This clause ceases to apply at the close of a date appointed by the Governor-General by an Order in Council (which must be a date at least 6 months after the date on which section 7A comes into force).
 
+- **(4)** An order under this clause is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Schedule 1AA clause 2: inserted, on 26 November 2019, by section 95 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Schedule 1AA clause 2(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

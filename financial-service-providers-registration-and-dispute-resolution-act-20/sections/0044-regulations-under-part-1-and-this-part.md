@@ -88,6 +88,14 @@
 
 - **(5)** Any fee or amount payable to the Registrar is recoverable by the Registrar in any court of competent jurisdiction as a debt due to the Registrar.
 
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(7)** If the regulations authorise the Registrar under subsection (4)﻿(b) to grant refunds or waivers in respect of a class of persons,—
+
+  - **(a)** the instrument granting the refund or waiver is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
 ## History
 
 - Section 44(1): amended, on 1 July 2010, by section 24(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
@@ -108,3 +116,5 @@
 - Section 44(2A): inserted, on 9 April 2019, by section 88(7) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 44(2B): inserted, on 9 April 2019, by section 88(7) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 44(3): amended, on 1 July 2010, by section 24(5) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 44(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 44(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

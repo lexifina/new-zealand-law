@@ -62,6 +62,14 @@
 
 - **(4)** Any fee or amount payable under this Part is recoverable in any court of competent jurisdiction as a debt due to the Crown.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(6)** If the regulations authorise the Minister under subsection (3)﻿(b) to grant refunds or waivers in respect of a class of persons,—
+
+  - **(a)** the instrument granting the refund or waiver is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
 ## History
 
 - Section 79(1): amended, on 1 July 2010, by section 35(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
@@ -75,3 +83,5 @@
 - Section 79(1B): inserted, on 7 June 2014, by section 43(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 79(1C): inserted, on 7 June 2014, by section 43(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 79(1D): inserted, on 7 June 2014, by section 43(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 79(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 79(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
