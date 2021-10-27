@@ -17,3 +17,9 @@
   - **(b)** delegate, or empower a court to delegate, to any person or officer the power to determine the costs to be allowed under any particular head.
 
 - **(3)** Where any maximum scale of costs is prescribed by regulation, the court may nevertheless make an order for the payment of costs in excess of that scale if it is satisfied that, having regard to the special difficulty, complexity, or importance of the case, the payment of greater costs is desirable.
+
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 13(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
