@@ -1,6 +1,6 @@
 # Section 34: Timing for, and place of, assessment
 
-- **(1)** The assessment of a proposed care recipient must take place within 7 days after the receipt of the application under section 29.
+- **(1)** The assessment of a proposed care recipient must take place within 7 days after the receipt of the application under section 29.
 
 - **(2)** If the assessment is to be conducted in a facility, the proposed care recipient may be taken under the direction of the appropriate manager or the Director of Area Mental Health Services to the facility for the purposes of the assessment, and may also be taken back, under the direction of the manager or the Director of Area Mental Health Services, to the place where the proposed care recipient is held.
 

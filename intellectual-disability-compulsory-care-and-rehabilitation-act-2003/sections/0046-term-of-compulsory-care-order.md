@@ -4,4 +4,4 @@
 
 - **(2)** The term specified under subsection (1) may not be longer than 3 years.
 
-- **(3)** The term specified in the order may be extended under section 85.
+- **(3)** The term specified in the order may be extended under section 85.

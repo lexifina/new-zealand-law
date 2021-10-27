@@ -4,6 +4,6 @@
 
 - **(2)** An application for a compulsory care order—
 
-  - **(a)** may not be heard until the proposed care recipient has been examined by a Judge in accordance with section 41; but
+  - **(a)** may not be heard until the proposed care recipient has been examined by a Judge in accordance with section 41; but
 
   - **(b)** may be heard immediately after that examination.
