@@ -8,7 +8,9 @@
 
 - **(2B)** Any pilot of an overweight or over dimension vehicle for which a permit has been issued by the Agency under regulations or rules made under the Land Transport Act 1998, who is authorised for the purpose by that permit, may stop other vehicles on any State highway under the control of the Agency where such action is necessary for the purposes of safety.
 
-- **(3)** The Agency may from time to time, by notice in the *Gazette*, make bylaws with respect to any State highway on the subject matters referred to in section 22AB(1) of the Land Transport Act 1998.
+- **(3)** The Agency may from time to time make bylaws with respect to any State highway on the subject matters referred to in section 22AB(1) of the Land Transport Act 1998.
+
+- **(3A)** Bylaws under subsection (3) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 - **(4)** The Agency shall have power to do all things necessary to construct and maintain in good repair any State highway, and in particular, but without limiting any power conferred on the Agency elsewhere in this Act, to do the following things:
 
@@ -97,8 +99,10 @@
 - Section 61(2B): amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 61(2B): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 61(2B): amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
+- Section 61(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 61(3): amended, on 17 December 2016, by section 53 of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 61(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 61(3A): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 61(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 61(4)﻿(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 61(4)﻿(d): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

@@ -2,7 +2,9 @@
 
 - **(1)** All rights and powers vested in any local authority under sections 331, 332, 334, 335, 337 to 341, and 353 of the Local Government Act 1974, and all rights and powers vested in any local authority in relation to roads under any other Act, may, in respect of any Government road, be exercised by the Minister.
 
-- **(2)** The Minister may from time to time, by notice in the *Gazette*, make bylaws with respect to any Government road on the subject matters referred to in section 22AB(1) of the Land Transport Act 1998.
+- **(2)** The Minister may from time to time make bylaws with respect to any Government road on the subject matters referred to in section 22AB(1) of the Land Transport Act 1998.
+
+- **(2A)** Bylaws under subsection (2) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 - **(3)** The Minister shall have power to do all things necessary to construct and maintain in good repair any road under the Minister's control, and in particular, but without limiting any power conferred on the Minister elsewhere in this Act, to do the following things:
 
@@ -80,7 +82,9 @@
 
 ## History
 
+- Section 48(2): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 48(2): amended, on 17 December 2016, by section 52 of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 48(2A): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 48(3A): inserted, on 6 August 2010, by section 22 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
 - Section 48(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 48(6): amended, on 6 February 2021, by section 88(1) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
