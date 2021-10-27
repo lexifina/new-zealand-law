@@ -1,5 +1,7 @@
 # Section 22: Application of Legislation Act 2012
 
-- **(1)** Despite section 17(2), an Order in Council made under this Act is a disallowable instrument for the purposes of the Legislation Act 2012.
+*[repealed]*
 
-- **(2)** An Order in Council made under this Act is also a legislative instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+## History
+
+- Section 22: repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

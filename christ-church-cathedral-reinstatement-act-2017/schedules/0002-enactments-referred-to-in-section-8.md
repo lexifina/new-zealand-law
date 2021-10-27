@@ -1,4 +1,4 @@
-# Schedule 2: Enactments referred to in section 7
+# Schedule 2: Enactments referred to in section 8
 
 *Made under s 8*
 

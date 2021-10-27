@@ -17,3 +17,9 @@
 - **(3)** The draft order provided under subsection (2)﻿(b) must be accompanied by a draft of the Minister’s reasons for a recommendation under subsection (2) (including why the draft order is appropriate).
 
 - **(4)** Where a draft of the order has been subject to the process under subsection (2)﻿(b) or (c), that paragraph applies to a subsequent draft of the order only if the Minister considers that, given the differences between the drafts, it would be appropriate to repeat the process.
+
+- **(5)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 19(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

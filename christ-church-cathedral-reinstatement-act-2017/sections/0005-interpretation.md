@@ -18,7 +18,7 @@
 
   **CWG Report** means the Cathedral Working Group Recommendation Report dated November 2016, including its appendices
 
-  **enactment** has the same meaning as in section 29 of the Interpretation Act 1999, and also includes any plan, programme, bylaw, or rule made under any Act or regulations
+  **enactment** has the same meaning as in section 13 of the Legislation Act 2019, and also includes any plan, programme, bylaw, or rule made under any Act or regulations
 
   **Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
@@ -47,3 +47,7 @@
   - **(i)** any activity that is ancillary to any activity described in paragraphs (b) to (h).
 
 - **(2)** An activity in relation to any part of the Cathedral does not cease to be reinstatement for the purpose of this Act merely because the activity is neither full reinstatement nor reinstatement to the original condition or state.
+
+## History
+
+- Section 5(1) *enactment*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

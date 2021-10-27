@@ -17,6 +17,8 @@
 
 ### Part 2: Orders in Council
 
+> Heading: repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+
 - [Section 8: Governor-General may make Orders in Council](sections/0008-governor-general-may-make-orders-in-council.md)
 
 *Key restrictions on orders*
@@ -46,7 +48,7 @@
 
 *Application of Legislation Act 2012*
 
-- [Section 22: Application of Legislation Act 2012](sections/0022-application-of-legislation-act-2012.md)
+- [Section 22: Application of Legislation Act 2012](sections/0022-application-of-legislation-act-2012.md) *(repealed)*
 
 *Time restriction on judicial review*
 
@@ -67,5 +69,5 @@
 ### Schedules
 
 - [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions.md)
-- [Schedule 2: Enactments referred to in section 7](schedules/0002-enactments-referred-to-in-section-7.md)
+- [Schedule 2: Enactments referred to in section 8](schedules/0002-enactments-referred-to-in-section-8.md)
 - [Schedule 3: Indicative map of Cathedral area](schedules/0003-indicative-map-of-cathedral-area.md)

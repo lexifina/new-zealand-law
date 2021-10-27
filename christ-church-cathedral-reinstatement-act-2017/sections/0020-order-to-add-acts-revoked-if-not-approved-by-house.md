@@ -6,6 +6,10 @@
 
   - **(a)** the period of 10 sitting days of the House of Representatives after the date on which the order is made:
 
-  - **(b)** the period of 28 days after the date on which notice that the order has been made is given in the *Gazette*.
+  - **(b)** the period of 28 days after the date on which the order is published under the Legislation Act 2019.
 
 - **(3)** An order under section 8 that relates to an Act specified by an Order in Council under section 19 that is revoked under subsection (1) is also revoked at the same time.
+
+## History
+
+- Section 20(2)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
