@@ -36,6 +36,9 @@
 
 - **(7)** No Order in Council shall be made under subsection (6) in respect of any land unless the Minister is of the opinion that a final determination or a final recommendation has been made in respect of any relevant claims (including claims made by the Hauraki Maori Trust Board) in respect of the land to which the Order in Council relates.
 
+- **(8)** The Minister must ensure that an order under this section is published in the *Gazette*.
+
 ## History
 
 - Section 14(1)﻿(e): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 14(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

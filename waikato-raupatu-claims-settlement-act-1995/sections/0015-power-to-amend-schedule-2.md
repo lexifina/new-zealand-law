@@ -7,3 +7,9 @@
 - **(3)** No Order in Council shall be made under this section after 14 November 1995.
 
 - **(4)** This section shall come into force on the day on which this Act receives the Royal assent.
+
+- **(5)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 15(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
