@@ -17,3 +17,9 @@
   - **(b)** there is a change in the statutory management regime that applies to all or part of the overlay site.
 
 - **(4)** The Crown must take reasonable steps to ensure that the relevant trustees continue to have input into the management of the relevant area.
+
+- **(5)** The Minister of Conservation must ensure that an order under this section is published in the *Gazette*.
+
+## History
+
+- Section 68(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
