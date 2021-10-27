@@ -6,7 +6,7 @@
 
 - **(2)** The chief executive may also require the person to whom or on whose behalf it is proposed to make any such advance to give such securities over his stock, chattels, machinery, implements, or other assets as it may deem expedient.
 
-- **(3)** All such mortgages, chattels, and other securities shall be taken in the name of Her Majesty the Queen.
+- **(3)** All such mortgages, chattels, and other securities shall be taken in the name of the Sovereign.
 
 ## History
 
@@ -15,3 +15,4 @@
 - Section 9(1): amended, on 30 July 1985, by section 2(3) of the Maori Housing Amendment Act 1985 (1985 No 115).
 - Section 9(2): amended, on 1 January 1992, by section 9(1) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 9(2): amended, on 30 July 1985, by section 2(3) of the Maori Housing Amendment Act 1985 (1985 No 115).
+- Section 9(3): editorial change made by the PCO, on 15 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).

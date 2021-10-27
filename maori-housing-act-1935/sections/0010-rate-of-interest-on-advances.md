@@ -4,5 +4,5 @@ The rate of interest to be charged on advances made under this Act shall be such
 
 ## History
 
-- Section 10: replaced, on 18 August 1992, by section 39 of the Housing Amendment Act 1992 (1992 No 76).
+- Section 10: replaced, on 18 August 1992, by section 39 of the Housing Restructuring Act 1992 (1992 No 76).
 - Section 10: amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
