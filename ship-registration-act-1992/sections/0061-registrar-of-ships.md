@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 61(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 61(1): amended, on 8 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

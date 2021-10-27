@@ -52,8 +52,11 @@
 
 - **(12)** Every ship marked in accordance with the provisions of Part 12 of the Shipping and Seamen Act 1952 and deemed by section 90 to be registered in Part A of the Register shall comply with the requirements of this section within 12 months after the commencement of this Act.
 
+- **(13)** An exemption under subsection (7) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named ships.
+
 ## History
 
 - Section 19(6): repealed, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
 - Section 19(7): amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
 - Section 19(10): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 19(13): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

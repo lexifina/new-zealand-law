@@ -62,7 +62,7 @@
 
   **New Zealand Flag** means the New Zealand Flag as depicted in Schedule 1 of the Flags, Emblems, and Names Protection Act 1981
 
-  **New Zealand Government ship** means a ship that belongs to Her Majesty or is held by any person on behalf of or for the benefit of Her Majesty; but does not include a ship that is set aside for or used by the Armed Forces of New Zealand
+  **New Zealand Government ship** means a ship that belongs to the Sovereign or is held by any person on behalf of or for the benefit of the Sovereign; but does not include a ship that is set aside for or used by the Armed Forces of New Zealand
 
   **New Zealand national** means—
 
@@ -110,7 +110,7 @@
 
   **proper officer**, in relation to a port in a foreign country, means the person who—
 
-  - **(a)** is a person recognised by Her Majesty as a consular officer of that country; or
+  - **(a)** is a person recognised by the Sovereign as a consular officer of that country; or
 
   - **(b)** is by the law of that country authorised or required to do or perform the act or duty to which reference is made in the provisions of this Act in which the expression occurs; or
 
@@ -156,7 +156,9 @@
 - Section 2(1) *Director*: amended, on 1 July 2005, by section 11(3) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 2(1) *gross tonnage* paragraph (a): amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
 - Section 2(1) *net tonnage* paragraph (a): amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 2(1) *New Zealand Government ship*: editorial change made by the PCO, on 8 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) *prescribed form*: amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 2(1) *proper officer* paragraph (a): editorial change made by the PCO, on 8 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) *proper officer of Customs*: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) *ship*: substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
 - Section 2(1) *Superintendent of Mercantile Marine*: repealed, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).

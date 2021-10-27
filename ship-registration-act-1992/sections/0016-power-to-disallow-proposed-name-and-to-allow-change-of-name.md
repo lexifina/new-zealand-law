@@ -10,7 +10,7 @@
 
   - **(d)** is likely to be offensive to members of the public; or
 
-  - **(e)** is the name of any member of the Royal family, or claims or implies patronage of or any connection with Her Majesty or any other member of the Royal family; or
+  - **(e)** is the name of any member of the Royal family, or claims or implies patronage of or any connection with the Sovereign or any other member of the Royal family; or
 
   - **(f)** is the name New Zealand without a prefix or suffix (unless the name is proposed to be used by the Crown); or
 
@@ -58,5 +58,6 @@
 
 ## History
 
+- Section 16(1)﻿(e): editorial change made by the PCO, on 8 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 16(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 16(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
