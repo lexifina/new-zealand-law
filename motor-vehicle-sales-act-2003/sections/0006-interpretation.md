@@ -116,7 +116,7 @@
 
     - **(i)** a road vehicle that is drawn or propelled by mechanical power and is of a kind ordinarily acquired by consumers for personal, domestic, or household use:
 
-    - **(ii)** a vehicle of any other class or description declared by the Governor-General, by Order in Council, to be a motor vehicle for the purposes of this Act; but
+    - **(ii)** a vehicle of any other class or description declared by the Governor-General, by Order in Council, to be a motor vehicle for the purposes of this Act (*see* subsection (4)); but
 
   - **(b)** does not include any of the following:
 
@@ -130,7 +130,7 @@
 
     - **(v)** a trailer:
 
-    - **(vi)** a vehicle of any other class or description declared by the Governor-General, by Order in Council, not to be a motor vehicle for the purposes of this Act:
+    - **(vi)** a vehicle of any other class or description declared by the Governor-General, by Order in Council, not to be a motor vehicle for the purposes of this Act (*see* subsection (4)):
 
     - **(vii)** a vehicle that the Director has declared is not a motor vehicle under section 168A of the Land Transport Act 1998:
 
@@ -262,6 +262,8 @@
 
   - **(g)** engaged by a motor vehicle trader in any capacity (whether paid or not) that involves any dealings with consumers.
 
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 6(1) *auction*: inserted, on 18 December 2013, by section 28(3) of the Auctioneers Act 2013 (2013 No 148).
@@ -272,7 +274,9 @@
 - Section 6(1) *mobility device*: inserted, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) *moped*: substituted, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 6(1) *motor cycle* paragraph (b): amended, on 1 April 2021, by section 175(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 6(1) *motor vehicle* paragraph (a)﻿(ii): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 6(1) *motor vehicle* paragraph (b)﻿(i): repealed, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 6(1) *motor vehicle* paragraph (b)﻿(vi): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 6(1) *motor vehicle* paragraph (b)﻿(vi): amended, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) *motor vehicle* paragraph (b)﻿(vii): added, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) *motor vehicle* paragraph (b)﻿(viii): added, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -285,3 +289,4 @@
 - Section 6(1) *used motor vehicle* paragraph (b): amended, on 17 May 2005, by section 3(2)﻿(a) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
 - Section 6(1) *used motor vehicle* paragraph (b): amended, on 17 May 2005, by section 3(2)﻿(b) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
 - Section 6(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 6(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
