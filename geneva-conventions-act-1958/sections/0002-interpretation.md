@@ -12,9 +12,9 @@
 
   **the Fourth Convention** means the Geneva Convention relative to the Protection of Civilian Persons in Time of War, adopted at Geneva on 12 August 1949, a copy of which Convention (not including the annexes to that Convention) is set out in Schedule 4
 
-  **New Zealand aircraft** means any aircraft that is registered or required to be registered in New Zealand under the Civil Aviation Act 1990; and includes any aircraft belonging to or in the service of Her Majesty in right of New Zealand, whether a civil or a military aircraft
+  **New Zealand aircraft** means any aircraft that is registered or required to be registered in New Zealand under the Civil Aviation Act 1990; and includes any aircraft belonging to or in the service of the Sovereign in right of New Zealand, whether a civil or a military aircraft
 
-  **New Zealand ship** means a New Zealand ship or ship belonging to Her Majesty as those terms are defined in the Shipping and Seamen Act 1952; and includes an unregistered ship which is by Part 12 of that Act required to be registered in New Zealand or in some other Commonwealth country
+  **New Zealand ship** means a New Zealand ship or ship belonging to the Sovereign as those terms are defined in the Shipping and Seamen Act 1952; and includes an unregistered ship which is by Part 12 of that Act required to be registered in New Zealand or in some other Commonwealth country
 
   **protected internee** means a person protected by the Fourth Convention and interned in New Zealand
 
@@ -35,7 +35,9 @@
 ## History
 
 - Section 2(1) *court*: repealed, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
+- Section 2(1) *New Zealand aircraft*: editorial change made by the PCO, on 29 October 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) *New Zealand aircraft*: amended, on 1 September 1990, pursuant to section 101(1) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2(1) *New Zealand ship*: editorial change made by the PCO, on 29 October 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) *the Protecting Power*: amended, on 23 April 2014, by section 4(1) of the Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012 (2012 No 96).
 - Section 2(1) *the Protocols*: inserted, on 10 July 1987, by section 3(1) of the Geneva Conventions Amendment Act 1987 (1987 No 144).
 - Section 2(1) *the Protocols*: amended, on 23 April 2014, by section 4(3) of the Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012 (2012 No 96).
