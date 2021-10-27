@@ -8,11 +8,11 @@
 
 - **(2)** Subject to section 11, notice of every resolution proposed to be submitted to any meeting for the making, amendment, or revocation of any rule shall be given to every member of the Council not less than 14 clear days before the day fixed for the meeting.
 
-- **(3)** Rules made under this section are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(3)** Rules under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 33(1): replaced, on 29 October 2016, by section 60(1) of the Education Legislation Act 2016 (2016 No 72).
 - Section 33(1A): inserted, on 29 October 2016, by section 60(1) of the Education Legislation Act 2016 (2016 No 72).
 - Section 33(1B): inserted, on 29 October 2016, by section 60(1) of the Education Legislation Act 2016 (2016 No 72).
-- Section 33(3): inserted, on 29 October 2016, by section 60(2) of the Education Legislation Act 2016 (2016 No 72).
+- Section 33(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
