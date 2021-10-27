@@ -26,8 +26,9 @@
 
   - **(b)** notify in the *Gazette* the fact that the notice has been made and state in that notification where members of the public can access a copy of the notice in electronic form.
 
-- **(4)** A notice issued under this section is neither a disallowable instrument nor a legislative instrument for the purposes of the Legislation Act 2012.
+- **(4)**
 
 ## History
 
 - Section 87: inserted, on 25 June 2020, by section 104 of the Arms Legislation Act 2020 (2020 No 23).
+- Section 87(4): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -2,7 +2,7 @@
 
 - **(1)** Subject to subsection (2) or an endorsement made under section 30, no person shall at any time be in possession of a restricted weapon, or of any part or parts intended or adapted for use as part of a restricted weapon.
 
-- **(2)** Before the expiry of 1 month after the notification in the *New Zealand Gazette* of an Order in Council declaring any weapon to be a restricted weapon, every person in possession of any such weapon or any part or parts intended or adapted for use as part of such a weapon shall cause the weapon, or the parts,—
+- **(2)** Before the expiry of 1 month after the publication under the Legislation Act 2019 of an Order in Council declaring any weapon to be a restricted weapon, every person in possession of any such weapon or any part or parts intended or adapted for use as part of such a weapon shall cause the weapon, or the parts,—
 
   - **(a)** to be destroyed; or
 
@@ -22,4 +22,5 @@
 
 ## History
 
+- Section 37(2): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 37(3): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).

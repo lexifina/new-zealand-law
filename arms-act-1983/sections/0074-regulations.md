@@ -134,7 +134,15 @@
 
 - **(4)** Subject to subsection (3), regulations may be made under this section only on the recommendation of the Minister of Police after being satisfied that the Commissioner has done everything reasonable to consult persons or organisations (or representatives of those organisations) that appear to the Commissioner to be affected or likely to be affected by the regulations, except where the Minister is satisfied that in the circumstances it was not practicable to consult to that extent or to carry out any consultation.
 
-- **(5)** No regulations made under subsection (1)﻿(ja) may come into force earlier than 3 months after the date of their notification in the *Gazette* unless the Minister is satisfied that in all the circumstances there are reasons that justify an earlier commencement date and recommends accordingly.
+- **(5)** No regulations made under subsection (1)﻿(ja) may come into force earlier than 3 months after the date of their publication under the Legislation Act 2019 unless the Minister is satisfied that in all the circumstances there are reasons that justify an earlier commencement date and recommends accordingly.
+
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(7)** If regulations authorise a person to grant exemptions referred to in subsection (1)﻿(q),—
+
+  - **(a)** an exemption is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+
+  - **(b)** the regulations must contain a statement to that effect.
 
 ## History
 
@@ -179,3 +187,6 @@
 - Section 74(3): inserted, on 25 June 2020, by section 100(16) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 74(4): inserted, on 25 June 2020, by section 100(16) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 74(5): inserted, on 25 June 2020, by section 100(16) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 74(5): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 74(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 74(7): inserted, on 28 October 2021, by regulation 99 of the Legislation Act (Amendments to Legislation) Regulations 2021 (SL 2021/247).

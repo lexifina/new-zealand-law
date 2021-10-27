@@ -42,6 +42,16 @@
 
   - **(d)** any loss attributable to intrinsic or sentimental value.
 
+- **(5)** Regulations under subclause (1) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(6)** If the regulations provide under subclause (2)﻿(e) for the Commissioner to determine an amount of compensation or the method for calculating an amount of compensation,—
+
+  - **(a)** the instrument by which an amount or a method is determined is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless the instrument applies only to 1 or more named persons; and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
 ## History
 
 - Schedule 1 clause 19: inserted, on 25 June 2020, by section 105 of the Arms Legislation Act 2020 (2020 No 23).
+- Schedule 1 clause 19(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1 clause 19(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

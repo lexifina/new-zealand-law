@@ -325,7 +325,7 @@
 - [Section 73: Savings in respect of carriers and persons authorised to exercise powers of seizure](sections/0073-savings-in-respect-of-carriers-and-persons-authorised-to-exercise-powe.md)
 - [Section 74: Regulations](sections/0074-regulations.md)
 - [Section 74A: Order in Council relating to definitions of prohibited firearm and prohibited magazine, and declaring prohibited ammunition](sections/0074a-order-in-council-relating-to-definitions-of-prohibited-firearm-and-pro.md)
-- [Section 74B: Orders under section 74A are confirmable instruments](sections/0074b-orders-under-section-74a-are-confirmable-instruments.md)
+- [Section 74B: Orders under section 74A are confirmable instruments](sections/0074b-orders-under-section-74a-are-confirmable-instruments.md) *(repealed)*
 - [Section 74C: Regulations providing for transitional matters relating to Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019](sections/0074c-regulations-providing-for-transitional-matters-relating-to-arms-prohib.md) *(repealed)*
 - [Section 74D: Regulations providing for transitional matters relating to Arms Legislation Act 2020](sections/0074d-regulations-providing-for-transitional-matters-relating-to-arms-legisl.md)
 - [Section 75: Consequential amendment to Summary Proceedings Act 1957](sections/0075-consequential-amendment-to-summary-proceedings-act-1957.md)

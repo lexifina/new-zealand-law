@@ -30,6 +30,9 @@
 
   **specified item** has the meaning given in clause 8 of Schedule 1.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 74D: inserted, on 25 June 2020, by section 103 of the Arms Legislation Act 2020 (2020 No 23).
+- Section 74D(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
