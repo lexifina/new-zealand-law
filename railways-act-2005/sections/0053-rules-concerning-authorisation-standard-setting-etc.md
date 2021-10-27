@@ -76,9 +76,12 @@
 
 - **(4)** Subject to the rules, a rail document may be issued, or a document may be recognised as a rail document, by the Director for a period, and subject to the conditions, that the Director considers appropriate in each particular case.
 
+- **(5)** Ordinary rules under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 53(1)﻿(f)﻿(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 53(1)﻿(f)﻿(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 53(3)﻿(b): amended, on 1 April 2021, by section 163(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 53(4): amended, on 1 April 2021, by section 163(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 53(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -17,3 +17,9 @@
 - **(2)** Regulation 9(l) of the Transport Services Licensing Regulations 1989 has effect as if it were a regulation made under section 59 exempting the rail participant referred to in that regulation from complying with Parts 1 and 2.
 
 - **(3)** This section expires on a date specified by Order in Council.
+
+- **(4)** An order under subsection (3) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 111(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

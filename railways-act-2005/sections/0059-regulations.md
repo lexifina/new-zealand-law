@@ -38,7 +38,10 @@
 
 - **(2)** Regulations made under this section may incorporate material by reference and, for that purpose, section 165 of the Land Transport Act 1998 applies as if regulations were rules.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 59(1)﻿(ha): inserted, on 1 April 2021, by section 51(1) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 59(2): inserted, on 1 April 2021, by section 51(2) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 59(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
