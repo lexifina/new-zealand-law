@@ -62,6 +62,8 @@
 
 - **(2)** Every fee prescribed by or under regulations made under this section shall be reasonable, having regard to the costs and expenses incurred and borne by or on behalf of the Secretary in respect of the matter for which the fee is payable.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 28(1)﻿(f): replaced, on 18 November 1992, by section 12(1) of the Citizenship Amendment Act 1992 (1992 No 104).
@@ -72,3 +74,4 @@
 - Section 28(1)﻿(i)﻿(viib): inserted, on 18 November 1992, by section 12(3) of the Citizenship Amendment Act 1992 (1992 No 104).
 - Section 28(1)﻿(j): repealed, on 1 September 1995, by section 96 of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16).
 - Section 28(2): inserted, on 18 November 1992, by section 12(4) of the Citizenship Amendment Act 1992 (1992 No 104).
+- Section 28(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
