@@ -41,3 +41,9 @@
   - **(k)** providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
 - **(2)** Where regulations made under this Act provide for the payment of an additional charge or levy, every reference to the levy in this Act is deemed to include a reference to the additional charge or levy.
+
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 50(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
