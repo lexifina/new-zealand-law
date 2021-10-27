@@ -10,13 +10,13 @@ In this Act, unless the context otherwise requires,—
 
 **elector** means a person registered as an elector of an electoral district
 
-**Electoral Commission** has the same meaning as in section 3(1) of the Electoral Act 1993
+**Electoral Commission** has the same meaning as in section 3(1) of the Electoral Act 1993
 
 **electoral district** means a General electoral district or Maori electoral district constituted under the Electoral Act 1993
 
 **electoral poll** means the poll taken under the Electoral Act 1993 of the electors of each electoral district for the return of a member of Parliament for the district
 
-**electoral roll** has the meaning given to that term by section 3(1) of the Electoral Act 1993
+**electoral roll** has the meaning given to that term by section 3(1) of the Electoral Act 1993
 
 **eligible elector**, in relation to an indicative referendum petition, means an elector whose name appears on an electoral roll that is in force on the date on which the petition is delivered to the Clerk of the House of Representatives under section 15(3)
 
@@ -68,7 +68,7 @@ In this Act, unless the context otherwise requires,—
 
 > Section 2 *hearing*: inserted, on 15 November 2000, by section 83 of the Referenda (Postal Voting) Act 2000 (2000 No 48).
 
-> Section 2 *person complained of*: inserted, on 15 November 2000, by section 83 of the Referenda (Postal Voting) Act 2000 (2000 No 48).
+> Section 2 *person complained of*: inserted, on 15 November 2000, by section 83 of the Referenda (Postal Voting) Act 2000 (2000 No 48).
 
 > Section 2 *postal voting*: inserted, on 15 November 2000, by section 83 of the Referenda (Postal Voting) Act 2000 (2000 No 48).
 

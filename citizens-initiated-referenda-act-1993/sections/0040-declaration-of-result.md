@@ -1,6 +1,6 @@
 # Section 40: Declaration of result
 
-- **(1)** This section applies when the Governor-General makes an Order in Council, under section 22(2)﻿(a) or section 22AA(7), appointing the date on which an indicative referendum is to be held under this Act.
+- **(1)** This section applies when the Governor-General makes an Order in Council, under section 22(2)﻿(a) or section 22AA(7), appointing the date on which an indicative referendum is to be held under this Act.
 
 - **(2)** The Electoral Commission—
 

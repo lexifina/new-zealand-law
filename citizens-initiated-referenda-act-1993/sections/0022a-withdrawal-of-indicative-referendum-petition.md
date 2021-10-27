@@ -1,6 +1,6 @@
 # Section 22A: Withdrawal of indicative referendum petition
 
-- **(1)** The promoter of an indicative referendum petition may withdraw that petition by delivering to the Clerk of the House of Representatives a notice in writing withdrawing that petition, before the Governor-General has, under section 26 or section 26A, as the case may require, issued a writ for the holding of the indicative referendum.
+- **(1)** The promoter of an indicative referendum petition may withdraw that petition by delivering to the Clerk of the House of Representatives a notice in writing withdrawing that petition, before the Governor-General has, under section 26 or section 26A, as the case may require, issued a writ for the holding of the indicative referendum.
 
 - **(2)** Where a promoter withdraws an indicative referendum petition in accordance with subsection (1), the indicative referendum shall not be held.
 

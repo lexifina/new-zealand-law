@@ -6,7 +6,7 @@
 
   - **(b)** take, from the signatures to the indicative referendum petition, the number of signatures calculated under paragraph (a).
 
-- **(2)** The Clerk of the House of Representatives must give to the Electoral Commission established by section 4B of the Electoral Act 1993 the signatures taken under subsection (1)﻿(b).
+- **(2)** The Clerk of the House of Representatives must give to the Electoral Commission established by section 4B of the Electoral Act 1993 the signatures taken under subsection (1)﻿(b).
 
 - **(3)** The Electoral Commission must check whether or not the signatories are eligible electors and shall give the result to the Clerk of the House of Representatives.
 

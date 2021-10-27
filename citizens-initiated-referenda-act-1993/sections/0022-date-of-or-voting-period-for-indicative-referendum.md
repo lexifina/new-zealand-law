@@ -8,6 +8,9 @@
 
   - **(b)** make an Order in Council under section 5(b) of the Referenda (Postal Voting) Act 2000 specifying the indicative referendum as a referendum that must be conducted by postal voting.
 
+- **(3)** An order under subsection (2)﻿(a) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
-- Section 22: substituted, on 15 November 2000, by section 86 of the Referenda (Postal Voting) Act 2000 (2000 No 48).
+- Section 22: substituted, on 15 November 2000, by section 86 of the Referenda (Postal Voting) Act 2000 (2000 No 48).
+- Section 22(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

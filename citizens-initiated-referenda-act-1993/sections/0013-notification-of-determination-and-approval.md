@@ -1,6 +1,6 @@
 # Section 13: Notification of determination and approval
 
-- **(1)** As soon as practicable after giving an approval under section 12, the Clerk of the House of Representatives—
+- **(1)** As soon as practicable after giving an approval under section 12, the Clerk of the House of Representatives—
 
   - **(a)** shall give to the person who submitted the proposal to promote the indicative referendum petition or to that person's representative—
 

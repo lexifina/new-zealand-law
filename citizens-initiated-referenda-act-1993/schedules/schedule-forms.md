@@ -4,7 +4,7 @@
 
 *Made under s 25*
 
-> Form 1: repealed, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
+> Form 1: repealed, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
 
 ## 2: Writ for indicative referendum to be taken by electoral poll
 

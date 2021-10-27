@@ -2,7 +2,7 @@
 
 - **(1)** This section applies when the Governor-General makes an Order in Council in accordance with section 22(2)﻿(b) specifying that the indicative referendum be conducted by postal voting.
 
-- **(2)** The Friday appointed by the Governor-General under section 30(2) of the Referenda (Postal Voting) Act 2000 must be within 12 months after the date on which the indicative referendum petition is presented to the House of Representatives.
+- **(2)** The Friday appointed by the Governor-General under section 30(2) of the Referenda (Postal Voting) Act 2000 must be within 12 months after the date on which the indicative referendum petition is presented to the House of Representatives.
 
 - **(3)** However, subsection (2) does not apply in the circumstances described in subsection (4) or subsection (6).
 
@@ -32,7 +32,10 @@
 
 - **(8)** If a writ for a general election is issued under section 125 of the Electoral Act 1993 after an Order in Council has been made in accordance with section 22(2)﻿(b), the Governor-General may, by Order in Council, revoke the former Order in Council and appoint the polling day for the general election as the day on which the voting period closes.
 
+- **(9)** An order under subsection (8) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 22AB: inserted, on 15 November 2000, by section 86 of the Referenda (Postal Voting) Act 2000 (2000 No 48).
 - Section 22AB(8): amended, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 22AB(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
