@@ -1,6 +1,6 @@
 # Schedule 2: Land to be transferred from TVNZ to THL
 
-*Made under s 34(1), (3)(a), (b)*
+*Made under s 34(1), (3)﻿(a), (b)*
 
 | *Description* |  | *Area (more or less)* |  | *Title document* |
 | --- | --- | --- | --- | --- |

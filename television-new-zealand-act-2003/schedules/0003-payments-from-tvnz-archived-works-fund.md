@@ -50,4 +50,4 @@ The proportion of the interest of a registered person in the total sum of money 
 
 ## History
 
-- Schedule 3: added, on 23 July 2011, by section 11 of the Television New Zealand Amendment Act 2011 (2011 No 52).
+- Schedule 3: added, on 23 July 2011, by section 11 of the Television New Zealand Amendment Act 2011 (2011 No 52).

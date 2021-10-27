@@ -48,21 +48,21 @@
 
 ### Part 4A: TVNZ archived works
 
-> Part 4A: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
+> Part 4A: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
 
 
 #### Subpart 1: Preliminary provisions
 
-> Subpart 1: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
+> Subpart 1: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
 
 - [Section 29A: Interpretation](sections/0029a-interpretation.md)
 - [Section 29B: Purpose of this Part](sections/0029b-purpose-of-this-part.md)
 
 #### Subpart 2: Screening of archived works
 
-> Subpart 2: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
+> Subpart 2: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
 
-> Heading: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
+> Heading: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
 
 
 *TVNZ's right to screen archived works*
@@ -72,15 +72,15 @@
 
 #### Subpart 3: Scheme
 
-> Subpart 3: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
+> Subpart 3: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
 
-> Heading: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
+> Heading: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
 
-> Heading: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
+> Heading: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
 
-> Heading: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
+> Heading: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
 
-> Heading: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
+> Heading: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
 
 
 *Overview of subpart*
@@ -104,11 +104,11 @@
 
 #### Subpart 4: Review
 
-> Subpart 4: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
+> Subpart 4: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
 
-> Heading: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
+> Heading: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
 
-> Heading: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
+> Heading: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
 
 - [Section 29L: Review process to be established](sections/0029l-review-process-to-be-established.md)
 
@@ -124,7 +124,7 @@
 
 #### Subpart 5: Miscellaneous
 
-> Subpart 5: added, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
+> Subpart 5: added, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
 
 - [Section 29Q: Regulations](sections/0029q-regulations.md)
 - [Section 29R: Residual funds](sections/0029r-residual-funds.md)

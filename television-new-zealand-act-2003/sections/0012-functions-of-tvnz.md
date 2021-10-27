@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 12: substituted, on 23 July 2011, by section 6 of the Television New Zealand Amendment Act 2011 (2011 No 52).
+- Section 12: substituted, on 23 July 2011, by section 6 of the Television New Zealand Amendment Act 2011 (2011 No 52).

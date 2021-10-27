@@ -30,7 +30,7 @@
 
   - **(b)** the first screening of each episode of an archived work; or
 
-  - **(c)** an archived work, in the case of an archived work available for screening on demand, from the time that the work is first available until the date when registration closes, as notified under subsection (2)(d).
+  - **(c)** an archived work, in the case of an archived work available for screening on demand, from the time that the work is first available until the date when registration closes, as notified under subsection (2)﻿(d).
 
 - **(5)** The information required must advise any person with an interest in the work who has not already registered—
 
@@ -38,8 +38,8 @@
 
   - **(b)** how to register for the scheme; and
 
-  - **(c)** of the date by which registration must be made (which must be the date notified under subsection (2)(d)).
+  - **(c)** of the date by which registration must be made (which must be the date notified under subsection (2)﻿(d)).
 
 ## History
 
-- Section 29F: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
+- Section 29F: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).

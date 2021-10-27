@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 29S: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
+- Section 29S: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).

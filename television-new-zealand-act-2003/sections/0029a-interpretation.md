@@ -34,7 +34,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(b)** excludes an employee of the Broadcasting Corporation of New Zealand or its predecessors
 
-**reviewer** means a person appointed as a member of a panel of reviewers under section 29L for the purposes of subpart 4
+**reviewer** means a person appointed as a member of a panel of reviewers under section 29L for the purposes of subpart 4
 
 **scheme** means the scheme provided for by subpart 3
 
@@ -46,4 +46,4 @@ In this Part, unless the context otherwise requires,—
 
 ## History
 
-- Section 29A: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
+- Section 29A: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).

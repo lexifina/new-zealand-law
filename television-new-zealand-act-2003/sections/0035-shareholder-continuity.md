@@ -4,4 +4,4 @@ The structural changes to TVNZ and the transmission business set out in sections
 
 ## History
 
-- Section 35: amended, on 1 April 2008, pursuant to section ZA 1 of the Income Tax Act 2007 (2007 No 97).
+- Section 35: amended, on 1 April 2008, pursuant to section ZA 1 of the Income Tax Act 2007 (2007 No 97).

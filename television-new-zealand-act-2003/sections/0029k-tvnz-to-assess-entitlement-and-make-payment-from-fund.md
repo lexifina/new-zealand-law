@@ -1,6 +1,6 @@
 # Section 29K: TVNZ to assess entitlement and make payment from Fund
 
-- **(1)** Not later than 20 working days after the closing date for registration in relation to an archived work, TVNZ must assess the entitlement of each person whose registration is accepted under section 29J(1)(a).
+- **(1)** Not later than 20 working days after the closing date for registration in relation to an archived work, TVNZ must assess the entitlement of each person whose registration is accepted under section 29J(1)﻿(a).
 
 - **(2)** Assessments must be calculated—
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 29K: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
+- Section 29K: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).

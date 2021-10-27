@@ -12,7 +12,7 @@ The purpose of this Act is to—
 
 ## History
 
-- Section 3(a): substituted, on 23 July 2011, by section 4 of the Television New Zealand Amendment Act 2011 (2011 No 52).
-- Section 3(b): substituted, on 23 July 2011, by section 4 of the Television New Zealand Amendment Act 2011 (2011 No 52).
-- Section 3(ba): inserted, on 23 July 2011, by section 4 of the Television New Zealand Amendment Act 2011 (2011 No 52).
+- Section 3(a): substituted, on 23 July 2011, by section 4 of the Television New Zealand Amendment Act 2011 (2011 No 52).
+- Section 3(b): substituted, on 23 July 2011, by section 4 of the Television New Zealand Amendment Act 2011 (2011 No 52).
+- Section 3(ba): inserted, on 23 July 2011, by section 4 of the Television New Zealand Amendment Act 2011 (2011 No 52).
 - Section 3(c): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

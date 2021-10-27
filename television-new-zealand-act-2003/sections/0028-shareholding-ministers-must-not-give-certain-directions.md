@@ -26,13 +26,13 @@
 
 ## History
 
-- Section 28(1)(a): substituted, on 23 July 2011, by section 9(1) of the Television New Zealand Amendment Act 2011 (2011 No 52).
-- Section 28(1)(b): substituted, on 23 July 2011, by section 9(1) of the Television New Zealand Amendment Act 2011 (2011 No 52).
-- Section 28(1)(c): substituted, on 23 July 2011, by section 9(1) of the Television New Zealand Amendment Act 2011 (2011 No 52).
-- Section 28(1)(d): added, on 23 July 2011, by section 9(1) of the Television New Zealand Amendment Act 2011 (2011 No 52).
-- Section 28(2)(a): substituted, on 23 July 2011, by section 9(2) of the Television New Zealand Amendment Act 2011 (2011 No 52).
-- Section 28(2)(b): substituted, on 23 July 2011, by section 9(2) of the Television New Zealand Amendment Act 2011 (2011 No 52).
-- Section 28(2)(c): substituted, on 23 July 2011, by section 9(2) of the Television New Zealand Amendment Act 2011 (2011 No 52).
-- Section 28(2)(d): added, on 23 July 2011, by section 9(2) of the Television New Zealand Amendment Act 2011 (2011 No 52).
-- Section 28(2A): inserted, on 23 July 2011, by section 9(3) of the Television New Zealand Amendment Act 2011 (2011 No 52).
+- Section 28(1)﻿(a): substituted, on 23 July 2011, by section 9(1) of the Television New Zealand Amendment Act 2011 (2011 No 52).
+- Section 28(1)﻿(b): substituted, on 23 July 2011, by section 9(1) of the Television New Zealand Amendment Act 2011 (2011 No 52).
+- Section 28(1)﻿(c): substituted, on 23 July 2011, by section 9(1) of the Television New Zealand Amendment Act 2011 (2011 No 52).
+- Section 28(1)﻿(d): added, on 23 July 2011, by section 9(1) of the Television New Zealand Amendment Act 2011 (2011 No 52).
+- Section 28(2)﻿(a): substituted, on 23 July 2011, by section 9(2) of the Television New Zealand Amendment Act 2011 (2011 No 52).
+- Section 28(2)﻿(b): substituted, on 23 July 2011, by section 9(2) of the Television New Zealand Amendment Act 2011 (2011 No 52).
+- Section 28(2)﻿(c): substituted, on 23 July 2011, by section 9(2) of the Television New Zealand Amendment Act 2011 (2011 No 52).
+- Section 28(2)﻿(d): added, on 23 July 2011, by section 9(2) of the Television New Zealand Amendment Act 2011 (2011 No 52).
+- Section 28(2A): inserted, on 23 July 2011, by section 9(3) of the Television New Zealand Amendment Act 2011 (2011 No 52).
 - Section 28(3): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

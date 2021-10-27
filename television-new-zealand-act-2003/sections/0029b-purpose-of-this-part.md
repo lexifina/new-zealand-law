@@ -4,4 +4,4 @@ The purpose of this Part is to enable TVNZ to screen archived works in accordanc
 
 ## History
 
-- Section 29B: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).
+- Section 29B: inserted, on 23 July 2011, by section 10 of the Television New Zealand Amendment Act 2011 (2011 No 52).

@@ -1,6 +1,6 @@
 # Schedule 1: Consequential amendments
 
-*Made under s 30*
+*Made under s 30*
 
 ### Broadcasting Act 1989 (1989 No 25)
 
