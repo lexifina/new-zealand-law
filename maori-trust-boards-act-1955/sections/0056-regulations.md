@@ -16,10 +16,13 @@
 
 - **(3A)** Any regulations made pursuant to subsection (3)﻿(d) shall have effect according to their tenor notwithstanding anything to the contrary in this Act.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(4)**
 
 ## History
 
 - Section 56(3)﻿(d): inserted, on 18 January 1989, by section 7(1) of the Maori Trust Boards Amendment Act 1988 (1988 No 226).
 - Section 56(3A): inserted, on 18 January 1989, by section 7(2) of the Maori Trust Boards Amendment Act 1988 (1988 No 226).
+- Section 56(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 56(4): repealed, on 19 December 1989, by section 11 of the Regulations (Disallowance) Act 1989 (1989 No 143).
