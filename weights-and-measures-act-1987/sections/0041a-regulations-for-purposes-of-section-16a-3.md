@@ -32,6 +32,9 @@
 
 - **(4)** The validity of any regulations made under this section is not affected if the Minister does not consult a particular individual or organisation or does not consult any individuals or organisations.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 41A: inserted, on 15 November 2000, by section 10 of the Weights and Measures Amendment Act 2000 (2000 No 86).
+- Section 41A(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

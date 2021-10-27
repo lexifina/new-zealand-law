@@ -4,7 +4,7 @@ In this Act, unless the context otherwise requires,—
 
 **accredited person** means a person accredited pursuant to section 30A
 
-**approved overseas country** means any country outside New Zealand that is declared by notice in the *Gazette* to be an approved overseas country for the purposes of section 5(3)﻿(b)
+**approved overseas country** means any country outside New Zealand that is declared by notice to be an approved overseas country for the purposes of section 5(3)﻿(b)
 
 **automatic volumetric liquid dispensing machine** means an instrument in which self-acting machinery automatically dispenses liquids in measured quantities but which instrument is not itself a calibrated measure or calibrated measuring instrument
 
@@ -106,6 +106,7 @@ and **have in possession for use for trade** has a corresponding meaning
 
 - Section 2 *accredited person*: inserted, on 1 July 1991, by section 2(1) of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 2 *approved overseas country*: inserted, on 1 July 1991, by section 2(1) of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 2 *approved overseas country*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2 *catch weight goods*: inserted, on 14 November 2001, by section 6(1) of the Weights and Measures Amendment Act 2000 (2000 No 86).
 - Section 2 *certificate of accuracy*: inserted, on 1 July 1991, by section 2(1) of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 2 *Chief Inspector*: repealed, on 1 July 1991, by section 9(2) of the Weights and Measures Amendment Act 1991 (1991 No 9).
