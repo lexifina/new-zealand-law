@@ -44,7 +44,7 @@
 
 - [Section 20: Establishment of Authority](sections/0020-establishment-of-authority.md)
 - [Section 21: Functions of Authority](sections/0021-functions-of-authority.md)
-- [Section 22: Notification and publication of approved codes of broadcasting practice](sections/0022-notification-and-publication-of-approved-codes-of-broadcasting-practic.md)
+- [Section 22: Notification and publication of approved codes of broadcasting practice](sections/0022-notification-and-publication-of-approved-codes-of-broadcasting-practic.md) *(repealed)*
 - [Section 23: Power of Minister to request Authority to consider matter involving broadcasting standards](sections/0023-power-of-minister-to-request-authority-to-consider-matter-involving-br.md)
 - [Section 24: Powers of Authority](sections/0024-powers-of-authority.md) *(repealed)*
 - [Section 25: Power of Authority to commission surveys](sections/0025-power-of-authority-to-commission-surveys.md) *(repealed)*

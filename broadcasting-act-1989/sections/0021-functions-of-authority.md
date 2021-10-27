@@ -50,6 +50,18 @@
 
   - **(b)** any other Act that expressly provides for the functions, powers, or duties of the Authority (other than the Crown Entities Act 2004).
 
+- **(6)** A code of broadcasting practice under subsection (1)﻿(f) or (g) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(7)** That Act applies as if—
+
+  - **(a)** the Authority were the maker of the code; and
+
+  - **(b)** the code were made by—
+
+    - **(i)** the Authority issuing it, in the case of a code issued under subsection (1)﻿(f); or
+
+    - **(ii)** the Authority approving it, in the case of a code approved under subsection (1)﻿(g).
+
 ## History
 
 - Section 21(1)﻿(b): replaced, on 20 December 2007, by section 7 of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
@@ -61,3 +73,5 @@
 - Section 21(4): inserted, on 1 July 2000, by section 4(2) of the Broadcasting Amendment Act 2000 (2000 No 3).
 - Section 21(4): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 21(5): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 21(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 21(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

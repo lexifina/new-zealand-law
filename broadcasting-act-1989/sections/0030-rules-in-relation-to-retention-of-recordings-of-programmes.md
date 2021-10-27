@@ -8,11 +8,11 @@
 
 - **(4)** Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who fails to comply with any rules made under this section.
 
-- **(5)** Rules made under this section are a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(5)** Rules under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 30(1): substituted, on 1 July 2000, by section 5(1) of the Broadcasting Amendment Act 2000 (2000 No 3).
 - Section 30(3): substituted, on 1 July 2000, by section 5(2) of the Broadcasting Amendment Act 2000 (2000 No 3).
 - Section 30(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 30(5): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 30(5): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
