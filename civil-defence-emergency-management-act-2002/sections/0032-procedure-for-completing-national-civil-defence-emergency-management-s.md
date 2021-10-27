@@ -16,6 +16,10 @@
 
 - **(2)** The Minister may sign the completed national civil defence emergency management strategy and, as soon as possible after signing the strategy, must,—
 
-  - **(a)** by notice in the *Gazette*, state that the strategy has been made and specify the place or places where the strategy is available to members of the public for inspection free of charge and for purchase at a reasonable price; and
+  - **(a)**
 
   - **(b)** present a copy of the strategy to the House of Representatives.
+
+## History
+
+- Section 32(2)﻿(a): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

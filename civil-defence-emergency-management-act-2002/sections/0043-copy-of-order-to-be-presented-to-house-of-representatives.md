@@ -1,3 +1,7 @@
 # Section 43: Copy of order to be presented to House of Representatives
 
-As soon as is practicable after an order has been made under section 39, the Minister must present a copy of the order to the House of Representatives.
+*[repealed]*
+
+## History
+
+- Section 43: repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

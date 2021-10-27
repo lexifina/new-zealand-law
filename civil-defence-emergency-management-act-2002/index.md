@@ -95,7 +95,7 @@
 - [Section 40: Incorporation by reference](sections/0040-incorporation-by-reference.md)
 - [Section 41: Notification of proposed national civil defence emergency management plan](sections/0041-notification-of-proposed-national-civil-defence-emergency-management-p.md)
 - [Section 42: National civil defence emergency management plan must not be inconsistent with national civil defence emergency management strategy](sections/0042-national-civil-defence-emergency-management-plan-must-not-be-inconsist.md)
-- [Section 43: Copy of order to be presented to House of Representatives](sections/0043-copy-of-order-to-be-presented-to-house-of-representatives.md)
+- [Section 43: Copy of order to be presented to House of Representatives](sections/0043-copy-of-order-to-be-presented-to-house-of-representatives.md) *(repealed)*
 - [Section 44: First national civil defence emergency management plan](sections/0044-first-national-civil-defence-emergency-management-plan.md)
 - [Section 45: Currency of national civil defence emergency management plan](sections/0045-currency-of-national-civil-defence-emergency-management-plan.md)
 

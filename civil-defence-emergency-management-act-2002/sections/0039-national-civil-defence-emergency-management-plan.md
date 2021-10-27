@@ -16,9 +16,9 @@
 
 - **(3)** The national civil defence emergency management plan may authorise a person to exercise the power in section 88.
 
-- **(4)** A national civil defence emergency management plan made under this section is a legislative instrument, but not a disallowable instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 39(2)﻿(d): amended, at 9.59 pm on 29 November 2016, by section 18 of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
-- Section 39(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 39(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

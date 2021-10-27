@@ -6,4 +6,8 @@
 
 - **(3)** Following a review, the Minister may recommend that the plan be amended or revoked and replaced or may decide not to recommend that the plan be changed.
 
-- **(4)** A review under this section is commenced by a proposal notified in accordance with section 41, and sections 39, 40, 43 and 45 apply to that review with any necessary modifications.
+- **(4)** A review under this section is commenced by a proposal notified in accordance with section 41, and sections 39, 40, and 45 apply to that review with any necessary modifications.
+
+## History
+
+- Section 46(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

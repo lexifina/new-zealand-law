@@ -19,3 +19,9 @@
 - **(2)** The Minister must not recommend the addition of the name of an entity or description of an entity to Part A of Schedule 1 unless the Minister is satisfied that the entity operates a service or system the reduced availability, or non-availability, of which would constitute a hazard.
 
 - **(3)** The Minister must not recommend the addition of a description of a class of business to Part B of Schedule 1 unless the Minister is satisfied that the business provides a service or system the reduced availability, or non-availability, of which would constitute a hazard.
+
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 61(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
