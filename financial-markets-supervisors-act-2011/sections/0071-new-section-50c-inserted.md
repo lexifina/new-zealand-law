@@ -23,5 +23,3 @@ The following section is inserted after section 50B:
   - **(e)** section 50B(3):
 
   - **(f)** section 50B(4).
-
-.

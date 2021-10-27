@@ -6,7 +6,7 @@
 
 - **(3)** No tribunal, body, or authority that has jurisdiction in respect of the professional conduct of a supervisor may make an order against, or do any act in relation to, the supervisor in respect of a protected act.
 
-- **(4)** In this section, **protected act**, in relation to a supervisor, means an act of, or omission to act on the part of, the supervisor in compliance in good faith with a direction under section 29 or 36.
+- **(4)** In this section, **protected act**, in relation to a supervisor, means an act of, or omission to act on the part of, the supervisor in compliance in good faith with a direction under section 29 or 36.
 
 ## History
 

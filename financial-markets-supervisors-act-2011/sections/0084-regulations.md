@@ -8,7 +8,7 @@
 
 - **(2)** Section 28 is amended by adding the following subsection:
 
-  - **(3)** A provision prescribed for the purposes of subsection (2)(e) may, without limitation, do any of the following:
+  - **(3)** A provision prescribed for the purposes of subsection (2)﻿(e) may, without limitation, do any of the following:
 
     - **(a)** specify the duties and powers of the trustee:
 

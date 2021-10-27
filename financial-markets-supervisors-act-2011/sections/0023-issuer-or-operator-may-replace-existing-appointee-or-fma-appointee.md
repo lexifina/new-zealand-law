@@ -6,13 +6,13 @@
 
   - **(b)** the existing appointee will, on the expiry of the licence, no longer hold a licence that covers supervision of the debt security, registered scheme, or retirement village.
 
-- **(2)** For the purposes of subsection (1)(a), a licence is due to expire if—
+- **(2)** For the purposes of subsection (1)﻿(a), a licence is due to expire if—
 
-  - **(a)** the licensee has given notice in accordance with section 21(1)(b) (notice that the licensee does not intend to apply for a new licence that covers supervision of the debt security, registered scheme, or retirement village); or
+  - **(a)** the licensee has given notice in accordance with section 21(1)﻿(b) (notice that the licensee does not intend to apply for a new licence that covers supervision of the debt security, registered scheme, or retirement village); or
 
-  - **(b)** the FMA has given notice in accordance with section 18(3)(b) (notice that the FMA will not be issuing a new licence as proposed in the application).
+  - **(b)** the FMA has given notice in accordance with section 18(3)﻿(b) (notice that the FMA will not be issuing a new licence as proposed in the application).
 
-- **(3)** This section also applies if an FMA appointee has been appointed by the FMA under section 22(2)(b) or (c).
+- **(3)** This section also applies if an FMA appointee has been appointed by the FMA under section 22(2)﻿(b) or (c).
 
 - **(4)** If the issuer of the debt security or managed investment products, or the operator of the retirement village, appoints a person (the **new appointee**) as the supervisor in place of the existing appointee or the FMA appointee, and the new appointee accepts the appointment, the issuer or operator may remove the existing appointee or the FMA appointee by written notice to the existing appointee or the FMA appointee.
 
@@ -32,8 +32,8 @@
 
 ## History
 
-- Section 23 heading: amended, on 1 December 2014, by section 132(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 23(1): replaced, on 1 December 2014, by section 132(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 23(2): replaced, on 1 December 2014, by section 132(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 23(3): amended, on 1 December 2014, by section 132(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 23(4): replaced, on 1 December 2014, by section 132(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 23 heading: amended, on 1 December 2014, by section 132(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 23(1): replaced, on 1 December 2014, by section 132(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 23(2): replaced, on 1 December 2014, by section 132(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 23(3): amended, on 1 December 2014, by section 132(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 23(4): replaced, on 1 December 2014, by section 132(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

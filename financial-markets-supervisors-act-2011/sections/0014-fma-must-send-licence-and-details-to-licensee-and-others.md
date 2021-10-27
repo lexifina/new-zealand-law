@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 14(4)(a): amended, on 1 December 2014, by section 123(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 14(4)(b): amended, on 1 December 2014, by section 123(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 14(4)﻿(a): amended, on 1 December 2014, by section 123(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 14(4)﻿(b): amended, on 1 December 2014, by section 123(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

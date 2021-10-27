@@ -2,7 +2,7 @@
 
 - **(1)** This section amends the Financial Service Providers (Registration and Dispute Resolution) Act 2008.
 
-- **(2)** Section 5(ia) is amended by inserting the following subparagraph after paragraph (ia)(i):
+- **(2)** Section 5(ia) is amended by inserting the following subparagraph after paragraph (ia)﻿(i):
 
   - **(ia)** as a statutory supervisor:
 

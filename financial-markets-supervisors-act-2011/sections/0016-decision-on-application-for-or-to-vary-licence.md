@@ -18,7 +18,7 @@
 
   - **(c)** in the case of an applicant for a licence that covers supervision of a debt security or a registered scheme, the applicant is, or will be, registered under the Financial Service Providers (Registration and Dispute Resolution) Act 2008 on and from commencing to perform the functions of a supervisor:
 
-  - **(d)** in the case of an applicant for a licence that covers supervision of a retirement village, the applicant complies with section 13(a) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008.
+  - **(d)** in the case of an applicant for a licence that covers supervision of a retirement village, the applicant complies with section 13(1)﻿(a) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008.
 
 - **(3)** Before making a decision under subsection (1), the FMA must assess the following matters:
 
@@ -55,7 +55,8 @@
 ## History
 
 - Section 16(1): replaced, on 1 December 2014, by section 124(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 16(2)(c): replaced, on 1 December 2014, by section 124(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 16(2)(d): amended, on 1 December 2014, by section 124(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 16(3)(e)(i): replaced, on 1 December 2014, by section 124(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 16(3)(i): replaced, on 1 December 2014, by section 124(5) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 16(2)﻿(c): replaced, on 1 December 2014, by section 124(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 16(2)﻿(d): editorial change made by the PCO, on 29 October 2024, under sections 86(1) and 87(l)﻿(iii) of the Legislation Act 2019 (2019 No 58).
+- Section 16(2)﻿(d): amended, on 1 December 2014, by section 124(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 16(3)﻿(e)﻿(i): replaced, on 1 December 2014, by section 124(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 16(3)﻿(i): replaced, on 1 December 2014, by section 124(5) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

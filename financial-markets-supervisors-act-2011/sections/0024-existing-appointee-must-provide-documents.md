@@ -22,11 +22,11 @@
 
   **existing appointee**—
 
-  - **(a)** has the meaning given in section 22(1)(a) or 23(1)(a); and
+  - **(a)** has the meaning given in section 22(1)﻿(a) or 23(1)﻿(a); and
 
-  - **(b)** includes, in relation to an FMA appointee who is appointed in the circumstances referred to in section 22(1)(c), the person who held the position of supervisor of the debt security, registered scheme, or retirement village before the FMA appointee was appointed
+  - **(b)** includes, in relation to an FMA appointee who is appointed in the circumstances referred to in section 22(1)﻿(c), the person who held the position of supervisor of the debt security, registered scheme, or retirement village before the FMA appointee was appointed
 
-  **FMA appointee** has the meaning given in section 22(2)(b)
+  **FMA appointee** has the meaning given in section 22(2)﻿(b)
 
   **new appointee** has the meaning given in section 23(4).
 

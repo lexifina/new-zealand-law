@@ -45,7 +45,7 @@
 - Section 37(4): replaced, on 1 December 2014, by section 138(5) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 37(4A): inserted, on 1 December 2014, by section 138(5) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 37(5): replaced, on 1 December 2014, by section 138(5) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 37(6)(b): amended, on 1 December 2014, by section 138(6) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 37(6)﻿(b): amended, on 1 December 2014, by section 138(6) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 37(8): amended, on 1 December 2014, by section 138(7) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 37(8)(b): replaced, on 1 December 2014, by section 138(8) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 37(8)﻿(b): replaced, on 1 December 2014, by section 138(8) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 37(10): inserted, on 1 December 2014, by section 138(9) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

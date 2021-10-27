@@ -4,7 +4,7 @@
 
 - **(2)** The new appointee may, by giving notice in writing to the existing appointee or FMA appointee (**person A**), require person A to provide the new appointee, at person A's expense, with all documents held by, or in the control of, person A that relate to the functions of the position to which the new appointee has been appointed.
 
-- **(3)** If the existing appointee is reinstated under section 40(4)(c), the existing appointee may, by giving notice in writing to the FMA appointee or new appointee (**person B**), require person B to provide the existing appointee, at person B's expense, with all documents held by, or in the control of, person B that relate to the functions of the position.
+- **(3)** If the existing appointee is reinstated under section 40(4)﻿(c), the existing appointee may, by giving notice in writing to the FMA appointee or new appointee (**person B**), require person B to provide the existing appointee, at person B's expense, with all documents held by, or in the control of, person B that relate to the functions of the position.
 
 - **(4)** A notice under this section—
 
@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 39(4)(b): amended, on 1 December 2014, by section 140(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 39(4)﻿(b): amended, on 1 December 2014, by section 140(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 39(5): replaced, on 1 December 2014, by section 140(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 39(6)(a): amended, on 1 December 2014, by section 140(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 39(6)﻿(a): amended, on 1 December 2014, by section 140(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 39(7): replaced, on 1 December 2014, by section 140(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

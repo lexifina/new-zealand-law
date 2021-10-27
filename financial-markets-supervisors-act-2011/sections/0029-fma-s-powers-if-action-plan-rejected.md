@@ -6,7 +6,7 @@
 
   - **(b)** vary the licensee's licence in accordance with section 30.
 
-- **(2)** A direction under subsection (1)(a) must specify—
+- **(2)** A direction under subsection (1)﻿(a) must specify—
 
   - **(a)** the step or steps that the licensee must take—
 

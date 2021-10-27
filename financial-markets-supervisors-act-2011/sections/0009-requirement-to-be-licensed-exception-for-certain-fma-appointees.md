@@ -1,6 +1,6 @@
 # Section 9: Requirement to be licensed: exception for certain FMA appointees
 
-Section 6 does not apply to a person appointed as an FMA appointee under section 22 or 37.
+Section 6 does not apply to a person appointed as an FMA appointee under section 22 or 37.
 
 ## History
 

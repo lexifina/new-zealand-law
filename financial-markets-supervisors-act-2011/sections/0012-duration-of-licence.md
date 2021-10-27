@@ -6,6 +6,6 @@
 
 - **(3)** Subject to section 19(2), a licence expires on the earlier of—
 
-  - **(a)** the date on which the licence is cancelled under section 17 or 32(2)(d); and
+  - **(a)** the date on which the licence is cancelled under section 17 or 32(2)﻿(d); and
 
   - **(b)** the date on which the fixed period ends.

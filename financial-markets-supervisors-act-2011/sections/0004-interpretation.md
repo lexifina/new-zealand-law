@@ -124,29 +124,29 @@
 
 ## History
 
-- Section 4(1) *debt security*: inserted, on 1 December 2014, by section 113(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4(1) *deed of participation*: repealed, on 1 December 2014, by section 113(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *debt security*: inserted, on 1 December 2014, by section 113(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *deed of participation*: repealed, on 1 December 2014, by section 113(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *deposit taker*: replaced, on 1 May 2014, by section 92(2) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
-- Section 4(1) *financial product*: inserted, on 1 December 2014, by section 113(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4(1) *governing document*: replaced, on 1 December 2014, by section 113(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4(1) *issuer*: replaced, on 1 December 2014, by section 113(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4(1) *issuer obligation*: replaced, on 1 December 2014, by section 113(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *financial product*: inserted, on 1 December 2014, by section 113(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *governing document*: replaced, on 1 December 2014, by section 113(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *issuer*: replaced, on 1 December 2014, by section 113(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *issuer obligation*: replaced, on 1 December 2014, by section 113(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *issuer obligation* paragraph (g): replaced, on 1 May 2014, by section 102 of the Non-bank Deposit Takers Act 2013 (2013 No 104).
-- Section 4(1) *KiwiSaver scheme*: repealed, on 1 December 2014, by section 113(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4(1) *KiwiSaver trustee*: repealed, on 1 December 2014, by section 113(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4(1) *licensee*: replaced, on 1 December 2014, by section 113(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4(1) *licensee obligation*: replaced, on 1 December 2014, by section 113(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *KiwiSaver scheme*: repealed, on 1 December 2014, by section 113(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *KiwiSaver trustee*: repealed, on 1 December 2014, by section 113(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *licensee*: replaced, on 1 December 2014, by section 113(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *licensee obligation*: replaced, on 1 December 2014, by section 113(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *licensee obligation* paragraph (g): replaced, on 1 May 2014, by section 102 of the Non-bank Deposit Takers Act 2013 (2013 No 104).
-- Section 4(1) *material change of circumstances* paragraph (a): amended, on 1 December 2014, by section 113(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4(1) *product holder*: inserted, on 1 December 2014, by section 113(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4(1) *registered scheme*: inserted, on 1 December 2014, by section 113(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4(1) *restricted scheme*: repealed, on 1 December 2014, by section 113(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4(1) *security*: repealed, on 1 December 2014, by section 113(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4(1) *statutory supervisor*: repealed, on 1 December 2014, by section 113(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4(1) *supervised interest* paragraph (a): replaced, on 1 December 2014, by section 113(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4(1) *supervised issuer*: replaced, on 1 December 2014, by section 113(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4(1) *supervisor* or *statutory supervisor*: inserted, on 1 December 2014, by section 113(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4(1) *trust deed*: repealed, on 1 December 2014, by section 113(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4(1) *trustee*: repealed, on 1 December 2014, by section 113(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4(1) *unit trustee*: repealed, on 1 December 2014, by section 113(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4(2): amended, on 1 December 2014, by section 113(5) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *material change of circumstances* paragraph (a): amended, on 1 December 2014, by section 113(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *product holder*: inserted, on 1 December 2014, by section 113(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *registered scheme*: inserted, on 1 December 2014, by section 113(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *restricted scheme*: repealed, on 1 December 2014, by section 113(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *security*: repealed, on 1 December 2014, by section 113(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *statutory supervisor*: repealed, on 1 December 2014, by section 113(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *supervised interest* paragraph (a): replaced, on 1 December 2014, by section 113(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *supervised issuer*: replaced, on 1 December 2014, by section 113(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *supervisor* or *statutory supervisor*: inserted, on 1 December 2014, by section 113(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *trust deed*: repealed, on 1 December 2014, by section 113(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *trustee*: repealed, on 1 December 2014, by section 113(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *unit trustee*: repealed, on 1 December 2014, by section 113(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(2): amended, on 1 December 2014, by section 113(5) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

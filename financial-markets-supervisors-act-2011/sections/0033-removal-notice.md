@@ -8,7 +8,7 @@
 
   - **(c)** specify the supervised interest or interests to which the removal notice applies.
 
-- **(2)** Despite subsection (1)(b), if the removal notice is given in relation to the cancellation of a licence, the final removal date must be no later than the date on which the cancellation takes effect.
+- **(2)** Despite subsection (1)﻿(b), if the removal notice is given in relation to the cancellation of a licence, the final removal date must be no later than the date on which the cancellation takes effect.
 
 - **(3)** The FMA must give a copy of the removal notice to every affected person at the same time as the notice is given to the licensee.
 
@@ -28,7 +28,7 @@
 
   **existing appointee** means the licensee to whom a removal notice is given
 
-  **final removal date** has the meaning given in subsection (1)(b)
+  **final removal date** has the meaning given in subsection (1)﻿(b)
 
   **FMA appointee** has the meaning given in section 37(1)
 

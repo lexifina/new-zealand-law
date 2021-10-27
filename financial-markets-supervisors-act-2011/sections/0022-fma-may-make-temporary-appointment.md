@@ -16,19 +16,19 @@
 
 - **(2)** The FMA may,—
 
-  - **(a)** in the case of subsection (1)(a) or (b), remove an existing appointee as supervisor in respect of the debt security or registered scheme, or as statutory supervisor in respect of the retirement village, by written notice to the existing appointee; and
+  - **(a)** in the case of subsection (1)﻿(a) or (b), remove an existing appointee as supervisor in respect of the debt security or registered scheme, or as statutory supervisor in respect of the retirement village, by written notice to the existing appointee; and
 
   - **(b)** in any case, appoint a person (the **FMA appointee**) to the position of supervisor of the debt security, registered scheme, or retirement village for a period of 6 months; and
 
   - **(c)** if the FMA considers it necessary or desirable in the circumstances, reappoint the FMA appointee (as an FMA appointee) to the position of supervisor of the debt security, registered scheme, or retirement village for a further period that the FMA thinks fit (and a reappointment under this paragraph may be made on 1 or more occasions).
 
-- **(3)** Before making an appointment under subsection (2)(b) or (c), the FMA must, if the FMA considers it practicable to do so, consult the relevant issuer or operator.
+- **(3)** Before making an appointment under subsection (2)﻿(b) or (c), the FMA must, if the FMA considers it practicable to do so, consult the relevant issuer or operator.
 
-- **(3A)** The FMA's ability to set preconditions on requests to it under subsection (1)(b) includes (without limitation) a discretion to set preconditions that satisfy the FMA that—
+- **(3A)** The FMA's ability to set preconditions on requests to it under subsection (1)﻿(b) includes (without limitation) a discretion to set preconditions that satisfy the FMA that—
 
   - **(a)** it is appropriate for the replacement of the existing appointee to be done under this section rather than by means of another power or process; and
 
-  - **(b)** the FMA appointee’s costs and charges (including for any appointment on a continuing basis referred to in subsection (9)(b)), and any costs of the FMA in connection with the appointment, will be met by the issuer or operator, under subsection (5), or by the existing appointee; and
+  - **(b)** the FMA appointee’s costs and charges (including for any appointment on a continuing basis referred to in subsection (9)﻿(b)), and any costs of the FMA in connection with the appointment, will be met by the issuer or operator, under subsection (5), or by the existing appointee; and
 
   - **(c)** a suitable bond has been, or will be, paid to secure—
 
@@ -56,7 +56,7 @@
 
 - **(8)** The power in subsection (7) may be exercised to approve a change to the terms of the governing document despite anything to the contrary in the document.
 
-- **(9)** Before the appointment of the FMA appointee under subsection (2) finally comes to an end (taking into account any reappointment under subsection (2)(c)), the issuer or the operator must either—
+- **(9)** Before the appointment of the FMA appointee under subsection (2) finally comes to an end (taking into account any reappointment under subsection (2)﻿(c)), the issuer or the operator must either—
 
   - **(a)** appoint a licensee as a replacement for the FMA appointee; or
 
@@ -77,7 +77,7 @@
 - Section 22(5): replaced, on 1 December 2014, by section 131(6) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 22(5A): inserted, on 1 December 2014, by section 131(6) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 22(6): amended, on 1 December 2014, by section 131(7) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 22(7)(b): amended, on 1 December 2014, by section 131(8) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 22(7)﻿(b): amended, on 1 December 2014, by section 131(8) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 22(9): amended, on 1 December 2014, by section 131(9) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 22(9)(b): replaced, on 1 December 2014, by section 131(10) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 22(9)﻿(b): replaced, on 1 December 2014, by section 131(10) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 22(11): inserted, on 1 December 2014, by section 131(11) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

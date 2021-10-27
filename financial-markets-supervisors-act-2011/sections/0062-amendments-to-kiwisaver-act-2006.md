@@ -10,8 +10,6 @@
 
   - **(ab)** another person has been appointed to the position who holds a licence under the Securities Trustees and Statutory Supervisors Act 2011 that covers interests in the scheme, and that person has accepted the appointment; or
 
-  .
-
 - **(4)** Section 116E is amended by repealing subsection (2) and substituting the following subsection:
 
   - **(2)** Despite anything to the contrary in the trust deed, a manager must not discharge or remove a trustee unless the manager does so—

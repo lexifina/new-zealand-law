@@ -39,5 +39,3 @@ The following section is inserted after section 19:
 - **(5)** The court may vary or cancel an order made under this section.
 
 - **(6)** In exercising its powers under this section, the court must have regard to the interests of all creditors in respect of the unit trust.
-
-.

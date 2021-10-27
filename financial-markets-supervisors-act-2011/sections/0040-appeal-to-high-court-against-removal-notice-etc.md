@@ -1,6 +1,6 @@
 # Section 40: Appeal to High Court against removal notice, etc
 
-- **(1)** A licensee may appeal to the High Court against a decision to give a removal notice, variation notice, or cancellation notice under section 32(2)(b) to (d).
+- **(1)** A licensee may appeal to the High Court against a decision to give a removal notice, variation notice, or cancellation notice under section 32(2)﻿(b) to (d).
 
 - **(2)** The licensee must lodge an appeal no later than 20 working days, or such further period as the court may allow, after receiving the removal notice, variation notice, or cancellation notice.
 

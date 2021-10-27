@@ -10,7 +10,7 @@
 
   - **(b)** in the case of a KiwiSaver scheme that has an effective date that occurs on or after the commencement of this Act, the person who is the KiwiSaver trustee on that date.
 
-- **(2)** However, this section does not apply to a person referred to in subsection (1)(b) if the FMA has—
+- **(2)** However, this section does not apply to a person referred to in subsection (1)﻿(b) if the FMA has—
 
   - **(a)** determined an application by that person for a licence; and
 
@@ -20,11 +20,11 @@
 
   - **(a)** covers the security or the retirement village referred to in subsection (1); and
 
-  - **(b)** includes cover for any security or retirement village to which that person is subsequently appointed (but only if the person would, in relation to that subsequent appointment, have met the requirements for appointment referred to in subsection (1)(a) if this Act had not been passed); and
+  - **(b)** includes cover for any security or retirement village to which that person is subsequently appointed (but only if the person would, in relation to that subsequent appointment, have met the requirements for appointment referred to in subsection (1)﻿(a) if this Act had not been passed); and
 
-  - **(c)** is subject to any conditions referred to in subsection (1)(a)(i).
+  - **(c)** is subject to any conditions referred to in subsection (1)﻿(a)﻿(i).
 
-- **(4)** A person who holds a temporary licence must, no later than 1 month after the commencement of this Act or (in the case of a KiwiSaver trustee referred to in subsection (1)(b)) no later than 1 month after the effective date of the relevant scheme, either—
+- **(4)** A person who holds a temporary licence must, no later than 1 month after the commencement of this Act or (in the case of a KiwiSaver trustee referred to in subsection (1)﻿(b)) no later than 1 month after the effective date of the relevant scheme, either—
 
   - **(a)** make an application under section 15 for a licence that covers the security or retirement village; or
 
@@ -32,17 +32,17 @@
 
 - **(5)** Subject to section 19(2), a temporary licence expires on the earliest of the following:
 
-  - **(a)** the date on which the temporary licence is cancelled under section 17 or 32(2)(d):
+  - **(a)** the date on which the temporary licence is cancelled under section 17 or 32(2)﻿(d):
 
   - **(b)** the date on which a licence issued to the holder of a temporary licence under section 16 takes effect:
 
   - **(c)** the date on which the FMA notifies the holder (under section 18) that an application for a licence under section 15 has been rejected:
 
-  - **(d)** the close of 30 September 2012.
+  - **(d)** the close of 30 September 2012.
 
 - **(6)** This Act applies in relation to a temporary licence in the same way as it applies in relation to a licence issued under section 16, except that a person who holds a temporary licence does not, during the currency of the temporary licence, have to comply with section 25.
 
-- **(7)** To avoid doubt, nothing in subsection (4)(a) requires a trustee or statutory supervisor to make more than one application for a licence under section 15.
+- **(7)** To avoid doubt, nothing in subsection (4)﻿(a) requires a trustee or statutory supervisor to make more than one application for a licence under section 15.
 
 - **(8)** In this section, *appointed*—
 
