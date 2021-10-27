@@ -25,3 +25,9 @@
 - **(3)** Regulations may be made under subsection (1)﻿(a)﻿(ii) only in accordance with a recommendation by the Minister that he or she is satisfied that omitting the regulated service from Schedule 1 will not result in undue risk to the safety of children.
 
 - **(4)** Regulations may be made under subsection (1)﻿(c) only in accordance with a recommendation by the Minister that he or she is satisfied that providing that individuals or organisations, or classes of individuals or organisations, identified in the regulations are not specified organisations will not result in undue risk to the safety of children.
+
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 33(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

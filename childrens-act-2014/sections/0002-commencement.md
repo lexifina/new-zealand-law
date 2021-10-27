@@ -6,6 +6,9 @@
 
 - **(3)** Any provision not brought into force earlier comes into force 2 years after the date on which this Act receives the Royal assent.
 
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 2(2): Part 3 brought into force, on 1 July 2015, by section 2 of the Vulnerable Children Act Commencement Order 2015 (LI 2015/107).
+- Section 2(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

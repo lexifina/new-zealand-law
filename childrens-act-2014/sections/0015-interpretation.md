@@ -66,7 +66,10 @@
 
   - **(b)** school boards.
 
+- **(5)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 15(1) *child*: replaced, on 14 July 2017, by section 7 of the Vulnerable Children Amendment Act 2017 (2017 No 32).
 - Section 15(1) *school board*: replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 15(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

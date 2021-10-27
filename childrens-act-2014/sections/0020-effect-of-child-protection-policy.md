@@ -1,15 +1,15 @@
 # Section 20: Effect of child protection policy
 
-A child protection policy—
+A child protection policy does not—
 
-- **(a)** does not—
+- **(a)** create legal rules; or
 
-  - **(i)** create legal rules; or
+- **(b)** create any legal right enforceable in a court of law; or
 
-  - **(ii)** create any legal right enforceable in a court of law; or
+- **(c)** affect or limit the way in which a chief executive or other person is required to exercise a statutory power of decision; or
 
-  - **(iii)** affect or limit the way in which a chief executive or other person is required to exercise a statutory power of decision; or
+- **(d)** affect the interpretation of any enactment or the operation of a rule of law.
 
-  - **(iv)** affect the interpretation of any enactment or the operation of a rule of law; and
+## History
 
-- **(b)** is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012, and does not have to be presented to the House of Representatives under section 41 of that Act.
+- Section 20: replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

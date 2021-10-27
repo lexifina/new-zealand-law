@@ -8,8 +8,9 @@
 
 - **(2)** The *Gazette* notice required by subsection (1)﻿(a) need not contain or set out the strategy or changes, but must specify details of the Internet site referred to in subsection (1)﻿(b).
 
-- **(3)** An instrument recording, or a notice notifying, a strategy, or changes to a strategy, adopted under section 6, is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012, and does not have to be presented to the House of Representatives under section 41 of that Act.
+- **(3)**
 
 ## History
 
 - Section 6E: inserted, on 21 December 2018, by section 8 of the Children's Amendment Act 2018 (2018 No 58).
+- Section 6E(3): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
