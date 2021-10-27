@@ -48,9 +48,9 @@
 
 - **(10)** Land to which any assets are fixed, and land under or over which are any assets, may vest in the company under this Act notwithstanding that no interest in the assets also vests in the company under this Act and in any such case the asset and the land shall be regarded as separate assets each capable of separate ownership.
 
-- **(11)** An Order in Council made under subsection (3) is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act.
+- **(11)**
 
 ## History
 
 - Section 7(2)﻿(d): amended, on 1 February 1998, by section 3 of the Wellington Airport Amendment Act 1996 (1996 No 95).
-- Section 7(11): inserted, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 7(11): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
