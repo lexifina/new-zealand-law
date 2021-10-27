@@ -9,3 +9,9 @@
 - **(4)** Ka āhei tā te Minita tuku tūtohunga i raro i te wehenga iti (3) mehemea rawa, ki ngā whakaaro o te Minita, kāore te Āpitihanga 4 i te whakaatu i te whānuitanga tika o ngā rōpū whakahaere.
 
 - **(5)** I roto i te wehenga iti (1), ko **te Minita mō Ngā Kōti** te Minita o te Karauna, i raro i te mana o tētahi whakamananga, i raro rānei i te mana o te Pirīmia, e whai haepapatanga ana mō tētahi tari, mō ētahi tari rānei, e whakahaere ana i ngā kōti me ngā taraipiunara e whakarārangitia ana i roto i te Āpitihanga 2.
+
+- **(6)** Ko ngā waeture ka hua i tēnei wehenga he ture pae tuarua (*tirohia* te Wāhanga 3 o te Ture Whakature 2019 (Legislation Act 2019) mō ngā tikanga tā).
+
+## History
+
+- Wehenga 45(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
