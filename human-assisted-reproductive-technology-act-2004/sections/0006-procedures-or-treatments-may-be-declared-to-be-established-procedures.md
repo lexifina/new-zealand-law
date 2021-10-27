@@ -23,3 +23,9 @@
   - **(e)** advice as to whether, in its expert opinion, the Minister should recommend that the procedure or treatment be declared an established procedure.
 
 - **(3)** Promptly after providing the Minister with a report under subsection (2), the chairperson of the advisory committee must ensure that the report is published on the Internet.
+
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 6(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

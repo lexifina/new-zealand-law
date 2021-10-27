@@ -32,7 +32,10 @@
 
 - **(3)** For the purpose of assisting the advisory committee in the performance of its functions, the Director-General of Health must provide the committee with administrative support.
 
+- **(4)** Guidelines under subsection (1)﻿(aa) or (a) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 35(1)﻿(aa): inserted, on 16 October 2010, by section 9(1) of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
 - Section 35(1)﻿(a): amended, on 16 October 2010, by section 9(2) of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
+- Section 35(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

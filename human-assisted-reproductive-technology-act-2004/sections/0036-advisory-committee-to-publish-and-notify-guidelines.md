@@ -6,22 +6,14 @@
 
   - **(b)** taken any such submissions into account.
 
-- **(2)** When the advisory committee issues guidelines, it must—
+- **(2)** When the advisory committee issues guidelines, it must give copies of them to the Minister, Director-General of Health, ethics committee, and providers.
 
-  - **(a)** give copies of the guidelines to the Minister, the Director-General of Health, to the ethics committee, and to providers; and
+- **(3)**
 
-  - **(b)** publish the guidelines on the Internet and in any other publications (if any) that the committee thinks appropriate; and
+- **(4)**
 
-  - **(c)** give public notice of the issue of the guidelines by publishing in any publication that it considers appropriate for the purpose a notice that states—
+## History
 
-    - **(i)** the date and subject matter of the guidelines; and
-
-    - **(ii)** the Internet website on which they are published.
-
-- **(3)** As soon as practicable after receiving a copy of guidelines under subsection (2)﻿(a), the Minister must present a copy of those guidelines to the House of Representatives.
-
-- **(4)** The Director-General of Health must ensure that there are—
-
-  - **(a)** sufficient copies of guidelines published under this section available for public inspection, free of charge, at the Head Office of the Ministry of Health during normal office hours; and
-
-  - **(b)** sufficient copies of those guidelines available, either for distribution free of charge or for purchase at a reasonable price during normal office hours, at places designated by the Director-General of Health.
+- Section 36(2): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 36(3): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 36(4): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
