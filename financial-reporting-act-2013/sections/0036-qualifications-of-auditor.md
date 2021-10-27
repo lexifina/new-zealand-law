@@ -64,7 +64,7 @@
 
 - **(5)** This section is subject to section 37.
 
-- **(6)** A notice in the *Gazette* referred to in this section or section 36D is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act.
+- **(6)**
 
 ## History
 
@@ -80,4 +80,4 @@
 - Section 36(2)﻿(a): amended, on 1 July 2015, by section 7(7) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 36(4): amended, on 1 July 2015, by section 7(8) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 36(4)﻿(d): replaced, on 1 July 2015, by section 7(9) of the Financial Reporting Amendment Act 2014 (2014 No 64).
-- Section 36(6): inserted, on 1 July 2015, by section 7(10) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 36(6): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -10,7 +10,9 @@
 
   **accredited body** means a person that is granted accreditation, or is treated as having been granted accreditation, under subpart 5 of Part 2 of the Auditor Regulation Act 2011
 
-  **applicable auditing and assurance standard**, in relation to an audit, means an auditing and assurance standard that applies to the audit in accordance with the standard
+  **applicable auditing and assurance standard**, in relation to an audit or an assurance engagement, means an auditing and assurance standard that applies to the audit or the assurance engagement in accordance with the standard
+
+  **applicable climate standard**, in relation to a reporting entity and to an accounting period or an interim accounting period of a reporting entity, means a climate standard that applies to the reporting entity and to the accounting period or the interim accounting period in accordance with the climate standard
 
   **applicable financial reporting standard**, in relation to a reporting entity and to an accounting period or an interim accounting period of a reporting entity, means a financial reporting standard that applies to the reporting entity and to the accounting period or the interim accounting period in accordance with the financial reporting standard
 
@@ -29,6 +31,14 @@
   - **(c)** includes, in the case of an entity that is formed or incorporated under, or is affected by, an Act that specifies, refers to, or defines a financial year for the entity, the last day of the financial year
 
   **Board** means the External Reporting Board continued under section 11
+
+  **climate-related disclosure framework** has the meaning set out in section 9AA
+
+  **climate reporting entity** has the same meaning as in section 461O of the Financial Markets Conduct Act 2013
+
+  **climate standard** means a climate standard issued by the Board under section 12; and includes an amendment to a climate standard that is issued by the Board
+
+  **climate statements**, in relation to a reporting entity and a balance date, means the climate-related disclosures for the entity as at the balance date, or in relation to the accounting period ending at the balance date, that are required to be prepared in respect of the entity by an applicable climate standard
 
   **Commissioner of Inland Revenue** means the Commissioner of Inland Revenue appointed or deemed to have been appointed under the Tax Administration Act 1994; and includes any person for the time being authorised to exercise or perform any of the powers, duties, or functions of the Commissioner
 
@@ -78,6 +88,8 @@
 
   **group** means a group comprising a reporting entity and its subsidiaries
 
+  **group climate statements**, in relation to a group and a balance date, means the climate-related disclosures for the group as at the balance date, or in relation to the accounting period ending at the balance date, that are required to be prepared in respect of the group by an applicable climate standard
+
   **group financial statements** has the meaning given to it by section 7
 
   **Institute** means the New Zealand Institute of Chartered Accountants constituted under the New Zealand Institute of Chartered Accountants Act 1996
@@ -106,13 +118,19 @@
 
   **Registrar** means the Registrar of Companies appointed in accordance with section 357(1) of the Companies Act 1993
 
-  **reporting entity** means an entity whose financial statements, group financial statements, reports, or other information is required by any enactment to comply, or be prepared in accordance, with generally accepted accounting practice or non-GAAP standards
+  **reporting entity**—
+
+  - **(a)** means an entity whose financial statements, group financial statements, reports, or other information is required by any enactment to comply, or be prepared in accordance, with generally accepted accounting practice or non-GAAP standards; or
+
+  - **(b)** means an entity whose climate statements, group climate statements, reports, or other information is required by any enactment to comply, or be prepared in accordance, with the climate-related disclosure framework
 
   **specified not-for-profit entity** has the meaning given to it by section 46
 
   **standard** means—
 
   - **(a)** a financial reporting standard; or
+
+  - **(aa)** a climate standard; or
 
   - **(b)** an auditing and assurance standard
 
@@ -126,8 +144,17 @@
 ## History
 
 - Section 5(1) *accredited body*: inserted, on 1 July 2015, by section 4 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 5(1) *applicable auditing and assurance standard*: replaced, on 28 October 2021, by section 35(1) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 5(1) *applicable climate standard*: inserted, on 28 October 2021, by section 35(2) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 5(1) *approved association*: inserted, on 1 July 2015, by section 4 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 5(1) *climate-related disclosure framework*: inserted, on 28 October 2021, by section 35(2) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 5(1) *climate reporting entity*: inserted, on 28 October 2021, by section 35(2) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 5(1) *climate standard*: inserted, on 28 October 2021, by section 35(2) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 5(1) *climate statements*: inserted, on 28 October 2021, by section 35(2) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 5(1) *entity* paragraph (f): amended, on 1 April 2019, by section 57(2) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 5(1) *group climate statements*: inserted, on 28 October 2021, by section 35(2) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 5(1) *Institute*: inserted, on 1 July 2015, by section 4 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 5(1) *qualified statutory accountant*: inserted, on 1 July 2015, by section 4 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 5(1) *Registrar*: inserted, on 1 July 2015, by section 4 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 5(1) *reporting entity*: replaced, on 28 October 2021, by section 35(3) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 5(1) *standard* paragraph (aa): inserted, on 28 October 2021, by section 35(4) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).

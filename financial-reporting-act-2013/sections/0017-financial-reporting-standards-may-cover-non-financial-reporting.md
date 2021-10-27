@@ -27,3 +27,9 @@
 - **(3)** The Minister may make a recommendation only if he or she is satisfied that it is desirable for standards referred to in subsection (2)﻿(a) to be issued in order to provide for the integrated reporting of an entity's performance or position in terms of both financial and non-financial information.
 
 - **(4)** This section does not limit section 15.
+
+- **(5)** An order under subsection (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 17(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

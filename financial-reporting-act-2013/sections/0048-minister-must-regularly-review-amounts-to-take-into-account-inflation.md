@@ -8,7 +8,7 @@
 
 - **(2)** The first review under this section must be completed on or before the date that is 8 years after the date on which this section comes into force.
 
-- **(3)** Subsequent reviews under this section must be completed on or before the date that is 8 years after the previous review was completed.
+- **(3)** Subsequent reviews under this section must be completed on or before the date that is 6 years after the previous review was completed.
 
 - **(4)** The Minister may, in making a recommendation, make any rounding adjustments that he or she thinks fit.
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 48(1)﻿(a): amended, on 1 July 2015, by section 11 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 48(3): amended, on 28 October 2021, by section 44(2) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).

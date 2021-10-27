@@ -10,12 +10,13 @@
 ### Part 1: Preliminary provisions
 
 - [Section 3: Purpose](sections/0003-purpose.md)
-- [Section 4: Overview of financial reporting duties](sections/0004-overview-of-financial-reporting-duties.md)
+- [Section 4: Overview of financial reporting and other duties](sections/0004-overview-of-financial-reporting-and-other-duties.md)
 - [Section 5: Interpretation](sections/0005-interpretation.md)
 - [Section 6: Meaning of financial statements](sections/0006-meaning-of-financial-statements.md)
 - [Section 7: Meaning of group financial statements](sections/0007-meaning-of-group-financial-statements.md)
 - [Section 8: Meaning of generally accepted accounting practice](sections/0008-meaning-of-generally-accepted-accounting-practice.md)
 - [Section 9: Obligation to comply with generally accepted accounting practice prevails](sections/0009-obligation-to-comply-with-generally-accepted-accounting-practice-preva.md)
+- [Section 9AA: Meaning of climate-related disclosure framework](sections/0009aa-meaning-of-climate-related-disclosure-framework.md)
 - [Section 9A: Transitional, savings, and related provisions](sections/0009a-transitional-savings-and-related-provisions.md)
 - [Section 10: Act binds the Crown](sections/0010-act-binds-the-crown.md)
 
@@ -29,7 +30,11 @@
 - [Section 13: Board must act independently](sections/0013-board-must-act-independently.md)
 - [Section 14: Membership of Board](sections/0014-membership-of-board.md)
 
-#### Subpart 2: Financial reporting standards and auditing and assurance standards
+#### Subpart 2: Standards
+
+> Subpart 2 heading: replaced, on 28 October 2021, by section 39 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+> Heading: inserted, on 28 October 2021, by section 40 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 
 
 *Financial reporting standards*
@@ -39,6 +44,12 @@
 - [Section 17: Financial reporting standards may cover non-financial reporting](sections/0017-financial-reporting-standards-may-cover-non-financial-reporting.md)
 - [Section 18: Non-GAAP standards](sections/0018-non-gaap-standards.md)
 - [Section 19: Financial reporting standards may classify entity as subsidiary](sections/0019-financial-reporting-standards-may-classify-entity-as-subsidiary.md)
+- [Section 19A: Guidance for purposes of non-financial reporting](sections/0019a-guidance-for-purposes-of-non-financial-reporting.md)
+
+*Climate standards*
+
+- [Section 19B: Purpose of climate standards and climate-related disclosures](sections/0019b-purpose-of-climate-standards-and-climate-related-disclosures.md)
+- [Section 19C: Climate standards](sections/0019c-climate-standards.md)
 
 *Auditing and assurance standards*
 
@@ -49,8 +60,8 @@
 - [Section 21: Interpretation in sections 22 to 26](sections/0021-interpretation-in-sections-22-to-26.md)
 - [Section 22: Consultation](sections/0022-consultation.md)
 - [Section 23: Disclosure required to comply with standards does not breach information privacy principles](sections/0023-disclosure-required-to-comply-with-standards-does-not-breach-informati.md)
-- [Section 24: Public notice](sections/0024-public-notice.md)
-- [Section 25: Disallowance of instruments by House of Representatives](sections/0025-disallowance-of-instruments-by-house-of-representatives.md)
+- [Section 24: Public notice](sections/0024-public-notice.md) *(repealed)*
+- [Section 25: Status of standards and authoritative notices](sections/0025-status-of-standards-and-authoritative-notices.md)
 - [Section 26: Certificates of Board](sections/0026-certificates-of-board.md)
 
 *Miscellaneous matters relating to application*
@@ -126,6 +137,11 @@
 - [Section 45: Meaning of large](sections/0045-meaning-of-large.md)
 - [Section 46: Meaning of specified not-for-profit entity](sections/0046-meaning-of-specified-not-for-profit-entity.md)
 - [Section 47: Financial reporting standards must be complied with](sections/0047-financial-reporting-standards-must-be-complied-with.md)
+
+#### Subpart 6: Monetary amounts adjusted for inflation
+
+> Subpart 6 heading: inserted, on 28 October 2021, by section 43 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
 - [Section 48: Minister must regularly review amounts to take into account inflation](sections/0048-minister-must-regularly-review-amounts-to-take-into-account-inflation.md)
 - [Section 49: Order may amend amounts](sections/0049-order-may-amend-amounts.md)
 

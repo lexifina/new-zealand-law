@@ -33,3 +33,16 @@
   - **(j)** exempt or provide for exemptions from, and provide for waivers of, the whole or any part of the levy for any case or class of cases.
 
 - **(5)** The levies for a financial year that starts after the Board begins to carry out any additional function under this Act may cover the costs of performing that additional function, irrespective of the fact that the regulations may be made and come into effect after the start of the financial year.
+
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(7)** If regulations authorise a person to grant exemptions or waivers referred to in subsection (4)﻿(j),—
+
+  - **(a)** an instrument granting an exemption or a waiver is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only in a particular case; and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
+## History
+
+- Section 52(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 52(7): inserted, on 28 October 2021, by regulation 54 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).

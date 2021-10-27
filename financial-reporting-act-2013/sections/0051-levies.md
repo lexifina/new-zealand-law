@@ -18,6 +18,8 @@
 
   - **(f)** FMC reporting entities and other entities whose financial statements or group financial statements are required to be registered or lodged under any enactment; and
 
+  - **(fa)** climate reporting entities; and
+
   - **(g)** every person who is a member, a fellow, or an associate of an association of accountants that is specified in the regulations and that is in the business of offering accounting or auditing services to the public in New Zealand, or who applies to become such a member, fellow, or associate; and
 
   - **(h)** public entities (within the meaning of section 5(1) of the Public Audit Act 2001); and
@@ -39,3 +41,4 @@
 ## History
 
 - Section 51(3)﻿(a): replaced, on 1 July 2015, by section 14 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 51(3)﻿(fa): inserted, on 28 October 2021, by section 46 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).

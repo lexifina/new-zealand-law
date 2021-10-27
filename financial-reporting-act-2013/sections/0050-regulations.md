@@ -70,6 +70,14 @@
 
 - **(4)** Different requirements, dates, methods, or other matters may be prescribed under the regulations in respect of different classes of persons or different circumstances.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(6)** If regulations under subsection (3)﻿(a) authorise the Registrar to refund or waive payment of a fee,—
+
+  - **(a)** the instrument by which the waiver or refund is granted is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
 ## History
 
 - Section 50(1)﻿(ab): inserted, on 1 July 2015, by section 13(1) of the Financial Reporting Amendment Act 2014 (2014 No 64).
@@ -83,3 +91,5 @@
 - Section 50(2): replaced, on 1 July 2015, by section 13(2) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 50(3): inserted, on 1 July 2015, by section 13(2) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 50(4): inserted, on 1 July 2015, by section 13(2) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 50(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 50(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
