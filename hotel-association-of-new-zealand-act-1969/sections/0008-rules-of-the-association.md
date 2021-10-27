@@ -30,11 +30,15 @@
 
   - **(n)** generally for carrying into full effect the purposes of the association.
 
-- **(2)** No rules made under paragraph (h) or paragraph (l) of subsection (1) shall come into force until they have been approved by the Minister.
+- **(2)** The association must not make rules under subsection (1)﻿(h) or (l) unless the proposed rules have been approved by the Minister.
 
 - **(3)** All sums payable pursuant to rules made under paragraph (h) of subsection (1) shall be debts due from the member to the association, and shall be recoverable accordingly.
+
+- **(4)** Rules under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 8(1)﻿(b): substituted, on 1 July 1994, by section 8(1) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
 - Section 8(1)﻿(k): substituted, on 1 July 1994, by section 8(2) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 8(2): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 8(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
