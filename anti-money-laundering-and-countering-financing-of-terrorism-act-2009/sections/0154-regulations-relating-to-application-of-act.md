@@ -62,6 +62,8 @@
 
 - **(4)** Failure to comply with subsection (3) does not affect the validity of any regulations made under this section.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(5)**
 
 ## History
@@ -74,4 +76,5 @@
 - Section 154(1)﻿(k): amended, on 12 December 2012, by section 8 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).
 - Section 154(2)﻿(a): amended, on 11 August 2017, by section 61(3) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 154(3)﻿(c): repealed, on 11 August 2017, by section 61(4) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 154(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 154(5): repealed, on 11 August 2017, by section 61(4) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

@@ -14,6 +14,9 @@
 
   - **(c)** any other person or body that the Minister considers may be affected by the proposed regulations.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 139A: inserted, on 11 August 2017, by section 51 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 139A(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -28,12 +28,15 @@
 
   - **(c)** approve the proposed code of practice as amended by the Minister after consultation with the AML/CFT supervisor.
 
-- **(6)** The responsible Minister approves a code of practice by notice in the *Gazette*, and the notice—
+- **(6)** A code of practice is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-  - **(a)** must either set out the code of practice or state where copies of the code of practice in hard copy or electronic format may be obtained or viewed:
+- **(7)** That Act applies as if—
 
-  - **(b)** is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+  - **(a)** the Minister were the maker of the code of practice; and
+
+  - **(b)** the code of practice were made by the Minister approving it.
 
 ## History
 
-- Section 64(6)﻿(b): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 64(6): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 64(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
