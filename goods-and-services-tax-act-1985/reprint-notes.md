@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): sections 182–187
 
+Secondary Legislation Act 2021 (2021 No 7): section 3
+
 Infrastructure Funding and Financing Act 2020 (2020 No 47): section 161
 
 Education and Training Act 2020 (2020 No 38): section 668
@@ -83,8 +85,6 @@ Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): sections 120–146
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
-
-Legislation Act 2012 (2012 No 119): section 77(3)
 
 Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89): section 103
 

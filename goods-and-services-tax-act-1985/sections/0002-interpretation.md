@@ -122,7 +122,7 @@
 
   - **(c)** platinum, in any form, being platinum of a fineness of not less than 99.0%:
 
-  - **(d)** any other substance that the Governor-General may, from time to time, by Order in Council, declare to be fine metal for the purposes of this definition
+  - **(d)** any other substance that the Governor-General may, from time to time, by Order in Council, declare to be fine metal for the purposes of this definition (*see* subsection (3))
 
   **going concern**, in relation to a supplier and a recipient, means the situation where—
 
@@ -446,6 +446,8 @@
 
 - **(2)** For the purposes of this Act, a reference to goods and services includes a reference to goods or services.
 
+- **(3)** An order under the definition of **fine metal**, paragraph (d), in subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 2(1): amended, on 1 October 2000 (applying on and after 10 October 1996), by section 82(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
@@ -481,6 +483,7 @@
 - Section 2(1) *entry value threshold*: inserted, on 1 December 2019, by section 5(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 2(1) *estimated customs value*: inserted, on 1 December 2019, by section 5(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 2(1) *fine metal*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 2(1) *fine metal* paragraph (d): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *going concern*: inserted, on 10 April 1995 (applying with respect to supplies made pursuant to a contract or agreement entered into on or after 10 April 1995), by section 2(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Section 2(1) *goods*: amended, on 1 October 2016, by section 52(4) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) *goods*: amended, on 1 January 2005, by section 140(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
@@ -591,3 +594,4 @@
 - Section 2(1) *warranty*: inserted, on 17 October 2002 (applying on and after 1 August 2002), by section 96(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) *zero-rating of land rules*: inserted (with effect on 1 April 2011), on 2 November 2012, by section 207(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 2(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

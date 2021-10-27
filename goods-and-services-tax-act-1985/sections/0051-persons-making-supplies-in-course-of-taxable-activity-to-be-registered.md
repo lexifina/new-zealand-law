@@ -2,7 +2,7 @@
 
 - **(1)** Subject to this Act, every person who, on or after 1 October 1986, carries on any taxable activity and is not registered, becomes liable to be registered—
 
-  - **(a)** at the end of any month where the total value of supplies made in New Zealand in that month and the 11 months immediately preceding that month in the course of carrying on all taxable activities has exceeded $60,000 (or such larger amount as the Governor-General may, from time to time, by Order in Council declare):
+  - **(a)** at the end of any month where the total value of supplies made in New Zealand in that month and the 11 months immediately preceding that month in the course of carrying on all taxable activities has exceeded $60,000 (or such larger amount as the Governor-General may, from time to time, by Order in Council declare (*see* subsection (8))):
 
     provided that a person does not become liable to be registered by virtue of this paragraph where the Commissioner is satisfied that the value of those supplies in the period of 12 months beginning on the day after the last day of the period referred to in the said paragraph will not exceed that amount:
 
@@ -46,9 +46,12 @@
 
 - **(7)** An application for registration under this Act purporting to be made by or on behalf of any person shall for all purposes be deemed to have been made by that person or by that person's authority, as the case may be, unless the contrary is proved.
 
+- **(8)** An order under subsection (1)﻿(a) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 51(1)﻿(a): amended, on 30 March 2009, by section 27 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section 51(1)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 51(1)﻿(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 26(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 51(1)﻿(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 26(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 51(1)﻿(c): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 109(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
@@ -63,3 +66,4 @@
 - Section 51(5): amended, on 2 June 2016, by section 191 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 51(5B): inserted (with effect on 26 February 2015), on 24 February 2016, by section 281(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 51(7): added, on 19 December 1989, by section 14 of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 51(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

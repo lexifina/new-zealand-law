@@ -32,6 +32,8 @@
 
   - **(b)** the replacement of any plant or other capital asset used in any taxable activity carried on by that person.
 
+- **(4)** An order under subsection (1)﻿(b)﻿(i) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 19A: inserted, on 1 April 1991 (applying to allow changes in a registered person's accounting basis in respect of taxable periods commencing on and after 1 April 1991), by section 3(1) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
@@ -42,3 +44,4 @@
 - Section 19A(2): amended, on 23 September 1997, by section 111 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 19A(2)﻿(b): amended, on 2 June 2016, by section 188 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 19A(3)﻿(a): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 96(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 19A(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

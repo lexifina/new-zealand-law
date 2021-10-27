@@ -44,7 +44,7 @@
 
     - **(ii)** where the amount of tax charged is the tax fraction of the consideration, the consideration for the supply and a statement that it includes a charge in respect of the tax.
 
-- **(4)** Notwithstanding anything in subsection (3), where the consideration in money for a supply does not exceed $1,000 (or such greater amount as the Governor-General may, from time to time, by Order in Council declare), a tax invoice shall contain the particulars specified in that subsection or the following particulars:
+- **(4)** Notwithstanding anything in subsection (3), where the consideration in money for a supply does not exceed $1,000 (or such greater amount as the Governor-General may, from time to time, by Order in Council declare (*see* subsection (11))), a tax invoice shall contain the particulars specified in that subsection or the following particulars:
 
   - **(a)** the words tax invoice in a prominent place:
 
@@ -64,7 +64,7 @@
 
 - **(5)** Notwithstanding any other provision of this Act, a supplier is not required to provide a tax invoice if—
 
-  - **(a)** the consideration in money for a supply does not exceed $50 (or such greater amount as the Governor-General may, from time to time, by Order in Council declare):
+  - **(a)** the consideration in money for a supply does not exceed $50 (or such greater amount as the Governor-General may, from time to time, by Order in Council declare (*see* subsection (11))):
 
   - **(b)** the supplier is a non-resident supplier of remote services to which section 8(3)﻿(c) applies:
 
@@ -112,7 +112,7 @@
 
   - **(e)** the consideration for the supply:
 
-  provided that this subsection shall not require that recipient to keep such records where the consideration in money for that supply does not exceed $50 (or such greater amount as the Governor-General may, from time to time, by Order in Council declare).
+  provided that this subsection shall not require that recipient to keep such records where the consideration in money for that supply does not exceed $50 (or such greater amount as the Governor-General may, from time to time, by Order in Council declare (*see* subsection (11))).
 
 - **(7B)** Despite subsections (1) and (3), if a tax invoice is not available in relation to a supply of goods to which section 60B(3), (4), and (6) apply, the nominated person must maintain sufficient records to enable the following particulars to be ascertained:
 
@@ -134,6 +134,8 @@
 
 - **(10)** Where the Commissioner has determined that a tax invoice may be issued pursuant to subsection (6)﻿(a), or is not required to be issued pursuant to subsection (6)﻿(b), that determination may be revoked where the Commissioner is satisfied that any conditions specified have not been complied with.
 
+- **(11)** An order under subsection (4), (5)﻿(a), or (7) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 24(2): amended, on 19 December 1989, by section 11(1)﻿(a) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
@@ -146,10 +148,12 @@
 - Section 24(2B): substituted, on 23 September 1997, by section 112 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 24(3)﻿(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(1)﻿(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 24(3)﻿(d): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(1)﻿(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 24(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 24(4): amended, on 10 October 2000 (applying on and after 1 October 2000), by section 102(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 24(4) proviso: replaced, on 1 October 2016, by section 62(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 24(4)﻿(g): amended, on 23 March 2020, by section 248(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 24(5): replaced, on 1 October 2016, by section 62(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 24(5)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 24(5)﻿(c): inserted, on 1 December 2019, by section 25(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 24(5B): inserted, on 1 October 2016, by section 62(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 24(5B)﻿(a): amended, on 1 December 2019, by section 25(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
@@ -165,6 +169,7 @@
 - Section 24(5D): amended (with effect on 1 October 2016), on 30 March 2017, by section 362(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 24(6): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 24(6A): inserted, on 19 December 1989, by section 11(4) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 24(7): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 24(7): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 24(7) proviso: added (with effect on 3 December 1985), on 8 August 1986, by section 19(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 24(7) proviso: amended, on 28 September 1993 (applying with respect to supplies of secondhand goods made on or after 28 September 1993), by section 3(1) of the Goods and Services Tax Amendment Act (No 2) 1993 (1993 No 131).
@@ -173,3 +178,4 @@
 - Section 24(8): added (with effect on 3 December 1985), on 8 August 1986, by section 19(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 24(9): added, on 19 December 1989, by section 11(5) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 24(10): added, on 19 December 1989, by section 11(5) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 24(11): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
