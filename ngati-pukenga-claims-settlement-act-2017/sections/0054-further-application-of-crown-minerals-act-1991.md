@@ -33,3 +33,9 @@
   - **(b)** is subject to section 61(5), (6), (7), and (9) of the Crown Minerals Act 1991.
 
 - **(8)** In subsections (4)﻿(b), (5), and (7)﻿(a), **trustees** includes, if relevant, a subsequent owner of a relevant property.
+
+- **(9)** The Minister of Energy and Resources and the Minister of Conservation must ensure that an order under this section is published in the *Gazette*.
+
+## History
+
+- Section 54(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
