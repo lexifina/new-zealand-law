@@ -1249,7 +1249,7 @@
 
 - [Section 570: Application of subpart](sections/0570-application-of-subpart.md)
 - [Section 571: Status and publication of instruments](sections/0571-status-and-publication-of-instruments.md)
-- [Section 571A: Deferral of obligations to publish, notify, and make available non-class exemptions](sections/0571a-deferral-of-obligations-to-publish-notify-and-make-available-non-class.md)
+- [Section 571A: Deferral of obligations to publish, notify, and make available non-class exemptions](sections/0571a-deferral-of-obligations-to-publish-notify-and-make-available-non-class.md) *(repealed)*
 - [Section 572: Variation and revocation](sections/0572-variation-and-revocation.md)
 
 #### Subpart 6: Recognition and application regimes

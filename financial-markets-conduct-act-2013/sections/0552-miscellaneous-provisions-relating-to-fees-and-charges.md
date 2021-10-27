@@ -7,3 +7,13 @@
 - **(3)** Any fee, charge, or other amount payable to a person under this Act is recoverable by the person in any court of competent jurisdiction as a debt due to the person.
 
 - **(4)** This subpart does not limit section 67 of the Financial Markets Authority Act 2011.
+
+- **(5)** If regulations authorise a person to grant a refund or waiver to a class of persons,—
+
+  - **(a)** the instrument granting the refund or waiver is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
+## History
+
+- Section 552(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

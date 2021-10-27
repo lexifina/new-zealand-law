@@ -9,3 +9,9 @@
 - **(4)** The FMA must not make a recommendation under subsection (1) unless the FMA has consulted the persons or representatives of the persons that the FMA considers will be substantially affected by the Order in Council.
 
 - **(5)** A failure to comply with subsection (4) does not affect the validity of an Order in Council made under this section.
+
+- **(6)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 376(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

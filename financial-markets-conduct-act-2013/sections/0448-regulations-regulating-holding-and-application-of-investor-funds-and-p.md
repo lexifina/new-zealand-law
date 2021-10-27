@@ -18,6 +18,9 @@
 
 - **(2)** The Minister must consult the FMA before making a recommendation under this section.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 448(1)﻿(a): amended, on 9 August 2017, by section 78 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 448(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

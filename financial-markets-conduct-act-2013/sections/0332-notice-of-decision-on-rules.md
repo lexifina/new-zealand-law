@@ -8,6 +8,11 @@
 
 - **(2)** If the FMA extends the approval period under section 330 or declines to approve the rules, the written notice under subsection (1) must include a statement of the FMA's reasons for exercising the power.
 
-- **(3)** If the FMA approves the proposed market rules or rule change, the FMA must also publish a notice in the *Gazette*, and on an Internet site maintained by or on behalf of the FMA, identifying the market rules approved under section 331 (but need not incorporate them).
+- **(3)** If the FMA approves the proposed market rules or rule change, the FMA must also publish a notice on an Internet site maintained by or on behalf of the FMA, identifying the market rules approved under section 331 (but need not incorporate them).
 
-- **(4)** The notice in the *Gazette* is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(4)**
+
+## History
+
+- Section 332(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 332(4): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -132,6 +132,8 @@
 
 - **(3)** A provision prescribed for the purposes of subsection (1)﻿(m) may, without limitation, specify the duties of the licensee or authorised body under the client agreement (including to supplement, or to add to, any duties prescribed by this Act).
 
+- **(7)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 546(1)﻿(a)﻿(i): amended, on 9 April 2019, by section 48(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
@@ -165,3 +167,4 @@
 - Section 546(1)﻿(oa): inserted, on 9 April 2019, by section 48(5) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 546(1)﻿(ob): inserted, on 9 April 2019, by section 48(5) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 546(2): amended, on 9 April 2019, by section 48(6) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 546(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

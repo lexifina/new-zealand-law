@@ -124,6 +124,8 @@
 
 - **(4)** Nothing in sections 543 to 547, or in any other provision that authorises regulations to be made under this Act, limits subsection (1)﻿(p).
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 548(1)﻿(a): amended, on 9 April 2019, by section 49(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
@@ -136,3 +138,4 @@
 - Section 548(1)﻿(ja): inserted, on 9 April 2019, by section 49(4) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 548(2): amended, on 14 March 2021, by section 49(2) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 548(2): amended, on 30 January 2021, by section 171(2) of the Trusts Act 2019 (2019 No 38).
+- Section 548(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

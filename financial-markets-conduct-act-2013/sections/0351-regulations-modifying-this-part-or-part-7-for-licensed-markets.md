@@ -26,6 +26,8 @@
 
   - **(c)** be satisfied, in relation to any recommendation relating to subsection (1)﻿(e) or (f), that the extent to which the regulations disapply any enactment to issuers or financial products is not broader than is reasonably necessary to address the matters that gave rise to the regulations.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 351 heading: amended, on 1 April 2014, by section 47(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -35,3 +37,4 @@
 - Section 351(1)﻿(f): inserted, on 9 August 2017, by section 71(1) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 351(3)﻿(b): amended, on 9 August 2017, by section 71(2) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 351(3)﻿(c): inserted, on 9 August 2017, by section 71(3) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 351(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

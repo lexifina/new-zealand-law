@@ -79,7 +79,7 @@
 - [Clause 36: Minister's approval of revised draft code](0036-minister-s-approval-of-revised-draft-code.md)
 - [Clause 37: Consultation with FMA](0037-consultation-with-fma.md)
 - [Clause 38: Deadline for Minister’s approval of draft code](0038-deadline-for-ministers-approval-of-draft-code.md)
-- [Clause 39: Code comes into force by *Gazette* notice](0039-code-comes-into-force-by-gazette-notice.md)
+- [Clause 39: Commencement and status of code](0039-commencement-and-status-of-code.md)
 
 *Changes to code*
 

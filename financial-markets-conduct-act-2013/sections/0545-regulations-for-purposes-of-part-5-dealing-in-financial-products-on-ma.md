@@ -83,3 +83,9 @@
 - **(2)** Subsection (1)﻿(a), (g), (j), and (m) are subject to section 550 (which provides for certain procedural requirements relating to regulations made under those paragraphs).
 
 - **(3)** Before making a recommendation in relation to subsection (1)﻿(l) or (m), the Minister must have regard to the matters set out in section 308.
+
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 545(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

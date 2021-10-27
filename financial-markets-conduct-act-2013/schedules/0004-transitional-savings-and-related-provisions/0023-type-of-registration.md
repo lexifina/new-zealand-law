@@ -33,3 +33,9 @@
 - **(3)** A scheme may be designated under subclause (2)﻿(b) or (c) as a type of scheme in respect of a section of the scheme only and, in that case, subclause (1) treats the scheme as being on the register of managed investment schemes as that type in respect of that section of the scheme.
 
 - **(4)** Section 131(1)﻿(c) (which prevents certain changes without the FMA's consent to the conditions of entry of scheme participants) applies to a restricted scheme on and after the date on which a designation by Order in Council comes into force under subclause (2) in all cases as if that date of designation were the date of the scheme's registration under this Part.
+
+- **(5)** An order under this clause is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Schedule 4 clause 23(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

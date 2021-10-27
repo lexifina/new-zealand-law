@@ -23,3 +23,9 @@
   - **(c)** during the liquidation of the body corporate:
 
   - **(d)** in respect of a special, immaterial, or remote matter that is inconsequential to control of the body corporate.
+
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 344(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

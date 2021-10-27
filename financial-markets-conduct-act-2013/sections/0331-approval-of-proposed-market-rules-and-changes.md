@@ -15,3 +15,12 @@
     - **(ii)** any other matters that the FMA considers relevant.
 
 - **(2)** The FMA must, in considering whether to approve proposed market rules for a new market, take into account any previously approved market rules that the applicant proposes to also apply to the relevant market.
+
+- **(3)** An approval under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(4)** However, the approval does not need to incorporate the market rules or rule change that have been approved.
+
+## History
+
+- Section 331(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 331(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

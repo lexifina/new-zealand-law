@@ -94,6 +94,8 @@
 
 - **(3)** A time or an event prescribed under subsection (1)﻿(e) in respect of regulated products may be any time, or any event that occurs, on or after the time at which the products are first offered under a regulated offer or otherwise become regulated products (regardless of whether or not the products have been issued).
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 543(1)﻿(c)﻿(i): amended, on 9 August 2017, by section 90(1) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
@@ -112,3 +114,4 @@
 - Section 543(1)﻿(la): inserted, on 1 April 2014, by section 54 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 543(1)﻿(lb): inserted, on 1 April 2014, by section 54 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 543(3): inserted, on 9 August 2017, by section 90(8) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 543(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

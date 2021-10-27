@@ -19,3 +19,13 @@
   - **(b)** is of no effect if any term or condition of the approval has not been complied with.
 
 - **(6)** An approval granted under subsection (3) is for the purposes of the control limit only, and not for the purposes of any other enactment.
+
+- **(7)** An order under this section—
+
+  - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); but
+
+  - **(b)** may commence in accordance with subsection (5)﻿(a), even if it is not yet published.
+
+## History
+
+- Section 347(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

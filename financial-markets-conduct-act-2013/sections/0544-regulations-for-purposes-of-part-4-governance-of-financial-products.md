@@ -96,7 +96,10 @@
 
 - **(3)** Subsection (1)﻿(k), (o), (r), (s), and (v)﻿(iii), (iv), (via), and (ix) are subject to section 550 (which provides for certain procedural requirements relating to regulations made under those subparagraphs).
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 544(1)﻿(v)﻿(via): inserted, on 9 August 2017, by section 91(1) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 544(3): amended, on 9 August 2017, by section 91(2) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 544(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

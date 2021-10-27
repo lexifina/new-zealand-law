@@ -11,3 +11,9 @@
   - **(a)** if he or she is satisfied that it is appropriate for New Zealand laws to apply to financial products offered to persons in the designated country as set out in the proposed application regime; and
 
   - **(b)** after consulting with the FMA.
+
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 581(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
