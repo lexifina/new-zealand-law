@@ -38,11 +38,11 @@
 
 - **(5)** The Minister shall publish a notice of the making of an Order in Council under subsection (1) in—
 
-  - **(a)** each of the metropolitan daily newspapers published in Auckland, Wellington, Christchurch, and Dunedin, respectively; and
+  - **(a)** each of the metropolitan daily newspapers published in Auckland, Wellington, Christchurch, and Dunedin, respectively.
 
-  - **(b)** the *Gazette*.
+  - **(b)**
 
-- **(6)** The Minister may, by notice in the *Gazette*, declare that an Order in Council under this section does not apply in respect of a specified ship or class of ships, and may in like manner vary or revoke any such notice.
+- **(6)** The Minister may, by notice, declare that an Order in Council under this section does not apply in respect of a specified ship or class of ships, and may in like manner vary or revoke any such notice.
 
 - **(7)** A declaration under subsection (6) may be made unconditionally or upon or subject to such conditions that are specified in the notice.
 
@@ -50,6 +50,15 @@
 
 - **(9)** Subsections (2), (3), and (5) apply, with such modifications as may be necessary, to the making of a declaration under subsection (6).
 
+- **(10)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** an Order in Council under subsection (1):
+
+  - **(b)** a notice under subsection (6).
+
 ## History
 
 - Section 12(1)﻿(c): amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Section 12(5)﻿(b): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 12(6): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 12(10): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
