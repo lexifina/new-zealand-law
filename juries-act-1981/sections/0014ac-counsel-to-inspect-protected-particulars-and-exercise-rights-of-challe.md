@@ -16,7 +16,7 @@
 
   - **(b)** are payable out of public money appropriated by Parliament for the purpose.
 
-- **(5)** The chief executive may from time to time give written general directions (including in electronic form) as to how the Registrar must determine under subsection (4)﻿(a) the fees and expenses.
+- **(5)** The chief executive may from time to time give written general directions as to how the Registrar must determine under subsection (4)﻿(a) the fees and expenses.
 
 - **(6)** The general directions are in force until revoked or revoked and replaced in writing, and may (without limitation) require the Registrar, unless satisfied in a particular case that a specified exception applies, to determine the fees and expenses using specified, or specified ranges of, rates or amounts.
 
@@ -30,7 +30,10 @@
 
   - **(d)** any other factors the chief executive thinks relevant.
 
+- **(8)** General directions under subsection (5) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 14AC: inserted, on 29 April 2013, by section 18 of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
-- Section 14AC(5): amended, on 14 November 2018, by section 143 of the Courts Matters Act 2018 (2018 No 50).
+- Section 14AC(5): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 14AC(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -66,6 +66,8 @@
 
   - **(c)** the President of the New Zealand Law Society or a member of that society nominated for the purpose by the President.
 
+- **(3)** Rules under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 35(1)﻿(a): replaced, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
@@ -86,3 +88,4 @@
 - Section 35(2): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 35(2): amended, on 30 July 2000, by section 15(3) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(2): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 35(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
