@@ -26,9 +26,19 @@
 
 - **(3)** No regulations made under this section shall be deemed to be invalid solely on the ground that they delegate to the Trustees any powers, including the power from time to time to impose or vary limits as to the size, species, and number of the fish that may be taken from the Lake during any prescribed period, or any other matters affecting the management and control of the Lake.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(5)** If the regulations empower the Trustees as described in subsection (2)﻿(e),—
+
+  - **(a)** an instrument made by the Trustees under that power is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
 ## History
 
 - Section 15(2)﻿(a): amended, on 21 December 1977, by section 9(4) of the Maori Purposes Act 1977 (1977 No 103).
 - Section 15(2)﻿(d): substituted, on 21 December 1977, by section 9(4) of the Maori Purposes Act 1977 (1977 No 103).
 - Section 15(2)﻿(e): amended, on 21 December 1977, by section 9(4) of the Maori Purposes Act 1977 (1977 No 103).
 - Section 15(3): amended, on 21 December 1977, by section 9(4) of the Maori Purposes Act 1977 (1977 No 103).
+- Section 15(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 15(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
