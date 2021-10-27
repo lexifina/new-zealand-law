@@ -36,7 +36,7 @@
 
     - **(e)** the timber has been seized under section 67R and sold, released, or disposed of under section 67S and the Secretary has stated in writing that the person to whom the timber is sold, released, or disposed was not involved in the felling and harvesting of the timber in contravention of this Part.
 
-  - **(2)** Before giving an approval under subsection (1)(d), the Secretary must be satisfied that the area concerned can continue to supply an annual or periodic non-diminishing yield of tree fern trunks in perpetuity, and that yield must include the harvesting of windthrown ferns or dead ferns as they become available.
+  - **(2)** Before giving an approval under subsection (1)﻿(d), the Secretary must be satisfied that the area concerned can continue to supply an annual or periodic non-diminishing yield of tree fern trunks in perpetuity, and that yield must include the harvesting of windthrown ferns or dead ferns as they become available.
 
 - **(2)** Section 67D(3) of the principal Act is amended by inserting, after the word plan, the words or a sustainable forest management permit.
 

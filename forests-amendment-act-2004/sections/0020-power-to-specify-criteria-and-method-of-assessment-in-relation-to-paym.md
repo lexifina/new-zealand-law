@@ -6,4 +6,10 @@
 
   - **(a)** relates to the export of indigenous timber harvested from specified Maori land; and
 
-  - **(b)** was entered into before 13 July 1999, being the date on which this Act was introduced as a Bill into the House of Representatives.
+  - **(b)** was entered into before 13 July 1999, being the date on which this Act was introduced as a Bill into the House of Representatives.
+
+- **(3)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 20(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -24,4 +24,4 @@
 
 - **(3)** The Forests (Notice of Intention to Export Indigenous Timber) Regulations 2003 (SR 2003/75) are consequentially revoked.
 
-- **(4)** Despite subsection (3), the Forests (Notice of Intention to Export Indigenous Timber) Regulations 2003 continue in force until the Secretary approves a form under section 67C(3)(a) of the principal Act.
+- **(4)** Despite subsection (3), the Forests (Notice of Intention to Export Indigenous Timber) Regulations 2003 continue in force until the Secretary approves a form under section 67C(3)﻿(a) of the principal Act.

@@ -4,8 +4,6 @@
 
   **landholding** means an estate, right, title, or interest of any kind in or over an area of land by or under which indigenous timber may be harvested; but does not include an interest by way of charge or security
 
-  .
-
 - **(2)** Section 2(1) of the principal Act is amended by inserting in the definition of the term *planted indigenous forest*, after the words means any indigenous, the word timber.
 
 - **(3)** Section 2(1) of the principal Act is amended by inserting, after the definition of the term *Secretary*, the following definition:
@@ -20,8 +18,6 @@
 
   - **(d)** section 110 of the Maori Purposes Act 1931
 
-  .
-
 - **(4)** Section 2(1) of the principal Act is amended by repealing the definition of the term *timber*, and substituting the following definition:
 
   **timber**—
@@ -33,8 +29,6 @@
     - **(ii)** woody plants able to be milled; and
 
   - **(b)** includes branches, roots, and stumps of trees and other woody plants able to be milled, logs, woodchips, wood products, veneer, tree ferns, and tree fern fibre
-
-  .
 
 - **(5)** Section 2(1) of the principal Act is amended by repealing the definition of the term *West Coast indigenous production forest*.
 
