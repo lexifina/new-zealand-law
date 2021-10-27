@@ -36,6 +36,9 @@
 
 - **(5)** In recommending the making of an order appointing an earlier end date, the Minister must not recommend a date that is before 1 July 2022.
 
+- **(6)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 219: replaced, on 23 June 2020, by section 182 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 219(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -74,6 +74,8 @@
 
 - **(14)** Subpart 2 of Part 2 of Schedule 4 applies on and after a date to be appointed by the Governor-General by Order in Council.
 
+- **(14A)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(15)**
 
 - **(16)**
@@ -111,6 +113,7 @@
 - Section 2A(11): repealed, on 8 December 2009, by section 4(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 2A(12): repealed, on 8 December 2009, by section 4(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 2A(13): repealed, on 8 December 2009, by section 4(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 2A(14A): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2A(15): repealed, on 8 December 2009, by section 4(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 2A(16): repealed, on 8 December 2009, by section 4(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 2A(17): repealed, on 8 December 2009, by section 4(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

@@ -92,6 +92,8 @@
 
 - **(4)** Any regulations made under subsection (1) must be consistent with international climate change obligations.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 30G: inserted, on 26 September 2008, by section 34 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -112,3 +114,4 @@
 - Section 30G(3): replaced, on 30 November 2020, by section 203 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 30G(3A): inserted, on 5 December 2011, by section 9 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 30G(4): amended, on 23 June 2020, by section 49(12) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 30G(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

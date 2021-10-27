@@ -12,7 +12,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 - **(ae)** with respect to section 5ZS (which requires the Minister to prepare a national adaptation plan), the Minister must, in preparing a plan, take into account the economic, social, health, environmental, ecological, and cultural effects of climate change on iwi and Māori:
 
-- **(b)** with respect to the following provisions (which relate to powers to make regulations or Orders in Council or to give notice in the *Gazette*), before recommending the making of regulations or an order, or giving notice in the *Gazette*, under those provisions, the Minister must consult, or be satisfied that the chief executive has consulted, representatives of iwi and Māori that appear to the Minister or chief executive likely to have an interest in the regulations, order, or notice:
+- **(b)** with respect to the following provisions (which relate to powers to make secondary legislation), before recommending the making of secondary legislation, under those provisions, the Minister must consult, or be satisfied that the chief executive has consulted, representatives of iwi and Māori that appear to the Minister or chief executive likely to have an interest in the secondary legislation:
 
   - **(i)** section 2A(5B) or (5D) (Part 5 of Schedule 3):
 
@@ -89,6 +89,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - Section 3A(ad): inserted, on 14 November 2019, by section 5 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 3A(ae): inserted, on 14 November 2019, by section 5 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 3A(b): replaced, on 23 June 2020, by section 7(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3A(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 3A(b)﻿(via): inserted, on 1 January 2021, by section 209 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(c): repealed, on 23 June 2020, by section 7(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(d)﻿(i): amended, on 1 January 2013, by section 6 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

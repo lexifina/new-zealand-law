@@ -10,8 +10,9 @@
 
   - **(c)** made publicly available at the direction of the Minister.
 
-- **(3)** A *Gazette* notice published under this section is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012, and does not have to be presented to the House of Representatives under section 41 of that Act.
+- **(3)**
 
 ## History
 
 - Section 5ZD: inserted, on 14 November 2019, by section 8 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+- Section 5ZD(3): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

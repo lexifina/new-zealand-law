@@ -540,7 +540,7 @@
 - [Section 161G: Regulations in relation to eligible agricultural activities](sections/0161g-regulations-in-relation-to-eligible-agricultural-activities.md)
 - [Section 161H: Power to request information showing output from eligible agricultural activities](sections/0161h-power-to-request-information-showing-output-from-eligible-agricultural.md)
 - [Section 162: Order in Council adding further activity to Part 2 of Schedule 4](sections/0162-order-in-council-adding-further-activity-to-part-2-of-schedule-4.md)
-- [Section 162A: Orders are confirmable instruments](sections/0162a-orders-are-confirmable-instruments.md)
+- [Section 162A: Orders are confirmable instruments](sections/0162a-orders-are-confirmable-instruments.md) *(repealed)*
 - [Section 163: Regulations relating to methodologies and verifiers](sections/0163-regulations-relating-to-methodologies-and-verifiers.md)
 - [Section 164: Regulations relating to unique emissions factors](sections/0164-regulations-relating-to-unique-emissions-factors.md)
 - [Section 165: Regulations relating to offsetting of pre-1990 forest land](sections/0165-regulations-relating-to-offsetting-of-pre-1990-forest-land.md) *(repealed)*
@@ -553,7 +553,7 @@
 - [Section 172: Effect of expiry of material incorporated by reference](sections/0172-effect-of-expiry-of-material-incorporated-by-reference.md)
 - [Section 173: Requirement to consult](sections/0173-requirement-to-consult.md)
 - [Section 174: Public access to material incorporated by reference](sections/0174-public-access-to-material-incorporated-by-reference.md)
-- [Section 175: Application of Legislation Act 2012 to material incorporated by reference](sections/0175-application-of-legislation-act-2012-to-material-incorporated-by-refere.md)
+- [Section 175: Application of Legislation Act 2019 to material incorporated by reference](sections/0175-application-of-legislation-act-2019-to-material-incorporated-by-refere.md)
 - [Section 176: Application of Regulations (Disallowance) Act 1989 to material incorporated by reference](sections/0176-application-of-regulations-disallowance-act-1989-to-material-incorpora.md) *(repealed)*
 - [Section 177: Application of Standards and Accreditation Act 2015 not affected](sections/0177-application-of-standards-and-accreditation-act-2015-not-affected.md)
 - [Section 178: Recovery of fees or charges](sections/0178-recovery-of-fees-or-charges.md)
@@ -707,7 +707,7 @@
 - [Section 200: Effect of purchasing less than threshold level of obligation fuel](sections/0200-effect-of-purchasing-less-than-threshold-level-of-obligation-fuel.md)
 - [Section 201: Effect of registration by purchasers of obligation fuel](sections/0201-effect-of-registration-by-purchasers-of-obligation-fuel.md)
 - [Section 202: Activities added to Part 2 of Schedule 3](sections/0202-activities-added-to-part-2-of-schedule-3.md)
-- [Section 202A: Orders are confirmable instruments](sections/0202a-orders-are-confirmable-instruments.md)
+- [Section 202A: Orders are confirmable instruments](sections/0202a-orders-are-confirmable-instruments.md) *(repealed)*
 - [Section 203: Treatment of obligation fuels](sections/0203-treatment-of-obligation-fuels.md)
 
 ### Part 5B: Sector-specific provisions: stationary energy

@@ -24,6 +24,9 @@
 
 - **(6)** In this section, **increased phase-out rate** means any rate that is more than, or the same as, the rate in sections 81(2)﻿(a) and 83(2A)﻿(a), even if it is less than a rate previously set by regulations under this section.
 
+- **(7)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 84B: inserted, on 23 June 2020, by section 85 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 84B(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

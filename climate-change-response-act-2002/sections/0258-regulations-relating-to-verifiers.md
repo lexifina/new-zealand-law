@@ -36,8 +36,11 @@
 
 - **(4)** *See* sections 3A and 3B for consultation requirements that apply to the making of regulations under this section.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 258: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 258(3): replaced, on 23 June 2020, by section 195 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 258(4): inserted, on 23 June 2020, by section 195 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 258(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -60,6 +60,14 @@
 
 - **(5)** Subsection (2) is subject to sections 173(2) and 174(1) (which relate to material incorporated by reference).
 
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(7)** If regulations authorise the EPA to grant exemptions, waivers, or refunds referred to in subsection (4)﻿(j),—
+
+  - **(a)** an instrument granting an exemption or a waiver or refund is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
 ## History
 
 - Section 167: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -76,3 +84,5 @@
 - Section 167(4)﻿(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 167(4)﻿(j): added, on 8 December 2009, by section 58(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 167(4)﻿(j): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 167(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 167(7): inserted, on 28 October 2021, by regulation 40 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).

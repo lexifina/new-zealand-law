@@ -48,6 +48,8 @@
 
 - **(3)** *See* sections 3A and 3B for consultation requirements that apply to the making of regulations under subsection (1)﻿(nb).
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 168: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -66,3 +68,4 @@
 - Section 168(1)﻿(nb): inserted, on 23 June 2020, by section 146(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 168(1)﻿(o): amended, on 23 June 2020, by section 146(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 168(3): inserted, on 23 June 2020, by section 146(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 168(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

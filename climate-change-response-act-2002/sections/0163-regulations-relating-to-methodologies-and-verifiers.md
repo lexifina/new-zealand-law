@@ -10,7 +10,7 @@
 
   - **(c)** prescribing the data or other information, or the calculations of emissions or removals, that must be verified by a person or organisation recognised by the EPA under section 92; and
 
-  - **(d)** authorising the EPA to issue guidelines or standards by notice in the *Gazette* in relation to—
+  - **(d)** authorising the EPA to issue guidelines or standards by notice in relation to—
 
     - **(i)** the matters prescribed under paragraph (a); and
 
@@ -60,9 +60,21 @@
 
 - **(5)** In recommending the making of regulations under subsection (1)﻿(a) or (b), the Minister must have regard to international climate change obligations (if any) in respect of the collection of data and information relating to, and the measurement of, emissions and removals from the activity.
 
-- **(6)** Any guidelines or standards issued by the chief executive under regulations made under subsection (1)﻿(d) are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(6)**
 
 - **(7)** A person who has complied with guidelines or standards issued by the EPA in regulations made under subsection (1)﻿(d) is, in the absence of proof to the contrary, presumed to have complied with the relevant requirements specified in regulations corresponding to those guidelines or standards.
+
+- **(8)** Regulations under this section—
+
+  - **(a)** are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** have effect in accordance with subsection (3) even if they are not yet published.
+
+- **(9)** If regulations authorise the EPA to issue guidelines or standards under subsection (1)﻿(d),—
+
+  - **(a)** those guidelines or standards are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** the regulations must contain a statement to that effect.
 
 ## History
 
@@ -72,10 +84,13 @@
 - Section 163(1)﻿(ab): amended, on 5 December 2011, by section 18(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 163(1)﻿(c): amended, on 5 December 2011, by section 18(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 163(1)﻿(d): replaced, on 1 January 2013, by section 66(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 163(1)﻿(d): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 163(1)﻿(e)﻿(v): amended, on 5 December 2011, by section 18(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 163(1)﻿(e)﻿(vii): amended, on 5 December 2011, by section 18(2) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 163(4)﻿(b): amended, on 5 December 2011, by section 18(3) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 163(5): amended, on 23 June 2020, by section 143(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 163(5): amended, on 23 June 2020, by section 143(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 163(6): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 163(6): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 163(7): inserted, on 1 January 2013, by section 66(4) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 163(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 163(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

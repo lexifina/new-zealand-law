@@ -30,6 +30,9 @@
 
 - **(3)** A person may be prosecuted for, and convicted of, an offence against any provision referred to in subsection (1)﻿(a)﻿(i) even if their conduct is or may be an infringement offence.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 30M: inserted, on 23 June 2020, by section 54 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 30M(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

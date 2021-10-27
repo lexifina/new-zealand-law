@@ -44,6 +44,8 @@
 
   - **(c)** the order is in force for a period not exceeding the term of the negotiated greenhouse agreement, including any extension of the term made in accordance with the agreement.
 
+- **(7)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(7)**
 
 - **(8)**
@@ -63,5 +65,6 @@
 - Section 60(4): amended, on 23 June 2020, by section 72(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 60(5): replaced, on 23 June 2020, by section 72(4) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 60(6): amended, on 23 June 2020, by section 72(5) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 60(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 60(7): repealed, on 23 June 2020, by section 72(6) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 60(8): repealed, on 23 June 2020, by section 72(6) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

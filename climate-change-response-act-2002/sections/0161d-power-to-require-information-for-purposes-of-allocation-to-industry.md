@@ -1,6 +1,6 @@
 # Section 161D: Power to require information for purposes of allocation to industry
 
-- **(1)** The Minister may, for any of the purposes in subsection (3), by notice in the *Gazette*—
+- **(1)** The Minister may, for any of the purposes in subsection (3), by notice—
 
   - **(a)** specify a description of an activity, including the matters listed in section 161A(1)﻿(b)﻿(i) in respect of the activity:
 
@@ -58,7 +58,7 @@
 
   - **(d)** whether any matter should be considered by a review under section 160.
 
-- **(4)** A *Gazette* notice under subsection (1) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(4)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 - **(5)** Following the provision of information by any person in accordance with subsection (1)﻿(e), the Minister may give notice to the person—
 
@@ -77,5 +77,6 @@
 ## History
 
 - Section 161D: inserted, on 8 December 2009, by section 56 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 161D(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 161D(3)﻿(a): amended, on 23 June 2020, by section 138 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 161D(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 161D(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

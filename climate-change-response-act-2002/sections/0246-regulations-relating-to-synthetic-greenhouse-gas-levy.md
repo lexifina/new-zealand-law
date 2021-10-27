@@ -32,7 +32,9 @@
 
 - **(3)** *See* sections 3A and 3B for consultation requirements that apply to the making of regulations under subsection (1)﻿(a) to (e).
 
-- **(4)** Regulations made under subsection (1)﻿(a) to (e) come into force 3 months after the date of their notification in the *Gazette*, or on any later date specified in the regulations.
+- **(4)** Regulations made under subsection (1)﻿(a) to (e) come into force 3 months after the date of their publication under the Legislation Act 2019, or on any later date specified in the regulations.
+
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
@@ -40,3 +42,5 @@
 - Section 246(2): replaced, on 23 June 2020, by section 190 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 246(3): replaced, on 23 June 2020, by section 190 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 246(4): inserted, on 23 June 2020, by section 190 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 246(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 246(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

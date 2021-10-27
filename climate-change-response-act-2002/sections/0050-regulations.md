@@ -74,6 +74,12 @@
 
 - **(8)** The Governor-General may, by Order in Council, amend or replace Schedule 1, 2, or 2A so that the schedule sets out an up-to-date form of the relevant document (the Convention, the Protocol, or the Paris Agreement).
 
+- **(9)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** regulations made under this section:
+
+  - **(b)** an Order in Council made under subsection (8).
+
 ## History
 
 - Section 50(1)﻿(a): repealed, on 26 September 2008, by section 47(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -97,3 +103,5 @@
 - Section 50(7)﻿(b): replaced, on 23 June 2020, by section 61(6) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 50(7)﻿(c): repealed, on 23 June 2020, by section 61(6) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 50(8): replaced, on 23 June 2020, by section 61(7) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 50(9): replaced, on 28 October 2021, by regulation 39 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 50(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

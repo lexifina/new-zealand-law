@@ -14,10 +14,11 @@
 
 - **(3)** The regulations come into force—
 
-  - **(a)** 3 months after the date of their notification in the *Gazette*, or on any later date specified in the regulations; but
+  - **(a)** 3 months after the date of their publication under the Legislation Act 2019, or on any later date specified in the regulations; but
 
   - **(b)** if the Minister considers it is in the national interest that they be made urgently, on any earlier date specified in the regulations.
 
 ## History
 
 - Section 30H: replaced, on 23 June 2020, by section 50 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 30H(3)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

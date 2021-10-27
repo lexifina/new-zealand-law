@@ -190,7 +190,11 @@
 
   **emissions trading scheme** means (except in section 3) the greenhouse gas emissions trading scheme established under this Act
 
-  **entity**, in relation to a group, means a reporting entity or a reporting entity's subsidiary, within the meaning of section 5 of the Financial Reporting Act 2013
+  **entity**, in relation to a group, means—
+
+  - **(a)** a reporting entity within the meaning of paragraph (a) of the definition of that term in section 5 of the Financial Reporting Act 2013; or
+
+  - **(b)** a subsidiary (within the meaning of section 5 of the Financial Reporting Act 2013) of a reporting entity referred to in paragraph (a)
 
   **Environmental Protection Authority** or **EPA** means the Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011
 
@@ -700,7 +704,7 @@
 - Section 4(1) *emissions reduction plan*: inserted, on 14 November 2019, by section 6(1) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 4(1) *emissions return*: replaced, on 23 June 2020, by section 9(1), (2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *emissions trading scheme*: inserted, on 23 June 2020, by section 9(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 4(1) ***entity***: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4(1) ***entity***: replaced, on 28 October 2021, by section 55(1) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 4(1) *Environmental Protection Authority* or *EPA*: inserted, on 5 December 2011, by section 4(2) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 4(1) *ETS participant provisions*: inserted, on 23 June 2020, by section 9(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *executive board*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

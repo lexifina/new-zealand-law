@@ -6,8 +6,9 @@
 
 - **(3)** The allocation plan came into force on the day after the date it was presented to the House of Representatives.
 
-- **(4)** The allocation plan is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(4)** The allocation plan is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 70: replaced, on 23 June 2020, by section 82 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 70(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

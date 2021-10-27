@@ -54,6 +54,8 @@
 
 - **(6)** In conducting a review under subsection (5)﻿(b), the Minister must comply with subsections (3) and (4).
 
+- **(7)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 161G: inserted, on 8 December 2009, by section 56 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
@@ -61,3 +63,4 @@
 - Section 161G(4): replaced, on 23 June 2020, by section 141 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 161G(5): replaced, on 23 June 2020, by section 141 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 161G(6): replaced, on 23 June 2020, by section 141 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 161G(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

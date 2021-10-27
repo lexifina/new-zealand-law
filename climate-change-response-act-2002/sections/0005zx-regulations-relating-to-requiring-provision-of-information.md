@@ -20,6 +20,9 @@
 
 - **(3)** Before recommending the making of the regulations, the Minister must consult the Commission and the reporting organisations that the Minister considers may be affected by the proposed regulations.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 5ZX: inserted, on 14 November 2019, by section 8 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+- Section 5ZX(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

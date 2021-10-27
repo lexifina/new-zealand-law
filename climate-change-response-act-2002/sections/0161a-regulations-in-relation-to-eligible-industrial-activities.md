@@ -52,11 +52,13 @@
 
 - **(4)** Despite anything in this section or section 161C, a regulation may not be made under subsection (1) that prescribes electricity generation as an eligible industrial activity.
 
-- **(5)** The following regulations made under subsection (1) come into force on the day 5 years after the date of their notification in the *Gazette* or any later date that may be set by the regulations:
+- **(5)** The following regulations made under subsection (1) come into force on the day 5 years after the date of their publication under the Legislation Act 2019 or any later date that may be set by the regulations:
 
   - **(a)** a regulation that revokes a regulation prescribing an activity as an eligible industrial activity:
 
   - **(b)** a regulation that amends a regulation providing that an eligible industrial activity is highly emissions-intensive to provide that the eligible industrial activity is moderately emissions-intensive.
+
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
@@ -64,3 +66,5 @@
 - Section 161A(1)﻿(d): replaced, on 23 June 2020, by section 135(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 161A(3): replaced, on 23 June 2020, by section 135(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 161A(4): amended, on 23 June 2020, by section 135(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 161A(5): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 161A(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

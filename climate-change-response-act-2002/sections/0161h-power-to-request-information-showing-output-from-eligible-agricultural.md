@@ -1,6 +1,6 @@
 # Section 161H: Power to request information showing output from eligible agricultural activities
 
-- **(1)** The Minister may, after 1 January 2011, by notice in the *Gazette*,—
+- **(1)** The Minister may, after 1 January 2011, by notice,—
 
   - **(a)** specify an eligible agricultural activity in respect of which information must be provided under paragraph (d):
 
@@ -24,9 +24,10 @@
 
   - **(b)** any associated person of a person referred to in paragraph (a).
 
-- **(4)** A *Gazette* notice under subsection (1) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(4)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 161H: inserted, on 8 December 2009, by section 56 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 161H(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 161H(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 161H(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

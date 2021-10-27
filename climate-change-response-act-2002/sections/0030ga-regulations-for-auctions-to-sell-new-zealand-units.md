@@ -66,7 +66,10 @@
 
   - **(e)** providing for any other matters for the conduct of an auction that the Minister considers relevant to the effective conduct of the auction.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 30GA: replaced, on 23 June 2020, by section 50 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 30GA(2A): inserted, on 15 March 2021, by section 4 of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+- Section 30GA(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

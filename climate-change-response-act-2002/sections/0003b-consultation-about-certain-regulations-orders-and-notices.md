@@ -1,6 +1,6 @@
 # Section 3B: Consultation about certain regulations, orders, and notices
 
-- **(1)** The Minister must comply with this section before recommending the making of regulations or an Order in Council, or giving notice in the *Gazette*, under any of the following:
+- **(1)** The Minister must comply with this section before making, or recommending the making of, secondary legislation under any of the following:
 
   - **(a)** section 30G(1)﻿(b)﻿(i), (c), (j), or (k) (dealings with units under Part 2):
 
@@ -83,5 +83,6 @@
 ## History
 
 - Section 3B: inserted, on 23 June 2020, by section 8 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3B(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 3B(1)﻿(ea): inserted, on 1 January 2021, by section 210(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3B(1)﻿(s): repealed, on 1 January 2021, by section 210(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

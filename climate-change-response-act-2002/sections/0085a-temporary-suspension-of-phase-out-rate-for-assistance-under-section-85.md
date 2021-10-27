@@ -18,6 +18,8 @@
 
 - **(4)** This section is repealed on the day after the closure date specified in the Order in Council made under subsection (2)﻿(a)﻿(ii) that specifies the end of all suspensions under this section.
 
+- **(5)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 85A: inserted, on 1 January 2013, by section 36 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
@@ -29,3 +31,4 @@
 - Section 85A(2)﻿(b): amended, on 23 June 2020, by section 87(5) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 85A(2A): inserted, on 23 June 2020, by section 87(6) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 85A(3): replaced, on 23 June 2020, by section 87(6) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 85A(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

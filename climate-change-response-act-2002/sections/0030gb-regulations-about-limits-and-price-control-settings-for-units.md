@@ -80,6 +80,8 @@
 
   **New Zealand units available by other means** means the number of New Zealand units that are allocated for eligible activities, or provided to participants under negotiated greenhouse agreements, in a calendar year.
 
+- **(9)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 > Example
 >
 > Regulations are first made under this section in December 2020.
@@ -96,3 +98,4 @@
 
 - Section 30GB: replaced, on 23 June 2020, by section 50 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 30GB(2)﻿(e)﻿(iii): replaced, on 15 March 2021, by section 5 of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+- Section 30GB(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
