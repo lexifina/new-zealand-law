@@ -151,7 +151,7 @@
 
 - [Section 64: Contribution rate](sections/0064-contribution-rate.md)
 - [Section 65: Contribution rates may be changed by Order in Council](sections/0065-contribution-rates-may-be-changed-by-order-in-council.md)
-- [Section 65A: Orders are confirmable instruments](sections/0065a-orders-are-confirmable-instruments.md)
+- [Section 65A: Orders are confirmable instruments](sections/0065a-orders-are-confirmable-instruments.md) *(repealed)*
 - [Section 66: Obligation to make deductions: general rule](sections/0066-obligation-to-make-deductions-general-rule.md)
 - [Section 66A: Obligation to make deductions: transitional rule](sections/0066a-obligation-to-make-deductions-transitional-rule.md) *(repealed)*
 - [Section 67: PAYE rules apply to deductions](sections/0067-paye-rules-apply-to-deductions.md)

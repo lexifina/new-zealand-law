@@ -56,6 +56,8 @@
 
 - **(4)** If a provider chooses to participate in the mortgage diversion facility, any withdrawal made in accordance with those regulations must be treated as if it were a withdrawal that is permitted under the KiwiSaver scheme rules.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 229(1): amended, on 19 December 2007, by section 99(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -69,3 +71,4 @@
 - Section 229(2)﻿(i): amended (with effect on 1 July 2008), on 6 October 2009, by section 732(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 229(2)﻿(ia): inserted (with effect on 1 July 2008), on 6 October 2009, by section 732(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 229(2)﻿(jb): inserted, on 1 July 2013, by section 188 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 229(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

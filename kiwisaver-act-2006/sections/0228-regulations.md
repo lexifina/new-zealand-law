@@ -58,9 +58,12 @@
 
   - **(c)** is enforceable by the manager, the supervisor, or a member of the scheme, unless the regulations provide otherwise.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 228: replaced, on 1 December 2014, by section 100 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 228(1)﻿(l): replaced, on 1 April 2015, by section 6 of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section 228(1)﻿(mb): inserted, on 1 April 2020, by section 48(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 228(1B): inserted, on 1 April 2020, by section 48(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 228(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
