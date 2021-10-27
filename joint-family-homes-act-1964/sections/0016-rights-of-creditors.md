@@ -46,6 +46,8 @@
 
 - **(6)** No Order in Council under subsection (5) shall come into force within 2 years of the coming into force of any other Order in Council made under that subsection.
 
+- **(7)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 16(1): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
@@ -63,3 +65,4 @@
 - Section 16(5): inserted, on 8 November 1974, by section 9(2) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 16(5): amended, on 12 December 2002, pursuant to clause 3 of the Joint Family Homes (Specified Sum) Order 2002 (SR 2002/364).
 - Section 16(6): inserted, on 8 November 1974, by section 9(2) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 16(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
