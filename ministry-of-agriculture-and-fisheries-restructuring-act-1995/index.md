@@ -31,7 +31,7 @@
 
 ### Part 2: Administrative provisions
 
-> Heading: repealed, on 1 October 2001, pursuant to section 314(2)(v) of the Fisheries Act 1996 (1996 No 88).
+> Heading: repealed, on 1 October 2001, pursuant to section 314(2)﻿(v) of the Fisheries Act 1996 (1996 No 88).
 
 
 *Contracting out*

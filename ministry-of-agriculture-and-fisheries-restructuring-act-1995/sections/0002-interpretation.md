@@ -28,6 +28,6 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** a day in the period commencing with 20 December in any year and ending with 15 January in the following year.
 
-> Section 2 *agency*: amended, on 1 March 1998, pursuant to section 5(1)(c) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
+> Section 2 *agency*: amended, on 1 March 1998, pursuant to section 5(1)﻿(c) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 
 > Section 2 *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).

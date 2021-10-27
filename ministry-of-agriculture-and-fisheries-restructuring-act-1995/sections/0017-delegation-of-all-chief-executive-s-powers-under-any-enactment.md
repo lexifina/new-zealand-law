@@ -4,5 +4,5 @@ If the chief executive of the Ministry of Agriculture and Forestry or of the Min
 
 ## History
 
-- Section 17: amended, on 1 March 1998, pursuant to section 5(1)(c) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
+- Section 17: amended, on 1 March 1998, pursuant to section 5(1)﻿(c) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Section 17: amended, on 1 October 1996 (with effect on 1 July 1995), by section 316(1) of the Fisheries Act 1996 (1996 No 88).
