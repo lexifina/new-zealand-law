@@ -42,11 +42,14 @@
 
   - **(n)** providing that a breach of any regulation made under this section may be dealt with by way of a civil penalty, not exceeding one-third of the applicable maximum monetary penalty specified in paragraph (k).
 
-- **(2)** No exercise by the licensing authority of any power conferred on him or it pursuant to any regulation made under subsection (1)(i), or concurrence by the Minister of Foreign Affairs and Trade in the exercise of that power by the licensing authority, shall be liable to be challenged, reviewed, quashed, or called into question in any court of law on the ground that the conditions for the exercise of the power, or for that concurrence, had not arisen or had ceased.
+- **(2)** No exercise by the licensing authority of any power conferred on him or it pursuant to any regulation made under subsection (1)﻿(i), or concurrence by the Minister of Foreign Affairs and Trade in the exercise of that power by the licensing authority, shall be liable to be challenged, reviewed, quashed, or called into question in any court of law on the ground that the conditions for the exercise of the power, or for that concurrence, had not arisen or had ceased.
+
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
-- Section 8(1)(i): amended, on 1 July 1993, by section 6(1) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
-- Section 8(1)(k): replaced, on 26 March 2015, by section 5 of the Tokelau (Territorial Sea and Exclusive Economic Zone) Amendment Act 2015 (2015 No 37).
-- Section 8(1)(n): added, on 1 May 2001, by section 2 of the Tokelau (Territorial Sea and Exclusive Economic Zone) Amendment Act 1999 (1999 No 106).
+- Section 8(1)﻿(i): amended, on 1 July 1993, by section 6(1) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
+- Section 8(1)﻿(k): replaced, on 26 March 2015, by section 5 of the Tokelau (Territorial Sea and Exclusive Economic Zone) Amendment Act 2015 (2015 No 37).
+- Section 8(1)﻿(n): added, on 1 May 2001, by section 2 of the Tokelau (Territorial Sea and Exclusive Economic Zone) Amendment Act 1999 (1999 No 106).
 - Section 8(2): amended, on 1 July 1993, by section 6(1) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
+- Section 8(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

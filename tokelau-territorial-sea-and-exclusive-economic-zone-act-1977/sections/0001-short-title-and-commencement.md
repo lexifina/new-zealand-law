@@ -10,4 +10,9 @@
 
   - **(b)** bringing provisions of this Act into force on different dates in respect of specified parts of Tokelau.
 
-> Section 1(2): this Act brought into force, on 1 April 1980, by the Tokelau (Territorial Sea and Exclusive Economic Zone) Act Commencement Order 1980 (SR 1980/64).
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 1(2): this Act brought into force, on 1 April 1980, by the Tokelau (Territorial Sea and Exclusive Economic Zone) Act Commencement Order 1980 (SR 1980/64).
+- Section 1(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
