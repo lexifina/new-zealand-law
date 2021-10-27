@@ -22,8 +22,11 @@
 
 - **(3)** A banker shall not be treated for the purposes of this section as having been negligent by reason only of his failure to concern himself with the absence of, or irregularity in, indorsement of an instrument.
 
+- **(4)** An order under subsection (2)﻿(d) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 5(2)﻿(c): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
 - Section 5(2)﻿(c): amended, on 1 July 1989, pursuant to section 87 of the Public Finance Act 1989 (1989 No 44).
 - Section 5(2)﻿(c): amended, on 1 April 1978, by section 160(1) of the Public Finance Act 1977 (1977 No 65).
+- Section 5(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
