@@ -43,3 +43,9 @@
   - **(d)** provides that the relationship ends only on the death of a party or by a judicial or other process that would be recognised in the courts of New Zealand as a dissolution; and
 
   - **(e)** requires that, during the relationship, the parties may not enter into that sort of relationship with anyone else, and may not marry anyone else.
+
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 35(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
