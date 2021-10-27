@@ -17,6 +17,8 @@
 
   - **(b)** declare that this section shall apply to a teacher or group of teachers in the education service as if the teacher or group of teachers was employed by a university in New Zealand.
 
+- **(5)** An order under subsection (4) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 52B: inserted, on 22 October 1959, by section 17 of the Government Superannuation Fund Amendment Act 1959 (1959 No 85).
@@ -33,3 +35,4 @@
 - Section 52B(3): amended, on 25 October 1960, by section 3(1)﻿(b) of the Government Superannuation Fund Amendment Act 1960 (1960 No 90).
 - Section 52B(4): inserted, on 25 October 1960, by section 3(2) of the Government Superannuation Fund Amendment Act 1960 (1960 No 90).
 - Section 52B(4)﻿(b): amended, on 1 November 1976, by section 36(1) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+- Section 52B(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

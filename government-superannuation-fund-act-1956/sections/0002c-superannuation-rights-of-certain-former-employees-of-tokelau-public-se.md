@@ -22,6 +22,9 @@
 
   - **(b)** includes the successor for the time being of that body or institution, or the holder of that office, as employer for the Tokelau Public Service.
 
+- **(5)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 2C: inserted, on 1 July 2001, by section 4 of the Tokelau Amendment Act 1999 (1999 No 49).
+- Section 2C(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

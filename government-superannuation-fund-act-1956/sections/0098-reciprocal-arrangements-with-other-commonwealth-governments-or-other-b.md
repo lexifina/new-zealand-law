@@ -4,4 +4,8 @@
 
 - **(2)** Any Order in Council under this section may be at any time amended or revoked by a subsequent Order in Council; and any such amending or revoking Order in Council may contain such transitional provisions as appear to the Governor-General to be necessary or expedient.
 
-- **(3)** Every Order in Council made under this section shall be laid before Parliament within 28 days after the date of the making thereof if Parliament is then in session and, if not, shall be laid before Parliament within 28 days after the date of the commencement of the next ensuing session.
+- **(3)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 98(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

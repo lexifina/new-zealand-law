@@ -4,7 +4,7 @@
 
   - **(a)** in respect of contributions paid in respect of any period of contributory service under Part 3 or this Part by 0.25% for every month between the date of commencement of the contributor's contributory service under Part 3 or this Part and the date of payment of the refund; and
 
-  - **(b)** where the Chief of Defence Force and the Authority so agree, by a further sum by way of interest computed as if the contributions paid by the contributor (after deducting all sums from time to time received by the contributor from the Fund) had been invested at compound interest with yearly rests at a rate calculated using a method that has been determined by the Authority, approved by the Minister, and published in the *Gazette*; and, except in the case of payments made during the financial year in which the contributor retires, that interest shall be computed as if all money paid into or out of the Fund in any financial year had been paid on 30 June in that year.
+  - **(b)** where the Chief of Defence Force and the Authority so agree, by a further sum by way of interest computed as if the contributions paid by the contributor (after deducting all sums from time to time received by the contributor from the Fund) had been invested at compound interest with yearly rests at a rate calculated using a method that has been determined by the Authority (*see* subsections (11) and (12)); and, except in the case of payments made during the financial year in which the contributor retires, that interest shall be computed as if all money paid into or out of the Fund in any financial year had been paid on 30 June in that year.
 
 - **(2)** For the purposes of determining the amount of any refund of contributions payable to any contributor under subsection (1), the amount of the refund shall include any amount payable to the contributor under section 35(1) of the Government Superannuation Fund Amendment Act 1976.
 
@@ -44,9 +44,14 @@
 
 - **(10)** Where a contributor who has elected to leave contributions in the Fund under subsection (6) dies while any contributions are held in the Fund on his or her behalf and while not contributing and does not leave a spouse or partner, sections 61O and 61Q shall not apply and there shall be paid out of the Fund to the contributor's personal representatives in trust for the persons entitled to receive them under the contributor's will or under the Acts relating to the distribution of intestate estates, as the case may be, the contributor's contributions to the Fund increased in respect of contributions paid in respect of any period of contributory service under Part 3 or this Part by 0.25% for every month between the date of commencement of the contributor's contributory service under Part 3 or this Part and the date of the contributor's death.
 
+- **(11)** The Authority may not make a determination under subsection (1)﻿(b) unless the Minister has approved the proposed method.
+
+- **(12)** A determination under that subsection is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 71K: inserted, on 25 December 1986, by section 15(1) of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
+- Section 71K(1)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 71K(1)﻿(b): amended, on 2 October 2001, by section 15 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 71K(1)﻿(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 71K(1)﻿(b): amended, on 1 July 1992, by section 10 of the Government Superannuation Fund Amendment Act (No 2) 1992 (1992 No 61).
@@ -60,3 +65,5 @@
 - Section 71K(9): amended, on 26 April 2005, by section 4(3) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 71K(10): inserted, on 1 April 1988, by section 14 of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 71K(10): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 71K(11): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 71K(12): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
