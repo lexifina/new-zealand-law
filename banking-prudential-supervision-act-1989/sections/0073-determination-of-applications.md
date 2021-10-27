@@ -22,6 +22,9 @@
 
 - **(4)** The Bank shall give notice in the *Gazette* of the registration of any person as a registered bank under this section.
 
+- **(5)** Regulations under subsection (3) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 73(2): replaced, on 21 August 2003, by section 14 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 73(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

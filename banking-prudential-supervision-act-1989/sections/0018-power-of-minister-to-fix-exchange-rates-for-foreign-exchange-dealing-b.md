@@ -17,3 +17,9 @@
 - **(4)** The Minister shall not give a direction under subsection (1) unless the Minister has been authorised to do so by the Governor-General by Order in Council within 30 days before the direction is given and a separate authorisation shall be required for each separate occasion on which a direction is given.
 
 - **(5)** The Minister shall give notice in the *Gazette* of the fact that a direction has been given and that a direction has been revoked.
+
+- **(6)** An Order in Council under subsection (4) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 18(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

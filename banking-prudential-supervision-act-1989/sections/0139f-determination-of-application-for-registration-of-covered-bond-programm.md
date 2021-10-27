@@ -44,6 +44,9 @@
 
   - **(d)** prescribing conditions in relation to the entities, persons, or partnerships referred to in paragraphs (a) and (b).
 
+- **(4)** Regulations under subsection (3) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 139F: inserted, on 10 December 2013, by section 9 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+- Section 139F(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

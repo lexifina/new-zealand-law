@@ -56,6 +56,12 @@
 
     - **(iii)** the integrity of statutory management, corporate insolvency, and personal property securities law.
 
+- **(5)** Regulations under this section—
+
+  - **(a)** are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** if they are made in reliance on section 152, must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
+
 ## History
 
 - Section 173(1)﻿(f): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -66,3 +72,4 @@
 - Section 173(2): inserted, on 31 August 2019, by section 7(2) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 173(3): inserted, on 31 August 2019, by section 7(2) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 173(4): inserted, on 31 August 2019, by section 7(2) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 173(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

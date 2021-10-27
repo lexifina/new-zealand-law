@@ -128,7 +128,7 @@
 - [Section 63F: Replacement charter](sections/0063f-replacement-charter.md)
 - [Section 63G: Consultation about replacement charter](sections/0063g-consultation-about-replacement-charter.md)
 - [Section 63H: Publication of charter](sections/0063h-publication-of-charter.md)
-- [Section 63I: Status of charter](sections/0063i-status-of-charter.md)
+- [Section 63I: Status of charter](sections/0063i-status-of-charter.md) *(repealed)*
 - [Section 63J: Code of conduct](sections/0063j-code-of-conduct.md)
 - [Section 63K: Content of code](sections/0063k-content-of-code.md)
 - [Section 63L: Publication and status of code](sections/0063l-publication-and-status-of-code.md)
@@ -372,7 +372,7 @@
 - [Section 150: Duty to deliver books and property to statutory manager](sections/0150-duty-to-deliver-books-and-property-to-statutory-manager.md)
 - [Section 151: Offence to destroy, alter, or conceal records](sections/0151-offence-to-destroy-alter-or-conceal-records.md)
 - [Section 152: Regulations relating to powers of Bank and statutory manager](sections/0152-regulations-relating-to-powers-of-bank-and-statutory-manager.md)
-- [Section 152A: Regulations are confirmable instruments](sections/0152a-regulations-are-confirmable-instruments.md)
+- [Section 152A: Regulations are confirmable instruments](sections/0152a-regulations-are-confirmable-instruments.md) *(repealed)*
 - [Section 153: Application of other Acts](sections/0153-application-of-other-acts.md)
 - [Section 154: Appointment of auditors](sections/0154-appointment-of-auditors.md)
 - [Section 155: Annual accounts](sections/0155-annual-accounts.md)

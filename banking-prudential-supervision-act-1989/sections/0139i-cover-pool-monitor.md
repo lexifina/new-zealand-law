@@ -38,6 +38,9 @@
 
 - **(4)** However, to avoid doubt, a person's appointment as auditor does not affect his, her, or its independence.
 
+- **(5)** Regulations under subsection (2) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 139I: inserted, on 10 December 2013, by section 9 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+- Section 139I(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

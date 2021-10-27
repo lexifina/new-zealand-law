@@ -14,9 +14,12 @@
 
 - **(4)** Every body corporate formed and registered under subsection (1) shall, for the purposes of this Part, be deemed to be a registered bank subject to statutory management as if that body corporate had been declared to be subject to statutory management pursuant to section 117, and the statutory manager of it, in its capacity as a branch, shall be the statutory manager of that body corporate as if that statutory manager had been appointed pursuant to that section and the provisions of this Part shall apply accordingly.
 
+- **(5)** An Order in Council under subsection (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 123 heading: amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 123(1)﻿(a): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 123(1)﻿(b): replaced, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 123(1)﻿(c): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 123(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

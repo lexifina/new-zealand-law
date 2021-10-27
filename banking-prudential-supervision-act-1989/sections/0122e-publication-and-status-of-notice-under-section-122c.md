@@ -8,10 +8,11 @@
 
 - **(2)** The notice may take effect at any time after it is published under subsection (1)﻿(a).
 
-- **(3)** The notice is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act.
+- **(3)**
 
 - **(4)** The notice cannot be varied or revoked.
 
 ## History
 
 - Section 122E: inserted, on 31 August 2019, by section 5 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 122E(3): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

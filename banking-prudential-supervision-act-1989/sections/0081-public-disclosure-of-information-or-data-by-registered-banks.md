@@ -22,11 +22,12 @@
 
   - **(d)** any other matters relating to the business, operation, and management of a registered bank.
 
-- **(4)** The Order in Council must be published in the *Gazette*.
+- **(4)** An Order in Council under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-- **(5)** An Order in Council made under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(5)**
 
 ## History
 
 - Section 81: replaced, on 21 August 2003, by section 21 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 81(5): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 81(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 81(5): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

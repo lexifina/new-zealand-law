@@ -14,8 +14,11 @@
 
 - **(4)** Nothing in this section limits or affects any other enactment which provides for the winding up, liquidation, or dissolution of any body corporate or any class of body corporate.
 
+- **(5)** An Order in Council under subsection (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 136: replaced, on 1 July 1994, by section 2 of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
 - Section 136(1)﻿(a): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 136(1)﻿(b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 136(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -18,6 +18,8 @@
 
 - **(9)** To avoid doubt, the Bank or any other person is not a director (within the meaning of section 126 of the Companies Act 1993) of any registered bank or an associated person of the registered bank by reason only of the Bank or that other person exercising the powers conferred by this Part.
 
+- **(10)** An Order in Council under subsection (8) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 153: replaced, on 1 July 1994, by section 9 of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
@@ -28,3 +30,4 @@
 - Section 153(4): amended, on 18 June 2007, by section 17 of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 153(8): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 153(9): inserted, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 153(10): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

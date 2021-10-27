@@ -14,7 +14,10 @@
 
 - **(5)** The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, make regulations prescribing Australian financial authorities for the purposes of this section and section 121A.
 
+- **(6)** Regulations under subsection (5) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 68A: inserted, on 15 December 2006, by section 6 of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
 - Section 68A(1): amended, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 68A(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

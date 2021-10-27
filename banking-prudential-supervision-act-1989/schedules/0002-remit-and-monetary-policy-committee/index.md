@@ -15,7 +15,7 @@
 - [Clause 4: Period during which remit is in force](0004-period-during-which-remit-is-in-force.md)
 - [Clause 5: Publication and presentation of remit](0005-publication-and-presentation-of-remit.md)
 - [Clause 6: Remit may be replaced or issued](0006-remit-may-be-replaced-or-issued.md)
-- [Clause 7: Status of remit](0007-status-of-remit.md)
+- [Clause 7: Status of remit](0007-status-of-remit.md) *(repealed)*
 
 ### Part 2: MPC and its members
 

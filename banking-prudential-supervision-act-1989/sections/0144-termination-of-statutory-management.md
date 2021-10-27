@@ -36,6 +36,8 @@
 
   - **(c)** the appointment of any person appointed as a member of an advisory committee under section 119 in relation to the statutory management of that subsidiary shall terminate on the date and at the time referred to in paragraph (a).
 
+- **(7)** An Order in Council under subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 144(2): replaced, on 1 July 1994, by section 7(1) of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
@@ -50,3 +52,4 @@
 - Section 144(6)﻿(a): amended, on 26 April 1999, by section 7(d) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
 - Section 144(6)﻿(b): amended, on 26 April 1999, by section 7(e) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
 - Section 144(6)﻿(c): amended, on 26 April 1999, by section 7(e) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 144(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -34,6 +34,8 @@
 
 - **(7)** Subsections (1)﻿(a) and (2) are subject to section 139J(4).
 
+- **(8)** An Order in Council under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 117(1)﻿(b): amended, on 21 August 2003, by section 32(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
@@ -44,3 +46,4 @@
 - Section 117(5): inserted, on 26 April 1999, by section 2 of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
 - Section 117(6): inserted, on 21 August 2003, by section 32(4) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 117(7): inserted, on 10 December 2013, by section 4 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+- Section 117(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
