@@ -366,7 +366,13 @@ The status of pre-1990 forest land as exempt land runs with the land and is not 
 
 - **(2)** *See* sections 3A and 3B for consultation requirements that apply to the making of the regulations.
 
-- **(3)** The regulations come into force 3 months after the date of their notification in the *Gazette*, or on any later date specified in the regulations.
+- **(3)** The regulations come into force 3 months after the date of their publication under the Legislation Act 2019, or on any later date specified in the regulations.
+
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+> Section 180G(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+
+> Section 180G(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 
 ## 180H: Methodology for pre-1990 forest land cleared in 8 years or less
 
@@ -1162,7 +1168,13 @@ If an activity listed in Part 1A of Schedule 3 is carried out on P90 offsetting 
 
 - **(2)** *See* sections 3A and 3B for consultation requirements that apply to the making of the regulations.
 
-- **(3)** The regulations come into force 3 months after the date of their notification in the *Gazette* or on any later date specified in the regulations.
+- **(3)** The regulations come into force 3 months after the date of their publication under the Legislation Act 2019 or on any later date specified in the regulations.
+
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+> Section 181W(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+
+> Section 181W(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 
 ### 4: Post-1989 forest land (standard and permanent forestry)
 
@@ -2718,7 +2730,13 @@ Despite section 63, a person who is or was a participant in respect of an activi
 
   - **(b)** comply with the consultation requirements in sections 3A and 3B.
 
-- **(3)** Regulations made under this section come into force 3 months after the date of their notification in the *Gazette*, or on any later date specified in the regulations.
+- **(3)** Regulations made under this section come into force 3 months after the date of their publication under the Legislation Act 2019, or on any later date specified in the regulations.
+
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+> Section 190F(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+
+> Section 190F(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 
 ## 190G: Permanent forestry land must not be deforested
 
@@ -3046,7 +3064,17 @@ Carbon accounting areas cannot be reconfigured (whether by application under sec
 
 - **(8)** *See also* sections 169 to 175 (incorporation by reference).
 
-- **(9)** Regulations made under this section come into force 3 months after the date of their notification in the *Gazette*, or on any later date specified in the regulations.
+- **(9)** Regulations made under this section come into force 3 months after the date of their publication under the Legislation Act 2019, or on any later date specified in the regulations.
+
+- **(10)** Regulations under this section—
+
+  - **(a)** are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** have effect in accordance with subsection (3) even if they are not yet published.
+
+> Section 191I(9): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+
+> Section 191I(10): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 
 ### 6: P89 offsetting
 
@@ -3810,6 +3838,14 @@ A participant for a carbon accounting area containing P89 offsetting (approved) 
 
 - **(6)** *See also* sections 169 to 175 (incorporation by reference).
 
+- **(7)** Regulations under this section—
+
+  - **(a)** are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** have effect in accordance with subsection (3) even if they are not yet published.
+
+> Section 192U(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+
 ### 7: Temporary adverse events
 
 ## 193: Interpretation for this subpart
@@ -4316,9 +4352,15 @@ A hectare of temporary adverse event land achieves **carbon recovery** when the 
 
 - **(5)** *See* sections 3A and 3B for consultation requirements that apply to the making of regulations under this section.
 
-- **(6)** Regulations made under this section come into force 3 months after the date of their notification in the *Gazette*, or on any later date specified in the regulations.
+- **(6)** Regulations made under this section come into force 3 months after the date of their publication under the Legislation Act 2019, or on any later date specified in the regulations.
 
 - **(7)** *See also* sections 169 to 175 (incorporation by reference).
+
+- **(8)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+> Section 193R(6): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+
+> Section 193R(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 
 ### 8: General
 
@@ -4380,13 +4422,25 @@ A hectare of temporary adverse event land achieves **carbon recovery** when the 
 
   - **(d)** providing for how, and for how long, the EPA may extend a deadline for submitting the input return for any emissions return or for each type of emissions return:
 
-  - **(e)** authorising the EPA to issue guidelines or standards by notice in the *Gazette* in relation to the matters specified under paragraphs (b) to (d).
+  - **(e)** authorising the EPA to issue guidelines or standards in relation to the matters specified under paragraphs (b) to (d).
 
 - **(2)** *See* sections 3A and 3B for consultation requirements that apply to the making of the regulations.
 
-- **(3)** Any guidelines or standards issued by the EPA under regulations made under subsection (1)﻿(e) are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(3A)** If regulations authorise the EPA to issue guidelines or standards under subsection (1)﻿(e),—
+
+  - **(a)** those guidelines or standards are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** the regulations must contain a statement to that effect.
 
 - **(4)** A person who has complied with guidelines or standards issued by the EPA under regulations made under subsection (1)﻿(e) is, in the absence of proof to the contrary, presumed to have complied with the relevant requirements specified in regulations corresponding to those guidelines or standards.
+
+> Section 194B(1)﻿(e): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+
+> Section 194B(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+
+> Section 194B(3A): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 
 ### Notification of status of forest land
 
@@ -4584,7 +4638,13 @@ The EPA may give 1 or more forestry classifications to an area of land in accord
 
 - **(4)** *See* sections 3A and 3B for consultation requirements that apply to the making of regulations under this section.
 
-- **(5)** Regulations made under this section come into force 3 months after the date of their notification in the *Gazette*, or on any later date specified in the regulations.
+- **(5)** Regulations made under this section come into force 3 months after the date of their publication under the Legislation Act 2019, or on any later date specified in the regulations.
+
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+> Section 196F(5): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+
+> Section 196F(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 
 ### Grant-funded forests
 
@@ -4625,3 +4685,7 @@ A participant in an activity of standard forestry or permanent forestry in a car
   - **(a)** stem directly from the relevant activity; or
 
   - **(b)** are associated with a product or other thing that is the subject of the relevant activity.
+
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+> Section 197A(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
