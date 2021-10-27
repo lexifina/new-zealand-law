@@ -33,3 +33,9 @@
   - **(h)** any other document specified by the Governor-General by Order in Council made on the recommendation of the Minister:
 
   - **(i)** an item specified in any of paragraphs (a) to (h) that is required to be served by personal service.
+
+- **(3)** An order under subsection (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 4(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
