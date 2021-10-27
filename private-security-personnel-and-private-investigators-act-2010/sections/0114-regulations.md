@@ -44,9 +44,12 @@
 
   - **(c)** without limiting paragraph (b), provide that a standard or other measure of competency, knowledge, and skills met within a certain period before a specified date be accepted as meeting the requirements prescribed under subsection (1)﻿(h)﻿(ii).
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 114(1)﻿(a): repealed, on 14 November 2018, by section 225 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 114(1)﻿(d): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 114(1)﻿(i): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 114(1)﻿(k): amended, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 114(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

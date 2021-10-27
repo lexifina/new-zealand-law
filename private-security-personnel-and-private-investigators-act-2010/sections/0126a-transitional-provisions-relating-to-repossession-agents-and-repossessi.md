@@ -16,6 +16,9 @@
 
 - **(6)** Subsections (4) and (5) do not apply to applications for licences made after the day that is 5 years after the date on which this section comes into force.
 
+- **(7)** An order under subsection (3) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 126A: inserted, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 126A(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

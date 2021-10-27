@@ -17,3 +17,9 @@
   - **(a)** is satisfied that there is no material benefit to be gained by requiring the persons concerned to be licensed; and
 
   - **(b)** has consulted the persons or organisations that, in the opinion of the Minister, have an interest in the proposed declaration.
+
+- **(3)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it relates exclusively to an individual.
+
+## History
+
+- Section 12(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

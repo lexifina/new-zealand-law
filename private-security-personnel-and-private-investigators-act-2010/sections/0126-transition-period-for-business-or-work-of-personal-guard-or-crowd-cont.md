@@ -9,3 +9,9 @@
 - **(4)** A person who performs the work of a crowd controller employee described in section 19 is not required to hold a certificate of approval under this Act in respect of that class of work until the specified date.
 
 - **(5)** In this section, **specified date** means the date that is specified for the purpose of this section by the Governor-General by Order in Council.
+
+- **(6)** An order under subsection (5) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 126(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
