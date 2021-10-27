@@ -30,7 +30,10 @@ Be it therefore enacted as follows:
 
 - **(10)** The Governor-General may from time to time, by Order in Council, make all such regulations as he deems necessary for effectually carrying out the provisions of this section.
 
+- **(11)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
-- Section 8(1): amended, on 27 November 1947, pursuant to section 9(2)(a) of the Maori Purposes Act 1947 (1947 No 59).
-- Section 8(4)(b): amended, on 26 September 2006, by section 99(1) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).
+- Section 8(1): amended, on 27 November 1947, pursuant to section 9(2)﻿(a) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 8(4)﻿(b): amended, on 26 September 2006, by section 99(1) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).
+- Section 8(11): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

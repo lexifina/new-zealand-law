@@ -4,4 +4,4 @@ An Act to amend the laws relating to Maori and Maori land, to adjust certain cla
 
 > Title: amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
 
-> Title: amended, on 27 November 1947, pursuant to section 9(2)(a) of the Maori Purposes Act 1947 (1947 No 59).
+> Title: amended, on 27 November 1947, pursuant to section 9(2)﻿(a) of the Maori Purposes Act 1947 (1947 No 59).
