@@ -8,6 +8,9 @@
 
 - **(4)** If any society contravenes any provision of this section that is applicable to it, the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
 
+- **(5)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 56D: inserted, on 1 September 1987, by section 12 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 56D(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

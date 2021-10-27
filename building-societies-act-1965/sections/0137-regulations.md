@@ -28,6 +28,8 @@
 
 - **(3)** Any fee payable to the Registrar is recoverable by the Registrar in any court of competent jurisdiction as a debt due to the Crown.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 137(1)﻿(a): amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
@@ -38,3 +40,4 @@
 - Section 137(1)﻿(ca): inserted, on 22 December 1980, by section 19 of the Building Societies Amendment Act 1980 (1980 No 92).
 - Section 137(2): inserted, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
 - Section 137(3): inserted, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 137(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
