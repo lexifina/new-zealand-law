@@ -46,9 +46,9 @@ In this section, and in sections 23B and 23C, unless the context otherwise requi
 
   - **(i)** where—
 
-    - **(A)** the Minister has either notified consent, not being provisional consent, in the *Gazette* under section 20, or refused to grant such consent, in relation to the medicine that is the subject of the innovative medicine application; and
+    - **(A)** the Minister has given notice of consent, not being provisional consent, under section 20, or refused to give consent, in relation to the medicine that is the subject of the innovative medicine application; and
 
-    - **(B)** the date of that notification or refusal is not more than 5 years after the Minister received an application in relation to that medicine,—
+    - **(B)** the date of publication of the notice of consent or the date of the refusal is not more than 5 years after the Minister received an application in relation to that medicine,—
 
     on the date 5 years after the date of that notification or refusal; or
 
@@ -58,9 +58,9 @@ In this section, and in sections 23B and 23C, unless the context otherwise requi
 
   - **(i)** where—
 
-    - **(A)** the Minister has notified or notifies consent, not being provisional consent, in the *Gazette* under section 20, or refused or refuses to grant such consent, in relation to the medicine that was the subject of the innovative medicine application; and
+    - **(A)** the Minister has given or gives notice of consent, not being provisional consent, under section 20, or refused or refuses to give consent, in relation to the medicine that was the subject of the innovative medicine application; and
 
-    - **(B)** the date of that notification or refusal is or was, as the case may be, not more than 5 years after the Minister received an application in relation to that medicine,—
+    - **(B)** the date of publication of the notice of consent or the date of the refusal is or was, as the case may be, not more than 5 years after the Minister received an application in relation to that medicine,—
 
     on the date 5 years after the date of that notification or refusal; or
 
@@ -72,3 +72,7 @@ In this section, and in sections 23B and 23C, unless the context otherwise requi
 
 - Section 23A: inserted, on 1 January 1995, by section 2 of the Medicines Amendment Act 1994 (1994 No 128).
 - Section 23A *confidential information*: replaced, on 8 November 2016, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 23A(a)﻿(i)﻿(A) *protected period*: replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 23A(a)﻿(i)﻿(B) *protected period*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 23A(b)﻿(i)﻿(A) *protected period*: replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 23A(b)﻿(i)﻿(B) *protected period*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

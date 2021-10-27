@@ -12,8 +12,15 @@
 
   - **(b)** the making of that Order in Council is necessary to meet the needs of the community in the particular location of the pharmacy or proposed pharmacy.
 
-- **(3)** The Minister's reasons for making the recommendation must be included in, or appended to, the Order in Council.
+- **(3)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it relates exclusively to an individual.
+
+- **(4)** An order under this section that is not secondary legislation must be published on an Internet site maintained by or on behalf of the department.
+
+- **(5)** The Minister’s reasons for recommending the making of the order must be published with the order.
 
 ## History
 
 - Section 105C: inserted, on 18 September 2004, by section 21 of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 105C(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 105C(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 105C(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

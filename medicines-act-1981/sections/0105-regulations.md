@@ -98,15 +98,21 @@
 
 - **(5A)** For the purposes of subsection (1)﻿(qa),—
 
-  - **(a)** **specified prescription medicines** means prescription medicines specified by the Director-General by notice in the *Gazette*; and
+  - **(a)** **specified prescription medicines** means prescription medicines specified by the Director-General by notice; and
 
-  - **(b)** **specified class or description of prescription medicines** means a class or description of prescription medicines specified by the Director-General by notice in the *Gazette*.
+  - **(b)** **specified class or description of prescription medicines** means a class or description of prescription medicines specified by the Director-General by notice.
 
 - **(5B)** Before issuing a notice under subsection (5A), the Director-General must consult with those organisations or bodies that appear to the Director-General to be representative of persons likely to be substantially affected by the notice.
 
 - **(6)** Notwithstanding anything contained in any regulation made under this section, any person may, at any time within 12 months after the date of the commencement of the regulation, sell any medicine or medical device of which the sale is otherwise lawful, if he proves that at that date the medicine or medical device was part of the existing stock-in-trade in New Zealand of any person carrying on business there, and that since that date no act has been done whereby the medicine or medical device fails to conform to the regulation.
 
 - **(7)** For the purposes of subsection (6) any goods purchased before the said date for importation into New Zealand shall be deemed to be part of the purchaser's stock-in-trade in New Zealand.
+
+- **(8)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** regulations under this section:
+
+  - **(b)** a notice under subsection (5A).
 
 ## History
 
@@ -121,4 +127,7 @@
 - Section 105(1)﻿(qb): inserted, on 15 October 1999, by section 14 of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 105(2)﻿(c): amended, on 22 October 2003, by section 5 of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
 - Section 105(5A): inserted, on 1 July 2014, by section 35(6) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 105(5A)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 105(5A)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 105(5B): inserted, on 1 July 2014, by section 35(6) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 105(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

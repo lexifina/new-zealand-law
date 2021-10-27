@@ -16,7 +16,7 @@
 
   **analyst** means—
 
-  - **(a)** any person who is designated by the Minister by notice in the *Gazette* as the analyst in charge of an approved laboratory; or
+  - **(a)** any person who is designated by the Minister by notice as the analyst in charge of an approved laboratory; or
 
   - **(b)** any person who works in an approved laboratory and who is authorised, by the analyst in charge of that laboratory, to act as an analyst for the purposes of this Act, either generally or in any particular case
 
@@ -42,7 +42,7 @@
 
   **appropriate committee** means a committee appointed under section 8(1)
 
-  **approved laboratory** means a laboratory approved by the Minister by notice in the *Gazette* for the purposes of this Act
+  **approved laboratory** means a laboratory approved by the Minister by notice for the purposes of this Act
 
   **authorised prescriber** means—
 
@@ -276,18 +276,16 @@
 
 - **(2)** Any approval by the Minister of a laboratory as an approved laboratory for the purposes of this Act may be given on such terms and conditions as the Minister thinks fit and as are specified in the notice approving that laboratory.
 
-- **(3)** A notice given by the Minister in the *Gazette* for the purposes of subsection (1) is—
-
-  - **(a)** a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act; and
-
-  - **(b)** a regulation for the purposes of the Interpretation Act 1999.
+- **(3)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 2(1) *analyst*: substituted, on 1 July 1992, by section 2(1) of the Medicines Amendment Act 1992 (1992 No 50).
+- Section 2(1) *analyst*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *animal*: amended, on 28 May 2002, by section 5 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
 - Section 2(1) *animal remedy*: substituted, on 2 July 2001, by section 85 of the Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87).
 - Section 2(1) *approved laboratory*: inserted, on 1 July 1992, by section 2(2) of the Medicines Amendment Act 1992 (1992 No 50).
+- Section 2(1) *approved laboratory*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *authorised prescriber*: replaced, on 1 July 2014, by section 4(1) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) *controlled drug*: inserted, on 22 October 2003, by section 3(1) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
 - Section 2(1) *Customs* or *the Customs*: inserted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
@@ -338,4 +336,4 @@
 - Section 2(1) *veterinarian*: amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
 - Section 2(1) *veterinary surgeon*: repealed, on 15 October 1999, by section 2(2) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 2(2): added, on 1 July 1992, by section 2(3) of the Medicines Amendment Act 1992 (1992 No 50).
-- Section 2(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 2(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

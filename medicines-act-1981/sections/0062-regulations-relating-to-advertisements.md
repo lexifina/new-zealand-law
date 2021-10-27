@@ -17,3 +17,16 @@
   - **(b)** shall be designed to achieve a fair and balanced indication of the potential effects of the medicine or medical device or method of treatment advertised; and
 
   - **(c)** shall not require the disclosure of information that may reasonably be regarded as confidential, or that cannot reasonably be expected to be in the possession of the person on whose behalf the advertisement is published, or the inclusion of which in the advertisement is otherwise impracticable.
+
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(4)** If the regulations enable the Minister to make requirements or directions under subsection (1)﻿(c),—
+
+  - **(a)** those requirements or directions are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
+## History
+
+- Section 62(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 62(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

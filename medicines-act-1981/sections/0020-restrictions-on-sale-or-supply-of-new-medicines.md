@@ -10,7 +10,7 @@
 
   - **(c)** advertise the availability of—
 
-  any medicine to which this section applies before the consent or provisional consent of the Minister to the distribution of the medicine has been notified in the *Gazette*, or otherwise than in accordance with such conditions as may be imposed by the Minister on giving his consent or provisional consent and notified in the *Gazette*.
+  any medicine to which this section applies before the consent or provisional consent of the Minister to the distribution of the medicine has been given by notice, or otherwise than in accordance with such conditions as may be imposed by the Minister on giving his or her consent or provisional consent and set out in the notice.
 
 - **(3)** No consent given under this section shall be deemed to warrant the safety or efficacy of the medicine to which the consent relates.
 
@@ -28,8 +28,12 @@
 
 - **(7)** Any consent that was given in respect of any medicine by the Minister under section 12(2) of the Food and Drug Act 1969 and in force immediately before the commencement of this Act shall be deemed for the purposes of this section and section 35 to have been given under this section.
 
+- **(8)** A notice under subsection (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
+- Section 20(2): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 20(4): substituted, on 19 May 1998, by section 11 of the Copyright (Removal of Prohibition on Parallel Importing) Amendment Act 1998 (1998 No 20).
 - Section 20(6A): inserted, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Section 20(6A): amended, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Section 20(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

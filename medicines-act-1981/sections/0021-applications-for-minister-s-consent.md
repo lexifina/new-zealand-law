@@ -48,7 +48,7 @@
 
 - **(3)** Notwithstanding anything in subsection (1), in the case of a medicine to which section 20 applies by virtue of subsection (1) of that section, the notice deposited with the Director-General under section 24 shall, subject to subsections (4) and (5), be a sufficient application for the consent of the Minister under the said section 20.
 
-- **(4)** At any time before the publication of a notice in the *Gazette* signifying the consent of the Minister to the distribution of a medicine in respect of which an application under section 20 has been made, the Director-General may, by notice in writing given to the person in whose name the application was made, require that person to supply—
+- **(4)** At any time before the publication of a notice signifying the consent of the Minister to the distribution of a medicine in respect of which an application under section 20 has been made, the Director-General may, by notice in writing given to the person in whose name the application was made, require that person to supply—
 
   - **(a)** such samples of the medicine; and
 
@@ -62,3 +62,4 @@
 
 - Section 21(1)﻿(a): repealed (without coming into force), on 8 March 1985, by section 2 of the Medicines Amendment Act 1985 (1985 No 29).
 - Section 21(1)﻿(ca): inserted, on 8 August 1990, by section 2 of the Medicines Amendment Act (No 2) 1990 (1990 No 97).
+- Section 21(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
