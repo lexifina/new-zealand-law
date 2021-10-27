@@ -70,6 +70,8 @@
 
   - **(b)** after consultation with the Minister of Customs.
 
+- **(7)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 92(1)﻿(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
@@ -83,3 +85,4 @@
 - Section 92(5): inserted, on 1 July 2012, by section 10 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 92(6): inserted, on 1 July 2012, by section 10 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 92(6)﻿(a): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 92(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

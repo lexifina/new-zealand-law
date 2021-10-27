@@ -16,8 +16,11 @@
 
 - **(6)** Despite section 116(2) of the Crown Entities Act 2004, the Governor-General may not make an Order in Council under section 116(1) of that Act in relation to a DHB.
 
+- **(7)** An order under this clause is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Schedule 3 clause 44(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Schedule 3 clause 44(5): replaced, on 31 October 2018, by section 19 of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
 - Schedule 3 clause 44(6): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 44(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

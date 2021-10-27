@@ -20,7 +20,7 @@
 
 - **(6)** Every DHB must give effect to the direction as soon as it comes into force.
 
-- **(7)** As soon as practicable after the direction comes into force, the Minister must ensure that a copy of it is published in the *Gazette* and on an Internet site operated by the Ministry of Health.
+- **(7)**
 
 - **(8)** If the direction does not come into force, the Minister must, as soon as practicable, notify all DHBs that the direction has been disapplied and that it will not come into force.
 
@@ -30,6 +30,14 @@
 
 - **(11)** For the purposes of section 115(5) of the Crown Entities Act 2004, the procedure set out in this section is a procedure for giving directions.
 
+- **(12)** A direction under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), but—
+
+  - **(a)** comes into force in accordance with subsection (5), even if it is not yet published; and
+
+  - **(b)** must be published as soon as practicable after it comes into force.
+
 ## History
 
 - Section 33B: inserted, on 24 February 2011, by section 14 of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Section 33B(7): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 33B(12): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

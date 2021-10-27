@@ -22,6 +22,9 @@
 
 - **(5)** With the written permission of the Minister, a DHB may adopt an operating name that is different from the name of the DHB specified in Schedule 1.
 
+- **(6)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 19(4): amended, on 1 July 2001, by section 151 of the Local Electoral Act 2001 (2001 No 35).
+- Section 19(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
