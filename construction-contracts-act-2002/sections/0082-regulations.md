@@ -22,6 +22,9 @@
 
   - **(i)** identify alternative options which may be available to the parties to resolve their dispute (other than by continuing the adjudication process).
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 82(2): inserted, on 1 December 2015, by section 54 of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 82(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
