@@ -1,6 +1,6 @@
 # Section 108: Board may set fees
 
-- **(1)** The Board may from time to time, by notice in the *Gazette*, set fees payable in respect of the following matters:
+- **(1)** The Board may from time to time, by notice, set fees payable in respect of the following matters:
 
   - **(a)** applications for registration:
 
@@ -26,8 +26,12 @@
 
 - **(2)** The notice may exempt people of any kind or description from liability to pay any fee, and may provide for the waiver or refund of any fee.
 
+- **(3)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
+- Section 108(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 108(1)﻿(h): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 108(1)﻿(i): amended, on 28 February 2019, by section 117(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 108(1)﻿(j): amended, on 28 February 2019, by section 117(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 108(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

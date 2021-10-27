@@ -12,6 +12,9 @@
 
   - **(b)** organisations and individuals that, in its opinion, represent employers of social workers.
 
+- **(3)** The code of conduct under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 105(1)﻿(a): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 105(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

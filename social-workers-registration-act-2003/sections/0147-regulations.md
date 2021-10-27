@@ -10,8 +10,11 @@
 
 - **(2)** The Minister must not recommend the making of regulations without consulting the Board.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 147(1): amended, on 28 February 2019, by section 139(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 147(1)﻿(a): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 147(1)﻿(aa): inserted, on 28 February 2019, by section 139(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 147(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -22,7 +22,14 @@
 
 - **(5)** In this section, **appropriate standard of competence**, in relation to a social worker, means the standard of competence to be expected of a social worker practising under their individual scope of practice.
 
+- **(6)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless they apply only to 1 or more specified social workers:
+
+  - **(a)** requirements under subsection (2):
+
+  - **(b)** exemptions under subsection (3).
+
 ## History
 
 - Section 38A: inserted, on 28 February 2019, by section 58 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 38A(5): inserted, on 27 February 2021, by section 59 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 38A(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

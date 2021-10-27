@@ -54,6 +54,12 @@
 
 - **(3)** Subsection (1)﻿(p) does not apply to information required by this Act to be kept confidential.
 
+- **(4)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** standards under subsection (1)﻿(i); and
+
+  - **(b)** an instrument setting criteria under subsection (1)﻿(oa).
+
 ## History
 
 - Section 99(1)﻿(d): amended, on 27 February 2021, by section 113 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
@@ -66,3 +72,4 @@
 - Section 99(1)﻿(o): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 99(1)﻿(oa): inserted, on 28 February 2019, by section 112(5) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 99(1)﻿(p)﻿(ii): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 99(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
