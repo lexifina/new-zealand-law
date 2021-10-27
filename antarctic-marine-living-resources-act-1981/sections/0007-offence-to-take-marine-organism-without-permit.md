@@ -14,4 +14,4 @@
 
 - Section 7(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 7(1): amended, on 27 September 2001, by section 3 of the Antarctic Marine Living Resources Amendment Act 2001 (2001 No 53).
-- Section 7(2)(b): amended, on 1 May 2001, by section 3 of the Antarctic Marine Living Resources Amendment Act 1999 (1999 No 104).
+- Section 7(2)﻿(b): amended, on 1 May 2001, by section 3 of the Antarctic Marine Living Resources Amendment Act 1999 (1999 No 104).

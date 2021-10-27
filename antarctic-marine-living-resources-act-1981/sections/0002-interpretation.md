@@ -60,4 +60,4 @@
 - Section 2(1) *New Zealand national*: inserted, on 1 May 2001, by section 2(3) of the Antarctic Marine Living Resources Amendment Act 1999 (1999 No 104).
 - Section 2(1) *New Zealand national* paragraph (b): substituted, on 19 December 2002, by section 3 of the Antarctic Marine Living Resources Amendment Act 2002 (2002 No 56).
 - Section 2(1) *New Zealand national* paragraph (b): amended, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
-- Section 2(1) *New Zealand ship*: substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 2(1) *New Zealand ship*: substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).

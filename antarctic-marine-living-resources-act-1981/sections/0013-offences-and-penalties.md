@@ -18,8 +18,8 @@
 
 ## History
 
-- Section 13(1)(b): amended, on 1 May 2001, by section 6 of the Antarctic Marine Living Resources Amendment Act 1999 (1999 No 104).
-- Section 13(1)(c): amended, on 1 May 2001, by section 6 of the Antarctic Marine Living Resources Amendment Act 1999 (1999 No 104).
+- Section 13(1)﻿(b): amended, on 1 May 2001, by section 6 of the Antarctic Marine Living Resources Amendment Act 1999 (1999 No 104).
+- Section 13(1)﻿(c): amended, on 1 May 2001, by section 6 of the Antarctic Marine Living Resources Amendment Act 1999 (1999 No 104).
 - Section 13(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 13(3)(a): amended, on 27 September 2001, by section 4(a) of the Antarctic Marine Living Resources Amendment Act 2001 (2001 No 53).
-- Section 13(3)(b): amended, on 27 September 2001, by section 4(b) of the Antarctic Marine Living Resources Amendment Act 2001 (2001 No 53).
+- Section 13(3)﻿(a): amended, on 27 September 2001, by section 4(a) of the Antarctic Marine Living Resources Amendment Act 2001 (2001 No 53).
+- Section 13(3)﻿(b): amended, on 27 September 2001, by section 4(b) of the Antarctic Marine Living Resources Amendment Act 2001 (2001 No 53).
