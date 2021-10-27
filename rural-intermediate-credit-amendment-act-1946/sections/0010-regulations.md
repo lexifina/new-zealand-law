@@ -20,7 +20,10 @@
 
   Provided that all regulations made pursuant to the said section 77 and in force on the commencement of this Act, shall, in so far as they are not inconsistent with the provisions of this Act, continue in force as if they had been made under this section.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
-- Section 10(2)(c): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 10(2)﻿(c): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Subsection (3) was repealed, as from 10 August 1978, by section 4 Rural Intermediate Credit Amendment Act 1978 (1978 No 14).
+- Section 10(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
