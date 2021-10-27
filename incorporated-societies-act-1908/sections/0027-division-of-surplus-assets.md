@@ -29,6 +29,8 @@
 
 - **(7)** This section shall bind the Crown.
 
+- **(8)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 27 heading: replaced, on 1 July 1994, by section 4 of the Incorporated Societies Amendment Act 1993 (1993 No 114).
@@ -46,3 +48,4 @@
 - Section 27(5): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 27(6): inserted, on 10 December 1976, by section 2(2) of the Incorporated Societies Amendment Act 1976 (1976 No 93).
 - Section 27(7): inserted, on 10 December 1976, by section 2(2) of the Incorporated Societies Amendment Act 1976 (1976 No 93).
+- Section 27(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
