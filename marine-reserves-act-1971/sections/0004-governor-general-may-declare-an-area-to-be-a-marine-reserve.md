@@ -12,6 +12,8 @@
 
 - **(6)** If the right to do anything in a marine reserve by virtue of a mining interest is made subject to this Act or to any provision of this Act, it may continue to be exercised in the marine reserve only to the extent that it can be exercised in accordance with this Act or with the provision, as the case may be; and if it cannot be exercised in accordance with this Act or with the particular provision of this Act, it shall not be exercised at all.
 
+- **(7)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 4(3): amended (with effect on 1 April 1987), on 1 July 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
@@ -21,3 +23,4 @@
 - Section 4(4): amended, on 1 April 1980, pursuant to section 268(2) of the Coal Mines Act 1979 (1979 No 21).
 - Section 4(5): amended (with effect on 1 April 1987), on 1 July 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
 - Section 4(5): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
+- Section 4(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -26,6 +26,8 @@
 
   - **(i)** prescribe information to be included in infringement notices and reminder notices.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 24(2): inserted, on 10 April 1990, by section 60 of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -34,3 +36,4 @@
 - Section 24(2)﻿(g): inserted, on 21 December 2018, by section 27 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 24(2)﻿(h): inserted, on 21 December 2018, by section 27 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 24(2)﻿(i): inserted, on 21 December 2018, by section 27 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 24(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
