@@ -2,7 +2,7 @@
 
 - **(1)** A freedom camping notice is published in accordance with this section if a summary of the notice—
 
-  - **(a)** is published in the *Gazette*; and
+  - **(a)**
 
   - **(b)** is published in the following newspapers:
 
@@ -16,16 +16,24 @@
 
   - **(a)** generally describe the contents of the notice; and
 
-  - **(b)** specify the date on which the notice will come into force (which must be a date that is no earlier than the later of the days on which the notice is published in the *Gazette* or the newspaper under subsection (1)﻿(a) and (b)); and
+  - **(b)** specify the date on which the notice will come into force (which must be a date that is no earlier than the later of the days on which the notice is published under the Legislation Act 2019 or the summary is published under subsection (1)﻿(b)); and
 
   - **(c)** state that copies of the notice may be inspected and obtained at the offices of the Department on payment of the specified amount.
 
 - **(3)** The Department must—
 
-  - **(a)** keep copies of all freedom camping notices at its national office; and
+  - **(a)**
 
-  - **(b)** make the notices available for public inspection, without fee, at reasonable hours at the Department's offices; and
+  - **(b)**
 
-  - **(c)** make the notices available on the Department's Internet site; and
+  - **(c)**
 
   - **(d)** supply to any person, on request and on payment of a reasonable charge, a copy of a notice.
+
+## History
+
+- Section 18(1)﻿(a): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 18(2)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 18(3)﻿(a): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 18(3)﻿(b): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 18(3)﻿(c): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -1,6 +1,6 @@
 # Section 17: Freedom camping notices
 
-- **(1)** The Director-General may, by notice published in accordance with section 18,—
+- **(1)** The Director-General may, by notice published in accordance with subsection (5) and section 18,—
 
   - **(a)** define conservation land where freedom camping is restricted and the restrictions that apply to freedom camping on that land:
 
@@ -27,3 +27,14 @@
   - **(c)** state the date on which the notice comes into force.
 
 - **(4)** However, where a notice contains both a map and a description and there is an inconsistency between the map and the description, the description prevails.
+
+- **(5)** A notice under this section—
+
+  - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); but
+
+  - **(b)** despite section 26 of that Act, commences in accordance with section 18(2)﻿(b).
+
+## History
+
+- Section 17(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 17(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
