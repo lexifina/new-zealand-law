@@ -92,7 +92,7 @@
 
 > Schedule 1: amended, on 1 September 1995, by section 96 of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16).
 
-> Schedule 1: amended, on 1 July 1993, by section 4(2)(e) of the Hospitals Amendment Act 1993 (1993 No 26).
+> Schedule 1: amended, on 1 July 1993, by section 4(2)﻿(e) of the Hospitals Amendment Act 1993 (1993 No 26).
 
 > Schedule 1: amended, on 1 July 1993, by section 362(1) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 
@@ -114,11 +114,11 @@
 
 > Schedule 1: amended, on 1 April 1979, by section 28(1) of the Fencing Act 1978 (1978 No 50).
 
-> Schedule 1: amended, on 1 April 1978, by section 5(3)(e) of the Reserve Bank of New Zealand Amendment Act 1977 (1977 No 68).
+> Schedule 1: amended, on 1 April 1978, by section 5(3)﻿(e) of the Reserve Bank of New Zealand Amendment Act 1977 (1977 No 68).
 
 > Schedule 1: amended, on 1 January 1978, by section 30(2) of the Citizenship Act 1977 (1977 No 61).
 
-> Schedule 1: amended, on 1 November 1977, by section 62(1)(b) of the Agricultural Workers Act 1977 (1977 No 43).
+> Schedule 1: amended, on 1 November 1977, by section 62(1)﻿(b) of the Agricultural Workers Act 1977 (1977 No 43).
 
 > Schedule 1: amended, on 1 April 1977 (applying with respect to the tax on income derived in the income year commencing on that date and every subsequent year), by section 436(1) of the Income Tax Act 1976 (1976 No 65).
 
