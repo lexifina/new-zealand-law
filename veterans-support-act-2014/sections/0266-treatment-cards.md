@@ -19,3 +19,9 @@
   - **(b)** prescribe when a treatment card is to be recalled and when a treatment card may be cancelled; and
 
   - **(c)** prescribe when the holder of a treatment card may be exempted from any conditions under which the card may be used.
+
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 266(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

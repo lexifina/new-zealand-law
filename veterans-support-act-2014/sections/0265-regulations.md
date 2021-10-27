@@ -90,9 +90,12 @@
 
 - **(2)** The Governor-General may, by Order in Council, make regulations for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 265(1)﻿(27A): inserted, on 9 November 2020, by section 33 of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 265(1)﻿(29): repealed, on 1 October 2020, by section 31 of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 265(1)﻿(29A): inserted, on 1 April 2020, by section 20 of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Section 265(1)﻿(40): amended, on 21 January 2019, by section 12 of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).
+- Section 265(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

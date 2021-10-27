@@ -24,4 +24,11 @@
 
 - **(3)** The Minister must not make any recommendation under subsection (1) or (2) without first consulting the persons or organisations that the Minister considers appropriate, having regard to the subject matter of the proposed regulations.
 
-- **(4)** Any material incorporated by reference under subsection (2)﻿(a) must be incorporated in accordance with, and subject to, subpart 2 of Part 3 of the Legislation Act 2012.
+- **(4)** Any material incorporated by reference under subsection (2)﻿(a) must be incorporated in accordance with, and subject to, sections 63 to 66 and Schedule 2 of the Legislation Act 2019.
+
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 269(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 269(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

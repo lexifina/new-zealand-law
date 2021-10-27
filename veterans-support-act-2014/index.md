@@ -56,7 +56,7 @@
 - [Section 22: Statements of principles made under Australian legislation](sections/0022-statements-of-principles-made-under-australian-legislation.md)
 - [Section 23: New statements of principles and revocation of statements of principles](sections/0023-new-statements-of-principles-and-revocation-of-statements-of-principle.md)
 - [Section 24: Amendments to statements of principles](sections/0024-amendments-to-statements-of-principles.md)
-- [Section 25: Application of certain sections of Legislation Act 2012](sections/0025-application-of-certain-sections-of-legislation-act-2012.md)
+- [Section 25: Application of certain sections of Legislation Act 2019](sections/0025-application-of-certain-sections-of-legislation-act-2019.md)
 - [Section 26: Proof of statements of principles](sections/0026-proof-of-statements-of-principles.md)
 
 #### Subpart 4: Other matters
@@ -82,7 +82,7 @@
 - [Section 33: Chief of Defence Force to prepare draft Code in consultation with persons nominated by Minister](sections/0033-chief-of-defence-force-to-prepare-draft-code-in-consultation-with-pers.md)
 - [Section 34: Approval of draft Code by Minister](sections/0034-approval-of-draft-code-by-minister.md)
 - [Section 35: VANZ's obligations in respect of Code](sections/0035-vanz-s-obligations-in-respect-of-code.md)
-- [Section 36: Status of Code as disallowable instrument](sections/0036-status-of-code-as-disallowable-instrument.md)
+- [Section 36: Status of Code as disallowable instrument](sections/0036-status-of-code-as-disallowable-instrument.md) *(repealed)*
 - [Section 37: Amendments to Code](sections/0037-amendments-to-code.md)
 
 ### Part 3: Scheme One

@@ -2,7 +2,7 @@
 
 - **(1)** If the Minister agrees with the draft Code forwarded to him or her under section 33(5), the Minister must,—
 
-  - **(a)** by notice in the *Gazette*, approve the Code; and
+  - **(a)** approve the Code; and
 
   - **(b)** present the Code to the House of Representatives within 12 sitting days after approving the Code; and
 
@@ -10,8 +10,16 @@
 
 - **(2)** A notice given under subsection (1)﻿(c) must state where copies of the Code may be obtained.
 
-- **(3)** The Code comes into force—
+- **(3)** The Code is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-  - **(a)** on the date specified for that purpose in the Code, being a date after the date on which the Code is approved; or
+- **(4)** That Act applies as if—
 
-  - **(b)** if no such date is specified, the day after the date on which the Code is approved.
+  - **(a)** the Minister were the maker of the Code; and
+
+  - **(b)** the Code were made by the Minister approving it.
+
+## History
+
+- Section 34(1)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 34(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 34(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

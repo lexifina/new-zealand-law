@@ -36,9 +36,11 @@
 
   - **(b)** must not reduce any of the rates of veteran's pension:
 
-  - **(c)** comes into force, or is to be treated as having come into force, on 1 April of the calendar year in which it is made, and applies to veterans’ pensions on and after that date:
+  - **(ba)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
 
-  - **(d)** must be published—
+  - **(c)** comes into force, or is to be treated as having come into force, on 1 April of the calendar year in which it is made, and applies to veterans’ pensions on and after that date, even if it is not yet published:
+
+  - **(d)** must, in addition to being published under the Legislation Act 2019, be published—
 
     - **(i)** on an Internet site maintained by or on behalf of VANZ; and
 
@@ -51,5 +53,8 @@
 - Section 170(4): amended, on 31 May 2016, by section 12 of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25).
 - Section 170(6)﻿(a): amended, on 9 November 2020, by section 29 of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 170(7): amended, on 1 October 2020, by section 28(2) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
+- Section 170(7)﻿(ba): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 170(7)﻿(c): replaced, on 1 October 2020, by section 28(3) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
+- Section 170(7)﻿(c): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 170(7)﻿(d): inserted, on 1 October 2020, by section 28(3) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
+- Section 170(7)﻿(d): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
