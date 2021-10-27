@@ -243,9 +243,9 @@
 - [Section 85: Board may prescribe other registration and licensing matters](sections/0085-board-may-prescribe-other-registration-and-licensing-matters.md)
 - [Section 86: Minimum standards for registration](sections/0086-minimum-standards-for-registration.md)
 - [Section 87: Principles guiding prescribing of registration and licensing matters](sections/0087-principles-guiding-prescribing-of-registration-and-licensing-matters.md)
-- [Section 88: Board must consult before publishing notices](sections/0088-board-must-consult-before-publishing-notices.md)
-- [Section 89: Notices published under sections 84 and 85 must be approved by Minister](sections/0089-notices-published-under-sections-84-and-85-must-be-approved-by-ministe.md)
-- [Section 90: Other provisions relating to notices under sections 84 and 85](sections/0090-other-provisions-relating-to-notices-under-sections-84-and-85.md)
+- [Section 88: Board must consult before making notices](sections/0088-board-must-consult-before-making-notices.md)
+- [Section 89: Notices made under sections 84 and 85 must be approved by Minister](sections/0089-notices-made-under-sections-84-and-85-must-be-approved-by-minister.md)
+- [Section 90: Other provisions relating to notices under sections 84 and 85](sections/0090-other-provisions-relating-to-notices-under-sections-84-and-85.md) *(repealed)*
 
 *How to become registered*
 

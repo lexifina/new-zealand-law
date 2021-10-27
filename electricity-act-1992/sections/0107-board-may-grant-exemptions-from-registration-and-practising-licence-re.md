@@ -8,7 +8,7 @@
 
     - **(ii)** any terms and conditions imposed by notices published under section 85 that must be complied with by the person; and
 
-  - **(b)** by notice in the *Gazette*, exempt any class of persons from compliance with—
+  - **(b)** by notice, exempt any class of persons from compliance with—
 
     - **(i)** the minimum standards for registration that those persons must meet in order to be registered as registered persons or issued with practising licences or to obtain renewals of practising licences; and
 
@@ -16,9 +16,10 @@
 
 - **(2)** The Board may grant an exemption subject to any terms and conditions that it thinks fit.
 
-- **(3)** Each notice published in the *Gazette* under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(3)** A notice under subsection (1)﻿(b) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 107: substituted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 107(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 107(1)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 107(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

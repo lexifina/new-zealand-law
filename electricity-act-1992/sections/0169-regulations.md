@@ -14,7 +14,13 @@
 
     - **(c)** prohibiting, or providing for the prohibition of, the manufacture, importation, exportation from New Zealand pursuant to the Conformity Cooperation Agreement, sale, and use of such fittings and electrical appliances as do not satisfy any prescribed tests, standards, or safety criteria (including fittings and electrical appliances intended to be used in China after their exportation from New Zealand pursuant to the Conformity Cooperation Agreement):
 
-    - **(d)** requiring such types or categories of fittings and electrical appliances as are specified in the regulations, or as are from time to time declared by WorkSafe by public notice to be subject to the regulations, to be approved by WorkSafe before being offered for sale in New Zealand; providing for the giving of such approval, for the specifying by WorkSafe of conditions subject to which such approval may be given, for the variation or withdrawal of any such approval, and for the revocation, variation, or addition of any condition of any such approval; and prescribing circumstances in which types or categories of fittings and electrical appliances are deemed to be approved by WorkSafe for the purposes of the regulations:
+    - **(d)** requiring such types or categories of fittings and electrical appliances as are—
+
+      - **(i)** specified in the regulations; or
+
+      - **(ii)** from time to time declared by WorkSafe to be subject to the regulations (*see* subsection (8))—
+
+      to be approved by WorkSafe before being offered for sale in New Zealand, and providing for the giving of such approval, for the specifying by WorkSafe of conditions subject to which such approval may be given, for the variation or withdrawal of any such approval, and for the revocation, variation, or addition of any condition of any such approval, and prescribing circumstances in which types or categories of fittings and electrical appliances are deemed to be approved by WorkSafe for the purposes of the regulations:
 
     - **(e)** authorising, controlling, and prescribing conditions in respect of the design, manufacture, maintenance, use, inspection, and testing of electric fishing devices, including (without limitation)—
 
@@ -194,15 +200,39 @@
 
 - **(2C)** In subsections (2), (2A), and (2B), **official standard** may be treated as including, for the purposes of subsections (1)﻿(2)﻿(b) and (c), (7A), and (8)﻿(aa) and (c), the Conformity Cooperation Agreement (including any amendments made to that agreement in accordance with it) and any standards or rules referred to in the Conformity Cooperation Agreement.
 
-- **(3)** Without limiting the Interpretation Act 1999, no regulation made under this section shall be invalid because it leaves any matter to the discretion of WorkSafe, the Secretary, or any other person, or because it authorises WorkSafe, the Secretary, or any other person—
+- **(3)** No regulation made under this section shall be invalid because it leaves any matter to the discretion of WorkSafe, the Secretary, or any other person, or because it authorises WorkSafe, the Secretary, or any other person—
 
   - **(a)** to give any consent or approval on or subject to conditions to be imposed or approved by WorkSafe, the Secretary, or any other person; or
 
   - **(b)** to set any standard.
 
-- **(4)** Notwithstanding section 1(3), and without limiting section 12 of the Acts Interpretation Act 1924, no regulations made under this section may be expressed to come into force before 1 April 1993.
+- **(4)** Notwithstanding section 1(3), and without limiting section 43 of the Legislation Act 2019, no regulations made under this section may be expressed to come into force before 1 April 1993.
 
 - **(5)** In this section, **Conformity Cooperation Agreement** means the Agreement between the Government of New Zealand and the Government of the People's Republic of China on Cooperation in the Field of Conformity Assessment in Relation to Electrical and Electronic Equipment and Components, which is Annex 14 of the Free Trade Agreement between the Government of New Zealand and the Government of the People's Republic of China done at Beijing on 7 April 2008.
+
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(7)** Subpart 1 of Part 3 and section 114 of the Legislation Act 2019 do not apply to material that is incorporated by reference in regulations under subsections (2) to (2B) merely because it is incorporated.
+
+- **(8)** Subsection (9) applies if regulations made under this section authorise any of the following:
+
+  - **(a)** a person to prohibit a matter referred to in subsection (1)﻿(2)﻿(c):
+
+  - **(b)** WorkSafe to make a declaration referred to in subsection (1)﻿(2)﻿(d)﻿(B):
+
+  - **(c)** WorkSafe to issue instructions, orders, or requirements referred to in subsection (1)﻿(8)﻿(a) or (aa):
+
+  - **(d)** WorkSafe or the chief executive to grant exemptions referred to in subsection (1)﻿(9):
+
+  - **(e)** a person to grant exemptions referred to in subsection (1)﻿(29):
+
+  - **(f)** the Board, WorkSafe, or the Secretary to waive, refund, or remit fees referred to in subsection (1)﻿(30).
+
+- **(9)** If this subsection applies,—
+
+  - **(a)** an instrument exercising that authority is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+
+  - **(b)** the regulations must contain a statement to that effect.
 
 ## History
 
@@ -210,7 +240,7 @@
 - Section 169(1)﻿(2)﻿(b): amended, on 29 July 2008, by section 7(1)﻿(b) of the Electricity Amendment Act 2008 (2008 No 53).
 - Section 169(1)﻿(2)﻿(c): amended, on 29 July 2008, by section 7(2)﻿(a) of the Electricity Amendment Act 2008 (2008 No 53).
 - Section 169(1)﻿(2)﻿(c): amended, on 29 July 2008, by section 7(2)﻿(b) of the Electricity Amendment Act 2008 (2008 No 53).
-- Section 169(1)﻿(2)﻿(d): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 169(1)﻿(2)﻿(d): replaced, on 28 October 2021, by regulation 47(1) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 - Section 169(1)﻿(3A): inserted, on 5 December 2006, by section 26(1) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)﻿(5): amended, on 1 April 2010, by section 26(2) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)﻿(6) proviso: repealed, on 1 April 2010, by section 26(3) of the Electricity Amendment Act 2006 (2006 No 70).
@@ -254,6 +284,11 @@
 - Section 169(2A): inserted, on 27 September 2001, by section 4(3) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
 - Section 169(2B): inserted, on 27 September 2001, by section 4(3) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
 - Section 169(2C): inserted, on 29 July 2008, by section 7(6) of the Electricity Amendment Act 2008 (2008 No 53).
-- Section 169(3): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 169(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 169(3)﻿(a): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 169(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 169(5): added, on 29 July 2008, by section 7(7) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 169(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 169(8): replaced, on 28 October 2021 (immediately after being inserted by section 3 of the Secondary Legislation Act 2021), by regulation 47(2) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 169(9): inserted, on 28 October 2021, by regulation 47(2) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).

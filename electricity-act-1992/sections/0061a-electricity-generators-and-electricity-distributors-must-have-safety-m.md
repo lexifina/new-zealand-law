@@ -20,8 +20,11 @@
 
   - **(b)** increasing the capacity that applies under subsection (2)﻿(b).
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 61A: inserted, on 1 April 2010, by section 12 of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 61A(1): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 61A(1A): inserted, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 61A(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

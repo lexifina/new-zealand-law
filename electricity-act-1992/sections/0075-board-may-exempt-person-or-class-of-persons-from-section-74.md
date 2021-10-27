@@ -1,6 +1,6 @@
 # Section 75: Board may exempt person or class of persons from section 74
 
-- **(1)** The Board may, if it thinks fit, by notice in the *Gazette*, exempt any person or class of persons from compliance with section 74 generally or in relation to a particular type of prescribed electrical work.
+- **(1)** The Board may, if it thinks fit, exempt any person or class of persons from compliance with section 74 generally or in relation to a particular type of prescribed electrical work.
 
 - **(2)** The Board may grant the exemption subject to any terms and conditions that it thinks fit.
 
@@ -14,9 +14,10 @@
 
   - **(d)** the work is carried out in a competent and safe manner.
 
-- **(4)** A notice published under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(4)** An exemption under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 75: substituted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 75(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 75(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 75(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
