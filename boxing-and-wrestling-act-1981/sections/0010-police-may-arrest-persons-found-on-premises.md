@@ -4,4 +4,4 @@ In any case to which section 9 applies, the constable executing the warrant or a
 
 ## History
 
-- Section 10: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 10: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

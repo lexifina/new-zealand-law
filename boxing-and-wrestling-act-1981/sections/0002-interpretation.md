@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 2(2): amended, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 2(2): amended, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
