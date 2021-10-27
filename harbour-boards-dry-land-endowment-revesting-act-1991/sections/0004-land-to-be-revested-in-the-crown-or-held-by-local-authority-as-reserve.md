@@ -42,9 +42,12 @@
 
 - **(8)** No Order in Council shall be made under subsection (1) in respect of any specified land unless the land has been identified for the purposes of this section on a plan that is lodged in the office of the Chief Surveyor and is certified as correct for the purposes of this section by the Chief Surveyor.
 
+- **(9)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 4(1): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 4(1)﻿(b): repealed, on 12 March 1993, by section 12(3)﻿(a) of the Reserves and Other Lands Disposal Act 1993 (1993 No 1).
 - Section 4(4): repealed, on 12 March 1993, by section 12(3)﻿(a) of the Reserves and Other Lands Disposal Act 1993 (1993 No 1).
 - Section 4(7)﻿(a): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 4(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
