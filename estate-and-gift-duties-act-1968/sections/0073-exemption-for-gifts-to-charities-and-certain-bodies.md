@@ -64,6 +64,8 @@
 
   - **(o)** any gift to an organisation that is a donee organisation as defined in section YA 1 of the Income Tax Act 2007.
 
+- **(3)** An order under subsection (2)﻿(k)﻿(ii) or (ka)﻿(ii) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 73(1): amended, on 1 July 2008, by section 57(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
@@ -98,3 +100,4 @@
 - Section 73(2)﻿(n): replaced, on 1 April 2008, by section 269(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 73(2)﻿(n): amended (with effect on 1 April 2008), on 7 September 2010, by section 195(5) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 73(2)﻿(o): inserted (with effect on 1 April 2008), on 7 September 2010, by section 195(5) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 73(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
