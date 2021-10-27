@@ -4,4 +4,8 @@
 
 - **(2)** The responsible SPV must, no later than 10 working days after the day on which the resolution is made, send a copy of the resolution to the monitor and the responsible levy authority.
 
-- **(3)** A resolution under this section is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012 and is not required to be presented to the House of Representatives under section 41 of that Act.
+- **(3)**
+
+## History
+
+- Section 45(3): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

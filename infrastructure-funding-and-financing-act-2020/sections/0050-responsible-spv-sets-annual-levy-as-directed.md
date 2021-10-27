@@ -6,4 +6,8 @@
 
   - **(b)** comply with section 45(2) in relation to that resolution.
 
-- **(2)** A resolution under this section is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012 and is not required to be presented to the House of Representatives under section 41 of that Act.
+- **(2)**
+
+## History
+
+- Section 50(2): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
