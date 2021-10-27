@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 1(2): section 6 brought into force, on 1 December 2004, by the Department of Justice (Restructuring) Act Commencement Order 2004 (SR 2004/350).
+- Section 1(2): section 6 brought into force, on 1 December 2004, by clause 2 of the Department of Justice (Restructuring) Act Commencement Order 2004 (SR 2004/350).

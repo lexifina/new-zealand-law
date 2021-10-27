@@ -1,6 +1,6 @@
 # Schedule 1: Enactments amended
 
-*Made under s 10(1)*
+*Made under s 10(1)*
 
 | *(as from the commencement of 1 July 1995)* |
 | --- |
