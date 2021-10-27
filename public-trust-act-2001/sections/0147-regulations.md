@@ -33,3 +33,9 @@
   - **(d)** prescribe acceptable manners of notification (which need not be in accordance with section 146), and prescribe when notification will be treated as having been received:
 
   - **(e)** make special provision in relation to existing funds within the meaning of section 171.
+
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 147(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
