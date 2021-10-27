@@ -8,7 +8,7 @@
 
     - **(ii)** counselling services in relation to, or in connection with, the provision of abortion services; and
 
-  - **(b)** the following services are provided in accordance with the standards published by the Director-General under section 19(1)﻿(b):
+  - **(b)** the following services are provided in accordance with the standards developed by the Director-General under section 19(1)﻿(b):
 
     - **(i)** abortion services:
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 16: replaced, on 24 March 2020, by section 8 of the Abortion Legislation Act 2020 (2020 No 6).
+- Section 16(1)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
