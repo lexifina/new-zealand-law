@@ -8,8 +8,11 @@
 
 - **(4)** The Governor-General may from time to time, by Order in Council, prescribe all fees payable under this Act.
 
+- **(5)** An order under subsection (4) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 11(1): amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
 - Section 11(1): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 11(2): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 11(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
