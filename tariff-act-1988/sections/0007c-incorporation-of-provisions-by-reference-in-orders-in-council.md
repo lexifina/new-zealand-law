@@ -10,7 +10,7 @@
 
   - **(a)** in whole or in part; and
 
-  - **(b)** with modifications, additions, or variations specified in the regulations.
+  - **(b)** with modifications, additions, or variations specified in the Order in Council.
 
 - **(3)** The incorporated provisions—
 
@@ -18,7 +18,11 @@
 
   - **(b)** form part of the Order in Council for all purposes and have legal effect accordingly.
 
+- **(4)** *See* section 9C(3) in relation to the application of the Legislation Act 2019 to incorporated provisions.
+
 ## History
 
 - Section 7C: inserted, on 1 January 2010 (immediately after the commencement of the Tariff (AANZFTA) Amendment Act 2009), by section 4 of the Tariff Amendment Act 2009 (2009 No 62).
 - Section 7C heading: amended, on 29 October 2019, by section 4 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 7C(2)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 7C(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
