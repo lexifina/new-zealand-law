@@ -374,7 +374,7 @@
 - [Section 179: Principles of dispute resolution scheme](sections/0179-principles-of-dispute-resolution-scheme.md)
 - [Section 180: Content of rules of dispute resolution scheme](sections/0180-content-of-rules-of-dispute-resolution-scheme.md)
 - [Section 181: Consultation](sections/0181-consultation.md)
-- [Section 182: Approval and publication of dispute resolution scheme](sections/0182-approval-and-publication-of-dispute-resolution-scheme.md)
+- [Section 182: Approval and rules of dispute resolution scheme](sections/0182-approval-and-rules-of-dispute-resolution-scheme.md)
 - [Section 183: Participation is voluntary](sections/0183-participation-is-voluntary.md)
 - [Section 184: Other proceedings](sections/0184-other-proceedings.md)
 - [Section 185: District Court to enforce dispute resolution scheme](sections/0185-district-court-to-enforce-dispute-resolution-scheme.md)

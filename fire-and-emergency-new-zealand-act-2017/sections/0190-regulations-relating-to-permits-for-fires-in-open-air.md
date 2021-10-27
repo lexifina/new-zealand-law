@@ -35,3 +35,9 @@
   - **(a)** relieve the permit holder from liability for any actionable damage sustained by any other person as a consequence of any act, matter, or thing done by the permit holder under the permit; or
 
   - **(b)** impose on FENZ any liability because of the grant of the permit.
+
+- **(9)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 190(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

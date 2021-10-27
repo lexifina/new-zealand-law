@@ -35,3 +35,9 @@
   - **(b)** any matters to which FENZ must have regard in considering whether to agree to an exemption.
 
 - **(7)** In this clause, **transitional period** has the meaning given in clause 24(1).
+
+- **(8)** Regulations under this clause are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Schedule 1 clause 42(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

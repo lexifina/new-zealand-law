@@ -25,3 +25,9 @@
   - **(d)** prescribing, for the purposes of section 78, the process that FENZ must follow for revoking, or requiring the variation of, an approved evacuation scheme.
 
 - **(2)** In this section, **relevant building** has the meaning given in section 75.
+
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 192(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

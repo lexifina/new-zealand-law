@@ -39,3 +39,9 @@
 - **(3)** If the period of the contract referred to in subclause (1)﻿(b)﻿(ii) is any period other than a complete year, the levy must be calculated as a pro rata proportion of the levy for a complete year.
 
 - **(4)** Information specified in regulations made under subclause (2)﻿(f) must be provided in a form specified by FENZ for the purpose (or in any other manner approved by FENZ).
+
+- **(5)** Regulations under this clause are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Schedule 1 clause 27(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

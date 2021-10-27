@@ -34,6 +34,9 @@
 
 - **(7)** The rest of this Act comes into force on 1 July 2017.
 
+- **(8)** An order under subsection (2) or (5) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 2(6): amended, on 8 May 2019, by section 4 of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
+- Section 2(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

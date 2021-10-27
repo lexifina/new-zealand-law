@@ -74,7 +74,10 @@
 
 - **(5)** If the Minister recommends the making of regulations under subsection (3)﻿(e) or (f), the Minister’s reasons must be published together with the regulations.
 
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 141(1): amended, on 8 May 2019, by section 5(1) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
 - Section 141(4A): inserted, on 8 May 2019, by section 5(2) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
+- Section 141(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

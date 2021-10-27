@@ -238,9 +238,9 @@ In this Act, unless the context otherwise requires,—
 
 **relevant fire safety legislation** means—
 
-- **(a)** this Act, and regulations made under this Act, and any former enactments replaced by this Act or those regulations:
+- **(a)** this Act, and secondary legislation made under this Act, and any former enactments replaced by this Act or that secondary legislation:
 
-- **(b)** any provisions of the following Acts (or regulations made under those Acts) under which FENZ has functions:
+- **(b)** any provisions of the following Acts (or secondary legislation made under those Acts) under which FENZ has functions:
 
   - **(i)** Building Act 2004:
 
@@ -254,7 +254,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(vi)** Sale and Supply of Alcohol Act 2012:
 
-  - **(vii)** any former enactments replaced by any of the Acts referred to in paragraph (a) and subparagraphs (i) to (vi) of this paragraph or regulations made under those former enactments
+  - **(vii)** any former enactments replaced by any of the Acts referred to in paragraph (a) and subparagraphs (i) to (vi) of this paragraph or secondary legislation made under those former enactments
 
 **rendering safe** has the meaning given in section 7, and **render safe** has a corresponding meaning
 
@@ -297,3 +297,9 @@ In this Act, unless the context otherwise requires,—
 **waterworks** has the same meaning as in section 5(1) of the Local Government Act 2002
 
 **WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013.
+
+## History
+
+- Section 6 *relevant fire safety legislation* paragraph (a) replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6 *relevant fire safety legislation* paragraph (b) amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6 *relevant fire safety legislation* paragraph (b)﻿(vii) amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
