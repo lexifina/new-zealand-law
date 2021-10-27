@@ -13,7 +13,7 @@
 
   - **(b)** is conclusive evidence of the sufficiency of the authority of the person who signed the document.
 
-- **(5)** After consultation with the Minister and the Minister of Justice, the Minister of Police must, by notice in the *Gazette*, specify for each kind of evidential breath-testing device the matters that are required to be stated in a certificate of compliance.
+- **(5)** After consultation with the Minister and the Minister of Justice, the Minister of Police must, by notice, specify for each kind of evidential breath-testing device the matters that are required to be stated in a certificate of compliance.
 
 - **(6)** Without limiting subsection (5),—
 
@@ -25,7 +25,11 @@
 
   - **(d)** a notice under subsection (5) must require a certificate of compliance to include a statement to the effect that the device is being maintained within the manufacturer's specifications.
 
+- **(7)** A notice under subsection (5) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 75A: inserted, on 29 December 2001, by section 8 of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 75A(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 75A(5): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 75A(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

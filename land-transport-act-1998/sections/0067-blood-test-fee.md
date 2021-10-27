@@ -32,9 +32,11 @@
 
     - **(ii)** was taken under section 73.
 
-- **(2)** For the purposes of subsection (1), the Minister of Police may from time to time, by notice in the *Gazette*, prescribe a fee for each type of blood test that is carried out under this Act.
+- **(2)** For the purposes of subsection (1), the Minister of Police may from time to time, by notice, prescribe a fee for each type of blood test that is carried out under this Act.
 
 - **(3)** The medical expenses referred to in subsection (1) may not exceed the actual and reasonable medical expenses associated with the taking of a blood specimen.
+
+- **(4)** A notice under subsection (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
@@ -43,4 +45,6 @@
 - Section 67(1B): inserted, on 1 December 2014, by section 8 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 67(1C): inserted, on 1 December 2014, by section 8 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 67(2): substituted, on 1 November 2009, by section 14(4) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 67(2): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 67(3): added, on 1 November 2009, by section 14(4) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 67(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

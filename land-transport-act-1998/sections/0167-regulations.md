@@ -40,7 +40,7 @@
 
     - **(ii)** in the case of a body corporate, may not exceed $50,000:
 
-  - **(i)** declaring which offences against any rules, regulations, or bylaws made under this Act or the Transport (Vehicle and Driver Registration and Licensing) Act 1986 are—
+  - **(i)** declaring which offences against any secondary legislation (including bylaws) under this Act or the Transport (Vehicle and Driver Registration and Licensing) Act 1986 are—
 
     - **(i)** moving vehicle offences:
 
@@ -106,6 +106,10 @@
 
   - **(b)** is 50 demerit points in the case of any other offence.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(4)** Regulations that identify fees or charges as land transport revenue for the purposes of the Land Transport Management Act 2003 must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
+
 ## History
 
 - Section 167(1)﻿(e)﻿(iii): repealed, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
@@ -115,6 +119,7 @@
 - Section 167(1)﻿(f): amended, on 11 August 2017, by section 60(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 167(1)﻿(fa): inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 167(1)﻿(i): substituted, on 10 May 2011, by section 87(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 167(1)﻿(i): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 167(1)﻿(ia): inserted, on 10 May 2011, by section 87(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 167(1)﻿(ib): inserted, on 10 May 2011, by section 87(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 167(1)﻿(ib): amended, on 1 April 2021, by section 118(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
@@ -131,3 +136,5 @@
 - Section 167(2)﻿(a)﻿(ii): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 167(2)﻿(a)﻿(ii): amended, on 1 November 2009, by section 39(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 167(2)﻿(a)﻿(iv): amended, on 10 May 2011, by section 87(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 167(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 167(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

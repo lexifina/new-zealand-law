@@ -34,7 +34,10 @@
 
 - **(5)** Section 96C of the Land Transport Management Act 2003 applies to any committee established by a rule under this section.
 
+- **(6)** Ordinary rules under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 159A: inserted, on 1 September 2020, by section 116 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 159A(2)﻿(c)﻿(iia): inserted, on 1 April 2021, by section 175(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 159A(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

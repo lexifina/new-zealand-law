@@ -20,6 +20,13 @@
 
 - **(3)** An additional fee prescribed under subsection (1) may be set at different levels for different classes of vehicles (whether licensed or operating under trade plates).
 
+- **(4)** An order under this section—
+
+  - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
+
 ## History
 
 - Section 269A: inserted, on 23 April 2014, by section 4 of the Land Transport Amendment Act 2014 (2014 No 22).
+- Section 269A(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

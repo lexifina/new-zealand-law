@@ -32,9 +32,12 @@
 
 - **(5)** Subject to the rules, a land transport document may be issued or a document may be recognised as a land transport document, as the case may be, by the Director for such period and subject to such conditions as the Director considers appropriate in each particular case.
 
+- **(6)** Ordinary rules under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 159(1)﻿(i): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 159(3): amended, on 1 April 2021, by section 115(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 159(3)﻿(a): amended, on 1 October 2007, by section 77 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 159(5): amended, on 1 April 2021, by section 115(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 159(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

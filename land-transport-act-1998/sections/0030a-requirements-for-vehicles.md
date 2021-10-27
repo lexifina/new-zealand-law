@@ -2,9 +2,9 @@
 
 - **(1)** A holder of a transport service licence must ensure that—
 
-  - **(a)** every vehicle to be used in the service is maintained in a fit and proper condition and that the requirements of any Act, regulation, or rule made for this purpose are met:
+  - **(a)** every vehicle to be used in the service is maintained in a fit and proper condition and that the requirements of any legislation (including bylaws) made for this purpose are met:
 
-  - **(b)** no vehicle is used in the service unless and until all fees payable in respect of the vehicle and the service under any Act, regulation, or bylaw have been duly paid or appropriate arrangements have been made for payment.
+  - **(b)** no vehicle is used in the service unless and until all fees payable in respect of the vehicle and the service under any legislation (including bylaws) have been duly paid or appropriate arrangements have been made for payment.
 
 - **(2)** The holder of any transport service licence must, whenever required to do so by the Director, present for inspection any transport service vehicle used in the service.
 
@@ -27,7 +27,9 @@
 ## History
 
 - Section 30A: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30A(1)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 30A(1)﻿(a): amended, on 1 October 2017, by section 62(1) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30A(1)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 30A(1)﻿(b): amended, on 1 October 2017, by section 62(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 30A(2): amended, on 1 April 2021, by section 39 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30A(2): amended, on 1 October 2017, by section 62(2) of the Land Transport Amendment Act 2017 (2017 No 34).

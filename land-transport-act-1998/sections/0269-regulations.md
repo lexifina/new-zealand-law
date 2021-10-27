@@ -166,6 +166,16 @@
 
   - **(c)** a public service agency as defined in section 5 of the Public Service Act 2020.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(6)** If the regulations authorise the Registrar to exercise a power under subsection (1)﻿(b), (c), (h), or (ha) (other than a power that relates only to 1 or more individually identified motor vehicles or named persons),—
+
+  - **(a)** the instrument by which the Registrar exercises the power is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
+- **(7)** Any regulations that prescribe fees or charges that are identified as land transport revenue for the purposes of the Land Transport Management Act 2003 in accordance with subsection (1)﻿(r) must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
+
 ## History
 
 - Section 269: added, on 29 June 2009, by section 32(16) of the Land Transport Amendment Act 2009 (2009 No 17).
@@ -175,3 +185,6 @@
 - Section 269(1)﻿(ha): inserted, on 11 August 2017, by section 101(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 269(1)﻿(sa): inserted, on 1 December 2009, by section 36 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 269(4)﻿(c): replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 269(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 269(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 269(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

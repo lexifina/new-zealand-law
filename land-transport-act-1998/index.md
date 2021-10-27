@@ -584,7 +584,9 @@
 - [Section 150: Evidence of certain documents](sections/0150-evidence-of-certain-documents.md)
 - [Section 151: Evidence of rules](sections/0151-evidence-of-rules.md)
 
-### Part 11: Land transport subordinate legislation
+### Part 11: Land transport secondary legislation
+
+> Part 11 heading: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 
 > Heading: inserted, on 1 April 2021, by section 12 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
@@ -621,7 +623,7 @@
 - [Section 168: Regulations relating to fees and charges for land transport](sections/0168-regulations-relating-to-fees-and-charges-for-land-transport.md)
 - [Section 168AAA: Regulations relating to register of land transport records](sections/0168aaa-regulations-relating-to-register-of-land-transport-records.md)
 - [Section 168AA: Land transport revenue to be paid into national land transport fund](sections/0168aa-land-transport-revenue-to-be-paid-into-national-land-transport-fund.md)
-- [Section 168AAB: Certain orders are confirmable instruments](sections/0168aab-certain-orders-are-confirmable-instruments.md)
+- [Section 168AAB: Certain orders are confirmable instruments](sections/0168aab-certain-orders-are-confirmable-instruments.md) *(repealed)*
 - [Section 168A: Agency may declare that vehicle is mobility device or is not motor vehicle](sections/0168a-agency-may-declare-that-vehicle-is-mobility-device-or-is-not-motor-veh.md)
 - [Section 168B: Order in Council for certain land transport revenue](sections/0168b-order-in-council-for-certain-land-transport-revenue.md) *(repealed)*
 - [Section 168C: Piloting fees](sections/0168c-piloting-fees.md)

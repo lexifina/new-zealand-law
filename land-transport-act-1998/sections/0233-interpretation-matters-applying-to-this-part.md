@@ -50,7 +50,7 @@
 
   **tractor** means a motor vehicle (other than a traction engine) designed principally for traction at speeds not exceeding 50 kilometres per hour
 
-  **trade plate** means a registration plate issued to a person or class of persons for the purposes specified by the Minister by notice in the *Gazette*
+  **trade plate** means a registration plate issued to a person or class of persons for the purposes specified by the Minister by notice under section 261
 
   **trailer** means a vehicle without its own power source that is capable of being drawn or propelled by a motor vehicle from which it is readily detachable, but does not include—
 
@@ -68,3 +68,4 @@
 - Section 233(1) *moped*: repealed, on 10 May 2011, by section 96(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 233(1) *motor vehicle (synthetic greenhouse gas) levy*: inserted, on 1 January 2013, by section 103 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 233(1) *motorcycle*: repealed, on 10 May 2011, by section 96(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 233(1) *trade plate*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -148,7 +148,7 @@
 
 - **(3)** A bylaw made under subsection (1) may leave any matter or thing to be regulated, controlled, or prohibited by the road controlling authority by resolution generally, for any specified classes of case, or in a particular case.
 
-- **(3A)** A relevant road controlling authority may, by resolution that is publicly notified, limit a parking place or transport station or any specified part of that parking place or transport station to vehicles belonging to or used by particular persons or classes of persons or to vehicles used for particular public purposes.
+- **(3A)** A relevant road controlling authority may, by resolution, limit a parking place or transport station or any specified part of that parking place or transport station to vehicles belonging to or used by particular persons or classes of persons or to vehicles used for particular public purposes.
 
 - **(3B)** If, under subsection (3A), a parking place or transport station is limited to vehicles belonging to or used by particular persons or classes of persons or to vehicles used for particular public purposes, no person in charge of any other vehicle may allow the vehicle to stand in the parking place or transport station.
 
@@ -177,6 +177,8 @@
   **railway** has the same meaning as in section 4(1) of the Railways Act 2005
 
   **transport station** has the same meaning as in section 591(6) of the Local Government Act 1974.
+
+- **(7)** Bylaws and resolutions made under this section are secondary legislation for the purposes of the Legislation Act 2019, but section 161A of the Local Government Act 2002 applies to all bylaws and resolutions made under this section as if they were made by a local authority.
 
 ## History
 
@@ -227,5 +229,7 @@
 - Section 22AB(1)﻿(zk) heading: added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)﻿(zk): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(3A): inserted, on 10 May 2011, by section 10(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(3A): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 22AB(3B): inserted, on 10 May 2011, by section 10(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(6): substituted, on 10 May 2011, by section 10(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

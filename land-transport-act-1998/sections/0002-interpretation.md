@@ -12,7 +12,7 @@
 
   - **(b)** uses breathalyser technology to determine whether the starting system should start the motor vehicle; and
 
-  - **(c)** is, for the purposes of sections 65AB to 65AK, approved by the Minister of Transport (after consulting the Science Minister) by notice in the *Gazette*
+  - **(c)** is, for the purposes of sections 65AB to 65AK, approved by the Minister of Transport (after consulting the Science Minister) by notice (*see* subsection (6))
 
   **alcohol interlock licence** means a driver licence issued to a person who has been authorised to obtain an alcohol interlock licence by an order of a court made under section 65AC
 
@@ -26,17 +26,17 @@
 
   **approved analyst** means—
 
-  - **(a)** a person who is designated by the Science Minister, by notice in the *Gazette*, as the analyst in charge of an approved laboratory; or
+  - **(a)** a person who is designated by the Science Minister, by notice (*see* subsection (6)), as the analyst in charge of an approved laboratory; or
 
   - **(b)** a person who works in an approved laboratory and who is authorised, by the analyst in charge of that laboratory, to act as an approved analyst, either generally or in a particular case
 
   **approved health authority** means an institution approved by the Minister, with the agreement of the Minister of Health, for the purposes of section 209
 
-  **approved laboratory** means a laboratory approved by the Science Minister, by notice in the *Gazette*, for the purposes of analysing blood specimens taken for the purposes of this Act
+  **approved laboratory** means a laboratory approved by the Science Minister, by notice (*see* subsection (6)), for the purposes of analysing blood specimens taken for the purposes of this Act
 
   **approved provider**, in relation to alcohol interlock devices, means a person approved by the Director to install, maintain, or remove alcohol interlock devices
 
-  **approved vehicle surveillance equipment** means vehicle surveillance equipment of a kind approved by the Minister or the Minister of Police, by notice in the *Gazette*
+  **approved vehicle surveillance equipment** means vehicle surveillance equipment of a kind approved by the Minister or the Minister of Police, by notice (*see* subsection (6))
 
   **assessment centre** means an establishment or individual for the time being approved as an assessment centre for the purposes of this Act by the chief executive of the Ministry of Health
 
@@ -54,19 +54,19 @@
 
   - **(a)** a needle and syringe; or
 
-  - **(b)** an instrument of a kind designed for the taking of blood specimens approved by the Minister of Police (after consulting the Science Minister and the Minister of Transport) by notice in the *Gazette*
+  - **(b)** an instrument of a kind designed for the taking of blood specimens approved by the Minister of Police (after consulting the Science Minister and the Minister of Transport) by notice (*see* subsection (6))
 
-  **blood specimen collecting kit** means a package having endorsed on it or affixed to it or included in it a label indicating that it is a blood specimen collecting kit and that it has been supplied by or on behalf of a laboratory for the time being approved by the Science Minister, by notice in the *Gazette*, for the purpose of supplying or causing to be supplied blood specimen collecting kits
+  **blood specimen collecting kit** means a package having endorsed on it or affixed to it or included in it a label indicating that it is a blood specimen collecting kit and that it has been supplied by or on behalf of a laboratory for the time being approved by the Science Minister, by notice (*see* subsection (6)), for the purpose of supplying or causing to be supplied blood specimen collecting kits
 
-  **blood specimen collecting procedure** means the taking of a blood specimen by a blood specimen collecting instrument in a manner prescribed by the Minister of Police by notice in the *Gazette*
+  **blood specimen collecting procedure** means the taking of a blood specimen by a blood specimen collecting instrument in a manner prescribed by the Minister of Police by notice (*see* subsection (6))
 
   **blood test** means the analysis of a blood specimen
 
-  **blood test fee** means the fee for the analysis of a blood specimen prescribed by the Minister of Police, by notice in the *Gazette*, under section 67
+  **blood test fee** means the fee for the analysis of a blood specimen prescribed by the Minister of Police under section 67
 
-  **breath screening device** means a device of a kind approved for the purpose of breath screening tests by the Minister of Police, by notice in the *Gazette*
+  **breath screening device** means a device of a kind approved for the purpose of breath screening tests by the Minister of Police, by notice (*see* subsection (6))
 
-  **breath screening test** means a test carried out by means of a breath screening device in a manner prescribed in respect of that device by the Minister of Police, by notice in the *Gazette*
+  **breath screening test** means a test carried out by means of a breath screening device in a manner prescribed in respect of that device by the Minister of Police, by notice (*see* subsection (6))
 
   **carriage** includes haulage
 
@@ -78,7 +78,7 @@
 
   **Commissioner** means the Commissioner of Police
 
-  **compulsory impairment test** means a test, carried out in a manner prescribed by the Minister of Police by notice in the *Gazette*, to determine whether a person’s capacity to drive is impaired
+  **compulsory impairment test** means a test, carried out in a manner prescribed by the Minister of Police by notice (*see* subsection (6)), to determine whether a person’s capacity to drive is impaired
 
   **concurrent offence** means an offence—
 
@@ -156,9 +156,9 @@
 
   **evidence of vehicle inspection**, in relation to a vehicle, means any certificate, label, or document issued under this Act as evidence of the completion of the periodic vehicle inspection requirements in respect of that vehicle
 
-  **evidential breath test** means a test carried out by means of an evidential breath-testing device in a manner prescribed in respect of that device by the Minister of Police, by notice in the *Gazette*
+  **evidential breath test** means a test carried out by means of an evidential breath-testing device in a manner prescribed in respect of that device by the Minister of Police, by notice (*see* subsection (6))
 
-  **evidential breath-testing device** means a device of a kind approved for the purpose of evidential breath tests by the Minister of Police, by notice in the *Gazette*
+  **evidential breath-testing device** means a device of a kind approved for the purpose of evidential breath tests by the Minister of Police, by notice (*see* subsection (6))
 
   **facilitate**, in relation to a small passenger service,—
 
@@ -168,7 +168,7 @@
 
   **facilitated cost-sharing arrangement** means a small passenger service that is facilitated by a facilitator (whether or not the facilitator is paid) under which a passenger is carried in return for the driver’s costs being reimbursed, which costs—
 
-  - **(a)** may be up to a maximum amount per kilometre set by the Minister by notice in the *Gazette* (for example, the costs of fuel and reasonable vehicle wear and tear); but
+  - **(a)** may be up to a maximum amount per kilometre set by the Minister by notice (*see* subsection (6)) (for example, the costs of fuel and reasonable vehicle wear and tear); but
 
   - **(b)** may not include—
 
@@ -246,7 +246,7 @@
 
   - **(a)** the use of any heavy motor vehicle; or
 
-  - **(b)** any other traffic declared to be heavy traffic by the Agency by notice in the *Gazette*
+  - **(b)** any other traffic declared to be heavy traffic by the Agency by notice (*see* subsection (6))
 
   **hospital** means a hospital care institution within the meaning of section 58(4) of the Health and Disability Services (Safety) Act 2001
 
@@ -492,7 +492,7 @@
 
     - **(ii)** a vehicle specified as an exempt passenger service vehicle in the regulations or the rules
 
-  **passive breath-testing device** means a passive breath-testing device of a kind approved by the Minister of Police, by notice in the *Gazette*
+  **passive breath-testing device** means a passive breath-testing device of a kind approved by the Minister of Police, by notice (*see* subsection (6))
 
   **permanent speed limit** means a speed limit that is in force except when a seasonal, variable, minimum, emergency, or temporary speed limit is in force
 
@@ -678,8 +678,6 @@
 
   **Science Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the Research, Science, and Technology Act 2010
 
-  **secondary legislation** means regulations within the meaning of section 29 of the Interpretation Act 1999
-
   **Secretary** means the chief executive of the Ministry
 
   **service**, in Part 4A, includes—
@@ -728,11 +726,7 @@
 
   **stationary vehicle offence** means—
 
-  - **(a)** parking in any portion of a road in breach of—
-
-    - **(i)** any Act or regulation; or
-
-    - **(ii)** any bylaw made under section 22AB(1)﻿(m) to (o):
+  - **(a)** parking in any portion of a road in breach of any legislation (including, without limitation, any bylaw made under section 22AB(1)﻿(m) to (o)):
 
   - **(b)** any offence specified as a stationary vehicle offence in regulations made under this Act
 
@@ -744,7 +738,7 @@
 
   **toll offence** means an offence against section 54(1) of the Land Transport Management Act 2003
 
-  **towage fee**, in respect of a parking offence, means an amount specified as the towage fee in respect of that offence by the Secretary by notice in the *Gazette*; and, for the purposes of this definition, the Secretary may prescribe different rates of towage fees in respect of different classes of persons, vehicles, products, or any other property or item, or on the basis of different times of use, or different distances, or on any other differential basis
+  **towage fee**, in respect of a parking offence, means an amount specified as the towage fee in respect of that offence by the Secretary by notice (*see* subsection (6)); and, for the purposes of this definition, the Secretary may prescribe different rates of towage fees in respect of different classes of persons, vehicles, products, or any other property or item, or on the basis of different times of use, or different distances, or on any other differential basis
 
   **traction engine** means a vehicle that—
 
@@ -894,7 +888,7 @@
 
   **weight**,—
 
-  - **(a)** in relation to a wheel, an axle, a group of axles, or a vehicle, means the weight, or, as the case may be, the sum of the weights, recorded or displayed on a weighing device of a type approved for the purpose by the Minister of Police, by notice in the *Gazette*, and used in a manner prescribed by the Minister of Police, by notice in the *Gazette*:
+  - **(a)** in relation to a wheel, an axle, a group of axles, or a vehicle, means the weight, or, as the case may be, the sum of the weights, recorded or displayed on a weighing device of a type approved for the purpose by the Minister of Police, by notice (*see* subsection (6)), and used in a manner prescribed by the Minister of Police, by notice (*see* subsection (6)):
 
   - **(b)** in relation to the load on a vehicle, means the gross weight of the vehicle less its unladen weight
 
@@ -920,9 +914,9 @@
 
 - **(1A)** If a transport service includes the use of vehicles that are specified as exempt vehicles in the regulations or the rules, the operation of those vehicles is not to be treated as part of the operation of the service.
 
-- **(2)** A notice or replacement notice given by any Minister in the *Gazette* for any purpose specified in subsection (1) or in section 75A(5), and a corresponding notice given under any former enactment and continued in force by this Act, is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and may be amended from time to time, or revoked or replaced, by the responsible Minister in the same manner.
+- **(2)**
 
-- **(3)** A notice or replacement notice under subsection (1) that is given by the Minister of Police in the *Gazette* for the purposes of approving a kind of device or a test may—
+- **(3)** A notice under subsection (1) that is given by the Minister of Police for the purposes of approving a kind of device or a test may—
 
   - **(a)** define an approved device as a device that bears or is associated by its manufacturer with such trade name or number or other expression, or any combination of those things, as may be specified in the notice:
 
@@ -948,29 +942,42 @@
 
   - **(b)** ends only after a continuous period of rest of at least 10 hours is taken.
 
+- **(6)** A notice under subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 2(1) *Agency*: inserted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *alcohol interlock device*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *alcohol interlock device* paragraph (c): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *alcohol interlock device* paragraph (c): amended, on 1 July 2018, by section 5(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *alcohol interlock licence*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *alcohol interlock licence*: amended, on 1 July 2018, by section 5(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *alcohol interlock sentence*: inserted, on 1 July 2018, by section 5(4) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) *approved analyst* paragraph (a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(1) *approved laboratory*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *approved provider*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *approved provider*: amended, on 1 April 2021, by section 24(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *approved taxi organisation*: repealed, on 1 October 2017, by section 61(1) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) *approved vehicle surveillance equipment*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *approved vehicle surveillance equipment*: amended, on 1 September 2020, by section 24(4) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *assessment centre*: amended, on 11 August 2017, by section 89(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *Authority*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *blood specimen collecting instrument*: inserted, on 5 November 2011, by section 4(18) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *blood specimen collecting instrument* paragraph (b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(1) *blood specimen collecting kit*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *blood specimen collecting procedure*: inserted, on 5 November 2011, by section 4(18) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *blood specimen collecting procedure*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *blood test*: amended, on 1 November 2009, by section 5(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 2(1) *blood test fee*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *blood test fee*: amended, on 1 November 2009, by section 5(2) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *Board* and *Transfund*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Amendment Act 2004 (2004 No 96).
+- Section 2(1) *breath screening device*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(1) *breath screening test*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *certificate of compliance*: inserted, on 29 December 2001, by section 4(1) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 2(1) *class exemption*: inserted, on 1 April 2021, by section 4 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 2(1) *commercial public transport service*: repealed, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 2(1) *compulsory impairment test*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 2(1) *compulsory impairment test*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *conclusive evidential breath-testing device*: repealed, on 29 December 2001, by section 4(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 2(1) *concurrent offence*: inserted, on 1 July 2018, by section 5(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *control*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -996,9 +1003,12 @@
 - Section 2(1) *enforcement officer* paragraph (a): amended, on 1 October 2008, pursuant to section 116(a)﻿(vii) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) *enforcement officer* paragraph (b): amended, on 1 October 2008, pursuant to section 116(d) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) *enforcement officer* paragraph (d): inserted, on 1 September 2020, by section 24(7) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 2(1) *evidential breath test*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(1) *evidential breath-testing device*: amended, on 28 October 2021, by regulation 91 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 - Section 2(1) *facilitate*: inserted, on 1 October 2017, by section 61(7) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *facilitated cost-sharing arrangement*: inserted, on 1 October 2017, by section 61(7) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *facilitated cost-sharing arrangement*: maximum amount per kilometre that may be paid to a driver under a facilitated cost-sharing arrangement as reimbursement for the driver’s costs is $0.73, on 1 October 2017, by clause 3 of the Land Transport (Facilitated Cost-sharing Arrangement Maximum Reimbursement) Notice 2017 (LI 2017/274).
+- Section 2(1) *facilitated cost-sharing arrangement* paragraph (a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *facilitator*: inserted, on 1 October 2017, by section 61(7) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *financial year*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *fire brigade*: replaced, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
@@ -1014,6 +1024,7 @@
 - Section 2(1) *health practitioner*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *heavy motor vehicle*: amended, on 11 August 2017, by section 46(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *heavy traffic*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *heavy traffic* paragraph (b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *hospital*: substituted, on 10 May 2011, by section 4(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *infringement offence* paragraph (ab): inserted, on 10 May 2011, by section 4(4) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *infringement offence* paragraph (b): amended, on 11 August 2017, by section 46(5) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -1078,6 +1089,7 @@
 - Section 2(1) *passenger service* paragraph (b)﻿(iii): amended, on 10 May 2011, by section 4(8) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *passenger service licence*: repealed, on 1 October 2017, by section 61(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *passenger service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *passive breath-testing device*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *performance agreement*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) *permanent speed limit*: replaced, on 1 September 2020, by section 24(12) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *positive*: inserted, on 7 August 2011, by section 4(9) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -1113,7 +1125,7 @@
 - Section 2(1) *rest time*: inserted, on 1 October 2007, by section 4(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *road* paragraph (e): amended, on 10 May 2011, by section 4(11) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *Science Minister*: amended, on 1 February 2011, by section 18 of the Research, Science, and Technology Act 2010 (2010 No 131).
-- Section 2(1) *secondary legislation*: inserted, on 1 September 2020, by section 24(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 2(1) *secondary legislation*: repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *service*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *service charter*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) *small passenger service*: inserted, on 1 October 2017, by section 61(7) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -1123,12 +1135,14 @@
 - Section 2(1) *special vehicle lane*: inserted, on 28 June 2006, by section 4(2) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
 - Section 2(1) *speed limit*: replaced, on 1 September 2020, by section 24(13) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *stationary vehicle offence*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *stationary vehicle offence* paragraph (a): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *taxi*: repealed, on 1 October 2017, by section 61(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *taxi service*: repealed, on 1 October 2017, by section 61(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *toll*: inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) *toll offence*: inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) *towage fee*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *towage fee*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *traction engine*: inserted, on 22 June 2005, by section 4(4) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *traction engine* paragraph (b): substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 2(1) *Transit* and *Transit New Zealand*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -1149,13 +1163,12 @@
 - Section 2(1) *vehicle recovery service* paragraph (b)﻿(vii): amended, on 1 April 2021, by section 24(14) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *vehicle recovery service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *vehicle recovery service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *weight* paragraph (a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *work time*: substituted, on 10 May 2011, by section 4(16) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *zero alcohol licence*: added, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *zero alcohol licence* paragraph (a): amended, on 1 July 2018, by section 5(3) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1A): inserted, on 1 October 2007, by section 4(13) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(2): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
-- Section 2(2): amended, on 10 May 2011, by section 4(19) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 2(2): amended, on 10 May 2011, by section 4(20) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 2(2): amended, on 29 December 2001, by section 4(4) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
-- Section 2(3): amended, on 10 May 2011, by section 4(21) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(2): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(5): added, on 10 May 2011, by section 4(22) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
