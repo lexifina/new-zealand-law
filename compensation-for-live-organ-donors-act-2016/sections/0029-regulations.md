@@ -38,9 +38,16 @@
 
 - **(5)** Before recommending an amendment under subsection (3)﻿(a), (b), or (c), the Minister must consult any person or organisation that the Minister considers has an interest in, or will be representative of the interests of people likely to be substantially affected by, the proposed amendment.
 
+- **(6)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** regulations under subsection (1); and
+
+  - **(b)** an order under subsection (3).
+
 ## History
 
 - Section 29(2): amended, on 17 November 2019, by section 9(1) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
 - Section 29(3): inserted, on 17 November 2019, by section 9(2) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
 - Section 29(4): inserted, on 17 November 2019, by section 9(2) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
 - Section 29(5): inserted, on 17 November 2019, by section 9(2) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+- Section 29(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
