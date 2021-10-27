@@ -19,3 +19,9 @@
   - **(a)** in relation to visiting forces generally; or
 
   - **(b)** for the purpose of implementing any treaty, agreement, or arrangement between New Zealand and the sending State.
+
+- **(7)** An order under subsection (5) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 17(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
