@@ -36,6 +36,8 @@
 
   - **(b)** recover those costs at a level that provides an appropriate incentive for persons to not extend that period of copyright if they do not receive sufficient benefit from having the copyright in the registered design.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 46(2)﻿(a): amended, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).
@@ -47,3 +49,4 @@
 - Section 46(2)﻿(f): amended, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).
 - Section 46(2)﻿(h): amended, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).
 - Section 46(3): replaced, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).
+- Section 46(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -30,7 +30,10 @@
 
   - **(f)** prescribing the fees to be paid in respect of applications under this section.
 
+- **(7)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 37A: inserted, on 20 October 1972, by section 3 of the Designs Amendment Act 1972 (1972 No 53).
 - Section 37A(2)﻿(a): amended, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).
+- Section 37A(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

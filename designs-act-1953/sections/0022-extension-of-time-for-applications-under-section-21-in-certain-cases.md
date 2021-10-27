@@ -13,3 +13,9 @@
   - **(d)** may empower the Commissioner to extend, in relation to an application made by virtue of this section, the time limited by or under the foregoing provisions of this Act for doing any act, subject to such conditions, if any, as may be imposed by or under the regulations:
 
   - **(e)** may provide for securing that the rights conferred by registration on an application made by virtue of this section shall be subject to such restrictions or conditions as may be specified by or under the regulations and in particular to restrictions and conditions for the protection of persons (including persons acting on behalf of Her Majesty) who, otherwise than as the result of a communication made in accordance with such an agreement or arrangement as is mentioned in paragraph (a), and before the date of the application in question or such later date as may be allowed by the regulations, may have imported or made articles to which the design is applied or may have made an application for registration of the design.
+
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 22(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

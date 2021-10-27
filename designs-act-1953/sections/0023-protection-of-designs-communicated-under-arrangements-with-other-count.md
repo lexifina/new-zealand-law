@@ -15,3 +15,9 @@
 - **(3)** The power to make regulations under this section, so far as it is exercisable for the benefit of persons from whom designs have been communicated to Her Majesty's Government in New Zealand by the Government of any other country, shall only be exercised if and to the extent that the Governor-General is satisfied that substantially equivalent provision has been or will be made under the law of that country for the benefit of persons from whom designs have been communicated by Her Majesty's Government in New Zealand to the Government of that country.
 
 - **(4)** References in subsection (3) to the communication of a design to or by Her Majesty's Government in New Zealand or the Government of any other country shall be construed as including references to the communication of the design by or to any person authorized in that behalf by the Government in question.
+
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 23(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
