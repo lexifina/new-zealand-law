@@ -7,7 +7,7 @@
 - [Section 1: Title](sections/0001-title.md)
 - [Section 2: Commencement](sections/0002-commencement.md)
 - [Section 3: Purpose of this Act](sections/0003-purpose-of-this-act.md)
-- [Section 4: Application of Legislation Act 2012](sections/0004-application-of-legislation-act-2012.md)
+- [Section 4: Application of Legislation Act 2012](sections/0004-application-of-legislation-act-2012.md) *(repealed)*
 - [Section 5: Transitional regulations](sections/0005-transitional-regulations.md)
 
 ### Part 1: Savings, transitional provisions, and related matters (except employment)

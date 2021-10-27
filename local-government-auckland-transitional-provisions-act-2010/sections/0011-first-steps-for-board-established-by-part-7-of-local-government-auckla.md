@@ -4,7 +4,7 @@
 
 - **(2)** The board referred to in this section is the board established by Part 7 of the Local Government (Auckland Council) Act 2009.
 
-- **(3)** The initial members of the board, appointed in accordance with section 53 of the Reorganisation Act, must hold the first meeting of the board no later than 15 November 2010.
+- **(3)** The initial members of the board, appointed in accordance with section 53 of the Reorganisation Act, must hold the first meeting of the board no later than 15 November 2010.
 
 - **(4)** The board must appoint a member to act as chairperson and a member to act as deputy chairperson at its first meeting.
 

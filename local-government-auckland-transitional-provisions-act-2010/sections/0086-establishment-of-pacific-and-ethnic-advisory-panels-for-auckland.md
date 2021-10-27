@@ -1,6 +1,6 @@
 # Section 86: Establishment of Pacific and Ethnic Advisory Panels for Auckland
 
-- **(1)** The mayor of Auckland Council must, not later than 31 March 2011,—
+- **(1)** The mayor of Auckland Council must, not later than 31 March 2011,—
 
   - **(a)** establish a Pacific Peoples Advisory Panel; and
 

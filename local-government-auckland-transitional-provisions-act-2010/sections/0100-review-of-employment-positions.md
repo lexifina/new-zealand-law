@@ -22,7 +22,7 @@
 
 - **(3)** If the chief executive proposes to decide that a person's new employer is to be other than the Auckland Council, the chief executive must not make a decision unless he or she has consulted the chief executive or interim chief executive (as the case may be) of the other new employer.
 
-- **(4)** The chief executive must, by 30 September 2010,—
+- **(4)** The chief executive must, by 30 September 2010,—
 
   - **(a)** complete the review and make the necessary decisions under subsections (1) and (2); and
 

@@ -20,9 +20,9 @@
 
 - **(7)** Subsection (4) is repealed at the close of the following, and any regulations made under that subsection that are in force at that time are revoked and have no further legal effect:
 
-  - **(a)** 1 July 2017, if no extension to the deadline referred to in section 146 is granted under section 147:
+  - **(a)** 1 July 2017, if no extension to the deadline referred to in section 146 is granted under section 147:
 
-  - **(b)** 1 July 2018, if 1 or more extensions to the deadline referred to in section 146 are granted under section 147.
+  - **(b)** 1 July 2018, if 1 or more extensions to the deadline referred to in section 146 are granted under section 147.
 
 ## History
 

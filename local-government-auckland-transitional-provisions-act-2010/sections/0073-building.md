@@ -21,3 +21,9 @@
   **chief executive** means the chief executive of the Ministry that is responsible for the administration of the Building Act 2004
 
   **register of building consent authorities** means the register of building consent authorities kept under section 273(1)﻿(a) of the Building Act 2004.
+
+- **(6)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 73(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

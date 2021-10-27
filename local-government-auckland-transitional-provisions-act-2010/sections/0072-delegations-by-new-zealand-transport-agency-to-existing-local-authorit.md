@@ -14,4 +14,4 @@
 
   - **(a)** the date on which the New Zealand Transport Agency resolves otherwise (which, for the purposes of this section, includes a resolution delegating the same responsibility, duty, or power):
 
-  - **(b)** 31 December 2011.
+  - **(b)** 31 December 2011.

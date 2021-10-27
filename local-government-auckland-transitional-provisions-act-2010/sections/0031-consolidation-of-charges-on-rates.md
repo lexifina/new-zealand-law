@@ -19,3 +19,9 @@
   - **(b)** is satisfied that no party to, or person having a benefit under, the existing security arrangements will be adversely affected by the making of the order; and
 
   - **(c)** has consulted the Minister for the time being responsible for the administration of the Securities Act 1978 on the form and substance of the proposed single security document.
+
+- **(6)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 31(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

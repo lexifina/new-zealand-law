@@ -42,7 +42,7 @@
 
   - **(b)** a subsidiary of a council-controlled organisation of the Auckland Council
 
-  **moratorium** means the period beginning on 1 November 2010 and ending at the close of 30 July 2012.
+  **moratorium** means the period beginning on 1 November 2010 and ending at the close of 30 July 2012.
 
 ## History
 
