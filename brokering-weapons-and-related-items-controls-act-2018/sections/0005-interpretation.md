@@ -54,10 +54,11 @@
 
   **weapon or related item** means any goods specified in the strategic goods list.
 
-- **(2)** The Secretary may, by notice in the *Gazette* after consultation with the Minister, specify categories or parts of the strategic goods list for the purposes of the definitions of dual-use goods and military end-use.
+- **(2)** The Secretary may, by notice after consultation with the Minister, specify categories or parts of the strategic goods list for the purposes of the definitions of dual-use goods and military end-use.
 
-- **(3)** A notice under subsection (2)—
+- **(3)** A notice under subsection (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-  - **(a)** is a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act; and
+## History
 
-  - **(b)** must be made publicly available on an Internet site maintained by or on behalf of the Secretary.
+- Section 5(2): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 5(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
