@@ -20,9 +20,12 @@
 
 - **(4)** Each time regulations are made under subsection (1) prescribing an amount for the purposes of section 77, the prescribed amount applies to the estates of all persons dying on or after the date on which those regulations come into force, but does not apply to the estates of persons dying before that date.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 82A: inserted, on 3 June 1998, by section 7 of the Administration Amendment Act 1998 (1998 No 24).
 - Section 82A(1): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by section 11 of the Administration Amendment Act 2001 (2001 No 6).
 - Section 82A(3): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by section 11 of the Administration Amendment Act 2001 (2001 No 6).
 - Section 82A(4): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by section 11 of the Administration Amendment Act 2001 (2001 No 6).
+- Section 82A(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

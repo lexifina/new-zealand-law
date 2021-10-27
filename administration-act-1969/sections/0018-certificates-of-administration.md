@@ -9,9 +9,12 @@
 
 - **(4)** The fee payable to the Registrar in respect of each such certificate shall be $30 or such other amount as may from time to time be prescribed by the Governor-General by Order in Council.
 
+- **(5)** An order under subsection (4) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 18(1): amended, on 1 January 1986, by section 11(2) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
 - Section 18(2): repealed, on 24 May 1999, by section 15(1) of the Estate Duty Repeal Act 1999 (1999 No 64).
 - Section 18(3): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 18(4): amended, on 1 July 2013, by regulation 5(1) of the High Court Fees Regulations 2013 (SR 2013/226).
+- Section 18(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
