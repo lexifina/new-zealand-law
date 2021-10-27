@@ -1,6 +1,6 @@
 # Section 32: FMA may prescribe licensing, registration, and other matters
 
-- **(1)** The FMA may, by notice in the *Gazette*,—
+- **(1)** The FMA may, by notice,—
 
   - **(a)** prescribe the minimum standards for licensing (including standards relating to required competence, qualifications, and experience) that a person must meet in order to be issued with a licence by an accredited body or the FMA; and
 
@@ -25,3 +25,10 @@
   - **(a)** have general or specific application:
 
   - **(b)** differ according to differences in time or circumstance.
+
+- **(3)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 32(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 32(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

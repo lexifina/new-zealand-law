@@ -6,4 +6,8 @@
 
   - **(b)** revoke it and replace it with another.
 
-- **(2)** This section does not limit section 15 of the Interpretation Act 1999.
+- **(2)** This section does not limit section 48 of the Legislation Act 2019.
+
+## History
+
+- Section 92(2): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

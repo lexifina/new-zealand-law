@@ -84,7 +84,17 @@
 
 - **(4)** Any fee, charge, cost, or other amount payable to the Registrar or the FMA by or under this Act is recoverable by the Registrar or the FMA in any court of competent jurisdiction as a debt due to the Registrar or the FMA.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(6)** If the regulations authorise the Registrar or the FMA to refund or waive payment of a fee, charge, or cost in relation to any class of persons under subsection (3)﻿(b),—
+
+  - **(a)** the instrument effecting the refund or waiver is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
 ## History
 
 - Section 84(1)﻿(ca): inserted, on 1 July 2015, by section 23(1) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 - Section 84(1A): inserted, on 1 July 2015, by section 23(2) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 84(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 84(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

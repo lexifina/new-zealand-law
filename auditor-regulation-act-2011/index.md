@@ -85,8 +85,8 @@
 - [Section 33: Minimum standards for licence](sections/0033-minimum-standards-for-licence.md)
 - [Section 34: Minimum standards for registration of audit firm](sections/0034-minimum-standards-for-registration-of-audit-firm.md)
 - [Section 35: Principles guiding prescribing of licensing, registration, and other matters](sections/0035-principles-guiding-prescribing-of-licensing-registration-and-other-mat.md)
-- [Section 36: FMA must consult before publishing notices](sections/0036-fma-must-consult-before-publishing-notices.md)
-- [Section 37: Other provisions relating to notices under section 32](sections/0037-other-provisions-relating-to-notices-under-section-32.md)
+- [Section 36: FMA must consult before making notices](sections/0036-fma-must-consult-before-making-notices.md)
+- [Section 37: Other provisions relating to notices under section 32](sections/0037-other-provisions-relating-to-notices-under-section-32.md) *(repealed)*
 
 #### Subpart 4: Register of licensed auditors and registered audit firms
 
