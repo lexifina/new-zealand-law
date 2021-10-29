@@ -12,17 +12,17 @@
 
   - **(a)** 6 hours; and
 
-  - **(b)** the time it takes to conduct the medical examination.
+  - **(b)** the time it takes to conduct the examination.
 
 - **(4)** A constable who enters premises under subsection (2) may, for the purposes of section 38(4)﻿(d),—
 
-  - **(a)** take the person to the place at which he or she is to have a medical examination; and
+  - **(a)** take the person to the place at which he or she is to have an examination; and
 
   - **(b)** detain the person at the place for the shorter of—
 
     - **(i)** 6 hours; and
 
-    - **(ii)** the time it takes to conduct the medical examination.
+    - **(ii)** the time it takes to conduct the examination.
 
 - **(5)** A constable who enters premises under subsection (2) may, for the purposes of section 40(2)﻿(a),—
 
@@ -55,7 +55,10 @@
 - Section 41(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 41(2)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 41(3): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 41(3)﻿(b): amended, on 30 October 2021, by section 22(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 41(4): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 41(4)﻿(a): amended, on 30 October 2021, by section 22(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 41(4)﻿(b)﻿(ii): amended, on 30 October 2021, by section 22(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 41(5): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 41(6): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 41(7): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

@@ -1,7 +1,7 @@
 # Section 134A: Modification to section 134 during COVID-19 response
 
-In section 134(1), (2), and (5), medical practitioner is modified to mental health practitioner.
+*[repealed]*
 
 ## History
 
-- Section 134A: inserted, on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 134A: repealed, on 30 October 2021, by section 34 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).

@@ -14,7 +14,7 @@
 
 - **(7)** The transfer of a patient under this section shall not be deemed to be completed until the patient is actually received into the hospital or service to which the patient is transferred, and the responsibility for the patient's care and control shall be determined accordingly.
 
-- **(8)** On the transfer of a patient from one hospital or service to another in accordance with any provision of this Act, a copy (certified to be a true copy by or on behalf of the person in charge of the hospital or service from which the patient is transferred) of the compulsory treatment order, and of the medical certificates and of the copy of the application that accompanied the order, or of any other instrument of authority under which the patient was admitted or detained, shall be delivered to the person in charge of the hospital or service to which the patient is transferred, together with such copy of the clinical records of the patient as may be appropriate or an adequate summary of the clinical condition of the patient immediately before the patient's transfer.
+- **(8)** On the transfer of a patient from one hospital or service to another in accordance with any provision of this Act, a copy (certified to be a true copy by or on behalf of the person in charge of the hospital or service from which the patient is transferred) of the compulsory treatment order, and of the assessment certificates and of the copy of the application that accompanied the order, or of any other instrument of authority under which the patient was admitted or detained, shall be delivered to the person in charge of the hospital or service to which the patient is transferred, together with such copy of the clinical records of the patient as may be appropriate or an adequate summary of the clinical condition of the patient immediately before the patient's transfer.
 
 - **(9)** The compulsory treatment order or other instrument of authority shall remain in force in the same manner as if the patient had been ordered to be received in the hospital or service to which the patient is so transferred.
 
@@ -23,3 +23,4 @@
 - Section 127(4): amended, on 1 April 2000, by section 70(1)﻿(a) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 127(4): amended, on 1 April 2000, by section 70(1)﻿(b) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 127(5): amended, on 1 April 2000, by section 70(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 127(8): amended, on 30 October 2021, by section 31 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).

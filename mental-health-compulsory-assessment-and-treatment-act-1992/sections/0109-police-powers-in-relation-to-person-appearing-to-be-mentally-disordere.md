@@ -4,17 +4,17 @@
 
   - **(a)** take that person to a Police station, hospital, or surgery, or to some other appropriate place; and
 
-  - **(b)** arrange for a medical practitioner to examine the person at that place as soon as practicable.
+  - **(b)** arrange for a mental health practitioner to examine the person at that place as soon as practicable.
 
-- **(2)** If the medical practitioner, having examined the person, does not consider that there are reasonable grounds for believing that the person may be mentally disordered, the person shall be released forthwith.
+- **(2)** If the mental health practitioner, having examined the person, does not consider that there are reasonable grounds for believing that the person may be mentally disordered, the person shall be released forthwith.
 
-- **(3)** Subsection (3A) applies if the medical practitioner, having examined the person, considers that—
+- **(3)** Subsection (3A) applies if the mental health practitioner, having examined the person, considers that—
 
   - **(a)** there are reasonable grounds for believing that the person may be suffering from a mental disorder; and
 
   - **(b)** it is desirable for the person to have an assessment examination urgently in the person's own interests or the interests of any other person.
 
-- **(3A)** The medical practitioner must, as soon as possible,—
+- **(3A)** The mental health practitioner must, as soon as possible,—
 
   - **(a)** issue a certificate under section 8B(4)﻿(b); and
 
@@ -24,7 +24,7 @@
 
   - **(a)** continue to detain the proposed patient at that place until the assessment examination has been conducted; or
 
-  - **(b)** take the proposed patient to some other place nominated by the medical practitioner for the purpose of an assessment examination, and detain the proposed patient at that other place until the assessment examination has been conducted.
+  - **(b)** take the proposed patient to some other place nominated by the mental health practitioner for the purpose of an assessment examination, and detain the proposed patient at that other place until the assessment examination has been conducted.
 
 - **(5)** Detention under this section may last for no longer than the following times:
 
@@ -36,9 +36,14 @@
 
 - Section 109 heading: replaced, on 1 April 2000, by section 59 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 109(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 109(1)﻿(b): amended, on 30 October 2021, by section 26 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 109(2): amended, on 30 October 2021, by section 26 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 109(3): replaced, on 1 April 2000, by section 59(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 109(3): amended, on 30 October 2021, by section 26 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 109(3A): inserted, on 1 April 2000, by section 59(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 109(3A): amended, on 30 October 2021, by section 26 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 109(4): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 109(4)﻿(a): amended, on 1 April 2000, by section 59(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 109(4)﻿(b): amended, on 30 October 2021, by section 26 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 109(4)﻿(b): amended, on 1 April 2000, by section 59(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 109(5): replaced, on 1 April 2000, by section 59(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

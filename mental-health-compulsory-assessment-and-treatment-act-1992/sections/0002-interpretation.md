@@ -58,6 +58,14 @@
 
   and **mentally disordered**, in relation to any such person, has a corresponding meaning
 
+  **mental health practitioner** means—
+
+  - **(a)** a medical practitioner; or
+
+  - **(b)** a nurse practitioner; or
+
+  - **(c)** a registered nurse practising in mental health
+
   **Minister** means the Minister of Health
 
   **nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of nursing functions
@@ -93,6 +101,12 @@
   **psychiatrist** means a medical practitioner whose scope of practice includes psychiatry
 
   **psychologist** means a health practitioner who is, or is deemed to be, registered with the Psychologists Board continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of psychology
+
+  **registered nurse practising in mental health** means a health practitioner who—
+
+  - **(a)** is, or is deemed to be, registered with the Nursing Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing and whose scope of practice includes the assessment of the presence of mental disorder as defined under this Act; and
+
+  - **(b)** holds a current practising certificate
 
   **Registrar** means the Registrar of the District Court
 
@@ -154,6 +168,7 @@
 - Section 2(1) *hospital mental health care*: inserted, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2(1) *medical officer*: replaced, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) *medical practitioner*: replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *mental health practitioner*: inserted, on 30 October 2021, by section 13 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 2(1) *nurse*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *nurse*: amended, on 31 January 2018, by section 4(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 2(1) *nurse practitioner*: inserted, on 31 January 2018, by section 4(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
@@ -164,6 +179,7 @@
 - Section 2(1) *proposed patient*: inserted, on 1 April 2000, by section 2(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 2(1) *psychiatrist*: replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *psychologist*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *registered nurse practising in mental health*: inserted, on 30 October 2021, by section 13 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 2(1) *Registrar*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2(1) *relative*: inserted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) *second period*: inserted, on 1 April 2000, by section 2(4) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

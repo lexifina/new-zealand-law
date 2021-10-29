@@ -10,13 +10,13 @@
 
 - **(3)** All visits made under the authority of this section may be made on such days and at such hours of the day or night, and for such length of time, as the district inspector or the official visitor thinks fit.
 
-- **(4)** On any such visit, the district inspector or the official visitor may, if the Director so permits or requires, be accompanied by a health practitioner named by the Director.
+- **(4)** On any such visit, the district inspector or the official visitor may, if the Director so permits or requires, be accompanied by a mental health practitioner named by the Director.
 
-- **(5)** Any district inspector, and any official visitor, may, in respect of any specific matter, obtain advice from a health practitioner appointed for the purpose by the Director, and that health practitioner shall, for that purpose, have all the powers of visitation and inspection conferred on district inspectors and official visitors by this Act.
+- **(5)** Any district inspector, and any official visitor, may, in respect of any specific matter, obtain advice from a mental health practitioner appointed for the purpose by the Director, and that mental health practitioner shall, for that purpose, have all the powers of visitation and inspection conferred on district inspectors and official visitors by this Act.
 
 ## History
 
 - Section 96(1): replaced, on 1 April 2000, by section 50(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 96(2): amended, on 1 April 2000, by section 50(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 96(4): amended, on 31 January 2018, by section 17(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
-- Section 96(5): amended, on 31 January 2018, by section 17(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 96(4): amended, on 30 October 2021, by section 25 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 96(5): amended, on 30 October 2021, by section 25 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).

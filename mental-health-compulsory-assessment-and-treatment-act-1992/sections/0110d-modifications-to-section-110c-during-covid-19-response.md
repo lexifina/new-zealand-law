@@ -1,9 +1,7 @@
 # Section 110D: Modifications to section 110C during COVID-19 response
 
-- **(1)** In section 110C(1) and (2), medical practitioner is modified to mental health practitioner in each place.
-
-- **(2)** In section 110C(3)﻿(a), medical examination is modified to examination.
+*[repealed]*
 
 ## History
 
-- Section 110D: inserted, on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 110D: repealed, on 30 October 2021, by section 34 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).

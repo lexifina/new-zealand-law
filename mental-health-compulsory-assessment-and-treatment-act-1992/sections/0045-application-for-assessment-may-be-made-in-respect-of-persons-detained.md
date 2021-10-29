@@ -44,7 +44,7 @@
 
     - **(ii)** unless and until such a notice is given, that person shall be deemed to continue to be in the legal custody of the person in whose custody he or she was under the Corrections Act 2004 notwithstanding that the person is absent from the institution:
 
-  - **(d)** where the certificate of preliminary assessment contains a finding of the kind described in section 10(1)﻿(b)﻿(ii), the medical practitioner giving the certificate shall give a notice in accordance with section 11(1), directing that the person be admitted to and detained in a specified hospital for the purposes of assessment and treatment throughout the first period of assessment and treatment; and, where the assessment interview was conducted in the institution, that notice shall be sufficient authority for the removal of the detained person from the institution to the hospital:
+  - **(d)** where the certificate of preliminary assessment contains a finding of the kind described in section 10(1)﻿(b)﻿(ii), the mental health practitioner giving the certificate shall give a notice in accordance with section 11(1), directing that the person be admitted to and detained in a specified hospital for the purposes of assessment and treatment throughout the first period of assessment and treatment; and, where the assessment interview was conducted in the institution, that notice shall be sufficient authority for the removal of the detained person from the institution to the hospital:
 
   - **(e)** on the giving of the notice referred to in paragraph (d) in respect of any person who was detained in a prison, that person is deemed to have ceased to be in legal custody under the Corrections Act 2004:
 
@@ -69,6 +69,7 @@
 - Section 45(4)﻿(b): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 45(4)﻿(c): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 45(4)﻿(c)﻿(ii): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 45(4)﻿(d): amended, on 30 October 2021, by section 24 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 45(4)﻿(e): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 45(5): replaced, on 1 April 2000, by section 32(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 45(5): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

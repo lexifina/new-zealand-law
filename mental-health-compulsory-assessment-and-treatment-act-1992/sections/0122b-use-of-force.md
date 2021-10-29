@@ -10,6 +10,8 @@
 
   - **(c)** a power to enter premises in either of sections 41(2) or 110C(1).
 
+- **(2A)** A person permitted to restrain a transported special patient or use any other force under section 53A may use such force as is reasonably necessary in the circumstances.
+
 - **(3)** A person treating a patient to whom section 58 or section 59 applies may use such force as is reasonably necessary in the circumstances.
 
 - **(4)** If force has been used under this section,—
@@ -21,4 +23,5 @@
 ## History
 
 - Section 122B: inserted, on 1 April 2000, by section 68 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 122B(2A): inserted, on 30 October 2021, by section 11 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 122B(3): amended, on 22 October 2003, by section 3 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2003 (2003 No 85).

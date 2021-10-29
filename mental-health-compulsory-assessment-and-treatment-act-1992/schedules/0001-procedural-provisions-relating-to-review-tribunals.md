@@ -38,7 +38,7 @@ Where a Review Tribunal is to review the condition of any patient under any of t
 
 - **(2)** Without limiting anything in subclause (1), where the patient is present and appears capable of addressing the Tribunal, the Tribunal shall give the patient an opportunity to do so; and, in any such case, the Tribunal may, if it thinks it desirable to do so, require any parent or guardian of the patient, or any other person with whom the patient is living, or any barrister or solicitor representing any such parent, guardian, or other person, to withdraw from the Tribunal while the patient is addressing the Tribunal.
 
-## 3A: Attendance by remote technology during COVID-19 response
+## 3A: Attendance by remote technology
 
 - **(1)** A Review Tribunal may determine that a participant be permitted to appear at a hearing by remote technology if the Tribunal considers that it is not practicable for the participant to be physically present.
 
@@ -69,6 +69,8 @@ Where a Review Tribunal is to review the condition of any patient under any of t
   - **(b)** **remote technology**, in relation to a participant’s appearance at a hearing, means technology that enables communication between participants, when some or all of them are not physically present at the place of the hearing.
 
 > Schedule 1 clause 3A: inserted, on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+> Schedule 1 clause 3A heading: amended, on 30 October 2021, by section 33(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 ## 4: Tribunal may call for report on patient
 
@@ -147,7 +149,7 @@ For the purposes of any review of a patient's condition, a Review Tribunal may r
 
   - **(b)** is intended for circulation among—
 
-    - **(i)** members of the legal or medical professions:
+    - **(i)** members of the legal profession or health professions:
 
     - **(ii)** psychologists:
 
@@ -157,13 +159,13 @@ For the purposes of any review of a patient's condition, a Review Tribunal may r
 
 > Schedule 1 clause 8(2)﻿(b): replaced, on 1 April 2000, by section 75(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
+> Schedule 1 clause 8(2)﻿(b)﻿(i): replaced, on 30 October 2021, by section 33(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+
 > Schedule 1 clause 8(2)﻿(b)﻿(iv): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
 ## 8A: Clause 8 modified during COVID-19 response
 
-In clause 8(2)﻿(b)﻿(i), medical professions is modified to health professions.
-
-> Schedule 1 clause 8A: inserted, on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+> Schedule 1 clause 8A: repealed, on 30 October 2021, by section 34 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 ## 9: Tribunal may dispense with hearing in certain circumstances
 

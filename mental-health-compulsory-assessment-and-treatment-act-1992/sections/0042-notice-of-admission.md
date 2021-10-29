@@ -8,7 +8,7 @@
 
   - **(b)** a copy of the order on which the patient was admitted:
 
-  - **(c)** a copy of every medical certificate and other document that accompanied the order:
+  - **(c)** a copy of every assessment certificate and other document that accompanied the order:
 
   - **(d)** a statement of both the mental condition and the physical condition of the patient at the time of the patient's admission.
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 42: replaced, on 1 April 2000, by section 31 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 42(2)﻿(c): amended, on 30 October 2021, by section 23 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).

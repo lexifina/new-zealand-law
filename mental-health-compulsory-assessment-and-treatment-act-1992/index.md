@@ -6,30 +6,30 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 2AA: Meaning of mental health practitioner during COVID-19 response](sections/0002aa-meaning-of-mental-health-practitioner-during-covid-19-response.md)
+- [Section 2AA: Meaning of mental health practitioner during COVID-19 response](sections/0002aa-meaning-of-mental-health-practitioner-during-covid-19-response.md) *(repealed)*
 - [Section 2A: Meaning of proposed patient](sections/0002a-meaning-of-proposed-patient.md)
-- [Section 2B: Modification to section 2A during COVID-19 response](sections/0002b-modification-to-section-2a-during-covid-19-response.md)
+- [Section 2B: Modification to section 2A during COVID-19 response](sections/0002b-modification-to-section-2a-during-covid-19-response.md) *(repealed)*
 - [Section 3: Act to bind Crown](sections/0003-act-to-bind-crown.md)
 - [Section 4: General rules relating to liability to assessment or treatment](sections/0004-general-rules-relating-to-liability-to-assessment-or-treatment.md)
 - [Section 5: Powers to be exercised with proper respect for cultural identity and personal beliefs](sections/0005-powers-to-be-exercised-with-proper-respect-for-cultural-identity-and-p.md)
 - [Section 6: Interpreters to be provided](sections/0006-interpreters-to-be-provided.md)
-- [Section 6A: Use of audiovisual links permitted during COVID-19 response](sections/0006a-use-of-audiovisual-links-permitted-during-covid-19-response.md)
+- [Section 6A: Use of audiovisual links](sections/0006a-use-of-audiovisual-links.md)
 - [Section 7: Obligation to assign patient to responsible clinician](sections/0007-obligation-to-assign-patient-to-responsible-clinician.md)
 - [Section 7A: Practitioner or responsible clinician to consult](sections/0007a-practitioner-or-responsible-clinician-to-consult.md)
-- [Section 7B: Modification to section 7A during COVID-19 response](sections/0007b-modification-to-section-7a-during-covid-19-response.md)
+- [Section 7B: Modification to section 7A during COVID-19 response](sections/0007b-modification-to-section-7a-during-covid-19-response.md) *(repealed)*
 
 ### Part 1: Compulsory assessment and treatment
 
 - [Section 8: Any person may fill out application form](sections/0008-any-person-may-fill-out-application-form.md)
 - [Section 8A: Application for assessment](sections/0008a-application-for-assessment.md)
 - [Section 8B: Certificate to accompany application for assessment](sections/0008b-certificate-to-accompany-application-for-assessment.md)
-- [Section 8C: Modification to section 8B during COVID-19 response](sections/0008c-modification-to-section-8b-during-covid-19-response.md)
+- [Section 8C: Modification to section 8B during COVID-19 response](sections/0008c-modification-to-section-8b-during-covid-19-response.md) *(repealed)*
 - [Section 9: Assessment examination to be arranged and conducted](sections/0009-assessment-examination-to-be-arranged-and-conducted.md)
-- [Section 9A: Modifications to section 9 during COVID-19 response](sections/0009a-modifications-to-section-9-during-covid-19-response.md)
+- [Section 9A: Modifications to section 9 during COVID-19 response](sections/0009a-modifications-to-section-9-during-covid-19-response.md) *(repealed)*
 - [Section 10: Certificate of preliminary assessment](sections/0010-certificate-of-preliminary-assessment.md)
-- [Section 10A: Modification to section 10 during COVID-19 response](sections/0010a-modification-to-section-10-during-covid-19-response.md)
+- [Section 10A: Modification to section 10 during COVID-19 response](sections/0010a-modification-to-section-10-during-covid-19-response.md) *(repealed)*
 - [Section 11: Further assessment and treatment for 5 days](sections/0011-further-assessment-and-treatment-for-5-days.md)
-- [Section 11A: Modification to section 11 during COVID-19 response](sections/0011a-modification-to-section-11-during-covid-19-response.md)
+- [Section 11A: Modification to section 11 during COVID-19 response](sections/0011a-modification-to-section-11-during-covid-19-response.md) *(repealed)*
 - [Section 12: Certificate of further assessment](sections/0012-certificate-of-further-assessment.md)
 - [Section 13: Further assessment and treatment for 14 days](sections/0013-further-assessment-and-treatment-for-14-days.md)
 - [Section 14: Certificate of final assessment](sections/0014-certificate-of-final-assessment.md)
@@ -66,11 +66,11 @@
 
 - [Section 37: Advice and assistance of general nature](sections/0037-advice-and-assistance-of-general-nature.md)
 - [Section 38: Assistance when person may need assessment](sections/0038-assistance-when-person-may-need-assessment.md)
-- [Section 38A: Modifications to section 38 during COVID-19 response](sections/0038a-modifications-to-section-38-during-covid-19-response.md)
+- [Section 38A: Modifications to section 38 during COVID-19 response](sections/0038a-modifications-to-section-38-during-covid-19-response.md) *(repealed)*
 - [Section 39: Assistance in respect of outpatients and inpatients on leave](sections/0039-assistance-in-respect-of-outpatients-and-inpatients-on-leave.md)
 - [Section 40: Assistance in taking or returning proposed patient or patient to place of assessment or treatment](sections/0040-assistance-in-taking-or-returning-proposed-patient-or-patient-to-place.md)
 - [Section 41: Police assistance](sections/0041-police-assistance.md)
-- [Section 41A: Modification to section 41 during COVID-19 response](sections/0041a-modification-to-section-41-during-covid-19-response.md)
+- [Section 41A: Modification to section 41 during COVID-19 response](sections/0041a-modification-to-section-41-during-covid-19-response.md) *(repealed)*
 
 ### Part 4: Special patients and restricted patients
 
@@ -80,7 +80,7 @@
 *Notice of admission, discharge, and transfer of special patients and restricted patients*
 
 - [Section 42: Notice of admission](sections/0042-notice-of-admission.md)
-- [Section 42A: Modification to section 42 during COVID-19 response](sections/0042a-modification-to-section-42-during-covid-19-response.md)
+- [Section 42A: Modification to section 42 during COVID-19 response](sections/0042a-modification-to-section-42-during-covid-19-response.md) *(repealed)*
 - [Section 43: Notice of events concerning patient](sections/0043-notice-of-events-concerning-patient.md)
 
 *Collection of biometric information*
@@ -91,7 +91,7 @@
 
 - [Section 44: Treatment of special patients generally](sections/0044-treatment-of-special-patients-generally.md)
 - [Section 45: Application for assessment may be made in respect of persons detained in prisons](sections/0045-application-for-assessment-may-be-made-in-respect-of-persons-detained.md)
-- [Section 45A: Modification to section 45 during COVID-19 response](sections/0045a-modification-to-section-45-during-covid-19-response.md)
+- [Section 45A: Modification to section 45 during COVID-19 response](sections/0045a-modification-to-section-45-during-covid-19-response.md) *(repealed)*
 - [Section 46: Detained persons in need of care and treatment](sections/0046-detained-persons-in-need-of-care-and-treatment.md)
 - [Section 47: Removal of certain special patients to prisons](sections/0047-removal-of-certain-special-patients-to-prisons.md)
 - [Section 47A: Removal of certain intellectually disabled patients to facilities](sections/0047a-removal-of-certain-intellectually-disabled-patients-to-facilities.md)
@@ -102,6 +102,7 @@
 - [Section 52: Director may grant short-term leave](sections/0052-director-may-grant-short-term-leave.md)
 - [Section 52A: Special patients not to leave hospital or depart from New Zealand without permission](sections/0052a-special-patients-not-to-leave-hospital-or-depart-from-new-zealand-with.md)
 - [Section 53: Escape and absence without leave](sections/0053-escape-and-absence-without-leave.md)
+- [Section 53A: Transport of special patients](sections/0053a-transport-of-special-patients.md)
 
 *Restricted patients*
 
@@ -170,7 +171,7 @@
 - [Section 94A: Powers of district inspectors and official visitors](sections/0094a-powers-of-district-inspectors-and-official-visitors.md)
 - [Section 95: Inquiries by district inspector](sections/0095-inquiries-by-district-inspector.md)
 - [Section 96: Visitations by district inspectors and official visitors](sections/0096-visitations-by-district-inspectors-and-official-visitors.md)
-- [Section 96A: Modification to section 96 during COVID-19 response](sections/0096a-modification-to-section-96-during-covid-19-response.md)
+- [Section 96A: Modification to section 96 during COVID-19 response](sections/0096a-modification-to-section-96-during-covid-19-response.md) *(repealed)*
 - [Section 97: Extent of inspection](sections/0097-extent-of-inspection.md)
 - [Section 97A: Visitations by remote technology permitted while epidemic notice in force for COVID-19](sections/0097a-visitations-by-remote-technology-permitted-while-epidemic-notice-in-fo.md)
 - [Section 98: Reports on visits](sections/0098-reports-on-visits.md)
@@ -202,16 +203,16 @@
 ### Part 10: Enforcement and offences
 
 - [Section 109: Police powers in relation to person appearing to be mentally disordered in public place](sections/0109-police-powers-in-relation-to-person-appearing-to-be-mentally-disordere.md)
-- [Section 109A: Modification to section 109 during COVID-19 response](sections/0109a-modification-to-section-109-during-covid-19-response.md)
-- [Section 110: Powers of medical practitioner when urgent examination required](sections/0110-powers-of-medical-practitioner-when-urgent-examination-required.md)
-- [Section 110AA: Modifications to section 110 during COVID-19 response](sections/0110aa-modifications-to-section-110-during-covid-19-response.md)
+- [Section 109A: Modification to section 109 during COVID-19 response](sections/0109a-modification-to-section-109-during-covid-19-response.md) *(repealed)*
+- [Section 110: Powers of mental health practitioner when urgent examination required](sections/0110-powers-of-mental-health-practitioner-when-urgent-examination-required.md)
+- [Section 110AA: Modifications to section 110 during COVID-19 response](sections/0110aa-modifications-to-section-110-during-covid-19-response.md) *(repealed)*
 - [Section 110A: Power of medical practitioner who issues certificate to sedate when sedation urgently required](sections/0110a-power-of-medical-practitioner-who-issues-certificate-to-sedate-when-se.md)
-- [Section 110B: Powers of medical practitioner when urgent assessment required](sections/0110b-powers-of-medical-practitioner-when-urgent-assessment-required.md)
-- [Section 110BA: Modifications to section 110B during COVID-19 response](sections/0110ba-modifications-to-section-110b-during-covid-19-response.md)
+- [Section 110B: Powers of mental health practitioner when urgent assessment required](sections/0110b-powers-of-mental-health-practitioner-when-urgent-assessment-required.md)
+- [Section 110BA: Modifications to section 110B during COVID-19 response](sections/0110ba-modifications-to-section-110b-during-covid-19-response.md) *(repealed)*
 - [Section 110C: Powers of Police when urgent assistance required](sections/0110c-powers-of-police-when-urgent-assistance-required.md)
-- [Section 110D: Modifications to section 110C during COVID-19 response](sections/0110d-modifications-to-section-110c-during-covid-19-response.md)
+- [Section 110D: Modifications to section 110C during COVID-19 response](sections/0110d-modifications-to-section-110c-during-covid-19-response.md) *(repealed)*
 - [Section 111: Powers of nurse where urgent assessment required](sections/0111-powers-of-nurse-where-urgent-assessment-required.md)
-- [Section 111A: Modification to section 111 during COVID-19 response](sections/0111a-modification-to-section-111-during-covid-19-response.md)
+- [Section 111A: Modification to section 111 during COVID-19 response](sections/0111a-modification-to-section-111-during-covid-19-response.md) *(repealed)*
 - [Section 112: Judge may authorise apprehension of patients and proposed patients](sections/0112-judge-may-authorise-apprehension-of-patients-and-proposed-patients.md) *(repealed)*
 - [Section 113: Authority of person in charge of hospital or service to admit and detain](sections/0113-authority-of-person-in-charge-of-hospital-or-service-to-admit-and-deta.md)
 - [Section 113A: Judge or Registrar may issue warrants](sections/0113a-judge-or-registrar-may-issue-warrants.md)
@@ -235,7 +236,7 @@
 - [Section 125: Procedure where letter withheld](sections/0125-procedure-where-letter-withheld.md)
 - [Section 126: Patient's pocket money](sections/0126-patient-s-pocket-money.md) *(repealed)*
 - [Section 127: Transfer of patients](sections/0127-transfer-of-patients.md)
-- [Section 127A: Modification to section 127 during COVID-19 response](sections/0127a-modification-to-section-127-during-covid-19-response.md)
+- [Section 127A: Modification to section 127 during COVID-19 response](sections/0127a-modification-to-section-127-during-covid-19-response.md) *(repealed)*
 - [Section 128: Removal from New Zealand](sections/0128-removal-from-new-zealand.md)
 - [Section 129: Registers and records](sections/0129-registers-and-records.md)
 - [Section 130: Director-General may promulgate standards](sections/0130-director-general-may-promulgate-standards.md)
@@ -243,12 +244,12 @@
 - [Section 132: Notice of death](sections/0132-notice-of-death.md)
 - [Section 133: Giving or sending documents](sections/0133-giving-or-sending-documents.md)
 - [Section 133A: Forms](sections/0133a-forms.md)
-- [Section 134: Fees of medical practitioners](sections/0134-fees-of-medical-practitioners.md)
-- [Section 134A: Modification to section 134 during COVID-19 response](sections/0134a-modification-to-section-134-during-covid-19-response.md)
+- [Section 134: Fees of mental health practitioners](sections/0134-fees-of-mental-health-practitioners.md)
+- [Section 134A: Modification to section 134 during COVID-19 response](sections/0134a-modification-to-section-134-during-covid-19-response.md) *(repealed)*
 - [Section 135: Regulations](sections/0135-regulations.md)
 - [Section 136: Application of other Acts](sections/0136-application-of-other-acts.md)
 - [Section 137: Repeals and consequential amendments](sections/0137-repeals-and-consequential-amendments.md)
-- [Section 137A: Temporary COVID-19 response provisions repealed](sections/0137a-temporary-covid-19-response-provisions-repealed.md)
+- [Section 137A: Temporary COVID-19 response provisions repealed](sections/0137a-temporary-covid-19-response-provisions-repealed.md) *(repealed)*
 - [Section 138: Savings](sections/0138-savings.md) *(repealed)*
 - [Section 139: Criminal Justice Act 1985 amended](sections/0139-criminal-justice-act-1985-amended.md)
 - [Section 140: Armed Forces Discipline Act 1971 amended](sections/0140-armed-forces-discipline-act-1971-amended.md)
