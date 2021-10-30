@@ -46,9 +46,9 @@
 - [Section 24: Judges may modify rules of court during epidemic](sections/0024-judges-may-modify-rules-of-court-during-epidemic.md)
 - [Section 25: Certain common law doctrines not affected](sections/0025-certain-common-law-doctrines-not-affected.md)
 - [Section 26: Effect of modification orders on requirements to tell people of their rights](sections/0026-effect-of-modification-orders-on-requirements-to-tell-people-of-their.md)
-- [Section 27: Provisions regarding COVID-19 set out in Schedule 2](sections/0027-provisions-regarding-covid-19-set-out-in-schedule-2.md)
+- [Section 27: Provisions regarding COVID-19 set out in Schedule 2](sections/0027-provisions-regarding-covid-19-set-out-in-schedule-2.md) *(repealed)*
 
 ### Schedules
 
 - [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
-- [Schedule 2: Provision regarding COVID-19](schedules/0002-provision-regarding-covid-19/index.md)
+- [Schedule 2: Provision regarding COVID-19](schedules/0002-provision-regarding-covid-19/index.md) *(repealed)*

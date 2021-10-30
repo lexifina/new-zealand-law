@@ -35,3 +35,5 @@ Judicial Review Procedure Act 2016 (2016 No 50): section 24
 Parliamentary Privilege Act 2014 (2014 No 58): section 35
 
 Epidemic Preparedness Amendment Act 2010
+
+Epidemic Preparedness Act 2006 (2006 No 85): section 27(2)
