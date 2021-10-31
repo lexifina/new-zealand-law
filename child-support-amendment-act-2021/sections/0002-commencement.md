@@ -15,3 +15,4 @@
 ## History
 
 - Section 2(3): sections 5, 6, 18 to 22, 23(2) to (4), 24 to 32, 34 to 37, 40, 41, and 55 brought into force, on 26 October 2021, by clause 2(1) of the Child Support Amendment Act 2021 Commencement Order 2021 (LI 2021/301).
+- Section 2(3): section 43 brought into force, on 1 November 2021, by clause 2(2) of the Child Support Amendment Act 2021 Commencement Order 2021 (LI 2021/301).
