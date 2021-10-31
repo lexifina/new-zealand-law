@@ -21,7 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19): sections 8(1) and (3), 9(1)
+Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19):
+Part 2
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
