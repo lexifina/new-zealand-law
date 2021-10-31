@@ -29,8 +29,6 @@ Privacy Act 2020 (2020 No 31): section 217
 
 Racing Industry Act 2020 (2020 No 28): section 129
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
-
 Trusts Act 2019 (2019 No 38): section 161
 
 Gambling (Problem Gambling Levy) Regulations 2019 (LI 2019/134): regulation 5
@@ -88,5 +86,7 @@ Crown Entities Act 2004 (2004 No 115): section 200
 Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
 
 Gambling Act Commencement Order 2003
+
+Gambling Act 2003 (2003 No 51): section 4A(4)
 
 Public Finance Act 1989 (1989 No 44): section 65R(3)
