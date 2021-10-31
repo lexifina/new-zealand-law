@@ -12,4 +12,5 @@
 
 ## History
 
+- Section 2(4): sections 8(2) and (4) and 9(2) brought into force, on 1 November 2021, by clause 2 of the Taxation (Budget 2021 and Remedial Measures) Act Commencement Order 2021 (LI 2021/302).
 - Section 2(5): inserted, on 28 October 2021, by regulation 13 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
