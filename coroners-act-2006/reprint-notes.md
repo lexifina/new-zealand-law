@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42):
+Schedule 6 Part 1
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Privacy Act 2020 (2020 No 31): section 217

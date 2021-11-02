@@ -93,6 +93,8 @@
 
 ### Part 3: Inquiries into causes and circumstances of deaths
 
+> Heading: inserted, on 3 November 2021, by Schedule 6 clause 2 of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+
 
 *Inquiries*
 
@@ -157,6 +159,10 @@
 - [Section 100: Form and service of orders under sections 95 to 97](sections/0100-form-and-service-of-orders-under-sections-95-to-97.md)
 - [Section 101: Coroner must open and conduct inquiry accordingly](sections/0101-coroner-must-open-and-conduct-inquiry-accordingly.md)
 - [Section 102: Procedure at inquiries ordered under sections 95 to 97](sections/0102-procedure-at-inquiries-ordered-under-sections-95-to-97.md)
+
+*Remote participation*
+
+- [Section 102A: Use of audio-visual links](sections/0102a-use-of-audio-visual-links.md)
 
 ### Part 4: Appointments, administration, powers, offences and penalties, and technical provisions
 
