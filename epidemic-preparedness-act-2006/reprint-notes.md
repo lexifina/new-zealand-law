@@ -21,14 +21,14 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42):
+Schedule 6 Part 3
+
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulations 72, 73
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
-
-COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9):
-Part 2
 
 Judicial Review Procedure Act 2016 (2016 No 50): section 24
 

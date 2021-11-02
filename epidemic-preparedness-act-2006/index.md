@@ -43,7 +43,8 @@
 *Other matters*
 
 - [Section 23: Areas within which modification orders operate](sections/0023-areas-within-which-modification-orders-operate.md)
-- [Section 24: Judges may modify rules of court during epidemic](sections/0024-judges-may-modify-rules-of-court-during-epidemic.md)
+- [Section 24: Judges may modify rules of court during epidemic: Judge modifications in particular cases](sections/0024-judges-may-modify-rules-of-court-during-epidemic-judge-modifications-i.md)
+- [Section 24A: Judges may modify rules of court during epidemic: Head of Bench modifications in categories of proceedings](sections/0024a-judges-may-modify-rules-of-court-during-epidemic-head-of-bench-modific.md)
 - [Section 25: Certain common law doctrines not affected](sections/0025-certain-common-law-doctrines-not-affected.md)
 - [Section 26: Effect of modification orders on requirements to tell people of their rights](sections/0026-effect-of-modification-orders-on-requirements-to-tell-people-of-their.md)
 - [Section 27: Provisions regarding COVID-19 set out in Schedule 2](sections/0027-provisions-regarding-covid-19-set-out-in-schedule-2.md) *(repealed)*
