@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42):
+Schedule 7
+
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulation 91
 
 Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9):

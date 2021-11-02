@@ -32,6 +32,20 @@
 
 - **(7)** For the purposes of any proceedings in respect of an infringement offence that is an offence against a bylaw made under section 9(1)﻿(e) or (g) of the Airport Authorities Act 1966, **enforcement officer** includes officers appointed by an airport authority.
 
+### Temporary extension owing to COVID-19
+
+- **(8)** An infringement notice may also be served by sending the notice by email to a person referred to in subsection (2)﻿(c) or (d) at the person’s email address.
+
+- **(9)** If an infringement notice is served under subsection (8) by sending it to a person by email, unless the contrary is shown, the notice is treated as being served on the person at the time the email first enters an information system that is outside the control of the enforcement officer.
+
+- **(10)** In subsection (9), **information system** means a system for producing, sending, receiving, storing, displaying, or otherwise processing electronic communications.
+
+- **(11)** A reminder notice may be served by sending the reminder notice by email to a person referred to in subsection (2)﻿(c) or (d) at the person’s email address.
+
+- **(12)** Subsection (11) overrides section 24(1)﻿(e) of the Summary Proceedings Act 1957.
+
+- **(13)** This subsection, subsections (8) to (12), and the heading above subsection (8) are repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
+
 ## History
 
 - Section 139(2)﻿(ba): inserted, on 11 August 2017, by section 96(1) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -43,3 +57,10 @@
 - Section 139(6): added, on 10 May 2011, by section 75 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 139(6)﻿(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 139(7): added, on 10 May 2011, by section 75 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 139(8) heading: inserted, on 3 November 2021, by Schedule 7 clause 2 of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 139(8): inserted, on 3 November 2021, by Schedule 7 clause 2 of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 139(9): inserted, on 3 November 2021, by Schedule 7 clause 2 of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 139(10): inserted, on 3 November 2021, by Schedule 7 clause 2 of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 139(11): inserted, on 3 November 2021, by Schedule 7 clause 2 of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 139(12): inserted, on 3 November 2021, by Schedule 7 clause 2 of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 139(13): inserted, on 3 November 2021, by Schedule 7 clause 2 of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
