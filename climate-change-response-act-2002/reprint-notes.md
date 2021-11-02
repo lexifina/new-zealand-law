@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42):
+Schedule 3 Part 1
+
 Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39): section 55(1)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247):
