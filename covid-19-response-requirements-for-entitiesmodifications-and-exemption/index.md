@@ -30,19 +30,21 @@
 
 *Application*
 
-- [Section 9: Sections 10 and 13 apply for relevant period](sections/0009-sections-10-and-13-apply-for-relevant-period.md)
+- [Section 9: Sections 10A and 13A apply for relevant period](sections/0009-sections-10a-and-13a-apply-for-relevant-period.md)
 
 *Electronic means*
 
 - [Section 10: When electronic means permitted despite constitution or rules](sections/0010-when-electronic-means-permitted-despite-constitution-or-rules.md) *(repealed)*
+- [Section 10A: When electronic means permitted despite constitution or rules](sections/0010a-when-electronic-means-permitted-despite-constitution-or-rules.md)
 - [Section 11: Electronic voting](sections/0011-electronic-voting.md)
 - [Section 12: Conditions](sections/0012-conditions.md)
 
 *Modifications to constitution or rules*
 
 - [Section 13: Process for modifying certain requirements or restrictions in constitution or rules](sections/0013-process-for-modifying-certain-requirements-or-restrictions-in-constitu.md) *(repealed)*
-- [Section 14: Matters that may be modified under section 13](sections/0014-matters-that-may-be-modified-under-section-13.md)
-- [Section 15: Matters that may not be modified under section 13](sections/0015-matters-that-may-not-be-modified-under-section-13.md)
+- [Section 13A: Process for modifying certain requirements or restrictions in constitution or rules](sections/0013a-process-for-modifying-certain-requirements-or-restrictions-in-constitu.md)
+- [Section 14: Matters that may be modified under section 13A](sections/0014-matters-that-may-be-modified-under-section-13a.md)
+- [Section 15: Matters that may not be modified under section 13A](sections/0015-matters-that-may-not-be-modified-under-section-13a.md)
 - [Section 16: Retrospective modifications](sections/0016-retrospective-modifications.md)
 - [Section 17: Modifications must expire](sections/0017-modifications-must-expire.md)
 - [Section 18: Conditions](sections/0018-conditions.md)
@@ -68,14 +70,16 @@
 *Powers*
 
 - [Section 26: Responsible Registrar or Minister may grant class exemptions](sections/0026-responsible-registrar-or-minister-may-grant-class-exemptions.md) *(repealed)*
+- [Section 26A: Responsible Registrar or Minister may grant class exemptions](sections/0026a-responsible-registrar-or-minister-may-grant-class-exemptions.md)
 - [Section 27: Restrictions on exemption powers](sections/0027-restrictions-on-exemption-powers.md)
 - [Section 28: Engagement about proposed exemption](sections/0028-engagement-about-proposed-exemption.md)
 - [Section 29: Description of provisions from which exemptions may be granted](sections/0029-description-of-provisions-from-which-exemptions-may-be-granted.md)
 - [Section 30: Chief Judge of Māori Land Court may grant relief without application](sections/0030-chief-judge-of-maori-land-court-may-grant-relief-without-application.md) *(repealed)*
+- [Section 30A: Chief Judge of Māori Land Court may grant relief without application](sections/0030a-chief-judge-of-maori-land-court-may-grant-relief-without-application.md)
 
 *Time frames relevant to exemptions and relief*
 
-- [Section 31: Exemptions may be retrospective to 21 March 2020](sections/0031-exemptions-may-be-retrospective-to-21-march-2020.md)
+- [Section 31: Exemptions may be retrospective to amendment date](sections/0031-exemptions-may-be-retrospective-to-amendment-date.md)
 - [Section 32: Exemptions that relate to periods of time](sections/0032-exemptions-that-relate-to-periods-of-time.md)
 - [Section 33: Exemption in force for not longer than relevant period](sections/0033-exemption-in-force-for-not-longer-than-relevant-period.md)
 
@@ -99,4 +103,6 @@
 
 - [Section 41: Regulations may change Part 2 or Part 3 matters](sections/0041-regulations-may-change-part-2-or-part-3-matters.md) *(repealed)*
 - [Section 42: Order in Council may prescribe further period](sections/0042-order-in-council-may-prescribe-further-period.md) *(repealed)*
+- [Section 42A: Regulations may change Part 2 or Part 3 matters](sections/0042a-regulations-may-change-part-2-or-part-3-matters.md)
+- [Section 42B: Order in Council may prescribe further period](sections/0042b-order-in-council-may-prescribe-further-period.md)
 - [Section 43: Repeals](sections/0043-repeals.md)

@@ -6,11 +6,11 @@
 
   - **(b)** the majority of the entity’s governing officers believe, in good faith, that it is not reasonably practicable to do the matter by non-electronic means.
 
-- **(2)** The matters relate to a modification under section 13 and are—
+- **(2)** The matters relate to a modification under section 13A and are—
 
   - **(a)** making and signing the written notice of modification:
 
-  - **(b)** recording the beliefs under section 13(2)﻿(c), (e), and (f):
+  - **(b)** recording the beliefs under section 13A(2)﻿(c), (e), and (f):
 
   - **(c)** compliance with any condition in section 18.
 
@@ -25,3 +25,8 @@
 - **(5)** In order to do the matter by electronic means, it is not necessary to comply with a paper-based format requirement within the meaning of section 225 of the Contract and Commercial Law Act 2017.
 
 - **(6)** This section does not affect any legal requirement to the extent that the requirement relates to the content of information.
+
+## History
+
+- Section 19(2): amended, on 3 November 2021, by Schedule 4 clause 16(1) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 19(2)﻿(b): amended, on 3 November 2021, by Schedule 4 clause 16(2) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).

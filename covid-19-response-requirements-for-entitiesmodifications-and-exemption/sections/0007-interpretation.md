@@ -2,6 +2,8 @@
 
 In this Act, unless the context otherwise requires,—
 
+**amendment date** means the day after the date on which the COVID-19 Response (Management Measures) Legislation Act 2021 receives the Royal assent (which is the date on which this definition is inserted)
+
 **building society** has the same meaning as in section 2(1) of the Building Societies Act 1965
 
 **charitable trust board** means any trustees or society incorporated as a board under Part 2 of the Charitable Trusts Act 1957
@@ -32,7 +34,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** is registered under Part 2 of that Act
 
-**further period**, in relation to a matter, means a period (if any) that starts on 1 December 2020 and ends on the close of the day specified in an Order in Council made under section 42 that relates to the matter
+**further period**, in relation to a matter, means a period (if any) that starts on 1 May 2022 and ends on the close of the day specified in an Order in Council made under section 42B that relates to the matter
 
 **give**, in relation to information, includes—
 
@@ -65,6 +67,8 @@ In this Act, unless the context otherwise requires,—
 **industrial and provident society** means a society registered under the Industrial and Provident Societies Act 1908
 
 **information** includes notices, communications, and documents
+
+**initial 2021/22 period** means the period that starts on the amendment date and ends with 30 April 2022
 
 **initial period** means the period from the commencement date until 30 November 2020
 
@@ -107,3 +111,10 @@ In this Act, unless the context otherwise requires,—
 - **(a)** means a specified Act and any enactments made under the specified Act; and
 
 - **(b)** in the case of the Maori Fisheries Act 2004, includes rules made by Te Ohu Kai Moana Trustee Limited under section 54(1)﻿(b) of that Act.
+
+## History
+
+- Section 7 *amendment date*: inserted, on 3 November 2021, by Schedule 4 clause 5(1) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 7 *further period*: amended, on 3 November 2021, by Schedule 4 clause 5(2)﻿(a) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 7 *further period*: amended, on 3 November 2021, by Schedule 4 clause 5(2)﻿(b) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 7 *initial 2021/22 period*: inserted, on 3 November 2021, by Schedule 4 clause 5(1) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).

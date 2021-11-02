@@ -1,6 +1,6 @@
 # Section 12: Conditions
 
-- **(1)** The conditions that permit a matter to be done in reliance on section 10 are as follows:
+- **(1)** The conditions that permit a matter to be done in reliance on section 10A are as follows:
 
   - **(a)** to the extent that doing the matter by electronic means relates to—
 
@@ -22,13 +22,13 @@
 
     - **(i)** the electronic communications used to do the matter (if any); and
 
-    - **(ii)** the reasons for the belief of the majority of its governing officers referred to in section 10(1)﻿(b) (and section 10(1)﻿(a), if relevant); and
+    - **(ii)** the reasons for the belief of the majority of its governing officers referred to in section 10A(1)﻿(b) (and section 10A(1)﻿(a), if relevant); and
 
-  - **(c)** the entity must make reasonable efforts to notify all members and governing officers of the matter for which section 10 has been, or will be, relied on; and
+  - **(c)** the entity must make reasonable efforts to notify all members and governing officers of the matter for which section 10A has been, or will be, relied on; and
 
   - **(d)** the entity must give to the responsible Registrar or agency a written notice that—
 
-    - **(i)** identifies the matter for which section 10 has been, or will be, relied on; and
+    - **(i)** identifies the matter for which section 10A has been, or will be, relied on; and
 
     - **(ii)** contains, or is accompanied by, a copy of the record referred to in paragraph (b)﻿(ii).
 
@@ -47,3 +47,10 @@
 - **(4)** If there is more than 1 responsible Registrar or agency, the entity must give the notice under subsection (1)﻿(d) to each of them.
 
 - **(5)** Subsection (1)﻿(d) does not apply to a firm (within the meaning of the Partnership Law Act 2019) or to a post-settlement governance entity of a type not listed in section 4(1).
+
+## History
+
+- Section 12(1): amended, on 3 November 2021, by Schedule 4 clause 9(1) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 12(1)﻿(b)﻿(ii): amended, on 3 November 2021, by Schedule 4 clause 9(2) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 12(1)﻿(c): amended, on 3 November 2021, by Schedule 4 clause 9(3) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 12(1)﻿(d)﻿(i): amended, on 3 November 2021, by Schedule 4 clause 9(3) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
