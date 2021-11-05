@@ -90,7 +90,9 @@
 
     - **(vi)** rehabilitative services:
 
-    - **(vii)** diagnostic services; and
+    - **(vii)** diagnostic services:
+
+    - **(viii)** services provided to a person who has requested assisted dying under the End of Life Choice Act 2019; and
 
   - **(b)** includes—
 
@@ -156,6 +158,8 @@
 - Section 2(1) *health practitioner* paragraph (b): replaced, on 28 February 2019, by section 148(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 2(1) *health professional body*: repealed, on 18 September 2004, by section 3(3) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 - Section 2(1) *health registration enactment*: repealed, on 18 September 2004, by section 3(3) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
+- Section 2(1) *health services* paragraph (a)﻿(vii): replaced, on 6 November 2021, by section 41 of the End of Life Choice Act 2019 (2019 No 67).
+- Section 2(1) *health services* paragraph (a)﻿(viii): inserted, on 6 November 2021, by section 41 of the End of Life Choice Act 2019 (2019 No 67).
 - Section 2(1) *health services* paragraph (b)﻿(ii): replaced, on 24 March 2020, by section 17 of the Abortion Legislation Act 2020 (2020 No 6).
 - Section 2(1) *health services* paragraph (b)﻿(iii): repealed, on 24 March 2020, by section 17 of the Abortion Legislation Act 2020 (2020 No 6).
 - Section 2(1) *health services* paragraph (b)﻿(iv): repealed, on 24 March 2020, by section 17 of the Abortion Legislation Act 2020 (2020 No 6).

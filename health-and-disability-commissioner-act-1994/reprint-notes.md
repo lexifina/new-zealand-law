@@ -32,6 +32,8 @@ Privacy Act 2020 (2020 No 31): section 217
 Abortion Legislation Act 2020 (2020 No 6):
 Part 2 subpart 3
 
+End of Life Choice Act 2019 (2019 No 67): section 41
+
 Social Workers Registration Legislation Act 2019 (2019 No 3): section 148
 
 Intelligence and Security Act 2017 (2017 No 10): section 335
