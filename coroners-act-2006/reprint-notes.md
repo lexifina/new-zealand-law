@@ -30,6 +30,8 @@ Privacy Act 2020 (2020 No 31): section 217
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
 
+End of Life Choice Act 2019 (2019 No 67): section 41
+
 Contempt of Court Act 2019 (2019 No 44): section 29
 
 Coroners (Access to Body of Dead Person) Amendment Act 2018

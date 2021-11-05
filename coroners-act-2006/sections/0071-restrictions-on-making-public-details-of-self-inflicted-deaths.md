@@ -20,6 +20,9 @@
 
   - **(b)** a person may describe the death as a suicide if the coroner has completed a certificate of findings under section 94 stating that the death was a suicide.
 
+- **(4)** In this section, **self-inflicted**, in relation to a death, does not include a death that was the result of assisted dying under the End of Life Choice Act 2019 (*see* section 36 of that Act, which restricts making public details of assisted dying deaths).
+
 ## History
 
 - Section 71: replaced, on 21 July 2016, by section 46 of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 71(4): inserted, on 6 November 2021, by section 41 of the End of Life Choice Act 2019 (2019 No 67).

@@ -2,7 +2,7 @@
 
 - **(1)** A responsible coroner must open and conduct an inquiry into a death if—
 
-  - **(a)** the death appears to have been self-inflicted; or
+  - **(a)** the death appears to have been self-inflicted (other than as a result of assisted dying under the End of Life Choice Act 2019); or
 
   - **(b)** the dead person appears to have been a person in official custody or care; or
 
@@ -13,3 +13,4 @@
 ## History
 
 - Section 60: replaced, on 21 July 2016, by section 39 of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 60(1)﻿(a): amended, on 6 November 2021, by section 41 of the End of Life Choice Act 2019 (2019 No 67).
