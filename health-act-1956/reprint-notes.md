@@ -39,6 +39,8 @@ Infectious and Notifiable Diseases Order (No 2) 2020
 
 Infectious and Notifiable Diseases Order 2020
 
+End of Life Choice Act 2019 (2019 No 67): section 41
+
 Health (Drinking Water) Amendment Act 2019
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51):

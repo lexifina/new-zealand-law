@@ -20,7 +20,7 @@ In this Part, unless the context otherwise requires,—
 
 **evaluation material** means any information about, and any specimen taken from, an identifiable individual that was obtained by a screening programme evaluator under this Part
 
-**health information** has the meaning set out in paragraphs (a) and (c) of the definition of that term in section 22B
+**health information** has the meaning set out in paragraphs (a) and (c) of the definition of that term in section 22B, but does not include information about assisted dying services provided under the End of Life Choice Act 2019.
 
 **health practitioner** has the meaning set out in section 5 of the Health Practitioners Competence Assurance Act 2003
 
@@ -59,6 +59,7 @@ In this Part, unless the context otherwise requires,—
 - Section 112B: inserted, on 7 March 2005, by section 4 of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 - Section 112B *cervical screening service*: inserted, on 29 June 2021, by section 5(3) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
 - Section 112B *diagnostic test*: amended, on 29 June 2021, by section 5(1) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
+- Section 112B *health information*: replaced, on 6 November 2021, by section 41 of the End of Life Choice Act 2019 (2019 No 67).
 - Section 112B *NCSP information*: inserted, on 29 June 2021, by section 5(3) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
 - Section 112B *NCSP register*: amended, on 29 June 2021, by section 5(2) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
 - Section 112B *register information*: inserted, on 29 June 2021, by section 5(3) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
