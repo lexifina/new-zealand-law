@@ -25,6 +25,8 @@ Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Public Service Act 2020 (2020 No 40): section 135
 
+End of Life Choice Act 2019 (2019 No 67): section 41
+
 Statutes Amendment Act 2019 (2019 No 56):
 Part 4
 

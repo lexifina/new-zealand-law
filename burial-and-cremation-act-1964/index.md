@@ -81,6 +81,7 @@
 - [Section 46A: Stillborn children](sections/0046a-stillborn-children.md)
 - [Section 46B: Certificate of cause of death in relation to illness](sections/0046b-certificate-of-cause-of-death-in-relation-to-illness.md)
 - [Section 46C: Certificate of cause of death in relation to accidents to persons aged 70 years or more](sections/0046c-certificate-of-cause-of-death-in-relation-to-accidents-to-persons-aged.md)
+- [Section 46CA: Certificate of cause of death in relation to assisted dying](sections/0046ca-certificate-of-cause-of-death-in-relation-to-assisted-dying.md)
 - [Section 46D: No liability for costs incurred in supplying information](sections/0046d-no-liability-for-costs-incurred-in-supplying-information.md)
 - [Section 46E: Bodies to be disposed of within reasonable time](sections/0046e-bodies-to-be-disposed-of-within-reasonable-time.md)
 - [Section 46F: Transfer of charge of body](sections/0046f-transfer-of-charge-of-body.md)

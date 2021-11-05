@@ -8,7 +8,7 @@
 
   **cemetery** means any land held, taken, purchased, acquired, set apart, dedicated, or reserved, under the provisions of any Act or before the commencement of this Act, exclusively for the burial of the dead generally, and, where the context so permits, includes a closed cemetery
 
-  **certificate of cause of death**, in relation to a death or a body, means a certificate referred to in section 46B or 46C relating to the cause of death or, as the case may require, the cause of death of the person whose body it is
+  **certificate of cause of death**, in relation to a death or a body, means a certificate referred to in section 46B, 46C, or 46CA relating to the cause of death or, as the case may require, the cause of death of the person whose body it is
 
   **closed cemetery** means a cemetery which has been closed by a closing order and **closed burial ground** has a corresponding meaning
 
@@ -87,6 +87,7 @@
 ## History
 
 - Section 2(1) *certificate of cause of death*: inserted, on 31 January 2018, by section 4(2) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
+- Section 2(1) *certificate of cause of death*: amended, on 6 November 2021, by section 41 of the End of Life Choice Act 2019 (2019 No 67).
 - Section 2(1) *closing order*: amended, on 1 January 1969, by section 2 of the Burial and Cremation Amendment Act 1968 (1968 No 71).
 - Section 2(1) *coroner's authorisation*: inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2(1) *corporation*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
