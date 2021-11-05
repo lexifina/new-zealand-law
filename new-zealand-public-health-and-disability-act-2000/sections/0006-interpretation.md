@@ -116,7 +116,13 @@
 
   **service agreement** has the meaning given to it by section 25
 
-  **services** means health services and disability support services
+  **services** means—
+
+  - **(a)** health services; and
+
+  - **(b)** disability support services; and
+
+  - **(c)** services provided to a person who has requested assisted dying under the End of Life Choice Act 2019
 
   **statement of intent** means a statement of intent prepared in accordance with the Crown Entities Act 2004 and section 42 or section 67
 
@@ -180,6 +186,7 @@
 - Section 6(1) *publicly-owned health and disability organisation*: amended, on 1 July 2012, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 6(1) *publicly-owned health and disability organisation*: amended, on 9 November 2010, by section 5(3) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 6(1) *RHMU*: repealed, on 17 May 2005, by section 5(1) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Section 6(1) *services*: replaced, on 6 November 2021, by section 41 of the End of Life Choice Act 2019 (2019 No 67).
 - Section 6(1) *sitting day*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) *spouse*: repealed, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 6(1) *statement of intent*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -31,6 +31,8 @@ Public Service Act 2020 (2020 No 40): section 135
 
 Privacy Act 2020 (2020 No 31): section 217
 
+End of Life Choice Act 2019 (2019 No 67): section 41
+
 Organ Donors and Related Matters Act 2019 (2019 No 65):
 Part 2
 
