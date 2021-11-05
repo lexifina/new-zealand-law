@@ -12,7 +12,9 @@
 
   - **(e)** to consent to the performance on that person of any surgery or other treatment designed to destroy any part of the brain or any brain function for the purpose of changing that person's behaviour; or
 
-  - **(f)** to consent to that person's taking part in any medical experiment other than one to be conducted for the purpose of saving that person's life or of preventing serious damage to that person's health.
+  - **(f)** to consent to that person's taking part in any medical experiment other than one to be conducted for the purpose of saving that person's life or of preventing serious damage to that person's health; or
+
+  - **(g)** to request, on behalf of the person, the option of receiving assisted dying under the End of Life Choice Act 2019.
 
 - **(2)** Subject to subsection (1), a welfare guardian shall have all such powers as may be reasonably required to enable the welfare guardian to make and implement decisions for the person for whom the welfare guardian is acting in respect of each aspect specified by the court in the order by which the appointment of the welfare guardian is made.
 
@@ -39,3 +41,4 @@
 ## History
 
 - Section 18(1)﻿(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 18(1)﻿(g): inserted, on 6 November 2021, by section 41 of the End of Life Choice Act 2019 (2019 No 67).

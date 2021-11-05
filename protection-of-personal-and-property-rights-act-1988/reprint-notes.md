@@ -25,6 +25,8 @@ Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Public Service Act 2020 (2020 No 40): section 135
 
+End of Life Choice Act 2019 (2021 No 67): section 41
+
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): section 97
 
 Trusts Act 2019 (2019 No 38): section 161
