@@ -21,7 +21,7 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38): section 16
+Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38): sections 4–10, 16
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulation 87
 

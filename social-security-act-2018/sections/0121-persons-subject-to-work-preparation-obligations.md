@@ -4,7 +4,7 @@ The following persons must comply with section 124 and may be required to do any
 
 - **(a)** a person who receives sole parent support and whose youngest dependent child is under the age of 3 years:
 
-- **(b)** a person who would receive sole parent support but has a dependent child under 12 months old and receives jobseeker support instead solely because that child is an additional dependent child (as defined in section 222):
+- **(b)**
 
 - **(c)** a person who is a work-tested beneficiary and who has been granted under regulations made under section 431 a deferral of that person’s work-test obligations:
 
@@ -25,3 +25,7 @@ The following persons must comply with section 124 and may be required to do any
   - **(ii)** has a youngest dependent child aged under 3 years:
 
 - **(f)** a person under the age of 65 granted an emergency benefit under section 17(2)﻿(c) of the New Zealand Superannuation and Retirement Act 2001.
+
+## History
+
+- Section 121(b): repealed, on 8 November 2021, by section 5 of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).

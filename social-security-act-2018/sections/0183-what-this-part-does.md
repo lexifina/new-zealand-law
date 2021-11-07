@@ -38,7 +38,7 @@
 
   - **(q)** absence from New Zealand:
 
-  - **(r)** an additional dependent child:
+  - **(r)**
 
   - **(s)** voluntary unemployment or loss of employment through misconduct, etc:
 
@@ -47,4 +47,4 @@
 ## History
 
 - Section 183(2)﻿(d): repealed, on 1 April 2020, by section 5 of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
--
+- Section 183(2)﻿(r): repealed, on 8 November 2021, by section 6 of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).

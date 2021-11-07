@@ -1,6 +1,6 @@
 # Schedule 2: Dictionary
 
-*Made under ss 4, 5, 6, 141, 168, 187, 222, 271, 282, 313, 324, 351, 418, 423, 452, Schedules 1, 4, 6*
+*Made under ss 4, 5, 6, 141, 168, 187, 271, 282, 313, 324, 351, 418, 423, 452, Schedules 1, 4, 6*
 
 In this Act, unless the context otherwise requires,—
 
@@ -1137,3 +1137,7 @@ In this Act, unless the context otherwise requires,—
 > Schedule 2 *student allowance*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 2 *temporary OB or UCB caregiver*: inserted, on 1 July 2021, by section 6 of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+
+## History
+
+- Schedule 2 heading: amended, on 8 November 2021, by section 9 of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).

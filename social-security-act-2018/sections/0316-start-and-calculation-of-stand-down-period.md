@@ -18,7 +18,7 @@
 
   - **(c)** jobseeker support granted on the ground of health condition, injury, or disability; or
 
-  - **(d)** jobseeker support granted to a sole parent, or to a person to whom section 30(1)﻿(e) (which relates to having lost the regular support of a spouse or partner who is subject to a sentence of imprisonment, etc) applies; or
+  - **(d)** jobseeker support granted to a sole parent, or to a person to whom section 30(e) (which relates to having lost the regular support of a spouse or partner who is subject to a sentence of imprisonment, etc) applies; or
 
   - **(e)** jobseeker support granted to a person who has recently lost the financial support of the person’s spouse or partner because of death, the spouses or partners commencing to live apart, or the ending of a de facto relationship; or
 
@@ -37,3 +37,7 @@
   - **(a)** of delayed redundancy and retirement payments; or
 
   - **(b)** of seasonal workers who are made redundant after a benefit commences.
+
+## History
+
+- Section 316(2)﻿(d): amended, on 8 November 2021, by section 8 of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).

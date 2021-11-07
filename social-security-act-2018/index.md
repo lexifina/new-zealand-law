@@ -342,6 +342,8 @@
 
 > Heading: repealed, on 1 April 2020, by section 6(b) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 
+> Heading: repealed, on 8 November 2021, by section 7 of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
+
 
 *Factors affecting benefits: pre-benefit activities*
 
@@ -433,10 +435,10 @@
 
 *Factors affecting benefit: additional dependent child*
 
-- [Section 221: Purpose of sections 222 to 224](sections/0221-purpose-of-sections-222-to-224.md)
-- [Section 222: Additional dependent child must not be taken into account in certain cases](sections/0222-additional-dependent-child-must-not-be-taken-into-account-in-certain-c.md)
-- [Section 223: Extended application of additional dependent child rules](sections/0223-extended-application-of-additional-dependent-child-rules.md)
-- [Section 224: Limited application of additional dependent child rules](sections/0224-limited-application-of-additional-dependent-child-rules.md)
+- [Section 221: Purpose of sections 222 to 224](sections/0221-purpose-of-sections-222-to-224.md) *(repealed)*
+- [Section 222: Additional dependent child must not be taken into account in certain cases](sections/0222-additional-dependent-child-must-not-be-taken-into-account-in-certain-c.md) *(repealed)*
+- [Section 223: Extended application of additional dependent child rules](sections/0223-extended-application-of-additional-dependent-child-rules.md) *(repealed)*
+- [Section 224: Limited application of additional dependent child rules](sections/0224-limited-application-of-additional-dependent-child-rules.md) *(repealed)*
 
 *Factors affecting benefit: voluntary unemployment or loss of employment through misconduct, etc*
 
