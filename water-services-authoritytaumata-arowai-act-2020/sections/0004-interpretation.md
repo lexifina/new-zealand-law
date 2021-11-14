@@ -6,53 +6,15 @@ In this Act, unless the context otherwise requires,—
 
 **council-controlled organisation** has the meaning given to it by section 6 of the Local Government Act 2002
 
-**domestic dwelling**—
+**domestic dwelling** has the meaning given by section 10 of the Water Services Act 2021
 
-- **(a)** means premises, the principal use of which is as residential premises; and
+**domestic self-supplier** has the meaning given by section 10 of the Water Services Act 2021
 
-- **(b)** includes residential premises that are tenanted on a long- or short-term basis; and
+**drinking water** has the meaning given by section 6 of the Water Services Act 2021
 
-- **(c)** includes residential premises that are occupied permanently or temporarily (for example, a holiday home)
+**drinking water network** has the meaning given to **drinking water supply** by section 9 of the Water Services Act 2021
 
-**domestic self-supplier** means a stand-alone or single domestic dwelling that has its own supply of water
-
-> Examples
->
-> A single property, with tenants on a lease, that is supplied by a rainwater tank is a domestic self-supplier.
->
-> A single holiday house that is supplied by a rainwater tank and is rented to tourists on a short-term basis is a domestic self-supplier.
->
-> A multi-dwelling building (for example, multiple separate apartments contained in a single building) that has its own bore water supply is not a domestic self-supplier.
->
-> A marae wharekai (dining hall) or community hall that has its own river water supply is not a domestic self-supplier.
->
-> A café building supplied by a rainwater tank is not a domestic self-supplier.
-
-**drinking water**—
-
-- **(a)** means water that is available to consumers from a point of supply, and used, for—
-
-  - **(i)** human consumption; or
-
-  - **(ii)** oral hygiene; or
-
-  - **(iii)** the preparation of food, drink, or other products for human consumption; or
-
-  - **(iv)** washing utensils that are used for eating and drinking, or for preparing, serving, or storing food or drink for human consumption; but
-
-- **(b)** does not include bottled water that is prepared or manufactured by a food business and is regulated under the Food Act 2014
-
-**drinking water supplier**—
-
-- **(a)** means a person who supplies drinking water to consumers through a drinking water supply; and
-
-- **(b)** includes a person who ought reasonably to know they are supplying drinking water to consumers; and
-
-- **(c)** includes the owner and the operator of a drinking water supply; and
-
-- **(d)** includes a drinking water supplier who supplies drinking water to another drinking water supplier; but
-
-- **(e)** does not include a domestic self-supplier
+**drinking water supplier** has the meaning given by section 8 of the Water Services Act 2021
 
 **Māori Advisory Group** means the Māori Advisory Group established by section 14
 
@@ -60,19 +22,33 @@ In this Act, unless the context otherwise requires,—
 
 **responsible Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
-**stormwater network** means the infrastructure and processes that are used to collect, treat, drain, and discharge stormwater from a built area or transport corridor in an urban area
+**stormwater network** means the infrastructure and processes that—
 
-**stormwater network operator** means each of the following, to the extent that they operate a stormwater network:
+- **(a)** are used to collect, treat, drain, store, reuse, or discharge stormwater in an urban area; and
 
-- **(a)** a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
+- **(b)** are operated by, for, or on behalf of one of the following:
 
-- **(b)** a department named in Part 1 of Schedule 2 of the Public Service Act 2020:
+  - **(i)** a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
 
-- **(c)** the New Zealand Defence Force
+  - **(ii)** a department:
+
+  - **(iii)** the New Zealand Defence Force
+
+**stormwater network operator** means—
+
+- **(a)** each of the following, to the extent that they operate a stormwater network or supervise its operation or aspects of its operation:
+
+  - **(i)** a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
+
+  - **(ii)** a department listed in Part 1 of Schedule 2 of the Public Service Act 2020:
+
+  - **(iii)** the New Zealand Defence Force; and
+
+- **(b)** any person who operates a stormwater network, or any aspect of a stormwater network, for, or on behalf of, an organisation specified in paragraph (a)
 
 **Taumata Arowai** means Taumata Arowai–the Water Services Regulator established by section 8
 
-**Te Mana o te Wai** has the meaning set out in the National Policy Statement for Freshwater Management issued in 2014 (the **2014 statement**) under section 52 of the Resource Management Act 1991 and any statement issued under that section that amends or replaces the 2014 statement
+**Te Mana o te Wai** has the meaning set out in the National Policy Statement for Freshwater Management issued in 2020 under section 52 of the Resource Management Act 1991 and any statement issued under that section that amends or replaces the 2020 statement
 
 **urban area**—
 
@@ -80,12 +56,41 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** does not include an area zoned primarily for rural or rural-residential activities, however described
 
-**wastewater network** means the infrastructure and processes that are used to collect, transmit through reticulation, treat, and discharge wastewater
+**wastewater network** means the infrastructure and processes that—
 
-**wastewater network operator** means each of the following, to the extent that they operate a wastewater network:
+- **(a)** are used to collect, store, transmit through reticulation, treat, or discharge wastewater; and
 
-- **(a)** a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation that operates a wastewater network:
+- **(b)** are operated by, for, or on behalf of one of the following:
 
-- **(b)** a department named in Part 1 of Schedule 2 of the Public Service Act 2020:
+  - **(i)** a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
 
-- **(c)** the New Zealand Defence Force.
+  - **(ii)** a department:
+
+  - **(iii)** the New Zealand Defence Force
+
+**wastewater network operator** means—
+
+- **(a)** each of the following, to the extent that they operate a wastewater network or supervise its operation or aspects of its operation:
+
+  - **(i)** a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
+
+  - **(ii)** a department listed in Part 1 of Schedule 2 of the Public Service Act 2020:
+
+  - **(iii)** the New Zealand Defence Force; and
+
+- **(b)** any person who operates a wastewater network, or any aspect of a wastewater network, for, or on behalf of, an organisation specified in paragraph (a); and
+
+- **(c)** an organisation or individual involved in the operation of a wastewater network if the organisation or individual is authorised or included on a register in accordance with regulations made under section 200 of the Water Services Act 2021.
+
+## History
+
+- Section 4 *domestic dwelling*: replaced, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
+- Section 4 *domestic self-supplier*: replaced, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
+- Section 4 *drinking water*: replaced, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
+- Section 4 *drinking water network*: inserted, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
+- Section 4 *drinking water supplier*: replaced, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
+- Section 4 *stormwater network*: replaced, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
+- Section 4 *stormwater network operator*: replaced, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
+- Section 4 *Te Mana o te Wai*: replaced, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
+- Section 4 *wastewater network*: replaced, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
+- Section 4 *wastewater network operator*: replaced, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).

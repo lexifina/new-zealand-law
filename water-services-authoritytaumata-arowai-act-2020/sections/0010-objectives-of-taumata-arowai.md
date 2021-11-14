@@ -10,6 +10,11 @@ Taumata Arowai’s objectives are to—
 
 - **(d)** give effect to Te Mana o te Wai, to the extent that Te Mana o te Wai applies to the functions and duties of Taumata Arowai; and
 
-- **(e)** provide oversight of, and advice on, the regulation, management, and environmental performance of wastewater and stormwater networks; and
+- **(e)** provide oversight of, and advice on, the regulation, management, and environmental performance of drinking water, wastewater, and stormwater networks; and
 
-- **(f)** promote public understanding of the environmental performance of wastewater and stormwater networks.
+- **(f)** promote public understanding of the environmental performance of drinking water, wastewater, and stormwater networks.
+
+## History
+
+- Section 10(e): amended, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
+- Section 10(f): amended, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).

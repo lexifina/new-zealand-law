@@ -13,4 +13,5 @@
 ## History
 
 - Section 2(1)﻿(a): this Act (except sections 10(b) and 11(e)) brought into force, on 1 March 2021, by clause 2 of the Taumata Arowai–the Water Services Regulator Act Commencement Order 2021 (LI 2021/23).
+- Section 2(1)﻿(a): section 10(b) brought into force, on 15 November 2021, by clause 2 of the Taumata Arowai–the Water Services Regulator Act Commencement Order (No 2) 2021 (SL 2021/355).
 - Section 2(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

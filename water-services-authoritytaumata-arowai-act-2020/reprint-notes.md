@@ -21,6 +21,10 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Taumata Arowai–the Water Services Regulator Act Commencement Order (No 2) 2021
+
+Water Services Act 2021 (2021 No 36): section 206(1)
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Taumata Arowai–the Water Services Regulator Act Commencement Order 2021
