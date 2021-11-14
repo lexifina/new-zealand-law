@@ -64,7 +64,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** cannot be dealt with by emergency services, or otherwise requires a significant and co-ordinated response under this Act
 
-**emergency services** means the New Zealand Police, Fire and Emergency New Zealand, and providers of health and disability services
+**emergency services** means the New Zealand Police, Fire and Emergency New Zealand, Taumata Arowai, and providers of health and disability services
 
 **Group Controller** means a person appointed as a Group Controller under section 26
 
@@ -166,6 +166,8 @@ In this Act, unless the context otherwise requires,—
 
 **State services** has the same meaning as in section 5 of the Public Service Act 2020
 
+**Taumata Arowai** means Taumata Arowai established under section 8 of the Taumata Arowai–the Water Services Regulator Act 2020
+
 **territorial authority** means a territorial authority within the meaning of the Local Government Act 2002
 
 **transition period** means a national transition period or a local transition period
@@ -189,6 +191,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *constable*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 *department*: replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 4 *district*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 4 *emergency services*: amended, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 - Section 4 *emergency services*: amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 4 *emergency services*: amended, at 9.59 pm on 29 November 2016, by section 4(4) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 *Group Recovery Manager*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
@@ -209,6 +212,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *region*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 4 *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 4 *State services*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 4 *Taumata Arowai*: inserted, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 - Section 4 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 4 *transition period*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 *unitary authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

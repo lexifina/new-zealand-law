@@ -21,9 +21,11 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Water Services Act 2021 (2021 No 36): section 206(1)
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
-Public Service Act 2020 (2020 No 40): section 135
+Public Service Act 2020 (2020 No 40): section 135
 
 COVID-19 Public Health Response Act 2020 (2020 No 12):
 Part 3
