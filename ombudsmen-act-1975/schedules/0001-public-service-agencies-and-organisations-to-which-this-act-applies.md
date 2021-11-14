@@ -371,8 +371,6 @@ District health boards
 
 District Health Boards New Zealand Incorporated
 
-Drinking-water assessors appointed under section 69ZK of the Health Act 1956
-
 Drug Free Sport New Zealand
 
 Earthquake Commission
@@ -735,7 +733,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 District Legal Services Committees: repealed, on 1 February 2001, by section 128 of the Legal Services Act 2000 (2000 No 42).
 
-> Schedule 1 Part 2 Drinking-water assessors appointed under section 69ZK of the Health Act 1956: inserted, on 1 July 2008, by section 19 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+> Schedule 1 Part 2 Drinking-water assessors appointed under section 69ZK of the Health Act 1956: repealed, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 
 > Schedule 1 Part 2 Drug Free Sport New Zealand: inserted, on 1 July 2007, by section 61 of the Sports Anti-Doping Act 2006 (2006 No 58).
 

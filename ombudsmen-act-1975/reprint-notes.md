@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Water Services Act 2021 (2021 No 36): section 206(1)
+
 Ombudsmen (Health New Zealand and Māori Health Authority) Order 2021
 
 Ombudsmen (Ministry for Ethnic Communities) Order 2021
@@ -193,8 +195,6 @@ Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
 New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30): section 38
 
 State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330): clause 4
-
-Health (Drinking Water) Amendment Act 2007 (2007 No 92): section 19
 
 State-Owned Enterprises (Asure New Zealand Limited) Order 2007 (SR 2007/273): clause 3
 
