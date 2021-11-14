@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Water Services Act 2021 (2021 No 36): section 206(1)
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Education (Name Change for NZIST) Order 2020 (LI 2020/260): clause 4(2)

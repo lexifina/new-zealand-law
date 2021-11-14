@@ -12,15 +12,17 @@
 
   - **(b)** information on private and public stormwater and sewerage drains as shown in the territorial authority's records:
 
-  - **(ba)** any information that has been notified to the territorial authority by a drinking-water supplier under section 69ZH of the Health Act 1956:
+  - **(ba)**
 
   - **(bb)** information on—
 
-    - **(i)** whether the land is supplied with drinking water and if so, whether the supplier is the owner of the land or a networked supplier:
+    - **(i)** whether the land is supplied with drinking water and if so, whether the supplier is the owner of the land or a drinking water supplier:
 
-    - **(ii)** if the land is supplied with drinking water by a networked supplier, any conditions that are applicable to that supply:
+    - **(ii)** if the land is supplied with drinking water by a drinking water supplier, any conditions that are applicable to that supply:
 
     - **(iii)** if the land is supplied with water by the owner of the land, any information the territorial authority has about the supply:
+
+    - **(iv)** any exemption that has been notified by Taumata Arowai to the territorial authority under section 57 of the Water Services Act 2021:
 
   - **(c)** information relating to any rates owing in relation to the land:
 
@@ -65,8 +67,11 @@
 ## History
 
 - Section 44A: inserted, on 1 December 1992, by section 2 of the Local Government Official Information and Meetings Amendment Act (No 2) 1991 (1991 No 151).
-- Section 44A(2)﻿(ba): inserted, on 1 July 2008, by section 18 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 44A(2)﻿(ba): repealed, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 - Section 44A(2)﻿(bb): inserted, on 1 July 2008, by section 18 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 44A(2)﻿(bb)﻿(i): amended, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
+- Section 44A(2)﻿(bb)﻿(ii): amended, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
+- Section 44A(2)﻿(bb)﻿(iv): inserted, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 - Section 44A(2)﻿(ca): inserted, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 44A(2)﻿(cb): inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).
 - Section 44A(2)﻿(d): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
