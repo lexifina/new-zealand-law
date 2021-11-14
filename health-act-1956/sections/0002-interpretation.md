@@ -26,6 +26,8 @@
 
   **district health board** means a district health board established by or under section 19 of the New Zealand Public Health and Disability Act 2000
 
+  **drinking water standards** means the standards made under section 47 of the Water Services Act 2021
+
   **dwellinghouse** means any building, tent, caravan, or other structure or erection, whether permanent or temporary, that is used or intended to be used in whole or in part for human habitation, and includes the land and any outbuildings and appurtenances belonging thereto or usually enjoyed therewith
 
   **educational institution**—
@@ -82,6 +84,12 @@
 
   **personal health services** has the same meaning as in section 6(1) of the New Zealand Public Health and Disability Act 2000
 
+  **potable water** means water that—
+
+  - **(a)** is safe to drink; and
+
+  - **(b)** complies with the drinking water standards
+
   **premises** includes any commercial premises, private premises, vehicle, ship, or aircraft
 
   **prescribed** means prescribed by this Act or by regulations or bylaws thereunder
@@ -130,6 +138,7 @@
 - Section 2(1) *Director-General*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - 
 - Section 2(1) *district health board*: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(1) *drinking water standards*: inserted, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 - Section 2(1) *educational institution*: inserted, on 4 January 2017, by section 4(4) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) *educational institution* paragraph (b): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) *environmental health officer*: replaced, on 1 July 1993, by section 2(2) of the Health Amendment Act 1993 (1993 No 24).
@@ -155,6 +164,7 @@
 - Section 2(1) *personal health*: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2(1) *personal health services*: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2(1) *port health officer*: repealed, on 26 November 1982, by section 2(b) of the Health Amendment Act 1982 (1982 No 34).
+- Section 2(1) *potable water*: inserted, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 - Section 2(1) *premises*: replaced, on 4 January 2017, by section 4(3) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) *public health*: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2(1) *public health order*: inserted, on 4 January 2017, by section 4(4) of the Health (Protection) Amendment Act 2016 (2016 No 35).

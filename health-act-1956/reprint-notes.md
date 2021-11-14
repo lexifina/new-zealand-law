@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Water Services Act 2021 (2021 No 36): section 206(1)
+
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulation 75
 
 Health (National Cervical Screening Programme) Amendment Act 2021
@@ -41,8 +43,6 @@ Infectious and Notifiable Diseases Order 2020
 
 End of Life Choice Act 2019 (2019 No 67): section 41
 
-Health (Drinking Water) Amendment Act 2019
-
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51):
 Part 1 subpart 6
 
@@ -50,13 +50,9 @@ Education Amendment Act 2018 (2018 No 40): section 24
 
 Social Security Act 2018 (2018 No 32): section 459
 
-Food Safety Law Reform Act 2018 (2018 No 3): section 254
-
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
 Land Transfer Act 2017 (2017 No 30): section 250
-
-Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
 
 District Court Act 2016 (2016 No 49): section 261
 
@@ -65,10 +61,6 @@ Health (Protection) Amendment Act 2016
 Standards and Accreditation Act 2015 (2015 No 91): section 45
 
 Infectious and Notifiable Diseases Order 2014
-
-Food Act 2014 (2014 No 32): section 447
-
-Health Amendment Act 2013
 
 Infectious and Notifiable Diseases Order 2013
 
@@ -85,8 +77,6 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
 
 Immigration Act 2009 (2009 No 51): section 406(1)
-
-Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009
 
 Health (Non-Seasonal Influenza) Order 2009
 

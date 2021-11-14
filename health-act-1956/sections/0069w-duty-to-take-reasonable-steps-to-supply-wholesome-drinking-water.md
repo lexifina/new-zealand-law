@@ -1,7 +1,7 @@
 # Section 69W: Duty to take reasonable steps to supply wholesome drinking water
 
-Every drinking-water supplier must take reasonable steps to ensure that the drinking water supplied by that drinking-water supplier is wholesome.
+*[repealed]*
 
 ## History
 
-- Section 69W: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69W: repealed, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).

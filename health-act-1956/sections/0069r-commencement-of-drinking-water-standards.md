@@ -1,7 +1,7 @@
 # Section 69R: Commencement of drinking-water standards
 
-Drinking-water standards (and any amendments to those standards) come into force on a day that is at least 28 days after the date of publication.
+*[repealed]*
 
 ## History
 
-- Section 69R: replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 69R: repealed, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).

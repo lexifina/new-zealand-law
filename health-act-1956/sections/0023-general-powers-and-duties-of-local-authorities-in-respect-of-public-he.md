@@ -12,7 +12,7 @@ Subject to the provisions of this Act, it shall be the duty of every local autho
 
 - **(e)** to make bylaws under and for the purposes of this Act or any other Act authorising the making of bylaws for the protection of public health:
 
-- **(f)** to furnish from time to time to the medical officer of health such reports as to diseases, drinking water, and sanitary conditions within its district as the Director-General or the medical officer of health may require.
+- **(f)** to furnish from time to time to the medical officer of health such reports as to diseases and sanitary conditions within its district as the Director-General or the medical officer of health may require.
 
 ## History
 
@@ -21,4 +21,4 @@ Subject to the provisions of this Act, it shall be the duty of every local autho
 - Section 23(d): amended, on 23 March 1987, by section 7(2) of the Health Amendment Act 1987 (1987 No 10).
 - Section 23(e): amended, on 22 January 1996, by section 3(3) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
 - Section 23(f): replaced, on 22 January 1996, by section 3(3) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
-- Section 23(f): amended, on 1 July 2008, by section 4 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 23(f): amended, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).

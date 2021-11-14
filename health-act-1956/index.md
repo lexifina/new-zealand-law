@@ -166,151 +166,151 @@
 
 ### Part 2A: Drinking water
 
-> Part 2A: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+> Part 2A: repealed, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 
-> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+> Heading: repealed, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 
-> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+> Heading: repealed, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 
-> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+> Heading: repealed, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 
-> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+> Heading: repealed, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 
-> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+> Heading: repealed, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 
-> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+> Heading: repealed, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 
-> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+> Heading: repealed, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 
-> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+> Heading: repealed, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 
-> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+> Heading: repealed, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 
-> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+> Heading: repealed, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 
-> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+> Heading: repealed, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 
-> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+> Heading: repealed, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 
-- [Section 69A: Purpose](sections/0069a-purpose.md)
+- [Section 69A: Purpose](sections/0069a-purpose.md) *(repealed)*
 
 *Application of this Part*
 
-- [Section 69B: This Part generally to apply on commencement](sections/0069b-this-part-generally-to-apply-on-commencement.md)
-- [Section 69C: Application of sections 69S to 69ZC generally](sections/0069c-application-of-sections-69s-to-69zc-generally.md)
-- [Section 69D: Application of sections 69S to 69ZC to bulk suppliers](sections/0069d-application-of-sections-69s-to-69zc-to-bulk-suppliers.md)
-- [Section 69E: Application of sections 69S to 69ZC to water carriers](sections/0069e-application-of-sections-69s-to-69zc-to-water-carriers.md)
-- [Section 69F: Bulk suppliers, networked suppliers, and water carriers may elect earlier compliance](sections/0069f-bulk-suppliers-networked-suppliers-and-water-carriers-may-elect-earlie.md)
+- [Section 69B: This Part generally to apply on commencement](sections/0069b-this-part-generally-to-apply-on-commencement.md) *(repealed)*
+- [Section 69C: Application of sections 69S to 69ZC generally](sections/0069c-application-of-sections-69s-to-69zc-generally.md) *(repealed)*
+- [Section 69D: Application of sections 69S to 69ZC to bulk suppliers](sections/0069d-application-of-sections-69s-to-69zc-to-bulk-suppliers.md) *(repealed)*
+- [Section 69E: Application of sections 69S to 69ZC to water carriers](sections/0069e-application-of-sections-69s-to-69zc-to-water-carriers.md) *(repealed)*
+- [Section 69F: Bulk suppliers, networked suppliers, and water carriers may elect earlier compliance](sections/0069f-bulk-suppliers-networked-suppliers-and-water-carriers-may-elect-earlie.md) *(repealed)*
 
 *Interpretation*
 
-- [Section 69G: Interpretation](sections/0069g-interpretation.md)
-- [Section 69H: All practicable steps](sections/0069h-all-practicable-steps.md)
-- [Section 69I: Part binds the Crown](sections/0069i-part-binds-the-crown.md)
+- [Section 69G: Interpretation](sections/0069g-interpretation.md) *(repealed)*
+- [Section 69H: All practicable steps](sections/0069h-all-practicable-steps.md) *(repealed)*
+- [Section 69I: Part binds the Crown](sections/0069i-part-binds-the-crown.md) *(repealed)*
 
 *Registration of drinking-water suppliers and certain self-suppliers*
 
-- [Section 69J: Drinking-water register](sections/0069j-drinking-water-register.md)
-- [Section 69K: Applications for registration](sections/0069k-applications-for-registration.md)
-- [Section 69L: Renewal of registration by water carriers](sections/0069l-renewal-of-registration-by-water-carriers.md)
-- [Section 69M: Duty to update details on register](sections/0069m-duty-to-update-details-on-register.md)
-- [Section 69N: Removal from register](sections/0069n-removal-from-register.md)
+- [Section 69J: Drinking-water register](sections/0069j-drinking-water-register.md) *(repealed)*
+- [Section 69K: Applications for registration](sections/0069k-applications-for-registration.md) *(repealed)*
+- [Section 69L: Renewal of registration by water carriers](sections/0069l-renewal-of-registration-by-water-carriers.md) *(repealed)*
+- [Section 69M: Duty to update details on register](sections/0069m-duty-to-update-details-on-register.md) *(repealed)*
+- [Section 69N: Removal from register](sections/0069n-removal-from-register.md) *(repealed)*
 
 *Drinking-water standards*
 
-- [Section 69O: Minister may issue, adopt, amend, or revoke drinking-water standards](sections/0069o-minister-may-issue-adopt-amend-or-revoke-drinking-water-standards.md)
-- [Section 69P: Minister must consult before issuing, adopting, or amending drinking-water standards](sections/0069p-minister-must-consult-before-issuing-adopting-or-amending-drinking-wat.md)
+- [Section 69O: Minister may issue, adopt, amend, or revoke drinking-water standards](sections/0069o-minister-may-issue-adopt-amend-or-revoke-drinking-water-standards.md) *(repealed)*
+- [Section 69P: Minister must consult before issuing, adopting, or amending drinking-water standards](sections/0069p-minister-must-consult-before-issuing-adopting-or-amending-drinking-wat.md) *(repealed)*
 - [Section 69Q: Drinking-water standards must be notified and made available](sections/0069q-drinking-water-standards-must-be-notified-and-made-available.md) *(repealed)*
-- [Section 69R: Commencement of drinking-water standards](sections/0069r-commencement-of-drinking-water-standards.md)
+- [Section 69R: Commencement of drinking-water standards](sections/0069r-commencement-of-drinking-water-standards.md) *(repealed)*
 
 *Duties of drinking-water suppliers and temporary drinking-water suppliers*
 
-- [Section 69S: Duty of suppliers in relation to provision of drinking water](sections/0069s-duty-of-suppliers-in-relation-to-provision-of-drinking-water.md)
-- [Section 69T: Duties where risk to water is actual or foreseeable](sections/0069t-duties-where-risk-to-water-is-actual-or-foreseeable.md)
-- [Section 69U: Duty to take reasonable steps to contribute to protection of source of drinking water](sections/0069u-duty-to-take-reasonable-steps-to-contribute-to-protection-of-source-of.md)
-- [Section 69V: Duty to comply with drinking-water standards](sections/0069v-duty-to-comply-with-drinking-water-standards.md)
-- [Section 69W: Duty to take reasonable steps to supply wholesome drinking water](sections/0069w-duty-to-take-reasonable-steps-to-supply-wholesome-drinking-water.md)
-- [Section 69X: Duties in relation to new water sources](sections/0069x-duties-in-relation-to-new-water-sources.md)
-- [Section 69Y: Duty to monitor drinking water](sections/0069y-duty-to-monitor-drinking-water.md)
-- [Section 69Z: Duty to prepare and implement water safety plan](sections/0069z-duty-to-prepare-and-implement-water-safety-plan.md)
-- [Section 69ZA: Medical officer of health may require preparation and implementation of water safety plan](sections/0069za-medical-officer-of-health-may-require-preparation-and-implementation-o.md)
-- [Section 69ZB: Duration of plans](sections/0069zb-duration-of-plans.md)
-- [Section 69ZC: Review and renewal of plans](sections/0069zc-review-and-renewal-of-plans.md)
-- [Section 69ZD: Duty to keep records and make them available](sections/0069zd-duty-to-keep-records-and-make-them-available.md)
-- [Section 69ZE: Duty to investigate complaints](sections/0069ze-duty-to-investigate-complaints.md)
-- [Section 69ZF: Duty to take remedial action if drinking-water standards breached](sections/0069zf-duty-to-take-remedial-action-if-drinking-water-standards-breached.md)
-- [Section 69ZG: Duty to provide reasonable assistance to drinking-water assessors, designated officers, and medical officers of health](sections/0069zg-duty-to-provide-reasonable-assistance-to-drinking-water-assessors-desi.md)
-- [Section 69ZH: Duty to provide information to territorial authority](sections/0069zh-duty-to-provide-information-to-territorial-authority.md)
-- [Section 69ZI: Temporary supplier to notify medical officer of health of source and quality of raw water](sections/0069zi-temporary-supplier-to-notify-medical-officer-of-health-of-source-and-q.md)
-- [Section 69ZJ: Powers of medical officer of health relating to temporary drinking-water suppliers](sections/0069zj-powers-of-medical-officer-of-health-relating-to-temporary-drinking-wat.md)
+- [Section 69S: Duty of suppliers in relation to provision of drinking water](sections/0069s-duty-of-suppliers-in-relation-to-provision-of-drinking-water.md) *(repealed)*
+- [Section 69T: Duties where risk to water is actual or foreseeable](sections/0069t-duties-where-risk-to-water-is-actual-or-foreseeable.md) *(repealed)*
+- [Section 69U: Duty to take reasonable steps to contribute to protection of source of drinking water](sections/0069u-duty-to-take-reasonable-steps-to-contribute-to-protection-of-source-of.md) *(repealed)*
+- [Section 69V: Duty to comply with drinking-water standards](sections/0069v-duty-to-comply-with-drinking-water-standards.md) *(repealed)*
+- [Section 69W: Duty to take reasonable steps to supply wholesome drinking water](sections/0069w-duty-to-take-reasonable-steps-to-supply-wholesome-drinking-water.md) *(repealed)*
+- [Section 69X: Duties in relation to new water sources](sections/0069x-duties-in-relation-to-new-water-sources.md) *(repealed)*
+- [Section 69Y: Duty to monitor drinking water](sections/0069y-duty-to-monitor-drinking-water.md) *(repealed)*
+- [Section 69Z: Duty to prepare and implement water safety plan](sections/0069z-duty-to-prepare-and-implement-water-safety-plan.md) *(repealed)*
+- [Section 69ZA: Medical officer of health may require preparation and implementation of water safety plan](sections/0069za-medical-officer-of-health-may-require-preparation-and-implementation-o.md) *(repealed)*
+- [Section 69ZB: Duration of plans](sections/0069zb-duration-of-plans.md) *(repealed)*
+- [Section 69ZC: Review and renewal of plans](sections/0069zc-review-and-renewal-of-plans.md) *(repealed)*
+- [Section 69ZD: Duty to keep records and make them available](sections/0069zd-duty-to-keep-records-and-make-them-available.md) *(repealed)*
+- [Section 69ZE: Duty to investigate complaints](sections/0069ze-duty-to-investigate-complaints.md) *(repealed)*
+- [Section 69ZF: Duty to take remedial action if drinking-water standards breached](sections/0069zf-duty-to-take-remedial-action-if-drinking-water-standards-breached.md) *(repealed)*
+- [Section 69ZG: Duty to provide reasonable assistance to drinking-water assessors, designated officers, and medical officers of health](sections/0069zg-duty-to-provide-reasonable-assistance-to-drinking-water-assessors-desi.md) *(repealed)*
+- [Section 69ZH: Duty to provide information to territorial authority](sections/0069zh-duty-to-provide-information-to-territorial-authority.md) *(repealed)*
+- [Section 69ZI: Temporary supplier to notify medical officer of health of source and quality of raw water](sections/0069zi-temporary-supplier-to-notify-medical-officer-of-health-of-source-and-q.md) *(repealed)*
+- [Section 69ZJ: Powers of medical officer of health relating to temporary drinking-water suppliers](sections/0069zj-powers-of-medical-officer-of-health-relating-to-temporary-drinking-wat.md) *(repealed)*
 
 *Drinking-water assessors and designated officers*
 
-- [Section 69ZK: Director-General may appoint drinking-water assessors](sections/0069zk-director-general-may-appoint-drinking-water-assessors.md)
-- [Section 69ZL: Functions of drinking-water assessors](sections/0069zl-functions-of-drinking-water-assessors.md)
-- [Section 69ZM: Drinking-water assessors accountable to Director-General for performance of functions](sections/0069zm-drinking-water-assessors-accountable-to-director-general-for-performan.md)
-- [Section 69ZN: Functions of designated officers](sections/0069zn-functions-of-designated-officers.md)
-- [Section 69ZO: Powers of designated officers](sections/0069zo-powers-of-designated-officers.md)
-- [Section 69ZP: Powers of drinking-water assessors and designated officers](sections/0069zp-powers-of-drinking-water-assessors-and-designated-officers.md)
-- [Section 69ZQ: Ancillary powers](sections/0069zq-ancillary-powers.md)
-- [Section 69ZR: Restrictions on exercise of powers](sections/0069zr-restrictions-on-exercise-of-powers.md)
-- [Section 69ZS: Requirement for warrant to enter dwellinghouse](sections/0069zs-requirement-for-warrant-to-enter-dwellinghouse.md)
-- [Section 69ZT: Standard conditions applying where warrant executed](sections/0069zt-standard-conditions-applying-where-warrant-executed.md)
-- [Section 69ZU: Drinking-water assessors and designated officers must produce identification](sections/0069zu-drinking-water-assessors-and-designated-officers-must-produce-identifi.md)
-- [Section 69ZV: Inventory of things seized to be provided](sections/0069zv-inventory-of-things-seized-to-be-provided.md)
-- [Section 69ZW: Review of decisions of drinking-water assessors](sections/0069zw-review-of-decisions-of-drinking-water-assessors.md)
-- [Section 69ZX: Register of drinking-water assessors](sections/0069zx-register-of-drinking-water-assessors.md)
+- [Section 69ZK: Director-General may appoint drinking-water assessors](sections/0069zk-director-general-may-appoint-drinking-water-assessors.md) *(repealed)*
+- [Section 69ZL: Functions of drinking-water assessors](sections/0069zl-functions-of-drinking-water-assessors.md) *(repealed)*
+- [Section 69ZM: Drinking-water assessors accountable to Director-General for performance of functions](sections/0069zm-drinking-water-assessors-accountable-to-director-general-for-performan.md) *(repealed)*
+- [Section 69ZN: Functions of designated officers](sections/0069zn-functions-of-designated-officers.md) *(repealed)*
+- [Section 69ZO: Powers of designated officers](sections/0069zo-powers-of-designated-officers.md) *(repealed)*
+- [Section 69ZP: Powers of drinking-water assessors and designated officers](sections/0069zp-powers-of-drinking-water-assessors-and-designated-officers.md) *(repealed)*
+- [Section 69ZQ: Ancillary powers](sections/0069zq-ancillary-powers.md) *(repealed)*
+- [Section 69ZR: Restrictions on exercise of powers](sections/0069zr-restrictions-on-exercise-of-powers.md) *(repealed)*
+- [Section 69ZS: Requirement for warrant to enter dwellinghouse](sections/0069zs-requirement-for-warrant-to-enter-dwellinghouse.md) *(repealed)*
+- [Section 69ZT: Standard conditions applying where warrant executed](sections/0069zt-standard-conditions-applying-where-warrant-executed.md) *(repealed)*
+- [Section 69ZU: Drinking-water assessors and designated officers must produce identification](sections/0069zu-drinking-water-assessors-and-designated-officers-must-produce-identifi.md) *(repealed)*
+- [Section 69ZV: Inventory of things seized to be provided](sections/0069zv-inventory-of-things-seized-to-be-provided.md) *(repealed)*
+- [Section 69ZW: Review of decisions of drinking-water assessors](sections/0069zw-review-of-decisions-of-drinking-water-assessors.md) *(repealed)*
+- [Section 69ZX: Register of drinking-water assessors](sections/0069zx-register-of-drinking-water-assessors.md) *(repealed)*
 
 *Recognised laboratories*
 
-- [Section 69ZY: Director-General may recognise laboratories](sections/0069zy-director-general-may-recognise-laboratories.md)
-- [Section 69ZZ: Compliance tests must be carried out by recognised laboratory](sections/0069zz-compliance-tests-must-be-carried-out-by-recognised-laboratory.md)
+- [Section 69ZY: Director-General may recognise laboratories](sections/0069zy-director-general-may-recognise-laboratories.md) *(repealed)*
+- [Section 69ZZ: Compliance tests must be carried out by recognised laboratory](sections/0069zz-compliance-tests-must-be-carried-out-by-recognised-laboratory.md) *(repealed)*
 
 *Emergency powers*
 
-- [Section 69ZZA: Minister may declare drinking-water emergency](sections/0069zza-minister-may-declare-drinking-water-emergency.md)
-- [Section 69ZZB: Maximum duration of drinking-water emergency declaration](sections/0069zzb-maximum-duration-of-drinking-water-emergency-declaration.md)
-- [Section 69ZZC: Drinking-water emergency may be declared or continued even if other emergency declared](sections/0069zzc-drinking-water-emergency-may-be-declared-or-continued-even-if-other-em.md)
-- [Section 69ZZD: Special powers of designated officers during drinking-water emergency](sections/0069zzd-special-powers-of-designated-officers-during-drinking-water-emergency.md)
-- [Section 69ZZE: Compensation for property requisitioned or destroyed](sections/0069zze-compensation-for-property-requisitioned-or-destroyed.md)
-- [Section 69ZZF: Actions taken under emergency powers may be exempted from requirements of Part 3 of Resource Management Act 1991](sections/0069zzf-actions-taken-under-emergency-powers-may-be-exempted-from-requirements.md)
-- [Section 69ZZG: Effect of exemption](sections/0069zzg-effect-of-exemption.md)
+- [Section 69ZZA: Minister may declare drinking-water emergency](sections/0069zza-minister-may-declare-drinking-water-emergency.md) *(repealed)*
+- [Section 69ZZB: Maximum duration of drinking-water emergency declaration](sections/0069zzb-maximum-duration-of-drinking-water-emergency-declaration.md) *(repealed)*
+- [Section 69ZZC: Drinking-water emergency may be declared or continued even if other emergency declared](sections/0069zzc-drinking-water-emergency-may-be-declared-or-continued-even-if-other-em.md) *(repealed)*
+- [Section 69ZZD: Special powers of designated officers during drinking-water emergency](sections/0069zzd-special-powers-of-designated-officers-during-drinking-water-emergency.md) *(repealed)*
+- [Section 69ZZE: Compensation for property requisitioned or destroyed](sections/0069zze-compensation-for-property-requisitioned-or-destroyed.md) *(repealed)*
+- [Section 69ZZF: Actions taken under emergency powers may be exempted from requirements of Part 3 of Resource Management Act 1991](sections/0069zzf-actions-taken-under-emergency-powers-may-be-exempted-from-requirements.md) *(repealed)*
+- [Section 69ZZG: Effect of exemption](sections/0069zzg-effect-of-exemption.md) *(repealed)*
 
 *Compliance orders*
 
-- [Section 69ZZH: Medical officer of health may issue compliance order](sections/0069zzh-medical-officer-of-health-may-issue-compliance-order.md)
-- [Section 69ZZI: Compliance with compliance order](sections/0069zzi-compliance-with-compliance-order.md)
-- [Section 69ZZJ: Form and content of compliance order](sections/0069zzj-form-and-content-of-compliance-order.md)
-- [Section 69ZZK: Appeals](sections/0069zzk-appeals.md)
-- [Section 69ZZL: Stay of compliance order pending appeal](sections/0069zzl-stay-of-compliance-order-pending-appeal.md)
-- [Section 69ZZM: Variation and cancellation of compliance order](sections/0069zzm-variation-and-cancellation-of-compliance-order.md)
-- [Section 69ZZN: Appeals against decision on change or cancellation of compliance order](sections/0069zzn-appeals-against-decision-on-change-or-cancellation-of-compliance-order.md)
+- [Section 69ZZH: Medical officer of health may issue compliance order](sections/0069zzh-medical-officer-of-health-may-issue-compliance-order.md) *(repealed)*
+- [Section 69ZZI: Compliance with compliance order](sections/0069zzi-compliance-with-compliance-order.md) *(repealed)*
+- [Section 69ZZJ: Form and content of compliance order](sections/0069zzj-form-and-content-of-compliance-order.md) *(repealed)*
+- [Section 69ZZK: Appeals](sections/0069zzk-appeals.md) *(repealed)*
+- [Section 69ZZL: Stay of compliance order pending appeal](sections/0069zzl-stay-of-compliance-order-pending-appeal.md) *(repealed)*
+- [Section 69ZZM: Variation and cancellation of compliance order](sections/0069zzm-variation-and-cancellation-of-compliance-order.md) *(repealed)*
+- [Section 69ZZN: Appeals against decision on change or cancellation of compliance order](sections/0069zzn-appeals-against-decision-on-change-or-cancellation-of-compliance-order.md) *(repealed)*
 
 *Contamination of water supplies and sources*
 
-- [Section 69ZZO: Contamination of raw water or pollution of water supply](sections/0069zzo-contamination-of-raw-water-or-pollution-of-water-supply.md)
-- [Section 69ZZP: Local authority may be required to warn users of self-supplied building water supplies about contamination](sections/0069zzp-local-authority-may-be-required-to-warn-users-of-self-supplied-buildin.md)
+- [Section 69ZZO: Contamination of raw water or pollution of water supply](sections/0069zzo-contamination-of-raw-water-or-pollution-of-water-supply.md) *(repealed)*
+- [Section 69ZZP: Local authority may be required to warn users of self-supplied building water supplies about contamination](sections/0069zzp-local-authority-may-be-required-to-warn-users-of-self-supplied-buildin.md) *(repealed)*
 
 *Offences*
 
-- [Section 69ZZQ: Offence to supply or transport water if not registered](sections/0069zzq-offence-to-supply-or-transport-water-if-not-registered.md)
-- [Section 69ZZR: Offences against sections in this Part](sections/0069zzr-offences-against-sections-in-this-part.md)
-- [Section 69ZZS: Strict liability and defence to offences](sections/0069zzs-strict-liability-and-defence-to-offences.md)
-- [Section 69ZZT: Offences involving deception](sections/0069zzt-offences-involving-deception.md)
-- [Section 69ZZU: Time for filing charging document](sections/0069zzu-time-for-filing-charging-document.md)
-- [Section 69ZZV: Penalties](sections/0069zzv-penalties.md)
-- [Section 69ZZW: Additional penalty for certain offences for commercial gain](sections/0069zzw-additional-penalty-for-certain-offences-for-commercial-gain.md)
-- [Section 69ZZX: Liability of principal for acts of agents](sections/0069zzx-liability-of-principal-for-acts-of-agents.md)
+- [Section 69ZZQ: Offence to supply or transport water if not registered](sections/0069zzq-offence-to-supply-or-transport-water-if-not-registered.md) *(repealed)*
+- [Section 69ZZR: Offences against sections in this Part](sections/0069zzr-offences-against-sections-in-this-part.md) *(repealed)*
+- [Section 69ZZS: Strict liability and defence to offences](sections/0069zzs-strict-liability-and-defence-to-offences.md) *(repealed)*
+- [Section 69ZZT: Offences involving deception](sections/0069zzt-offences-involving-deception.md) *(repealed)*
+- [Section 69ZZU: Time for filing charging document](sections/0069zzu-time-for-filing-charging-document.md) *(repealed)*
+- [Section 69ZZV: Penalties](sections/0069zzv-penalties.md) *(repealed)*
+- [Section 69ZZW: Additional penalty for certain offences for commercial gain](sections/0069zzw-additional-penalty-for-certain-offences-for-commercial-gain.md) *(repealed)*
+- [Section 69ZZX: Liability of principal for acts of agents](sections/0069zzx-liability-of-principal-for-acts-of-agents.md) *(repealed)*
 
 *Miscellaneous*
 
-- [Section 69ZZY: Regulations](sections/0069zzy-regulations.md)
-- [Section 69ZZZ: Protecting water supplies from risk of back-flow](sections/0069zzz-protecting-water-supplies-from-risk-of-back-flow.md)
-- [Section 69ZZZA: Keeping, inspection, and copying of registers](sections/0069zzza-keeping-inspection-and-copying-of-registers.md)
-- [Section 69ZZZB: Director-General must publish annual report](sections/0069zzzb-director-general-must-publish-annual-report.md)
-- [Section 69ZZZC: Statements by Director-General](sections/0069zzzc-statements-by-director-general.md)
-- [Section 69ZZZD: Protection of persons performing or exercising functions, duties, or powers under this Part](sections/0069zzzd-protection-of-persons-performing-or-exercising-functions-duties-or-pow.md)
-- [Section 69ZZZE: Relationship between this Part and other enactments](sections/0069zzze-relationship-between-this-part-and-other-enactments.md)
+- [Section 69ZZY: Regulations](sections/0069zzy-regulations.md) *(repealed)*
+- [Section 69ZZZ: Protecting water supplies from risk of back-flow](sections/0069zzz-protecting-water-supplies-from-risk-of-back-flow.md) *(repealed)*
+- [Section 69ZZZA: Keeping, inspection, and copying of registers](sections/0069zzza-keeping-inspection-and-copying-of-registers.md) *(repealed)*
+- [Section 69ZZZB: Director-General must publish annual report](sections/0069zzzb-director-general-must-publish-annual-report.md) *(repealed)*
+- [Section 69ZZZC: Statements by Director-General](sections/0069zzzc-statements-by-director-general.md) *(repealed)*
+- [Section 69ZZZD: Protection of persons performing or exercising functions, duties, or powers under this Part](sections/0069zzzd-protection-of-persons-performing-or-exercising-functions-duties-or-pow.md) *(repealed)*
+- [Section 69ZZZE: Relationship between this Part and other enactments](sections/0069zzze-relationship-between-this-part-and-other-enactments.md) *(repealed)*
 
 ### Part 3: Infectious and notifiable diseases
 

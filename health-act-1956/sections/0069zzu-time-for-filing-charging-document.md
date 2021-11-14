@@ -1,7 +1,7 @@
 # Section 69ZZU: Time for filing charging document
 
-Despite anything to the contrary in section 25 of the Criminal Procedure Act 2011, the limitation period in respect of an offence under this Part ends on the date that is 3 years after the date on which the offence was committed.
+*[repealed]*
 
 ## History
 
-- Section 69ZZU: replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 69ZZU: repealed, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).

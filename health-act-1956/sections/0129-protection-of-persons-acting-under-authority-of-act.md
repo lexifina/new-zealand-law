@@ -10,7 +10,7 @@
 
 - **(5)** In granting leave to bring any such proceedings as aforesaid, the Judge may limit the time within which such leave may be exercised.
 
-- **(6)** This section does not apply in respect of any person who does or omits to do any act in connection with the performance or exercise of a function or power under Part 2A.
+- **(6)**
 
 ## History
 
@@ -20,4 +20,4 @@
 - Section 129(2): amended, on 9 December 1994, by section 3(c) of the Health Amendment Act (No 3) 1994 (1994 No 137).
 - Section 129(2): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 129(4): amended, on 9 December 1994, by section 3(d) of the Health Amendment Act (No 3) 1994 (1994 No 137).
-- Section 129(6): inserted, on 1 July 2008, by section 9 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 129(6): repealed, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
