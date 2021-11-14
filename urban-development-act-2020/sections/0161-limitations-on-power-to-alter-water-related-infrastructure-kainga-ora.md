@@ -18,7 +18,7 @@
 
     - **(ii)** the existing conditions of any resource consent; or
 
-    - **(iii)** any drinking-water standards (within the meaning of section 69G of the Health Act 1956).
+    - **(iii)** any drinking water standards made under section 47 of the Water Services Act 2021.
 
 - **(4)** However, despite subsection (3), a condition is not reasonable in circumstances where—
 
@@ -27,3 +27,7 @@
   - **(b)** the condition would, or would likely, prevent or unreasonably delay delivery of the project or achieving the project objectives.
 
 - **(5)** If Kāinga Ora and the controlling authority dispute whether a condition is reasonable or Kāinga Ora otherwise objects to a condition, the matter must be referred to the District Court, and the decision of the court is final.
+
+## History
+
+- Section 161(3)﻿(d)﻿(iii): replaced, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).

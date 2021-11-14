@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Water Services Act 2021 (2021 No 36): section 206(1)
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): sections 85–101
