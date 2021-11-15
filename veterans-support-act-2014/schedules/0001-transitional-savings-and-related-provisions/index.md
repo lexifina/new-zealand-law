@@ -40,7 +40,7 @@
 > Schedule 1 Part 2: inserted, on 21 January 2019, by section 14(6) of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).
 
 - [Clause 16: Interpretation](0016-interpretation.md)
-- [Clause 17: Application of section 8(c) of the New Zealand Superannuation and Retirement Income Act 2001](0017-application-of-section-8-c-of-the-new-zealand-superannuation-and-retir.md)
+- [Clause 17: Application of section 8(3) of the New Zealand Superannuation and Retirement Income Act 2001](0017-application-of-section-8-3-of-the-new-zealand-superannuation-and-retir.md)
 
 ### Part 3: Provisions relating to Accident Compensation Amendment Act 2019
 
