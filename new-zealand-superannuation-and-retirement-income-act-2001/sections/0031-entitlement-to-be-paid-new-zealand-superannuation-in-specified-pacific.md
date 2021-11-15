@@ -32,7 +32,7 @@
 
   - **(b)** who is resident in the Cook Islands, Niue, or Tokelau on the date of the application; and
 
-  - **(c)** who has met the residential qualifications for New Zealand superannuation set out in section 8(b) and (c); and
+  - **(c)** who has met the residency requirements for New Zealand superannuation set out in section 8(2) and (3); and
 
   - **(d)** who is resident in a specified Pacific country when each payment of New Zealand superannuation is due to be paid to him or her.
 
@@ -48,7 +48,7 @@
 
 - Section 31(1): amended, on 1 July 2015, by section 6(1) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
 - Section 31(4): inserted, on 1 July 2015, by section 6(2) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
-- Section 31(4)﻿(c): amended, on 21 January 2019, by section 6 of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).
+- Section 31(4)﻿(c): replaced, on 16 November 2021, by section 9 of the New Zealand Superannuation and Retirement Income (Fair Residency) Amendment Act 2021 (2021 No 46).
 - Section 31(5): inserted, on 1 July 2015, by section 6(2) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
 - Section 31(5): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 31(6): inserted, on 1 July 2015, by section 6(2) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).

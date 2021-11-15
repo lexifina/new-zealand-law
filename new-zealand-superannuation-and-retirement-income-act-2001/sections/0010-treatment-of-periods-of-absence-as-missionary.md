@@ -1,6 +1,6 @@
 # Section 10: Treatment of periods of absence as missionary
 
-- **(1)** For the purposes of section 8(b) and (c)﻿(i), a person must be treated as having been both resident and present in New Zealand during a period of absence from New Zealand if the chief executive is satisfied that—
+- **(1)** For the purposes of section 8(2) and (3), a person must be treated as having been both resident and present in New Zealand during a period of absence from New Zealand if the chief executive is satisfied that—
 
   - **(a)** immediately before the period, the person was ordinarily resident in New Zealand (*see* clause 5 of Schedule 1AA in relation to absences commencing before 9 November 2020); and
 
@@ -22,4 +22,5 @@
 
 - Section 10 heading: replaced, on 9 November 2020, by section 10(1) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 10(1): replaced, on 9 November 2020, by section 10(2) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 10(1): amended, on 16 November 2021, by section 7 of the New Zealand Superannuation and Retirement Income (Fair Residency) Amendment Act 2021 (2021 No 46).
 - Section 10(2): replaced, on 9 November 2020, by section 10(2) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).

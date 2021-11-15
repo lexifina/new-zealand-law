@@ -1,6 +1,6 @@
 # Section 9: Treatment of various periods of absence
 
-- **(1)** For the purposes of section 8(b) and (c)﻿(i), a person must be treated as having been both resident and present in New Zealand during a period of absence from New Zealand if the chief executive is satisfied that—
+- **(1)** For the purposes of section 8(2) and (3), a person must be treated as having been both resident and present in New Zealand during a period of absence from New Zealand if the chief executive is satisfied that—
 
   - **(a)** the person was ordinarily resident in New Zealand during the period; and
 
@@ -35,3 +35,4 @@
 ## History
 
 - Section 9: replaced, on 9 November 2020, by section 9 of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 9(1): amended, on 16 November 2021, by section 6 of the New Zealand Superannuation and Retirement Income (Fair Residency) Amendment Act 2021 (2021 No 46).

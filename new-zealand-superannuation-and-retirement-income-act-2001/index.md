@@ -30,6 +30,7 @@
 
 - [Section 7: Age qualification for New Zealand superannuation](sections/0007-age-qualification-for-new-zealand-superannuation.md)
 - [Section 8: Residential qualification for New Zealand superannuation](sections/0008-residential-qualification-for-new-zealand-superannuation.md)
+- [Section 8A: Special total time requirement for refugees or protected persons 45 years of age or older on relevant date](sections/0008a-special-total-time-requirement-for-refugees-or-protected-persons-45-ye.md)
 - [Section 9: Treatment of various periods of absence](sections/0009-treatment-of-various-periods-of-absence.md)
 - [Section 10: Treatment of periods of absence as missionary](sections/0010-treatment-of-periods-of-absence-as-missionary.md)
 - [Section 10A: Treatment of periods of absence if New Zealand income tax withheld on overseas earnings](sections/0010a-treatment-of-periods-of-absence-if-new-zealand-income-tax-withheld-on.md)

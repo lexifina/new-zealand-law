@@ -1,6 +1,6 @@
 # Section 10A: Treatment of periods of absence if New Zealand income tax withheld on overseas earnings
 
-- **(1)** For the purposes of section 8(b) and (c)﻿(i), a person must be treated as having been both resident and present in New Zealand during a period of absence from New Zealand if the chief executive is satisfied that one or both of the following apply in relation to the person’s absence:
+- **(1)** For the purposes of section 8(2) and (3), a person must be treated as having been both resident and present in New Zealand during a period of absence from New Zealand if the chief executive is satisfied that one or both of the following apply in relation to the person’s absence:
 
   - **(a)** while absent, the person was employed outside New Zealand and the person’s employer (or any other relevant person) made specified payments with respect to the person’s period of employment:
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section 10A: inserted, on 9 November 2020, by section 11 of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 10A(1): amended, on 16 November 2021, by section 8 of the New Zealand Superannuation and Retirement Income (Fair Residency) Amendment Act 2021 (2021 No 46).

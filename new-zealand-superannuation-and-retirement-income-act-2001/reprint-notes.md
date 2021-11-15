@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+New Zealand Superannuation and Retirement Income (Fair Residency) Amendment Act 2021 (2021 No 46):
+Part 1
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15): clauses 5, 6(2)

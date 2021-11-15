@@ -12,7 +12,7 @@
 ### Part 2: Provisions relating to Social Assistance (Residency Qualification) Legislation Act 2018
 
 - [Clause 2: Interpretation](0002-interpretation.md)
-- [Clause 3: Application of section 8(c)](0003-application-of-section-8-c.md)
+- [Clause 3: Application of section 8(3)](0003-application-of-section-8-3.md)
 
 ### Part 3: Provisions relating to New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020
 
