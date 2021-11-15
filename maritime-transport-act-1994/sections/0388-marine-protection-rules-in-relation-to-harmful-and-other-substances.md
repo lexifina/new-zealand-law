@@ -48,7 +48,9 @@
 
   - **(m)** the requirements and procedures for the transfer of oil or noxious liquid substances to or from transfer facilities or ships:
 
-  - **(n)** prescribing requirements and procedures relating to the control and management of ballast water for the purposes of the convention, including, but not limited to, provision for the Director to issue guidelines that allow for exemptions from the requirements and procedures for ships complying with the guidelines.
+  - **(n)** prescribing requirements and procedures relating to the control and management of ballast water for the purposes of the convention, including, but not limited to, provision for the Director to issue guidelines that allow for exemptions from the requirements and procedures for ships complying with the guidelines:
+
+  - **(o)** prescribing requirements, procedures, and standards relating to the prevention of air pollution from ships for the purposes of implementing Annex VI.
 
 - **(2)** Marine protection rules under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
@@ -71,4 +73,5 @@
 - Section 388(1)﻿(l): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 388(1)﻿(m): amended, on 16 December 2017, by section 37(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 388(1)﻿(n): inserted, on 8 September 2017, by section 86(10) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 388(1)﻿(o): inserted, on 16 November 2021, by section 11 of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 388(2): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

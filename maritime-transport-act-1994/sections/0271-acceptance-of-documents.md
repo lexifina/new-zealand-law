@@ -8,7 +8,7 @@
 
   - **(b)** the ship or marine protection product has been materially altered without the sanction of the State that issued or approved the document; or
 
-  - **(c)** the ship is not fit to proceed to sea without presenting an unreasonable threat of harm to the marine environment; or
+  - **(c)** the ship is not fit to proceed to sea without presenting an unreasonable threat of harm to the environment, including the marine environment; or
 
   - **(ca)** for a document issued under the convention, the ship cannot discharge ballast water without presenting a threat of harm to the environment, human health, property, or resources (**convention** and **ship** having the meanings given to them in section 246A(2) and (3)﻿(a)); or
 
@@ -26,4 +26,5 @@
 
 ## History
 
+- Section 271(2)﻿(c): amended, on 16 November 2021, by section 9 of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 271(2)﻿(ca): inserted, on 8 September 2017, by section 86(6) of the Biosecurity Law Reform Act 2012 (2012 No 73).

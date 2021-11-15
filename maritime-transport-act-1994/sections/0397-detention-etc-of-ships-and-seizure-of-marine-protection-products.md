@@ -34,11 +34,15 @@
 
   - **(f)** any provision or condition of a marine protection document in respect of the ship, or marine protection product, as the case may be, is not being met; or
 
-  - **(g)** the ship or the marine protection product presents an unreasonable threat of harm to the marine environment; or
+  - **(g)** the ship or the marine protection product presents an unreasonable threat of harm to the environment, including the marine environment; or
+
+  - **(ga)** there is likely to be a contravention of Annex VI requirements under this Act or regulations or rules made under this Act; or
 
   - **(h)** any conditions imposed under paragraph (b) or paragraph (d) of subsection (1) have not been complied with.
 
 - **(3)** The powers under subsection (1) may also be exercised where the Director believes on clear grounds that the master or crew are not familiar with essential shipboard procedures for the prevention of marine pollution or essential procedures on a ship, as defined in section 246A(3)﻿(a), for the prevention of harm to the environment, human health, property, or resources from ballast water.
+
+- **(3A)** The powers under subsection (1) may also be exercised if the Director believes on clear grounds that the master or crew are not familiar with essential shipboard procedures relating to the prevention of air pollution from ships for the purposes of implementing Annex VI.
 
 - **(4)** Without limiting the generality of subsection (2), the Director may detain any ship to which section 232 applies if the owner of that ship has not provided a contract of insurance or other financial security in accordance with the provisions of that section.
 
@@ -66,6 +70,9 @@
 - Section 397(2)﻿(b): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 397(2)﻿(c): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 397(2)﻿(ca): inserted, on 8 September 2017, by section 86(15) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 397(2)﻿(g): amended, on 16 November 2021, by section 15(1) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
+- Section 397(2)﻿(ga): inserted, on 16 November 2021, by section 15(2) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 397(3): amended, on 8 September 2017, by section 86(16) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 397(3A): inserted, on 16 November 2021, by section 15(3) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 397(7): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 397(11): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

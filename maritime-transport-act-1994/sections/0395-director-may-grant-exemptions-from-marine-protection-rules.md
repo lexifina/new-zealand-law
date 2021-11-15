@@ -18,13 +18,15 @@
 
     - **(iii)** the requirement is clearly unreasonable or inappropriate in this particular case:
 
+    - **(iiia)** compliance with the requirement could impede research into the development of emission reduction and control technologies and engine design programmes in relation to ships:
+
     - **(iv)** events have occurred that make the requirement unnecessary or inappropriate in this particular case; and
 
   - **(c)** the risk to safety will not be significantly increased by granting the exemption; and
 
   - **(d)** the granting of the exemption will not significantly increase the risk of harm,—
 
-    - **(i)** for a marine protection rule on ballast water, to the environment, human health, property, or resources; or
+    - **(i)** for a marine protection rule on ballast water or for the purposes of implementing Annex VI, to the environment, human health, property, or resources; or
 
     - **(ii)** for any other marine protection rule, to the marine environment.
 
@@ -39,3 +41,5 @@
 ## History
 
 - Section 395: replaced, on 1 April 2021, by section 40 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 395(2)﻿(b)﻿(iiia): inserted, on 16 November 2021, by section 12(1) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
+- Section 395(2)﻿(d)﻿(i): amended, on 16 November 2021, by section 12(2) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).

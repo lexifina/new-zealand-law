@@ -8,6 +8,12 @@
 
   - **(b)** any agent for the ship
 
+  **Annex VI** means Annex VI of MARPOL (regulations for the prevention of air pollution from ships)
+
+  **Annex VI requirements** means requirements imposed for the purposes of Annex VI under this Act, or under any regulations or rules made under this Act
+
+  **Annex VI substance** means any substance specified as an Annex VI substance for the purposes of this definition by the marine protection rules
+
   **Civil Liability Convention** has the meaning given to it by section 342
 
   **CLC owner** has the meaning given to it by section 342
@@ -18,13 +24,23 @@
 
   **controlled offshore installation** has the meaning given to it by section 257
 
-  **discharge** has the meaning given to it by section 225
+  **discharge**—
+
+  - **(a)** includes any release, disposal, spilling, leaking, pumping, emitting, or emptying; but
+
+  - **(b)** does not include—
+
+    - **(i)** dumping in accordance with a permit issued by the Director under section 262; or
+
+    - **(ii)** the release of harmful substances for the purposes of legitimate scientific research into pollution abatement and control
 
   **dumping** has the meaning given to it by section 257
 
   **emergency dumping permit** has the meaning given in section 257
 
   **exclusive economic zone of New Zealand** has the meaning given to it by section 9 of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977; and **exclusive economic zone** has the same meaning
+
+  **fuel oil** means any fuel delivered to and intended for combustion purposes for propulsion or operation on board a ship, including gas, distillate, and residual fuels
 
   **Fund Convention** has the meaning given to it by section 370
 
@@ -48,7 +64,17 @@
 
   - **(c)** any permit, certificate, licence, or other document issued or recognised by the Director under section 270 or any permit, certificate, licence, or other document issued by another person and accepted by the Director under section 271
 
-  **marine protection product** has the meaning given to it by section 225
+  **marine protection product** means—
+
+  - **(a)** anything or any substance specified as a marine protection product for the purposes of this definition by the marine protection rules; and
+
+  - **(b)** anything that comprises, or is intended to comprise, any part of a ship, offshore installation, or pipeline, or that is or is intended to be installed on or fitted or supplied to a ship, offshore installation, or pipeline for the purpose of preventing, limiting, or controlling a discharge or the escape of a harmful substance, ballast water, or an Annex VI substance, including (but not limited to)—
+
+    - **(i)** any plant or equipment that treats or is intended to treat a harmful substance, ballast water, or an Annex VI substance; and
+
+    - **(ii)** any plant or equipment that monitors or is intended to monitor the discharge or escape of a harmful substance, ballast water, or an Annex VI substance; and
+
+  - **(c)** any substance used or intended to be used for the dispersal or emulsification of a harmful substance or ballast water in the sea
 
   **marine protection rules** means the marine protection rules made by the Minister or the Director under Part 27
 
@@ -98,8 +124,6 @@
 
   **pollution incident** has the meaning given to it by section 225
 
-  **reception facility** has the meaning given to it by section 225
-
   **region** means a region within the meaning of the Local Government Act 2002
 
   **regional council** or **council** means a regional council within the meaning of the Local Government Act 2002; and includes—
@@ -129,6 +153,18 @@
   **transfer facility** has the meaning given to it by section 225
 
   **waste or other matter** has the meaning given to it by section 257.
+
+- **(1A)** In this Part and in Parts 19 to 30, unless the context otherwise requires,—
+
+  **reception facility** means a facility for the reception of—
+
+  - **(a)** harmful substances from ships (as defined in section 2(1)); or
+
+  - **(b)** sediment (as defined in section 444A(3)); or
+
+  - **(c)** Annex VI substances from ships (within the meaning of MARPOL)
+
+  **ship**, for the purposes of implementing Annex VI, means a ship within the meaning of Article 2(4) of MARPOL.
 
 - **(2)** In this Part, Parts 19 to 27, and section 418, unless the context otherwise requires, **owner**,—
 
@@ -164,16 +200,24 @@
 
 ## History
 
+- Section 222(1) *Annex VI*: inserted, on 16 November 2021, by section 4(1) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
+- Section 222(1) *Annex VI*: inserted, on 16 November 2021, by section 4(1) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
+- Section 222(1) *Annex VI substance*: inserted, on 16 November 2021, by section 4(1) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
+- Section 222(1) *discharge*: replaced, on 16 November 2021, by section 4(2) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 222(1) *emergency dumping permit*: inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 222(1) *exclusive economic zone of New Zealand*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Section 222(1) *fuel oil*: inserted, on 16 November 2021, by section 4(1) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 222(1) *harbourmaster*: repealed, on 23 October 2013, by section 41(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 222(1) *marine protection document* paragraph (a): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 222(1) *marine protection document* paragraph (b): amended, on 1 October 2014, by section 91 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 222(1) *marine protection product*: replaced, on 16 November 2021, by section 4(3) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 222(1) *mining activity*: inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 222(1) *mining discharge*: inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 222(1) *New Zealand structure*: inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 222(1) *oil*: amended, on 23 October 2013, by section 41(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 222(1) *reception facility*: repealed, on 16 November 2021, by section 4(4) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 222(1) *region*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 222(1) *regional council* or *council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 222(1) *structure*: inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 222(1A): inserted, on 16 November 2021, by section 4(5) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 222(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

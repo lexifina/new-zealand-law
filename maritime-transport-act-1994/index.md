@@ -648,7 +648,7 @@
 - [Section 234: Precautionary measures in the event of transfer of oil or noxious liquid substance](sections/0234-precautionary-measures-in-the-event-of-transfer-of-oil-or-noxious-liqu.md)
 - [Section 235: Powers of investigation of Director](sections/0235-powers-of-investigation-of-director.md)
 - [Section 235A: Additional powers of Director](sections/0235a-additional-powers-of-director.md)
-- [Section 236: Power to require reception facilities](sections/0236-power-to-require-reception-facilities.md)
+- [Section 236: Power to require reception facilities](sections/0236-power-to-require-reception-facilities.md) *(repealed)*
 
 *Offences in respect of discharge or escape of harmful substances into sea or seabed*
 
@@ -982,7 +982,8 @@
 
 - [Section 395: Director may grant exemptions from marine protection rules](sections/0395-director-may-grant-exemptions-from-marine-protection-rules.md)
 - [Section 395A: Appeal against decision on exemption under section 395(1)﻿(a)](sections/0395a-appeal-against-decision-on-exemption-under-section-395-1-a.md)
-- [Section 396: Inspections and audits](sections/0396-inspections-and-audits.md)
+- [Section 396: Inspections and audits (other than in relation to Annex VI)](sections/0396-inspections-and-audits-other-than-in-relation-to-annex-vi.md)
+- [Section 396A: Inspections and audits in relation to Annex VI](sections/0396a-inspections-and-audits-in-relation-to-annex-vi.md)
 - [Section 397: Detention, etc, of ships and seizure of marine protection products](sections/0397-detention-etc-of-ships-and-seizure-of-marine-protection-products.md)
 - [Section 398: Costs of detention under section 397](sections/0398-costs-of-detention-under-section-397.md)
 
@@ -1064,6 +1065,7 @@
 - [Section 442: Restriction on delegation of functions and powers by Authority](sections/0442-restriction-on-delegation-of-functions-and-powers-by-authority.md)
 - [Section 443: Delegation of Director’s functions or powers to employees of Authority](sections/0443-delegation-of-directors-functions-or-powers-to-employees-of-authority.md)
 - [Section 444: Delegation of Director’s functions or powers to persons outside Authority](sections/0444-delegation-of-directors-functions-or-powers-to-persons-outside-authori.md)
+- [Section 444A: Power to require reception facilities](sections/0444a-power-to-require-reception-facilities.md)
 
 ### Part 30: Miscellaneous provisions applying to this Act generally
 

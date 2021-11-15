@@ -1,4 +1,4 @@
-# Section 396: Inspections and audits
+# Section 396: Inspections and audits (other than in relation to Annex VI)
 
 - **(1)** The Director may from time to time, in writing, require any person who—
 
@@ -26,8 +26,12 @@
 
   - **(c)** require that person to demonstrate to the Director that any operational, maintenance, or servicing procedure in respect of a ship or marine protection product is capable of being carried out in a competent manner.
 
+- **(4)** This section does not apply to inspections and audits for the purposes of implementing Annex VI.
+
 ## History
 
+- Section 396 heading: replaced, on 16 November 2021, by section 13(1) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 396(1): amended, on 8 September 2017, by section 86(12) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 396(2): amended, on 8 September 2017, by section 86(13) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 396(3)﻿(aa): inserted, on 8 September 2017, by section 86(14) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 396(4): inserted, on 16 November 2021, by section 13(2) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
