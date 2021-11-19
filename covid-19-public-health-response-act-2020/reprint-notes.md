@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+COVID-19 Public Health Response Amendment Act 2021
+
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulations 69, 70
 
 COVID-19 Public Health Response (Validation of Managed Isolation and Quarantine Charges) Amendment Act 2021 (2021 No 20): section 4

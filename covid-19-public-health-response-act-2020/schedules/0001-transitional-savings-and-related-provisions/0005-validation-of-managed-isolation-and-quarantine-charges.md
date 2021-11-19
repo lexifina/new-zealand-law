@@ -20,8 +20,9 @@
 
 - **(2)** The charge is and always has been validly imposed by regulations made under section 33A.
 
-- **(3)** Money received by the chief executive of MBIE in payment of the charge is and always has been lawfully collected and applied.
+- **(3)** Money received by the chief executive in payment of the charge is and always has been lawfully collected and applied.
 
 ## History
 
 - Schedule 1 clause 5: inserted, on 25 May 2021, by section 4 of the COVID-19 Public Health Response (Validation of Managed Isolation and Quarantine Charges) Amendment Act 2021 (2021 No 20).
+- Schedule 1 clause 5(3): amended, on 20 November 2021, by section 27(1) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).

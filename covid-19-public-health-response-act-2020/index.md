@@ -26,6 +26,7 @@
 - [Section 9: Minister may make COVID-19 orders](sections/0009-minister-may-make-covid-19-orders.md)
 - [Section 10: Director-General may make COVID-19 orders](sections/0010-director-general-may-make-covid-19-orders.md)
 - [Section 11: Orders that can be made under this Act](sections/0011-orders-that-can-be-made-under-this-act.md)
+- [Section 11A: Compensation or payment relating to requisitions](sections/0011a-compensation-or-payment-relating-to-requisitions.md)
 - [Section 12: General provisions relating to COVID-19 orders](sections/0012-general-provisions-relating-to-covid-19-orders.md)
 - [Section 13: Effect of COVID-19 orders](sections/0013-effect-of-covid-19-orders.md)
 
@@ -68,7 +69,7 @@
 
 *Offences*
 
-- [Section 26: Offences relating to compliance with orders](sections/0026-offences-relating-to-compliance-with-orders.md)
+- [Section 26: Offences and infringement offences](sections/0026-offences-and-infringement-offences.md)
 - [Section 27: Offences relating to exercise of enforcement powers](sections/0027-offences-relating-to-exercise-of-enforcement-powers.md)
 
 *Provisions relating to infringement offences*
@@ -93,11 +94,50 @@
 - [Section 32H: Express authorisation for purpose of section 65K of Public Finance Act 1989](sections/0032h-express-authorisation-for-purpose-of-section-65k-of-public-finance-act.md)
 - [Section 32I: Prescribed charges to constitute debt due to Crown](sections/0032i-prescribed-charges-to-constitute-debt-due-to-crown.md)
 
+#### Subpart 3B: Management of MIQFs and other places of isolation or quarantine
+
+> Subpart 3B: inserted, on 20 November 2021, by section 22 of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+> Heading: inserted, on 20 November 2021, by section 22 of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+> Heading: inserted, on 20 November 2021, by section 22 of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+> Heading: inserted, on 20 November 2021, by section 22 of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+> Heading: inserted, on 20 November 2021, by section 22 of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+
+*Management of allocations*
+
+- [Section 32J: Interpretation](sections/0032j-interpretation.md)
+- [Section 32K: Chief executive responsible for operation of managed isolation allocation system](sections/0032k-chief-executive-responsible-for-operation-of-managed-isolation-allocat.md)
+- [Section 32L: Apportionment between allocations](sections/0032l-apportionment-between-allocations.md)
+- [Section 32M: Online allocations](sections/0032m-online-allocations.md)
+- [Section 32N: Offline allocations for individuals and groups](sections/0032n-offline-allocations-for-individuals-and-groups.md)
+- [Section 32O: Amendment and cancellation of allocations](sections/0032o-amendment-and-cancellation-of-allocations.md)
+
+*Provisions relating to MIQFs or other places of isolation or quarantine*
+
+- [Section 32P: Restrictions on movement within MIQFs or other places of isolation or quarantine](sections/0032p-restrictions-on-movement-within-miqfs-or-other-places-of-isolation-or.md)
+- [Section 32Q: Chief executive may make rules](sections/0032q-chief-executive-may-make-rules.md)
+- [Section 32R: Power to hold things](sections/0032r-power-to-hold-things.md)
+
+*Complaints process*
+
+- [Section 32S: Complaints process relating to management of MIQFs](sections/0032s-complaints-process-relating-to-management-of-miqfs.md)
+
+*Information collection*
+
+- [Section 32T: Persons in respect of whom charges are payable to provide contact details](sections/0032t-persons-in-respect-of-whom-charges-are-payable-to-provide-contact-deta.md)
+
 #### Subpart 4: Miscellaneous provisions
 
 - [Section 33: Regulations](sections/0033-regulations.md)
 - [Section 33A: Regulations relating to cost recovery](sections/0033a-regulations-relating-to-cost-recovery.md)
+- [Section 33B: Incorporation of material by reference in COVID-19 orders](sections/0033b-incorporation-of-material-by-reference-in-covid-19-orders.md)
+- [Section 33C: Availability and proof of material incorporated by reference](sections/0033c-availability-and-proof-of-material-incorporated-by-reference.md)
 - [Section 34: Protection of persons acting under authority of this Act](sections/0034-protection-of-persons-acting-under-authority-of-this-act.md)
+- [Section 34A: Protection of contact tracing information](sections/0034a-protection-of-contact-tracing-information.md)
 
 ### Part 3: Amendments to Civil Defence Emergency Management Act 2002
 

@@ -10,8 +10,16 @@
 
   - **(b)** knows or ought reasonably to have known that the person exercising the power is a constable.
 
-- **(4)** A person who commits an offence against any of subsections (1) to (3) is liable on conviction to—
+- **(4)** A person who commits an offence against any of subsections (1) to (3) is liable on conviction to,—
 
-  - **(a)** imprisonment for a term not exceeding 6 months; or
+  - **(a)** for an individual,—
 
-  - **(b)** a fine not exceeding $4,000.
+    - **(i)** imprisonment for a term not exceeding 6 months; or
+
+    - **(ii)** a fine not exceeding $12,000:
+
+  - **(b)** for any other person, a fine not exceeding $15,000.
+
+## History
+
+- Section 27(4): replaced, on 20 November 2021, by section 14 of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).

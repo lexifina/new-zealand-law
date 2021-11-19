@@ -1,6 +1,6 @@
 # Section 33A: Regulations relating to cost recovery
 
-- **(1)** The Governor-General may, by Order in Council made on the recommendation of the relevant Minister made after consultation with the Minister (as defined in this Act),—
+- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister,—
 
   - **(a)** make regulations prescribing charges for MIQF costs in accordance with the provisions of subpart 3A:
 
@@ -47,7 +47,7 @@
 ## History
 
 - Section 33A: inserted, on 6 August 2020, by section 9 of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
-- Section 33A(1): amended, on 8 December 2020, by section 7 of the COVID-19 Public Health Response Amendment Act (No 2) 2020 (2020 No 64).
+- Section 33A(1): amended, on 20 November 2021, by section 24 of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 33A(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 33A(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 33A(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

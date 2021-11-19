@@ -4,6 +4,8 @@
 
   **authorised person** means a person authorised under section 18
 
+  **chief executive** means the chief executive of the responsible agency
+
   **Commissioner** has the meaning given to it by section 4 of the Policing Act 2008
 
   **constable** has the meaning given to it by section 4 of the Policing Act 2008
@@ -28,13 +30,13 @@
 
   **managed isolation or quarantine facility** or **MIQF** means a facility that is designated by the New Zealand Government for use as a place of isolation or quarantine
 
-  **MBIE** means the Ministry of Business, Innovation, and Employment
-
   **Minister** means the Minister who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
   **MIQF costs** means costs incurred by the New Zealand Government in respect of persons staying at MIQFs
 
   **New Zealand** includes all waters within the outer limits of the territorial sea of New Zealand (as defined by section 3 of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977)
+
+  **other place of isolation or quarantine** means a place of isolation or quarantine designated under a COVID-19 order that is not an MIQF
 
   **Police uniform** has the meaning given to it by section 4 of the Policing Act 2008
 
@@ -44,9 +46,11 @@
 
   **public place** has the meaning given to it by section 2(1) of the Summary Offences Act 1981
 
-  **relevant Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of subpart 3A of Part 2
+  **responsible agency** means the department of the public service or agency or entity that, with the authority of the Prime Minister, is responsible for the administration of MIQFs
 
   **road** has the meaning given to it by section 35(2) of the Policing Act 2008
+
+  **room**, in relation to an MIQF, other place of isolation or quarantine, or a place of self-isolation or quarantine, means the area allocated to a person for the purpose of undertaking isolation or quarantine, including 1 or more rooms and any outdoor space such as a garden or balcony
 
   **territorial authority** has the meaning given to it by section 5(1) of the Local Government Act 2002.
 
@@ -54,11 +58,15 @@
 
 ## History
 
+- Section 5(1) *chief executive*: inserted, on 20 November 2021, by section 5(2) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 5(1) *COVID-19 order*: inserted, on 6 August 2020, by section 5(1) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 5(1) *managed isolation or quarantine facility* or *MIQF*: inserted, on 6 August 2020, by section 5(1) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
-- Section 5(1) *MBIE*: inserted, on 6 August 2020, by section 5(1) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 5(1) *MBIE*: repealed, on 20 November 2021, by section 5(1) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 5(1) *Minister*: replaced, on 8 December 2020, by section 4 of the COVID-19 Public Health Response Amendment Act (No 2) 2020 (2020 No 64).
 - Section 5(1) *MIQF costs*: inserted, on 6 August 2020, by section 5(1) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 5(1) *other place of isolation or quarantine*: inserted, on 20 November 2021, by section 5(2) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 5(1) *prescribed charge*: inserted, on 6 August 2020, by section 5(1) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
-- Section 5(1) *relevant Minister*: inserted, on 6 August 2020, by section 5(1) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 5(1) *relevant Minister*: repealed, on 20 November 2021, by section 5(4) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Section 5(1) *responsible agency*: inserted, on 20 November 2021, by section 5(2) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Section 5(1) *room*: inserted, on 20 November 2021, by section 5(2) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 5(1) *section 11 order*: repealed, on 6 August 2020, by section 5(2) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
