@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+COVID-19 Public Health Response Amendment Act 2021 (2021 No 48):
+Part 2
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): section 30
