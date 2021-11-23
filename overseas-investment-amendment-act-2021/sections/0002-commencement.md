@@ -21,3 +21,7 @@
 - **(4)** In this section, **provision** includes any item, or any part of an item, in any of the schedules.
 
 - **(5)** An Order in Council made under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 2(2)﻿(b): sections 9(1) and (2), and 10, and subpart 1 of Part 2 brought into force, on 24 November 2021, by clause 2 of the Overseas Investment Amendment Act 2021 Commencement Order (Benefit Test and Fisheries) 2021 (LI 2021/331).
