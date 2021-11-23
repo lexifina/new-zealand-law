@@ -1,6 +1,6 @@
 # Clause 2: Periodic lease
 
-- **(1)** A transaction does not require consent for the purposes of section 10(1)﻿(a) to the extent that it will result in an overseas investment in sensitive land if the estate or interest in land described in section 12(a) is a periodic lease.
+- **(1)** A transaction does not require consent for the purposes of section 10(1)﻿(a) to the extent that it will result in an overseas investment in sensitive land if the estate or interest in land described in section 12(1)﻿(a) is a periodic lease.
 
 - **(2)** In this clause, **periodic lease** means a lease that—
 

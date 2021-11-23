@@ -1,59 +1,55 @@
 # Section 17: Factors for assessing benefit of overseas investments in sensitive land
 
-- **(1)** For the purposes of section 16A(1)﻿(a) and (b) (including where section 16A(3) is being applied), the relevant Ministers—
+### What are the factors
 
-  - **(a)** must consider all the factors in subsection (2) to determine which factor or factors (or parts of them) are relevant to the overseas investment; and
+- **(1)** The factors for assessing the benefit of overseas investments in sensitive land are whether the overseas investment will, or is likely to,—
 
-  - **(b)** must determine whether the criteria in section 16A(1)﻿(a) and (b) (including where section 16A(3) is being applied) are met after having regard to those relevant factors; and
+  - **(a)** result in economic benefits for New Zealand (for example, the creation or retention of jobs, the introduction of technology or business skills, increases in productivity or export receipts, or a reduced risk of illiquid assets):
 
-  - **(c)** may, in doing so, determine the relative importance to be given to each relevant factor (or part).
+  - **(b)** result in benefits to the natural environment (for example, protection of indigenous flora and fauna or erosion control):
 
-- **(2)** The factors are the following:
+  - **(c)** result in continued or enhanced access by the public, or any section of the public, within or over the sensitive land or the features giving rise to the sensitivity (for example, access for recreational purposes or for the purposes of undertaking stewardship of, or exercising kaitiakitanga in relation to, historic heritage or the natural environment):
 
-  - **(a)** whether the overseas investment will, or is likely to, result in—
+  - **(d)** result in continued or enhanced protection of historic heritage in or on the relevant land (for example, agreement to execute a heritage covenant (or comply with existing covenants), agreement to support entry to wāhi tūpuna, wāhi tapu, or wāhi tapu areas on the New Zealand Heritage List/ Rārangi Kōrero, taking other actions under the Heritage New Zealand Pouhere Taonga Act 2014 to recognise or protect heritage values, or agreement to land being set apart as a Māori reservation):
 
-    - **(i)** the creation of new job opportunities in New Zealand or the retention of existing jobs in New Zealand that would or might otherwise be lost; or
+  - **(e)** give effect to or advance a significant Government policy:
 
-    - **(ii)** the introduction into New Zealand of new technology or business skills; or
+  - **(f)** involve oversight of, or participation in, the overseas investment or any relevant overseas person by persons who are not overseas persons:
 
-    - **(iii)** increased export receipts for New Zealand exporters; or
+  - **(g)** result in other consequential benefits to New Zealand.
 
-    - **(iv)** added market competition, greater efficiency or productivity, or enhanced domestic services, in New Zealand; or
+### How factors must be considered
 
-    - **(v)** the introduction into New Zealand of additional investment for development purposes; or
+- **(2)** For the purposes of section 16A(1)﻿(a) and (b) (including where section 16A(3) is being applied), the relevant Ministers—
 
-    - **(vi)** increased processing in New Zealand of New Zealand's primary products:
+  - **(a)** must consider all the factors in subsection (1) to determine which factor or factors are relevant to the overseas investment; and
 
-  - **(b)** whether there are or will be adequate mechanisms in place for protecting or enhancing existing areas of significant indigenous vegetation and significant habitats of indigenous fauna, for example, any 1 or more of the following:
+  - **(b)** must determine whether the criteria in section 16A(1)﻿(a) and (b) (including where section 16A(3) is being applied) are met after having regard to those relevant factors and, in doing so,—
 
-    - **(i)** conditions as to pest control, fencing, fire control, erosion control, or riparian planting:
+    - **(i)** must deduct from any benefit arising under a factor any directly comparable aspect of the counterfactual, and any negative impact of the overseas investment that is directly comparable, but must stop deducting at zero unless subsection (3) applies:
 
-    - **(ii)** covenants over the land:
+    - **(ii)** must not deduct from any benefit arising under a factor any non-directly comparable aspect of the counterfactual or any negative impact of the overseas investment that is not directly comparable unless subsection (3) applies:
 
-  - **(c)** whether there are or will be adequate mechanisms in place for—
+> Examples
+>
+> ### Directly comparable
+>
+> If a company is generating $10 million in export receipts at the time that the overseas investment transaction is entered into and the overseas investment will result in a total of $15 million in export receipts, the net benefit in respect of export receipts under the economic factor is $5 million.
+>
+> ### Non-directly comparable
+>
+> If the overseas investment will result in an increase in jobs, but a decrease in export receipts, as compared with the counterfactual, the decrease in export receipts cannot be deducted from the benefit associated with the increase in jobs.
+>
+> If an overseas investment will result in the introduction of technology but a decrease in export receipts, the decrease in export receipts must not be deducted from any benefits arising from the introduction of technology.
 
-    - **(i)** protecting or enhancing existing areas of significant habitats of trout, salmon, wildlife protected under section 3 of the Wildlife Act 1953, and game as defined in sections 2(1) of that Act (for example, any 1 or more of the mechanisms referred to in paragraph (b)﻿(i) and (ii)); and
+    - **(iii)** must determine the relative importance to be given to each relevant factor or particular benefit arising under a factor, subject to section 16A(1C).
 
-    - **(ii)** providing, protecting, or improving walking access to those habitats by the public or any section of the public:
+- **(3)** If the overseas investment involves the extraction of water for bottling, or other extraction of water in bulk for human consumption,—
 
-  - **(d)** whether there are or will be adequate mechanisms in place for protecting or enhancing historic heritage within the relevant land, for example, any 1 or more of the following:
+  - **(a)** an additional factor is whether the overseas investment will, or is likely to, result in a negative impact on water quality or sustainability; and
 
-    - **(i)** conditions for conservation (including maintenance and restoration) and access:
-
-    - **(ii)** agreement to support the entry on the New Zealand Heritage List/Rārangi Kōrero of any historic place, historic area, wahi tapu, or wahi tapu area under the Heritage New Zealand Pouhere Taonga Act 2014:
-
-    - **(iii)** agreement to execute a heritage covenant:
-
-    - **(iv)** compliance with existing covenants:
-
-  - **(e)** whether there are or will be adequate mechanisms in place for providing, protecting, or improving walking access over the relevant land or a relevant part of that land by the public or any section of the public:
-
-  - **(f)** if the relevant land is or includes foreshore, seabed, or a bed of a river or lake, whether that foreshore, seabed, riverbed, or lakebed has been offered to the Crown in accordance with regulations:
-
-  - **(g)** any other factors set out in regulations.
+  - **(b)** the relevant Ministers must determine the relative importance to be given to this factor and deduct that from any overall benefit to New Zealand that has been determined under section 16A(1)﻿(a).
 
 ## History
 
-- Section 17(1): amended, on 22 October 2018, by section 14(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
-- Section 17(1)﻿(b): amended, on 22 October 2018, by section 14(2) of the Overseas Investment Amendment Act 2018 (2018 No 25).
-- Section 17(2)﻿(d)﻿(ii): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 17: replaced, on 24 November 2021, by section 10 of the Overseas Investment Amendment Act 2021 (2021 No 17).

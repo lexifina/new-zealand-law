@@ -8,7 +8,7 @@
 
 - **(2)** Subclause (3) applies to a transaction that will result in an overseas investment in sensitive land (the **relevant *profit* investment**) if—
 
-  - **(a)** the relevant *profit* investment is the acquisition of rights or interests in securities of a person who owns or controls (directly or indirectly) a regulated *profit à prendre* that is an interest in land described in section 12(a) but is not a forestry right (the **relevant *profit***); and
+  - **(a)** the relevant *profit* investment is the acquisition of rights or interests in securities of a person who owns or controls (directly or indirectly) a regulated *profit à prendre* that is an interest in land described in section 12(1)﻿(a) but is not a forestry right (the **relevant *profit***); and
 
   - **(b)** the area of the relevant *profit* is less than 5 hectares.
 

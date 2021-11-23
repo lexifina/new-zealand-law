@@ -42,7 +42,9 @@
 
   - **(e)** if the relevant land is not described in paragraphs (b) to (d), the benefit to New Zealand test is met:
 
-  - **(f)** if the relevant land is or includes farm land, either that farm land or the securities to which the overseas investment relates have been offered for acquisition on the open market to persons who are not overseas persons in accordance with the procedure set out in regulations (unless the overseas investment is exempt from this criterion under section 20):
+### Additional criteria if land includes farm land
+
+  - **(f)** if the relevant land is or includes farm land, before a transaction is entered into with the relevant overseas person, the farm land or section 12 interest has been offered for acquisition on the open market to persons who are not overseas persons as required by the regulations (but *see* section 20):
 
 ### Additional criteria for transaction of national interest
 
@@ -84,6 +86,8 @@
 - Section 16(1)﻿(d): replaced, on 22 October 2018, by section 12(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 16(1)﻿(e) heading: inserted, on 16 June 2020, by section 12(5) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 16(1)﻿(e): replaced, on 22 October 2018, by section 12(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 16(1)﻿(f) heading: inserted, on 24 November 2021, by section 8 of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 16(1)﻿(f): replaced, on 24 November 2021, by section 8 of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 16(1)﻿(g) heading: inserted, on 16 June 2020, by section 12(6) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 16(1)﻿(g): inserted, on 16 June 2020, by section 12(6) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 16(2): repealed, on 22 March 2021, by section 12(7) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).

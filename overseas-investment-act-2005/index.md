@@ -82,6 +82,7 @@
 - [Section 25A: Conditions of consent](sections/0025a-conditions-of-consent.md)
 - [Section 25B: Automatic conditions: every overseas investment](sections/0025b-automatic-conditions-every-overseas-investment.md)
 - [Section 25C: Automatic condition: every transaction of national interest](sections/0025c-automatic-condition-every-transaction-of-national-interest.md)
+- [Section 25D: Automatic condition: transactions involving fresh or seawater areas](sections/0025d-automatic-condition-transactions-involving-fresh-or-seawater-areas.md)
 - [Section 26: Minister may revoke consent in case of fraud](sections/0026-minister-may-revoke-consent-in-case-of-fraud.md)
 - [Section 27: Consent may be varied by agreement](sections/0027-consent-may-be-varied-by-agreement.md)
 - [Section 27A: Consent holder may apply for new consent](sections/0027a-consent-holder-may-apply-for-new-consent.md)
@@ -202,7 +203,7 @@
 - [Section 61E: Criteria for all exemptions](sections/0061e-criteria-for-all-exemptions.md)
 - [Section 61F: Other provisions applying to all exemptions](sections/0061f-other-provisions-applying-to-all-exemptions.md)
 - [Section 61G: Person who relies on exemption to acquire property may be subject to existing consent or exemption conditions](sections/0061g-person-who-relies-on-exemption-to-acquire-property-may-be-subject-to-e.md)
-- [Section 62: Foreshore, seabed, riverbed, or lakebed acquired by the Crown under consent process is not subdivision](sections/0062-foreshore-seabed-riverbed-or-lakebed-acquired-by-the-crown-under-conse.md)
+- [Section 62: Foreshore, seabed, riverbed, or lakebed acquired by the Crown under consent process is not subdivision](sections/0062-foreshore-seabed-riverbed-or-lakebed-acquired-by-the-crown-under-conse.md) *(repealed)*
 
 #### Subpart 7: Transitional provisions and amendments to other enactments
 
@@ -370,3 +371,4 @@
 - [Schedule 2: Sensitive land that is residential land](schedules/0002-sensitive-land-that-is-residential-land/index.md)
 - [Schedule 3: Exemptions from requirement for consent](schedules/0003-exemptions-from-requirement-for-consent/index.md)
 - [Schedule 4: Standing consents](schedules/0004-standing-consents/index.md)
+- [Schedule 5: Fresh or seawater areas](schedules/0005-fresh-or-seawater-areas/index.md)

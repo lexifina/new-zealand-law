@@ -2,9 +2,9 @@
 
 - **(1)** The relevant Ministers may decide not to impose a condition requiring the on-sale outcome if—
 
-  - **(a)** a person (*OP*) has applied for consent under the benefit to New Zealand test in respect of an acquisition of rights or interests in securities referred to in section 12(b); and
+  - **(a)** a person (*OP*) has applied for consent under the benefit to New Zealand test in respect of an acquisition of rights or interests in securities referred to in section 12(1)﻿(b); and
 
-  - **(b)** as a result of that acquisition, OP will have an indirect interest or a minority interest in an overseas person (*A*) that directly owns or controls an estate or interest in residential land described in section 12(a) (the **relevant land**).
+  - **(b)** as a result of that acquisition, OP will have an indirect interest or a minority interest in an overseas person (*A*) that directly owns or controls an estate or interest in residential land described in section 12(1)﻿(a) (the **relevant land**).
 
 - **(2)** The exemption applies if the relevant Ministers are satisfied that, by reason of the circumstances relating to OP and the degree of control that OP will have in A, OP and its associates would not have, or would be unlikely to exercise or control the exercise of, any substantial influence over the relevant land.
 

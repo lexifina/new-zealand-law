@@ -1,6 +1,6 @@
 # Section 51C: Conveyancer must obtain and keep statement
 
-- **(1)** A conveyancer must not lodge, or direct the lodgement of, the instrument referred to in section 51A(1)﻿(c) if the conveyancer—
+- **(1)** A conveyancer must not lodge, or direct the lodgement of, the instrument referred to in section 51A(1)﻿(b) if the conveyancer—
 
   - **(a)** has not obtained the statement or a copy of the statement that is required to be provided under section 51A(5) or (6); or
 

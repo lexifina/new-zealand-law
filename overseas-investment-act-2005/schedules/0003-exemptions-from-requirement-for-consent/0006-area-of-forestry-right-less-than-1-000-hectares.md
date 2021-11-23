@@ -8,7 +8,7 @@
 
 - **(2)** Subclause (3) applies to a transaction that will result in an overseas investment in sensitive land (the **relevant forestry investment**) if—
 
-  - **(a)** the relevant forestry investment is the acquisition of rights or interests in securities of a person who owns or controls (directly or indirectly) a forestry right that is an interest in land described in section 12(a) (the **relevant forestry right**); and
+  - **(a)** the relevant forestry investment is the acquisition of rights or interests in securities of a person who owns or controls (directly or indirectly) a forestry right that is an interest in land described in section 12(1)﻿(a) (the **relevant forestry right**); and
 
   - **(b)** the area of the relevant forestry right is less than 1 000 hectares.
 

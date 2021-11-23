@@ -2,7 +2,7 @@
 
 - **(1)** A transaction does not require consent for the purposes of section 10(1)﻿(a) to the extent that it will result in an overseas investment in sensitive land if—
 
-  - **(a)** the estate or interest in land described in section 12(a) is a residential tenancy for a term of less than 5 years (including rights of renewal, whether of the grantor or grantee); and
+  - **(a)** the estate or interest in land described in section 12(1)﻿(a) is a residential tenancy for a term of less than 5 years (including rights of renewal, whether of the grantor or grantee); and
 
   - **(b)** the relevant land is residential (but not otherwise sensitive) land.
 

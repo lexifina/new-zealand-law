@@ -336,7 +336,7 @@
 
   **relevant government investor** means a non-NZ government investor or an associate of a non-NZ government investor
 
-  **relevant land**, in relation to an overseas investment in sensitive land, means the land that the estate or interest referred to in section 12(a) or (b) relates to
+  **relevant land**, in relation to an overseas investment in sensitive land, means the land that the estate or interest referred to in section 12(1)﻿(a) or (b) relates to
 
   **relevant Minister or Ministers** means,—
 
