@@ -26,6 +26,8 @@ Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regu
 Fisheries (Alteration of Quota Management Area—Paua Kaikōura Coast) Order 2021 (LI 2021/153):
 Part 1
 
+Overseas Investment Amendment Act 2021 (2021 No 17): section 38
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Public Service Act 2020 (2020 No 40): section 135

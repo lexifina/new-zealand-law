@@ -1,31 +1,23 @@
-# Section 57H: Factors for determining whether or not overseas investment in fishing quota is in national interest
+# Section 57H: Factors for determining whether or not overseas investment in fishing quota will, or is likely to, benefit New Zealand
 
-- **(1)** The relevant Ministers—
+### What are the factors
 
-  - **(a)** must consider all the factors in subsection (2) to determine which factor or factors (or parts of them) are relevant to the overseas investment; and
+- **(1)** The factors for assessing the benefit of overseas investments in fishing quota are whether the overseas investment will, or is likely to,—
 
-  - **(b)** must determine whether the criterion in section 57G(1)﻿(g) is met after having regard to those relevant factors; and
+  - **(a)** result in economic benefits for New Zealand (for example, the creation and retention of jobs, introduction of technology or business skills, increased export receipts, increased processing in New Zealand of fish, aquatic life, or seaweed, or a reduced risk of illiquid assets):
 
-  - **(c)** may, in doing so, determine the relative importance to be given to each relevant factor (or part).
+  - **(b)** result in benefits to the natural environment (for example, protection of indigenous fish or mitigation of environmental impacts by innovations in fishing technologies):
 
-- **(2)** The factors are—
+  - **(c)** give effect to or advance a significant Government policy:
 
-  - **(a)** whether the overseas investment will, or is likely to, result in—
+  - **(d)** involve oversight of, or participation in, the overseas investment and any relevant overseas person by persons who are not overseas persons:
 
-    - **(i)** the creation of new job opportunities in New Zealand or the retention of existing jobs in New Zealand that would or might otherwise be lost; or
+  - **(e)** result in other consequential benefits to New Zealand.
 
-    - **(ii)** the introduction into New Zealand of new technology or business skills; or
+### How factors must be considered
 
-    - **(iii)** increased export receipts for New Zealand exporters; or
-
-    - **(iv)** added market competition, greater efficiency or productivity, or enhanced domestic services, in New Zealand; or
-
-    - **(v)** the introduction into New Zealand of additional investment for purposes of significant development; or
-
-    - **(vi)** increased processing in New Zealand of fish, aquatic life, or seaweed:
-
-  - **(b)** any other factors that are set out in regulations under the Overseas Investment Act 2005 or that the relevant Ministers, having regard to the circumstances and the nature of the application, think fit.
+- **(2)** Section 17(2) of the Overseas Investment Act 2005 applies with necessary modifications.
 
 ## History
 
-- Section 57H: inserted, on 25 August 2005, by section 73 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 57H: replaced, on 24 November 2021, by section 38 of the Overseas Investment Amendment Act 2021 (2021 No 17).
