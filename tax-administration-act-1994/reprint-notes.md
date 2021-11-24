@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52):
+Part 1
+
 Tax Administration (COVID-19 Response Variations) Order 2021 (LI 2021/234): clause 3
 
 Overseas Investment Amendment Act 2021 (2021 No 17): section 40

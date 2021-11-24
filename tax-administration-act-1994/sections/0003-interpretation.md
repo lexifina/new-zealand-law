@@ -206,6 +206,12 @@
 
   **COVID-19 resurgence support payments scheme** means the COVID-19 Resurgence Support Payments Scheme established and administered by the Crown to provide support to businesses in the circumstances of a resurgence in New Zealand of COVID-19
 
+  **COVID-19 support payments scheme** means a scheme that is—
+
+  - **(a)** established and administered by the Crown to provide support to persons financially affected by a public health measure, business circumstance, or matter that is related to COVID-19, or by a group of such measures, circumstances, or matters; and
+
+  - **(b)** activated by an Order in Council made under section 7AAC
+
   **credit report** is defined in schedule 7, part C, subpart 1, clause 33(11) for the purposes of that clause
 
   **CRS applied standard** means the CRS standard as modified by section 185O for the determination of requirements under this Act
@@ -219,6 +225,8 @@
   - **(b)** agreed by the Council for the Organisation for Economic Co-operation and Development on 15 July 2014; and
 
   - **(c)** contained in Part IIB of the CRS publication
+
+  **CSP terms** is defined in section 7AAB(9)
 
   **date interest starts** is defined in section 120C for the purposes of Part 7
 
@@ -298,7 +306,7 @@
 
     - **(vi)** to grant, or to decline to grant, a loan under the small business cashflow scheme under section 7AA; or
 
-    - **(vii)** to make, or to decline to make, a grant under the COVID-19 resurgence support payments scheme under section 7AAB
+    - **(vii)** to make, or to decline to make, a grant under the COVID-19 resurgence support payments scheme, or another COVID-19 support payments scheme, under section 7AAB
 
   **disputant** means a person—
 
@@ -968,7 +976,7 @@
 
   - **(cc)** for the purposes of Part 10B, and sections 6, 6A, 6B, 156 to 165, 174AA, 176, 177, and 177A to 177CA, includes an amount payable in relation to a loan made under the small business cashflow scheme:
 
-  - **(cd)** for the purposes of sections 6 to 6B, 156 to 165, 173L, 173M, 173S, 173T, 174AA, and 176 to 177CA, includes an amount payable in relation to a grant made under the COVID-19 resurgence support payments scheme:
+  - **(cd)** for the purposes of sections 6 to 6B, 156 to 165, 173L, 173M, 173S, 173T, 174AA, and 176 to 177CA, includes an amount payable in relation to a grant made under the COVID-19 resurgence support payments scheme or another COVID-19 support payments scheme:
 
   - **(d)** for the purpose of sections 176, 177, and 177A to 177D, means—
 
@@ -1272,10 +1280,12 @@
 - Section 3(1) *Corporation*: replaced, on 18 March 2019, by section 5(14) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *correct tax position*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(10) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *COVID-19 resurgence support payments scheme*: inserted, on 18 February 2021, by section 4(2) of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
+- Section 3(1) *COVID-19 support payments scheme*: inserted, on 25 November 2021, by section 4(2) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section 3(1) *CRS applied standard*: inserted, on 1 July 2017, by section 9(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *CRS publication*: inserted, on 1 July 2017, by section 9(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *CRS standard*: inserted, on 1 July 2017, by section 9(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *credit report*: replaced, on 18 March 2019, by section 5(15) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *CSP terms*: inserted, on 25 November 2021, by section 4(3) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section 3(1) *date interest starts*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(10) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *day of determination of final liability*: replaced, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(11) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *day of determination of final liability* paragraph (a)﻿(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
@@ -1310,6 +1320,7 @@
 - Section 3(1) *disputable decision* paragraph (b)﻿(vi): inserted (with effect on 17 March 2020), on 30 April 2020, by section 17 of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 3(1) *disputable decision* paragraph (b)﻿(vi): amended, on 18 February 2021, by section 4(3)﻿(a) of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
 - Section 3(1) *disputable decision* paragraph (b)﻿(vii): inserted, on 18 February 2021, by section 4(3)﻿(b) of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
+- Section 3(1) *disputable decision* paragraph (b)﻿(vii): amended, on 25 November 2021, by section 4(4) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section 3(1) *disputant*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(16) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *disputant's statement of position*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(16) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *disqualifying offence*: inserted, on 21 December 2004, by section 88(4) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
@@ -1602,6 +1613,7 @@
 - Section 3(1) *tax* paragraph (cc): inserted (with effect on 30 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section 3(1) *tax* paragraph (cc): amended, on 30 March 2021, by section 144(4)﻿(e) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 3(1) *tax* paragraph (cd): inserted, on 18 February 2021, by section 4(4) of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
+- Section 3(1) *tax* paragraph (cd): amended, on 25 November 2021, by section 4(5) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section 3(1) *tax* paragraph (d): inserted, on 10 October 2000 (applying to 2001–2002 and subsequent income years), by section 60(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 3(1) *tax* paragraph (d): amended, on 17 October 2002 (applying on or after 1 December 2002), by section 73(7)﻿(b) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 3(1) *tax* paragraph (d)﻿(iii)﻿(A): repealed (with effect on 30 June 2009 and applying for all income years beginning on or after 1 July 2009), on 6 October 2009, by section 596(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
