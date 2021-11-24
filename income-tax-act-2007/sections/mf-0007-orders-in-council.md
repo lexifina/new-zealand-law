@@ -6,7 +6,7 @@
 
   - **(a)** increase the amounts in section MD 3(4)﻿(a) and (b) (Calculation of family tax credit) by amounts that—
 
-    - **(i)** correspond to the movement in the New Zealand Consumers Price Index that has not yet been taken into account by an increase:
+    - **(i)** correspond to the movement in the New Zealand Consumers Price Index after the quarter ended with 30 September 2021 that has not yet been taken into account by an increase:
 
     - **(ii)** are rounded up to the nearest whole dollar, without affecting the calculation of later increases made under this paragraph:
 
@@ -22,7 +22,7 @@
 
   - **(db)** change the amounts in section MG 2(2)﻿(a) (Best Start tax credit) by an amount that—
 
-    - **(i)** corresponds to the movement in the New Zealand Consumers Price Index that has not yet been taken into account by an increase:
+    - **(i)** corresponds to the movement in the New Zealand Consumers Price Index after the quarter ended with 30 September 2021 that has not yet been taken into account by an increase:
 
     - **(ii)** is rounded up to the nearest whole dollar, without affecting the calculation of later increases made under this paragraph:
 
@@ -34,9 +34,9 @@
 
 - **(2)** An Order in Council under subsection (1)﻿(a),—
 
-  - **(a)** in the case of the first Order in Council made under subsection (1)﻿(a), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on 1 October 2008 is 5% or more:
+  - **(a)**
 
-  - **(b)** in the case of the second Order in Council under subsection (1)﻿(a), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on 1 July 2018 is 5% or more:
+  - **(b)** in the case of the first Order in Council made under subsection (1)﻿(a) after the date on which the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 receives the Royal assent, must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on 1 October 2021 is 5% or more:
 
   - **(c)** in the case of a subsequent Order in Council under subsection (1)﻿(a), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on the date when the requirement to make the immediately preceding adjustment arose is 5% or more.
 
@@ -44,7 +44,7 @@
 
 - **(2BA)** An Order in Council under subsection (1)﻿(db),—
 
-  - **(a)** in the case of the first Order in Council made under subsection (1)﻿(db), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on 1 July 2018 is 5% or more:
+  - **(a)** in the case of the first Order in Council made under subsection (1)﻿(db) after the date on which the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 receives the Royal assent﻿, must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on 1 October 2021 is 5% or more:
 
   - **(b)** in the case of a subsequent Order in Council under subsection (1)﻿(db), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on the date when the requirement to make the immediately preceding adjustment arose is 5% or more.
 
@@ -52,9 +52,9 @@
 
 - **(2B)** For the purposes of subsections (1)﻿(a)﻿(i) and (db)﻿(i), (2), and (2BA), a movement in the New Zealand Consumers Price Index over a period is determined by comparing the following numbers:
 
-  - **(a)** the number that, when the period started, was the most recent quarterly index number of the New Zealand Consumers Price Index all groups excluding cigarettes and other tobacco products:
+  - **(a)** the number that, when the period started, was the most recent quarterly index number of the New Zealand Consumers Price Index (All Groups) published by Statistics New Zealand:
 
-  - **(b)** the number that, when the period ended, was the most recent quarterly index number of the New Zealand Consumers Price Index all groups excluding cigarettes and other tobacco products.
+  - **(b)** the number that, when the period ended, was the most recent quarterly index number of the New Zealand Consumers Price Index (All Groups) published by Statistics New Zealand.
 
 ### Order in Council under subsection (1)﻿(ab)
 
@@ -80,7 +80,7 @@
 
   - **(b)** in the case of subsequent reviews, not later than 30 June in the third year after each preceding review.
 
-*Defined in this Act: amount, family tax credit, in-work tax credit, minimum family tax credit*
+*Defined in this Act: amount, family tax credit, in-work tax credit, minimum family tax credit, quarter*
 
 ## History
 
@@ -88,22 +88,26 @@
 - Section MF 7(1)﻿(a): amended, on 24 May 2011, by section 6(1) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MF 7(1)﻿(a): amended (with effect on 20 May 2010), on 28 May 2010, by section 94(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)﻿(a): amended, on 1 April 2008, by section 489(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 7(1)﻿(a)﻿(i): replaced, on 1 April 2018, by section 56(1) (and see section 56(4) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MF 7(1)﻿(a)﻿(i): replaced, on 25 November 2021, by section 13(1) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section MF 7(1)﻿(ab): repealed (with effect on 1 July 2018), on 18 March 2019, by section 241(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MF 7(1)﻿(b): amended, on 1 April 2008, by section 489(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(1)﻿(c): repealed, on 30 March 2021, by section 123(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MF 7(1)﻿(cb): inserted (with effect on 20 May 2010), on 28 May 2010, by section 94(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)﻿(d): amended, on 1 April 2008, by section 489(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(1)﻿(db): inserted, on 1 July 2018, by section 21(1) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MF 7(1)﻿(db)﻿(i): replaced, on 25 November 2021, by section 13(2) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section MF 7(1)﻿(dc): inserted, on 1 July 2018, by section 21(1) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
-- Section MF 7(2)﻿(a): replaced, on 1 April 2018, by section 56(2) (and see section 56(4) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
-- Section MF 7(2)﻿(b): replaced, on 1 April 2018, by section 56(2) (and see section 56(4) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MF 7(2)﻿(a): repealed, on 25 November 2021, by section 13(3) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
+- Section MF 7(2)﻿(b): replaced, on 25 November 2021, by section 13(3) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section MF 7(2)﻿(c): inserted, on 1 April 2018, by section 56(2) (and see section 56(4) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(2BA) heading: inserted, on 1 July 2018, by section 21(2) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(2BA): inserted, on 1 July 2018, by section 21(2) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MF 7(2BA)﻿(a): replaced, on 25 November 2021, by section 13(4) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section MF 7(2B) heading: replaced, on 1 April 2018, by section 56(3) (and see section 56(4) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(2B): replaced, on 1 April 2018, by section 56(3) (and see section 56(4) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(2B): amended, on 1 July 2018, by section 21(3) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MF 7(2B)﻿(a): replaced, on 25 November 2021, by section 13(5) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
+- Section MF 7(2B)﻿(b): replaced, on 25 November 2021, by section 13(5) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section MF 7(2C) heading: repealed (with effect on 1 July 2018), on 18 March 2019, pursuant to section 241(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MF 7(2C): repealed (with effect on 1 July 2018), on 18 March 2019, by section 241(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MF 7(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
@@ -119,3 +123,4 @@
 - Section MF 7 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 489(6)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7 list of defined terms *minimum family tax credit*: inserted, on 1 April 2008, by section 489(6)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7 list of defined terms *parental tax credit*: repealed, on 30 March 2021, by section 123(4) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section MF 7 list of defined terms *quarter*: inserted, on 25 November 2021, by section 13(6) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).

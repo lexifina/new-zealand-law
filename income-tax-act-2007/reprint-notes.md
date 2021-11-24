@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52): sections 9, 13, 15
+
 Income Tax (Crown Regional Holdings Limited) Order 2021
 
 Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2020–21 Income Year) Order 2021

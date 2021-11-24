@@ -2107,7 +2107,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(db)** payable in relation to a loan made under the small business cashflow scheme; or
 
-- **(dc)** payable in relation to the repayment of a grant under the COVID-19 resurgence support payments scheme, as defined in section 3(1) of the Tax Administration Act 1994; or
+- **(dc)** payable in relation to the repayment of a grant under the COVID-19 resurgence support payments scheme, or another COVID-19 support payments scheme, as defined in section 3(1) of the Tax Administration Act 1994; or
 
 - **(e)** payable for bonus bonds or Post Office bonus bonds (as each of those terms is defined in section 2 of the Post Office Bank Act 1987); or
 
@@ -7848,6 +7848,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *exempt interest* paragraph (c): amended, on 1 April 2020, by section 243(29) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *exempt interest* paragraph (db): inserted (with effect on 30 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section YA 1 *exempt interest* paragraph (dc): inserted, on 18 February 2021, by section 11 of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
+- Section YA 1 *exempt interest* paragraph (dc): amended, on 25 November 2021, by section 15 of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section YA 1 *exempt interest* paragraph (f): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *exemption certificate*: repealed, on 1 April 2019, by section 243(30) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *existing business*: inserted, on 1 July 2010, by section 557(65) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

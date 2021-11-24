@@ -56,7 +56,7 @@
 
   - **(jb)** a loan made under the small business cashflow scheme:
 
-  - **(jc)** a payment made under the COVID-19 resurgence support payments scheme, as defined in section 3(1) of the Tax Administration Act 1994:
+  - **(jc)** a payment made under the COVID-19 resurgence support payments scheme, or another COVID-19 support payments scheme, as defined in section 3(1) of the Tax Administration Act 1994:
 
   - **(k)** lump sum compensation under the Accident Compensation Act 2001:
 
@@ -100,6 +100,7 @@
 - Section MB 13(2)﻿(g): amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section MB 13(2)﻿(jb): inserted (with effect on 30 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section MB 13(2)﻿(jc): inserted, on 18 February 2021, by section 9 of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
+- Section MB 13(2)﻿(jc): amended, on 25 November 2021, by section 9 of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section MB 13(2)﻿(kb): inserted (with effect on 1 April 2011), on 2 November 2012, by section 123 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MB 13(2)﻿(kb): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section MB 13(2)﻿(kc): inserted, on 1 July 2019, by section 70 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
