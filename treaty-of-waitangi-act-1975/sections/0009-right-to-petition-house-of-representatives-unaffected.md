@@ -4,4 +4,4 @@ Nothing in this Act shall affect in any way the right of any person to petition 
 
 ## History
 
-- Section 9: replaced, on 1 January 1987, by section 27 of the Constitution Act 1986 (1986 No 114).
+- Section 9: replaced, on 1 January 1987, by section 27 of the Constitution Act 1986 (1986 No 114).

@@ -16,6 +16,8 @@ Maraeroa A and B Blocks Claims Settlement Act 2012, section 14(4) and (5)
 
 Maungaharuru-Tangitū Hapū Claims Settlement Act 2014, section 14(4) and (5)
 
+Moriori Claims Settlement Act 2021, section 15(4) and (5)
+
 Ngaa Rauru Kiitahi Claims Settlement Act 2005, section 15(3) and (4)
 
 Ngāi Tahu Claims Settlement Act 1998, section 461(3) and (4)
@@ -125,6 +127,8 @@ Waikato Raupatu Claims Settlement Act 1995, section 9(2)
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
 
 Waitaha Claims Settlement Act 2013, section 12(4) and (5)
+
+> Schedule 3: amended, on 26 November 2021, by section 16(2) of the Moriori Claims Settlement Act 2021 (2021 No 49).
 
 > Schedule 3: amended, on 13 April 2021, by section 16(2) of the Ngāti Hinerangi Claims Settlement Act 2021 (2021 No 11).
 
