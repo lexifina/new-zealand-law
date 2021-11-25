@@ -12,7 +12,7 @@ Date of notice:
 
 ### Enforcement authority
 
-This infringement notice is issued by [*name or identification number of authorised person*].
+This infringement notice is issued by [*name or identification number of authorised enforcement person*].
 
 Address for correspondence:
 
@@ -142,6 +142,8 @@ If there is anything in these notes you do not understand, you should consult a 
 
 - **(14)** Further details of your rights and obligations are set out in section 21 of the Summary Proceedings Act 1957.
 
+> Schedule 3 form 1: amended, on 26 November 2021, by section 17 of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
 ## 2: Reminder notice
 
 Section 31
@@ -155,7 +157,7 @@ The details of the infringement notice are as follows.
 
 ### Enforcement authority
 
-The infringement notice was issued by [*name or identification number of authorised person*].
+The infringement notice was issued by [*name or identification number of authorised enforcement person*].
 
 Address for correspondence:
 
@@ -287,3 +289,5 @@ If there is anything in these notes you do not understand, you should consult a 
 ### Further details of your rights and obligations
 
 - **(13)** Further details of your rights and obligations are set out in section 21 of the Summary Proceedings Act 1957.
+
+> Schedule 3 form 2: amended, on 26 November 2021, by section 17 of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).

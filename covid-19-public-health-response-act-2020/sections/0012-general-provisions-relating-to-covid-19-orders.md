@@ -2,7 +2,9 @@
 
 - **(1)** A COVID-19 order may—
 
-  - **(a)** impose different measures, including requirements, restrictions, directions, and conditions, for different circumstances and different classes of persons, places, premises, craft, vehicles, or other things:
+  - **(a)** impose different measures, including requirements, restrictions, directions, and conditions, for different circumstances and different classes of persons, places, premises, craft, vehicles, or other things (for example, different restrictions may be imposed on persons depending on whether they have a COVID-19 vaccination certificate or on their vaccination status):
+
+  - **(aa)** specify the evidence (including any particular form of evidence) that may be required to be produced to demonstrate compliance with a requirement, restriction, direction, or condition:
 
   - **(b)** apply,—
 
@@ -20,11 +22,11 @@
 
   - **(d)** authorise the Director-General or the chief executive, subject to any criteria or conditions specified in the order, to do any of the following things by written notice:
 
-    - **(i)** specify, determine, designate, define, or approve any matters, impose conditions, or give directions, required for the operation of a provision of a COVID-19 order, including matters that affect or determine the application, operation, or scope of a provision:
+    - **(i)** specify, determine, designate, define, or approve any matters, impose conditions, or give directions, required for the operation of a provision of this Act or a COVID-19 order, including matters that affect or determine the application, operation, or scope of a provision:
 
-    - **(ii)** determine that any provision of a COVID-19 order (even if the provision is beneficial) does not apply in any specified circumstances, in any specified way, or to any specified persons, places, premises, craft, vehicles, or other things, or to any specified class of persons, places, premises, craft, vehicles, or other things:
+    - **(ii)** determine that any provision of this Act or a COVID-19 order (even if the provision is beneficial) does not apply in any specified circumstances, in any specified way, or to any specified persons, places, premises, craft, vehicles, or other things, or to any specified class of persons, places, premises, craft, vehicles, or other things:
 
-  - **(e)** if any thing can be prohibited under section 11, permit that thing but only subject to specified conditions.
+  - **(e)** if any thing can be prohibited under section 11 or 11AB, permit that thing but only subject to specified conditions.
 
 - **(2)** However, a COVID-19 order—
 
@@ -51,3 +53,8 @@
 ## History
 
 - Section 12: replaced, on 20 November 2021, by section 9 of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Section 12(1)﻿(a): amended, on 26 November 2021, by section 8(1) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 12(1)﻿(aa): inserted, on 26 November 2021, by section 8(2) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 12(1)﻿(d)﻿(i): amended, on 26 November 2021, by section 8(3) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 12(1)﻿(d)﻿(ii): amended, on 26 November 2021, by section 8(4) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 12(1)﻿(e): amended, on 26 November 2021, by section 8(5) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).

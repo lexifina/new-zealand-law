@@ -19,3 +19,14 @@
 
 - [Clause 6: Interpretation](0006-interpretation.md)
 - [Clause 7: Penalties for infringement offences committed before commencement](0007-penalties-for-infringement-offences-committed-before-commencement.md)
+
+### Part 3: Provisions relating to COVID-19 Response (Vaccinations) Legislation Act 2021
+
+> Schedule 1 Part 3: inserted, on 26 November 2021, by section 16(a) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+- [Clause 8: Interpretation](0008-interpretation.md)
+- [Clause 9: Transitional provision for COVID-19 vaccination documents issued before commencement day](0009-transitional-provision-for-covid-19-vaccination-documents-issued-befor.md)
+- [Clause 10: Savings provision for COVID-19 Public Health Response (Vaccinations) Order 2021](0010-savings-provision-for-covid-19-public-health-response-vaccinations-ord.md)
+- [Clause 11: Savings provision for COVID-19 Public Health Response (Air Border) Order (No 2) 2020](0011-savings-provision-for-covid-19-public-health-response-air-border-order.md)
+- [Clause 12: Transitional provision for specified COVID-19 vaccination exemption criteria](0012-transitional-provision-for-specified-covid-19-vaccination-exemption-cr.md)
+- [Clause 13: Penalties for infringement offences committed before commencement of section 26(4)](0013-penalties-for-infringement-offences-committed-before-commencement-of-s.md)

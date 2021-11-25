@@ -23,10 +23,12 @@
 > Subpart 1 heading: amended, on 6 August 2020, by section 10 of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 
 - [Section 8: Prerequisites for all COVID-19 orders](sections/0008-prerequisites-for-all-covid-19-orders.md)
-- [Section 9: Minister may make COVID-19 orders](sections/0009-minister-may-make-covid-19-orders.md)
+- [Section 9: Requirements for making COVID-19 orders under section 11](sections/0009-requirements-for-making-covid-19-orders-under-section-11.md)
 - [Section 10: Director-General may make COVID-19 orders](sections/0010-director-general-may-make-covid-19-orders.md)
 - [Section 11: Orders that can be made under this Act](sections/0011-orders-that-can-be-made-under-this-act.md)
 - [Section 11A: Compensation or payment relating to requisitions](sections/0011a-compensation-or-payment-relating-to-requisitions.md)
+- [Section 11AA: Requirements for making COVID-19 orders under section 11AB](sections/0011aa-requirements-for-making-covid-19-orders-under-section-11ab.md)
+- [Section 11AB: Orders that can be made under this Act relating to specified work](sections/0011ab-orders-that-can-be-made-under-this-act-relating-to-specified-work.md)
 - [Section 12: General provisions relating to COVID-19 orders](sections/0012-general-provisions-relating-to-covid-19-orders.md)
 - [Section 13: Effect of COVID-19 orders](sections/0013-effect-of-covid-19-orders.md)
 
@@ -50,12 +52,35 @@
 
 - [Section 17: COVID-19 orders to be disallowable instruments](sections/0017-covid-19-orders-to-be-disallowable-instruments.md) *(repealed)*
 
+#### Subpart 2A: Duties in relation to specified work
+
+> Subpart 2A: inserted, on 26 November 2021, by section 9 of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+> Heading: inserted, on 26 November 2021, by section 9 of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+> Heading: inserted, on 26 November 2021, by section 9 of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+- [Section 17A: Application of this subpart](sections/0017a-application-of-this-subpart.md)
+
+*Duties of PCBUs*
+
+- [Section 17B: Duty to keep vaccination records](sections/0017b-duty-to-keep-vaccination-records.md)
+- [Section 17C: Duty to prevent affected worker from carrying out specified work unless vaccinated](sections/0017c-duty-to-prevent-affected-worker-from-carrying-out-specified-work-unles.md)
+
+*Duties of affected workers*
+
+- [Section 17D: Duty not to carry out specified work unless vaccinated, exempt, or authorised](sections/0017d-duty-not-to-carry-out-specified-work-unless-vaccinated-exempt-or-autho.md)
+- [Section 17E: Duty to provide information of vaccination status](sections/0017e-duty-to-provide-information-of-vaccination-status.md)
+- [Section 17F: Duty to update information](sections/0017f-duty-to-update-information.md)
+
 #### Subpart 3: Enforcement, offences, and penalties
 
+> Heading: replaced, on 26 November 2021, by section 10 of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
 
-*Authorised persons*
 
-- [Section 18: Authorised persons](sections/0018-authorised-persons.md)
+*Authorised enforcement persons*
+
+- [Section 18: Authorised enforcement persons](sections/0018-authorised-enforcement-persons.md)
 - [Section 19: Evidence of identity](sections/0019-evidence-of-identity.md)
 
 *Enforcement*
@@ -64,6 +89,7 @@
 - [Section 21: Power to give directions](sections/0021-power-to-give-directions.md)
 - [Section 22: Power to close roads and public places and stop vehicles](sections/0022-power-to-close-roads-and-public-places-and-stop-vehicles.md)
 - [Section 23: Power to direct person to provide identifying information](sections/0023-power-to-direct-person-to-provide-identifying-information.md)
+- [Section 23A: Power to direct person to produce evidence of compliance with specified measure](sections/0023a-power-to-direct-person-to-produce-evidence-of-compliance-with-specifie.md)
 - [Section 24: Power to direct business or undertaking to close](sections/0024-power-to-direct-business-or-undertaking-to-close.md)
 - [Section 25: Directions may be given verbally or in writing](sections/0025-directions-may-be-given-verbally-or-in-writing.md)
 
@@ -134,10 +160,14 @@
 
 - [Section 33: Regulations](sections/0033-regulations.md)
 - [Section 33A: Regulations relating to cost recovery](sections/0033a-regulations-relating-to-cost-recovery.md)
+- [Section 33AA: Regulations may prescribe assessment tool](sections/0033aa-regulations-may-prescribe-assessment-tool.md)
+- [Section 33AB: PCBU may conduct work assessment](sections/0033ab-pcbu-may-conduct-work-assessment.md)
 - [Section 33B: Incorporation of material by reference in COVID-19 orders](sections/0033b-incorporation-of-material-by-reference-in-covid-19-orders.md)
 - [Section 33C: Availability and proof of material incorporated by reference](sections/0033c-availability-and-proof-of-material-incorporated-by-reference.md)
 - [Section 34: Protection of persons acting under authority of this Act](sections/0034-protection-of-persons-acting-under-authority-of-this-act.md)
 - [Section 34A: Protection of contact tracing information](sections/0034a-protection-of-contact-tracing-information.md)
+- [Section 34B: Protection of evidence collected or obtained for purpose of determining whether person is vaccinated or has complied with Act or COVID-19 order](sections/0034b-protection-of-evidence-collected-or-obtained-for-purpose-of-determinin.md)
+- [Section 34C: Breach of section 34A or 34B constitutes interference with privacy of individual under Privacy Act 2020](sections/0034c-breach-of-section-34a-or-34b-constitutes-interference-with-privacy-of.md)
 
 ### Part 3: Amendments to Civil Defence Emergency Management Act 2002
 
