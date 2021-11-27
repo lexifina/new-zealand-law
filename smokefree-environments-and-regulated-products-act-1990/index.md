@@ -40,6 +40,21 @@
 - [Section 20: Saving of powers to make bylaws](sections/0020-saving-of-powers-to-make-bylaws.md)
 - [Section 20A: Health and Safety at Work Act 2015 not affected](sections/0020a-health-and-safety-at-work-act-2015-not-affected.md)
 
+### Part 1A: Smoke-free motor vehicles carrying child occupants
+
+> Part 1A: inserted, on 28 November 2021, by section 9 of the Smoke-free Environments (Prohibiting Smoking in Motor Vehicles Carrying Children) Amendment Act 2020 (2020 No 19).
+
+> Heading: inserted, on 28 November 2021, by section 9 of the Smoke-free Environments (Prohibiting Smoking in Motor Vehicles Carrying Children) Amendment Act 2020 (2020 No 19).
+
+- [Section 20B: Purpose of this Part](sections/0020b-purpose-of-this-part.md)
+- [Section 20C: Interpretation for this Part](sections/0020c-interpretation-for-this-part.md)
+- [Section 20D: Smoking or vaping prohibited in motor vehicle carrying child occupant](sections/0020d-smoking-or-vaping-prohibited-in-motor-vehicle-carrying-child-occupant.md)
+- [Section 20E: Constable’s powers](sections/0020e-constables-powers.md)
+
+*Offences*
+
+- [Section 20F: Offences in respect of constables](sections/0020f-offences-in-respect-of-constables.md)
+
 ### Part 2: Restrictions on advertising, promotion, sale, and distribution of regulated products
 
 > Part 2: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).

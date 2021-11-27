@@ -28,6 +28,10 @@ Part 1
 
 Education and Training Act 2020 (2020 No 38): section 668
 
+Smoke-free Environments (Prohibiting Smoking in Motor Vehicles Carrying Children) Amendment Act 2020
+
+Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020
+
 Land Transport Amendment Act 2017 (2017 No 34): section 110(3)
 
 Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016

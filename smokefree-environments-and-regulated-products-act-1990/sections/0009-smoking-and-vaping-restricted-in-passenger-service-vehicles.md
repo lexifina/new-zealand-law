@@ -24,6 +24,8 @@
 
   **small passenger service vehicle** has the same meaning as in section 2(1) of the Land Transport Act 1998.
 
+- **(5)** Nothing in this section permits smoking or vaping in a vehicle carrying child occupants (*see* section 20D).
+
 ## History
 
 - Section 9 heading: amended, on 11 November 2020, by section 15(1) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
@@ -35,3 +37,4 @@
 - Section 9(3): replaced, on 1 October 2017, by section 110(3) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 9(3): amended, on 11 November 2020, by section 15(2) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 9(4): inserted, on 1 October 2017, by section 110(3) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 9(5): inserted, on 28 November 2021, by section 8 of the Smoke-free Environments (Prohibiting Smoking in Motor Vehicles Carrying Children) Amendment Act 2020 (2020 No 19).
