@@ -34,6 +34,8 @@ Privacy Act 2020 (2020 No 31): section 217
 
 Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): section 279
 
+Smoke-free Environments (Prohibiting Smoking in Motor Vehicles Carrying Children) Amendment Act 2020 (2020 No 19): section 11
+
 Statutes Amendment Act 2019 (2019 No 56):
 Part 43
 
