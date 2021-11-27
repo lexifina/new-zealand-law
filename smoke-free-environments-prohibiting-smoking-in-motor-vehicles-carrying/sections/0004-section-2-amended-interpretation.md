@@ -1,9 +1,9 @@
 # Section 4: Section 2 amended (Interpretation)
 
-In section 2(1), replace the definition of **enforcement officer** with:
+In section 2, definition of **enforcement officer**, replace paragraph (a) with:
 
-**enforcement officer** means—
+- **(a)** a person appointed under section 91; or
 
-- **(a)** a person for the time being appointed under section 14 to enforce Parts 1 and 2, or provisions of Parts 1 and 2; or
+## History
 
-- **(b)** for the purposes of Part 1A, a constable
+- Section 4: replaced, on 28 November 2021, by section 31(2) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).

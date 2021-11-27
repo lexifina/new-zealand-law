@@ -1,7 +1,7 @@
 # Section 10: Section 38B amended (Commission of infringement offences)
 
-In section 38B, insert as subsections (2) and (3):
+*[repealed]*
 
-- **(2)** Proceedings commenced in the way described in subsection (1)﻿(a) do not require the leave of a District Court Judge or Registrar under section 21(1)﻿(a) of the Summary Proceedings Act 1957.
+## History
 
-- **(3)** *See* section 21 of the Summary Proceedings Act 1957 for the procedure that applies if an infringement notice is issued.
+- Section 10: repealed, on 28 November 2021, by section 31(17) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
