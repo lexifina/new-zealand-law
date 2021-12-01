@@ -47,7 +47,7 @@
 |  |  | 127 |  | Applications for warrants under sections 124 to 126 |  | All (except subpart 6) |
 |  |  | 146 |  | High Court may declare the nature, extent, and value of any person's interest in property specified in a foreign forfeiture order |  | All (except subpart 6) |
 | Crown Minerals Act 1991 |  | 99B |  | Enforcement officer authorised by Minister may inspect place or structure (other than dwellinghouse or marae) to determine whether permit, Crown Minerals Act 1991, or regulations made under that Act being complied with. |  | All (except sections 118 and 119) |
-|  |  | 99C |  | Constable or enforcement officer authorised by Minister may obtain and execute search warrant to enter and search place or vehicle for evidence of offence against Crown Minerals Act 1991 or regulations made under that Act. |  | All (except sections 118 and 119 in the case of an enforcement officer) |
+|  |  | 99C |  | Constable or enforcement officer authorised by Minister may obtain and execute search warrant to enter and search place, structure, vehicle, or ship for evidence of offence against Crown Minerals Act 1991 or regulations made under that Act. |  | All (except sections 118 and 119 in the case of an enforcement officer) |
 | Customs and Excise Act 2018 |  | 191(1)﻿(f) |  | Customs officer may board and search craft if officer has reasonable cause to suspect craft is involved in offence against Customs and Excise Act 2018 or is transporting dutiable, uncustomed, prohibited, or forfeited goods |  | Subparts 1, 2, and 4 to 10 (except that sections 125(4), 131(5)﻿(f), and 133 and subparts 6 and 8 do not apply to forfeited goods) |
 |  |  | 210(3)﻿(a) |  | Customs officer or constable may search person if officer or constable has reasonable cause to suspect that certain items are hidden on or about that person |  | Subparts 1, 2, and 4 to 10 (except that sections 125(4), 131(5)﻿(f), and 133 and subparts 6 and 8 do not apply to forfeited goods) |
 |  |  | 210(3)﻿(b) |  | Customs officer or constable may search person if officer or constable has reasonable cause to suspect that dangerous items posing threat to safety are on or about that person |  | Subparts 1, 2, and 4 to 10 (except that sections 125(4), 131(5)﻿(f), and 133 and subparts 6 and 8 do not apply to forfeited goods) |
@@ -222,6 +222,8 @@
 |  |  | 63(1)﻿(a) and (b) |  | Wine officer may exercise range of examination and inquiry powers at any place he or she may enter under section 62 of Wine Act 2003 |  | All (except subparts 2, 3, and 8 and sections 118 and 119) |
 |  |  | 65(1) |  | Wine officer or constable may obtain and execute search warrant at any place if issuing officer is satisfied that there are reasonable grounds for believing that there is at place a thing in respect of which offence under Wine Act 2003 has been, or is being, committed or thing that is being used, or is intended for use, in commission of such offence, or that is evidence of such offence |  | All (except sections 118 and 119) |
 |  |  | 68 |  | Property seized under search warrant issued under section 65 of Wine Act 2003 may be disposed of |  | Subparts 1, 5, 6, 7, 9, and 10 |
+
+> Schedule: amended, on 2 December 2021, by section 29 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 
 > Schedule: amended, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 

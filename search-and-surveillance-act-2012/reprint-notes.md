@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53): section 29
+
 Counter-Terrorism Legislation Act 2021 (2021 No 37):
 Part 2 subpart 1
 
