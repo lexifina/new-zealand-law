@@ -84,6 +84,8 @@
 
   - **(g)** section 139 of the Land Transport Act 1998; or
 
+  - **(ga)** section 104D of the Crown Minerals Act 1991; or
+
   - **(h)** section 260A of the Fisheries Act 1996; or
 
   - **(ha)** section 105C of the Credit Contracts and Consumer Finance Act 2003; or
@@ -169,6 +171,7 @@
 - Section 2(1) *infringement notice* paragraph (fa): replaced, on 1 April 2010, by section 43 of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *infringement notice* paragraph (fb): replaced, on 17 June 2014, by section 30 of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 2(1) *infringement notice* paragraph (g): replaced, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 2(1) *infringement notice* paragraph (ga): inserted, on 2 December 2021, by section 29 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 2(1) *infringement notice* paragraph (h): inserted, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) *infringement notice* paragraph (ha): inserted, on 6 June 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 2(1) *infringement notice* paragraph (hb): inserted, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

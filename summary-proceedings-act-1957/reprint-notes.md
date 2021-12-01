@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53): section 29
+
 COVID-19 Public Health Response Amendment Act 2021 (2021 No 48):
 Part 2
 
