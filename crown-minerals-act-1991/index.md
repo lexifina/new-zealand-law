@@ -68,15 +68,20 @@
 
 > Part 1B heading: inserted, on 24 May 2013, by section 19 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 
+
+#### Subpart 1: Permits, access to land, and title notations
+
+> Subpart 1 heading: inserted, on 2 December 2021, by section 15 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+
 > Heading: inserted, on 24 May 2013, by section 24 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 
 > Heading: inserted, on 24 May 2013, by section 28 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 
-> Heading: replaced, on 24 May 2013, by section 43 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+> Heading: inserted, on 2 December 2021, by section 16 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 
-> Heading: inserted, on 24 May 2013, by section 52 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+> Heading: inserted, on 2 December 2021, by section 17 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 
-> Heading: inserted, on 24 May 2013, by section 52 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+> Heading: inserted, on 2 December 2021, by section 17 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 
 - [Section 23: Purpose of permits](sections/0023-purpose-of-permits.md)
 - [Section 23A: Application for permits](sections/0023a-application-for-permits.md)
@@ -128,8 +133,19 @@
 - [Section 41B: Dealings](sections/0041b-dealings.md)
 - [Section 41C: Change of permit operator](sections/0041c-change-of-permit-operator.md)
 - [Section 41D: General provisions relating to transfers, dealings, and changes of permit operator](sections/0041d-general-provisions-relating-to-transfers-dealings-and-changes-of-permi.md)
+
+*Surveys*
+
 - [Section 42: Minister may require survey at any time](sections/0042-minister-may-require-survey-at-any-time.md)
 - [Section 42A: Authorisation of geophysical surveys on adjacent land](sections/0042a-authorisation-of-geophysical-surveys-on-adjacent-land.md)
+
+*Field development plans in respect of petroleum mining permits and licences*
+
+- [Section 42B: Field development plans to be submitted to chief executive](sections/0042b-field-development-plans-to-be-submitted-to-chief-executive.md)
+
+*Notice of expected cessation and notice of cessation of petroleum fields*
+
+- [Section 42C: Notice of expected cessation and notice of cessation](sections/0042c-notice-of-expected-cessation-and-notice-of-cessation.md)
 
 *Work programmes in respect of subsequent permits*
 
@@ -198,6 +214,178 @@
 - [Section 88: Recorded documents to be open for search](sections/0088-recorded-documents-to-be-open-for-search.md) *(repealed)*
 - [Section 89: Revision of records](sections/0089-revision-of-records.md)
 
+#### Subpart 2: Decommissioning of petroleum infrastructure and wells
+
+> Subpart 2: inserted, on 2 December 2021, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+
+> Heading: inserted, on 2 December 2021, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+
+> Heading: inserted, on 2 December 2021, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+
+> Heading: inserted, on 2 December 2021, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+
+> Heading: inserted, on 2 December 2021, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+
+> Heading: inserted, on 2 December 2021, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+
+> Heading: inserted, on 2 December 2021, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+
+> Heading: inserted, on 2 December 2021, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+
+> Heading: inserted, on 2 December 2021, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+
+- [Section 89A: Application of this subpart](sections/0089a-application-of-this-subpart.md)
+- [Section 89B: Relationship between this subpart and other enactments](sections/0089b-relationship-between-this-subpart-and-other-enactments.md)
+- [Section 89C: Relationship between sections 42B and 42C, this subpart, and existing conditions of permits and licences](sections/0089c-relationship-between-sections-42b-and-42c-this-subpart-and-existing-co.md)
+- [Section 89D: Interpretation](sections/0089d-interpretation.md)
+- [Section 89E: Decommissioning](sections/0089e-decommissioning.md)
+- [Section 89F: Petroleum infrastructure](sections/0089f-petroleum-infrastructure.md)
+- [Section 89G: Conditions relating to decommissioning](sections/0089g-conditions-relating-to-decommissioning.md)
+- [Section 89H: Meaning of relevant older petroleum infrastructure](sections/0089h-meaning-of-relevant-older-petroleum-infrastructure.md)
+- [Section 89I: Meaning of relevant older well](sections/0089i-meaning-of-relevant-older-well.md)
+
+*Decommissioning obligations for petroleum infrastructure*
+
+- [Section 89J: Obligations of permit holders, transferors, and transferees: decommissioning of petroleum infrastructure](sections/0089j-obligations-of-permit-holders-transferors-and-transferees-decommission.md)
+- [Section 89K: Obligations of licence holders, transferors, and transferees: decommissioning of petroleum infrastructure](sections/0089k-obligations-of-licence-holders-transferors-and-transferees-decommissio.md)
+- [Section 89L: Further obligations on transferors and transferees and Minister](sections/0089l-further-obligations-on-transferors-and-transferees-and-minister.md)
+- [Section 89M: Extent of liability of former permit and licence holders under sections 89J(2) and 89K(2)](sections/0089m-extent-of-liability-of-former-permit-and-licence-holders-under-section.md)
+- [Section 89N: When decommissioning obligations of persons under section 89J, 89K, or 89L arise](sections/0089n-when-decommissioning-obligations-of-persons-under-section-89j-89k-or-8.md)
+- [Section 89O: Criteria for agreeing or setting time frames for decommissioning](sections/0089o-criteria-for-agreeing-or-setting-time-frames-for-decommissioning.md)
+- [Section 89P: Joint and several liability](sections/0089p-joint-and-several-liability.md)
+
+*Plugging and abandonment of wells*
+
+- [Section 89Q: What is plugging and abandonment of well](sections/0089q-what-is-plugging-and-abandonment-of-well.md)
+
+*Decommissioning obligations in relation to wells*
+
+- [Section 89R: Obligations of permit holders, transferors, and transferees: decommissioning of wells](sections/0089r-obligations-of-permit-holders-transferors-and-transferees-decommission.md)
+- [Section 89S: Obligations of licence holders, transferors, and transferees: decommissioning of wells](sections/0089s-obligations-of-licence-holders-transferors-and-transferees-decommissio.md)
+- [Section 89T: Further obligations on transferors and transferees and Minister](sections/0089t-further-obligations-on-transferors-and-transferees-and-minister.md)
+- [Section 89U: Extent of liability of former permit and licence holders under sections 89R and 89S](sections/0089u-extent-of-liability-of-former-permit-and-licence-holders-under-section.md)
+- [Section 89V: When decommissioning obligations of permit holders, licence holders, and other persons under section 89R, 89S, or 89T arise](sections/0089v-when-decommissioning-obligations-of-permit-holders-licence-holders-and.md)
+- [Section 89W: Criteria for agreeing or setting time frames for decommissioning of wells](sections/0089w-criteria-for-agreeing-or-setting-time-frames-for-decommissioning-of-we.md)
+- [Section 89X: Joint and several liability](sections/0089x-joint-and-several-liability.md)
+
+*Exemptions and deferrals*
+
+- [Section 89Y: Exemption and deferral powers of Minister](sections/0089y-exemption-and-deferral-powers-of-minister.md)
+- [Section 89Z: Criteria for granting exemption](sections/0089z-criteria-for-granting-exemption.md)
+- [Section 89ZA: Criteria for grant of deferral](sections/0089za-criteria-for-grant-of-deferral.md)
+
+*Reporting requirements*
+
+- [Section 89ZB: Subpart 2 decommissioning plan](sections/0089zb-subpart-2-decommissioning-plan.md)
+- [Section 89ZC: Decommissioning cost estimate](sections/0089zc-decommissioning-cost-estimate.md)
+- [Section 89ZD: Asset registers to be submitted to chief executive](sections/0089zd-asset-registers-to-be-submitted-to-chief-executive.md)
+- [Section 89ZE: Decommissioning completion report](sections/0089ze-decommissioning-completion-report.md)
+
+*Ongoing monitoring of financial position*
+
+- [Section 89ZF: Permit and licence holders must provide information needed to monitor financial position](sections/0089zf-permit-and-licence-holders-must-provide-information-needed-to-monitor.md)
+
+*Financial capability assessments*
+
+- [Section 89ZG: Minister may assess financial capability to meet decommissioning obligations](sections/0089zg-minister-may-assess-financial-capability-to-meet-decommissioning-oblig.md)
+- [Section 89ZH: Criteria for considering whether to carry out financial capability assessment](sections/0089zh-criteria-for-considering-whether-to-carry-out-financial-capability-ass.md)
+- [Section 89ZI: Process for carrying out financial capability assessment](sections/0089zi-process-for-carrying-out-financial-capability-assessment.md)
+- [Section 89ZJ: Minister must notify outcome of financial capability assessment](sections/0089zj-minister-must-notify-outcome-of-financial-capability-assessment.md)
+- [Section 89ZK: Relevant persons must provide supporting information](sections/0089zk-relevant-persons-must-provide-supporting-information.md)
+
+*Financial securities*
+
+- [Section 89ZL: Permit and licence holders must hold 1 or more financial securities](sections/0089zl-permit-and-licence-holders-must-hold-1-or-more-financial-securities.md)
+- [Section 89ZM: Matters to which Minister must have regard in setting kind and amount of security](sections/0089zm-matters-to-which-minister-must-have-regard-in-setting-kind-and-amount.md)
+- [Section 89ZN: Decision of Minister](sections/0089zn-decision-of-minister.md)
+- [Section 89ZO: Alteration of amount secured or kind of security required](sections/0089zo-alteration-of-amount-secured-or-kind-of-security-required.md)
+- [Section 89ZP: Minister must notify required changes in kind of security or amount secured](sections/0089zp-minister-must-notify-required-changes-in-kind-of-security-or-amount-se.md)
+- [Section 89ZQ: Permit holder or licence holder may object to kind of security or amount set or required change to those matters](sections/0089zq-permit-holder-or-licence-holder-may-object-to-kind-of-security-or-amou.md)
+- [Section 89ZR: What happens if permit holder or licence holder makes objection](sections/0089zr-what-happens-if-permit-holder-or-licence-holder-makes-objection.md)
+
+#### Subpart 4: Enforcement, remedies, and appeals
+
+> Subpart 4: inserted, on 2 December 2021, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+
+> Heading: inserted, on 2 December 2021, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+
+> Heading: inserted, on 2 December 2021, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+
+> Heading: inserted, on 2 December 2021, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+
+> Heading: inserted, on 2 December 2021, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+
+> Heading: inserted, on 2 December 2021, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+
+> Heading: inserted, on 2 December 2021, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+
+> Heading: inserted, on 2 December 2021, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+
+- [Section 89ZZC: Application of this subpart](sections/0089zzc-application-of-this-subpart.md)
+- [Section 89ZZD: Chief executive or enforcement officer may accept enforceable undertakings](sections/0089zzd-chief-executive-or-enforcement-officer-may-accept-enforceable-undertak.md)
+- [Section 89ZZE: Notice of decision and reasons for decision](sections/0089zze-notice-of-decision-and-reasons-for-decision.md)
+- [Section 89ZZF: When enforceable undertaking is enforceable](sections/0089zzf-when-enforceable-undertaking-is-enforceable.md)
+- [Section 89ZZG: Compliance with enforceable undertaking](sections/0089zzg-compliance-with-enforceable-undertaking.md)
+- [Section 89ZZH: Contravention of enforceable undertaking](sections/0089zzh-contravention-of-enforceable-undertaking.md)
+- [Section 89ZZI: Withdrawal or variation of enforceable undertaking](sections/0089zzi-withdrawal-or-variation-of-enforceable-undertaking.md)
+- [Section 89ZZJ: Proceedings for alleged contravention](sections/0089zzj-proceedings-for-alleged-contravention.md)
+
+*Compliance notices*
+
+- [Section 89ZZK: Power to issue compliance notices](sections/0089zzk-power-to-issue-compliance-notices.md)
+- [Section 89ZZL: Content of compliance notices](sections/0089zzl-content-of-compliance-notices.md)
+- [Section 89ZZM: Compliance with compliance notice](sections/0089zzm-compliance-with-compliance-notice.md)
+- [Section 89ZZN: Extension of time for compliance with compliance notices](sections/0089zzn-extension-of-time-for-compliance-with-compliance-notices.md)
+
+*General provisions*
+
+- [Section 89ZZO: General provisions relating to compliance notices](sections/0089zzo-general-provisions-relating-to-compliance-notices.md)
+- [Section 89ZZP: Changes to notice by chief executive or enforcement officer](sections/0089zzp-changes-to-notice-by-chief-executive-or-enforcement-officer.md)
+- [Section 89ZZQ: Chief executive or enforcement officer may vary or cancel compliance notice](sections/0089zzq-chief-executive-or-enforcement-officer-may-vary-or-cancel-compliance-n.md)
+- [Section 89ZZR: Formal irregularities or defects in compliance notice](sections/0089zzr-formal-irregularities-or-defects-in-compliance-notice.md)
+- [Section 89ZZS: Issue of compliance notice](sections/0089zzs-issue-of-compliance-notice.md)
+
+*Civil proceedings for non-compliance with compliance notices*
+
+- [Section 89ZZT: Civil proceedings relating to non-compliance with compliance notice](sections/0089zzt-civil-proceedings-relating-to-non-compliance-with-compliance-notice.md)
+
+*Pecuniary penalties*
+
+- [Section 89ZZU: Reasonable mistake defence in pecuniary penalty proceedings](sections/0089zzu-reasonable-mistake-defence-in-pecuniary-penalty-proceedings.md)
+- [Section 89ZZV: Pecuniary penalties](sections/0089zzv-pecuniary-penalties.md)
+- [Section 89ZZW: Proceedings for pecuniary penalties](sections/0089zzw-proceedings-for-pecuniary-penalties.md)
+
+*Criminal liability for knowingly failing to carry out certain obligations*
+
+- [Section 89ZZX: Criminal liability for knowingly failing to carry out certain obligations](sections/0089zzx-criminal-liability-for-knowingly-failing-to-carry-out-certain-obligati.md)
+- [Section 89ZZY: Defence to criminal liability for directors](sections/0089zzy-defence-to-criminal-liability-for-directors.md)
+
+*Relationship between pecuniary penalties and criminal liability*
+
+- [Section 89ZZZ: Relationship between pecuniary penalties and criminal liability](sections/0089zzz-relationship-between-pecuniary-penalties-and-criminal-liability.md)
+
+*Restrictions on indemnities and insurance*
+
+- [Section 89ZZZA: Restriction on indemnities](sections/0089zzza-restriction-on-indemnities.md)
+- [Section 89ZZZB: Restriction on insurance](sections/0089zzzb-restriction-on-insurance.md)
+
+#### Subpart 5: Crown liability
+
+> Subpart 5: inserted, on 2 December 2021, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+
+- [Section 89ZZZC: Effects of subparts 2 and 3 on Crown liability](sections/0089zzzc-effects-of-subparts-2-and-3-on-crown-liability.md)
+
+#### Subpart 6: Offences and miscellaneous
+
+> Subpart 6 heading: inserted, on 2 December 2021, by section 19 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+
+> Heading: replaced, on 24 May 2013, by section 43 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+
+> Heading: inserted, on 24 May 2013, by section 52 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+
+> Heading: inserted, on 24 May 2013, by section 52 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+
+
 *Registers, records, and use of information*
 
 - [Section 90: Permit holder records and reports](sections/0090-permit-holder-records-and-reports.md)
@@ -254,6 +442,17 @@
 - [Section 102: Liability of principal for acts of agents](sections/0102-liability-of-principal-for-acts-of-agents.md)
 - [Section 103: Strict liability](sections/0103-strict-liability.md)
 - [Section 104: Recovery of fees and other money](sections/0104-recovery-of-fees-and-other-money.md)
+- [Section 104A: Interpretation](sections/0104a-interpretation.md)
+- [Section 104B: Infringement offences](sections/0104b-infringement-offences.md)
+- [Section 104C: Who may issue infringement notices](sections/0104c-who-may-issue-infringement-notices.md)
+- [Section 104D: When infringement notice may be issued](sections/0104d-when-infringement-notice-may-be-issued.md)
+- [Section 104E: Revocation of infringement notice before payment made](sections/0104e-revocation-of-infringement-notice-before-payment-made.md)
+- [Section 104F: What infringement notice must contain](sections/0104f-what-infringement-notice-must-contain.md)
+- [Section 104G: How infringement notice may be issued to person](sections/0104g-how-infringement-notice-may-be-issued-to-person.md)
+- [Section 104H: Payment of infringement fees](sections/0104h-payment-of-infringement-fees.md)
+- [Section 104I: Reminder notices](sections/0104i-reminder-notices.md)
+- [Section 104J: Regulations](sections/0104j-regulations.md)
+- [Section 104K: Relationship between infringement offences and other offences](sections/0104k-relationship-between-infringement-offences-and-other-offences.md)
 
 *Regulations*
 

@@ -20,7 +20,7 @@
 
     - **(iii)** good industry practice in respect of the proposed activities; and
 
-  - **(b)** that the applicant is likely to comply with, and give proper effect to, the proposed work programme, taking into account—
+  - **(b)** that the applicant is highly likely to comply with, and give proper effect to, the proposed work programme, taking into account—
 
     - **(i)** the applicant's technical capability; and
 
@@ -28,9 +28,9 @@
 
     - **(iii)** any relevant information on the applicant’s failure to comply with permits or rights, or conditions in respect of those permits or rights, to prospect, explore, or mine in New Zealand or internationally; and
 
-  - **(c)** that the applicant is likely to comply with the relevant obligations under the Act or the regulations in respect of reporting and the payment of fees and royalties; and
+  - **(c)** that the applicant is highly likely to comply with the relevant obligations under the Act or the regulations in respect of reporting and the payment of fees and royalties; and
 
-  - **(d)** in the case of a Tier 1 permit for exploration or mining, that the proposed permit operator has, or is likely to have, by the time the relevant work in any granted permit is undertaken, the capability and systems that are likely to be required to meet the health and safety and environmental requirements of all specified Acts for the types of activities proposed under the permit.
+  - **(d)** in the case of a Tier 1 permit for exploration or mining, that the proposed permit operator has, or is highly likely to have, by the time the relevant work in any granted permit is undertaken, the capability and systems that are likely to be required to meet the health and safety and environmental requirements of all specified Acts for the types of activities proposed under the permit.
 
 - **(3)** For the purposes of the Minister satisfying himself or herself of the matter in subsection (2)﻿(d), the Minister—
 
@@ -53,4 +53,7 @@
 ## History
 
 - Section 29A: inserted, on 24 May 2013, by section 24 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 29A(2)﻿(b): amended, on 2 December 2021, by section 8(1) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 29A(2)﻿(c): amended, on 2 December 2021, by section 8(1) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 29A(2)﻿(d): amended, on 2 December 2021, by section 8(2) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 29A(3)﻿(b): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).

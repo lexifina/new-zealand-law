@@ -1,10 +1,24 @@
 # Section 90: Permit holder records and reports
 
-- **(1)** Each permit holder must keep detailed records and reports in respect of all prospecting, exploration, and mining activities conducted by or on behalf of the permit holder—
+- **(1)** Each permit holder must keep detailed records and reports in respect of all prospecting, exploration, mining, decommissioning activities, and post-decommissioning activities conducted by or on behalf of the permit holder—
 
   - **(a)** in accordance with the conditions of the permit and the regulations; and
 
   - **(b)** in a form that is readily accessible at all reasonable times by the chief executive or any person authorised in writing by the chief executive.
+
+- **(1A)** Without limiting the generality of subsection (1), the records and reports required to be kept include—
+
+  - **(a)** financial records, including any financial records required to be kept and retained under the Tax Administration Act 1994:
+
+  - **(b)** commercial records, including any feasibility studies:
+
+  - **(c)** scientific and technical records:
+
+  - **(d)** any calculations made in support of the above records:
+
+  - **(e)** records, reports, statements, or any other documentation or information required under other legislation, if regulations made under this Act prescribe that they must be retained for the purposes of this Act:
+
+  - **(f)** any other records or reports prescribed by regulations.
 
 - **(2)** Each permit holder must provide to the chief executive, in accordance with the conditions of the permit and the regulations, a copy of the records and reports required to be kept under subsection (1) and, on the expiry of whichever of the periods referred to in subsection (6) first occurs, the chief executive must send a copy of those records and reports to the person designated by the Minister for the purposes of this subsection.
 
@@ -34,12 +48,23 @@
 
 - **(8)** Despite subsection (7), all information provided under subsections (1) to (3) to the chief executive by a non-exclusive petroleum prospecting permit holder who is determined to be a speculative prospector under section 90C must be made available by the chief executive to any person who requests it on or after the expiry of 15 years after the date on which the information was obtained by the permit holder.
 
+- **(8A)** The chief executive may, but is not required to, publish on an Internet site maintained by the chief executive or in any other way the chief executive considers appropriate all or any of the information supplied under this section, at any time after the information is required to be made available under any of subsections (6) to (8).
+
 - **(9)** The Minister, the chief executive, or an enforcement officer may use information supplied under this section at any time before or after the information is required to be made available under any of subsections (6) to (8) for the purpose of exercising any power or performing any function conferred on the person by or under this Act.
 
-- **(10)** Section 90A applies to any information that, because of its use in accordance with subsection (9), is disclosed.
+- **(10)** Section 90A applies to any information that, because of its use in accordance with subsection (8A) or (9), is disclosed.
 
-- **(11)** Nothing in this section requires the chief executive to send or make available any records, reports, information, or returns relating to the calculation and payment of royalties by permit holders.
+- **(11)** Nothing in this section requires the chief executive to send, make available, publish, or otherwise disclose any records, reports, information, or returns—
+
+  - **(a)** under sections 42B, 42C, 89ZF, 89ZK, 89ZB, 89ZC, 89ZD, 89ZE, 89ZL, 89ZM, 89ZY, and 89ZZ:
+
+  - **(b)** relating to the calculation and payment of royalties by permit holders.
 
 ## History
 
 - Section 90: replaced, on 24 May 2013, by section 43 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 90(1): amended, on 2 December 2021, by section 20(1) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53)
+- Section 90(1A): inserted, on 2 December 2021, by section 20(2) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 90(8A): inserted, on 2 December 2021, by section 20(3) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 90(10): amended, on 2 December 2021, by section 20(4) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 90(11): replaced, on 2 December 2021, by section 20(5) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).

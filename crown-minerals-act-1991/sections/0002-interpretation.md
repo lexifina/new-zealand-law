@@ -68,6 +68,8 @@
 
   **customary marine title order** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
+  **decommissioning** has the meaning set out in section 89E
+
   **discovery** means the discovery of a deposit or occurrence of a mineral
 
   **draft minerals programme** means a programme prepared or in the course of preparation under section 15
@@ -222,9 +224,13 @@
 
   - **(b)** in relation to land other than Crown land, the person or persons who hold the fee simple title to the land; and includes, except for the purposes of sections 8 and 49 to 52, the person or persons (other than the Crown) who owns or own the minerals in the land
 
-  **participating interest** means an undivided share of a permit that is expressed as a percentage recorded on the permit
+  **participating interest**,—
 
-  **permit** means a prospecting permit, an exploration permit, or a mining permit to the extent that it remains current; or, if the context requires, all or any of these permits
+  - **(a)** in relation to a permit, means an undivided share of the permit that is expressed as a percentage recorded on the permit:
+
+  - **(b)** in relation to a licence granted under Part 1 of the Petroleum Act 1937, means an undivided share of the licence that is recorded on the licence
+
+  **permit** means a prospecting permit, an exploration permit, or a mining permit to the extent that it remains current; or, if the context requires, all or any of these permits, except in subparts 2 and 3 of Part 1B
 
   **permit holder** means the person who is the sole permit participant, or all of the permit participants, as the case may be
 
@@ -245,6 +251,8 @@
   - **(c)** any naturally occurring mixture of 1 or more hydrocarbons (other than coal) whether in a gaseous, liquid, or solid state, and 1 or more of the following, namely hydrogen sulphide, nitrogen, helium, or carbon dioxide—
 
   and, except in sections 10 and 11, includes any petroleum as so defined which has been mined or otherwise recovered from its natural condition, or which has been so mined or otherwise recovered but which has been returned to a natural reservoir for storage purposes
+
+  **petroleum infrastructure** has the meaning set out in section 89F
 
   **petroleum mining permit** means a mining permit for petroleum
 
@@ -322,6 +330,8 @@
 
   **serve** means serve in accordance with section 352 or section 353 of the Resource Management Act 1991
 
+  **ship** has the same meaning as in section 2(1) of the Maritime Transport Act 1994
+
   **silver** includes any substance containing silver, or having silver mixed in it, other than a substance that also contains gold or has gold mixed in it
 
   **special purpose mining activity** means an activity carried out to demonstrate historical mining methods
@@ -392,6 +402,7 @@
 - Section 2(1) *customary marine title group*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) *customary marine title order*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) *draft minerals programme*: amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 2(1) *decommissioning*: inserted, on 2 December 2021, by section 4(1) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 2(1) **enforcement officer**: replaced, on 24 May 2013, by section 9(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *existing privilege*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *exploration permit*: amended, on 28 September 1993, by section 2(2)﻿(a) of the Crown Minerals Amendment Act 1993 (1993 No 139).
@@ -414,12 +425,14 @@
 - Section 2(1) *offshore*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *onshore Taranaki region*: inserted, on 13 November 2018, by section 4 of the Crown Minerals (Petroleum) Amendment Act 2018 (2018 No 49).
 - Section 2(1) *owner* paragraph (b): amended, on 28 September 1993, by section 2(2)﻿(e) of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 2(1) *participating interest*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 2(1) *participating interest*: replaced, on 2 December 2021, by section 4(2) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 2(1) *permit*: amended, on 2 December 2021, by section 4(3) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 2(1) *permit holder*: replaced, on 24 May 2013, by section 9(11) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *permit operator*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *permit participant*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *permit year*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *petroleum*: amended, on 24 May 2013, by section 9(12) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 2(1) *petroleum infrastructure*: inserted, on 2 December 2021, by section 4(1) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 2(1) *prospecting*: replaced, on 24 May 2013, by section 9(13) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *prospecting permit*: amended, on 28 September 1993, by section 2(2)﻿(f) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) *public foreshore and seabed*: repealed, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -428,6 +441,7 @@
 - Section 2(1) *relevant minerals programme*: replaced, on 24 May 2013, by section 9(14) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *royalties*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *Secretary*: repealed, on 24 May 2013, by section 9(15) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 2(1) *ship*: inserted, on 2 December 2021, by section 4(1) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 2(1) *special purpose mining activity*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *specified Act*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *specified Act* paragraph (a): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).

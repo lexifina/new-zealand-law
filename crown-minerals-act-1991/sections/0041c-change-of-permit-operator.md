@@ -10,7 +10,7 @@
 
 - **(3)** The Minister may give consent to the change only—
 
-  - **(a)** if the Minister is satisfied that the permit holder, given the change in permit operator, is likely to—
+  - **(a)** if the Minister is satisfied that the permit holder, given the change in permit operator, is highly likely to—
 
     - **(i)** comply with, and give proper effect to, the work programme for the permit; and
 
@@ -18,11 +18,13 @@
 
   - **(b)** if the change of operator relates to a Tier 1 permit for exploration or mining, if the health and safety regulator—
 
-    - **(i)** is satisfied that any requirements of the Health and Safety at Work Act 2015, or regulations made under that Act, that the proposed operator must meet before carrying out day-to-day management of activities under the permit have been, or are likely to be, met; and
+    - **(i)** is satisfied that any requirements of the Health and Safety at Work Act 2015, or regulations made under that Act, that the proposed operator must meet before carrying out day-to-day management of activities under the permit have been, or are highly likely to be, met; and
 
     - **(ii)** has advised the chief executive that it is so satisfied.
 
 ## History
 
 - Section 41C: inserted, on 24 May 2013, by section 33 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 41C(3)﻿(a): amended, on 2 December 2021, by section 13 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 41C(3)﻿(b): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 41C(3)﻿(b)﻿(i): amended, on 2 December 2021, by section 13 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).

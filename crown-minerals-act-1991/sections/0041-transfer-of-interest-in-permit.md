@@ -22,10 +22,11 @@
 
 - **(5)** If the transferee is a company, a statement of financial capability must be signed on behalf of all the directors by at least 2 directors of the company or, if the company has only 1 director, by that director.
 
-- **(6)** Before granting consent, the Minister must be satisfied that the transferee is likely to be able to comply with the conditions of, and give proper effect to, the permit.
+- **(6)** Before granting consent, the Minister must be satisfied that the transferee is highly likely to be able to comply with the conditions of, and give proper effect to, the permit.
 
 - **(7)** The chief executive must record the transfer of any participating interest consented to by the Minister under this section on the permit concerned and the transfer is effective, for the purposes of the permit, this Act, and the regulations from the date of the Minister's consent.
 
 ## History
 
 - Section 41: replaced, on 24 May 2013, by section 33 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 41(6): amended, on 2 December 2021, by section 11 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).

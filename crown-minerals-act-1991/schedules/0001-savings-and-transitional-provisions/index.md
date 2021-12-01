@@ -67,6 +67,17 @@
 - [Clause 30: Consequential amendments to minerals programme](0030-consequential-amendments-to-minerals-programme.md)
 - [Clause 31: Existing transactions not affected](0031-existing-transactions-not-affected.md)
 
+### Part 4: Provisions relating to Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021
+
+> Schedule 1 Part 4: inserted, on 2 December 2021, by section 28(a) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+
+- [Clause 32: Consequential amendments to minerals programmes](0032-consequential-amendments-to-minerals-programmes.md)
+- [Clause 33: Specific proceedings unaffected](0033-specific-proceedings-unaffected.md)
+- [Clause 34: Existing applications determined in accordance with Act as amended](0034-existing-applications-determined-in-accordance-with-act-as-amended.md)
+- [Clause 35: Section 13 of Petroleum Act 1937 amended (Term of mining licence)](0035-section-13-of-petroleum-act-1937-amended-term-of-mining-licence.md)
+- [Clause 36: Power of Minister to extend licence](0036-power-of-minister-to-extend-licence.md)
+- [Clause 37: Section 34 of Petroleum Act 1937](0037-section-34-of-petroleum-act-1937.md)
+
 ## History
 
 - Schedule 1: replaced, on 24 May 2013, by section 60 of the Crown Minerals Amendment Act 2013 (2013 No 14).

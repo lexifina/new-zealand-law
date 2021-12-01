@@ -10,7 +10,7 @@
 
 - **(5)** Subsection (5A) applies if a mining permit is to be granted in accordance with subsection (3) and the initial permit or any subsequent permit specified any condition to be included in the mining permit or in any subsequent privilege, right, or licence conferring a right to mine.
 
-- **(5A)** The condition must be included in the mining permit, unless the Minister and the holder of the exploration permit otherwise agree, and no other condition which modifies or conflicts with the condition may be included in the mining permit without the consent of the holder of the mining permit.
+- **(5A)** The condition must be included in the mining permit, unless the Minister and the holder of the exploration permit otherwise agree, and, subject to subpart 2 of Part 1B, no other condition which modifies or conflicts with the condition may be included in the mining permit without the consent of the holder of the mining permit.
 
 - **(6)** For the purposes of this section—
 
@@ -33,6 +33,7 @@
 - Section 32(4): amended, on 24 May 2013, by section 25(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 32(5): replaced, on 24 May 2013, by section 25(4) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 32(5A): inserted, on 24 May 2013, by section 25(4) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 32(5A): amended, on 2 December 2021, by section 9 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 32(7): added, on 28 September 1993, by section 6(4) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 32(7): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 32(8): inserted, on 24 May 2013, by section 25(5) of the Crown Minerals Amendment Act 2013 (2013 No 14).

@@ -18,8 +18,6 @@ In sections 101B and 101C,—
 
 **permitted prospecting, exploration, or mining activity** means an activity authorised under a prospecting, exploration, or mining permit
 
-**ship** has the same meaning as in section 2(1) of the Maritime Transport Act 1994
-
 **specified non-interference zone** means a zone specified by the chief executive in accordance with section 101B(6) to (8)
 
 **structure**—
@@ -31,3 +29,4 @@ In sections 101B and 101C,—
 ## History
 
 - Section 101A: inserted, on 24 May 2013, by section 55 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 101A *ship*: repealed, on 2 December 2021, by section 25 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).

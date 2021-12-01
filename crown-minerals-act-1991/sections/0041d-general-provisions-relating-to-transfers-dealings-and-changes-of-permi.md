@@ -10,9 +10,12 @@
 
   - **(a)** the conditions of the permit; and
 
-  - **(b)** the conditions of the Minister's consent on the transfer of the participating interest.
+  - **(b)** the conditions of the Minister's consent on the transfer of the participating interest; and
+
+  - **(c)** subpart 2 of Part 1B.
 
 ## History
 
 - Section 41D: inserted, on 24 May 2013, by section 33 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 41D(1): amended, on 19 February 2019, by section 10 of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 41D(4)﻿(c): inserted, on 2 December 2021, by section 14 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).

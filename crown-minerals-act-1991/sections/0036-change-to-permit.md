@@ -20,9 +20,9 @@
 
 - **(2A)** However, the land to which a permit for petroleum relates cannot be extended to include any land outside the onshore Taranaki region.
 
-- **(3)** An application under subsection (1)﻿(b) to extend the duration of an exploration permit for petroleum may only be made as provided by section 35A.
+- **(3)** An application under subsection (1)﻿(b) to extend the duration of an exploration permit for petroleum may only be made as provided by section 35A or to enable the holder of a permit relating to petroleum to complete their decommissioning obligations under subpart 2 of Part 1B, or the holder of a permit relating to minerals to complete rehabilitation work.
 
-- **(4)** An application under subsection (1)﻿(b) to extend the duration of a mining permit in accordance with this section, or to extend the duration of an exploration permit under section 35A, must be received by the Minister not later than 6 months before the expiry of the permit.
+- **(4)** An application under subsection (1)﻿(b) to extend the duration of a mining permit in accordance with this section, or to extend the duration of an exploration permit under section 35A or to enable the holder of a permit relating to petroleum to complete their decommissioning obligations under subpart 2 of Part 1B, or the holder of a permit relating to minerals to complete rehabilitation work, must be received by the Minister not later than 6 months before the expiry of the permit.
 
 - **(4A)** However, if the Minister is satisfied that there are compelling reasons why a permit holder could not comply with subsection (4), the Minister may receive an application by a later date agreed by the Minister.
 
@@ -44,13 +44,19 @@
 
 - **(4E)** However, if the application is declined, the permit holder contravenes the condition from the date on which the condition should have been complied with or fulfilled.
 
-- **(5)** The duration of a mining permit may not be extended under this section unless the permit holder—
+- **(5)** Subject to subsection (5AA), the duration of a mining permit may not be extended under this section unless the permit holder—
 
   - **(a)** satisfies the Minister that the discovery to which the permit relates cannot be economically depleted before the expiry date of the permit (and in this respect the Minister may consider the extent to which the inability to deplete the discovery during the term of the permit is due to causes or reasons beyond the permit holder's control); and
 
   - **(b)** where required to do so by the Minister, submits a work programme which is approved by the Minister in the same manner, with any necessary modifications, as a work programme is approved under section 43—
 
   and any such extension shall be only for such period as the Minister considers reasonable to enable the permit holder to economically deplete the discovery.
+
+- **(5AA)** The duration of any permit may be extended,—
+
+  - **(a)** if the permit relates to petroleum, to enable the permit holder to complete their decommissioning obligations under subpart 2 of Part 1B:
+
+  - **(b)** if the permit relates to minerals, to enable the permit holder to complete rehabilitation work.
 
 - **(5A)** A permit that is the subject of an application for an extension of duration under this section or section 35A continues in force until the Minister determines the application.
 
@@ -68,12 +74,16 @@
 - Section 36(2): replaced, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 36(2A): inserted, on 13 November 2018, by section 8 of the Crown Minerals (Petroleum) Amendment Act 2018 (2018 No 49).
 - Section 36(3): replaced, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 36(3): amended, on 2 December 2021, by section 10(1) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 36(4): replaced, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 36(4): amended, on 2 December 2021, by section 10(2) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 36(4A): replaced, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 36(4B): inserted, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 36(4C): inserted, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 36(4D): inserted, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 36(4E): inserted, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 36(5): amended, on 2 December 2021, by section 10(3) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 36(5AA): inserted, on 2 December 2021, by section 10(4) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 36(5)﻿(a): amended, on 24 May 2013, by section 29(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 36(5A): inserted, on 21 August 2003, by section 5(3) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 36(5A): amended, on 24 May 2013, by section 29(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
