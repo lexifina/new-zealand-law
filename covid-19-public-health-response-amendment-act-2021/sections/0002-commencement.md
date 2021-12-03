@@ -15,3 +15,7 @@
 - **(2)** The rest of this Act comes into force on the day after Royal assent.
 
 - **(3)** An Order in Council made under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 2(1): sections 5(3), 7, 13, and 22 (to the extent specified) brought into force, on 4 December 2021, by clause 2 of the COVID-19 Public Health Response Amendment Act 2021 Commencement Order 2021 (SL 2021/392).
