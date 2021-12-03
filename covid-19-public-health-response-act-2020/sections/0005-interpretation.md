@@ -44,6 +44,8 @@
 
   **exempt person** means a person who has been granted a COVID-19 vaccination exemption
 
+  **infringement fee**, in relation to an infringement offence, means the infringement fee for the offence specified in section 26(4)﻿(a) or prescribed by regulations
+
   **infringement offence** means an infringement offence against section 26(3)
 
   **managed isolation or quarantine facility** or **MIQF** means a facility that is designated by the New Zealand Government for use as a place of isolation or quarantine
@@ -125,6 +127,7 @@
 - Section 5(1) *COVID-19 vaccination exemption*: inserted, on 26 November 2021, by section 4(1) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
 - Section 5(1) *document*: inserted, on 26 November 2021, by section 4(1) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
 - Section 5(1) *exempt person*: inserted, on 26 November 2021, by section 4(1) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 5(1) *infringement fee*: inserted, on 4 December 2021, by section 5(3) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 5(1) *managed isolation or quarantine facility* or *MIQF*: inserted, on 6 August 2020, by section 5(1) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 5(1) *MBIE*: repealed, on 20 November 2021, by section 5(1) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 5(1) *Minister*: replaced, on 26 November 2021, by section 4(4) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).

@@ -18,8 +18,21 @@
 
   - **(b)** breaches a rule made under section 32Q.
 
-- **(4)** *[Not in force]*
+- **(4)** A person who commits an infringement offence is liable to—
+
+  - **(a)** an infringement fee of,—
+
+    - **(i)** for an individual, $4,000 or any lesser or equal amount prescribed by regulations made under section 33; or
+
+    - **(ii)** for any other person, $12,000 or any lesser or equal amount prescribed by the regulations; or
+
+  - **(b)** a fine imposed by a court not exceeding,—
+
+    - **(i)** for an individual, $12,000 or any lesser or equal amount prescribed by the regulations; or
+
+    - **(ii)** for any other person, $15,000 or any lesser or equal amount prescribed by the regulations.
 
 ## History
 
 - Section 26: replaced, on 20 November 2021, by section 13 of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Section 26(4): inserted, on 4 December 2021, by section 13 of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).

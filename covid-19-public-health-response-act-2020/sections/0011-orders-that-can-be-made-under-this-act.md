@@ -92,7 +92,7 @@
 
     - **(v)** specifying the period for which COVID-19 vaccination certificates are valid, or the conditions under which COVID-19 vaccination certificates may expire.
 
-- **(2)** *[Not in force]*
+- **(2)** An order made by the Minister may specify which breaches of an order made by the Minister or the Director-General are infringement offences for the purposes of section 26(3), and may specify that a breach of an order is a particular class of infringement offence (with the corresponding penalties) for the purposes of regulations made under section 33(1)﻿(b).
 
 - **(3)** For the purposes of this section and section 12, **things** includes animals, goods, businesses, records, equipment, and supplies.
 
@@ -116,4 +116,5 @@
 - Section 11(1)﻿(i): inserted, on 26 November 2021, by section 6(3) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
 - Section 11(1)﻿(j): inserted, on 26 November 2021, by section 6(3) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
 - Section 11(1)﻿(k): inserted, on 26 November 2021, by section 6(3) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 11(2): inserted, on 4 December 2021, by section 7 of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 11(5): amended, on 26 November 2021, by section 6(4) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).

@@ -6,7 +6,7 @@
 
   - **(b)** restricting or prohibiting (with or without conditions) specified behaviour of persons within, or going to or from, an MIQF:
 
-  - **(c)** *[Not in force]*
+  - **(c)** specifying that a breach of a rule is a particular class of infringement offence (with the corresponding penalties) for the purposes of regulations made under section 33(1)﻿(b).
 
 - **(2)** The chief executive must be satisfied that the rules do not limit or are a justified limit on the rights and freedoms in the New Zealand Bill of Rights Act 1990.
 
@@ -15,3 +15,4 @@
 ## History
 
 - Section 32Q: inserted, on 20 November 2021, by section 22 of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Section 32Q(1)﻿(c): inserted, on 4 December 2021, by section 22 of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
