@@ -156,7 +156,7 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
-- Section 8 *approved laboratory*: inserted, on 8 December 2020, by section 18 of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 8 *approved laboratory*: inserted, on 7 December 2021 (immediately after being repealed by section 21 of the Drug and Substance Checking Legislation Act 2020 (2020 No 63)), by section 15 of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
 - Section 8 *Customs officer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
-- Section 8 *drug and substance checking service provider*: inserted, on 8 December 2020, by section 18 of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 8 *drug and substance checking service provider*: inserted, on 7 December 2021 (immediately after being repealed by section 21 of the Drug and Substance Checking Legislation Act 2020 (2020 No 63)), by section 15 of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
 - Section 8 *importation* and *importer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

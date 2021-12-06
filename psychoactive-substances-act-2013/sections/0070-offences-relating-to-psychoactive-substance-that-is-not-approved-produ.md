@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 70(2A): inserted, on 8 December 2020, by section 19 of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 70(2A): inserted, on 7 December 2021 (immediately after being repealed by section 22 of the Drug and Substance Checking Legislation Act 2020 (2020 No 63)), by section 16 of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
