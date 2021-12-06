@@ -7,6 +7,7 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 2A: Meaning of CBD product](sections/0002a-meaning-of-cbd-product.md)
+- [Section 2AA: Transitional, savings, and related provisions](sections/0002aa-transitional-savings-and-related-provisions.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 3A: Classification of drugs](sections/0003a-classification-of-drugs.md)
 - [Section 4: Amendment of schedules that identify controlled drugs and precursor substances, and set amount, level, or quantity at and over which controlled drugs are presumed to be for supply](sections/0004-amendment-of-schedules-that-identify-controlled-drugs-and-precursor-su.md)
@@ -77,15 +78,44 @@
 
 *Drug and substance checking*
 
-- [Section 35DA: Drug and substance checking service providers](sections/0035da-drug-and-substance-checking-service-providers.md)
+- [Section 35DA: Licensing of drug and substance checking service providers](sections/0035da-licensing-of-drug-and-substance-checking-service-providers.md)
 - [Section 35DB: Functions of service provider](sections/0035db-functions-of-service-provider.md)
 - [Section 35DC: Possession or supply of controlled drug for purpose of performing functions](sections/0035dc-possession-or-supply-of-controlled-drug-for-purpose-of-performing-func.md)
 - [Section 35DD: Supplying or surrendering controlled drug to service provider](sections/0035dd-supplying-or-surrendering-controlled-drug-to-service-provider.md)
-- [Section 35DE: Offence relating to breach of terms or conditions of appointment](sections/0035de-offence-relating-to-breach-of-terms-or-conditions-of-appointment.md)
-- [Section 35DF: Offence to provide checking services, etc, without being appointed under section 35DA](sections/0035df-offence-to-provide-checking-services-etc-without-being-appointed-under.md)
-- [Section 35DG: Service providers not to collect, etc, personal information](sections/0035dg-service-providers-not-to-collect-etc-personal-information.md)
+
+*Drug and substance checking: general licence conditions*
+
+- [Section 35DDA: General licence conditions set out in sections 35DDB to 35DDK](sections/0035dda-general-licence-conditions-set-out-in-sections-35ddb-to-35ddk.md)
+- [Section 35DDB: Service provider must display copy of licence](sections/0035ddb-service-provider-must-display-copy-of-licence.md)
+- [Section 35DDC: Service provider must not perform functions in residential premises](sections/0035ddc-service-provider-must-not-perform-functions-in-residential-premises.md)
+- [Section 35DDD: Service provider must not charge individuals for drug checking services](sections/0035ddd-service-provider-must-not-charge-individuals-for-drug-checking-service.md)
+- [Section 35DDE: Service provider must not require or collect, etc, certain information](sections/0035dde-service-provider-must-not-require-or-collect-etc-certain-information.md)
+- [Section 35DDF: Service provider must provide accurate and appropriate harm reduction advice with test results](sections/0035ddf-service-provider-must-provide-accurate-and-appropriate-harm-reduction.md)
+- [Section 35DDG: Service provider must store controlled drugs or psychoactive substances securely](sections/0035ddg-service-provider-must-store-controlled-drugs-or-psychoactive-substance.md)
+- [Section 35DDH: Service provider must report loss or removal of controlled drug or psychoactive substance](sections/0035ddh-service-provider-must-report-loss-or-removal-of-controlled-drug-or-psy.md)
+- [Section 35DDI: Service provider must report data](sections/0035ddi-service-provider-must-report-data.md)
+- [Section 35DDJ: Service provider must keep records](sections/0035ddj-service-provider-must-keep-records.md)
+- [Section 35DDK: Service provider must facilitate monitoring](sections/0035ddk-service-provider-must-facilitate-monitoring.md)
+
+*Drug and substance checking: offences and other matters*
+
+- [Section 35DE: Offence relating to breach of conditions of licence](sections/0035de-offence-relating-to-breach-of-conditions-of-licence.md)
+- [Section 35DF: Offence to provide checking services, etc, without being licensed](sections/0035df-offence-to-provide-checking-services-etc-without-being-licensed.md)
+- [Section 35DG: Liability of responsible persons, etc, if service provider is entity](sections/0035dg-liability-of-responsible-persons-etc-if-service-provider-is-entity.md)
 - [Section 35DH: Protections from liabilities of service provider](sections/0035dh-protections-from-liabilities-of-service-provider.md)
-- [Section 35DI: Test result not admissible in criminal proceedings](sections/0035di-test-result-not-admissible-in-criminal-proceedings.md)
+- [Section 35DI: Use of service and test result not admissible in civil or criminal proceedings](sections/0035di-use-of-service-and-test-result-not-admissible-in-civil-or-criminal-pro.md)
+
+*Drug and substance checking*
+
+- [Section 35DA: Drug and substance checking service providers](sections/0035da-drug-and-substance-checking-service-providers.md) *(repealed)*
+- [Section 35DB: Functions of service provider](sections/0035db-functions-of-service-provider-repealed.md) *(repealed)*
+- [Section 35DC: Possession or supply of controlled drug for purpose of performing functions](sections/0035dc-possession-or-supply-of-controlled-drug-for-purpose-of-performing-func-repealed.md) *(repealed)*
+- [Section 35DD: Supplying or surrendering controlled drug to service provider](sections/0035dd-supplying-or-surrendering-controlled-drug-to-service-provider-repealed.md) *(repealed)*
+- [Section 35DE: Offence relating to breach of terms or conditions of appointment](sections/0035de-offence-relating-to-breach-of-terms-or-conditions-of-appointment.md) *(repealed)*
+- [Section 35DF: Offence to provide checking services, etc, without being appointed under section 35DA](sections/0035df-offence-to-provide-checking-services-etc-without-being-appointed-under.md) *(repealed)*
+- [Section 35DG: Service providers not to collect, etc, personal information](sections/0035dg-service-providers-not-to-collect-etc-personal-information.md) *(repealed)*
+- [Section 35DH: Protections from liabilities of service provider](sections/0035dh-protections-from-liabilities-of-service-provider-repealed.md) *(repealed)*
+- [Section 35DI: Test result not admissible in criminal proceedings](sections/0035di-test-result-not-admissible-in-criminal-proceedings.md) *(repealed)*
 
 *Review of certain provisions*
 
@@ -93,6 +123,7 @@
 - [Section 36: Application of Customs and Excise Act 2018](sections/0036-application-of-customs-and-excise-act-2018.md)
 - [Section 37: Regulations](sections/0037-regulations.md)
 - [Section 37A: Regulations setting minimum quality standards](sections/0037a-regulations-setting-minimum-quality-standards.md)
+- [Section 37B: Regulations relating to drug and substance checking service providers](sections/0037b-regulations-relating-to-drug-and-substance-checking-service-providers.md)
 - [Section 38: Effect on Poisons Act 1960](sections/0038-effect-on-poisons-act-1960.md) *(repealed)*
 - [Section 39: Repeals](sections/0039-repeals.md)
 - [Section 40: Revocations](sections/0040-revocations.md)
@@ -100,8 +131,10 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Class A controlled drugs](schedules/0001-class-a-controlled-drugs.md)
 - [Schedule 2: Class B controlled drugs](schedules/0002-class-b-controlled-drugs.md)
 - [Schedule 3: Class C controlled drugs](schedules/0003-class-c-controlled-drugs.md)
 - [Schedule 4: Precursor substances](schedules/0004-precursor-substances.md)
 - [Schedule 5: Amount, level, or quantity at and over which controlled drugs are presumed to be for supply](schedules/0005-amount-level-or-quantity-at-and-over-which-controlled-drugs-are-presum.md)
+- [Schedule 6: Licensing of drug and substance checking service providers](schedules/0006-licensing-of-drug-and-substance-checking-service-providers/index.md)

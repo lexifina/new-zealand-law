@@ -1,6 +1,6 @@
 # Section 35DD: Supplying or surrendering controlled drug to service provider
 
-An individual may—
+An individual may do 1 or both of the following:
 
 - **(a)** supply a controlled drug to a service provider for the purpose of checking:
 
@@ -8,4 +8,4 @@ An individual may—
 
 ## History
 
-- Section 35DD: inserted, on 8 December 2020, by section 10 of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 35DD: inserted, on 7 December 2021, by section 10 of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).

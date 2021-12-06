@@ -1,8 +1,8 @@
 # Section 35DB: Functions of service provider
 
-- **(1)** The functions of a service provider are to—
+- **(1)** The functions of a service provider are to do 1 or more of the following:
 
-  - **(a)** provide information and harm reduction advice to help individuals make informed decisions about drug and psychoactive substance use:
+  - **(a)** provide accurate and appropriate information and harm reduction advice to help individuals make informed decisions about drug and substance use:
 
   - **(b)** test any drug or substance (which may be a controlled drug or psychoactive substance) that an individual presents for checking to ascertain the composition and likely identity of the drug or substance:
 
@@ -10,16 +10,16 @@
 
   - **(d)** return a drug or substance to the individual who presented it for checking:
 
-  - **(e)** dispose of any sample of a controlled drug or substance used in testing:
+  - **(e)** dispose of any sample of a drug or substance used in testing:
 
   - **(f)** dispose of, or arrange for the disposal of, any drug or substance surrendered by any individual for disposal:
 
-  - **(g)** arrange for a sample of a drug or substance to be tested by an approved laboratory.
+  - **(g)** arrange for a sample of a drug or substance (including one that has been surrendered for disposal) to be tested by an approved laboratory:
 
-- **(2)** A service provider must perform the functions referred to in subsection (1)﻿(e) and (f) in accordance with the terms and conditions of their appointment.
+  - **(h)** train, or arrange for the training of, the service provider’s workers to perform the functions specified in paragraphs (a) to (g) (including by using, for training purposes, drugs or substances that have been surrendered for disposal).
 
-- **(3)** In this section and sections 35DG and 35DI, **drug or substance** includes a sample of a drug or substance.
+- **(2)** A service provider must perform the functions referred to in subsection (1) in accordance with the conditions of their licence.
 
 ## History
 
-- Section 35DB: inserted, on 8 December 2020, by section 10 of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 35DB: inserted, on 7 December 2021, by section 10 of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).

@@ -21,12 +21,15 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Drug and Substance Checking Legislation Act 2021 (2021 No 50):
+Part 1
+
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulation 79
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Drug and Substance Checking Legislation Act 2020 (2020 No 63):
-Part 1 subpart 1
+Part 1
 
 Public Service Act 2020 (2020 No 40): section 135
 

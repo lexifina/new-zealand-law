@@ -1,6 +1,6 @@
 # Section 6: Dealing with controlled drugs
 
-- **(1)** Except as provided in section 8, 35DC, or 35DD, or pursuant to a licence under this Act, or as otherwise permitted by regulations made under this Act, no person shall—
+- **(1)** Except as provided in section 8 or 35DD, or pursuant to a licence under this Act, or as otherwise permitted by regulations made under this Act, no person shall—
 
   - **(a)** import into or export from New Zealand any controlled drug; or
 
@@ -50,7 +50,7 @@
 
 ## History
 
-- Section 6(1): amended, on 8 December 2020, by section 6 of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 6(1): amended, on 7 December 2021 (immediately after being amended by section 12 of the Drug and Substance Checking Legislation Act 2020), by section 6 of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
 - Section 6(1)﻿(a): replaced, on 31 January 2018, by section 5 of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
 - Section 6(2): replaced, on 16 October 1978, by section 3(1) of the Misuse of Drugs Amendment Act 1978 (1978 No 65).
 - Section 6(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -1,6 +1,6 @@
 # Section 7: Possession and use of controlled drugs
 
-- **(1)** Except as provided in section 8, 35DC, or 35DD, or pursuant to a licence under this Act, or as otherwise permitted by regulations made under this Act, no person shall—
+- **(1)** Except as provided in section 8 or 35DD, or pursuant to a licence under this Act, or as otherwise permitted by regulations made under this Act, no person shall—
 
   - **(a)** procure or have in his possession, or consume, smoke, or otherwise use, any controlled drug; or
 
@@ -30,7 +30,7 @@
 
 ## History
 
-- Section 7(1): amended, on 8 December 2020, by section 7 of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 7(1): amended, on 7 December 2021(immediately after being amended by section 13 of the Drug and Substance Checking Legislation Act 2020), by section 7 of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
 - Section 7(2) proviso: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 7(2) proviso: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 7(3A): inserted, on 18 December 2018, by section 6(1) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).

@@ -11,3 +11,9 @@
 - **(5)** If at any time the laws of a country or territory prohibit or restrict the importation of a controlled drug into that country or territory, any licence to export that controlled drug from New Zealand may contain conditions calculated to prevent any contravention of those laws in relation to the controlled drug which is the subject of the licence.
 
 - **(6)** Without prejudice to his liability under any other provision of this Act, every person commits an offence against this Act who contravenes or fails to comply with any condition of a licence granted to him under this Act.
+
+- **(7)** This section does not apply in relation to licences for drug and substance checking service providers.
+
+## History
+
+- Section 14(7): inserted, on 7 December 2021, by section 9 of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).

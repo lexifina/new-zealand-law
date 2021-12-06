@@ -34,7 +34,25 @@
 
   **designated prescriber** has the same meaning as it has in section 2(1) of the Medicines Act 1981
 
-  **drug and substance checking service provider** or **service provider** means a person appointed as a drug and substance checking service provider under section 35DA
+  **drug and substance checking service provider** or **service provider** means an individual or entity licensed as a drug and substance checking service provider under clause 4 of Schedule 6
+
+  **drug information body** means an agency, an association, or a body that gathers and analyses information about the use or prevalence (or both) of controlled drugs and psychoactive substances in New Zealand
+
+  **drug or substance**, in relation to a drug and substance checking service provider, includes a sample of a drug or substance
+
+  **entity**, in relation to a drug and substance checking service provider, includes—
+
+  - **(a)** a body corporate:
+
+  - **(b)** a corporation sole:
+
+  - **(c)** in the case of a trust that has—
+
+    - **(i)** only 1 trustee, the trustee acting in their capacity as trustee:
+
+    - **(ii)** more than 1 trustee, the trustees acting jointly in their capacity as trustees:
+
+  - **(d)** an unincorporated body (including a partnership)
 
   **Medical Officer of Health** means a Medical Officer of Health within the meaning of the Health Act 1956; and includes the officers referred to in section 22 of that Act
 
@@ -106,6 +124,12 @@
 
   - **(b)** holds a current practising certificate
 
+  **responsible person**, in relation to an entity that is, or is applying to be, a drug and substance checking service provider, means—
+
+  - **(a)** a director, partner, or trustee of the entity; or
+
+  - **(b)** if the entity does not have directors, partners, or trustees, a person who acts in relation to the entity in the same or a similar fashion as a director, partner, or trustee would were the entity a company, partnership, or trust
+
   **standing order** has the same meaning as it has in section 2(1) of the Medicines Act 1981
 
   **supply** includes distribute, give, and sell
@@ -114,7 +138,15 @@
 
   **veterinarian** means a veterinarian or a specialist within the meaning of section 4 of the Veterinarians Act 2005
 
-  **Vienna Convention** means the United Nations Convention Against Illicit Traffic in Narcotic Drugs and Psychotropic Substances adopted in Vienna on 19 December 1988.
+  **Vienna Convention** means the United Nations Convention Against Illicit Traffic in Narcotic Drugs and Psychotropic Substances adopted in Vienna on 19 December 1988
+
+  **worker**, in relation to a service provider, means a person who carries out work in any capacity for the service provider, including work as—
+
+  - **(a)** an employee; or
+
+  - **(b)** a contractor or subcontractor; or
+
+  - **(c)** a volunteer (being a person who carries out work on a voluntary basis, whether or not the person receives out-of-pocket expenses).
 
 - **(1A)** Any reference in this Act to an **amount, level, or quantity at and over which a controlled drug is presumed to be for supply** is a reference to the amount, level, or quantity specified in Schedule 5.
 
@@ -145,7 +177,11 @@
 - Section 2(1) *controlled drug analogue* paragraph (d): inserted, on 18 December 2018, by section 4(2) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 - Section 2(1) *dentist*: replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *designated prescriber*: inserted, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 2(1) *drug and substance checking service provider* or *service provider*: inserted, on 8 December 2020, by section 5 of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 2(1) *drug and substance checking service provider* or *service provider*: inserted, on 7 December 2021, by section 4 of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+- Section 2(1) *drug and substance checking service provider* or *service provider*: repealed, on 7 December 2021, by section 11 of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 2(1) *drug information body*: inserted, on 7 December 2021, by section 4 of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+- Section 2(1) *drug or substance*: inserted, on 7 December 2021, by section 4 of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+- Section 2(1) *entity*: inserted, on 7 December 2021, by section 4 of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
 - Section 2(1) *medical practitioner*: replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *midwife*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *non-psychoactive THC analogue*: inserted, on 18 December 2018, by section 4(1) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
@@ -157,10 +193,12 @@
 - Section 2(1) *precursor substance*: inserted, on 12 May 1998, by section 2 of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
 - Section 2(1) *precursor substance*: amended, on 22 June 2005, by section 3(1) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 2(1) *prohibited plant* paragraph (e): replaced, on 13 January 1988, by section 2(2) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
-- Section 2(1) *psychoactive substance*: inserted, on 8 December 2020, by section 5 of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 2(1) *psychoactive substance*: inserted, on 7 December 2021, by section 4 of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+- Section 2(1) *psychoactive substance*: repealed, on 7 December 2021, by section 11 of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
 - Section 2(1) *registered health professional*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *registered midwife*: repealed, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *registered nurse*: inserted, on 31 January 2018, by section 4(1) of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
+- Section 2(1) *responsible person*: inserted, on 7 December 2021, by section 4 of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
 - Section 2(1) *standing order*: inserted, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 2(1) *temporary class drug*: inserted, on 13 August 2019, by section 4(3) of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
 - Section 2(1) *temporary class drug*: repealed, on 18 July 2013, by section 110(1) of the Psychoactive Substances Act 2013 (2013 No 53).
@@ -168,6 +206,7 @@
 - Section 2(1) *veterinarian*: inserted, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
 - Section 2(1) *veterinary surgeon*: repealed, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
 - Section 2(1) *Vienna Convention*: inserted, on 12 May 1998, by section 2 of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
+- Section 2(1) *worker*: inserted, on 7 December 2021, by section 4 of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
 - Section 2(1A): inserted, on 22 June 2005, by section 3(2) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 2(1B): inserted, on 18 December 2018, by section 4(3) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 - Section 2(5): inserted, on 13 January 1988, by section 2(3) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
