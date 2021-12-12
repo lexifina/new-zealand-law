@@ -30,7 +30,7 @@
 
   - **(g)** any employee of the Ministry of Health, for the purposes of—
 
-    - **(i)** administering this Act or the Hospitals Act 1957; or
+    - **(i)** administering this Act; or
 
     - **(ii)** compiling statistics for health purposes:
 
@@ -61,6 +61,7 @@
 - Section 22C(2)﻿(d): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 22C(2)﻿(d): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 22C(2)﻿(f): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 22C(2)﻿(g)﻿(i): amended, on 13 December 2021, by section 8 of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
 - Section 22C(2)﻿(h): replaced, on 1 November 1999, by section 8(1) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Section 22C(2)﻿(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 22C(2)﻿(j): replaced, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).

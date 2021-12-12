@@ -6,6 +6,7 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Transitional, savings, and related provisions](sections/0002a-transitional-savings-and-related-provisions.md)
 - [Section 3: Power of Governor-General in Council to amend Schedules](sections/0003-power-of-governor-general-in-council-to-amend-schedules.md)
 
 ### Part 1: Administration
@@ -610,6 +611,33 @@
 - [Section 116A: Infringement notices](sections/0116a-infringement-notices.md)
 - [Section 116B: Payment of infringement fees](sections/0116b-payment-of-infringement-fees.md)
 
+### Part 5A: Fluoridation of drinking water
+
+> Part 5A: inserted, on 13 December 2021, by section 5 of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
+
+- [Section 116C: Purpose](sections/0116c-purpose.md)
+- [Section 116D: Interpretation](sections/0116d-interpretation.md)
+
+#### Subpart 1: Direction relating to fluoridation of drinking water supply
+
+> Subpart 1: inserted, on 13 December 2021, by section 5 of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
+
+- [Section 116E: Director-General may direct local authority to add or not to add fluoride to drinking water](sections/0116e-director-general-may-direct-local-authority-to-add-or-not-to-add-fluor.md)
+- [Section 116F: Contents of direction](sections/0116f-contents-of-direction.md)
+- [Section 116G: Engagement with local authority](sections/0116g-engagement-with-local-authority.md)
+- [Section 116H: Local authority not required to consult](sections/0116h-local-authority-not-required-to-consult.md)
+- [Section 116I: Local authority must comply with direction](sections/0116i-local-authority-must-comply-with-direction.md)
+
+#### Subpart 2: Offences
+
+> Subpart 2: inserted, on 13 December 2021, by section 5 of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
+
+- [Section 116J: Offence to contravene or permit contravention of section 116I](sections/0116j-offence-to-contravene-or-permit-contravention-of-section-116i.md)
+- [Section 116K: Strict liability and defence to offence](sections/0116k-strict-liability-and-defence-to-offence.md)
+- [Section 116L: Time for filing charging document](sections/0116l-time-for-filing-charging-document.md)
+- [Section 116M: Additional penalty for certain offences for commercial gain](sections/0116m-additional-penalty-for-certain-offences-for-commercial-gain.md)
+- [Section 116N: Liability of principal for acts of agents](sections/0116n-liability-of-principal-for-acts-of-agents.md)
+
 ### Part 6: Regulations
 
 - [Section 117: Regulations as to public health](sections/0117-regulations-as-to-public-health.md)
@@ -659,6 +687,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Infectious diseases](schedules/0001-infectious-diseases.md)
 - [Schedule 2: Diseases notifiable to medical officer of health (other than notifiable infectious diseases)](schedules/0002-diseases-notifiable-to-medical-officer-of-health-other-than-notifiable.md)
 - [Schedule 3: Offensive trades](schedules/0003-offensive-trades.md)
