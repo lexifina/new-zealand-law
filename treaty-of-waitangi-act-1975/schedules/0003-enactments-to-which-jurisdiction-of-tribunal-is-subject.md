@@ -4,6 +4,8 @@
 
 Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008, section 13(3) and (4)
 
+Ahuriri Hapū Claims Settlement Act 2021, section 15(4) and (5)
+
 Central North Island Forests Land Collective Settlement Act 2008, section 7
 
 Heretaunga Tamatea Claims Settlement Act 2018, sections 15(4) and (5), 90, and 93
@@ -127,6 +129,8 @@ Waikato Raupatu Claims Settlement Act 1995, section 9(2)
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
 
 Waitaha Claims Settlement Act 2013, section 12(4) and (5)
+
+> Schedule 3: amended, on 14 December 2021, by section 16(2) of the Ahuriri Hapū Claims Settlement Act 2021 (2021 No 54).
 
 > Schedule 3: amended, on 26 November 2021, by section 16(2) of the Moriori Claims Settlement Act 2021 (2021 No 49).
 
