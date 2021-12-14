@@ -15,4 +15,5 @@
 ## History
 
 - Schedule 1AA clause 2: inserted, on 26 November 2019, by section 95 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Schedule 1AA clause 2: ceased to apply, at the close of 16 December 2021, pursuant to clause 3 of the Financial Service Providers (End of Transitional Period) Order 2021 (LI 2021/282).
 - Schedule 1AA clause 2(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -23,6 +23,8 @@ See also PCO editorial conventions for consolidations.
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37): section 57
 
+Financial Service Providers (End of Transitional Period) Order 2021
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Public Service Act 2020 (2020 No 40): section 135
