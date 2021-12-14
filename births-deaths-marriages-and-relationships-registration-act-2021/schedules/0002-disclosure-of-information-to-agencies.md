@@ -1,0 +1,28 @@
+# Schedule 2: Disclosure of information to agencies
+
+*Made under s 112*
+
+| *Agency* |  | *Type of information* |  | *Purpose* |
+| --- | --- | --- | --- | --- |
+| Accident Compensation Corporation |  | Birth information and name-change information |  | To verify the identity of a claimant and a claimant’s eligibility or continuing eligibility for a benefit |
+|  |  | Marriage or civil union information and name-change information |  | To verify a claimant’s change of name |
+|  |  | Death information |  | To identify deceased claimants |
+| Board of Trustees of National Provident Fund |  | Birth information, marriage information, civil union information, name-change information, and death information |  | To verify the identity of a member or beneficiary of the National Provident Fund and the eligibility or continuing eligibility of a member or beneficiary for payments under the Fund |
+| Department of Internal Affairs |  | Birth information, marriage information, civil union information, name-change information, and death information |  | To verify whether a person is eligible—ato hold a New Zealand passport:bfor New Zealand citizenship |
+|  |  | Death information |  | To identify deceased holders of New Zealand travel documents |
+| Government Superannuation Fund Authority |  | Birth information, marriage information, civil union information, name-change information, and death information |  | To verify the identity of a member or beneficiary of the Government Superannuation Fund and the eligibility or continuing eligibility of a member or beneficiary for payments under the Fund |
+| Inland Revenue Department |  | Birth information, marriage information, civil union information, and name-change information |  | To verify the identity of a person to establish—athe tax file number of the person:bthe details of an applicant for child support:cfor child support purposes, details of the parentage, birth, and death of qualifying children or dependent children |
+|  |  | Death information |  | To identify deceased taxpayers and verify their details |
+| Ministry of Business, Innovation, and Employment |  | Birth information and name-change information |  | To—averify a person’s citizenship status:bverify a person’s entitlement to reside in New Zealand:cupdate and verify immigration records |
+|  |  | Marriage information and civil union information |  | To verify that a person is married to, or in a civil union with, a New Zealand citizen |
+|  |  | Death information |  | To identify deceased holders of temporary entry class visas |
+| Ministry of Education |  | Birth information, name-change information, and death information |  | To verify and update information on the National Student Index |
+| Ministry of Health |  | Birth information, name-change information, and death information |  | To verify and update health information on the National Health Index |
+|  |  | Birth information and death information |  | To compile mortality statistics |
+| Ministry of Justice |  | Marriage information and civil union information |  | To verify a fine defaulter’s name change |
+|  |  | Death information |  | To—aremove the names of deceased persons from jury lists:bremit or enforce payment of fines owed by deceased persons |
+| Ministry of Justice (Māori Land Court Unit) |  | Death information |  | To identify deceased Māori landowners |
+| Ministry of Social Development |  | Birth information, marriage information, civil union information, name-change information, and death information |  | To—averify a person’s eligibility or continuing eligibility for benefits, war pensions, grants, loans, or allowances:bverify a person’s eligibility or continuing eligibility for a community services card or a card the availability of which is based principally on the age and residence of a person, or of the person’s spouse or civil union partner or former spouse or civil union partner:cidentify debtors, including any person no longer in receipt of a benefit, war pension, grant, loan, or allowance |
+| New Zealand Transport Agency |  | Birth information and name-change information |  | To verify details supplied by an applicant for a driver licence |
+|  |  | Marriage information and civil union information |  | To verify the name change of the holder of a driver licence |
+|  |  | Death information |  | To identify deceased holders of driver licences |
