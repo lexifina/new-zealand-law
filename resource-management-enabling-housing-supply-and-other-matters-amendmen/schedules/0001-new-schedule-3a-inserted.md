@@ -64,7 +64,7 @@ A relevant residential zone must provide for as a restricted discretionary activ
 
 ### Policy 1
 
-  - **(a)** enable a variety of housing typologies with a mix of densities within the zone, including 3-storey attached and detached dwellings, and low-rise apartments:
+  - **(a)** enable a variety of housing types with a mix of densities within the zone, including 3-storey attached and detached dwellings, and low-rise apartments:
 
 ### Policy 2
 

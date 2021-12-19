@@ -30,7 +30,7 @@ This subpart and Part 6 of Schedule 1 provide a process for the preparation of 
 
     - **(i)** provisions relating to financial contributions, if the specified territorial authority chooses to amend its district plan under section 77T:
 
-    - **(ii)** provisions to enable papakāinga housing in the district; and
+    - **(ii)** provisions to enable papakāinga housing in the district:
 
     - **(iii)** related provisions, including objectives, policies, rules, standards, and zones, that support or are consequential on—
 

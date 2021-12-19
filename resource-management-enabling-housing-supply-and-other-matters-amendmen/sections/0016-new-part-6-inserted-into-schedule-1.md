@@ -296,7 +296,7 @@ A specified territorial authority must, as soon as is reasonably practicable, su
 
   - **(a)** to accept or reject any or all of the recommendations referred to the Minister under clause 101(2)﻿(a); and
 
-  - **(b)** for any recommendation that the Minister rejects, whether to adopt an alternative recommendation referred to the Minister under clause 101(2)﻿(b).
+  - **(b)** for any recommendation that the Minister rejects, whether to accept an alternative recommendation referred to the Minister under clause 101(2)﻿(b).
 
 - **(2)** In making a decision under subclause (1), the Minister—
 
@@ -338,11 +338,11 @@ A specified territorial authority must, as soon as is reasonably practicable, su
 
   - **(b)** each recommendation referred to the Minister under clause 101(2)﻿(a) that the Minister rejects and the reasons for doing so; and
 
-  - **(c)** any alternative recommendation referred to the Minister under clause 101(2)﻿(b) that the Minister has adopted for a rejected recommendation.
+  - **(c)** any alternative recommendation referred to the Minister under clause 101(2)﻿(b) that the Minister has accepted for a rejected recommendation.
 
 - **(3)** Subclause (4) applies if the Minister has, in accordance with clause 105(4), accepted a recommendation but altered it.
 
-- **(4)** The specified territorial authority must, when complying with subclause (2)﻿(a),—
+- **(4)** The specified territorial authority must, when complying with subclause (2),—
 
   - **(a)** notify the recommendation as accepted; and
 
@@ -352,7 +352,7 @@ A specified territorial authority must, as soon as is reasonably practicable, su
 
 - **(6)** The specified territorial authority must also—
 
-  - **(a)** make a copy of the public notice and the decisions under clause 101(1) publicly available—
+  - **(a)** make a copy of the public notice and the decisions under clause 105(1) publicly available—
 
     - **(i)** on an Internet site maintained by or on behalf of the territorial authority; and
 
