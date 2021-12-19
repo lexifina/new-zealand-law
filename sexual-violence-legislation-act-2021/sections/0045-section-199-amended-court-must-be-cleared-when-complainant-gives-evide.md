@@ -10,4 +10,4 @@
 
     - **(a)** an order restricting attendance by, or excluding, members of the media at any making, before trial, of a video record of a sexual case complainant’s or propensity witness’s evidence:
 
-    - **(b)** regulations made under section 201(a) of the Evidence Act 2006 authorising a Judge to make an order of that kind.
+    - **(b)** regulations made under section 201(1)﻿(a) of the Evidence Act 2006 authorising a Judge to make an order of that kind.

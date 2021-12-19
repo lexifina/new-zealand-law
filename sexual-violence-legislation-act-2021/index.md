@@ -68,7 +68,7 @@
 *Regulations*
 
 - [Section 22: Section 201 amended (Regulations)](sections/0022-section-201-amended-regulations.md)
-- [Section 23: New section 201A inserted (Regulations made under section 201(a) may authorise Judge to make order restricting attendance by, or excluding, members of media at making, before trial, of video record of sexual case complainant’s or propensity witness’s evidence)](sections/0023-new-section-201a-inserted-regulations-made-under-section-201-a-may-aut.md)
+- [Section 23: New section 201A inserted (Regulations made under section 201(1)﻿(a) may authorise Judge to make order restricting attendance by, or excluding, members of media at making, before trial, of video record of sexual case complainant’s or propensity witness’s evidence)](sections/0023-new-section-201a-inserted-regulations-made-under-section-201-1-a-may-a.md)
 
 *Transitional, savings, and related provisions*
 
