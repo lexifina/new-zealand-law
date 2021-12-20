@@ -6,6 +6,8 @@ In this Act, unless the context otherwise requires,—
 
 **address**, in relation to a victim or representative, means the address to which notices may be sent by post or electronic means (including by fax or email) and received by the victim or representative
 
+**audio record** means a recording on any medium from which a sound track may be produced by any means
+
 **child** means a person under the age of 14 years
 
 **facility** has the same meaning as in section 9 of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003; and includes a secure facility within the meaning of that section
@@ -66,6 +68,14 @@ In this Act, unless the context otherwise requires,—
 
 **Secretary** means the Secretary for Justice
 
+**sexual case** means a criminal proceeding in which a person is charged with, or is waiting to be sentenced or otherwise dealt with for,—
+
+- **(a)** an offence against any of the provisions of sections 128 to 142A or section 144A of the Crimes Act 1961; or
+
+- **(b)** any other offence against the person of a sexual nature
+
+**sexual case complainant** means a complainant who is to give or is giving evidence in a sexual case
+
 **specified offence** has the meaning given in section 29
 
 **support person**, in relation to a victim, means—
@@ -120,11 +130,14 @@ In this Act, unless the context otherwise requires,—
 
 **victim of a specified offence** means a victim of an offence that the Commissioner of Police determines, under section 29A, is a specified offence
 
+**video record** means a recording on any medium from which a moving image may be produced by any means; and includes an accompanying sound track
+
 **young person** means a person of or over the age of 14 years but under 18 years.
 
 ## History
 
 - Section 4 *address*: inserted, on 6 December 2014, by section 4(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 4 *audio record*: inserted, on 21 December 2021, by section 26 of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 4 *child*: amended, on 1 July 2019, by section 60(1) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 4 *domestic violence*: repealed, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).
 - Section 4 *facility*: inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
@@ -134,6 +147,8 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *offender* paragraph (b): replaced, on 6 December 2014, by section 4(2) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 *representative*: inserted, on 6 December 2014, by section 4(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 *Secretary*: inserted, on 6 December 2014, by section 4(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 4 *sexual case*: inserted, on 21 December 2021, by section 26 of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 4 *sexual case complainant*: inserted, on 21 December 2021, by section 26 of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 4 *specified offence*: inserted, on 6 December 2014, by section 4(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 *support person* paragraph (a): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 4 *support person* paragraph (ba): inserted, on 6 December 2014, by section 4(3) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
@@ -144,4 +159,5 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *victim* paragraph (b)﻿(iii): amended, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).
 - Section 4 *victim* paragraph (b)﻿(iv): inserted, on 6 December 2014, by section 4(4) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 *victim of a specified offence*: inserted, on 6 December 2014, by section 4(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 4 *video record*: inserted, on 21 December 2021, by section 26 of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 4 *young person*: replaced, on 1 July 2019, by section 60(2) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).

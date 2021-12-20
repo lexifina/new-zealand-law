@@ -12,6 +12,7 @@
 - [Section 3: Purpose of Act](sections/0003-purpose-of-act.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
 - [Section 5: Directions about members of immediate family](sections/0005-directions-about-members-of-immediate-family.md)
+- [Section 5A: Transitional, savings, and related provisions](sections/0005a-transitional-savings-and-related-provisions.md)
 - [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
 
 ### Part 2: Provisions relating to treatment and rights of victims generally
@@ -49,7 +50,7 @@
 - [Section 21: Victim impact statement to be submitted to judicial officer](sections/0021-victim-impact-statement-to-be-submitted-to-judicial-officer.md)
 - [Section 21A: Victim impact statement may be used for purpose of sentence indication](sections/0021a-victim-impact-statement-may-be-used-for-purpose-of-sentence-indication.md) *(repealed)*
 - [Section 22: Victim impact statement may be read to court](sections/0022-victim-impact-statement-may-be-read-to-court.md)
-- [Section 22A: Victim impact statement may be presented to court in some other manner](sections/0022a-victim-impact-statement-may-be-presented-to-court-in-some-other-manner.md)
+- [Section 22A: Victim impact statement may be presented to court in some other manner](sections/0022a-victim-impact-statement-may-be-presented-to-court-in-some-other-manner.md)
 - [Section 22B: Weight to be given to victim impact statement](sections/0022b-weight-to-be-given-to-victim-impact-statement.md)
 - [Section 23: Offender not to be given statement to keep](sections/0023-offender-not-to-be-given-statement-to-keep.md)
 - [Section 24: Return of statements at end of proceedings](sections/0024-return-of-statements-at-end-of-proceedings.md)
@@ -60,6 +61,14 @@
 *Victim's views on application for order prohibiting permanently publication of name of accused or offender*
 
 - [Section 28: Victim's views on application for order prohibiting permanently publication of name of accused or offender](sections/0028-victim-s-views-on-application-for-order-prohibiting-permanently-public.md)
+
+### Part 2A: Provisions relating to rights of victims who are sexual case complainants
+
+> Part 2A: inserted, on 21 December 2021, by section 30 of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+- [Section 28A: Sections 28BA and 28D apply only to individual victims who are sexual case complainants](sections/0028a-sections-28ba-and-28d-apply-only-to-individual-victims-who-are-sexual.md)
+- [Section 28BA: Victim’s preferences on presenting victim impact statement](sections/0028ba-victims-preferences-on-presenting-victim-impact-statement.md)
+- [Section 28D: Court may be cleared when victim impact statement read or otherwise presented to court](sections/0028d-court-may-be-cleared-when-victim-impact-statement-read-or-otherwise-pr.md)
 
 ### Part 3: Provisions relating to rights of victims of certain offences
 
@@ -168,4 +177,5 @@
 
 ### Schedules
 
-- [Schedule : Enactments amended](schedules/9999-enactments-amended.md)
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
+- [Schedule 1: Enactments amended](schedules/0001-enactments-amended.md)

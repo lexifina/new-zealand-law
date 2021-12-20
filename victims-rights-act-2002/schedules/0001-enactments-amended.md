@@ -1,4 +1,4 @@
-# Schedule : Enactments amended
+# Schedule 1: Enactments amended
 
 *Made under s 53*
 
@@ -35,3 +35,7 @@
 Repeal sections 4 to 7.
 
 > Schedule: amended, on 6 December 2014, by section 32 of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+## History
+
+- Schedule 1 heading: replaced, on 21 December 2021, by section 34 of the Sexual Violence Legislation Act 2021 (2021 No 60).

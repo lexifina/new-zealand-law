@@ -1,6 +1,6 @@
 # Section 19: Form and verification of information ascertained
 
-- **(1)** Information ascertained from a victim under section 17 must be put into writing or recorded in another way (for example, on audiotape or videotape), unless the victim objects to it being included in the victim impact statement.
+- **(1)** Information ascertained from a victim under section 17 must be put into writing or recorded in another way (for example, as an audio record or video record), unless the victim objects to it being included in the victim impact statement.
 
 - **(2)** Information recorded under subsection (1) may be verified—
 
@@ -24,6 +24,7 @@
 
 ## History
 
+- Section 19(1): amended, on 21 December 2021, by section 28 of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 19(1): amended, on 6 December 2014, by section 14(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 19(3)﻿(a): replaced, on 6 December 2014, by section 14(2) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 19(4)﻿(a): replaced, on 6 December 2014, by section 14(3) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
