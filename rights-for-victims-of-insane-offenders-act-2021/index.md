@@ -58,8 +58,9 @@
 - [Section 40: New cross-heading above section 23 inserted](sections/0040-new-cross-heading-above-section-23-inserted.md)
 - [Section 41: Section 26 repealed (Judicial officer not to take into account withheld part)](sections/0041-section-26-repealed-judicial-officer-not-to-take-into-account-withheld.md)
 - [Section 42: Section 28 and cross-heading renumbered and repositioned](sections/0042-section-28-and-cross-heading-renumbered-and-repositioned.md)
+- [Section 42A: Section 28BA amended (Victim’s preferences on presenting victim impact statement)](sections/0042a-section-28ba-amended-victims-preferences-on-presenting-victim-impact-s.md)
 - [Section 43: New section 30A and cross-heading inserted](sections/0043-new-section-30a-and-cross-heading-inserted.md)
-- [Section 44: New Schedule 1AA inserted](sections/0044-new-schedule-1aa-inserted.md)
+- [Section 44: Schedule 1AA amended](sections/0044-schedule-1aa-amended.md)
 - [Section 45: Consequential amendments to Victims’ Rights Act 2002](sections/0045-consequential-amendments-to-victims-rights-act-2002.md)
 
 ### Part 5: Consequential amendments to other enactments
@@ -71,5 +72,5 @@
 - [Schedule 1: New Part inserted into Schedule 1AA of Criminal Procedure (Mentally Impaired Persons) Act 2003](schedules/0001-new-part-inserted-into-schedule-1aa-of-criminal-procedure-mentally-imp/index.md)
 - [Schedule 2: New Schedule 1AA inserted in Mental Health (Compulsory Assessment and Treatment) Act 1992](schedules/0002-new-schedule-1aa-inserted-in-mental-health-compulsory-assessment-and-t.md)
 - [Schedule 3: New Schedule 1 inserted in Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](schedules/0003-new-schedule-1-inserted-in-intellectual-disability-compulsory-care-and.md)
-- [Schedule 4: New Schedule 1AA inserted in Victims’ Rights Act 2002](schedules/0004-new-schedule-1aa-inserted-in-victims-rights-act-2002/index.md)
+- [Schedule 4: New Part 2 of Schedule 1AA inserted in Victims’ Rights Act 2002](schedules/0004-new-part-2-of-schedule-1aa-inserted-in-victims-rights-act-2002/index.md)
 - [Schedule 5: Consequential amendments](schedules/0005-consequential-amendments.md)

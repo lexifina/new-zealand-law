@@ -30,9 +30,9 @@ In section 17AA(1)﻿(a)﻿(i)﻿(B), replace section 20 with section 17AAB.
 
 In section 21(2), replace section 20 with section 17AAB.
 
-In section 53, replace the Schedule with Schedule 1.
+> Schedule 5 Part 2: amended, on 21 December 2021, by section 40(a) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 
-In the Schedule heading, after Schedule insert 1.
+> Schedule 5 Part 2: amended, on 21 December 2021, by section 40(b) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 
 ### Part 3: Consequential amendments to other enactments
 

@@ -1,12 +1,8 @@
-# Schedule 4: New Schedule 1AA inserted in Victims’ Rights Act 2002
+# Schedule 4: New Part 2 of Schedule 1AA inserted in Victims’ Rights Act 2002
 
-### 1AA: Transitional, savings, and related provisions
+### 2: Provision relating to Rights for Victims of Insane Offenders Act 2021
 
-*Made under s 5A*
-
-### 1: Provision relating to Rights for Victims of Insane Offenders Act 2021
-
-## 1: Transitional provision
+## 2: Transitional provision
 
 - **(1)** This clause applies to any matter initiated under section 17AA, 20, 21, 22, 22A, 26, or 28 before the commencement of this clause.
 
@@ -28,6 +24,13 @@
 
   - **(g)** requirement imposed.
 
+> Schedule 4: amended, on 21 December 2021, by sections 39(b)-(e) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
 *Made under s 44*
 
 ## Contents
+
+
+## History
+
+- Schedule 4 heading: amended, on 21 December 2021, by section 39(a) of the Sexual Violence Legislation Act 2021 (2021 No 60).

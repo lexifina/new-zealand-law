@@ -1,7 +1,5 @@
 # Section 29: New section 5A inserted (Transitional, savings, and related provisions)
 
-After section 5, insert:
+## History
 
-## 5A: Transitional, savings, and related provisions
-
-The transitional, savings, and related provisions set out in Schedule 1AA have effect according to their terms.
+- Section 29: repealed, on 21 December 2021, by section 36 of the Sexual Violence Legislation Act 2021 (2021 No 60).
