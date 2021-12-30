@@ -1450,7 +1450,7 @@
 ### Part 14: Transitional provisions and savings
 
 - [Section 227: Transitional provisions and savings](sections/0227-transitional-provisions-and-savings.md)
-- [Section 227B: Regulations providing for transitional exemptions and other matters](sections/0227b-regulations-providing-for-transitional-exemptions-and-other-matters.md)
+- [Section 227B: Regulations providing for transitional exemptions and other matters](sections/0227b-regulations-providing-for-transitional-exemptions-and-other-matters.md) *(repealed)*
 - [Section 227C: Transitional provision: voluntary application of employment income information provisions](sections/0227c-transitional-provision-voluntary-application-of-employment-income-info.md)
 - [Section 227D: Transitional provision for certain filing requirements of employers](sections/0227d-transitional-provision-for-certain-filing-requirements-of-employers.md)
 - [Section 227E: Transitional provision: application of investment income information provisions](sections/0227e-transitional-provision-application-of-investment-income-information-pr.md)

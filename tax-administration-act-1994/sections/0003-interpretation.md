@@ -1380,8 +1380,6 @@
 - Section 3(1) *GST ratio*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *hearing authority*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(24) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *holder*: repealed, on 20 May 1999 (applying on and after 20 May 1999), by section 62(1)﻿(i) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 3(1) *information demand*: inserted, on 18 March 2019, by section 5(28) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 3(1) *information requisition*: repealed, on 18 March 2019, by section 5(29) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *implementation date*: repealed, on 20 May 1999 (applying on and after 20 May 1999), by section 62(1)﻿(i) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) *income other than reportable income*: inserted, on 1 April 2019, by section 5(25) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *income statement*: repealed, on 1 April 2019, by section 5(26) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -1394,7 +1392,9 @@
 - Section 3(1) *inflation-indexed instrument*: inserted, on 30 June 2014, by section 151(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) *inform*: inserted, on 2 June 2016, by section 76(6) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) *information*: inserted, on 1 July 2017, by section 9(5) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 3(1) *information demand*: inserted, on 18 March 2019, by section 5(28) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *information holder*: inserted, on 21 June 2005, by section 120(3) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 3(1) *information requisition*: repealed, on 18 March 2019, by section 5(29) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *initial late payment penalty*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(28) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *initial late payment penalty*: amended, on 19 December 2007, by section 188(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 3(1) *Inland Revenue officer*: repealed, on 18 March 2019, by section 5(30) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

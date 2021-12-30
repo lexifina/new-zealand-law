@@ -295,4 +295,6 @@ Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31): se
 
 Tax Administration Amendment Act 1995 (1995 No 24)
 
+Tax Administration Act 1994 (1994 No 166): sections 46C(3C), 227B(6)
+
 Public Finance Act 1989 (1989 No 44): section 65R(3)
