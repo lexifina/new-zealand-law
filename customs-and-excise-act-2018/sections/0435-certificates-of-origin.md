@@ -38,18 +38,29 @@
 
   - **(a)** the Free Trade Agreement between the Government of New Zealand and the Government of the People’s Republic of China done at Beijing on 7 April 2008 (the **China FTA**); or
 
-  - **(b)** the Agreement Establishing the ASEAN–Australia–New Zealand Free Trade Area done at Cha-am, Phetchaburi, Thailand on 27 February 2009 (**AANZFTA**).
+  - **(b)** the Agreement Establishing the ASEAN–Australia–New Zealand Free Trade Area done at Cha-am, Phetchaburi, Thailand on 27 February 2009 (**AANZFTA**); or
+
+  - **(c)** the Regional Comprehensive Economic Partnership done at Hanoi, Vietnam, on 15 November 2020 (the **RCEP**).
 
 - **(7)** In this section, **party to a free trade agreement** means—
 
   - **(a)** in relation to the China FTA, the People’s Republic of China:
 
-  - **(b)** in relation to AANZFTA, a specified AANZFTA party (*see* subsection (8)).
+  - **(b)** in relation to AANZFTA, a specified AANZFTA party (*see* subsection (8)):
 
-- **(8)** The Governor-General may, by Order in Council, declare a country that is a party to AANZFTA to be a specified AANZFTA party for the purposes of this section.
+  - **(c)** in relation to the RCEP, a specified RCEP party (*see* subsection (8)).
+
+- **(8)** For the purposes of this section, the Governor-General may, by Order in Council, declare—
+
+  - **(a)** a country that is a party to AANZFTA to be a specified AANZFTA party:
+
+  - **(b)** a country that is a party to the RCEP to be a specified RCEP party.
 
 - **(9)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
+- Section 435(6)﻿(c): inserted, on 1 January 2022, by section 4(1) of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40).
+- Section 435(7)﻿(c): inserted, on 1 January 2022, by section 4(2) of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40).
+- Section 435(8): replaced, on 1 January 2022, by section 4(3) of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40).
 - Section 435(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
