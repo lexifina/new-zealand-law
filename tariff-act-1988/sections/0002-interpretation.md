@@ -48,6 +48,8 @@
 
   **rate of duty** includes the term Free
 
+  **RCEP** means the Regional Comprehensive Economic Partnership done at Hanoi, Vietnam, on 15 November 2020
+
   **ship** means any kind of vessel used in navigation, not propelled by oars only
 
   **shipment** includes loading into an aircraft; and **to ship** and cognate expressions have corresponding meanings
@@ -59,6 +61,8 @@
   **specified CPTPP party** means a country that is for the time being declared by Order in Council under section 7A(1)﻿(baa) to be a specified CPTPP party for the purposes of this Act
 
   **specified PACER Plus party** means a country that is for the time being declared by Order in Council under section 7A(1)﻿(bb) to be a specified PACER Plus party for the purposes of this Act
+
+  **specified RCEP party** means a country that is for the time being declared by Order in Council under section 7A(1)﻿(bc) to be a specified RCEP party for the purposes of this Act
 
   **specified TPA party** means a country that is for the time being declared by Order in Council under section 7A(1)﻿(b) to be a specified TPA party for the purposes of this Act
 
@@ -114,11 +118,13 @@
 - Section 2(1) *preferential country*: inserted, on 1 January 2010, by section 5(4) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) *Preferential Tariff*: amended, on 1 June 2000, by section 3(2)﻿(a) of the Tariff (Zero Duty Removal) Amendment Act 2000 (2000 No 15).
 - Section 2(1) *prescribed*: amended, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
+- Section 2(1) *RCEP*: inserted, on 1 January 2022, by section 6 of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40).
 - Section 2(1) *Secretary*: repealed, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
 - Section 2(1) *South Pacific Regional Trade and Economic Co-operation Agreement*: inserted, on 23 February 1995, by section 2 of the Tariff Amendment Act 1994 (1994 No 163).
 - Section 2(1) *specified AANZFTA party*: inserted, on 1 January 2010, by section 5(4) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) *specified CPTPP party*: inserted, on 30 December 2018, by section 79 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 2(1) *specified PACER Plus party*: inserted, on 13 December 2020, by section 4 of the Tariff (PACER Plus) Amendment Act 2018 (2018 No 29).
+- Section 2(1) *specified RCEP party*: inserted, on 1 January 2022, by section 6 of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40).
 - Section 2(1) *specified TPA party*: inserted, on 1 May 2006, by section 5 of the Tariff (Trans-Pacific Strategic Economic Partnership) Amendment Act 2006 (2006 No 4).
 - Section 2(1) *specified TPA party*: amended, on 1 January 2010, by section 5(3) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) *specified TPP party*: inserted, on 30 December 2018, by section 79 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
