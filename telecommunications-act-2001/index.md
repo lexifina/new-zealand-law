@@ -894,12 +894,12 @@
 
 #### Subpart 3: Information disclosure by LFCs with undertakings
 
-> Subpart 3: inserted, on 1 July 2011, by section 81 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+> Subpart 3: repealed, on 1 January 2022, by section 38 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 
-- [Section 156AT: Purpose](sections/0156at-purpose.md)
-- [Section 156AU: Commission must require disclosure by LFCs](sections/0156au-commission-must-require-disclosure-by-lfcs.md)
-- [Section 156AV: Further powers of Commission relating to information disclosure](sections/0156av-further-powers-of-commission-relating-to-information-disclosure.md)
-- [Section 156AW: Commission may publish reports, etc, on information collected](sections/0156aw-commission-may-publish-reports-etc-on-information-collected.md)
+- [Section 156AT: Purpose](sections/0156at-purpose.md) *(repealed)*
+- [Section 156AU: Commission must require disclosure by LFCs](sections/0156au-commission-must-require-disclosure-by-lfcs.md) *(repealed)*
+- [Section 156AV: Further powers of Commission relating to information disclosure](sections/0156av-further-powers-of-commission-relating-to-information-disclosure.md) *(repealed)*
+- [Section 156AW: Commission may publish reports, etc, on information collected](sections/0156aw-commission-may-publish-reports-etc-on-information-collected.md) *(repealed)*
 
 #### Subpart 4: Undertakings relating to networks developed with Crown funding as part of Rural Broadband Initiative
 
