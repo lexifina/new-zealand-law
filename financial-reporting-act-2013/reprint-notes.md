@@ -24,6 +24,8 @@ See also PCO editorial conventions for consolidations.
 Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39):
 Part 3
 
+Financial Reporting (Inflation Adjustments) Regulations 2021 (LI 2021/307): regulations 4, 5
+
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulation 54
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
