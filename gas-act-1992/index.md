@@ -141,7 +141,7 @@
 
 - [Section 43S: Supplementary provision relating to regulations and rules](sections/0043s-supplementary-provision-relating-to-regulations-and-rules.md)
 - [Section 43TA: Regulations may provide for pecuniary penalties for consumers (other than domestic consumers)](sections/0043ta-regulations-may-provide-for-pecuniary-penalties-for-consumers-other-th.md)
-- [Section 43T: Supplementary empowering provision for regulations](sections/0043t-supplementary-empowering-provision-for-regulations.md)
+- [Section 43T: Supplementary empowering provision for regulations](sections/0043t-supplementary-empowering-provision-for-regulations.md) *(repealed)*
 
 *Provisions that apply if gas governance regulations or rules are in force*
 
@@ -150,6 +150,7 @@
 - [Section 43W: Limits on investigation powers](sections/0043w-limits-on-investigation-powers.md)
 - [Section 43X: Rulings Panel may make certain orders](sections/0043x-rulings-panel-may-make-certain-orders.md)
 - [Section 43Y: Restriction of remedies](sections/0043y-restriction-of-remedies.md)
+- [Section 43YA: Offence to breach compliance orders](sections/0043ya-offence-to-breach-compliance-orders.md)
 - [Section 43Z: Limit on tort claims against service providers](sections/0043z-limit-on-tort-claims-against-service-providers.md)
 
 *Appeals*
@@ -234,6 +235,15 @@
 > Subpart 4: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
 
 - [Section 43ZZR: Authorisations for purposes of Commerce Act 1986](sections/0043zzr-authorisations-for-purposes-of-commerce-act-1986.md)
+
+#### Subpart 5: High Court may impose pecuniary penalty on certain consumers for breach of gas industry regulations or rules
+
+> Subpart 5: inserted, on 12 January 2022, by section 19 of the Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30).
+
+- [Section 43ZZS: When High Court may order certain consumers to pay pecuniary penalty](sections/0043zzs-when-high-court-may-order-certain-consumers-to-pay-pecuniary-penalty.md)
+- [Section 43ZZT: Considerations for High Court in deciding on amount of pecuniary penalty](sections/0043zzt-considerations-for-high-court-in-deciding-on-amount-of-pecuniary-penal.md)
+- [Section 43ZZU: Rules of civil procedure and civil standard of proof apply](sections/0043zzu-rules-of-civil-procedure-and-civil-standard-of-proof-apply.md)
+- [Section 43ZZV: Only 1 pecuniary penalty order may be made for same conduct](sections/0043zzv-only-1-pecuniary-penalty-order-may-be-made-for-same-conduct.md)
 
 ### Part 5: Miscellaneous provisions
 

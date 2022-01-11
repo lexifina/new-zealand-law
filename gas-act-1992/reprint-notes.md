@@ -25,7 +25,8 @@ Legislation Act (Amendments to Legislation) Regulations 2021 (SL 2021/247): regu
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
-Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30): sections 4, 5, 7–12, 14, 18, 20
+Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30):
+Part 1
 
 Urban Development Act 2020 (2020 No 42): section 300
 

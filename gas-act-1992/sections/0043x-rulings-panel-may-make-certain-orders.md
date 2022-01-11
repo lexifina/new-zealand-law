@@ -10,7 +10,7 @@
 
   - **(d)** impose additional or more stringent record-keeping or reporting requirements under or in connection with any gas governance regulation or rule:
 
-  - **(e)** order an industry participant to pay a civil pecuniary penalty not exceeding $20,000:
+  - **(e)** order an industry participant to pay a civil pecuniary penalty not exceeding $200,000:
 
   - **(f)** order an industry participant to pay a sum by way of compensation to any other person:
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 43X: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+- Section 43X(1)﻿(e): amended, on 12 January 2022, by section 16 of the Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30).
