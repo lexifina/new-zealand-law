@@ -6,6 +6,8 @@
 
   - **(a)** the reasons for the decision; and
 
+  - **(ab)** the reasons an interim classification assessment was made under section 22A (if applicable), including the reasons for the Chief Censor’s belief described in section 22A(3); and
+
   - **(b)** the classification given to the publication; and
 
   - **(c)** where, pursuant to section 27, the Classification Office has imposed conditions on the public display of the publication, or any advertising poster or film poster relating to the publication, or both, those conditions; and
@@ -18,6 +20,7 @@
 
 ## History
 
+- Section 38(2)﻿(ab): inserted, on 1 February 2022, by section 10 of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
 - Section 38(2)﻿(d): substituted, on 21 May 2005, by section 14 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 38(2)﻿(d): amended, on 1 August 2021, by section 16 of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 38(2)﻿(e): added, on 21 May 2005, by section 14 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

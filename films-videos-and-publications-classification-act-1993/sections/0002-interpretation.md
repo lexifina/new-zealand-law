@@ -94,7 +94,7 @@ and **public exhibition** has a corresponding meaning
 
 **Information Unit** means the Information Unit established under section 88
 
-**Inspector** means an Inspector of Publications holding office under subsection (1) or subsection (2) of section 103; and includes a constable
+**Inspector** means an Inspector of Publications holding office under section 103(1) or (2), and includes a constable except for the purposes of Part 7A (*see* section 103(3))
 
 **interim restriction order**,—
 
@@ -113,6 +113,8 @@ and **public exhibition** has a corresponding meaning
 **newspaper** means any periodical publication published (whether in New Zealand or elsewhere) at intervals not exceeding 40 days, or any copy of, or part of any copy of, any such publication; and includes every publication that at any time accompanies and is distributed along with any newspaper
 
 **objectionable** has the meaning given to it in section 3
+
+**online content host** has the meaning given in section 119A as qualified by section 119B
 
 **package** includes anything in which goods may be cased, covered, enclosed, contained, or packed
 
@@ -146,7 +148,9 @@ whether self-contained or not
 
 - **(c)** a paper or other thing that has printed or impressed upon it, or otherwise shown upon it, 1 or more (or a combination of 1 or more) images, representations, signs, statements, or words:
 
-- **(d)** a thing (including, but not limited to, a disc, or an electronic or computer file) on which is recorded or stored information that, by the use of a computer or other electronic device, is capable of being reproduced or shown as 1 or more (or a combination of 1 or more) images, representations, signs, statements, or words
+- **(d)** a thing (including, but not limited to, a disc, or an electronic or computer file) on which is recorded or stored information that, by the use of a computer or other electronic device, is capable of being reproduced or shown as 1 or more (or a combination of 1 or more) images, representations, signs, statements, sounds, or words
+
+- **(e)** a copy of images or sounds that have been livestreamed, but not the livestreaming itself of those images or sounds (**livestream** has the meaning given in section 119A)
 
 **rating** means the description of the audience for which a film is suitable (as determined in accordance with regulations made under this Act) assigned to a film under this Act
 
@@ -214,12 +218,15 @@ and **public supply** has a corresponding meaning
 - Section 2 *commercial video on-demand content*: inserted, on 10 August 2020, by section 4(1) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 2 *film*: replaced, on 1 August 2021, by section 4(2) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 2 *film poster*: replaced, on 1 August 2021, by section 4(3) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
-- Section 2 *Inspector*: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 2 *Inspector*: replaced, on 1 February 2022, by section 4(1) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
 - Section 2 *label*: amended, on 21 May 2005, by section 3(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2 *newspaper*: substituted, on 27 April 1995, by section 3 of the Newspapers and Printers Act Repeal Act 1995 (1995 No 13).
+- Section 2 *online content host*: inserted, on 1 February 2022, by section 4(4) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
 - Section 2 *printed matter*: substituted, on 27 April 1995, by section 4(1) of the Newspapers and Printers Act Repeal Act 1995 (1995 No 13).
 - Section 2 *publication* paragraph (c): substituted, on 22 February 2005, by section 3(2) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2 *publication* paragraph (d): added, on 22 February 2005, by section 3(2) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 2 *publication* paragraph (d): amended, on 1 February 2022, by section 4(2) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+- Section 2 *publication* paragraph (e): inserted, on 1 February 2022, by section 4(3) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
 - Section 2 *register*: amended, on 1 October 2012, by section 4 of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 2 *search warrant*: amended, on 22 February 2005, by section 23(2) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2 *specified CVoD provider*: inserted, on 10 August 2020, by section 4(1) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).

@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021
+
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulation 11
 
 Secondary Legislation Act 2021 (2021 No 7): section 3

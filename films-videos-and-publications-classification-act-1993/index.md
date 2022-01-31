@@ -15,6 +15,7 @@
 - [Section 3C: Procedure for classification under sections 3A and 3B](sections/0003c-procedure-for-classification-under-sections-3a-and-3b.md)
 - [Section 3D: How sections 3A and 3B relate to sections 3 and 23(2)﻿(c)](sections/0003d-how-sections-3a-and-3b-relate-to-sections-3-and-23-2-c.md)
 - [Section 4: Classification of publications a matter of expert judgment](sections/0004-classification-of-publications-a-matter-of-expert-judgment.md)
+- [Section 4AA: Application of Harmful Digital Communications Act 2015](sections/0004aa-application-of-harmful-digital-communications-act-2015.md)
 - [Section 4A: Transitional, savings, and related provisions](sections/0004a-transitional-savings-and-related-provisions.md)
 - [Section 5: Act to bind the Crown](sections/0005-act-to-bind-the-crown.md)
 
@@ -36,6 +37,8 @@
 
 ### Part 3: Classification of publications
 
+> Heading: inserted, on 1 February 2022, by section 9 of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+
 > Heading: replaced, on 1 October 2012, by section 8 of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 
 > Heading: inserted, on 1 October 2012, by section 9 of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
@@ -48,6 +51,7 @@
 - [Section 12: Submission of films by labelling body](sections/0012-submission-of-films-by-labelling-body.md)
 - [Section 13: Submission of publications by others](sections/0013-submission-of-publications-by-others.md)
 - [Section 14: How to submit publications (officials)](sections/0014-how-to-submit-publications-officials.md)
+- [Section 14A: How to submit publications (online content hosts)](sections/0014a-how-to-submit-publications-online-content-hosts.md)
 - [Section 15: How to submit publications (others)](sections/0015-how-to-submit-publications-others.md)
 - [Section 16: Referral of notice of submission to complaints officer](sections/0016-referral-of-notice-of-submission-to-complaints-officer.md)
 - [Section 17: Submission to lapse if publication unobtainable](sections/0017-submission-to-lapse-if-publication-unobtainable.md)
@@ -56,6 +60,13 @@
 - [Section 20: Right to make submissions](sections/0020-right-to-make-submissions.md)
 - [Section 21: Other assistance](sections/0021-other-assistance.md)
 - [Section 22: No right to be heard](sections/0022-no-right-to-be-heard.md)
+
+*Interim classification assessments*
+
+- [Section 22A: Interim classification assessments by Classification Office](sections/0022a-interim-classification-assessments-by-classification-office.md)
+- [Section 22B: Notice, registration, and effect of interim classification assessments](sections/0022b-notice-registration-and-effect-of-interim-classification-assessments.md)
+- [Section 22C: No action to lie against officials](sections/0022c-no-action-to-lie-against-officials.md)
+- [Section 22D: No action to lie against service providers and online content hosts](sections/0022d-no-action-to-lie-against-service-providers-and-online-content-hosts.md)
 
 *Examination and classification of publications*
 
@@ -251,7 +262,25 @@
 - [Section 118A: Application of Customs and Excise Act 2018](sections/0118a-application-of-customs-and-excise-act-2018.md)
 - [Section 119: No action to lie](sections/0119-no-action-to-lie.md)
 
+### Part 7A: Take-down notices for objectionable online publications
+
+> Part 7A: inserted, on 1 February 2022, by section 12 of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+
+- [Section 119A: Definitions for Part 7A](sections/0119a-definitions-for-part-7a.md)
+- [Section 119B: Application of Part and regulations](sections/0119b-application-of-part-and-regulations.md)
+- [Section 119C: Issue of take-down notices](sections/0119c-issue-of-take-down-notices.md)
+- [Section 119D: Contents of take-down notices](sections/0119d-contents-of-take-down-notices.md)
+- [Section 119E: Online content host must comply with take-down notice](sections/0119e-online-content-host-must-comply-with-take-down-notice.md)
+- [Section 119F: No action to lie against officials](sections/0119f-no-action-to-lie-against-officials.md)
+- [Section 119G: No action to lie against online content host](sections/0119g-no-action-to-lie-against-online-content-host.md)
+- [Section 119H: Enforcement of take-down notices](sections/0119h-enforcement-of-take-down-notices.md)
+- [Section 119I: Remedies and costs](sections/0119i-remedies-and-costs.md)
+- [Section 119J: Review of take-down notices](sections/0119j-review-of-take-down-notices.md)
+- [Section 119K: Reporting](sections/0119k-reporting.md)
+
 ### Part 8: Offences
+
+> Heading: inserted, on 1 February 2022, by section 14 of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
 
 
 *Offences relating to labelling*
@@ -277,6 +306,10 @@
 - [Section 132: Exhibiting parts of a publication](sections/0132-exhibiting-parts-of-a-publication.md)
 - [Section 132A: Aggravating factor to be taken into account in sentencing, etc, for certain publications offences](sections/0132a-aggravating-factor-to-be-taken-into-account-in-sentencing-etc-for-cert.md)
 - [Section 132B: Presumption of imprisonment for repeat offenders](sections/0132b-presumption-of-imprisonment-for-repeat-offenders.md)
+
+*Offence to livestream objectionable content or share objectionable livestreamed content*
+
+- [Section 132C: Offence to livestream objectionable content or share objectionable livestreamed content](sections/0132c-offence-to-livestream-objectionable-content-or-share-objectionable-liv.md)
 
 *Miscellaneous offences*
 

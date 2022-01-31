@@ -4,6 +4,8 @@
 
   - **(a)** prescribing the forms of applications, warrants, and other documents required under this Act:
 
+  - **(ab)** prescribing information to be included in a take-down notice under section 119D:
+
   - **(b)** prescribing the matters in respect of which fees are payable under this Act; prescribing the amounts of the fees or the method by which they are to be assessed; and prescribing the persons to whom the fees are to be paid:
 
   - **(c)** exempting or providing for the exemption of any person or class of persons from liability to pay any fees payable under this Act:
@@ -86,6 +88,7 @@
 
 ## History
 
+- Section 149(1)﻿(ab): inserted, on 1 February 2022, by section 15 of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
 - Section 149(1)﻿(f)﻿(iii): inserted, on 10 August 2020, by section 22(1) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 149(1)﻿(ha): inserted, on 22 February 2005, by section 35 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 149(1)﻿(i)﻿(i): amended, on 1 October 2012, by section 23(1)﻿(a) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).

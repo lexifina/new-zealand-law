@@ -12,7 +12,7 @@
 
 - **(2A)** A person can have an electronic publication in that person's possession for the purposes of subsection (1) even though that person's actual or potential physical custody or control of the publication is not, or does not include, that person intentionally or knowingly using a computer or other electronic device to save the publication (or a copy of it).
 
-- **(2B)** **Electronic publication**, in subsection (2A), means a thing that is a publication under paragraph (d) of the definition of publication in section 2.
+- **(2B)** **Electronic publication**, in subsection (2A), means a thing that is a publication under paragraph (d) or (e) of the definition of publication in section 2.
 
 - **(2C)** Subsection (2A) is for the avoidance of doubt, and does not limit subsection (1).
 
@@ -77,6 +77,7 @@
 - Section 131(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 131(2A): inserted, on 7 May 2015, by section 5(3) of the Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015 (2015 No 42).
 - Section 131(2B): inserted, on 7 May 2015, by section 5(3) of the Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015 (2015 No 42).
+- Section 131(2B): amended, on 1 February 2022, by section 13 of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
 - Section 131(2C): inserted, on 7 May 2015, by section 5(3) of the Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015 (2015 No 42).
 - Section 131(4)﻿(h): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 131(4)﻿(j): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
