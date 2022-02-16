@@ -6,7 +6,7 @@
 
     - **(i)** has arrived in New Zealand from a place outside New Zealand and is required by or under a COVID-19 order to stay at an MIQF; and
 
-    - **(ii)** is a member of any prescribed class of persons; and
+    - **(ii)**
 
     - **(iii)** is not an exempt person; or
 
@@ -16,36 +16,10 @@
 
     - **(ii)** is not an exempt person.
 
-- **(2)** An **exempt person** is a person who—
-
-  - **(a)** is, for the time being, accorded privileges and immunities under—
-
-    - **(i)** the Vienna Convention on Diplomatic Relations in accordance with the Diplomatic Privileges and Immunities Act 1968; or
-
-    - **(ii)** the Vienna Convention on Consular Relations in accordance with the Consular Privileges and Immunities Act 1971; or
-
-  - **(b)** is officially recognised as accompanying family of a person described in paragraph (a); or
-
-  - **(c)** is an official of a government entity travelling to New Zealand to conduct business with—
-
-    - **(i)** New Zealand Ministers of the Crown; or
-
-    - **(ii)** a ministry or department of the New Zealand Government; or
-
-  - **(d)** is a holder of a diplomatic or other official passport entering or transiting through New Zealand—
-
-    - **(i)** en route to, or returning from, a diplomatic posting in a country other than New Zealand; or
-
-    - **(ii)** for the purpose of assisting with the operations of the embassy or consulate (in New Zealand or elsewhere) of the country for which the person holds a passport on which the person is travelling; or
-
-  - **(e)** is an official of a government entity entering or transiting through New Zealand en route to, or returning from, a third country—
-
-    - **(i)** where the purpose of the visit to the third country was or is to conduct official government-to-government business; and
-
-    - **(ii)** the person is able to provide evidence to verify that purpose; or
-
-  - **(f)** is, or is a member of a class of persons that is, exempted by or under regulations made under section 33A from paying the prescribed charges.
+- **(2)** An **exempt person** is a person who is, or is a member of a class of persons that is, exempted under regulations made under section 33A from paying the prescribed charges.
 
 ## History
 
 - Section 32E: inserted, on 6 August 2020, by section 8 of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 32E(1)﻿(a)﻿(ii): repealed, on 17 February 2022, by section 18(1) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Section 32E(2): replaced, on 17 February 2022, by section 18(2) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
