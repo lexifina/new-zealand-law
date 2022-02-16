@@ -21,4 +21,6 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+COVID-19 Public Health Response Amendment Act 2021 Commencement Order 2022
+
 COVID-19 Public Health Response Amendment Act 2021 Commencement Order 2021
