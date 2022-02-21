@@ -806,6 +806,8 @@ Canterbury earthquake relief) for the purposes of that section
 
 **class of policies** means life insurance policies that have substantially the same terms and conditions, and that are priced by the life insurer using substantially the same assumptions
 
+**clean vehicle discount scheme** means the clean vehicle discount scheme administered by the New Zealand Transport Agency
+
 **close company**—
 
 - **(a)** means, at any time, a company to which 1 of the following applies:
@@ -7607,6 +7609,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *class*: amended (with effect on 1 April 2017), on 30 March 2021, by section 135(11) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 *class closing animal balance*: inserted (with effect on 28 March 2012), on 17 July 2013, by section 98(11) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 *class of policies*: inserted, on 1 July 2010, by section 557(27) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *clean vehicle discount scheme*: inserted (with effect on 1 July 2021), on 22 February 2022, by section 26 of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
 - Section YA 1 *close company* paragraph (a)﻿(i): replaced, on 29 March 2018, by section 258 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *close company* paragraph (a)﻿(ii): replaced, on 29 March 2018, by section 258 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *close company* paragraph (b): repealed (with effect on 1 April 2008), on 30 March 2017, by section 288(9) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

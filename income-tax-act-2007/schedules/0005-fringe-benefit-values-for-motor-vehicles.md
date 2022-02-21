@@ -80,13 +80,23 @@ The highest of the following amounts is the relevant amount for clause 4(c):
 
 - **(b)** the cost of the vehicle to person A on the last acquisition of it by them.
 
+## 7B
+
+For the purposes of this schedule, if a person who owns a motor vehicle to which this schedule applies receives a payment under the clean vehicle discount scheme for the vehicle,—
+
+- **(a)** the cost price of the vehicle to the person on the first acquisition of it by them is net of the amount of the payment; and
+
+- **(b)** the cost of the vehicle to the person on the first acquisition of it by them is net of the amount of the payment.
+
+> Schedule 5 clause 7B: inserted (with effect on 1 July 2021), on 22 February 2022, by section 27(1) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
 ## 8
 
 To determine the value of a benefit under clause 1—
 
-- **(a)** any GST paid on the acquisition of a vehicle by the owner or lessor of the vehicle is—
+- **(a)** any GST paid on the acquisition of a vehicle by the owner or lessor of the vehicle is,—
 
-  - **(i)** included in the cost price of the motor vehicle or in the calculation of the motor vehicle’s tax value:
+  - **(i)** subject to clause 7B, included in the cost price of the motor vehicle or in the calculation of the motor vehicle’s tax value:
 
   - **(ii)** not reduced by an amount of input tax on the supply of the vehicle to the owner or lessor:
 
@@ -99,6 +109,10 @@ To determine the value of a benefit under clause 1—
   - **(ii)** the cost price is unable to be established to the satisfaction of the Commissioner by the person who acquires the vehicle; or
 
   - **(iii)** at the time the vehicle is acquired, the cost price to the person who acquires the vehicle is less than the market value because of an arrangement between that person and an associated person, and that arrangement has the purpose of defeating the intent and application of the FBT rules.
+
+> Schedule 5 clause 8(a): amended (with effect on 1 July 2021), on 22 February 2022, by section 27(2) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+> Schedule 5 clause 8(a)﻿(i): amended (with effect on 1 July 2021), on 22 February 2022, by section 27(3) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
 
 ## 9
 
