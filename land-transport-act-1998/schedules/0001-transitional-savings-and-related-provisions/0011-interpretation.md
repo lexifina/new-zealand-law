@@ -14,4 +14,4 @@ In this Part,—
 
 ## History
 
-- Schedule 2 clause 11: inserted, on 1 April 2021, by section 128 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Schedule 1 clause 11: inserted, on 1 April 2021, by section 128 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

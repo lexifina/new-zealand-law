@@ -4,5 +4,5 @@ If the Agency collected personal information when performing a Director function
 
 ## History
 
-- Schedule 2 clause 13: inserted, on 1 April 2021, by section 128 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Schedule 1 clause 13: inserted, on 1 April 2021, by section 128 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Schedule 1 clause 13: amended, on 1 April 2021, by section 21(1) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).

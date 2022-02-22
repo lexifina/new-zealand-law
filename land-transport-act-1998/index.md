@@ -620,9 +620,12 @@
 *Regulations*
 
 - [Section 167: Regulations](sections/0167-regulations.md)
+- [Section 167A: Regulations imposing fees and charges for purposes of clean vehicle discount scheme](sections/0167a-regulations-imposing-fees-and-charges-for-purposes-of-clean-vehicle-di.md)
+- [Section 167B: Regulations setting fees and charges for purpose of Part 13 (clean vehicle standard) requirements to import vehicles with zero carbon dioxide emissions](sections/0167b-regulations-setting-fees-and-charges-for-purpose-of-part-13-clean-vehi.md)
+- [Section 167C: Regulations for purposes of Part 13 (clean vehicle standard)](sections/0167c-regulations-for-purposes-of-part-13-clean-vehicle-standard.md)
 - [Section 168: Regulations relating to fees and charges for land transport](sections/0168-regulations-relating-to-fees-and-charges-for-land-transport.md)
 - [Section 168AAA: Regulations relating to register of land transport records](sections/0168aaa-regulations-relating-to-register-of-land-transport-records.md)
-- [Section 168AA: Land transport revenue to be paid into national land transport fund](sections/0168aa-land-transport-revenue-to-be-paid-into-national-land-transport-fund.md)
+- [Section 168AA: Land transport revenue to be paid into Crown Bank Account](sections/0168aa-land-transport-revenue-to-be-paid-into-crown-bank-account.md)
 - [Section 168AAB: Certain orders are confirmable instruments](sections/0168aab-certain-orders-are-confirmable-instruments.md) *(repealed)*
 - [Section 168A: Agency may declare that vehicle is mobility device or is not motor vehicle](sections/0168a-agency-may-declare-that-vehicle-is-mobility-device-or-is-not-motor-veh.md)
 - [Section 168B: Order in Council for certain land transport revenue](sections/0168b-order-in-council-for-certain-land-transport-revenue.md) *(repealed)*
@@ -644,6 +647,87 @@
 
 - [Section 169: Objectives of Minister](sections/0169-objectives-of-minister.md)
 - [Section 169A: Functions of Minister](sections/0169a-functions-of-minister.md)
+
+### Part 13: Clean vehicle standard
+
+> Part 13: inserted, on 23 February 2022, by section 10 of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+
+#### Subpart 1: Preliminary provisions
+
+> Subpart 1: inserted, on 23 February 2022, by section 10 of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+- [Section 170: Purpose of this Part](sections/0170-purpose-of-this-part.md)
+- [Section 171: Application of this Part](sections/0171-application-of-this-part.md)
+- [Section 172: Interpretation in this Part](sections/0172-interpretation-in-this-part.md)
+- [Section 173: Meaning of imported](sections/0173-meaning-of-imported.md)
+- [Section 174: Measurement and determination of carbon dioxide emissions](sections/0174-measurement-and-determination-of-carbon-dioxide-emissions.md)
+
+#### Subpart 2: Clean vehicle standard
+
+> Subpart 2: inserted, on 23 February 2022, by section 10 of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+> Heading: inserted, on 23 February 2022, by section 10 of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+> Heading: inserted, on 23 February 2022, by section 10 of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+> Heading: inserted, on 23 February 2022, by section 10 of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+> Heading: inserted, on 23 February 2022, by section 10 of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+> Heading: inserted, on 23 February 2022, by section 10 of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+
+*Targets for reducing carbon dioxide emissions*
+
+- [Section 175: Targets for reducing carbon dioxide emissions](sections/0175-targets-for-reducing-carbon-dioxide-emissions.md)
+- [Section 175A: Minister must review targets](sections/0175a-minister-must-review-targets.md)
+
+*Category 1 light vehicle importers: obligations and ways of complying with targets*
+
+- [Section 176: Category 1 light vehicle importers: annual, fleet-based compliance regime applies](sections/0176-category-1-light-vehicle-importers-annual-fleet-based-compliance-regim.md)
+- [Section 177: Charges payable by category 1 light vehicle importer if carbon dioxide emissions targets exceeded](sections/0177-charges-payable-by-category-1-light-vehicle-importer-if-carbon-dioxide.md)
+- [Section 178: Category 1 light vehicle importer may bank overachievement of carbon dioxide emissions target](sections/0178-category-1-light-vehicle-importer-may-bank-overachievement-of-carbon-d.md)
+- [Section 179: Category 1 light vehicle importer may defer obligation](sections/0179-category-1-light-vehicle-importer-may-defer-obligation.md)
+- [Section 180: Category 1 light vehicle importer may transfer carbon dioxide credits](sections/0180-category-1-light-vehicle-importer-may-transfer-carbon-dioxide-credits.md)
+
+*Category 2 light vehicle importers: obligations and ways of complying with targets*
+
+- [Section 181: Category 2 light vehicle importers: vehicle-by-vehicle compliance regime applies](sections/0181-category-2-light-vehicle-importers-vehicle-by-vehicle-compliance-regim.md)
+- [Section 182: Charges payable by category 2 light vehicle importer if emissions targets exceeded](sections/0182-charges-payable-by-category-2-light-vehicle-importer-if-emissions-targ.md)
+- [Section 183: Category 2 light vehicle importer may bank overachievement of carbon dioxide emissions](sections/0183-category-2-light-vehicle-importer-may-bank-overachievement-of-carbon-d.md)
+- [Section 184: Category 2 light vehicle importer may transfer carbon dioxide credits](sections/0184-category-2-light-vehicle-importer-may-transfer-carbon-dioxide-credits.md)
+
+*Carbon dioxide accounts: general provisions*
+
+- [Section 185: Vehicle importers must hold carbon dioxide accounts](sections/0185-vehicle-importers-must-hold-carbon-dioxide-accounts.md)
+- [Section 186: Director must allocate unique numbers for carbon dioxide accounts](sections/0186-director-must-allocate-unique-numbers-for-carbon-dioxide-accounts.md)
+- [Section 187: Carbon dioxide account information required for vehicle importation](sections/0187-carbon-dioxide-account-information-required-for-vehicle-importation.md)
+- [Section 188: Director to keep accessible record of carbon dioxide accounts](sections/0188-director-to-keep-accessible-record-of-carbon-dioxide-accounts.md)
+
+*Opening, closing, and suspension of carbon dioxide accounts*
+
+- [Section 189: Opening carbon dioxide accounts](sections/0189-opening-carbon-dioxide-accounts.md)
+- [Section 190: Carbon dioxide account holder may require Director to close account](sections/0190-carbon-dioxide-account-holder-may-require-director-to-close-account.md)
+- [Section 191: When Director may close carbon dioxide accounts](sections/0191-when-director-may-close-carbon-dioxide-accounts.md)
+- [Section 192: Director may suspend carbon dioxide accounts](sections/0192-director-may-suspend-carbon-dioxide-accounts.md)
+- [Section 193: Application of general right of appeal to District Court](sections/0193-application-of-general-right-of-appeal-to-district-court.md)
+
+#### Subpart 3: Information gathering and enforcement powers
+
+> Subpart 3: inserted, on 23 February 2022, by section 10 of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+- [Section 194: Requirement to collect and keep information and records for purposes of clean vehicle standard](sections/0194-requirement-to-collect-and-keep-information-and-records-for-purposes-o.md)
+- [Section 195: Offence in relation to failure to collect data and keep records for purposes of clean vehicle standard](sections/0195-offence-in-relation-to-failure-to-collect-data-and-keep-records-for-pu.md)
+- [Section 196: Offence of knowingly producing false records or information](sections/0196-offence-of-knowingly-producing-false-records-or-information.md)
+- [Section 197: Inspection of records or other information](sections/0197-inspection-of-records-or-other-information.md)
+- [Section 197A: Offence in relation to production of records or other information](sections/0197a-offence-in-relation-to-production-of-records-or-other-information.md)
+- [Section 197B: Director may require person to supply information, produce documents, or give evidence](sections/0197b-director-may-require-person-to-supply-information-produce-documents-or.md)
+- [Section 197C: Offence in relation to requirement to supply information, produce documents, or give evidence](sections/0197c-offence-in-relation-to-requirement-to-supply-information-produce-docum.md)
+- [Section 197D: Privileges for person required to supply information, produce documents, or give evidence](sections/0197d-privileges-for-person-required-to-supply-information-produce-documents.md)
+- [Section 197E: Confidentiality of information and documents](sections/0197e-confidentiality-of-information-and-documents.md)
+- [Section 197F: Effect of proceedings](sections/0197f-effect-of-proceedings.md)
+- [Section 197G: Effect of final decision that exercise of powers under section 197B unlawful](sections/0197g-effect-of-final-decision-that-exercise-of-powers-under-section-197b-un.md)
 
 ### Part 13: Land transport strategies
 

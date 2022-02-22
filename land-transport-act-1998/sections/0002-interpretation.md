@@ -76,6 +76,8 @@
 
   **class exemption** means an exemption granted under section 168D(1)﻿(b)
 
+  **clean vehicle discount scheme** has the same meaning as in section 5(1) of the Land Transport Management Act 2003
+
   **Commissioner** means the Commissioner of Police
 
   **compulsory impairment test** means a test, carried out in a manner prescribed by the Minister of Police by notice (*see* subsection (6)), to determine whether a person’s capacity to drive is impaired
@@ -286,7 +288,11 @@
 
   - **(e)** the Road User Charges Act 2012
 
-  **land transport documents** means licences, permits, approvals, authorisations, exemptions, certificates, and similar documents issued under this Act, the Government Roading Powers Act 1989, the Railways Act 2005, or the Road User Charges Act 2012
+  **land transport documents** means—
+
+  - **(a)** licences, permits, approvals, authorisations, exemptions, certificates, and similar documents issued under this Act, the Government Roading Powers Act 1989, the Railways Act 2005, or the Road User Charges Act 2012; and
+
+  - **(b)** carbon dioxide accounts opened under section 189(2)
 
   **land transport record** means a record of a decision or any other thing that is included in the register of land transport records established by section 200E
 
@@ -311,6 +317,8 @@
   **light rail vehicle** has the same meaning as in section 4(1) of the Railways Act 2005
 
   **light rental service vehicle** means a rental service vehicle having a gross vehicle mass of not more than 3 500 kg
+
+  **light vehicle** means a motor vehicle that has a gross vehicle mass of not more than 3,500 kg
 
   **load**—
 
@@ -975,6 +983,7 @@
 - Section 2(1) *breath screening test*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *certificate of compliance*: inserted, on 29 December 2001, by section 4(1) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 2(1) *class exemption*: inserted, on 1 April 2021, by section 4 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 2(1) *clean vehicle discount scheme*: inserted, on 23 February 2022, by section 4(1) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
 - Section 2(1) *commercial public transport service*: repealed, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 2(1) *compulsory impairment test*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *compulsory impairment test*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
@@ -1033,7 +1042,7 @@
 - Section 2(1) *infringement offence* paragraph (ca): inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) *invalid carriage*: repealed, on 22 June 2005, by section 4(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *land transport Act*: inserted, on 1 September 2020, by section 24(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 2(1) *land transport documents*: amended, on 1 September 2020, by section 24(8) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 2(1) *land transport documents*: replaced, on 23 February 2022, by section 4(2) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
 - Section 2(1) *land transport record*: inserted, on 1 September 2020, by section 24(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *land transport register* paragraph (a): amended, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
 - Section 2(1) *land transport register* paragraph (a): amended, on 1 October 2007, by section 4(7) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -1045,6 +1054,7 @@
 - Section 2(1) *licensed* paragraph (b): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *light rail vehicle*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *light rental service vehicle*: amended, on 11 August 2017, by section 46(6) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) *light vehicle*: inserted, on 23 February 2022, by section 4(1) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
 - Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *logbook*: amended, on 1 April 2021, by section 24(9) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *logbook*: amended, on 1 October 2007, by section 4(8) of the Land Transport Amendment Act 2005 (2005 No 77).

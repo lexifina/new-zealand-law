@@ -33,7 +33,7 @@
 
 ### Part 2: Provisions relating to Land Transport (NZTA) Legislation Amendment Act 2020
 
-> Schedule 2 Part 2: inserted, on 1 April 2021, by section 128 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+> Schedule 1 Part 2: inserted, on 1 April 2021, by section 128 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 - [Clause 11: Interpretation](0011-interpretation.md)
 - [Clause 12: Matters, documents, decisions, etc, not affected by transfer of Director functions](0012-matters-documents-decisions-etc-not-affected-by-transfer-of-director-f.md)
@@ -59,6 +59,13 @@
 - [Clause 17: Application of subpart](0017-application-of-subpart.md)
 - [Clause 18: Exemptions granted under section 168D](0018-exemptions-granted-under-section-168d.md)
 - [Clause 19: Transport instruments](0019-transport-instruments.md)
+
+### Part 4: Provisions relating to Land Transport (Clean Vehicles) Amendment Act 2022
+
+> Schedule 1 Part 4: inserted, on 23 February 2022, by section 15(a) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+- [Clause 20: Interpretation](0020-interpretation.md)
+- [Clause 21: Transitional provision concerning regulations relating to motor vehicle labelling](0021-transitional-provision-concerning-regulations-relating-to-motor-vehicl.md)
 
 ## History
 

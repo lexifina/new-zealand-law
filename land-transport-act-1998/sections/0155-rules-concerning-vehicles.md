@@ -26,7 +26,11 @@
 
     - **(ii)** set out procedures to verify compliance with standards and requirements of the regulations and the rules:
 
-    - **(iii)** provide for the recording and making available of information about vehicles (including their systems, components, devices, fittings, and equipment).
+    - **(iii)** provide for the recording and making available of information about vehicles (including their systems, components, devices, fittings, and equipment):
+
+  - **(g)** prescribe requirements for the provision of information and data related to vehicles in terms of their fuel or energy consumption, efficiency, or carbon dioxide emissions:
+
+  - **(h)** prescribe formulas or methodologies for the purposes of determining the fuel or energy consumption, efficiency, or carbon dioxide emissions of a vehicle, including to estimate a value where information or data is incomplete or a test cycle other than the approved test cycle (within the meaning of section 172(1)) has been used:
 
 - **(2)** Ordinary rules under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
@@ -34,4 +38,6 @@
 
 - Section 155(1)﻿(ea): inserted, on 16 January 2006, by section 75 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 155(1)﻿(f): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 155(1)﻿(g): inserted, on 23 February 2022, by section 5 of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 155(1)﻿(h): inserted, on 23 February 2022, by section 5 of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
 - Section 155(2): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

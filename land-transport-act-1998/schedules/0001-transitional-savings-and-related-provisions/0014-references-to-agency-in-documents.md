@@ -10,4 +10,4 @@ On and from the transfer date, a reference to the Agency in a land transport doc
 
 ## History
 
-- Schedule 2 clause 14: inserted, on 1 April 2021, by section 128 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Schedule 1 clause 14: inserted, on 1 April 2021, by section 128 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
