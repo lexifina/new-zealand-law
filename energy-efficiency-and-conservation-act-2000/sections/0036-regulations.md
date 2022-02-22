@@ -6,6 +6,8 @@
 
   - **(b)** prescribing requirements in relation to the labelling of products, including all vehicles, in terms of their energy efficiency or proficiency in conserving energy:
 
+  - **(ba)** prescribing requirements in relation to the labelling of vehicles in terms of their carbon dioxide emissions and any financial rebates receivable or charges payable relating to those emissions:
+
   - **(c)** requiring specified classes of persons to provide, on the request of the Authority, evidence in the specified form that a minimum energy performance standard prescribed under paragraph (a) has been complied with:
 
   - **(d)** prescribing, for the purposes of paragraphs (a) to (c), the form and manner of testing or verifying the energy performance of energy-using products and services, including vehicles:
@@ -30,4 +32,5 @@
 
 ## History
 
+- Section 36(1)﻿(ba): inserted, on 23 February 2022, by section 24 of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
 - Section 36(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
