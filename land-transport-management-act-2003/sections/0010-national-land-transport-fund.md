@@ -12,7 +12,11 @@
 
 - **(2)** The inflows of the national land transport fund are—
 
-  - **(a)** land transport revenue, less any expenses or capital expenditure incurred under section 9(1) or (1A):
+  - **(a)** land transport revenue, less—
+
+    - **(i)** any expenses or capital expenditure incurred under section 9(1) or (1A); and
+
+    - **(ii)** the revenue received from charges paid pursuant to regulations made under section 167(1)﻿(j) of the Land Transport Act 1998 for the purpose of section 167A of that Act:
 
   - **(b)** any revenue received by the Agency for the management of Crown land, including leases and licences:
 
@@ -56,7 +60,7 @@
 
 - Section 10: substituted, on 1 August 2008, by section 14 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 10(1)﻿(b): amended, on 13 June 2013, by section 9(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 10(2)﻿(a): amended, on 1 September 2020, by section 6 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 10(2)﻿(a): replaced, on 23 February 2022, by section 20 of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
 - Section 10(2)﻿(ba): inserted, on 13 June 2013, by section 9(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 10(3)﻿(aa): inserted, on 1 July 2020, by section 8 of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 10(4): repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).

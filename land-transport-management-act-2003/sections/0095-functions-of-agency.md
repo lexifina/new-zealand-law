@@ -40,6 +40,8 @@
 
 ### General functions
 
+  - **(ma)** to administer the clean vehicle discount scheme funded under section 9(1E) and (1F) in accordance with this Act, the regulations made under section 167(1)﻿(j) of the Land Transport Act 1998 for the purpose of section 167A of that Act, and any direction under section 103 of the Crown Entities Act 2004:
+
   - **(n)** to deliver, or manage the delivery of, activities relating to research, education, and training in relation to the land transport system:
 
   - **(o)** to deliver, or manage the delivery of, activities for ticketing systems and payments in relation to the land transport system (and for this purpose, the statutory exemption in section 43 of the Commerce Act 1986 applies to any activities delivered or managed in accordance with this provision):
@@ -77,3 +79,4 @@
 ## History
 
 - Section 95: replaced, on 1 April 2021, by section 15 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 95(1)﻿(ma): inserted, on 23 February 2022, by section 21 of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).

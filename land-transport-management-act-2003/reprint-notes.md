@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2): sections 17–22
+
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulation 95
 
 Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): section 57

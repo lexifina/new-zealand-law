@@ -62,6 +62,20 @@
 
     - **(iv)** administration related to the particular capital project
 
+  **clean vehicle discount scheme**—
+
+  - **(a)** means the scheme administered by the Agency under section 95(1)﻿(ma), established for the purpose of promoting the transition of New Zealand’s light vehicle fleet to zero- and low-emission vehicles and reducing vehicle carbon dioxide emissions; and
+
+  - **(b)** includes—
+
+    - **(i)** the provision of rebates in relation to the carbon dioxide emissions of a vehicle; and
+
+    - **(ii)** the imposition of charges under section 167(1)﻿(j) of the Land Transport Act 1998 for the purpose of section 167A of that Act; and
+
+    - **(iii)** actual and reasonable costs incurred by the Agency in relation to administration of the scheme; and
+
+    - **(iv)** any funding provided to the Agency by the Crown for the purposes of the scheme and the repayment of that funding
+
   **coastal shipping** means the carriage of coastal cargo by means of any ship (as defined in section 2(1) of the Maritime Transport Act 1994), being carriage that is authorised by or under section 198 of that Act
 
   **combination of activities** means 2 or more activities from—
@@ -410,6 +424,7 @@
 - Section 5(1) *board*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *board member*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *bus service*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *clean vehicle discount scheme*: inserted, on 23 February 2022, by section 17 of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
 - Section 5(1) *collecting body*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *combination of activities*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *commercial public transport service*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
