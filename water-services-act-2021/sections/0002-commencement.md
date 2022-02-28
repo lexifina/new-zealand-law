@@ -13,3 +13,4 @@
 ## History
 
 - Section 2(1)﻿(a): this Act brought into force (except for sections 58, 138, 139, 141(c) and (d), 144, 146(1)﻿(c), 147, and 148), on 15 November 2021, by clause 2(2) of the Water Services Act Commencement Order 2021 (SL 2021/354).
+- Section 2(1)﻿(a): section 58 brought into force, on 1 March 2022, by clause 2(1) of the Water Services Act Commencement Order 2021 (SL 2021/354).
