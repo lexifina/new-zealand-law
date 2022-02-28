@@ -7,7 +7,7 @@
 
 ### Part 1: Provisions relating to Food Safety Law Reform Act 2018
 
-- [Clause 1: Operator of existing RMP to provide information now required with application to register programme](0001-operator-of-existing-rmp-to-provide-information-now-required-with-appl.md)
+- [Clause 1: Operator of existing RMP to provide information now required with application to register programme](0001-operator-of-existing-rmp-to-provide-information-now-required-with-appl.md) *(repealed)*
 
 *Saving of notices issued by Director-General*
 

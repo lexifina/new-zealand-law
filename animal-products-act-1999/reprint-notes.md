@@ -70,4 +70,7 @@ Animal Products Act Commencement Order 2000
 
 Animal Welfare Act 1999 (1999 No 142): section 194
 
+Animal Products Act 1999 (1999 No 93):
+Schedule 1 clause 1(5)
+
 Interpretation Act 1999 (1999 No 85): section 38
