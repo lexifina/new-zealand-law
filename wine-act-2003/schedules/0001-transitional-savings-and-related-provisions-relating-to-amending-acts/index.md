@@ -7,7 +7,7 @@
 
 ### Part 1: Provisions relating to Food Safety Law Reform Act 2018
 
-- [Clause 1: Operator of existing WSMP to provide information now required with application to register plan](0001-operator-of-existing-wsmp-to-provide-information-now-required-with-app.md)
+- [Clause 1: Operator of existing WSMP to provide information now required with application to register plan](0001-operator-of-existing-wsmp-to-provide-information-now-required-with-app.md) *(repealed)*
 
 *Saving of notices issued by Director-General*
 
