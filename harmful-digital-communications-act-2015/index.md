@@ -50,6 +50,8 @@
 
 - [Section 21: Offence of non-compliance with order](sections/0021-offence-of-non-compliance-with-order.md)
 - [Section 22: Causing harm by posting digital communication](sections/0022-causing-harm-by-posting-digital-communication.md)
+- [Section 22A: Posting intimate visual recording without consent](sections/0022a-posting-intimate-visual-recording-without-consent.md)
+- [Section 22B: Court may make civil order during proceedings for offence under section 22A](sections/0022b-court-may-make-civil-order-during-proceedings-for-offence-under-sectio.md)
 
 *Liability of online content host*
 

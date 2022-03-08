@@ -30,4 +30,8 @@
 
   - **(b)** in the case of a body corporate, a fine not exceeding $200,000.
 
-- **(4)** In this section, **victim** means the individual who is the target of a posted digital communication.
+- **(4)** This section does not apply if the posted digital communication is an intimate visual recording to which the offence in section 22A applies.
+
+## History
+
+- Section 22(4): replaced, on 9 March 2022, by section 7 of the Harmful Digital Communications (Unauthorised Posting of Intimate Visual Recording) Amendment Act 2022 (2022 No 3).
