@@ -76,7 +76,7 @@
 *Regulations*
 
 - [Section 36: Section 167 amended (Regulations)](sections/0036-section-167-amended-regulations.md)
-- [Section 37: New sections 167A and 167B inserted](sections/0037-new-sections-167a-and-167b-inserted.md)
+- [Section 37: New sections 167AAA and 167AAB inserted](sections/0037-new-sections-167aaa-and-167aab-inserted.md)
 
 *Analysing oral fluid samples for statistical or research purposes*
 
@@ -111,5 +111,5 @@
 
 ### Schedules
 
-- [Schedule 1: New Part 4 inserted into Schedule 1](schedules/0001-new-part-4-inserted-into-schedule-1.md)
+- [Schedule 1: New Part 6 inserted into Schedule 1](schedules/0001-new-part-6-inserted-into-schedule-1.md)
 - [Schedule 2: New Schedule 5 inserted](schedules/0002-new-schedule-5-inserted.md)

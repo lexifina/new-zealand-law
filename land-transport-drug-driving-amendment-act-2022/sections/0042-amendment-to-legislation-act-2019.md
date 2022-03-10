@@ -4,5 +4,5 @@
 
 - **(2)** In Schedule 4, insert in its appropriate alphanumeric order:
 
-| Land Transport Act 1998 |  | 167A(1) |
+| Land Transport Act 1998 |  | 167AAA(1) |
 | --- | --- | --- |

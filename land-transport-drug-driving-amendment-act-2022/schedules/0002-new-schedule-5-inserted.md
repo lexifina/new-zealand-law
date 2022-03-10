@@ -4,7 +4,7 @@
 
 ### 5: Blood concentration levels for offences related to drug driving
 
-*Made under ss 2, 167A, 167B*
+*Made under ss 2, 167AAA, 167AAB*
 
 ### 1: High-risk blood concentration levels for drug-driving offences
 

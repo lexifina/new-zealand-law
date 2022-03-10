@@ -1,10 +1,10 @@
-# Schedule 1: New Part 4 inserted into Schedule 1
+# Schedule 1: New Part 6 inserted into Schedule 1
 
 *Made under s 40*
 
-### 4: Provision relating to Land Transport (Drug Driving) Amendment Act 2022
+### 6: Provision relating to Land Transport (Drug Driving) Amendment Act 2022
 
-## 20: Review of amendments made by Land Transport (Drug Driving) Amendment Act 2022
+## 24: Review of amendments made by Land Transport (Drug Driving) Amendment Act 2022
 
 - **(1)** The Minister must appoint a reviewer to undertake a review of the amendments made by the Land Transport (Drug Driving) Amendment Act 2022—
 
@@ -18,7 +18,7 @@
 
   - **(b)** Ministry of Transport.
 
-- **(3)** The review undertaken under subclause (1) must, subject to clause 21, consider—
+- **(3)** The review undertaken under subclause (1) must, subject to clause 25, consider—
 
   - **(a)** the impact of the amendments; and
 
@@ -50,9 +50,9 @@
 
   - **(b)** a response to the review.
 
-## 21: Order for review to not consider matters
+## 25: Order for review to not consider matters
 
-- **(1)** The Governor-General may, by Order in Council, on the advice of the Minister, require that the review undertaken under clause 20 not consider 1 or more of the matters identified in clause 20(3).
+- **(1)** The Governor-General may, by Order in Council, on the advice of the Minister, require that the review undertaken under clause 24 not consider 1 or more of the matters identified in clause 24(3).
 
 - **(2)** Before advising the Governor-General to make an Order in Council under subclause (1), the Minister must present a paper to the House of Representatives explaining the reasons why, in the Minister’s view, the review should not consider the matters identified in the Order in Council.
 

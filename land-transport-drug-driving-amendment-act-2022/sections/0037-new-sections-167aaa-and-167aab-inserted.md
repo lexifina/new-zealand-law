@@ -1,8 +1,8 @@
-# Section 37: New sections 167A and 167B inserted
+# Section 37: New sections 167AAA and 167AAB inserted
 
 After section 167, insert:
 
-## 167A: Setting or amending high-risk and tolerance blood concentration levels for drug-driving offences
+## 167AAA: Setting or amending high-risk and tolerance blood concentration levels for drug-driving offences
 
 - **(1)** The Governor-General may, by Order in Council, in accordance with a recommendation of the Minister and the Minister of Police, amend Schedule 5 by doing any 1 or more of the following:
 
@@ -20,7 +20,7 @@ After section 167, insert:
 
 - **(3)** Before making a recommendation under subsection (1), the Ministers must, in respect of each qualifying drug referred to in the proposed order,—
 
-  - **(a)** seek and consider independent advice from independent experts appointed under section 167B on—
+  - **(a)** seek and consider independent advice from independent experts appointed under section 167AAB on—
 
     - **(i)** the specific effects of each drug referred to in the proposed order; and
 
@@ -34,7 +34,7 @@ After section 167, insert:
 
   - **(d)** consult the persons, representative groups, government departments, and Crown entities that the Ministers consider reasonable and appropriate to consult in the circumstances.
 
-- **(4)** The Minister may seek and consider independent advice from independent experts appointed under section 167B on any other matter the Minister considers appropriate before making a recommendation under subsection (1).
+- **(4)** The Minister may seek and consider independent advice from independent experts appointed under section 167AAB on any other matter the Minister considers appropriate before making a recommendation under subsection (1).
 
 - **(5)** The Governor-General may, by Order in Council, amend the name or description of any qualifying drug named or described in Schedule 5, if the amendment is necessary for the purpose of rendering that name or description consistent with the name or description of the qualifying drug in the Misuse of Drugs Act 1975.
 
@@ -44,9 +44,9 @@ After section 167, insert:
 
   - **(b)** if made under subsection (1), must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
 
-## 167B: Ministers may appoint independent experts for purposes of section 167A
+## 167AAB: Ministers may appoint independent experts for purposes of section 167AAA
 
-- **(1)** The Minister of Transport, the Minister of Police, and the Science Minister (the *Ministers*) may from time to time appoint 1 or more independent experts to advise the Ministers on matters relating to setting and amending high-risk blood concentration levels and tolerance blood concentration levels for qualifying drugs under section 167A.
+- **(1)** The Minister of Transport, the Minister of Police, and the Science Minister (the *Ministers*) may from time to time appoint 1 or more independent experts to advise the Ministers on matters relating to setting and amending high-risk blood concentration levels and tolerance blood concentration levels for qualifying drugs under section 167AAA.
 
 - **(2)** The independent experts appointed under subsection (1) must together have appropriate expertise in relevant medical and scientific fields, including pharmacology and toxicology.
 

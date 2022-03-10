@@ -10,4 +10,4 @@
 
 - **(2)** In section 61(2A), delete or (2)﻿(c).
 
-- **(3)** In section 61(3A), replace or section 56(1) or (2), or section 57A(1), or section 58(1), or section 60(1) with any of sections 56(1), 56(2), 57A(1), 57B(1), 57C(1), 58(1), and 60(1).
+- **(3)** In section 61(3A), replace section 56(1) or (2), or section 57A(1), or section 58(1), or section 60(1) with any of sections 56(1), 56(2), 57A(1), 57B(1), 57C(1), 58(1), and 60(1).
