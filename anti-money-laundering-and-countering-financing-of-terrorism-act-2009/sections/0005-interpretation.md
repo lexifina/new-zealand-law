@@ -386,6 +386,8 @@
 
     - **(vi)** the Customs and Excise Act 1996:
 
+    - **(vii)** the Russia Sanctions Act 2022:
+
   - **(c)** the performance by the New Zealand Security Intelligence Service or the Government Communications Security Bureau of its functions under the Intelligence and Security Act 2017:
 
   - **(d)** the detection and prevention of the harms specified in section 58(2) of the Intelligence and Security Act 2017:
@@ -667,6 +669,7 @@
 - Section 5(1) *international wire transfer*: inserted, on 1 July 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 5(1) *KiwiSaver scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) *law enforcement purposes*: replaced, on 11 August 2017, by section 5(5) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *law enforcement purposes* paragraph (b)﻿(vii): inserted, on 12 March 2022, by section 33(2) of the Russia Sanctions Act 2022 (2022 No 6).
 - Section 5(1) *law firm*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *lawyer*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *legal arrangement*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

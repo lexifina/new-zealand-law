@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Russia Sanctions Act 2022 (2022 No 6): section 33
+
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulation 83
 
 Financial Market Infrastructures Act 2021 (2021 No 13): section 162

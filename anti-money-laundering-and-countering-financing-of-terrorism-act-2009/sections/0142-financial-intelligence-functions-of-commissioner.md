@@ -32,6 +32,8 @@ The financial intelligence functions of the Commissioner are to—
 
 - **(ka)** receive and analyse financial intelligence relating to law enforcement purposes from international authorities authorised to perform functions broadly equivalent to the Commissioner’s financial intelligence functions:
 
+- **(kb)** co-operate with the Secretary of Foreign Affairs and Trade to implement and enforce the Russia Sanctions Act 2022:
+
 - **(l)** co-operate with the Ministry, the Ministry of Justice, AML/CFT supervisors, the New Zealand Customs Service, regulators, and any other relevant agencies to help ensure the effective implementation of the requirements under this Act and regulations.
 
 ## History
@@ -49,4 +51,5 @@ The financial intelligence functions of the Commissioner are to—
 - Section 142(h): amended, on 1 July 2017, by section 22(4) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 142(ja): inserted, on 1 July 2017, by section 22(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 142(ka): inserted, on 11 August 2017, by section 53(9) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 142(kb): inserted, on 12 March 2022, by section 33(4) of the Russia Sanctions Act 2022 (2022 No 6).
 - Section 142(l): amended, on 11 August 2017, by section 53(10) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

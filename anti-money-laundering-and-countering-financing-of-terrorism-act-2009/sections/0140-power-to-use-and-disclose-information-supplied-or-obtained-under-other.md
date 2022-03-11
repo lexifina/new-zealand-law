@@ -48,6 +48,8 @@
 
   - **(t)** the Reserve Bank of New Zealand Act 1989:
 
+  - **(ta)** the Russia Sanctions Act 2022:
+
   - **(u)** the Secondhand Dealers and Pawnbrokers Act 2004:
 
   - **(v)** the Tax Administration Act 1994:
@@ -66,3 +68,4 @@
 - Section 140(2)﻿(ha): inserted, on 24 October 2019, by section 5 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 140(2)﻿(pa): inserted, on 16 June 2020, by section 58 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 140(2)﻿(r): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
+- Section 140(2)﻿(ta): inserted, on 12 March 2022, by section 33(3) of the Russia Sanctions Act 2022 (2022 No 6).
