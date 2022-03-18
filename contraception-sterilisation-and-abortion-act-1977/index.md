@@ -28,6 +28,9 @@
 - [Section 11: Provision of abortion services to women more than 20 weeks pregnant](sections/0011-provision-of-abortion-services-to-women-more-than-20-weeks-pregnant.md)
 - [Section 12: Counselling](sections/0012-counselling.md)
 - [Section 13: Self-referral to abortion services](sections/0013-self-referral-to-abortion-services.md)
+- [Section 13A: Certain behaviour prohibited in safe areas](sections/0013a-certain-behaviour-prohibited-in-safe-areas.md)
+- [Section 13B: Power of constable to arrest without warrant](sections/0013b-power-of-constable-to-arrest-without-warrant.md)
+- [Section 13C: Regulations: safe areas](sections/0013c-regulations-safe-areas.md)
 
 *Miscellaneous provisions*
 

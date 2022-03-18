@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Act 2022
+
 Secondary Legislation 2021 (2021 No 7): section 3
 
 Abortion Legislation Act 2020 (2020 No 6):

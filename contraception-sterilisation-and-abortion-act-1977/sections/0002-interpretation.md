@@ -48,10 +48,18 @@ In this Act, unless the context otherwise requires,—
 
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
+**premises**, in relation to the provision of abortion services, means—
+
+- **(a)** the building in which the abortion services are provided; and
+
+- **(b)** the land on which that building is sited
+
 **qualified health practitioner**, in relation to the provision of abortion services, means a health practitioner who is acting in accordance with the Health Practitioners Competence Assurance Act 2003
 
-**safe area** means any premises at which abortion services are provided, and any area around those premises, prescribed in regulations made under section 17(1) as a safe area.
+**safe area** means any premises at which abortion services are provided, and any area around those premises, prescribed in regulations made under section 13C(1) as a safe area.
 
 ## History
 
 - Section 2: replaced, on 24 March 2020, by section 5 of the Abortion Legislation Act 2020 (2020 No 6).
+- Section 2 *premises*: inserted, on 19 March 2022, by section 4(2) of the Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Act 2022 (2022 No 8).
+- Section 2 *safe area*: amended, on 19 March 2022, by section 4(1) of the Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Act 2022 (2022 No 8).
