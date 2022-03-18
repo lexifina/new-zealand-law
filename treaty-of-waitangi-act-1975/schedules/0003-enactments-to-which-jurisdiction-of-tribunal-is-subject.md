@@ -66,6 +66,8 @@ Ngāti Rangi Claims Settlement Act 2019, section 15(4) and (5)
 
 Ngāti Rangiteaorere Claims Settlement Act 2014, section 16(4) and (5)
 
+Ngāti Rangitihi Claims Settlement Act 2022, section 15(4) and (5)
+
 Ngāti Rangiwewehi Claims Settlement Act 2014, section 16(4) and (5)
 
 Ngati Ruanui Claims Settlement Act 2003, section 15(3) and (4)
@@ -129,6 +131,8 @@ Waikato Raupatu Claims Settlement Act 1995, section 9(2)
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
 
 Waitaha Claims Settlement Act 2013, section 12(4) and (5)
+
+> Schedule 3: amended, on 19 March 2022, by section 16(2) of the Ngāti Rangitihi Claims Settlement Act 2022 (2022 No 7).
 
 > Schedule 3: amended, on 14 December 2021, by section 16(2) of the Ahuriri Hapū Claims Settlement Act 2021 (2021 No 54).
 

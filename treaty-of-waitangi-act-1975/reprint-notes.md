@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Ngāti Rangitihi Claims Settlement Act 2022 (2022 No 7): section 16
+
 Ahuriri Hapū Claims Settlement Act 2021 (2021 No 54): section 16
 
 Moriori Claims Settlement Act 2021 (2021 No 49): section 16
