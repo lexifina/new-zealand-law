@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Public Service (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022
+
 Public Service (Health New Zealand and Māori Health Authority) Order 2021
 
 Public Service (Ministry for Ethnic Communities) Order 2021

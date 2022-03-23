@@ -98,8 +98,17 @@ The Treasury
 |  |  | Ministry for Primary Industries |  |  |
 |  |  | Ministry of Transport |  |  |
 |  |  | New Zealand Customs Service |  |  |
+| Executive Board for the Elimination of Family Violence and Sexual Violence |  | Department of Corrections |  | Ministry of Justice |
+|  | Ministry of Education |  |  |  |
+|  | Ministry of Health |  |  |  |
+|  |  | Ministry of Justice |  |  |
+|  |  | Ministry of Māori Development—Te Puni Kōkiri |  |  |
+|  |  | Ministry of Social Development |  |  |
+|  |  | New Zealand Police |  |  |
+|  |  | Oranga Tamariki—Ministry for Children |  |  |
+|  |  | Public Service Commission |  |  |
 | Strategic Planning Reform Board |  | Department of Conservation |  | Ministry for the Environment |
-|  |  | Department of Internal Affairs |  |  |
+|  | Department of Internal Affairs |  |  |  |
 |  |  | Ministry for Culture and Heritage |  |  |
 |  |  | Ministry for Primary Industries |  |  |
 |  |  | Ministry for the Environment |  |  |
@@ -109,6 +118,8 @@ The Treasury
 |  |  | Ministry of Transport |  |  |
 |  |  | Office for Māori Crown Relations—Te Arawhiti |  |  |
 |  |  | The Treasury |  |  |
+
+> Schedule 2 Part 3: amended, on 24 March 2022, by clause 4 of the Public Service (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022 (SL 2022/25).
 
 > Schedule 2 Part 3: amended, on 29 April 2021, by clause 3 of the Public Service (Strategic Planning Reform Board) Order 2021 (LI 2021/54).
 
