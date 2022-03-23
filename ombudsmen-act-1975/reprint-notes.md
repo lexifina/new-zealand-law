@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Ombudsmen (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022
+
 Water Services Act 2021 (2021 No 36): section 206(1)
 
 Ombudsmen (Health New Zealand and Māori Health Authority) Order 2021
