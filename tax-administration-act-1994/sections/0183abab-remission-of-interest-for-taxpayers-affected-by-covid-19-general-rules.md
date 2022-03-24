@@ -20,7 +20,7 @@
 
     - **(ii)** made the payment as soon as practicable; and
 
-  - **(b)** no more than 24 months have passed since the date on which this section comes into force.
+  - **(b)** no more than 4 years and 15 days have passed since the date on which this section comes into force.
 
 - **(4)** The time limit imposed by subsection (3)﻿(b) may be extended by Order in Council made—
 
@@ -52,4 +52,5 @@
 - Section 183ABAB heading: replaced, on 7 August 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Section 183ABAB(1)﻿(c): amended (with effect on 15 April 2020), on 30 April 2020, by section 22(1)﻿(a) (and see section 22(2) for application) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 183ABAB(1)﻿(d): inserted (with effect on 15 April 2020), on 30 April 2020, by section 22(1)﻿(b) (and see section 22(2) for application) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Clause 183ABAB(3)﻿(b): amended, on 25 March 2022, by clause 4 of the Taxation (Extension of COVID-19 Interest Remission) Order 2022 (SL 2022/70).
 - Section 183ABAB(7): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -23,6 +23,8 @@ See also PCO editorial conventions for consolidations.
 
 Tax Administration (Extension of Power to Disclose Information Relating to COVID-19 Response) Order 2022
 
+Taxation (Extension of COVID-19 Interest Remission) Order 2022
+
 Russia Sanctions Act 2022 (2022 No 6): section 35
 
 Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52):
