@@ -16,8 +16,12 @@ The Minister of Research, Science and Innovation will lay a report before the Ho
 
 - **(f)** any other criteria specified by the Minister of Research, Science and Innovation.
 
-*Defined in this Act: research and development activities, research and development tax credits*
+*Defined in this Act: research and development activity, research and development tax credit*
 
 ## History
 
 - Section LY 10: inserted, on 1 April 2019, by section 10 (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LY 10 list of defined terms *research and development activities*: repealed (with effect on 1 April 2019), on 30 March 2022, by section 133(a) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section LY 10 list of defined terms *research and development activity*: inserted (with effect on 1 April 2019), on 30 March 2022, by section 133(a) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section LY 10 list of defined terms *research and development tax credit*: inserted (with effect on 1 April 2019), on 30 March 2022, by section 133(b) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section LY 10 list of defined terms *research and development tax credits*: repealed (with effect on 1 April 2019), on 30 March 2022, by section 133(b) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

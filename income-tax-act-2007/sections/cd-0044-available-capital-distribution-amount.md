@@ -71,6 +71,10 @@
 
   - **(e)** the amount is described in section CZ 9(1) (Available capital distribution amount: 1965 and 1985–1992).
 
+### Disposal of shares received in a share-for-share exchange
+
+- **(7B)** A company that sells or transfers to a person that is not associated, for consideration, shares that are capital property, and the shares were received by the company in a share-for-share exchange to which section CD 43(9) and (10) (Available subscribed capital (ASC) amount) apply, has a capital gain amount, in addition to any other capital gain amount, equal to the subscriptions amount not included, because of the application of section CD 43(10), for the relevant issue of the company’s shares in the share-for-share exchange.
+
 ### Capital gain amount: amalgamated company inheriting gain
 
 - **(8)** An amalgamated company is treated as deriving a capital gain amount at the time of the amalgamation equal to a capital gain amount of an amalgamating company to the extent to which—
@@ -79,9 +83,9 @@
 
   - **(b)** the amalgamating company’s capital gain amount was available for distribution at the time and was not distributed to anyone other than the amalgamated company.
 
-### Capital gain amount: consideration when debt forgiven within economic group
+### Capital gain amount: consideration when debt remitted within economic group
 
-- **(8B)** The amount of a debt to which section EW 46C (Consideration when debt forgiven within economic group) applies does not give rise to a capital gain amount if section CD 43(6D) does not apply to it.
+- **(8B)** The amount of a debt to which section EW 46C (Consideration when debt remitted within economic group) applies does not give rise to a capital gain amount if section CD 43(6D) does not apply to it.
 
 ### Capital gain amount: FIF income calculated using fair dividend rate or cost methods
 
@@ -204,8 +208,12 @@
 
 - Section CD 44(7)﻿(b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 4(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CD 44(7)﻿(db): inserted (with effect on 28 March 2012), on 24 February 2016, by section 75(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CD 44(7B) heading: inserted, on 30 March 2022, by section 54(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section CD 44(7B): inserted, on 30 March 2022, by section 54(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CD 44(8B) heading: inserted (with effect on 1 April 2008), on 30 March 2017, by section 23(1) (and see section 23(8)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 44(8B) heading: amended (with effect on 1 April 2008), on 30 March 2022, by section 54(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CD 44(8B): inserted (with effect on 1 April 2008), on 30 March 2017, by section 23(1) (and see section 23(8)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 44(8B): amended (with effect on 1 April 2008), on 30 March 2022, by section 54(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CD 44(8C) heading: inserted, on 29 March 2018, by section 16(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 44(8C): inserted, on 29 March 2018, by section 16(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 44(8D) heading: inserted, on 29 March 2018, by section 16(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

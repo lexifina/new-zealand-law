@@ -1,4 +1,4 @@
-# Section IP 3: Continuity breach: tax loss components of companies carried forward
+# Section IP 3: Ownership continuity breach: tax loss components of companies carried forward
 
 ### When this section applies
 
@@ -40,4 +40,5 @@
 
 ## History
 
+- Section IP 3 heading: amended (with effect on 1 April 2020), on 30 March 2022, by section 123 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section IP 3(1): amended (with effect on 1 April 2020), on 30 March 2021, by section 110 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

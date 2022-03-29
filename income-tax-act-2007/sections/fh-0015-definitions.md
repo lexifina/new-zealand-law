@@ -75,25 +75,13 @@
 
   - **(b)** not recognised in the other country or territory (the *overseas jurisdiction*) as being a person, or other entity, subject to taxation under the taxation law of the overseas jurisdiction in relation to income with a source in the overseas jurisdiction
 
-  **hybrid mismatch**, for a payment by a payer in a country or territory (the *payer jurisdiction*) to a payee in another country or territory (the *payee jurisdiction*), means a deduction for an amount of the payment if, in the absence of hybrid mismatch legislation,—
-
-  - **(a)** under the taxation law of—
-
-    - **(i)** the payer jurisdiction, the amount is taken into account as a deduction against income or equivalent tax relief in calculating the income of the payer subject to tax; and
-
-    - **(ii)** the payee jurisdiction, the amount is not recognised as ordinary income of a person or other entity within a reasonable period of time:
-
-  - **(b)** under the taxation law of—
-
-    - **(i)** the payer jurisdiction, the amount is taken into account as a deduction against income or equivalent tax relief in calculating the income of the payer subject to tax; and
-
-    - **(ii)** a jurisdiction other than the payer jurisdiction, the amount is taken into account as a deduction against income or equivalent tax relief in calculating the income of the payer subject to tax
+  **hybrid mismatch**, for a payment in a tax year by a payer in a country or territory (the *payer jurisdiction*) means an amount of a deduction for the payment that would be denied by the payer jurisdiction if the payer jurisdiction had legislation having an effect corresponding to that of subpart FH
 
   **hybrid mismatch legislation** means—
 
   - **(a)** this subpart:
 
-  - **(b)** legislation of a country or territory outside New Zealand having an intended effect corresponding to the effect of a provision in this subpart
+  - **(b)** legislation of a country or territory outside New Zealand having an intended effect corresponding to the effect of this subpart or a provision in this subpart
 
   **hybrid mismatch report** means the publication OECD (2015), *Neutralising the Effects of Hybrid Mismatch Arrangements, Action 2 – 2015 Final Report*, OECD/G20 Base Erosion and Profit Shifting Project, OECD Publishing, Paris
 
@@ -156,5 +144,7 @@
 ## History
 
 - Section FH 15: inserted, on 1 July 2018, by section 35(1) (and see section 35(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FH 15(1) *hybrid mismatch*: replaced (with effect on 1 July 2018), on 30 March 2022, by section 106(1) (and see section 106(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section FH 15(1) *hybrid mismatch legislation* paragraph (b): amended (with effect on 1 July 2018), on 30 March 2022, by section 106(2) (and see section 106(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section FH 15(1) *mismatch amount*: amended (with effect on 1 July 2018), on 18 March 2019, by section 200(1) (and see section 200(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section FH 15(1) *mismatch situation*: amended (with effect on 1 July 2018), on 18 March 2019, by section 200(2) (and see section 200(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

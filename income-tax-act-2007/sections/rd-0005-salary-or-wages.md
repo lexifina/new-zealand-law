@@ -26,7 +26,9 @@
 
     - **(iii)** a schedular payment:
 
-    - **(iv)** an amount of income described in section RD 3(3) and (4):
+    - **(iv)** an amount of income described in section RD 3B(3):
+
+    - **(ivb)** an amount of income described in section RD 3C(4):
 
     - **(v)** an employer's superannuation contribution other than a contribution referred to in subsection (9):
 
@@ -113,6 +115,8 @@
 - Section RD 5(1)﻿(b)﻿(ii): amended, on 1 April 2019, by section 252(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RD 5(1)﻿(b)﻿(iiib): inserted, on 5 December 2017, by section 30 of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
 - Section RD 5(1)﻿(b)﻿(iv): repealed (with effect on 7 December 2014), on 31 March 2015, by section 14(1) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section RD 5(1)﻿(c)﻿(iv): replaced (with effect on 30 March 2017), on 30 March 2022, by section 153 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section RD 5(1)﻿(c)﻿(ivb): inserted (with effect on 30 March 2017), on 30 March 2022, by section 153 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RD 5(1)﻿(c)﻿(v): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 126(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RD 5(1)﻿(c)﻿(v): substituted (with effect on 1 April 2008), on 6 October 2009, by section 504(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5(1)﻿(c)﻿(vi): amended, on 1 April 2012, by section 8(1) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).

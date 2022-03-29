@@ -126,7 +126,7 @@
 
   - **(b)** indicate in which of the following categories each item of affected property is included:
 
-    - **(i)** a building or grandparented structure:
+    - **(i)** a building:
 
     - **(ii)** commercial fit-out:
 
@@ -168,7 +168,7 @@
 
 - **(15)** This section overrides subpart EE (Depreciation).
 
-*Defined in this Act: adjusted tax value, amount, assessable income, building, commercial building, commercial fit-out, depreciable property, depreciation loss, depreciation recovery income, grandparented structure, income year, liquidation, notice, notify, return of income, settlor*
+*Defined in this Act: adjusted tax value, amount, assessable income, building, commercial building, commercial fit-out, depreciable property, depreciation loss, depreciation recovery income, income year, liquidation, notice, notify, return of income, settlor*
 
 ## History
 
@@ -177,5 +177,7 @@
 - Section EZ 23BB(1)﻿(g): amended, on 2 June 2016, by section 42(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EZ 23BB(9)﻿(a)﻿(i): amended (with effect on 4 September 2010), on 18 March 2019, by section 185(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section EZ 23BB(10): amended, on 2 June 2016, by section 42(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EZ 23BB(11)﻿(b)﻿(i): amended (with effect on 1 April 2020), on 30 March 2022, by section 99(1) (and see section 99(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EZ 23BB list of defined terms *grandparented structure*: repealed (with effect on 1 April 2020), on 30 March 2022, by section 99(2) (and see section 99(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section EZ 23BB list of defined terms *notify*: inserted, on 2 June 2016, by section 42(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EZ 23BB list of defined terms *settlor*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

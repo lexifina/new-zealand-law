@@ -6,7 +6,7 @@
 
 ### Limit on amount available
 
-- **(2)** In addition to the amount available under section IP 3(3) (Continuity breach: tax loss components of companies carried forward) but subject to the limit in section ID 3(2), the amount of the company’s loss balance that is carried forward to the tax year must be no more than the consolidated group’s net income for the relevant part of the tax year.
+- **(2)** In addition to the amount available under section IP 3(3) or IP 3B(3) (which relate to the carrying forward of tax losses for companies) but subject to the limit in section ID 3(2), the amount of the company’s loss balance that is carried forward to the tax year must be no more than the consolidated group’s net income for the relevant part of the tax year.
   For part-year calculations, *see* subpart IP (Meeting requirements for part-years).
 
 ### Financial statements
@@ -23,3 +23,7 @@
 - **(5)** This section overrides section ID 2.
 
 *Defined in this Act: amount, Commissioner, company, consolidated group, loss balance, net income, return of income, tax year*
+
+## History
+
+- Section ID 5(2): amended (with effect on 1 April 2020), on 30 March 2022, by section 121(1) (and see section 121(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

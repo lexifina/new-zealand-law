@@ -14,7 +14,7 @@
 
 ### Treatment of pre-amalgamation period
 
-- **(3)** For the purposes of section OA 8(7)﻿(b) and (8), in determining at a time after the amalgamation whether continuity of shareholding exists for the credit or debit in the memorandum account, the amalgamated company is treated for all times before the amalgamation as if—
+- **(3)** For the purposes of section OA 8(7) and (8), in determining at a time after the amalgamation whether continuity of shareholding exists for the credit or debit in the memorandum account, the amalgamated company is treated for all times before the amalgamation as if—
 
   - **(a)** it did not separately exist; and
 
@@ -28,4 +28,5 @@
 
 ## History
 
+- Section OA 9(3): amended (with effect on 1 April 2008), on 30 March 2022, by section 136 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section OA 9(4): amended, on 1 July 2012 (applying for income years beginning on or after that date), by section 86(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

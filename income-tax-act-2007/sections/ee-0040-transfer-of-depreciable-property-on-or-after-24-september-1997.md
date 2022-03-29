@@ -7,11 +7,11 @@
 
 ### Deduction for depreciation loss allowed in year of acquisition
 
-- **(2)** The associated person is allowed a deduction for an amount of depreciation loss for the item for the income year in which person A acquires it, or would have been allowed the deduction if section EE 11(1) had not applied.
+- **(2)** The associated person is allowed a deduction for an amount of depreciation loss for the item for the income year in which person A acquires it, or would have been allowed the deduction if section EE 11(1) had not applied, or if the rate for the item was not 0% in the case of a building with a rate of 0%.
 
 ### Deduction for depreciation loss allowed in year before acquisition
 
-- **(3)** The associated person was allowed a deduction for an amount of depreciation loss for the income year before that in which person A acquired it.
+- **(3)** The associated person was allowed a deduction for an amount of depreciation loss for the income year before that in which person A acquired it, or would have been allowed a deduction if the rate for the item was not 0% in the case of a building with a rate of 0%.
 
 ### When section DZ 9 applies
 
@@ -89,6 +89,8 @@
 
 ## History
 
+- Section EE 40(2): amended (with effect on 1 April 2011), on 30 March 2022, by section 79(1) (and see section 79(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EE 40(3): amended (with effect on 1 April 2011), on 30 March 2022, by section 79(2) (and see section 79(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section EE 40(9B) heading: inserted (with effect on 1 April 2020), on 30 March 2021, by section 35(1) (and see section 35(3) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EE 40(9B): inserted (with effect on 1 April 2020), on 30 March 2021, by section 35(1) (and see section 35(3) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EE 40(10): amended (with effect on 1 April 2008), on 30 March 2021, by section 35(2) (and see section 35(4) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

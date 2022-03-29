@@ -27,7 +27,7 @@
 
 ### Early balance date
 
-- **(6)** A reference to a person with an early balance date is a reference to a person who has approval under section 38 of the Tax Administration Act 1994 to file a return of income for a tax year on the basis of a corresponding income year that ends in a date between 1 October and the following 31 March, both days inclusive.
+- **(6)** A reference to a person with an early balance date is a reference to a person who has approval under section 38 of the Tax Administration Act 1994 to file a return of income for a tax year on the basis of a corresponding income year that ends in a date between 1 October and the following 30 March, both days inclusive.
   Unless the context requires otherwise, the year with the early balance date is the accounting year that corresponds with the tax year for which the reference is made.
 
 ### Late balance date
@@ -36,3 +36,7 @@
   Unless the context otherwise requires, the year with the late balance date is the accounting year that corresponds with the tax year in relation to which the reference is made.
 
 *Defined in this Act: accounting year, corresponding income year, early balance date, income year, late balance date, non-standard accounting year, non-standard balance date, non-standard income year, return of income, standard accounting year, standard balance date, standard income year*
+
+## History
+
+- Section YE 1(6): amended (with effect on 1 April 2008), on 30 March 2022, by section 174 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

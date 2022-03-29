@@ -26,7 +26,7 @@
 
     - **(iii)** if the person chooses to include the amount referred to in subsection (4), the same proportion of that amount, for each employee who provides R&D material, as the proportion of the employee’s salary or wages that is paid to the employee for providing R&D material:
 
-    - **(iv)** the amount paid to shareholder-employees, to which section RD 3(3) or (4) (PAYE income payments) apply, for providing R&D material:
+    - **(iv)** the amount paid to shareholder-employees, to which section RD 3B(3) or RD 3C(4) (which relate to income derived by shareholders who are employees) apply, for providing R&D material:
 
   - **(b)** *total labour expenditure* for a person, or an R&D group of which the person is a member, is the total, for amounts incurred in the income year or the part-year, of—
 
@@ -36,7 +36,7 @@
 
     - **(iii)** if the person makes the election referred to in paragraph (a)﻿(iii), the amount referred to in subsection (4) for each employee:
 
-    - **(iv)** the amount paid to shareholder-employees to which section RD 3(3) or (4) apply.
+    - **(iv)** the amount paid to shareholder-employees to which section RD 3B(3) or RD 3C(4) apply.
 
 ### Amount for optional inclusion in total R&D labour expenditure and total labour expenditure
 
@@ -63,3 +63,5 @@
 ## History
 
 - Section MX 3: inserted (with effect on 1 April 2015 and applying for income years beginning on or after that date), on 24 February 2016, by section 213(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MX 3(3)﻿(a)﻿(iv): amended (with effect on 30 March 2017), on 30 March 2022, by section 135(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section MX 3(3)﻿(b)﻿(iv): amended (with effect on 30 March 2017), on 30 March 2022, by section 135(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

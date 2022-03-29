@@ -40,6 +40,10 @@
 
 - **(6B)** Subpart DG (Expenditure related to use of certain assets) overrides this section for expenditure to which that subpart relates.
 
+### Relationship with subpart DH
+
+- **(6C)** Subpart DH (Interest incurred in relation to certain land) overrides this section for interest to which that subpart relates.
+
 ### Conduit financing arrangements
 
 - **(7)**
@@ -61,6 +65,8 @@
 - Section DB 7(6BA): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 69(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section DB 7(6B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 25(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section DB 7(6B): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 25(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DB 7(6C) heading: inserted (with effect on 27 March 2021), on 30 March 2022, by section 63 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section DB 7(6C): inserted (with effect on 27 March 2021), on 30 March 2022, by section 63 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section DB 7(7) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 70(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 7(7): repealed (with effect on 30 June 2009), on 6 October 2009, by section 70(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 7 list of defined terms *close company*: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 69(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

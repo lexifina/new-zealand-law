@@ -6,21 +6,31 @@
 
   - **(a)** a share in a company (the **spun-out company**) is transferred or issued to a shareholder in another company (the **original parent**); and
 
-  - **(b)** before the transfer or issue, the original parent is treated, under section YC 11(3), as holding a voting interest or market value interest in another company (the **spun-out subsidiary**); and
+  - **(b)** before the transfer or issue, the original parent is treated, under section YC 11(3), as holding a voting interest or market value interest (the *spun-out subsidiary interest*) in another company (the **spun-out subsidiary**); and
 
   - **(c)** before the transfer or issue, the original parent is treated as holding an interest in the spun-out company that is a voting interest of more than 50% or, if a market value circumstance exists, a market value interest of more than 50%, both calculated as if section YC 4 did not apply to treat the original parent's interests in the spun-out company as being held by others; and
 
   - **(d)** at the time of the transfer or issue, the original parent is a limited attribution company; and
 
-  - **(e)** after the transfer or issue, the spun-out company is treated under section YC 11(3) as holding the voting interest or market value interest in the spun-out subsidiary; and
+  - **(db)** after the transfer or issue, the interest in the spun-out company is treated under section YC 10 as being held by a notional single person; and
+
+  - **(e)** after the transfer or issue, the spun-out company is treated under section YC 11(3) as holding the spun-out subsidiary interest; and
 
   - **(f)** after the transfer or issue, the spun-out company is, at all times during the relevant period described in subsection (3), a limited attribution company.
 
-### Overriding look-through rule for spun-out company
+### Modified look-through rule for transitional ownership of spun-out company
 
-- **(2)** Section YC 4 is overridden and the spun-out company is treated as holding the voting interest or market value interest in the spun-out subsidiary—
+- **(1B)** For the purposes of applying the continuity provisions to the ownership of the spun-out company from the date of the transfer or issue, if the original parent is treated, in the absence of this subsection, as holding an interest in the spun-out company (the *spun-out company interest*) for a period (the *preceding ownership period*) ending with the transfer or issue, the notional single person referred to in subsection (1)﻿(db) is treated as holding the spun-out company interest—
 
-  - **(a)** for the period before the transfer or issue that the original parent was treated as holding the interest; and
+  - **(a)** during the preceding ownership period; and
+
+  - **(b)** to the extent to which, immediately after the transfer or issue, a group of persons exists who hold common interests in the original parent and the spun-out company, calculated on the assumption that the only voting interests and market value interests in those companies are those treated as held by a notional single person under section YC 10.
+
+### Modified look-through rule for transitional ownership of spun-out subsidiary
+
+- **(2)** Section YC 4 is overridden and the spun-out company is treated as holding the spun-out subsidiary interest—
+
+  - **(a)** for the period before the transfer or issue that the original parent was treated as holding the spun-out subsidiary interest; and
 
   - **(b)** for the purposes of applying the continuity provisions from the date of the transfer or issue; and
 
@@ -78,4 +88,12 @@
 
 ## History
 
+- Section YC 13(1)﻿(b): amended (with effect on 8 September 2021), on 30 March 2022, by section 173(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YC 13(1)﻿(c): substituted (with effect on 1 May 2011), on 29 August 2011, by section 132 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section YC 13(1)﻿(db): inserted (with effect on 8 September 2021), on 30 March 2022, by section 173(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section YC 13(1)﻿(e): amended (with effect on 8 September 2021), on 30 March 2022, by section 173(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section YC 13(1B) heading: inserted (with effect on 8 September 2021), on 30 March 2022, by section 173(4) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section YC 13(1B): inserted (with effect on 8 September 2021), on 30 March 2022, by section 173(4) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section YC 13(2) heading: replaced (with effect on 8 September 2021), on 30 March 2022, by section 173(5) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section YC 13(2): amended (with effect on 8 September 2021), on 30 March 2022, by section 173(6) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section YC 13(2)﻿(a): amended (with effect on 8 September 2021), on 30 March 2022, by section 173(7) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

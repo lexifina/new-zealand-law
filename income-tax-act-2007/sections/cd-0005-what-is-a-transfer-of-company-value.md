@@ -12,7 +12,7 @@
 
 - **(2)** A company (the *creditor*) provides money’s worth to a person (the *debtor*) if the debtor is released from an obligation to pay money to the creditor, either by agreement or by operation of law, except to the extent to which—
 
-  - **(a)** the obligation the debtor is released from is an amount of debt to which section EW 46C(4) (Consideration when debt forgiven within economic group) applies; and
+  - **(a)** the obligation the debtor is released from is an amount of debt to which section EW 46C(4) (Consideration when debt remitted within economic group) applies; and
 
   - **(b)** at the time the debtor is released, the debtor is a company that is a member of the same wholly-owned group as the creditor, and the debtor is described in section EW 46C(1)﻿(a) or (b).
 
@@ -35,6 +35,7 @@
 - Section CD 5 heading: amended, on 23 March 2020, by section 89(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CD 5(1): amended, on 23 March 2020, by section 89(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CD 5(2): replaced (with effect on 1 April 2008), on 30 March 2017, by section 16(1) (and see section 16(3)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 5(2)﻿(a): amended (with effect on 1 April 2008), on 30 March 2022, by section 51 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CD 5(2)﻿(a): amended (with effect on 1 April 2008), on 18 March 2019, by section 129(1) (and see section 129(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CD 5(2B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 12(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 5(2B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 12(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

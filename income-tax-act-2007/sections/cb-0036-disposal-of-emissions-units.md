@@ -80,6 +80,10 @@
 
   - **(b)** the unit’s cost, otherwise.
 
+### Cancellation of unit
+
+- **(8D)** If a person cancels an emissions unit, the person is treated as selling the unit for an amount of zero.
+
 ### Excluded income: pre-1990 forest land emissions unit
 
 - **(9)** Section CX 51B (Disposal of pre-1990 forest land emissions units) applies to the disposal to another person of a pre-1990 forest land emissions unit.
@@ -105,6 +109,8 @@
 - Section CB 36(8B): inserted, on 23 June 2020, by section 279 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section CB 36(8C) heading: inserted, on 23 June 2020, by section 279 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section CB 36(8C): inserted, on 23 June 2020, by section 279 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section CB 36(8D) heading: inserted (with effect on 1 January 2009), on 30 March 2022, by section 50(1) (and see section 50(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section CB 36(8D): inserted (with effect on 1 January 2009), on 30 March 2022, by section 50(1) (and see section 50(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CB 36(9) heading: substituted (with effect on 1 January 2009), on 7 September 2010, by section 6(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36(10) heading: added (with effect on 1 July 2010), on 7 September 2010, by section 6(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36(10): added (with effect on 1 July 2010), on 7 September 2010, by section 6(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

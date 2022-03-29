@@ -1,4 +1,4 @@
-# Section DV 18B: Cost base for shares when debt forgiven within economic group
+# Section DV 18B: Cost base for shares when debt remitted within economic group
 
 ### 
 
@@ -14,3 +14,4 @@ The maximum expenditure for the shareholder’s shares is the subscriptions amou
 ## History
 
 - Section DV 18B: inserted (with effect on 1 April 2008), on 30 March 2017, by section 51(1) (and see section 51(2)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section DV 18B heading: amended (with effect on 1 April 2008), on 30 March 2022, by section 77 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

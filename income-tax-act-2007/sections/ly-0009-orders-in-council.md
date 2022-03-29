@@ -46,10 +46,12 @@
 
 - **(5)** An Order in Council under this section expires on the date that is 3 years after the last day of the tax year that the Order first applies for.
 
-*Defined in this Act: eligible research and development expenditure, income year, loss, research and development activity, research and development tax credits, tax year*
+*Defined in this Act: eligible research and development expenditure, income year, loss, research and development activity, research and development tax credit, tax year*
 
 ## History
 
 - Section LY 9: inserted, on 1 April 2019, by section 10 (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section LY 9(4B) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section LY 9(4B): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section LY 9 list of defined terms *research and development tax credit*: inserted (with effect on 1 April 2019), on 30 March 2022, by section 132 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section LY 9 list of defined terms *research and development tax credits*: repealed (with effect on 1 April 2019), on 30 March 2022, by section 132 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

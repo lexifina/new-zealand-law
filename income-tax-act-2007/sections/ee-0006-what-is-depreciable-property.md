@@ -34,10 +34,11 @@
 
 - **(4)** For the purposes of this subpart, a person who owns a geothermal well is, for the geothermal energy proving period, treated as acquiring the well as property that declines in value and is to be available for use in carrying on a business for the purpose of deriving assessable income.
 
-*Defined in this Act: acquire, assessable income, business, depreciable intangible property, depreciable property, geothermal energy proving period, geothermal well, property, research and development activities*
+*Defined in this Act: acquire, assessable income, business, depreciable intangible property, depreciable property, geothermal energy proving period, geothermal well, property, research and development activity*
 
 ## History
 
 - Section EE 6(1)﻿(b): amended, on 1 April 2019, by section 6(1) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section EE 6(1)﻿(c): inserted, on 1 April 2019, by section 6(1) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
-- Section EE 6 list of defined terms *research and development activities*: inserted, on 1 April 2019, by section 6(2) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section EE 6 list of defined terms *research and development activities*: repealed (with effect on 1 April 2019), on 30 March 2022, by section 78 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EE 6 list of defined terms *research and development activity*: inserted (with effect on 1 April 2019), on 30 March 2022, by section 78 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

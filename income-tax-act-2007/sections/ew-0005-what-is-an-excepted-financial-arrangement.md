@@ -27,6 +27,20 @@
 
   - **(c)** gambling, including a New Zealand lottery, as those terms are defined in section 4(1) of the Gambling Act 2003.
 
+### Cryptocurrency
+
+- **(3BA)** A cryptocurrency is an excepted financial arrangement if the cryptocurrency does not meet the requirements of subsection (3BAB).
+
+### Exception: cryptocurrency producing specified returns on purchase price
+
+- **(3BAB)** A cryptocurrency is not an excepted financial arrangement if a consequence of ownership of the cryptocurrency is that the owner receives or is entitled to receive, during the period of ownership, amounts that are determined—
+
+  - **(a)** by reference to the quantity or value of the cryptocurrency; and
+
+  - **(b)** on a basis that is known by the owner in advance; and
+
+  - **(c)** not by reference to the profits of a business activity.
+
 ### Emissions unit
 
 - **(3B)** An emissions unit is an excepted financial arrangement.
@@ -93,6 +107,10 @@
 
 - **(13)** A share, or an option to acquire or to dispose of shares, is an excepted financial arrangement, if the share is acquired, or the person becomes a party to the option, on or after 20 May 1999.
   This subsection does not apply to a withdrawable share or to an option to acquire or to dispose of withdrawable shares.
+
+### Option over cryptocurrency
+
+- **(13B)** An option to acquire or to dispose of cryptocurrency is an excepted financial arrangement.
 
 ### Specified preference share
 
@@ -183,6 +201,10 @@
 - Section EW 5(2): amended, on 1 July 2010, by section 132(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5(3)﻿(a): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section EW 5(3)﻿(b): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
+- Section EW 5(3BA) heading: inserted (with effect on 1 January 2009), on 30 March 2022, by section 96(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EW 5(3BA): inserted (with effect on 1 January 2009), on 30 March 2022, by section 96(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EW 5(3BAB) heading: inserted (with effect on 1 January 2009), on 30 March 2022, by section 96(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EW 5(3BAB): inserted (with effect on 1 January 2009), on 30 March 2022, by section 96(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section EW 5(3B) heading: substituted (with effect on 1 January 2009), on 6 October 2009, by section 132(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5(3B): substituted (with effect on 1 January 2009), on 6 October 2009, by section 132(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5(3C) heading: replaced, on 30 November 2020, by section 280 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -195,6 +217,8 @@
 - Section EW 5(11B): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 56(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EW 5(11C) heading: inserted (with effect on 1 April 2018), on 26 June 2019, by section 63(1) (and see section 63(2) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EW 5(11C): inserted (with effect on 1 April 2018), on 26 June 2019, by section 63(1) (and see section 63(2) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EW 5(13B) heading: inserted (with effect on 1 January 2009), on 30 March 2022, by section 96(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EW 5(13B): inserted (with effect on 1 January 2009), on 30 March 2022, by section 96(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section EW 5 list of defined terms *emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 132(4)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5 list of defined terms *ETS unit*: repealed (with effect on 1 January 2009), on 6 October 2009, by section 132(4)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5 list of defined terms *greenhouse gas unit*: inserted, on 30 November 2020, by section 280 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

@@ -17,13 +17,13 @@
 
 - **(3)** The second event is the loss or theft of an item of property, if the item is not recovered in the income year in which the loss or theft occurs.
 
-### Irreparable damage or damage rendering building or grandparented structure useless
+### Irreparable damage or damage rendering building useless
 
 - **(4)** The third event is—
 
-  - **(a)** the irreparable damage of an item of property that is not a building or grandparented structure; or
+  - **(a)** the irreparable damage of an item of property that is not a building; or
 
-  - **(b)** the damage of an item of property that is a building or grandparented structure, or of the neighbourhood of the building or grandparented structure, causing the building or grandparented structure to be—
+  - **(b)** the damage of an item of property that is a building, or of the neighbourhood of the building, causing the building to be—
 
     - **(i)** useless for the purpose of deriving income; and
 
@@ -76,7 +76,10 @@
 - Section EE 47(2B) heading: replaced, on 23 March 2020 (with effect on 28 June 2018), by section 105 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section EE 47(2B): inserted (with effect on 28 June 2018), on 18 March 2019, by section 165 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section EE 47(4) heading: substituted (with effect on 4 September 2010), on 29 August 2011, by section 26 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EE 47(4) heading: amended (with effect on 1 April 2020), on 30 March 2022, by section 81(1) (and see section 81(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section EE 47(4): substituted (with effect on 4 September 2010), on 29 August 2011, by section 26 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EE 47(4)﻿(a): amended (with effect on 1 April 2020), on 30 March 2022, by section 81(2) (and see section 81(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EE 47(4)﻿(b): amended (with effect on 1 April 2020), on 30 March 2022, by section 81(3) (and see section 81(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section EE 47(11) heading: inserted, on 1 April 2017, by section 63(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EE 47(11): inserted, on 1 April 2017, by section 63(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EE 47 list of defined terms *aircraft engine*: inserted, on 1 April 2017, by section 63(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

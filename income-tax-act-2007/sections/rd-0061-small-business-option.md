@@ -22,7 +22,7 @@
 
   - **(a)** at the rate of 63.93% of the taxable value of a fringe benefit; or
 
-  - **(b)** by calculating for the relevant tax year the total pay of each employee under sections RD 50 and RD 53.
+  - **(b)** by calculating for the relevant tax year their FBT liability under sections RD 50 and RD 53.
 
 ### Replacing rate with calculated amount
 
@@ -45,6 +45,7 @@
 - Section RD 61(1)﻿(a): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by section 94(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RD 61(2): amended, on 2 June 2016, by section 60(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RD 61(3)﻿(a): amended, on 1 April 2021, by section 13 (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+- Section RD 61(3)﻿(b): amended (with effect on 1 April 2021), on 30 March 2022, by section 157 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RD 61(6): amended (with effect on 1 April 2008), on 6 October 2009, by section 518(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 61 list of defined terms *ask*: inserted, on 2 June 2016, by section 60(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RD 61 list of defined terms *employer's superannuation cash contribution*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 518(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

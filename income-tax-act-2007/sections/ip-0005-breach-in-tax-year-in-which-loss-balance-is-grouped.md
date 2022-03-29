@@ -14,7 +14,7 @@
 
     - **(ii)** the total of the amounts of net income for the common span of companies in the group; and
 
-  - **(b)** continuity of ownership in company A under section IC 2(1) (Threshold levels for grouping tax losses in tax year) applies in the common span; and
+  - **(b)** continuity of ownership in company A, or continuity of company A’s business activities, under section IC 2(1) (Threshold levels for grouping tax losses in tax year) applies in the common span; and
 
   - **(c)** company B provides the Commissioner with adequate financial statements under section IP 6; and
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section IP 5(2)﻿(a): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 84(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section IP 5(2)﻿(b): amended (with effect on 1 April 2020), on 30 March 2022, by section 126(1) (and see section 126(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

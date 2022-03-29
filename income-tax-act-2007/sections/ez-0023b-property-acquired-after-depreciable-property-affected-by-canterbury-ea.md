@@ -102,7 +102,7 @@
 
   - **(c)** be included in the same category under subsection (10)﻿(b) as the affected class with which the person links the item, if the affected class is described in subsection (10)﻿(b)﻿(i) or (ii); and
 
-  - **(d)** be located in greater Christchurch as that term is defined in section 4 of the Canterbury Earthquake Recovery Act 2011, if the item is a building, grandparented structure, or commercial fit-out.
+  - **(d)** be located in greater Christchurch as that term is defined in section 4 of the Canterbury Earthquake Recovery Act 2011, if the item is a building or commercial fit-out.
 
 ### Attribution of suspended recovery income to income year: other events
 
@@ -134,7 +134,7 @@
 
   - **(b)** indicate in which of the following categories each item of affected property is included:
 
-    - **(i)** a building or grandparented structure not referred to in subparagraph (iii):
+    - **(i)** a building not referred to in subparagraph (iii):
 
     - **(ii)** commercial fit-out not referred to in subparagraph (iii):
 
@@ -154,7 +154,7 @@
 
 ### Removal of link by election under section EZ 23BB
 
-- **(11B)** If a person in the current year has an amount of suspended recovery income for an affected class of buildings or grandparented structures and has made an election under this section to link replacement property (the *linked property*) to the affected class and has not incurred expenditure in acquiring the linked property,—
+- **(11B)** If a person in the current year has an amount of suspended recovery income for an affected class of buildings and has made an election under this section to link replacement property (the *linked property*) to the affected class and has not incurred expenditure in acquiring the linked property,—
 
   - **(a)** the person may choose to make an election under section EZ 23BB linking the affected class with replacement property, which may include linked property:
 
@@ -168,7 +168,7 @@
 
 - **(12)** This section overrides subpart EE (Depreciation).
 
-*Defined in this Act: adjusted tax value, amount, assessable income, building, commercial building, commercial fit-out, depreciable intangible property, depreciable property, depreciation loss, depreciation recovery income, grandparented structure, income year, liquidation, notice, notify, pool, pool method, return of income, straight-line method*
+*Defined in this Act: adjusted tax value, amount, assessable income, building, commercial building, commercial fit-out, depreciable intangible property, depreciable property, depreciation loss, depreciation recovery income, income year, liquidation, notice, notify, pool, pool method, return of income, straight-line method*
 
 ## History
 
@@ -194,12 +194,16 @@
 - Section EZ 23B(6)﻿(b): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(5)﻿(d) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(7)﻿(a): repealed (with effect on 4 September 2010), on 27 February 2014, by section 64(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(7)﻿(b): repealed (with effect on 4 September 2010), on 27 February 2014, by section 64(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(7)﻿(d): amended (with effect on 1 April 2020), on 30 March 2022, by section 98(1) (and see section 98(5) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section EZ 23B(8) heading: replaced (with effect on 4 September 2010), on 27 February 2014, by section 64(7) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(8): replaced (with effect on 4 September 2010), on 27 February 2014, by section 64(7) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(8)﻿(a): amended (with effect on 4 September 2010), on 18 March 2019, by section 184(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section EZ 23B(9): amended, on 2 June 2016, by section 41(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EZ 23B(10)﻿(b)﻿(i): amended (with effect on 1 April 2020), on 30 March 2022, by section 98(2) (and see section 98(5) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section EZ 23B(11B) heading: inserted (with effect on 4 September 2010), on 27 February 2014, by section 64(8) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(11B): inserted (with effect on 4 September 2010), on 27 February 2014, by section 64(8) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(11B): amended (with effect on 1 April 2020), on 30 March 2022, by section 98(3) (and see section 98(5) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section EZ 23B(11C) heading: inserted (with effect on 4 September 2010), on 27 February 2014, by section 64(8) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(11C): inserted (with effect on 4 September 2010), on 27 February 2014, by section 64(8) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B list of defined terms *grandparented structure*: repealed (with effect on 1 April 2020), on 30 March 2022, by section 98(4) (and see section 98(5) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section EZ 23B list of defined terms *notify*: inserted, on 2 June 2016, by section 41(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

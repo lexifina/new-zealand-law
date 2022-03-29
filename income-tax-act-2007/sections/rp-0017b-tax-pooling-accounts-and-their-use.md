@@ -16,7 +16,9 @@
 
   - **(d)** interest under Part 7 of the Tax Administration Act 1994 on an increased amount of tax described in subsection (3):
 
-  - **(e)** interest under Part 7 of the Tax Administration Act 1994 on the provisional tax or terminal tax described in subsection (4).
+  - **(e)** interest under Part 7 of the Tax Administration Act 1994 on the provisional tax or terminal tax described in subsection (4):
+
+  - **(f)** a new liability described in subsection (12).
 
 ### When original liability increased
 
@@ -60,13 +62,17 @@
 
 - **(4)** A person who chooses to use funds in a tax pooling account to satisfy an obligation for provisional tax (other than under the AIM method) for a tax year, terminal tax for a tax year, or interest under Part 7 of the Tax Administration Act 1994 on the provisional tax or terminal tax may ask the tax pooling intermediary to arrange the transfer of an amount to their tax account with the Commissioner as follows:
 
-  - **(a)** on or before the date that is 75 days after their terminal tax date for the tax year unless paragraph (b) or (c) applies:
+  - **(a)** on a day that—
 
-  - **(b)** on or before the date that is 76 days after their terminal tax date for the tax year if—
+    - **(i)** is, or is after, the first day of the person’s income year corresponding to the tax year; and
 
-    - **(i)** the person's balance date falls at the end of October, November, or December; and
+    - **(ii)** is, or is before, the day that is 75 days after the person’s terminal tax date for the tax year, unless paragraph (b) or (c) applies:
 
-    - **(ii)** the terminal tax date falls in a tax year that has a 29 February in it:
+  - **(b)** on a day that—
+
+    - **(i)** is, or is after, the first day of the person’s income year corresponding to the tax year; and
+
+    - **(ii)** is, or is before, the day that is 76 days after the person’s terminal tax date for the tax year, if the person’s balance date falls at the end of October, November, or December, and the terminal tax date falls in a tax year that includes a 29 February:
 
   - **(c)** if the amount is to be transferred from funds deposited on the person's behalf in the tax pooling account under section RP 18 and the person's return filing requirements have been met, at any time.
 
@@ -117,35 +123,63 @@
 
 ### When subsection (10) applies
 
-- **(9)** Subsection (10) applies when—
-
-  - **(a)** a person is liable for an increased amount of tax that relates to income tax or resident withholding tax; and
-
-  - **(b)** subsection (3)﻿(ab)﻿(ii) applies in relation to the amount; and
-
-  - **(c)** the person has not filed the return required by subsection (3)﻿(ab)﻿(i) before the voluntary disclosure is made.
+- **(9)**
 
 ### Commissioner's discretion to allow use of funds
 
-- **(10)** On application by the person, the Commissioner may notify the person that the person may use funds in a tax pooling account for the increased amount of tax, or for interest under Part 7 of the Tax Administration Act 1994 on that increased amount of tax, if the Commissioner is satisfied that—
-
-  - **(a)** the increased amount of tax arises as a result of an event or circumstance beyond the person’s control; and
-
-  - **(b)** the person has a reasonable justification or excuse for not filing the return by the required date; and
-
-  - **(c)** the person has an otherwise good compliance history for the 2 income years before the income year in which the voluntary disclosure referred to in subsection (3)﻿(ab)﻿(ii) is made.
+- **(10)**
 
 ### Review
 
-- **(11)** After the expiry of 1 year, but before the expiry of 2 years, after the commencement of subsection (10), the Commissioner must—
+- **(11)**
 
-  - **(a)** review the operation of subsections (9) and (10); and
+### When funds may be used to meet new liability for tax or interest
 
-  - **(b)** assess the impact of these subsections; and
+- **(12)** Subsection (13) applies when—
 
-  - **(c)** consider whether any amendments to the law are necessary or desirable and, in particular, whether these subsections are needed; and
+  - **(a)** a person is liable for an increased amount of a tax in a category referred to in subsection (14), or of interest under Part 7 of the Tax Administration Act 1994 (the *Part 7 interest*) on an increase in the amount of such a tax; and
 
-  - **(d)** report the findings to the Minister of Revenue.
+  - **(b)** the liability referred to in paragraph (a) (the *new liability*) does not relate to a liability of the person that arose from a return by the person, or an assessment of the person, made before the person becomes aware of the new liability; and
+
+  - **(c)** the person makes a voluntary disclosure of the new liability; and
+
+  - **(d)** the person notifies the Commissioner of the details of the new liability and the notification results in an assessment of the new liability or in an obligation to pay the new liability; and
+
+  - **(e)** the person makes the voluntary disclosure referred to in paragraph (c)—
+
+    - **(i)** within a reasonable time after the earliest time that the person or the person’s agent is aware of the person’s new liability; and
+
+    - **(ii)** before the date of the return referred to in paragraph (d); and
+
+    - **(iii)** before the person is notified, within the terms of section 141G(4) of the Tax Administration Act 1994, of a pending tax audit or investigation or that a tax audit or investigation has started.
+
+### Commissioner’s discretion to allow use of funds to meet new liability
+
+- **(13)** On application by the person, the Commissioner may notify the person that the person may use funds in a tax pooling account to meet the new liability, if the Commissioner is satisfied that the new liability did not arise as a result of a choice by the person not to comply with the person’s obligations under the Inland Revenue Acts or as a result of a failure by the person to take reasonable care to comply with those obligations.
+
+### Categories of tax that may be included in new liability
+
+- **(14)** The categories of tax that may be included in a new liability for the purposes of subsection (12) are—
+
+  - **(a)** ESCT:
+
+  - **(b)** FBT:
+
+  - **(c)** further income tax:
+
+  - **(d)** GST:
+
+  - **(e)** imputation penalty tax:
+
+  - **(f)** income tax:
+
+  - **(g)** NRWT:
+
+  - **(h)** PAYE:
+
+  - **(i)** RSCT:
+
+  - **(j)** RWT.
 
 *Defined in this Act: amount, amount of tax, apply, ask, assessment, balance date, Commissioner, corresponding income year, income tax, notice, notify, pay, provisional tax, return of income, tax account with the Commissioner, tax pooling account, terminal tax*
 
@@ -156,6 +190,7 @@
 - Section RP 17B(2)﻿(a): amended, on 1 April 2018, by section 44(1) (and see section 44(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RP 17B(2)﻿(d): amended, on 1 April 2019, by section 272(1) (and see section 272(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RP 17B(2)﻿(e): inserted, on 1 April 2019, by section 272(1) (and see section 272(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RP 17B(2)﻿(f): inserted, on 30 March 2022, by section 169(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RP 17B(3)﻿(ab): inserted, on 29 August 2011, by section 126(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(3)﻿(ac): inserted, on 29 August 2011, by section 126(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(3)﻿(bb): inserted (with effect on 3 July 2014), on 24 February 2016, by section 230(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -163,6 +198,8 @@
 - Section RP 17B(4) heading: substituted, on 29 August 2011, pursuant to section 126(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(4): substituted, on 29 August 2011, by section 126(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(4): amended, on 1 April 2019, by section 272(2) (and see section 272(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RP 17B(4)﻿(a): replaced, on 30 March 2022, by section 169(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section RP 17B(4)﻿(b): replaced, on 30 March 2022, by section 169(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RP 17B(4B) heading: inserted, on 29 August 2011, by section 126(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(4B): inserted, on 29 August 2011, by section 126(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(5) heading: replaced (with effect on 3 July 2014), on 24 February 2016, by section 230(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -179,13 +216,18 @@
 - Section RP 17B(7)﻿(d): replaced (with effect on 3 July 2014), on 24 February 2016, by section 230(8) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RP 17B(8) heading: added, on 29 August 2011, by section 126(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(8): added, on 29 August 2011, by section 126(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section RP 17B(9) heading: added, on 29 August 2011, by section 126(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section RP 17B(9): added, on 29 August 2011, by section 126(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section RP 17B(10) heading: added, on 29 August 2011, by section 126(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section RP 17B(10): replaced (with effect on 3 July 2014), on 24 February 2016, by section 230(9) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section RP 17B(10): amended, on 2 June 2016, by section 65(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section RP 17B(11) heading: added, on 29 August 2011, by section 126(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section RP 17B(11): added, on 29 August 2011, by section 126(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RP 17B(9) heading: repealed, on 30 March 2022, pursuant to section 169(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section RP 17B(9): repealed, on 30 March 2022, by section 169(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section RP 17B(10) heading: repealed, on 30 March 2022, pursuant to section 169(4) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section RP 17B(10): repealed, on 30 March 2022, by section 169(4) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section RP 17B(11) heading: repealed, on 30 March 2022, pursuant to section 169(5) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section RP 17B(11): repealed, on 30 March 2022, by section 169(5) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section RP 17B(12) heading: inserted, on 30 March 2022, by section 169(6) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section RP 17B(12): inserted, on 30 March 2022, by section 169(6) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section RP 17B(13) heading: inserted, on 30 March 2022, by section 169(6) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section RP 17B(13): inserted, on 30 March 2022, by section 169(6) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section RP 17B(14) heading: inserted, on 30 March 2022, by section 169(6) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section RP 17B(14): inserted, on 30 March 2022, by section 169(6) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RP 17B list of defined terms *apply*: inserted, on 2 June 2016, by section 65(4) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RP 17B list of defined terms *ask*: inserted, on 2 June 2016, by section 65(4) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RP 17B list of defined terms *balance date*: inserted, on 29 August 2011, by section 126(6) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

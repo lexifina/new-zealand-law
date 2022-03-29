@@ -44,7 +44,7 @@
 
     - **(i)** the term of the borrowing is more than the period that is the weighted average of the terms of the financial arrangements included in the total group debt of the borrower’s worldwide group under subpart FE (Interest apportionment on thin capitalisation):
 
-    - **(ii)** the amount of the borrowing is more than the amount that is 4 times the total value of the financial arrangements included in the total group debt of the borrower’s worldwide group under subpart FE.
+    - **(ii)** the amount of the borrower’s cross-border related borrowing, including the borrowing, is more than the amount that is 4 times the total value of the financial arrangements included in the total group debt of the borrower’s worldwide group under subpart FE.
 
 ### Quantities affecting adjustment to term
 
@@ -158,6 +158,7 @@
 
 - Section GC 18: inserted, on 1 July 2018, by section 42(1) (and see section 42(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section GC 18(4): replaced (with effect on 1 July 2018), on 30 March 2021, by section 82(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 18(4)﻿(b)﻿(ii): amended (with effect on 1 July 2018), on 30 March 2022, by section 114 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section GC 18(5)﻿(a)﻿(i): amended (with effect on 1 July 2018), on 30 March 2021, by section 82(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section GC 18(5)﻿(a)﻿(ii): amended (with effect on 1 July 2018), on 30 March 2021, by section 82(3) (and see section 82(15) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section GC 18(5)﻿(b)﻿(ii): amended (with effect on 1 July 2018), on 30 March 2021, by section 82(4) (and see section 82(15) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

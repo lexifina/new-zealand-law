@@ -35,15 +35,18 @@
 
 ### Meaning of group of persons
 
-- **(5)** For the purposes of subsection (4), a group of persons—
+- **(5)** For the purposes of subsection (4), a **group of persons**—
 
   - **(a)** means 2 or more persons when together all of the persons occupy, or have occupied, residential land described in subsection (2); and
 
   - **(b)** includes a person other than a natural person (the *non-natural person*), if another person referred to in paragraph (a) has significant involvement in, or control of, the activities of the non-natural person.
     For the avoidance of doubt, if the other person is able to direct, alone or as part of a group, the activities of the non-natural person, they have significant involvement in, or control of, the activities of the non-natural person.
 
-*Defined in this Act: beneficiary, bright-line date, bright-line grandparented home, bright-line period, dispose, dwelling, land, person, principal settlor, residential land, settlement, settlor, trustee, year*
+*Defined in this Act: beneficiary, bright-line date, bright-line grandparented home, bright-line period, dispose, dwelling, group of persons, land, person, principal settlor, residential land, settlor, trustee, year*
 
 ## History
 
 - Section CZ 40: inserted (with effect on 27 March 2021), on 30 March 2021, by section 26 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CZ 40(5): amended (with effect on 27 March 2021), on 30 March 2022, by section 62(1) (and see section 62(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section CZ 40 list of defined terms *group of persons*: inserted (with effect on 27 March 2021), on 30 March 2022, by section 62(2)﻿(a) (and see section 62(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section CZ 40 list of defined terms *settlement*: repealed (with effect on 27 March 2021), on 30 March 2022, by section 62(2)﻿(b) (and see section 62(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

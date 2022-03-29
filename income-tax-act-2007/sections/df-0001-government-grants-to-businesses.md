@@ -22,7 +22,11 @@
 
 ### When this section does not apply
 
-- **(1BA)** This section does not apply to the extent to which a payment described in subsection (1) is the payment of an R&D loss tax credit and the person’s expenditure is attributable to that payment.
+- **(1BA)** This section does not apply to the extent to which a payment described in subsection (1) is—
+
+  - **(a)** the payment of an R&D loss tax credit and the person’s expenditure is attributable to that payment:
+
+  - **(b)** an RDTI transition support payment and the person’s expenditure is attributable to that payment.
 
 ### When subsection (2) applies
 
@@ -65,7 +69,7 @@
 - Section DF 1(1)﻿(cb): inserted, on 30 April 2020, by section 5(1) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section DF 1(1)﻿(cc): inserted (with effect on 1 July 2020), on 6 August 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Section DF 1(1BA) heading: inserted (with effect on 1 April 2015 and applying for income years beginning on or after that date), on 24 February 2016, by section 100(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section DF 1(1BA): inserted (with effect on 1 April 2015 and applying for income years beginning on or after that date), on 24 February 2016, by section 100(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DF 1(1BA): replaced (with effect on 1 April 2019), on 30 March 2022, by section 69(1) (and see section 69(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section DF 1(1B) heading: inserted (with effect on 1 October 2010), on 21 December 2010, by section 42(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section DF 1(1B): inserted (with effect on 1 October 2010), on 21 December 2010, by section 42(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section DF 1(3): substituted (with effect on 1 October 2010), on 21 December 2010, by section 42(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

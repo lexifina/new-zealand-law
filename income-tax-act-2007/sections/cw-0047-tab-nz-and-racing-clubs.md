@@ -10,7 +10,11 @@
 
   - **(c)** Harness Racing New Zealand:
 
-  - **(d)** the New Zealand Greyhound Racing Association (Incorporated).
+  - **(d)** the New Zealand Greyhound Racing Association (Incorporated):
+
+  - **(e)** the Racing Integrity Board:
+
+  - **(f)** Racing New Zealand.
 
 ### Exempt income: racing clubs
 
@@ -22,4 +26,6 @@
 
 - Section CW 47 heading: amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section CW 47(1)﻿(a): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
+- Section CW 47(1)﻿(e): inserted (with effect on 1 August 2020) on 30 March 2022, by section 58 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section CW 47(1)﻿(f): inserted (with effect on 1 August 2020) on 30 March 2022, by section 58 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CW 47(2): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).

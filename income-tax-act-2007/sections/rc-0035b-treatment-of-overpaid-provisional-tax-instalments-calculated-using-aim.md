@@ -14,7 +14,7 @@
 
   - **(a)** a payment of tax for the shareholder-employee:
 
-  - **(b)** a refund of income tax paid to the company for the purposes of section OB 32 (ICA refund of income tax).
+  - **(b)** a refund of income tax paid to the company for the purposes of section OB 32 (ICA refund of tax or transfer from account).
 
 ### Maximum amount
 
@@ -33,4 +33,5 @@
 - Section RC 35B: inserted, on 1 April 2018, by section 185(1) (and see section 185(2) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RC 35B(2): amended (with effect on 1 April 2019), on 23 March 2020, by section 177(1) (and see section 177(4) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section RC 35B(2)﻿(a): replaced (with effect on 1 April 2019), on 23 March 2020, by section 177(2) (and see section 177(4) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RC 35B(2)﻿(b): amended, on 30 March 2022, by section 150 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RC 35B list of defined terms *shareholder-employee*: inserted (with effect on 1 April 2019), on 23 March 2020, by section 177(3) (and see section 177(4) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

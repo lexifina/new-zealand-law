@@ -96,7 +96,7 @@
 
   - **(a)** be included in the same category under subsection (11)﻿(b) as the affected class with which the person links the item, if the affected class is described in subsection (11)﻿(b)﻿(i), (ii), (vii), or (viii); and
 
-  - **(b)** if the item is a building, grandparented structure, or commercial fit-out, be located in an earthquake-affected area, as that term is defined in section 4 of the Hurunui/Kaikōura Earthquakes Recovery Act 2016, relating to—
+  - **(b)** if the item is a building or commercial fit-out, be located in an earthquake-affected area, as that term is defined in section 4 of the Hurunui/Kaikōura Earthquakes Recovery Act 2016, relating to—
 
     - **(i)** the Canterbury Regional Council (Environment Canterbury), the Hurunui District Council, the Kaikoura District Council, or the Marlborough District Council, if the affected property is located in an earthquake-affected area relating to 1 of those councils; or
 
@@ -132,19 +132,19 @@
 
   - **(b)** indicate in which of the following categories each item of affected property is included:
 
-    - **(i)** a building or grandparented structure not referred to in subparagraphs (iii) and (iv):
+    - **(i)** a building not referred to in subparagraphs (iii) and (iv):
 
     - **(ii)** commercial fit-out not referred to in subparagraphs (v) and (vi):
 
-    - **(iii)** buildings or grandparented structures for which the person uses the pool method and that are located in an earthquake-affected area, as that term is defined in section 4 of the Hurunui/Kaikōura Earthquakes Recovery Act 2016, (the *earthquake-affected area*) relating to the Canterbury Regional Council (Environment Canterbury), the Hurunui District Council, the Kaikoura District Council, or the Marlborough District Council:
+    - **(iii)** buildings for which the person uses the pool method and that are located in an earthquake-affected area, as that term is defined in section 4 of the Hurunui/Kaikōura Earthquakes Recovery Act 2016, (the *earthquake-affected area*) relating to the Canterbury Regional Council (Environment Canterbury), the Hurunui District Council, the Kaikoura District Council, or the Marlborough District Council:
 
-    - **(iv)** buildings or grandparented structures for which the person uses the pool method and that are located in an earthquake-affected area relating to the Wellington City Council, the Hutt City Council, or the Wellington Regional Council (Greater Wellington):
+    - **(iv)** buildings for which the person uses the pool method and that are located in an earthquake-affected area relating to the Wellington City Council, the Hutt City Council, or the Wellington Regional Council (Greater Wellington):
 
     - **(v)** commercial fit-outs for which the person uses the pool method and that are located in an earthquake-affected area relating to the Canterbury Regional Council (Environment Canterbury), the Hurunui District Council, the Kaikoura District Council, or the Marlborough District Council:
 
     - **(vi)** commercial fit-outs for which the person uses the pool method and that are located in an earthquake-affected area relating to the Wellington City Council, the Hutt City Council, or the Wellington Regional Council (Greater Wellington):
 
-    - **(vii)** depreciable property for which the person uses the pool method, other than a building, grandparented structure, or commercial fit-out:
+    - **(vii)** depreciable property for which the person uses the pool method, other than a building or commercial fit-out:
 
     - **(viii)** depreciable property not referred to in subparagraphs (i) to (vii); and
 
@@ -166,8 +166,14 @@
 
 - **(14)** This section overrides subpart EE (Depreciation).
 
-*Defined in this Act: adjusted tax value, amount, building, commercial fit-out, depreciable intangible property, depreciable property, depreciation loss, depreciation recovery income, diminishing value method, grandparented structure, income year, liquidation, notice, notify, pool, pool method, return of income, straight-line method*
+*Defined in this Act: adjusted tax value, amount, building, commercial fit-out, depreciable intangible property, depreciable property, depreciation loss, depreciation recovery income, diminishing value method, income year, liquidation, notice, notify, pool, pool method, return of income, straight-line method*
 
 ## History
 
 - Section EZ 23BC: inserted, on 30 March 2017 (applying for the 2015–16 and later income years), by section 92(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EZ 23BC(8)﻿(b): amended (with effect on 1 April 2020), on 30 March 2022, by section 100(1) (and see section 100(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EZ 23BC(11)﻿(b)﻿(i): amended (with effect on 1 April 2020), on 30 March 2022, by section 100(2) (and see section 100(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EZ 23BC(11)﻿(b)﻿(iii): amended (with effect on 1 April 2020), on 30 March 2022, by section 100(3) (and see section 100(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EZ 23BC(11)﻿(b)﻿(iv): amended (with effect on 1 April 2020), on 30 March 2022, by section 100(4) (and see section 100(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EZ 23BC(11)﻿(b)﻿(vii): amended (with effect on 1 April 2020), on 30 March 2022, by section 100(5) (and see section 100(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EZ 23BC list of defined terms *grandparented structure*: repealed (with effect on 1 April 2020), on 30 March 2022, by section 100(6) (and see section 100(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

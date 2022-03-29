@@ -1,8 +1,38 @@
-# Section CB 6A: Disposal within 10 years: bright-line test for residential land
+# Section CB 6A: Disposal within 10 years: Bright-line test for residential land
 
-### Disposal within 10 years
+### When this section applies: relationship with subject matter
 
-- **(1)** Subject to subsection (6), an amount that a person derives from disposing of residential land is income of the person if the bright-line date for the residential land is within 10 years of—
+- **(1A)** This section applies if none of sections CB 6 to CB 12 apply.
+
+### Some definitions
+
+- **(1)** In this section,—
+
+  - **(a)** **10-year test land** means residential land to the extent to which, using a land area test, it is not new build land, and the land’s bright-line disposal date is within 10 years of the earliest of any of the applicable dates (*bright-line acquisition dates*) described in subsections (3) to (7C):
+
+  - **(b)** **5-year test land** means residential land to the extent to which, using a land area test, it is new build land, and—
+
+    - **(i)** the person acquires it no later than 12 months after the land becoming *new build land*; and
+
+    - **(ii)** the land’s bright-line disposal date is within 5 years of the earliest of any of the applicable dates (*bright-line acquisition dates*) described in subsections (3) to (7C); and
+
+    - **(iii)** at the time of its disposal or at the time the instrument to transfer the land to another person is registered as described in subsection (3)﻿(a), it meets the requirements of paragraph (a), (b), (d), (e), or (f) of the definition of *new build land* or would have met 1 of those requirements but for the destruction of the relevant place by natural disaster or fire.
+
+### Income
+
+- **(2)** Subject to quantification under subsection (8), an amount that a person derives from disposing of residential land is income of the person to the extent to which the amount is for residential land that is—
+
+  - **(a)** 10-year test land:
+
+  - **(b)** 5-year test land.
+
+### Exception: death
+
+- **(2B)** This section does not apply to an amount that an executor or administrator described in section FC 1(1)﻿(a) (Disposals to which this subpart applies), or a beneficiary described in section FC 1(1)﻿(b), derives from disposing of residential land that was transferred to them on the death of a person.
+
+### Disposal
+
+- **(3)** In the case where none of subsections (4) to (7C) are applicable, the bright-line acquisition date for the purposes of the definitions of *10-year test land* and *5-year test land* is—
 
   - **(a)** the date on which the instrument to transfer the land to the person was registered—
 
@@ -10,11 +40,19 @@
 
     - **(ii)** under foreign laws of a similar nature to the Land Transfer Act 2017, if the land is outside New Zealand; or
 
-  - **(b)** their date of acquisition of the land, if an instrument to transfer the land to the person is not registered on or before the bright-line date.
+  - **(b)** the latest date on which the person acquires the estate or interest in the land, if an instrument to transfer the land to the person is not registered on or before the bright-line disposal date.
+
+### Change of trustees: disposal
+
+- **(3B)** For the purposes of subsection (3), and despite subsection (3)﻿(a), in the case of a transfer of land to a trustee of a trust from a trustee of the trust, the date on which the relevant instrument was registered is treated as—
+
+  - **(a)** the earliest date on which an instrument to transfer the land to a trustee of the trust was registered under the relevant law referred to in the subsection (the *first date*), if there has been no intervening transfer to a person who is not a trustee; or
+
+  - **(b)** the first date following the intervening transfer, if there has been an intervening transfer to a person who is not a trustee.
 
 ### Subdivision
 
-- **(2)** Subject to subsection (6), and despite subsection (1), an amount that a person derives from disposing of residential land that results from the person subdividing other land (the *undivided land*) is income of the person if the bright-line date for the residential land is within 10 years of—
+- **(4)** In the case where the residential land results from the person subdividing other land (the *undivided land*), the bright-line acquisition date for the purposes of the definitions of *10-year test land* and *5-year test land* is—
 
   - **(a)** the date on which the instrument to transfer the undivided land to the person was registered—
 
@@ -22,76 +60,98 @@
 
     - **(ii)** under foreign laws of a similar nature to the Land Transfer Act 2017, if the land is outside New Zealand; or
 
-  - **(b)** their date of acquisition of the undivided land, if the land is not registered as described in paragraph (a) at the bright-line date.
+  - **(b)** the latest date on which the person acquires the estate or interest in the undivided land, if the land is not registered as described in paragraph (a) at the bright-line date.
+
+### Change of trustees: subdivision
+
+- **(4B)** For the purposes of subsection (4), and despite subsection (4)﻿(a), in the case of a transfer of land to a trustee of a trust from a trustee of the trust, the date on which the relevant instrument was registered is treated as—
+
+  - **(a)** the earliest date on which an instrument to transfer the undivided land to a trustee of the trust was registered under the relevant law referred to in the subsection (the *first undivided date*), if there has been no intervening transfer to a person who is not a trustee; or
+
+  - **(b)** the first undivided date following the intervening transfer, if there has been an intervening transfer to a person who is not a trustee.
 
 ### Leases with perpetual right of renewal
 
-- **(3)** Subject to subsection (6), and despite subsection (1), an amount that a person derives from disposing of a freehold estate in residential land, acquired as the owner of a leasehold estate with a perpetual right of renewal, is income if the bright-line date for the freehold estate is within 10 years of the grant of the leasehold estate.
+- **(5)** In the case where the residential land is a freehold estate in residential land, acquired as the owner of a leasehold estate with a perpetual right of renewal, the bright-line acquisition date for the purposes of the definitions of *10-year test land* and *5-year test land* is the date the leasehold estate was granted.
+
+### Joint tenancy converted to tenancy in common
+
+- **(5B)** In the case and to the extent to which the residential land is held as a tenant in common in a share equal to all joint owners, acquired subsequent to, and to the extent to which it was previously being held as a joint tenant nominally in the same share equal to the same joint owners, the bright-line acquisition date for the purposes of the definitions of *10-year test land* and *5-year test land* is the date the joint tenancy was acquired.
+
+### Tenancy in common converted to joint tenancy
+
+- **(5C)** In the case and to the extent to which the residential land is held as a joint tenant nominally in a share equal to all joint owners, acquired subsequent to, and to the extent to which it was previously being held as a tenant in common in the same share equal to the same joint owners, the bright-line acquisition date for the purposes of the definitions of *10-year test land* and *5-year test land* is the date the tenancy in common in equal shares was acquired.
+
+### Dividing from and merging with pre-existing land
+
+- **(5D)** To the extent to which land (*land A*) is either transferred by a person and, before transfer from them, was part of other land (*pre-existing land*) that a person owned, or is transferred to a person and, after transfer to them, merges with other land (also *pre-existing land*) that the person owns, an instrument of transfer for the transfer is treated as not being for the pre-existing land.
 
 ### Estate or interest acquired upon completion of land development or subdivision
 
-- **(4)** Subject to subsection (6), and despite subsection (1), an amount that a person derives from disposing of an estate or interest in residential land, acquired as the result of the completion of a land development or subdivision, is income if the bright-line date for the estate or interest is within 10 years of the person entering into the agreement under which they acquired the estate or interest upon the completion of the land development or subdivision.
+- **(6)** In the case where the residential land is acquired as the result of the completion of a land development or subdivision, the bright-line acquisition date for the purposes of the definitions of *10-year test land* and *5-year test land* is the date the person enters into the agreement under which they acquired the estate or interest upon the completion of the land development or subdivision.
 
-### Beginning of 10-year period for transfers by registration if trustees change
+### Residential land transferred for certain family trusts
 
-- **(5)** If the person referred to in subsection (1)﻿(a) or (2)﻿(a) is a trustee of a trust who has been transferred the land or undivided land from a trustee of the trust, the date on which the instrument was registered is treated as occurring on,—
+- **(7)** For residential land transferred to trustees or original settlors of certain family trusts, the bright-line acquisition date for the purposes of the definitions of *10-year test land* and *5-year test land* is given by section CB 6AB.
 
-  - **(a)** for subsection (1)﻿(a),—
+### Residential land transferred to Maori authorities, or similar eligible persons, for certain family trusts
 
-    - **(i)** the earliest date (the *first date*) on which an instrument to transfer the land to a trustee of the trust was registered under the relevant law referred to in the subsection, if there has been no intervening transfer to a person who is not a trustee; or
+- **(7B)** For residential land transferred to Maori authorities, or similar eligible persons, for certain family trusts, the bright-line acquisition date for the purposes of the definitions of *10-year test land* and *5-year test land* is given by section CB 6AC.
 
-    - **(ii)** the first date following the intervening transfer, if there has been an intervening transfer to a person who is not a trustee:
+### Certain transfers of residential land included in settlement of claim under the Treaty of Waitangi
 
-  - **(b)** for subsection (2)﻿(a),—
-
-    - **(i)** the earliest date (the *undivided date*) on which an instrument to transfer the undivided land to a trustee of the trust was registered under the relevant law referred to in the subsection, if there has been no intervening transfer to a person who is not a trustee; or
-
-    - **(ii)** the undivided date following the intervening transfer, if there has been an intervening transfer to a person who is not a trustee.
+- **(7C)** For certain transfers of residential land included in settlement of claim under the Treaty of Waitangi, the bright-line acquisition date for the purposes of the definitions of *10-year test land* and *5-year test land* is given by section CB 6AE.
 
 ### Quantification
 
-- **(6)** Despite subsections (1), (2), (3), and (4), if the person has excluded days in the bright-line period for the residential land, the amount of income that the person derives from disposing of an estate or interest in the land is equal to the amount described in whichever is the relevant subsection *reduced by* the excluded adjustment amount calculated using the formula in subsection (7).
+- **(8)** Despite subsection (1), the amount of income that a person (*person A*) derives for disposing of 10-year test land or 5-year test land, as the case may be, is reduced by the amount calculated using the following formula:
 
-### Excluded adjustment formula
-
-- **(7)** The excluded adjustment amount for the purposes of subsection (6) is calculated using the formula—
-
-> adjustment days ÷ total days × unadjusted amount.
+> unadjusted income × (exempted non-predominant main home days × main home percentage + exempted predominant main home days) / total days.
 
 ### Definition of items in formula
 
-- **(8)** The items in the formula in subsection (7) are defined in subsections (9) to (11).
+- **(9)** The items in the formula are defined in subsections (10) to (11D), and subsection (11E) provides an exception.
 
-### Adjustment days
+### Unadjusted income
 
-- **(9)** *Adjustment days* is the total number of excluded days in the bright-line period.
+- **(10)** *Unadjusted income* is person A’s amount of income for disposing of the 10-year test land or 5-year test land under subsection (2), ignoring this formula.
+
+### Exempted non-predominant main home days
+
+- **(11)** *Exempted non-predominant main home days* is the total number of—
+
+  - **(a)** days within the land’s bright-line period that the land has been used for a dwelling that was the main home for 1 or more main home persons:
+
+  - **(b)** days in a period that is equal to or shorter than the exempt main home period limit if, for the period, the land has not been used for a dwelling that was the main home for 1 or more main home persons, and—
+
+    - **(i)** the start of the period adjoins either a day described in paragraph (a) or the start of the land’s bright-line period; and
+
+    - **(ii)** the end of the period adjoins either a day described in paragraph (a) or the end of the land’s bright-line period; but
+
+  - **(c)** does not include any exempted predominant main home days.
+
+### Main home percentage
+
+- **(11B)** *Main home percentage* is the percentage area of the land that, during the *exempted non-predominant main home days* has been used as a main home.
+
+### Exempted predominant main home days
+
+- **(11C)** *Exempted predominant main home days* is the total number of exempted predominant main home days under section CB 16A.
 
 ### Total days
 
-- **(10)** *Total days* is the total number of days in the bright-line period.
+- **(11D)** *Total days* is the total number of days in the land’s bright-line period.
 
-### Unadjusted amount
+### Exception to quantification
 
-- **(11)** *Unadjusted amount* is the amount described in whichever of subsection (1), (2), (3), or (4) is the relevant subsection for the person.
-
-### Exception: disposal of land by executor, administrator, or beneficiary
-
-- **(12)** This section does not apply to an amount that an executor or administrator described in section FC 1(1)﻿(a) (Disposals to which this subpart applies), or a beneficiary described in section FC 1(1)﻿(b), derives from disposing of residential land that was transferred to them on the death of a person.
+- **(11E)** Subsection (8) does not apply if person A is described in section CB 16A(3).
 
 ### Relationship with subject matter
 
-- **(13)** This section applies if none of sections CB 6 to CB 12 apply.
+- **(15)** For the purposes of calculating a person’s net income in relation to the disposal of residential land for which they derive an amount of income under this section, sections FC 9B, FC 9C, and FC 9D (which relate to residential land) provide disposal and acquisition amounts for transactions that subsections (7) to (7C) of this section apply to.
 
-### Some definitions
-
-- **(14)** In this section,—
-
-  - **(a)** **date of acquisition** means the latest date on which the person acquires the estate or interest in the residential land; and
-
-  - **(b)** **excluded day** means a day in a period for which the criteria in section CB 16A(2) are met, including a day that is counted under section CB 16A(6).
-
-*Defined in this Act: amount, bright-line date, bright-line period, date of acquisition, dispose, excluded day, estate, income, interest, land, mortgage, person, residential land, trustee, year*
+*Defined in this Act: bright-line acquisition date, bright-line date, bright-line period, dispose, estate, exempt main home period limit, exempted predominant main home day, interest, land, main home, mortgage, new build land, person, residential land, trustee, year*
 
 ## History
 
-- Section CB 6A: replaced (with effect on 27 March 2021), on 30 March 2021, by section 6(1) (and see section 6(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CB 6A: replaced (with effect on 27 March 2021), on 30 March 2022, by section 48(1) (and see section 48(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

@@ -46,6 +46,10 @@
 
     - **(ii)** depreciation loss resulting from expenditure to which the payment corresponds.
 
+### Another exclusion
+
+- **(5)** This section does not apply to an RDTI transition support payment.
+
 *Defined in this Act: amount, business, deduction, depreciation loss, excluded income, grant-related suspensory loan, local authority, pay, public authority*
 
 ## History
@@ -59,4 +63,6 @@
 - Section CX 47(4) heading: added (with effect on 1 October 2010), on 21 December 2010, by section 35(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CX 47(4): added (with effect on 1 October 2010), on 21 December 2010, by section 35(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CX 47(4)﻿(a): amended, on 30 March 2017, by section 39 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CX 47(5) heading: inserted (with effect on 1 April 2019), on 30 March 2022, by section 60(1) (and see section 60(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section CX 47(5): inserted (with effect on 1 April 2019), on 30 March 2022, by section 60(1) (and see section 60(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CX 47 list of defined terms *large budget screen production grant*: repealed (with effect on 1 October 2009), on 6 October 2009, by section 52(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -21,7 +21,7 @@
 
 ### Treatment for company
 
-- **(3)** The amount of the company’s tax credit under section LB 1 is reduced by the amount that is transferred to the shareholder and, for the purposes of section OB 32 (ICA refund of income tax), the amount transferred is treated as a refund of income tax.
+- **(3)** The amount of the company’s tax credit under section LB 1 is reduced by the amount that is transferred to the shareholder and, for the purposes of section OB 32 (ICA refund of tax or transfer from account), the amount transferred is treated as a refund of income tax.
 
 ### Treatment for shareholder
 
@@ -32,3 +32,4 @@
 ## History
 
 - Section LB 1B: inserted, on 29 March 2018 (with effect on 1 April 2017), by section 154 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LB 1B(3): amended, on 30 March 2022, by section 129 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

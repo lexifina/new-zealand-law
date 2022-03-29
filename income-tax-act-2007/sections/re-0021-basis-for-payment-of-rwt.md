@@ -10,7 +10,7 @@
 
 ### RWT of less than $500 in total
 
-- **(3)** If the person estimates for a tax year that they will be required to withhold less than $500 in total for each month of the tax year, they must pay the amount of tax to the Commissioner in 2 instalments as described in section RA 15 (Payment dates for interim and other tax payments).
+- **(3)** If the person estimates for a tax year that they will be required to withhold less than $500 in total for each month of the tax year, they may pay the amount of tax to the Commissioner in 2 instalments as described in section RA 15 (Payment dates for interim and other tax payments).
 
 ### When subsection (5) applies
 
@@ -35,3 +35,4 @@
 - Section RE 21(2) heading: amended (with effect on 1 April 2008), on 26 June 2019, by section 76(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section RE 21(2): amended (with effect on 1 April 2008), on 26 June 2019, by section 76(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section RE 21(3) heading: amended (with effect on 1 April 2008), on 26 June 2019, by section 76(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section RE 21(3): amended, on 30 March 2022, by section 162 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

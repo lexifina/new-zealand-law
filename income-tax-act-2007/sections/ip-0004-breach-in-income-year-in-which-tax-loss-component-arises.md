@@ -12,7 +12,7 @@
 
   - **(ab)** the amount of the tax loss component is no more than the net income that company B derives in the common span; and
 
-  - **(b)** continuity of ownership in company A under section IC 2(1) (Threshold levels for grouping tax losses in tax year) applies from the beginning to the end of the common span; and
+  - **(b)** continuity of ownership in company A, or continuity of company A’s business activities, under section IC 2(1) (Threshold levels for grouping tax losses in tax year) applies from the beginning to the end of the common span; and
 
   - **(c)** company A and company B provide the Commissioner with adequate financial statements under section IP 6; and
 
@@ -33,3 +33,4 @@
 - Section IP 4(2)﻿(ab): inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 91(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IP 4(4) heading: added (with effect on 1 April 2008), on 29 August 2011, by section 91(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IP 4(4): added (with effect on 1 April 2008), on 29 August 2011, by section 91(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IP 4(2)﻿(b): amended (with effect on 1 April 2020), on 30 March 2022, by section 125(1) (and see section 125(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

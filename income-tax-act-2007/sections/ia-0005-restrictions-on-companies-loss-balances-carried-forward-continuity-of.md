@@ -15,7 +15,7 @@
 
 ### Breach of continuity of ownership in period
 
-- **(4)** If a tax loss component cannot be carried forward because the requirements of subsections (2) and (3) are not met, the company may apply section IB 3 or IP 3 (which relate to the carrying forward of tax losses for companies) to determine whether some or all of the tax loss component is carried forward in a loss balance.
+- **(4)** If a tax loss component cannot be carried forward because the requirements of subsections (2) and (3) are not met, the company may apply section IB 3, IP 3, or IP 3B (which relate to the carrying forward of tax losses for companies) to determine whether some or all of the tax loss component is carried forward in a loss balance.
 
 ### Avoidance arrangements
 
@@ -38,6 +38,7 @@
 - Section IA 5 heading: replaced (with effect on 1 April 2020), on 30 March 2021, by section 96(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section IA 5(1): substituted (with effect on 1 April 2008), on 7 December 2009, by section 57(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 5(4): substituted (with effect on 1 April 2008), on 7 December 2009, by section 57(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 5(4): amended (with effect on 1 April 2020), on 30 March 2022, by section 118(1) (and see section 118(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section IA 5(4): amended (with effect on 1 April 2020), on 30 March 2021, by section 96(2) (and see section 96(4) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section IA 5(5): amended (with effect on 1 April 2020), on 30 March 2021, by section 96(3) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section IA 5(6) *minimum market value interest*: amended (with effect on 1 April 2008), on 7 December 2009, by section 57(3)﻿(a) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

@@ -28,6 +28,10 @@
 
     - **(ii)** the extended period allowed by the Commissioner under section 78B of that Act, if the Commissioner exercises the discretion under that section.
 
+### Provision of ancillary tax return treated as assessment
+
+- **(1BA)** For the purposes of this section, the provision by a person of a return for an amount of an ancillary tax for a period is treated as the making of an assessment of the amount of the ancillary tax by the person.
+
 ### Refundable credits
 
 - **(1B)** An amount of tax under subsection (1) includes an amount of a refundable tax credit to which section LA 5(5) (Treatment of remaining credits) applies.
@@ -40,7 +44,7 @@
 
 - **(3)** Subsection (1A) applies for an amended assessment arising from the treatment of a payment as being exempt income under section CZ 36 (Treatment of backdated payments for social rehabilitation: 2008–09 to 2017–18 income years).
 
-*Defined in this Act: amount of tax, assessment, Commissioner, notice, pay, refundable tax credit, tax*
+*Defined in this Act: amount, amount of tax, ancillary tax, assessment, Commissioner, notice, pay, refundable tax credit, tax*
 
 ## History
 
@@ -53,6 +57,8 @@
 - Section RM 2(1)﻿(b)﻿(i): replaced (with effect on 3 May 2016), on 18 March 2019, by section 264 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RM 2(1)﻿(b)﻿(ib): replaced (with effect on 3 May 2016), on 18 March 2019, by section 264 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RM 2(1)﻿(b)﻿(ic): inserted (with effect on 3 May 2016), on 18 March 2019, by section 264 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RM 2(1BA) heading: inserted, on 30 March 2022, by section 165(1) (and see section 165(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section RM 2(1BA): inserted, on 30 March 2022, by section 165(1) (and see section 165(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RM 2(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 541(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RM 2(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 541(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RM 2(2) heading: replaced (with effect on 1 April 2008), on 18 March 2019, by section 263(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -60,5 +66,7 @@
 - Section RM 2(2): repealed (with effect on 1 April 2013 and applying to overpayments for the 2013–14 and later tax years), on 17 July 2013, by section 87(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section RM 2(3) heading: inserted (with effect on 1 April 2008), on 26 June 2019, by section 78(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section RM 2(3): inserted (with effect on 1 April 2008), on 26 June 2019, by section 78(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section RM 2 list of defined terms *amount*: inserted, on 30 March 2022, by section 165(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section RM 2 list of defined terms *ancillary tax*: inserted, on 30 March 2022, by section 165(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RM 2 list of defined terms *notice*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RM 2 list of defined terms *refundable tax credit*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 541(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

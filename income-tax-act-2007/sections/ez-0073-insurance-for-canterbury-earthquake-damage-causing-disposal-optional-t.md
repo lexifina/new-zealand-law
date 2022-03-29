@@ -52,7 +52,7 @@
 
   - **(b)** deductions for the disposal cost and depreciation loss.
 
-*Defined in this Act: amount, deduction, grandparented structure, income, income year*
+*Defined in this Act: amount, deduction, income, income year*
 
 ## History
 
@@ -61,3 +61,4 @@
 - Section EZ 73(2)﻿(a): amended (with effect on 1 April 2016), on 18 March 2019, by section 189 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section EZ 73(3): amended (with effect on 1 April 2016), on 18 March 2019, by section 189 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section EZ 73(3)﻿(a): amended (with effect on 1 April 2016), on 18 March 2019, by section 189 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EZ 73 list of defined terms *grandparented structure*: repealed (with effect on 1 April 2016), on 30 March 2022, by section 102 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

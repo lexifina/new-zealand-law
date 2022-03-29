@@ -100,7 +100,10 @@
 
 *Land*
 
-- [Section CB 6A: Disposal within 10 years: bright-line test for residential land](sections/cb-0006a-disposal-within-10-years-bright-line-test-for-residential-land.md)
+- [Section CB 6A: Disposal within 10 years: Bright-line test for residential land](sections/cb-0006a-disposal-within-10-years-bright-line-test-for-residential-land.md)
+- [Section CB 6AB: Residential land transferred in relation to certain family trusts and other capacities](sections/cb-0006ab-residential-land-transferred-in-relation-to-certain-family-trusts-and.md)
+- [Section CB 6AC: Residential land transferred in relation to certain Māori family trusts](sections/cb-0006ac-residential-land-transferred-in-relation-to-certain-maori-family-trust.md)
+- [Section CB 6AE: Certain transfers of residential land included in settlement of claim under the Treaty of Waitangi](sections/cb-0006ae-certain-transfers-of-residential-land-included-in-settlement-of-claim.md)
 - [Section CB 6: Disposal: land acquired for purpose or with intention of disposal](sections/cb-0006-disposal-land-acquired-for-purpose-or-with-intention-of-disposal.md)
 - [Section CB 7: Disposal: land acquired for purposes of business relating to land](sections/cb-0007-disposal-land-acquired-for-purposes-of-business-relating-to-land.md)
 - [Section CB 8: Disposal: land used for landfill, if notice of election](sections/cb-0008-disposal-land-used-for-landfill-if-notice-of-election.md)
@@ -744,6 +747,7 @@
 - [Section CW 61: Providing standard-cost household service](sections/cw-0061-providing-standard-cost-household-service.md)
 - [Section CW 62: Interest paid under the KiwiSaver Act 2006](sections/cw-0062-interest-paid-under-the-kiwisaver-act-2006.md)
 - [Section CW 62B: Voluntary activities](sections/cw-0062b-voluntary-activities.md)
+- [Section CW 62C: Income from foreign-currency loans used for disallowed residential property](sections/cw-0062c-income-from-foreign-currency-loans-used-for-disallowed-residential-pro.md)
 - [Section CW 63: Avoidance arrangements](sections/cw-0063-avoidance-arrangements.md)
 - [Section CW 64: Exemption under other Acts](sections/cw-0064-exemption-under-other-acts.md)
 
@@ -994,6 +998,8 @@
 
 > Heading: inserted (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 21(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
+> Heading: replaced, on 30 March 2022, by section 67 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
 > Heading: inserted, on 1 April 2008, by section 341 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Heading: inserted (with effect on 1 January 2019), on 30 March 2021, by section 30(1) (and see section 30(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
@@ -1094,7 +1100,7 @@
 
 - [Section DB 40B: Expenditure in unsuccessful development of software](sections/db-0040b-expenditure-in-unsuccessful-development-of-software.md)
 
-*Marketing*
+*Corporate gifting*
 
 - [Section DB 41: Charitable or other public benefit gifts by company](sections/db-0041-charitable-or-other-public-benefit-gifts-by-company.md)
 
@@ -1311,6 +1317,23 @@
 - [Section DG 21: Opting out of treatment under this subpart](sections/dg-0021-opting-out-of-treatment-under-this-subpart.md)
 - [Section DG 22: Application of rules to part years](sections/dg-0022-application-of-rules-to-part-years.md)
 
+#### Subpart DH: Interest incurred in relation to certain land
+
+> Subpart DH: inserted (with effect on 27 March 2021), on 30 March 2022, by section 75 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+- [Section DH 1: Interest related to certain land](sections/dh-0001-interest-related-to-certain-land.md)
+- [Section DH 2: When this subpart applies](sections/dh-0002-when-this-subpart-applies.md)
+- [Section DH 3: When this subpart applies: companies](sections/dh-0003-when-this-subpart-applies-companies.md)
+- [Section DH 4: When this subpart does not apply: exemptions for new builds, development, social or emergency or transitional housing, and council housing](sections/dh-0004-when-this-subpart-does-not-apply-exemptions-for-new-builds-development.md)
+- [Section DH 5: Key terms](sections/dh-0005-key-terms.md)
+- [Section DH 6: Interposed residential property percentage](sections/dh-0006-interposed-residential-property-percentage.md)
+- [Section DH 7: Grandparented residential interest](sections/dh-0007-grandparented-residential-interest.md)
+- [Section DH 8: Deduction not allowed](sections/dh-0008-deduction-not-allowed.md)
+- [Section DH 9: Exception to limited denial of deductions: loans denominated in foreign currencies](sections/dh-0009-exception-to-limited-denial-of-deductions-loans-denominated-in-foreign.md)
+- [Section DH 10: Limited denial of deductibility: simplified calculation of interest affected](sections/dh-0010-limited-denial-of-deductibility-simplified-calculation-of-interest-aff.md)
+- [Section DH 11: Denied amounts: treatment upon disposal of disallowed residential property](sections/dh-0011-denied-amounts-treatment-upon-disposal-of-disallowed-residential-prope.md)
+- [Section DH 12: Valuation](sections/dh-0012-valuation.md)
+
 #### Subpart DN: Attributed losses from foreign equity
 
 
@@ -1485,7 +1508,7 @@
 - [Section DV 16: Consolidated groups: intra-group transactions](sections/dv-0016-consolidated-groups-intra-group-transactions.md)
 - [Section DV 17: Consolidated groups: expenditure or loss incurred by group companies](sections/dv-0017-consolidated-groups-expenditure-or-loss-incurred-by-group-companies.md)
 - [Section DV 18: Statutory producer boards and co-operative companies](sections/dv-0018-statutory-producer-boards-and-co-operative-companies.md)
-- [Section DV 18B: Cost base for shares when debt forgiven within economic group](sections/dv-0018b-cost-base-for-shares-when-debt-forgiven-within-economic-group.md)
+- [Section DV 18B: Cost base for shares when debt remitted within economic group](sections/dv-0018b-cost-base-for-shares-when-debt-remitted-within-economic-group.md)
 - [Section DV 19: Association rebates](sections/dv-0019-association-rebates.md)
 
 *Partners and partnerships*
@@ -1862,7 +1885,7 @@
 *Introductory provisions*
 
 - [Section EH 1: Income equalisation schemes](sections/eh-0001-income-equalisation-schemes.md)
-- [Section EH 2: Income Equalisation Reserve Account](sections/eh-0002-income-equalisation-reserve-account.md)
+- [Section EH 2: Deposits to be paid into Crown Bank Account](sections/eh-0002-deposits-to-be-paid-into-crown-bank-account.md)
 
 *Main income equalisation scheme*
 
@@ -2127,7 +2150,7 @@
 
 #### Subpart EK: Environmental restoration accounts
 
-- [Section EK 1: Environmental Restoration Funds Account](sections/ek-0001-environmental-restoration-funds-account.md)
+- [Section EK 1: Payment to Crown Bank Account](sections/ek-0001-payment-to-crown-bank-account.md)
 - [Section EK 2: Persons who may make payment to environmental restoration account](sections/ek-0002-persons-who-may-make-payment-to-environmental-restoration-account.md)
 - [Section EK 3: Payments to environmental restoration account](sections/ek-0003-payments-to-environmental-restoration-account.md)
 - [Section EK 4: Environmental restoration account](sections/ek-0004-environmental-restoration-account.md)
@@ -2309,7 +2332,7 @@
 - [Section EW 45: Consideration when debtor released from obligation](sections/ew-0045-consideration-when-debtor-released-from-obligation.md)
 - [Section EW 46: Consideration when debtor released as condition of new start grant](sections/ew-0046-consideration-when-debtor-released-as-condition-of-new-start-grant.md) *(repealed)*
 - [Section EW 46B: Consideration when party changes from fair value method](sections/ew-0046b-consideration-when-party-changes-from-fair-value-method.md)
-- [Section EW 46C: Consideration when debt forgiven within economic group](sections/ew-0046c-consideration-when-debt-forgiven-within-economic-group.md)
+- [Section EW 46C: Consideration when debt remitted within economic group](sections/ew-0046c-consideration-when-debt-remitted-within-economic-group.md)
 
 *Consideration when legal defeasance has occurred*
 
@@ -2713,6 +2736,7 @@
 - [Section EZ 23B: Property acquired after depreciable property affected by Canterbury earthquakes](sections/ez-0023b-property-acquired-after-depreciable-property-affected-by-canterbury-ea.md)
 - [Section EZ 23BB: Interest in property acquired after depreciable property affected by Canterbury earthquakes](sections/ez-0023bb-interest-in-property-acquired-after-depreciable-property-affected-by-c.md)
 - [Section EZ 23BC: Property acquired after depreciable property affected by Hurunui/Kaikōura earthquakes](sections/ez-0023bc-property-acquired-after-depreciable-property-affected-by-hurunui-kaiko.md)
+- [Section EZ 23BD: Loss on disposal of grandparented structure](sections/ez-0023bd-loss-on-disposal-of-grandparented-structure.md)
 - [Section EZ 23C: Insurance for Canterbury earthquake damage of property: treatment as disposal and reacquisition](sections/ez-0023c-insurance-for-canterbury-earthquake-damage-of-property-treatment-as-di.md) *(repealed)*
 - [Section EZ 23D: Insurance for Canterbury earthquake damage of property: limit on depreciation recovery income](sections/ez-0023d-insurance-for-canterbury-earthquake-damage-of-property-limit-on-deprec.md) *(repealed)*
 - [Section EZ 23E: Item treated as available for use if access restricted due to Canterbury earthquake](sections/ez-0023e-item-treated-as-available-for-use-if-access-restricted-due-to-canterbu.md) *(repealed)*
@@ -3267,6 +3291,8 @@
 
 > Heading: inserted (with effect on 1 October 2015), on 16 November 2015, by section 18 of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 
+> Heading: inserted (with effect on 27 March 2021), on 30 March 2022, by section 112 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
 > Heading: inserted, on 1 July 2018, by section 39(1) (and see section 39(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
 > Heading: inserted, on 1 April 2019, by section 205 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -3417,6 +3443,11 @@
 
 - [Section GB 52: Arrangements involving residential land: companies’ shares](sections/gb-0052-arrangements-involving-residential-land-companies-shares.md)
 - [Section GB 53: Arrangements involving residential land: trusts](sections/gb-0053-arrangements-involving-residential-land-trusts.md)
+
+*Interest incurred in relation to certain land*
+
+- [Section GB 53B: Interposed residential property percentage: increases or decreases in value](sections/gb-0053b-interposed-residential-property-percentage-increases-or-decreases-in-v.md)
+- [Section GB 53C: On-lending at lower rate](sections/gb-0053c-on-lending-at-lower-rate.md)
 
 *Arrangements involving establishments and non-resident businesses*
 
@@ -4191,7 +4222,8 @@
 
 *Tax loss components carried forward*
 
-- [Section IP 3: Continuity breach: tax loss components of companies carried forward](sections/ip-0003-continuity-breach-tax-loss-components-of-companies-carried-forward.md)
+- [Section IP 3: Ownership continuity breach: tax loss components of companies carried forward](sections/ip-0003-ownership-continuity-breach-tax-loss-components-of-companies-carried-f.md)
+- [Section IP 3B: Business continuity breach: tax loss components of companies carried forward](sections/ip-0003b-business-continuity-breach-tax-loss-components-of-companies-carried-fo.md)
 
 *Grouping part-year tax losses*
 
@@ -4850,7 +4882,7 @@
 
 *Imputation credits*
 
-- [Section OB 4: ICA payment of tax](sections/ob-0004-ica-payment-of-tax.md)
+- [Section OB 4: ICA payment of tax or transfer to account](sections/ob-0004-ica-payment-of-tax-or-transfer-to-account.md)
 - [Section OB 5: ICA deposit in tax pooling account](sections/ob-0005-ica-deposit-in-tax-pooling-account.md)
 - [Section OB 6: ICA transfer from tax pooling account](sections/ob-0006-ica-transfer-from-tax-pooling-account.md)
 - [Section OB 7: ICA payment of further income tax](sections/ob-0007-ica-payment-of-further-income-tax.md)
@@ -4886,7 +4918,7 @@
 
 - [Section OB 30: ICA payment of dividend](sections/ob-0030-ica-payment-of-dividend.md)
 - [Section OB 31: ICA allocation of provisional tax](sections/ob-0031-ica-allocation-of-provisional-tax.md)
-- [Section OB 32: ICA refund of income tax](sections/ob-0032-ica-refund-of-income-tax.md)
+- [Section OB 32: ICA refund of tax or transfer from account](sections/ob-0032-ica-refund-of-tax-or-transfer-from-account.md)
 - [Section OB 33: ICA amount applied to pay other taxes](sections/ob-0033-ica-amount-applied-to-pay-other-taxes.md)
 - [Section OB 34: ICA refund from tax pooling account](sections/ob-0034-ica-refund-from-tax-pooling-account.md)
 - [Section OB 35: ICA transfer within tax pooling account](sections/ob-0035-ica-transfer-within-tax-pooling-account.md)
@@ -5322,6 +5354,20 @@
 
 > Table O18 row 1: repealed, on 29 March 2018 (with effect on 1 April 2008), by section 177 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
+> Table O18 row 3: replaced, on 30 March 2022, by section 146(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+> Table O18 row 3B: inserted, on 30 March 2022, by section 146(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+> Table O18 row 3C: inserted, on 30 March 2022, by section 146(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+> Table O18 row 4: replaced, on 30 March 2022, by section 146(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+> Table O18 row 4B: inserted, on 30 March 2022, by section 146(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+> Table O18 row 4C: inserted, on 30 March 2022, by section 146(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+> Table O18 row 4D: inserted, on 30 March 2022, by section 146(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
 > Table O18 row 6: repealed, on 1 April 2017, by section 226 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 > Table O18 row 6B: inserted (with effect on 1 April 2008), on 6 October 2009, by section 444(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -5335,8 +5381,8 @@
 
 *Maori authority credits*
 
-- [Section OK 2: MACA payment of tax](sections/ok-0002-maca-payment-of-tax.md)
-- [Section OK 3: MACA payment of tax to other Maori authorities](sections/ok-0003-maca-payment-of-tax-to-other-maori-authorities.md)
+- [Section OK 2: MACA payment of tax or transfer to account](sections/ok-0002-maca-payment-of-tax-or-transfer-to-account.md)
+- [Section OK 3: MACA transfer of excess tax from other Maori authorities](sections/ok-0003-maca-transfer-of-excess-tax-from-other-maori-authorities.md)
 - [Section OK 4: MACA payment of further income tax](sections/ok-0004-maca-payment-of-further-income-tax.md)
 - [Section OK 4B: MACA expenditure on research and development](sections/ok-0004b-maca-expenditure-on-research-and-development.md) *(repealed)*
 - [Section OK 5: MACA distribution with Maori authority credit](sections/ok-0005-maca-distribution-with-maori-authority-credit.md)
@@ -5350,8 +5396,8 @@
 *Maori authority debits*
 
 - [Section OK 10: MACA distribution](sections/ok-0010-maca-distribution.md)
-- [Section OK 11: MACA allocation of provisional tax](sections/ok-0011-maca-allocation-of-provisional-tax.md)
-- [Section OK 12: MACA refund of income tax](sections/ok-0012-maca-refund-of-income-tax.md)
+- [Section OK 11: MACA transfer of excess tax to other Maori authorities](sections/ok-0011-maca-transfer-of-excess-tax-to-other-maori-authorities.md)
+- [Section OK 12: MACA refund of income tax or transfer of excess tax to period or tax type](sections/ok-0012-maca-refund-of-income-tax-or-transfer-of-excess-tax-to-period-or-tax-t.md)
 - [Section OK 13: MACA payment of other taxes](sections/ok-0013-maca-payment-of-other-taxes.md)
 - [Section OK 14: MACA refund of FDP](sections/ok-0014-maca-refund-of-fdp.md) *(repealed)*
 - [Section OK 14B: MACA refund of tax credit](sections/ok-0014b-maca-refund-of-tax-credit.md)
@@ -5967,7 +6013,7 @@
 
 *Calculating amounts of tax*
 
-- [Section RD 67: Calculating amounts of tax for employer's superannuation cash contributions](sections/rd-0067-calculating-amounts-of-tax-for-employer-s-superannuation-cash-contribu.md)
+- [Section RD 67: Calculating amounts of tax for employer’s superannuation cash contributions](sections/rd-0067-calculating-amounts-of-tax-for-employers-superannuation-cash-contribut.md)
 - [Section RD 67B: Calculating amounts of tax following changes to rates or thresholds](sections/rd-0067b-calculating-amounts-of-tax-following-changes-to-rates-or-thresholds.md)
 - [Section RD 68: Choosing to have amount treated as salary or wages](sections/rd-0068-choosing-to-have-amount-treated-as-salary-or-wages.md)
 - [Section RD 69: Choosing different rates for employer's superannuation cash contributions](sections/rd-0069-choosing-different-rates-for-employer-s-superannuation-cash-contributi.md) *(repealed)*
@@ -6461,6 +6507,7 @@
 - [Schedule 12: Old banded rates of depreciation](schedules/0012-old-banded-rates-of-depreciation.md)
 - [Schedule 13: Depreciable land improvements](schedules/0013-depreciable-land-improvements.md)
 - [Schedule 14: Depreciable intangible property](schedules/0014-depreciable-intangible-property.md)
+- [Schedule 15: Excepted residential land](schedules/0015-excepted-residential-land.md)
 - [Schedule 17: Types and classes of livestock](schedules/0017-types-and-classes-of-livestock.md)
 - [Schedule 18: Categories of livestock for which national standard costs to be declared](schedules/0018-categories-of-livestock-for-which-national-standard-costs-to-be-declar.md)
 - [Schedule 18B: Premier yearling sales](schedules/0018b-premier-yearling-sales.md)

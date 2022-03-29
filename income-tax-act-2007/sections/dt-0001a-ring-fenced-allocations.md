@@ -24,11 +24,12 @@
 
 ### Restriction on reinstating excess allocations
 
-- **(4)** Despite subsection (3), the excess is not allocated to the next income year, and no deduction is allowed or allocated to any income year for the excess, if sections IA 5, IB 3, and IP 3 (which relate to the carrying forward of tax losses for companies) would not have allowed the excess to be carried forward to that next income year in a loss balance, treating the excess as a tax loss component arising on the last day of the current year.
+- **(4)** Despite subsection (3), the excess is not allocated to the next income year, and no deduction is allowed or allocated to any income year for the excess, if sections IA 5, IB 3, IP 3, and IP 3B (which relate to the carrying forward of tax losses for companies) would not have allowed the excess to be carried forward to that next income year in a loss balance, treating the excess as a tax loss component arising on the last day of the current year.
 
 *Defined in this Act: deduction, income year, loss balance, New Zealand, petroleum development expenditure, petroleum exploration expenditure, petroleum mining operation, residual expenditure, tax loss component*
 
 ## History
 
 - Section DT 1A: inserted (with effect on 1 April 2008), on 6 October 2009, by section 97(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DT 1A(4): amended (with effect on 1 April 2020), on 30 March 2022, by section 76 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section DT 1A(4): amended (with effect on 1 April 2020), on 30 March 2021, by section 33 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

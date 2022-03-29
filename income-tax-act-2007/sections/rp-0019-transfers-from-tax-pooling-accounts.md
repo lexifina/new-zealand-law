@@ -24,7 +24,7 @@
 
 - **(3)** The credit date for an amount transferred to a person's tax account is—
 
-  - **(a)** for a transfer under section RP 17B(4)﻿(a) or (b), the relevant instalment date set out in schedule 3, part A (Payment of provisional tax and terminal tax):
+  - **(a)** for a transfer under section RP 17B(4)﻿(a) or (b), a date nominated that is no earlier than the first day of the relevant income year:
 
   - **(b)** for a transfer under section RP 17B(4)﻿(c), the date on which the person deposited the funds in a tax pooling account:
 
@@ -61,6 +61,7 @@
 - Section RP 19(2): amended, on 2 June 2016, by section 66(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RP 19(2): amended, on 6 October 2009, by section 553(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 19(3): substituted, on 29 August 2011, by section 127 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RP 19(3)﻿(a): replaced (with effect on 1 April 2019), on 30 March 2022, by section 170(1) (and see section 170(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RP 19(3)﻿(c): amended, on 2 June 2016, by section 66(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RP 19(3)﻿(d): amended, on 2 June 2016, by section 66(4) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RP 19 list of defined terms *apply*: inserted, on 2 June 2016, by section 66(5) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

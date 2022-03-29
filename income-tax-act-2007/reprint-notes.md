@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10):
+Part 3
+
 Tax Administration (Extension of Period of Relief for Certain Disposals of Trading Stock) Order 2022
 
 Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2): sections 26, 27

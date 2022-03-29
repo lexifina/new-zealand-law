@@ -4,7 +4,7 @@ The **amalgamation rules** means the following:
 
 - **(a)** this subpart:
 
-- **(b)** sections CD 35, CD 43(23) and (24), and CD 44(8) (which relate to the treatment of dividends):
+- **(b)** sections CD 35, CD 43(24) and (25), and CD 44(8) (which relate to the treatment of dividends):
 
 - **(c)** sections DB 8(3) to (5), DV 14 and DV 15 (which relate to the treatment of deductions when an amalgamating company ends its existence on a resident’s restricted amalgamation):
 
@@ -19,3 +19,7 @@ The **amalgamation rules** means the following:
 - **(h)** sections 75 and 76 of the Tax Administration Act 1994.
 
 *Defined in this Act: amalgamation rules*
+
+## History
+
+- Section FO 2(b): amended (with effect on 1 April 2008), on 30 March 2022, by section 109 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

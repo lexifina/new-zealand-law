@@ -64,9 +64,9 @@
 
 - **(6B)** Subsection (6D) applies for a company (the *calculation company*) for which the calculation in subsection (1) is being performed if—
 
-  - **(a)** section EW 46C(1)﻿(a) or (b) (Consideration when debt forgiven within economic group) applies to a creditor and debtor that are in the same wholly-owned group of companies as the calculation company; and
+  - **(a)** section EW 46C(1)﻿(a) or (b) (Consideration when debt remitted within economic group) applies to a creditor and debtor that are in the same wholly-owned group of companies as the calculation company; and
 
-  - **(b)** the creditor is a non-resident company; and
+  - **(b)**
 
   - **(c)** section EW 46C(3) does not apply; and
 
@@ -80,7 +80,7 @@
 
   - **(b)** has, before the application of section YC 4, either voting interests in the creditor’s debtor, to whom section EW 46C(1)﻿(c) applies, or market value interests in the creditor’s debtor, to whom section EW 46C(1)﻿(c) applies, if a market value circumstance exists for the debtor.
 
-### Subscriptions amount: debt forgiven within economic group
+### Subscriptions amount: debt remitted within economic group
 
 - **(6D)** For the calculation company, the subscriptions amount is treated as including the amount of debt to which section EW 46C(5) applies for the creditor, for the class of shares that the creditor has the most voting interests for, or, if the creditor is the single creditor group under section EW 46C(1)﻿(c), for the class of shares for which a member has the most voting interests.
   The maximum subscriptions amount included for an amount of debt for a calculation company is—
@@ -337,9 +337,12 @@
 - Section CD 43(6)﻿(b): amended (with effect on 1 October 2012), on 2 November 2012, by section 10(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CD 43(6B) heading: inserted (with effect on 1 April 2008), on 30 March 2017, by section 22(1) (and see section 22(10)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43(6B): inserted (with effect on 1 April 2008), on 30 March 2017, by section 22(1) (and see section 22(10)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 43(6B)﻿(a): amended (with effect on 1 April 2008), on 30 March 2022, by section 53(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section CD 43(6B)﻿(b): repealed (with effect on 30 March 2017), on 30 March 2022, by section 53(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CD 43(6C) heading: inserted (with effect on 1 April 2008), on 30 March 2017, by section 22(1) (and see section 22(10)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43(6C): inserted (with effect on 1 April 2008), on 30 March 2017, by section 22(1) (and see section 22(10)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43(6D) heading: inserted (with effect on 1 April 2008), on 30 March 2017, by section 22(1) (and see section 22(10)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 43(6D) heading: amended (with effect on 1 April 2008), on 30 March 2022, by section 53(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CD 43(6D): inserted (with effect on 1 April 2008), on 30 March 2017, by section 22(1) (and see section 22(10)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43(6E) heading: inserted, on 29 September 2018, by section 15(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 43(6E): inserted, on 29 September 2018, by section 15(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

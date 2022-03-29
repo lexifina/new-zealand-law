@@ -52,7 +52,7 @@
 
 ### Wash-up: income or deduction
 
-- **(6)** The person, as lessee, has a deduction for a positive amount, and has income for a negative amount, for the income year in which the IFRS lease ends or does not meet a requirement in subsection (1)﻿(a), (b), or (c), calculated using the formula—
+- **(6)** The person, as lessee, has income for a positive amount, and is allowed a deduction for a negative amount, for the income year in which the IFRS lease ends or does not meet a requirement in subsection (1)﻿(a), (b), or (c), calculated using the formula—
 
 > IFRS deductions − IFRS income − expenditure.
 
@@ -87,3 +87,5 @@
 ## History
 
 - Section EJ 10B: inserted (with effect on 1 January 2019), on 30 March 2021, by section 44(1) (and see section 44(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EJ 10B(6): amended (with effect on 1 January 2019), on 30 March 2022, by section 84(1)﻿(a) (and see section 84(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EJ 10B(6): amended (with effect on 1 January 2019), on 30 March 2022, by section 84(1)﻿(b) (and see section 84(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

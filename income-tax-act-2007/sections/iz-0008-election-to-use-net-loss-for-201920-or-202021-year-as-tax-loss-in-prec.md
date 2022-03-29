@@ -126,7 +126,7 @@
 
 ### Accounting for part years in ownership continuity period
 
-- **(12)** If the offset ownership period for a company includes a part, but not all, of an income year, the company must provide to the Commissioner adequate financial statements for the relevant part of the income year complying with the requirements of sections IP 3(2) and (4) (Continuity breach: tax loss components of companies carried forward) and IP 6.
+- **(12)** If the offset ownership period for a company includes a part, but not all, of an income year, the company must provide to the Commissioner adequate financial statements for the relevant part of the income year complying with the requirements of sections IP 3(2) and (4) (Ownership continuity breach: tax loss components of companies carried forward) and IP 6.
 
 *Defined in this Act: assessment, available tax loss, Commissioner, company, continuity period, deduction, group of companies, ICA company, imputation credit account, income, income tax liability, income year, multi-rate PIE, net income, net loss, non-refundable tax credit, return of income, tax loss, tax year, taxable income, wholly-owned group of companies*
 
@@ -142,4 +142,5 @@
 - Section IZ 8(3)﻿(b): amended (with effect on 15 April 2020), on 30 March 2021, by section 114(5) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section IZ 8(3)﻿(b): amended (with effect on 15 April 2020), on 30 March 2021, by section 114(6) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section IZ 8(8)﻿(c): amended (with effect on 15 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section IZ 8(12): amended (with effect on 15 April 2020), on 30 March 2022, by section 128 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section IZ 8 list of defined terms *qualifying individual*: repealed (with effect on 15 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).

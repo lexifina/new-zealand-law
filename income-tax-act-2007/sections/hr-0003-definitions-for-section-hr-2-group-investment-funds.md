@@ -74,7 +74,7 @@
 
   - **(e)** an investment in a deposit with, or securities issued by, a trustee bank’s successor company:
 
-  - **(f)** an investment in securities issued by the Housing New Zealand Corporation:
+  - **(f)** an investment in securities issued by Kāinga Ora–Homes and Communities:
 
   - **(g)** an investment in debentures issued by any dairy finance company:
 
@@ -103,3 +103,4 @@
 - Section HR 3(5)﻿(b): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 193(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HR 3(6)﻿(a): replaced, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section HR 3(6A): inserted, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
+- Section HR 3(6A)﻿(f): amended (with effect on 30 January 2021), on 30 March 2022, by section 116 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

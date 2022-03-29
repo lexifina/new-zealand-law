@@ -10,7 +10,13 @@
 
     - **(ii)** is required for a research and development activity; and
 
-    - **(iii)** is integral to a research and development activity; but
+    - **(iii)** is integral to a research and development activity; and
+
+  - **(ab)** includes expenditure or loss, described in schedule 21B, part A, to the extent to which the expenditure or loss is incurred on a supporting research and development activity conducted—
+
+    - **(i)** in the income year immediately before the income year that this subpart first applies for the core research and development activity to which the supporting activity relates:
+
+    - **(ii)** in the income year immediately after the income year that this subpart last applies for the core research and development activity to which the supporting activity relates; but
 
   - **(b)** does not include expenditure or loss, to the extent to which the expenditure or loss is described in schedule 21B, part B:
 
@@ -38,3 +44,5 @@
 
 - Section LY 5: inserted, on 1 April 2019, by section 10 (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section LY 5(1)﻿(a): replaced (with effect on 1 April 2019), on 30 March 2021, by section 120(1) (and see section 120(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section LY 5(1)﻿(a): amended (with effect on 1 April 2020), on 30 March 2022, by section 131(1) (and see section 131(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section LY 5(1)﻿(ab): inserted (with effect on 1 April 2020), on 30 March 2022, by section 131(2) (and see section 131(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
