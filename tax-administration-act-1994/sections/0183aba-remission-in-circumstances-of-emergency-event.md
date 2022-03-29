@@ -2,7 +2,13 @@
 
 - **(1)** This section applies for a taxpayer if—
 
-  - **(a)** an emergency event, declared in an Order in Council under this section, physically prevents the taxpayer from making a payment required by a tax law on or before the due date for the payment; and
+  - **(a)** the taxpayer fails to make a payment required by a tax law (the *required payment*) on or before the due date for the required payment; and
+
+  - **(ab)** the failure is a consequence of an emergency event, declared in an Order in Council under this section, that significantly adversely affects the ability of the taxpayer to do either or both of—
+
+    - **(i)** make a reasonably accurate forecast, on 1 or more provisional tax instalment dates for a tax year, of the taxpayer’s residual income tax for the tax year:
+
+    - **(ii)** make the required payment on or before the due date for the required payment; and
 
   - **(b)** the taxpayer is charged with interest under Part 7 for failing to make the payment by the due date; and
 
@@ -41,5 +47,6 @@
 ## History
 
 - Section 183ABA: replaced, on 6 October 2009, by section 698 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 183ABA(1)﻿(a): amended, on 24 February 2016, by section 269 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 183ABA(1)﻿(a): replaced, on 30 March 2022, by section 225 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 183ABA(1)﻿(ab): inserted, on 30 March 2022, by section 225 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 183ABA(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

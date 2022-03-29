@@ -16,7 +16,7 @@
 
 - **(2)** For the purposes of this subpart and schedule 7, **revenue information** means information that is acquired, obtained, accessed, received by, disclosed to, or held by the Commissioner—
 
-  - **(a)** under or for the purposes of a revenue law:
+  - **(a)** in connection with a revenue law and for a purpose set out in section 16B(1):
 
   - **(b)** under an information-sharing agreement.
 
@@ -24,15 +24,17 @@
 
 - **(3)** For the purposes of this subpart and schedule 7, **sensitive revenue information**—
 
-  - **(a)** means revenue information that relates to the affairs of a person or entity—
+  - **(a)** means revenue information—
 
-    - **(i)** that identifies, or is reasonably capable of being used to identify, the person or entity, whether directly or indirectly; or
+    - **(i)** that identifies, or is reasonably capable of being used to identify, a person or entity, whether directly or indirectly; or
 
     - **(ii)** that might reasonably be regarded as private, commercially sensitive, or otherwise confidential; or
 
     - **(iii)** the release of which could result in loss, harm, or prejudice to a person to whom, or an entity to which, it relates:
 
-  - **(b)** does not include aggregate or statistical data that may contain information about the person or entity to the extent to which the information does not meet the requirements of paragraph (a).
+  - **(b)** does not include aggregate or statistical data that may contain information about the person or entity to the extent to which the information does not meet the requirements of paragraph (a):
+
+  - **(c)** does not include information if the only person or entity that it identifies is the Commissioner or chief executive of the Inland Revenue Department, unless it relates to the application of the Inland Revenue Acts to the Inland Revenue Department as a taxpayer.
 
 ### Meaning of revenue officer
 
@@ -58,4 +60,8 @@
 ## History
 
 - Section 16C: replaced, on 18 March 2019, by section 10 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 16C(2)﻿(a): replaced (with effect on 18 March 2019), on 30 March 2022, by section 186(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 16C(3)﻿(a): amended (with effect on 18 March 2019), on 30 March 2022, by section 186(2)﻿(a) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 16C(3)﻿(a)﻿(i): amended (with effect on 18 March 2019), on 30 March 2022, by section 186(2)﻿(b) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 16C(3)﻿(a)﻿(iii): amended (with effect on 18 March 2019), on 26 June 2019, by section 88 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 16C(3)﻿(c): inserted (with effect on 18 March 2019), on 30 March 2022, by section 186(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

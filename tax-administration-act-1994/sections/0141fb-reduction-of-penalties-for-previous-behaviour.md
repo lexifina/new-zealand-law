@@ -86,6 +86,12 @@
 
     - **(ii)** is not liable for a shortfall penalty at any time in the period specified in subsection (4) that ends on the earliest date on which the taxpayer takes a tax position that gives rise to a tax shortfall of which the Commissioner becomes aware as a consequence of the investigation or disclosure to which paragraph (a) refers.
 
+- **(6)** Despite subsection (1), no reduction in the amount payable is allowed when an electronic sales suppression penalty is imposed under section 141EE(3) on a person—
+
+  - **(a)** who is liable to a penalty under section 141E(1); and
+
+  - **(b)** whose use of an electronic sales suppression tool contributes to the evasion or similar act.
+
 ## History
 
 - Section 141FB: replaced, on 21 December 2004, by section 127 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
@@ -93,3 +99,4 @@
 - Section 141FB(4)﻿(a)﻿(iii): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 141FB(4)﻿(a)﻿(iv): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 141FB(5): amended (with effect on 21 December 2004), on 21 June 2005, by section 148 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 141FB(6): inserted, on 30 March 2022, by section 216 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

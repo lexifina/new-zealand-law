@@ -4,7 +4,7 @@
 
 - **(2)** An amount of tax does not qualify for a write off under clause 1(c) if, for the tax year and an amount of income referred to in subclause (3),—
 
-  - **(a)** the Commissioner has recommended for the individual, and the individual has consented to, a change of tax code under section 24DB or change of tax rate under section 25A giving the individual a higher tax code or higher RWT rate:
+  - **(a)** the Commissioner has recommended for the individual, and the individual has consented to, a change of tax code under section 24DB or change of tax rate under section 26B giving the individual a higher tax code or higher RWT rate:
 
   - **(b)** the individual has used a tailored tax code under schedule 5, part A in relation to the income.
 
@@ -16,7 +16,7 @@
 
   - **(c)** an amount from which tax is withheld at a rate that is lower than the correct rate when the amount of income is—
 
-    - **(i)** schedular income:
+    - **(i)** a schedular payment:
 
     - **(ii)** income from employment that is an extra pay:
 
@@ -45,3 +45,5 @@
 ## History
 
 - Schedule 8 clause 2: replaced, on 1 April 2020, by section 112 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 8 clause 2(2)﻿(a): amended (with effect on 1 April 2020), on 30 March 2022, by section 232(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Schedule 8 clause 2(3)﻿(c)﻿(i): replaced (with effect on 1 April 2020), on 30 March 2022, by section 231(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

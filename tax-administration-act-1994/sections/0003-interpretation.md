@@ -148,6 +148,8 @@
 
   - **(cc)** a penalty under section 142H or 142I; or
 
+  - **(cd)** a penalty under section 141EE; or
+
   - **(d)** a non-electronic filing penalty; or
 
   - **(e)** a civil penalty under section 215 of the KiwiSaver Act 2006
@@ -350,6 +352,16 @@
 
   **earnings-related compensation** is defined in schedule 7, part C, subpart 2, clause 41(9) for the purposes of that clause
 
+  **electronic sales suppression tool** means a software program, device, tool, or other thing, part of a thing, or combination of things or parts,—
+
+  - **(a)** that can hide, conceal, modify, falsify, destroy, or prevent the creation of a record that—
+
+    - **(i)** a person is required under a tax law to make or keep; and
+
+    - **(ii)** is, or would be, created by a system that is or includes an electronic point of sale system; and
+
+  - **(b)** the use of which would lead to a reasonable conclusion that 1 of its principal functions is to facilitate the concealment, modification, falsification, destruction, or prevention of the creation of a record
+
   **employee**—
 
   - **(a)** is defined in section 23L(6) for the purposes of that section:
@@ -362,7 +374,7 @@
 
   - **(b)** is defined in schedule 7, part C, subpart 2, clause 42(3) for the purposes of that clause
 
-  **employment income information** is defined in section 23C for the purposes of subpart 3C, sections 23, 36, 47, 80D, 124Q, 139A, 139AA(4), 141AA, 141ED, 142, 142G, and 227C, and schedules 3 and 4
+  **employment income information** is defined in section 23C for the purposes of subpart 3C, sections 23, 36, 47, 80D, 108AB, 108B, 124Q, 139A, 139AA(4), 141AA, 141ED, 142, 142G, and 227C, and schedules 3 and 4
 
   **encumbrance**, in respect of an estate or interest in land, means any trust, contract, easement, condition, or contingency affecting the same, and any restriction, however imposed, on the owner's power of user, alienation, or disposition
 
@@ -722,7 +734,7 @@
 
   - **(a)** whether a fact is correct or exists:
 
-  - **(b)** what is a person’s purpose or intention, for the purpose of any provision of the Income Tax Act 2007 that expressly refers to a person’s purpose or intention, other than in relation to the test of principal purpose of making taxable supplies as described in section 91CB(3)﻿(c):
+  - **(b)** what is a person’s purpose or intention, for the purpose of any provision of the Income Tax Act 2007 that expressly refers to a person’s purpose or intention:
 
   - **(c)** what is the value of a thing:
 
@@ -889,6 +901,12 @@
   - **(f)** RLWT:
 
   - **(g)** gaming-machine duty:
+
+  - **(gb)** casino duty:
+
+  - **(gc)** lottery duty:
+
+  - **(gd)** totalisator duty:
 
   - **(h)** income tax liability of portfolio investment entities to which section HM 42 or HM 43 of the Income Tax Act 2007 applies
 
@@ -1108,7 +1126,7 @@
 
     - **(ii)** overstates a tax benefit, credit, or advantage of any type or description whatever by or benefiting the taxpayer or another person; but
 
-  - **(b)** for a person that has taken a tax position for section 46(6B) (the *tax position*) and has not made an election under section RD 7B of the Income Tax Act 2007, the amount of tax that they would have been liable to pay, if they had made an election under section RD 7B of that Act for the period, for the difference between the tax position and the correct tax position
+  - **(b)** for a person that has taken a tax position for section 23K (the *tax position*) and has not made an election under section RD 7B of the Income Tax Act 2007, the amount of tax that they would have been liable to pay, if they had made an election under section RD 7B of that Act for the period, for the difference between the tax position and the correct tax position
 
   **tax to pay** is defined in section 139B
 
@@ -1254,6 +1272,7 @@
 - Section 3(1) *civil penalty* paragraph (c): amended, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 3(1)﻿(b) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) *civil penalty* paragraph (cb): inserted, on 26 March 2003, by section 82(6) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) *civil penalty* paragraph (cc): inserted, on 1 July 2017, by section 9(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 3(1) *civil penalty* paragraph (cd): inserted, on 30 March 2022, by section 180(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 3(1) *civil penalty* paragraph (d): replaced, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
 - Section 3(1) *civil penalty* paragraph (e): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
 - Section 3(1) *civil penalty* paragraph (e): amended, on 1 April 2009, by section 15 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -1333,10 +1352,12 @@
 - Section 3(1) *earnings as a self-employed person*: inserted, on 18 March 2019, by section 5(17) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *earnings as a shareholder-employee*: inserted, on 18 March 2019, by section 5(17) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *earnings-related compensation*: replaced, on 18 March 2019, by section 5(18) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *electronic sales suppression tool*: inserted, on 30 March 2022, by section 180(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 3(1) *employee*: replaced, on 18 March 2019, by section 5(19) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *employee*: amended, on 1 April 2019, by section 261(4) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) *employer*: replaced, on 18 March 2019, by section 5(20) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *employment income information*: inserted, on 1 April 2019, by section 261(5) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 3(1) *employment income information*: amended, on 30 March 2022, by section 180(4) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 3(1) *encumbrance*: replaced, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *entitlement card*: repealed, on 31 August 2017, by section 299(12) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) *ESS deferral date*: inserted, on 1 April 2019, by section 261(6) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -1499,6 +1520,7 @@
 - Section 3(1) *property or documents*: inserted, on 18 March 2019, by section 5(46) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *proposed adjustment*: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(47) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *proscribed question*: inserted, on 7 September 2010, by section 126(5) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 3(1) *proscribed question* paragraph (b): amended (with effect on 1 October 2019), on 30 March 2022, by section 180(5) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 3(1) *proscribed question* paragraph (b): amended, on 1 October 2019, by section 5(47) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *proscribed question* paragraph (e): inserted, on 1 April 2019, by section 24(4) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section 3(1) *provider of digital services*: inserted, on 18 March 2019, by section 5(48) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -1582,6 +1604,9 @@
 - Section 3(1) *START tax type* paragraph (abh): inserted, on 1 April 2020, by section 192(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 3(1) *START tax type* paragraph (ab): inserted, on 1 April 2019, by section 5(61) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *START tax type* paragraph (ac): inserted, on 1 April 2019, by section 5(61) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *START tax type* paragraph (gb): inserted (with effect on 1 March 2021), on 30 March 2022, by section 180(6) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 3(1) *START tax type* paragraph (gc): inserted (with effect on 1 March 2021), on 30 March 2022, by section 180(6) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 3(1) *START tax type* paragraph (gd): inserted (with effect on 1 March 2021), on 30 March 2022, by section 180(6) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 3(1) *status ruling*: inserted, on 20 May 1999 (applying on or after 20 May 1999), by section 62(1)﻿(g) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) *student allowance*: inserted, on 21 December 2004, by section 88(9) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) *student allowance*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
@@ -1666,6 +1691,7 @@
 - Section 3(1) *tax return* paragraph (ab): inserted, on 1 April 2019, by section 5(65) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *tax return* paragraph (bb): inserted, on 21 February 2017, by section 9(11) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *tax shortfall*: replaced, on 29 March 2018, by section 261(28) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 3(1) *tax shortfall* paragraph (b): amended, on 30 March 2022 (with effect on 1 April 2019), by section 180(8) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 3(1) *tax to pay*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(61) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *taxation law*: inserted (with effect on 1 April 1995), on 10 April 1995, by section 3(8) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 3(1) *taxpayer*: replaced, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(62) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).

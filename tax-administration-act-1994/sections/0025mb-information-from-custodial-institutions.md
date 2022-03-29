@@ -51,11 +51,18 @@
 
     - **(i)** a direct investor, whether resident or non-resident, who is the beneficial owner of the investment:
 
-    - **(ii)** a non-resident custodial institution, other than an institution that is carrying on a business in New Zealand through a fixed establishment in New Zealand; and
+    - **(ii)** a custodial institution that is not resident in New Zealand; and
 
   - **(b)** includes a trustee, PIE, or PIE proxy if the person or entity has an obligation to provide investment income information to the Commissioner under this subpart.
+
+### When branches located in New Zealand
+
+- **(9)** For the purposes of subsection (8)﻿(a)﻿(ii), if the non-resident custodial institution has a branch located in New Zealand that receives a payment of investment income, the branch is treated as the person who must provide investment income information relating to the payment under subsection (3).
 
 ## History
 
 - Section 25MB: inserted, on 1 April 2020, by section 201 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 25MB(7)﻿(b): replaced (with effect on 1 April 2020), on 30 March 2021, by section 157 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 25MB(8)﻿(a)﻿(ii): replaced (with effect on 1 April 2020), on 30 March 2022, by section 189(1) (and see section 189(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 25MB(9) heading: inserted (with effect on 1 April 2020), on 30 March 2022, by section 188(2) (and see section 189(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 25MB(9): inserted (with effect on 1 April 2020), on 30 March 2022 (applying for 2020–21 and later income years), by section 188(2) (and see section 189(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

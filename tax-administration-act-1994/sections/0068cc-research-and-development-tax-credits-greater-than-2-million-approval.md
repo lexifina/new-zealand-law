@@ -20,7 +20,8 @@
 
     - **(iv)** the person has, for the income year, given to the Commissioner a research and development certificate with the person’s research and development supplementary return (*see:* sections 33E and 124ZI).
 
-- **(3)** The Commissioner may, in accordance with this section, approve a person’s criteria and methodologies for an income year (the *first income year*) and up to 2 further consecutive income years, if the person makes an application in accordance with subsection (4) on or before the last day of the 6th month before the end of the first income year (*application date*).
+- **(3)** The Commissioner may, in accordance with this section, approve a person’s criteria and methodologies for an income year (the *first income year*), the income year immediately before (the *prior year*), and up to 2 income years immediately after, if the person makes an application in accordance with subsection (4) on or before the last day of the 6th month before the end of the first income year (*application date*).
+  For a prior year, the Commissioner may only approve supporting research and development activities described in section LY 5(1)﻿(ab)﻿(i) of the Income Tax Act 2007.
   The Commissioner may accept and approve an application after the application date if the taxpayer has changed the end date of their income year due to a change in their balance date for the first income year.
 
 - **(4)** A person must apply to the Commissioner for approval in the form prescribed by the Commissioner, including—
@@ -51,4 +52,6 @@
 - Section 68CC: replaced, on 1 April 2020, by section 45 (and see section 38 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section 68CC(2)﻿(a): repealed, on 1 April 2020, by section 207(1) (and see section 207(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 68CC(2)﻿(b)﻿(iv): amended (with effect on 1 April 2020), on 30 March 2021, by section 164(1) (and see section 164(3) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 68CC(3): amended (with effect on 1 April 2020), on 30 March 2022, by section 196(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 68CC(3): amended (with effect on 1 April 2020), on 30 March 2022, by section 196(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CC(3): amended, on 1 April 2021, by section 164(2) (and see section 164(4) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

@@ -24,13 +24,14 @@
 
     - **(ii)** the street address of any of their usual or last known places of business; or
 
-    - **(iii)** any other address of the person, if they have notified the Commissioner that they accept delivery at the address:
+    - **(iii)** any other address of the person, if they have notified the Commissioner that they accept delivery at the address.
 
-  - **(d)** for delivery by fax, a fax number that has been provided or is otherwise available.
+  - **(d)**
 
 - **(2)** For the purposes of the delivery of income information, a person’s contact address is the address described in subsection (1)﻿(a) to (c).
 
 ## History
 
 - Section 14G: inserted, on 2 June 2016, by section 79 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 14G(1)﻿(d): repealed, on 30 March 2022, by section 185 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 14G(2): inserted, on 1 April 2019, by section 262 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

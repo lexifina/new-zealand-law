@@ -18,10 +18,14 @@
 
     - **(i)** sections 108 and 108B; or
 
-    - **(ii)** sections 108A and 108B,—
+    - **(ii)** sections 108A and 108B; or
+
+    - **(iii)** sections 108AB and 108B,—
 
     applies to the assessment.
 
 ## History
 
 - Section 89B: inserted, on 1 October 1996, by section 11 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 89B(4)﻿(b)﻿(ii): replaced, on 30 March 2022, by section 198 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 89B(4)﻿(b)﻿(iii): inserted, on 30 March 2022, by section 198 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

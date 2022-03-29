@@ -10,6 +10,8 @@
 
     - **(iii)** their access to the information under an approved information-sharing agreement referred to in section 18E(2); or
 
+  - **(ab)** a person who acquires, has access to, or is given the information as an officer, employee, or agent of an agency referred to in schedule 7, part C, clauses 20, 23, 23B, 24 to 29, 30, 31, 33, 34A, 35 to 38, 39B, 42, 44, 45, and 45B; or
+
   - **(b)** a person, other than a revenue officer, who is employed by or provides services to a government agency and is required by the agency to perform their duties, and with facilities, shared with revenue officers who are expected by the Commissioner to perform their duties in the place and with the facilities; or
 
   - **(c)** a person who, by the nature of their physical access to the premises or digital storage systems of the department, may have, or is likely to have access to the information, and has been required by the Commissioner to sign a certificate under section 18B(2); or
@@ -35,3 +37,4 @@
 ## History
 
 - Section 143D: replaced, on 18 March 2019, by section 101 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 143D(1)﻿(ab): inserted, on 30 March 2022, by section 222 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

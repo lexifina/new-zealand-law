@@ -21,7 +21,7 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Tax Administration (Extension of Power to Disclose Information Relating to COVID-19 Response) Order 2022
+Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10): sections 180–232
 
 Taxation (Extension of COVID-19 Interest Remission) Order 2022
 
@@ -296,8 +296,6 @@ Tax Administration Amendment Act 1996 (1996 No 19)
 Tax Administration Amendment Act (No 3) 1995 (1995 No 77)
 
 Tax Administration Amendment Act (No 2) 1995 (1995 No 72)
-
-Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31): section 6(1)﻿(b)
 
 Tax Administration Amendment Act 1995 (1995 No 24)
 

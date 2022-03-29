@@ -2,7 +2,7 @@
 
 - **(1)** A provisional taxpayer's residual income tax for a tax year is due and payable in 1 instalment on their terminal tax date if—
 
-  - **(a)** they have paid all instalments under 1 of the standard methods described in section RC 5(2) or (3) of the Income Tax Act 2007 on or before the instalment dates for the tax year in accordance with sections RC 9 and RC 10 of that Act, or they have no obligation to pay provisional tax for the tax year under section RC 3(3) of that Act; and
+  - **(a)** they are required to calculate instalments under the standard methods described in section RC 5(2) and (3) of the Income Tax Act 2007 or they have no obligation to pay provisional tax for the tax year under section RC 3(3) of that Act; and
 
   - **(b)** their residual income tax is less than $60,000 for the tax year; and
 
@@ -55,7 +55,7 @@
 ## History
 
 - Section 120KE: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 243(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 120KE(1)﻿(a): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by section 116(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 120KE(1)﻿(a): replaced, on 30 March 2022, by section 206(1) (and see section 206(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 120KE(1)﻿(b): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by section 116(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 120KE(1)﻿(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 120KE(1)﻿(cb): inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by section 56(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

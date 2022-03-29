@@ -36,7 +36,7 @@ Except so far as may be expressly provided to the contrary in this Act or the In
 
   - **(iii)** any of sections CD 15, CD 19, HD 2, HD 3(2), HD 5(4), HD 15, HD 24, HD 26 to HD 29, LA 6 to LA 8, LJ 1 to LJ 7, RD 3, RM 2, RM 4, RM 8, and RM 10 of the Income Tax Act 2007 and sections 18K, 33, 92A and 184 of this Act:
 
-  - **(iv)** any of sections 17F, 17G, 18I, 21B to 23, 23B to 23Q, 36 to 44D, 58, 62, 63, 78B, 78C, 80, 89C, 89K, 89M, 92, 106, 107, 108, 108A, 108B, 109, 110, 111, 113 to 116, 118, 120A to 120U, 131, 138N, 142A, 142C, 146, 150A, 157, 160, 166, 166B, 167, 174AA, 176, 177, 177A to 177D, 183A, 183D, 183F, and 225B of this Act,—
+  - **(iv)** any of sections 17F, 17G, 18I, 21B to 23, 23B to 23Q, 36 to 44D, 58, 62, 63, 78B, 78C, 80, 89C, 89K, 89M, 92, 106, 107, 108, 108A, 108AB, 108B, 109, 110, 111, 113 to 116, 118, 120A to 120U, 131, 138N, 142A, 142C, 146, 150A, 157, 160, 166, 166B, 167, 174AA, 176, 177, 177A to 177D, 183A, 183D, 183F, and 225B of this Act,—
 
   is left to the discretion, judgment, opinion, approval, consent, or determination of the Commissioner; or
 
@@ -65,6 +65,7 @@ Except so far as may be expressly provided to the contrary in this Act or the In
 - Section 125(j)﻿(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 125(j)﻿(iii): amended, on 17 October 2002 (applying on and after 17 October 2002), by section 86(1)﻿(b) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 125(j)﻿(iv): replaced, on 1 October 1996, by section 38(a) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 125(j)﻿(iv): amended, on 30 March 2022, by section 208 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 125(j)﻿(iv): amended, on 1 April 2019, by section 89(2)﻿(a) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 125(j)﻿(iv): amended, on 1 April 2019, by section 89(2)﻿(b) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 125(j)﻿(iv): amended, on 1 April 2019, by section 351 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

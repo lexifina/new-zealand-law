@@ -30,7 +30,7 @@
 
 - **(6)** The total amount of a grant paid to the person, together with any amount payable under the CSP terms, must be repaid to the Commissioner if the CSP terms require repayment.
 
-- **(7)** If a person who receives a grant from the Commissioner does not meet the eligibility requirements referred to in subsection (3)﻿(b)﻿(i), the person must immediately repay to the Commissioner the total amount of the grant together with any amount payable under the CSP terms.
+- **(7)** If a person who receives a grant from the Commissioner does not meet the eligibility requirements referred to in subsection (3)﻿(b)﻿(i), the person, or an associated person who receives the benefit of the grant, other than as adequate consideration for a supply of goods or services must immediately repay to the Commissioner the total amount of the grant together with any amount payable under the CSP terms.
 
 - **(8)** The persons referred to in subsection (4) must keep records referred to in section 22 to demonstrate that the eligibility requirements are met and the CSP terms have not been breached.
 
@@ -47,3 +47,4 @@
 ## History
 
 - Section 7AAB: replaced, on 25 November 2021, by section 5(1) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
+- Section 7AAB(7): amended, on 30 March 2022, by section 182 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

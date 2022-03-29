@@ -22,11 +22,17 @@
 
   - **(b)** no more than 4 years and 15 days have passed since the date on which this section comes into force.
 
-- **(4)** The time limit imposed by subsection (3)﻿(b) may be extended by Order in Council made—
+- **(4)** The time limit imposed by subsection (3)﻿(b) may be extended by Order in Council—
 
-  - **(a)** on the recommendation of the Minister of Revenue; and
+  - **(a)** made on the recommendation of the Minister of Revenue; and
 
-  - **(b)** within 24 months of the date on which this section comes into force.
+  - **(b)** made before, or no more than 6 months after, the time limit (the *previous time limit*) applying immediately before the Order in Council comes into force; and
+
+  - **(c)** extending the time limit by no more than 36 months from the previous time limit for—
+
+    - **(i)** all persons affected by the previous time limit; or
+
+    - **(ii)** a class or classes of persons affected by the previous time limit and described in the Order in Council.
 
 - **(5)** An Order in Council (the *order*) made under subsection (4) or this subsection—
 
@@ -53,4 +59,5 @@
 - Section 183ABAB(1)﻿(c): amended (with effect on 15 April 2020), on 30 April 2020, by section 22(1)﻿(a) (and see section 22(2) for application) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 183ABAB(1)﻿(d): inserted (with effect on 15 April 2020), on 30 April 2020, by section 22(1)﻿(b) (and see section 22(2) for application) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Clause 183ABAB(3)﻿(b): amended, on 25 March 2022, by clause 4 of the Taxation (Extension of COVID-19 Interest Remission) Order 2022 (SL 2022/70).
+- Section 183ABAB(4): replaced (with effect on 25 March 2022), on 30 March 2022, by section 226 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 183ABAB(7): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

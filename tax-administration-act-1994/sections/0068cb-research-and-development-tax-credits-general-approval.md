@@ -10,7 +10,8 @@
 
   - **(d)** if the Commissioner approves a person and their activities for more than 1 income year, the person has given the Commissioner, on or before the 7th day of the 2nd month after the end of the relevant income year, notice that there have been no material changes for their business for the relevant income year.
 
-- **(2)** The Commissioner may, in accordance with this section, approve a person’s research and development activities for an income year (the *first income year*) and up to 2 further consecutive income years, if the person makes an application in accordance with subsection (3) on or before the 7th day of the 2nd month after the end of the first income year.
+- **(2)** The Commissioner may, in accordance with this section, approve a person’s research and development activities for an income year (the *first income year*), the income year immediately before (the *prior year*), and up to 2 income years immediately after, if the person makes an application in accordance with subsection (3) on or before the 7th day of the 2nd month after the end of the first income year.
+  For a prior year, the Commissioner may only approve supporting research and development activities described in section LY 5(1)﻿(ab)﻿(i) of the Income Tax Act 2007..
 
 - **(3)** A person must apply to the Commissioner for approval in the form prescribed by the Commissioner, including—
 
@@ -29,9 +30,19 @@
 - **(7)** The Commissioner may vary an approval, upon application, if the variation application meets the requirements in subsection (1)﻿(a), the variation applied for meets the requirements of subsection (4), and the application is made on or before the 7th day of the 2nd month after the end of the relevant income year.
   If the Commissioner accepts the variation, then the Commissioner must notify the person in accordance with subsection (5).
 
+- **(7B)** The Commissioner may vary an approval, upon application, to the extent to which the variation application relates solely to a supporting research and development activity for the income year immediately after the relevant income year, as provided by section LY 5(1)﻿(ab)﻿(ii) of the Income Tax Act 2007, if the variation application meets the requirements of subsection (1)﻿(a) of this section, the variation applied for meets the requirements of subsection (4) of this section, and the application is made on or before the 7th day of the 14th month after the end of the relevant income year.
+  If the Commissioner accepts the variation, then the Commissioner must notify the person in accordance with subsection (5) of this section.
+
+- **(7C)** The Commissioner may vary an approval, upon application, to the extent to which the variation application relates solely to a supporting research and development activity for the 2019–20 income year, if the variation application meets the requirements of subsection (1)﻿(a) of this section, the variation applied for meets the requirements of subsection (4) of this section, and the application is made on or before 31 August 2022.
+  If the Commissioner accepts the variation, then the Commissioner must notify the person in accordance with subsection (5) of this section.
+
 - **(8)** The Commissioner’s approval under this section binds the Commissioner in accordance with the provisions of this section.
 
 ## History
 
 - Section 68CB: replaced, on 1 April 2020, by section 45 (and see section 38 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section 68CB(2): amended (with effect on 1 April 2020), on 30 March 2022, by section 195(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 68CB(2): amended (with effect on 1 April 2020), on 30 March 2022, by section 195(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 68CB(7B): inserted (with effect on 1 April 2020), on 30 March 2022, by section 195(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 68CB(7C): inserted (with effect on 1 April 2020), on 30 March 2022, by section 195(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CB(8): inserted, on 1 April 2020, by section 206(1) (and see section 206(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

@@ -18,6 +18,8 @@
 
     - **(i)** provides a return for an amount of ancillary tax for a period which, for the purposes of this section, is treated as the making of an assessment of the amount of the tax by the taxpayer:
 
+    - **(ib)** provides a return for an amount required to be deducted under section 221 of the Accident Compensation Act 2001 for a period which, for the purposes of this section, is treated as the making of an assessment of the amount by the taxpayer:
+
     - **(ii)** provides a statement in relation to approved issuer levy payable under section 86K of the Stamp and Cheque Duties Act 1971 for a period which, for the purposes of this section, is treated as the making of an assessment of the levy by the taxpayer:
 
     - **(iii)** makes an application for a refund made under section 41A in relation to a tax credit for a charitable or other public benefit gift; and
@@ -66,6 +68,7 @@
 - Section 108(1C): inserted (with effect on 3 May 2016), on 30 March 2017, by section 335 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 108(1C)﻿(a): amended, on 1 April 2019, by section 72(2)﻿(a) (and see section 72(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 108(1C)﻿(a)﻿(i): amended, on 1 April 2019, by section 72(2)﻿(b) (and see section 72(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 108(1C)﻿(a)﻿(ib): inserted, on 30 March 2022, by section 201 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 108(1C)﻿(a)﻿(ii): amended, on 1 April 2019, by section 72(2)﻿(c)﻿(i) (and see section 72(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 108(1C)﻿(a)﻿(ii): amended, on 1 April 2019, by section 72(2)﻿(c)﻿(ii) (and see section 72(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 108(1C)﻿(a)﻿(iii): inserted, on 1 April 2019, by section 72(2)﻿(d) (and see section 72(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

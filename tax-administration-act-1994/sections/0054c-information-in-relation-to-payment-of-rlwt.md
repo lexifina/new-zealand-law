@@ -1,10 +1,10 @@
 # Section 54C: Information in relation to payment of RLWT
 
-- **(1)** This section applies if a person (the **vendor**) disposes of residential land (the **disposal**), and the bright-line date for the residential land is either within 5 years if section CZ 39 applies, or within 10 years if section CB 6A applies, of—
+- **(1)** This section applies if a person (the **vendor**) disposes of residential land (the **disposal**), and the bright-line date for the residential land is either within 5 years if section CZ 39 applies, or within 10 years or 5 years, as the case may be, if section CB 6A applies, of—
 
   - **(a)** the date on which the instrument to transfer the land to the person was registered under the Land Transfer Act 1952; or
 
-  - **(b)** their date of acquisition of the land, if an instrument to transfer the land to the person is not registered on or before the bright-line date.
+  - **(b)** the latest date on which they acquire the estate or interest in the residential land, if an instrument to transfer the land to the person is not registered on or before the bright-line date.
 
 - **(2)** This section does not apply if the relevant date for the vendor under subsection (1)﻿(a) or (b) is before 1 October 2015.
 
@@ -38,4 +38,6 @@
 ## History
 
 - Section 54C: inserted, on 1 July 2016, by section 80 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 54C(1): amended (with effect on 27 March 2021), on 30 March 2022, by section 193(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 54C(1): amended (with effect on 27 March 2021), on 30 March 2021, by section 158 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 54C(1)﻿(b): amended (with effect on 27 March 2021), on 30 March 2022, by section 193(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

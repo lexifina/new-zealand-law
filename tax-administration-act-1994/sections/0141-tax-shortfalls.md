@@ -2,7 +2,7 @@
 
 - **(1)** Tax shortfalls are to be calculated by the Commissioner in accordance with this section.
 
-- **(2)** A tax shortfall calculation is required each time a taxpayer is liable to pay a shortfall penalty, subject to section 141AA(1).
+- **(2)** A tax shortfall calculation is required each time a taxpayer is liable to pay a shortfall penalty, subject to sections 141AA(1) and 141EE(4).
 
 - **(3)** A separate tax shortfall calculation is required—
 
@@ -115,6 +115,7 @@
 ## History
 
 - Section 141: replaced, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 141(2): amended, on 30 March 2022, by section 214 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 141(2): amended, on 21 December 2004 (applying for withholding payments made on or after 1 April 2005), by section 125(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 141(3): replaced (with effect on 1 April 1997), on 23 September 1997, by section 92(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 141(5): replaced (with effect on 1 April 1997), on 23 September 1997, by section 92(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).

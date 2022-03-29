@@ -82,7 +82,7 @@
 - [Section 14C: Applying or notifying](sections/0014c-applying-or-notifying.md)
 - [Section 14D: Formally notifying](sections/0014d-formally-notifying.md)
 - [Section 14E: Overriding provisions](sections/0014e-overriding-provisions.md)
-- [Section 14F: Giving information by personal delivery, post, fax, or electronic means](sections/0014f-giving-information-by-personal-delivery-post-fax-or-electronic-means.md)
+- [Section 14F: Giving information by personal delivery, post, or electronic means](sections/0014f-giving-information-by-personal-delivery-post-or-electronic-means.md)
 - [Section 14G: Contact addresses](sections/0014g-contact-addresses.md)
 
 ### Part 2A: Taxpayer's tax obligations
@@ -398,6 +398,7 @@
 - [Section 33C: Return not required for certain providers of personal services](sections/0033c-return-not-required-for-certain-providers-of-personal-services.md) *(repealed)*
 - [Section 33D: Return not required for non-resident seasonal worker](sections/0033d-return-not-required-for-non-resident-seasonal-worker.md) *(repealed)*
 - [Section 33E: Research and development tax credits: supplementary return](sections/0033e-research-and-development-tax-credits-supplementary-return.md)
+- [Section 33F: Research and development tax credits: extension of time for 2019–20 income year](sections/0033f-research-and-development-tax-credits-extension-of-time-for-201920-inco.md)
 - [Section 34: Presumption as to authority of person making return](sections/0034-presumption-as-to-authority-of-person-making-return.md)
 - [Section 34B: Commissioner to list tax agents](sections/0034b-commissioner-to-list-tax-agents.md) *(repealed)*
 - [Section 35: Power of Commissioner to prescribe forms](sections/0035-power-of-commissioner-to-prescribe-forms.md)
@@ -496,6 +497,7 @@
 - [Section 68CC: Research and development tax credits: greater than $2 million approval](sections/0068cc-research-and-development-tax-credits-greater-than-2-million-approval.md)
 - [Section 68CD: Research and development tax credits: approved research and development cap](sections/0068cd-research-and-development-tax-credits-approved-research-and-development.md)
 - [Section 68CE: Research and development tax credits: publication of details](sections/0068ce-research-and-development-tax-credits-publication-of-details.md)
+- [Section 68CF: Research and development tax credits: extension of time for approvals](sections/0068cf-research-and-development-tax-credits-extension-of-time-for-approvals.md)
 - [Section 68D: Statements in relation to research and development tax credits: single persons](sections/0068d-statements-in-relation-to-research-and-development-tax-credits-single.md) *(repealed)*
 - [Section 68E: Statements in relation to research and development tax credits: internal software development groups](sections/0068e-statements-in-relation-to-research-and-development-tax-credits-interna.md) *(repealed)*
 - [Section 68F: Requirements for statements in relation to research and development tax credits](sections/0068f-requirements-for-statements-in-relation-to-research-and-development-ta.md) *(repealed)*
@@ -879,6 +881,7 @@
 - [Section 107A: Time bar for amendment of assessments](sections/0107a-time-bar-for-amendment-of-assessments.md)
 - [Section 108: Time bar for amendment of income tax assessment](sections/0108-time-bar-for-amendment-of-income-tax-assessment.md)
 - [Section 108A: Time bar for amending GST assessment](sections/0108a-time-bar-for-amending-gst-assessment.md)
+- [Section 108AB: Time bar for amending assessment of KiwiSaver contributions](sections/0108ab-time-bar-for-amending-assessment-of-kiwisaver-contributions.md)
 - [Section 108B: Extension of time bars](sections/0108b-extension-of-time-bars.md)
 - [Section 109: Disputable decisions deemed correct except in proceedings](sections/0109-disputable-decisions-deemed-correct-except-in-proceedings.md)
 - [Section 109A: Transitional provision affecting assessments](sections/0109a-transitional-provision-affecting-assessments.md)
@@ -935,7 +938,7 @@
 - [Section 120KC: Residual income tax of new provisional taxpayer](sections/0120kc-residual-income-tax-of-new-provisional-taxpayer.md)
 - [Section 120KD: Provisional tax instalments in transitional years](sections/0120kd-provisional-tax-instalments-in-transitional-years.md)
 - [Section 120KE: Provisional tax and rules on use of money interest](sections/0120ke-provisional-tax-and-rules-on-use-of-money-interest.md)
-- [Section 120KF: Tolerance for provisional tax instalments](sections/0120kf-tolerance-for-provisional-tax-instalments.md)
+- [Section 120KF: Tolerance for provisional tax instalments](sections/0120kf-tolerance-for-provisional-tax-instalments.md) *(repealed)*
 - [Section 120L: Meaning of unpaid tax and overpaid tax for provisional tax purposes](sections/0120l-meaning-of-unpaid-tax-and-overpaid-tax-for-provisional-tax-purposes.md)
 - [Section 120LB: Meaning of unpaid tax and overpaid tax for certain transferees under AIM method](sections/0120lb-meaning-of-unpaid-tax-and-overpaid-tax-for-certain-transferees-under-a.md) *(repealed)*
 - [Section 120M: Where provisional tax paid by company does not count as overpaid tax](sections/0120m-where-provisional-tax-paid-by-company-does-not-count-as-overpaid-tax.md)
@@ -1132,11 +1135,13 @@
 - [Section 141EB: Promoter penalties](sections/0141eb-promoter-penalties.md)
 - [Section 141EC: Definition of promoter](sections/0141ec-definition-of-promoter.md)
 - [Section 141ED: Penalty for unpaid amounts of employers’ withholding payments](sections/0141ed-penalty-for-unpaid-amounts-of-employers-withholding-payments.md)
+- [Section 141EE: Penalty for acquiring or possessing electronic sales suppression tools](sections/0141ee-penalty-for-acquiring-or-possessing-electronic-sales-suppression-tools.md)
 - [Section 141F: Commissioner to determine portions in which shortfall penalty payable by taxpayer and officers of taxpayer](sections/0141f-commissioner-to-determine-portions-in-which-shortfall-penalty-payable.md)
 - [Section 141FB: Reduction of penalties for previous behaviour](sections/0141fb-reduction-of-penalties-for-previous-behaviour.md)
 - [Section 141FC: Loss attributing qualifying companies—reduction of shortfall penalties](sections/0141fc-loss-attributing-qualifying-companiesreduction-of-shortfall-penalties.md) *(repealed)*
 - [Section 141FD: Shareholders of loss-attributing qualifying companies](sections/0141fd-shareholders-of-loss-attributing-qualifying-companies.md) *(repealed)*
 - [Section 141G: Reduction in penalty for voluntary disclosure of tax shortfall](sections/0141g-reduction-in-penalty-for-voluntary-disclosure-of-tax-shortfall.md)
+- [Section 141GB: Reduction of electronic sales suppression penalties](sections/0141gb-reduction-of-electronic-sales-suppression-penalties.md)
 - [Section 141H: Reduction for disclosure of unacceptable tax position](sections/0141h-reduction-for-disclosure-of-unacceptable-tax-position.md)
 - [Section 141I: Reduction where temporary shortfall](sections/0141i-reduction-where-temporary-shortfall.md)
 - [Section 141J: Limitation on reduction of shortfall penalty](sections/0141j-limitation-on-reduction-of-shortfall-penalty.md)
@@ -1162,9 +1167,11 @@
 
 *Criminal penalties*
 
-- [Section 143: Absolute liability offences](sections/0143-absolute-liability-offences.md)
+- [Section 143: Absolute liability offences and strict liability offences](sections/0143-absolute-liability-offences-and-strict-liability-offences.md)
 - [Section 143A: Knowledge offences](sections/0143a-knowledge-offences.md)
 - [Section 143B: Evasion or similar offence](sections/0143b-evasion-or-similar-offence.md)
+- [Section 143BB: Manufacturing or supplying electronic sales suppression tools](sections/0143bb-manufacturing-or-supplying-electronic-sales-suppression-tools.md)
+- [Section 143BC: Acquiring or possessing electronic sales suppression tools](sections/0143bc-acquiring-or-possessing-electronic-sales-suppression-tools.md)
 - [Section 143C: Offences related to disclosure of sensitive revenue information by revenue officers](sections/0143c-offences-related-to-disclosure-of-sensitive-revenue-information-by-rev.md)
 - [Section 143D: Offences related to disclosure of certain information by persons other than revenue officers](sections/0143d-offences-related-to-disclosure-of-certain-information-by-persons-other.md)
 - [Section 143E: Offences related to disclosure of certain information to employees](sections/0143e-offences-related-to-disclosure-of-certain-information-to-employees.md)
@@ -1306,7 +1313,7 @@
 - [Section 183A: Remission for reasonable cause](sections/0183a-remission-for-reasonable-cause.md)
 - [Section 183ABA: Remission in circumstances of emergency event](sections/0183aba-remission-in-circumstances-of-emergency-event.md)
 - [Section 183ABAB: Remission of interest for taxpayers affected by COVID-19: general rules](sections/0183abab-remission-of-interest-for-taxpayers-affected-by-covid-19-general-rules.md)
-- [Section 183ABAC: Remission of interest on terminal tax for 2020–21 tax year for provisional taxpayers affected by COVID-19](sections/0183abac-remission-of-interest-on-terminal-tax-for-202021-tax-year-for-provisio.md)
+- [Section 183ABAC: Remission of interest on residual income tax for 2020–2021 or 2021–2022 tax year for provisional taxpayers affected by COVID-19](sections/0183abac-remission-of-interest-on-residual-income-tax-for-20202021-or-20212022.md)
 - [Section 183AB: Cancellation of late payment penalties imposed before 1 April 2002](sections/0183ab-cancellation-of-late-payment-penalties-imposed-before-1-april-2002.md)
 - [Section 183B: Cancellation of late payment penalties under instalment arrangement](sections/0183b-cancellation-of-late-payment-penalties-under-instalment-arrangement.md) *(repealed)*
 - [Section 183C: Cancellation of interest](sections/0183c-cancellation-of-interest.md)
@@ -1433,7 +1440,7 @@
 
 - [Section 224: Regulations: Inland Revenue Acts generally](sections/0224-regulations-inland-revenue-acts-generally.md)
 - [Section 225: Regulations](sections/0225-regulations.md)
-- [Section 225AA: Regulations: co-operative dairy and marketing companies](sections/0225aa-regulations-co-operative-dairy-and-marketing-companies.md)
+- [Section 225AA: Regulations: co-operative dairy and marketing companies](sections/0225aa-regulations-co-operative-dairy-and-marketing-companies.md) *(repealed)*
 - [Section 225A: Power to make interim payments of WFF tax credit](sections/0225a-power-to-make-interim-payments-of-wff-tax-credit.md)
 - [Section 225ABA: Orders in Council: periods for purposes of certain provisions of Income Tax Act 2007 relating to disposals of trading stock](sections/0225aba-orders-in-council-periods-for-purposes-of-certain-provisions-of-income.md)
 - [Section 225AB: Order in Council amending schedule 18B of Income Tax Act 2007](sections/0225ab-order-in-council-amending-schedule-18b-of-income-tax-act-2007.md)

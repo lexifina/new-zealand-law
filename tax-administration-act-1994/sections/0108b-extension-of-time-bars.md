@@ -28,7 +28,9 @@
 
   - **(e)** the time bar occurring under the former section 31 of the Goods and Services Tax Act 1985 (as that section applied on 30 September 1996) after the period of 4 years from the end of the month in which the GST return was provided or, as the case may be, the assessment made; and
 
-  - **(f)** the time bar occurring under section 108A(1) after the period of 4 years from the end of the GST return period in which the GST tax return was provided.
+  - **(f)** the time bar occurring under section 108A(1) after the period of 4 years from the end of the GST return period in which the GST tax return was provided; and
+
+  - **(fb)** the time bar occurring under section 108AB after the period of 4 years from the date on which the taxpayer provided the employment income information.
 
   - **(g)**
 
@@ -44,5 +46,7 @@
 - Section 108B(2B): inserted, on 18 December 2006, by section 194(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 108B(3)﻿(d): amended, on 1 April 2019, by section 73(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 108B(3)﻿(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 108B(3)﻿(f): amended, on 30 March 2022, by section 203(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 108B(3)﻿(f): amended, on 21 December 2004 (applying for GST return periods beginning on or after 1 April 2005), by section 116(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 108B(3)﻿(fb): inserted, on 30 March 2022, by section 203(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 108B(3)﻿(g): repealed, on 21 December 2004 (applying for GST return periods beginning on or after 1 April 2005), by section 116(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

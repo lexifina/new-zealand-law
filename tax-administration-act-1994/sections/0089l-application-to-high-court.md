@@ -8,7 +8,7 @@
 
     - **(i)** before the Commissioner issues a notice of assessment including the adjustment; or
 
-    - **(ii)** relying on section 108(2) or section 108A(3).
+    - **(ii)** relying on section 108(2), 108AB(2), or 108A(3).
 
 - **(1B)** The Commissioner may apply to the High Court for an order allowing the Commissioner to issue a challenge notice past the 4 years provided in section 89P(1) if—
 
@@ -37,6 +37,7 @@
 ## History
 
 - Section 89L: inserted, on 1 October 1996, by section 11 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 89L(1)﻿(b)﻿(ii): amended, on 30 March 2022, by section 199 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 89L(1B): inserted, on 29 August 2011 (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011), by section 171(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 89L(2B): inserted, on 29 August 2011 (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011), by section 171(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 89L(3): amended, on 29 August 2011 (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011), by section 171(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

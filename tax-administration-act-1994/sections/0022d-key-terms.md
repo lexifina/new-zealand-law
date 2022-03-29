@@ -30,6 +30,12 @@
 
     - **(iii)** a payment of non-resident passive income:
 
+    - **(iiib)** a payment under the wage subsidy scheme defined in section 7AA(6):
+
+    - **(iiic)** a payment under the leave support scheme made by the Ministry of Social Development on behalf of the Crown in relation to leave taken as a consequence of COVID-19:
+
+    - **(iiid)** a payment under the short-term absence scheme made by the Ministry of Social Development on behalf of the Crown in relation to absence from work as a consequence of COVID-19:
+
     - **(iv)** a benefit under an employee share scheme described in schedule 4, table 1, rows 4 and 7:
 
     - **(v)** attributed PIE income; and
@@ -66,6 +72,9 @@
 
 - Section 22D: inserted, on 1 April 2019, by section 16(1) (and see section 16(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 22D(1): amended, on 1 April 2020, by section 197(1) (and see section 197(7) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 22D(3)﻿(a)﻿(iiib): inserted (with effect on 1 April 2021), on 30 March 2022, by section 188(1) (and see section 188(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 22D(3)﻿(a)﻿(iiic): inserted (with effect on 1 April 2021), on 30 March 2022, by section 188(1) (and see section 188(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 22D(3)﻿(a)﻿(iiid): inserted (with effect on 1 April 2021), on 30 March 2022, by section 188(1) (and see section 188(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 22D(3)﻿(a)﻿(iv): amended, on 1 April 2020, by section 197(2) (and see section 197(8) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 22D(3)﻿(a)﻿(v): inserted, on 1 April 2020, by section 197(3) (and see section 197(8) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 22D(3)﻿(c): replaced, on 1 April 2020, by section 197(4) (and see section 197(8) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
