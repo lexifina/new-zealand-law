@@ -41,6 +41,8 @@
 
 ### Part 3: Returns and payment of tax
 
+> Heading: inserted, on 30 March 2022, by section 20 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
 - [Section 15: Taxable periods](sections/0015-taxable-periods.md)
 - [Section 15A: Change in registered person's taxable period](sections/0015a-change-in-registered-person-s-taxable-period.md) *(repealed)*
 - [Section 15AB: Transitional provision: alignment of taxable periods with balance dates](sections/0015ab-transitional-provision-alignment-of-taxable-periods-with-balance-dates.md) *(repealed)*
@@ -48,6 +50,7 @@
 - [Section 15C: Changes in taxable periods](sections/0015c-changes-in-taxable-periods.md)
 - [Section 15D: When change in taxable period takes effect](sections/0015d-when-change-in-taxable-period-takes-effect.md)
 - [Section 15E: Meaning of end of taxable period](sections/0015e-meaning-of-end-of-taxable-period.md)
+- [Section 15EB: Approval of taxable period not consisting of whole calendar months](sections/0015eb-approval-of-taxable-period-not-consisting-of-whole-calendar-months.md)
 - [Section 16: Taxable period returns](sections/0016-taxable-period-returns.md)
 - [Section 17: Special returns](sections/0017-special-returns.md)
 - [Section 18: Other returns](sections/0018-other-returns.md)
@@ -57,6 +60,9 @@
 - [Section 19B: Particulars to be furnished and prepared where change in accounting basis](sections/0019b-particulars-to-be-furnished-and-prepared-where-change-in-accounting-ba.md)
 - [Section 19C: Tax payable, or refund, where change in accounting basis](sections/0019c-tax-payable-or-refund-where-change-in-accounting-basis.md)
 - [Section 19D: Invoice basis for supplies over $225,000](sections/0019d-invoice-basis-for-supplies-over-225-000.md)
+
+*Calculation of tax payable: deductions, apportionment, other adjustments*
+
 - [Section 20: Calculation of tax payable](sections/0020-calculation-of-tax-payable.md)
 - [Section 20A: Goods and services tax incurred relating to determination of liability to tax](sections/0020a-goods-and-services-tax-incurred-relating-to-determination-of-liability.md)
 - [Section 20B: Allocation of taxable supplies following investigation by Commissioner](sections/0020b-allocation-of-taxable-supplies-following-investigation-by-commissioner.md)
@@ -88,7 +94,7 @@
 - [Section 24BAB: Receipts for supplies](sections/0024bab-receipts-for-supplies.md)
 - [Section 24BAC: Information for importation of goods including distantly taxable goods](sections/0024bac-information-for-importation-of-goods-including-distantly-taxable-goods.md)
 - [Section 24B: Records to be kept by recipient of imported goods and services](sections/0024b-records-to-be-kept-by-recipient-of-imported-goods-and-services.md)
-- [Section 25: Credit and debit notes](sections/0025-credit-and-debit-notes.md)
+- [Section 25: Adjustments for inaccuracies](sections/0025-adjustments-for-inaccuracies.md)
 - [Section 25AA: Consequences of change in contract for imported goods and services](sections/0025aa-consequences-of-change-in-contract-for-imported-goods-and-services.md)
 - [Section 25AB: Consequences of change in contract for secondhand goods](sections/0025ab-consequences-of-change-in-contract-for-secondhand-goods.md)
 - [Section 25A: Commissioner may approve use of symbols, etc, on electronically transmitted invoices, receipts, and credit and debit notes](sections/0025a-commissioner-may-approve-use-of-symbols-etc-on-electronically-transmit.md)
@@ -150,7 +156,8 @@
 
 ### Part 9: Special cases
 
-- [Section 55: Group of companies](sections/0055-group-of-companies.md)
+- [Section 55: GST groups](sections/0055-gst-groups.md)
+- [Section 55B: Supplier group and issuing member](sections/0055b-supplier-group-and-issuing-member.md)
 - [Section 56: Branches and divisions](sections/0056-branches-and-divisions.md)
 - [Section 56B: Branches and divisions in relation to certain imported goods and services](sections/0056b-branches-and-divisions-in-relation-to-certain-imported-goods-and-servi.md)
 - [Section 57: Unincorporated bodies](sections/0057-unincorporated-bodies.md)
@@ -200,7 +207,7 @@
 - [Section 78D: Liability to pay past tax, etc, not affected by alteration in the law](sections/0078d-liability-to-pay-past-tax-etc-not-affected-by-alteration-in-the-law.md)
 - [Section 78E: Alteration of agreed price in relation to supply mistakenly believed to be of a going concern](sections/0078e-alteration-of-agreed-price-in-relation-to-supply-mistakenly-believed-t.md)
 - [Section 78F: Liability in relation to supplies of land](sections/0078f-liability-in-relation-to-supplies-of-land.md)
-- [Section 78G: Railways vesting: zero-rating and timing of tax calculations and documents](sections/0078g-railways-vesting-zero-rating-and-timing-of-tax-calculations-and-docume.md)
+- [Section 78G: Railways vesting: zero-rating and timing of tax calculations and documents](sections/0078g-railways-vesting-zero-rating-and-timing-of-tax-calculations-and-docume.md) *(repealed)*
 - [Section 78H: Land in Waitara vested in Te Kōwhatu Tū Moana to be zero-rated](sections/0078h-land-in-waitara-vested-in-te-kowhatu-tu-moana-to-be-zero-rated.md)
 - [Section 79: Disclosure of information](sections/0079-disclosure-of-information.md)
 - [Section 80: Power to extend time for doing anything under Act](sections/0080-power-to-extend-time-for-doing-anything-under-act.md) *(repealed)*

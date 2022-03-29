@@ -14,7 +14,7 @@
 
   - **(bb)** the services are the transport of passengers from a place in New Zealand to another place in New Zealand by sea as part of an international cruise if either the first place of departure, or the final place of destination, of the cruise is outside New Zealand; or
 
-  - **(c)** the services, including ancillary transport activities such as loading, unloading and handling, are the transport of goods from a place in New Zealand to another place in New Zealand to the extent that the services are supplied by the same supplier as part of the supply of services to which paragraph (a)﻿(ii) or (a)﻿(iii) applies; or
+  - **(c)** the services, including ancillary transport activities such as loading, unloading and handling, are the transport of goods from a place in New Zealand to another place in New Zealand to the extent that the services are part of a supply of services, relating to the same goods, to which paragraph (a)﻿(ii) or (a)﻿(iii) applies; or
 
   - **(cb)** the services, including ancillary activities such as loading, unloading, handling and storing, are the transport of household goods from a place in New Zealand to another place in New Zealand, if—
 
@@ -175,6 +175,7 @@
 - Section 11A: inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 90(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 11A(1)﻿(b): amended, on 1 June 2004, by section 41(3) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 11A(1)﻿(bb): inserted, on 26 March 2003, by section 156(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 11A(1)﻿(c): amended, on 30 March 2022, by section 11 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 11A(1)﻿(cb): inserted, on 25 November 2003 (applying to supplies made on or after 25 November 2003), by section 149(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)﻿(cb)﻿(ii): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 11A(1)﻿(d): amended, on 25 November 2003 (applying to supplies made on or after 25 November 2003), by section 149(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

@@ -12,6 +12,8 @@
 
     - **(ii)** disposes of the goods overseas in the adjustment period or holds the goods overseas at the end of the adjustment period:
 
+  - **(ac)** the person has made an adjustment under section 21FB for a change in use of the goods or services and has not changed the use of the goods or services since that change:
+
   - **(b)** the value of the goods or services, excluding GST, is $5,000 or less:
 
   - **(c)** the difference between the percentage intended use on acquisition and the percentage actual use for the relevant adjustment period is less than 10 percentage points, but this paragraph does not apply if the adjustment amounts to more than $1,000:
@@ -33,7 +35,7 @@
 
   - **(b)** is agreed with the Commissioner by—
 
-    - **(i)** the registered person, if the registered person reasonably expects to make supplies of goods or services with a value of more than $24,000,000 in a 12-month period that includes the month in which the registered person proposes the agreement:
+    - **(i)** the registered person:
 
     - **(ii)** an industry association, if the method is intended by the Commissioner and the industry association to be available to a person such as the registered person.
 
@@ -44,5 +46,7 @@
 - Section 21: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 15(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 21(2): amended, on 18 March 2019, by section 303 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 21(2)﻿(ab): inserted, on 30 March 2017, by section 358(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 21(2)﻿(ac): inserted, on 30 March 2022, by section 23(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 21(4B): inserted, on 30 March 2017, by section 358(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 21(4B)﻿(b)﻿(i): replaced, on 30 March 2022, by section 23(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 21(5): inserted (with effect on 1 April 2011), on 2 November 2012, by section 216 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

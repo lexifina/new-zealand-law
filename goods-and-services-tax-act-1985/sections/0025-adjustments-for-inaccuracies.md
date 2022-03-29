@@ -1,46 +1,34 @@
-# Section 25: Credit and debit notes
+# Section 25: Adjustments for inaccuracies
 
-- **(1)** This section shall apply where, in relation to the supply of goods and services by any registered person,—
+- **(1)** This section applies where, in relation to a supply of goods and services by a registered person, the registered person issues a tax invoice, credit note, or debit note, or makes a return for a taxable period, containing an inaccuracy that is or arises from 1 or more of—
 
-  - **(a)** that supply of goods and services has been cancelled; or
+  - **(a)** a cancellation of the supply:
 
-  - **(aa)** the nature of that supply of goods and services has been fundamentally varied or altered; or
+  - **(b)** a return, to the supplier, of all or part of the supply:
 
-  - **(aab)**
+  - **(c)** an incorrect description of the supply:
 
-  - **(ab)** the supplier—
+  - **(d)** an incorrect amount of consideration:
 
-    - **(i)** incorrectly applied this Act to the treatment of the supply, so that the supply was charged with tax at an incorrect rate, or charged with tax when it should not have been, or not charged with tax when it should have been; and
+  - **(e)** an incorrect place of supply:
 
-    - **(ii)** did not subsequently make an election under section 24(5B) for the supply; or
+  - **(f)** an incorrect time of supply:
 
-  - **(abb)**
+  - **(g)** an incorrect rate of tax:
 
-  - **(b)** the previously agreed consideration for that supply of goods and services has been altered (except as provided in subsection (1B)), whether due to the offer of a discount or otherwise; or
+  - **(h)** an incorrect amount of tax charged:
 
-  - **(bb)** the supply of goods is treated as being a supply of distantly taxable goods that is made in New Zealand and charged with tax at a rate of more than zero, and—
-
-    - **(i)** the supplier receives a declaration from the recipient, or other confirmation, that the amount of tax charged under section 12 on the importation into New Zealand of the goods was paid when the goods were imported; and
-
-    - **(ii)** the supplier reimburses the recipient for the amount of tax included in the consideration for the supply; or
-
-  - **(c)** the goods and services or part of those goods and services supplied have been returned to the supplier,—
-
-  and the supplier has—
-
-  - **(d)** provided a tax invoice in relation to that supply and as a result of any 1 or more of the above events, the amount shown thereon as tax charged on that supply is incorrect; or
-
-  - **(e)** furnished a return in relation to the taxable period for which output tax on that supply is attributable and, as a result of any 1 or more of the above events, has accounted for an incorrect amount of output tax on that supply.
+  - **(i)** an incorrect description of the supplier or recipient of the supply.
 
 - **(1B)** For the purposes of subsection (1)﻿(b), the previously agreed consideration for the supply of a pharmaceutical is not altered if part of the consideration for the supply has been rebated to Pharmac (acting on its own account or as an agent for a public authority) under a Pharmac agreement.
 
-- **(2)** Where a supplier has accounted for an incorrect amount of output tax as specified in subsection (1)﻿(e), that supplier shall make an adjustment in calculating the tax payable by that supplier in the return for the taxable period during which it has become apparent that the output tax is incorrect, and if—
+- **(2)** Where a supplier has accounted for an incorrect amount of output tax for a taxable period as a consequence of an inaccuracy referred to in subsection (1), that supplier shall make an adjustment in calculating the tax payable by that supplier in the return for the taxable period during which it has become apparent that the output tax is incorrect, and if—
 
   - **(a)** the output tax properly charged in relation to that supply exceeds the output tax actually accounted for by the supplier, the amount of that excess shall be deemed to be tax charged on a taxable supply made by that supplier and be attributable to the taxable period in which the adjustment is to be made, and not attributable to any prior taxable period:
 
   - **(b)** the output tax actually accounted for exceeds the output tax properly charged in relation to that supply, that supplier shall make a deduction under section 20(3) of the amount of that excess.
 
-- **(3)** Subject to this section, where a tax invoice has been provided as specified in subsection (1)﻿(d), and—
+- **(3)** Subject to this section, where a tax invoice has been provided containing an inaccuracy referred to in subsection (1), and—
 
   - **(a)** the amount shown as tax charged on that tax invoice exceeds the actual tax charged in respect of that supply, the supplier shall provide the recipient with a credit note, containing the following particulars:
 
@@ -82,13 +70,19 @@
 
     - **(vii)** a brief explanation of the circumstances giving rise to the issuing of the debit note:
 
+  - **(bb)** the inaccuracy does not affect the amount shown on the tax invoice as tax charged, the supplier shall provide the recipient with a credit note in the form referred to in paragraph (a), or a debit note in the form referred to in paragraph (b), containing particulars of the inaccuracy and a correction of the inaccuracy:
+
   provided that—
 
-  - **(c)** it shall not be lawful to issue more than 1 credit note or debit note for the amount of the excess:
+  - **(c)** it shall not be lawful to issue more than 1 credit note or debit note for the amount of the excess shown in a tax invoice of the tax charged or for the amount of the excess of the actual tax charged over the amount of tax shown in the tax invoice:
 
-  - **(d)** if any registered person claims to have lost the original credit note or debit note, the supplier or recipient, as the case may be, may provide a copy clearly marked copy only:
+  - **(d)** if any registered person claims to have lost the original credit note or debit note, the supplier or recipient, as the case may be, may provide a copy:
 
-  - **(e)** a supplier shall not be required to provide a recipient with a credit note pursuant to paragraph (a) in any case where and to the extent that the amount of the excess referred to in that paragraph arises as a result of the recipient taking up a prompt payment discount offered by the supplier and that the terms of the prompt payment discount offer are clearly stated on the face of the tax invoice:
+  - **(e)** a supplier shall not be required to provide a recipient with a credit note under paragraph (a) where the amount of the excess referred to in that paragraph arises as a result of the recipient’s accepting a discount offered by the supplier—
+
+    - **(i)** for prompt payment, and the terms of the prompt payment discount offer are stated in the tax invoice; or
+
+    - **(ii)** by agreement, and, if the terms of the agreement are not part of the usual business terms between the recipient and the supplier, the terms of the agreement are recorded by the recipient and supplier:
 
   - **(f)** a credit note in relation to a supply may not be issued after the earlier of the following, as applicable:
 
@@ -130,9 +124,13 @@
 
   the Commissioner may determine in respect of any recipient, or class or classes of recipients, that, subject to any conditions that the Commissioner may consider necessary, the supplier may issue 1 credit note or debit note to each recipient with respect to those tax invoices.
 
-- **(4)** Where any recipient, being a registered person, has been issued with a credit note pursuant to subsection (3)﻿(a), or has been notified, or otherwise knows that any tax invoice which that registered person holds is incorrect as a result of any 1 or more of the events specified in any of paragraphs (a), (aa), (ab), (b), and (c) of subsection (1), and has made a deduction of any amount of input tax in any taxable period in respect of that supply of goods and services to which the credit note or that notice or other knowledge, as the case may be, relates, the amount of the excess referred to in subsection (3)﻿(a) shall be deemed to be tax charged in relation to a taxable supply made by the recipient attributable to the taxable period in which the credit note was issued, or that notice or, as the case may be, other knowledge was received, to the extent that the input tax deducted exceeds the output tax properly charged.
+- **(4)** If a registered person makes a deduction in a taxable period of input tax relating to a supply for which the person has a tax invoice and is then issued with a credit note or debit note showing, or otherwise knows, that the credit note or debit note includes an amount of output tax on the supply exceeding the correct amount, the amount of the excess tax is—
 
-- **(5)** Where any recipient, being a registered person, has been issued with a debit note pursuant to subsection (3)﻿(b), and has made a deduction of any amount of input tax in any taxable period in respect of that supply of goods and services to which that debit note relates, the recipient shall make a deduction under section 20(3) of the amount of the excess referred to in subsection (3)﻿(b) in the taxable period in which the debit note is issued, to the extent that the output tax properly charged exceeds the input tax deducted.
+  - **(a)** treated as being output tax charged on a taxable supply made by the registered person, to the extent that the input tax deducted relating to the supply exceeds the output tax properly charged on the supply; and
+
+  - **(b)** attributed to the taxable period in which the credit note or debit note is issued or the registered person becomes aware of the excess.
+
+- **(5)** If a registered person makes a deduction in a taxable period of input tax relating to a supply for which the person has a tax invoice and is then issued with a credit note or debit note showing that the correct amount of output tax on the supply exceeds the amount included in the tax invoice, the amount of the excess tax is treated as being input tax that is a deduction under section 20(3) in the taxable period in which the credit note or debit note is issued, to the extent that the output tax properly charged on the supply exceeds the input tax deducted relating to the supply.
 
 - **(6)** Where any amount of tax charged is required to be shown on any credit note or debit note, and that amount consists of any number of dollars and cents together with any fraction or part of a cent, that fraction or part of that cent,—
 
@@ -150,34 +148,31 @@
 
 ## History
 
-- Section 25(1)﻿(aa): inserted (with effect on 3 December 1985), on 8 August 1986, by section 20(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 25(1)﻿(aab): repealed (with effect on 1 October 2016), on 30 March 2021, by section 186(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
-- Section 25(1)﻿(ab): replaced (with effect on 1 October 2016), on 30 March 2021, by section 186(3) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
-- Section 25(1)﻿(ab): replaced (with effect on 1 April 2012), on 30 March 2021, by section 186(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
-- Section 25(1)﻿(abb): repealed (with effect on 1 October 2016), on 30 March 2021, by section 186(4) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
-- Section 25(1)﻿(b): amended, on 1 July 2018, by section 400(1) (and see section 400(4) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 25(1)﻿(bb): inserted, on 1 December 2019, by section 28(4) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 25 heading: replaced, on 30 March 2022, by section 31(1) (and see section 31(11) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 25(1): replaced, on 30 March 2022, by section 31(2) (and see section 31(11) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 25(1B): inserted, on 1 July 2018, by section 400(2) (and see section 400(4) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 25(2): amended, on 30 March 2022, by section 31(4) (and see section 31(11) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 25(2)﻿(a): amended, on 21 June 2005, by section 157 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 25(2)﻿(b): amended, on 25 November 2003, by section 159(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 25(3): amended, on 30 March 2022, by section 31(5)﻿(a) (and see section 31(11) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 25(3)﻿(a)﻿(ii): amended, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 12 of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
 - Section 25(3)﻿(a)﻿(v): substituted (with effect on 3 December 1985), on 8 August 1986, by section 20(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 25(3)﻿(a)﻿(vi): repealed (with effect on 3 December 1985), on 8 August 1986, by section 20(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 25(3)﻿(b)﻿(ii): amended, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 12 of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
 - Section 25(3)﻿(b)﻿(v): substituted (with effect on 3 December 1985), on 8 August 1986, by section 20(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 25(3)﻿(b)﻿(vi): repealed (with effect on 3 December 1985), on 8 August 1986, by section 20(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(3)﻿(bb): inserted, on 30 March 2022, by section 31(5)﻿(b) (and see section 31(11) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 25(3)﻿(c): amended, on 30 March 2022, by section 31(5)﻿(c) (and see section 31(11) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 25(3)﻿(c): amended (with effect on 3 December 1985), on 8 August 1986, by section 20(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(3)﻿(d): amended, on 30 March 2022, by section 31(5)﻿(d) (and see section 31(11) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 25(3)﻿(d): amended (with effect on 3 December 1985), on 8 August 1986, by section 20(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 25(3)﻿(e): amended (with effect on 3 December 1985), on 8 August 1986, by section 20(6) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(3)﻿(e): replaced, on 30 March 2022, by section 31(5)﻿(e) (and see section 31(11) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 25(3)﻿(f): replaced (with effect on 4 June 2020), on 30 March 2021, by section 186(6) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 25(3)﻿(f): replaced (with effect on 1 April 2012), on 30 March 2021, by section 186(5) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 25(3A): inserted (with effect on 3 December 1985), on 8 August 1986, by section 20(7) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 25(3B): inserted (with effect on 3 December 1985), on 8 August 1986, by section 20(7) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 25(3C): inserted, on 19 December 1989, by section 12 of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 25(4): substituted (with effect on 3 December 1985), on 8 August 1986, by section 20(8) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 25(4): amended, on 2 June 2016, by section 189 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 25(4): amended (with effect on 1 April 2011), on 30 June 2014, by section 193 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 25(5): amended, on 25 November 2003, by section 159(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 25(5): amended (with effect on 3 December 1985), on 8 August 1986, by section 20(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(4): replaced, on 30 March 2022, by section 31(7) (and see section 31(11) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 25(5): replaced, on 30 March 2022, by section 31(7) (and see section 31(11) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 25(6): added (with effect on 3 December 1985), on 8 August 1986, by section 20(10) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 25(7): inserted, on 1 July 2018, by section 400(3) (and see section 400(4) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

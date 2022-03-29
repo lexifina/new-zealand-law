@@ -62,6 +62,14 @@
 
   **credit note** means a document provided pursuant to section 25(3)﻿(a), and includes a document deemed to be a credit note under section 25(3A)
 
+  **cryptoasset** means a digital representation of value that exists in—
+
+  - **(a)** a database that is secured cryptographically and contains ledgers, recording transactions and contracts involving digital representations of value, that are maintained in decentralised form and shared across different locations and persons; or
+
+  - **(b)** another application of the same technology performing an equivalent function
+
+  **cryptocurrency** means a cryptoasset that is not a non-fungible token
+
   **dealer in fine metal** means any person who satisfies the Commissioner that a principal part of that person's business is the regular purchase and supply, for use as an investment item, of any fine metal
 
   **debit note** means a document provided pursuant to section 25(3)﻿(b), and includes a document deemed to be a debit note under section 25(3A)
@@ -132,7 +140,9 @@
 
   - **(c)** the supplier carries on, or is to carry on, that taxable activity or that part of a taxable activity up to the time of its transfer to the recipient
 
-  **goods** means all kinds of personal or real property; but does not include choses in action, money or a product that is transmitted by means of a wire, cable, radio, optical or other electromagnetic system or by means of a similar technical system
+  **goods** means all kinds of personal or real property; but does not include choses in action, money, cryptocurrency, or a product that is transmitted by means of a wire, cable, radio, optical or other electromagnetic system or by means of a similar technical system
+
+  **GST group** means a group of persons that meets the requirements of section 55
 
   **hire**, in relation to goods, includes a letting on any terms, including a lease
 
@@ -157,6 +167,8 @@
   provided that nothing in this definition shall apply to any insurance specified in section 3
 
   **invoice** means a document notifying an obligation to make payment
+
+  **issuing member** means the member responsible under section 55 or 55B for issuing the tax invoice, credit note, or debit note for each supply made by a member of a GST group or supplier group
 
   **land**, in the zero-rating of land rules,—
 
@@ -216,6 +228,8 @@
 
   **member** includes a partner, a joint venturer, a trustee, or a member of an unincorporated body
 
+  **member supply** means a supply by a member of a GST group or supplier group
+
   **money** includes—
 
   - **(a)** bank notes and other currency, being any negotiable instruments used or circulated, or intended for use or circulation, as currency; and
@@ -235,6 +249,8 @@
   **new fine metal** means any fine metal which has been refined into fine metal by a refiner of fine metal
 
   **New Zealand** means New Zealand as defined in section YA 1 of the Income Tax Act 2007
+
+  **non-fungible token** means a cryptoasset that contains unique distinguishing identification codes or metadata
 
   **non-profit body** means any society, association, or organisation, whether incorporated or not,—
 
@@ -278,11 +294,11 @@
 
   **person** includes a company, an unincorporated body of persons, a public authority, and a local authority
 
-  **Pharmac** is defined in section 25 for the purposes of that section
+  **Pharmac** means the Pharmaceutical Management Agency established by section 46 of the New Zealand Public Health and Disability Act 2000
 
-  **Pharmac agreement** is defined in section 25 for the purposes of that section
+  **Pharmac agreement** means an agreement to which Pharmac is a party and under which Pharmac agrees to list a pharmaceutical on the pharmaceutical schedule as defined in section 6 of the New Zealand Public Health and Disability Act 2000
 
-  **pharmaceutical** is defined in section 25 for the purposes of that section
+  **pharmaceutical** means a pharmaceutical as defined in section 6 of the New Zealand Public Health and Disability Act 2000
 
   **previous actual use** has the meaning given in section 21C(b)﻿(i)
 
@@ -380,11 +396,17 @@
 
   **service occupancy agreement** means a licence whereby a person occupies a dwelling for no consideration
 
-  **services** means anything which is not goods or money
+  **services** means anything which is not goods or money or cryptocurrency
 
   **shortfall penalty** has the meaning given to it in section 3(1) of the Tax Administration Act 1994
 
-  **supplier**, in relation to any supply of goods and services, means the person making the supply
+  **supplier**, in relation to a supply of goods and services, means—
+
+  - **(a)** for a supply to which paragraph (b) does not apply, the person who makes the supply; or
+
+  - **(b)** for a supply that is subject to a provision in Part 9, the person who is treated by the provision as making the supply
+
+  **supplier group** means a group of 2 or more registered persons who enter an agreement meeting the requirements of section 55B that 1 supplier is to issue the tax invoice, credit note, or debit note for each supply of goods and services by 1 or more members of the group
 
   **tax** means goods and services tax
 
@@ -469,6 +491,8 @@
 - Section 2(1) *consideration*: amended (with effect on 3 December 1985), on 8 August 1986, by section 2(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *content*: inserted, on 1 July 2003, by section 152(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 2(1) *credit note*: inserted, on 13 March 1992, by section 2 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
+- Section 2(1) *cryptoasset*: inserted (with effect on 1 January 2009), on 30 March 2022, by section 5(2)﻿(a) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 2(1) *cryptocurrency*: inserted (with effect on 1 January 2009), on 30 March 2022, by section 5(2)﻿(b) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) *dealer in fine metal*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *debit note*: inserted, on 13 March 1992, by section 2 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
 - Section 2(1) *District Commissioner*: repealed (with effect on 1 April 1995), on 2 September 1996, by section 51(1) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
@@ -485,8 +509,10 @@
 - Section 2(1) *fine metal*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *fine metal* paragraph (d): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *going concern*: inserted, on 10 April 1995 (applying with respect to supplies made pursuant to a contract or agreement entered into on or after 10 April 1995), by section 2(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
+- Section 2(1) *goods*: amended (with effect on 1 January 2009), on 30 March 2022, by section 5(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) *goods*: amended, on 1 October 2016, by section 52(4) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) *goods*: amended, on 1 January 2005, by section 140(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 2(1) *GST group*: inserted, on 30 March 2022, by section 5(1)﻿(a) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) *hire purchase agreement*: inserted, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 - Section 2(1) *hire purchase agreement*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *hospital*: substituted, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
@@ -494,6 +520,7 @@
 - Section 2(1) *income year*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *inform*: inserted, on 2 June 2016, by section 182 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) *input tax*: repealed, on 10 October 2000 (applying on 10 October 2000), by section 82(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 2(1) *issuing member*: inserted, on 30 March 2022, by section 5(1)﻿(b) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) *land*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) *land*: amended (with effect on 1 April 2011), on 2 November 2012, by section 207(2)﻿(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 2(1) *land* paragraph (a)﻿(iv): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
@@ -509,10 +536,12 @@
 - Section 2(1) *marketplace*: inserted, on 1 October 2016, by section 52(5) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) *marketplace* paragraph (b): amended, on 1 December 2019, by section 5(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 2(1) *member*: inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 82(5) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 2(1) *member supply*: inserted, on 30 March 2022, by section 5(1)﻿(c) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) *name*: inserted, on 13 March 1992, by section 2 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
 - Section 2(1) *new fine metal*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *New Zealand*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *New Zealand unit*: repealed (with effect on 1 January 2009), on 6 October 2009, by section 704(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 2(1) *non-fungible token*: inserted (with effect on 1 January 2009), on 30 March 2022, by section 5(2)﻿(c) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) *non-profit body* paragraph (b): amended (with effect on 1 July 1994), on 14 September 1994, by section 2(b) of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
 - Section 2(1) *non-resident*: inserted, on 25 November 2003, by section 140(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 2(1) *non-taxable use*: inserted, on 30 March 2017, by section 345(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -530,9 +559,9 @@
 - Section 2(1) *percentage difference*: amended, on 1 October 2016, by section 52(7) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) *percentage intended use*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) *percentage intended use*: amended, on 1 October 2016, by section 52(8) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
-- Section 2(1) *Pharmac*: inserted, on 1 July 2018, by section 397 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 2(1) *Pharmac agreement*: inserted, on 1 July 2018, by section 397 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 2(1) *pharmaceutical*: inserted, on 1 July 2018, by section 397 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 2(1) *Pharmac*: replaced, on 30 March 2022, by section 5(1)﻿(d) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 2(1) *Pharmac agreement*: replaced, on 30 March 2022, by section 5(1)﻿(e) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 2(1) *pharmaceutical*: replaced, on 30 March 2022, by section 5(1)﻿(f) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) *previous actual use*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) *principal place of residence*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(7) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) *principal place of residence*: amended (with effect from 1 April 2011), on 29 August 2011, by section 235(1)﻿(c) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -564,7 +593,10 @@
 - Section 2(1) *secondhand goods* paragraph (b): replaced, on 30 March 2017, by section 345(3) (and see section 345(5) and (6)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 2(1) *secondhand goods* paragraph (c): added, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 2(4) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
 - Section 2(1) *service occupancy agreement*: inserted, on 19 December 1989, by section 2(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 2(1) *services*: replaced (with effect on 1 January 2009), on 30 March 2022, by section 5(2)﻿(d) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) *shortfall penalty*: inserted, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by section 2(5) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 2(1) *supplier*: replaced, on 30 March 2022, by section 5(1)﻿(g) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 2(1) *supplier group*: inserted, on 30 March 2022, by section 5(1)﻿(h) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) *tax file number*: inserted, on 23 September 1997, by section 109 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 2(1) *tax file number*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *tax invoice*: amended, on 19 December 2007, by section 271(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

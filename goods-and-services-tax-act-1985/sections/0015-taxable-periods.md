@@ -1,6 +1,6 @@
 # Section 15: Taxable periods
 
-- **(1)** A registered person's taxable period must be one of the following:
+- **(1)** A registered person's taxable period must be one of the following or a period described in section 15E(2) that is equivalent to one of the following:
 
   - **(a)** a 6-month period, if subsection (2) applies:
 
@@ -20,7 +20,7 @@
 
 - **(5)** For the purposes of subsections (2) and (4),—
 
-  - **(a)** the 12-month period is a period that starts on the first day of a month and ends on the last day of a month:
+  - **(a)** the 12-month period is a period that starts on the first day of a month and ends on the last day of a month or is a period of approximately 12 months consisting of taxable periods approved for the person and described in section 15E(2):
 
   - **(b)** the amount of a person's taxable supplies does not include the amount of taxable supplies arising as part of—
 
@@ -41,7 +41,9 @@
 ## History
 
 - Section 15: substituted, on 1 October 2007, by section 291(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 15(1): amended, on 30 March 2022, by section 13(1) (and see section 13(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 15(2): replaced, on 30 March 2017, by section 354 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 15(5)﻿(a): amended, on 30 March 2022, by section 13(2) (and see section 13(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 15(6): replaced, on 1 April 2017, by section 59(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 15(6): amended, on 1 December 2019, by section 20(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 15(7): inserted, on 1 December 2019, by section 20(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

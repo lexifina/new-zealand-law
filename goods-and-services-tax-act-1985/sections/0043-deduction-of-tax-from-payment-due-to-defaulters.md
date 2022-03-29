@@ -64,7 +64,9 @@
 
   and require that person to pay to the Commissioner, within such time as is specified in the notice, every sum so deducted or extracted, to the credit of an account maintained by the Commissioner in relation to that registered person in respect of that unpaid tax.
 
-- **(2A)** A notice of amount to be deducted or extracted issued under subsection (1) may include a daily amount of interest as well as the amount required to be deducted or extracted.
+- **(2AA)** If a person (the *liable person*) is liable to meet the obligations under this Act of a registered person (the *defaulting person*) that has made default in a payment to the Commissioner, the Commissioner may issue a notice under subsection (2) as if the liable person were a registered person that had committed the default of the defaulting person.
+
+- **(2A)** A notice of amount to be deducted or extracted issued under subsection (2) may include a daily amount of interest as well as the amount required to be deducted or extracted.
 
 - **(2B)** The daily amount of interest notified under subsection (2A) shall be calculated for each day, commencing on the date of the notice and ending on the day on which the sum required by the notice is deducted or extracted.
 
@@ -78,15 +80,15 @@
 
   - **(b)** the amount of $10 per week.
 
-- **(4)** Any notice under this section may be at any time revoked by the Commissioner by a subsequent notice to the person to whom the original notice was given (in this section referred to as *the debtor*), and must be revoked by the Commissioner on application for revocation by the registered person at any time when the Commissioner is satisfied that all unpaid tax then due and payable by the registered person has been paid.
+- **(4)** Any notice under this section may be at any time revoked by the Commissioner by a subsequent notice to the person to whom the original notice was given (in this section referred to as *the debtor*), and must be revoked by the Commissioner on application for revocation by the registered person or liable person at any time when the Commissioner is satisfied that all unpaid tax then due and payable by the registered person has been paid.
 
-- **(5)** The Commissioner must provide a copy of a notice that is given in relation to any unpaid tax to a person under subsection (2) or (4) to the registered person, and the copy must be provided at the time the notice is given.
+- **(5)** The Commissioner must provide a copy of a notice that is given in relation to any unpaid tax to a person under subsection (2) or (4) to the registered person or liable person, and the copy must be provided at the time the notice is given.
 
-- **(5B)** Despite subsection (5), for a notice relating to an amount of wages or salary described in subsection (3), the Commissioner may dispense with the requirement to send a copy of the notice to the registered person if, after making reasonable inquiries, the Commissioner has, or can find, no valid address for the registered person.
+- **(5B)** Despite subsection (5), for a notice relating to an amount of wages or salary described in subsection (3), the Commissioner may dispense with the requirement to send a copy of the notice to the registered person or liable person if, after making reasonable inquiries, the Commissioner has, or can find, no valid address for the registered person or liable person.
 
-- **(6)** Whenever, pursuant to a notice under this section, any deduction or extraction is made from any amount payable to any registered person, that registered person shall be entitled to receive from the debtor notification of the fact of the deduction or extraction and of the purpose for which it was made.
+- **(6)** Whenever, pursuant to a notice under this section, any deduction or extraction is made from any amount payable to a registered person or liable person, the registered person or liable person shall be entitled to receive from the debtor notification of the fact of the deduction or extraction and of the purpose for which it was made.
 
-- **(7)** Any person making any deduction, extraction, or payment pursuant to a notice under this section shall be deemed to have been acting under the authority of the registered person to whom the notice relates and of all other persons concerned and is hereby indemnified in respect of such deduction, extraction, or payment.
+- **(7)** Any person making any deduction, extraction, or payment pursuant to a notice under this section shall be deemed to have been acting under the authority of the person to whom the notice relates and of all other persons concerned and is hereby indemnified in respect of such deduction, extraction, or payment.
 
 - **(8)** The sum deducted or extracted from any amount pursuant to a notice under this section shall be deemed to be held in trust for the Crown, and, without prejudice to any other remedies against the debtor or any other person, shall be recoverable in the same manner in all respects as if it were tax payable by the debtor.
 
@@ -100,7 +102,7 @@
 
     - **(ii)** in relation to each succeeding sum required to be deducted or extracted in compliance with the notice, the period that commences on the day immediately following the day on which the previous deduction or extraction (being the deduction or extraction that, in relation to that succeeding sum, was the deduction or extraction last required to be made therebefore) was required to be made in compliance with the notice and expires with the day on which that succeeding sum is so required to be deducted or extracted,—
 
-  any amount is, or becomes, an amount payable in relation to the registered person, that amount or, as the case may be, the aggregate of all such amounts shall, until the expiry of that period and to the extent of an amount that is equal to the amount of the sum that, in compliance with the notice, is required to be deducted or extracted, be deemed to be an amount held in trust for the Crown and, without prejudice to any other remedies against the debtor or any person, shall, if the deduction or extraction required to be made therefrom pursuant to the notice is not so made, be recoverable in the same manner in all respects as if it were tax payable by the debtor.
+  any amount is, or becomes, an amount payable in relation to the registered person or liable person, that amount or, as the case may be, the aggregate of all such amounts shall, until the expiry of that period and to the extent of an amount that is equal to the amount of the sum that, in compliance with the notice, is required to be deducted or extracted, be deemed to be an amount held in trust for the Crown and, without prejudice to any other remedies against the debtor or any person, shall, if the deduction or extraction required to be made therefrom pursuant to the notice is not so made, be recoverable in the same manner in all respects as if it were tax payable by the debtor.
 
 ## History
 
@@ -113,9 +115,18 @@
 - Section 43(1C): inserted, on 21 December 2010, by section 18 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 43(2): amended, on 2 June 2016, by section 190(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 43(2): amended, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by section 10 of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 43(2AA): inserted, on 30 March 2022, by section 35(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 43(2A): inserted (with effect on 1 April 1997), on 23 September 1997, by section 114(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 43(2A): amended, on 30 March 2022, by section 35(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 43(2B): inserted (with effect on 1 April 1997), on 23 September 1997, by section 114(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 43(4): amended, on 30 March 2022, by section 35(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 43(4): amended, on 2 June 2016, by section 190(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 43(5): replaced, on 2 June 2016, by section 190(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 43(5): amended, on 30 March 2022, by section 35(4) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 43(5B): inserted, on 2 June 2016, by section 190(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 43(5B): amended, on 30 March 2022, by section 35(5) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 43(6): amended, on 30 March 2022, by section 35(6)﻿(a) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 43(6): amended, on 30 March 2022, by section 35(6)﻿(b) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 43(6): amended, on 2 June 2016, by section 190(4) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 43(7): amended, on 30 March 2022, by section 35(7) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 43(9): amended, on 30 March 2022, by section 35(8) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

@@ -14,7 +14,7 @@
 
   - **(eb)** subject to subsection (4), the goods supplied—
 
-    - **(i)** are supplied to a recipient who is a non-resident; and
+    - **(i)** are supplied to a recipient; and
 
     - **(ii)** have been entered for export under the Customs and Excise Act 2018 by the supplier or will be entered for export by the supplier in the course of or as a condition of making the supply; and
 
@@ -224,6 +224,7 @@
 - Section 11(1)﻿(d): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 11(1)﻿(e): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 11(1)﻿(eb): inserted (with effect on 17 May 2007), on 19 December 2007, by section 273(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(1)﻿(eb)﻿(i): replaced, on 30 March 2022, by section 10 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 11(1)﻿(eb)﻿(ii): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 11(1)﻿(f): amended, on 27 March 2001 (applying on and after 10 October 2000), by section 63(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 11(1)﻿(g): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

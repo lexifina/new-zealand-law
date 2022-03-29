@@ -48,7 +48,7 @@
 
 - **(6A)** For the purposes of this Act, any registration fee paid pursuant to section 243(1)﻿(b)﻿(i) of the Land Transport Act 1998 and any licence fees paid pursuant to section 244(2) of that Act are deemed to be consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
 
-- **(6AB)** For the purposes of this Act, a levy that is paid to Fire and Emergency New Zealand under subpart 2 of Part 3 of the Fire and Emergency New Zealand Act 2017 and is not a shortfall penalty (within the meaning of that Act) or interest payable under that Act is treated as being consideration for a supply of services to the levy payer or policyholder in the course or furtherance of a taxable activity carried on by the Commission.
+- **(6AB)** For the purposes of this Act, a levy that is paid to Fire and Emergency New Zealand under subpart 2 of Part 3 of the Fire and Emergency New Zealand Act 2017 and is not a shortfall penalty (within the meaning of that Act) or interest payable under that Act is treated as being consideration for a supply of services to the levy payer or policyholder in the course or furtherance of a taxable activity carried on by Fire and Emergency New Zealand.
 
 - **(6AC)** For the purposes of this Act, a levy that is paid under the Waste Minimisation Act 2008 is treated as being consideration for a supply of services in the course or furtherance of a taxable activity.
   For the purposes of this subsection, the payment of the levy includes, and is for, the following transactions:
@@ -91,7 +91,7 @@
 
     - **(i)** any payment of a benefit paid under the Social Security Act 2018; or
 
-    - **(ii)** subject to paragraph (a)﻿(ii), any other payment made to a person where the payment is for the personal use and benefit of the person or, as the case may be, a relative (as defined in paragraphs (c) and (d) of the definition of that term in section YA 1 of the Income Tax Act 2007) of the person; or
+    - **(ii)** subject to paragraph (a)﻿(ii), any other payment made to a person where the payment is for the personal use and benefit of the person or, as the case may be, a relative (as defined in paragraph (a) of the definition of that term in section YA 1 of the Income Tax Act 2007) of the person; or
 
     - **(iii)** any payment of a kind that is declared by the Governor-General by Order in Council not to be a taxable grant or subsidy for the purposes of subsection (6D).
 
@@ -123,7 +123,7 @@
 
 - **(7F)** For the purposes of this Act, when a person is liable to pay a levy set under section 40 of the Infrastructure Funding and Financing Act 2020 by a responsible SPV, as defined in section 7 of that Act, the levy is treated as being consideration for a supply of goods and services to the person by the responsible SPV.
 
-- **(8A)** For the purposes of this Act, a levy or other amount paid to a unit title body corporate by a member of the body corporate is treated as being consideration received for services supplied by the body corporate to the member.
+- **(8A)** For the purposes of this Act, a levy or other amount paid to a unit title body corporate by a member of the body corporate, other than as reimbursement for a payment by the body corporate of an amount that would, if not charged to the body corporate, be payable by the member for an exempt supply to the member, is treated as being consideration received for services supplied by the body corporate to the member.
 
 - **(8AB)** For the purposes of this Act, a unit title body corporate is treated as receiving, on the day when the body corporate becomes a registered person (the *registration day*), consideration for a service, supplied on the registration day by the body corporate in the course of its taxable activity, equal in value to the total value held by the body corporate on the registration day of money and of assets that are not common property and were received by the body corporate as exempt supplies.
 
@@ -247,7 +247,7 @@
 
 - **(17)**
 
-- **(18)** Where a registered person has claimed a deduction in accordance with section 20(3) in respect of a proportion of a dwelling, the supply of that dwelling shall be deemed to be a taxable supply only to the extent that the proportion claimed bears to the whole dwelling.
+- **(18)**
 
 - **(19)** A registered person who has claimed a deduction in accordance with section 20(3) in respect of the supply of a dwelling that is not used by the person principally for the purpose of making taxable supplies may, by notification to the Commissioner in such form as the Commissioner may approve made before 1 August 1996, elect to treat that dwelling as being supplied by the registered person in the taxable period in which that notification is given; in which case—
 
@@ -261,7 +261,7 @@
 
 - **(22)** In relation to a supply to which subsection (2) applies, if the supply by the first person would be zero-rated under section 11(1)﻿(mb), the second person must zero-rate the supply in the same way.
 
-- **(23)** If section 11(1)﻿(mb) is treated as applying to a supply of goods and, after the date on which the relevant transaction is settled, it is found that the provision does not apply, the recipient of the supply is treated as if they were a supplier making, on the date of settlement, a supply of those goods that is chargeable with tax under section 8(1).
+- **(23)** If section 11(1)﻿(mb) is treated as applying to a taxable supply of goods and, after the date on which the relevant transaction is settled, it is found that the provision does not apply, the recipient of the supply is treated as if they were a supplier making, on the date on which the error is found, a supply of those goods that is chargeable with tax under section 8(1).
 
 - **(24)** If a supply that wholly or partly consists of land is made, and the supply includes the provision of services, the supply of the services is treated as a supply of goods for the purposes of section 11(1)﻿(mb).
 
@@ -328,6 +328,7 @@
 - Section 5(6AAB): inserted, on 1 July 2020, by section 16(2) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 5(6A): substituted, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 5(6AB): inserted (with effect on 1 October 1986), on 21 June 2005, by section 155 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 5(6AB): amended (with effect on 1 July 2017), on 30 March 2022, by section 8(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 5(6AB): amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 5(6AC): inserted (with effect on 1 July 2009), on 8 December 2009, by section 147 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 5(6B): replaced, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
@@ -338,6 +339,7 @@
 - Section 5(6E): inserted (with effect on 1 October 1986), on 28 June 1991, by section 2(1) of the Goods and Services Tax Amendment Act (No 3) 1991 (1991 No 48).
 - Section 5(6E)﻿(b)﻿(i): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 5(6E)﻿(b)﻿(i): amended, on 1 October 1998, by section 57 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 5(6E)﻿(b)﻿(ii): amended (with effect on 1 April 2010), on 30 March 2022, by section 8(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 5(6E)﻿(b)﻿(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 5(6E)﻿(b)﻿(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 5(6EB): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
@@ -353,6 +355,7 @@
 - Section 5(7E): repealed, on 6 August 2010, by section 5(2) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
 - Section 5(7F): inserted, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 5(8A): inserted (with effect on 1 October 1986), on 24 February 2016, by section 274(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 5(8A): amended, on 30 March 2022, by section 8(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 5(8AB): inserted (with effect on 26 February 2015), on 24 February 2016, by section 274(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 5(8): replaced, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 5(9): repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
@@ -403,12 +406,14 @@
 - Section 5(15): substituted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 236(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 5(16): added, on 12 December 1995, by section 3(1) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
 - Section 5(17): repealed, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 6(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 5(18): added, on 12 December 1995, by section 3(1) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
+- Section 5(18): repealed (with effect on 24 February 2020), on 30 March 2022, by section 8(4) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 5(19): added, on 12 December 1995, by section 3(1) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
 - Section 5(20): added, on 17 October 2002 (applying on and after 1 August 2002), by section 98(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 5(21): added, on 17 October 2002 (applying on and after 1 August 2002), by section 98(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 5(22): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 6(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 5(23): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 6(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 5(23): amended, on 30 March 2022, by section 8(5)﻿(a) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 5(23): amended, on 30 March 2022, by section 8(5)﻿(b) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 5(24): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 6(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 5(24B): inserted (with effect on 15 May 2018), on 18 March 2019, by section 297(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 5(25): inserted (with effect on 1 April 2003), on 2 November 2012, by section 209(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

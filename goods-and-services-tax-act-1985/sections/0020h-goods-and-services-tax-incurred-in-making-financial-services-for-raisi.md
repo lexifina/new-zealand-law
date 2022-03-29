@@ -8,7 +8,15 @@
 
   - **(c)** the supplies used in making the supplies of funding support services do not give rise to a deduction under section 20(3) for the registered person or the group company in the absence of this section; and
 
-  - **(d)** the funding support services are the issue or allotment of a debt security, participatory security, or equity security, the renewal of a debt security, participatory security, or equity security, the payment of an amount of interest, principal, or dividend for a debt security, participatory security, or equity security, or the provision or variation of a guarantee of the performance of obligations in the issue, allotment, or renewal of a debt security, participatory security, or equity security; and
+  - **(d)** the funding support services are—
+
+    - **(i)** the issue or allotment of an interest or right (a *funding security*) that is a debt security, participatory security, equity security, or a cryptocurrency with similar features and function:
+
+    - **(ii)** the renewal of a funding security:
+
+    - **(iii)** the payment of an amount of interest, principal, or dividend for a funding security:
+
+    - **(iv)** the provision or variation of a guarantee of the performance of obligations in the issue, allotment, or renewal of a funding security; and
 
   - **(e)** the funding support services fail to raise the funds or do raise funds that are used, or that replace funds that are used, by the registered person or the group company for expenditure in the taxable activity; and
 
@@ -22,5 +30,5 @@
 
 - Section 20H: inserted, on 1 April 2017, by section 357 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 20H(1): replaced (with effect on 1 April 2017), on 26 June 2019, by section 23(1) (and see section 23(2) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
-- Section 20H(1)﻿(d): amended (with effect on 1 April 2017), on 23 March 2020, by section 247 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 20H(1)﻿(d): replaced (with effect on 1 April 2017), on 30 March 2022, by section 22(1) (and see section 22(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 20H(1B): inserted (with effect on 1 April 2017), on 26 June 2019, by section 23(1) (and see section 23(2) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

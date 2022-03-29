@@ -6,19 +6,19 @@
 
   - **(a)** it shall not be lawful to issue more than 1 tax invoice for each taxable supply:
 
-  - **(b)** if a registered person claims to have lost the original tax invoice, the supplier or the recipient, as the case may be, may provide a copy clearly marked copy only.
+  - **(b)** if a registered person claims to have lost the original tax invoice, the supplier or the recipient, as the case may be, may provide a copy.
 
-- **(2)** Where a recipient, being a registered person, creates a document containing the particulars specified in this section and purporting to be a tax invoice in respect of a taxable supply of goods and services made to the recipient by a supplier, being a registered person, that document shall be deemed to be a tax invoice provided by the supplier under subsection (1) where—
+- **(2)** A registered person who has a taxable supply from another registered person must provide the supplier with a tax invoice for the supply if—
 
-  - **(a)** the Commissioner has granted prior approval for the issue of such documents by a recipient or class or classes of recipients in relation to the taxable supplies or class or classes of taxable supplies to which the documents relate; and
+  - **(a)** the recipient and supplier agree that—
 
-  - **(b)** the supplier and the recipient agree that the supplier shall not issue a tax invoice in respect of any taxable supply to which this subsection applies; and
+    - **(i)** the supplier will not issue a tax invoice under subsection (1) for taxable supplies by the supplier to the recipient; and
 
-  - **(c)** the document is provided to the supplier and a copy is retained by the recipient; and
+    - **(ii)** the recipient will issue a tax invoice, for each taxable supply by the supplier to the recipient; and
 
-  - **(d)** the words buyer created tax invoice—IRD approved are contained in a prominent place on that document:
+  - **(b)** the recipient and supplier record the agreement and the reasons for entering the agreement if the terms of the agreement are not part of the normal terms of business between the recipient and supplier; and
 
-  provided that where a tax invoice is issued pursuant to this subsection any tax invoice issued by the supplier in respect of that taxable supply shall be deemed not to be a tax invoice for the purposes of this Act.
+  - **(c)** the Commissioner does not, before the supply, invalidate the agreement because the Commissioner considers that the recipient and the supplier have failed to comply with the agreement or with paragraph (b).
 
 - **(2A)** Subject to subsection (2B), for the purposes of subsection (1), where goods are deemed to be supplied by a person pursuant to section 5(2), the person selling those goods, whether or not that person is a registered person, in making that taxable supply to a recipient, shall be deemed to be the supplier of those goods.
 
@@ -94,7 +94,7 @@
 
 - **(6)** Where the Commissioner is satisfied that there are or will be sufficient records available to establish the particulars of any supply or class of supplies, and that it would be impractical to require that a tax invoice be issued pursuant to this section, the Commissioner may determine that, subject to any conditions that the Commissioner may consider necessary,—
 
-  - **(a)** any 1 or more of the particulars specified in subsection (3) or subsection (4) shall not be contained on a tax invoice; or
+  - **(a)**
 
   - **(b)** a tax invoice is not required to be issued.
 
@@ -138,12 +138,8 @@
 
 ## History
 
-- Section 24(2): amended, on 19 December 1989, by section 11(1)﻿(a) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 24(2)﻿(a): amended, on 19 December 1989, by section 11(1)﻿(b) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 24(2)﻿(b): amended, on 19 December 1989, by section 11(1)﻿(c) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 24(2)﻿(c): substituted, on 19 December 1989, by section 11(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 24(2)﻿(d): added, on 19 December 1989, by section 11(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 24(2) proviso: amended, on 19 December 1989, by section 11(1)﻿(d) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 24(1)﻿(b): amended, on 30 March 2022, by section 26(1) (and see section 26(5) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 24(2): replaced, on 30 March 2022, by section 26(2) (and see section 26(5) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 24(2A): inserted, on 19 December 1989, by section 11(3) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 24(2B): substituted, on 23 September 1997, by section 112 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 24(3)﻿(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(1)﻿(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
@@ -168,6 +164,7 @@
 - Section 24(5D): amended, on 1 December 2019, by section 25(7) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 24(5D): amended (with effect on 1 October 2016), on 30 March 2017, by section 362(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 24(6): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 24(6)﻿(a): repealed, on 30 March 2022, by section 26(3) (and see section 26(5) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 24(6A): inserted, on 19 December 1989, by section 11(4) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 24(7): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 24(7): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).

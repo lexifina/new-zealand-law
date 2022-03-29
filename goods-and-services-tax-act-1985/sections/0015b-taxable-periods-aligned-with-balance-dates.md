@@ -12,6 +12,8 @@
 
 - **(4)** If a person's GST cycle is not aligned with the person's balance date and the person has a provisional tax liability for a tax year, the Commissioner must adjust the person's taxable periods by truncating the last taxable period before the balance date so that the taxable period and income year end on the same date.
 
+- **(4B)** For the purposes of subsection (4), the GST cycle of a person with a taxable period described in section 15E(2) is aligned with the person’s balance date if the end of a taxable period for the person corresponds under section 15E(2B) with the end of the month in which the balance date occurs.
+
 - **(5)** The Commissioner may make the adjustment in subsection (4) if—
 
   - **(a)** the person's income tax liability indicates that a provisional tax liability is likely to arise:
@@ -30,3 +32,4 @@
 
 - Section 15B: inserted, on 1 October 2007, by section 291(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 15B(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 15B(4B): inserted, on 30 March 2022, by section 14(1) (and see section 14(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
