@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10): sections 234–244
+
 Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19):
 Part 2
 

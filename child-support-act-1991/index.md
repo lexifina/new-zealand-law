@@ -231,7 +231,7 @@
 - [Section 79: Assessment to relate to whole or part of single child support year](sections/0079-assessment-to-relate-to-whole-or-part-of-single-child-support-year.md)
 - [Section 80: Assessments for part of child support year](sections/0080-assessments-for-part-of-child-support-year.md)
 - [Section 81: Notification requirements of parent](sections/0081-notification-requirements-of-parent.md)
-- [Section 81A: Amendments of assessments arising from living circumstances existing at time initial assessment made](sections/0081a-amendments-of-assessments-arising-from-living-circumstances-existing-a.md)
+- [Section 81A: Amendments of assessments arising from living circumstances existing at time when assessment begins](sections/0081a-amendments-of-assessments-arising-from-living-circumstances-existing-a.md)
 - [Section 82: Parents and receiving carers to advise Commissioner of changes](sections/0082-parents-and-receiving-carers-to-advise-commissioner-of-changes.md)
 - [Section 83: Evidence relating to assessments](sections/0083-evidence-relating-to-assessments.md)
 - [Section 84: Validity of assessments](sections/0084-validity-of-assessments.md)

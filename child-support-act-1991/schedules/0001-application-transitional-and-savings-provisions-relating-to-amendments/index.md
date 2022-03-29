@@ -55,9 +55,10 @@
 > Schedule 1 Part 4: inserted, on 1 April 2021, by section 57(a) of the Child Support Amendment Act 2021 (2021 No 6).
 
 - [Clause 13: Interpretation in this Part](0013-interpretation-in-this-part.md)
-- [Clause 14: 2021 Amendment Act does not have retrospective effect](0014-2021-amendment-act-does-not-have-retrospective-effect.md)
+- [Clause 14: 2021 Amendment Act does not have retrospective effect](0014-2021-amendment-act-does-not-have-retrospective-effect.md) *(repealed)*
 - [Clause 15: Amendments to section 5 (Children who qualify for child support)](0015-amendments-to-section-5-children-who-qualify-for-child-support.md)
 - [Clause 16: Amendment to section 19 (When liability to pay child support starts)](0016-amendment-to-section-19-when-liability-to-pay-child-support-starts.md)
+- [Clause 16A: Amendment to section 44 (End-of-year reconciliation)](0016a-amendment-to-section-44-end-of-year-reconciliation.md)
 - [Clause 17: Insertion of section 81A (Amendments of assessments arising from living circumstances existing at time initial assessment made)](0017-insertion-of-section-81a-amendments-of-assessments-arising-from-living.md)
 - [Clause 18: Insertion of section 87A (Four-year time bar for amendment of certain assessments)](0018-insertion-of-section-87a-four-year-time-bar-for-amendment-of-certain-a.md)
 - [Clause 19: Savings provision about orders for offsetting of liabilities situations](0019-savings-provision-about-orders-for-offsetting-of-liabilities-situation.md)
@@ -70,6 +71,16 @@
 > Schedule 1 Part 5: inserted, on 1 November 2021, by section 9(2) of the Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19).
 
 - [Clause 23: Amendments to section 134 (Penalties for late payment of financial support debts)](0023-amendments-to-section-134-penalties-for-late-payment-of-financial-supp.md)
+
+### Part 6: Provisions relating to Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022
+
+> Schedule 1 Part 6: inserted, on 30 March 2022, by section 243(4)﻿(a) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+- [Clause 24: Interpretation in this Part](0024-interpretation-in-this-part.md)
+- [Clause 25: Amendment to section 44 (End-of-year reconciliation)](0025-amendment-to-section-44-end-of-year-reconciliation.md)
+- [Clause 26: Replacement of section 81A (Amendments of assessments arising from living circumstances existing at time when assessment begins)](0026-replacement-of-section-81a-amendments-of-assessments-arising-from-livi.md)
+- [Clause 27: Amendments to section 87A (Four-year time bar for amendment of certain assessments)](0027-amendments-to-section-87a-four-year-time-bar-for-amendment-of-certain.md)
+- [Clause 28: Amendment to section 152B (Offsetting child support payments)](0028-amendment-to-section-152b-offsetting-child-support-payments.md)
 
 ## History
 

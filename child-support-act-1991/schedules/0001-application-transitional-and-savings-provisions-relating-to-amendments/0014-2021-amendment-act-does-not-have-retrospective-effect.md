@@ -1,7 +1,7 @@
 # Clause 14: 2021 Amendment Act does not have retrospective effect
 
-Except as provided in this Part and in section 2(2) of the 2021 Amendment Act, the old Act continues to apply in relation to financial support in respect of a child support year ending before 1 April 2021.
+*[repealed]*
 
 ## History
 
-- Schedule 1 clause 14: inserted, on 1 April 2021, by section 57(a) of the Child Support Amendment Act 2021 (2021 No 6).
+- Schedule 1 clause 14: repealed (with effect on 1 April 2021), on 30 March 2022, by section 243(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

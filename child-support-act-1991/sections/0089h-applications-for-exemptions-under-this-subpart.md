@@ -16,7 +16,11 @@
 
   - **(c)** specify the person's estimate of his or her weekly and total income for the periods specified on the form; and
 
-  - **(ca)** in the case of an application for an exemption under section 89CA, include evidence, as reasonably required by the Commissioner, to satisfy the Commissioner that the applicant has a long-term period of illness during the period to which the application relates; and
+  - **(ca)** in the case of an application for an exemption under section 89CA, include evidence, as reasonably required by the Commissioner, to satisfy the Commissioner that, during the period to which the application relates, the applicant—
+
+    - **(i)** has a long-term period of illness; and
+
+    - **(ii)** is unable to engage in paid work as a result of the long-term period of illness; and
 
   - **(d)** include the information that the approved form requires to be included.
 
@@ -34,5 +38,5 @@
 
 - Section 89H: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 89H(1)﻿(b)﻿(ia): inserted, on 26 October 2021, by section 31(1) of the Child Support Amendment Act 2021 (2021 No 6).
-- Section 89H(1)﻿(ca): inserted, on 26 October 2021, by section 31(2) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 89H(1)﻿(ca): replaced (with effect on 26 October 2021), on 30 March 2022, by section 240 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 89H(2)﻿(aa): inserted, on 26 October 2021, by section 31(3) of the Child Support Amendment Act 2021 (2021 No 6).
