@@ -72,8 +72,9 @@
 
 - **(36)** Sections 10(2), 11(2), and 20(1) come into force on 1 April 2022 or on an earlier date set by Order in Council.
 
-- **(37)** Sections 235 and 239(3) come into force on a date to be set by Order in Council.
+- **(37)**
 
 ## History
 
 - Section 2(35): amended (with effect on 23 March 2020), on 25 March 2020, by section 37 of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section 2(37): repealed, on 30 March 2022, by section 268(2)﻿(a) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

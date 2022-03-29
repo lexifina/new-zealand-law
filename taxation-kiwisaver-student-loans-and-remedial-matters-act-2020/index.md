@@ -253,7 +253,7 @@
 - [Section 232: Section 141JA repealed (Application of Part 9 to non-filing taxpayers)](sections/0232-section-141ja-repealed-application-of-part-9-to-non-filing-taxpayers.md)
 - [Section 233: New section 142AC inserted (New due date for payment of terminal tax by certain individuals)](sections/0233-new-section-142ac-inserted-new-due-date-for-payment-of-terminal-tax-by.md)
 - [Section 234: Section 143A amended (Knowledge offences)](sections/0234-section-143a-amended-knowledge-offences.md)
-- [Section 235: Section 143D amended (Offences related to disclosure of certain information by persons other than revenue officers)](sections/0235-section-143d-amended-offences-related-to-disclosure-of-certain-informa.md)
+- [Section 235: Section 143D amended (Offences related to disclosure of certain information by persons other than revenue officers)](sections/0235-section-143d-amended-offences-related-to-disclosure-of-certain-informa.md) *(repealed)*
 - [Section 236: Section 173L amended (Transfer of excess tax within taxpayer’s accounts)](sections/0236-section-173l-amended-transfer-of-excess-tax-within-taxpayers-accounts.md)
 - [Section 237: Section 184A amended (Refund of tax paid in excess made by direct credit to bank account)](sections/0237-section-184a-amended-refund-of-tax-paid-in-excess-made-by-direct-credi.md)
 - [Section 238: Schedule 4 amended (Reporting of employment income information)](sections/0238-schedule-4-amended-reporting-of-employment-income-information.md)

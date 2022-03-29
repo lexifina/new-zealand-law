@@ -20,7 +20,7 @@
 
       - **(ii)** in the Commissioner’s opinion, is or would be relevant to a decision referred to in subparagraph (i).
 
-- **(3)** Repeal schedule 7, part A, clause 7.
+- **(3)**
 
 - **(4)** In schedule 7, part C, subpart 1, replace clauses 38 and 39 with:
 
@@ -47,3 +47,7 @@
   - **(a)** the claim by a New Zealand resident wine producer for payment of an Australian wine producer rebate in respect of wine produced in New Zealand that is sold in Australia:
 
   - **(b)** the approval or verification of the entitlement of a New Zealand resident wine producer to a payment of an Australian wine producer rebate.
+
+## History
+
+- Section 239(3): repealed, on 30 March 2022, by section 268(2)﻿(c) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
