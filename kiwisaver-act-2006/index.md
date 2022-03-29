@@ -162,6 +162,8 @@
 
 #### Subpart 2: Miscellaneous provisions relating to contributions
 
+> Heading: inserted, on 30 March 2022, by section 258 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
 
 *Inland Revenue KiwiSaver Holding Account*
 
@@ -189,6 +191,10 @@
 - [Section 89: How and when interest is paid on refunds](sections/0089-how-and-when-interest-is-paid-on-refunds.md)
 - [Section 90: Position if Commissioner’s paying rate changes](sections/0090-position-if-commissioners-paying-rate-changes.md)
 - [Section 91: Overpaid interest](sections/0091-overpaid-interest.md)
+
+*Time bar for refunding contributions*
+
+- [Section 91B: Time bar for refunding contributions](sections/0091b-time-bar-for-refunding-contributions.md)
 
 #### Subpart 3: Contributions other than deductions from salary or wages
 

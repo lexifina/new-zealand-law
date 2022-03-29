@@ -10,6 +10,9 @@
 
 - **(2)** However, if a request is made under section 173L of the Tax Administration Act 1994, the Commissioner may apply any amount of that contribution in accordance with that request.
 
+- **(3)** This section is subject to section 91B.
+
 ## History
 
 - Section 80(1): amended (with effect on 1 July 2007), on 19 December 2007, by section 54 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 80(3): inserted, on 30 March 2022, by section 253 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

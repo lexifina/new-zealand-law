@@ -12,8 +12,11 @@
 
   - **(a)** for employment income information received by the Commissioner that includes the date of the payday for the payment of salary or wages to which the deduction or employer contribution relates, on that date; or
 
+  - **(ab)** for an employer contribution referred to in section 73(1B), on 1 April 2020; or
+
   - **(b)** otherwise, on the 15th day of the month in which the payment of salary or wages to which the deduction or employer contribution relates was made.
 
 ## History
 
 - Section 78: replaced, on 1 April 2020, by section 27 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 78(3)﻿(ab): inserted, on 30 March 2022, by section 252 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

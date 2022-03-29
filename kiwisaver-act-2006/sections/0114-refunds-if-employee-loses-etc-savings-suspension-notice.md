@@ -10,7 +10,10 @@
 
 - **(3)** The Commissioner may refund that money to the employee if the money is held by the Commissioner.
 
+- **(4)** This section is subject to section 91B.
+
 ## History
 
 - Section 114 heading: amended, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 114(1)﻿(a): amended, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 114(4): inserted, on 30 March 2022, by section 262 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

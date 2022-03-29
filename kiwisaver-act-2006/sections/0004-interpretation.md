@@ -10,6 +10,8 @@
 
   **administration manager** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
+  **assessment** has the same meaning as in section 3(1) of the Tax Administration Act 1994
+
   **Australian complying superannuation scheme** means—
 
   - **(a)** an entity that is a complying superannuation fund for the purposes of Part 5, Division 2 of the Superannuation Industry (Supervision) Act 1993 (Aust) and that is regulated by the Australian Prudential Regulation Authority:
@@ -83,6 +85,8 @@
   - **(a)** means an employer’s superannuation contribution made by an employer for an employee’s KiwiSaver scheme or complying superannuation fund; and
 
   - **(b)** includes a compulsory employer contribution under subpart 3A of Part 3; and
+
+  - **(bb)** if the employer knows that the employee has opted out, does not include an amount that would otherwise be an employer contribution; and
 
   - **(c)** does not include an amount that does not count as a contribution under section 68(2)
 
@@ -301,6 +305,7 @@
 ## History
 
 - Section 4(1) *administration manager*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *assessment*: inserted, on 30 March 2022, by section 246(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 4(1) *Australian complying superannuation scheme*: replaced, on 8 December 2021, by section 192(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 4(1) *benefit*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) *complying superannuation fund*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -325,6 +330,7 @@
 - Section 4(1) *employer* paragraph (c): amended, on 1 April 2019, by section 374(1)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 4(1) *employer* paragraph (c): amended, on 1 April 2008, by section 27(5)﻿(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *employer contribution*: inserted, on 1 April 2008, by section 27(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *employer contribution* paragraph (bb): inserted, on 30 March 2022, by section 246(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 4(1) *employer contribution* paragraph (c): replaced, on 1 April 2020, by section 4(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 4(1) *employer monthly schedule*: repealed, on 1 April 2019, by section 374(1)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 4(1) *employer’s superannuation contribution*: inserted, on 1 April 2008, by section 27(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

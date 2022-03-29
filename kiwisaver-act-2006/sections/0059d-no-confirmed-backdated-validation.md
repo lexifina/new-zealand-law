@@ -4,7 +4,7 @@
 
   - **(aa)** in relation to a person described in section 59A(a), the period described in section 59B(2)﻿(a) and (ab) has ended:
 
-  - **(a)** in relation to a person to whom the automatic enrolment rules were applied because of the mistake described in section 59A(b)﻿(i), confirmed backdated validation under section 59C does not occur in the period of initial back-dated validation under section 59B:
+  - **(a)** in relation to a person to whom the automatic enrolment rules were applied because of the mistake described in section 59A(b)﻿(i), or the opt-in rule in section 33 was applied to a person because of the mistake described in section 59A(bb), confirmed backdated validation under section 59C does not occur in the period of initial back-dated validation under section 59B:
 
   - **(b)** in relation to a person described in section 59CB(1), the person opts out under section 59CB(3).
 
@@ -64,6 +64,7 @@
 - Section 59D(1): replaced, on 2 June 2016, by section 216(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 59D(1)﻿(aa): inserted, on 1 April 2020, by section 18(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 59D(1)﻿(a): replaced, on 1 April 2020, by section 18(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 59D(1)﻿(a): amended (with effect on 1 September 2021), on 30 March 2022, by section 250 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 59D(2)﻿(a)﻿(i): amended, on 1 July 2013, by section 184(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 59D(2)﻿(b): replaced, on 1 July 2013, by section 184(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 59D(2)﻿(c): inserted, on 1 July 2013, by section 184(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

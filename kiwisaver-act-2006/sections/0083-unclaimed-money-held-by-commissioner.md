@@ -16,7 +16,7 @@
 
   - **(b)** as if the money must be processed in accordance with this Act, and not paid to the owner, if a valid claim is made to the money; and
 
-  - **(c)** as if the money would not cease to be unclaimed money under section 4(2)﻿(e) of the Unclaimed Money Act 1971 (which sets a $100 cap); and
+  - **(c)** as if the words “more than $100” in the words before the subparagraphs in section 4(3)﻿(a) of the Unclaimed Money Act 1971 were replaced with the words “1 cent or more”; and
 
   - **(d)** with other necessary modifications.
 
@@ -26,4 +26,4 @@
 
 - Section 83(1)﻿(a): amended, on 30 March 2021, by section 193(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 83(3)﻿(ab): inserted, on 30 March 2021, by section 193(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
-- Section 83(3)﻿(c): amended, on 30 March 2021, by section 193(3) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 83(3)﻿(c): replaced (with effect on 30 March 2021), on 30 March 2022, by section 256 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

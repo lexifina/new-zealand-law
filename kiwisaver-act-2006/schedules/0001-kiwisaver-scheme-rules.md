@@ -138,11 +138,17 @@ The KiwiSaver scheme rules apply to all KiwiSaver schemes.
 
     - **(iii)** the date on which the member first became a member of a complying superannuation fund, if the member has become a member of the KiwiSaver scheme as a result of a transfer from a complying superannuation fund; but
 
-  - **(b)** does not include a person who has given their KiwiSaver scheme provider notice of the person’s election that this definition does not apply to them.
+  - **(b)** does not include a person who has given their KiwiSaver scheme provider notice of the person’s election that this definition does not apply to them; and
+
+  - **(c)** does not include a person who was of New Zealand superannuation qualification age before 1 July 2019.
 
 > Schedule 1 clause 4: replaced, on 1 July 2019, by section 320(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 > Schedule 1 clause 4(6) *grandparented member*: replaced, on 1 April 2020, by section 320(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Schedule 1 clause 4(6) *grandparented member* paragraph (b): amended (with effect on 1 September 2021), on 30 March 2022, by section 263 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+> Schedule 1 clause 4(6) *grandparented member* paragraph (c): inserted (with effect on 1 September 2021), on 30 March 2022, by section 263 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 ## 4A: No external financial advantages from funds
 

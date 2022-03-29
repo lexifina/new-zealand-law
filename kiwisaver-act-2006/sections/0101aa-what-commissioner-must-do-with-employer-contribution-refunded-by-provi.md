@@ -12,6 +12,9 @@
 
   - **(b)** otherwise, refund the amount to the employer who made the employer contribution.
 
+- **(3)** This section is subject to section 91B.
+
 ## History
 
 - Section 101AA: inserted, on 1 April 2020, by section 38 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 101AA(3): inserted, on 30 March 2022, by section 261 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

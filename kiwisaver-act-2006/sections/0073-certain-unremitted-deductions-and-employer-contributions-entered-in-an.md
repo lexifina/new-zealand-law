@@ -16,6 +16,8 @@
 
     - **(ii)** for an amount included in the information as an employer contribution, that the employer to whom the information relates has sufficient funds available, at the time at which that employer makes the payment of salary or wages to which the contribution relates, to be able to pay to the Commissioner.
 
+- **(1B)** For the purposes of subsection (1)﻿(a)﻿(ii), an amount of an employer contribution for an employee includes a contribution payable on or before 31 March 2020 that remains unpaid on 1 April 2020 in relation to which the relevant information referred to in subsection (1)﻿(b) and (c) has been provided to the Commissioner.
+
 - **(2)** As soon as practicable after receiving employment income information in relation to an amount described in subsection (1), the Commissioner must enter the amount in the holding account in respect of the person, as applicable,—
 
   - **(a)** from whose salary or wages the deduction was made; or
@@ -34,6 +36,7 @@
 
 - Section 73 heading: replaced, on 1 April 2020, by section 23(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 73(1): replaced, on 1 April 2020, by section 23(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 73(1B): inserted, on 30 March 2022, by section 251 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 73(2): replaced, on 1 April 2020, by section 23(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 73(3): amended, on 1 April 2020, by section 23(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 73(3): amended (with effect on 1 July 2007), on 19 December 2007, by section 51 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
