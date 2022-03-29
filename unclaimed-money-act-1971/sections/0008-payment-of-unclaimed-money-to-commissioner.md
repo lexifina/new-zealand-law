@@ -18,11 +18,11 @@
 
   - **(b)** a period consisting of 2 consecutive quarters and starting and ending on calendar dates approved by the Commissioner, if the Commissioner approves the use of a 6-monthly reporting period by the holder and paragraph (c) does not apply; or
 
-  - **(c)** for a period that is the first reporting period of the holder ending after the date on which this Act receives the Royal assent, and for which the Commissioner approves a different length from that of the later reporting periods, the period that ends on a date that is —
+  - **(c)** for a period that is the first reporting period of the holder ending after 30 March 2021, and for which the Commissioner approves a different length from that of the later reporting periods, the period that ends on a date that is —
 
     - **(i)** approved by the Commissioner; and
 
-    - **(ii)** less than 2 years after the date on which the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 receives the Royal assent; and
+    - **(ii)** less than 2 years after 30 March 2021; and
 
     - **(iii)** consistent with the later reporting periods under paragraph (a) or (b) for the holder.
 
@@ -32,3 +32,5 @@
 - Section 8(2): amended, on 30 March 2021, by section 210(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 8(3): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
 - Section 8(5): inserted, on 30 March 2021, by section 210(3) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 8(5)﻿(c): amended (with effect on 30 March 2021), on 30 March 2022, by section 267(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 8(5)﻿(c)﻿(ii): amended (with effect on 30 March 2021), on 30 March 2022, by section 267(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
