@@ -2,13 +2,13 @@
 
 - **(1)** A requirement in this Act for a person to **notify** another person or for a matter to be notified is satisfied by a communication—
 
-  - **(a)** that is printed, typewritten, or otherwise visibly represented, copied, or reproduced on paper and is given by personal delivery, post, or fax; or
+  - **(a)** that is printed, typewritten, or otherwise visibly represented, copied, or reproduced on paper and is given by personal delivery, post; or
 
   - **(b)** by telephone; or
 
   - **(c)** made orally in person in a manner acceptable to the Commissioner; or
 
-  - **(d)** by an electronic means (except a fax), if the person complies with Part 4 of the Contract and Commercial Law Act 2017, including by email or the Internet; or
+  - **(d)** by an electronic means, if the person complies with Part 4 of the Contract and Commercial Law Act 2017, including by email or the Internet; or
 
   - **(e)** in any other manner acceptable to the Commissioner.
 
@@ -20,5 +20,7 @@
 
 ## History
 
+- Section 211(1)﻿(a): amended, on 30 March 2022, by section 265(a) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 211(1)﻿(d): amended, on 30 March 2022, by section 265(b) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 211(1)﻿(d): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 211(4): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
