@@ -14,11 +14,13 @@
 
   - **(c)** the name, date of birth, jurisdiction of tax residence, and tax file number and taxpayer identification number, of each settlor who makes a settlement on the trust in the income year or whose details have not previously been supplied to the Commissioner:
 
-  - **(d)** for each distribution made by the trustee of the trust in the income year,—
+  - **(d)** the amount, and nature, of each distribution that—
 
-    - **(i)** the amount of the distribution:
+    - **(i)** is not a distribution, other than of money, that is minor and incidental to the activities of the trust; and
 
-    - **(ii)** the name, date of birth, jurisdiction of tax residence, and tax file number and taxpayer identification number, of the beneficiary who receives the distribution:
+    - **(ii)** is made by the trustee in the income year:
+
+  - **(db)** the name, date of birth, jurisdiction of tax residence, and tax file number or taxpayer identification number, of the beneficiary who receives a distribution referred to in paragraph (d):
 
   - **(e)** the name, date of birth, jurisdiction of tax residence, and tax file number and taxpayer identification number, of each person having a power under the trust to appoint or dismiss a trustee, to add or remove a beneficiary, or to amend the trust deed:
 
@@ -28,7 +30,7 @@
 
   - **(a)** the trustee is excluded from the requirement to make a return by section 43B (which relates to non-active trusts):
 
-  - **(b)** the trustee is required to make a return by section 59D (which relates to foreign trusts):
+  - **(b)** the trust is a foreign trust:
 
   - **(c)** the trustees of the trust are incorporated as a board under the Charitable Trusts Act 1957:
 
@@ -55,6 +57,9 @@
 - Section 59BA: inserted, on 7 December 2020, by section 35(1) (and see section 35(2) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section 59BA(1): replaced, on 30 March 2021, by section 162(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 59BA(2): amended, on 30 March 2021, by section 162(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 59BA(2)﻿(d): replaced, on 31 March 2022, by section 194(1) (and see section 194(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 59BA(2)﻿(db): inserted, on 31 March 2022, by section 194(1) (and see section 194(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 59BA(3): replaced, on 30 March 2021, by section 162(3) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 59BA(3)﻿(b): replaced, on 31 March 2022, by section 194(2) (and see section 194(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 59BA(5): inserted, on 30 March 2021, by section 162(4) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 59BA(6): inserted, on 30 March 2021, by section 162(4) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
