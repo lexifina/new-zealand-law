@@ -54,6 +54,8 @@ Ngāti Manawa Claims Settlement Act 2012, section 13(3) to (6)
 
 Ngāti Manuhiri Claims Settlement Act 2012, section 14(4) and (5)
 
+Ngāti Maru (Taranaki) Claims Settlement Act 2022, section 15(4) and (5)
+
 Ngāti Mutunga Claims Settlement Act 2006, section 15(2) and (3)
 
 Ngāti Pāhauwera Treaty Claims Settlement Act 2012, section 14(4) and (5)
@@ -131,6 +133,8 @@ Waikato Raupatu Claims Settlement Act 1995, section 9(2)
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
 
 Waitaha Claims Settlement Act 2013, section 12(4) and (5)
+
+> Schedule 3: amended, on 31 March 2022, by section 16(2) of the Ngāti Maru (Taranaki) Claims Settlement Act 2022 (2022 No 9).
 
 > Schedule 3: amended, on 19 March 2022, by section 16(2) of the Ngāti Rangitihi Claims Settlement Act 2022 (2022 No 7).
 
