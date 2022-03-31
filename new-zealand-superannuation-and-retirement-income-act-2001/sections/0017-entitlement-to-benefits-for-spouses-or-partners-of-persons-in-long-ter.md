@@ -16,7 +16,7 @@
 
 - **(2A)** *See* section 89 of the Social Security Act 2018, under which a person to whom this section applies may be entitled to a special disability allowance for the purpose of assisting with expenses arising from the hospitalisation of the person’s spouse or partner.
 
-- **(3)** Any benefit payable to a person to whom this section applies is not subject to abatement in respect of any income of the person that has been included in a means assessment of the person’s spouse under the Residential Care and Disability Support Services Act 2018.
+- **(3)** Any benefit payable to a person to whom this section applies is not subject to abatement in respect of any income of the person that has been included in a means assessment of the person’s spouse or partner under the Residential Care and Disability Support Services Act 2018.
 
 - **(4)** This section applies despite anything to the contrary in this Act (except sections 19 and 21 to 35).
 
@@ -34,4 +34,5 @@
 - Section 17(2A): inserted, on 9 November 2020, by section 16(1) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 17(3): substituted, on 1 July 2005, by section 12(2) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 17(3): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 17(3): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 17(4): inserted, on 9 November 2020, by section 16(2) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
