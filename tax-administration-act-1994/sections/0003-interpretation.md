@@ -866,50 +866,6 @@
 
   **standard-cost household service** means a service that is a standard-cost household service under a determination that is made by the Commissioner under section 91AA
 
-  **START tax type** means—
-
-  - **(aa)** income tax:
-
-  - **(a)** GST:
-
-  - **(abb)** PAYE:
-
-  - **(abc)** employees’ child support deducted by employers:
-
-  - **(abd)** salary or wage deductions (as defined in section 4(1) of the Student Loan Scheme Act 2011):
-
-  - **(abe)** KiwiSaver deductions made by employers under Part 3, subpart 1 of the KiwiSaver Act 2006:
-
-  - **(abf)** compulsory employer contributions made by employers under Part 3, subpart 3A of the KiwiSaver Act 2006:
-
-  - **(abg)** ESCT:
-
-  - **(abh)** RSCT:
-
-  - **(ab)** WFF tax credits:
-
-  - **(ac)** tax credits under section 41A:
-
-  - **(b)** FBT:
-
-  - **(c)** RWT:
-
-  - **(d)** NRWT:
-
-  - **(e)** approved issuer levy:
-
-  - **(f)** RLWT:
-
-  - **(g)** gaming-machine duty:
-
-  - **(gb)** casino duty:
-
-  - **(gc)** lottery duty:
-
-  - **(gd)** totalisator duty:
-
-  - **(h)** income tax liability of portfolio investment entities to which section HM 42 or HM 43 of the Income Tax Act 2007 applies
-
   **status ruling** means a ruling made under section 91GA
 
   **student allowance** means an allowance paid under regulations made under section 645 of the Education and Training Act 2020
@@ -1592,21 +1548,7 @@
 - Section 3(1) *specified rate of additional tax*: repealed, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(58) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *specified rate of interest*: repealed, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(59) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *standard-cost household service*: inserted, on 25 November 2003, by section 103(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 3(1) *START tax type*: inserted, on 1 April 2018, by section 261(23) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 3(1) *START tax type* paragraph (aa): inserted, on 1 April 2019, by section 5(61) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 3(1) *START tax type* paragraph (a): replaced, on 1 April 2019, by section 5(61) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 3(1) *START tax type* paragraph (abb): inserted, on 1 April 2020, by section 192(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section 3(1) *START tax type* paragraph (abc): inserted, on 1 April 2020, by section 192(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section 3(1) *START tax type* paragraph (abd): inserted, on 1 April 2020, by section 192(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section 3(1) *START tax type* paragraph (abe): inserted, on 1 April 2020, by section 192(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section 3(1) *START tax type* paragraph (abf): inserted, on 1 April 2020, by section 192(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section 3(1) *START tax type* paragraph (abg): inserted, on 1 April 2020, by section 192(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section 3(1) *START tax type* paragraph (abh): inserted, on 1 April 2020, by section 192(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section 3(1) *START tax type* paragraph (ab): inserted, on 1 April 2019, by section 5(61) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 3(1) *START tax type* paragraph (ac): inserted, on 1 April 2019, by section 5(61) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 3(1) *START tax type* paragraph (gb): inserted (with effect on 1 March 2021), on 30 March 2022, by section 180(6) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section 3(1) *START tax type* paragraph (gc): inserted (with effect on 1 March 2021), on 30 March 2022, by section 180(6) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section 3(1) *START tax type* paragraph (gd): inserted (with effect on 1 March 2021), on 30 March 2022, by section 180(6) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 3(1) *START tax type*: repealed, on 1 April 2022, by section 180(7) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 3(1) *status ruling*: inserted, on 20 May 1999 (applying on or after 20 May 1999), by section 62(1)﻿(g) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) *student allowance*: inserted, on 21 December 2004, by section 88(9) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) *student allowance*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).

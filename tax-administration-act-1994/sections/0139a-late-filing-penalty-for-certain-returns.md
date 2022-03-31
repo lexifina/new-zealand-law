@@ -53,12 +53,7 @@
 
   - **(b)** the taxpayer’s non-compliance is not serious or unreasonable.
 
-- **(10)** Despite subsection (2)﻿(a)﻿(i), a taxpayer is not liable to pay a late filing penalty if the Commissioner considers that, in a particular case or class of cases, a penalty should not be imposed.
-  However the Commissioner’s discretion may be exercised only if—
-
-  - **(a)** it is necessary because of resource constraints imposed on the Commissioner during the period of co-existence of 2 Inland Revenue software platforms; and
-
-  - **(b)** the taxpayer’s non-compliance is not serious or unreasonable.
+- **(10)**
 
 ## History
 
@@ -90,4 +85,4 @@
 - Section 139A(7): inserted, on 1 April 2019, by section 352(5) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 139A(8): inserted, on 1 April 2019, by section 352(5) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 139A(9): inserted, on 1 April 2019, by section 352(5) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 139A(10): inserted, on 1 April 2019, by section 94 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 139A(10): repealed, on 1 April 2022, by section 211(1) (and see section 211(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

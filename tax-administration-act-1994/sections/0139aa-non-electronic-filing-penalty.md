@@ -24,12 +24,7 @@
 
 - **(6)** For investment income information, the non-electronic filing penalty is $250.
 
-- **(7)** Despite subsection (2), a person is not liable to pay a non-electronic filing penalty if the Commissioner considers that, in a particular case or class of cases, a penalty should not be imposed.
-  However, the Commissioner’s discretion may be exercised only if—
-
-  - **(a)** it is necessary because of resource constraints imposed on the Commissioner during the period of co-existence of 2 Inland Revenue software platforms; and
-
-  - **(b)** the taxpayer’s non-compliance is not serious or unreasonable.
+- **(7)**
 
 ## History
 
@@ -46,4 +41,4 @@
 - Section 139AA(4): replaced, on 1 April 2019, by section 353(6) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 139AA(5): inserted, on 29 March 2018, by section 353(7) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 139AA(6): inserted, on 1 April 2020, by section 353(8) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 139AA(7): inserted, on 1 April 2020, by section 353(8) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 139AA(7): repealed, on 1 April 2022, by section 212(1) (and see section 212(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

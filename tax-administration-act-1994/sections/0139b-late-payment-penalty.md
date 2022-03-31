@@ -16,12 +16,7 @@
 
     - **(ii)** the taxpayer does not pay the unpaid tax before the date that is the earlier of the further date and the date that is 1 month after the date of the notice.
 
-- **(1B)** When determining whether a person has paid amounts of tax on time or failed to pay amounts of tax on time under subsection (1)﻿(b) or (c), the Commissioner has a discretion to ignore any failure to pay tax on time for any tax type that the Commissioner decides it is appropriate to ignore.
-  The discretion may only be exercised if—
-
-  - **(a)** it is necessary because of resource constraints imposed on the Commissioner during the period of co-existence of 2 Inland Revenue Department software platforms; and
-
-  - **(b)** it does not impose a penalty greater than that which the person would otherwise be liable for in the absence of this subsection.
+- **(1B)**
 
 - **(2)** The taxpayer is liable to pay a late payment penalty consisting of—
 
@@ -116,7 +111,7 @@
 - Section 139B(1)﻿(c): amended (with effect on 5 February 2017), on 21 February 2017, by section 119(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 139B(1)﻿(c): amended (with effect on 1 October 2010), on 21 December 2010, by section 157(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 139B(1)﻿(c): amended, on 1 October 2010, by section 55(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section 139B(1B): inserted (with effect on 5 February 2017), on 21 February 2017, by section 119(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 139B(1B): repealed, on 1 April 2022, by section 213(1) (and see section 213(5) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 139B(2): replaced, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(2A): repealed, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(2B): replaced, on 1 April 2017, by section 120(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

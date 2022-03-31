@@ -28,21 +28,21 @@
 
   - **(a)** the Commissioner issues another statement of account (the *second statement*) to a taxpayer within 30 days of a statement of account described in subsection (4) (the *first statement*); and
 
-  - **(b)** the first and second statements are for a START tax type and any penalties related to the START tax type; and
+  - **(b)**
 
-  - **(c)** the START tax type and any related penalties in the first statement, together with any interest payable under Part 7 in relation to the period before the date of the first statement is paid to the Commissioner on or before the 30th day after the date on which the first statement is issued, or the due date of the tax, whichever occurs first.
+  - **(c)** the tax assessed and any related penalties in the first statement, together with any interest payable under Part 7 in relation to the period before the date of the first statement is paid to the Commissioner on or before the 30th day after the date on which the first statement is issued, or the due date of the tax, whichever occurs first.
 
-- **(4C)** The Commissioner shall cancel the taxpayer’s liability to pay interest under Part 7 in relation to the START tax type and related penalties for the period commencing on the day after the date on which the first statement is issued and ending with the day on which the payment described in subsection (4B)﻿(c) is made.
+- **(4C)** The Commissioner shall cancel the taxpayer’s liability to pay interest under Part 7 in relation to the tax assessed and related penalties for the period commencing on the day after the date on which the first statement is issued and ending with the day on which the payment described in subsection (4B)﻿(c) is made.
 
 - **(4D)** Subsection (4E) applies, if—
 
   - **(a)** the Commissioner issues another notice of assessment (the *second assessment*) to a taxpayer within 30 days of a notice of assessment described in subsection (1) or (3) (the *first assessment*); and
 
-  - **(b)** the first and second assessments are for a START tax type and any penalties related to the START tax type; and
+  - **(b)**
 
-  - **(c)** the START tax type and any related penalties in the second assessment, together with any interest payable under Part 7 in relation to the period before the date of the second assessment is paid to the Commissioner on or before the 30th day after the date on which the second assessment is issued, or the due date of the tax, whichever occurs first.
+  - **(c)** the tax assessed and any related penalties in the second assessment, together with any interest payable under Part 7 in relation to the period before the date of the second assessment is paid to the Commissioner on or before the 30th day after the date on which the second assessment is issued, or the due date of the tax, whichever occurs first.
 
-- **(4E)** The Commissioner shall cancel the taxpayer’s liability to pay interest under Part 7 in relation to the START tax type and related penalties for the period commencing on the day after the date on which the second assessment is issued and ending with the day on which the payment described in subsection (4D)﻿(c) is made.
+- **(4E)** The Commissioner shall cancel the taxpayer’s liability to pay interest under Part 7 in relation to the tax assessed and related penalties for the period commencing on the day after the date on which the second assessment is issued and ending with the day on which the payment described in subsection (4D)﻿(c) is made.
 
 - **(5)** If the Commissioner issues both a notice of assessment and a statement of account to a taxpayer and the 30th day referred to in subsection (3) occurs on or before the 30th day referred to in subsection (4), the Commissioner must cancel a taxpayer's liability to pay interest under Part 7 for the period starting on the day after the date on which the notice of assessment is issued and ending on the date on which payment is made if payment is made on or before the 30th day referred to in subsection (3).
 
@@ -54,9 +54,15 @@
 - Section 183C(2): repealed, on 1 April 2003, by section 149 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 183C(4)﻿(b): amended, on 10 October 2000 (applying to statements of account issued on or after 1 April 2001), by section 79(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 183C(4B): replaced, on 1 April 2018 (applying for a second statement or assessment issued by the Commissioner on or after 1 April 2018), by section 364(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5)
+- Section 183C(4B)﻿(b): repealed, on 1 April 2022, by section 228(1) (and see section 228(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 183C(4B)﻿(c): amended, on 1 April 2022, by section 228(2) (and see section 228(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 183C(4C): replaced, on 1 April 2018 (applying for a second statement or assessment issued by the Commissioner on or after 1 April 2018), by section 364(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5)
+- Section 183C(4C): amended, on 1 April 2022, by section 228(3) (and see section 228(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 183C(4D): inserted, on 1 April 2018 (applying for a second statement or assessment issued by the Commissioner on or after 1 April 2018), by section 364(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5)
+- Section 183C(4D)﻿(b): repealed, on 1 April 2022, by section 228(4) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 183C(4D)﻿(c): amended, on 1 April 2022, by section 228(5) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 183C(4E): inserted, on 1 April 2018 (applying for a second statement or assessment issued by the Commissioner on or after 1 April 2018), by section 364(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5)
+- Section 183C(4E): amended, on 1 April 2022, by section 228(6) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 183C(5): replaced, on 27 March 2001 (applying to interest cancellations made on and after 27 March 2001), by section 55(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 183C(5): amended, on 10 October 2000 (applying to statements of account issued on or after 1 April 2001), by section 79(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 183C(6): inserted, on 27 March 2001 (applying to interest cancellations made on and after 27 March 2001), by section 55(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
