@@ -10,7 +10,7 @@
 
   - **(c)** the date of the first contribution received by the provider in respect of A (if any); and
 
-  - **(d)** if A is an employee, A’s contribution rate; and
+  - **(d)** if A is an employee, the contribution rate chosen by A under section 64(2); and
 
   - **(e)** the name and address and tax file number of both the provider and the scheme; and
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 38(2)﻿(d): replaced, on 1 April 2020, by section 10(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 38(2)﻿(d): replaced, on 1 April 2022, by section 10(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
