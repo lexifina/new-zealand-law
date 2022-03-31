@@ -21,21 +21,21 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Social Security (Rates of Benefits and Allowances) Order (No 2) 2022
+
+Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28): clauses 4, 5, 6, 8
+
 Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38): sections 4–10, 16
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulation 87
 
 Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25): sections 4–8, 14
 
-Social Security (Rates of Main Benefits) Order 2021
-
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): section 142
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021
-
-Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15): clauses 4, 6(1)
 
 Public Service Act 2020 (2020 No 40): section 135
 

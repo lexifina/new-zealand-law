@@ -1,12 +1,12 @@
 # Schedule 4: Rates of benefits
 
-| 1For a single young person without dependent children |  | $239.70 a week subject to clause 11 |  |
+| 1For a single young person without dependent children |  | $274.37 a week subject to clause 11 |  |
 | --- | --- | --- | --- |
-| 2For a single young person who—is aged 16 to 17 years; andis living with or being financially supported by a parent or guardian; andhas a dependent child or children |  | $228.60 a week subject to clause 11 |  |
-| 3For any other single young person with a dependent child or children |  | $406.78 a week subject to clause 11 |  |
-| 4For a young person who is in a relationship and is without dependent children |  | $226.81 a week subject to clause 12 |  |
-| 5For a young person who is in a relationship and has a dependent child or children |  | (a) | $254.50 a week subject to clause 12 if the young person’s spouse or partner is not receiving a main benefit under this Act; or |
-|  | (b) | $240.65 a week subject to clause 12 if the young person’s spouse or partner is receiving a main benefit under this Act |  |
+| 2For a single young person who—is aged 16 to 17 years; andis living with or being financially supported by a parent or guardian; andhas a dependent child or children |  | $254.38 a week subject to clause 11 |  |
+| 3For any other single young person with a dependent child or children |  | $440.96 a week subject to clause 11 |  |
+| 4For a young person who is in a relationship and is without dependent children |  | $268.00 a week subject to clause 12 |  |
+| 5For a young person who is in a relationship and has a dependent child or children |  | (a) | $283.00 a week subject to clause 12 if the young person’s spouse or partner is not receiving a main benefit under this Act; or |
+|  | (b) | $283.00 a week subject to clause 12 if the young person’s spouse or partner is receiving a main benefit under this Act |  |
 | 6In this Part, **dependent child** (as defined in Schedule 2) excludes a child in respect of whom an orphan’s benefit or an unsupported child’s benefit is being paid. |  |  |  |
 
 | 7Maximum amount of in-hand allowance |  | $50 a week |
@@ -17,26 +17,26 @@
 | 9Budgeting incentive |  | $10 a week |
 | 10Parenting education incentive |  | $10 a week |
 
-| 11The applicable rate of youth payment or young parent payment in clause 1, 2, or 3 must be reduced by $1 for every $1 of the young person’s weekly income that exceeds $227.18, but no amount of youth payment or young parent payment or incentive payment is payable if the young person’s weekly income exceeds $277.18. |  |
+| 11The applicable rate of youth payment or young parent payment in clause 1, 2, or 3 must be reduced by $1 for every $1 of the young person’s weekly income that exceeds $240.70, but no amount of youth payment or young parent payment or incentive payment is payable if the young person’s weekly income exceeds $290.70. |  |
 | --- | --- |
-| 12The applicable rate of youth payment or young parent payment in clause 4 or 5 must be reduced by 50 cents for every $1 of the combined weekly income of the young person and the young person’s spouse or partner that exceeds $227.18, but no amount of youth payment or young parent payment or incentive payment is payable if that combined income exceeds $327.18. |  |
+| 12The applicable rate of youth payment or young parent payment in clause 4 or 5 must be reduced by 50 cents for every $1 of the combined weekly income of the young person and the young person’s spouse or partner that exceeds $240.70, but no amount of youth payment or young parent payment or incentive payment is payable if that combined income exceeds $340.70. |  |
 | 13For the purposes of clause 11 or 12 and a rate of young parent payment, MSD may disregard up to $20 a week of the personal earnings of the young person used to meet the costs of childcare for any of the person’s dependent children (*see* clause 6). |  |
 
-> Schedule 4 Part 6 clause 1: amended, on 1 July 2021, by clause 3 of the Social Security (Rates of Main Benefits) Order 2021 (LI 2021/120).
+> Schedule 4 Part 6 clause 1: amended, on 1 April 2022 (immediately after being amended by clause 5), by clause 8(1) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 
-> Schedule 4 Part 6 clause 2: amended, on 1 July 2021, by clause 3 of the Social Security (Rates of Main Benefits) Order 2021 (LI 2021/120).
+> Schedule 4 Part 6 clause 2: amended, on 1 April 2022 (immediately after being amended by clause 5), by clause 8(1) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 
-> Schedule 4 Part 6 clause 3: amended, on 1 July 2021, by clause 3 of the Social Security (Rates of Main Benefits) Order 2021 (LI 2021/120).
+> Schedule 4 Part 6 clause 3: amended, on 1 April 2022 (immediately after being amended by clause 5), by clause 8(1) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 
-> Schedule 4 Part 6 clause 4: amended, on 1 July 2021, by clause 3 of the Social Security (Rates of Main Benefits) Order 2021 (LI 2021/120).
+> Schedule 4 Part 6 clause 4: amended, on 1 April 2022 (immediately after being amended by clause 5), by clause 8(1) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 
-> Schedule 4 Part 6 clause 5(a): amended, on 1 July 2021, by clause 3 of the Social Security (Rates of Main Benefits) Order 2021 (LI 2021/120).
+> Schedule 4 Part 6 clause 5(a): amended, on 1 April 2022 (immediately after being amended by clause 5), by clause 8(1) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 
-> Schedule 4 Part 6 clause 5(b): amended, on 1 July 2021, by clause 3 of the Social Security (Rates of Main Benefits) Order 2021 (LI 2021/120).
+> Schedule 4 Part 6 clause 5(b): amended, on 1 April 2022 (immediately after being amended by clause 5), by clause 8(1) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 
-> Schedule 4 Part 6 clause 11: amended, on 1 April 2021, by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15).
+> Schedule 4 Part 6 clause 11: amended, on 1 April 2022, by clause 8(3) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 
-> Schedule 4 Part 6 clause 12: amended, on 1 April 2021, by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15).
+> Schedule 4 Part 6 clause 12: amended, on 1 April 2022, by clause 8(3) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 
 *Made under ss 17, 21, 38, 55, 62, 89, 165–168, 206, 282, 341, 370, 423, 442, 452, 452A, 453, Schedules 1, 2*
 

@@ -4,56 +4,56 @@
 
 ### Part 1: Asset limits
 
-| 1 | For a single person without dependent children |  | $1,126.21 |
+| 1 | For a single person without dependent children |  | $1,193.21 |
 | --- | --- | --- | --- |
-| 2 | For a person who is in a relationship with or without dependent children |  | $1,876.56 |
-| 3 | For a sole parent with 1 dependent child |  | $1,478.76 |
-| 4 | For any other sole parent |  | $1,588.47 |
+| 2 | For a person who is in a relationship with or without dependent children |  | $1,988.20 |
+| 3 | For a sole parent with 1 dependent child |  | $1,566.73 |
+| 4 | For any other sole parent |  | $1,682.97 |
 
-> Schedule 5 Part 1 clause 1: amended, on 1 April 2021, by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15).
+> Schedule 5 Part 1 clause 1: amended, on 1 April 2022, by clause 8(3) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 
-> Schedule 5 Part 1 clause 2: amended, on 1 April 2021, by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15).
+> Schedule 5 Part 1 clause 2: amended, on 1 April 2022, by clause 8(3) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 
-> Schedule 5 Part 1 clause 3: amended, on 1 April 2021, by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15).
+> Schedule 5 Part 1 clause 3: amended, on 1 April 2022, by clause 8(3) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 
-> Schedule 5 Part 1 clause 4: amended, on 1 April 2021, by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15).
+> Schedule 5 Part 1 clause 4: amended, on 1 April 2022, by clause 8(3) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 
 ### Part 2: Income limits
 
 |  |  |  | *Per week* |
 | --- | --- | --- | --- |
-| 5 | For a single person aged 16 or 17 years without dependent children |  | $514.41 |
-| 6 | For any other single person without dependent children |  | $591.20 |
-| 7 | For a person who is in a relationship with or without dependent children |  | $858.72 |
-| 8 | For a sole parent with 1 dependent child |  | $717.40 |
-| 9 | For any other sole parent |  | $755.82 |
+| 5 | For a single person aged 16 or 17 years without dependent children |  | $545.01 |
+| 6 | For any other single person without dependent children |  | $626.37 |
+| 7 | For a person who is in a relationship with or without dependent children |  | $909.81 |
+| 8 | For a sole parent with 1 dependent child |  | $760.08 |
+| 9 | For any other sole parent |  | $800.78 |
 
-> Schedule 5 Part 2 clause 5: amended, on 1 April 2021, by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15).
+> Schedule 5 Part 2 clause 5: amended, on 1 April 2022, by clause 8(3) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 
-> Schedule 5 Part 2 clause 6: amended, on 1 April 2021, by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15).
+> Schedule 5 Part 2 clause 6: amended, on 1 April 2022, by clause 8(3) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 
-> Schedule 5 Part 2 clause 7: amended, on 1 April 2021, by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15).
+> Schedule 5 Part 2 clause 7: amended, on 1 April 2022, by clause 8(3) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 
-> Schedule 5 Part 2 clause 8: amended, on 1 April 2021, by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15).
+> Schedule 5 Part 2 clause 8: amended, on 1 April 2022, by clause 8(3) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 
-> Schedule 5 Part 2 clause 9: amended, on 1 April 2021, by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15).
+> Schedule 5 Part 2 clause 9: amended, on 1 April 2022, by clause 8(3) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 
 ### Part 3: Disability allowance income limits
 
 |  |  |  | *Per week* |
 | --- | --- | --- | --- |
-| 10 | For a single person aged 16 or 17 years without dependent children |  | $555.91 |
-| 11 | For any other single person without dependent children |  | $692.52 |
-| 12 | For a person who is in a relationship with or without dependent children |  | $1,031.20 |
-| 13 | For a sole parent with 1 dependent child |  | $775.31 |
-| 14 | For any other sole parent |  | $816.86 |
+| 10 | For a single person aged 16 or 17 years without dependent children |  | $588.98 |
+| 11 | For any other single person without dependent children |  | $733.72 |
+| 12 | For a person who is in a relationship with or without dependent children |  | $1,092.55 |
+| 13 | For a sole parent with 1 dependent child |  | $821.43 |
+| 14 | For any other sole parent |  | $865.46 |
 
-> Schedule 5 Part 3 clause 10: amended, on 1 April 2021, by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15).
+> Schedule 5 Part 3 clause 10: amended, on 1 April 2022, by clause 8(3) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 
-> Schedule 5 Part 3 clause 11: amended, on 1 April 2021, by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15).
+> Schedule 5 Part 3 clause 11: amended, on 1 April 2022, by clause 8(3) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 
-> Schedule 5 Part 3 clause 12: amended, on 1 April 2021, by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15).
+> Schedule 5 Part 3 clause 12: amended, on 1 April 2022, by clause 8(3) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 
-> Schedule 5 Part 3 clause 13: amended, on 1 April 2021, by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15).
+> Schedule 5 Part 3 clause 13: amended, on 1 April 2022, by clause 8(3) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 
-> Schedule 5 Part 3 clause 14: amended, on 1 April 2021, by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15).
+> Schedule 5 Part 3 clause 14: amended, on 1 April 2022, by clause 8(3) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
