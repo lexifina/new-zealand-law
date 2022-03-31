@@ -76,9 +76,19 @@
 
 - **(6)** Despite subsection (2), telecommunications services are treated as being supplied in New Zealand if the supplier is a non-resident and a person, physically in New Zealand, initiates the supply from a telecommunications supplier, whether or not the person initiates the supply on behalf of another person.
 
-- **(7)** Subsection (6) does not apply to supplies made between telecommunications suppliers.
+- **(7)** Subsection (6) does not apply to—
+
+  - **(a)** supplies made between telecommunications suppliers:
+
+  - **(b)** inbound mobile roaming services supplied to a non-resident person.
 
 - **(8)** Despite subsection (6) and section 8A, telecommunications services supplied by a non-resident to a registered person for the purposes of carrying on the registered person's taxable activity are treated as being supplied outside New Zealand unless the supplier and the recipient of the services agree that this subsection will not apply to the supply.
+
+- **(8B)** Despite subsection (6) but subject to subsection (8), a supply of telecommunications services is treated as being supplied in New Zealand if—
+
+  - **(a)** the services are outbound mobile roaming services supplied by a non–resident; and
+
+  - **(b)** the recipient of the supply is outside New Zealand when the services are supplied.
 
 - **(9)** For the purposes of subsection (6) and section 11AB, the person who initiates a supply of telecommunications services is the person who—
 
@@ -133,7 +143,8 @@
 - Section 8(5): amended, on 1 January 2005, by section 146(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 8(6): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 8(6): amended, on 25 November 2003, by section 146(4) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 8(7): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 8(7): replaced, on 1 April 2022, by section 183(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 8(8): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 8(8): amended (with effect on 1 July 2003), on 25 November 2003, by section 146(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 8(8B): inserted, on 1 April 2022, by section 183(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 8(9): substituted (with effect on 1 July 2003), on 25 November 2003, by section 146(6) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

@@ -230,6 +230,18 @@
 
   **member supply** means a supply by a member of a GST group or supplier group
 
+  **mobile roaming services**—
+
+  - **(a)** means mobile telecommunications services supplied to the mobile device of a person who is outside the country of their usual mobile network as determined by the country code of the subscriber identity module for the person’s mobile device; and
+
+  - **(b)** includes services supplied to enable a person to receive mobile telecommunications services when the person is outside the country of their usual mobile network determined as described in paragraph (a); and
+
+  - **(c)** are services that are classified as—
+
+    - **(i)** inbound mobile roaming services when the services are received by a person who is in New Zealand and whose usual mobile network determined as described in paragraph (a) is outside New Zealand; or
+
+    - **(ii)** outbound mobile roaming services when the services are received by a person whose usual mobile network determined as described in paragraph (a) is in New Zealand
+
   **money** includes—
 
   - **(a)** bank notes and other currency, being any negotiable instruments used or circulated, or intended for use or circulation, as currency; and
@@ -537,6 +549,7 @@
 - Section 2(1) *marketplace* paragraph (b): amended, on 1 December 2019, by section 5(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 2(1) *member*: inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 82(5) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *member supply*: inserted, on 30 March 2022, by section 5(1)﻿(c) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 2(1) *mobile roaming services*: inserted, on 1 April 2022, by section 182 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 2(1) *name*: inserted, on 13 March 1992, by section 2 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
 - Section 2(1) *new fine metal*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *New Zealand*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

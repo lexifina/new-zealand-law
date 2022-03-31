@@ -14,7 +14,7 @@
 
   - **(d)** the replacement of any plant or other capital asset used in any taxable activity carried on by that person; or
 
-  - **(e)** the supply, to persons who are non-residents but are physically present in New Zealand, of telecommunications services that are treated as being supplied in New Zealand under sections 8(6) and 8A.
+  - **(e)**
 
 - **(1B)** For the purposes of determining under subsection (1) the liability of a unit title body corporate to be registered, the value of a supply of a service made by the body corporate to a member is not included in the total value of supplies made in New Zealand by the body corporate.
 
@@ -56,8 +56,7 @@
 - Section 51(1)﻿(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 26(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 51(1)﻿(c): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 109(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 51(1)﻿(d): amended, on 1 July 2003, by section 160 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 51(1)﻿(e): added, on 1 July 2003, by section 160 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 51(1)﻿(e): amended, on 25 November 2003, by section 162 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 51(1)﻿(e): repealed, on 1 April 2022, by section 187 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 51(1B): inserted (with effect on 1 October 1986), on 24 February 2016, by section 281(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 51(1C): inserted, on 1 October 2016, by section 66 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 51(1C): amended, on 1 December 2019, by section 33 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
