@@ -2,7 +2,7 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **adjusted taxable income** has the meaning in section 35
+  **adjusted income** has the meaning in section 35
 
   **annual amount of child support** means the amount payable in a child support year by a liable parent in respect of a qualifying child
 
@@ -88,11 +88,13 @@
 
   - **(c)** employment of the person for any number of hours which is regarded as full-time employment for the purposes of any award, agreement, or contract relating to that employment
 
+  **income** has the same meaning as **net income** has in section YA 1 of the Income Tax Act 2007
+
   **income amount order** means a determination under Part 5A, 6A, or 6B, or an order under Part 7, that, in relation to a person who is subject to a formula assessment, substitutes a new—
 
   - **(a)** child support income amount; or
 
-  - **(b)** amount of taxable income or adjusted taxable income; or
+  - **(b)** amount of income or adjusted income; or
 
   - **(c)** annual amount of child support
 
@@ -104,7 +106,7 @@
 
   **last relevant tax year** means,—
 
-  - **(a)** in a case where a parent's taxable income for the most recent tax year was derived solely from withholding income, the calendar year ending in that tax year:
+  - **(a)** in a case where a parent's income for the most recent tax year was derived solely from withholding income, the calendar year ending in that tax year:
 
   - **(b)** in any other case, the tax year immediately preceding the most recent tax year
 
@@ -186,8 +188,6 @@
 
   **tax year** has the meaning in section YA 1 of the Income Tax Act 2007
 
-  **taxable income** has the meaning in section YA 1 of the Income Tax Act 2007
-
   **unincorporated body of persons** includes—
 
   - **(a)** a partnership:
@@ -218,7 +218,8 @@
 
 ## History
 
-- Section 2(1) *adjusted taxable income*: inserted, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *adjusted income* (previously *adjusted taxable income*): amended, on 1 April 2022, by section 9(2) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 2(1) *adjusted income* (previously *adjusted taxable income*): inserted, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *annual amount of child support*: inserted, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *annual rate of child support*: inserted, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *assessment*: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
@@ -250,7 +251,9 @@
 - Section 2(1) *financially independent* paragraph (c): amended, on 1 October 1998, by section 57 of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 2(1) *financially independent* paragraph (d): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) *formula assessment*: amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *income*: inserted, on 1 April 2022, by section 4(1) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 2(1) *income amount order*: replaced, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *income amount order* paragraph (b): amended, on 1 April 2022, by section 9(2) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 2(1) *income from employment*: inserted (with effect on 1 April 2001), on 7 November 2001, by section 3(1)﻿(b) of the Child Support Amendment Act 2001 (2001 No 90).
 - Section 2(1) *income from employment*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *income percentage*: inserted, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
@@ -258,6 +261,7 @@
 - Section 2(1) *inflation percentage*: replaced, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *last relevant income year*: repealed, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 2(1) *last relevant tax year*: replaced, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *last relevant tax year* paragraph (a): amended, on 1 April 2022, by section 9(2) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 2(1) *last relevant tax year* paragraph (a): amended, on 25 February 2016, by section 4(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 2(1) *liable parent*: replaced, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *liable spouse*: repealed, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
@@ -287,7 +291,7 @@
 - Section 2(1) *step-parent*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2(1) *substantially equal sharing of ongoing daily care*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *tax year*: inserted, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 2(1) *taxable income*: replaced, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *taxable income*: repealed, on 1 April 2022, by section 4(3) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 2(1) *withholding income*: added (with effect on 1 April 2001), on 7 November 2001, by section 3(1)﻿(b) of the Child Support Amendment Act 2001 (2001 No 90).
 - Section 2(1) *withholding income* paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *withholding income* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

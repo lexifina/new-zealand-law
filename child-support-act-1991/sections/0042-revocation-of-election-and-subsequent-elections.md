@@ -10,7 +10,7 @@
 
     - **(ii)** the earlier election ceases to have effect on the last day of the previous month:
 
-  - **(b)** if the Commissioner does not accept the later election because the amount of year-to-date taxable income plus the new estimated taxable income is more than 85% of the person's original adjusted taxable income, then the earlier estimate is deemed to be revoked:
+  - **(b)** if the Commissioner does not accept the later election because the amount of year-to-date income plus the new estimated income is more than 85% of the person's original adjusted income, then the earlier estimate is deemed to be revoked:
 
   - **(c)** if the Commissioner does not accept the election for any other reason, the earlier estimate remains in effect.
 
@@ -19,4 +19,5 @@
 ## History
 
 - Section 42: replaced, on 1 April 2015, by section 13 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 42(2)﻿(b): amended, on 1 April 2022, by section 9(2) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 42(2)﻿(b): amended, on 25 February 2016, by section 20 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

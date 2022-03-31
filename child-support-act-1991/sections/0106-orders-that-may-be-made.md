@@ -4,7 +4,7 @@
 
   - **(a)** an order departing from some or all of the provisions of this Act by substituting a different amount for any of the following amounts as they relate to a formula assessment, or prescribing an amount or a percentage by which any of those amounts must be varied:
 
-    - **(i)** a person's adjusted taxable income:
+    - **(i)** a person's adjusted income:
 
     - **(ii)** a person's living allowance:
 
@@ -31,3 +31,4 @@
 ## History
 
 - Section 106(1): replaced, on 1 April 2015, by section 26 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 106(1)﻿(a)﻿(i): amended, on 1 April 2022, by section 9(2) of the Child Support Amendment Act 2021 (2021 No 6).

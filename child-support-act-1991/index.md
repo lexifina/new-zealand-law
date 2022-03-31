@@ -94,7 +94,11 @@
 
 > Heading: inserted, on 1 April 2015, by section 12 of the Child Support Amendment Act 2013 (2013 No 12).
 
+> Heading: amended, on 1 April 2022, by section 9(2) of the Child Support Amendment Act 2021 (2021 No 6).
+
 > Heading: inserted, on 1 April 2015, by section 13 of the Child Support Amendment Act 2013 (2013 No 12).
+
+> Heading: amended, on 1 April 2022, by section 9(2) of the Child Support Amendment Act 2021 (2021 No 6).
 
 > Heading: repealed, on 1 April 2015, by section 13 of the Child Support Amendment Act 2013 (2013 No 12).
 
@@ -113,7 +117,7 @@
 
 - [Section 33: Income percentage](sections/0033-income-percentage.md)
 - [Section 34: Child support income amount](sections/0034-child-support-income-amount.md)
-- [Section 35: Adjusted taxable income](sections/0035-adjusted-taxable-income.md)
+- [Section 35: Adjusted income](sections/0035-adjusted-income.md)
 - [Section 35A: Living allowance](sections/0035a-living-allowance.md)
 - [Section 35B: Dependent child allowance](sections/0035b-dependent-child-allowance.md)
 - [Section 36: Multi-group allowance](sections/0036-multi-group-allowance.md)
@@ -128,21 +132,21 @@
 
 - [Section 36D: Child expenditure tables](sections/0036d-child-expenditure-tables.md)
 
-*Provisions relating to taxable income*
+*Provisions relating to income*
 
 - [Section 37: Nil assessment of taxable income](sections/0037-nil-assessment-of-taxable-income.md) *(repealed)*
 - [Section 38: Application of assessments under Income Tax Act 1976 or Tax Administration Act 1994](sections/0038-application-of-assessments-under-income-tax-act-1976-or-tax-administra.md)
 - [Section 38A: Position where taxable income from withholding income not available for full tax year](sections/0038a-position-where-taxable-income-from-withholding-income-not-available-fo.md) *(repealed)*
-- [Section 39: Position where taxable income not readily ascertainable](sections/0039-position-where-taxable-income-not-readily-ascertainable.md)
+- [Section 39: Position where income not readily ascertainable](sections/0039-position-where-income-not-readily-ascertainable.md)
 - [Section 39A: Commissioner may take overseas income into account](sections/0039a-commissioner-may-take-overseas-income-into-account.md)
 
-*Estimate of taxable income*
+*Estimate of income*
 
 - [Section 40AA: Interpretation for purposes of sections 40 to 45](sections/0040aa-interpretation-for-purposes-of-sections-40-to-45.md)
 
 *Election that child support income be based on estimated taxable income for current year*
 
-- [Section 40: Estimated taxable income](sections/0040-estimated-taxable-income.md)
+- [Section 40: Estimated income](sections/0040-estimated-income.md)
 - [Section 41: Effect of election](sections/0041-effect-of-election.md)
 - [Section 42: Revocation of election and subsequent elections](sections/0042-revocation-of-election-and-subsequent-elections.md)
 - [Section 43: Effect of revocation of election](sections/0043-effect-of-revocation-of-election.md)

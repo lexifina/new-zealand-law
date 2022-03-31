@@ -12,7 +12,7 @@
 
   - **(e)** the care cost percentage of the liable parent in relation to the child, as determined under section 16:
 
-  - **(f)** the liable parent's adjusted taxable income or such other details as the Commissioner considers appropriate of any income of the liable parent taken into account in making the assessment:
+  - **(f)** the liable parent's adjusted income or such other details as the Commissioner considers appropriate of any income of the liable parent taken into account in making the assessment:
 
   - **(g)** the first names and date of birth of every dependent child (as defined in section 35B(3)) of the liable parent and the sum of any dependent child allowances to which the liable parent is entitled:
 
@@ -36,7 +36,7 @@
 
   - **(e)** the care cost percentage of the parent in relation to the child, as determined under section 16:
 
-  - **(f)** the parent's adjusted taxable income or such other details as the Commissioner considers appropriate of any income of the parent taken into account in making the assessment:
+  - **(f)** the parent's adjusted income or such other details as the Commissioner considers appropriate of any income of the parent taken into account in making the assessment:
 
   - **(g)** the first names and date of birth of every dependent child (as defined in section 35B(3)) of the parent and the sum of any dependent child allowances to which the parent is entitled:
 
@@ -68,9 +68,11 @@
 
 - Section 88A: inserted, on 1 April 2015, by section 17 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 88A(1): amended, on 25 February 2016, by section 26(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 88A(1)﻿(f): amended, on 1 April 2022, by section 9(2) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 88A(1)﻿(f): amended, on 25 February 2016, by section 26(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 88A(1)﻿(g): amended, on 25 February 2016, by section 26(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 88A(2): amended, on 25 February 2016, by section 26(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 88A(2)﻿(f): amended, on 1 April 2022, by section 9(2) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 88A(2)﻿(f): amended, on 25 February 2016, by section 26(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 88A(2)﻿(g): amended, on 25 February 2016, by section 26(6) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 88A(3): amended, on 25 February 2016, by section 26(7) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

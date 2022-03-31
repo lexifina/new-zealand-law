@@ -1,8 +1,8 @@
 # Section 44A: Determining income amount if no tax return filed
 
-- **(1)** This section applies if the Commissioner cannot determine the person's actual taxable income during a child support year because the person, having been required to provide a return of income in respect of the tax year that corresponds to the child support year, has failed to provide it within 28 days of the requirement to provide it.
+- **(1)** This section applies if the Commissioner cannot determine the person's actual income during a child support year because the person, having been required to provide a return of income in respect of the tax year that corresponds to the child support year, has failed to provide it within 28 days of the requirement to provide it.
 
-- **(2)** Where this section applies, the Commissioner must determine that the amount to be treated as the person’s adjusted taxable income for the purpose of the assessment under section 44(2) is the same as the person’s original adjusted taxable income, unless the Commissioner is satisfied that there is reasonable cause for the failure to provide the return of income.
+- **(2)** Where this section applies, the Commissioner must determine that the amount to be treated as the person’s adjusted income for the purpose of the assessment under section 44(2) or (3B) is the same as the person’s original adjusted income, unless the Commissioner is satisfied that there is reasonable cause for the failure to provide the return of income.
 
 - **(3)** A determination under subsection (2) is final unless, within 28 days after the person receives notification from the Commissioner of the determination, the person—
 
@@ -15,4 +15,5 @@
 ## History
 
 - Section 44A: replaced, on 1 April 2015, by section 13 of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 44A(2): amended, on 25 February 2016, by section 22 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 44A(1): amended, on 1 April 2022, by section 9(2) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 44A(2): replaced, on 1 April 2022, by section 17 of the Child Support Amendment Act 2021 (2021 No 6).

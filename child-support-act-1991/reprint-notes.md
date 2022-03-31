@@ -30,6 +30,8 @@ Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Child Support Amendment Act 2021
 
+Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022
+
 Education and Training Act 2020 (2020 No 38): section 668
 
 COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10): sections 25–29
