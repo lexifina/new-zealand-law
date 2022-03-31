@@ -28,7 +28,8 @@ Tax Administration (Extension of Period of Relief for Certain Disposals of Tradi
 
 Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2): sections 26, 27
 
-Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52): sections 9, 13, 15
+Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52):
+Part 2
 
 Income Tax (Crown Regional Holdings Limited) Order 2021
 

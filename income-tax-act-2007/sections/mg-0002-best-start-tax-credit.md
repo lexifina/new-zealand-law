@@ -10,7 +10,7 @@
 
 - **(2)** In the formula,—
 
-  - **(a)** *prescribed amount* is, for the dependent child, $3,120:
+  - **(a)** *prescribed amount* is, for the dependent child, $3,388:
 
   - **(b)** *days* is the number of days in the entitlement period.
 
@@ -31,3 +31,4 @@
 ## History
 
 - Section MG 2: inserted, on 1 July 2018, by section 22 of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MG 2(2)﻿(a): amended, on 1 April 2022, by section 14(1) (and see section 14(2) for application) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).

@@ -646,6 +646,7 @@
 
 - [Section CW 9: Dividend derived from foreign company](sections/cw-0009-dividend-derived-from-foreign-company.md)
 - [Section CW 10: Dividend within New Zealand wholly-owned group](sections/cw-0010-dividend-within-new-zealand-wholly-owned-group.md)
+- [Section CW 10B: Dividends derived by council-controlled organisation holding companies](sections/cw-0010b-dividends-derived-by-council-controlled-organisation-holding-companies.md)
 - [Section CW 11: Dividend of conduit tax relief holding company](sections/cw-0011-dividend-of-conduit-tax-relief-holding-company.md) *(repealed)*
 - [Section CW 12: Proceeds of share disposal by qualifying foreign equity investor](sections/cw-0012-proceeds-of-share-disposal-by-qualifying-foreign-equity-investor.md)
 - [Section CW 13: Proceeds from share or option acquired under venture investment agreement](sections/cw-0013-proceeds-from-share-or-option-acquired-under-venture-investment-agreem.md)
@@ -2236,8 +2237,9 @@
 - [Section EM 1: Australian non-attributing shares and attributing FDR method interests](sections/em-0001-australian-non-attributing-shares-and-attributing-fdr-method-interests.md)
 - [Section EM 2: Who does this subpart apply to?](sections/em-0002-who-does-this-subpart-apply-to.md)
 - [Section EM 3: What hedges does this subpart apply to?](sections/em-0003-what-hedges-does-this-subpart-apply-to.md)
-- [Section EM 4: Irrevocable elections](sections/em-0004-irrevocable-elections.md)
-- [Section EM 5: Fair dividend rate hedge portions](sections/em-0005-fair-dividend-rate-hedge-portions.md)
+- [Section EM 4: Elections](sections/em-0004-elections.md)
+- [Section EM 5: Fair dividend rate hedge portions: hedge-by-hedge methods](sections/em-0005-fair-dividend-rate-hedge-portions-hedge-by-hedge-methods.md)
+- [Section EM 5B: Fair dividend rate hedge portions: portfolio method](sections/em-0005b-fair-dividend-rate-hedge-portions-portfolio-method.md)
 - [Section EM 6: Income and expenditure for fair dividend rate hedge portions](sections/em-0006-income-and-expenditure-for-fair-dividend-rate-hedge-portions.md)
 - [Section EM 7: Quarterly test of fair dividend rate hedge portions](sections/em-0007-quarterly-test-of-fair-dividend-rate-hedge-portions.md)
 - [Section EM 8: Some definitions](sections/em-0008-some-definitions.md)
@@ -2925,6 +2927,8 @@
 
 #### Subpart FC: Distribution, transmission, and gifts of property
 
+> Heading: inserted, on 1 April 2022, by section 104 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
 > Heading: inserted, on 30 March 2017, by section 100 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 
@@ -2942,6 +2946,12 @@
 - [Section FC 7: Transfer of prepaid property](sections/fc-0007-transfer-of-prepaid-property.md)
 - [Section FC 8: Transfer of certain financial arrangements](sections/fc-0008-transfer-of-certain-financial-arrangements.md)
 - [Section FC 9: Residential land transferred to executor, administrator, or beneficiary on death of person](sections/fc-0009-residential-land-transferred-to-executor-administrator-or-beneficiary.md)
+
+*Exceptions for residential land transferred to trustees of certain trusts or other entities*
+
+- [Section FC 9B: Residential land: certain transferors](sections/fc-0009b-residential-land-certain-transferors.md)
+- [Section FC 9C: Residential land: certain recipients](sections/fc-0009c-residential-land-certain-recipients.md)
+- [Section FC 9D: Residential land: certain recipients of Treaty of Waitangi land](sections/fc-0009d-residential-land-certain-recipients-of-treaty-of-waitangi-land.md)
 
 *Bankruptcy or insolvency of person under Insolvency Act 2006*
 

@@ -12,7 +12,7 @@
 
   - **(d)** the payer is not a company that can derive only exempt income; and
 
-  - **(e)** the requirements of subsections (3) to (6) are met.
+  - **(e)** the requirements of subsections (5) and (6) are met.
 
 ### Aligned balance dates
 
@@ -20,11 +20,7 @@
 
 ### Exclusion: dividends from council-controlled organisations
 
-- **(3)** The dividend must not be derived by a local authority from—
-
-  - **(a)** a council-controlled organisation; or
-
-  - **(b)** a port company, subsidiary company of a port company, or energy company that would be a council-controlled organisation in the absence of section 6(4) of the Local Government Act 2002.
+- **(3)**
 
 ### Exclusion: debt release dividends
 
@@ -42,9 +38,11 @@
 
 ## History
 
-- Section CW 10(1)﻿(e): amended, on 29 August 2011, by section 8(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section CW 10(1)﻿(e): amended, on 1 April 2022, by section 55(1) (and see section 55(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CW 10(2) heading: repealed, on 29 August 2011, pursuant to section 8(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CW 10(2): repealed, on 29 August 2011, by section 8(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section CW 10(3) heading: repealed, on 1 April 2022, pursuant to section 55(2) (and see section 55(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section CW 10(3): repealed, on 1 April 2022, by section 55(2) (and see section 55(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CW 10(4) heading: repealed (with effect on 1 April 2015), on 30 March 2017, pursuant to section 31 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CW 10(4): repealed (with effect on 1 April 2015), on 30 March 2017, by section 31 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CW 10 list of defined terms *amount*: amended, on 29 March 2018, by section 33 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

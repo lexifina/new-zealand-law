@@ -1757,7 +1757,7 @@ GST) the sum of the following amounts, as applicable:
 
   - **(i)** a hospital:
 
-  - **(ii)** a hotel, motel, inn, hostel, or boardinghouse:
+  - **(ii)** a hotel, motel, inn, hostel, or boarding establishment:
 
   - **(iii)** a serviced apartment for which paid services in addition to the supply of accommodation are provided to a resident, and in relation to which a resident does not have quiet enjoyment, as that term is used in section 38 of the Residential Tenancies Act 1986:
 
@@ -1793,7 +1793,7 @@ GST) the sum of the following amounts, as applicable:
 
 **election day worker** means a person to whom all the following apply:
 
-- **(a)** the person is engaged as a Deputy Returning Officer, poll clerk, interpreter, or usher, or for any other purpose, for—
+- **(a)** the person is engaged as an electoral official, interpreter, or usher, or for any other purpose, for—
 
   - **(i)** an election or poll held under the provisions of the Electoral Act 1993 or the Local Electoral Act 2001; or
 
@@ -1803,7 +1803,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** the person is paid by the authority controlling the election or poll; and
 
-- **(c)** the person’s payment is exclusively for work done or services rendered immediately before, on, or immediately after the day on which the election or poll is held
+- **(c)** the person’s payment is exclusively for work done or services rendered immediately before, on, or immediately after the days on which voting is held in New Zealand for the election or poll
 
 **election expiry date** is defined in section HC 30(5) (Treatment of foreign trusts when settlor becomes resident) for the purposes of that section
 
@@ -1895,7 +1895,7 @@ GST) the sum of the following amounts, as applicable:
 
   - **(ii)** a schedular payment referred to in schedule 4, parts A, I, and W (Standard rates of tax for schedular payments):
 
-- **(d)** is defined in section RD 45(6) (Unclassified benefits) for the purposes of that section:
+- **(d)**
 
 - **(db)** is defined in section CE 1(3)﻿(a) (Amounts derived in connection with employment) for the purposes of that section and sections CE 1B, and CW 16B to CW 16F (which relate to accommodation provided in connection with employment):
 
@@ -1923,7 +1923,7 @@ GST) the sum of the following amounts, as applicable:
 
 **employer sponsored group policy**
 
-**employer's superannuation cash contribution** is defined in section RD 65(1) (Employer's superannuation cash contributions)
+**employer’s superannuation cash contribution** is defined in section RD 65(1) (Employer's superannuation cash contributions)
 
 **employer’s superannuation contribution** means a superannuation contribution made by an employer for the benefit of 1 or more of their employees
 
@@ -4617,6 +4617,8 @@ Canterbury earthquake relief) for the purposes of that section
 **non-creditable dividend**
 
 **non-discretionary trust** is defined in section HC 16(8) (Ordering rule for distributions from non-complying and foreign trusts) for the purposes of that section
+
+**non-eligible assets** is defined in section EM 8 (Some definitions)
 
 **non-executive director** is defined in section CD 20(4) (Benefits of shareholder-employees or directors)
 
@@ -7866,6 +7868,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *dwelling* paragraph (a): replaced (with effect on 1 October 2015), on 30 March 2021, by section 135(22) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 *dwelling* paragraph (ab): inserted (with effect on 1 October 2015), on 30 March 2021, by section 135(22) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 *dwelling* paragraph (b): amended (with effect on 1 October 2015), on 16 November 2015, by section 19(5)﻿(a) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section YA 1 *dwelling* paragraph (b)﻿(ii): amended, on 1 April 2022, by section 171(15)﻿(a) (and see section 171(52) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 *dwelling* paragraph (b)﻿(vi): amended, on 29 March 2018 (with effect on 1 April 2011 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after 29 March 2018), by section 243(16)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *dwelling* paragraph (c): inserted (with effect on 1 October 2015), on 16 November 2015, by section 19(5)﻿(b) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 *dwelling* paragraph (c): amended (with effect on 27 March 2021), on 30 March 2022, by section 171(15)﻿(b) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
@@ -7874,8 +7877,10 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *earner*: inserted, on 1 July 2020, by section 29(3) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section YA 1 *effective look-through interest*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(12) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *election commencement year*: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 154(8) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 *election day worker* paragraph (a): amended, on 1 April 2022, by section 171(16)﻿(a) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 *election day worker* paragraph (a)﻿(i): amended, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section YA 1 *election day worker* paragraph (a)﻿(ii): amended, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section YA 1 *election day worker* paragraph (c): amended, on 1 April 2022, by section 171(16)﻿(b) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 *elective attributing CFC*: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 154(8) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *elective attributing FIF*: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 154(8) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *eligible hedge*: inserted, on 17 July 2013, by section 98(16) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -7909,6 +7914,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *employer* paragraph (c)﻿(i): amended (with effect on 1 April 2011), on 2 November 2012, by section 154(10)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *employer* paragraph (c)﻿(ii): amended, on 1 April 2017, by section 98(5) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 *employer* paragraph (c)﻿(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 557(52)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *employer* paragraph (d): repealed, on 1 April 2022, by section 171(18) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 *employer* paragraph (db): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 144(12) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 *employer contribution*: inserted, on 1 April 2008, by section 135(5) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section YA 1 *employer monthly schedule*: repealed, on 1 April 2019, by section 243(20) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -7916,8 +7922,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *employer-sourced superannuation savings* paragraph (c): amended (with effect on 1 April 2008), on 6 October 2009, by section 557(55)﻿(b)﻿(i) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *employer-sourced superannuation savings* paragraph (c): amended (with effect on 1 April 2008), on 6 October 2009, by section 557(55)﻿(b)﻿(ii) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *employer sponsored group policy*: repealed, on 1 July 2010, by section 118(6) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section YA 1 *employer's superannuation cash contribution*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(57) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 *employer's superannuation contribution*: substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(57) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *employer’s superannuation cash contribution*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(57) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *employer’s superannuation contribution*: substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(57) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *employer’s workplace*: inserted, on 29 March 2018 (with effect on 1 April 2015), by section 243(21) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *employing company*: repealed, on 29 March 2018, by section 243(22) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *employment*: amended, on 23 November 2010, by section 25 of the Governor-General Act 2010 (2010 No 122).
@@ -8397,6 +8403,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *non-attributing Australian CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 557(128) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *non-business researcher*: repealed, on 1 April 2020, by section 185(14) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 *non-creditable dividend*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(129) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *non-eligible assets*: inserted, on 1 April 2022, by section 171(38) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 *non-filing taxpayer*: replaced, on 1 April 2019, by section 278(21) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 *non-fungible token*: inserted, on 30 March 2022, by section 171(39) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 *non-IFRS designated FX hedge*: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the *first income year*) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by section 144(30) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

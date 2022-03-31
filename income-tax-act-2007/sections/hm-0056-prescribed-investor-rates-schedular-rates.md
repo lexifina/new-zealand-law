@@ -7,11 +7,7 @@
 
 ### When amount not included in taxable income
 
-- **(2)** In the determination of a person's prescribed investor rate under subsection (1), the person's taxable income does not include an amount that—
-
-  - **(a)** arises because their notified investor rate is lower than their prescribed investor rate; and
-
-  - **(b)** is treated as taxable income because section CX 56 (Attributed income of certain investors in multi-rate PIEs) does not apply.
+- **(2)**
 
 ### Increased assessment of trustee arising from election
 
@@ -24,8 +20,8 @@
 - Section HM 56: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 49(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 56(1) heading: inserted (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by section 80(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 56(1): amended, on 29 August 2011, by section 80(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section HM 56(2) heading: added (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by section 80(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section HM 56(2): added (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by section 80(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 56(2) heading: repealed, on 1 April 2022, pursuant to section 93 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HM 56(2): repealed, on 1 April 2022, by section 93 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section HM 56(3) heading: inserted, on 1 April 2020, by section 150 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HM 56(3): inserted, on 1 April 2020, by section 150 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HM 56 list of defined terms *amount*: inserted (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by section 80(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

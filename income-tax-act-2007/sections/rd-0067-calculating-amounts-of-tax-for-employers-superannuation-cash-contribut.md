@@ -8,7 +8,7 @@ The amount of tax for an employer’s superannuation cash contribution is—
 
 - **(c)** 39% of the employer’s superannuation cash contribution, if an employer chooses 39% and the contribution is to a defined benefit fund.
 
-*Defined in this Act: amount, amount of tax, defined benefit fund, employer*
+*Defined in this Act: amount, amount of tax, defined benefit fund, employer, employer’s superannuation cash contribution*
 
 ## History
 

@@ -2,7 +2,8 @@
 
 ### Quarterly FDR hedging ratio
 
-- **(1)** A person must use the first formula, in subsection (2), on the last day of a quarter of an income year, to calculate their quarterly FDR hedging ratio.
+- **(1)** A person must use the first formula, in subsection (2), on a day (the *calculation day*) they choose within a quarter of an income year, to calculate their quarterly FDR hedging ratio.
+  The calculation day must be the same day for each quarter within the income year.
 
 ### First formula
 
@@ -20,7 +21,7 @@
 
 ### Second formula
 
-- **(4)** If a person's quarterly FDR hedging ratio for a quarter is greater than 1.05 and subsection (6) does not apply, then, despite section EM 5, the fair dividend rate hedge portion of each eligible hedge, from 5 working days after the last day of the quarter, is calculated using the formula—
+- **(4)** If a person's quarterly FDR hedging ratio for a quarter is greater than 1.05 and subsection (6) does not apply, then, despite section EM 5, the fair dividend rate hedge portion of each eligible hedge, from 5 working days after the calculation day of the quarter, is calculated using the formula—
 
 > (0.85 ÷ quarterly FDR hedging ratio) × FDR hedge portion.
 
@@ -32,9 +33,13 @@
 
   - **(b)** **quarterly FDR hedging ratio** is the person's quarterly FDR hedging ratio for the relevant quarter.
 
+### Relationship with subject matter
+
+- **(5B)** This section overrides section EM 5, but does not apply if and to the extent to which section EM 5B applies.
+
 ### Subpart not applied for over-hedging
 
-- **(6)** If a person's quarterly FDR hedging ratio is greater than 1.05 on the last day of 2 consecutive quarters, then this subpart will not apply to the person for the next 2 quarters.
+- **(6)** If a person's quarterly FDR hedging ratio is greater than 1.05 on the calculation day of 2 consecutive quarters, then this subpart will not apply to the person for the next 2 quarters.
   Subpart EW (Financial arrangements rules) applies.
 
 *Defined in this Act: eligible hedge, fair dividend rate hedge portion, hedge, income year, person, quarterly FDR hedging ratio*
@@ -42,3 +47,8 @@
 ## History
 
 - Section EM 7: inserted, on 17 July 2013, by section 49 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EM 7(1): replaced, on 1 April 2022, by section 94(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 7(4): amended, on 1 April 2022, by section 94(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 7(5B) heading: inserted, on 1 April 2022, by section 94(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 7(5B): inserted, on 1 April 2022, by section 94(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 7(6): amended, on 1 April 2022, by section 94(4) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

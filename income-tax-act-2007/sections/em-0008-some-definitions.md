@@ -24,8 +24,24 @@ In this subpart,—
 
 - **(b)** if the relevant entity is not a company, an interest that, under the rules of the entity, gives the holder an entitlement to a proportion of the funds available for distribution of the proceeds from the entity's investments, and that distribution is the same as if the entity were a company and the holder were a shareholder in that company
 
+**non-eligible assets**—
+
+- **(a)** means assets that are denominated in a foreign currency and not described in section EM 1(1)﻿(a) and (b); but
+
+- **(b)** does not include—
+
+  - **(i)** cash assets totalling less than 5% of the total market value of a person’s assets described in section EM 1(1)﻿(a) and (b), or, at the election of the person, foreign cash assets that relate directly to assets described in section EM 1(1)﻿(a) and (b) and to FDR hedge portions:
+
+  - **(ii)** eligible hedges:
+
+  - **(iii)** New Zealand securities listed on a recognised exchange and denominated in a foreign currency to the extent to which the securities are unhedged as to foreign currency
+
+**qualifying hedge fund** means a person that is an investor in a multi-rate PIE, either directly or indirectly through 1 or more multi-rate PIEs, if and to the extent to which income of the multi-rate PIE from an asset described in section EM 1(1)﻿(a) and (b) is attributed to the person
+
 **quarterly FDR hedging ratio** means the ratio calculated using the formula in section EM 7(2).
 
 ## History
 
 - Section EM 8: inserted, on 17 July 2013, by section 49 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EM 8 *non-eligible assets*: inserted, on 1 April 2022, by section 95 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 8 *qualifying hedge fund*: inserted, on 1 April 2022, by section 95 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

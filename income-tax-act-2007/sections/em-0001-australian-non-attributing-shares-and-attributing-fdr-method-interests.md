@@ -24,9 +24,11 @@
 
   - **(b)** section EM 3 provides rules for what hedges this subpart applies to:
 
-  - **(c)** section EM 4 provides rules for irrevocable elections to choose that eligible hedges are subject to this subpart:
+  - **(c)** section EM 4 provides rules for elections to choose that eligible hedges are subject to this subpart by applying either a hedge-by-hedge method or the portfolio method:
 
-  - **(d)** section EM 5 provides rules that set maximum fair dividend rate hedge portions for a person's eligible hedges:
+  - **(d)** section EM 5 provides the hedge-by-hedge methods to calculate fair dividend rate hedge portions for a person’s eligible hedges:
+
+  - **(db)** section EM 5B provides the portfolio method to calculate fair dividend rate hedge portions for a person’s eligible hedges:
 
   - **(e)** section EM 6 provides the calculation to determine the income and expenditure for a person's fair dividend rate hedge portions:
 
@@ -37,6 +39,7 @@
 ### Relationship with financial arrangements rules
 
 - **(3)** This subpart, and not subpart EW (Financial arrangements rules), determines a person's income and expenditure for their fair dividend rate hedge portions.
+  However, subpart EW determines a person’s income and expenditure for the portion of a hedge that is not a fair dividend rate hedge portion.
 
 *Defined in this Act: attributing interests, Australian non-attributing shares, eligible hedge, excluded income, fair dividend rate hedge portion, fair dividend rate method, FIF, hedge, income*
 
@@ -44,3 +47,7 @@
 
 - Section EM 1: inserted, on 17 July 2013, by section 49 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EM 1(1)﻿(b)﻿(ii): replaced, on 1 April 2016, by section 129 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EM 1(2)﻿(c): replaced, on 1 April 2022, by section 88(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 1(2)﻿(d): replaced, on 1 April 2022, by section 88(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 1(2)﻿(db): inserted, on 1 April 2022, by section 88(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 1(3): amended, on 1 April 2022, by section 88(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

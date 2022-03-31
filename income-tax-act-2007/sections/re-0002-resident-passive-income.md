@@ -56,9 +56,11 @@
 
   - **(a)** a dividend that is exempt income—
 
-    - **(i)** through the application of either of sections CW 9 and CW 10 (which relate to income from equity); or
+    - **(i)** through the application of section CW 9, CW 10, or CW 10B (which relate to income from equity); or
 
-    - **(ii)** under section CW 27 (Certain income derived by transitional resident):
+    - **(ii)** under section CW 27 (Certain income derived by transitional resident); or
+
+    - **(iib)** under section CW 39 (Local authorities):
 
     - **(iii)**
 
@@ -80,7 +82,7 @@
 
   - **(fb)** a dividend paid by a company and derived by another company, if the dividend is fully imputed and the paying company chooses to exclude the dividend from being resident passive income:
 
-  - **(g)** a dividend paid by a company and derived by another company when both are part of the same group of companies at the time of the payment, other than a dividend referred to in section CW 10(3):
+  - **(g)** a dividend paid by a company and derived by another company when both are part of the same group of companies at the time of the payment:
 
   - **(gb)** an amount treated as a dividend under section CB 32C (Dividend income for first year of look-through company):
 
@@ -117,7 +119,9 @@
 - Section RE 2(3)﻿(c): amended (with effect on 1 April 2008), on 6 October 2009, by section 525(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RE 2(3)﻿(h): amended, on 30 June 2014, by section 140(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section RE 2(3)﻿(i): inserted, on 30 June 2014, by section 140(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section RE 2(5)﻿(a)﻿(i): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 127(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section RE 2(5)﻿(a)﻿(i): amended, on 1 April 2022, by section 160(1) (and see section 160(5) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section RE 2(5)﻿(a)﻿(ii): amended, on 1 April 2022, by section 160(2) (and see section 160(5) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section RE 2(5)﻿(a)﻿(iib): inserted, on 1 April 2022, by section 160(3) (and see section 160(5) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RE 2(5)﻿(a)﻿(iii): repealed, on 1 April 2020, by section 218(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RE 2(5)﻿(b): replaced (with effect on 1 April 2008), on 30 March 2021, by section 131(1) (and see section 131(3) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RE 2(5)﻿(bb): inserted (with effect from 1 April 2008), on 29 May 2008, by section 44(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
@@ -125,6 +129,7 @@
 - Section RE 2(5)﻿(d): amended, on 1 April 2020, by section 218(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RE 2(5)﻿(f): amended, on 21 December 2010, by section 129(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RE 2(5)﻿(fb): inserted, on 1 April 2017, by section 265(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RE 2(5)﻿(g): amended, on 1 April 2022, by section 160(4) (and see section 160(5) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RE 2(5)﻿(g): amended, on 1 April 2019, by section 218(4) (and see section 218(6) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RE 2(5)﻿(gb): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 265(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RE 2(5)﻿(h): added, on 1 April 2008, by section 542(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
