@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
+
 Social Security (Rates of Benefits and Allowances) Order (No 2) 2022
 
 Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28): clauses 4, 5, 6, 8
