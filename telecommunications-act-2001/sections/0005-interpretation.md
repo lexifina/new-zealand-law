@@ -358,7 +358,7 @@ In this Act, unless the context otherwise requires,—
 
 **working day** means a day of the week other than—
 
-- **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, and Waitangi Day; and
+- **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 
 - **(b)** the day observed in the appropriate area as the anniversary of the province of which the area forms part; and
 
@@ -448,5 +448,6 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *TSP* or *telecommunications service provider*: repealed, on 22 December 2006, by section 5(11) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 5 *UFB initiative*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 5 *wireless works*: inserted, on 1 July 2011, by section 26(3) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 5 *working day* paragraph (e): replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 5 *working day* paragraph (f): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
