@@ -36,7 +36,7 @@
 
   **Working day** means any day of the week other than—
 
-  - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
+  - **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 
   - **(b)** A day in the period commencing with 25 December in any year and ending with 20 January in the following year.
 
@@ -47,6 +47,8 @@
   - **(b)** A reference in a clause to a subclause is a reference to a subclause of that clause:
 
   - **(c)** A reference in a subclause to a paragraph is a reference to a paragraph of that subclause.
+
+> Schedule 1 clause 1(1) *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 
 ## 2
 
