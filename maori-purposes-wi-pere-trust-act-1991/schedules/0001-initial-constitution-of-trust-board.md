@@ -106,7 +106,7 @@ provided that, for the purposes of this definition, the value of the trust prope
 
 **working day** means a day of the week other than—
 
-- **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, and Labour Day; and
+- **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 
 - **(b)** a day in the period commencing with 25 December in a year and ending with 2 January in the following year; and
 
@@ -145,6 +145,8 @@ A reference in this constitution to—
 Headings are for ease of reference only and must be ignored in interpreting this constitution.
 
 > Schedule 1 clause 1: inserted, on 12 May 2017, by section 10 of the Māori Purposes Act 2017 (2017 No 18).
+
+> Schedule 1 clause 1.1 *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 
 ## 2: Members and constitution of the board
 
