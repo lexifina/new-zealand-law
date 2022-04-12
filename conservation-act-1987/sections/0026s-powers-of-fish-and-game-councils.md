@@ -10,7 +10,7 @@
 
   - **(c)** enter into contracts for the provision of services by it.
 
-- **(3)** every agreement under subsection (2) is subject to the following conditions:
+- **(3)** Every agreement under subsection (2) is subject to the following conditions:
 
   - **(a)** in the case of an acquisition (other than for administrative purposes), the land or interest in land shall be acquired for use for the purposes of the management of sports fish or game, and the protection of their habitat:
 
