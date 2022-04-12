@@ -72,6 +72,10 @@
 
 #### Subpart 5: Exemptions from requirement to pay road user charges
 
+> Heading: inserted, on 12 April 2022, by section 4 of the Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2022 (2022 No 13).
+
+> Heading: inserted, on 12 April 2022, by section 4 of the Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2022 (2022 No 13).
+
 
 *Exemptions by Order in Council*
 
@@ -86,6 +90,19 @@
 - [Section 40: Exemption relating to light RUC vehicle operated almost exclusively off-road](sections/0040-exemption-relating-to-light-ruc-vehicle-operated-almost-exclusively-of.md)
 - [Section 41: Monitoring of exemption granted under section 40](sections/0041-monitoring-of-exemption-granted-under-section-40.md)
 - [Section 42: Revocation and expiry of exemption granted under section 40](sections/0042-revocation-and-expiry-of-exemption-granted-under-section-40.md)
+
+*Temporary reduction in rates of road user charges*
+
+- [Section 42A: Meaning of temporary reduction period](sections/0042a-meaning-of-temporary-reduction-period.md)
+- [Section 42B: Temporary reduction in rate of road user charges](sections/0042b-temporary-reduction-in-rate-of-road-user-charges.md)
+- [Section 42C: Road user charges that apply after end of temporary reduction period](sections/0042c-road-user-charges-that-apply-after-end-of-temporary-reduction-period.md)
+
+*Assessments for unpaid road user charges*
+
+- [Section 42D: When assessments may be issued](sections/0042d-when-assessments-may-be-issued.md)
+- [Section 42E: How assessments are to be calculated](sections/0042e-how-assessments-are-to-be-calculated.md)
+- [Section 42F: When certain RUC licences are no longer valid](sections/0042f-when-certain-ruc-licences-are-no-longer-valid.md)
+- [Section 42G: Repeal](sections/0042g-repeal.md)
 
 #### Subpart 6: Electronic system providers
 
