@@ -7523,7 +7523,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **working day** means any day of the week other than—
 
-- **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
+- **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 
 - **(ab)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 
@@ -8963,6 +8963,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *withdrawal certificate*: repealed, on 2 June 2016, by section 71(13) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 *withdrawal income*: repealed, on 2 June 2016, by section 71(14) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 *withdrawal tax*: repealed, on 2 June 2016, by section 71(15) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section YA 1 *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section YA 1 *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section YA 1 *working owner*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(47) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *work-related relocation*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(222) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
