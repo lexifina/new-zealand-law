@@ -96,7 +96,7 @@
 
   **working day** means a day other than—
 
-  - **(a)** Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, and Labour Day:
+  - **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day:
 
   - **(b)** if Waitangi Day or Anzac Day falls on a Saturday or Sunday, the following Monday:
 
@@ -109,3 +109,7 @@
   - **(a)** a reference to the vesting of a cultural redress property, or the vesting of the fee simple estate in a cultural redress property, includes the vesting of an undivided share of the fee simple estate in the property; and
 
   - **(b)** a reference to the transfer of the deferred selection property, or the transfer of the fee simple estate in that property, includes the transfer of an undivided share of the fee simple estate in the property.
+
+## History
+
+- Section 12(1) *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
