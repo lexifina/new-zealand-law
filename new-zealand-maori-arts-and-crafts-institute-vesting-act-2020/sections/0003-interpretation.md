@@ -22,7 +22,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** a Saturday or Sunday; or
 
-- **(b)** Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, or Labour Day; or
+- **(b)** Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, or Labour Day; or
 
 - **(c)** if Waitangi Day or Anzac Day falls on a Saturday or Sunday, the following Monday; or
 
@@ -125,3 +125,7 @@ In this Act, unless the context otherwise requires,—
 **Whakarewarewa Thermal Springs Reserve** means the land described by that name in Schedule 1 of the Whakarewarewa and Roto-a-Tamaheke Vesting Act 2009
 
 **Whakarewarewa Valley Land** means the Whakarewarewa Thermal Springs Reserve and the Southern Arikikapakapa Reserve.
+
+## History
+
+- Section 3 *business day* paragraph (b): amended, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
