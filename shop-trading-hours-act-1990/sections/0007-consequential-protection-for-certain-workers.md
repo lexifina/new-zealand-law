@@ -8,7 +8,7 @@
 
   **industrial document** means an award or agreement within the meaning of the Labour Relations Act 1987
 
-  **protected day** means a day that is a Sunday, New Year's Day, the day after New Year's Day, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, Christmas Day, Boxing Day, or the day observed as anniversary day in the locality concerned
+  **protected day** means a day that is a Sunday, New Year's Day, the day after New Year's Day, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, Labour Day, Christmas Day, Boxing Day, or the day observed as anniversary day in the locality concerned
 
   **protected worker**, in relation to an employer on any day, means a worker who has or had been employed by the employer (or persons whose successor the employer is) for the continuous period including all or part of that day and beginning before 1 August 1990 (whether or not the location or designation of the worker has or had changed during that period)
 
@@ -77,6 +77,7 @@
 ## History
 
 - Section 7(1): amended, on 30 August 2016, by section 17(1) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+- Section 7(1) *protected day*: amended, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 7(1) *protective provisions*: amended, on 30 August 2016, by section 17(1) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
 - Section 7(1) *subsequent document*: amended, on 30 August 2016, by section 17(2) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
 - Section 7(7): amended, on 30 August 2016, by section 17(1) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).

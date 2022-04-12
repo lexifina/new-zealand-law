@@ -4,7 +4,7 @@
 
 - **(2)** No mandatory opening provision in a lease, licence, contract, covenant, or agreement, entered into or made before 1 August 1990 shall so be construed as to require the opening of any shop at any time—
 
-  - **(a)** on any day that is a Sunday, New Year's Day, the day after New Year's Day, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, Christmas Day, Boxing Day, or the day observed as anniversary day in the locality in which the shop is situated; or
+  - **(a)** on any day that is a Sunday, New Year's Day, the day after New Year's Day, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, Labour Day, Christmas Day, Boxing Day, or the day observed as anniversary day in the locality in which the shop is situated; or
 
   - **(b)** between 9 pm on any day and 7 am the next day,—
 
@@ -28,6 +28,7 @@
 
 ## History
 
+- Section 8(2)﻿(a): amended, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 8(2A): inserted, on 11 April 2001, by section 6 of the Shop Trading Hours Act Repeal Amendment Act 2001 (2001 No 16).
 - Section 8(2B): inserted, on 11 April 2001, by section 6 of the Shop Trading Hours Act Repeal Amendment Act 2001 (2001 No 16).
 - Section 8(2C): inserted, on 30 August 2016, by section 19 of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
