@@ -134,7 +134,7 @@
 
   **working day** means any day except—
 
-  - **(a)** a Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
+  - **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 
   - **(ab)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 
@@ -207,6 +207,7 @@
 - Section 2(1) *West Coast indigenous production forest*: repealed, on 20 May 2004, by section 3(5) of the Forests Amendment Act 2004 (2004 No 49).
 - Section 2(1) *wildlife*: repealed (with effect on 1 April 1987), on 1 July 1987, by section 3(1) of the Forests Amendment Act 1987 (1987 No 118).
 - Section 2(1) *working day*: inserted, on 1 July 1993, by section 2(1) of the Forests Amendment Act 1993 (1993 No 7).
+- Section 2(1) *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) *working plan*: repealed, on 19 November 1976, by section 2(2) of the Forests Amendment Act 1976 (1976 No 45).
 - Section 2(2): inserted, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
