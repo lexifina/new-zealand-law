@@ -88,7 +88,7 @@
 
   **non-parole period** means the term within, or proportion of, a long-term sentence during which the offender who is subject to the sentence is not eligible to be released on parole from the sentence
 
-  **non-release day** means a Thursday, a Friday, a Saturday, a Sunday, Christmas Day, Boxing Day, New Year's Day, the second day of January, Waitangi Day, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, and, in respect of release from a particular place, the anniversary day of the region in which that place is situated
+  **non-release day** means a Thursday, a Friday, a Saturday, a Sunday, Christmas Day, Boxing Day, New Year's Day, the second day of January, Waitangi Day, Easter Monday, Anzac Day, the Sovereign's birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, Labour Day, and, in respect of release from a particular place, the anniversary day of the region in which that place is situated
 
   **notional single sentence** means the notional single sentence of imprisonment that is created when one determinate sentence is directed to be served cumulatively on another determinate sentence (*see* section 75)
 
@@ -170,6 +170,7 @@
 - Section 4(1) *medical laboratory technologist*: inserted, on 15 May 2017, by section 4 of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 - Section 4(1) *medical officer*: inserted, on 15 May 2017, by section 4 of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 - Section 4(1) *medical practitioner*: inserted, on 15 May 2017, by section 4 of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+- Section 4(1) *non-release day*: amended, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 4(1) *nurse*: inserted, on 15 May 2017, by section 4 of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 - Section 4(1) *penal institution*: repealed, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) *prison*: inserted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
