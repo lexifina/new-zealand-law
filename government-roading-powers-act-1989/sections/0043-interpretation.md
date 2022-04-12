@@ -38,7 +38,7 @@
 
   **working day** means any day of the week other than—
 
-  - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
+  - **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 
   - **(ab)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 
@@ -53,4 +53,5 @@
 - Section 43(1) *Planning Tribunal*: repealed, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 43(1) *road* paragraph (c): amended, on 31 August 1990, by section 4 of the Transit New Zealand Amendment Act 1990 (1990 No 122).
 - Section 43(1) *urban area*: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 43(1) *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 43(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
