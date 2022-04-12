@@ -120,7 +120,7 @@ In this Act, unless the context otherwise requires,—
 
 **working day** means a day of the week (irrespective of whether or not work is actually carried out on that day) other than—
 
-- **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, and Waitangi Day; and
+- **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 
 - **(ab)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 
@@ -143,6 +143,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *related services*: inserted, on 1 December 2015, by section 5(8) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 5 *residential construction contract*: repealed, on 1 December 2015, by section 5(1) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 5 *tribunal* paragraph (b): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 5 *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 5 *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 5 *working day* paragraph (c): replaced, on 1 December 2015, by section 5(6) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 5 *working day* paragraph (d): amended, on 1 December 2015, by section 5(7) of the Construction Contracts Amendment Act 2015 (2015 No 92).
