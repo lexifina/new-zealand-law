@@ -266,7 +266,7 @@
 
   **working day** means a day of the week other than—
 
-  - **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
+  - **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 
   - **(b)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 
@@ -329,3 +329,4 @@
 - Section 4(1) *wāhi tapu*: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 4(1) *waste or other matter*: replaced, on 31 October 2015, by section 5(6) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *working day*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).

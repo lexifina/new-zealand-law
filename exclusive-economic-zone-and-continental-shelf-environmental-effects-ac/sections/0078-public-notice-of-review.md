@@ -20,6 +20,6 @@
 
 ## History
 
-- Section 78 heading: amended, on 28 February 2014, by section 30(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 78 heading: replaced, on 28 February 2014, by section 30(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 78(1): amended, on 28 February 2014, by section 30(2) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 78(2): amended, on 1 June 2017, by section 243 of the Resource Legislation Amendment Act 2017 (2017 No 15).
