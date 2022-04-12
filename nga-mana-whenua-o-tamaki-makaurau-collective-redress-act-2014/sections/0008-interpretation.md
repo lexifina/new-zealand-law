@@ -170,7 +170,7 @@
 
   **working day** means a day other than—
 
-  - **(a)** Saturday, Sunday, Waitangi Day (or the following Monday, if the day falls on a Saturday or a Sunday), Good Friday, Easter Monday, Anzac Day (or the following Monday, if the day falls on a Saturday or a Sunday), the Sovereign’s birthday, and Labour Day:
+  - **(a)** Saturday, Sunday, Waitangi Day (or the following Monday, if the day falls on a Saturday or a Sunday), Good Friday, Easter Monday, Anzac Day (or the following Monday, if the day falls on a Saturday or a Sunday), the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day:
 
   - **(b)** a day in the period starting on 25 December in a year and ending on 15 January in the following year:
 
@@ -179,3 +179,7 @@
 - **(2)** In this Act, unless the context requires another meaning, **improvement** includes utilities infrastructure (for example, water, sewerage, electricity, and telecommunications pipes or lines).
 
 - **(3)** Subsection (2) is for the avoidance of doubt.
+
+## History
+
+- Section 8(1) *working day* paragraph (a): amended, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
