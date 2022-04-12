@@ -1,23 +1,18 @@
 # Ministries of Agriculture and Forestry (Restructuring) Act 1997: reprint notes
 
-### Reprints notes
+### Consolidation notes
 
 ### 1: General
 
-This is a reprint of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2: Legal status
+### 2: About this consolidation
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment.
-Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under section 17 of that Act.
-A printed version of the reprint produced directly from this official electronic version also has official status.
+This consolidation is not an official version of the legislation under section 78 of the Legislation Act 2019.
 
-### 3: Editorial and format changes
+### 3: Amendments incorporated in this consolidation
 
-Editorial and format changes to reprints are made using the powers under sections 24 to 26 of the Legislation Act 2012.
-See also http://www.pco.parliament.govt.nz/editorial-conventions/.
-
-### 4: Amendments incorporated in this reprint
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
 
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
