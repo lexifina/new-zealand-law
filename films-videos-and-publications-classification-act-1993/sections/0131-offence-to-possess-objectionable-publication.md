@@ -56,7 +56,7 @@
 
   - **(e)** in accordance with, or for the purpose of, complying with any decision or order made in relation to the publication by the Chief Censor, the Classification Office, the Board, or any court, Judge, Justice, or Community Magistrate; or
 
-  - **(f)** in connection with the delivery of the publication to the National Librarian in accordance with Part 4 of the National Library of New Zealand (Te Puna Matāuranga o Aotearoa) Act 2003; or
+  - **(f)** in connection with the delivery of the publication to the National Librarian in accordance with Part 4 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003; or
 
   - **(g)** for the purposes of rating and labelling the publication, if—
 
