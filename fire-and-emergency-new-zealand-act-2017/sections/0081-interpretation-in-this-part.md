@@ -156,7 +156,7 @@
 
   - **(b)** any residential land
 
-  **respondent**  means  a  person  to  whom  FENZ  provides  a  notice  of  levy  shortfall
+  **respondent** means a person to whom FENZ provides a notice of levy shortfall
 
   **specialised accommodation** means a building that is specified, in regulations made under section 141, as specialised accommodation for the purposes of this Part
 
@@ -164,10 +164,14 @@
 
   **working day** means a day of the week other than—
 
-  - **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, and Labour Day; and
+  - **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 
   - **(b)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 
   - **(c)** a day in the period commencing on 25 December in any year and ending on 15 January in the following year.
 
 - **(2)** The provisions of this Part must be interpreted in a manner that best gives effect to the purpose set out in section 80.
+
+## History
+
+- Section 81(1) *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
