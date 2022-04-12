@@ -46,10 +46,11 @@ In this Act, unless the context otherwise requires,—
 
 **working day** means any day of the week other than—
 
-- **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
+- **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 
 - **(b)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year.
 
 ## History
 
 - Section 5 *import*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 5 *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
