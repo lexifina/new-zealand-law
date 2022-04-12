@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Maori Commercial Aquaculture Claims Settlement Amendment Act 2022
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Judicial Review Procedure Act 2016 (2016 No 50): section 24

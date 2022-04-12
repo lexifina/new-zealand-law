@@ -12,7 +12,7 @@
 
   - **(b)** in accordance with settlement assets allocation entitlements determined and registered under section 31.
 
-- **(3)** The trustee must not determine settlement assets allocation entitlements in relation to a region until all iwi entitled to make a claim for assets in the region have had iwi aquaculture organisations recognised by the trustee.
+- **(3)** The trustee must not determine settlement assets allocation entitlements in relation to a region until all iwi entitled to make a claim for assets in the region have had iwi aquaculture organisations recognised by the trustee, except in circumstances where the trustee exercises the discretion under section 49B.
 
 - **(4)** During the period specified in subsection (4A), the trustee may determine settlement assets allocation entitlements only on the basis of a written agreement of all the iwi aquaculture organisations for the region.
 
@@ -27,5 +27,6 @@
 ## History
 
 - Section 45(1): substituted, on 1 October 2011, by section 15(1) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
+- Section 45(3): amended, on 12 April 2022, by section 5 of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2022 (2022 No 15).
 - Section 45(4): amended, on 1 October 2011, by section 15(2) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
 - Section 45(4A): inserted, on 1 October 2011, by section 15(3) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).

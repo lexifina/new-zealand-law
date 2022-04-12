@@ -56,6 +56,8 @@ In this Act, unless the context otherwise requires,—
 
 **regional council** has the same meaning as in section 2(1) of the Resource Management Act 1991
 
+**relevant iwi**, in relation to an allocation of assets, means those iwi in a region who, in the trustee's opinion, are directly affected by the allocation
+
 **reservation** has the same meaning as in section 186C of the Fisheries Act 1996
 
 **sale** includes—
@@ -88,3 +90,4 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *region*: inserted, on 1 October 2011, by section 4(2) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
 - Section 4 *regional agreement*: inserted, on 30 March 2010, by section 5 of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).
 - Section 4 *regional council*: inserted, on 28 September 2008, by section 4(6) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
+- Section 4 *relevant iwi*: inserted, on 12 April 2022, by section 4 of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2022 (2022 No 15).

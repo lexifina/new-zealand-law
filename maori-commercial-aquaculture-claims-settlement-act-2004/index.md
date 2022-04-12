@@ -74,6 +74,11 @@
 - [Section 47: Basis of allocation of settlement assets](sections/0047-basis-of-allocation-of-settlement-assets.md)
 - [Section 48: Allocation of settlement assets](sections/0048-allocation-of-settlement-assets.md)
 - [Section 49: Partial allocation of settlement assets](sections/0049-partial-allocation-of-settlement-assets.md)
+- [Section 49A: Circumstances in which trustee has discretion to allocate and transfer assets](sections/0049a-circumstances-in-which-trustee-has-discretion-to-allocate-and-transfer.md)
+- [Section 49B: Discretion to allocate and transfer assets](sections/0049b-discretion-to-allocate-and-transfer-assets.md)
+- [Section 49C: Limitations applying if iwi aquaculture organisation receives settlement assets under section 49B](sections/0049c-limitations-applying-if-iwi-aquaculture-organisation-receives-settleme.md)
+- [Section 49D: Notification of determination to allocate and transfer assets under section 49B](sections/0049d-notification-of-determination-to-allocate-and-transfer-assets-under-se.md)
+- [Section 49E: Implementation of determination](sections/0049e-implementation-of-determination.md)
 - [Section 50: Transfer of authorisations or coastal permits](sections/0050-transfer-of-authorisations-or-coastal-permits.md)
 - [Section 51: Transfer of settlement assets to be entered on iwi aquaculture register](sections/0051-transfer-of-settlement-assets-to-be-entered-on-iwi-aquaculture-registe.md)
 
