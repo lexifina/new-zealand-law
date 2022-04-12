@@ -14,7 +14,7 @@
 
   **protection principles**,—
 
-  - **(a)** for Ōtawa, means the protection principles set out in relation to Ōtawa on pages 4 and 5 of part 1 of the documents schedule at the settlement date, including any amendments made to the principles under section 45(4) or (5):
+  - **(a)** for Ōtawa, means the protection principles set out in relation to Ōtawa on pages 4 and 5 of part 1 of the documents schedule at the settlement date, including any amendments made to the principles under section 45(4) or (5):
 
   - **(b)** for Te Ara a Hei, means the protection principles set out in relation to Te Ara a Hei on pages 7 and 8 of part 1 of the documents schedule at the settlement date, including any amendments made to the principles under section 45(4) or (5)
 
