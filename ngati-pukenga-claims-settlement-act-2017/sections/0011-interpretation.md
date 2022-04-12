@@ -90,7 +90,7 @@
 
   **working day** means a day other than—
 
-  - **(a)** Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day:
+  - **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day:
 
   - **(b)** if Waitangi Day or Anzac Day falls on a Saturday or Sunday, the following Monday:
 
@@ -104,5 +104,6 @@
 
 ## History
 
+- Section 11(1) *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 11(2): repealed, on 12 November 2018, by section 11(3).
 - Section 11(3): repealed, on 12 November 2018, by section 11(3).
