@@ -28,7 +28,7 @@ In this Act, unless the context otherwise requires,—
 
 **working day** means a day of the week other than—
 
-- **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, and Labour Day; and
+- **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 
 - **(b)** the day the anniversary of Canterbury is observed in greater Christchurch; and
 
@@ -51,3 +51,4 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *RMA document*: repealed, on the close of 30 June 2021, by section 20 of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
 - Section 4 *strategic partners*: repealed, on the close of 30 June 2021, by section 20 of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
 - Section 4 *successor organisation*: repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 4 *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
