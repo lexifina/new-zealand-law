@@ -56,28 +56,22 @@ In this Act, unless the context otherwise requires,—
 
 **working day** means a day of the week other than—
 
-- **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
+- **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 
 - **(b)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 
 - **(c)** a day in the period commencing on 20 December in any year and ending with 15 January in the following year.
 
-> Section 4 *medical practitioner*: substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+## History
 
-> Section 4 *particular condition*: repealed, on 28 February 2019, by section 5(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
-
-> Section 4 *practise as a social worker*: inserted, on 27 February 2021, by section 6(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
-
-> Section 4 *prescribed qualification*: inserted, on 28 February 2019, by section 5(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
-
-> Section 4 *recognised New Zealand qualification*: repealed, on 27 February 2021, by section 6(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
-
-> Section 4 *registered social worker*: repealed, on 28 February 2019, by section 5(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
-
-> Section 4 *scope of practice*: replaced, on 27 February 2021, by section 6(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
-
-> Section 4 *social work service*: inserted, on 28 February 2019, by section 5(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
-
-> Section 4 *social worker*: inserted, on 28 February 2019, by section 5(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
-
-> Section 4 *working day*: replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 4 *medical practitioner*: substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 4 *particular condition*: repealed, on 28 February 2019, by section 5(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 4 *practise as a social worker*: inserted, on 27 February 2021, by section 6(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 4 *prescribed qualification*: inserted, on 28 February 2019, by section 5(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 4 *recognised New Zealand qualification*: repealed, on 27 February 2021, by section 6(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 4 *registered social worker*: repealed, on 28 February 2019, by section 5(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 4 *scope of practice*: replaced, on 27 February 2021, by section 6(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 4 *social work service*: inserted, on 28 February 2019, by section 5(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 4 *social worker*: inserted, on 28 February 2019, by section 5(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 4 *working day*: replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 4 *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
