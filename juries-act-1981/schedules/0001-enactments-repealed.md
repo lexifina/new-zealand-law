@@ -1,4 +1,4 @@
-# Schedule : Enactments repealed
+# Schedule 1: Enactments repealed
 
 *Made under s 37(1)*
 

@@ -87,6 +87,12 @@
 - [Section 36B: Purpose and application of 2012 amendments on protection of particulars of jury list information](sections/0036b-purpose-and-application-of-2012-amendments-on-protection-of-particular.md)
 - [Section 37: Repeals and savings](sections/0037-repeals-and-savings.md)
 
+*Temporary provisions in respect of COVID-19*
+
+- [Section 38: Application of temporary provisions in Schedule 2](sections/0038-application-of-temporary-provisions-in-schedule-2.md)
+- [Section 39: Repeal of temporary provisions in Schedule 2 and revocation](sections/0039-repeal-of-temporary-provisions-in-schedule-2-and-revocation.md)
+
 ### Schedules
 
-- [Schedule : Enactments repealed](schedules/9999-enactments-repealed.md)
+- [Schedule 1: Enactments repealed](schedules/0001-enactments-repealed.md)
+- [Schedule 2: Temporary provisions in respect of COVID-19](schedules/0002-temporary-provisions-in-respect-of-covid-19/index.md)
