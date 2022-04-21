@@ -69,3 +69,11 @@
 *Regulations*
 
 - [Section 36: Regulations](sections/0036-regulations.md)
+
+*Temporary provisions*
+
+- [Section 37: Application of temporary provisions in Schedule](sections/0037-application-of-temporary-provisions-in-schedule.md)
+
+### Schedules
+
+- [Schedule : Temporary provisions in respect of COVID-19](schedules/9999-temporary-provisions-in-respect-of-covid-19/index.md)
