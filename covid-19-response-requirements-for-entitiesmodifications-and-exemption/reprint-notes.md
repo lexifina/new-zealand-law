@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+COVID-19 Response (Requirements For Entities—Modifications and Exemptions) (Extension) Order 2022 (SL 2022/103): clause 4
+
 COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42):
 Schedule 4 Part 2
 
