@@ -21,4 +21,6 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Commerce Amendment Act 2022 (2022 No 11): section 47
+
 Secondary Legislation Act 2021 (2021 No 7): section 3

@@ -12,4 +12,8 @@
 
 - **(4)** This section applies despite anything to the contrary in any contract, deed, or document.
 
-- **(5)** Nothing in this section limits the Privacy Act 2020.
+- **(5)** Nothing in this section limits the Privacy Act 2020 or section 99AA of the Commerce Act 1986.
+
+## History
+
+- Section 29(5): amended, on 5 May 2022, by section 47(2) of the Commerce Amendment Act 2022 (2022 No 11).
