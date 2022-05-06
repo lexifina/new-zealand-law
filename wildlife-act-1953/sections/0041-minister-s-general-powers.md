@@ -38,7 +38,7 @@
 
   - **(h)** subject to any regulations made under this Act, regulate, control, or prohibit the keeping, breeding, disposing, or farming of any wildlife specified in Schedule 8.
 
-- **(3)** All documents that require to be executed for the purposes of this Act by or on behalf of Her Majesty may, unless otherwise provided by this Act, be executed by the Minister, and, if so executed, shall be as valid and effectual as if executed by or on behalf of Her Majesty.
+- **(3)** All documents that require to be executed for the purposes of this Act by or on behalf of the Sovereign may, unless otherwise provided by this Act, be executed by the Minister, and, if so executed, shall be as valid and effectual as if executed by or on behalf of the Sovereign.
 
 ## History
 
@@ -47,3 +47,4 @@
 - Section 41(1)﻿(c): amended, on 10 April 1990, by section 77(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 41(1)﻿(fa): inserted, on 10 April 1990, by section 77(2) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 41(2)﻿(h): inserted, on 6 December 1983, by section 10 of the Wildlife Amendment Act 1983 (1983 No 48).
+- Section 41(3): editorial change made by the PCO, on 15 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).

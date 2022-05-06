@@ -63,6 +63,10 @@
 
 - **(h)** Wharehunga (Waipukurau): 487 ha, more or less, being Lots 2 and 3 DP 339686, and Section 13 Block VIII Takapau SD:
 
+- **(ha)** Poronui (Taharua Valley): 6,449 ha, more or less, being the land recorded in records of title SA33D/399, SA51D/718, SA61A/148, and SA72C/660:
+
+- **(hb)** Olrig and Whanakino (Maraekakaho): 1,623 ha, more or less, being Lot 2 DP 535991, Lot 3 DP 22254, Lot 5 DP 321684, Lot 1 DP 26344, Lots 3 and 4 DP 8713, and Sections 3 and 5 SO Plan 10203:
+
 ### Wellington Fish and Game Region
 
 - **(i)** Rathmoy (Hunterville):
@@ -71,6 +75,10 @@
 - **(j)** Te Para Hut (Taihape): 128 ha, more or less, being Lots 1 and 2 DP 58801 Block VI Hautapu SD:
 
 - **(k)** Papanui (Wellington): 302 ha, more or less, being Lot 3 DP 423315:
+
+### Nelson/Marlborough Fish and Game Region
+
+- **(ka)** Ugbrooke (Lower Dashwood): 75 ha, more or less, being Lots 1 and 2 DP 520801 and Lot 3 DP 446989:
 
 ### West Coast Fish and Game Region
 
@@ -87,3 +95,11 @@
 ### Otago Fish and Game Region
 
 - **(p)** Rough Ridge (Oturehua): 841 ha, more or less, being Section 3 Block VI Poolburn SD and Section 2 Block XVII, Section 24 Block XVI, Pt Section 10 Block XVI, and Section 42 Block XVI Blackstone SD.
+
+> Schedule 3 Part 2 paragraph (ha): inserted, on 6 May 2022, by clause 5(1) of the Wildlife Order 2022 (SL 2022/122).
+
+> Schedule 3 Part 2 paragraph (hb): inserted, on 6 May 2022, by clause 5(1) of the Wildlife Order 2022 (SL 2022/122).
+
+> Schedule 3 Part 2 paragraph (ka) heading: inserted, on 6 May 2022, by clause 5(2) of the Wildlife Order 2022 (SL 2022/122).
+
+> Schedule 3 Part 2 paragraph (ka): inserted, on 6 May 2022, by clause 5(2) of the Wildlife Order 2022 (SL 2022/122).

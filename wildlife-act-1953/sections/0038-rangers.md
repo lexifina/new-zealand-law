@@ -20,7 +20,7 @@
 
 - **(7)** Any ranger appointed under subsection (2) shall, on the expiration of the term of his appointment, or on the sooner expiry of his appointment by removal from office or resignation, surrender to the Director-General his warrant of appointment.
 
-- **(8)** No person appointed by the Director-General under this section to be a ranger shall by virtue of that appointment be deemed to be employed in the service of Her Majesty for the purposes of the Public Service Act 2020 or of the Government Superannuation Fund Act 1956.
+- **(8)** No person appointed by the Director-General under this section to be a ranger shall by virtue of that appointment be deemed to be employed in the service of the Sovereign for the purposes of the Public Service Act 2020 or of the Government Superannuation Fund Act 1956.
 
 - **(9)** Every person (not being a constable) who at the commencement of this Act holds an appointment as a ranger under section 35 of the Animals Protection and Game Act 1921–22 shall be deemed to have ceased to hold that appointment as from the commencement of this Act.
 
@@ -35,6 +35,7 @@
 - Section 38(5): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 38(6): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 38(7): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 38(8): editorial change made by the PCO, on 15 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 38(8): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 38(8): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 38(8): amended, on 1 November 1976, by section 3(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
