@@ -1,0 +1,8 @@
+# Clause 5: Visa credit designation order
+
+The retail payment network known as Visa credit (including commercial and personal payment products) of which—
+
+- **(a)** the person known as Visa Worldwide Pte.
+  Limited is a network operator:
+
+- **(b)** the network rules include the rules called Visa Core Rules and Visa Product and Service Rules dated 17 April 2021 (as updated from time to time).
