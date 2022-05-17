@@ -36,6 +36,8 @@
 
   - **(i)** the Financial Transactions Reporting Act 1996:
 
+  - **(ia)** the Fisheries Act 1996:
+
   - **(j)** the Gambling Act 2003:
 
   - **(k)** the Goods and Services Tax Act 1985:
@@ -46,11 +48,13 @@
 
   - **(n)** Parts 1 to 7 of the Intelligence and Security Act 2017:
 
+  - **(na)** the KiwiSaver Act 2006:
+
   - **(o)** the Non-bank Deposit Takers Act 2013:
 
   - **(p)** the Overseas Investment Act 2005:
 
-  - **(q)** the Proceeds of Crime Act 1991:
+  - **(q)** the Criminal Proceeds (Recovery) Act 2009:
 
   - **(r)** the Racing Industry Act 2020:
 
@@ -65,3 +69,8 @@
   - **(w)** the Terrorism Suppression Act 2002:
 
   - **(x)** any other Act prescribed by regulations made under this Act.
+
+## History
+
+- Section 31(3)﻿(ia): inserted, on 17 May 2022, by regulation 8(1) of the Russia Sanctions Amendment Regulations (No 5) 2022 (SL 2022/137).
+- Section 31(3)﻿(na): inserted, on 17 May 2022, by regulation 8(2) of the Russia Sanctions Amendment Regulations (No 5) 2022 (SL 2022/137).
