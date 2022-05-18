@@ -1,13 +1,7 @@
 # Section 26: Consultation
 
-- **(1)** Before taking any action specified in subsection (3), the Commissioner must consult the Director-General of Conservation.
+*[repealed]*
 
-- **(2)** At any time, the Commissioner may consult any person or body the Commissioner thinks fit (including the Director-General of Conservation) about taking any action specified in subsection (3).
+## History
 
-- **(3)** The actions are—
-
-  - **(a)** undertaking a review under section 27:
-
-  - **(b)** putting a preliminary proposal to a person under section 34(1):
-
-  - **(c)** putting a substantive proposal to a person under section 46.
+- Section 26: repealed, on 18 May 2022, by section 9 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).

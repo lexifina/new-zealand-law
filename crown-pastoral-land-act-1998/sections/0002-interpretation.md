@@ -2,7 +2,7 @@
 
 Unless the context requires otherwise, in this Act,—
 
-**approved plan** means a plan returned to the Commissioner under section 63 (whether directly, or by virtue of its application by section 90)
+**approved plan** means a plan returned to the Commissioner under section 90 (by virtue of its application of former section 63)
 
 **base carrying capacity**, in relation to a pastoral lease, means the base carrying capacity of land as assessed or determined under Part 1A and under any regulations or rules made under Part 1A and that is expressed in stock units
 
@@ -208,6 +208,7 @@ and **natural resource** has a corresponding meaning
 
 ## History
 
+- Section 2 *approved plan*: amended, on 18 May 2022, by section 18 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 2 *base carrying capacity*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
 - Section 2 *Commissioner*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
 - Section 2 *Crown assessor*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).

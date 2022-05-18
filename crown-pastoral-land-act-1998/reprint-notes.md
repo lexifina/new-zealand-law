@@ -21,13 +21,14 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Crown Pastoral Land Reform Act 2022 (2022 No 22):
+Part 1
+
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Public Service Act 2020 (2020 No 40): section 135
-
-Privacy Act 2020 (2020 No 31): section 217
 
 Land Transfer Act 2017 (2017 No 30): section 250
 

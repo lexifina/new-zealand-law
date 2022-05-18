@@ -1,3 +1,7 @@
 # Section 56: Consent of Minister of Conservation needed for proposed exchanges of conservation area
 
-A substantive proposal must not designate any conservation area as land to be disposed of by way of exchange under the Conservation Act 1987 without the prior written consent of the Minister of Conservation; and the Minister must not give consent unless satisfied, after consultation with the local Conservation Board (established under section 6L of that Act), that the exchange will enhance the natural and historic resources of land managed by the Department of Conservation for conservation purposes and promote the purposes of that Act.
+*[repealed]*
+
+## History
+
+- Section 56: repealed, on 18 May 2022, by section 9 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).

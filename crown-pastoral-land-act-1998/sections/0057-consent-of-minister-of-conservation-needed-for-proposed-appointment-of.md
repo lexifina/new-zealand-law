@@ -1,7 +1,7 @@
 # Section 57: Consent of Minister of Conservation needed for proposed appointment of manager of marginal strip
 
-Without the prior written consent of the Minister of Conservation, a substantive proposal must not—
+*[repealed]*
 
-- **(a)** designate any conservation area that is marginal strip as land to remain conservation area, subject to the appointment of any person as manager under section 24H(1) of the Conservation Act 1987:
+## History
 
-- **(b)** designate any land to which section 35 applies as land to be restored to or retained in Crown ownership as conservation area, subject to the appointment of any person as manager under section 24H(1) of the Conservation Act 1987.
+- Section 57: repealed, on 18 May 2022, by section 9 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).

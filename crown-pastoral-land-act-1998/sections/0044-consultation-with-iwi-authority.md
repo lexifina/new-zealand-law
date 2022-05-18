@@ -1,7 +1,7 @@
 # Section 44: Consultation with iwi authority
 
-The Commissioner must—
+*[repealed]*
 
-- **(a)** have a copy of every notice under section 43 given to the iwi authority (within the meaning of the Resource Management Act 1991) of the area where the land concerned is situated; and
+## History
 
-- **(b)** consult the authority on the proposal.
+- Section 44: repealed, on 18 May 2022, by section 9 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).

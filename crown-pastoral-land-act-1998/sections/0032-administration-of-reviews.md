@@ -1,11 +1,7 @@
 # Section 32: Administration of reviews
 
-The Commissioner may, in the Commissioner's absolute discretion, decide—
+*[repealed]*
 
-- **(a)** how many reviews to undertake:
+## History
 
-- **(b)** the order in which reviews are to be undertaken:
-
-- **(c)** the urgency with which any review is to be undertaken:
-
-- **(d)** the resources to be devoted to any review.
+- Section 32: repealed, on 18 May 2022, by section 9 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).

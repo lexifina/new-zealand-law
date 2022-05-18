@@ -1,6 +1,6 @@
 # Section 89: Commissioner may adopt substantive proposals
 
-- **(1)** The Commissioner may, by signing on it a statement to the effect that it is adopted, adopt a written substantive proposal that is (as far as the land to which it relates is concerned) the same as or a modified version of a preliminary proposal previously notified, in accordance with section 88, under section 43.
+- **(1)** The Commissioner may, by signing on it a statement to the effect that it is adopted, adopt a written substantive proposal that is (as far as the land to which it relates is concerned) the same as or a modified version of a preliminary proposal previously notified, in accordance with section 88, under the former section 43 set out in Schedule 1AC.
 
 - **(2)** Subject to subsection (3), the holder of any land held under an occupation licence that is dealt with by a proposal adopted under subsection (1) may apply under section 17 of the Land Act 1948 for a rehearing of the Commissioner's decision to adopt the proposal.
 
@@ -29,3 +29,7 @@
     - **(ii)** the altered or modified proposal takes effect immediately:
 
   - **(c)** If the Commissioner confirms the decision, it takes effect on confirmation.
+
+## History
+
+- Section 89(1): amended, on 18 May 2022, by section 18 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).

@@ -1,13 +1,7 @@
 # Section 68: Land vesting as reserve subject to granting of concession
 
-When land that an approved plan designates as land to be restored to Crown control subject to the granting of a concession vests as a reserve under section 65,—
+*[repealed]*
 
-- **(a)** the Commissioner must promptly give the Minister of Conservation written notice that it has vested subject to the granting of the concession; and
+## History
 
-- **(b)** the Minister must promptly, in accordance with the proposal, grant the concession to the person concerned; and
-
-- **(c)** section 17ZD(1) of the Conservation Act 1987 applies to the granting of the concession as if the reference in it to any applicant for a concession who has been granted a concession were a reference to the person; but
-
-- **(d)** sections 17Q(2), 17R to 17Z, and 17ZJ of the Conservation Act 1987 do not apply to the granting of the concession; and
-
-- **(e)** if the concession is a lease under section 73 of the Reserves Act 1977, the Minister does not have to comply with subsection (4) of that section.
+- Section 68: repealed, on 18 May 2022, by section 9 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).

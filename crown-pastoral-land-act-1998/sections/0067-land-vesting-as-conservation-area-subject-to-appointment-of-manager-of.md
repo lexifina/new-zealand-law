@@ -1,7 +1,7 @@
 # Section 67: Land vesting as conservation area subject to appointment of manager of marginal strip
 
-When land that an approved plan designates as land to be restored to Crown control subject to the appointment of any person as manager under section 24H(1) of the Conservation Act 1987 vests as conservation area under section 65,—
+*[repealed]*
 
-- **(a)** the Commissioner must promptly give the Minister of Conservation written notice that it has vested subject to the person's appointment as manager; and
+## History
 
-- **(b)** the Minister must promptly, in accordance with the proposal, appoint the person manager of the land.
+- Section 67: repealed, on 18 May 2022, by section 9 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).

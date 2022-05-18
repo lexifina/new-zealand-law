@@ -1,9 +1,7 @@
 # Section 77: Effect of registration of approved plan in relation to conservation area designated to be exchanged
 
-When an approved plan designating any conservation area as land to be disposed of by way of exchange has been registered,—
+*[repealed]*
 
-- **(a)** the Commissioner must promptly give the Minister of Conservation a copy; and
+## History
 
-- **(b)** the Minister must promptly do all things necessary to dispose of the land in accordance with the proposal; and
-
-- **(c)** subsections (6) to (8) of section 16A of the Conservation Act 1987 apply to the disposal as if it were part of an exchange authorised under that section.
+- Section 77: repealed, on 18 May 2022, by section 9 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).

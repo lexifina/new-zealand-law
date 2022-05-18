@@ -1,3 +1,7 @@
 # Section 42: Proposal may be conditional on acceptance by other holders
 
-A preliminary proposal relating to land held under 2 or more reviewable instruments may (so far as any holder is concerned) be unconditional, or conditional on its acceptance by some other holder or holders.
+*[repealed]*
+
+## History
+
+- Section 42: repealed, on 18 May 2022, by section 9 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).

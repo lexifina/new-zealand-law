@@ -1,6 +1,6 @@
 # Section 95: Improvements on land held under occupation licence
 
-- **(1)** A substantive proposal under Part 2 or Part 3 dealing with any land held under an occupation licence may specify 1 or more holder's improvements that are to remain on the land; and in that case—
+- **(1)** A substantive proposal under Part 3 dealing with any land held under an occupation licence may specify 1 or more holder's improvements that are to remain on the land; and in that case—
 
   - **(a)** the holder must not remove any improvement specified from the land, or cause or permit it to be removed from the land; but
 
@@ -21,3 +21,7 @@
   - **(a)** the Commissioner must promptly have all holder's improvements valued; and
 
   - **(b)** on the expiry of the licence, subsections (2) and (3) of section 149, and section 150, of the Land Act 1948 apply to the land and the right of the former holder to be paid compensation for improvements on the land effected, erected, made, or paid for by the former holder or any predecessor of the former holder (including improvements effected by doing, before or after the commencement of this Act, any thing specified in section 16(1)).
+
+## History
+
+- Section 95(1): amended, on 18 May 2022, by section 18 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).

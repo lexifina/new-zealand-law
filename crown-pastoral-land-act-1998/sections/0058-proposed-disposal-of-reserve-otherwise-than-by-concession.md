@@ -1,5 +1,7 @@
 # Section 58: Proposed disposal of reserve otherwise than by concession
 
-- **(1)** A substantive proposal must not designate any reserve as land to be disposed of by way of exchange under the Reserves Act 1977 without the prior written consent of the Minister; and if the reserve has an administering body (within the meaning of that Act), the Minister may not give consent except pursuant to a resolution of that body requesting the exchange.
+*[repealed]*
 
-- **(2)** A substantive proposal must not designate any reserve that is or is part of a recreation reserve as land to be granted by lease under section 73 of the Reserves Act 1977 without the prior written consent of the Minister of Conservation; and the Minister may not give consent except if it is not for the time being required for the purpose for which it was classified, or if the Minister considers it in the public interest, or if the Minister has decided under section 53(1)﻿(a)﻿(ii) of that Act that it is necessary or desirable to farm, graze, or afforest the reserve.
+## History
+
+- Section 58: repealed, on 18 May 2022, by section 9 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).

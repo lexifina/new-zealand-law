@@ -1,11 +1,7 @@
 # Section 37: Designation of conservation area
 
-- **(1)** A preliminary proposal may designate all or any part of any conservation area as—
+*[repealed]*
 
-  - **(a)** land that is to remain conservation area; or
+## History
 
-  - **(b)** land that is to remain conservation area subject to the granting to a specified person of a specified concession; or
-
-  - **(c)** land to be disposed of by way of exchange with other land designated by the proposal, under the Conservation Act 1987.
-
-- **(2)** If it is marginal strip, a preliminary proposal may designate all or any part of any conservation area as land to remain conservation area, subject to the appointment of a specified person as manager under section 24H(1) of the Conservation Act 1987.
+- Section 37: repealed, on 18 May 2022, by section 9 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).

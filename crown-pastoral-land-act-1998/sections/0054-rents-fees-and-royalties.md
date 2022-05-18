@@ -1,11 +1,7 @@
 # Section 54: Rents, fees, and royalties
 
-- **(1)** The Minister of Conservation must refuse consent to a substantive proposal containing a concession designation if not satisfied that the concession concerned will be granted subject to—
+*[repealed]*
 
-  - **(a)** the condition that the grantee must pay any specified rents, fees, and royalties to the Minister; and
+## History
 
-  - **(b)** the condition that the grantee must pay any other levy or charge made on an occupier or owner of land, as the result of the grant of a lease, licence, or easement, either to the Minister or as directed by the Minister; and
-
-  - **(c)** the condition that the rent, fees, and royalties for the concession must be reviewed at intervals not exceeding 3 years.
-
-- **(2)** The rent, fee, or royalty may be fixed at the market value, having regard to the matters referred to in section 17Y(2) of the Conservation Act 1987.
+- Section 54: repealed, on 18 May 2022, by section 9 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).

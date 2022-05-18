@@ -67,97 +67,117 @@
 
 ### Part 2: Tenure reviews
 
-> Heading: amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
+> Part 2: repealed, on 18 May 2022, by section 9 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: repealed, on 18 May 2022, by section 9 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: repealed, on 18 May 2022, by section 9 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: repealed, on 18 May 2022, by section 9 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: repealed, on 18 May 2022, by section 9 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: repealed, on 18 May 2022, by section 9 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: repealed, on 18 May 2022, by section 9 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: repealed, on 18 May 2022, by section 9 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: repealed, on 18 May 2022, by section 9 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: repealed, on 18 May 2022, by section 9 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: repealed, on 18 May 2022, by section 9 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
 
 *General*
 
-- [Section 24: Objects of Part 2](sections/0024-objects-of-part-2.md)
-- [Section 25: Matters to be taken into account by Commissioner](sections/0025-matters-to-be-taken-into-account-by-commissioner.md)
-- [Section 26: Consultation](sections/0026-consultation.md)
+- [Section 24: Objects of Part 2](sections/0024-objects-of-part-2.md) *(repealed)*
+- [Section 25: Matters to be taken into account by Commissioner](sections/0025-matters-to-be-taken-into-account-by-commissioner.md) *(repealed)*
+- [Section 26: Consultation](sections/0026-consultation.md) *(repealed)*
 
 *Tenure reviews*
 
-- [Section 27: Commissioner may undertake reviews of land held under pastoral lease](sections/0027-commissioner-may-undertake-reviews-of-land-held-under-pastoral-lease.md)
-- [Section 28: Inclusion of land held under occupation licence](sections/0028-inclusion-of-land-held-under-occupation-licence.md)
-- [Section 29: Inclusion of unused Crown land](sections/0029-inclusion-of-unused-crown-land.md)
-- [Section 30: Inclusion of freehold land](sections/0030-inclusion-of-freehold-land.md)
-- [Section 31: Inclusion of conservation area and reserve](sections/0031-inclusion-of-conservation-area-and-reserve.md)
-- [Section 32: Administration of reviews](sections/0032-administration-of-reviews.md)
-- [Section 33: Discontinuance of reviews](sections/0033-discontinuance-of-reviews.md)
+- [Section 27: Commissioner may undertake reviews of land held under pastoral lease](sections/0027-commissioner-may-undertake-reviews-of-land-held-under-pastoral-lease.md) *(repealed)*
+- [Section 28: Inclusion of land held under occupation licence](sections/0028-inclusion-of-land-held-under-occupation-licence.md) *(repealed)*
+- [Section 29: Inclusion of unused Crown land](sections/0029-inclusion-of-unused-crown-land.md) *(repealed)*
+- [Section 30: Inclusion of freehold land](sections/0030-inclusion-of-freehold-land.md) *(repealed)*
+- [Section 31: Inclusion of conservation area and reserve](sections/0031-inclusion-of-conservation-area-and-reserve.md) *(repealed)*
+- [Section 32: Administration of reviews](sections/0032-administration-of-reviews.md) *(repealed)*
+- [Section 33: Discontinuance of reviews](sections/0033-discontinuance-of-reviews.md) *(repealed)*
 
 *Preliminary proposals*
 
-- [Section 34: Preliminary proposals may be put to holders](sections/0034-preliminary-proposals-may-be-put-to-holders.md)
-- [Section 35: Designation of land held under reviewable instrument, freehold land, and unused Crown land](sections/0035-designation-of-land-held-under-reviewable-instrument-freehold-land-and.md)
-- [Section 36: Qualified designations](sections/0036-qualified-designations.md)
-- [Section 37: Designation of conservation area](sections/0037-designation-of-conservation-area.md)
-- [Section 38: Designation of reserves](sections/0038-designation-of-reserves.md)
-- [Section 39: Information to be included in respect of concessions](sections/0039-information-to-be-included-in-respect-of-concessions.md)
-- [Section 40: Protective mechanisms](sections/0040-protective-mechanisms.md)
-- [Section 41: Provisional consent of Minister of Conservation needed for some designations](sections/0041-provisional-consent-of-minister-of-conservation-needed-for-some-design.md)
-- [Section 42: Proposal may be conditional on acceptance by other holders](sections/0042-proposal-may-be-conditional-on-acceptance-by-other-holders.md)
-- [Section 43: Commissioner to give notice of preliminary proposals](sections/0043-commissioner-to-give-notice-of-preliminary-proposals.md)
-- [Section 44: Consultation with iwi authority](sections/0044-consultation-with-iwi-authority.md)
-- [Section 45: Information to be given to Minister of Conservation](sections/0045-information-to-be-given-to-minister-of-conservation.md)
+- [Section 34: Preliminary proposals may be put to holders](sections/0034-preliminary-proposals-may-be-put-to-holders.md) *(repealed)*
+- [Section 35: Designation of land held under reviewable instrument, freehold land, and unused Crown land](sections/0035-designation-of-land-held-under-reviewable-instrument-freehold-land-and.md) *(repealed)*
+- [Section 36: Qualified designations](sections/0036-qualified-designations.md) *(repealed)*
+- [Section 37: Designation of conservation area](sections/0037-designation-of-conservation-area.md) *(repealed)*
+- [Section 38: Designation of reserves](sections/0038-designation-of-reserves.md) *(repealed)*
+- [Section 39: Information to be included in respect of concessions](sections/0039-information-to-be-included-in-respect-of-concessions.md) *(repealed)*
+- [Section 40: Protective mechanisms](sections/0040-protective-mechanisms.md) *(repealed)*
+- [Section 41: Provisional consent of Minister of Conservation needed for some designations](sections/0041-provisional-consent-of-minister-of-conservation-needed-for-some-design.md) *(repealed)*
+- [Section 42: Proposal may be conditional on acceptance by other holders](sections/0042-proposal-may-be-conditional-on-acceptance-by-other-holders.md) *(repealed)*
+- [Section 43: Commissioner to give notice of preliminary proposals](sections/0043-commissioner-to-give-notice-of-preliminary-proposals.md) *(repealed)*
+- [Section 44: Consultation with iwi authority](sections/0044-consultation-with-iwi-authority.md) *(repealed)*
+- [Section 45: Information to be given to Minister of Conservation](sections/0045-information-to-be-given-to-minister-of-conservation.md) *(repealed)*
 
 *Substantive proposals*
 
-- [Section 46: Substantive proposals may be put to holders](sections/0046-substantive-proposals-may-be-put-to-holders.md)
-- [Section 47: Commissioner to consider submissions](sections/0047-commissioner-to-consider-submissions.md)
+- [Section 46: Substantive proposals may be put to holders](sections/0046-substantive-proposals-may-be-put-to-holders.md) *(repealed)*
+- [Section 47: Commissioner to consider submissions](sections/0047-commissioner-to-consider-submissions.md) *(repealed)*
 
 *Duties of Minister of Conservation in relation to proposed concessions*
 
-- [Section 48: Consent of Minister of Conservation needed for proposed concessions](sections/0048-consent-of-minister-of-conservation-needed-for-proposed-concessions.md)
-- [Section 49: No consent to easement if other concession more appropriate](sections/0049-no-consent-to-easement-if-other-concession-more-appropriate.md)
-- [Section 50: No consent if inadequate information provided](sections/0050-no-consent-if-inadequate-information-provided.md)
-- [Section 51: Matters to be considered](sections/0051-matters-to-be-considered.md)
-- [Section 52: Proposed concessions over marginal strip](sections/0052-proposed-concessions-over-marginal-strip.md)
-- [Section 53: Conditions generally](sections/0053-conditions-generally.md)
-- [Section 54: Rents, fees, and royalties](sections/0054-rents-fees-and-royalties.md)
-- [Section 55: Term](sections/0055-term.md)
+- [Section 48: Consent of Minister of Conservation needed for proposed concessions](sections/0048-consent-of-minister-of-conservation-needed-for-proposed-concessions.md) *(repealed)*
+- [Section 49: No consent to easement if other concession more appropriate](sections/0049-no-consent-to-easement-if-other-concession-more-appropriate.md) *(repealed)*
+- [Section 50: No consent if inadequate information provided](sections/0050-no-consent-if-inadequate-information-provided.md) *(repealed)*
+- [Section 51: Matters to be considered](sections/0051-matters-to-be-considered.md) *(repealed)*
+- [Section 52: Proposed concessions over marginal strip](sections/0052-proposed-concessions-over-marginal-strip.md) *(repealed)*
+- [Section 53: Conditions generally](sections/0053-conditions-generally.md) *(repealed)*
+- [Section 54: Rents, fees, and royalties](sections/0054-rents-fees-and-royalties.md) *(repealed)*
+- [Section 55: Term](sections/0055-term.md) *(repealed)*
 
 *Duty of Minister of Conservation in relation to proposed exchanges of conservation area*
 
-- [Section 56: Consent of Minister of Conservation needed for proposed exchanges of conservation area](sections/0056-consent-of-minister-of-conservation-needed-for-proposed-exchanges-of-c.md)
+- [Section 56: Consent of Minister of Conservation needed for proposed exchanges of conservation area](sections/0056-consent-of-minister-of-conservation-needed-for-proposed-exchanges-of-c.md) *(repealed)*
 
 *Proposal to appoint manager of marginal strip*
 
-- [Section 57: Consent of Minister of Conservation needed for proposed appointment of manager of marginal strip](sections/0057-consent-of-minister-of-conservation-needed-for-proposed-appointment-of.md)
+- [Section 57: Consent of Minister of Conservation needed for proposed appointment of manager of marginal strip](sections/0057-consent-of-minister-of-conservation-needed-for-proposed-appointment-of.md) *(repealed)*
 
 *Powers and duties of Minister of Conservation in relation to proposed disposal of reserves*
 
-- [Section 58: Proposed disposal of reserve otherwise than by concession](sections/0058-proposed-disposal-of-reserve-otherwise-than-by-concession.md)
+- [Section 58: Proposed disposal of reserve otherwise than by concession](sections/0058-proposed-disposal-of-reserve-otherwise-than-by-concession.md) *(repealed)*
 
 *Powers in relation to proposed creation of certain easements and covenants*
 
-- [Section 59: Consent needed for some designations](sections/0059-consent-needed-for-some-designations.md)
+- [Section 59: Consent needed for some designations](sections/0059-consent-needed-for-some-designations.md) *(repealed)*
 
 *Acceptance of substantive proposals, and consequences of acceptance*
 
-- [Section 60: Acceptances](sections/0060-acceptances.md)
-- [Section 61: Notice of proposal may be registered against title to protect acceptance](sections/0061-notice-of-proposal-may-be-registered-against-title-to-protect-acceptan.md)
-- [Section 62: Final plan to be prepared](sections/0062-final-plan-to-be-prepared.md)
-- [Section 63: Approval of plan](sections/0063-approval-of-plan.md)
-- [Section 64: Commissioner to register accepted proposals and approved plans](sections/0064-commissioner-to-register-accepted-proposals-and-approved-plans.md)
-- [Section 65: Effect of registration of approved plan in relation to land designated to be restored to Crown ownership](sections/0065-effect-of-registration-of-approved-plan-in-relation-to-land-designated.md)
-- [Section 66: Land vesting as conservation area subject to granting of concession](sections/0066-land-vesting-as-conservation-area-subject-to-granting-of-concession.md)
-- [Section 67: Land vesting as conservation area subject to appointment of manager of marginal strip](sections/0067-land-vesting-as-conservation-area-subject-to-appointment-of-manager-of.md)
-- [Section 68: Land vesting as reserve subject to granting of concession](sections/0068-land-vesting-as-reserve-subject-to-granting-of-concession.md)
-- [Section 69: Effect of registration of approved plan in relation to reviewable land designated to be disposed of](sections/0069-effect-of-registration-of-approved-plan-in-relation-to-reviewable-land.md)
-- [Section 70: Effect of registration of approved plan in relation to unused Crown land designated to be conservation area subject to granting of concession](sections/0070-effect-of-registration-of-approved-plan-in-relation-to-unused-crown-la.md)
-- [Section 71: Effect of registration of approved plan in relation to unused Crown land designated to be conservation area subject to appointment of manager of marginal strip](sections/0071-effect-of-registration-of-approved-plan-in-relation-to-unused-crown-la.md)
-- [Section 72: Effect of registration of approved plan in relation to unused Crown land designated to be reserve subject to granting of concession](sections/0072-effect-of-registration-of-approved-plan-in-relation-to-unused-crown-la.md)
-- [Section 73: Effect of registration of approved plan in relation to unused Crown land designated to be retained in Crown ownership subject to granting of special lease or grazing permit](sections/0073-effect-of-registration-of-approved-plan-in-relation-to-unused-crown-la.md)
-- [Section 74: Effect of registration of approved plan in relation to unused Crown land designated to be disposed of](sections/0074-effect-of-registration-of-approved-plan-in-relation-to-unused-crown-la.md)
-- [Section 75: Effect of registration of approved plan in relation to conservation area subject to granting of concession](sections/0075-effect-of-registration-of-approved-plan-in-relation-to-conservation-ar.md)
-- [Section 76: Effect of registration of approved plan in relation to conservation area subject to appointment of manager of marginal strip](sections/0076-effect-of-registration-of-approved-plan-in-relation-to-conservation-ar.md)
-- [Section 77: Effect of registration of approved plan in relation to conservation area designated to be exchanged](sections/0077-effect-of-registration-of-approved-plan-in-relation-to-conservation-ar.md)
-- [Section 78: Effect of registration of approved plan in relation to reserve subject to granting of concession](sections/0078-effect-of-registration-of-approved-plan-in-relation-to-reserve-subject.md)
-- [Section 79: Effect of registration of approved plan in relation to reserve designated to be exchanged](sections/0079-effect-of-registration-of-approved-plan-in-relation-to-reserve-designa.md)
-- [Section 80: Creation of protective mechanisms](sections/0080-creation-of-protective-mechanisms.md)
-- [Section 81: Effect of registration of approved plan in relation to freehold land designated to be restored to Crown ownership](sections/0081-effect-of-registration-of-approved-plan-in-relation-to-freehold-land-d.md)
-- [Section 82: Payments to the Crown](sections/0082-payments-to-the-crown.md)
+- [Section 60: Acceptances](sections/0060-acceptances.md) *(repealed)*
+- [Section 61: Notice of proposal may be registered against title to protect acceptance](sections/0061-notice-of-proposal-may-be-registered-against-title-to-protect-acceptan.md) *(repealed)*
+- [Section 62: Final plan to be prepared](sections/0062-final-plan-to-be-prepared.md) *(repealed)*
+- [Section 63: Approval of plan](sections/0063-approval-of-plan.md) *(repealed)*
+- [Section 64: Commissioner to register accepted proposals and approved plans](sections/0064-commissioner-to-register-accepted-proposals-and-approved-plans.md) *(repealed)*
+- [Section 65: Effect of registration of approved plan in relation to land designated to be restored to Crown ownership](sections/0065-effect-of-registration-of-approved-plan-in-relation-to-land-designated.md) *(repealed)*
+- [Section 66: Land vesting as conservation area subject to granting of concession](sections/0066-land-vesting-as-conservation-area-subject-to-granting-of-concession.md) *(repealed)*
+- [Section 67: Land vesting as conservation area subject to appointment of manager of marginal strip](sections/0067-land-vesting-as-conservation-area-subject-to-appointment-of-manager-of.md) *(repealed)*
+- [Section 68: Land vesting as reserve subject to granting of concession](sections/0068-land-vesting-as-reserve-subject-to-granting-of-concession.md) *(repealed)*
+- [Section 69: Effect of registration of approved plan in relation to reviewable land designated to be disposed of](sections/0069-effect-of-registration-of-approved-plan-in-relation-to-reviewable-land.md) *(repealed)*
+- [Section 70: Effect of registration of approved plan in relation to unused Crown land designated to be conservation area subject to granting of concession](sections/0070-effect-of-registration-of-approved-plan-in-relation-to-unused-crown-la.md) *(repealed)*
+- [Section 71: Effect of registration of approved plan in relation to unused Crown land designated to be conservation area subject to appointment of manager of marginal strip](sections/0071-effect-of-registration-of-approved-plan-in-relation-to-unused-crown-la.md) *(repealed)*
+- [Section 72: Effect of registration of approved plan in relation to unused Crown land designated to be reserve subject to granting of concession](sections/0072-effect-of-registration-of-approved-plan-in-relation-to-unused-crown-la.md) *(repealed)*
+- [Section 73: Effect of registration of approved plan in relation to unused Crown land designated to be retained in Crown ownership subject to granting of special lease or grazing permit](sections/0073-effect-of-registration-of-approved-plan-in-relation-to-unused-crown-la.md) *(repealed)*
+- [Section 74: Effect of registration of approved plan in relation to unused Crown land designated to be disposed of](sections/0074-effect-of-registration-of-approved-plan-in-relation-to-unused-crown-la.md) *(repealed)*
+- [Section 75: Effect of registration of approved plan in relation to conservation area subject to granting of concession](sections/0075-effect-of-registration-of-approved-plan-in-relation-to-conservation-ar.md) *(repealed)*
+- [Section 76: Effect of registration of approved plan in relation to conservation area subject to appointment of manager of marginal strip](sections/0076-effect-of-registration-of-approved-plan-in-relation-to-conservation-ar.md) *(repealed)*
+- [Section 77: Effect of registration of approved plan in relation to conservation area designated to be exchanged](sections/0077-effect-of-registration-of-approved-plan-in-relation-to-conservation-ar.md) *(repealed)*
+- [Section 78: Effect of registration of approved plan in relation to reserve subject to granting of concession](sections/0078-effect-of-registration-of-approved-plan-in-relation-to-reserve-subject.md) *(repealed)*
+- [Section 79: Effect of registration of approved plan in relation to reserve designated to be exchanged](sections/0079-effect-of-registration-of-approved-plan-in-relation-to-reserve-designa.md) *(repealed)*
+- [Section 80: Creation of protective mechanisms](sections/0080-creation-of-protective-mechanisms.md) *(repealed)*
+- [Section 81: Effect of registration of approved plan in relation to freehold land designated to be restored to Crown ownership](sections/0081-effect-of-registration-of-approved-plan-in-relation-to-freehold-land-d.md) *(repealed)*
+- [Section 82: Payments to the Crown](sections/0082-payments-to-the-crown.md) *(repealed)*
 
 ### Part 3: Reviews of other Crown land
 
@@ -201,5 +221,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
+- [Schedule 1AC: Provisions of former Part 2 referred to elsewhere in this Act](schedules/0001ac-provisions-of-former-part-2-referred-to-elsewhere-in-this-act/index.md)
 - [Schedule 1: Consequential amendments to Land Act 1948](schedules/0001-consequential-amendments-to-land-act-1948.md)
 - [Schedule 2: Consequential repeals](schedules/0002-consequential-repeals.md)
