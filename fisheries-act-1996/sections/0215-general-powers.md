@@ -18,6 +18,9 @@
 
   - **(c)** commenced that pursuit in New Zealand fisheries waters.
 
+- **(4)** In this section, **freshly pursued** has the same meaning as **pursued without interruption** in section 6 of the Maritime Powers Act 2022, and **fresh pursuit** has a corresponding meaning.
+
 ## History
 
 - Section 215(2)﻿(c): amended, on 1 October 2001, by section 20 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 215(4): inserted, on 21 May 2022, by section 54 of the Maritime Powers Act 2022 (2022 No 23).
