@@ -31,13 +31,13 @@
 
 *Enforcement officers’ powers*
 
-- [Section 10A: Exercise of enforcement officers’ powers in relation to ships](sections/0010a-exercise-of-enforcement-officers-powers-in-relation-to-ships.md)
-- [Section 10B: Powers to board and search ship](sections/0010b-powers-to-board-and-search-ship.md)
-- [Section 10C: Enforcement officers’ powers in relation to fixed platforms](sections/0010c-enforcement-officers-powers-in-relation-to-fixed-platforms.md)
-- [Section 10D: Power of arrest](sections/0010d-power-of-arrest.md)
-- [Section 10E: Use of force](sections/0010e-use-of-force.md)
-- [Section 10F: Offence to obstruct or to fail to comply](sections/0010f-offence-to-obstruct-or-to-fail-to-comply.md)
-- [Section 10G: Enforcement officers designated](sections/0010g-enforcement-officers-designated.md)
+- [Section 10A: Exercise of enforcement officers’ powers in relation to ships](sections/0010a-exercise-of-enforcement-officers-powers-in-relation-to-ships.md) *(repealed)*
+- [Section 10B: Powers to board and search ship](sections/0010b-powers-to-board-and-search-ship.md) *(repealed)*
+- [Section 10C: Enforcement officers’ powers in relation to fixed platforms](sections/0010c-enforcement-officers-powers-in-relation-to-fixed-platforms.md) *(repealed)*
+- [Section 10D: Power of arrest](sections/0010d-power-of-arrest.md) *(repealed)*
+- [Section 10E: Use of force](sections/0010e-use-of-force.md) *(repealed)*
+- [Section 10F: Offence to obstruct or to fail to comply](sections/0010f-offence-to-obstruct-or-to-fail-to-comply.md) *(repealed)*
+- [Section 10G: Enforcement officers designated](sections/0010g-enforcement-officers-designated.md) *(repealed)*
 
 *Powers of masters*
 

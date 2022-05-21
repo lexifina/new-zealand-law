@@ -36,8 +36,6 @@ In this Act, unless the context otherwise requires,—
 
 **continental shelf** has the same meaning as in section 2(1) of the Continental Shelf Act 1964
 
-**enforcement officer** means a person who is designated as an enforcement officer under section 10G
-
 **exclusive economic zone**, in relation to New Zealand, has the meaning given in section 9 of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
 
 **fixed platform** means any artificial island, installation, or structure permanently attached to the seabed for the purpose of exploration or exploitation of resources or for other economic purposes
@@ -127,7 +125,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *BCN weapon*: inserted, on 27 May 2018, by section 6(1) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
 - Section 2 *biological weapon*: inserted, on 27 May 2018, by section 6(1) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
 - Section 2 *chemical weapon*: inserted, on 27 May 2018, by section 6(1) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
-- Section 2 *enforcement officer*: inserted, on 27 May 2018, by section 6(1) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+- Section 2 *enforcement officer*: repealed, on 21 May 2022, by section 56 of the Maritime Powers Act 2022 (2022 No 23).
 - Section 2 *exclusive economic zone*: inserted, on 27 May 2018, by section 6(1) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
 - Section 2 *flag State*: inserted, on 27 May 2018, by section 6(1) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
 - Section 2 *foreign ship*: inserted, on 27 May 2018, by section 6(1) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
