@@ -1,9 +1,7 @@
 # Clause 2: Ships to which schedule applies
 
-This schedule applies to any ship that is in any of the following:
+*[repealed]*
 
-- **(a)** New Zealand’s exclusive economic zone:
+## History
 
-- **(b)** the high seas:
-
-- **(c)** the exclusive economic zone of another State.
+- Schedule 5A clause 2: repealed, on 21 May 2022, by section 52(2) of the Maritime Powers Act 2022 (2022 No 23).

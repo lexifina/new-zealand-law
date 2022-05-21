@@ -86,9 +86,9 @@
 
   - **(t)** any goods, equipment, or apparatus used, or intended for use, in the manufacture of Part A goods in contravention of section 56(1)﻿(a):
 
-  - **(u)** any goods manufactured wholly or partly using any goods, equipment, or apparatus referred to in paragraph (t):
+  - **(u)** any goods manufactured wholly or partly using any goods, equipment, or apparatus referred to in paragraph (t).
 
-  - **(v)** a ship treated as forfeited under clause 8(3) of Schedule 5A.
+  - **(v)**
 
 - **(2)** For the purposes of subsection (1)﻿(b) and (c), prohibited goods are treated as exported when they are placed in or on any craft for exportation.
 
@@ -108,4 +108,4 @@
 
 ## History
 
-- Section 176(1)﻿(v): inserted, on 1 October 2018, by section 10 of the Maritime Powers Extension Act 2018 (2018 No 38).
+- Section 176(1)﻿(v): repealed, on 21 May 2022, by section 51 of the Maritime Powers Act 2022 (2022 No 23).

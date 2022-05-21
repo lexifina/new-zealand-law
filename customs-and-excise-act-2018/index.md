@@ -468,7 +468,7 @@
 
 *Drugs smuggling outside New Zealand, etc*
 
-- [Section 267A: Powers for dealing with drugs smuggling outside New Zealand, etc](sections/0267a-powers-for-dealing-with-drugs-smuggling-outside-new-zealand-etc.md)
+- [Section 267A: Powers for dealing with drugs smuggling outside New Zealand, etc](sections/0267a-powers-for-dealing-with-drugs-smuggling-outside-new-zealand-etc.md) *(repealed)*
 
 ### Part 5: Administrative provisions
 
@@ -793,7 +793,7 @@
 - [Schedule 3B: Application for compensation for incorrect disposal of tobacco and certain tobacco products](schedules/0003b-application-for-compensation-for-incorrect-disposal-of-tobacco-and-cer/index.md)
 - [Schedule 4: Valuation of goods for purposes of Tariff](schedules/0004-valuation-of-goods-for-purposes-of-tariff/index.md)
 - [Schedule 5: Review of seizure of goods](schedules/0005-review-of-seizure-of-goods/index.md)
-- [Schedule 5A: Powers for dealing with drugs smuggling outside New Zealand, etc](schedules/0005a-powers-for-dealing-with-drugs-smuggling-outside-new-zealand-etc/index.md)
+- [Schedule 5A: Powers for dealing with drugs smuggling outside New Zealand, etc](schedules/0005a-powers-for-dealing-with-drugs-smuggling-outside-new-zealand-etc/index.md) *(repealed)*
 - [Schedule 6: Customs-approved secure exports schemes](schedules/0006-customs-approved-secure-exports-schemes/index.md)
 - [Schedule 7: Administrative reviews](schedules/0007-administrative-reviews/index.md)
 - [Schedule 8: Customs Appeal Authorities](schedules/0008-customs-appeal-authorities/index.md)

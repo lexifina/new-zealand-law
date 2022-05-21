@@ -56,7 +56,7 @@
 
 ### Part 4
 
-- **(5)** Part 4 (including Schedule 5A) sets out powers that are given to Customs, including the following:
+- **(5)** Part 4 sets out powers that are given to Customs, including the following:
 
   - **(a)** powers in relation to craft:
 
@@ -112,4 +112,5 @@
 
 - Section 4(4)﻿(d)﻿(iia): inserted, on 1 July 2020, by section 4(1) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
 - Section 4(4)﻿(d)﻿(iii): amended, on 1 July 2020, by section 4(2) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+- Section 4(5): amended, on 21 May 2022, by section 50 of the Maritime Powers Act 2022 (2022 No 23).
 - Section 4(5): amended, on 1 October 2018, by section 9 of the Maritime Powers Extension Act 2018 (2018 No 38).

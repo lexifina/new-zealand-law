@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Maritime Powers Act 2022 (2022 No 23): sections 50–52
+
 Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40):
 Part 1
 
