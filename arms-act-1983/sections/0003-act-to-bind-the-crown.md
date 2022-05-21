@@ -30,6 +30,8 @@
 
   - **(ab)** by a member of the New Zealand Defence Force or a member of the Police in the course of exercising any power or performing any function under the Customs and Excise Act 2018:
 
+  - **(ac)** by a member of the New Zealand Defence Force or a constable who is an enforcement officer as defined in section 4(1) of the Maritime Powers Act 2022 in the course of exercising any power or performing any function under that Act:
+
   - **(b)** by any other person authorised pursuant to regulations made under this Act to carry or possess arms items, ammunition, or explosives belonging to the Crown.
 
 - **(3)** Nothing in this Act renders unlawful—
@@ -75,6 +77,7 @@
 - Section 3(2)﻿(a)﻿(va): inserted, on 25 June 2020, by section 9(3) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 3(2)﻿(a)﻿(vb): inserted, on 25 June 2020, by section 9(3) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 3(2)﻿(ab): inserted, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 3(2)﻿(ac): inserted, on 21 May 2022, by section 48 of the Maritime Powers Act 2022 (2022 No 23).
 - Section 3(2)﻿(b): amended, on 25 June 2020, by section 9(4) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 3(3)﻿(a): amended, on 25 June 2020, by section 9(5) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 3(3)﻿(aa): inserted, on 25 June 2020, by section 9(6) of the Arms Legislation Act 2020 (2020 No 23).
