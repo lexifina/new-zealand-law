@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Maritime Powers Act 2022 (2022 No 23): section 59
+
 Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53): section 29
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37):

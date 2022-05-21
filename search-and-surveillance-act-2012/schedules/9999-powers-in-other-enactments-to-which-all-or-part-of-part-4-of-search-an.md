@@ -157,6 +157,7 @@
 |  |  | 18A |  | Ranger may, if he or she believes there has been breach of Marine Reserves Act 1971 or any regulations made under that Act, exercise certain seizure powers |  | All (except subpart 3) |
 | Maritime Crimes Act 1999 |  | 10B |  | Enforcement officer may search ship if officer has reasonable grounds to suspect an offence against the Maritime Crimes Act 1999 has been, is, or is about to be committed |  | All (except subpart 3) |
 |  |  | 10C |  | Enforcement officer may search fixed platform if officer has reasonable grounds to suspect an offence against the Maritime Crimes Act 1999 has been, is, or is about to be committed |  | All (except subpart 3) |
+| Maritime Powers Act 2022 |  | 20 |  | Searching |  | Subparts 1 and 4 (except section 121) and subparts 5 and 6 (except section 160) |
 | Maritime Security Act 2004 |  | 51(4) |  | Authorised person may obtain and execute search warrant to search certain persons and their personal effects or a ship if issuing officer is satisfied that there are reasonable grounds to believe offence against Maritime Security Act 2004 has been, is being, or is likely to be committed |  | All (except that sections 118 and 119 apply to constables only) |
 | Maritime Transport Act 1994 |  | 454 |  | Authorised person may obtain and execute warrant to inspect dwellinghouse or marae for purposes of carrying out his or her functions, duties, or powers under Maritime Transport Act 1994 if issuing officer is satisfied that entry is essential to enable inspection to be carried out |  | All (except subpart 2 and that sections 118 and 119 apply to constables only) |
 |  |  | 455(1) |  | Authorised person may obtain and execute warrant to search place for evidence of offence against Maritime Transport Act 1994 or for any related thing |  | All (except that sections 118 and 119 apply to constables only) |
@@ -222,6 +223,8 @@
 |  |  | 63(1)﻿(a) and (b) |  | Wine officer may exercise range of examination and inquiry powers at any place he or she may enter under section 62 of Wine Act 2003 |  | All (except subparts 2, 3, and 8 and sections 118 and 119) |
 |  |  | 65(1) |  | Wine officer or constable may obtain and execute search warrant at any place if issuing officer is satisfied that there are reasonable grounds for believing that there is at place a thing in respect of which offence under Wine Act 2003 has been, or is being, committed or thing that is being used, or is intended for use, in commission of such offence, or that is evidence of such offence |  | All (except sections 118 and 119) |
 |  |  | 68 |  | Property seized under search warrant issued under section 65 of Wine Act 2003 may be disposed of |  | Subparts 1, 5, 6, 7, 9, and 10 |
+
+> Schedule: amended, on 21 May 2022, by section 59 of the Maritime Powers Act 2022 (2022 No 23).
 
 > Schedule: amended, on 2 December 2021, by section 29 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 
