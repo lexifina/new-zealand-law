@@ -320,6 +320,7 @@
 - [Section 150: Certain persons prohibited from managing societies or credit unions](sections/0150-certain-persons-prohibited-from-managing-societies-or-credit-unions.md)
 - [Section 151: Appeals](sections/0151-appeals.md)
 - [Section 152: Regulations](sections/0152-regulations.md)
+- [Section 152A: Validation of fees used to recover costs of other Companies Office registers, etc](sections/0152a-validation-of-fees-used-to-recover-costs-of-other-companies-office-reg.md)
 - [Section 153: Offences and penalties](sections/0153-offences-and-penalties.md)
 - [Section 154: Recovery of fines, etc, imposed on society or branch](sections/0154-recovery-of-fines-etc-imposed-on-society-or-branch.md)
 - [Section 155: Status of trustees and officers for purposes of Crimes Act 1961](sections/0155-status-of-trustees-and-officers-for-purposes-of-crimes-act-1961.md)
