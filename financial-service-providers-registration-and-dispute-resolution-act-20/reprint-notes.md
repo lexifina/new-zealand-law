@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Companies Office Registers Funding Validation Act 2022 (2022 No 27): section 13
+
 Counter-Terrorism Legislation Act 2021 (2021 No 37): section 57
 
 Financial Service Providers (End of Transitional Period) Order 2021

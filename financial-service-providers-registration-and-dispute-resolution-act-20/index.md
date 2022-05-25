@@ -135,6 +135,7 @@
 - [Section 43: Decisions or directions continue in effect until appeal](sections/0043-decisions-or-directions-continue-in-effect-until-appeal.md)
 - [Section 44: Regulations under Part 1 and this Part](sections/0044-regulations-under-part-1-and-this-part.md)
 - [Section 44A: Who financial adviser is treated as engaged by when engaged indirectly](sections/0044a-who-financial-adviser-is-treated-as-engaged-by-when-engaged-indirectly.md)
+- [Section 44AA: Validation of fees used to recover costs of other Companies Office registers, etc](sections/0044aa-validation-of-fees-used-to-recover-costs-of-other-companies-office-reg.md)
 - [Section 44B: FMA acts as licensing authority in relation to operators of financial product markets](sections/0044b-fma-acts-as-licensing-authority-in-relation-to-operators-of-financial.md)
 
 *Review and report on operation of this Part*
