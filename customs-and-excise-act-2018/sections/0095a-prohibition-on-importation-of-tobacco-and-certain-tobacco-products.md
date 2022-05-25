@@ -14,7 +14,7 @@
 
   - **(b)** cigarillos:
 
-  - **(c)** water-pipe tobacco:
+  - **(c)**
 
   - **(d)** chewing tobacco:
 
@@ -41,3 +41,4 @@
 ## History
 
 - Section 95A: inserted, on 1 July 2020, by section 6 of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+- Section 95A(2)﻿(c): repealed, on 25 May 2022, by section 4 of the Customs and Excise (Tobacco Products) Amendment Act 2022 (2022 No 28).

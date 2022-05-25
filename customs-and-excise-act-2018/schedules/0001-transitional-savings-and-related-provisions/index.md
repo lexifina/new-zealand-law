@@ -57,3 +57,11 @@
 
 - [Clause 39: Interpretation](0039-interpretation.md)
 - [Clause 40: Tobacco or tobacco products imported as at commencement date](0040-tobacco-or-tobacco-products-imported-as-at-commencement-date.md)
+
+### Part 4: Provisions relating to Customs and Excise (Tobacco Products) Amendment Act 2022
+
+> Schedule 1 Part 4: inserted, on 25 May 2022, by section 5(a) of the Customs and Excise (Tobacco Products) Amendment Act 2022 (2022 No 28).
+
+- [Clause 41: Interpretation](0041-interpretation.md)
+- [Clause 42: Water-pipe tobacco imported as at commencement](0042-water-pipe-tobacco-imported-as-at-commencement.md)
+- [Clause 43: Water-pipe tobacco en route to New Zealand as at commencement](0043-water-pipe-tobacco-en-route-to-new-zealand-as-at-commencement.md)

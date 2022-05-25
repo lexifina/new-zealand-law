@@ -36,11 +36,13 @@
 
   **tobacco product** means any goods specified in—
 
-  - **(a)** item 99.60 or 99.65 in Part A of the Excise and Excise-equivalent Duties Table; or
+  - **(a)** item 99.60, 99.65, or 99.67 in Part A of the Excise and Excise-equivalent Duties Table; or
 
-  - **(b)** item 24.02 or 24.03 in Part B of that table.
+  - **(b)** item 24.02, 24.03, or 24.04 in Part B of that table.
 
 ## History
 
 - Schedule 3 clause 21(5): repealed, on 1 January 2020 (but without affecting any new rates imposed before or on that date by any Orders in Council to which it applies), by Schedule 1 clause 33(1).
 - Schedule 3 clause 21(5A): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 3 clause 21(6) *tobacco product* paragraph (a): amended, on 25 May 2022, by section 6(1) of the Customs and Excise (Tobacco Products) Amendment Act 2022 (2022 No 28).
+- Schedule 3 clause 21(6) *tobacco product* paragraph (b): amended, on 25 May 2022, by section 6(2) of the Customs and Excise (Tobacco Products) Amendment Act 2022 (2022 No 28).
