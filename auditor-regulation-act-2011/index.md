@@ -157,7 +157,13 @@
 
 #### Subpart 2: Regulations
 
+> Heading: inserted, on 25 May 2022, by section 5 of the Companies Office Registers Funding Validation Act 2022 (2022 No 27).
+
 - [Section 84: Regulations](sections/0084-regulations.md)
+
+*Validation of fees*
+
+- [Section 84A: Validation of fees used to recover costs of unrelated Companies Office registers](sections/0084a-validation-of-fees-used-to-recover-costs-of-unrelated-companies-office.md)
 
 #### Subpart 3: Transitional provisions
 
