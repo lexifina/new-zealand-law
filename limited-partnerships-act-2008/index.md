@@ -241,6 +241,7 @@
 
 - [Section 115: Confidentiality of limited partner information](sections/0115-confidentiality-of-limited-partner-information.md)
 - [Section 116: Regulations](sections/0116-regulations.md)
+- [Section 116A: Validation of fees used to recover costs of other Companies Office registers, etc](sections/0116a-validation-of-fees-used-to-recover-costs-of-other-companies-office-reg.md)
 - [Section 117: Part 2 of Partnership Act 1908 repealed](sections/0117-part-2-of-partnership-act-1908-repealed.md)
 - [Section 118: Orders revoked](sections/0118-orders-revoked.md)
 - [Section 119: Companies Act 1993 amended](sections/0119-companies-act-1993-amended.md)
