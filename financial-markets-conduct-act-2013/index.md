@@ -1217,6 +1217,7 @@
 - [Section 550: Procedural requirements for regulations relating to exemptions, exclusions, and definitions](sections/0550-procedural-requirements-for-regulations-relating-to-exemptions-exclusi.md)
 - [Section 551: Miscellaneous provisions relating to exemptions](sections/0551-miscellaneous-provisions-relating-to-exemptions.md)
 - [Section 552: Miscellaneous provisions relating to fees and charges](sections/0552-miscellaneous-provisions-relating-to-fees-and-charges.md)
+- [Section 552A: Validation of fees used to recover costs of other Companies Office registers, etc](sections/0552a-validation-of-fees-used-to-recover-costs-of-other-companies-office-reg.md)
 - [Section 553: Miscellaneous provisions relating to implied provisions](sections/0553-miscellaneous-provisions-relating-to-implied-provisions.md)
 - [Section 554: Regulations or exemptions may require compliance with generally accepted accounting practice, standards, or FMA frameworks or methodologies](sections/0554-regulations-or-exemptions-may-require-compliance-with-generally-accept.md)
 - [Section 555: Different matters may be prescribed in respect of different circumstances](sections/0555-different-matters-may-be-prescribed-in-respect-of-different-circumstan.md)
