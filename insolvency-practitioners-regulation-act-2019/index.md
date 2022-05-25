@@ -152,7 +152,13 @@
 
 #### Subpart 3: Regulations and levy provisions
 
+> Heading: inserted, on 25 May 2022, by section 19 of the Companies Office Registers Funding Validation Act 2022 (2022 No 27).
+
 - [Section 80: Regulations](sections/0080-regulations.md)
+
+*Validation of fees*
+
+- [Section 80A: Validation of fees used to recover costs of other Companies Office registers, etc](sections/0080a-validation-of-fees-used-to-recover-costs-of-other-companies-office-reg.md)
 - [Section 81: Levy of persons registered or incorporated under certain Acts](sections/0081-levy-of-persons-registered-or-incorporated-under-certain-acts.md)
 - [Section 82: Minister must consult about levy regulations](sections/0082-minister-must-consult-about-levy-regulations.md)
 - [Section 83: Consequential amendments](sections/0083-consequential-amendments.md)
