@@ -21,6 +21,11 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Income Insurance Scheme (Enabling Development) Act 2022 (SL 2022 No 26): section 20
+
+Taxation (Cost of Living Payments) Act 2022 (2022 No 25):
+Part 1
+
 Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10): sections 180–232
 
 Taxation (Extension of COVID-19 Interest Remission) Order 2022

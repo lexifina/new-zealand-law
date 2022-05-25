@@ -77,6 +77,7 @@
 - [Clause 40: Disclosures in exchanges of information](0040-disclosures-in-exchanges-of-information.md)
 - [Clause 41: Accident Compensation Corporation: earnings-related payments](0041-accident-compensation-corporation-earnings-related-payments.md)
 - [Clause 42: Accident Compensation Corporation: levies](0042-accident-compensation-corporation-levies.md)
+- [Clause 42B: Accident Compensation Corporation: income insurance scheme](0042b-accident-compensation-corporation-income-insurance-scheme.md)
 - [Clause 43: Justice: fines defaulters](0043-justice-fines-defaulters.md)
 - [Clause 44: Justice and Police: child support exemptions](0044-justice-and-police-child-support-exemptions.md)
 - [Clause 45: Social Development: social security agreements](0045-social-development-social-security-agreements.md)

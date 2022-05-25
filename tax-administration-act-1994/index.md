@@ -60,6 +60,7 @@
 > Subpart 2C heading: inserted, on 26 June 2019, by section 86 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 - [Section 7: Delegation of powers by Commissioner](sections/0007-delegation-of-powers-by-commissioner.md)
+- [Section 7AAA: Administration of cost of living payments scheme](sections/0007aaa-administration-of-cost-of-living-payments-scheme.md)
 - [Section 7AA: Authorisation to make payments under small business cashflow loan scheme](sections/0007aa-authorisation-to-make-payments-under-small-business-cashflow-loan-sche.md)
 - [Section 7AAB: Authorisation to make COVID-19 support payments](sections/0007aab-authorisation-to-make-covid-19-support-payments.md)
 - [Section 7AAC: Orders in Council related to COVID-19 support payments scheme](sections/0007aac-orders-in-council-related-to-covid-19-support-payments-scheme.md)
