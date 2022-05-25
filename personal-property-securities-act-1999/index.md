@@ -364,6 +364,8 @@
 
 ### Part 11: Miscellaneous
 
+> Heading: inserted, on 25 May 2022, by section 23 of the Companies Office Registers Funding Validation Act 2022 (2022 No 27).
+
 
 *Entitlement to damages*
 
@@ -391,6 +393,10 @@
 *Regulations*
 
 - [Section 190: Regulations](sections/0190-regulations.md)
+
+*Validation of fees*
+
+- [Section 190A: Validation of fees used to recover costs of other Companies Office registers, etc](sections/0190a-validation-of-fees-used-to-recover-costs-of-other-companies-office-reg.md)
 - [Section 191: Acts and regulations amended](sections/0191-acts-and-regulations-amended.md)
 - [Section 192: Repeals and revocations](sections/0192-repeals-and-revocations.md)
 
