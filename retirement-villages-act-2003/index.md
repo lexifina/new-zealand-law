@@ -167,6 +167,8 @@
 
 ### Part 5: Registrar of Retirement Villages, code of practice, and miscellaneous matters
 
+> Heading: inserted, on 25 May 2022, by section 25 of the Companies Office Registers Funding Validation Act 2022 (2022 No 27).
+
 
 *Registrar of Retirement Villages*
 
@@ -201,6 +203,10 @@
 - [Section 100: Deeds of participation](sections/0100-deeds-of-participation.md)
 - [Section 101: Regulations](sections/0101-regulations.md)
 - [Section 102: Fees and charges](sections/0102-fees-and-charges.md)
+
+*Validation of fees*
+
+- [Section 102A: Validation of fees used to recover costs of other Companies Office registers, etc](sections/0102a-validation-of-fees-used-to-recover-costs-of-other-companies-office-reg.md)
 - [Section 103: Regulations defining retirement villages](sections/0103-regulations-defining-retirement-villages.md)
 - [Section 104: Regulations prescribing criteria for exemptions under section 41](sections/0104-regulations-prescribing-criteria-for-exemptions-under-section-41.md)
 - [Section 105: Regulations prescribing criteria for exemptions under section 93](sections/0105-regulations-prescribing-criteria-for-exemptions-under-section-93.md)
