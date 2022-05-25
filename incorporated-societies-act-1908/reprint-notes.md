@@ -12,6 +12,8 @@ This consolidation is not an official version of the legislation under section 7
 
 ### 3: Amendments incorporated in this consolidation
 
+Companies Office Registers Funding Validation Act 2022 (2022 No 27): section 17
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3

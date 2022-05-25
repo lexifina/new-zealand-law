@@ -46,6 +46,7 @@
 - [Section 34B: Appeals from decisions of Registrar](sections/0034b-appeals-from-decisions-of-registrar.md)
 - [Section 35: Exemption from stamp duty](sections/0035-exemption-from-stamp-duty.md) *(repealed)*
 - [Section 36: Regulations](sections/0036-regulations.md)
+- [Section 37: Validation of fees used to recover costs of other Companies Office registers, etc](sections/0037-validation-of-fees-used-to-recover-costs-of-other-companies-office-reg.md)
 
 ### Schedules
 
