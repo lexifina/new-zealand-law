@@ -68,7 +68,7 @@
 
   - **(m)** a pension or allowance under the Veterans’ Support Act 2014 that is exempt income:
 
-  - **(n)** a payment that is exempt income under section CW 33(1)﻿(c), (e), or (f) (Allowances and benefits):
+  - **(n)** a payment that is exempt income under section CW 33(1)﻿(c), (cb), (e), or (f) (Allowances and benefits):
 
   - **(o)** an amount that is declared not to be income for the purposes of the Social Security Act 2018 by regulations made under section 422 of that Act:
 
@@ -106,6 +106,7 @@
 - Section MB 13(2)﻿(kc): inserted, on 1 July 2019, by section 70 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section MB 13(2)﻿(l): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section MB 13(2)﻿(m): amended, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
+- Section MB 13(2)﻿(n): amended, on 25 May 2022, by section 9 of the Taxation (Cost of Living Payments) Act 2022 (2022 No 25).
 - Section MB 13(2)﻿(o): replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section MB 13(2)﻿(q): amended (with effect on 1 April 2011), on 24 May 2011, by section 7 of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
 - Section MB 13(2)﻿(r): added (with effect on 1 April 2011), on 24 May 2011, by section 7 of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
