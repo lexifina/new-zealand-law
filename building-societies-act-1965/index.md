@@ -343,6 +343,7 @@
 - [Section 136: General penalty for offences](sections/0136-general-penalty-for-offences.md)
 - [Section 136A: Jurisdiction of District Court](sections/0136a-jurisdiction-of-district-court.md)
 - [Section 137: Regulations](sections/0137-regulations.md)
+- [Section 137A: Validation of fees used to recover costs of other Companies Office registers, etc](sections/0137a-validation-of-fees-used-to-recover-costs-of-other-companies-office-reg.md)
 - [Section 138: Filing of rules of existing societies with District Registrars of Companies](sections/0138-filing-of-rules-of-existing-societies-with-district-registrars-of-comp.md)
 - [Section 139: Repeals, consequential amendments, and savings](sections/0139-repeals-consequential-amendments-and-savings.md)
 
