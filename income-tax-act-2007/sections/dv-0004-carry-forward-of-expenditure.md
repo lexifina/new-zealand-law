@@ -73,7 +73,7 @@
 
 - Section DV 4(1B) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 4(1B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DV 4(2) heading: repealed, on 1 May 2011, by section 56 of the Kiwisaver Amendment Act 2011 (2011 No 8).
-- Section DV 4(2): repealed, on 1 May 2011, by section 56 of the Kiwisaver Amendment Act 2011 (2011 No 8).
+- Section DV 4(2) heading: repealed, on 1 May 2011, by section 56 of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section DV 4(2): repealed, on 1 May 2011, by section 56 of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section DV 4 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 103(4)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 4 list of defined terms *portfolio tax rate entity*: repealed, on 1 April 2010, by section 103(4)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -130,10 +130,10 @@
 
 ## History
 
+- Section EX 55(4)﻿(b): 6.01% is the deemed rate applying for the 2021–22 income year, on 27 May 2022, by clause 3 of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2021–22 Income Year) Order 2022 (SL 2022/151).
 - Section EX 55(4)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section EX 55(4)﻿(b): 4.43% is the deemed rate applying for the 2020–21 income year, on 18 June 2021, by clause 3 of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2020–21 Income Year) Order 2021 (LI 2021/154).
+- Section EX 55(6)﻿(c): 6.01% is the deemed rate applying for the 2021–22 income year, on 27 May 2022, by clause 3 of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2020–21 Income Year) Order 2021 (LI 2022/151).
 - Section EX 55(6)﻿(c): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section EX 55(6)﻿(c): 4.43% is the deemed rate applying for the 2020–21 income year, on 18 June 2021, by clause 3 of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2020–21 Income Year) Order 2021 (LI 2021/154).
 - Section EX 55(8)﻿(e): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 55(15) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section EX 55(15): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

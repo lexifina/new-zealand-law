@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2021–22 Income Year) Order 2022
+
 Taxation (Cost of Living Payments) Act 2022 (2022 No 25):
 Part 2
 
@@ -37,8 +39,6 @@ Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 20
 Part 2
 
 Income Tax (Crown Regional Holdings Limited) Order 2021
-
-Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2020–21 Income Year) Order 2021
 
 Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19):
 Part 1
