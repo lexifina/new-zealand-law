@@ -154,7 +154,7 @@
 
 - [Section 89: Registrar may appoint inspectors or call special meeting](sections/0089-registrar-may-appoint-inspectors-or-call-special-meeting.md)
 - [Section 90: Registrar may apply to put society into liquidation](sections/0090-registrar-may-apply-to-put-society-into-liquidation.md)
-- [Section 90A: COVID-19 business debt hibernation may apply](sections/0090a-covid-19-business-debt-hibernation-may-apply.md)
+- [Section 90A: COVID-19 business debt hibernation may apply](sections/0090a-covid-19-business-debt-hibernation-may-apply.md) *(repealed)*
 - [Section 90A: Transitional provisions applying to liquidation of societies](sections/0090a-transitional-provisions-applying-to-liquidation-of-societies.md) *(repealed)*
 - [Section 91: Registrar may forbid new business or the accepting of new members of society](sections/0091-registrar-may-forbid-new-business-or-the-accepting-of-new-members-of-s.md)
 
@@ -280,7 +280,7 @@
 - [Section 137: Registrar may appoint inspectors or call special meeting](sections/0137-registrar-may-appoint-inspectors-or-call-special-meeting.md)
 - [Section 137A: Members may resolve to put credit union into liquidation](sections/0137a-members-may-resolve-to-put-credit-union-into-liquidation.md)
 - [Section 138: High Court may put credit union into liquidation](sections/0138-high-court-may-put-credit-union-into-liquidation.md)
-- [Section 138A: COVID-19 business debt hibernation may apply](sections/0138a-covid-19-business-debt-hibernation-may-apply.md)
+- [Section 138A: COVID-19 business debt hibernation may apply](sections/0138a-covid-19-business-debt-hibernation-may-apply.md) *(repealed)*
 - [Section 138A: Transitional provisions applying to liquidation of credit unions](sections/0138a-transitional-provisions-applying-to-liquidation-of-credit-unions.md) *(repealed)*
 - [Section 139: Registrar may suspend business of credit union](sections/0139-registrar-may-suspend-business-of-credit-union.md)
 - [Section 140: Removal from register](sections/0140-removal-from-register.md)

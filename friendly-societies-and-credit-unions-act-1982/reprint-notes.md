@@ -29,8 +29,6 @@ Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Public Service Act 2020 (2020 No 40): section 135
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
-
 Partnership Law Act 2019 (2019 No 53): section 86
 
 Trusts Act 2019 (2019 No 38): section 161
@@ -114,3 +112,5 @@ Official Information Amendment Act 1987 (1987 No 8): section 25(1)
 Friendly Societies and Credit Unions Amendment Act (No 2) 1985 (1985 No 177)
 
 Friendly Societies and Credit Unions Amendment Act 1985 (1985 No 118)
+
+Friendly Societies and Credit Unions Act 1982 (1982 No 118): sections 90A(2), 138A(2)
