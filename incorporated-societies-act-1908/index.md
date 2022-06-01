@@ -30,7 +30,7 @@
 - [Section 23: Society to deliver annual financial statement to Registrar](sections/0023-society-to-deliver-annual-financial-statement-to-registrar.md)
 - [Section 23A: Power to compromise with creditors and members](sections/0023a-power-to-compromise-with-creditors-and-members.md)
 - [Section 23B: Information as to compromises with creditors and members](sections/0023b-information-as-to-compromises-with-creditors-and-members.md)
-- [Section 23C: COVID-19 business debt hibernation may apply](sections/0023c-covid-19-business-debt-hibernation-may-apply.md)
+- [Section 23C: COVID-19 business debt hibernation may apply](sections/0023c-covid-19-business-debt-hibernation-may-apply.md) *(repealed)*
 - [Section 24: Members may resolve to put society into liquidation](sections/0024-members-may-resolve-to-put-society-into-liquidation.md)
 - [Section 25: High Court may put society into liquidation](sections/0025-high-court-may-put-society-into-liquidation.md)
 - [Section 26: Application to court to appoint liquidator](sections/0026-application-to-court-to-appoint-liquidator.md)

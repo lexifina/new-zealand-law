@@ -16,8 +16,6 @@ Companies Office Registers Funding Validation Act 2022 (2022 No 27): section 17
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
-
 Land Transfer Act 2017 (2017 No 30): section 250
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
@@ -57,3 +55,5 @@ Incorporated Societies Amendment Act 1953
 Incorporated Societies Amendment Act 1951 (1951 No 38)
 
 Incorporated Societies Amendment Act 1922
+
+Incorporated Societies Act 1908 (1908 No 212): section 23C(2)
