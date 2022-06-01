@@ -27,8 +27,6 @@ Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Privacy Act 2020 (2020 No 31): section 217
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
-
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): sections 100–103
 
 Partnership Law Act 2019 (2019 No 53): section 86
@@ -52,3 +50,5 @@ Financial Markets Authority Act 2011 (2011 No 5): section 82
 Limited Partnerships Act Amendment Order 2008
 
 Limited Partnerships Act 2008 Commencement Order 2008
+
+Limited Partnerships Act 2008 (2008 No 1): section 92A(2)

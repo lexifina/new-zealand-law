@@ -190,7 +190,7 @@
 - [Section 90: Grounds for Court appointment of liquidator](sections/0090-grounds-for-court-appointment-of-liquidator.md)
 - [Section 91: Meaning of inability to pay debts](sections/0091-meaning-of-inability-to-pay-debts.md)
 - [Section 92: Application of Companies Act 1993](sections/0092-application-of-companies-act-1993.md)
-- [Section 92A: COVID-19 business debt hibernation may apply](sections/0092a-covid-19-business-debt-hibernation-may-apply.md)
+- [Section 92A: COVID-19 business debt hibernation may apply](sections/0092a-covid-19-business-debt-hibernation-may-apply.md) *(repealed)*
 - [Section 93: Power of liquidator to enforce liabilities](sections/0093-power-of-liquidator-to-enforce-liabilities.md)
 - [Section 94: Actions stayed on liquidation](sections/0094-actions-stayed-on-liquidation.md)
 - [Section 95: Distribution of surplus assets on liquidation](sections/0095-distribution-of-surplus-assets-on-liquidation.md)
