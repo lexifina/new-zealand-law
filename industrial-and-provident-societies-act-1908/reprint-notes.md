@@ -16,8 +16,6 @@ Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Public Service Act 2020 (2020 No 40): section 135
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
-
 Land Transfer Act 2017 (2017 No 30): section 250
 
 District Court Act 2016 (2016 No 49): section 261
@@ -35,3 +33,5 @@ Financial Markets Authority Act 2011 (2011 No 5): section 82
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): section 10
 
 Industrial and Provident Societies Amendment Act 2007
+
+Industrial and Provident Societies Act 1908 (1908 No 81): section 15A(2)

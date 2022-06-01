@@ -46,7 +46,7 @@
 - [Section 14A: Action that may be taken by special resolution](sections/0014a-action-that-may-be-taken-by-special-resolution.md)
 - [Section 14B: Consequential provisions](sections/0014b-consequential-provisions.md)
 - [Section 15: Dissolution of societies](sections/0015-dissolution-of-societies.md)
-- [Section 15A: COVID-19 business debt hibernation may apply](sections/0015a-covid-19-business-debt-hibernation-may-apply.md)
+- [Section 15A: COVID-19 business debt hibernation may apply](sections/0015a-covid-19-business-debt-hibernation-may-apply.md) *(repealed)*
 - [Section 16: Penalties](sections/0016-penalties.md)
 - [Section 17: Where proceedings may be taken](sections/0017-where-proceedings-may-be-taken.md)
 - [Section 18: Procedure on application to District Court](sections/0018-procedure-on-application-to-district-court.md)
