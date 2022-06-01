@@ -56,7 +56,7 @@
 - [Section 32: Liability of partner who leaves firm](sections/0032-liability-of-partner-who-leaves-firm.md)
 - [Section 33: Rights of persons dealing with firm against apparent members of firm](sections/0033-rights-of-persons-dealing-with-firm-against-apparent-members-of-firm.md)
 - [Section 34: Continuing guarantee revoked by change in firm](sections/0034-continuing-guarantee-revoked-by-change-in-firm.md)
-- [Section 34A: COVID-19 business debt hibernation may apply](sections/0034a-covid-19-business-debt-hibernation-may-apply.md)
+- [Section 34A: COVID-19 business debt hibernation may apply](sections/0034a-covid-19-business-debt-hibernation-may-apply.md) *(repealed)*
 
 #### Subpart 2: Relationship of partners to one another
 
