@@ -23,8 +23,6 @@ See also PCO editorial conventions for consolidations.
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
-
 Trusts Act 2019 (2019 No 38): section 161
 
 Land Transfer Act 2017 (2017 No 30): section 250
@@ -58,3 +56,5 @@ Stamp and Cheque Duties Act 1971 (1971 No 51): section 101(1)
 Charitable Trusts Amendment Act 1963 (1963 No 21)
 
 Hospitals Act 1957 (1957 No 40): section 158(1)
+
+Charitable Trusts Act 1957 (1957 No 18): section 25A(2)

@@ -36,7 +36,7 @@
 - [Section 23: New trusts, and alterations of rules, trusts, or registered office](sections/0023-new-trusts-and-alterations-of-rules-trusts-or-registered-office.md)
 - [Section 24: Voluntary liquidation of society as a board](sections/0024-voluntary-liquidation-of-society-as-a-board.md)
 - [Section 25: Liquidation of a board by court](sections/0025-liquidation-of-a-board-by-court.md)
-- [Section 25A: COVID-19 business debt hibernation may apply](sections/0025a-covid-19-business-debt-hibernation-may-apply.md)
+- [Section 25A: COVID-19 business debt hibernation may apply](sections/0025a-covid-19-business-debt-hibernation-may-apply.md) *(repealed)*
 - [Section 26: Dissolution by Registrar](sections/0026-dissolution-by-registrar.md)
 - [Section 26A: Registrar may inquire whether board still carrying on operations](sections/0026a-registrar-may-inquire-whether-board-still-carrying-on-operations.md)
 - [Section 27: Distribution of surplus assets](sections/0027-distribution-of-surplus-assets.md)
