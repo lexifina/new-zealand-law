@@ -112,6 +112,8 @@ Measles
 
 Middle East Respiratory Syndrome
 
+Monkeypox
+
 Mumps
 
 *Neisseria meningitidis* invasive disease
@@ -147,6 +149,8 @@ Verotoxin-producing or shiga toxin-producing *Escherichia coli*
 Viral haemorrhagic fevers
 
 Yellow fever
+
+> Schedule 1 Part 1 Section B: amended, on 9 June 2022, by clause 4 of the Infectious and Notifiable Diseases Order 2022 (SL 2022/167).
 
 > Schedule 1 Part 1 Section B: amended, on 11 March 2020, by clause 3(1) of the Infectious and Notifiable Diseases Order (No 2) 2020 (LI 2020/31).
 

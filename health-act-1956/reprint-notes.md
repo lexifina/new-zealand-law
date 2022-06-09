@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Infectious and Notifiable Diseases Order 2022
+
 Health (Fluoridation of Drinking Water) Amendment Act 2021
 
 Water Services Act 2021 (2021 No 36): section 206(1)
