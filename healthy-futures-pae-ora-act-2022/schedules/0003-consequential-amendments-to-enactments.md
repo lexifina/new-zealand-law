@@ -40,9 +40,9 @@ In section 302(1), replace Minister of Health must enter into a Crown funding ag
 
 In section 302(2), replace every Crown funding agreement with every funding agreement described in subsection (1).
 
-In section 303(1), replace district health board with Health New Zealand, the Māori Health Authority.
+In section 303(1), replace a district health board with Health New Zealand, the Māori Health Authority.
 
-In section 305(1), replace district health board with Health New Zealand.
+In section 305(1), replace a district health board with Health New Zealand.
 
 In Schedule 1, clause 13(7), replace Health and Disability Services Act 1993 with Pae Ora (Healthy Futures) Act 2022.
 
@@ -161,7 +161,7 @@ In section 25A(2)﻿(a) and (b), replace section 88 of the New Zealand Public He
 
 In section 25C(3)﻿(c)﻿(i) and (ii), replace a Crown funding agreement with an agreement.
 
-In section 25C(3)﻿(d), replace district health board with Health New Zealand or the Māori Health Authority.
+In section 25C(3)﻿(d), replace a district health board with Health New Zealand or the Māori Health Authority.
 
 In section 25C(3)﻿(d)﻿(i), replace section 88 of the New Zealand Public Health and Disability Act 2000 with section 94 of the Pae Ora (Healthy Futures) Act 2022.
 
@@ -407,7 +407,7 @@ In section 2(1), definition of **predecessor in title**, replace a DHB, means an
 
 In section 2(1), replace definition of **publicly-owned health and disability organisation** with:
 
-**publicly owned health and disability organisation**—
+**publicly-owned health and disability organisation**—
 
 - **(a)** means Health New Zealand, the Māori Health Authority, NZBOS, HQSC, and Pharmac; and
 
@@ -471,9 +471,9 @@ In section 4, insert in its appropriate alphabetical order:
 
 **Māori Health Authority** has the meaning in section 4 of the Pae Ora (Healthy Futures) Act 2022
 
-In section 8(1)﻿(b), replace a former HCS employer, ACC, or the Crown with a former HCS employer, Health New Zealand, ACC, or the Crown.
+In section 8(1)﻿(b), replace a former HCS employer, a DHB, ACC, or the Crown with a former HCS employer, Health New Zealand, ACC, or the Crown.
 
-In section 8(3)﻿(a) and (b), replace a former HCS employer, ACC, or the Crown with a former HCS employer, Health New Zealand, ACC, or the Crown.
+In section 8(3)﻿(a) and (b), replace a former HCS employer, a DHB, ACC, or the Crown with a former HCS employer, Health New Zealand, ACC, or the Crown.
 
 Replace the heading to section 15 with *Minimum amounts payable for travel before 1 March 2016 funded by Ministry of Health or Health New Zealand*.
 
@@ -521,7 +521,7 @@ In section 300(9), insert in its appropriate alphabetical order:
 
 In section CW 52B(2), definition of **disability support services**, replace section 6(1) of the New Zealand Public Health and Disability Act 2000 with section 4 of the Pae Ora (Healthy Futures) Act 2022.
 
-In section CW 53B(1), replace the Ministry of Health or a District Health Board with Health New Zealand or the Māori Health Authority.
+In section CW 52B(1), replace the Ministry of Health or a District Health Board with Health New Zealand or the Māori Health Authority.
 
 In section LY 3(2)﻿(d)﻿(ii), replace a district health board with Health New Zealand.
 
@@ -719,7 +719,7 @@ In section 4, definition of **Government premises**, replace paragraph (c)﻿(i)
 
 ### Psychoactive Substances Act 2013 (2013 No 53)
 
-In section 8, definition of **public health**, replace section 8(1) of the New Zealand Public Health and Disability Act 2000 with section 4 of the Pae Ora (Healthy Futures) Act 2022.
+In section 8, definition of **public health**, replace section 6(1) of the New Zealand Public Health and Disability Act 2000 with section 4 of the Pae Ora (Healthy Futures) Act 2022.
 
 ### Public Audit Act 2001 (2001 No 10)
 
@@ -847,7 +847,7 @@ In section 5, definition of **funder**, replace Ministry for Children, a DHB, or
 
 ### Veterans’ Support Act 2014 (2014 No 56)
 
-In section 107(b), replace New Zealand Public Health and Disability Act 2000 with Pae Ora (Healthy Futures) Act 2022.
+In section 107(2)﻿(b), replace New Zealand Public Health and Disability Act 2000 with Pae Ora (Healthy Futures) Act 2022.
 
 ### Victims’ Rights Act 2002 (2002 No 39)
 
@@ -865,7 +865,7 @@ In regulation 6(1)﻿(b)﻿(i), replace a district health board or other person 
 
 In regulation 3, definition of **community services card**, paragraph (b), replace section 92(3) of the New Zealand Public Health and Disability Act 2000 with section 102(1) of the Pae Ora (Healthy Futures) Act 2022.
 
-In section 13(5)﻿(a), replace New Zealand Public Health and Disability Act 2000 with Pae Ora (Healthy Futures) Act 2022.
+In regulation 13(5)﻿(a), replace New Zealand Public Health and Disability Act 2000 with Pae Ora (Healthy Futures) Act 2022.
 
 In regulation 18(5)﻿(a) and (6)﻿(c), replace a district health board with Health New Zealand.
 
@@ -903,7 +903,7 @@ In regulation 2(1), definition of **Pharmac**, replace established by section 46
 
 ### Health (Retention of Health Information) Regulations 1996 (SR 1996/343)
 
-In regulation 2, definition of **service**, replace section 6(1) of the New Zealand Public Health and Disability Act 2000 with section 4 of the Pae Ora (Healthy Futures) Act 2022.
+In regulation 2, definition of **services**, replace section 6(1) of the New Zealand Public Health and Disability Act 2000 with section 4 of the Pae Ora (Healthy Futures) Act 2022.
 
 ### Health Entitlement Cards Regulations 1993 (SR 1993/169)
 

@@ -4,7 +4,7 @@
 
 - **(2)** A committee established by the Minister under section 11 of the former Act continues as if it were established under section 87 of this Act.
 
-- **(3)** The national advisory committee on ethics governing health and disability support services appointed under section 13 of the former Act continues as if it were appointed under section 93 of this Act.
+- **(3)** The national advisory committee on ethics governing health and disability support services appointed under section 13 of the former Act continues as if it were appointed under section 92 of this Act.
 
 - **(4)** The pharmacology and therapeutics advisory committee established in accordance with section 50(1)﻿(a) of the former Act continues as if it were established in accordance with section 71(1)﻿(a) of this Act.
 
