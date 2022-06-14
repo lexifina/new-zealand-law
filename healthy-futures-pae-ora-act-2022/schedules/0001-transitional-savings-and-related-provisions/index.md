@@ -1,0 +1,67 @@
+# Schedule 1: Transitional, savings, and related provisions
+
+*Made under s 8*
+
+## Contents
+
+
+### Part 1: Provisions relating to this Act as enacted
+
+- [Clause 1: Defined terms](0001-defined-terms.md)
+- [Clause 2: Outline of this Part](0002-outline-of-this-part.md)
+
+#### Subpart 1: Application of certain provisions and key documents
+
+- [Clause 3: New Zealand health strategy applies until health strategies take effect](0003-new-zealand-health-strategy-applies-until-health-strategies-take-effec.md)
+- [Clause 4: Interim Health Plan applies until first New Zealand Health Plan takes effect](0004-interim-health-plan-applies-until-first-new-zealand-health-plan-takes.md)
+- [Clause 5: Determination of localities and locality plans](0005-determination-of-localities-and-locality-plans.md)
+- [Clause 6: Initial appointment of members of Hauora Māori Advisory Committee](0006-initial-appointment-of-members-of-hauora-maori-advisory-committee.md)
+
+#### Subpart 2: New Zealand disability strategy continued
+
+- [Clause 7: Continuation of New Zealand disability strategy](0007-continuation-of-new-zealand-disability-strategy.md)
+
+#### Subpart 3: Committees continued
+
+- [Clause 8: Continuation of certain committees established under former Act](0008-continuation-of-certain-committees-established-under-former-act.md)
+
+#### Subpart 4: District Health Boards
+
+- [Clause 9: District Health Boards disestablished](0009-district-health-boards-disestablished.md)
+- [Clause 10: Transfers](0010-transfers.md)
+- [Clause 11: Consequences of transfer for purposes of Inland Revenue Acts](0011-consequences-of-transfer-for-purposes-of-inland-revenue-acts.md)
+- [Clause 12: References to DHB, DHB’s geographical area, or resident population](0012-references-to-dhb-dhbs-geographical-area-or-resident-population.md)
+- [Clause 13: References to DHB in visas granted under Immigration Act 2009](0013-references-to-dhb-in-visas-granted-under-immigration-act-2009.md)
+- [Clause 14: Effect of transfer of contracts and engagements of DHBs](0014-effect-of-transfer-of-contracts-and-engagements-of-dhbs.md)
+- [Clause 15: Collective agreements](0015-collective-agreements.md)
+- [Clause 16: Application of section 62(4) of Employment Relations Act 2000](0016-application-of-section-62-4-of-employment-relations-act-2000.md)
+- [Clause 17: Final report of DHBs](0017-final-report-of-dhbs.md)
+
+#### Subpart 5: Health Promotion Agency
+
+- [Clause 18: Health Promotion Agency disestablished](0018-health-promotion-agency-disestablished.md)
+- [Clause 19: Transfers](0019-transfers.md)
+- [Clause 20: Final report of HPA](0020-final-report-of-hpa.md)
+- [Clause 21: Consequences of transfer for purposes of Inland Revenue Acts](0021-consequences-of-transfer-for-purposes-of-inland-revenue-acts.md)
+
+#### Subpart 6: Specified departmental agencies
+
+- [Clause 22: Transfer of certain employees of Ministry of Health](0022-transfer-of-certain-employees-of-ministry-of-health.md)
+
+#### Subpart 7: Transfer of employees
+
+- [Clause 23: Interpretation](0023-interpretation.md)
+- [Clause 24: Restriction on redundancy payments and continuation of collective employment agreements](0024-restriction-on-redundancy-payments-and-continuation-of-collective-empl.md)
+- [Clause 25: Employment continuous for purpose of certain entitlements](0025-employment-continuous-for-purpose-of-certain-entitlements.md)
+- [Clause 26: Application of sections 14 and 15 of Health Sector Transfers Act 1993](0026-application-of-sections-14-and-15-of-health-sector-transfers-act-1993.md)
+- [Clause 27: Employment policies](0027-employment-policies.md)
+
+#### Subpart 8: Effects of transfer
+
+- [Clause 28: Effect of subparts 4 to 7 and other provisions](0028-effect-of-subparts-4-to-7-and-other-provisions.md)
+- [Clause 29: Effect of provisions in subparts 4 to 7](0029-effect-of-provisions-in-subparts-4-to-7.md)
+
+#### Subpart 9: Existing directions and notices under former Act
+
+- [Clause 30: Ministerial directions](0030-ministerial-directions.md)
+- [Clause 31: Notices relating to payment arrangements](0031-notices-relating-to-payment-arrangements.md)
