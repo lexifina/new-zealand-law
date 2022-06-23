@@ -41,6 +41,8 @@
 
 > Heading: inserted, on 30 October 2003, by section 5 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
 
+> Heading: inserted, on 23 June 2022, by section 4 of the Medicines Amendment Act 2022 (2022 No 31).
+
 > Heading: inserted, on 18 September 2004, by section 11 of the Medicines Amendment Act 2003 (2003 No 50).
 
 - [Section 17: Manufacturers, wholesalers, packers of medicines, and operators of pharmacies to be licensed](sections/0017-manufacturers-wholesalers-packers-of-medicines-and-operators-of-pharma.md)
@@ -81,6 +83,10 @@
 - [Section 32A: Exemptions in respect of importation by the Crown](sections/0032a-exemptions-in-respect-of-importation-by-the-crown.md)
 - [Section 33: Exemptions in respect of procuring and exporting medicines](sections/0033-exemptions-in-respect-of-procuring-and-exporting-medicines.md)
 - [Section 34: Exemption for sale by wholesale of medicines that are not prescription, restricted, or pharmacy-only medicines](sections/0034-exemption-for-sale-by-wholesale-of-medicines-that-are-not-prescription.md)
+
+*COVID-19 vaccines*
+
+- [Section 34A: Director-General may authorise off-label administration of COVID-19 vaccines](sections/0034a-director-general-may-authorise-off-label-administration-of-covid-19-va.md)
 
 *Quality and standards*
 
