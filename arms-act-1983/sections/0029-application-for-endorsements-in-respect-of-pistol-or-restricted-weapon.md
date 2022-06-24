@@ -4,7 +4,7 @@
 
 - **(2)** Any person, being an applicant for a firearms licence or a holder of a firearms licence, may apply to a member of the Police for an endorsement on their firearms licence permitting that person to have possession of a pistol or a restricted weapon (other than an anti-personnel mine or a cluster munition) in his capacity as—
 
-  - **(a)** a member of an incorporated pistol shooting club for the time being recognised by the Commissioner for the purposes of this section; or
+  - **(a)** a member of an incorporated pistol shooting club that holds a certificate of approval issued under section 38G; or
 
   - **(b)** a bona fide collector of firearms; or
 
@@ -36,6 +36,7 @@
 - Section 29(2): amended, on 25 June 2020, by section 49(2) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 29(2): amended, on 1 August 2010, by section 20(6) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
 - Section 29(2): amended, on 9 December 1998, by section 30(3) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
+- Section 29(2)﻿(a): replaced, on 24 June 2022, by section 49(3) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 29(2)﻿(e): substituted, on 1 November 1992, by section 11 of the Arms Amendment Act 1992 (1992 No 95).
 - Section 29(2)﻿(f): replaced, on 25 June 2020, by section 49(4) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 29(2A): inserted, on 25 June 2020, by section 49(5) of the Arms Legislation Act 2020 (2020 No 23).

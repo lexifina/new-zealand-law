@@ -29,7 +29,8 @@ Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regu
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
-Arms Legislation Act 2020 (2020 No 23):
+Arms Legislation Act 2020
+
 Part 1
 
 Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12):

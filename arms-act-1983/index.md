@@ -137,8 +137,6 @@
 
 > Heading: replaced, on 25 June 2020, by section 57 of the Arms Legislation Act 2020 (2020 No 23).
 
-> Heading: repealed, on 25 June 2020, by section 64 of the Arms Legislation Act 2020 (2020 No 23).
-
 
 *Firearms licences*
 
@@ -184,6 +182,52 @@
 - [Section 36: Offence to carry pistol, prohibited firearm, prohibited magazine, or restricted weapon without authority](sections/0036-offence-to-carry-pistol-prohibited-firearm-prohibited-magazine-or-rest.md)
 - [Section 37: Surrender of restricted weapon](sections/0037-surrender-of-restricted-weapon.md)
 - [Section 38: Removal of pistol, prohibited firearm, prohibited magazine, or restricted weapon out of New Zealand](sections/0038-removal-of-pistol-prohibited-firearm-prohibited-magazine-or-restricted.md)
+
+### Part 6: Shooting clubs and shooting ranges
+
+> Part 6: inserted, on 24 June 2022, by section 63 of the Arms Legislation Act 2020 (2020 No 23).
+
+> Heading: inserted, on 24 June 2022, by section 63 of the Arms Legislation Act 2020 (2020 No 23).
+
+> Heading: inserted, on 24 June 2022, by section 63 of the Arms Legislation Act 2020 (2020 No 23).
+
+> Heading: inserted, on 24 June 2022, by section 63 of the Arms Legislation Act 2020 (2020 No 23).
+
+> Heading: repealed, on 25 June 2020, by section 64 of the Arms Legislation Act 2020 (2020 No 23).
+
+- [Section 38A: Interpretation](sections/0038a-interpretation.md)
+
+*Shooting clubs*
+
+- [Section 38B: Shooting club must have certificate of approval](sections/0038b-shooting-club-must-have-certificate-of-approval.md)
+- [Section 38C: Shooting club must be incorporated society if ammunition or firearms sold on its behalf](sections/0038c-shooting-club-must-be-incorporated-society-if-ammunition-or-firearms-s.md)
+- [Section 38D: Application to have shooting club approved](sections/0038d-application-to-have-shooting-club-approved.md)
+- [Section 38E: Commissioner may make inquiries and request further information](sections/0038e-commissioner-may-make-inquiries-and-request-further-information.md)
+- [Section 38F: Decision on application for certificate of approval](sections/0038f-decision-on-application-for-certificate-of-approval.md)
+- [Section 38G: Issue of certificate of approval](sections/0038g-issue-of-certificate-of-approval.md)
+- [Section 38H: Duration of certificate of approval](sections/0038h-duration-of-certificate-of-approval.md)
+- [Section 38I: Cancellation of certificate of approval](sections/0038i-cancellation-of-certificate-of-approval.md)
+- [Section 38J: Club may have to reapply for certificate of approval](sections/0038j-club-may-have-to-reapply-for-certificate-of-approval.md)
+- [Section 38K: Annual reports](sections/0038k-annual-reports.md)
+
+*Shooting ranges*
+
+- [Section 38L: Shooting ranges must be certified](sections/0038l-shooting-ranges-must-be-certified.md)
+- [Section 38M: Application to have shooting range certified](sections/0038m-application-to-have-shooting-range-certified.md)
+- [Section 38N: Commissioner may make inquiries and request further information](sections/0038n-commissioner-may-make-inquiries-and-request-further-information.md)
+- [Section 38O: Decision on application to have shooting range certified](sections/0038o-decision-on-application-to-have-shooting-range-certified.md)
+- [Section 38P: Grant of certification](sections/0038p-grant-of-certification.md)
+- [Section 38Q: Certification granted subject to conditions](sections/0038q-certification-granted-subject-to-conditions.md)
+- [Section 38R: Duration of certification](sections/0038r-duration-of-certification.md)
+- [Section 38S: Cancellation of certification](sections/0038s-cancellation-of-certification.md)
+- [Section 38T: Renewal of certification](sections/0038t-renewal-of-certification.md)
+
+*Compliance*
+
+- [Section 38U: Inspections of shooting clubs and shooting ranges](sections/0038u-inspections-of-shooting-clubs-and-shooting-ranges.md)
+- [Section 38V: Improvement notices](sections/0038v-improvement-notices.md)
+- [Section 38W: Temporary suspension of shooting club’s operations pending possible cancellation of certificate of approval](sections/0038w-temporary-suspension-of-shooting-clubs-operations-pending-possible-can.md)
+- [Section 38X: Temporary suspension of shooting range’s operations pending possible cancellation of certification](sections/0038x-temporary-suspension-of-shooting-ranges-operations-pending-possible-ca.md)
 
 *Miscellaneous obligations*
 
