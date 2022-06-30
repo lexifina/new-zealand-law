@@ -24,6 +24,10 @@
 
   - **(ca)** exempting (on terms and conditions, if any) services from the licensing requirement for providers of discretionary investment management services for the purposes of section 389(3)﻿(b):
 
+  - **(cb)** prescribing terms and conditions of the exemption for Lloyd’s underwriters under section 389(4)﻿(a), including any term or condition that imposes requirements on Lloyd’s, Lloyd’s underwriters, or Lloyd’s managing agents (*see* section 449A):
+
+  - **(cc)** exempting (on terms and conditions, if any) services from the licensing requirement for providers of the service of acting as a financial institution for the purposes of section 389(4)﻿(b):
+
 ### Conditions of licences
 
   - **(d)** prescribing conditions that market services licences are subject to, the kinds of conditions that the FMA may impose on those licences, or matters to which conditions imposed by the FMA may relate, including (without limitation) providing for—
@@ -37,6 +41,8 @@
     - **(iv)** in the case of a licence relating to a financial advice service, conditions of a kind described in section 403(4):
 
     - **(v)** in the case of a licence to act as an administrator of a financial benchmark, conditions of a kind described in section 403(5):
+
+    - **(vi)** in relation to a licence relating to acting as a financial institution, conditions that prohibit or regulate incentives, or the offer or giving of incentives to any person, in connection with a relevant service or an associated product:
 
   - **(e)** stating whether a condition imposed on a market services licence by the regulations is a Part 6 services provision that gives rise to civil liability under section 449(4):
 
@@ -114,11 +120,47 @@
 
   - **(o)** prescribing circumstances for the purposes of section 445:
 
+### Regulating conduct of financial institutions
+
+  - **(oa)** prescribing requirements for fair conduct programmes, including (without limitation) additional, or more detailed, requirements relating to the matters set out in section 446J(1)﻿(a) to (l) or requirements relating to 1 or more of the following in connection with a relevant service or an associated product:
+
+    - **(i)** governance and management of conduct and risks associated with that conduct:
+
+    - **(ii)** monitoring outcomes for consumers, including whether consumers’ interests are being had regard to:
+
+    - **(iii)** how the services or products are designed and managed:
+
+    - **(iv)** dealing with consumer complaints:
+
+    - **(v)** dealing with insurance claims:
+
+    - **(vi)** communicating with consumers, including particular disclosure requirements and requirements for warnings:
+
+    - **(vii)** procedures or processes that intermediaries or agents must follow to support the financial institution’s compliance with the fair conduct principle:
+
+    - **(viii)** the design and management of incentives:
+
+  - **(ob)** prescribing classes of service for the purposes of section 446F(1)﻿(b):
+
+  - **(oc)** prescribing matters for the purposes of section 446H:
+
+  - **(od)** prescribing factors for the purposes of section 446J(2)﻿(g):
+
+  - **(oe)** prescribing requirements for the purposes of section 446J(4)﻿(a) or (b):
+
+  - **(of)** prescribing matters for the purposes of section 446Q(4)﻿(b) and (c):
+
+  - **(og)** prohibiting or regulating any incentive, or any practice, activity, or other conduct in connection with offering or giving any incentive to any person, in connection with a relevant service or an associated product, including prescribing the manner in which an incentive may be offered or given:
+
+  - **(oh)** prescribing classes of contract for the purposes of paragraph (b)﻿(i) of the definition of consumer credit contract in section 446P:
+
+  - **(oi)** prescribing matters for the purposes of section 446V(3)﻿(b):
+
 ### Miscellaneous
 
-  - **(oa)** prescribing the procedure of the code committee:
+  - **(oj)** prescribing the procedure of the code committee:
 
-  - **(ob)** prescribing the procedure of the disciplinary committee:
+  - **(ok)** prescribing the procedure of the disciplinary committee:
 
   - **(p)** prescribing persons or classes of persons to whom notices under Part 6 must be given:
 
@@ -128,9 +170,29 @@
 
   - **(s)** prescribing the form or contents of any certificate or other document referred to in Part 6, and the manner in which it may be made or given.
 
-- **(2)** Subsection (1)﻿(b), (c), (ca), (me), (mf), (mg), (mh), (mi), (mn), and (o) is subject to section 550 (which provides for certain procedural requirements relating to regulations made under that paragraph).
+- **(2)** Subsection (1)﻿(b), (c), (ca), (cc), (me), (mf), (mg), (mh), (mi), (mn), (o), (ob), (oe), and (of) is subject to section 550 (which provides for certain procedural requirements relating to regulations made under that paragraph).
 
 - **(3)** A provision prescribed for the purposes of subsection (1)﻿(m) may, without limitation, specify the duties of the licensee or authorised body under the client agreement (including to supplement, or to add to, any duties prescribed by this Act).
+
+- **(4)** The Minister may make a recommendation for regulations under subsection (1)﻿(og) (which relates to prohibiting or regulating incentives) only if the Minister—
+
+  - **(a)** has had regard to the purposes of this Act and the fair conduct principle; and
+
+  - **(b)** has had regard to whether the regulations are likely to—
+
+    - **(i)** appropriately reduce or manage conflicts or potential conflicts between the interests of consumers and the interests of persons who would otherwise be entitled to receive incentives; or
+
+    - **(ii)** otherwise mitigate or avoid the actual or potential adverse effects of incentives on the interests of consumers; and
+
+  - **(c)** has had regard to the likely effect of the regulations—
+
+    - **(i)** on the availability of financial advice and the availability of financial services and financial advice products; and
+
+    - **(ii)** on the financial services industry generally; and
+
+  - **(d)** is satisfied that the matters to which the regulations relate are not more appropriately dealt with in an Act.
+
+- **(5)** The breach of a term or condition prescribed under subsection (1)﻿(c), (ca), (cb), or (cc) is a breach of section 388 (unless the regulations otherwise provide).
 
 - **(7)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
@@ -139,12 +201,15 @@
 - Section 546(1)﻿(a)﻿(i): amended, on 9 April 2019, by section 48(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 546(1)﻿(c): replaced, on 9 April 2019, by section 48(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 546(1)﻿(ca): inserted, on 9 April 2019, by section 48(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 546(1)﻿(cb): inserted, on 30 June 2022, by section 21(1) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 546(1)﻿(cc): inserted, on 30 June 2022, by section 21(1) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 546(1)﻿(d)﻿(iv): inserted, on 9 April 2019, by section 48(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 546(1)﻿(d)﻿(v): inserted, on 14 March 2021, by section 48 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 546(1)﻿(d)﻿(vi): inserted, on 30 June 2022, by section 21(2) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 546(1)﻿(ka): inserted, on 9 August 2017, by section 92 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 546(1)﻿(kb): inserted, on 9 August 2017, by section 92 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 546(1)﻿(kc): inserted, on 9 August 2017, by section 92 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
-- Heading: inserted, on 9 April 2019, by section 48(4) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 546(1)﻿(ma) heading: inserted, on 9 April 2019, by section 48(4) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 546(1)﻿(ma): inserted, on 9 April 2019, by section 48(4) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 546(1)﻿(mb): inserted, on 9 April 2019, by section 48(4) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 546(1)﻿(mc): inserted, on 9 April 2019, by section 48(4) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
@@ -164,7 +229,22 @@
 - Section 546(1)﻿(mq): inserted, on 9 April 2019, by section 48(4) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 546(1)﻿(mr): inserted, on 9 April 2019, by section 48(4) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 546(1)﻿(ms): inserted, on 9 April 2019, by section 48(4) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
-- Section 546(1)﻿(oa): inserted, on 9 April 2019, by section 48(5) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
-- Section 546(1)﻿(ob): inserted, on 9 April 2019, by section 48(5) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 546(1)﻿(oa) heading: replaced, on 30 June 2022, by section 21(3) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 546(1)﻿(oa): replaced, on 30 June 2022, by section 21(3) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 546(1)﻿(ob): replaced, on 30 June 2022, by section 21(3) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 546(1)﻿(oc): inserted, on 30 June 2022, by section 21(3) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 546(1)﻿(od): inserted, on 30 June 2022, by section 21(3) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 546(1)﻿(oe): inserted, on 30 June 2022, by section 21(3) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 546(1)﻿(of): inserted, on 30 June 2022, by section 21(3) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 546(1)﻿(og): inserted, on 30 June 2022, by section 21(3) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 546(1)﻿(oh): inserted, on 30 June 2022, by section 21(3) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 546(1)﻿(oi): inserted, on 30 June 2022, by section 21(3) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 546(1)﻿(oj) heading: inserted, on 30 June 2022, by section 21(3) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 546(1)﻿(oj): inserted, on 30 June 2022, by section 21(3) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 546(1)﻿(ok): inserted, on 30 June 2022, by section 21(3) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 546(2): amended, on 30 June 2022, by section 21(4) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 546(2): amended, on 30 June 2022, by section 21(5) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 546(2): amended, on 9 April 2019, by section 48(6) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 546(4): inserted, on 30 June 2022, by section 21(6) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 546(5): inserted, on 30 June 2022, by section 21(6) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 546(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

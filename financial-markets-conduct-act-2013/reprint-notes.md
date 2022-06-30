@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36): sections 21, 22
+
 Companies Office Registers Funding Validation Act 2022 (2022 No 27): section 11
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
