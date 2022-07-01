@@ -37,6 +37,8 @@ Part 1
 
 Tax Administration (COVID-19 Response Variations) Order 2021 (LI 2021/234): clause 3
 
+Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
+
 Overseas Investment Amendment Act 2021 (2021 No 17): section 40
 
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): sections 142, 144–180

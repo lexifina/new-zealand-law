@@ -10,7 +10,7 @@
 
 ### Specified operators of designated settlement systems
 
-- **(2)** Despite subsection (1) and section 25E(1), the rules in this subpart do not apply to a custodial institution that is the specified operator of a designated settlement system under the Reserve Bank of New Zealand Act 1989.
+- **(2)** Despite subsection (1) and section 25E(1), the rules in this subpart do not apply to a custodial institution that is the specified operator of a designated settlement system under the Banking (Prudential Supervision) Act 1989.
   The exclusion extends to a nominee or agent of the specified operator.
 
 ### Providing investment income information
@@ -41,7 +41,7 @@
 
   - **(a)** that holds financial assets or financial instruments as a bare trustee on account for another person; and
 
-  - **(b)** whose activities are supervised or regulated under the Financial Markets Conduct Act 2013, the Financial Markets Authority Act 2011, the Financial Advisers Act 2008, or the Reserve Bank of New Zealand Act 1989, or are supervised or regulated under corresponding legislation in another jurisdiction.
+  - **(b)** whose activities are supervised or regulated under the Financial Markets Conduct Act 2013, the Financial Markets Authority Act 2011, the Financial Advisers Act 2008, or the Banking (Prudential Supervision) Act 1989, or are supervised or regulated under corresponding legislation in another jurisdiction.
 
 ### Meaning of end investor
 
@@ -62,7 +62,9 @@
 ## History
 
 - Section 25MB: inserted, on 1 April 2020, by section 201 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 25MB(2): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 25MB(7)﻿(b): replaced (with effect on 1 April 2020), on 30 March 2021, by section 157 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 25MB(7)﻿(b): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 25MB(8)﻿(a)﻿(ii): replaced (with effect on 1 April 2020), on 30 March 2022, by section 189(1) (and see section 189(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 25MB(9) heading: inserted (with effect on 1 April 2020), on 30 March 2022, by section 188(2) (and see section 189(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 25MB(9): inserted (with effect on 1 April 2020), on 30 March 2022 (applying for 2020–21 and later income years), by section 188(2) (and see section 189(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

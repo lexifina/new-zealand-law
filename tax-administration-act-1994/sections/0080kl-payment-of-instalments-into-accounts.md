@@ -12,7 +12,7 @@
 
 - **(2)** The account must be held with—
 
-  - **(a)** a registered bank within the meaning of that term in section 2 of the Reserve Bank of New Zealand Act 1989; or
+  - **(a)** a registered bank within the meaning of that term in section 2 of the Banking (Prudential Supervision) Act 1989; or
 
   - **(b)** a building society, in respect of any deposits with the building society; or
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 80KL: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 80KL(2)﻿(a): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
