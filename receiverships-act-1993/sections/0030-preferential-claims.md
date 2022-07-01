@@ -74,9 +74,9 @@
 
     - **(ii)** another person (who is not the company that granted the security interest) on behalf of the enforcing counterparty, under the terms of an arrangement evidenced in writing.
 
-- **(7)** Terms and expressions defined in section 122A of the Reserve Bank of New Zealand Act 1989 and used in subsection (6) have in that subsection the same meanings as in that section.
+- **(7)** Terms and expressions defined in section 122A of the Banking (Prudential Supervision) Act 1989 and used in subsection (6) have in that subsection the same meanings as in that section.
 
-- **(8)** Section 122B of the Reserve Bank of New Zealand Act 1989 applies with all necessary modifications for the purposes of subsection (6)﻿(b) (and those modifications include treating references to section 122(9A)﻿(b) of that Act as references to subsection (6)﻿(b) of this section and treating references to the grantor as references to the company that granted the security interest).
+- **(8)** Section 122B of the Banking (Prudential Supervision) Act 1989 applies with all necessary modifications for the purposes of subsection (6)﻿(b) (and those modifications include treating references to section 122(9A)﻿(b) of that Act as references to subsection (6)﻿(b) of this section and treating references to the grantor as references to the company that granted the security interest).
 
 ## History
 
@@ -94,4 +94,6 @@
 - Section 30(5): added, on 1 May 2002, by section 5(3) of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 30(6): inserted, on 31 August 2019, by section 29(3) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 30(7): inserted, on 31 August 2019, by section 29(3) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 30(7): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 30(8): inserted, on 31 August 2019, by section 29(3) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 30(8): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
