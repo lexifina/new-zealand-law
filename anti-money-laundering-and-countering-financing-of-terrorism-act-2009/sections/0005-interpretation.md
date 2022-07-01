@@ -518,7 +518,7 @@
 
   **real estate agent** has the same meaning as the definition of agent in section 4(1) of the Real Estate Agents Act 2008
 
-  **registered bank** has the same meaning as in section 2(1) of the Reserve Bank of New Zealand Act 1989
+  **registered bank** has the same meaning as in section 2(1) of the Banking (Prudential Supervision) Act 1989
 
   **regulations** means regulations made under this Act
 
@@ -685,6 +685,7 @@
 - Section 5(1) *privileged communication*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *real estate agency work*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *real estate agent*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *registered bank*: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 5(1) *regulator*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *reporting entity* paragraph (a): replaced, on 11 August 2017, by section 5(8) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *reporting entity* paragraph (a)﻿(v): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).

@@ -44,7 +44,7 @@
 
     - **(ii)** is located in an overseas jurisdiction that has sufficient AML/CFT systems:
 
-  - **(n)** a registered bank within the meaning of section 2(1) of the Reserve Bank of New Zealand Act 1989:
+  - **(n)** a registered bank within the meaning of section 2(1) of the Banking (Prudential Supervision) Act 1989:
 
   - **(o)** a licensed insurer within the meaning of section 6(1) of the Insurance (Prudential Supervision) Act 2010:
 
@@ -74,4 +74,5 @@
 - Section 18(2)﻿(b): replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 18(2)﻿(g): repealed, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 18(2)﻿(m)﻿(i): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 18(2)﻿(n): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 18(3A): inserted, on 11 August 2017, by section 12(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

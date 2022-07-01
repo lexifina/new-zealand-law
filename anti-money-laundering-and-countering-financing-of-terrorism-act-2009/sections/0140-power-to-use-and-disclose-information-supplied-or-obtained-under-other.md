@@ -46,7 +46,7 @@
 
   - **(s)** the Real Estate Agents Act 2008:
 
-  - **(t)** the Reserve Bank of New Zealand Act 1989:
+  - **(t)** the Banking (Prudential Supervision) Act 1989:
 
   - **(ta)** the Russia Sanctions Act 2022:
 
@@ -68,4 +68,5 @@
 - Section 140(2)﻿(ha): inserted, on 24 October 2019, by section 5 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 140(2)﻿(pa): inserted, on 16 June 2020, by section 58 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 140(2)﻿(r): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
+- Section 140(2)﻿(t): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 140(2)﻿(ta): inserted, on 12 March 2022, by section 33(3) of the Russia Sanctions Act 2022 (2022 No 6).

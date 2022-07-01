@@ -25,6 +25,8 @@ Russia Sanctions Act 2022 (2022 No 6): section 33
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulation 83
 
+Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
+
 Financial Market Infrastructures Act 2021 (2021 No 13): section 162
 
 Secondary Legislation Act 2021 (2021 No 7): section 3

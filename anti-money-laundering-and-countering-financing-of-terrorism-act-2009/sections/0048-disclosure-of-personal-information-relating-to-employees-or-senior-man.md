@@ -14,7 +14,7 @@ An AML/CFT supervisor that has, in the performance and exercise of its functions
 
   - **(iv)** the Gambling Act 2003:
 
-  - **(v)** the Reserve Bank of New Zealand Act 1989:
+  - **(v)** the Reserve Bank of New Zealand Act 2021 and the Acts that are prudential legislation (within the meaning of section 5 of that Act):
 
   - **(vi)** the Financial Markets Conduct Act 2013.
 
@@ -22,3 +22,4 @@ An AML/CFT supervisor that has, in the performance and exercise of its functions
 
 - Section 48: replaced, on 11 August 2017, by section 25 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 48(b)﻿(ii): repealed, on 15 March 2021, by section 98 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 48(b)﻿(v): replaced, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
