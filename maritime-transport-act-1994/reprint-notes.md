@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
+
 Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45):
 Part 1
 
