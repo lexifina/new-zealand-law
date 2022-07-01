@@ -108,7 +108,9 @@ Land owned or used by, and for the purposes of, an institution for the instructi
 
 ## *8*
 
-Land owned or used by a district health board and used to provide health or related services (including living accommodation for hospital purposes and child welfare homes).
+Land owned or used by Health New Zealand and used to provide health or related services (including living accommodation for hospital purposes and child welfare homes).
+
+> Schedule 1 Part 1 clause 8: amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 ## *9*
 
