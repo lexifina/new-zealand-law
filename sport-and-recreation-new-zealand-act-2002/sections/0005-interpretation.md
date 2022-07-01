@@ -14,7 +14,7 @@ In this Act, unless the context otherwise requires,—
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**New Zealand health strategy** means the New Zealand health strategy referred to in section 8(1) of the New Zealand Public Health and Disability Act 2000
+**New Zealand health strategy** means the New Zealand Health Strategy referred to in section 4 of the Pae Ora (Healthy Futures) Act 2022
 
 **previous employer** has the meaning set out in section 57(3)
 
@@ -38,3 +38,4 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *equal employment opportunities programme*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 5 *good employer*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 5 *member*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5 *New Zealand health strategy*: replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
