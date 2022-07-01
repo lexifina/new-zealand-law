@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Contempt of Court Act 2019 (2019 No 44): section 29

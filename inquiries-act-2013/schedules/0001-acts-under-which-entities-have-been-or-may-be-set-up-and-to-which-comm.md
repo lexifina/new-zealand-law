@@ -29,7 +29,6 @@
 | Maori Reserved Land Act 1955 |  | s 74 |
 | Maritime Transport Act 1994 |  | ss 58, 235, 246E, 246F, and cl 10 of Schedule 2 |
 | Mental Health (Compulsory Assessment and Treatment) Act 1992 |  | ss 95, 104 |
-| New Zealand Public Health and Disability Act 2000 |  | s 71 |
 | Niue Act 1966 |  | s 75 |
 | Petroleum Demand Restraint Act 1981 |  | s 4 |
 | Plumbers, Gasfitters, and Drainlayers Act 2006 |  | s 118 |
@@ -55,6 +54,8 @@
 | Treaty of Waitangi Act 1975 |  | cl 8 of Schedule 2 |
 | Veterinarians Act 2005 |  | s 48 |
 | War Pensions Act 1954 |  | s 13 |
+
+> Schedule 1: amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 > Schedule 1: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 
