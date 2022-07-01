@@ -14,7 +14,7 @@
 
   - **(f)** prescribing the matters, circumstances, or conditions that are suitability concerns:
 
-  - **(g)** prescribing the application fee for a licence, or a method of calculating that fee:
+  - **(g)**
 
   - **(h)** prescribing additional matters to which the Bank must have regard in determining an application for a licence:
 
@@ -44,4 +44,5 @@
 
 ## History
 
+- Section 73(1)﻿(g): repealed, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 73(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

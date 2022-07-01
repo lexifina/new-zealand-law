@@ -1,5 +1,7 @@
 # Section 80: Protection from liability for Bank, etc
 
-- **(1)** This section applies to the Bank, every director, officer, and employee of the Bank, and any person appointed by the Bank under section 51(1)﻿(b).
+*[repealed]*
 
-- **(2)** No person to whom this section applies is liable for an act done or omitted to be done in the performance or exercise in good faith of the person's functions, duties, or powers under this Act.
+## History
+
+- Section 80: repealed, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

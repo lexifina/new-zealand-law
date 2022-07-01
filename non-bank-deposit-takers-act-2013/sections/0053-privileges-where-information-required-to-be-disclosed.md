@@ -14,9 +14,9 @@
 
   - **(c)** to require the return of such communication or information if it is seized by a person exercising a power of search pending determination of the claim to privilege.
 
-- **(3)** If a person refuses to disclose a communication or information on the ground that it is privileged under this section, the Governor may apply to a District Court Judge for an order determining whether the claim of privilege is valid; and, for the purpose of determining any such application, the District Court Judge may require the communication or information to be produced to him or her.
+- **(3)** If a person refuses to disclose a communication or information on the ground that it is privileged under this section, the Bank may apply to a District Court Judge for an order determining whether the claim of privilege is valid; and, for the purpose of determining any such application, the District Court Judge may require the communication or information to be produced to him or her.
 
-- **(4)** A District Court Judge may, on the application of the Governor, disallow a privilege claimed under this section if the Judge is satisfied that the claim to privilege would, under section 67(1) of the Evidence Act 2006, be disallowed in a proceeding.
+- **(4)** A District Court Judge may, on the application of the Bank, disallow a privilege claimed under this section if the Judge is satisfied that the claim to privilege would, under section 67(1) of the Evidence Act 2006, be disallowed in a proceeding.
 
 - **(5)** Subsection (6) applies to documents that are books of account or accounting records referred to in section 55(1) of the Evidence Act 2006.
 
@@ -29,3 +29,8 @@
 - **(7)** Section 65 of the Evidence Act 2006 (which relates to waiver of privilege) applies in respect of any privilege under this section.
 
 - **(8)** Nothing in this section affects the application of section 60 of the Evidence Act 2006.
+
+## History
+
+- Section 53(3): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 53(4): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

@@ -24,7 +24,7 @@
 
 - **(2)** Despite subsection (1), the following are not NBDTs:
 
-  - **(a)** a bank that is a registered bank under the Reserve Bank of New Zealand Act 1989:
+  - **(a)** a bank that is a registered bank under the Banking (Prudential Supervision) Act 1989:
 
   - **(b)** a local authority:
 
@@ -40,4 +40,5 @@
 
 - Section 5(1)﻿(a)﻿(i): replaced, on 1 December 2014, by section 96(1).
 - Section 5(1)﻿(c)﻿(ii): replaced, on 1 December 2014, by section 96(2).
+- Section 5(2)﻿(a): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 5(2)﻿(d): amended, on 1 December 2014, by section 96(3).

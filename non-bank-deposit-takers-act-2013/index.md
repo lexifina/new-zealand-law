@@ -15,7 +15,7 @@
 - [Section 6: Related party defined](sections/0006-related-party-defined.md)
 - [Section 7: Bank's function under this Act](sections/0007-bank-s-function-under-this-act.md)
 - [Section 8: Principles to take into account when exercising powers](sections/0008-principles-to-take-into-account-when-exercising-powers.md)
-- [Section 9: Bank to have regard to directions about government policy objectives](sections/0009-bank-to-have-regard-to-directions-about-government-policy-objectives.md)
+- [Section 9: Bank to have regard to directions about government policy objectives](sections/0009-bank-to-have-regard-to-directions-about-government-policy-objectives.md) *(repealed)*
 - [Section 10: Act binds the Crown](sections/0010-act-binds-the-crown.md)
 
 ### Part 2: Licensing and prudential regulation
@@ -154,6 +154,8 @@
 
 ### Part 4: Miscellaneous provisions
 
+> Heading: repealed, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
 
 *Exemptions*
 
@@ -176,8 +178,8 @@
 
 *Protection from liability and indemnity*
 
-- [Section 80: Protection from liability for Bank, etc](sections/0080-protection-from-liability-for-bank-etc.md)
-- [Section 81: Indemnity for Bank, etc](sections/0081-indemnity-for-bank-etc.md)
+- [Section 80: Protection from liability for Bank, etc](sections/0080-protection-from-liability-for-bank-etc.md) *(repealed)*
+- [Section 81: Indemnity for Bank, etc](sections/0081-indemnity-for-bank-etc.md) *(repealed)*
 
 *Other miscellaneous provisions*
 
@@ -191,7 +193,7 @@
 
 - [Section 87: Transitional arrangements for pre-existing NBDTs](sections/0087-transitional-arrangements-for-pre-existing-nbdts.md)
 - [Section 88: Exemptions continue in force](sections/0088-exemptions-continue-in-force.md)
-- [Section 89: Transitional references in Reserve Bank of New Zealand Act 1989](sections/0089-transitional-references-in-reserve-bank-of-new-zealand-act-1989.md)
+- [Section 89: Transitional references in Reserve Bank of New Zealand Act 1989](sections/0089-transitional-references-in-reserve-bank-of-new-zealand-act-1989.md) *(repealed)*
 
 *FMA to consult with Bank before recommending statutory management of NBDT*
 

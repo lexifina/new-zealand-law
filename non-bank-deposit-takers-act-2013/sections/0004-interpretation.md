@@ -14,7 +14,7 @@
 
   - **(d)** a person in whose voting securities the NBDT has a direct or indirect qualifying interest of 20% or more
 
-  **Bank** means the Reserve Bank of New Zealand constituted under the Reserve Bank of New Zealand Act 1989
+  **Bank** means the Reserve Bank of New Zealand continued under the Reserve Bank of New Zealand Act 2021
 
   **borrowing group**, in relation to an NBDT, means the NBDT and all its guaranteeing subsidiaries
 
@@ -60,7 +60,7 @@
 
   **governing document** means the rules and instruments constituting, or defining the constitution of, an entity
 
-  **Governor** means the Governor of the Bank appointed under the Reserve Bank of New Zealand Act 1989
+  **Governor** means a person who occupies the position of Governor of the Bank (whether the person is appointed under section 82 or 96 of the Reserve Bank of New Zealand Act 2021)
 
   **guaranteeing subsidiary**, in relation to an NBDT, means a subsidiary of the NBDT that—
 
@@ -188,7 +188,9 @@
 
 ## History
 
+- Section 4(1) *Bank*: replaced, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 4(1) *debt security* paragraph (a): amended, on 1 December 2014, by section 95(1).
+- Section 4(1) *Governor*: replaced, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 4(1) *NBDT regulated offer*: inserted, on 1 December 2014, by section 95(3).
 - Section 4(1) *trust deed*: replaced, on 1 December 2014, by section 95(3).
 - Section 4(1) *trustee*: replaced, on 1 December 2014, by section 95(3).
