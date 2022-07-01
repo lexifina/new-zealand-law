@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 103(1)
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 New Zealand Public Health and Disability (Schedule 4B) Order 2021
@@ -56,7 +58,7 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 New Zealand Public Health and Disability Amendment Act 2010
 
-Health and Disability (Establishment of Southern DHB) Order 2010 (SR 2010/78): clause 4
+Health and Disability (Establishment of Southern DHB) Order 2010
 
 Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
@@ -70,7 +72,7 @@ Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 
 Crown Entities Act 2004 (2004 No 115): section 200
 
-Health (Geographical Areas of District Health Boards) Order 2004 (SR 2004/227): clause 3
+Health (Geographical Areas of District Health Boards) Order 2004
 
 New Zealand Public Health and Disability Amendment Act 2003
 
