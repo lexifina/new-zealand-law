@@ -6,8 +6,6 @@ In this Act, unless the context otherwise requires,—
 
 **department** means any public service agency as defined in section 5 of the Public Service Act 2020
 
-**district health board** means a district health board established by or under section 19 of the New Zealand Public Health and Disability Act 2000
-
 **gang** means any organisation, association, or group of persons—
 
 - **(a)** that is known by a name that is the same as, or substantially similar to, any of the following:
@@ -100,11 +98,13 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** includes the grounds of—
 
-  - **(i)** any public hospital or health facility that is owned by, or is under the control of, a district health board; and
+  - **(i)** Health New Zealand; and
 
   - **(ii)** any public swimming pool or aquatic centre that is owned by, or is under the control of, a local authority; but
 
 - **(d)** excludes any residential dwelling that is owned by, or is under the control of, Kāinga Ora–Homes and Communities or a local authority
+
+**Health New Zealand** has the meaning in section 4 of the Pae Ora (Healthy Futures) Act 2022
 
 **integrated school** has the same meaning as State integrated school in section 10(1) of the Education and Training Act 2020
 
@@ -135,7 +135,10 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 4 *department*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 4 *district health board*: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 4 *Government premises* paragraph (c)﻿(i): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 4 *Government premises* paragraph (d): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 4 *Health New Zealand*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 4 *integrated school*: replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 4 *school* paragraph (d): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 4 *school* paragraph (e): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
