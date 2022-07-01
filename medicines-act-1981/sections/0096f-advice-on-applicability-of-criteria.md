@@ -14,7 +14,7 @@
 
   - **(b)** taken any such submissions into account.
 
-- **(3)** Sections 74 to 86 of the New Zealand Public Health and Disability Act 2000 apply, with all necessary modifications, to the establishment and procedures of a committee that is to be established or that has been established under subsection (1)﻿(a) as if it were an inquiry board under that Act.
+- **(3)** Parts 2 and 3 of the Inquiries Act 2013 apply, with all necessary modifications, to the establishment and procedures of a committee that is to be, or has been, established under subsection (1) as if it were an inquiry established that Act.
 
 - **(4)** The Minister may agree with an applicant whose application relates to the work of a committee, body, or association established or requested under subsection (1)﻿(a) or (b) that the applicant will pay, or contribute towards the payment of, any costs incurred or to be incurred by the committee or body or association in the examination of aspects of the applicant's application that, in the Minister's opinion, could have significant commercial benefits (whether or not that examination also benefits the public).
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 96F: inserted, on 28 May 2002, by section 6 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
+- Section 96F(3): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).

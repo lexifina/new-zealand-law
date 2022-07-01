@@ -23,6 +23,8 @@ See also PCO editorial conventions for consolidations.
 
 Medicines Amendment Act 2022
 
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
+
 Drug and Substance Checking Legislation Act 2021 (2021 No 50): section 19
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
@@ -82,8 +84,6 @@ Medicines Amendment Act 2003
 Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14)
 
 Health and Disability Services (Safety) Act 2001 (2001 No 93): section 58(1)
-
-New Zealand Public Health and Disability Act 2000 (2000 No 91): section 111(1)
 
 Medicines Amendment Act 1999
 

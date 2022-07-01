@@ -12,6 +12,9 @@
 
 - **(4)** Subsection (3) is subject to sections 55D and 55E.
 
+- **(5)** Subsection (1) does not apply to Health New Zealand established by section 11 of the Pae Ora (Healthy Futures) Act 2022.
+
 ## History
 
 - Section 55F: inserted, on 18 September 2004, by section 17 of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 55F(5): inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
