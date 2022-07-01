@@ -34,7 +34,7 @@ The following sections are inserted after section 6:
 
   - **(b)** the manner in which, and the persons to whom, information may be disclosed under this Act:
 
-  - **(c)** the broad role of each authority referred to in paragraph (a)(i) to (x) of the definition of appropriate authority in section 3(1):
+  - **(c)** the broad role of each authority referred to in paragraph (a)﻿(i) to (x) of the definition of appropriate authority in section 3(1):
 
   - **(d)** the protections and remedies available under this Act and the Human Rights Act 1993 if the disclosure of information in accordance with this Act leads to victimisation of the person making the disclosure:
 

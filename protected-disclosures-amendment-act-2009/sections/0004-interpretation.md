@@ -6,15 +6,11 @@
 
   - **(g)** a person who works for the organisation as a volunteer without reward or expectation of reward for that work
 
-  .
-
 - **(3)** Paragraph (b) of the definition of **Ombudsman** in section 3 is amended by omitting whom an Ombudsman and substituting whom the Chief Ombudsman.
 
 - **(4)** Section 3 is amended by repealing the definition of **public official** and substituting the following definition:
 
   **public official** means a person who is an employee of a public sector organisation
-
-  .
 
 - **(5)** Section 3 is amended by adding the following subsection as subsection (2):
 
