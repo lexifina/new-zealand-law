@@ -10,7 +10,7 @@
 
   - **(d)** that is a corporation or an associated person or a subsidiary of a corporation to which an Order in Council made under section 38 of the Corporations (Investigation and Management) Act 1989 applies; or
 
-  - **(e)** that is a registered bank or an associated person of a registered bank or a subsidiary of a registered bank to which an Order in Council made under section 117 of the Reserve Bank of New Zealand Act 1989 applies.
+  - **(e)** that is a registered bank or an associated person of a registered bank or a subsidiary of a registered bank to which an Order in Council made under section 117 of the Banking (Prudential Supervision) Act 1989 applies.
 
 - **(2)** This section applies notwithstanding anything to the contrary contained in the Insolvency Act 1967 or the Insolvency Act 2006 or the Companies Act 1993.
 
@@ -36,5 +36,6 @@
 
 - Section 17(1)﻿(b): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 17(1)﻿(c): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 17(1)﻿(e): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 17(2): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 17(2): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
