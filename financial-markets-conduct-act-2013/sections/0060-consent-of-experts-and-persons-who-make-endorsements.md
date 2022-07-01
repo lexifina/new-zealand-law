@@ -12,7 +12,7 @@
 
 - **(3)** In this section and section 83(3),—
 
-  **approved rating agency** means a rating agency nominated or approved under section 80 of the Reserve Bank of New Zealand Act 1989, section 86 of the Non-bank Deposit Takers Act 2013, or section 62 of the Insurance (Prudential Supervision) Act 2010
+  **approved rating agency** means a rating agency nominated or approved under section 80 of the Banking (Prudential Supervision) Act 1989, section 86 of the Non-bank Deposit Takers Act 2013, or section 62 of the Insurance (Prudential Supervision) Act 2010
 
   **endorsement** means a statement that—
 
@@ -30,4 +30,5 @@
 
 ## History
 
+- Section 60(3) *approved rating agency*: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 60(3) *approved rating agency*: amended, on 1 May 2014, by section 102 of the Non-bank Deposit Takers Act 2013 (2013 No 104).

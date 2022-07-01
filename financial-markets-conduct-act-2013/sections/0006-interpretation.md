@@ -582,7 +582,7 @@
 
   **register of offers of financial products** means the register of offers of financial products kept under Schedule 2
 
-  **registered bank** has the same meaning as in section 2(1) of the Reserve Bank of New Zealand Act 1989
+  **registered bank** has the same meaning as in section 2(1) of the Banking (Prudential Supervision) Act 1989
 
   **registered scheme** means a managed investment scheme that is registered on the register of managed investment schemes
 
@@ -878,6 +878,7 @@
 - Section 6(1) *qualified auditor*: replaced, on 1 April 2014, by section 46(4) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *qualified statutory accountant*: inserted, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 6(1) *register entry*: replaced, on 9 August 2017, by section 47(3) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 6(1) *registered bank*: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 6(1) *regulated client money or property service*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *regulated financial advice*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *retail client*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).

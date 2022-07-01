@@ -16,8 +16,12 @@
 
   - **(g)** A is a product holder of a body corporate and the body corporate's constitution gives the product holder pre-emptive rights on the transfer of the product, if all product holders of the products have pre-emptive rights on the same terms; or
 
-  - **(h)** A is an operator of a designated settlement system (as defined in section 156M(1) of the Reserve Bank of New Zealand Act 1989) and is acting in the ordinary course of that business.
+  - **(h)** A is an operator of a designated settlement system (as defined in section 156M(1) of the Banking (Prudential Supervision) Act 1989) and is acting in the ordinary course of that business.
 
 - **(2)** Subsection (1)﻿(a) to (h) do not apply to a person if the person is currently declared by the FMA, by notice under section 562(1)﻿(i), to be a person that is not exempt under any of those paragraphs.
 
 - **(3)** For the purposes of subsection (1)﻿(e), a trustee may be a bare trustee even if he or she is entitled as a trustee to be remunerated out of the income or property of the trust.
+
+## History
+
+- Section 238(1)﻿(h): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
