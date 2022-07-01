@@ -6,13 +6,13 @@
 
 - **(3)** The Bank must provide to the Minister the annual report under section 239 before the later of the following:
 
-  - **(a)** 1 October 2022:
+  - **(a)** 1 October 2022:
 
   - **(b)** the date that is 3 months after the main commencement date.
 
 - **(4)** The statements and information referred to in section 247(1) that will be included in the annual report must be forwarded to the Auditor-General under that section before the later of the following:
 
-  - **(a)** 1 September 2022:
+  - **(a)** 1 September 2022:
 
   - **(b)** the date that is 2 months after the main commencement date.
 

@@ -7,3 +7,7 @@
 - **(3)** However, any provision that has not earlier been brought into force comes into force on 1 October 2022.
 
 - **(4)** An Order in Council made under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 2(2): this Act (except section 6, subpart 6 of Part 6, and Schedule 1) brought into force, on 1 July 2022, by clause 2 of the Reserve Bank of New Zealand Act 2021 Commencement Order 2022 (SL 2022/145).
