@@ -1,6 +1,6 @@
 # Section 140A: Trust accounts for levy money payable to Director-General
 
-- **(1)** Where an order under section 137 or 140AA provides that funds from which payments of levy are made are to be held on trust in separate accounts, the persons responsible for collecting the levy must each keep a bank account (in this section referred to as a trust account) at a registered bank within the meaning of the Reserve Bank of New Zealand Act 1989; and—
+- **(1)** Where an order under section 137 or 140AA provides that funds from which payments of levy are made are to be held on trust in separate accounts, the persons responsible for collecting the levy must each keep a bank account (in this section referred to as a trust account) at a registered bank within the meaning of the Banking (Prudential Supervision) Act 1989; and—
 
   - **(a)** ensure that the account is so named as to identify that it is a trust account kept by the person responsible for collecting the levy for the purposes of the order; and
 
@@ -39,6 +39,7 @@
 ## History
 
 - Section 140A: inserted, on 26 November 1997, by section 94 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 140A(1): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 140A(1): amended, on 28 May 2015, by section 6 of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).
 - Section 140A(2)﻿(a): amended, on 28 May 2015, by section 6 of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).
 - Section 140A(3): amended, on 28 May 2015, by section 6 of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).

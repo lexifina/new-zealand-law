@@ -8,7 +8,7 @@
 
   - **(a)** keep an account—
 
-    - **(i)** at a registered bank within the meaning of the Reserve Bank of New Zealand Act 1989; and
+    - **(i)** at a registered bank within the meaning of the Banking (Prudential Supervision) Act 1989; and
 
     - **(ii)** named in a way that identifies it as a trust account kept by the person responsible for collecting the levy; and
 
@@ -39,3 +39,4 @@
 ## History
 
 - Section 100O: inserted, on 18 September 2012, by section 39 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 100O(3)﻿(a)﻿(i): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

@@ -14,7 +14,7 @@
 
   - **(f)**
 
-  - **(g)** DHBs, as defined in section 6 of the New Zealand Public Health and Disability Act 2000.
+  - **(g)** Health New Zealand, as defined in section 4 of the Pae Ora (Healthy Futures) Act 2022.
 
 - **(2)** An emergency is,—
 
@@ -82,6 +82,7 @@
 - Section 87(1)﻿(d): replaced, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 87(1)﻿(e): repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 87(1)﻿(f): repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 87(1)﻿(g): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 87(9): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 87(10)﻿(e): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 86(11): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
