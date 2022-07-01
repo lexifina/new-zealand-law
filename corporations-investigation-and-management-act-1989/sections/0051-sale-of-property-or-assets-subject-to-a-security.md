@@ -62,9 +62,9 @@
 
     - **(ii)** another person (who is not the corporation that granted the security interest) on behalf of the enforcing counterparty, under the terms of an arrangement evidenced in writing.
 
-- **(9)** Terms and expressions defined in section 122A of the Reserve Bank of New Zealand Act 1989 and used in subsection (8) have in that subsection the same meanings as in that section.
+- **(9)** Terms and expressions defined in section 122A of the Banking (Prudential Supervision) Act 1989 and used in subsection (8) have in that subsection the same meanings as in that section.
 
-- **(10)** Section 122B of the Reserve Bank of New Zealand Act 1989 applies with all necessary modifications for the purposes of subsection (8)﻿(b) (and those modifications include treating references to section 122(9A)﻿(b) of that Act as references to subsection (8)﻿(b) of this section and treating references to the grantor as references to the corporation that granted the security interest).
+- **(10)** Section 122B of the Banking (Prudential Supervision) Act 1989 applies with all necessary modifications for the purposes of subsection (8)﻿(b) (and those modifications include treating references to section 122(9A)﻿(b) of that Act as references to subsection (8)﻿(b) of this section and treating references to the grantor as references to the corporation that granted the security interest).
 
 ## History
 
@@ -82,4 +82,6 @@
 - Section 51(7): added, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 51(8): inserted, on 31 August 2019, by section 17(4) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 51(9): inserted, on 31 August 2019, by section 17(4) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 51(9): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 51(10): inserted, on 31 August 2019, by section 17(4) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 51(10): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
