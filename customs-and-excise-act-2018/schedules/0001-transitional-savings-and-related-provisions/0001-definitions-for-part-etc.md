@@ -26,10 +26,14 @@
 
   - **(b)** research levies imposed on imported goods under the Heavy Engineering Research Levy Act 1978:
 
-  - **(c)** levies imposed under Schedule 4A of the New Zealand Public Health and Disability Act 2000:
+  - **(c)** levies imposed under Schedule 6 of the Pae Ora (Healthy Futures) Act 2022:
 
   - **(d)** levies imposed on imported goods under section 227 of the Climate Change Response Act 2002.
 
 - **(8)** In this Part, references to goods are to be read in accordance with section 54(1A) or 56(1A) of the 1996 Act where necessary or appropriate for giving effect to this Part.
 
 - **(9)** Sections 109 and 110 of this Act apply in relation to the continuing functions under the 1996 Act that the chief executive, Customs, or any Customs officer has as a result of this Part or otherwise, and references to duty in those sections are to be read accordingly.
+
+## History
+
+- Schedule 1 clause 1(7)﻿(c): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
