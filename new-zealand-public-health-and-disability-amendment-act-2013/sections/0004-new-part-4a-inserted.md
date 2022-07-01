@@ -112,7 +112,7 @@ On and after the commencement of this Part, neither the Crown nor a DHB may pay 
 
 ## 70E: Claims of unlawful discrimination in respect of this Act or family care policy precluded
 
-- **(1)** In this section, *specified allegation* means any assertion to the effect that a person's right to freedom from discrimination on 1 or more of the grounds stated in section 21(1)(b), (h), (i), and (l) of the Human Rights Act 1993, being the right affirmed by section 19 of the New Zealand Bill of Rights Act 1990, has been breached—
+- **(1)** In this section, *specified allegation* means any assertion to the effect that a person's right to freedom from discrimination on 1 or more of the grounds stated in section 21(1)﻿(b), (h), (i), and (l) of the Human Rights Act 1993, being the right affirmed by section 19 of the New Zealand Bill of Rights Act 1990, has been breached—
 
   - **(a)** by this Part; or
 
@@ -136,9 +136,9 @@ On and after the commencement of this Part, neither the Crown nor a DHB may pay 
 
   - **(b)** the jurisdiction of the Human Rights Review Tribunal or of a court to hear and determine proceedings that arise out of a complaint described in paragraph (a).
 
-- **(6)** Despite subsection (5)(b), if in proceedings to which that subsection applies the Human Rights Review Tribunal or a court finds that a specified allegation has been proved, the Human Rights Review Tribunal or the court may grant no remedy other than the declaration described in subsection (7).
+- **(6)** Despite subsection (5)﻿(b), if in proceedings to which that subsection applies the Human Rights Review Tribunal or a court finds that a specified allegation has been proved, the Human Rights Review Tribunal or the court may grant no remedy other than the declaration described in subsection (7).
 
-- **(7)** The declaration that may be granted by the Human Rights Review Tribunal or the court in proceedings to which subsection (5)(b) applies is a declaration that the policy to which the finding relates is inconsistent with the right to freedom from discrimination affirmed by section 19 of the New Zealand Bill of Rights Act 1990.
+- **(7)** The declaration that may be granted by the Human Rights Review Tribunal or the court in proceedings to which subsection (5)﻿(b) applies is a declaration that the policy to which the finding relates is inconsistent with the right to freedom from discrimination affirmed by section 19 of the New Zealand Bill of Rights Act 1990.
 
 ## 70F: Certificates relating to family care policies
 
