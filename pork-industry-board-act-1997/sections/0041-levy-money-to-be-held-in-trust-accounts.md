@@ -1,6 +1,6 @@
 # Section 41: Levy money to be held in trust accounts
 
-- **(1)** Where any licensed premises are (regularly or from time to time) used for the slaughter of pigs, the licensee must keep for those premises a bank account (in this section referred to as a trust account) at a registered bank within the meaning of the Reserve Bank of New Zealand Act 1989; and—
+- **(1)** Where any licensed premises are (regularly or from time to time) used for the slaughter of pigs, the licensee must keep for those premises a bank account (in this section referred to as a trust account) at a registered bank within the meaning of the Banking (Prudential Supervision) Act 1989; and—
 
   - **(a)** ensure that it is so named as to identify those premises and that it is a trust account kept by the licensee for the purposes of this section; and
 
@@ -41,3 +41,7 @@
 - **(6)** A person who ceases to be the licensee of licensed premises must continue to maintain the trust account referred to in this section until all levy money payable to the Director-General in respect of the period during which the person was licensee of the premises has been paid.
 
 - **(7)** Nothing in subsection (6) limits or affects any obligation or liability under this Act of any person who has become the licensee of any licensed premises.
+
+## History
+
+- Section 41(1): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
