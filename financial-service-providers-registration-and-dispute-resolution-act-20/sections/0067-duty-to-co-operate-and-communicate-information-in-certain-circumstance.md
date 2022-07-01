@@ -8,7 +8,7 @@
 
   - **(c)** if A has reasonable grounds to believe that a member that is a registered bank, a licensed insurer, or a licensed NBDT has contravened or is likely to contravene any of the following Acts in a material respect, communicate that fact to the Reserve Bank:
 
-    - **(i)** the Reserve Bank of New Zealand Act 1989:
+    - **(i)** the Banking (Prudential Supervision) Act 1989:
 
     - **(ii)** the Insurance (Prudential Supervision) Act 2010:
 
@@ -33,3 +33,4 @@
 ## History
 
 - Section 67: replaced, on 15 March 2021, by section 93 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 67(1)﻿(c)﻿(i): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

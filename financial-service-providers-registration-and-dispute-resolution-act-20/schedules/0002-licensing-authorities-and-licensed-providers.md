@@ -14,11 +14,13 @@ This schedule identifies—
 | --- | --- | --- | --- | --- |
 | The Minister (within the meaning of the Financial Markets Conduct Act 2013) |  | Persons that operate a financial product market that is licensed under Part 5 of the Financial Markets Conduct Act 2013 |  | Financial Markets Conduct Act 2013 |
 |  |  |  |  |  |
-| Reserve Bank of New Zealand |  | Registered banks |  | Reserve Bank of New Zealand Act 1989 |
+| Reserve Bank of New Zealand |  | Registered banks |  | Banking (Prudential Supervision) Act 1989 |
 | Financial Markets Authority |  | Licensed supervisors in respect of debt securities and managed investment schemes |  | Financial Markets Supervisors Act 2011 |
 | Reserve Bank of New Zealand |  | Licensed insurers |  | Insurance (Prudential Supervision) Act 2010 |
 | Financial Markets Authority |  | Persons who hold, or are authorised bodies under, a market services licence |  | Financial Markets Conduct Act 2013 |
 | Reserve Bank of New Zealand |  | Licensed NBDTs |  | Non-bank Deposit Takers Act 2013 |
+
+> Schedule 2: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 > Schedule 2: amended, on 15 March 2021, by section 96(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
