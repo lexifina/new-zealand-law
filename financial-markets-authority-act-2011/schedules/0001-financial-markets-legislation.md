@@ -48,7 +48,7 @@ Industrial and Provident Societies Act 1908
 
 Limited Partnerships Act 2008
 
-Part 5C of the Reserve Bank of New Zealand Act 1989
+Part 5C of the Banking (Prudential Supervision) Act 1989
 
 Secret Commissions Act 1910
 
@@ -57,6 +57,8 @@ Trustee Companies Act 1967
 Trustee Companies Management Act 1975
 
 Trusts Act 2019
+
+> Schedule 1 Part 2: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 > Schedule 1 Part 2: amended, on 30 January 2021, by section 180 of the Trusts Act 2019 (2019 No 38).
 
