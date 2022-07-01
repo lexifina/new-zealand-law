@@ -2,7 +2,7 @@
 
 *Made under s 5*
 
-### 1: Amendments to New Zealand Public Health and Disability Act 2000
+### Part 1: Amendments to New Zealand Public Health and Disability Act 2000
 
 ### Section 5(7)
 
@@ -13,8 +13,6 @@ Omit the words Residual Health Management Unit (RHMU) and substitute the words C
 Insert, after the definition of *Crown funding agreement*:
 
 **CHFA** means the Crown Health Financing Agency continued by section 57
-
-.
 
 Omit from the definition of *publicly-owned health and disability organisation* the expression RHMU and substitute the expression CHFA.
 
@@ -56,7 +54,7 @@ Repeal and substitute:
 
 - **(c)** CHFA.
 
-### 2: Amendments to other Acts
+### Part 2: Amendments to other Acts
 
 ### Crown Entities Act 2004 (2004 No 115)
 
@@ -71,8 +69,6 @@ Omit from Part 1 of Schedule 1 the item relating to the Residual Health Manageme
 Insert in section 2(1), after the definition of *Crown entity*:
 
 **CHFA** means the Crown Health Financing Agency continued by section 57 of the New Zealand Public Health and Disability Act 2000
-
-.
 
 Omit from the definition of *publicly-owned health and disability organisation* in section 2(1) the expression RHMU and substitute the expression CHFA.
 
