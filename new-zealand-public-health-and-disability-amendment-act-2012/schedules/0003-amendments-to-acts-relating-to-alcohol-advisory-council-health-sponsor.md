@@ -16,8 +16,6 @@ Section 2(1): insert in its appropriate alphabetical order:
 
 **HPA** means the Health Promotion Agency established by section 57 of the New Zealand Public Health and Disability Act 2000
 
-.
-
 Definition of **publicly-owned health and disability organisation** in section 2(1): insert the HPA, after any DHB,.
 
 ### Official Information Act 1982 (1982 No 156)

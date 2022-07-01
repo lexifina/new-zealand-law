@@ -10,7 +10,7 @@ Section 92 is amended by adding the following subsections:
 
   - **(c)** amending or replacing the table in Schedule 4B, and amending, omitting, or reinserting the description of the method for determining variable rates.
 
-- **(6)** Regulations under subsection (5)(c) may be made only—
+- **(6)** Regulations under subsection (5)﻿(c) may be made only—
 
   - **(a)** for the purpose of aligning the rates for classes of alcohol under this Act with the classification system applied to alcoholic beverages under Part B of the Excise and Excise-equivalent Duties Table (as defined in section 76A of the Customs and Excise Act 1996); and
 

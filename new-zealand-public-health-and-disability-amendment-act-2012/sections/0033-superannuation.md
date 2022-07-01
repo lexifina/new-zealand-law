@@ -2,8 +2,8 @@
 
 - **(1)** Any employee of the Crown Health Financing Agency who, immediately before becoming an employee of a department, is a contributor to the Government Superannuation Fund under Part 2 or 2A of the Government Superannuation Fund Act 1956 is deemed, for the purpose of that Act, to be employed in the Government service so long as he or she continues to be an employee of the department.
 
-- **(2)** The Government Superannuation Fund Act 1956 applies to the person in all respects as if the person's service as an employee of the Agency were Government service.
+- **(2)** The Government Superannuation Fund Act 1956 applies to the person in all respects as if the person's service as an employee of the Agency were Government service.
 
 - **(3)** Subsection (1) does not entitle a person to become a contributor to the Government Superannuation Fund if the person has ceased to be a contributor.
 
-- **(4)** For the purpose of applying the Government Superannuation Fund Act 1956, the chief executive of the department is the controlling authority.
+- **(4)** For the purpose of applying the Government Superannuation Fund Act 1956, the chief executive of the department is the controlling authority.

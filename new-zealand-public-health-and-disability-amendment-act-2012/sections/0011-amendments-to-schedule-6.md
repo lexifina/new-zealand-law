@@ -5,5 +5,3 @@
 - **(2)** The definition of **organisation** in clause 1 of Schedule 6 is amended by repealing paragraph (c) and substituting the following paragraph:
 
   - **(c)** HPA:
-
-  .

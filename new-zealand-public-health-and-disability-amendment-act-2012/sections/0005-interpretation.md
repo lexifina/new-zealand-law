@@ -7,5 +7,3 @@
 - **(3)** Section 6(1) is amended by inserting the following definition in its appropriate alphabetical order:
 
   **HPA** means the Health Promotion Agency established by section 57
-
-  .
