@@ -2,4 +2,8 @@
 
 - **(1)** The Minister may from time to time report on the progress being made in implementing the principles set out in section 9.
 
-- **(2)** A report under subsection (1) may be included in any report made under section 8(4) of the New Zealand Public Health and Disability Act 2000 on the progress being made in implementing the New Zealand Disability Strategy.
+- **(2)** A report under subsection (1) may be included in any report referred to in clause 7 of Schedule 1 of the Pae Ora (Healthy Futures) Act 2022 on the progress being made in implementing the New Zealand disability strategy.
+
+## History
+
+- Section 10(2): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
