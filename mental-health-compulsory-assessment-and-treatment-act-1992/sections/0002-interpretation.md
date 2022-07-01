@@ -128,7 +128,7 @@
 
   **service** means a service for the treatment and rehabilitation of persons with mental disorders, being a service—
 
-  - **(a)** funded by or through a Crown funding agreement within the meaning of section 10(1) of the New Zealand Public Health and Disability Act 2000; or
+  - **(a)** funded by the Crown under the New Zealand Health Plan within the meaning of section 4 of the Pae Ora (Healthy Futures) Act 2022; or
 
   - **(b)** a service provided by, or managed by, an institution that was, immediately before the commencement of this Act, a licensed institution under section 9 of the Mental Health Act 1969
 
@@ -184,7 +184,7 @@
 - Section 2(1) *relative*: inserted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) *second period*: inserted, on 1 April 2000, by section 2(4) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 2(1) *service*: replaced, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 2(1) *service* paragraph (a): replaced, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(1) *service* paragraph (a): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(1) *special patient*: replaced, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 2(1) *special patient* paragraph (a)﻿(ii): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) *special patient* paragraph (da): inserted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
