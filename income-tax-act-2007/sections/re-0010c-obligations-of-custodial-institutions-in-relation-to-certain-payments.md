@@ -12,7 +12,7 @@
 
 ### When this section does not apply
 
-- **(2)** This section does not apply to a custodial institution that is the specified operator of a designated settlement system under the Reserve Bank of New Zealand Act 1989.
+- **(2)** This section does not apply to a custodial institution that is the specified operator of a designated settlement system under the Banking (Prudential Supervision) Act 1989.
   The exclusion extends to a nominee or agent of the specified operator.
 
 ### Obligation to withhold
@@ -35,7 +35,7 @@
 
   - **(a)** that holds financial assets or financial instruments as a bare trustee on account for another person; and
 
-  - **(b)** whose activities are supervised or regulated under the Financial Markets Conduct Act 2013, the Financial Markets Authority Act 2011, the Financial Advisers Act 2008, or the Reserve Bank of New Zealand Act 1989, or are supervised or regulated under corresponding legislation in another jurisdiction.
+  - **(b)** whose activities are supervised or regulated under the Financial Markets Conduct Act 2013, the Financial Markets Authority Act 2011, the Financial Advisers Act 2008, or the Banking (Prudential Supervision) Act 1989, or are supervised or regulated under corresponding legislation in another jurisdiction.
 
 ### Meaning of end investor
 
@@ -72,8 +72,10 @@
 ## History
 
 - Section RE 10C: inserted, on 1 April 2020, by section 181 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RE 10C(2): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section RE 10C(3): amended (with effect on 1 April 2020), on 30 March 2021, by section 132(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RE 10C(6)﻿(b): replaced (with effect on 1 April 2020), on 30 March 2021, by section 132(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section RE 10C(6)﻿(b): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section RE 10C(7)﻿(a)﻿(ii): replaced (with effect on 1 April 2020), on 30 March 2022, by section 161(1) (and see section 161(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RE 10C(7B) heading: inserted (with effect on 1 April 2020), on 30 March 2022, by section 161(2) (and see section 161(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RE 10C(7B): inserted (with effect on 1 April 2020), on 30 March 2022, by section 161(2) (and see section 161(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

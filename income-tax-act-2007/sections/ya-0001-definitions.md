@@ -5894,7 +5894,7 @@ PAYE, RWT, and certain other items)
 
 **registered as a charitable entity**
 
-**registered bank** means a registered bank as defined in section 2 of the Reserve Bank of New Zealand Act 1989
+**registered bank** means a registered bank as defined in section 2 of the Banking (Prudential Supervision) Act 1989
 
 **registered person** is defined in section 2 of the Goods and Services Tax Act 1985
 
@@ -8682,6 +8682,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *refundability cap*: inserted (with effect on 1 April 2019), on 25 March 2020, by section 29(9) (and see section 29(11) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section YA 1 *refundable tax credit*: replaced, on 1 April 2018, by section 243(61) (and see section 243(90) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *registered as a charitable entity*: repealed, on 1 July 2008, by section 48(4) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section YA 1 *registered bank*: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section YA 1 *reimbursement payment*: inserted (with effect on 1 April 2018), on 18 March 2019, by section 278(32) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 *reinsurance grandparenting start day*: inserted, on 1 July 2010, by section 557(178) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *reinvestment profit*: repealed, on 1 April 2014, by section 127(46) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

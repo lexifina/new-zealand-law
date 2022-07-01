@@ -30,10 +30,14 @@
 
 ### Bank or building society
 
-- **(7)** If a premium is paid by a registered bank, as defined in section 2 of the Reserve Bank of New Zealand Act 1989, or a building society on behalf of a person to the insurer or to some other person not carrying on a business in New Zealand through a fixed establishment in New Zealand,—
+- **(7)** If a premium is paid by a registered bank, as defined in section 2 of the Banking (Prudential Supervision) Act 1989, or a building society on behalf of a person to the insurer or to some other person not carrying on a business in New Zealand through a fixed establishment in New Zealand,—
 
   - **(a)** the bank or building society is not an agent of the insurer; and
 
   - **(b)** the person who provides the bank or building society with the funds from which the premium is paid is an agent of the insurer.
 
 *Defined in this Act: agent, building society, business, fixed establishment, income, income tax, insured person, insurer, New Zealand, pay, premium, registered bank, return of income*
+
+## History
+
+- Section HD 16(7): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

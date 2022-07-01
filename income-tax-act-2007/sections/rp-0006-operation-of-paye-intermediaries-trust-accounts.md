@@ -2,7 +2,7 @@
 
 ### Nature of account
 
-- **(1)** A PAYE intermediary’s trust account must be named as a trust account and established at a registered bank within the meaning of the Reserve Bank of New Zealand Act 1989.
+- **(1)** A PAYE intermediary’s trust account must be named as a trust account and established at a registered bank within the meaning of the Banking (Prudential Supervision) Act 1989.
 
 ### Deposits
 
@@ -44,6 +44,7 @@
 
 ## History
 
+- Section RP 6(1): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section RP 6(2)﻿(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 544(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 6(3)﻿(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 544(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 6(3)﻿(d): amended (with effect on 1 April 2008), on 6 October 2009, by section 544(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -32,7 +32,7 @@
 
     - **(i)** a Crown research institute:
 
-    - **(ii)** a district health board:
+    - **(ii)** Health New Zealand:
 
     - **(iii)** a tertiary education organisation, including a foreign tertiary education organisation:
 
@@ -60,6 +60,7 @@
 
 - Section LY 3: inserted, on 1 April 2019, by section 10 (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section LY 3(1)﻿(d): replaced, on 1 April 2020, by section 40(1) (and see section 38 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LY 3(2)﻿(d)﻿(ii): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section LY 3(2)﻿(d)﻿(iii): replaced (with effect on 1 April 2019), on 23 March 2020, by section 163(1) (and see section 163(8) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section LY 3(2)﻿(d)﻿(iv): inserted (with effect on 1 April 2019), on 23 March 2020, by section 163(1) (and see section 163(8) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section LY 3(2)﻿(f): inserted, on 1 April 2020, by section 163(2) (and see section 163(7) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

@@ -21,10 +21,12 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2021–22 Income Year) Order 2022
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
 Taxation (Cost of Living Payments) Act 2022 (2022 No 25):
 Part 2
+
+Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2021–22 Income Year) Order 2022
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
 
@@ -37,6 +39,8 @@ Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2): sections 26, 27
 
 Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52):
 Part 2
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 
 Income Tax (Crown Regional Holdings Limited) Order 2021
 

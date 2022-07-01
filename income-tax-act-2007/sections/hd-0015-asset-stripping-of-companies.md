@@ -28,7 +28,7 @@
 
   - **(b)** the tax obligation is no more than an amount of income tax that arises as a direct result of the performance of the arrangement, and that obligation has been met:
 
-  - **(c)** at the time of the arrangement, the company was under statutory management under the Reserve Bank of New Zealand Act 1989 or the Corporations (Investigation and Management) Act 1989.
+  - **(c)** at the time of the arrangement, the company was under statutory management under the Banking (Prudential Supervision) Act 1989 or the Corporations (Investigation and Management) Act 1989.
 
 ### Director’s liability
 
@@ -99,6 +99,7 @@
 
 ## History
 
+- Section HD 15(2)﻿(c): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section HD 15(8B) heading: inserted, on 29 March 2018, by section 119(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HD 15(8B): inserted, on 29 March 2018, by section 119(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HD 15(9) *company*: inserted, on 29 March 2018, by section 119(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
