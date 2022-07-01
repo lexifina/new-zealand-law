@@ -254,20 +254,26 @@
 
 #### Subpart 6: Transfer of assets, liabilities, and land
 
-- [Section 137: Interpretation in this subpart](sections/0137-interpretation-in-this-subpart.md)
+> Subpart 6: repealed, on the close of 30 June 2022, by section 151(2).
+
+> Heading: repealed, on the close of 30 June 2022, by section 151(2).
+
+> Heading: repealed, on the close of 30 June 2022, by section 151(2).
+
+- [Section 137: Interpretation in this subpart](sections/0137-interpretation-in-this-subpart.md) *(repealed)*
 - [Section 138: Regenerate Christchurch may transfer assets and liabilities](sections/0138-regenerate-christchurch-may-transfer-assets-and-liabilities.md) *(repealed)*
 - [Section 139: Notice of transfer](sections/0139-notice-of-transfer.md) *(repealed)*
 - [Section 140: Residual assets and liabilities transferred to successor organisation](sections/0140-residual-assets-and-liabilities-transferred-to-successor-organisation.md) *(repealed)*
-- [Section 141: Transfer of Crown agreements, etc](sections/0141-transfer-of-crown-agreements-etc.md)
-- [Section 142: Transfer of Crown assets, liabilities, and land to Ōtākaro Limited](sections/0142-transfer-of-crown-assets-liabilities-and-land-to-otakaro-limited.md)
+- [Section 141: Transfer of Crown agreements, etc](sections/0141-transfer-of-crown-agreements-etc.md) *(repealed)*
+- [Section 142: Transfer of Crown assets, liabilities, and land to Ōtākaro Limited](sections/0142-transfer-of-crown-assets-liabilities-and-land-to-otakaro-limited.md) *(repealed)*
 
 *Transfer of designations to Ōtākaro Limited*
 
-- [Section 143: Transfer of designations to Ōtākaro Limited](sections/0143-transfer-of-designations-to-otakaro-limited.md)
+- [Section 143: Transfer of designations to Ōtākaro Limited](sections/0143-transfer-of-designations-to-otakaro-limited.md) *(repealed)*
 
 *Transfer does not affect rights, etc*
 
-- [Section 144: Transfer does not affect rights, etc](sections/0144-transfer-does-not-affect-rights-etc.md)
+- [Section 144: Transfer does not affect rights, etc](sections/0144-transfer-does-not-affect-rights-etc.md) *(repealed)*
 
 #### Subpart 7: Miscellaneous provisions
 

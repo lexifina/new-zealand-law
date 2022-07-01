@@ -27,6 +27,6 @@ Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Greater Christchurch Regeneration Amendment Act 2020
 
-Greater Christchurch Regeneration Act 2016 (2016 No 14): section 151(1)
-
 Land Transfer Act 2017 (2017 No 30): section 250
+
+Greater Christchurch Regeneration Act 2016 (2016 No 14): section 151(1), (2)

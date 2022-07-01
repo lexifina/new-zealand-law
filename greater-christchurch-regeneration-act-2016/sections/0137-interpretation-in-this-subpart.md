@@ -1,13 +1,7 @@
 # Section 137: Interpretation in this subpart
 
-In this subpart,—
+*[repealed]*
 
-**assets** means property of any kind, but excludes land
+## History
 
-**liabilities** includes—
-
-- **(a)** liabilities and obligations under any Act or agreement; and
-
-- **(b)** contingent liabilities
-
-**third party**, in relation to an asset or liability, means a party that has an interest, a right, or an obligation in relation to the asset or liability.
+- Section 137: repealed, on the close of 30 June 2022, by section 151(2).
