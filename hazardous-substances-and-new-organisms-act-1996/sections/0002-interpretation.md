@@ -332,7 +332,7 @@
 
   **prescribed** means prescribed by regulations made or an EPA notice issued under this Act
 
-  **public health** has the same meaning as in section 6(1) of the New Zealand Public Health and Disability Act 2000
+  **public health** has the same meaning as in section 4 of the Pae Ora (Healthy Futures) Act 2022
 
   **public notice** means—
 
@@ -484,6 +484,7 @@
 - Section 2(1) *prescribed*: inserted, on 30 October 2003, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 2(1) *prescribed*: amended, on 5 September 2015, by section 4(10) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *public health*: substituted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(1) *public health*: amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(1) *public notice*: replaced, on 5 September 2015, by section 4(11) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *qualifying medicine*: inserted, on 30 October 2003, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 2(1) *qualifying organism*: inserted, on 30 October 2003, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
