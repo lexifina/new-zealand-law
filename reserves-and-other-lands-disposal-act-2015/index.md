@@ -14,6 +14,8 @@
 
 ### Part 2: Land dealings
 
+> Heading: replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
 
 *Auckland Art Gallery development*
 
@@ -40,7 +42,7 @@
 - [Section 16: Background](sections/0016-background.md)
 - [Section 17: Mahinepua Bay reserve land set apart as Māori reservation](sections/0017-mahinepua-bay-reserve-land-set-apart-as-maori-reservation.md)
 
-*Nelson–Marlborough District Health Board land*
+*Health New Zealand*
 
 - [Section 18: Interpretation](sections/0018-interpretation.md)
 - [Section 19: Background](sections/0019-background.md)
