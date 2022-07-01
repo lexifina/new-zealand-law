@@ -6,7 +6,7 @@
 
     - **(i)** vested in the Crown; or
 
-    - **(ii)** held in fee simple by the Crown or Housing New Zealand Corporation or the Waikato District Health Board; and
+    - **(ii)** held in fee simple by the Crown or Housing New Zealand Corporation or Health New Zealand; and
 
   - **(b)** any land obtained in exchange for a disposal of RFR land under section 119(1)﻿(c) or 120.
 
@@ -27,3 +27,7 @@
   - **(c)** the RFR period for the land ends; or
 
   - **(d)** the trustees give notice under section 127.
+
+## History
+
+- Section 106(1)﻿(a)﻿(ii): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
