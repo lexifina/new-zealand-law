@@ -26,6 +26,8 @@ Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 
 COVID-19 Public Health Response Amendment Act 2021 (2021 No 48):
 Part 2
 
+Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): section 30

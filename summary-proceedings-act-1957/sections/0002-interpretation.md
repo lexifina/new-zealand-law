@@ -14,7 +14,7 @@
 
     - **(iii)** a building society within the meaning of the Building Societies Act 1965; but
 
-  - **(b)** does not include the Reserve Bank of New Zealand established under the Reserve Bank of New Zealand Act 1989 (except in relation to an account maintained by that bank for an employee of the bank)
+  - **(b)** does not include the Reserve Bank of New Zealand continued under the Reserve Bank of New Zealand Act 2021 (except in relation to an account maintained by that bank for an employee of the bank)
 
   **benefit**—
 
@@ -92,6 +92,8 @@
 
   - **(hb)** section 400 of the Customs and Excise Act 2018; or
 
+  - **(hc)** section 276 of the Reserve Bank of New Zealand Act 2021; or
+
   - **(i)** section 162 of the Animal Welfare Act 1999; or
 
   - **(ia)** section 51X of the Conservation Act 1987; or
@@ -149,6 +151,7 @@
 ## History
 
 - Section 2(1) *bank*: inserted, on 1 November 1998, by section 2 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 2(1) *bank* paragraph (b): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 2(1) *benefit*: replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) *committal for trial*: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 2(1) *constable*: replaced, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
@@ -175,6 +178,7 @@
 - Section 2(1) *infringement notice* paragraph (h): inserted, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) *infringement notice* paragraph (ha): inserted, on 6 June 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 2(1) *infringement notice* paragraph (hb): inserted, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 2(1) *infringement notice* paragraph (hc): inserted, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 2(1) *infringement notice* paragraph (i): inserted, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) *infringement notice* paragraph (ia): inserted, on 21 December 2018, by section 72 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 2(1) *infringement notice* paragraph (ib): inserted, on 21 December 2018, by section 72 of the Conservation (Infringement System) Act 2018 (2018 No 61).
