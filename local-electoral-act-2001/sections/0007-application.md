@@ -14,7 +14,7 @@ This Act applies to—
 
 - **(e)** every election of 1 or more members of a licensing trust; and
 
-- **(f)** every election of 1 or more members of a district health board; and
+- **(f)**
 
 - **(g)** any other election to which this Act, or its predecessors, is applied by any other Act, to the extent provided in that Act; and
 
@@ -27,3 +27,4 @@ This Act applies to—
 ## History
 
 - Section 7(ca): inserted, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 7(f): repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).

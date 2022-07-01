@@ -6,7 +6,7 @@
 
   - **(a)** the publication of that advertisement is authorised in writing by the candidate or the candidate's agent or, in the case of an advertisement relating to more than 1 candidate, the candidates or an agent acting for all of those candidates; and
 
-  - **(b)** the advertisement contains a statement setting out the true name of the person or persons for whom or at whose direction it is published and the address of his or her place of residence or business.
+  - **(b)** the advertisement contains a statement setting out the true name and contact details of the person or persons for whom or at whose direction it is published.
 
 - **(3)** A candidate is not responsible for an act committed by an agent without the consent or connivance of the candidate.
 
@@ -16,7 +16,7 @@
 
   - **(b)** the advertisement contains a statement setting out—
 
-    - **(i)** the true name of the person or persons for whom or at whose direction it is published and the address of his or her residence or place of business; and
+    - **(i)** the true name and contact details of the person or persons for whom or at whose direction it is published; and
 
     - **(ii)** the true name of the organisation or body that has endorsed the publication of the advertisement and the address of the place of business of that organisation or body.
 
@@ -24,6 +24,21 @@
 
 - **(6)** A person who wilfully contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $1,000.
 
+- **(7)** In this section, **contact details** means 1 or more of the following:
+
+  - **(a)** a residential or business address:
+
+  - **(b)** an email address:
+
+  - **(c)** a post office box number:
+
+  - **(d)** a phone number:
+
+  - **(e)** a link to a page on an Internet site, if the page contains 1 or more of the contact details specified in paragraphs (a) to (d).
+
 ## History
 
+- section 113(2)﻿(b): replaced, on 1 July 2022, by section 4(1) of the Local Electoral (Advertising) Amendment Act 2022 (2022 No 37).
+- section 113(4)﻿(b)﻿(i): replaced, on 1 July 2022, by section 4(2) of the Local Electoral (Advertising) Amendment Act 2022 (2022 No 37).
 - Section 113(6): inserted, on 29 June 2013, by section 37 of the Local Electoral Amendment Act 2013 (2013 No 40).
+- section 113(7): inserted, on 1 July 2022, by section 4(3) of the Local Electoral (Advertising) Amendment Act 2022 (2022 No 37).
