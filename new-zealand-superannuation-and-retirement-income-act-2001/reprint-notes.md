@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
+
 Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28): clauses 7, 8(4)
 
 New Zealand Superannuation and Retirement Income (Fair Residency) Amendment Act 2021 (2021 No 46):

@@ -1,6 +1,6 @@
 # Section 19: Hospital rates of New Zealand superannuation
 
-- **(1)** For the purposes of this section, **hospital** means a hospital operated by a District Health Board within the meaning of the New Zealand Public Health and Disability Act 2000; and includes a psychiatric security institution within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992.
+- **(1)** For the purposes of this section, **hospital** means a hospital operated by Health New Zealand established by section 11 of the Pae Ora (Healthy Futures) Act 2022; and includes a psychiatric security institution within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992.
 
 - **(2)** This section applies to a person who is married or in a civil union or in a de facto relationship and who has no dependent children, and a single person who receives New Zealand superannuation, or who becomes entitled to receive New Zealand superannuation.
 
@@ -42,6 +42,7 @@
 
 ## History
 
+- Section 19(1): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 19(1): amended, on 9 November 2020, by section 18(1) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 19(2): amended, on 1 April 2007, by section 4 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 19(2): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
