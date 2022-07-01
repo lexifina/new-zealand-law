@@ -16,7 +16,7 @@ A person (**P**) is ineligible for an accommodation supplement (on the ground of
 
 - **(d)** P has a psychiatric, intellectual, physical, or sensory disability, and—
 
-  - **(i)** P’s accommodation costs are wholly or partly funded under the New Zealand Public Health and Disability Act 2000; or
+  - **(i)** P’s accommodation costs are wholly or partly funded under the Pae Ora (Healthy Futures) Act 2022; or
 
   - **(ii)** P’s care (other than care in P’s own home) is funded wholly or partly under that Act; or
 
@@ -25,3 +25,4 @@ A person (**P**) is ineligible for an accommodation supplement (on the ground of
 ## History
 
 - Section 67(b)﻿(i): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 67(d)﻿(i): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).

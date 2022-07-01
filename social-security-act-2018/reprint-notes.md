@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
+
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
 
 Social Security (Rates of Benefits and Allowances) Order (No 2) 2022
@@ -30,6 +32,8 @@ Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28): clau
 Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38): sections 4–10, 16
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulation 87
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 
 Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25): sections 4–8, 14
 

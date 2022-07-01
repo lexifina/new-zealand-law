@@ -6,4 +6,8 @@
 
   - **(b)** open a bank account, if the applicant or beneficiary does not hold one, and give MSD details of it.
 
-- **(2)** **Bank account**, in this section, means an account with a bank that is a registered bank (as defined in section 2(1) of the Reserve Bank of New Zealand Act 1989), a private savings bank, a credit union, a building society, or a non-bank deposit taker (as defined in section 5 of the Non-bank Deposit Takers Act 2013).
+- **(2)** **Bank account**, in this section, means an account with a bank that is a registered bank (as defined in section 2(1) of the Banking (Prudential Supervision) Act 1989), a private savings bank, a credit union, a building society, or a non-bank deposit taker (as defined in section 5 of the Non-bank Deposit Takers Act 2013).
+
+## History
+
+- Section 111(2): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

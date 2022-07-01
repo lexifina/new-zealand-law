@@ -10,10 +10,15 @@
 
 - **(2)** However, temporary additional support must not be granted in respect of the cost of residential care services supplied to a person who has a psychiatric, intellectual, physical, or sensory disability if—
 
-  - **(a)** the person’s accommodation costs are wholly or partly funded under the New Zealand Public Health and Disability Act 2000; or
+  - **(a)** the person’s accommodation costs are wholly or partly funded under the Pae Ora (Healthy Futures) Act 2022; or
 
-  - **(b)** the person’s care (other than care in the person’s own home) is wholly or partly funded under the New Zealand Public Health and Disability Act 2000.
+  - **(b)** the person’s care (other than care in the person’s own home) is wholly or partly funded under the Pae Ora (Healthy Futures) Act 2022.
 
 - **(3)** Temporary additional support granted under subsection (1) must be granted in the prescribed amount and for the prescribed period.
 
 - **(4)** This section is subject to clause 20 (how commitments for temporary additional support may be affected by debt, or health or disability, insurance payment) of Schedule 3.
+
+## History
+
+- Section 96(2)﻿(a): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 96(2)﻿(b): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).

@@ -8,6 +8,10 @@
 
     - **(i)** the person has a psychiatric, intellectual, physical, or sensory disability; and
 
-    - **(ii)** the person’s accommodation costs or care (other than care in the person’s own home) is wholly or partly funded under the New Zealand Public Health and Disability Act 2000.
+    - **(ii)** the person’s accommodation costs or care (other than care in the person’s own home) is wholly or partly funded under the Pae Ora (Healthy Futures) Act 2022.
 
 - **(2)** Regulations made under section 426 (use of disability allowance to fund specified expenses) must not be inconsistent with this section.
+
+## History
+
+- Section 86(b)﻿(ii): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).

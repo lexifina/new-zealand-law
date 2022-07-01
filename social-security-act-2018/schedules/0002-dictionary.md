@@ -438,7 +438,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** means a hospital care institution as defined in section 58(4) of the Health and Disability Services (Safety) Act 2001; but
 
-- **(b)** in sections 206 and 207, means a hospital operated by a district health board within the meaning of the New Zealand Public Health and Disability Act 2000
+- **(b)** in sections 206 and 207, means a hospital operated by Health New Zealand within the meaning of section 4 of the Pae Ora (Healthy Futures) Act 2022
 
 **in a relationship**, for a person, means that the person is—
 
@@ -798,7 +798,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(f)** services within that home intended to provide satisfying activity to the person (including the provision of educational, social, recreational, and other activities); or
 
-- **(g)** clinical support services, including personal health services (within the meaning of the New Zealand Public Health and Disability Act 2000), consultations with a medical practitioner, pharmaceuticals, incontinence aids, and other treatment costs
+- **(g)** clinical support services, including personal health services (within the meaning of the Pae Ora (Healthy Futures) Act 2022), consultations with a medical practitioner, pharmaceuticals, incontinence aids, and other treatment costs
 
 **residential requirement** is defined in section 16 for the purposes of Part 2
 
@@ -1094,6 +1094,8 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *full-time student* paragraph (a)﻿(ii): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
+> Schedule 2 *hospital* paragraph (b): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
 > Schedule 2 *incentive payment*: amended, on 6 June 2019, by section 11(2) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 
 > Schedule 2 *Income Test 1* paragraph (a): amended, on 1 April 2021, by clause 3(1)﻿(a) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021 (LI 2021/16).
@@ -1127,6 +1129,8 @@ In this Act, unless the context otherwise requires,—
 > Schedule 2 *NCEA level 2*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 2 *principal temporary caregiver*: inserted, on 1 July 2021, by section 6 of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+
+> Schedule 2 *residential care services* paragraph (g): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 > Schedule 2 *responsible department* paragraph (b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 
