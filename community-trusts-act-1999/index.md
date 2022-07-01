@@ -45,6 +45,6 @@
 *Other matters*
 
 - [Section 19: Sale of shares in trustee bank's successor company](sections/0019-sale-of-shares-in-trustee-bank-s-successor-company.md)
-- [Section 20: Section 64 of Reserve Bank of New Zealand Act 1989 not to apply to community trusts](sections/0020-section-64-of-reserve-bank-of-new-zealand-act-1989-not-to-apply-to-com.md)
+- [Section 20: Section 64 of Banking (Prudential Supervision) Act 1989 not to apply to community trusts](sections/0020-section-64-of-banking-prudential-supervision-act-1989-not-to-apply-to.md)
 - [Section 21: Application of Trusts Act 2019](sections/0021-application-of-trusts-act-2019.md)
 - [Section 22: Fees](sections/0022-fees.md)
