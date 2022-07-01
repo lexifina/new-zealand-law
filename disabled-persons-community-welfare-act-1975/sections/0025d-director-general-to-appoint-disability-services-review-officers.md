@@ -23,10 +23,11 @@
 
   - **(b)** the entry into residential care of the person; or
 
-  - **(c)** any Crown funding agreement or service agreement or an arrangement of the kind described in section 88 of the New Zealand Public Health and Disability Act 2000 for residential care services for the person.
+  - **(c)** the New Zealand Health Plan or any service agreement or an arrangement of the kind described in section 94 of the Pae Ora (Healthy Futures) Act 2022 for residential care services for the person.
 
 - **(5)** The Ministry of Health must supply all the secretarial and administrative services that the review officer needs to carry out his or her functions.
 
 ## History
 
 - Section 25D: substituted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 25D(4)﻿(c): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).

@@ -10,8 +10,6 @@ In this Act, unless the context otherwise requires,—
 
 **assessment**, in relation to a disabled person, means the process of assessing the various factors involved in determining his potential capacity to benefit from training, sheltered employment, and day care
 
-**Crown funding agreement** has the same meaning as in section 6(1) of the New Zealand Public Health and Disability Act 2000
-
 **day care** means the care of a disabled person for a period during the day under adequate supervision in an occupational centre
 
 **Director-General**,—
@@ -22,11 +20,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** otherwise, as appropriate, means that Director-General, or that chief executive, or both
 
-**disability services** has the same meaning as disability support services has in section 6(1) of the New Zealand Public Health and Disability Act 2000
-
 **disabled person** means any person who suffers from physical or mental disablement to such a degree that he is seriously limited in the extent to which he can engage in the activities, pursuits, and processes of everyday life
 
-**district health board** means a district health board established by or under section 19 of the New Zealand Public Health and Disability Act 2000
+**disability support services** has the meaning in section 4 of the Pae Ora (Healthy Futures) Act 2022
+
+**Health New Zealand** has the meaning in section 4 of the Pae Ora (Healthy Futures) Act 2022
 
 **home**, except in relation to section 14,—
 
@@ -36,9 +34,13 @@ In this Act, unless the context otherwise requires,—
 
 **lease** includes a licence; and **lessee** has a corresponding meaning
 
+**Māori Health Authority** has the meaning in section 4 of the Pae Ora (Healthy Futures) Act 2022
+
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
 **Minister**, in relation to any provisions of this Act, means, subject to any enactment, the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of those provisions
+
+**New Zealand Health Plan** has the meaning in section 50 of the Pae Ora (Healthy Futures) Act 2022
 
 **occupational centre** means a place where a disabled person who has a seriously limited or no capacity for work, can take part in appropriate activities under supervision
 
@@ -48,7 +50,7 @@ In this Act, unless the context otherwise requires,—
 
 **review officer** means a person appointed under section 25D(1)
 
-**service agreement** has the same meaning as in section 6(1) of the New Zealand Public Health and Disability Act 2000
+**service agreement** means an agreement in which 1 or more health entities as defined in section 4 of the Pae Ora (Healthy Futures) Act 2022 agree to provide money to a person in return for the person providing services within the meaning of section 4 of that Act or arranging for the provision of those services
 
 **sheltered employment** means employment for disabled persons in suitable occupations under conditions less stringent than those found in normal work situations
 
@@ -65,20 +67,24 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *Advisory Council* or *Council*: repealed, on 26 October 1988, by section 2 of the Disabled Persons Community Welfare Amendment Act 1988 (1988 No 146).
 - Section 2 *approved specialist*: inserted, on 1 July 1993, by section 26(1) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2 *Area Health Board specialist*: repealed, on 1 July 1993, by section 26(1) of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 2 *Crown funding agreement*: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2 *Crown funding agreement*: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2 *department*: repealed, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 *Director-General*: substituted, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 *Director-General* paragraph (b): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
-- Section 2 *disability services*: substituted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 2 *district health board*: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2 *disability services*: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2 *disability support services*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2 *district health board*: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2 *funder*: repealed, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2 *Health Funding Authority*: repealed, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2 *Health New Zealand*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2 *home*: substituted, on 1 July 1993, by section 26(1) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2 *home* paragraph (b): substituted, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2 *hospital board specialist*: repealed, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2 *local authority*: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2 *Māori Health Authority*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2 *medical practitioner*: substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2 *Minister*: substituted, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2 *New Zealand Health Plan*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2 *partner*: inserted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2 *partner*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 2 *purchase agreement*: repealed, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -87,6 +93,6 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *residential care services*: inserted, on 16 December 1997, by section 2(1) of the Disabled Persons Community Welfare Amendment Act 1997 (1997 No 69).
 - Section 2 *residential care services*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 2 *review officer*: inserted, on 16 December 1997, by section 2(1) of the Disabled Persons Community Welfare Amendment Act 1997 (1997 No 69).
-- Section 2 *service agreement*: substituted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2 *service agreement*: replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2 *spouse*: inserted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2 *spouse*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
