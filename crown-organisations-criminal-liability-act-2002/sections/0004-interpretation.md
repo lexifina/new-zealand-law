@@ -32,7 +32,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(h)** the Parliamentary Counsel Office:
 
-- **(i)** the Parliamentary Service
+- **(i)** the Parliamentary Service:
+
+- **(j)** the Māori Health Authority
 
 **interdepartmental venture** has the meaning given in section 5 of the Public Service Act 2020
 
@@ -45,4 +47,5 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *Crown organisation*: amended, on 7 August 2020, by section 110(2) of the Public Service Act 2020 (2020 No 40).
 - Section 4 *departmental agency*: inserted, on 7 August 2020, by section 110(3) of the Public Service Act 2020 (2020 No 40).
 - Section 4 *government department*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 4 *government-related organisation* paragraph (j): inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 4 *interdepartmental venture*: inserted, on 7 August 2020, by section 110(3) of the Public Service Act 2020 (2020 No 40).
