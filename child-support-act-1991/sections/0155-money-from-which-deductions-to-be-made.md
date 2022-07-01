@@ -24,7 +24,7 @@
 
 - **(4)** For the purposes of this Act, unless the context otherwise requires, **bank** means—
 
-  - **(a)** any registered bank within the meaning of that term in section 2 of the Reserve Bank of New Zealand Act 1989:
+  - **(a)** any registered bank within the meaning of that term in section 2 of the Banking (Prudential Supervision) Act 1989:
 
   - **(b)** any trustee bank or trustee bank's successor company (within the meaning of those terms in section 4 of the Trustee Banks Restructuring Act Repeal Act 1999):
 
@@ -36,5 +36,6 @@
 
 ## History
 
+- Section 155(4)﻿(a): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 155(4)﻿(b): amended, on 21 May 1999, pursuant to section 5 of the Trustee Banks Restructuring Act Repeal Act 1999 (1999 No 53).
 - Section 155(4)﻿(e): amended, on 30 June 1995, pursuant to section 2(2) of the Banking Act Repeal Act 1995 (1995 No 32).
