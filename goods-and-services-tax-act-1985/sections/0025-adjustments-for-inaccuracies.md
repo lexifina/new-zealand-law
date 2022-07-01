@@ -140,11 +140,11 @@
 
 - **(7)** In this section,—
 
-  **Pharmac** means the Pharmaceutical Management Agency established by section 46 of the New Zealand Public Health and Disability Act 2000
+  **Pharmac** means the Pharmaceutical Management Agency continued by section 67 of the Pae Ora (Healthy Futures) Act 2022
 
-  **Pharmac agreement** means an agreement to which Pharmac is a party and under which Pharmac agrees to list a pharmaceutical on the pharmaceutical schedule as defined in section 6 of the New Zealand Public Health and Disability Act 2000
+  **Pharmac agreement** means an agreement to which Pharmac is a party and under which Pharmac agrees to list a pharmaceutical on the pharmaceutical schedule as defined in section 4 of the Pae Ora (Healthy Futures) Act 2022
 
-  **pharmaceutical** means a pharmaceutical as defined in section 6 of the New Zealand Public Health and Disability Act 2000.
+  **pharmaceutical** means a pharmaceutical as defined in section 4 of the Pae Ora (Healthy Futures) Act 2022.
 
 ## History
 
@@ -175,4 +175,4 @@
 - Section 25(4): replaced, on 30 March 2022, by section 31(7) (and see section 31(11) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 25(5): replaced, on 30 March 2022, by section 31(7) (and see section 31(11) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 25(6): added (with effect on 3 December 1985), on 8 August 1986, by section 20(10) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 25(7): inserted, on 1 July 2018, by section 400(3) (and see section 400(4) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 25(7): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
