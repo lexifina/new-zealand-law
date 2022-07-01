@@ -8,7 +8,7 @@
 
   - **(a)** the Accident Compensation Corporation:
 
-  - **(b)** a DHB (as defined in section 6(1) of the New Zealand Public Health and Disability Act 2000):
+  - **(b)** Health New Zealand (as defined in section 4 of the Pae Ora (Healthy Futures) Act 2022):
 
   - **(c)** the Department of Corrections:
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 11(2): replaced, on 6 December 2014, by section 7 of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 11(2) *agency* paragraph (b): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
