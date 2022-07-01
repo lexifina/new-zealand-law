@@ -62,7 +62,7 @@
 
 - **(7)** Where regulations made under this Act provide for the payment of a levy to a Marketing Authority, they may also—
 
-  - **(a)** require every person liable to pay the levy, or every person of any kind or description liable to pay the levy, to keep (in relation to that person, or in relation to that person and some other matter or thing) at a registered bank within the meaning of the Reserve Bank of New Zealand Act 1989 a bank account (in this subsection and subsections (8) to (11) referred to as a trust account); and
+  - **(a)** require every person liable to pay the levy, or every person of any kind or description liable to pay the levy, to keep (in relation to that person, or in relation to that person and some other matter or thing) at a registered bank within the meaning of the Banking (Prudential Supervision) Act 1989 a bank account (in this subsection and subsections (8) to (11) referred to as a trust account); and
 
   - **(b)** require every person required to keep a trust account to—
 
@@ -120,6 +120,7 @@
 - Section 3(4): repealed, on 29 September 1993, by section 2 of the Primary Products Marketing Amendment Act 1993 (1993 No 152).
 - Section 3(6): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 3(7): inserted, on 17 December 1997, by section 2 of the Primary Products Marketing Amendment Act 1997 (1997 No 108).
+- Section 3(7)﻿(a): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 3(8): inserted, on 17 December 1997, by section 2 of the Primary Products Marketing Amendment Act 1997 (1997 No 108).
 - Section 3(9): inserted, on 17 December 1997, by section 2 of the Primary Products Marketing Amendment Act 1997 (1997 No 108).
 - Section 3(10): inserted, on 17 December 1997, by section 2 of the Primary Products Marketing Amendment Act 1997 (1997 No 108).
