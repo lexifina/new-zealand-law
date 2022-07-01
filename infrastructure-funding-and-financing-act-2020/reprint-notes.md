@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
+
 Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): sections 54–75
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
