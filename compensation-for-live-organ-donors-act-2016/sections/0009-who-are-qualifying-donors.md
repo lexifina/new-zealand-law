@@ -6,7 +6,7 @@
 
   - **(b)** both the donor surgery and the surgery to implant the organ will be carried out in New Zealand; and
 
-  - **(c)** the recipient of the organ is eligible to receive services funded under the New Zealand Public Health and Disability Act 2000; and
+  - **(c)** the recipient of the organ is eligible to receive services funded under the Pae Ora (Healthy Futures) Act 2022; and
 
   - **(d)** the organ will be collected, implanted, and dealt with lawfully.
 
@@ -20,4 +20,5 @@
 
 ## History
 
+- Section 9(1)﻿(c): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 9(3): inserted, on 17 November 2019, by section 5 of the Organ Donors and Related Matters Act 2019 (2019 No 65).

@@ -30,7 +30,7 @@
 
   **parental leave** has the meaning given by section 2(1) of the Parental Leave and Employment Protection Act 1987 (including the meaning given by paragraph (b) of that definition)
 
-  **registered bank** has the meaning given by section 2(1) of the Reserve Bank of New Zealand Act 1989
+  **registered bank** has the meaning given by section 2(1) of the Banking (Prudential Supervision) Act 1989
 
   **shareholder-employee** has the meaning given by section 6(1) of the Accident Compensation Act 2001
 
@@ -42,3 +42,4 @@
 
 - Schedule 2 clause 1(1) *employee* paragraph (b): replaced (with effect on 30 March 2017), on 29 March 2018, by section 419(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 2 clause 1(1) *employer* paragraph (a)﻿(ii): replaced (with effect on 30 March 2017), on 29 March 2018, by section 419(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Schedule 2 clause 1(1) *registered bank*: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
