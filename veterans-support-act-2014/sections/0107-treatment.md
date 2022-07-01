@@ -18,7 +18,7 @@
 
   - **(a)** the veteran is a member of the armed forces and the Defence Force is paying or contributing to the cost of the treatment; or
 
-  - **(b)** the treatment is available under the New Zealand Public Health and Disability Act 2000; or
+  - **(b)** the treatment is available under the Pae Ora (Healthy Futures) Act 2022; or
 
   - **(c)** ACC is paying or contributing to the cost of the treatment.
 
@@ -27,4 +27,5 @@
 - Section 107(1A): inserted, on 1 October 2020, by section 17(1) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 107(1B): inserted, on 1 October 2020, by section 17(1) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 107(2)﻿(a): amended, on 1 October 2020, by section 17(2) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
+- Section 107(2)﻿(b): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 107(2)﻿(c): amended, on 1 October 2020, by section 17(2) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
