@@ -44,7 +44,7 @@
 
   - **(b)** Aotearoa Fisheries Limited is not to be regarded as being included with another person merely because the other person holds, or benefits from, income shares in Aotearoa Fisheries Limited; and
 
-  - **(c)** no bank registered under the Reserve Bank of New Zealand Act 1989 is to be regarded as being included with any other person merely because the bank has, in the ordinary course of its business as a financier, been granted any interest in quota owned by that person.
+  - **(c)** no bank registered under the Banking (Prudential Supervision) Act 1989 is to be regarded as being included with any other person merely because the bank has, in the ordinary course of its business as a financier, been granted any interest in quota owned by that person.
 
 - **(7)**
 
@@ -57,4 +57,5 @@
 - Section 79(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 79(6)﻿(a): substituted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 79(6)﻿(b): substituted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 79(6)﻿(c): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 79(7): repealed, on 1 October 2021, by section 79(7).

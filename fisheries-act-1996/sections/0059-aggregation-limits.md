@@ -82,7 +82,7 @@
 
   - **(b)** no person is to be regarded as being included with any other person merely because either or both of those persons would be included with Te Ohu Kai Moana Trustee Limited but for paragraph (a); and
 
-  - **(c)** no bank registered under the Reserve Bank of New Zealand Act 1989 is to be regarded as being included with any other person merely because the bank has, in the ordinary course of its business as a financier, been granted any interest in quota owned by the person; and
+  - **(c)** no bank registered under the Banking (Prudential Supervision) Act 1989 is to be regarded as being included with any other person merely because the bank has, in the ordinary course of its business as a financier, been granted any interest in quota owned by the person; and
 
   - **(d)** no person is to be regarded as included with any other person solely because they are both beneficiaries of the same trust.
 
@@ -104,4 +104,5 @@
 - Section 59(11): added, on 1 October 2001, by section 9(2) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 59(11)﻿(a): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 59(11)﻿(b): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 59(11)﻿(c): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 59(12): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

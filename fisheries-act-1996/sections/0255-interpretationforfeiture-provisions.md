@@ -56,7 +56,7 @@
 
 - **(5)** No quota owned by any person is associated quota merely because of any relationship between that person and Te Ohu Kai Moana Trustee Limited or any other person and Te Ohu Kai Moana Trustee Limited.
 
-- **(6)** No quota owned by any bank registered under the Reserve Bank of New Zealand Act 1989 is to be regarded as associated quota merely because the bank has in the ordinary course of its business as a financier become the owner of that quota.
+- **(6)** No quota owned by any bank registered under the Banking (Prudential Supervision) Act 1989 is to be regarded as associated quota merely because the bank has in the ordinary course of its business as a financier become the owner of that quota.
 
 - **(7)** No quota owned by any licensed NBDT (within the meaning of section 4(1) of the Non-bank Deposit Takers Act 2013) is to be regarded as associated quota merely because the licensed NBDT has in the ordinary course of its business as a financier become the owner of that quota.
 
@@ -65,4 +65,5 @@
 - Section 255: substituted, on 1 October 2001, by section 24 of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 255(4): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 255(5): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 255(6): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 255(7): inserted, on 8 September 2018, by section 55 of the Statutes Amendment Act 2018 (2018 No 27).
