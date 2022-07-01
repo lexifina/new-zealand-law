@@ -2,7 +2,7 @@
 
 - **(1)** The Secretary must, for the purposes of this subpart, establish at a bank a victims’ claims trust bank account.
 
-- **(2)** The bank must be a registered bank as defined in section 2(1) of the Reserve Bank of New Zealand Act 1989.
+- **(2)** The bank must be a registered bank as defined in section 2(1) of the Banking (Prudential Supervision) Act 1989.
 
 - **(3)** The bank at which the account is established—
 
@@ -18,4 +18,5 @@
 
 ## History
 
+- Section 54(2): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 54(5): amended, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
