@@ -30,6 +30,8 @@ Game Animal Council
 
 Heritage New Zealand Pouhere Taonga
 
+Māori Health Authority
+
 Maori Purposes Fund Board
 
 Maori Soldiers Trust
@@ -52,7 +54,7 @@ New Zealand Registered Architects’ Board
 
 New Zealand Vice Chancellors’ Committee
 
-Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund
+Ngarimu VC and 28th (Māori) Battalion Memorial Scholarship Fund
 
 Ngāti Whakaue Education Endowment Trust Board
 
@@ -127,6 +129,8 @@ Workforce development councils established under section 363 of the Education an
 > Schedule 2 Game Animal Council: inserted, on 28 November 2013, by section 41(2) of the Game Animal Council Act 2013 (2013 No 98).
 
 > Schedule 2 Heritage New Zealand Pouhere Taonga: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+> Schedule 2 Māori Health Authority: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 > Schedule 2 Māori Television Service: inserted, on 8 May 2003, by section 60 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003 (2003 No 21).
 

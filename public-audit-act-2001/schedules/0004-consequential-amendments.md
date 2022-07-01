@@ -224,7 +224,7 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Act 1945 (1945 No 33)
+### Ngarimu VC and 28th (Māori) Battalion Memorial Scholarship Fund Act 1945 (1945 No 33)
 
 *Amendment(s) incorporated in the Act(s)*.
 
