@@ -521,7 +521,7 @@
 - [Section 297: Chief executive may supply information concerning specified fines defaulters to commercial carriers](sections/0297-chief-executive-may-supply-information-concerning-specified-fines-defa.md) *(repealed)*
 - [Section 298: Information matching to verify social security benefit matters](sections/0298-information-matching-to-verify-social-security-benefit-matters.md)
 - [Section 299: Information matching to recover costs of visa holder's social security benefit from sponsor](sections/0299-information-matching-to-recover-costs-of-visa-holder-s-social-security.md)
-- [Section 300: Information matching to determine eligibility or liability to pay for publicly funded health and disability support services](sections/0300-information-matching-to-determine-eligibility-or-liability-to-pay-for.md)
+- [Section 300: Information matching to determine eligibility or liability to pay for services](sections/0300-information-matching-to-determine-eligibility-or-liability-to-pay-for.md)
 - [Section 301: Disclosure of immigration information to verify eligibility for publicly funded services](sections/0301-disclosure-of-immigration-information-to-verify-eligibility-for-public.md)
 - [Section 302: Disclosure of information to enable Department to check identity, character, and status](sections/0302-disclosure-of-information-to-enable-department-to-check-identity-chara.md)
 - [Section 303: Disclosure of information to enable specified agencies to check identity and character](sections/0303-disclosure-of-information-to-enable-specified-agencies-to-check-identi.md)

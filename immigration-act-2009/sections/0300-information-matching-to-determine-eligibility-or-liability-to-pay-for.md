@@ -1,20 +1,20 @@
-# Section 300: Information matching to determine eligibility or liability to pay for publicly funded health and disability support services
+# Section 300: Information matching to determine eligibility or liability to pay for services
 
 - **(1)** The purpose of this section is to facilitate the disclosure of information between the Department and the responsible department to enable the responsible department to determine—
 
-  - **(a)** a person's eligibility for access to publicly funded health and disability support services; or
+  - **(a)** a person's eligibility for access to services; or
 
-  - **(b)** a person's liability to pay for publicly funded health and disability support services the person has received.
+  - **(b)** a person's liability to pay for services the person has received.
 
 - **(2)** The chief executive of the Department and the chief executive of the responsible department may, for the purposes of this section, make arrangements between them in writing for the disclosure of information under this section.
 
 - **(3)** In accordance with those arrangements, the chief executive of the responsible department may supply to the chief executive of the Department identifying information about—
 
-  - **(a)** a person who seeks access to publicly funded health and disability support services; or
+  - **(a)** a person who seeks access to services; or
 
-  - **(b)** a person for whom access is sought to publicly funded health and disability support services; or
+  - **(b)** a person for whom access is sought to services; or
 
-  - **(c)** a person who has received publicly funded health and disability support services.
+  - **(c)** a person who has received services.
 
 - **(4)** The chief executive of the Department may compare the information he or she receives with information that the Department holds about the person.
 
@@ -90,10 +90,19 @@
 
   **identifying information** means information that identifies a person, such as the person’s full name, date or place of birth, gender, or alias or a unique identifying number used for the person
 
-  **publicly funded health and disability support services** means health services and disability support services funded under the New Zealand Public Health and Disability Act 2000
+  **responsible department** means the department of State for the time being responsible for the administration of the Pae Ora (Healthy Futures) Act 2022.
 
-  **responsible department** means the department of State for the time being responsible for the administration of the New Zealand Public Health and Disability Act 2000.
+  **services** has the meaning in section 4 of the Pae Ora (Healthy Futures) Act 2022
 
 ## History
 
+- Section 300 heading: amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 300(1)﻿(a): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 300(1)﻿(b): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 300(3)﻿(a): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 300(3)﻿(b): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 300(3)﻿(c): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 300(8A): inserted, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).
+- Section 300(9) *publicly funded health and disability support services*: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 300(9) *responsible department*: amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 300(9) *services*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
