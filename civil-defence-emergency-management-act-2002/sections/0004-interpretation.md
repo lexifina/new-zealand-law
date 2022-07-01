@@ -72,7 +72,7 @@ In this Act, unless the context otherwise requires,—
 
 **hazard** means something that may cause, or contribute substantially to the cause of, an emergency
 
-**health and disability services** means health services and disability support services within the meaning of the New Zealand Public Health and Disability Act 2000
+**health and disability services** means services as defined in section 4 of the Pae Ora (Healthy Futures) Act 2022
 
 **lifeline utility** means an entity named or described in Part A of Schedule 1, or that carries on a business described in Part B of Schedule 1
 
@@ -112,7 +112,7 @@ In this Act, unless the context otherwise requires,—
 
 **owner**, in relation to a structure, includes (but is not limited to) a person who owns part of the structure
 
-**provider of health and disability services** means provider within the meaning of the New Zealand Public Health and Disability Act 2000
+**provider of health and disability services** means a provider as defined in section 4 of the Pae Ora (Healthy Futures) Act 2022
 
 **public place** means a place that, at any material time, is—
 
@@ -195,7 +195,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *emergency services*: amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 4 *emergency services*: amended, at 9.59 pm on 29 November 2016, by section 4(4) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 *Group Recovery Manager*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
-- Section 4 *health and disability services*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 4 *health and disability services*: replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 4 *hospital and health service*: repealed, at 9.59 pm on 29 November 2016, by section 4(6) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 4 *Local Recovery Manager*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
@@ -203,7 +203,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *National Recovery Manager*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 *national transition period*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 *owner*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
-- Section 4 *provider of health and disability services*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 4 *provider of health and disability services*: replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 4 *recovery*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 *recovery activities*: repealed, at 9.59 pm on 29 November 2016, by section 4(7) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 *recovery activity*: inserted, at 9.59 pm on 29 November 2016, by section 4(7) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
