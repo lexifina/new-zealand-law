@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
+
 Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2):
 Part 1
 
