@@ -228,7 +228,7 @@
 - [Section 106: Disposals for charitable purposes](sections/0106-disposals-for-charitable-purposes.md)
 - [Section 107: Disposals to tenants](sections/0107-disposals-to-tenants.md)
 - [Section 108: Disposals by Housing New Zealand Corporation](sections/0108-disposals-by-housing-new-zealand-corporation.md)
-- [Section 109: Disposals by Capital and Coast District Health Board](sections/0109-disposals-by-capital-and-coast-district-health-board.md)
+- [Section 109: Disposals by Health New Zealand](sections/0109-disposals-by-health-new-zealand.md)
 - [Section 110: RFR landowner’s obligations under this subpart](sections/0110-rfr-landowners-obligations-under-this-subpart.md)
 
 *Notices*
