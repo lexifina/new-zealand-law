@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20): section 40
+
 Intelligence and Security (Review) Amendment Act 2021
 
 Secondary Legislation Act 2021 (2021 No 7): section 3

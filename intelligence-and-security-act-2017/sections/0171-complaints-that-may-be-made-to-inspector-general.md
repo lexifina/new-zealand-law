@@ -11,3 +11,9 @@
   - **(b)** the Director-General of the relevant intelligence and security agency agrees in writing.
 
 - **(4)** The Speaker of the House of Representatives on behalf of 1 or more members of Parliament may complain about any act, omission, practice, policy, or procedure of an intelligence and security agency.
+
+- **(5)** The ability to complain under this section is in addition to the ability to make a protected disclosure under the Protected Disclosures (Protection of Whistleblowers) Act 2022.
+
+## History
+
+- Section 171(5): inserted, on 1 July 2022, by section 40 of the Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20).
