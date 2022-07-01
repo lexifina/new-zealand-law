@@ -12,7 +12,7 @@
 
   - **(b)** includes services intended to prevent, or lessen the prevalence or severity of, illness or injury; and
 
-  - **(c)** includes any services within the meaning of the New Zealand Public Health and Disability Act 2000; and
+  - **(c)** includes any services within the meaning of the Pae Ora (Healthy Futures) Act 2022; and
 
   - **(d)** includes services intended to enable the detection, the diagnosis, the determination of the nature or extent or prognosis, or the monitoring, of any illness, injury, or other condition, the treatment of which (or the treatment of the effects of which) is or would be providing health or disability services of any kind, for example—
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 5(1)﻿(c): amended, on 17 May 2005, by section 3 of the Health and Disability Services (Safety) Amendment Act 2005 (2005 No 56).
+- Section 5(1)﻿(c): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).

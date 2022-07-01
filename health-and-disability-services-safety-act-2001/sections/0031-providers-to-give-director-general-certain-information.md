@@ -12,7 +12,7 @@
 
 - **(4)** A certified provider must promptly give the Director-General written notice,—
 
-  - **(a)** in the case of a body corporate (other than a District Health Board, some other body corporate that is a Crown entity, a corporation sole, or a Trust Board incorporated under the Charitable Trusts Act 1957), of any change in the membership of its governing body:
+  - **(a)** in the case of a body corporate (other than Health New Zealand, some other body corporate that is a Crown entity, a corporation sole, or a Trust Board incorporated under the Charitable Trusts Act 1957), of any change in the membership of its governing body:
 
   - **(b)** in the case of a Trust Board incorporated under the Charitable Trusts Act 1957, of any change in its membership:
 
@@ -30,5 +30,6 @@
 
 ## History
 
+- Section 31(4)﻿(a): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 31(5)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 31(5)﻿(c): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).

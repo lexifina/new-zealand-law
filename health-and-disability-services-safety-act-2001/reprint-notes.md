@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Public Service Act 2020 (2020 No 40): section 135
@@ -38,8 +40,6 @@ Crimes of Torture Amendment Act 2006 (2006 No 68): section 10
 Insolvency Act 2006 (2006 No 55): section 445
 
 Coroners Act 2006 (2006 No 38): section 146
-
-Health and Disability Services (Safety) Amendment Act 2005
 
 Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 
