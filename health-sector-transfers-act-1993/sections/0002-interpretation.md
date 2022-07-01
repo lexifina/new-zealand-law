@@ -22,7 +22,7 @@
 
   - **(g)** interests of any kind in any of the foregoing
 
-  **Crown endowment** means, in relation to land held by a DHB, a trust settled by the Crown or by or pursuant to any Act, Provincial Ordinance, grant, or Order in Council in respect of that land, whether before or after it came to be held by the DHB, being a trust—
+  **Crown endowment** means, in relation to land held by Health New Zealand, a trust settled by the Crown or by or pursuant to any Act, Provincial Ordinance, grant, or Order in Council in respect of that land, whether before or after it came to be held by Health New Zealand, being a trust—
 
   - **(a)** for the purpose of providing an income derived from that land—
 
@@ -38,17 +38,17 @@
 
   - **(e)** for any or all of the purposes described in paragraphs (a) to (d)
 
-  **Crown endowment land** means, in relation to a DHB, land that—
+  **Crown endowment land** means, in relation to Health New Zealand, land that—
 
-  - **(a)** is vested in the DHB as a Crown endowment; and
+  - **(a)** is vested in Health New Zealand as a Crown endowment; and
 
   - **(b)** was either—
 
-    - **(i)** granted by the Crown to the DHB or to any of its predecessors in title; or
+    - **(i)** granted by the Crown to Health New Zealand or to any of its predecessors in title; or
 
-    - **(ii)** vested in the DHB or in any of its predecessors in title by or pursuant to any Act, Provincial Ordinance, grant, or Order in Council; and
+    - **(ii)** vested in Health New Zealand or in any of its predecessors in title by or pursuant to any Act, Provincial Ordinance, grant, or Order in Council; and
 
-  - **(c)** was not land that, before it was granted to, or vested in, the DHB or any of its predecessors in title, had been given to the Crown, whether in trust or otherwise; and
+  - **(c)** was not land that, before it was granted to, or vested in, Health New Zealand or any of its predecessors in title, had been given to the Crown, whether in trust or otherwise; and
 
   - **(d)** is not a public reserve within the meaning of the Reserves Act 1977; and
 
@@ -64,8 +64,6 @@
 
   **hospital board** means a hospital board constituted by section 25 of the Hospitals Act 1957
 
-  **HPA** means the Health Promotion Agency established by section 57 of the New Zealand Public Health and Disability Act 2000
-
   **HQSC** means the Health Quality and Safety Commission established under section 59A of the New Zealand Public Health and Disability Act 2000
 
   **liabilities** includes—
@@ -78,9 +76,15 @@
 
   - **(d)** interests of any kind in any of the foregoing
 
-  **predecessor in title**, in relation to a DHB, means any of its predecessors in title that was an area health board or a hospital board or a Crown health enterprise or a hospital and health service or a similar body established under an enactment relating to the management of public hospitals and charitable institutions
+  **Māori Health Authority** has the meaning in section 4 of the Pae Ora (Healthy Futures) Act 2022
 
-  **publicly-owned health and disability organisation** means any DHB, the HPA, the NZBOS, Pharmac, and HQSC
+  **predecessor in title**, in relation to Health New Zealand, means any of its predecessors in title that was a DHB, an area health board or a hospital board or a Crown health enterprise or a hospital and health service or a similar body established under an enactment relating to the management of public hospitals and charitable institutions
+
+  **publicly-owned health and disability organisation**—
+
+  - **(a)** means Health New Zealand, the Māori Health Authority, NZBOS, HQSC, and Pharmac; and
+
+  - **(b)** includes any companies wholly or partially owned by those organisations
 
   **rights** includes powers, privileges, interests, leases, licences, approvals, consents, designations, permissions, dispensations, authorisations, benefits, and equities of any kind, whether actual, contingent, or prospective
 
@@ -126,7 +130,7 @@
 
   **transferring Ministers** means the Minister of Finance and the Minister of Health.
 
-- **(2)** Unless the context otherwise requires, terms defined in section 6(1) of the New Zealand Public Health and Disability Act 2000 have the same meanings in this Act.
+- **(2)** Unless the context otherwise requires, terms defined in section 4 of the Pae Ora (Healthy Futures) Act 2022 have the same meanings in this Act.
 
 - **(3)** Unless the context otherwise requires, in this Act,—
 
@@ -147,23 +151,23 @@
 - Section 2(1) *assets* paragraph (c): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *CHFA*: repealed, on 1 July 2012, by section 34 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 2(1) *Crown endowment*: inserted, on 1 January 2001, by section 5(2) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
-- Section 2(1) *Crown endowment land*: inserted, on 1 January 2001, by section 5(2) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 2(1) *Crown endowment*: amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2(1) *Crown endowment land*: replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(1) *Crown entity*: inserted, on 1 January 2001, by section 5(2) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) *employee*: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 2(1) *Health Benefits Limited*: inserted, on 1 January 2001, by section 5(2) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
-- Section 2(1) *HPA*: inserted, on 1 July 2012, by section 26 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
-- Section 2(1) *HQSC*: inserted, on 9 November 2010, by section 29(2) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Section 2(1) *HPA*: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2(1) *HQSC*: inserted, on 9 November 2010, by section 29(2) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 2(1) *liabilities* paragraph (b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(1) *Māori Health Authority*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(1) *predecessor in title*: inserted, on 1 January 2001, by section 5(2) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
-- Section 2(1) *publicly-owned health and disability organisation*: inserted, on 1 January 2001, by section 5(2) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
-- Section 2(1) *publicly-owned health and disability organisation*: amended, on 30 November 2020, by section 26(2) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
-- Section 2(1) *publicly-owned health and disability organisation*: amended, on 1 July 2012, by section 26 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
-- Section 2(1) *publicly-owned health and disability organisation*: amended, on 1 July 2012, by section 34 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
-- Section 2(1) *publicly-owned health and disability organisation*: amended, on 9 November 2010, by section 29(3) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Section 2(1) *predecessor in title*: amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2(1) *publicly-owned health and disability organisation*: replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(1) *RHMU*: repealed, on 17 May 2005, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 - Section 2(1) *transfer* paragraph (f): amended, on 1 January 2001, by section 5(3) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) *transferee*: substituted, on 1 January 2001, by section 5(1) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) *transferor*: substituted, on 1 January 2001, by section 5(1) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(2): substituted, on 1 January 2001, by section 5(4) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 2(2): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(6): added, on 1 January 2001, by section 5(5) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

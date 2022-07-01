@@ -28,9 +28,9 @@
 
 - **(8)** The granting of a lease or licence under subsection (7) is subject to,—
 
-  - **(a)** if granted by a publicly-owned health and disability organisation or a subsidiary of such an organisation, clause 43 of Schedule 3 or clause 28 of Schedule 6 of the New Zealand Public Health and Disability Act 2000, as the case may require; and
+  - **(a)** if granted by a publicly-owned health and disability organisation or a subsidiary of such an organisation, section 99 of the Pae Ora (Healthy Futures) Act 2022, as the case may require; and
 
-  - **(b)** if granted by a transferee that is not a publicly-owned health and disability organisation or a subsidiary of such an organisation, clause 43 of Schedule 3 of the New Zealand Public Health and Disability Act 2000, as if that clause applied, with all necessary modifications, to the transferee.
+  - **(b)** if granted by a transferee that is not a publicly-owned health and disability organisation or a subsidiary of such an organisation, section 99 of the Pae Ora (Healthy Futures) Act 2022, as if that clause applied, with all necessary modifications, to the transferee.
 
 - **(9)** Any payment under a lease or licence over a health sector reserve may be paid to the transferee in whom the reserve is vested, and may be applied for the purposes of the transferee.
 
@@ -39,3 +39,5 @@
 ## History
 
 - Section 11E: inserted, on 1 January 2001, by section 10 of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 11E(8)﻿(a): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 11E(8)﻿(b): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
