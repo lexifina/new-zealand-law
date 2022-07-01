@@ -1,4 +1,4 @@
-# Reserve Bank of New Zealand Act 1989: long title
+# Banking (Prudential Supervision) Act 1989: long title
 
 Title
 

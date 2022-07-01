@@ -1,3 +1,7 @@
 # Section 31: Bank to act as lender of last resort
 
-The Bank shall, if the Bank considers it necessary for the purpose of maintaining the soundness of the financial system, act as lender of last resort for the financial system.
+*[repealed]*
+
+## History
+
+- Section 31: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

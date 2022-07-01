@@ -1,7 +1,7 @@
 # Clause 29: Deputy Governor may act as chairperson
 
-In the case of the absence or incapacity of the Governor, section 47 applies in respect of the duties, responsibilities, functions, and powers of the chairperson of the MPC.
+*[repealed]*
 
 ## History
 
-- Schedule 2 clause 29: inserted, on 1 April 2019, by section 37 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Schedule 2 clause 29: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

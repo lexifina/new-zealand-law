@@ -8,11 +8,11 @@
 
   - **(b)** to the extent that the information is available to the public under any Act, including the Official Information Act 1982, or is otherwise publicly available; or
 
-  - **(c)** for the purposes of, or in connection with, the exercise of powers conferred by this Part; or
+  - **(c)** for the purposes of, or in connection with, the performance or exercise of any function, power, or duty conferred or imposed on the Bank by this Act or any other legislation; or
 
   - **(d)** in connection with any investigation or inquiry (whether or not preliminary to any proceedings) in respect of, or any proceedings for, an offence against this Act or any other Act; or
 
-  - **(e)** to any central bank, authority, or body in any other country that exercises functions that correspond with, or are similar to, those conferred on the Bank under this Act or under the Non-bank Deposit Takers Act 2013 for the purposes of the exercise by that central bank, authority, or body of those functions; or
+  - **(e)** under subpart 3 of Part 6 of the Reserve Bank of New Zealand Act 2021 (which relates to information sharing); or
 
   - **(f)** to any person who the Bank is satisfied has a proper interest in receiving the information.
 
@@ -31,4 +31,5 @@
 ## History
 
 - Section 66G: inserted, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 66G(2)﻿(e): amended, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Section 66G(2)﻿(c): replaced, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 66G(2)﻿(e): replaced, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

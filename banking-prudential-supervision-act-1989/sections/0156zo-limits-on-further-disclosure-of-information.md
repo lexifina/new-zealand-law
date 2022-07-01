@@ -4,7 +4,7 @@
 
   - **(a)** in the case of a publication or disclosure under section 156ZN(1)﻿(c),—
 
-    - **(i)** for the purposes of, or in connection with, the exercise of powers conferred by this Act; and
+    - **(i)** for the purposes of, or in connection with, the performance or exercise of any function, power, or duty referred to in that paragraph; and
 
     - **(ii)** in accordance with any conditions that may be imposed by the joint regulators:
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 156ZO: inserted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156ZO(1)﻿(a)﻿(i): replaced, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

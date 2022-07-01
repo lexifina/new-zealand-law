@@ -1,9 +1,7 @@
 # Section 53B: Board must supply reports or other information to Minister
 
-- **(1)** The Board must supply to the Minister any reports or other information relating to the performance of its duties that the Minister requests.
-
-- **(2)** The reports or information must be supplied at the time and in the manner reasonably required by the Minister.
+*[repealed]*
 
 ## History
 
-- Section 53B: inserted, on 1 April 2019, by section 22 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 53B: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

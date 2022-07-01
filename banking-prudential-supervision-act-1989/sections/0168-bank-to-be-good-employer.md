@@ -1,11 +1,7 @@
-# Section 168: Bank to be *good employer*
+# Section 168: Bank to be good employer
 
-The Bank shall operate a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions requiring—
+*[repealed]*
 
-- **(a)** good and safe working conditions; and
+## History
 
-- **(b)** an equal opportunities employment programme; and
-
-- **(c)** the impartial selection of suitably qualified persons for appointment; and
-
-- **(d)** opportunities for the enhancement of the abilities of individual employees.
+- Section 168: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

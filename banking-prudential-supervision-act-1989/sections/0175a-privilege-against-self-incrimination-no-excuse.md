@@ -1,7 +1,7 @@
 # Section 175A: Privilege against self-incrimination no excuse
 
-A person is not excused from answering any question, supplying any information, producing any document, or providing any explanation under this Act on the ground that to do so would or might incriminate or tend to incriminate that person.
+*[repealed]*
 
 ## History
 
-- Section 175A: inserted, on 21 August 2003, by section 44 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 175A: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

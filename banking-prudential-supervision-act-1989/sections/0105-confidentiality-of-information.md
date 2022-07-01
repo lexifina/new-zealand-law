@@ -22,11 +22,11 @@
 
   - **(c)** in statistical or summary form arranged in such a manner as to prevent any information published or disclosed from being identified by any person as relating to any particular person:
 
-  - **(d)** for the purposes of, or in connection with, the exercise of powers conferred by this Part:
+  - **(d)** for the purposes of, or in connection with, the performance or exercise of any function, power, or duty conferred or imposed on the Bank by this Act or any other legislation:
 
   - **(e)** in connection with any proceedings for an offence against this Act:
 
-  - **(f)** to any central bank, authority, or body in any other country which exercises functions corresponding to or similar to those conferred on the Bank under this Part for the purposes of the exercise by that central bank, authority, or body of those functions:
+  - **(f)** under subpart 3 of Part 6 of the Reserve Bank of New Zealand Act 2021 (which relates to information sharing):
 
   - **(g)** to any person whom the Bank is satisfied has a proper interest in receiving such information.
 
@@ -36,7 +36,7 @@
 
 - **(5)** No person to whom any information, data, or forecasts to which this section applies is or are published or disclosed pursuant to subsection (2)﻿(d) shall publish, disclose, or use such information, data, or forecasts except—
 
-  - **(a)** for the purposes of, or in connection with the exercise of powers conferred by, this Part; and
+  - **(a)** for the purposes of, or in connection with, the performance or exercise of any function, power, or duty referred to in that paragraph; and
 
   - **(b)** in accordance with such conditions as may be specified by the Bank.
 
@@ -63,7 +63,10 @@
 - Section 105(1)﻿(a)﻿(ii): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 105(2): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 105(2)﻿(b): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 105(2)﻿(d): replaced, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 105(2)﻿(f): replaced, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 105(4): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 105(5)﻿(a): replaced, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 105(7): replaced, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 105(7A): inserted, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 105(7B): inserted, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

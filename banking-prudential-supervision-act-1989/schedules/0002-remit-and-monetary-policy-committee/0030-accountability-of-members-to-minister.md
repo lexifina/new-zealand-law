@@ -1,13 +1,7 @@
 # Clause 30: Accountability of members to Minister
 
-- **(1)** Members of the MPC must comply with—
-
-  - **(a)** the MPC’s collective duties; and
-
-  - **(b)** their individual duties as members.
-
-- **(2)** Members are accountable to the Minister for performing their duties as members.
+*[repealed]*
 
 ## History
 
-- Schedule 2 clause 30: inserted, on 1 April 2019, by section 37 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Schedule 2 clause 30: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

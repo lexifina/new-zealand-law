@@ -1,7 +1,7 @@
 # Section 75: Publication of principles
 
-The Bank shall publish the principles on which it acts, or proposes to act,—
+*[repealed]*
 
-- **(a)** in determining applications for registration; and
+## History
 
-- **(b)** in imposing, varying, removing, or adding to conditions of registration.
+- Section 75: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

@@ -1,9 +1,7 @@
 # Clause 46: Meeting record
 
-- **(1)** The Bank must publish a summary record of each meeting of the MPC on an Internet site maintained by, or on behalf of, the Bank.
-
-- **(2)** The summary record must include the information required by the charter.
+*[repealed]*
 
 ## History
 
-- Schedule 2 clause 46: inserted, on 1 April 2019, by section 37 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Schedule 2 clause 46: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

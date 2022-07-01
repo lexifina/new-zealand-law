@@ -1,13 +1,7 @@
 # Clause 26: Function of Treasury observer
 
-The function of the Treasury observer is to—
-
-- **(a)** support decision making by the MPC (for example, by sharing information on fiscal policy); and
-
-- **(b)** facilitate the co-ordination of monetary and fiscal policy; and
-
-- **(c)** carry out any other function agreed between the Governor and the Secretary to the Treasury.
+*[repealed]*
 
 ## History
 
-- Schedule 2 clause 26: inserted, on 1 April 2019, by section 37 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Schedule 2 clause 26: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

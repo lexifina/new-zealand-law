@@ -1,3 +1,7 @@
 # Clause 11: Minimum number of meetings of MPC
 
-A requirement in this Act to have at least 4 meetings of the MPC each year does not apply to the year in which this clause comes into force.
+*[repealed]*
+
+## History
+
+- Schedule 1 clause 11: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

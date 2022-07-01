@@ -1,5 +1,7 @@
 # Clause 10: First Treasury observer
 
-- **(1)** The first Treasury observer may be nominated by the Secretary to the Treasury before the main commencement (with the nomination to take effect on that commencement).
+*[repealed]*
 
-- **(2)** Clause 23 of Schedule 2 applies for that purpose with all necessary modifications.
+## History
+
+- Schedule 1 clause 10: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

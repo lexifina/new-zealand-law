@@ -1,5 +1,7 @@
 # Section 161: Funding agreements to be ratified by House of Representatives
 
-- **(1)** Within 12 sitting days after a funding agreement is entered into, or a funding agreement is varied, the Minister shall lay a copy of the agreement or the variation before the House of Representatives.
+*[repealed]*
 
-- **(2)** No funding agreement, and no variation of a funding agreement, shall be effective for the purposes of this Act unless it is ratified by a resolution of the House of Representatives.
+## History
+
+- Section 161: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

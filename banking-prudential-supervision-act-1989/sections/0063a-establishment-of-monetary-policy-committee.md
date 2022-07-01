@@ -1,9 +1,7 @@
 # Section 63A: Establishment of monetary policy committee
 
-- **(1)** The monetary policy committee (**MPC**) is established.
-
-- **(2)** The MPC is a committee of the Bank.
+*[repealed]*
 
 ## History
 
-- Section 63A: inserted, on 1 April 2019, by section 29 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 63A: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

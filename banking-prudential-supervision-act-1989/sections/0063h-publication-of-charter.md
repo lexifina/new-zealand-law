@@ -1,7 +1,7 @@
 # Section 63H: Publication of charter
 
-The charter must be published on an Internet site maintained by, or on behalf of, the Bank.
+*[repealed]*
 
 ## History
 
-- Section 63H: inserted, on 1 April 2019, by section 29 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 63H: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

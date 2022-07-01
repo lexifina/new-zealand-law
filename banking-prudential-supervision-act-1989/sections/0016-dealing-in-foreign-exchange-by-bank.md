@@ -1,11 +1,7 @@
 # Section 16: Dealing in foreign exchange by Bank
 
-For the purposes of performing its functions and fulfilling its obligations under this Act or any other enactment, the Bank may deal in foreign exchange, on such terms and conditions as it thinks fit,—
-
-- **(a)** with any person, including the Crown; and
-
-- **(b)** on behalf of any person, including the Crown.
+*[repealed]*
 
 ## History
 
-- Section 16: replaced, on 10 September 2008, by section 7 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 16: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

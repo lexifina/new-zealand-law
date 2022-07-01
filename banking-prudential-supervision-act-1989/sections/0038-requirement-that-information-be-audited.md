@@ -1,5 +1,7 @@
 # Section 38: Requirement that information be audited
 
-- **(1)** Where the Bank believes that any information or data supplied by a financial institution pursuant to section 36 is, or may be, inadequate or inaccurate, it may, by notice in writing to that financial institution, require that information or data to be audited by an auditor approved by the Bank.
+*[repealed]*
 
-- **(2)** Every financial institution commits an offence against this Act if, without lawful justification or excuse, it fails to comply with a requirement under subsection (1).
+## History
+
+- Section 38: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

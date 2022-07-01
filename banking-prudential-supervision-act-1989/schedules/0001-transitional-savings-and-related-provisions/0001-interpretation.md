@@ -1,13 +1,7 @@
 # Clause 1: Interpretation
 
-- **(1)** In this Part, unless the context otherwise requires, references to provisions are references to provisions as inserted or amended by the 2018 Act.
+*[repealed]*
 
-- **(2)** In this Part, unless the context otherwise requires,—
+## History
 
-  **2018 Act** means the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018
-
-  **date of the Royal assent** means the date of the Royal assent of the 2018 Act
-
-  **main commencement** means the commencement of the rest of the 2018 Act under section 2(2) of that Act.
-
-- **(3)** If a provision that is applied for the purposes of this Part comes into force on the main commencement, that provision applies for those purposes as if it were in force.
+- Schedule 1 clause 1: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

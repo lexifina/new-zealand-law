@@ -1,7 +1,7 @@
 # Section 157: Financial year
 
-The Bank's financial year ends on the day on which the Government's financial year ends.
+*[repealed]*
 
 ## History
 
-- Section 157: replaced, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 157: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

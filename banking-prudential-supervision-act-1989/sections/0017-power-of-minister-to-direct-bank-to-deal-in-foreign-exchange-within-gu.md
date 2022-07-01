@@ -1,7 +1,7 @@
 # Section 17: Power of Minister to direct Bank to deal in foreign exchange within guidelines
 
-- **(1)** The Minister may, for the purpose of influencing the exchange rate or exchange rate trends, from time to time, by notice in writing to the Bank, direct the Bank to deal in foreign exchange within guidelines prescribed by the Minister in the notice.
+*[repealed]*
 
-- **(2)** Notwithstanding section 16, while the direction remains in force all foreign exchange dealing by the Bank shall comply with the direction.
+## History
 
-- **(3)** The Minister may, from time to time, by notice in writing to the Bank, vary or revoke any direction given under subsection (1).
+- Section 17: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

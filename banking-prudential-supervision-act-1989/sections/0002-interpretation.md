@@ -2,17 +2,9 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **bank note** or **note** means any negotiable instrument used or circulated, or intended for use or circulation, as currency
-
   **banking group** has the meaning given to it in the Orders in Council made under section 81
 
-  **charter** means a charter issued under this Act (*see* section 63F and clauses 5 to 7 of Schedule 1)
-
-  **code of conduct** means a code of conduct for members of the MPC that is approved under this Act (*see* section 63J and clause 8 of Schedule 1)
-
   **debt security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
-
-  **Deputy Governor** means the Deputy Governor of the Bank appointed under section 43 or 48B
 
   **designated settlement system** has the meaning set out in section 156M
 
@@ -36,8 +28,6 @@
 
   - **(e)** any photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
 
-  **economic objective** means an economic objective set out in section 8(1) (or in an Order in Council made under section 12)
-
   **financial institution** means any person including a body of persons whether incorporated or not, who carries on the business of borrowing and lending money, or providing financial services, or both, and without limiting the generality of the foregoing includes—
 
   - **(a)** an insurer that issues, or is liable under, life policies within the meaning of section 6(1) of the Insurance (Prudential Supervision) Act 2010; and includes any branch, division, or office of that insurer; and
@@ -50,25 +40,9 @@
 
   **financial product** has the same meaning as in section 7 of the Financial Markets Conduct Act 2013
 
-  **financial year** has the meaning given to it by section 157
-
   **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
-  **foreign exchange** means—
-
-  - **(a)** the bank notes or other currency, postal notes, or money orders of any country other than New Zealand:
-
-  - **(b)** promissory notes and bills of exchange payable otherwise than in New Zealand currency:
-
-  - **(c)** a right to receive payment in the currency of a country other than New Zealand:
-
-  - **(d)** an obligation to make payment in the currency of a country other than New Zealand:
-
-  - **(e)** a debt security in respect of which any amount payable is payable in a country other than New Zealand or in a foreign currency
-
-  **formulating**, in relation to monetary policy, has the meaning set out in section 8(3)
-
-  **Governor** means the Governor of the Bank appointed under section 40 or 48
+  **Governor** means a person who occupies the position of Governor of the Bank (whether the person is appointed under section 82 or 96 of the Reserve Bank of New Zealand Act 2021)
 
   **holding company** means a holding company within the meaning of section 5 of the Companies Act 1993
 
@@ -86,10 +60,6 @@
 
   **Minister** means the Treasurer, or other Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act or particular provisions of this Act
 
-  **MPC** or **monetary policy committee** means the committee of the Bank that is established under section 63A
-
-  **net income**, in relation to a financial year, means the total revenue of the Bank reported in its statement of financial performance for that year calculated after deducting all expenses incurred by the Bank in that year
-
   **New Zealand chief executive officer**, in relation to an overseas incorporated registered bank, means—
 
   - **(a)** the most senior officer of that bank who is ordinarily resident in New Zealand; or
@@ -99,18 +69,6 @@
   - **(c)** if section 82(3) applies, an employee of that bank who has been specified by the Bank under that section
 
   **non-voting security**, in relation to any body, means a specified security that does not confer a voting right
-
-  **operating expenses**, in relation to a financial year,—
-
-  - **(a)** includes all expenses incurred by the Bank and reported in its statement of financial performance for that year; but
-
-  - **(b)** does not include—
-
-    - **(i)** interest, foreign exchange losses, and losses (or provision for losses) on financial instruments or revaluation of financial instruments; or
-
-    - **(ii)** any payments made to the Crown under section 21; or
-
-    - **(iii)** any expenses agreed by the Minister and the Bank not to be operating expenses
 
   **operator**, in relation to either a settlement system or a payment system, means any person that provides clearing, settlement, or processing services in respect of that system
 
@@ -154,11 +112,7 @@
 
   **registered bank** means a person whose name is entered in the register maintained under section 69 or who continues to be a registered bank by virtue of the provisions of section 76
 
-  **remit** means a remit issued under this Act (*see* sections 10 and 13, clauses 2 to 4 of Schedule 1, and clause 6 of Schedule 2)
-
-  **remit advice** means the advice given by the Bank under clause 2 of Schedule 2
-
-  **Reserve Bank** or **the Bank** means the Reserve Bank of New Zealand constituted under this Act
+  **Reserve Bank** or the **Bank** means the Reserve Bank of New Zealand continued under the Reserve Bank of New Zealand Act 2021
 
   **restricted word**—
 
@@ -206,7 +160,7 @@
 
   **voting security**, in relation to any body, means a specified security that confers a voting right.
 
-- **(2)** For the purposes of section 36, Parts 4 and 5, and sections 179 and 179A, a person is an *associated person* of a financial institution or a registered bank, as the case may be, if—
+- **(2)** For the purposes of Parts 4 and 5, a person is an *associated person* of a financial institution or a registered bank, as the case may be, if—
 
   - **(a)** that person directly or indirectly controls the management of the financial institution or registered bank; or
 
@@ -236,40 +190,39 @@
 
 ## History
 
+- Section 2(1) *bank note* or *note*: repealed, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 2(1) *banking group*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 2(1) *charter*: inserted, on 21 December 2018, by section 5(1) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 2(1) *charter*: repealed, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 2(1) *clearing house*: repealed, on 24 November 2009, by section 4(1) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
-- Section 2(1) *code of conduct*: inserted, on 21 December 2018, by section 5(1) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 2(1) *code of conduct*: repealed, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 2(1) *debt security*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *Deputy Chief Executive*: repealed, on 1 April 2019, by section 5(3) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
-- Section 2(1) *Deputy Governor*: replaced, on 1 April 2019, by section 5(3) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 2(1) *Deputy Governor*: repealed, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 2(1) *designated payment system*: repealed, on 24 November 2009, by section 4(2) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) *designated settlement system*: inserted, on 24 November 2009, by section 4(2) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) *director*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *disclosure statement*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 2(1) *economic objective*: inserted, on 1 April 2019, by section 5(2) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 2(1) *economic objective*: repealed, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 2(1) *financial institution* paragraph (a): replaced, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2(1) *financial institution* paragraph (d): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *financial institution* paragraph (d): amended, on 1 November 2006, by section 4 of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
 - Section 2(1) *financial product*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 2(1) *financial year*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) *financial year*: repealed, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 2(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 2(1) *foreign exchange* paragraph (e): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 2(1) *formulating*: inserted, on 1 April 2019, by section 5(2) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No59).
-- Section 2(1) *Governor*: replaced, on 1 April 2019, by section 5(4) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 2(1) *foreign exchange*: repealed, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 2(1) *formulating*: repealed, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 2(1) *Governor*: replaced, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 2(1) *holding company*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) *home country supervisor*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *home jurisdiction*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *licensed insurer*: inserted, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2(1) *managed investment scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *Minister*: replaced, on 25 June 1997, by section 2 of the Treasurer (Statutory References) Act 1997 (1997 No 20).
-- Section 2(1) *MPC* or *monetary policy committee*: inserted, on 21 December 2018, by section 5(1) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
-- Section 2(1) *net income*: inserted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) *MPC* or *monetary policy committee*: repealed, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 2(1) *net income*: repealed, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 2(1) *New Zealand chief executive officer*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *non-voting security*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 2(1) *operating expenses*: inserted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 2(1) *operating expenses* paragraph (b)﻿(ii): amended, on 10 September 2008, by section 6 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
-- Section 2(1) *operating expenses* paragraph (b)﻿(iii): inserted, on 10 September 2008, by section 6 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 2(1) *operating expenses*: repealed, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 2(1) *operator*: replaced, on 24 November 2009, by section 4(3) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) *overseas bank*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *overseas person*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
@@ -277,8 +230,10 @@
 - Section 2(1) *participant*: replaced, on 24 November 2009, by section 4(4) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) *payment system*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *qualifying interest*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 2(1) *remit*: inserted, on 21 December 2018, by section 5(1) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
-- Section 2(1) *remit advice*: inserted, on 21 December 2018, by section 5(1) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 2(1) *remit*: repealed, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 2(1) *remit advice*: repealed, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 2(1) *Reserve Bank* or the *Bank*: inserted, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 2(1) *Reserve Bank* or *the Bank*: repealed, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 2(1) *restricted word*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *security*: repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *settlement system*: inserted, on 24 November 2009, by section 4(5) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
@@ -292,6 +247,7 @@
 - Section 2(1) *voting right* paragraph (b)﻿(v): amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
 - Section 2(1) *voting security*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(2): replaced, on 21 August 2003, by section 3(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(2): amended, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 2(3): inserted, on 21 August 2003, by section 3(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(3)﻿(a): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(3)﻿(b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

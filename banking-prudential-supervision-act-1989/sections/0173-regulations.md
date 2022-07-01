@@ -26,7 +26,7 @@
 
   - **(h)** providing for and regulating the giving or service of notices for the purposes of this Act or of any such regulations, and the effect of such notices:
 
-  - **(i)** prescribing fees to be charged by the Bank in respect of any matter under this Act:
+  - **(i)**
 
   - **(j)** prescribing offences against any such regulations, and prescribing fines not exceeding in respect of any such offence $5,000 and, in the case of a continuing offence, $200 for every day on which the offence has continued:
 
@@ -69,6 +69,7 @@
 - Section 173(1)﻿(fb): inserted, on 31 August 2019, by section 7(1) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 173(1)﻿(fc): inserted, on 31 August 2019, by section 7(1) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 173(1)﻿(fd): inserted, on 31 August 2019, by section 7(1) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 173(1)﻿(i): repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 173(2): inserted, on 31 August 2019, by section 7(2) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 173(3): inserted, on 31 August 2019, by section 7(2) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 173(4): inserted, on 31 August 2019, by section 7(2) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).

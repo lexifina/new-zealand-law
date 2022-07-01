@@ -1,3 +1,7 @@
 # Section 171: Conflict with other Acts
 
-If there is any conflict between this Act and the provisions of the Banking Act 1982, or of any other Act relating to any bank or to the business of banking, the provisions of this Act shall prevail.
+*[repealed]*
+
+## History
+
+- Section 171: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

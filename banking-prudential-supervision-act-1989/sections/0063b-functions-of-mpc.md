@@ -1,11 +1,7 @@
 # Section 63B: Functions of MPC
 
-The MPC must—
-
-- **(a)** perform the function of formulating monetary policy in accordance with this Act; and
-
-- **(b)** perform or exercise any other function, power, or duty conferred on it under this Act.
+*[repealed]*
 
 ## History
 
-- Section 63B: inserted, on 1 April 2019, by section 29 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 63B: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

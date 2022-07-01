@@ -6,9 +6,9 @@
 
   - **(b)** the information or data is in a statistical or summary form; or
 
-  - **(c)** the publication or disclosure of the information or data is for the purposes of, or in connection with, the exercise of powers conferred by this Act; or
+  - **(c)** the publication or disclosure of the information or data is for the purposes of, or in connection with, the performance or exercise of any function, power, or duty conferred or imposed on the Bank or the FMA by this Act or any other legislation; or
 
-  - **(d)** the publication or disclosure of the information or data is to any central bank, authority, or body in any other country that performs functions and duties that correspond with, or are similar to, those conferred on the joint regulators under this Part, and the joint regulators are satisfied that the information or data will be used by that central bank, authority, or body for the purpose of performing those functions or duties; or
+  - **(d)** the publication or disclosure of the information or data is under subpart 3 of Part 6 of the Reserve Bank of New Zealand Act 2021 or section 30 of the Financial Markets Authority Act 2011 (which relate to information sharing); or
 
   - **(e)** the publication or disclosure of the information or data is to any person who the joint regulators are satisfied has a proper interest in receiving the information; or
 
@@ -25,3 +25,5 @@
 ## History
 
 - Section 156ZN: inserted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156ZN(1)﻿(c): replaced, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 156ZN(1)﻿(d): replaced, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

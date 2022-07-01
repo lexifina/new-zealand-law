@@ -1,7 +1,7 @@
 # Section 63M: Other matters
 
-The provisions set out in Part 2 of Schedule 2 regulate other matters relating to the MPC and its members.
+*[repealed]*
 
 ## History
 
-- Section 63M: inserted, on 1 April 2019, by section 29 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 63M: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

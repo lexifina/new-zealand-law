@@ -1,9 +1,7 @@
 # Section 24: Foreign reserves
 
-- **(1)** The Minister shall, from time to time, in consultation with the Bank, determine the level at which, or the levels within which, foreign reserves shall be maintained for the purpose of enabling the Bank to exercise the powers conferred by this Act.
-
-- **(2)** The Bank must hold and maintain foreign reserves at that level or within those levels.
+*[repealed]*
 
 ## History
 
-- Section 24(2): replaced, on 10 September 2008, by section 8 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 24: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

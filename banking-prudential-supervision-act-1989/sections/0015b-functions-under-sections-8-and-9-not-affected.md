@@ -1,9 +1,7 @@
 # Section 15B: Functions under sections 8 and 9 not affected
 
-- **(1)** Nothing in this Act or in any other Act limits or affects the obligation of the MPC or the Bank to carry out the functions under sections 8 and 9 (or under an order under section 12).
-
-- **(2)** This section applies except as provided in sections 12 to 15A.
+*[repealed]*
 
 ## History
 
-- Section 15B: inserted, on 1 April 2019, by section 8 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 15B: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

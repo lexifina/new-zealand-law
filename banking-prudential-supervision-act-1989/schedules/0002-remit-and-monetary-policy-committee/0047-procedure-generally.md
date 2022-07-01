@@ -1,7 +1,7 @@
 # Clause 47: Procedure generally
 
-The MPC may regulate its own procedure except as provided in this Act and in the charter and code of conduct.
+*[repealed]*
 
 ## History
 
-- Schedule 2 clause 47: inserted, on 1 April 2019, by section 37 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Schedule 2 clause 47: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

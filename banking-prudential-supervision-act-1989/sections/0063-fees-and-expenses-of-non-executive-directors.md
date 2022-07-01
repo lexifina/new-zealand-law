@@ -1,5 +1,7 @@
 # Section 63: Fees and expenses of non-executive directors
 
-- **(1)** The Bank shall pay the non-executive directors such fees as the Minister, after considering any recommendation by the Board, determines.
+*[repealed]*
 
-- **(2)** The Bank shall pay the non-executive directors travelling and other expenses incurred in carrying out their duties.
+## History
+
+- Section 63: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

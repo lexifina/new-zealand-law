@@ -1,5 +1,7 @@
 # Section 40: Governor
 
-- **(1)** There shall be a Governor of the Bank who shall be appointed by the Minister on the recommendation of the Board.
+*[repealed]*
 
-- **(2)** The Governor shall be the Chief Executive of the Bank.
+## History
+
+- Section 40: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

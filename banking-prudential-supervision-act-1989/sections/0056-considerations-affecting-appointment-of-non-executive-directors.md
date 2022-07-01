@@ -1,7 +1,7 @@
 # Section 56: Considerations affecting appointment of non-executive directors
 
-In considering the appointment or reappointment of a person to the office of non-executive director of the Bank, the Minister shall have regard, in relation to that office, to—
+*[repealed]*
 
-- **(a)** that person's knowledge, skill, and experience; and
+## History
 
-- **(b)** the likelihood of any conflict between the interests of the Bank and any interests which that person has or represents.
+- Section 56: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
