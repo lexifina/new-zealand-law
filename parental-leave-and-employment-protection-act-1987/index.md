@@ -12,7 +12,7 @@
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 2A: Multiple employments generally](sections/0002a-multiple-employments-generally.md)
-- [Section 2AB: Multiple employments of certain medical practitioners](sections/0002ab-multiple-employments-of-certain-medical-practitioners.md)
+- [Section 2AB: Multiple employments of certain medical practitioners](sections/0002ab-multiple-employments-of-certain-medical-practitioners.md) *(repealed)*
 - [Section 2AC: Multiple employments of teachers](sections/0002ac-multiple-employments-of-teachers.md)
 - [Section 2AD: Concurrent employment and self-employment](sections/0002ad-concurrent-employment-and-self-employment.md)
 - [Section 2B: Multiple children](sections/0002b-multiple-children.md)
