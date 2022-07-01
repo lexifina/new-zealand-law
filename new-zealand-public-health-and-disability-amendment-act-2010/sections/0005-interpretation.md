@@ -6,6 +6,4 @@
 
   **HQSC** means the Health Quality and Safety Commission established by section 59A(1)
 
-  .
-
 - **(3)** The definition of *publicly-owned health and disability organisation* in section 6(1) is amended by omitting and CHFA and substituting CHFA, and HQSC.

@@ -22,7 +22,7 @@ The following sections and heading are inserted after section 33:
 
 - **(4)** The direction must be in writing and must be signed by the Minister and the Minister of Finance.
 
-- **(5)** Sections 113 and 114(3)(a) of the Crown Entities Act 2004 do not apply to this section.
+- **(5)** Sections 113 and 114(3)﻿(a) of the Crown Entities Act 2004 do not apply to this section.
 
 - **(6)** In this section, **administrative, support, and procurement services**—
 
@@ -75,5 +75,3 @@ The following sections and heading are inserted after section 33:
 - **(10)** No direction may be given under this section to Crown entity subsidiaries.
 
 - **(11)** For the purposes of section 115(5) of the Crown Entities Act 2004, the procedure set out in this section is a procedure for giving directions.
-
-.

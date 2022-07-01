@@ -62,7 +62,7 @@ The objectives of HQSC are to lead and co-ordinate work across the health and di
 
   - **(e)** any other organisations, groups, or individuals that HQSC considers have an interest in, or will be affected by, its work.
 
-- **(3)** The Minister must, as soon as practicable after giving a notice to HQSC under subsection (1)(g)(ii), publish in the *Gazette*, and present to the House of Representatives, a copy of the notice.
+- **(3)** The Minister must, as soon as practicable after giving a notice to HQSC under subsection (1)﻿(g)﻿(ii), publish in the *Gazette*, and present to the House of Representatives, a copy of the notice.
 
 ## 59D: Membership of board
 

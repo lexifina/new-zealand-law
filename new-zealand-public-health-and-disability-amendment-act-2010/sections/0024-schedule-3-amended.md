@@ -6,4 +6,4 @@
 
   - **(c)** may hold office as appointed members of the board of 1 or more other DHBs.
 
-- **(2)** Clause 38(1)(a) of Schedule 3 is amended by inserting after first obtaining the Minister's approval before establish.
+- **(2)** Clause 38(1)﻿(a) of Schedule 3 is amended by inserting after first obtaining the Minister's approval before establish.
