@@ -1,6 +1,6 @@
 # Section 55: Bank may issue solvency standards
 
-- **(1)** The Bank may, by a notice signed by the Governor, issue solvency standards for the purposes of this Act.
+- **(1)** The Bank may issue solvency standards for the purposes of this Act.
 
 - **(2)** A solvency standard may be expressed to apply in relation to—
 
@@ -28,4 +28,5 @@
 
 ## History
 
+- Section 55(1): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 55(6): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

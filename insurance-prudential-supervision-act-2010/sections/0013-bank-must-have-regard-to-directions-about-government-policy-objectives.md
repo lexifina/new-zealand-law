@@ -1,21 +1,7 @@
 # Section 13: Bank must have regard to directions about Government policy objectives
 
-- **(1)** The Minister may direct the Bank to have regard to a Government policy that relates to the Bank's functions under this Act.
+*[repealed]*
 
-- **(2)** The Bank must have regard to every direction given by the Minister under this section.
+## History
 
-- **(3)** The Minister must consult with the Bank before giving a direction.
-
-- **(4)** A direction must—
-
-  - **(a)** be set out in a written statement signed by the Minister; and
-
-  - **(b)** as soon as practicable after it is given, be—
-
-    - **(i)** presented to the House of Representatives by the Minister; and
-
-    - **(ii)** published in the *Gazette*.
-
-- **(5)** The Minister may not give a direction that requires the performance or non-performance of a particular act by the Bank, or by any employee or officer of the Bank, or the bringing about of a particular result, in respect of a particular person.
-
-- **(6)** A direction may be amended, revoked, or replaced in the same way as it may be given.
+- Section 13: repealed, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

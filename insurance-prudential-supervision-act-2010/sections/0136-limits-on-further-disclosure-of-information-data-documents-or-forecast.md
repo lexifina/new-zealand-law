@@ -4,7 +4,7 @@
 
   - **(a)** in the case of a publication or disclosure under section 135(2)﻿(c),—
 
-    - **(i)** for the purposes of, or in connection with, the performance or exercise of functions or powers conferred by this Act or any other enactment; and
+    - **(i)** for the purposes of, or in connection with, the performance or exercise of any function, power, or duty referred to in that paragraph; and
 
     - **(ii)** in accordance with any conditions that may be imposed by the Bank:
 
@@ -24,4 +24,5 @@
 
 ## History
 
+- Section 136(1)﻿(a)﻿(i): replaced, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 136(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -31,7 +31,7 @@
 *Bank's functions*
 
 - [Section 12: Bank's functions under Act](sections/0012-bank-s-functions-under-act.md)
-- [Section 13: Bank must have regard to directions about Government policy objectives](sections/0013-bank-must-have-regard-to-directions-about-government-policy-objectives.md)
+- [Section 13: Bank must have regard to directions about Government policy objectives](sections/0013-bank-must-have-regard-to-directions-about-government-policy-objectives.md) *(repealed)*
 
 *Act binds the Crown*
 
@@ -41,6 +41,8 @@
 
 
 #### Subpart 1: Licensing of insurers
+
+> Heading: repealed, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 > Heading: inserted, on 4 September 2013, by section 7 of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
 
@@ -110,7 +112,7 @@
 
 *Publication of policies*
 
-- [Section 54: Publication of policies](sections/0054-publication-of-policies.md)
+- [Section 54: Publication of policies](sections/0054-publication-of-policies.md) *(repealed)*
 
 *Register*
 
@@ -386,6 +388,8 @@
 
 ### Part 5: Miscellaneous provisions
 
+> Heading: repealed, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
 > Heading: inserted, on 4 September 2013, by section 15 of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
 
 
@@ -443,8 +447,8 @@
 
 *Protection from liability and indemnity*
 
-- [Section 230: Protection from liability](sections/0230-protection-from-liability.md)
-- [Section 231: Indemnity](sections/0231-indemnity.md)
+- [Section 230: Protection from liability](sections/0230-protection-from-liability.md) *(repealed)*
+- [Section 231: Indemnity](sections/0231-indemnity.md) *(repealed)*
 
 *General provisions relating to declarations and exemptions*
 

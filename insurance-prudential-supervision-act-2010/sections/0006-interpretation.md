@@ -28,7 +28,7 @@
 
   **associated person** has the meaning set out in section 10(2)
 
-  **Bank** means the Reserve Bank of New Zealand constituted under the Reserve Bank of New Zealand Act 1989
+  **Bank** means the Reserve Bank of New Zealand continued under the Reserve Bank of New Zealand Act 2021
 
   **Bank's Internet site** means an Internet site maintained by, or on behalf of, the Bank
 
@@ -102,7 +102,7 @@
 
     - **(ii)** if there is no board or other persons or body as described in subparagraph (i), the partners of the partnership or members of the unincorporated body of persons
 
-  **Governor** means the Governor of the Bank appointed under the Reserve Bank of New Zealand Act 1989
+  **Governor** means a person who occupies the position of Governor of the Bank (whether the person is appointed under section 82 or 96 of the Reserve Bank of New Zealand Act 2021)
 
   **group financial statements** has the same meaning as in section 7 of the Financial Reporting Act 2013
 
@@ -276,9 +276,9 @@
 
   **voluntary administration** means voluntary administration under Part 15A of the Companies Act 1993
 
-  **voting right** has the same meaning as in section 2(1) of the Reserve Bank of New Zealand Act 1989
+  **voting right** has the same meaning as in section 2(1) of the Banking (Prudential Supervision) Act 1989
 
-  **voting security** has the same meaning as in section 2(1) of the Reserve Bank of New Zealand Act 1989.
+  **voting security** has the same meaning as in section 2(1) of the Banking (Prudential Supervision) Act 1989.
 
 - **(2)** For the purposes of this Act, a reference to an insurer's insurance business includes business relating to the investment, administration, and management of the assets of the insurer and of its statutory funds (if any).
 
@@ -304,8 +304,12 @@
 
 ## History
 
+- Section 6(1) *bank*: replaced, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 6(1) *derivative transaction*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 6(1) *financial statements*: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *generally accepted accounting practice*: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *Governor*: replaced, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 6(1) *group financial statements*: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *subsidiary*: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *voting right*: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 6(1) *voting security*: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

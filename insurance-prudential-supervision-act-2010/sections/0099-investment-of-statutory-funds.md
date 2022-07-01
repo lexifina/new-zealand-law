@@ -26,7 +26,7 @@
 
   - **(a)** prevents a life insurer from investing money of a statutory fund by way of deposit with—
 
-    - **(i)** a registered bank (within the meaning of the Reserve Bank of New Zealand Act 1989); or
+    - **(i)** a registered bank (within the meaning of the Banking (Prudential Supervision) Act 1989); or
 
     - **(ii)** a bank that is authorised to accept deposits under the law of an overseas jurisdiction; or
 
@@ -42,4 +42,5 @@
 
 ## History
 
+- Section 99(6)﻿(a)﻿(i): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 99(8): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

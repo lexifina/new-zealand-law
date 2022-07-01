@@ -1,6 +1,6 @@
 # Section 36: Fit and proper standards
 
-- **(1)** The Bank may, by a notice signed by the Governor, issue fit and proper standards for the purposes of section 34(3) that—
+- **(1)** The Bank may issue fit and proper standards for the purposes of section 34(3) that—
 
   - **(a)** specify matters that are relevant to the consideration of whether a person is a fit and proper person to be appointed to, and continue to hold, a position as a director or relevant officer; and
 
@@ -24,4 +24,5 @@
 
 ## History
 
+- Section 36(1): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 36(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

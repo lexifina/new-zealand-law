@@ -1,9 +1,7 @@
 # Section 54: Publication of policies
 
-The Bank must publish its policies in relation to how it acts, or proposes to act,—
+*[repealed]*
 
-- **(a)** in determining applications for licences; and
+## History
 
-- **(b)** in imposing, varying, removing, or adding to conditions of licences; and
-
-- **(c)** in determining requests for approvals under section 45.
+- Section 54: repealed, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

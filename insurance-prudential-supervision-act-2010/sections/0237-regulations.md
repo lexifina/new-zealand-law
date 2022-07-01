@@ -72,7 +72,7 @@
 
     - **(ii)** forms to be signed by specified persons:
 
-  - **(u)** prescribing fees payable in respect of any matter under this Act or the manner in which fees may be calculated:
+  - **(u)**
 
   - **(v)** prescribing procedures, requirements, and other matters for the register kept under section 54A or 226, including matters relating to the operation of that register, access to that register, and the location of, and hours of access to, that register:
 
@@ -90,16 +90,20 @@
 
 - **(4)** All regulations made under subsection (1)﻿(w) that are still in force on the day that is 3 years after the commencement of this section expire on the close of that day.
 
-- **(5)** The Bank may refuse to perform a function or exercise a power until a prescribed fee is paid.
+- **(5)**
 
-- **(6)** Any Order in Council made under subsection (1) may authorise the Bank to refund or waive, in whole or in part and on any conditions as may be prescribed, payment of any fee or amount payable in relation to any person or class of persons.
+- **(6)**
 
-- **(7)** Any fee or amount payable to the Bank is recoverable by the Bank in any court of competent jurisdiction as a debt due to the Bank.
+- **(7)**
 
 - **(8)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 237(1)﻿(j): amended, on 4 September 2013, by section 14(1) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Section 237(1)﻿(u): repealed, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 237(1)﻿(v): amended, on 4 September 2013, by section 14(2) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Section 237(5): repealed, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 237(6): repealed, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 237(7): repealed, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 237(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
