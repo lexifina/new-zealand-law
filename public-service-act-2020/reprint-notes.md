@@ -21,9 +21,13 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Public Service (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
-Public Service (Health New Zealand and Māori Health Authority) Order 2021
+Public Service (Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency Disestablishment) Order 2022
+
+Public Service (Ministry for Disabled People) Order 2022
+
+Public Service (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022
 
 Public Service (Ministry for Ethnic Communities) Order 2021
 

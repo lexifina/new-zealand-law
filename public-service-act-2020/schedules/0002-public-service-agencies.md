@@ -64,9 +64,9 @@ Serious Fraud Office
 
 Statistics New Zealand
 
-Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency
-
 The Treasury
+
+> Schedule 2 Part 1 Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency: repealed, on 1 July 2022, by clause 4 of the Public Service (Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency Disestablishment) Order 2022 (SL 2022/147).
 
 ### Part 2: Departmental agencies and host departments
 
@@ -75,16 +75,17 @@ The Treasury
 | *Departmental agency* |  | *Host department* |  | *Chief executive may operate outside strategic and policy framework of host department**(*see* section 24(2)﻿(a))* | *Chief executive may manage assets and liabilities**(*see* section 24(2)﻿(b))* |
 | --- | --- | --- | --- | --- | --- |
 | Cancer Control Agency |  | Ministry of Health |  |  |  |
-| Health New Zealand |  | Ministry of Health |  |  | ✓ |
-| Māori Health Authority |  | Ministry of Health |  |  | ✓ |
+| Ministry for Disabled People |  | Ministry of Social Development |  |  |  |
 | Ministry for Ethnic Communities |  | Department of Internal Affairs |  |  |  |
 | National Emergency Management Agency |  | Department of the Prime Minister and Cabinet |  |  |  |
 | Office for Māori Crown Relations—Te Arawhiti |  | Ministry of Justice |  |  |  |
 | Social Wellbeing Agency |  | Public Service Commission |  |  |  |
 
-> Schedule 2 Part 2 Health New Zealand: inserted, on 1 September 2021, by clause 4 of the Public Service (Health New Zealand and Māori Health Authority) Order 2021 (LI 2021/186).
+> Schedule 2 Part 2 Health New Zealand: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
-> Schedule 2 Part 2 Māori Health Authority: inserted, on 1 September 2021, by clause 4 of the Public Service (Health New Zealand and Māori Health Authority) Order 2021 (LI 2021/186).
+> Schedule 2 Part 2 Māori Health Authority: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+> Schedule 2 Part 2 Ministry for Disabled People: inserted, on 1 July 2022, by clause 4 of the Public Service (Ministry for Disabled People) Order 2022 (SL 2022/139).
 
 > Schedule 2 Part 2 Ministry for Ethnic Communities: inserted, on 1 July 2021, by clause 3 of the Public Service (Ministry for Ethnic Communities) Order 2021 (LI 2021/75).
 
