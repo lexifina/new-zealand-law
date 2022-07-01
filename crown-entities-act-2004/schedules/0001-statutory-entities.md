@@ -13,13 +13,12 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Accident Compensation Corporation |  | ✓ | ✓ | ✓ | ✓ |  | ✓ |
 | Callaghan Innovation |  | ✓ | ✓ | ✓ | ✓ |  | ✓ |
 | Civil Aviation Authority of New Zealand |  |  |  |  |  |  | ✓ |
-| District Health Boards |  |  |  |  |  |  |  |
 | Earthquake Commission |  | ✓ | ✓ | ✓ | ✓ |  | ✓ |
 | Education New Zealand |  |  |  |  |  |  |  |
 | Energy Efficiency and Conservation Authority |  |  |  |  |  |  |  |
 | Environmental Protection Authority |  |  |  |  |  |  |  |
 | Fire and Emergency New Zealand |  |  |  |  |  |  | ✓ |
-| Health Promotion Agency |  |  |  |  |  |  |  |
+| Health New Zealand |  |  |  |  |  |  |  |
 | Health Quality and Safety Commission |  |  |  |  |  |  |  |
 | Health Research Council of New Zealand |  |  |  |  |  |  |  |
 | Kāinga Ora–Homes and Communities |  |  |  |  |  |  |  |
@@ -49,6 +48,8 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 > Schedule 1 Part 1 Crown Health Financing Agency: repealed, on 1 July 2012, by section 34 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
+> Schedule 1 Part 1 District Health Boards: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
 > Schedule 1 Part 1 Education New Zealand: inserted, on 30 August 2011, by section 47(3) of the Education Amendment Act 2011 (2011 No 66).
 
 > Schedule 1 Part 1 Electricity Commission: repealed, on 1 November 2010, by section 166 of the Electricity Industry Act 2010 (2010 No 116).
@@ -59,7 +60,9 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 > Schedule 1 Part 1 Foundation for Research, Science, and Technology: repealed, on 1 February 2011, by section 18 of the Research, Science, and Technology Act 2010 (2010 No 131).
 
-> Schedule 1 Part 1 Health Promotion Agency: inserted, on 1 July 2012, by section 26 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
+> Schedule 1 Part 1 Health New Zealand: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+> Schedule 1 Part 1 Health Promotion Agency: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 > Schedule 1 Part 1 Health Quality and Safety Commission: inserted, on 9 November 2010, by section 28 of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 

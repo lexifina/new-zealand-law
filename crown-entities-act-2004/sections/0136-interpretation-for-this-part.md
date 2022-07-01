@@ -66,7 +66,7 @@
 
   **public security** has the meaning set out in section 2(1) of the Public Finance Act 1989
 
-  **registered bank** has the meaning set out in section 2 of the Reserve Bank of New Zealand Act 1989
+  **registered bank** has the meaning set out in section 2 of the Banking (Prudential Supervision) Act 1989
 
   **registered building society** means a building society within the meaning of the Building Societies Act 1965 that is registered on the register of building societies kept under that Act
 
@@ -93,5 +93,6 @@
 - Section 136(1) *generally accepted accounting practice*: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 136(1) *next Budget day*: inserted, on 1 July 2014, by section 47(2) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 136(1) *pre-Budget period*: inserted, on 1 July 2014, by section 47(2) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 136(1) *registered bank*: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 136(1) *reportable class of outputs*: inserted, on 1 July 2014, by section 47(2) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 136(1) *security*: repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
