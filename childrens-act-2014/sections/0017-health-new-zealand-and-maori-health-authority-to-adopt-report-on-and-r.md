@@ -1,8 +1,8 @@
-# Section 17: DHBs boards to adopt, report on, and require child protection policies
+# Section 17: Health New Zealand and Māori Health Authority to adopt, report on, and require child protection policies
 
-Every board of a DHB must—
+The board of Health New Zealand and the board of the Māori Health Authority must each—
 
-- **(a)** adopt, as soon as is practicable after the commencement (under section 2(1)) of this section, a child protection policy; and
+- **(a)** adopt, as soon as is practicable, a child protection policy; and
 
 - **(b)** ensure that a copy of the policy is available on an Internet site maintained by or on behalf of the board; and
 
@@ -19,3 +19,9 @@ Every board of a DHB must—
   - **(i)** its operations have implemented the policy it is required to adopt under paragraph (a); and
 
   - **(ii)** its contracts and funding arrangements have complied with paragraph (c).
+
+## History
+
+- Section 17 heading: amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 17: amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 17(a): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).

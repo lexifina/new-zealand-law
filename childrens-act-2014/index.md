@@ -56,7 +56,7 @@
 - [Section 14: Purpose of this Part](sections/0014-purpose-of-this-part.md)
 - [Section 15: Interpretation](sections/0015-interpretation.md)
 - [Section 16: Prescribed State services to adopt, report on, and require child protection policies](sections/0016-prescribed-state-services-to-adopt-report-on-and-require-child-protect.md)
-- [Section 17: DHBs boards to adopt, report on, and require child protection policies](sections/0017-dhbs-boards-to-adopt-report-on-and-require-child-protection-policies.md)
+- [Section 17: Health New Zealand and Māori Health Authority to adopt, report on, and require child protection policies](sections/0017-health-new-zealand-and-maori-health-authority-to-adopt-report-on-and-r.md)
 - [Section 18: School boards to adopt and require child protection policies](sections/0018-school-boards-to-adopt-and-require-child-protection-policies.md)
 - [Section 19: Content of child protection policy](sections/0019-content-of-child-protection-policy.md)
 - [Section 20: Effect of child protection policy](sections/0020-effect-of-child-protection-policy.md)

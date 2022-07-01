@@ -2,7 +2,7 @@
 
 - **(1)** In this Part, unless the context otherwise requires,—
 
-  **board**, in relation to a publicly-owned health and disability organisation that is a DHB, means the members of the board of that organisation (who number not less than the required quorum) acting together as a board
+  **board**, in relation to Health New Zealand or the Māori Health Authority, means the members of the board of that organisation (who number no less than the required quorum) acting together as a board
 
   **child** means a person who is under the age of 18 years
 
@@ -20,13 +20,15 @@
 
   - **(d)** services provided in respect of children that are for the time being prescribed under subsection (3)
 
-  **DHB** means an organisation established as a DHB (that is to say, as a District Health Board) by or under section 19 of the New Zealand Public Health and Disability Act 2000
+  **Health New Zealand** has the meaning in section 4 of the Pae Ora (Healthy Futures) Act 2022
 
-  **independent person**, in relation to a prescribed State service and its chief executive, a board of a DHB, or a school board, means a person who is neither of the following:
+  **independent person**, in relation to a prescribed State service and its chief executive, a board of Health New Zealand or the Māori Health Authority, or a school board, means a person who is neither of the following:
 
   - **(a)** a member of the board:
 
   - **(b)** an employee or officer of the service or its chief executive, or the board
+
+  **Māori Health Authority** means the Māori Health Authority established by section 17 of the Pae Ora (Healthy Futures) Act 2022
 
   **prescribed State service** means each of the following:
 
@@ -62,7 +64,7 @@
 
 - **(4)** The Governor-General may, by Order in Council, prescribe, for the purposes of paragraph (h) of the definition of prescribed State service in subsection (1), other instruments of the Crown in respect of the Government of New Zealand (whether departments, corporations, agencies, or other instruments), being instruments of that kind that are neither—
 
-  - **(a)** DHBs; nor
+  - **(a)** Health New Zealand; nor
 
   - **(b)** school boards.
 
@@ -70,6 +72,12 @@
 
 ## History
 
+- Section 15(1) *board*: replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 15(1) *child*: replaced, on 14 July 2017, by section 7 of the Vulnerable Children Amendment Act 2017 (2017 No 32).
+- Section 15(1) *DHB*: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 15(1) *Health New Zealand*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 15(1) *independent person*: amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 15(1) *Māori Health Authority*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 15(1) *school board*: replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 15(4)﻿(a): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 15(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

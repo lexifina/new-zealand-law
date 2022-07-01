@@ -16,7 +16,7 @@
 
   - **(b)** Education and Training Act 2020:
 
-  - **(c)** New Zealand Public Health and Disability Act 2000:
+  - **(c)** Pae Ora (Healthy Futures) Act 2022:
 
   - **(d)** Oranga Tamariki Act 1989:
 
@@ -84,4 +84,5 @@
 
 - Section 5: replaced, on 21 December 2018, by section 8 of the Children's Amendment Act 2018 (2018 No 58).
 - Section 5(1) *children’s agencies* paragraph (b): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 5(1) *children’s agencies* paragraph (c): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 5(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
