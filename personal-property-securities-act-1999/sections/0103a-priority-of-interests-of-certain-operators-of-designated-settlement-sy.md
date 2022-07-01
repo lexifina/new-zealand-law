@@ -38,19 +38,23 @@
 
 - **(6)** In this section,—
 
-  **operator** means an operator of a designated settlement system who is (and at the time in question remains) specified under section 156N(3)﻿(c) of the Reserve Bank of New Zealand Act 1989 as being an operator to whom this section applies
+  **operator** means an operator of a designated settlement system who is (and at the time in question remains) specified under section 156N(3)﻿(c) of the Banking (Prudential Supervision) Act 1989 as being an operator to whom this section applies
 
   **participant**—
 
   - **(a)** means a person who has agreed to participate in a settlement system in accordance with the rules of that system; and
 
-  - **(b)** includes an operator of a designated settlement system if the designation under section 156N(3)﻿(b) of the Reserve Bank of New Zealand Act 1989 so provides
+  - **(b)** includes an operator of a designated settlement system if the designation under section 156N(3)﻿(b) of the Banking (Prudential Supervision) Act 1989 so provides
 
-  **rules** means the rules of a designated settlement system, as that term is defined in paragraph (b) of the definition of rules in section 156M of the Reserve Bank of New Zealand Act 1989.
+  **rules** means the rules of a designated settlement system, as that term is defined in paragraph (b) of the definition of rules in section 156M of the Banking (Prudential Supervision) Act 1989.
 
-- **(7)** In this section, *designated settlement system* and *settlement* have the meanings given to them by section 2(1) or 156M of the Reserve Bank of New Zealand Act 1989.
+- **(7)** In this section, *designated settlement system* and *settlement* have the meanings given to them by section 2(1) or 156M of the Banking (Prudential Supervision) Act 1989.
 
 ## History
 
 - Section 103A: added, on 24 November 2009, by section 22 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 103A(1)﻿(a)﻿(ii): amended, on 11 May 2021, by section 162 of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 103A(6) *operator*: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 103A(6) *participant* paragraph (b): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 103A(6) *rules*: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 103A(7): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

@@ -25,6 +25,8 @@ Companies Office Registers Funding Validation Act 2022 (2022 No 27): section 23
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
 
+Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
+
 Financial Market Infrastructures Act 2021 (2021 No 13): section 162
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
