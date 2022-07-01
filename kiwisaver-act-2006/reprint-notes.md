@@ -23,6 +23,8 @@ See also PCO editorial conventions for consolidations.
 
 Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10): sections 246–263
 
+Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
+
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): sections 192, 193
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
@@ -79,7 +81,7 @@ Taxation (GST and Remedial Matters) Act 2010 (2010 No 130):
 Part 5
 
 Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109):
-Part 4
+Part 4
 
 Immigration Act 2009 (2009 No 51): section 406(1)
 
