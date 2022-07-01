@@ -46,8 +46,6 @@
 
   **district council** means a district council constituted under Part 1A
 
-  **district health board** means a district health board established by or under section 19 of the New Zealand Public Health and Disability Act 2000
-
   **district plan**, **operative**, in relation to a district plan, and **proposed plan** have the same meaning as in section 2 of the Resource Management Act 1991
 
   **elector** means a person qualified to be an elector by virtue of section 23 or section 24 of the Local Electoral Act 2001
@@ -241,7 +239,7 @@
 - Section 2(1) *District Commissioner of Works*: repealed, on 1 April 1988, by section 2(1)﻿(a) of the Local Government Amendment Act 1988 (1988 No 71).
 - Section 2(1) *district community council*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) *district council*: amended, on 1 November 1989, by section 2(15)﻿(a) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *district health board*: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(1) *district health board*: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(1) *district plan, operative*: inserted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 2(1) *district scheme, operative*: repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 2(1) *divided district*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
