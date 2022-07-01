@@ -8,7 +8,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** means—
 
-  - **(i)** services that are funded by the Ministry of Health, a DHB, or ACC under a funding agreement that are performed in a person’s home (including residential care facilities, retirement villages, and rest homes) or workplace for the purpose of—
+  - **(i)** services that are funded by Health New Zealand, the Māori Health Authority, or ACC under a funding agreement that are performed in a person’s home (including residential care facilities, retirement villages, and rest homes) or workplace for the purpose of—
 
     - **(A)** assisting the person to continue to live in the person’s home or in the community (such as personal care and household management services); or
 
@@ -60,8 +60,6 @@ In this Act, unless the context otherwise requires,—
 
 **Department of Corrections** means the department of the public service referred to by that name
 
-**DHB** means an organisation established as a DHB (District Health Board) by or under section 19 of the New Zealand Public Health and Disability Act 2000
-
 **employee** means a person who is an employee within the meaning of that term in section 6(1)﻿(a) or (b)﻿(i) of the Employment Relations Act 2000
 
 **employer**—
@@ -74,11 +72,11 @@ In this Act, unless the context otherwise requires,—
 
   - **(iii)** a person, trust, or partnership that provides support services on behalf of an employer to which subparagraph (i) applies as a subsidiary or a subcontractor; and
 
-  - **(iv)** Canterbury DHB, Hutt DHB, Nelson Marlborough DHB, Waikato DHB, Wairarapa DHB, and West Coast DHB (each established by section 19 of the New Zealand Public Health and Disability Act 2000); but
+  - **(iv)** Health New Zealand; but
 
-- **(b)** does not include a natural person who receives funding directly from the Ministry of Health, ACC, or a DHB towards the cost of care and support services for the person or a family member of the person
+- **(b)** does not include a natural person who receives funding directly from ACC, Health New Zealand, or the Māori Health Authority towards the cost of care and support services for the person or a family member of the person
 
-**funder** means the Department of Corrections, the Ministry of Health, the Ministry of Social Development, Oranga Tamariki—Ministry for Children, a DHB, or ACC
+**funder** means the Department of Corrections, the Ministry of Health, the Ministry of Social Development, Oranga Tamariki—Ministry for Children, Health New Zealand, the Māori Health Authority, or ACC
 
 **funding agreement** means,—
 
@@ -91,6 +89,8 @@ In this Act, unless the context otherwise requires,—
   - **(ii)** Individual Residential Support Services; or
 
   - **(iii)** Residential Support Services
+
+**Health New Zealand** has the meaning in section 4 of the Pae Ora (Healthy Futures) Act 2022
 
 **health practitioner** has the same meaning as in section 5(1) of the Health Practitioners Competence Assurance Act 2003
 
@@ -234,19 +234,24 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 5 *care and support services* paragraph (a)﻿(i): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 5 *care and support services* paragraph (a)﻿(i): amended, on 7 August 2020, by section 7(1)﻿(a) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 *care and support services* paragraph (a)﻿(i)﻿(C): replaced, on 7 August 2020, by section 7(1)﻿(b) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 *care and support services* paragraph (a)﻿(ii): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 5 *care and support services* paragraph (b): replaced, on 7 August 2020, by section 7(1)﻿(c) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 *continuous employment*: amended, on 7 August 2020, by section 7(2) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 *Department of Corrections*: inserted, on 7 August 2020, by section 7(3) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
+- Section 5 *DHB*: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 5 *employer* paragraph (a)﻿(i): replaced, on 7 August 2020, by section 7(4)﻿(a) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 *employer* paragraph (a)﻿(iii): amended, on 7 August 2020, by section 7(4)﻿(b) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
-- Section 5 *employer* paragraph (b): amended, on 30 September 2020, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2020 (2020 No 61).
+- Section 5 *employer* paragraph (a)﻿(iv): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 5 *employer* paragraph (b): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 5 *funder*: replaced, on 7 August 2020, by section 7(5) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
+- Section 5 *funder*: amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 5 *funding agreement* paragraph (a): amended, on 7 August 2020, by section 7(6)﻿(a) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 *funding agreement* paragraph (a): amended, on 7 August 2020, by section 7(6)﻿(b) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 *funding agreement* paragraph (a): amended, on 7 August 2020, by section 7(6)﻿(c) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
+- Section 5 *Health New Zealand*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 5 *health practitioner*: inserted, on 7 August 2020, by section 7(3) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 *level 2 qualification* paragraph (b): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 5 *level 2 qualification* paragraph (b): amended, on 1 April 2020, by section 78(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
