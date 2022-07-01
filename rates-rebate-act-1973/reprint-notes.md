@@ -21,7 +21,7 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Rates Rebate (Specified Amounts) Order 2021
+Rates Rebate (Specified Amounts) Order 2022
 
 Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): section 83
 
