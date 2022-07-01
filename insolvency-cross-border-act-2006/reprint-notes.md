@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Senior Courts Act 2016 (2016 No 48): section 183(b)
