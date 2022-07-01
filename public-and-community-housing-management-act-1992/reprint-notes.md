@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Residential Tenancies Amendment Act 2020 (2020 No 59): section 82
