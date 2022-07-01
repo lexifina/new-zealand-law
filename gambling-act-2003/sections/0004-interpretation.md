@@ -498,7 +498,7 @@
 
   **racing code** has the same meaning as in section 5(1) of the Racing Industry Act 2020
 
-  **registered bank** has the meaning given by section 2(1) of the Reserve Bank of New Zealand Act 1989
+  **registered bank** has the meaning given by section 2(1) of the Banking (Prudential Supervision) Act 1989
 
   **relevant offence** means—
 
@@ -634,6 +634,7 @@
 - Section 4(1) *previous racing Acts*: inserted, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 4(1) *racing club*: amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 4(1) *racing code*: amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
+- Section 4(1) *registered bank*: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 4(1) *relevant offence* paragraph (b): replaced, on 3 March 2015, by section 5(12) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *relevant offence* paragraph (c): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 4(1) *relevant offence* paragraph (d): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
