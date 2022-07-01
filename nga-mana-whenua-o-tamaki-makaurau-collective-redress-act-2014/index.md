@@ -232,7 +232,7 @@
 - [Section 134: Disposals of land held for public works](sections/0134-disposals-of-land-held-for-public-works.md)
 - [Section 135: Disposals for reserve or conservation purposes](sections/0135-disposals-for-reserve-or-conservation-purposes.md)
 - [Section 136: Disposals for State housing purposes](sections/0136-disposals-for-state-housing-purposes.md)
-- [Section 137: Disposals by district health boards](sections/0137-disposals-by-district-health-boards.md)
+- [Section 137: Disposals by Health New Zealand](sections/0137-disposals-by-health-new-zealand.md)
 - [Section 138: Disposals for charitable purposes](sections/0138-disposals-for-charitable-purposes.md)
 - [Section 139: Disposals to tenants](sections/0139-disposals-to-tenants.md)
 - [Section 140: Disposals of Unitec land](sections/0140-disposals-of-unitec-land.md)
