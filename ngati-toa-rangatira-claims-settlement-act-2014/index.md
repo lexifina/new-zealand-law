@@ -349,7 +349,7 @@
 - [Section 199: Disposals for charitable purposes](sections/0199-disposals-for-charitable-purposes.md)
 - [Section 200: Disposals to tenants](sections/0200-disposals-to-tenants.md)
 - [Section 201: Disposals by Housing New Zealand Corporation](sections/0201-disposals-by-housing-new-zealand-corporation.md)
-- [Section 202: Disposals by Capital and Coast District Health Board](sections/0202-disposals-by-capital-and-coast-district-health-board.md)
+- [Section 202: Disposals by Health New Zealand](sections/0202-disposals-by-health-new-zealand.md)
 - [Section 203: RFR landowner's obligations subject to other things](sections/0203-rfr-landowner-s-obligations-subject-to-other-things.md)
 
 *Notices*
