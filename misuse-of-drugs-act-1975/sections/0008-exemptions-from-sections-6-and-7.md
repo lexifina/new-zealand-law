@@ -6,7 +6,7 @@
 
   - **(b)** any pharmacist or any person with the authority and under the immediate supervision of a pharmacist may produce, manufacture, or supply controlled drugs—
 
-    - **(i)** listed in the pharmaceutical schedule within the meaning of the New Zealand Public Health and Disability Act 2000 for the purposes of a person eligible for a subsidy for the supply of controlled drugs; or
+    - **(i)** listed in the pharmaceutical schedule within the meaning of the Pae Ora (Healthy Futures) Act 2022 for the purposes of a person eligible for a subsidy for the supply of controlled drugs; or
 
     - **(ii)** for the purposes of the hospital in which he or she is employed; or
 
@@ -18,7 +18,7 @@
 
   - **(e)** any person having the care of an animal for which a controlled drug is supplied by a veterinarian, or prescribed by a veterinarian and lawfully supplied, may administer that drug to that animal in accordance with the advice of the veterinarian who supplied or prescribed it:
 
-  - **(f)** any district health board established by or under the New Zealand Public Health and Disability Act 2000 or other corporate body, and any individual person who is the manager or person licensed to carry on a hospital or any other institution, that has the care of patients for whom controlled drugs are lawfully prescribed or supplied may possess those drugs for the purposes of the treatment of those patients:
+  - **(f)** Health New Zealand established by section 11 of the Pae Ora (Healthy Futures) Act 2022 or other corporate body, and any individual person who is the manager or person licensed to carry on a hospital or any other institution, that has the care of patients for whom controlled drugs are lawfully prescribed or supplied may possess those drugs for the purposes of the treatment of those patients:
 
   - **(g)** any person in the service of the Crown, or any Medical Officer of Health or any pharmacist approved by a Medical Officer of Health, may procure and possess a controlled drug for the purposes of and in connection with his or her official duties:
 
@@ -91,4 +91,6 @@
 ## History
 
 - Section 8: replaced, on 31 January 2018, by section 6 of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
+- Section 8(1)﻿(b)﻿(i): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 8(1)﻿(f): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 8(6A): inserted, on 18 December 2018, by section 7 of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
