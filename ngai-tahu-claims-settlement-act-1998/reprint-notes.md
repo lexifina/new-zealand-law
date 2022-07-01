@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
+
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
@@ -58,8 +60,6 @@ Local Government (Rating) Act 2002 (2002 No 6): section 137(1)
 Public Audit Act 2001 (2001 No 10): section 53
 
 State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23): clause 4
-
-New Zealand Public Health and Disability Act 2000 (2000 No 91): section 111(1)
 
 Land Transfer (Automation) Amendment Act 1998 (1998 No 123): section 31(2)
 
