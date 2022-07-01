@@ -21,7 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2021
+Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2022
+
+Pae Ora (Healthy Futures) Act 2022
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 

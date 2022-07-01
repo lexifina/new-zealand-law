@@ -28,11 +28,11 @@ In this Act and in Schedules 1 to 3, unless the context otherwise requires,—
 
 **dependent child** has the same meaning as in Schedule 2 of the Social Security Act 2018
 
-**DHB** means a district health board established by or under section 19 of the New Zealand Public Health and Disability Act 2000
-
 **exempt assets** has, for the purpose of an assets assessment conducted under section 34, in relation to the person being means assessed, the meaning given in clause 4 of Schedule 2
 
-**funder** means an entity responsible under the New Zealand Public Health and Disability Act 2000 for paying, in accordance with this Act, some or all of the cost of contracted care services provided to a qualifying person or a special case person
+**funder** means an entity responsible under the Pae Ora (Healthy Futures) Act 2022 for paying, in accordance with this Act, some or all of the cost of contracted care services provided to a qualifying person or a special case person
+
+**Health New Zealand** has the meaning in section 4 of the Pae Ora (Healthy Futures) Act 2022
 
 **hospital** means a hospital care institution as defined in section 58(4) of the Health and Disability Services (Safety) Act 2001
 
@@ -78,15 +78,15 @@ In this Act and in Schedules 1 to 3, unless the context otherwise requires,—
 
 - **(b)** that is therefore health care services required by that Act to be provided in accordance with section 9 of that Act
 
-**section 88 notice** means a notice—
+**section 94 notice** means a notice—
 
-- **(a)** given under section 88 of the New Zealand Public Health and Disability Act 2000; and
+- **(a)** given under section 94 of the Pae Ora (Healthy Futures) Act 2022; and
 
 - **(b)** in respect of the provision of LTR care
 
 **service agreement** means a service agreement—
 
-- **(a)** entered into under section 25 of the New Zealand Public Health and Disability Act 2000 between a funder and provider; and
+- **(a)** entered into between a funder and provider; and
 
 - **(b)** in respect of the provision of long-term residential care to a qualifying person or special case person
 
@@ -98,6 +98,12 @@ In this Act and in Schedules 1 to 3, unless the context otherwise requires,—
 
 ## History
 
+- Section 5 *DHB*: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 5 *Health New Zealand*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 5 *funder*: amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 5 *MSD* paragraph (b)﻿(ii): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 5 *responsible department* paragraph (b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 5 *section 88 notice*: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 5 *section 94 notice*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 5 *service agreement* paragraph (a): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 -

@@ -2,7 +2,7 @@
 
 - **(1)** This Part applies to a person who—
 
-  - **(a)** has been assessed by or on behalf of a DHB as requiring home-based disability support services; and
+  - **(a)** has been assessed by or on behalf of Health New Zealand as requiring home-based disability support services; and
 
   - **(b)** is not a child; and
 
@@ -10,13 +10,13 @@
 
     - **(i)** a community services card issued under the Health Entitlement Cards Regulations 1993; or
 
-    - **(ii)** a corresponding card issued under corresponding regulations made or deemed to have been under either or both of section 92(3) of the New Zealand Public Health and Disability Act 2000 and section 437 of the Social Security Act 2018.
+    - **(ii)** a corresponding card issued under corresponding regulations made or deemed to have been under either or both of section 102(1) of the Pae Ora (Healthy Futures) Act 2022 and section 437 of the Social Security Act 2018.
 
 - **(2)** For the purposes of this Part and Schedules 1 and 3, **home-based disability support services** means disability services that are supplied to a person, and that are services—
 
   - **(a)** in relation to the person’s domestic affairs (other than medical services, personal care services, attendant care services, and relief care services) that support and allow the person to remain in the person’s home; and
 
-  - **(b)** of a kind that are funded under the New Zealand Public Health and Disability Act 2000.
+  - **(b)** of a kind that are funded under the Pae Ora (Healthy Futures) Act 2022.
 
 - **(3)** For the purposes of this Part and Schedules 1 and 3,—
 
@@ -33,3 +33,9 @@
   - **(b)** includes a person who is receiving training or gaining experience under the supervision of a health practitioner
 
   **medical services** means services supplied to a person by a health practitioner relating to the treatment or relief of the person’s disability condition or the rehabilitation of the person from that condition.
+
+## History
+
+- Section 59(1)﻿(a): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 59(1)﻿(c)﻿(ii): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 59(2)﻿(b): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).

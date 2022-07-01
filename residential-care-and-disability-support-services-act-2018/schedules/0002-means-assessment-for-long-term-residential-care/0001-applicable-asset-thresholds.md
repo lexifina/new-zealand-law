@@ -6,7 +6,7 @@
 
   - **(b)** all later years beginning on 1 July.
 
-- **(2)** Threshold A is $239,930 and applies to every qualifying person or special case person (**P**)—
+- **(2)** Threshold A is $256,554 and applies to every qualifying person or special case person (**P**)—
 
   - **(a)** who has no spouse or partner; or
 
@@ -14,7 +14,7 @@
 
   - **(c)** whose spouse or partner is not a qualifying person or special case person but who has elected, under clause 2, to have Threshold A apply to P rather than Threshold B.
 
-- **(3)** Threshold B is $131,391 and applies to every qualifying person or special case person (**P**)—
+- **(3)** Threshold B is $140,495 and applies to every qualifying person or special case person (**P**)—
 
   - **(a)** whose spouse or partner is not a qualifying person or special case person; and
 
@@ -22,5 +22,5 @@
 
 ## History
 
-- Schedule 2 clause 1(2): amended, on 1 July 2021, by regulation 3(1) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2021 (LI 2021/122).
-- Schedule 2 clause 1(3): amended, on 1 July 2021, by regulation 3(2) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2021 (LI 2021/122).
+- Schedule 2 clause 1(2): amended, on 1 July 2022, by regulation 4(1) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2022 (SL 2022/149).
+- Schedule 2 clause 1(3): amended, on 1 July 2022, by regulation 4(2) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2022 (SL 2022/149).
