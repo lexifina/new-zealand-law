@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
+
 Infectious and Notifiable Diseases Order 2022
 
 Health (Fluoridation of Drinking Water) Amendment Act 2021

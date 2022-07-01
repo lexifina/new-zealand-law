@@ -38,7 +38,11 @@
 
   - **(i)** any employee of the New Zealand Transport Agency, for statistical or research purposes in relation to road safety or the environment:
 
-  - **(j)** any employee of a district health board, for the purposes of exercising or performing any of that board's powers, duties, or functions under the New Zealand Public Health and Disability Act 2000.
+  - **(j)** an employee of Health New Zealand, for the purposes of exercising or performing any of that entity’s powers, duties, or functions under the Pae Ora (Healthy Futures) Act 2022:
+
+  - **(k)** an employee of the Māori Health Authority, for the purposes of exercising or performing any of that entity’s powers, duties, or functions under the Pae Ora (Healthy Futures) Act 2022:
+
+  - **(l)** an employee of the New Zealand Blood and Organ Service, for the purposes of exercising or performing any of that entity’s powers, duties, or functions under the Pae Ora (Healthy Futures) Act 2022.
 
 - **(3)** For the purposes of information privacy principle 11(1)﻿(c) set out in section 22 of the Privacy Act 2020, the disclosure of health information about an individual may be authorised—
 
@@ -64,6 +68,8 @@
 - Section 22C(2)﻿(g)﻿(i): amended, on 13 December 2021, by section 8 of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
 - Section 22C(2)﻿(h): replaced, on 1 November 1999, by section 8(1) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Section 22C(2)﻿(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 22C(2)﻿(j): replaced, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22C(2)﻿(j): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 22C(2)﻿(k): inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 22C(2)﻿(l): inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 22C(3): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 22C(4): inserted, on 4 January 2017, by section 6 of the Health (Protection) Amendment Act 2016 (2016 No 35).

@@ -34,7 +34,7 @@ In this section and sections 22C to 22H, unless the context otherwise requires,�
 
 - **(c)** subject to paragraphs (a) and (b), where the individual is unable to give his or her consent or authority, a person appearing to be lawfully acting on the individual's behalf or in that individual's interests
 
-**services** has the same meaning as in section 6(1) of the New Zealand Public Health and Disability Act 2000.
+**services** has the same meaning as in section 4 of the Pae Ora (Healthy Futures) Act 2022.
 
 ## History
 
@@ -53,3 +53,4 @@ In this section and sections 22C to 22H, unless the context otherwise requires,�
 - Section 22B *purchaser*: repealed, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
 - Section 22B *regional health authority*: repealed, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
 - Section 22B *services*: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22B *services*: amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).

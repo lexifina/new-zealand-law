@@ -24,8 +24,8 @@
 - [Section 3B: Director of Public Health](sections/0003b-director-of-public-health.md)
 - [Section 3C: Director-General to produce annual report on current state of public health](sections/0003c-director-general-to-produce-annual-report-on-current-state-of-public-h.md)
 - [Section 3D: Director of Public Health may provide advice or reports to Minister](sections/0003d-director-of-public-health-may-provide-advice-or-reports-to-minister.md)
-- [Section 3E: Public Health Group](sections/0003e-public-health-group.md)
-- [Section 3F: Public Health Group to consult](sections/0003f-public-health-group-to-consult.md)
+- [Section 3E: Public Health Agency](sections/0003e-public-health-agency.md)
+- [Section 3F: Public Health Agency to consult](sections/0003f-public-health-agency-to-consult.md)
 - [Section 4: Department of Health](sections/0004-department-of-health.md) *(repealed)*
 - [Section 5: Director-General of Health](sections/0005-director-general-of-health.md) *(repealed)*
 - [Section 5A: Deputy Directors-General and Assistant Directors-General of Health](sections/0005a-deputy-directors-general-and-assistant-directors-general-of-health.md) *(repealed)*

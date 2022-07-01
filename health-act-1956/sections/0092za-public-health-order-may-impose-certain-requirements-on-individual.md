@@ -34,10 +34,11 @@
 
 - **(2)** Before the court imposes a requirement of the kind described in subsection (1)﻿(f), the court must be satisfied that, short of detaining the individual indefinitely, treating him or her is the only effective means of managing the public health risk posed by the individual.
 
-- **(3)** If an order requires an individual to be detained in a hospital or other place operated by a district health board, the district health board must permit the individual to be detained in the hospital or place.
+- **(3)** If an order requires an individual to be detained in a hospital or other place operated by Health New Zealand, Health New Zealand board must permit the individual to be detained in the hospital or place.
 
 - **(4)** The court may impose any requirement specified in subsection (1) subject to any conditions or restrictions that the court considers appropriate.
 
 ## History
 
 - Section 92ZA: inserted, on 4 January 2017, by section 11 of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 92ZA(3): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).

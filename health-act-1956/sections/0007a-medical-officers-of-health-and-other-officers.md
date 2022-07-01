@@ -16,8 +16,14 @@
 
 - **(8)** A medical officer of health for any health district may perform or exercise in that or any other health district any of the functions, duties, or powers of a medical officer of health that relate to contact tracing.
 
+- **(9)** To avoid doubt, the Director-General may revoke a designation of a person as a medical officer of health or health protection officer under this section.
+
+- **(10)** The Director-General must consult the Director of Public Health before revoking a designation of a medical officer of health.
+
 ## History
 
 - Section 7A: inserted, on 1 July 1993, by section 4 of the Health Amendment Act 1993 (1993 No 24).
 - Section 7A(2): replaced, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
 - Section 7A(8): inserted, on 4 January 2017, by section 5 of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 7A(9): inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 7A(10): inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
