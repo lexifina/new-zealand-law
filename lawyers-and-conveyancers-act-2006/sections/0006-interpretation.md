@@ -2,7 +2,7 @@
 
 In this Act, unless the context otherwise requires,—
 
-**bank** means a registered bank within the meaning of the Reserve Bank of New Zealand Act 1989 that is carrying on in New Zealand the business of banking
+**bank** means a registered bank within the meaning of the Banking (Prudential Supervision) Act 1989 that is carrying on in New Zealand the business of banking
 
 **banker** means the manager or other person for the time being in charge of the office of a bank in which any account is kept
 
@@ -448,6 +448,7 @@ whether of New Zealand or any other country
 
 ## History
 
+- Section 6 *bank*: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 6 *chief executive* paragraph (b)﻿(i): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 6 *community law centre*: substituted, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
 - Section 6 *conveyancing* paragraph (d): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
