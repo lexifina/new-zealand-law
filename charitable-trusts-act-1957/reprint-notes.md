@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Trusts Act 2019 (2019 No 38): section 161
@@ -36,8 +38,6 @@ Charitable Trusts Amendment Act 2010
 Charitable Trusts Amendment Act 2007
 
 Public Trust Act 2001 (2001 No 100): section 170(1)
-
-New Zealand Public Health and Disability Act 2000 (2000 No 91): section 111(1)
 
 Charitable Trusts Amendment Act 1993
 

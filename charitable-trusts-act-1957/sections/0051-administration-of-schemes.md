@@ -6,7 +6,7 @@
 
   - **(a)** the trustees of any existing trust for any charitable purpose within the meaning of the Part of this Act under which the scheme is approved; or
 
-  - **(b)** any district health board or the board of trustees of any separate institution under the Hospitals Act 1957; or
+  - **(b)** Health New Zealand or the board of trustees of any separate institution under the Hospitals Act 1957; or
 
   - **(c)** any corporation, or the governing body of any corporation, which is a trustee of any existing trust for any charitable purpose as defined in the Part of this Act under which the scheme is approved; or
 
@@ -14,7 +14,7 @@
 
 ## History
 
-- Section 51(2)﻿(b): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 51(2)﻿(b): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 51(2)﻿(b): amended, on 1 April 1958, pursuant to section 158(1) of the Hospitals Act 1957 (1957 No 40).
 - Section 51(2)﻿(d): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section 51(2)﻿(d): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
