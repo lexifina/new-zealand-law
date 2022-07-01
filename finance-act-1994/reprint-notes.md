@@ -21,13 +21,13 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Companies Amendment Act 2013 (2013 No 111): section 14
 
 Income Tax Act 2004 (2004 No 35): section YA 2
-
-New Zealand Public Health and Disability Act 2000 (2000 No 91): section 111(1)
 
 Health and Disability Services Amendment Act 1998 (1998 No 74): section 5(4)
 

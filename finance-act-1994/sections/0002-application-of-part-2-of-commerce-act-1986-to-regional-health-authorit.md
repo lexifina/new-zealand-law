@@ -20,7 +20,7 @@
 
   **subsidiary** has the same meaning as in section 5 of the Companies Act 1993.
 
-- **(2)** This subsection applies to an agreement (reached before the commencement of the New Zealand Public Health and Disability Act 2000) if, and only if,—
+- **(2)** This subsection applies to an agreement (reached before 1 January 2001) if, and only if,—
 
   - **(a)** at least 1 party to it was a specified body at the time it was reached; and
 
@@ -44,6 +44,6 @@
 
 - Section 2(1) *authority*: amended, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
 - Section 2(1) *subsidiary*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
-- Section 2(2): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(2): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(4): amended, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
 - Section 2(4): amended, on 9 December 1994, by section 2(2) of the Commerce Amendment Act 1994 (1994 No 135).
