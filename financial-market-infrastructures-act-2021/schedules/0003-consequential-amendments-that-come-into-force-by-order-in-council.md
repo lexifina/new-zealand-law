@@ -38,7 +38,7 @@ After section 38(5), insert:
 
 - **(7)** In subsection (6), **designated FMI** and **operator** have the meanings given in section 5 of the Financial Market Infrastructures Act 2021.
 
-In section 42(8), replace settlement system that is declared to be a designated settlement system under Part 5C of the Reserve Bank of New Zealand Act 1989 with designated FMI to which subpart 5 of Part 3 of the Financial Market Infrastructures Act 2021 applies.
+In section 42(8), replace settlement system that is declared to be a designated settlement system under Part 5C of the Banking (Prudential Supervision) Act 1989 with designated FMI to which subpart 5 of Part 3 of the Financial Market Infrastructures Act 2021 applies.
 
 In section 42(8)﻿(b)﻿(i), replace settlement system with FMI.
 
@@ -52,11 +52,11 @@ Replace section 42(9) with:
 
   - **(c)** **rules** is to be read in accordance with section 35 of the Financial Market Infrastructures Act 2021.
 
-In section 44(4), replace section 156T of the Reserve Bank of New Zealand Act 1989 with section 57(1) and (2) of the Financial Market Infrastructures Act 2021.
+In section 44(4), replace section 156T of the Banking (Prudential Supervision) Act 1989 with section 57(1) and (2) of the Financial Market Infrastructures Act 2021.
 
 ### Financial Markets Authority Act 2011 (2011 No 5)
 
-In Schedule 1, Part 2, repeal the item relating to Part 5C of the Reserve Bank of New Zealand Act 1989.
+In Schedule 1, Part 2, repeal the item relating to Part 5C of the Banking (Prudential Supervision) Act 1989.
 
 ### Financial Markets Conduct Act 2013 (2013 No 69)
 
@@ -68,7 +68,7 @@ After section 238(3), insert:
 
 - **(4)** In subsection (1)﻿(h), **designated FMI** and **operator** have the meanings given in section 5 of the Financial Market Infrastructures Act 2021.
 
-In section 338(4), replace settlement system (within the meaning of section 156M(1) of the Reserve Bank of New Zealand Act 1989) with FMI (as defined in section 5 of the Financial Market Infrastructures Act 2021).
+In section 338(4), replace settlement system (within the meaning of section 156M(1) of the Banking (Prudential Supervision) Act 1989) with FMI (as defined in section 5 of the Financial Market Infrastructures Act 2021).
 
 Replace section 389(1)﻿(b) with:
 
@@ -159,7 +159,7 @@ Replace section 103A(6) and (7) with:
 
   - **(d)** other terms used that are defined in section 5 of the Financial Market Infrastructures Act 2021 have the meanings given in that section.
 
-### Reserve Bank of New Zealand Act 1989 (1989 No 157)
+### Banking (Prudential Supervision) Act 1989 (1989 No 157)
 
 In section 2(1), repeal the definitions of **designated settlement system**, **operator**, **participant**, **payment system**, **settlement system**, and **specified operator**.
 
@@ -246,6 +246,8 @@ Replace regulation 238(2) with:
   **designated FMI** has the meaning given in section 5 of the Financial Market Infrastructures Act 2021
 
   **operator**, in relation to a designated FMI, has the meaning given in that section.
+
+> Schedule 3: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 ### Part 3: Consequential revocations of instruments
 

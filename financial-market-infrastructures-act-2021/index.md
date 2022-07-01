@@ -298,7 +298,7 @@
 
 #### Subpart 4: Other miscellaneous provisions
 
-- [Section 154: RBNZ to have regard to directions about government policy objectives](sections/0154-rbnz-to-have-regard-to-directions-about-government-policy-objectives.md)
+- [Section 154: RBNZ to have regard to directions about government policy objectives](sections/0154-rbnz-to-have-regard-to-directions-about-government-policy-objectives.md) *(repealed)*
 - [Section 155: Limit on FMA’s powers under other enactments](sections/0155-limit-on-fmas-powers-under-other-enactments.md)
 - [Section 156: Protection from liability](sections/0156-protection-from-liability.md)
 - [Section 157: Conduct of directors, employees, or agents attributed to body corporate or other principal](sections/0157-conduct-of-directors-employees-or-agents-attributed-to-body-corporate.md)

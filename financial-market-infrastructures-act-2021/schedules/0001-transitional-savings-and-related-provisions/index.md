@@ -8,7 +8,7 @@
 ### Part 1: Provisions relating to this Act as enacted
 
 - [Clause 1: Definitions](0001-definitions.md)
-- [Clause 2: Continuation of provisions of Part 5C of RBNZ Act 1989 relating to settlements, etc](0002-continuation-of-provisions-of-part-5c-of-rbnz-act-1989-relating-to-set.md)
+- [Clause 2: Continuation of provisions of Part 5C of BPS Act 1989 relating to settlements, etc](0002-continuation-of-provisions-of-part-5c-of-bps-act-1989-relating-to-sett.md)
 - [Clause 3: Supplementary provisions relating to information](0003-supplementary-provisions-relating-to-information.md)
 - [Clause 4: Transition process for existing designated settlement systems](0004-transition-process-for-existing-designated-settlement-systems.md)
 - [Clause 5: Regulator must decide whether an FMI is systemically important](0005-regulator-must-decide-whether-an-fmi-is-systemically-important.md)

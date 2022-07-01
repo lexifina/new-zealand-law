@@ -24,6 +24,11 @@
 
 - **(5)** In this clause,—
 
-  **designation order**, in relation to an existing system, means the order under the RBNZ Act 1989 that declared the existing system to be a designated settlement system as in force immediately before the regulator acts under clause 4(2)
+  **designation order**, in relation to an existing system, means the order under the BPS Act 1989 that declared the existing system to be a designated settlement system as in force immediately before the regulator acts under clause 4(2)
 
-  **existing system** means a settlement system that, immediately before the repeal date, is a designated settlement system within the meaning of section 156M of the RBNZ Act 1989.
+  **existing system** means a settlement system that, immediately before the repeal date, is a designated settlement system within the meaning of section 156M of the BPS Act 1989.
+
+## History
+
+- Schedule 1 clause 4(5) *designation order*: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Schedule 1 clause 4(5) *existing system*: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

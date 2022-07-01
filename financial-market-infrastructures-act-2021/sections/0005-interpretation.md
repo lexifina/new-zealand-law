@@ -158,7 +158,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(i)** Part 3 of the Corporations (Investigation and Management) Act 1989:
 
-  - **(ii)** Part 5 of the Reserve Bank of New Zealand Act 1989:
+  - **(ii)** Part 5 of the Banking (Prudential Supervision) Act 1989:
 
   - **(iii)** subpart 4 of Part 4 of the Insurance (Prudential Supervision) Act 2010:
 
@@ -242,9 +242,9 @@ In this Act, unless the context otherwise requires,—
 
 **pure payment system** is defined in section 10(2)
 
-**RBNZ** means the Reserve Bank of New Zealand (*see* Part 1 of the Reserve Bank of New Zealand Act 1989)
+**RBNZ** means the Reserve Bank of New Zealand (*see* Part 2 of the Reserve Bank of New Zealand Act 2021)
 
-**RBNZ Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of the Reserve Bank of New Zealand Act 1989
+**RBNZ Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of the Reserve Bank of New Zealand Act 2021
 
 **regulation** includes supervision
 
@@ -295,3 +295,9 @@ In this Act, unless the context otherwise requires,—
 **system** includes an arrangement
 
 **systemically important**, in relation to an FMI, is defined in section 28.
+
+## History
+
+- Section 5 *insolvency manager* paragraph (c)﻿(ii): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 5 *RBNZ*: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 5 *RBNZ Minister*: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
