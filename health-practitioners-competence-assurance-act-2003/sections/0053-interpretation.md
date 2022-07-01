@@ -14,7 +14,7 @@
 
   - **(aa)** an inquiry to which section 6 of the Inquiries Act 2013 applies:
 
-  - **(b)** the proceedings of an inquiry board appointed under the New Zealand Public Health and Disability Act 2000:
+  - **(b)** the proceedings of an inquiry board appointed under the Pae Ora (Healthy Futures) Act 2022:
 
   - **(c)** an inquiry required by the Director of Mental Health under section 95 of the Mental Health (Compulsory Assessment and Treatment) Act 1992:
 
@@ -63,3 +63,4 @@
 ## History
 
 - Section 53(1) *investigation* paragraph (aa): inserted, on 27 August 2013, by section 39 of the Inquiries Act 2013 (2013 No 60).
+- Section 53(1) *investigation* paragraph (b): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
