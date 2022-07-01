@@ -36,6 +36,8 @@ The Controller and Auditor-General and the Deputy Controller and Auditor-General
 
 The Deputy Health and Disability Commissioners
 
+The Governor of the Reserve Bank of New Zealand
+
 The Health and Disability Commissioner
 
 The Inspector-General of Intelligence and Security and the Deputy Inspector-General of Intelligence and Security
@@ -49,6 +51,8 @@ The members and associate members of the Commerce Commission
 The members and associate members of the Financial Markets Authority
 
 The members of Drug Free Sport New Zealand
+
+The members of the board of the Reserve Bank of New Zealand
 
 The members of the Climate Change Commission
 
@@ -90,7 +94,7 @@ The Retirement Commissioner
 
 The Solicitor-General
 
-> Schedule 4 heading: amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+> Schedule 4: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 > Schedule 4: amended, on 9 February 2021, by section 18 of Mental Health and Wellbeing Commission Act 2020 (2020 No 32).
 
@@ -169,3 +173,4 @@ The Solicitor-General
 ## History
 
 - Schedule 4: replaced, on 1 April 1988, by section 14 of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
+- Schedule 4 heading: amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
