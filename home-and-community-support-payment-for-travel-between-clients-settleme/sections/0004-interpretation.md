@@ -16,8 +16,6 @@ In this Act, unless the context otherwise requires,—
 
 **deemed travel time** has the meaning given in section 18(2)
 
-**DHB** means an organisation established as a DHB (District Health Board) by or under section 19 of the New Zealand Public Health and Disability Act 2000
-
 **employee** means a person who—
 
 - **(a)** is an employee within the meaning of that term in section 6(1)﻿(a) or (b)﻿(i) of the Employment Relations Act 2000; and
@@ -60,11 +58,13 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** if the HCS employer does not itself have separate legal personality, means the person or persons who have the legal authority to make decisions on behalf of that employer
 
+**Health New Zealand** has the meaning in section 4 of the Pae Ora (Healthy Futures) Act 2022
+
 **home and community-based support services**—
 
 - **(a)** means—
 
-  - **(i)** services funded by the Ministry of Health or a DHB that are performed in a client’s home for the purpose of assisting the client to continue to live in the client’s home (such as personal care, household management, rehabilitation, or vocational services); and
+  - **(i)** services funded by the Ministry of Health, Health New Zealand, or the Māori Health Authority that are performed in a client’s home for the purpose of assisting the client to continue to live in the client’s home (such as personal care, household management, rehabilitation, or vocational services); and
 
   - **(ii)** services funded by ACC that are performed in a client’s home for the purposes of supporting the client's rehabilitation from an injury covered by the Accident Compensation Act 2001 and to achieve and sustain the client’s maximum level of participation in everyday life; but
 
@@ -72,7 +72,9 @@ In this Act, unless the context otherwise requires,—
 
   - **(i)** services that are performed for the purpose of preparing an intellectually disabled client to live independently in the community; or
 
-  - **(ii)** services purchased by a disabled client (or by a disabled client’s caregiver on the client’s behalf) using funding from the Ministry of Health to allow the client (or the client’s caregiver) to directly manage the resources allocated for the client’s disability support
+  - **(ii)** services purchased by a disabled client (or by a disabled client’s caregiver on the client’s behalf) using funding from the Ministry of Health or another agency to allow the client (or the client’s caregiver) to directly manage the resources allocated for the client’s disability support
+
+**Māori Health Authority** has the meaning in section 4 of the Pae Ora (Healthy Futures) Act 2022
 
 **maximum travel distance** has the meaning given in section 5(1)
 
@@ -93,3 +95,11 @@ In this Act, unless the context otherwise requires,—
   - **(i)** travel by the employee to the first client visit of the day (unless the travel is exceptional first client travel):
 
   - **(ii)** travel by the employee after the employee leaves the last client visit of the day (unless the travel is exceptional last client travel).
+
+## History
+
+- Section 4 *DHB*: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 4 *Health New Zealand*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 4 *home and community-based support services* paragraph (a)﻿(i): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 4 *home and community-based support services* paragraph (b)﻿(ii): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 4 *Māori Health Authority*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).

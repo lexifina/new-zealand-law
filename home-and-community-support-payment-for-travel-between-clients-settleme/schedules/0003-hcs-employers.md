@@ -10,10 +10,6 @@ Ali’s Home Help Limited
 
 Aotea Health Limited
 
-Auckland DHB
-
-Canterbury DHB
-
 Care on Call (NZ) Limited
 
 CCS Disability Action Bay of Plenty Incorporated
@@ -42,7 +38,7 @@ Geneva Northlink Healthcare Limited
 
 Good Partners Senior Care Limited
 
-Hawke’s Bay DHB
+Health New Zealand
 
 Healthcare of New Zealand Limited
 
@@ -65,8 +61,6 @@ Independence House Connelly Trust
 Korowai Aroha Trust
 
 Lavender Blue Nursing and Home Care Agency Limited
-
-Nelson Marlborough DHB
 
 Nelson Nursing Service Limited
 
@@ -108,8 +102,6 @@ Spectrum Care Trust Board
 
 Summerset Care Limited
 
-Tairawhiti DHB (also known as Tairawhiti District Health and TDH)
-
 Tautako Service Charitable Trust
 
 Te Ata Resthome Limited
@@ -150,10 +142,22 @@ Waiapu Anglican Social Services Trust Board
 
 Waiheke Health Trust
 
-Waikato DHB
-
-West Coast DHB
-
 Whaiora Homecare Services Incorporated
 
 Whaioranga Trust
+
+> Schedule 3 item Auckland DHB: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+> Schedule 3 item Canterbury DHB: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+> Schedule 3 item Hawke’s Bay DHB: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+> Schedule 3 item Health New Zealand: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+> Schedule 3 item Nelson Marlborough DHB: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+> Schedule 3 item Tairawhiti DHB (also known as Tairawhiti District Health and TDH): repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+> Schedule 3 item Waikato DHB: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+> Schedule 3 item West Coast DHB: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).

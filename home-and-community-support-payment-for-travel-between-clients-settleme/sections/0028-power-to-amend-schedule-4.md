@@ -14,7 +14,7 @@
 
   - **(a)** ACC:
 
-  - **(b)** all DHBs:
+  - **(b)** Health New Zealand:
 
   - **(c)** all HCS employers listed in Schedule 3:
 
@@ -28,4 +28,5 @@
 
 ## History
 
+- Section 28(2)﻿(b): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 28(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

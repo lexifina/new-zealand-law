@@ -12,8 +12,12 @@
 
   - **(b)** ACC; and
 
-  - **(c)** all DHBs; and
+  - **(c)** Health New Zealand; and
 
   - **(d)** all HCS employers listed in Schedule 3; and
 
   - **(e)** any unions representing 1 or more HCS employees.
+
+## History
+
+- Section 29(2)﻿(c): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).

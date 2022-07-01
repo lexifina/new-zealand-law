@@ -30,7 +30,7 @@
 *Time spent in travel between clients*
 
 - [Section 14: Time spent in travel between clients](sections/0014-time-spent-in-travel-between-clients.md)
-- [Section 15: Minimum amounts payable for travel before 1 March 2016 funded by Ministry of Health or a DHB](sections/0015-minimum-amounts-payable-for-travel-before-1-march-2016-funded-by-minis.md)
+- [Section 15: Minimum amounts payable for travel before 1 March 2016 funded by Ministry of Health or Health New Zealand](sections/0015-minimum-amounts-payable-for-travel-before-1-march-2016-funded-by-minis.md)
 - [Section 16: Minimum amounts payable for travel before 1 March 2016 funded by ACC](sections/0016-minimum-amounts-payable-for-travel-before-1-march-2016-funded-by-acc.md)
 - [Section 17: Minimum amount payable for travel on and from 1 March 2016 (other than for exceptional travel)](sections/0017-minimum-amount-payable-for-travel-on-and-from-1-march-2016-other-than.md)
 - [Section 18: Minimum amount payable for exceptional travel on and from 1 March 2016](sections/0018-minimum-amount-payable-for-exceptional-travel-on-and-from-1-march-2016.md)
