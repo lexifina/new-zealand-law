@@ -231,7 +231,7 @@
 - [Section 123: Disposal for reserve or conservation purposes](sections/0123-disposal-for-reserve-or-conservation-purposes.md)
 - [Section 124: Disposal for charitable purposes](sections/0124-disposal-for-charitable-purposes.md)
 - [Section 125: Disposal to tenants](sections/0125-disposal-to-tenants.md)
-- [Section 126: Disposal by Waikato District Health Board](sections/0126-disposal-by-waikato-district-health-board.md)
+- [Section 126: Disposal by Health New Zealand](sections/0126-disposal-by-health-new-zealand.md)
 
 *RFR landowner obligations*
 

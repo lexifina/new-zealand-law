@@ -6,7 +6,7 @@
 
     - **(i)** is vested in the Crown; or
 
-    - **(ii)** is held in fee simple by the Crown or Waikato District Health Board; and
+    - **(ii)** is held in fee simple by the Crown or Health New Zealand; and
 
   - **(b)** any land excluded from the definition of commercial redress property by paragraph (b) of that definition and that, on the settlement date,—
 
@@ -39,3 +39,7 @@
   - **(c)** the fee simple estate in the land transfers or vests from the RFR landowner in accordance with a waiver or variation given under section 135; or
 
   - **(d)** the RFR period for the land ends.
+
+## History
+
+- Section 109(1)﻿(a)﻿(ii): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
