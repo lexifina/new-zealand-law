@@ -38,8 +38,9 @@
 
   **licensed insurer** has the same meaning as in section 6(1) of the Insurance (Prudential Supervision) Act 2010
 
-  **registered bank** has the same meaning as in section 2(1) of the Reserve Bank of New Zealand Act 1989.
+  **registered bank** has the same meaning as in section 2(1) of the Banking (Prudential Supervision) Act 1989.
 
 ## History
 
 - Section 18FB: inserted, on 31 March 2017, by section 152 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 18FB(8) *registered bank*: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
