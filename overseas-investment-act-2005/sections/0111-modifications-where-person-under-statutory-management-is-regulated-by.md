@@ -2,15 +2,15 @@
 
 - **(1)** This section applies if a person who will be made subject to statutory management by an order under section 95 is any of the following:
 
-  - **(a)** a registered bank (within the meaning of section 2(1) of the Reserve Bank of New Zealand Act 1989):
+  - **(a)** a registered bank (within the meaning of section 2(1) of the Banking (Prudential Supervision) Act 1989):
 
-  - **(b)** a covered bond SPV (within the meaning of section 139B of the Reserve Bank of New Zealand Act 1989):
+  - **(b)** a covered bond SPV (within the meaning of section 139B of the Banking (Prudential Supervision) Act 1989):
 
   - **(c)** a licensed insurer (within the meaning of section 6(1) of the Insurance (Prudential Supervision) Act 2010):
 
   - **(d)** a non-bank deposit taker (within the meaning of NBDT in section 5 of the Non-bank Deposit Takers Act 2013):
 
-  - **(e)** an operator of a designated settlement system (within the meaning of section 156N of the Reserve Bank of New Zealand Act 1989).
+  - **(e)** an operator of a designated settlement system (within the meaning of section 156N of the Banking (Prudential Supervision) Act 1989).
 
 - **(2)** The Minister must consult the Reserve Bank before making a recommendation under section 96.
 
@@ -43,3 +43,6 @@
 ## History
 
 - Section 111: inserted, on 16 June 2020, by section 52 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 111(1)﻿(a): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 111(1)﻿(b): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 111(1)﻿(e): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

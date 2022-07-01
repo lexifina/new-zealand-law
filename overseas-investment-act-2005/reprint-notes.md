@@ -26,6 +26,8 @@ Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matari
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247):
 Part 15
 
+Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
+
 Overseas Investment Amendment Act 2021
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
