@@ -6,7 +6,7 @@ In this Act, unless the context otherwise requires,—
 
 **employment agreement** has the same meaning as in section 5 of the Employment Relations Act 2000
 
-**financial institution** means a financial institution within the meaning of section 2 of the Reserve Bank of New Zealand Act 1989; and includes the Post Office Savings Bank and the Reserve Bank of New Zealand
+**financial institution** means a financial institution within the meaning of section 2 of the Banking (Prudential Supervision) Act 1989; and includes the Post Office Savings Bank and the Reserve Bank of New Zealand
 
 **local authority** means a local authority within the meaning of the Local Government Act 2002
 
@@ -22,6 +22,6 @@ In this Act, unless the context otherwise requires,—
 
 - Section 2 *employer*: replaced, on 1 April 2016, by section 4 of the Wages Protection Amendment Act 2016 (2016 No 12).
 - Section 2 *employment agreement*: inserted, on 1 April 2016, by section 4 of the Wages Protection Amendment Act 2016 (2016 No 12).
-- Section 2 *financial institution*: amended, on 1 February 1990, pursuant to section 186(1) of the Reserve Bank of New Zealand Act 1989 (1989 No 157).
+- Section 2 *financial institution*: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 2 *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2 *worker*: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).

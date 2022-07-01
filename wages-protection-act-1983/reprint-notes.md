@@ -1,23 +1,27 @@
 # Wages Protection Act 1983: reprint notes
 
-### Reprints notes
+### Notes
 
 ### 1: General
 
-This is a reprint of the Wages Protection Act 1983 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Wages Protection Act 1983 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2: Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment.
-Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under section 17 of that Act.
-A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments.
+This presumption applies unless the contrary is shown.
+
+Section 78 of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version.
+A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3: Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under sections 24 to 26 of the Legislation Act 2012.
-See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under subpart 2 of Part 3 of the Legislation Act 2019.
+See also PCO editorial conventions for consolidations.
 
-### 4: Amendments incorporated in this reprint
+### 4: Amendments incorporated in this consolidation
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 
 Employment Relations Amendment Act 2018 (2018 No 53): section 50
 
@@ -32,7 +36,5 @@ Employment Relations Act 2000 (2000 No 24): section 240
 Health and Safety in Employment Act 1992 (1992 No 96): section 62(2)
 
 Wages Protection Amendment Act 1991 (1991 No 33)
-
-Reserve Bank of New Zealand Act 1989 (1989 No 157): section 186(1)
 
 Labour Department Act Repeal Act 1989 (1989 No 82): section 2(2)
