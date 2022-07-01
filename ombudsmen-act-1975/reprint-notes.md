@@ -21,11 +21,19 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
+
+Ombudsmen (Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency Disestablishment) Order 2022
+
+Ombudsmen (Ministry for Disabled People) Order 2022
+
+Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20): section 40
+
 Ombudsmen (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022
 
 Water Services Act 2021 (2021 No 36): section 206(1)
 
-Ombudsmen (Health New Zealand and Māori Health Authority) Order 2021
+Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 
 Ombudsmen (Ministry for Ethnic Communities) Order 2021
 
@@ -78,8 +86,6 @@ Families Commission Act Repeal Act 2018 (2018 No 10): section 11
 
 Ombudsmen Act (Schedule 1—Oranga Tamariki—Ministry for Children) Order 2017
 
-Ombudsmen Act (Schedule 1—Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency) Order 2017
-
 Education (Update) Amendment Act 2017 (2017 No 20): section 161(2)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
@@ -120,11 +126,11 @@ WorkSafe New Zealand Act 2013 (2013 No 94): section 22
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
-Ombudsmen Act (Schedule 1—Crown Irrigation Investments Limited) Order 2013
-
 Psychoactive Substances Act 2013 (2013 No 53): section 110(1)
 
 Public Finance Amendment Act 2013 (2013 No 50): section 57
+
+Ombudsmen Act (Schedule 1—Crown Irrigation Investments Limited) Order 2013
 
 Legislation Act 2012 (2012 No 119): section 77(3)
 
@@ -132,11 +138,11 @@ Callaghan Innovation Act 2012 (2012 No 94): section 21
 
 State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346): clause 4
 
-Ombudsmen Act (Schedule 1—The Network for Learning Limited) Order 2012
-
 Biosecurity Law Reform Act 2012 (2012 No 73): section 89
 
 Ombudsmen Act (Schedule 1—Tāmaki Redevelopment Company Limited) Order 2012
+
+Ombudsmen Act (Schedule 1—The Network for Learning Limited) Order 2012
 
 State-Owned Enterprises Amendment Act 2012 (2012 No 44): section 6
 
@@ -201,8 +207,6 @@ State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330): clause 
 State-Owned Enterprises (Asure New Zealand Limited) Order 2007 (SR 2007/273): clause 3
 
 Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): section 26
-
-Ombudsmen Act (Schedule 1) Order (No 2) 2007
 
 Ombudsmen Act (Schedule 1) Order 2007
 

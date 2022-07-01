@@ -64,8 +64,6 @@ Serious Fraud Office
 
 Statistics New Zealand
 
-Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency
-
 Treasury
 
 > Schedule 1 Part 1 Archives New Zealand: repealed, on 1 February 2011, by section 19 of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
@@ -262,7 +260,7 @@ Treasury
 
 > Schedule 1 Part 1 Statistics New Zealand: inserted, on 15 December 1994, by section 2(5) of the Statistics Amendment Act 1994 (1994 No 159).
 
-> Schedule 1 Part 1 Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency: inserted, on 31 January 2018, by clause 3 of the Ombudsmen Act (Schedule 1—Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency) Order 2017 (LI 2017/293).
+> Schedule 1 Part 1 Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency: repealed, on 1 July 2022, by clause 4 of the Ombudsmen (Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency Disestablishment) Order 2022 (SL 2022/152).
 
 > Schedule 1 Part 1 Tourist and Publicity Department: repealed, on 1 November 1991, by section 18(2) of the New Zealand Tourism Board Act 1991 (1991 No 110).
 
@@ -275,16 +273,17 @@ Treasury
 | *Departmental agency* |  | *Host department* |
 | --- | --- | --- |
 | Cancer Control Agency |  | Ministry of Health |
-| Health New Zealand |  | Ministry of Health |
-| Māori Health Authority |  | Ministry of Health |
+| Ministry for Disabled People |  | Ministry of Social Development |
 | Ministry for Ethnic Communities |  | Department of Internal Affairs |
 | National Emergency Management Agency |  | Department of the Prime Minister and Cabinet |
 | Office for Māori Crown Relations—Te Arawhiti |  | Ministry of Justice |
 | Social Wellbeing Agency |  | Public Service Commission |
 
-> Schedule 1 Part 1A Health New Zealand: inserted, on 1 September 2021, by clause 4 of the Ombudsmen (Health New Zealand and Māori Health Authority) Order 2021 (LI 2021/187).
+> Schedule 1 Part 1A Health New Zealand: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
-> Schedule 1 Part 1A Māori Health Authority: inserted, on 1 September 2021, by clause 4 of the Ombudsmen (Health New Zealand and Māori Health Authority) Order 2021 (LI 2021/187).
+> Schedule 1 Part 1A Māori Health Authority: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+> Schedule 1 Part 1A Ministry for Disabled People: inserted, on 1 July 2022, by clause 4 of the Ombudsmen (Ministry for Disabled People) Order 2022 (SL 2022/140).
 
 > Schedule 1 Part 1A Ministry for Ethnic Communities: inserted, on 1 July 2021, by clause 3 of the Ombudsmen (Ministry for Ethnic Communities) Order 2021 (LI 2021/79).
 
@@ -370,10 +369,6 @@ Crown Research Institutes
 
 Dispute resolution panels established under subpart 9 of Part 3 of the Education and Training Act 2020
 
-District health boards
-
-District Health Boards New Zealand Incorporated
-
 Drug Free Sport New Zealand
 
 Earthquake Commission
@@ -410,7 +405,7 @@ Guardians of New Zealand Superannuation and any subsidiary of the Guardians of N
 
 Health and Disability Commissioner
 
-Health Promotion Agency
+Health New Zealand
 
 Health Quality and Safety Commission
 
@@ -437,6 +432,8 @@ Learning Media Limited
 Local Government Commission
 
 Management agencies under the Biosecurity Act 1993, if they are corporate bodies, in their role under pest management plans or pathway management plans
+
+Māori Health Authority
 
 Māori Heritage Council
 
@@ -476,7 +473,7 @@ New Zealand Antarctic Institute
 
 New Zealand Artificial Limb Service
 
-New Zealand Blood Service
+New Zealand Blood and Organ Service
 
 New Zealand Conservation Authority
 
@@ -546,9 +543,13 @@ Radio New Zealand Limited
 
 Related companies of Crown Research Institutes (within the meaning of section 2(2)﻿(a))
 
-Related companies of district health boards (within the meaning of section 2(2)﻿(b))
+Related companies of Health New Zealand
+
+Related companies of the Māori Health Authority
 
 Related companies of State enterprises (within the meaning of section 2(2)﻿(c))
+
+Reserve Bank of New Zealand and any subsidiary of the Reserve Bank of New Zealand
 
 Retirement Commissioner
 
@@ -730,9 +731,9 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Dispute Resolution Services Limited: repealed, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
 
-> Schedule 1 Part 2 District health boards: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+> Schedule 1 Part 2 District health boards: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
-> Schedule 1 Part 2 District Health Boards New Zealand Incorporated: inserted, on 3 September 2007, by clause 3 of the Ombudsmen Act (Schedule 1) Order (No 2) 2007 (SR 2007/191).
+> Schedule 1 Part 2 District Health Boards New Zealand Incorporated: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 > Schedule 1 Part 2 District Legal Services Committees: repealed, on 1 February 2001, by section 128 of the Legal Services Act 2000 (2000 No 42).
 
@@ -820,7 +821,9 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Health Funding Authority: repealed, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
-> Schedule 1 Part 2 Health Promotion Agency: inserted, on 1 July 2012, by section 26 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
+> Schedule 1 Part 2 Health New Zealand: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+> Schedule 1 Part 2 Health Promotion Agency: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 > Schedule 1 Part 2 Health Quality and Safety Commission: inserted, on 9 November 2010, by section 30(2) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
@@ -885,6 +888,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Management Council and Special Councils under the National Art Gallery, Museum, and War Memorial Act 1972: repealed, on 1 January 2003, by clause 4(1) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 
 > Schedule 1 Part 2 Maori Education Foundation: repealed, on 1 January 2003, by clause 4(1) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
+
+> Schedule 1 Part 2 Māori Health Authority: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 > Schedule 1 Part 2 Māori Heritage Council: inserted, on 1 July 1993, by section 118(2) of the Historic Places Act 1993 (1993 No 38).
 
@@ -958,7 +963,9 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 New Zealand Artificial Limb Service: amended, on 5 December 2013, by section 27 of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 
-> Schedule 1 Part 2 New Zealand Blood Service: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+> Schedule 1 Part 2 New Zealand Blood and Organ Service: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+> Schedule 1 Part 2 New Zealand Blood Service: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 > Schedule 1 Part 2 New Zealand Conservation Authority: inserted, on 10 April 1990, by section 37 of the Conservation Law Reform Act 1990 (1990 No 31).
 
@@ -1102,17 +1109,21 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Related companies of Crown Research Institutes: amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 
-> Schedule 1 Part 2 Related companies of district health boards: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+> Schedule 1 Part 2 Related companies of district health boards (within the meaning of section 2(2)﻿(b)): repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
-> Schedule 1 Part 2 Related companies of district health boards: amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+> Schedule 1 Part 2 Related companies of Health New Zealand: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 > Schedule 1 Part 2 Related companies of hospital and health services: repealed, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+
+> Schedule 1 Part 2 Related companies of the Māori Health Authority: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 > Schedule 1 Part 2 Related companies of State enterprises: inserted, on 10 April 1992, by section 3 of the Ombudsmen Amendment Act 1992 (1992 No 25).
 
 > Schedule 1 Part 2 Related companies of State enterprises: amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 
 > Schedule 1 Part 2 Research and Education Advanced Network New Zealand Limited: repealed, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
+
+> Schedule 1 Part 2 Reserve Bank of New Zealand and any subsidiary of the Reserve Bank of New Zealand: inserted, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 > Schedule 1 Part 2 Residual Health Management Unit: repealed, on 17 May 2005, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 
