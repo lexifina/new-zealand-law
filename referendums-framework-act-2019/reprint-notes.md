@@ -22,3 +22,5 @@ See also PCO editorial conventions for consolidations.
 ### 4: Amendments incorporated in this consolidation
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
+
+Referendums Framework Act 2019 (2019 No 71): section 3
