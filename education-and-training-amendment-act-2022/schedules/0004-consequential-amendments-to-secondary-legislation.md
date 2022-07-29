@@ -182,7 +182,7 @@ In regulation 3(1), definition of **studying overseas**, paragraph (c), replace 
 
 ### Health and Safety at Work (Worker Engagement, Participation, and Representation) Regulations 2016 (LI 2016/16)
 
-In regulation 3(1), definition of **additional training**, paragraph (a), after the Qualifications, insert and Credentials.
+In regulation 3(1), definition of **additional training**, paragraph (a), after Qualifications, insert and Credentials.
 
 ### International Student Contract Dispute Resolution Scheme Rules 2016 (LI 2016/42)
 
@@ -214,7 +214,7 @@ In clause 3(1), definition of **industry training programme**, replace Qualifica
 
 ### Private Security Personnel and Private Investigators (Minimum Training) Regulations 2013 (SR 2013/321)
 
-In regulation 3, definition of **NZQF**, after the Qualifications, insert and Credentials.
+In regulation 3, definition of **NZQF**, after Qualifications, insert and Credentials.
 
 ### Social Security Regulations 2018 (LI 2018/202)
 
