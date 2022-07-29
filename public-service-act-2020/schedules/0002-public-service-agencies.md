@@ -99,6 +99,15 @@ The Treasury
 |  |  | Ministry for Primary Industries |  |  |
 |  |  | Ministry of Transport |  |  |
 |  |  | New Zealand Customs Service |  |  |
+| Climate Change Chief Executives Board |  | Department of Conservation |  | Ministry for the Environment |
+|  | Ministry of Business, Innovation, and Employment |  |  |  |
+|  |  | Ministry for the Environment |  |  |
+|  |  | Ministry of Foreign Affairs and Trade |  |  |
+|  |  | Ministry of Housing and Urban Development |  |  |
+|  |  | Ministry for Primary Industries |  |  |
+|  |  | Ministry of Social Development |  |  |
+|  |  | Ministry of Transport |  |  |
+|  |  | The Treasury |  |  |
 | Executive Board for the Elimination of Family Violence and Sexual Violence |  | Department of Corrections |  | Ministry of Justice |
 |  | Ministry of Education |  |  |  |
 |  | Ministry of Health |  |  |  |
@@ -119,6 +128,8 @@ The Treasury
 |  |  | Ministry of Transport |  |  |
 |  |  | Office for Māori Crown Relations—Te Arawhiti |  |  |
 |  |  | The Treasury |  |  |
+
+> Schedule 2 Part 3: amended, on 29 July 2022, by clause 4 of the Public Service (Climate Change Chief Executives Board) Order 2022 (SL 2022/197).
 
 > Schedule 2 Part 3: amended, on 24 March 2022, by clause 4 of the Public Service (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022 (SL 2022/25).
 
