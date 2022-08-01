@@ -358,6 +358,8 @@ Civil Aviation Authority of New Zealand
 
 Climate Change Commission
 
+Code administrator appointed under subpart 7 of Part 5 of the Education and Training Act 2020
+
 Commerce Commission
 
 Community arts providers designated under the Arts Council of New Zealand Toi Aotearoa Act 1994 or the Arts Council of New Zealand Toi Aotearoa Act 2014
@@ -371,6 +373,8 @@ Crown Irrigation Investments Limited
 Crown Research Institutes
 
 Dispute resolution panels established under subpart 9 of Part 3 of the Education and Training Act 2020
+
+DRS operator appointed under subpart 7 of Part 5 of the Education and Training Act 2020
 
 Drug Free Sport New Zealand
 
@@ -698,6 +702,8 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Coal Corporation of New Zealand Limited: repealed, on 24 October 1997, by clause 3 of the State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
 
+> Schedule 1 Part 2 Code administrator appointed under subpart 7 of Part 5 of the Education and Training Act 2020: inserted, on 1 August 2022, by section 78 of the Education and Training Amendment Act 2022 (2022 No 38).
+
 > Schedule 1 Part 2 Commerce Commission: inserted, on 25 January 2005, by section 131(1) of the Crown Entities Act 2004 (2004 No 115).
 
 > Schedule 1 Part 2 Commissioner for Children: repealed, on 26 November 2003, by section 37 of the Children's Commissioner Act 2003 (2003 No 121).
@@ -741,6 +747,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 District Legal Services Committees: repealed, on 1 February 2001, by section 128 of the Legal Services Act 2000 (2000 No 42).
 
 > Schedule 1 Part 2 Drinking-water assessors appointed under section 69ZK of the Health Act 1956: repealed, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
+
+> Schedule 1 Part 2 DRS operator appointed under subpart 7 of Part 5 of the Education and Training Act 2020: inserted, on 1 August 2022, by section 78 of the Education and Training Amendment Act 2022 (2022 No 38).
 
 > Schedule 1 Part 2 Drug Free Sport New Zealand: inserted, on 1 July 2007, by section 61 of the Sports Anti-Doping Act 2006 (2006 No 58).
 
