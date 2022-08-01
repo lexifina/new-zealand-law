@@ -78,6 +78,8 @@ The following are regulated services for the purposes of Part 3:
 
 - **(31A)** services provided at a hostel (as defined in section 10(1) of the Education and Training Act 2020):
 
+- **(31B)** services provided at student accommodation (as defined in section 10(1) of the Education and Training Act 2020):
+
 ### Transport services
 
 - **(32)** work driving a vehicle that is being used only for the purpose of conveying children and any persons supervising or caring for the children (for instance, school bus services):
@@ -135,6 +137,8 @@ The following are regulated services for the purposes of Part 3:
 > Schedule 1 item 31A: inserted, on 1 May 2018, by regulation 4(6) of the Vulnerable Children (Regulated Services) Regulations 2018 (LI 2018/45).
 
 > Schedule 1 item 31A: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+
+> Schedule 1 item 31B: inserted, on 1 August 2022, by section 76 of the Education and Training Amendment Act 2022 (2022 No 38).
 
 > Schedule 1 item 34: inserted, on 1 September 2016, by regulation 6 of the Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164).
 
