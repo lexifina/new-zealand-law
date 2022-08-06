@@ -22,3 +22,5 @@ See also PCO editorial conventions for consolidations.
 ### 4: Amendments incorporated in this consolidation
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
+
+Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43): section 11

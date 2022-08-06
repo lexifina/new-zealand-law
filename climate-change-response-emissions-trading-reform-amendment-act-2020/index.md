@@ -329,4 +329,4 @@
 - [Schedule 4: Consequential amendments that commence on 30 November 2020](schedules/0004-consequential-amendments-that-commence-on-30-november-2020.md)
 - [Schedule 5: Consequential amendments that commence on 1 January 2023](schedules/0005-consequential-amendments-that-commence-on-1-january-2023.md)
 - [Schedule 6: Consequential amendments that commence on 1 January 2024](schedules/0006-consequential-amendments-that-commence-on-1-january-2024.md)
-- [Schedule 7: New Schedule 1AA inserted in Forests Act 1949](schedules/0007-new-schedule-1aa-inserted-in-forests-act-1949.md)
+- [Schedule 7: New Part inserted into Schedule 1AA of Forests Act 1949](schedules/0007-new-part-inserted-into-schedule-1aa-of-forests-act-1949.md)

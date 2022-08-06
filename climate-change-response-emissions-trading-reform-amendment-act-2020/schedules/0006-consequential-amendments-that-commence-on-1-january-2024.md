@@ -12,16 +12,14 @@ In section 2(1), replace the definition of **landholding** with:
 
 - **(b)** does not include an interest by way of charge or security
 
-After section 2, insert:
-
-## 2A: Transitional, savings, and related provisions
-
-The transitional, savings, and related provisions set out in Schedule 1AA have effect according to their terms.
-
 Repeal section 67C(1)﻿(g)﻿(iii).
 
 Repeal section 67D(1)﻿(b)﻿(i)﻿(D).
 
 Repeal Part 3B.
 
-Before Schedule 1, insert the Schedule 1AA set out in Schedule 7 of this Act.
+In Schedule 1AA, after clause 3, insert the Part 2 set out in Schedule 7 of this Act.
+
+> Schedule 6: amended, on 6 August 2022, by section 11(2) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+
+> Schedule 6: amended, on 6 August 2022, by section 11(3) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
