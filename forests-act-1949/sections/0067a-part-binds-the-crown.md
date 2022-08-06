@@ -1,7 +1,7 @@
 # Section 67A: Part binds the Crown
 
-This Part binds the Crown.
+*[repealed]*
 
 ## History
 
-- Section 67A: replaced, on 20 May 2004, by section 4(1) of the Forests Amendment Act 2004 (2004 No 49).
+- Section 67A: repealed, on 6 August 2022, by section 8 of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).

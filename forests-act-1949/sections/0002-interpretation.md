@@ -10,9 +10,13 @@
 
   **approved**, in relation to a sustainable management plan, means approved by the Secretary under section 67F
 
+  **code of ethics** means the code of ethics set under section 63ZZM
+
   **coupe** means an area of forest that has been or is to be harvested
 
   **exotic**, in relation to a species of flora, means a species that is not an indigenous species
+
+  **financial year** means a period of 12 months commencing on 1 July and ending with 30 June
 
   **finished or manufactured indigenous timber product**—
 
@@ -26,11 +30,19 @@
 
   **forest produce** or **forest product** includes trees and other plants and the produce of trees and other plants, and also includes earth, rock, sand, shingle, and minerals when found in or removed from any forest land or any other land for the time being administered by the Minister
 
+  **forestry adviser service** has the meaning given in section 63M
+
+  **Forestry Authority** or **Authority** has the meaning given in section 63B
+
   **forestry officer** means—
 
   - **(a)** the chief executive of the Ministry:
 
   - **(b)** any person appointed as a forestry officer under section 11
+
+  **forestry practice standards** means the practice standards set under section 63ZZL
+
+  **forestry register** has the meaning given in section 63ZM
 
   **forestry sector** means all matters and activities concerned with or affecting the production and use of goods from or on all forest land that is devoted primarily to commercial production; and shall include protection from disease and fire of all forests, the protective effects of forests, the harvesting and processing of trees and other forest plants, and other matters associated with commercial forestry production
 
@@ -51,6 +63,8 @@
     - **(iii)** interest in that land that entitles a person to receive units or the value of units based on carbon sequestration by that forest sink; but does not include a registered interest by way of charge or security:
 
   - **(b)** in any other case, means an estate, right, title, or interest of any kind in or over an area of land by or under which indigenous timber may be harvested; but does not include an interest by way of charge or security
+
+  **log trader** has the meaning given in section 63I
 
   **mineral** has the same meaning as in section 2(1) of the Crown Minerals Act 1991
 
@@ -78,7 +92,9 @@
 
   - **(a)** in relation to a sustainable forest management plan or sustainable forest management permit, recorded in accordance with section 67K:
 
-  - **(b)** in relation to a sawmill, registered in accordance with section 67D
+  - **(b)** in relation to a sawmill, registered in accordance with section 67D:
+
+  - **(c)** in Part 2A, registered as a log trader or forestry adviser under Part 2A
 
   **salvaged timber** means—
 
@@ -158,19 +174,25 @@
 - Section 2(1) *animal*: inserted, on 19 November 1976, by section 2(1) of the Forests Amendment Act 1976 (1976 No 45).
 - Section 2(1) *approved*: inserted, on 1 July 1993, by section 2(1) of the Forests Amendment Act 1993 (1993 No 7).
 - Section 2(1) *cattle*: repealed, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
+- Section 2(1) *code of ethics*: inserted, on 6 August 2022, by section 4(1) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
 - Section 2(1) *conservancy*: repealed, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
 - Section 2(1) *Conservator*: repealed, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
 - Section 2(1) *coupe*: inserted, on 1 July 1993, by section 2(1) of the Forests Amendment Act 1993 (1993 No 7).
 - Section 2(1) *Director*: repealed, on 25 October 1960, by section 2(2) of the Forests Amendment Act 1960 (1960 No 62).
 - Section 2(1) *Director-General*: repealed, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
 - Section 2(1) *exotic*: inserted, on 1 July 1993, by section 2(1) of the Forests Amendment Act 1993 (1993 No 7).
+- Section 2(1) *financial year*: inserted, on 6 August 2022, by section 4(1) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
 - Section 2(1) *finished or manufactured indigenous timber product*: inserted, on 1 July 1993, by section 2(1) of the Forests Amendment Act 1993 (1993 No 7).
 - Section 2(1) *firearm*: repealed, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
 - Section 2(1) *forest land*: inserted (with effect on 1 April 1987), on 1 July 1987, by section 3(2) of the Forests Amendment Act 1987 (1987 No 118).
 - Section 2(1) *forest officer*: repealed, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
 - Section 2(1) *forest produce* or *forest product*: amended (with effect on 1 April 1987), on 1 July 1987, by section 3(3) of the Forests Amendment Act 1987 (1987 No 118).
 - Section 2(1) *forest produce* or *forest product*: amended, on 26 October 1967, by section 2 of the Forests Amendment Act 1967 (1967 No 37).
+- Section 2(1) *forestry adviser service*: inserted, on 6 August 2022, by section 4(1) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 2(1) *Forestry Authority*: inserted, on 6 August 2022, by section 4(1) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
 - Section 2(1) *forestry officer*: replaced, on 11 November 1998, by section 9(1) of the Ministry of Agriculture and Forestry (Restructuring) Act 1998 (1998 No 106).
+- Section 2(1) *forestry practice standards*: inserted, on 6 August 2022, by section 4(1) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 2(1) *forestry register*: inserted, on 6 August 2022, by section 4(1) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
 - Section 2(1) *forestry sector*: inserted (with effect on 1 April 1987), on 1 July 1987, by section 3(2) of the Forests Amendment Act 1987 (1987 No 118).
 - Section 2(1) *groundline*: inserted, on 30 March 1995, by section 2(1) of the Forests Amendment Act 1995 (1995 No 10).
 - Section 2(1) *hunt or kill*: repealed, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
@@ -178,6 +200,7 @@
 - Section 2(1) *indigenous forest land*: inserted, on 1 July 1993, by section 2(1) of the Forests Amendment Act 1993 (1993 No 7).
 - Section 2(1) *indigenous State forest land*: repealed, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
 - Section 2(1) *landholding*: replaced, on 14 November 2006, by section 31(1) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 2(1) *log trader*: inserted, on 6 August 2022, by section 4(1) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
 - Section 2(1) *management plan*: repealed, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
 - Section 2(1) *mineral*: inserted, on 30 March 1995, by section 2(2) of the Forests Amendment Act 1995 (1995 No 10).
 - Section 2(1) *mining operation*: inserted, on 30 March 1995, by section 2(2) of the Forests Amendment Act 1995 (1995 No 10).
@@ -189,6 +212,7 @@
 - Section 2(1) *planted indigenous forest*: amended, on 20 May 2004, by section 3(2) of the Forests Amendment Act 2004 (2004 No 49).
 - Section 2(1) *registered*: inserted, on 1 July 1993, by section 2(1) of the Forests Amendment Act 1993 (1993 No 7).
 - Section 2(1) *registered* paragraph (a): amended, on 30 March 1995, by section 2(5) of the Forests Amendment Act 1995 (1995 No 10).
+- Section 2(1) *registered* paragraph (c): inserted, on 6 August 2022, by section 4(2) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
 - Section 2(1) *salvaged timber*: replaced, on 30 March 1995, by section 2(3) of the Forests Amendment Act 1995 (1995 No 10).
 - Section 2(1) *sawmill*: inserted, on 1 July 1993, by section 2(1) of the Forests Amendment Act 1993 (1993 No 7).
 - Section 2(1) *sawmill*: amended, on 1 July 1994, by section 2 of the Forests Amendment Act 1994 (1994 No 33).

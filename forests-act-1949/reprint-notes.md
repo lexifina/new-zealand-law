@@ -25,6 +25,12 @@ Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matari
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
+Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020
+
+Legislation Act (Amendments to Legislation) Regulations 2021
+
+Secondary Legislation Act 2021
+
 Public Service Act 2020 (2020 No 40): section 135
 
 Land Transfer Act 2017 (2017 No 30): section 250
