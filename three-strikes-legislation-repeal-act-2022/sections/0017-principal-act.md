@@ -1,3 +1,3 @@
 # Section 17: Principal Act
 
-Sections 18 to 20 amend the Parole Act 2002.
+Sections 18 to 21 amend the Parole Act 2002.
