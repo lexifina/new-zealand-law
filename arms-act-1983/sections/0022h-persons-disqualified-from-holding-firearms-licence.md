@@ -6,7 +6,7 @@ A person is disqualified from holding a firearms licence if—
 
   - **(i)** an offence under section 16(4), 16A, 44A, 50A, 50D, 51A, 53A, 54, 54A, 55, 55A, 55D, 55E, or 55F:
 
-  - **(ii)** a serious violent offence as defined in section 86A of the Sentencing Act 2002:
+  - **(ii)** a specified violent offence as defined in section 4 of the Victims’ Orders Against Violent Offenders Act 2014:
 
   - **(iii)** an offence under section 92, 98, 98A, 189A, 199, 202C, 238, 267(1), 269(1) and (3), or 306 of the Crimes Act 1961:
 
@@ -21,3 +21,4 @@ A person is disqualified from holding a firearms licence if—
 ## History
 
 - Section 22H: inserted, on 24 December 2020, by section 39 of the Arms Legislation Act 2020 (2020 No 23).
+- Section 22H(a)﻿(ii): replaced, on 16 August 2022, by section 12 of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
