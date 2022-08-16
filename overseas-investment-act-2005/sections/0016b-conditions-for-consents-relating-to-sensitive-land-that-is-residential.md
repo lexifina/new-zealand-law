@@ -2,7 +2,11 @@
 
 - **(1)** This section applies if an application for consent for an overseas investment in sensitive land is being considered under the benefit to New Zealand test and the relevant land is or includes residential land.
 
-- **(2)** However, this section does not apply where section 16A(3) is being applied or the application is being considered in accordance with section 16A(4) (*see* instead section 16C).
+- **(2)** However, this section does not apply (and *see* instead section 16C)—
+
+  - **(a)** to the extent that the relevant land is farm land and the relevant Ministers are satisfied in accordance with section 16A(2); or
+
+  - **(b)** where the application is being considered in accordance with section 16A(4).
 
 - **(3)** If consent is granted, to the extent that the consent relates to the residential land,—
 
@@ -30,7 +34,7 @@
 >
 > ### Residential land outcomes
 >
-> Because the relevant land includes residential land, section 16A(1)﻿(c) applies.
+> Because the relevant land includes residential land, section 16A(1)﻿(b) applies.
 >
 > A wants to complete and sell one of the houses and live in the other house.
 > A's application for consent proposes the following residential land outcomes (from the table in clause 19 of Schedule 2) for the residential land:
@@ -48,3 +52,5 @@
 ## History
 
 - Section 16B: inserted, on 22 October 2018, by section 13 of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 16B(2): replaced, on 16 August 2022, by section 5(1) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+- Section 16B example: amended, on 16 August 2022, by section 5(2) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).

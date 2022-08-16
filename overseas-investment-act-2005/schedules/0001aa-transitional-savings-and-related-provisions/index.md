@@ -84,6 +84,14 @@
 - [Clause 50: Orders in Council relating to statutory management](0050-orders-in-council-relating-to-statutory-management.md)
 - [Clause 51: Amendment of sections 95, 101, and 106](0051-amendment-of-sections-95-101-and-106.md)
 
+### Part 7: Provisions relating to Overseas Investment (Forestry) Amendment Act 2022
+
+> Schedule 1AA Part 7: inserted, on 16 August 2022, by section 8(a) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+
+- [Clause 52: Interpretation in this Part](0052-interpretation-in-this-part.md)
+- [Clause 53: Existing transactions and applications, etc](0053-existing-transactions-and-applications-etc.md)
+- [Clause 54: Standing consents granted in respect of forestry activities](0054-standing-consents-granted-in-respect-of-forestry-activities.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 22 October 2018, by section 49 of the Overseas Investment Amendment Act 2018 (2018 No 25).

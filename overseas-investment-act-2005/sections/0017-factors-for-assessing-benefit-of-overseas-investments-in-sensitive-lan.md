@@ -20,11 +20,11 @@
 
 ### How factors must be considered
 
-- **(2)** For the purposes of section 16A(1)﻿(a) and (b) (including where section 16A(3) is being applied), the relevant Ministers—
+- **(2)** For the purposes of section 16A(1)﻿(a) and (b), the relevant Ministers—
 
   - **(a)** must consider all the factors in subsection (1) to determine which factor or factors are relevant to the overseas investment; and
 
-  - **(b)** must determine whether the criteria in section 16A(1)﻿(a) and (b) (including where section 16A(3) is being applied) are met after having regard to those relevant factors and, in doing so,—
+  - **(b)** must determine whether the criteria in section 16A(1)﻿(a) and (b) are met after having regard to those relevant factors and, in doing so,—
 
     - **(i)** must deduct from any benefit arising under a factor any directly comparable aspect of the counterfactual, and any negative impact of the overseas investment that is directly comparable, but must stop deducting at zero unless subsection (3) applies:
 
@@ -53,3 +53,5 @@
 ## History
 
 - Section 17: replaced, on 24 November 2021, by section 10 of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 17(2): amended, on 16 August 2022, by section 7 of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+- Section 17(2)﻿(b): amended, on 16 August 2022, by section 7 of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).

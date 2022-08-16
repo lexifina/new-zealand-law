@@ -14,11 +14,19 @@
 
   - **(c)** without limiting paragraph (b), that the applicant has, and will continue to have, adequate processes in place for meeting, at all relevant times, the requirements set out in regulations made for the purposes of section 16A(4)﻿(d); and
 
-  - **(d)** without limiting paragraph (b), that the applicant has a strong record of 1 or both of the following or of the following taken together:
+  - **(d)** without limiting paragraph (b), that the persons referred to in subclause (2A) have a strong record of 1 or both of the following or of the following taken together:
 
     - **(i)** compliance with this Act and with conditions and other requirements imposed under it (including providing the regulator with complete and accurate information):
 
     - **(ii)** compliance with corresponding laws, and with conditions and other requirements imposed under corresponding laws, in territories other than New Zealand (including providing regulators with complete and accurate information).
+
+- **(2A)** For the purposes of subclause (2)﻿(d), the persons are the following (viewed as a group):
+
+  - **(a)** the applicant:
+
+  - **(b)** the applicant’s associates:
+
+  - **(c)** the individuals with control of the relevant overseas person.
 
 ### Conditions
 
@@ -87,3 +95,8 @@
 ### Use-by date
 
 - **(15)** The standing consent may specify a use-by date.
+
+## History
+
+- Schedule 4 clause 3(2)﻿(d): amended, on 16 August 2022, by section 11(1) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+- Schedule 4 clause 3(2A): inserted, on 16 August 2022, by section 11(2) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).

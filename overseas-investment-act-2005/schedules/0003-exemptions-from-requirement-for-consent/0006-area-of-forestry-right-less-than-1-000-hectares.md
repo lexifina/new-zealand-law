@@ -18,13 +18,13 @@
 
   - **(a)** the area of the relevant forestry right:
 
-  - **(b)** the combined area of all other forestry rights—
+  - **(b)** the combined area of all unconsented forestry rights—
 
     - **(i)** that related forestry investors acquire (or are treated as acquiring) in the same calendar year as that in which the relevant forestry investment is given effect to; and
 
     - **(ii)** that are for a total term (as calculated in accordance with Schedule 1A) of 10 years or more.
 
-- **(5)** For the purposes of subclause (4)﻿(b)﻿(i),—
+- **(5)** For the purposes of subclause (4)﻿(b),—
 
   - **(a)** **related forestry investor** means—
 
@@ -44,8 +44,17 @@
 
 - **(6)** In this clause, **area**, in relation to a forestry right, means the area of land covered by the forestry right (including any right, whether of the grantor or grantee, to have the original area increased).
 
+- **(7)** In this clause, **unconsented forestry right** means a forestry right that is acquired otherwise than in reliance on any of the following:
+
+  - **(a)** a consent:
+
+  - **(b)** an exemption in, or an exemption granted under, this Act or the regulations (other than an exemption under this clause).
+
 ## History
 
+- Schedule 3 clause 6(4)﻿(b): amended, on 16 August 2022, by section 10(1) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
 - Schedule 3 clause 6(4)﻿(b)﻿(ii): replaced, on 5 July 2021, by section 35(3) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Schedule 3 clause 6(5): amended, on 16 August 2022, by section 10(2) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
 - Schedule 3 clause 6(5)﻿(b)﻿(i): amended, on 16 June 2020, by section 56(4) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Schedule 3 clause 6(5)﻿(b)﻿(ii): amended, on 16 June 2020, by section 56(4) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Schedule 3 clause 6(7): inserted, on 16 August 2022, by section 10(3) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).

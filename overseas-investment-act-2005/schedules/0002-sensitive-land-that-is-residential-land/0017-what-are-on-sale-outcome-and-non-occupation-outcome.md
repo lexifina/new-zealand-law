@@ -22,7 +22,14 @@
 
 - **(4)** However, subclause (3)﻿(c) to (e) do not apply to a person who is entitled to occupy the land under any consent or any exemption in this Act or the regulations (for example, a person who has consent on the basis of the commitment to reside in New Zealand test may be entitled to lease a new dwelling in respect of which the developer is subject to a non-occupation outcome under the increased housing test).
 
+- **(5)** For the purposes of section 16A(2)﻿(c) and (4)﻿(c), subclause (3)﻿(c) does not apply to the extent that—
+
+  - **(a)** accommodation is being provided for the purpose only of supporting forestry activities (as defined in section 16A(9)) being carried out on the farm land (in the case of section 16A(2)﻿(c)) or the relevant land (in the case of section 16A(4)﻿(c)); and
+
+  - **(b)** all the buildings being used for that accommodation are located on land on which some or all of those forestry activities are being carried out or on land that adjoins land on which some or all of those forestry activities are being carried out.
+
 ## History
 
 - Schedule 2 clause 17(3): amended, on 5 July 2021, by section 34(2) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Schedule 2 clause 17(3)﻿(b): amended, on 16 June 2020, by section 55(2) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Schedule 2 clause 17(5): inserted, on 16 August 2022, by section 9 of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
