@@ -10,7 +10,7 @@
 
   - **(b)** the offence of conspiring to commit or attempting to commit an offence against any of the provisions specified in paragraph (a).
 
-- **(4)** Nothing in subsection (3) applies to a report made by the Commission under section 20(j).
+- **(4)** Nothing in subsection (2) applies to a report made by the Commission under section 20(j).
 
 - **(5)** Sections 122 to 126 of the Crown Entities Act 2004 apply as if the conduct for which a person may be indemnified or insured under those sections were conduct that is covered by the protection from liability in this section.
 
