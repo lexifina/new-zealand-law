@@ -30,7 +30,7 @@ In this Part,—
 
 An exemption granted by the Authority under section 11 that was in force immediately before the commencement date—
 
-- **(a)** continues in effect until it is amended or revoked under section 11(3), or until it expires according to its terms; and
+- **(a)** continues in effect until it is amended or revoked under section 11(4), or until it expires according to its terms; and
 
 - **(b)** must not be treated as an exemption from any provision in the Code relating to corporate separation or arm’s-length rules (as defined in section 44C); and
 
