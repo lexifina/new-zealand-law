@@ -74,11 +74,11 @@ In this Act, unless the context otherwise requires,—
 
 **severe material hardship**, in a financial year, for the purposes of section 19, has the meaning given to it by the Statistician’s definition
 
-**Statistician** has the meaning given to it by section 2 of the Statistics Act 1975
+**Statistician** has the meaning given to it by section 6 of the Data and Statistics Act 2022
 
 **Statistician’s definition**, for a concept or term, means the concept or term as it is defined by a written decision of the Statistician made under section 34
 
-**Statistics New Zealand** means the department of State established under that name by the Statistics Act 1975
+**Statistics New Zealand** means the department of State continued by the Data and Statistics Act 2022
 
 **strategy** means the strategy under the Children’s Act 2014
 
@@ -97,3 +97,8 @@ In this Act, unless the context otherwise requires,—
 - **(a)** in a visible and tangible form by any means and in any medium; or
 
 - **(b)** in a visible form in any medium by electronic means that enables them to be stored in permanent form and be retrieved and read.
+
+## History
+
+- Section 5 *Statistician*: amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 5 *Statistics New Zealand*: amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).

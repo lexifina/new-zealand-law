@@ -8,8 +8,9 @@
 
   - **(a)** applies despite section 52 of the Public Service Act 2020 or any other legislation to the contrary; and
 
-  - **(b)** applies to the Statistician, in performing duties or functions under this Act, instead of section 15 of the Statistics Act 1975.
+  - **(b)** applies to the Statistician, in performing duties or functions under this Act, instead of section 16 of the Data and Statistics Act 2022.
 
 ## History
 
 - Section 33(3)﻿(a): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 33(3)﻿(b): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
