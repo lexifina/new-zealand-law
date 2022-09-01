@@ -74,7 +74,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** Chorus’s unbundled copper low frequency service
 
-**CPI** means the Consumers Price Index (All Groups) published by Statistics New Zealand
+**CPI** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index
 
 **deemed TSO instrument** has the meaning set out in section 71
 
@@ -394,7 +394,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *Commission’s Internet site*: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 5 *constitution of Telecom*: repealed, on 1 July 2011, by section 4(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *copper fixed line access services*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
-- Section 5 *CPI*: inserted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 *CPI*: replaced, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 5 *document*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 5 *Estimates*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 5 *existing residential line*: inserted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
