@@ -8,10 +8,11 @@
 
   - **(a)** is not subject to section 38(4); and
 
-  - **(b)** expires on the date that is 9 months after the date on which it comes into force.
+  - **(b)** expires on the date that is 9 months after the date on which it comes into force, unless it is revoked earlier under section 40A.
 
 ## History
 
 - Section 40(1): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 40(2)﻿(aa): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 40(2)﻿(a): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 40(2)﻿(b): replaced, on 1 September 2022, by section 16 of the Electricity Industry Amendment Act 2022 (2022 No 46).

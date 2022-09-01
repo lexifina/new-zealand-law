@@ -6,11 +6,15 @@ In this Act, unless the context otherwise requires,—
 
 **approved test house** means a meter testing and calibration facility that has been approved in accordance with the procedures in the Code
 
+**assets** includes property of any kind, whether tangible or intangible, and includes rights, interests, and claims of every kind however they arise
+
 **Authority**, or **Electricity Authority**, means the Electricity Authority established by section 12
 
 **breach** has the meaning given in section 6
 
-**Code**, or **Electricity Industry Participation Code**, means the Code administered by the Authority, as brought into force under section 36 and amended from time to time under section 38, 40, or 43
+**business** means any undertaking that is carried on whether for gain or reward or not
+
+**Code** or **Electricity Industry Participation Code** means the Code administered by the Authority under subpart 3 of Part 2
 
 **clearing manager** means the person appointed by the Authority to act as the clearing manager under the Code
 
@@ -42,6 +46,8 @@ In this Act, unless the context otherwise requires,—
 
 **distribution** means the conveyance of electricity on lines other than lines that are part of the national grid
 
+**distribution agreement** means an agreement referred to in section 44A(1)
+
 **distributor** means a business engaged in distribution
 
 **domestic consumer** means a person who purchases or uses electricity in respect of domestic premises
@@ -64,7 +70,23 @@ In this Act, unless the context otherwise requires,—
 
 **lines** means works used or intended to be used to convey electricity
 
-**load aggregator** means a person who contracts with 1 or more consumers so that the person is able to deal with the electricity otherwise required by those consumers in any way, including putting in place agreements under which those consumers voluntarily change their consumption level, so that the person is able to offer the combined increase or reduction in the interruptable load of all those consumers as collective demand, either in the wholesale electricity market or under any other bilateral agreement or contract
+**load aggregator** means a person who contracts with 1 or more consumers so that the person is able to deal with the electricity otherwise required by those consumers in any way, including putting in place agreements under which those consumers voluntarily change their consumption level, so that the person is able to offer the combined increase or reduction in the interruptible load of all those consumers as collective demand, either in the wholesale electricity market or under any other bilateral agreement or contract
+
+**manager**, in relation to a person,—
+
+- **(a)** means a person who, whether alone or jointly with any other person, manages, or directs or supervises the management of, the whole or a substantial part of the business and affairs of the person; and
+
+- **(b)** includes,—
+
+  - **(i)** in relation to a trust, a trustee:
+
+  - **(ii)** in relation to a local authority, a member; but
+
+- **(c)** does not include,—
+
+  - **(i)** in relation to a body corporate, a director of that body corporate:
+
+  - **(ii)** in relation to a business in which a local authority or any other person has an interest, a member of that local authority or manager of that person only as a result of that person having that position
 
 **market operation service provider** means the system operator and any person appointed by the Authority under the Code to perform any of the following market operation service provider roles:
 
@@ -122,6 +144,12 @@ In this Act, unless the context otherwise requires,—
 
 **Rulings Panel** means the Rulings Panel continued by section 23
 
+**small business consumer** means a consumer that is not a domestic consumer and—
+
+- **(a)** that is in a class specified in regulations made under section 113A; or
+
+- **(b)** if no such regulations have been made, that consumes less than 40 MWh of electricity per year
+
 **system operator** means the person who ensures the real-time co-ordination of the electricity system, and is the person referred to in section 8
 
 **trader in electricity** means a person who trades in electricity or electricity derivatives, and includes—
@@ -139,3 +167,14 @@ In this Act, unless the context otherwise requires,—
 - **(a)** means any fittings (as defined in section 2(1) of the Electricity Act 1992) that are used, designed, or intended for use in or in connection with the generation, conversion, transformation, or conveyance of electricity; but
 
 - **(b)** does not include any part of an electrical installation (as defined in section 2(1) of the Electricity Act 1992).
+
+## History
+
+- Section 5 *assets*: inserted, on 1 September 2022, by section 5(3) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 5 *business*: inserted, on 1 September 2022, by section 5(3) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 5 *Code*: repealed, on 1 September 2022, by section 5(1) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 5 *Code* or *Electricity Industry Participation Code*: inserted, on 1 September 2022, by section 5(1) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 5 *distribution agreement*: inserted, on 1 September 2022, by section 5(3) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 5 *load aggregator*: amended, on 1 September 2022, by section 5(2) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 5 *manager*: inserted, on 1 September 2022, by section 5(3) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 5 *small business consumer*: inserted, on 1 September 2022, by section 5(3) of the Electricity Industry Amendment Act 2022 (2022 No 46).

@@ -16,6 +16,10 @@
 
   - **(a)** an industry participant's **contact details** are its physical address, postal address, telephone number, fax number, and email address; and
 
-  - **(b)** an industry participant's **business details** are details about the nature of its business (for example, whether it is involved in generation, transmission, distribution, retailing, or a combination of any of these).
+  - **(b)** an industry participant's **business details** are details about the nature of its business (for example, whether it is engaged in generation, transmission, distribution, retailing, or a combination of any of these).
 
 - **(4)** The register may, but need not, contain the names of all or any industry participants that are exempt from the obligation to be registered.
+
+## History
+
+- Section 27(3)﻿(b): amended, on 1 September 2022, by section 13 of the Electricity Industry Amendment Act 2022 (2022 No 46).

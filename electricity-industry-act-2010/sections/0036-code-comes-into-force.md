@@ -1,5 +1,7 @@
 # Section 36: Code comes into force
 
-- **(1)** The certified draft Code comes into force as the Code on the day this section comes into force.
+*[repealed]*
 
-- **(2)** That Code is deemed to have been made by the Authority on that day.
+## History
+
+- Section 36: repealed, on 1 September 2022, by section 15 of the Electricity Industry Amendment Act 2022 (2022 No 46).

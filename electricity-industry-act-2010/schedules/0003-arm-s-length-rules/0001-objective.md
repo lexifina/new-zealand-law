@@ -1,17 +1,7 @@
 # Clause 1: Objective
 
-- **(1)** The objective of this schedule is to ensure that businesses to which section 76 apply operate at arm's length.
+*[repealed]*
 
-- **(2)** Without limiting the ordinary meaning of the expression, **arm's length** includes having relationships, dealings, and transactions that—
+## History
 
-  - **(a)** do not include elements that parties in their respective positions would usually omit; and
-
-  - **(b)** do not omit elements that parties in their respective positions would usually include,—
-
-  if the parties were—
-
-  - **(c)** connected or related only by the transaction or dealing in question; and
-
-  - **(d)** acting independently; and
-
-  - **(e)** each acting in its own best interests.
+- Schedule 3 clause 1: repealed, on 1 September 2022, by section 50 of the Electricity Industry Amendment Act 2022 (2022 No 46).

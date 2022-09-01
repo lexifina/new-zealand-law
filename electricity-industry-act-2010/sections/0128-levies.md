@@ -18,6 +18,8 @@
 
     - **(ii)** an overall limit of $15 million for the period commencing on 1 November 2010 and ending with 30 April 2014; and
 
+  - **(da)** the costs incurred by the person or persons performing the function of the Small Electricity Consumers Agency, or a portion of those costs, where the size of the portion to be met by levies under this Act is determined by the Minister; and
+
   - **(e)** the costs of the Rulings Panel; and
 
   - **(f)** the costs of establishing and operating any regulated dispute resolution scheme in respect of the electricity industry under Schedule 4; and
@@ -67,6 +69,7 @@
 ## History
 
 - Section 128(3)﻿(c): amended, on 1 July 2017, by section 4(1) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+- Section 128(3)﻿(da): inserted, on 1 September 2022, by section 44 of the Electricity Industry Amendment Act 2022 (2022 No 46).
 - Section 128(5)﻿(aa): inserted, on 1 July 2017, by section 4(2) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
 - Section 128(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 128(10): inserted, on 28 October 2021, by regulation 49 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).

@@ -22,7 +22,7 @@
 
   - **(b)** is satisfied that the amendment or revocation is necessary or desirable in order to meet the purpose of the dispute resolution scheme.
 
-- **(6)** To avoid doubt, an individual exemption notice issued under subsection (3)﻿(b) is not a regulation for any purpose.
+- **(6)**
 
 - **(7)** The Ministry must publicise a list of all current class and individual exemptions.
 
@@ -30,3 +30,4 @@
 
 - Section 96(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 96(4): amended, on 17 June 2014, by section 16 of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
+- Section 96(6): repealed, on 1 September 2022, by section 37 of the Electricity Industry Amendment Act 2022 (2022 No 46).

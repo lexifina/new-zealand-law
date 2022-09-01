@@ -1,3 +1,7 @@
 # Clause 4: Rules do not limit objective
 
-The arm's-length rules in clause 3 do not limit the generality of the arm's-length objective in clause 1.
+*[repealed]*
+
+## History
+
+- Schedule 3 clause 4: repealed, on 1 September 2022, by section 50 of the Electricity Industry Amendment Act 2022 (2022 No 46).

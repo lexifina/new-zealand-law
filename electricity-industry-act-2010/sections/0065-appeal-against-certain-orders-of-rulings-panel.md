@@ -10,7 +10,7 @@
 
   - **(d)** a compliance order (section 54(1)﻿(f)):
 
-  - **(e)** a costs order (section 54(1)﻿(g)):
+  - **(e)** a costs order (section 54(1)﻿(g) or (4)):
 
   - **(f)** an order by the Rulings Panel, in relation to a particular kind of appeal or dispute, that is identified in the regulations or the Code as an order that may be appealed to the High Court under this section.
 
@@ -21,3 +21,7 @@
   - **(a)** an industry participant in whose favour or against whom the order of the Rulings Panel is made; or
 
   - **(b)** an industry participant who joined or was joined as a party to the proceeding that is the subject of the appeal.
+
+## History
+
+- Section 65(1)﻿(e): amended, on 1 September 2022, by section 26 of the Electricity Industry Amendment Act 2022 (2022 No 46).

@@ -1,4 +1,4 @@
-# Section 46: Authority's monitoring, investigation, and enforcement powers
+# Section 46: Authority's monitoring, investigation, enforcement, and review powers
 
 - **(1)** The Authority may exercise the powers in this section only for a purpose described in section 45.
 
@@ -13,3 +13,7 @@
 - **(3)** Nothing in this section requires a person to give the Authority access to any premises, except for a purpose described in section 45(b) and under a warrant issued under section 47.
 
 - **(4)** If an industry participant, whether directly or through an officer or employee, fails to comply with a requirement of the Authority under this section, the failure is treated as if it were a breach of the Code and the Authority may apply to the Rulings Panel for any order under section 54.
+
+## History
+
+- Section 46 heading: amended, on 1 September 2022, by section 22 of the Electricity Industry Amendment Act 2022 (2022 No 46).

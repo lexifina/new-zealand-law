@@ -12,4 +12,8 @@ The following provisions of the Commerce Act 1986 apply for the purpose of the e
 
 - **(e)** section 90 (conduct by servants or agents):
 
-- **(f)** Part 7 (except sections 98H, 99A, 104, 105, 106, 108, 110, and 111).
+- **(f)** Part 7 (except sections 98H, 99AA to 99P, 104, 105, 106, 108, 110, and 111).
+
+## History
+
+- Section 85(f): amended, on 1 September 2022, by section 30 of the Electricity Industry Amendment Act 2022 (2022 No 46).

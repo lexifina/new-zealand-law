@@ -10,7 +10,7 @@
 
   - **(a)** the exemption will either promote, or not inhibit, competition in the electricity industry; and
 
-  - **(b)** the exemption will not permit an involvement in a distributor and a generator or a retailer that may create incentives and opportunities to inhibit competition in the electricity industry.
+  - **(b)** the exemption will not permit an involvement in a distributor and a generator that may create incentives and opportunities to inhibit competition in the electricity industry.
 
 - **(3)** The exemption takes effect from the date specified in the exemption (which may not be earlier than the date of the *Gazette* notice).
 
@@ -24,4 +24,5 @@
 
 ## History
 
+- Section 90(2)﻿(b): amended, on 1 September 2022, by section 33 of the Electricity Industry Amendment Act 2022 (2022 No 46).
 - Section 90(7): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

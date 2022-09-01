@@ -1,22 +1,32 @@
-# Schedule 2: When person is involved in distributor, generator, or retailer for purposes of Part 3
+# Schedule 2: When person is involved in industry participant for purposes of section 6A
 
 *Made under ss 73, 74, 94*
 
 ### Contents
 
-### Involvements that do not count for purposes of separation rules in Part 3
+### Involvements that do not count for purposes of section 6A
+
+> Heading: replaced, on 1 September 2022, by section 49(2) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
 ## 1: Purpose of this schedule
 
 The purpose of this schedule is—
 
-- **(a)** to exclude certain interests from the application of the separation rules in Part 3; and
+- **(a)** to exclude certain interests from the application of Code provisions imposed under section 32(3) and (4); and
 
-- **(b)** to help in interpreting those rules.
+- **(b)** to exclude certain interests from the application of the ownership separation rule in section 73; and
 
-## 2: Interests in distributors that are too small to count for purposes of Part 3
+- **(c)** to help in interpreting—
 
-No account is to be taken, for the purpose of determining under Part 3 whether a person is involved in a distributor, of any of the following:
+  - **(i)** any Code provisions referred to in paragraph (a); and
+
+  - **(ii)** section 73.
+
+> Schedule 2 clause 1: replaced, on 1 September 2022, by section 49(2) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+## 2: Interests in distributors that are too small to count for purposes of section 6A
+
+No account is to be taken, for the purpose of determining under section 6A whether a person is involved in a distributor, of any of the following:
 
 - **(a)** lines that are not connected, directly or indirectly, to the national grid (for example, certain lines in Haast, the Chatham Islands, and Stewart Island):
 
@@ -30,29 +40,41 @@ No account is to be taken, for the purpose of determining under Part 3 whether a
 
 - **(f)** the conveyance of electricity mostly in competition with another line or lines operated by another electricity business that is not an associate of a person who is involved in the first line, provided that the competition is actual competition and not potential competition.
 
-## 3: Interests in generators that are too small to count for purposes of Part 3
+> Schedule 2 clause 2 heading: amended, on 1 September 2022, by section 49(3) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
-No account is to be taken, for the purpose of determining under Part 3 whether a person is involved in a generator, of any of the following interests:
+> Schedule 2 clause 2: amended, on 1 September 2022, by section 49(4) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
-- **(a)** an interest in an irrigation scheme, where—
+## 3: Interests in generators that are too small to count for purposes of section 6A
 
-  - **(i)** that scheme is physically connected to a generator or core generation assets and was built and is operated primarily for the purpose of irrigation; and
+- **(1)** No account is to be taken, for the purpose of determining under section 6A whether a person is involved in a generator, of any of the following interests:
 
-  - **(ii)** that person does not hold, through the person's interest in the scheme, any equity return rights or control rights in, or manage or operate, the generator or core generation assets; or
+  - **(a)** an interest in an irrigation scheme, where—
 
-- **(b)** an interest in a business that generates electricity from a geothermal energy source if—
+    - **(i)** that scheme is physically connected to a generator or core generation assets and was built and is operated primarily for the purpose of irrigation; and
 
-  - **(i)** the geothermal plant was commissioned between 1 January 1998 and 1 January 2009, and is currently owned by the person that commissioned it; and
+    - **(ii)** that person does not hold, through the person's interest in the scheme, any equity return rights or control rights in, or manage or operate, the generator or core generation assets; or
 
-  - **(ii)** the output from the geothermal plant is less than 12 MW (determined according to nameplate); or
+  - **(b)** an interest in a business that generates electricity from a geothermal energy source if—
 
-- **(c)** the generation of electricity that does not have a total annual nominal capacity greater than 5 GWh per year (determined according to nameplate).
+    - **(i)** the geothermal plant was commissioned between 1 January 1998 and 1 January 2009, and is currently owned by the person that commissioned it; and
 
-## 4: Other interests that are not counted for purposes of Part 3
+    - **(ii)** the output from the geothermal plant is less than 12 MW (determined according to nameplate); or
 
-- **(1)** No account is to be taken, for the purposes of Part 3, of a person's business or involvement if—
+  - **(c)** the generation of electricity that does not have a total annual nominal capacity greater than 5 GWh per year (determined according to nameplate).
 
-  - **(a)** the business or involvement is exempted by the Authority under section 90; or
+- **(2)** In this clause, **nameplate** has the meaning given in section 73(3).
+
+> Schedule 2 clause 3 heading: amended, on 1 September 2022, by section 49(5) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+> Schedule 2 clause 3(1): amended, on 1 September 2022, by section 49(6) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+> Schedule 2 clause 3(2): inserted, on 1 September 2022, by section 49(7) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+## 4: Other interests that are not counted for purposes of section 6A
+
+- **(1)** No account is to be taken, for the purposes of section 6A, of a person's business or involvement if—
+
+  - **(a)** the business or involvement is exempted by the Authority under section 90, or section 11, if the exemption under section 11 is an exemption from a Code provision that relates to corporate separation or arm’s-length rules (as defined in section 44C); or
 
   - **(b)** the ordinary business of the person consists of, or includes, the lending of money, and that person has the involvement only as security given for a loan or guarantee of a loan entered into in the ordinary course of the business of that person or as a result of enforcing that security; or
 
@@ -77,6 +99,12 @@ No account is to be taken, for the purpose of determining under Part 3 whether a
   - **(h)** that person has the involvement only because the person is an adviser or industry service provider.
 
 - **(2)** For the purposes of subclause (1)﻿(f), a trustee may be a bare trustee despite the fact that he or she is entitled as a trustee to be remunerated from the income or property of the trust.
+
+> Schedule 2 clause 4 heading: amended, on 1 September 2022, by section 49(8) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+> Schedule 2 clause 4(1): amended, on 1 September 2022, by section 49(9) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+> Schedule 2 clause 4(1)﻿(a): amended, on 1 September 2022, by section 49(10) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
 > Schedule 2 clause 4(1)﻿(c): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
@@ -162,9 +190,11 @@ No account is to be taken, for the purpose of determining under Part 3 whether a
 
 - **(3)** A person is deemed to have material influence over a business if the person is 1 of 2 or more associates who, together, have material influence over the business.
 
-- **(4)** Subclause (3) does not apply to deem a person to have material influence over a business only because that person is, under clause 8(1)﻿(b), an associate of another person, provided those associates act in accordance with the arm’s-length rules (with all necessary modifications) in respect of the business.
+- **(4)** Subclause (3) does not apply to deem a person to have material influence over a business only because that person is, under clause 8(1)﻿(b), an associate of another person, provided those associates act in accordance with the Code provisions (if any) relating to arm’s-length rules (as defined in section 44C) in respect of the business.
 
 - **(5)** To avoid doubt, a power to cast 1 of many votes at an election of trustees or councillors does not, of itself, constitute material influence.
+
+> Schedule 2 clause 7(4): amended, on 1 September 2022, by section 49(11) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
 ## 8: Meaning of associate
 
@@ -204,7 +234,7 @@ No account is to be taken, for the purpose of determining under Part 3 whether a
 
 ## 9: Substance matters, not form, for purposes of determining level of involvement
 
-- **(1)** Without limiting section 74, a person may be involved in a business, or be an associate or agent, regardless of whether a right, influence, power, obligation, or agreement is—
+- **(1)** Without limiting section 6A, a person may be involved in a business, or be an associate or agent, regardless of whether a right, influence, power, obligation, or agreement is—
 
   - **(a)** expressed or implied:
 
@@ -226,9 +256,11 @@ No account is to be taken, for the purpose of determining under Part 3 whether a
 
 - **(3)** A reference to a power or obligation includes a reference to a power, influence, ability, or requirement that arises from, or is capable of being exercised or required as a result of, a breach of any trust or agreement whether or not it is legally enforceable.
 
-## 10: Other interpretation for purposes of separation rules
+> Schedule 2 clause 9(1): amended, on 1 September 2022, by section 49(12) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
-For the purposes of Part 3, this schedule, and Schedule 3, unless the context otherwise requires,—
+## 10: Other interpretation rules
+
+For the purposes of section 6A and this schedule, unless the context otherwise requires,—
 
 **agreement** includes a deed, a contract, an agreement, an arrangement, and an understanding, whether oral or written, express or implied, and whether or not enforceable at law
 
@@ -236,23 +268,13 @@ For the purposes of Part 3, this schedule, and Schedule 3, unless the context ot
 
 - **(a)** an expectancy or a contingent or unvested right to equity returns of the business or person; or
 
-- **(b)** a right to equity returns of the business or person which does not confer on the holder a certain or defined share of the equity returns available to all or to any class of persons having equity return rights in the business or person
+- **(b)** a right to equity returns of the business or person which does not confer on the holder a certain or defined share of the equity returns available to all or to any class of persons having equity return rights in the business or person.
 
-**manager**, in relation to a person,—
+> Schedule 2 clause 10 heading: replaced, on 1 September 2022, by section 49(13) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
-- **(a)** means a person who, whether alone or jointly with any other person, manages, or directs or supervises the management of, the whole or a substantial part of the business and affairs of the person; and
+> Schedule 2 clause 10: amended, on 1 September 2022, by section 49(14)﻿(a) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
-- **(b)** includes, to avoid doubt,—
-
-  - **(i)** in relation to a trust, a trustee:
-
-  - **(ii)** in relation to a local authority, a member; but
-
-- **(c)** does not include,—
-
-  - **(i)** in relation to a body corporate, a director of that body corporate:
-
-  - **(ii)** in relation to a business in which a local authority or any other person has an interest, a member of that local authority or manager of that person only as a result of that person having that position.
+> Schedule 2 clause 10 *manager*: repealed, on 1 September 2022, by section 49(14)﻿(b) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
 ## 11: Exclusions, etc, are cumulative
 
@@ -261,3 +283,7 @@ In relation to this schedule,—
 - **(a)** limitations, exclusions, or exemptions under any clause may be applied cumulatively; and
 
 - **(b)** references to an activity being carried out only or solely for a particular purpose or in a particular way, or to a person having an involvement or interest only or solely for a particular reason, must not be read as excluding reliance on any other limitation, exclusion, or exemption in any of those clauses.
+
+## History
+
+- Schedule 2 heading: replaced, on 1 September 2022, by section 49(1) of the Electricity Industry Amendment Act 2022 (2022 No 46).

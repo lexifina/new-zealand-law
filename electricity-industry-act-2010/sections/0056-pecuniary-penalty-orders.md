@@ -22,4 +22,10 @@
 
   - **(i)** any benefit that the participant obtained, or expected to obtain, as a result of the breach:
 
+  - **(ia)** the impact of the penalty on the participant and on the electricity industry:
+
   - **(j)** any other matters that the Rulings Panel thinks fit.
+
+## History
+
+- Section 56(2)﻿(ia): inserted, on 1 September 2022, by section 25 of the Electricity Industry Amendment Act 2022 (2022 No 46).
