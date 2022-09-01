@@ -12,9 +12,10 @@
 
 - **(4)** The Minister may, in making a recommendation, make any rounding adjustments that he or she thinks fit.
 
-- **(5)** In this section, **CPI** means the Consumers Price Index (All Groups) published by Statistics New Zealand.
+- **(5)** In this section, **CPI** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
 ## History
 
 - Section 48(1)﻿(a): amended, on 1 July 2015, by section 11 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 48(3): amended, on 28 October 2021, by section 44(2) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 48(5): replaced, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).

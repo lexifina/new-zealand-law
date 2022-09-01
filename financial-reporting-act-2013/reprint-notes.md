@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Data and Statistics Act 2022 (2022 No 39): section 107(1)
+
 Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39):
 Part 3
 
