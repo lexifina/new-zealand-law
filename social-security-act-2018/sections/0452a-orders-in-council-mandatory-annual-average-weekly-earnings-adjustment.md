@@ -38,9 +38,11 @@
 
 - **(6)** In this section,—
 
-  **average ordinary time weekly earnings** means average ordinary time weekly earnings (per full-time equivalent) as determined by the Quarterly Employment Survey of wages published (as original, or revised, statistics) by Statistics New Zealand (after the deduction of standard tax, and the earner levies, payable as at 1 April of the following year, on those earnings)
+  **average ordinary time weekly earnings** means average ordinary time weekly earnings (per full-time equivalent) as determined by the QES (after the deduction of standard tax, and the earner levies, payable as at 1 April of the following year, on those earnings)
 
   **earner levies** means the levies payable under section 219(1) of the Accident Compensation Act 2001
+
+  **QES** means the Quarterly Employment Survey of wages published (as original, or revised, statistics) by Statistics New Zealand or, if that survey ceases to be published, any measure certified by the Government Statistician as being equivalent to that survey
 
   **standard tax** means the amount of tax reckoned on a weekly basis that would be deductible in accordance with the tax code “M” stated in schedule 5, part A, clause 4, table row 1 of the Tax Administration Act 1994.
 
@@ -48,3 +50,5 @@
 
 - Section 452A: inserted, on 6 June 2019, by section 8 of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Section 452A(5A): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 452A(6) *average ordinary time weekly earnings*: amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 452A(6) *QES*: inserted, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
