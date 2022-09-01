@@ -12,7 +12,7 @@
 
 - **(4)**
 
-- **(5)** The Authority shall release to the Government Statistician such of its determinations as the Government Statistician may require for the purpose of publishing statistics pursuant to the Statistics Act 1975.
+- **(5)** The Authority shall release to the Government Statistician such of its determinations as the Government Statistician may require for the purpose of publishing statistics under the Data and Statistics Act 2022.
 
 - **(6)** Except as expressly provided in this Act, determinations of the Authority shall not be published by the Authority.
 
@@ -25,5 +25,6 @@
 - Section 15(2)﻿(a): amended, on 1 November 1989, by section 2(4) of the Higher Salaries Commission Amendment Act 1989 (1989 No 35).
 - Section 15(3): repealed, on 1 April 1988, by section 6(b) of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
 - Section 15(4): repealed, on 1 April 1988, by section 6(b) of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
+- Section 15(5): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 15(5): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 15(6): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
