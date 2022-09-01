@@ -38,6 +38,7 @@
 - [Section 22: NAIT organisation must keep register of information providers and accredited entities dealing with NAIT animals](sections/0022-nait-organisation-must-keep-register-of-information-providers-and-accr.md)
 - [Section 23: NAIT organisation to assess performance of information providers and accredited entities dealing with NAIT animals](sections/0023-nait-organisation-to-assess-performance-of-information-providers-and-a.md)
 - [Section 23A: NAIT organisation must provide copy of core data at Minister’s request](sections/0023a-nait-organisation-must-provide-copy-of-core-data-at-ministers-request.md)
+- [Section 23B: Provision of information to Government Statistician](sections/0023b-provision-of-information-to-government-statistician.md)
 
 ### Part 3: Obligations of persons participating in NAIT scheme
 
