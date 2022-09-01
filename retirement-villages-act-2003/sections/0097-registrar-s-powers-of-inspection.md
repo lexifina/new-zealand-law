@@ -18,7 +18,7 @@
 
     - **(iii)** retain relevant documents for a period that is, in all the circumstances reasonable, if there are reasonable grounds for believing that they are evidence of the commission of an offence.
 
-- **(2)** Nothing in this section affects the Tax Administration Act 1994 or the Statistics Act 1975.
+- **(2)** Nothing in this section affects the Tax Administration Act 1994 or the Data and Statistics Act 2022.
 
 - **(3)** A person must not obstruct or hinder the Registrar or a person authorised by the Registrar while exercising a power conferred by subsection (1).
 
@@ -35,3 +35,4 @@
 - Section 97(1)﻿(a)﻿(i): amended, on 1 April 2014, by section 116 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 97(1)﻿(a)﻿(ii): amended, on 1 April 2014, by section 116 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 97(1)﻿(a)﻿(iii): amended, on 1 April 2014, by section 116 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 97(2): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
