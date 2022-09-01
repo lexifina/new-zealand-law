@@ -24,7 +24,7 @@
 
     - **(b)** obtain a paper schedule in accordance with the details published by the Statistician of how to obtain a schedule.
 
-  - **(2C)** An occupier or a person in charge of a dwelling who is asked under subsection (2B)(a) to supply a paper schedule to a person must make reasonable endeavours to do so.
+  - **(2C)** An occupier or a person in charge of a dwelling who is asked under subsection (2B)﻿(a) to supply a paper schedule to a person must make reasonable endeavours to do so.
 
   - **(2D)** Any person in respect of whom particulars are required to be furnished under subsection (1), and who is not a member of the family of the occupier or person in charge of the dwelling, must—
 
@@ -32,7 +32,7 @@
 
     - **(b)** furnish to the occupier or person in charge of the dwelling any particulars necessary for filling in any other schedule or schedules.
 
-  - **(2E)** A person who fills in a schedule pursuant to subsection (2D)(a) must,—
+  - **(2E)** A person who fills in a schedule pursuant to subsection (2D)﻿(a) must,—
 
     - **(a)** in the case of a paper schedule,—
 
@@ -46,7 +46,7 @@
 
       - **(ii)** allow the occupier or person in charge of the dwelling to return the schedule.
 
-  - **(2F)** A person who is aged 15 years or over may deliver a paper schedule that he or she filled in pursuant to subsection (2D)(a) to the occupier or person in charge of the dwelling in a sealed envelope endorsed with the following information:
+  - **(2F)** A person who is aged 15 years or over may deliver a paper schedule that he or she filled in pursuant to subsection (2D)﻿(a) to the occupier or person in charge of the dwelling in a sealed envelope endorsed with the following information:
 
     - **(a)** the census district number:
 
