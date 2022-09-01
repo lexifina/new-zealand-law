@@ -156,7 +156,7 @@
 - [Section 72: Offences: false statements, misleading, or attempting to mislead, to receive or continue to receive advantages](sections/0072-offences-false-statements-misleading-or-attempting-to-mislead-to-recei.md)
 - [Section 73: Time for filing charging document](sections/0073-time-for-filing-charging-document.md)
 - [Section 74: Regulations](sections/0074-regulations.md)
-- [Section 75: Annual adjustments for increase in New Zealand Consumers Price Index](sections/0075-annual-adjustments-for-increase-in-new-zealand-consumers-price-index.md)
+- [Section 75: Annual adjustments for increase in Consumers Price Index](sections/0075-annual-adjustments-for-increase-in-consumers-price-index.md)
 - [Section 76: Annual published notice of amount of income-from-assets exemption](sections/0076-annual-published-notice-of-amount-of-income-from-assets-exemption.md)
 - [Section 77: Repeals and revocations](sections/0077-repeals-and-revocations.md)
 
