@@ -10,7 +10,7 @@
 
   - **(b)** includes, in Parts 5 and 5A, a person who has declared his or her intention of becoming a candidate
 
-  **census** means the census of population and dwellings carried out by Statistics New Zealand under the Statistics Act 1975
+  **census** means the census of population and dwellings carried out by Statistics New Zealand under the Data and Statistics Act 2022
 
   **close of nominations**, in relation to any election, means 12 noon on nomination day
 
@@ -156,6 +156,7 @@
 - Section 5(1) *anonymous*: repealed, on 29 June 2013, by section 4(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 5(1) *candidate*: inserted, on 29 June 2013, by section 4(2) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 5(1) *census*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) *census*: amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 5(1) *Chief Registrar of Electors*: repealed, on 1 July 2012, by section 58(2) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 5(1) *Commission*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) *community*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

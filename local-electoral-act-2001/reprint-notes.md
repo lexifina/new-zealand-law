@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Data and Statistics Act 2022 (2022 No 39): section 107(1)
+
 Local Electoral (Advertising) Amendment Act 2022
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
