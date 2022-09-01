@@ -34,7 +34,9 @@
 
     - **(i)** does not identify any person; and
 
-    - **(ii)** is not published in any form that could reasonably be expected to identify any person.
+    - **(ii)** is not published in any form that could reasonably be expected to identify any person:
+
+  - **(i)** to provide it to the Government Statistician for the production of official statistics or research under the Data and Statistics Act 2022.
 
 - **(3)** The references to the Official Information Act 1982 (**OIA**) in subsection (2)﻿(c) and (d) mean that the OIA cannot be used to access information in the biosecurity database, whether or not the OIA can be used to access the same information from another source.
 
@@ -85,6 +87,7 @@
 - Section 142C(2): amended, on 26 March 2015, by section 7(4) of the Biosecurity Amendment Act 2015 (2015 No 8).
 - Section 142C(2)﻿(g): inserted, on 26 March 2015, by section 7(5) of the Biosecurity Amendment Act 2015 (2015 No 8).
 - Section 142C(2)﻿(h): inserted, on 26 March 2015, by section 7(5) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 142C(2)﻿(i): inserted, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 142C(4): amended, on 26 March 2015, by section 7(4) of the Biosecurity Amendment Act 2015 (2015 No 8).
 - Section 142C(5): amended, on 26 March 2015, by section 7(4) of the Biosecurity Amendment Act 2015 (2015 No 8).
 - Section 142C(7) heading: inserted, on 26 March 2015, by section 7(6) of the Biosecurity Amendment Act 2015 (2015 No 8).

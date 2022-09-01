@@ -14,6 +14,9 @@
 
 - **(5)** The payee may recover a levy from a person responsible for paying it as a debt due in a court of competent jurisdiction.
 
+- **(6)** Nothing in a readiness or response levy order limits or prevents the provision of information to the Government Statistician for the production of official statistics or research under the Data and Statistics Act 2022.
+
 ## History
 
 - Section 100ZC: inserted, on 18 September 2012, by section 39 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 100ZC(6): inserted, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
