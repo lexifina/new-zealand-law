@@ -196,7 +196,7 @@ In this Act, unless the context otherwise requires,—
 
 **standards** means the standards issued by the Chief Archivist under section 27
 
-**Statistician** has the meaning given to it in section 2 of the Statistics Act 1975
+**Statistician** has the meaning given to it in section 6 of the Data and Statistics Act 2022
 
 **student** means a person enrolled at a tertiary education institution
 
@@ -214,3 +214,4 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *public office* paragraph (c)﻿(ia): inserted, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 4 *public office* paragraph (c)﻿(x): repealed, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 *public office* paragraph (c)﻿(xa): inserted, on 21 November 2016, by section 28 of the Harmful Digital Communications Act 2015 (2015 No 63).
+- Section 4 *Statistician*: amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).

@@ -2,7 +2,7 @@
 
 - **(1)** The requirement to transfer public records under section 21(1) does not apply—
 
-  - **(a)** to public records that are individual schedules provided to the Statistician under Part 3 of the Statistics Act 1975; or
+  - **(a)**
 
   - **(b)** if the administrative head of the controlling public office and the Chief Archivist have agreed in writing that the transfer of the public records may be deferred for a specified period on any conditions that the administrative head and the Chief Archivist consider appropriate; or
 
@@ -14,15 +14,9 @@
 
     - **(ii)** the transfer of the public record may be deferred for a specified period.
 
-- **(2)** In subsection (1)﻿(a), **schedule** has the meaning given to it in section 2 of the Statistics Act 1975.
+- **(2)**
 
-- **(3)** In the case of public records referred to in subsection (1)﻿(a), the records—
-
-  - **(a)** must be transferred to the control of the Chief Archivist and the possession of Archives New Zealand after a period of 100 years from the day appointed by the Governor-General by Proclamation under section 23(2) of the Statistics Act 1975; and
-
-  - **(b)** are subject to sections 37D and 37DA of the Statistics Act 1975; and
-
-  - **(c)** are not subject to Part 3.
+- **(3)**
 
 - **(4)** An agreement entered into under subsection (1)﻿(b) may be renewed for further specified periods by agreement between the administrative head of the controlling public office and the Chief Archivist.
 
@@ -56,4 +50,7 @@
 
 ## History
 
+- Section 22(1)﻿(a): repealed, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 22(2): repealed, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 22(3): repealed, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 22(5)﻿(b): amended, on 1 February 2011, by section 13 of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
