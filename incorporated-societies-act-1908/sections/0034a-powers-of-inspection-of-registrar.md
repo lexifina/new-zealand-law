@@ -12,7 +12,7 @@
 
 - **(1A)** To avoid doubt, in subsection (1) *registers, records, accounts, books, or papers* includes any of those things in an electronic form.
 
-- **(2)** Nothing in subsection (1) limits or affects the Tax Administration Act 1994 or the Statistics Act 1975.
+- **(2)** Nothing in subsection (1) limits or affects the Tax Administration Act 1994 or the Data and Statistics Act 2022.
 
 - **(3)**
 
@@ -47,7 +47,8 @@
 ## History
 
 - Section 34A: replaced, on 6 December 1983, by section 2 of the Incorporated Societies Amendment Act 1983 (1983 No 54).
-- Section 34(1A): inserted, on 7 July 2010, by section 6 of the Incorporated Societies Amendment Act 2010 (2010 No 68).
+- Section 34A(1A): inserted, on 7 July 2010, by section 6 of the Incorporated Societies Amendment Act 2010 (2010 No 68).
+- Section 34A(2): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 34A(2): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 34A(3): repealed, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 34A(5)﻿(a): replaced, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
