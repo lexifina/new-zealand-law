@@ -56,7 +56,7 @@
 
 - **(3)** Any person who exercises powers under subsection (1) must make his or her authorisation from the Registrar available on request.
 
-- **(4)** Nothing in this section limits or affects the Tax Administration Act 1994 or the Statistics Act 1975.
+- **(4)** Nothing in this section limits or affects the Tax Administration Act 1994 or the Data and Statistics Act 2022.
 
 - **(5)** A person must not obstruct or hinder the exercise of a power conferred by subsection (1).
 
@@ -102,6 +102,7 @@
 - Section 37(2)﻿(ab): inserted, on 1 July 2014, by section 25(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 37(2)﻿(ac): inserted, on 1 July 2014, by section 25(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 37(2A): inserted, on 15 March 2021, by section 86(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 37(4): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 37(6): replaced, on 15 March 2021, by section 86(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 37(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 37(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
