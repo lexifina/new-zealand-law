@@ -560,6 +560,8 @@ Reserve Bank of New Zealand and any subsidiary of the Reserve Bank of New Zealan
 
 Retirement Commissioner
 
+Small Electricity Consumers Agency
+
 Social Workers Registration Board
 
 Sport and Recreation New Zealand
@@ -1147,6 +1149,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Securities Commission: repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 
 > Schedule 1 Part 2 Skill New Zealand: repealed, on 1 January 2003, by section 59 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+
+> Schedule 1 Part 2 Small Electricity Consumers Agency: inserted, on 1 September 2022, by section 55 of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
 > Schedule 1 Part 2 Social Security Commission: repealed, on 21 December 1989, by clause 3 of the Ombudsmen Act Schedule 1 Order 1989 (SR 1989/406).
 

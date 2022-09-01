@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Electricity Industry Amendment Act 2022 (2022 No 46): section 55
+
 Education and Training Amendment Act 2022 (2022 No 38): section 78
 
 Ombudsmen (Climate Change Chief Executives Board) Order 2022
