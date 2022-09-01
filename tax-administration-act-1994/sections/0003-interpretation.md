@@ -42,9 +42,9 @@
 
     - **(ii)** satisfy other criteria acceptable to the Commissioner; and
 
-  **approved research and development cap** means the approved research and development cap described in section 68CD
-
   - **(c)** that has been approved by the Commissioner for the purposes of this definition
+
+  **approved research and development cap** means the approved research and development cap described in section 68CD
 
   **approved research provider** means an approved research provider described in section 124ZH
 

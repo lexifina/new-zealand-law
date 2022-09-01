@@ -21,6 +21,12 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Tax Administration (COVID-19 Response Variations) Order 2022 (SL 2022/245): clause 3
+
+Tax Administration (Extension of Notification Deadline for Research and Development Tax Credits) Order 2022
+
+Data and Statistics Act 2022 (2022 No 39): section 107(1)
+
 Income Insurance Scheme (Enabling Development) Act 2022 (SL 2022 No 26): section 20
 
 Taxation (Cost of Living Payments) Act 2022 (2022 No 25):
@@ -34,8 +40,6 @@ Russia Sanctions Act 2022 (2022 No 6): section 35
 
 Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52):
 Part 1
-
-Tax Administration (COVID-19 Response Variations) Order 2021 (LI 2021/234): clause 3
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 

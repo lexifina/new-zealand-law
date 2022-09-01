@@ -42,7 +42,7 @@
 ## History
 
 - Section 6I: inserted (with effect on 17 March 2020), on 30 April 2020, by section 18 of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
-- Section 6I: extended for a further period that starts on 1 October 2021 and ends on 30 September 2022, on 30 September 2021, by clause 3 of the Tax Administration (COVID-19 Response Variations) Order 2021 (LI 2021/234).
+- Section 6I: extended for a further period that starts on 1 October 2022 and ends on 30 September 2023, on 30 September 2022, by clause 3 of the Tax Administration (COVID-19 Response Variations) Order 2022 (SL 2022/245).
 - Section 6I(1)﻿(a): amended (with effect on 17 March 2020), on 6 August 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Section 6I(1B) heading: inserted (with effect on 17 March 2020), on 6 August 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Section 6I(1B): inserted (with effect on 17 March 2020), on 6 August 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).

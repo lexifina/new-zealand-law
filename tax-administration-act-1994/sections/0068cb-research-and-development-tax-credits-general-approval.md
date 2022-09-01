@@ -11,7 +11,7 @@
   - **(d)** if the Commissioner approves a person and their activities for more than 1 income year, the person has given the Commissioner, on or before the 7th day of the 2nd month after the end of the relevant income year, notice that there have been no material changes for their business for the relevant income year.
 
 - **(2)** The Commissioner may, in accordance with this section, approve a person’s research and development activities for an income year (the *first income year*), the income year immediately before (the *prior year*), and up to 2 income years immediately after, if the person makes an application in accordance with subsection (3) on or before the 7th day of the 2nd month after the end of the first income year.
-  For a prior year, the Commissioner may only approve supporting research and development activities described in section LY 5(1)﻿(ab)﻿(i) of the Income Tax Act 2007..
+  For a prior year, the Commissioner may only approve supporting research and development activities described in section LY 5(1)﻿(ab)﻿(i) of the Income Tax Act 2007.
 
 - **(3)** A person must apply to the Commissioner for approval in the form prescribed by the Commissioner, including—
 
@@ -41,6 +41,7 @@
 ## History
 
 - Section 68CB: replaced, on 1 April 2020, by section 45 (and see section 38 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section 68CB(1)﻿(d): deadline to submit a notice extended to 30 April 2023, on 1 September 2022, by clause 3(2) (and see clause 3(1) for application) of the Tax Administration (Extension of Notification Deadline for Research and Development Tax Credits) Order 2022 (SL 2022/244).
 - Section 68CB(2): amended (with effect on 1 April 2020), on 30 March 2022, by section 195(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CB(2): amended (with effect on 1 April 2020), on 30 March 2022, by section 195(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CB(7B): inserted (with effect on 1 April 2020), on 30 March 2022, by section 195(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
