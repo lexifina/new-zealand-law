@@ -40,7 +40,7 @@
 
   - **(a)** the contributor's final average earnings shall be determined under section 61L as if the date on which the contributor ceased Government service was the date of the contributor's retirement:
 
-  - **(b)** the final average earnings shall be increased by the percentage (if any) as certified by the Government Statistician by which the all groups index number of the New Zealand Consumer Price Index for the quarter which immediately precedes the date upon which the retiring allowance is first to be paid exceeds the index number for the quarter immediately following the date of resignation:
+  - **(b)** the final average earnings shall be increased by the percentage (if any) as certified by the Government Statistician by which the index number of the Consumers Price Index for the quarter which immediately precedes the date upon which the retiring allowance is first to be paid exceeds the index number for the quarter immediately following the date of resignation:
 
   - **(c)** for the purposes of the definition of appropriate percentage in section 61L(1A), the date upon which the retiring allowance is first to be paid shall be treated as the date of the contributor's retirement.
 
@@ -60,5 +60,6 @@
 - Section 61S(4)﻿(a)﻿(ii): amended, on 1 April 1988, by section 11(2) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 61S(4)﻿(b): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 61S(7): amended, on 1 April 1988, by section 11(3) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
+- Section 61S(7)﻿(b): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 61S(7)﻿(c): replaced, on 1 April 1988, by section 11(4) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 61S(7)﻿(c): amended, on 1 April 1990, by section 13(5) of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).

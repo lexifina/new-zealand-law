@@ -22,9 +22,9 @@
 
   where—
 
-  - **(A)** is the all groups index number of the New Zealand Consumer Price Index for the December quarter preceding the financial year in respect of which the allowance is payable:
+  - **(A)** is the index number of the Consumers Price Index for the December quarter preceding the financial year in respect of which the allowance is payable:
 
-  - **(B)** is the all groups index number of the Consumer Price Index for the December quarter in the year 1982.
+  - **(B)** is the index number of the Consumers Price Index for the December quarter in the year 1982.
 
 ## History
 
@@ -34,3 +34,4 @@
 - Section 61Q(5): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 61Q(5): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 61Q(6): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 61Q(7): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).

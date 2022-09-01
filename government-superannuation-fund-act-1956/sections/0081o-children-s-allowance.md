@@ -26,9 +26,9 @@
 
   where—
 
-  - **(A)** is the all groups index number of the New Zealand Consumer Price Index for the December quarter preceding the financial year in respect of which the allowance is payable:
+  - **(A)** is the index number of the Consumers Price Index for the December quarter preceding the financial year in respect of which the allowance is payable:
 
-  - **(B)** is the all groups index number of the Consumer Price Index for the December quarter in the year 1982.
+  - **(B)** is the index number of the Consumers Price Index for the December quarter in the year 1982.
 
 - **(7)** Nothing in this section shall apply to a Judge who dies before becoming entitled to a retiring allowance if the Judge's judicial service had already ceased before the Judge dies.
 
@@ -41,3 +41,4 @@
 - Section 81O(4)﻿(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 81O(4)﻿(c): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 81O(5): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 81O(6): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).

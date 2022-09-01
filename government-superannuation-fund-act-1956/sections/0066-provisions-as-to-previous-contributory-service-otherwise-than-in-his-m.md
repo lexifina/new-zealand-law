@@ -1,4 +1,4 @@
-# Section 66: Provisions as to previous contributory service otherwise than in Her Majesty's forces
+# Section 66: Provisions as to previous contributory service otherwise than in His Majesty's forces
 
 - **(1)** Where any contributing member was a contributor to the Fund, otherwise than as a permanent member of the regular forces or regular serviceman, in respect of a previous period of contributory service in the Government service which is continuous with his current period and in respect of which he has not received any retiring allowance, he may, with the consent of the Authority, elect to count the whole or any part of his previous period of contributory service (computed backwards from the end thereof), but not exceeding 10 years, in which case the amount of his contributions to the Fund in respect of the balance of his previous period of contributory service shall be refunded to him without interest:
 
@@ -12,6 +12,7 @@
 
 ## History
 
+- Section 66 heading: editorial change made by the PCO, on 6 August 2024, under sections 86(1) and 87(d) of the Legislation Act 2019 (2019 No 58).
 - Section 66(1): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 66(1): amended, on 1 November 1976, by section 24(a) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 - Section 66(1) proviso: amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

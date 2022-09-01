@@ -38,7 +38,7 @@
 
     - **(i)** the date on which the contributor was discharged or released from the regular forces was the date of the contributor's retirement; and
 
-    - **(ii)** the final average earnings of the contributor were increased by the percentage (if any) as certified by the Government Statistician by which the all groups index number of the New Zealand Consumer Price Index for the quarter which immediately precedes the date of the contributor's death exceeds the index number for the quarter immediately following the date on which the contributor was discharged or released from the regular forces—
+    - **(ii)** the final average earnings of the contributor were increased by the percentage (if any) as certified by the Government Statistician by which the index number of the Consumers Price Index for the quarter which immediately precedes the date of the contributor's death exceeds the index number for the quarter immediately following the date on which the contributor was discharged or released from the regular forces—
 
   and the entitlement of the spouse or partner to the refund or annuity shall not be affected by any change in the relationship status of that spouse or partner.
 
@@ -63,6 +63,7 @@
 - Section 71K(9): inserted, on 1 April 1988, by section 14 of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 71K(9): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 71K(9): amended, on 26 April 2005, by section 4(3) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 71K(9)﻿(b)﻿(ii): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 71K(10): inserted, on 1 April 1988, by section 14 of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 71K(10): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 71K(11): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

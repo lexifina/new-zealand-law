@@ -1,6 +1,6 @@
-# Section 65: Election to contribute in respect of previous service in Her Majesty's forces
+# Section 65: Election to contribute in respect of previous service in His Majesty's forces
 
-- **(1)** Subject to the provisions of this Part, where any contributing member has served as a member of any of Her Majesty's forces for any period or periods before the commencement of his contributory service as a permanent member of the regular forces or regular serviceman, he may elect to contribute to the Fund in respect of the whole or any part of that period or those periods of previous service.
+- **(1)** Subject to the provisions of this Part, where any contributing member has served as a member of any of His Majesty's forces for any period or periods before the commencement of his contributory service as a permanent member of the regular forces or regular serviceman, he may elect to contribute to the Fund in respect of the whole or any part of that period or those periods of previous service.
 
 - **(2)** Every election under this section shall be made within 6 months after the contributing member has become a permanent member of the regular forces or regular serviceman or, with the consent of the Authority, at any time thereafter.
 
@@ -20,6 +20,8 @@
 
 ## History
 
+- Section 65 heading: editorial change made by the PCO, on 6 August 2024, under sections 86(1) and 87(d) of the Legislation Act 2019 (2019 No 58).
+- Section 65(1): editorial change made by the PCO, on 6 August 2024, under sections 86(1) and 87(d) of the Legislation Act 2019 (2019 No 58).
 - Section 65(1): amended, on 1 November 1976, by section 23 of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 - Section 65(2): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 65(2): amended, on 1 November 1976, by section 23 of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).

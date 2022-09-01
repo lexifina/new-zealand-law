@@ -62,15 +62,15 @@
 
     - **(E1)** is the earnings of the contributor in respect of the 12 months immediately before E2:
 
-    - **(P5)** is the all groups index number of the New Zealand Consumer Price Index for the second quarter preceding the quarter in which the contributor retires:
+    - **(P5)** is the index number of the Consumers Price Index for the second quarter preceding the quarter in which the contributor retires:
 
-    - **(P4)** is the all groups index number of the New Zealand Consumer Price Index for the quarter that occurred 4 quarters before the quarter from which P5 is derived:
+    - **(P4)** is the index number of the Consumers Price Index for the quarter that occurred 4 quarters before the quarter from which P5 is derived:
 
-    - **(P3)** is the all groups index number of the New Zealand Consumer Price Index for the quarter that occurred 4 quarters before the quarter from which P4 is derived:
+    - **(P3)** is the index number of the Consumers Price Index for the quarter that occurred 4 quarters before the quarter from which P4 is derived:
 
-    - **(P2)** is the all groups index number of the New Zealand Consumer Price Index for the quarter that occurred 4 quarters before the quarter from which P3 is derived:
+    - **(P2)** is the index number of the Consumers Price Index for the quarter that occurred 4 quarters before the quarter from which P3 is derived:
 
-    - **(P1)** is the all groups index number of the New Zealand Consumer Price Index for the quarter that occurred 4 quarters before the quarter from which P2 is derived; or
+    - **(P1)** is the index number of the Consumers Price Index for the quarter that occurred 4 quarters before the quarter from which P2 is derived; or
 
   - **(b)** the earnings of the contributor in respect of the 12 months ending with the day before the day on which the contributor is entitled to receive a retiring allowance—
 
@@ -80,7 +80,7 @@
 
   - **(a)** the contributor's final average earnings as determined under paragraph (a) of the definition of the term final average earnings in subsection (6); and
 
-  - **(b)** one-fifth of the contributor's earnings before that 5 year period for a period equal to the period of interruption of the contributory service, as adjusted by the Authority, which shall make the adjustments having regard to the formula set out in subsection (6) for the adjustment of earnings by reference to appropriate quarters of the all groups index number of the New Zealand Consumer Price Index—
+  - **(b)** one-fifth of the contributor's earnings before that 5 year period for a period equal to the period of interruption of the contributory service, as adjusted by the Authority, which shall make the adjustments having regard to the formula set out in subsection (6) for the adjustment of earnings by reference to appropriate quarters of the index number of the Consumers Price Index—
 
   but shall not exceed the earnings of the contributor during the 12 months immediately before the day on which the contributor is entitled to receive a retiring allowance, increased to an annual basis in any case where the contributor did not pay contributions in respect of the whole of that period.
 
@@ -88,9 +88,9 @@
 
   - **(a)** the contributor's final average earnings as determined under paragraph (a) of the definition of the term final average earnings in subsection (6); and
 
-  - **(b)** one-fifth of the contributor's earnings before that 5 year period for a period equal to the period of interruption of the contributory service as adjusted by the Authority, which shall make the adjustments having regard to the formula set out in subsection (6) for the adjustment of earnings by reference to appropriate quarters of the all groups index number of the New Zealand Consumer Price Index,—
+  - **(b)** one-fifth of the contributor's earnings before that 5 year period for a period equal to the period of interruption of the contributory service as adjusted by the Authority, which shall make the adjustments having regard to the formula set out in subsection (6) for the adjustment of earnings by reference to appropriate quarters of the index number of the Consumers Price Index,—
 
-  but shall not in any event exceed the earnings of the contributor during the 12 months immediately before the day on which the last interruption to the contributor's contributory service commenced, increased to an annual basis in any case where the contributor did not pay contributions in respect of the whole of that period; and further increased by the percentage (if any) as certified by the Government Statistician by which the all groups index number of the New Zealand Consumer Price Index for the quarter which immediately precedes the date upon which the retiring allowance is first to be paid exceeds the index number for the quarter immediately following the date on which contributions were last paid.
+  but shall not in any event exceed the earnings of the contributor during the 12 months immediately before the day on which the last interruption to the contributor's contributory service commenced, increased to an annual basis in any case where the contributor did not pay contributions in respect of the whole of that period; and further increased by the percentage (if any) as certified by the Government Statistician by which the index number of the Consumers Price Index for the quarter which immediately precedes the date upon which the retiring allowance is first to be paid exceeds the index number for the quarter immediately following the date on which contributions were last paid.
 
 - **(9)** Where a contributor's contributory service is less than 5 years, the formula in subsection (6)﻿(a) shall apply as if the expression ÷ 5 were omitted and the expression × a/b were substituted; and in any such case a shall be 365 and b shall be the number of days of the contributor's contributory service.
 
@@ -105,6 +105,10 @@
 - Section 61L(4): replaced, on 2 October 2001, by section 13 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 61L(5): repealed, on 1 April 1988, by section 12(2) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 61L(6) *appropriate percentage*: repealed, on 1 April 1990, by section 13(3) of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).
+- Section 61L(6) *final average earnings* paragraph (a): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 61L(7)﻿(b): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 61L(7)﻿(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 61L(8): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 61L(8)﻿(b): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 61L(8)﻿(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 61L(9): inserted, on 25 December 1986, by section 12(3) of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).

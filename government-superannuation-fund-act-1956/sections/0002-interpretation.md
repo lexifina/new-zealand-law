@@ -20,6 +20,8 @@
 
   **Commonwealth** means the British Commonwealth of Nations; and includes every territory for whose international relations the Government of any country of the Commonwealth is responsible
 
+  **Consumers Price Index** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index
+
   **contributor** means a contributor to the Fund
 
   **contributory service**, in relation to any contributor,—
@@ -74,7 +76,7 @@
 
   **Fund** means the Government Superannuation Fund established under this Act
 
-  **Government service** means the service of Her Majesty in respect of the Government of New Zealand, not being honorary service, or service as a member of the House of Representatives within the meaning of Part 6; and includes the education service, the health service, and the Cook Islands Public Service and the Niue Public Service; and, subject to section 2C(3), also includes the Tokelau Public Service (in respect of service before or after the commencement of section 3 of the Tokelau Amendment Act 1999); and also includes the Western Samoan Public Service in respect of service before the termination on 1 January 1962 of the Trusteeship Agreement for the Territory of Western Samoa; and also includes the service in any capacity of the Government of Western Samoa or of the Western Samoa Trust Estates Corporation in those cases where under section 4 of the Government Superannuation Fund Amendment Act 1961 it is deemed to be Government service; and also includes service under the State Advances Corporation of New Zealand before as well as after 15 June 1936 (being the date of the commencement of the State Advances Corporation Act 1936); but, subject to subsection (2), does not include service in any of Her Majesty's forces except as a permanent member of the regular forces or a regular serviceman within the meaning of Part 3
+  **Government service** means the service of the Sovereign in respect of the Government of New Zealand, not being honorary service, or service as a member of the House of Representatives within the meaning of Part 6; and includes the education service, the health service, and the Cook Islands Public Service and the Niue Public Service; and, subject to section 2C(3), also includes the Tokelau Public Service (in respect of service before or after the commencement of section 3 of the Tokelau Amendment Act 1999); and also includes the Western Samoan Public Service in respect of service before the termination on 1 January 1962 of the Trusteeship Agreement for the Territory of Western Samoa; and also includes the service in any capacity of the Government of Western Samoa or of the Western Samoa Trust Estates Corporation in those cases where under section 4 of the Government Superannuation Fund Amendment Act 1961 it is deemed to be Government service; and also includes service under the State Advances Corporation of New Zealand before as well as after 15 June 1936 (being the date of the commencement of the State Advances Corporation Act 1936); but, subject to subsection (2), does not include service in any of His Majesty's forces except as a permanent member of the regular forces or a regular serviceman within the meaning of Part 3
 
   **Government Superannuation Fund Authority** or **Authority** means the entity established under section 15A
 
@@ -134,7 +136,7 @@
 
   - **(c)** any service or training performed or undergone by a contributor before or after he became a contributor:
 
-  - **(d)** any service in any of Her Majesty's forces:
+  - **(d)** any service in any of His Majesty's forces:
 
   provided that this subsection shall not apply with respect to any contributor who retired before 5 December 1951.
 
@@ -155,6 +157,7 @@
 - Section 2(1) *Board*: repealed, on 2 October 2001, by section 4(3) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 2(1) *child*: inserted, on 29 March 1985, by section 2(1) of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
 - Section 2(1) *child*: amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 2(1) *Consumers Price Index*: inserted, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 2(1) *contributory service*: replaced, on 1 April 1988, by section 5 of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 2(1) *contributory service* paragraph (b)﻿(ii): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 2(1) *controlling authority*: replaced, on 1 April 1988, by section 87 of the State Sector Act 1988 (1988 No 20).
@@ -178,6 +181,7 @@
 - Section 2(1) *education service*: replaced, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 2(1) *education service*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) *financial year*: replaced, on 1 July 1992, by section 2(2) of the Government Superannuation Fund Amendment Act (No 2) 1992 (1992 No 61).
+- Section 2(1) *Government service*: editorial change made by the PCO, on 6 August 2024, under sections 86(1) and 87(a) and (d) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) *Government service*: amended, on 1 July 2001, by section 5(1) of the Tokelau Amendment Act 1999 (1999 No 49).
 - Section 2(1) *Government service*: amended, on 29 March 1985, by section 2(2) of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
 - Section 2(1) *Government service*: amended, on 1 April 1984, by section 65(1) of the Health Service Personnel Act 1983 (1983 No 135).
@@ -208,6 +212,7 @@
 - Section 2(1) *subsidiary*: inserted, on 2 October 2001, by section 4(1) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 2(1) *Superintendent*: replaced, on 2 October 2001, by section 4(1) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 2(2): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 2(2)﻿(d): editorial change made by the PCO, on 6 August 2024, under sections 86(1) and 87(d) of the Legislation Act 2019 (2019 No 58).
 - Section 2(2A): inserted, on 29 March 1985, by section 2(4) of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
 - Section 2(3): inserted, on 14 December 1962, by section 2(2) of the Government Superannuation Fund Amendment Act 1962 (1962 No 130).
 - Section 2(3): amended, on 1 November 1976, pursuant to section 3(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
