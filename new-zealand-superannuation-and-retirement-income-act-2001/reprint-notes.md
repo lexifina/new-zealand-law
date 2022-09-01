@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Data and Statistics Act 2022 (2022 No 39): section 107(1)
+
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
 Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28): clauses 7, 8(4)
@@ -85,8 +87,6 @@ Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): secti
 Financial Reporting Amendment Act 2011 (2011 No 22): section 12
 
 New Zealand Superannuation and Retirement Income Amendment Act 2010
-
-Accident Compensation Amendment Act 2010 (2010 No 1): section 49
 
 New Zealand Superannuation and Retirement Income Amendment Act 2009
 
