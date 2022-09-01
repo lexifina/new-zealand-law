@@ -39,7 +39,7 @@
 
 *Miscellaneous provisions and amendments to other Acts*
 
-- [Section 15: Access to statistical information](sections/0015-access-to-statistical-information.md)
+- [Section 15: Access to statistical information](sections/0015-access-to-statistical-information.md) *(repealed)*
 - [Section 16: Amendments to other Acts](sections/0016-amendments-to-other-acts.md)
 
 ### Schedules

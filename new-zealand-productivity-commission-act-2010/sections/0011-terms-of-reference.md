@@ -1,8 +1,8 @@
 # Section 11: Terms of reference
 
-- **(1)** In carrying out its functions under section 9(1)(a), the Commission must act in accordance with the terms of reference set by the referring Ministers for each inquiry.
+- **(1)** In carrying out its functions under section 9(1)﻿(a), the Commission must act in accordance with the terms of reference set by the referring Ministers for each inquiry.
 
-- **(2)** The referring Ministers must consult with the Commission about the terms of reference for each inquiry, before making a referral to the Commission under section 9(1)(a).
+- **(2)** The referring Ministers must consult with the Commission about the terms of reference for each inquiry, before making a referral to the Commission under section 9(1)﻿(a).
 
 - **(3)** The terms of reference may, without limitation, specify—
 
