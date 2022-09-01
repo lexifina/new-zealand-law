@@ -82,7 +82,7 @@
 
   - **(b)** the Inland Revenue Department:
 
-  - **(c)** Statistics New Zealand:
+  - **(c)**
 
   - **(d)** the Treasury:
 
@@ -153,3 +153,7 @@
   **subsidiary** has the meaning set out in section 110(2).
 
 - **(2)** In this Act, unless the context otherwise requires, references to a person performing functions and exercising powers, or carrying out responsibilities, includes carrying out duties.
+
+## History
+
+- Section 5(1) *law enforcement or regulatory agency* paragraph (c): repealed, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).

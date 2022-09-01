@@ -21,4 +21,6 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Data and Statistics Act 2022 (2022 No 39): section 107(1)
+
 Reserve Bank of New Zealand Act 2021 Commencement Order 2022 (SL 2022/145): clause 2

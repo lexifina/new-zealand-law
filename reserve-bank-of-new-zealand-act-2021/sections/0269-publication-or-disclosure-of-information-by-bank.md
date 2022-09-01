@@ -27,3 +27,9 @@
 - **(5)** Nothing in any legislation, other than this Act or the Official Information Act 1982, requires the Bank or any person to whom information has been published or disclosed under this section to make that information available to any other person.
 
 - **(6)** The Bank may make information to which this section applies available under the Official Information Act 1982 only if 1 or more grounds under subsection (2) apply.
+
+- **(7)** Nothing in this section limits or prevents the provision of information to the Government Statistician for the production of official statistics or research under the Data and Statistics Act 2022.
+
+## History
+
+- Section 269(7): inserted, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
