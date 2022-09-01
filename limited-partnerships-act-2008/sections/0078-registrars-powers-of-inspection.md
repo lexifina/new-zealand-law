@@ -32,7 +32,7 @@
 
   - **(c)** whether the confirmation or correction must be verified by the production of original documents or certified copies of original documents or by a statutory declaration.
 
-- **(3)** Nothing in this section limits or affects the Tax Administration Act 1994 or the Statistics Act 1975.
+- **(3)** Nothing in this section limits or affects the Tax Administration Act 1994 or the Data and Statistics Act 2022.
 
 - **(4)** A person must not obstruct or hinder the Registrar or a person authorised by the Registrar while exercising a power conferred by subsection (1).
 
@@ -51,4 +51,5 @@
 - Section 78(1)﻿(c): inserted, on 1 September 2014, by section 24(2) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 78(2)﻿(aaa): inserted, on 1 September 2014, by section 24(3) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 78(2A): inserted, on 1 September 2014, by section 24(4) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 78(3): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 78(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
