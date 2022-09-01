@@ -16,6 +16,9 @@
 
 - **(5)** Except in respect of a prosecution under this Act, no return or copy of a return made pursuant to this Act shall be disclosed or used as evidence in any proceedings whatever, and no forestry officer shall be compelled to give oral testimony in any proceedings regarding any return.
 
+- **(6)** Nothing in this section limits or prevents the provision of information to the Government Statistician for the production of official statistics or research under the Data and Statistics Act 2022.
+
 ## History
 
 - Section 15B: inserted (with effect on 1 April 1987), on 1 July 1987, by section 7 of the Forests Amendment Act 1987 (1987 No 118).
+- Section 15B(6): inserted, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
