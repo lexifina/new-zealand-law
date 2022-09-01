@@ -75,7 +75,7 @@
 *Secrecy*
 
 - [Section 36: Secrecy of certain information relating to Serious Fraud Office business](sections/0036-secrecy-of-certain-information-relating-to-serious-fraud-office-busine.md)
-- [Section 37: Secrecy of information protected under Inland Revenue Department Act 1974](sections/0037-secrecy-of-information-protected-under-inland-revenue-department-act-1.md)
+- [Section 37: Secrecy of information protected under Tax Administration Act 1994](sections/0037-secrecy-of-information-protected-under-tax-administration-act-1994.md)
 - [Section 38: Disclosure to Serious Fraud Office of information protected under other Acts](sections/0038-disclosure-to-serious-fraud-office-of-information-protected-under-othe.md)
 - [Section 39: Secrecy of information protected under other Acts](sections/0039-secrecy-of-information-protected-under-other-acts.md)
 - [Section 40: Obligation to inform that protected information is secret](sections/0040-obligation-to-inform-that-protected-information-is-secret.md)
