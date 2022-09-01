@@ -50,6 +50,8 @@
 
   **Commissioner** means the Commissioner of Inland Revenue as defined in the Tax Administration Act 1994
 
+  **Consumers Price Index** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index
+
   **COVID-19 New Zealanders Stranded Overseas Support Programme** means the welfare programme of that name approved and established under section 101 of the Social Security Act 2018 on 17 April 2020
 
   **domestic maintenance** means any payment required to be made under this Act by any person towards the support of another person under section 58(2) or section 68(2)
@@ -102,7 +104,7 @@
 
   **income percentage** means, in relation to a parent of a qualifying child, that parent's percentage of the combined child support income amounts of all the child's parents, as determined under section 33
 
-  **inflation percentage** means, in relation to a child support year, the movement in the all groups index number of the New Zealand Consumers Price Index during the 12-month period that ends with 31 December before the start of the child-support year
+  **inflation percentage** means, in relation to a child support year, the movement in the all groups index number of the Consumers Price Index during the 12-month period that ends with 31 December before the start of the child-support year
 
   **last relevant tax year** means,—
 
@@ -233,6 +235,7 @@
 - Section 2(1) *child support percentage*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *Commissioner*: amended, on 23 September 1997, by section 2(1) of the Child Support Amendment Act (No 3) 1997 (1997 No 76).
 - Section 2(1) *Commissioner*: amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) *Consumers Price Index*: inserted, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 2(1) *COVID-19 New Zealanders Stranded Overseas Support Programme*: inserted (with effect on 20 April 2020), on 30 April 2020, by section 25(1) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 2(1) *domestic maintenance*: inserted, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) *election period*: repealed, on 1 April 2015, by section 206 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -259,6 +262,7 @@
 - Section 2(1) *income percentage*: inserted, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *income year*: repealed, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 2(1) *inflation percentage*: replaced, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *inflation percentage*: amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 2(1) *last relevant income year*: repealed, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 2(1) *last relevant tax year*: replaced, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *last relevant tax year* paragraph (a): amended, on 1 April 2022, by section 9(2) of the Child Support Amendment Act 2021 (2021 No 6).

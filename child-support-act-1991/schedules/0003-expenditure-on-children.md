@@ -17,8 +17,10 @@ Where child support income extends over several AWE bands, expenditure therefore
 | More than 1.5 but no more than 2 | 10% | 18% | 24% |  | 10% | 20% | 29% |
 | More than 2 but no more than 2.5 | 7% | 10% | 18% |  | 9% | 13% | 20% |
 | More than 2.5 | † | † | † |  | † | † | † |
-| *Average weekly earnings, as published by Statistics New Zealand (for all industries, males and females combined) for the June quarter in the immediately preceding child support year. The weekly earnings are annualised. |  |  |  |  |  |  |  |
+| * Average weekly earnings (for all industries, males and females combined), published by Statistics New Zealand (or if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index) for the June quarter in the immediately preceding child support year. The weekly earnings are annualised. |  |  |  |  |  |  |  |
 | †For child support income amounts that exceed 2.5 times AWE, the marginal expenditure on children does not increase. The relevant amounts to be inserted in a child expenditure table in this row are therefore the maximum amounts from the row immediately above it. |  |  |  |  |  |  |  |
+
+> Schedule 3: amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 
 > Schedule 3: amended, on 1 April 2022, by section 244 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 

@@ -28,7 +28,7 @@
 
   - **(a)** that making the variation is justified because of a change in the circumstances of the child, the receiving carer, or a liable parent concerned since the order was made or last varied; or
 
-  - **(b)** that making the variation is justified because of a change in the all groups index number of the New Zealand Consumer Price Index since the order was made or last varied; or
+  - **(b)** that making the variation is justified because of a change in the all groups index number of the Consumers Price Index since the order was made or last varied; or
 
   - **(c)** in a case where the order was made by consent, that the order is not proper or adequate; or
 
@@ -40,7 +40,7 @@
 
 - **(7)** The court may have regard to other matters beyond those specified in subsection (6).
 
-- **(8)** The court must not, in considering the variation of an order, have regard to a change in the all groups index number of the New Zealand Consumer Price Index unless at least 12 months have elapsed since the order was made, or was last varied having regard to such a change.
+- **(8)** The court must not, in considering the variation of an order, have regard to a change in the all groups index number of the Consumers Price Index unless at least 12 months have elapsed since the order was made, or was last varied having regard to such a change.
 
 - **(9)** In satisfying itself for the purposes of subsection (4)﻿(c), the court must have regard to any payments, and any transfer or settlement of property, previously made by the liable parent to the child, to the receiving carer, or to any other person for the benefit of the child.
 
@@ -56,4 +56,6 @@
 - Section 112(2)﻿(d)﻿(ii): substituted, on 7 November 2001, by section 5(2) of the Child Support Amendment Act 2001 (2001 No 90).
 - Section 112(3)﻿(a): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 112(4)﻿(a): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 112(4)﻿(b): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 112(8): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 112(9): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
