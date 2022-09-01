@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Data and Statistics Act 2022 (2022 No 39): section 107(1)
+
 Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2): section 24
 
 Secondary Legislation Act 2021 (2021 No 7): section 3

@@ -22,8 +22,11 @@
 
   - **(b)** the publication of the information in that manner could not reasonably have been foreseen by the Authority or any employee of the Authority.
 
+- **(5A)** Nothing in this section limits or prevents the provision of information to the Government Statistician for the production of official statistics or research under the Data and Statistics Act 2022.
+
 - **(6)** Nothing in the Official Information Act 1982 or the Privacy Act 2020 requires the Authority to disclose information to which this section applies.
 
 ## History
 
+- Section 38(5A): inserted, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 38(6): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
