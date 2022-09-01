@@ -64,7 +64,7 @@
 
   - **(b)** issued after 30 June 2009, if—
 
-    - **(i)** issued on the same substantial and material terms, conditions, and bonus entitlements as profit participation policies that the life insurer issued on or before 30 June 2009, ignoring any annual increase in life insurance cover that is less than 10% or less than annual percentage change in the consumer price index:
+    - **(i)** issued on the same substantial and material terms, conditions, and bonus entitlements as profit participation policies that the life insurer issued on or before 30 June 2009, ignoring any annual increase in life insurance cover that is less than 10% or less than annual percentage change in the Consumers Price Index (all groups):
 
     - **(ii)** issued as the result of conversion rights in a policy issued on or before 30 June 2009:
 
@@ -72,7 +72,9 @@
 
     - **(i)** the replaced policy was existing business under this subsection; and
 
-    - **(ii)** the replaced policy and the policy have the same substantial and material terms, conditions, and bonus entitlements ignoring any annual increase in life insurance cover that is less than 10% or is less than the annual percentage change in the consumer price index.
+    - **(ii)** the replaced policy and the policy have the same substantial and material terms, conditions, and bonus entitlements ignoring any annual increase in life insurance cover that is less than 10% or is less than the annual percentage change in the Consumers Price Index (all groups).
+
+- **(9)** In this section, **Consumers Price Index (all groups)** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
 *Defined in this Act: actuarially determined, amount, best estimate assumptions, claim, existing business, income year, life insurance, life insurance policy, life insurer, life reinsurance, premium, profit participation policy*
 
@@ -89,6 +91,9 @@
 - Section EY 28(6): replaced, on 30 March 2017 (applying for income years beginning on or after this date), by section 89(6) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EY 28(7): amended, on 30 March 2017 (applying for income years beginning on or after this date), by section 89(7) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EY 28(8) *existing business* paragraph (a): amended (with effect on 1 July 2010), on 2 November 2012, by section 54(1)﻿(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EY 28(8) *existing business* paragraph (b)﻿(i): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section EY 28(8) *existing business* paragraph (b)﻿(ii): amended (with effect on 1 July 2010), on 2 November 2012, by section 54(1)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EY 28(8) *existing business* paragraph (c): inserted (with effect on 1 July 2010), on 2 November 2012, by section 54(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EY 28(8) *existing business* paragraph (c)﻿(ii): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
+- Section EY 28(9): inserted, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section EY 28 list of defined terms *present value (net)*: repealed, on 30 March 2017, by section 89(8) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

@@ -21,7 +21,7 @@
 
   - **(b)** the policy meets the relevant requirements for the relevant period described in subsection (5)﻿(a) to (c); and
 
-  - **(c)** the amount of life insurance cover at the finish of a cover review period, or at the finish of any shorter period, if the life insurer chooses to measure within the cover review period, has not increased by more than the greater of 10% and the percentage change in the consumer price index for the relevant period, as compared to the amount of life insurance cover at the beginning of the relevant cover review period; and
+  - **(c)** the amount of life insurance cover at the finish of a cover review period, or at the finish of any shorter period, if the life insurer chooses to measure within the cover review period, has not increased by more than the greater of 10% and the percentage change in the Consumers Price Index (all groups) for the relevant period, as compared to the amount of life insurance cover at the beginning of the relevant cover review period; and
 
   - **(d)** no new or replacement individual life is covered for a period beginning after the grandparenting start day.
 
@@ -43,7 +43,7 @@
 
   - **(e)** either—
 
-    - **(i)** to the extent to which, looking through to the individual lives covered, the amount of life insurance cover at the finish of a cover review period, or at the finish of any shorter period if the life insurer chooses to measure within the cover review period, has not increased by more than the greater of 10% and the percentage change in the consumer price index for the relevant period, as compared to the amount of life insurance cover at the beginning of the relevant cover review period; or
+    - **(i)** to the extent to which, looking through to the individual lives covered, the amount of life insurance cover at the finish of a cover review period, or at the finish of any shorter period if the life insurer chooses to measure within the cover review period, has not increased by more than the greater of 10% and the percentage change in the Consumers Price Index (all groups) for the relevant period, as compared to the amount of life insurance cover at the beginning of the relevant cover review period; or
 
     - **(ii)** in the case of a policy that is life reinsurance, to the extent to which a relevant underlying life insurance policy is, or would be ignoring section EY 10(2), one that this subsection or subsection (2) applies to.
 
@@ -95,7 +95,7 @@
 
   - **(b)** the increase arises from a policy benefit that produces an increase, under a formula in the agreement, in the sum assured under the policy; and
 
-  - **(c)** the increase in the sum assured under the policy during the year does not exceed the greater of 3% and the percentage change in the consumer price index during the period that is the basis for the calculation, under the formula referred to in paragraph (b), of the increase in the sum assured.
+  - **(c)** the increase in the sum assured under the policy during the year does not exceed the greater of 3% and the percentage change in the Consumers Price Index (all groups) during the period that is the basis for the calculation, under the formula referred to in paragraph (b), of the increase in the sum assured.
 
 ### When this section does not apply: life insurance cover increase for whole cover review period
 
@@ -185,6 +185,8 @@
 
     - **(ii)** the life insurer and the employer have entered an agreement about who pays the premium.
 
+- **(16)** In this section, **Consumers Price Index (all groups)** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
+
 *Defined in this Act: amount, apply, Commissioner, cover review period, credit card repayment insurance, class of policies, early life regime application day, grandparenting start day, group life master policy, income year, life insurance, life insurance policy, life insurer, life reinsurance, notice, pay, policyholder base allowable deduction, policyholder base income, premium, shareholder base allowable deduction, shareholder base income, workplace group policy, year*
 
 ## History
@@ -198,6 +200,7 @@
 - Section EY 30(2): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(2): amended, on 1 July 2010, by section 38(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(2)﻿(c): substituted (with effect on 1 July 2010), on 7 September 2010, by section 50(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(2)﻿(c): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section EY 30(2)﻿(d): added (with effect on 1 July 2010), on 7 September 2010, by section 50(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(3) heading: substituted (with effect on 1 July 2010), on 7 September 2010, by section 50(4)﻿(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(3): amended (with effect on 1 July 2010), on 2 November 2012, by section 55(3)﻿(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -208,6 +211,7 @@
 - Section EY 30(3)﻿(b): amended, on 1 July 2010, by section 38(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(3)﻿(c): replaced (with effect on 1 July 2010), on 2 November 2012, by section 55(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EY 30(3)﻿(e): substituted (with effect on 1 July 2010), on 21 December 2010, by section 59(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EY 30(3)﻿(e)﻿(i): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section EY 30(4) heading: amended, on 1 July 2010, by section 38(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(4): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(6) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(4): amended, on 1 July 2010, by section 38(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -219,6 +223,7 @@
 - Section EY 30(5)﻿(d): added, on 1 July 2010, by section 38(7) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(5BA) heading: inserted (with effect on 1 July 2010), on 26 June 2019, by section 65(2) (and see section 65(4) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EY 30(5BA): inserted (with effect on 1 July 2010), on 26 June 2019, by section 65(2) (and see section 65(4) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EY 30(5BA)﻿(c): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section EY 30(5BA)﻿(c): amended (with effect on 1 July 2010), on 23 March 2020, by section 114(1) (and see section 114(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section EY 30(5B) heading: inserted (with effect on 1 July 2010), on 7 September 2010, by section 50(8) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(5B): inserted (with effect on 1 July 2010), on 7 September 2010, by section 50(8) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -239,6 +244,7 @@
 - Section EY 30(14): amended, on 1 July 2010, by section 38(10) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(15) heading: added, on 1 July 2010, by section 38(11) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(15): substituted (with effect on 1 July 2010), on 7 September 2010, by section 50(15) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(16): inserted, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section EY 30 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EY 30 list of defined terms *employer sponsored group policy*: repealed, on 1 July 2010, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30 list of defined terms *life insurance policy*: inserted (with effect on 1 July 2010), on 26 June 2019, by section 65(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
