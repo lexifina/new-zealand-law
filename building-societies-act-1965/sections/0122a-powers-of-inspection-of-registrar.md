@@ -10,7 +10,7 @@
 
   - **(d)** for the purpose of making records thereof, take possession of and remove from the premises where they are kept, for such period of time as is reasonable in the circumstances, any such registers, records, accounts, books, or papers.
 
-- **(2)** Nothing in subsection (1) limits or affects the Tax Administration Act 1994 or the Statistics Act 1975.
+- **(2)** Nothing in subsection (1) limits or affects the Tax Administration Act 1994 or the Data and Statistics Act 2022.
 
 - **(3)** Subsection (1) shall apply also in relation to any registers, records, accounts, books, or papers of a person carrying on the business of banking so far as they relate to the society's affairs.
 
@@ -41,6 +41,7 @@
 ## History
 
 - Section 122A: inserted, on 1 September 1987, by section 29 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 122A(2): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 122A(2): amended, on 1 April 1995 (applying with respect to the tax on income derived in the 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 122A(4)﻿(b): amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
 - Section 122A(5)﻿(b): replaced, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
