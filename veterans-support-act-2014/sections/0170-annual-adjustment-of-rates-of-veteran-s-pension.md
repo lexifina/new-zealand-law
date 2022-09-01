@@ -4,21 +4,21 @@
 
 - **(2)** In this section,—
 
-  **average wage** means the average ordinary time weekly earnings (males and females combined) as determined by the last Quarterly Employment Survey of wages published by Statistics New Zealand before 1 March in each year (after the deduction of standard tax and the earner levy payable on those earnings)
+  **average wage** means the average ordinary time weekly earnings (males and females combined) as determined by the last QES before 1 March in each year (after the deduction of standard tax and the earner levy payable on those earnings)
 
-  **CPI** means the Consumers Price Index All Groups published by Statistics New Zealand
+  **Consumers Price Index (all groups)** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index
 
   **earner levy** means the levy payable under section 219(1) of the Accident Compensation Act 2001
 
   **standard tax** means the amount of tax, calculated on a weekly basis, that would be deductible in accordance with tax code M specified in schedule 5, part A, clause 4, table row 1 of the Tax Administration Act 1994.
 
-- **(3)** Subject to subsections (5) and (6), the relationship rate, the single living alone rate, and the single sharing accommodation rate must be adjusted upwards to reflect any percentage movement upwards in the CPI between—
+- **(3)** Subject to subsections (5) and (6), the relationship rate, the single living alone rate, and the single sharing accommodation rate must be adjusted upwards to reflect any percentage movement upwards in the Consumers Price Index (all groups) between—
 
-  - **(a)** the CPI for the quarter that ends on 31 December 1 year before the immediately preceding 31 December; and
+  - **(a)** the Consumers Price Index (all groups) for the quarter that ends on 31 December 1 year before the immediately preceding 31 December; and
 
-  - **(b)** the CPI for the quarter that ends on the immediately preceding 31 December.
+  - **(b)** the Consumers Price Index (all groups) for the quarter that ends on the immediately preceding 31 December.
 
-- **(4)** The adjustments (by any percentage movements upwards in the CPI) required under subsection (3) as at 1 April in any year from 2015 to 2021 (inclusive) must, despite subsections (2) and (3), be calculated using index numbers of the CPI, excluding cigarettes and other tobacco products, published by Statistics New Zealand.
+- **(4)** The adjustments (by any percentage movements upwards in the CPI) required under subsection (3) as at 1 April in any year from 2015 to 2021 (inclusive) must, despite subsection (3), be calculated using index numbers of the Consumers Price Index less cigarettes and tobacco subgroup published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
 - **(5)** If the relationship rate, the single living alone rate, or the single sharing accommodation rate does not meet the relevant criteria described in subsection (6), the rate must be adjusted to meet the criteria.
 
@@ -49,7 +49,14 @@
 ## History
 
 - Section 170(1): amended, on 1 October 2020, by section 28(1) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
+- Section 170(2) *average wage*: amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 170(2) *Consumers Price Index (all groups)*: inserted, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 170(2) *CPI*: repealed, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 170(2) *standard tax*: amended, on 1 April 2019, by section 259 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 170(3): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 170(3)﻿(a): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 170(3)﻿(b): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 170(4): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 170(4): amended, on 31 May 2016, by section 12 of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25).
 - Section 170(6)﻿(a): amended, on 9 November 2020, by section 29 of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 170(7): amended, on 1 October 2020, by section 28(2) of the Veterans’ Support Amendment Act 2020 (2020 No 54).

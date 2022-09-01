@@ -138,6 +138,8 @@ In this Act, unless the context otherwise requires,—
 
 **partner** means a civil union partner or a de facto partner
 
+**QES** means the Quarterly Employment Survey of wages published by Statistics New Zealand or, if that survey ceases to be published, any measure certified by the Government Statistician as being equivalent to that survey
+
 **review decision** means a decision made by a review officer, a review panel, or the general manager under subpart 2 of Part 7
 
 **review officer** means a member or a contractor of the Defence Force appointed by the general manager (or by the Chief of Defence Force if section 219(2)﻿(b) applies) to conduct reviews under subpart 2 of Part 7
@@ -213,6 +215,7 @@ In this Act, unless the context otherwise requires,—
 - Section 7 *long-term residential care*: inserted, on 1 October 2020, by section 5(5) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 7 *medical practitioner*: replaced, on 12 April 2019, by section 50 of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
 - Section 7 *other claimants*: replaced, on 1 October 2020, by section 5(3) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
+- Section 7 *QES*: inserted, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 7 *veteran* paragraph (aa): inserted, on 1 October 2020, by section 5(4) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 7 *whāngai*: inserted, on 1 October 2020, by section 5(5) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 7 *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).

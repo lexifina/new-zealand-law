@@ -1,4 +1,4 @@
-# Section 31: Indexation of certain entitlements in relation to New Zealand Consumers Price Index
+# Section 31: Indexation of certain entitlements in relation to Consumers Price Index
 
 - **(1)** VANZ must adjust the following in the manner specified in subsection (3):
 
@@ -40,7 +40,7 @@
 
 - **(3)** Any adjustments under subsection (1) or (2)—
 
-  - **(a)** must be made in accordance with a prescribed formula or prescribed formulas relating to any movement in the New Zealand Consumers Price Index or any group or subgroup within the Index; and
+  - **(a)** must be made in accordance with a prescribed formula or prescribed formulas relating to any movement in the Consumers Price Index or any group or subgroup within the Index; and
 
   - **(b)** have effect from the prescribed date or dates; and
 
@@ -48,12 +48,19 @@
 
 - **(4)** VANZ is not required to adjust any amount under subsection (1) if—
 
-  - **(a)** the prescribed formula specifies a minimum movement in the New Zealand Consumers Price Index or any group or subgroup within the Index; and
+  - **(a)** the prescribed formula specifies a minimum movement in the Consumers Price Index or any group or subgroup within the Index; and
 
-  - **(b)** the movement in the New Zealand Consumers Price Index, group, or subgroup is less than the minimum movement specified.
+  - **(b)** the movement in the Consumers Price Index, group, or subgroup is less than the minimum movement specified.
+
+- **(5)** In this section, **Consumers Price Index (all groups)** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
 ## History
 
+- Section 31 heading: amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 31(1)﻿(j): replaced, on 1 October 2020, by section 13 of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 31(1)﻿(k): replaced, on 1 October 2020, by section 13 of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 31(1)﻿(la): inserted, on 24 October 2019, by section 174 of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 31(3)﻿(a): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 31(4)﻿(a): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 31(4)﻿(b): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 31(5): inserted, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).

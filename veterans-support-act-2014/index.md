@@ -74,7 +74,7 @@
 *Indexation*
 
 - [Section 30: Indexation of certain entitlements in relation to average weekly earnings](sections/0030-indexation-of-certain-entitlements-in-relation-to-average-weekly-earni.md)
-- [Section 31: Indexation of certain entitlements in relation to New Zealand Consumers Price Index](sections/0031-indexation-of-certain-entitlements-in-relation-to-new-zealand-consumer.md)
+- [Section 31: Indexation of certain entitlements in relation to Consumers Price Index](sections/0031-indexation-of-certain-entitlements-in-relation-to-consumers-price-inde.md)
 
 ### Part 2: Code of Veterans' and Other Claimants' Rights
 
