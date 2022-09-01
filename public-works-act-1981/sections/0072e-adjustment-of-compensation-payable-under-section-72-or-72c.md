@@ -16,7 +16,7 @@
 
   - **(b)** national average land and house sale prices:
 
-  - **(c)** the New Zealand Consumer Price Index:
+  - **(c)** the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index:
 
   - **(d)** the level of solatium or similar compensation payable in comparable circumstances in jurisdictions outside New Zealand that have similar property rights and land acquisition regimes:
 
@@ -37,4 +37,5 @@
 ## History
 
 - Section 72E: inserted, on 19 April 2017, by section 195 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 72E(2)﻿(c): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 72E(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
