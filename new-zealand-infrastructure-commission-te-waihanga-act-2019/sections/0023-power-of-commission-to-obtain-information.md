@@ -38,7 +38,7 @@
 
   - **(a)** personal information as defined in section 7(1) of the Privacy Act 2020; or
 
-  - **(b)** information held by the Government Statistician that was collected under the Statistics Act 1975; or
+  - **(b)** information held by the Government Statistician that was collected under the Data and Statistics Act 2022; or
 
   - **(c)** information that a revenue officer must keep confidential under section 18(1) of the Tax Administration Act 1994.
 
@@ -47,3 +47,4 @@
 - Section 23(6)﻿(a): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 23(6)﻿(b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 23(7)﻿(a): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
+- Section 23(7)﻿(b): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
