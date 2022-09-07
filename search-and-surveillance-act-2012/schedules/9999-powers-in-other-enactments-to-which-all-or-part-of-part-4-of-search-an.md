@@ -29,6 +29,7 @@
 |  |  | 118(1) |  | Person exercising power of search conferred by section 111 of Biosecurity Act 1993 may seize things |  | Subparts 1, 5, 6, 7, 9, and 10 |
 | Boxing and Wrestling Act 1981 |  | 9 |  | Constable may obtain and execute search warrant to obtain evidence of offence against Boxing and Wrestling Act 1981 |  | Subparts 1, 3, 4, 7, 9, and 10 |
 | Building Act 2004 |  | 133BQ |  | Responsible person may obtain and execute a warrant to enter a building to inspect the building and prepare a post-event assessment of risks posed by the building |  | Subpart 3 |
+|  |  | 207BC |  | Chief executive may obtain and execute a warrant to enter a household unit or marae and exercise powers of inspection |  | Subpart 3 |
 |  |  | 207I |  | Chief executive may obtain and execute a warrant to enter a household unit and exercise powers of investigation when investigating a building failure |  | Subpart 3 |
 |  |  | 207J |  | Chief executive may take samples or other evidence from the investigation site when investigating a building failure |  | Sections 152, 154, 155, and 159 |
 | Chemical Weapons (Prohibition) Act 1996 |  | 23 |  | Constable or appointed person may apply for search warrant |  | Subparts 3 and 4 |
@@ -210,9 +211,9 @@
 | Waste Minimisation Act 2008 |  | 79(1) |  | Enforcement officer may enter land or buildings to inspect property and obtain information |  | All (except subpart 3 and sections 118 and 119) |
 |  |  | 80(3) |  | Enforcment officer may enter a dwellinghouse or marae with a warrant |  | All (sections 118 and 119) |
 |  |  | 82(1) |  | Enforcement officer may enter private land with warrant and seize property materially involved in commission of offence |  | All (except sections 118 and 119) |
-| Water Services Act 2021 |  | 108 |  | Compliance officer may inspect and copy documents and direct person to produce documents, and may take photographs and make recordings and electronic records |  | Subpart 4 |
-|  |  | 109 |  | Compliance officer may require person to provide person’s name and residential address |  | Subpart 4 |
-|  |  | 110 |  | Compliance officer may direct drinking water supplier to answer questions |  | Subpart 4 |
+| Water Services Act 2021 |  | 108 |  | Compliance officer may inspect and copy documents and direct person to produce documents, and may take photographs and make recordings and electronic records |  | Subpart 5 |
+|  |  | 109 |  | Compliance officer may require person to provide person’s name and residential address |  | Subpart 5 |
+|  |  | 110 |  | Compliance officer may direct drinking water supplier to answer questions |  | Subpart 5 |
 |  |  | 112 |  | Compliance officer may, without warrant, enter and search place and may exercise powers under sections 104 to 110 of that Act if officer believes, on reasonable grounds, that is required in relation to serious risk to public health |  | All (except subparts 2, 3, 6, and 8 and sections 118 and 119) |
 | Weights and Measures Act 1987 |  | 28(3) |  | Inspector of Weights and Measures may obtain and execute search warrant if issuing officer is satisfied that it is necessary for inspector to enter dwellinghouse to exercise certain entry, examination, and related powers conferred by section 28(1) of Weights and Measures Act 1987 |  | Subparts 1, 3, 7, 9, and 10 |
 | Wild Animal Control Act 1977 |  | 12(10) |  | Warranted officer may enter land or premises of licence or permit holder under Wild Animal Control Act 1977, or any other land or premises on which he or she suspects animal is being kept in breach of section 12 of that Act, in order to ascertain whether conditions of licence or permit are being complied with, or whether animal is being kept in contravention of section 12 (note: a dwellinghouse may not be entered without obtaining a warrant) |  | All (except sections 118 and 119) |
@@ -225,6 +226,8 @@
 |  |  | 63(1)﻿(a) and (b) |  | Wine officer may exercise range of examination and inquiry powers at any place he or she may enter under section 62 of Wine Act 2003 |  | All (except subparts 2, 3, and 8 and sections 118 and 119) |
 |  |  | 65(1) |  | Wine officer or constable may obtain and execute search warrant at any place if issuing officer is satisfied that there are reasonable grounds for believing that there is at place a thing in respect of which offence under Wine Act 2003 has been, or is being, committed or thing that is being used, or is intended for use, in commission of such offence, or that is evidence of such offence |  | All (except sections 118 and 119) |
 |  |  | 68 |  | Property seized under search warrant issued under section 65 of Wine Act 2003 may be disposed of |  | Subparts 1, 5, 6, 7, 9, and 10 |
+
+> Schedule: amended, on 7 September 2022, by section 101 of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 > Schedule: amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 
