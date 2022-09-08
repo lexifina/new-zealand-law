@@ -295,12 +295,15 @@ Treasury
 | --- | --- | --- | --- |
 | Border Executive Board |  | New Zealand Customs Service |  |
 | Climate Change Chief Executives Board |  | Ministry for the Environment |  |
+| Digital Executive Board |  | Department of Internal Affairs |  |
 | Executive Board for the Elimination of Family Violence and Sexual Violence |  | Ministry of Justice |  |
 | Strategic Planning Reform Board |  | Ministry for the Environment |  |
 
 > Schedule 1 Part 1B Border Executive Board: inserted, on 11 January 2021, by clause 3 of the Ombudsmen (Border Executive Board) Order 2020 (LI 2020/306).
 
 > Schedule 1 Part 1B Climate Change Chief Executives Board: inserted, on 29 July 2022, by clause 4 of the Ombudsmen (Climate Change Chief Executives Board) Order 2022 (SL 2022/205).
+
+> Schedule 1 Part 1B Digital Executive Board: inserted, on 8 September 2022, by clause 4 of the Ombudsmen (Digital Executive Board) Order 2022 (SL 2022/229).
 
 > Schedule 1 Part 1B Executive Board for the Elimination of Family Violence and Sexual Violence: inserted, on 24 March 2022, by clause 4 of the Ombudsmen (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022 (SL 2022/43).
 
