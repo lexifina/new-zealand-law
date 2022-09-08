@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Public Service (Digital Executive Board) Order 2022
+
 Public Service (Climate Change Chief Executives Board) Order 2022
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104

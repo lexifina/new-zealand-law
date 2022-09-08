@@ -108,6 +108,10 @@ The Treasury
 |  |  | Ministry of Social Development |  |  |
 |  |  | Ministry of Transport |  |  |
 |  |  | The Treasury |  |  |
+| Digital Executive Board |  | Department of Internal Affairs |  | Department of Internal Affairs |
+|  |  | Department of the Prime Minister and Cabinet |  |  |
+|  |  | Ministry of Business, Innovation, and Employment |  |  |
+|  |  | Statistics New Zealand |  |  |
 | Executive Board for the Elimination of Family Violence and Sexual Violence |  | Department of Corrections |  | Ministry of Justice |
 |  | Ministry of Education |  |  |  |
 |  | Ministry of Health |  |  |  |
@@ -128,6 +132,8 @@ The Treasury
 |  |  | Ministry of Transport |  |  |
 |  |  | Office for Māori Crown Relations—Te Arawhiti |  |  |
 |  |  | The Treasury |  |  |
+
+> Schedule 2 Part 3: amended, on 8 September 2022, by clause 4 of the Public Service (Digital Executive Board) Order 2022 (SL 2022/227).
 
 > Schedule 2 Part 3: amended, on 29 July 2022, by clause 4 of the Public Service (Climate Change Chief Executives Board) Order 2022 (SL 2022/197).
 
