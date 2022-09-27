@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Maniapoto Claims Settlement Act 2022 (2022 No 50): section 16
+
 Ngāti Maru (Taranaki) Claims Settlement Act 2022 (2022 No 9): section 16
 
 Ngāti Rangitihi Claims Settlement Act 2022 (2022 No 7): section 16
