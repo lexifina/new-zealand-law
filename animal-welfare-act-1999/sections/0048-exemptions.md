@@ -10,6 +10,8 @@
 
   if he or she is satisfied that the risk to the welfare of the animals is minimal.
 
+- **(1A)** However, the Director-General must not exempt the export of cattle, deer, goats, or sheep by ship if the animals would leave New Zealand on or after 30 April 2023.
+
 - **(2)** A notice under subsection (1) may—
 
   - **(a)** restrict the exemption to particular modes of transport or to particular destinations; and
@@ -31,5 +33,6 @@
 ## History
 
 - Section 48(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 48(1A): inserted, on 1 October 2022, by section 10 of the Animal Welfare Amendment Act 2022 (2022 No 53).
 - Section 48(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 48(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

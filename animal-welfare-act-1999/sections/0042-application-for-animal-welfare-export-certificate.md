@@ -1,6 +1,6 @@
 # Section 42: Application for animal welfare export certificate
 
-- **(1)** Any person may apply to the Director-General for the issue of an animal welfare export certificate.
+- **(1)** Any person may apply to the Director-General for the issue of an animal welfare export certificate, unless restricted by section 41.
 
 - **(2)** The application must—
 
@@ -19,3 +19,7 @@
 - **(5)** If the deficiencies are made good at least 20 working days before the date on which the applicant proposes that the animal leave New Zealand, the Director-General must proceed to deal with the application.
 
 - **(6)** If the deficiencies are not made good at least 20 working days before the date on which the applicant proposes that the animal leave New Zealand, the Director-General may deal with the application only if he or she is satisfied that there is sufficient time to give proper consideration to the application before that date.
+
+## History
+
+- Section 42(1): amended, on 1 October 2022, by section 9 of the Animal Welfare Amendment Act 2022 (2022 No 53).

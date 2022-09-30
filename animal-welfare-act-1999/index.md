@@ -12,7 +12,7 @@
 - [Section 6: Definition of significant surgical procedure](sections/0006-definition-of-significant-surgical-procedure.md) *(repealed)*
 - [Section 7: Notice of making of Order in Council](sections/0007-notice-of-making-of-order-in-council.md) *(repealed)*
 - [Section 8: Act to bind the Crown](sections/0008-act-to-bind-the-crown.md)
-- [Section 8A: Transitional and savings provisions relating to amendments to Act](sections/0008a-transitional-and-savings-provisions-relating-to-amendments-to-act.md)
+- [Section 8A: Transitional, savings, and related provisions](sections/0008a-transitional-savings-and-related-provisions.md)
 
 ### Part 1: Care of animals
 
@@ -105,7 +105,8 @@
 
 - [Section 38: Purpose](sections/0038-purpose.md)
 - [Section 39: Effect of this Part](sections/0039-effect-of-this-part.md)
-- [Section 40: Animal welfare export certificate](sections/0040-animal-welfare-export-certificate.md)
+- [Section 40: Animal export requires animal welfare export certificate](sections/0040-animal-export-requires-animal-welfare-export-certificate.md)
+- [Section 41: Animal welfare export certificate must not be issued for certain animals](sections/0041-animal-welfare-export-certificate-must-not-be-issued-for-certain-anima.md)
 - [Section 41: Guidelines for issue of animal welfare export certificates](sections/0041-guidelines-for-issue-of-animal-welfare-export-certificates.md) *(repealed)*
 - [Section 42: Application for animal welfare export certificate](sections/0042-application-for-animal-welfare-export-certificate.md)
 - [Section 43: Consideration of application](sections/0043-consideration-of-application.md)
@@ -408,7 +409,7 @@
 - [Schedule 1: Provisions applying in respect of National Animal Welfare Advisory Committee and National Animal Ethics Advisory Committee](schedules/0001-provisions-applying-in-respect-of-national-animal-welfare-advisory-com.md)
 - [Schedule 2: Provisions applying in respect of accreditation and accredited reviewers](schedules/0002-provisions-applying-in-respect-of-accreditation-and-accredited-reviewe.md)
 - [Schedule 3: Agencies authorised to use animals in protecting human health or safety or enforcing the law](schedules/0003-agencies-authorised-to-use-animals-in-protecting-human-health-or-safet.md)
-- [Schedule 4: Codes continued in force as codes of welfare issued under this Act](schedules/0004-codes-continued-in-force-as-codes-of-welfare-issued-under-this-act/index.md)
+- [Schedule 4: Transitional, savings, and related provisions](schedules/0004-transitional-savings-and-related-provisions/index.md)
 - [Schedule 5: Enactments amended](schedules/0005-enactments-amended.md)
 - [Schedule 6: Enactments repealed](schedules/0006-enactments-repealed.md)
 - [Schedule 7: Regulations continued in force as code of welfare](schedules/0007-regulations-continued-in-force-as-code-of-welfare.md)
