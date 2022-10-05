@@ -8,6 +8,7 @@ A tick alongside the name of a Crown entity company means that the Crown entity 
 | *Name* |  | *Exemption from acquisition of financial products, borrowing, guarantee, and derivative rules* |  | *Exemption from section 165 (net surplus payable to Crown)* |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | s 161 | s 162 | s 163 | s 164 |  |  |
+| Auckland Light Rail Limited |  |  |  |  |  |  |  |
 | Crown Irrigation Investments Limited |  | ✓ |  |  |  |  |  |
 | Crown Research Institutes |  | ✓ | ✓ | ✓ | ✓ |  | ✓ |
 | New Zealand Venture Investment Fund Limited |  | ✓ | ✓ | ✓ |  |  |  |
@@ -15,6 +16,8 @@ A tick alongside the name of a Crown entity company means that the Crown entity 
 | Television New Zealand Limited |  | ✓ | ✓ | ✓ | ✓ |  | ✓ |
 
 > Schedule 2 table heading: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Schedule 2: amended, on 6 October 2022, by clause 4 of the Crown Entities (Auckland Light Rail Limited) Order 2022 (SL 2022/271).
 
 > Schedule 2: amended, on 14 December 2019, by section 17 of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 
