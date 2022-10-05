@@ -335,6 +335,8 @@ Arts Council of New Zealand Toi Aotearoa
 
 AsureQuality Limited
 
+Auckland Light Rail Limited
+
 Aviation Security Service
 
 Board established by section 8 of the Charities Act 2005
@@ -646,6 +648,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 AsureQuality Limited: inserted, on 29 November 2007, by clause 4 of the State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330).
 
 > Schedule 1 Part 2 At Work Insurance Limited: repealed, on 1 January 2003, by clause 4(1) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
+
+> Schedule 1 Part 2 Auckland Light Rail Limited: inserted, on 6 October 2022, by clause 4 of the Ombudsmen (Auckland Light Rail Limited) Order 2022 (SL 2022/272).
 
 > Schedule 1 Part 2 Authority for Advanced Vocational Awards: repealed, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
 

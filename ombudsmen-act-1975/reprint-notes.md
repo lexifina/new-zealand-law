@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Ombudsmen (Auckland Light Rail Limited) Order 2022
+
 Electricity Industry Amendment Act 2022 (2022 No 46): section 55
 
 Ombudsmen (Digital Executive Board) Order 2022
