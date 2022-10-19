@@ -37,8 +37,6 @@ Public Service Act 2020 (2020 No 40): section 135
 
 Privacy Act 2020 (2020 No 31): section 217
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
-
 Legislation (Repeals and Amendments) Act 2019 (2019 No 59): section 4
 
 Statutes Amendment Act 2018 (2018 No 27):
@@ -137,4 +135,4 @@ Biosecurity Amendment Act 1994
 
 Biosecurity Amendment Act 1993 (1993 No 129)
 
-Biosecurity Act 1993 (1993 No 95): section 41GAA(3)
+Biosecurity Act 1993 (1993 No 95): sections 41GAA(3), 130A(6)

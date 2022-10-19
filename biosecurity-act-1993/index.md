@@ -388,7 +388,7 @@
 *Place and area controls*
 
 - [Section 130: Declaration of restricted place](sections/0130-declaration-of-restricted-place.md)
-- [Section 130A: Modifications to section 130 while epidemic notice in force for COVID-19](sections/0130a-modifications-to-section-130-while-epidemic-notice-in-force-for-covid.md)
+- [Section 130A: Modifications to section 130 while epidemic notice in force for COVID-19](sections/0130a-modifications-to-section-130-while-epidemic-notice-in-force-for-covid.md) *(repealed)*
 - [Section 131: Declaration of controlled area](sections/0131-declaration-of-controlled-area.md)
 - [Section 132: Road blocks, cordons, checkpoints, etc](sections/0132-road-blocks-cordons-checkpoints-etc.md)
 - [Section 133: Duration of place and area declarations](sections/0133-duration-of-place-and-area-declarations.md)
