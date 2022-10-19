@@ -21,13 +21,12 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Land Transport Act 1998 (1998 No 110): sections 139(13), 210(7)
+
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
 Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2):
 Part 1
-
-COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42):
-Schedule 7
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulation 91
 
