@@ -81,3 +81,5 @@ Department of Justice (Restructuring) Act 1995 (1995 No 39): section 10(3)
 Health Amendment Act 1993 (1993 No 24): section 38(3)﻿(a)
 
 Health Sector (Transfers) Act 1993 (1993 No 23): section 32
+
+Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46): section 97A(4)

@@ -173,7 +173,7 @@
 - [Section 96: Visitations by district inspectors and official visitors](sections/0096-visitations-by-district-inspectors-and-official-visitors.md)
 - [Section 96A: Modification to section 96 during COVID-19 response](sections/0096a-modification-to-section-96-during-covid-19-response.md) *(repealed)*
 - [Section 97: Extent of inspection](sections/0097-extent-of-inspection.md)
-- [Section 97A: Visitations by remote technology permitted while epidemic notice in force for COVID-19](sections/0097a-visitations-by-remote-technology-permitted-while-epidemic-notice-in-fo.md)
+- [Section 97A: Visitations by remote technology permitted while epidemic notice in force for COVID-19](sections/0097a-visitations-by-remote-technology-permitted-while-epidemic-notice-in-fo.md) *(repealed)*
 - [Section 98: Reports on visits](sections/0098-reports-on-visits.md)
 - [Section 98A: District inspectors to report monthly](sections/0098a-district-inspectors-to-report-monthly.md)
 - [Section 99: Powers of inspection of Director](sections/0099-powers-of-inspection-of-director.md)
