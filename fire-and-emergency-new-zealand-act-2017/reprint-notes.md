@@ -31,6 +31,6 @@ Education and Training Act 2020 (2020 No 38): section 668
 
 Privacy Act 2020 (2020 No 31): section 217
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
-
 Fire and Emergency New Zealand (Levy) Amendment Act 2019
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): section 52(2B)
