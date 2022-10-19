@@ -63,7 +63,7 @@
 
 - [Clause 21: Offences that may be proceeded with by way of infringement notice](0021-offences-that-may-be-proceeded-with-by-way-of-infringement-notice.md)
 - [Clause 22: Service and cancellation of infringement notices](0022-service-and-cancellation-of-infringement-notices.md)
-- [Clause 22A: Modifications to clause 22 while epidemic notice in force for COVID-19](0022a-modifications-to-clause-22-while-epidemic-notice-in-force-for-covid-19.md)
+- [Clause 22A: Modifications to clause 22 while epidemic notice in force for COVID-19](0022a-modifications-to-clause-22-while-epidemic-notice-in-force-for-covid-19.md) *(repealed)*
 - [Clause 23: Form of infringement notice](0023-form-of-infringement-notice.md)
 - [Clause 24: Payment of infringement fees](0024-payment-of-infringement-fees.md)
 

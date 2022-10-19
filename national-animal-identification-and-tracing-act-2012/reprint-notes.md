@@ -29,8 +29,6 @@ Public Service Act 2020 (2020 No 40): section 135
 
 Privacy Act 2020 (2020 No 31): section 217
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
-
 National Animal Identification and Tracing Amendment Act 2019
 
 National Animal Identification and Tracing Amendment Act 2018
@@ -43,4 +41,4 @@ Legislation Act 2012 (2012 No 119): section 77(3)
 
 National Animal Identification and Tracing Act Commencement Order 2012
 
-National Animal Identification and Tracing Act 2012 (2012 No 2): section 2(3)﻿(b)
+National Animal Identification and Tracing Act 2012 (2012 No 2): section 2(3)﻿(b), Schedule 2 clause 22A(4)
