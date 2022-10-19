@@ -294,7 +294,7 @@
 - [Section 137: Powers of Visiting Justice in relation to offences by prisoners](sections/0137-powers-of-visiting-justice-in-relation-to-offences-by-prisoners.md)
 - [Section 138: Reference of case from Visiting Justice to hearing adjudicator](sections/0138-reference-of-case-from-visiting-justice-to-hearing-adjudicator.md)
 - [Section 139: Mode of hearing or reaching decisions](sections/0139-mode-of-hearing-or-reaching-decisions.md)
-- [Section 139A: Mode of hearing or reaching decisions](sections/0139a-mode-of-hearing-or-reaching-decisions.md)
+- [Section 139A: Mode of hearing or reaching decisions](sections/0139a-mode-of-hearing-or-reaching-decisions.md) *(repealed)*
 - [Section 140: Commencement of penalties](sections/0140-commencement-of-penalties.md)
 
 *Other offences*

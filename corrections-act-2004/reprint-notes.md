@@ -31,8 +31,6 @@ Education and Training Act 2020 (2020 No 38): section 668
 
 Privacy Act 2020 (2020 No 31): sections 190, 217
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
-
 Corrections Amendment Act 2019
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
@@ -110,5 +108,7 @@ Corrections Act Commencement Order 2005
 Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
 
 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67): section 14
+
+Corrections Act 2004 (2004 No 50): section 139A(5)
 
 Public Finance Act 1989 (1989 No 44): section 65R(3)
