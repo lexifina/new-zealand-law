@@ -17,9 +17,9 @@
 - [Section 5: General criteria for allowing use of audio-visual links](sections/0005-general-criteria-for-allowing-use-of-audio-visual-links.md)
 - [Section 6: Additional criteria for allowing use of audio-visual links in criminal proceedings](sections/0006-additional-criteria-for-allowing-use-of-audio-visual-links-in-criminal.md)
 - [Section 7: Use of audio-visual links in civil proceedings](sections/0007-use-of-audio-visual-links-in-civil-proceedings.md)
-- [Section 7A: Use of audio links in civil proceedings](sections/0007a-use-of-audio-links-in-civil-proceedings.md)
+- [Section 7A: Use of audio links in civil proceedings](sections/0007a-use-of-audio-links-in-civil-proceedings.md) *(repealed)*
 - [Section 8: Use of audio-visual links in criminal procedural or sentencing matters](sections/0008-use-of-audio-visual-links-in-criminal-procedural-or-sentencing-matters.md)
-- [Section 8A: Use of audio links in criminal procedural matters](sections/0008a-use-of-audio-links-in-criminal-procedural-matters.md)
+- [Section 8A: Use of audio links in criminal procedural matters](sections/0008a-use-of-audio-links-in-criminal-procedural-matters.md) *(repealed)*
 - [Section 9: Use of audio-visual links in criminal substantive matters](sections/0009-use-of-audio-visual-links-in-criminal-substantive-matters.md)
 - [Section 10: Judicial officer or Registrar may vary or revoke determination](sections/0010-judicial-officer-or-registrar-may-vary-or-revoke-determination.md)
 - [Section 11: Judicial officer or Registrar may make direction](sections/0011-judicial-officer-or-registrar-may-make-direction.md)

@@ -23,8 +23,6 @@ See also PCO editorial conventions for consolidations.
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
-
 Courts Matters Act 2018 (2018 No 50):
 Part 4 subpart 3
 
@@ -33,3 +31,5 @@ Courts (Remote Participation) Amendment Act 2016
 District Court Act 2016 (2016 No 49): section 261
 
 Senior Courts Act 2016 (2016 No 48): section 183(b)
+
+Courts (Remote Participation) Act 2010 (2010 No 94): sections 7A(3), 8A(3)
