@@ -92,14 +92,14 @@
 - [Section 45A: Application of this Part to certain local authorities](sections/0045a-application-of-this-part-to-certain-local-authorities.md)
 - [Section 46: Meetings of local authorities to be publicly notified](sections/0046-meetings-of-local-authorities-to-be-publicly-notified.md)
 - [Section 46A: Availability of agendas and reports](sections/0046a-availability-of-agendas-and-reports.md)
-- [Section 46B: Modifications to section 46A while epidemic notice in force for COVID-19](sections/0046b-modifications-to-section-46a-while-epidemic-notice-in-force-for-covid.md)
+- [Section 46B: Modifications to section 46A while epidemic notice in force for COVID-19](sections/0046b-modifications-to-section-46a-while-epidemic-notice-in-force-for-covid.md) *(repealed)*
 - [Section 47: Admission of public to meetings of local authorities](sections/0047-admission-of-public-to-meetings-of-local-authorities.md)
-- [Section 47A: Modifications to section 47 while epidemic notice in force for COVID-19](sections/0047a-modifications-to-section-47-while-epidemic-notice-in-force-for-covid-1.md)
+- [Section 47A: Modifications to section 47 while epidemic notice in force for COVID-19](sections/0047a-modifications-to-section-47-while-epidemic-notice-in-force-for-covid-1.md) *(repealed)*
 - [Section 48: Right of local authorities to exclude public](sections/0048-right-of-local-authorities-to-exclude-public.md)
 - [Section 49: Provisions applying when meeting open to public](sections/0049-provisions-applying-when-meeting-open-to-public.md)
 - [Section 50: Maintenance of order](sections/0050-maintenance-of-order.md)
 - [Section 51: Right of public to inspect or receive copies of minutes of meeting](sections/0051-right-of-public-to-inspect-or-receive-copies-of-minutes-of-meeting.md)
-- [Section 51AA: Modifications to section 51 while epidemic notice in force for COVID-19](sections/0051aa-modifications-to-section-51-while-epidemic-notice-in-force-for-covid-1.md)
+- [Section 51AA: Modifications to section 51 while epidemic notice in force for COVID-19](sections/0051aa-modifications-to-section-51-while-epidemic-notice-in-force-for-covid-1.md) *(repealed)*
 - [Section 51A: Public notification of resolution at extraordinary meeting](sections/0051a-public-notification-of-resolution-at-extraordinary-meeting.md)
 - [Section 52: Defamatory matter in copy of agenda or additional particulars supplied to public or in minutes of meeting](sections/0052-defamatory-matter-in-copy-of-agenda-or-additional-particulars-supplied.md)
 - [Section 53: Oral statements at local authority meetings privileged](sections/0053-oral-statements-at-local-authority-meetings-privileged.md)

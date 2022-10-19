@@ -39,9 +39,6 @@ Privacy Act 2020 (2020 No 31): section 217
 
 Resource Management Amendment Act 2020 (2020 No 30): section 109
 
-COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9):
-Part 4
-
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): section 78(1)
 
 Local Government Regulatory Systems Amendment Act 2019 (2019 No 6):
@@ -119,4 +116,4 @@ Local Government Official Information and Meetings Amendment Act 1991 (1991 No 
 
 Local Government Official Information and Meetings Amendment Act (No 2) 1989 (1989 No 123)
 
-Local Government Official Information and Meetings Act 1987 (1987 No 174): section 2A(4)
+Local Government Official Information and Meetings Act 1987 (1987 No 174): sections 2A(4), 46B(3), 47A(3), 51AA(3)
