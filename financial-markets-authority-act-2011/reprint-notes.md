@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39): section 55(2)
+
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulations 51, 52
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)

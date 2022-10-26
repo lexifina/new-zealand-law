@@ -40,6 +40,8 @@
 
     - **(iv)** an FMC reporting entity (within the meaning of section 451 of the Financial Markets Conduct Act 2013); and
 
+    - **(v)** a climate reporting entity (within the meaning of section 461O of the Financial Markets Conduct Act 2013); and
+
   - **(c)** also includes any of the following:
 
     - **(i)** a body corporate that is related to a person referred to in paragraph (a) or (b) (within the meaning of section 12(2) of the Financial Markets Conduct Act 2013); or
@@ -111,6 +113,7 @@
 - Section 4(1) *financial markets participant* paragraph (b)﻿(iiia): inserted, on 1 December 2014, by section 63(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *financial markets participant* paragraph (b)﻿(iiib): inserted, on 11 May 2021, by section 162 of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 4(1) *financial markets participant* paragraph (b)﻿(iv): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4(1) *financial markets participant* paragraph (b)﻿(v): inserted, on 27 October 2022, by section 55(2) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 4(1) *financial markets participant* paragraph (c)﻿(i): replaced, on 1 December 2014, by section 63(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *financial markets participant* paragraph (d): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 4(1) *financial products*: inserted, on 1 December 2014, by section 63(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
