@@ -60,6 +60,8 @@
 
   - **(g)** Part 7 provides for financial reporting obligations:
 
+  - **(ga)** Part 7A provides for climate-related disclosure obligations:
+
   - **(h)** Part 8 provides for enforcement and liability matters and for appeals, including—
 
     - **(i)** providing the FMA and the High Court with certain powers to avoid, remedy, or mitigate any actual or likely adverse effects of contraventions of this Act or the regulations:
@@ -85,4 +87,5 @@
 - Section 5(1)﻿(f)﻿(i): amended, on 15 March 2021, by section 4(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 5(1)﻿(f)﻿(iia): inserted, on 15 March 2021, by section 4(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 5(1)﻿(f)﻿(iib): inserted, on 15 March 2021, by section 4(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 5(1)﻿(ga): inserted, on 27 October 2022, by section 4 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 5(1)﻿(h)﻿(iv): amended, on 15 March 2021, by section 4(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).

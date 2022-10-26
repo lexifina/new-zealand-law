@@ -2,7 +2,7 @@
 
 - **(1)** The FMA may, on the terms and conditions (if any) that it thinks fit, exempt any person or class of persons or any transaction or class of transactions from compliance with any provision or provisions of—
 
-  - **(a)** Parts 2 to 7, subpart 8 of Part 8, and any of the schedules; or
+  - **(a)** Parts 2 to 7A, subpart 8 of Part 8, and any of the schedules; or
 
   - **(b)** any regulations.
 
@@ -24,5 +24,6 @@
 
 ## History
 
+- Section 556(1)﻿(a): amended, on 27 October 2022, by section 19 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 556(1)﻿(a): amended, on 9 August 2017, by section 94 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 556(3A): inserted, on 30 January 2021, by section 173 of the Trusts Act 2019 (2019 No 38).

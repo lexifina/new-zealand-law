@@ -6,8 +6,14 @@
 
   - **(b)** any provision under Part 7:
 
+  - **(ba)** any provision under Part 7A:
+
   - **(c)** any prescribed provision.
 
 - **(2)** In this section, **simplified disclosure PDS** means a PDS of a class that is declared by the regulations as being a class of simplified disclosure PDSs.
 
 - **(3)** Subsection (1) does not limit any other power of the FMA by or under this Act.
+
+## History
+
+- Section 470(1)﻿(ba): inserted, on 27 October 2022, by section 11 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).

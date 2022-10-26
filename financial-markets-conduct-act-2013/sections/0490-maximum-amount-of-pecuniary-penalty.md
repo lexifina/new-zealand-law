@@ -22,6 +22,8 @@
 
   - **(f)** a Part 7 financial reporting provision (other than a provision specified in section 461M(4)):
 
+  - **(fa)** a Part 7A climate-related disclosure provision (other than section 461X):
+
   - **(g)** an unsolicited offer provision:
 
   - **(h)** clause 21, 22(1)﻿(b) or (c), or 25 of Schedule 4 (transitional requirements).
@@ -35,3 +37,4 @@
 ## History
 
 - Section 490(2)﻿(f): amended, on 1 April 2014, by section 51 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 490(2)﻿(fa): inserted, on 27 October 2022, by section 15 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).

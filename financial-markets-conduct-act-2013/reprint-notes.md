@@ -25,6 +25,9 @@ Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36): sec
 
 Companies Office Registers Funding Validation Act 2022 (2022 No 27): section 11
 
+Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39):
+Part 1
+
 Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 
 Secondary Legislation Act 2021 (2021 No 7): section 3

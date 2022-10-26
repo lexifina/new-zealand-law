@@ -637,7 +637,7 @@
 
 - [Section 349: FMA may give advice to Minister](sections/0349-fma-may-give-advice-to-minister.md)
 - [Section 350: Delegation of Minister's licensing functions and powers to FMA](sections/0350-delegation-of-minister-s-licensing-functions-and-powers-to-fma.md)
-- [Section 351: Regulations modifying this Part or Part 7 for licensed markets](sections/0351-regulations-modifying-this-part-or-part-7-for-licensed-markets.md)
+- [Section 351: Regulations modifying this Part or Part 7 or 7A for licensed markets](sections/0351-regulations-modifying-this-part-or-part-7-or-7a-for-licensed-markets.md)
 
 #### Subpart 8: Operation of licensed markets
 
@@ -1018,6 +1018,85 @@
 
 - [Section 461M: Part 7 financial reporting provisions](sections/0461m-part-7-financial-reporting-provisions.md)
 
+### Part 7A: Climate-related disclosures for certain FMC reporting entities with higher level of public accountability
+
+> Part 7A: inserted, on 27 October 2022, by section 8 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+
+#### Subpart 1: Overview, application, and interpretation
+
+> Subpart 1: inserted, on 27 October 2022, by section 8 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+- [Section 461N: Overview](sections/0461n-overview.md)
+- [Section 461O: Meaning of climate reporting entity](sections/0461o-meaning-of-climate-reporting-entity.md)
+- [Section 461P: Definitions relating to listed issuers](sections/0461p-definitions-relating-to-listed-issuers.md)
+- [Section 461Q: Meaning of large (in relation to registered banks, licensed insurers, credit unions, and building societies)](sections/0461q-meaning-of-large-in-relation-to-registered-banks-licensed-insurers-cre.md)
+- [Section 461R: Meaning of large after amalgamation](sections/0461r-meaning-of-large-after-amalgamation.md)
+- [Section 461S: Meaning of large manager](sections/0461s-meaning-of-large-manager.md)
+- [Section 461T: Application if person’s status changes during accounting period](sections/0461t-application-if-persons-status-changes-during-accounting-period.md)
+- [Section 461U: Miscellaneous provision relating to application](sections/0461u-miscellaneous-provision-relating-to-application.md)
+
+#### Subpart 2: CRD records
+
+> Subpart 2: inserted, on 27 October 2022, by section 8 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+- [Section 461V: Climate reporting entities must keep proper CRD records](sections/0461v-climate-reporting-entities-must-keep-proper-crd-records.md)
+- [Section 461W: Manner in which CRD records to be kept](sections/0461w-manner-in-which-crd-records-to-be-kept.md)
+- [Section 461X: Period for which CRD records to be kept](sections/0461x-period-for-which-crd-records-to-be-kept.md)
+- [Section 461Y: Inspection of CRD records](sections/0461y-inspection-of-crd-records.md)
+
+#### Subpart 3: Preparation of climate statements
+
+> Subpart 3: inserted, on 27 October 2022, by section 8 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+> Heading: inserted, on 27 October 2022, by section 8 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+> Heading: inserted, on 27 October 2022, by section 8 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+> Heading: inserted, on 27 October 2022, by section 8 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+> Heading: inserted, on 27 October 2022, by section 8 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+
+*Climate statements of climate reporting entities*
+
+- [Section 461Z: Climate statements must be prepared](sections/0461z-climate-statements-must-be-prepared.md)
+- [Section 461ZA: Group climate statements must be prepared](sections/0461za-group-climate-statements-must-be-prepared.md)
+- [Section 461ZB: Climate statements for overseas climate reporting entities](sections/0461zb-climate-statements-for-overseas-climate-reporting-entities.md)
+
+*Climate statements relating to registered schemes*
+
+- [Section 461ZC: Climate statements for separate funds of registered schemes, etc](sections/0461zc-climate-statements-for-separate-funds-of-registered-schemes-etc.md)
+- [Section 461ZD: Application if manager of registered scheme changes and new manager is not large manager](sections/0461zd-application-if-manager-of-registered-scheme-changes-and-new-manager-is.md)
+
+*Miscellaneous*
+
+- [Section 461ZE: Climate statements may be combined in single document](sections/0461ze-climate-statements-may-be-combined-in-single-document.md)
+- [Section 461ZF: Failure to comply with authoritative notice does not give rise to pecuniary penalty](sections/0461zf-failure-to-comply-with-authoritative-notice-does-not-give-rise-to-pecu.md)
+
+*Offences*
+
+- [Section 461ZG: Offence to knowingly fail to comply with climate standards](sections/0461zg-offence-to-knowingly-fail-to-comply-with-climate-standards.md)
+
+#### Subpart 4: Assurance engagements
+
+> Subpart 4: inserted, on 27 October 2022, by section 8 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+- [Section 461ZH: No requirement for assurance of climate statements on commencement of Part](sections/0461zh-no-requirement-for-assurance-of-climate-statements-on-commencement-of.md)
+
+#### Subpart 5: Lodgement of climate statements
+
+> Subpart 5: inserted, on 27 October 2022, by section 8 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+- [Section 461ZI: Lodgement of climate statements](sections/0461zi-lodgement-of-climate-statements.md)
+- [Section 461ZJ: Information about climate statements of climate reporting entities to be made available in annual report](sections/0461zj-information-about-climate-statements-of-climate-reporting-entities-to.md)
+
+#### Subpart 6: Civil liability for certain contraventions of this Part
+
+> Subpart 6: inserted, on 27 October 2022, by section 8 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+- [Section 461ZK: Part 7A climate-related disclosure provisions](sections/0461zk-part-7a-climate-related-disclosure-provisions.md)
+
 ### Part 8: Enforcement, liability, and appeals
 
 
@@ -1113,7 +1192,7 @@
 
 - [Section 499: General defences for person in contravention](sections/0499-general-defences-for-person-in-contravention.md)
 - [Section 500: Disclosure defences for person in contravention](sections/0500-disclosure-defences-for-person-in-contravention.md)
-- [Section 501: Additional disclosure or financial reporting defence for directors who are treated as contravening](sections/0501-additional-disclosure-or-financial-reporting-defence-for-directors-who.md)
+- [Section 501: Additional disclosure or financial reporting or climate-related disclosure defence for directors who are treated as contravening](sections/0501-additional-disclosure-or-financial-reporting-or-climate-related-disclo.md)
 - [Section 501A: Additional defence for licensees who are treated as contravening](sections/0501a-additional-defence-for-licensees-who-are-treated-as-contravening.md)
 - [Section 502: Conduct still contravenes even if defence is available](sections/0502-conduct-still-contravenes-even-if-defence-is-available.md)
 
@@ -1189,7 +1268,7 @@
 *Accessories and attribution of liability*
 
 - [Section 533: Involvement in contraventions](sections/0533-involvement-in-contraventions.md)
-- [Section 534: Directors treated as having contravened in case of defective disclosure or financial reporting contravention](sections/0534-directors-treated-as-having-contravened-in-case-of-defective-disclosur.md)
+- [Section 534: Directors treated as having contravened in case of defective disclosure, financial reporting contravention, or climate-related disclosure contravention](sections/0534-directors-treated-as-having-contravened-in-case-of-defective-disclosur.md)
 - [Section 535: State of mind of directors, employees, or agents attributed to body corporate or other principal](sections/0535-state-of-mind-of-directors-employees-or-agents-attributed-to-body-corp.md)
 - [Section 536: Conduct of directors, employees, or agents attributed to body corporate or other principal](sections/0536-conduct-of-directors-employees-or-agents-attributed-to-body-corporate.md)
 
@@ -1219,7 +1298,7 @@
 - [Section 552: Miscellaneous provisions relating to fees and charges](sections/0552-miscellaneous-provisions-relating-to-fees-and-charges.md)
 - [Section 552A: Validation of fees used to recover costs of other Companies Office registers, etc](sections/0552a-validation-of-fees-used-to-recover-costs-of-other-companies-office-reg.md)
 - [Section 553: Miscellaneous provisions relating to implied provisions](sections/0553-miscellaneous-provisions-relating-to-implied-provisions.md)
-- [Section 554: Regulations or exemptions may require compliance with generally accepted accounting practice, standards, or FMA frameworks or methodologies](sections/0554-regulations-or-exemptions-may-require-compliance-with-generally-accept.md)
+- [Section 554: Regulations or exemptions may require compliance with generally accepted accounting practice, standards, frameworks, or FMA methodologies](sections/0554-regulations-or-exemptions-may-require-compliance-with-generally-accept.md)
 - [Section 555: Different matters may be prescribed in respect of different circumstances](sections/0555-different-matters-may-be-prescribed-in-respect-of-different-circumstan.md)
 
 #### Subpart 2: Exemptions
@@ -1230,7 +1309,7 @@
 - [Section 559: Breach of exemption conditions](sections/0559-breach-of-exemption-conditions.md)
 - [Section 560: Exemptions in respect of specified overseas jurisdictions](sections/0560-exemptions-in-respect-of-specified-overseas-jurisdictions.md)
 - [Section 561: Effect of exemptions on regulated offers](sections/0561-effect-of-exemptions-on-regulated-offers.md)
-- [Section 561A: Financial reporting exemptions](sections/0561a-financial-reporting-exemptions.md)
+- [Section 561A: Financial reporting and climate-related disclosure exemptions](sections/0561a-financial-reporting-and-climate-related-disclosure-exemptions.md)
 
 #### Subpart 3: FMA's designation power
 

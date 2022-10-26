@@ -202,6 +202,15 @@
 
 - [Clause 90: Transitional and savings regulations](0090-transitional-and-savings-regulations.md)
 
+### Part 7: Provisions relating to Part 1 of Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021
+
+> Schedule 4 Part 7: inserted, on 27 October 2022, by section 21(2)﻿(a) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+- [Clause 91: Interpretation in this Part](0091-interpretation-in-this-part.md)
+- [Clause 92: Definitions of large listed issuer, large, and large manager may take into account accounting periods that commence before commencement of clause](0092-definitions-of-large-listed-issuer-large-and-large-manager-may-take-in.md)
+- [Clause 93: Climate-related disclosures for climate reporting entities under section 461O(1)](0093-climate-related-disclosures-for-climate-reporting-entities-under-secti.md)
+- [Clause 94: Climate-related disclosures relating to registered schemes](0094-climate-related-disclosures-relating-to-registered-schemes.md)
+
 ## History
 
 - Schedule 4 heading: amended, on 9 April 2019, by section 59(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).

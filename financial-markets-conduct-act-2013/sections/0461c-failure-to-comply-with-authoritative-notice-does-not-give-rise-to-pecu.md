@@ -4,8 +4,9 @@
 
 - **(2)** A pecuniary penalty order may not be made under section 489 in relation to the failure to comply with the authoritative notice.
 
-- **(3)** In this section, **authoritative notice** has the same meaning as in section 5(1) of the Financial Reporting Act 2013.
+- **(3)**
 
 ## History
 
 - Section 461C: inserted, on 1 April 2014, by section 48 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 461C(3): repealed, on 27 October 2022, by section 7 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).

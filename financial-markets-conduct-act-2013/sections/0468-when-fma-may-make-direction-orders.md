@@ -14,6 +14,8 @@
 
   - **(f)** a Part 7 financial reporting provision:
 
+  - **(fa)** a Part 7A climate-related disclosure provision:
+
   - **(g)** an infringement offence provision:
 
   - **(h)** an obligation under Schedule 3 or under a trust deed for a Schedule 3 scheme:
@@ -29,3 +31,7 @@
   - **(b)** whether or not there is an imminent danger of substantial damage to any person if the provision is contravened.
 
 - **(3)** In this section, an **infringement offence provision** is a provision in respect of which a contravention is an infringement offence.
+
+## History
+
+- Section 468(1)﻿(fa): inserted, on 27 October 2022, by section 10 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).

@@ -1,10 +1,14 @@
-# Section 351: Regulations modifying this Part or Part 7 for licensed markets
+# Section 351: Regulations modifying this Part or Part 7 or 7A for licensed markets
 
 - **(1)** The Governor-General may, on the recommendation of the Minister in accordance with subsection (3), make regulations for any 1 or more of the following purposes:
 
   - **(a)** providing that any 1 or more of the provisions in subparts 2 to 8 of this Part (including any definitions in this Act as they apply in the relevant provisions, but excluding the obligations in section 314) do not apply in respect of a licensed market or class of licensed markets (and accordingly do not apply in relation to any issuers listed or financial products quoted on those markets):
 
-  - **(ab)** providing that section 451(1)﻿(d) does not apply in respect of persons that are listed issuers only in respect of a licensed market or class of licensed markets, and providing for replacement or modified requirements to apply relating to accounting records and financial reporting:
+  - **(ab)** providing that section 451(1)﻿(d) does not apply in respect of persons that are listed issuers only in respect of a licensed market or class of licensed markets, and providing for replacement or modified requirements to apply relating to—
+
+    - **(i)** accounting records and financial reporting:
+
+    - **(ii)** CRD records and climate-related disclosures (for those listed issuers that would otherwise be climate reporting entities under section 461O(1)﻿(a)):
 
   - **(b)** providing for replacement or modified provisions to apply in respect of the licensed market or class of licensed markets (for example, instead of having continuous disclosure provisions in the listing rules and requiring listed issuers to comply with those provisions, having periodic or event-based disclosure or some other way of dealing with any information asymmetries in the market):
 
@@ -30,9 +34,9 @@
 
 ## History
 
+- Section 351 heading: amended, on 27 October 2022, by section 6(1) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 351 heading: amended, on 1 April 2014, by section 47(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 351(1)﻿(ab): inserted, on 1 April 2014, by section 47(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 351(1)﻿(ab): amended, on 14 March 2021, by section 35 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 351(1)﻿(ab): replaced, on 27 October 2022, by section 6(2) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 351(1)﻿(e): inserted, on 9 August 2017, by section 71(1) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 351(1)﻿(f): inserted, on 9 August 2017, by section 71(1) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 351(3)﻿(b): amended, on 9 August 2017, by section 71(2) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).

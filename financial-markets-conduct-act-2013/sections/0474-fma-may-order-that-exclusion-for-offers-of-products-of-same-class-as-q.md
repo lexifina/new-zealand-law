@@ -6,6 +6,12 @@
 
   - **(b)** any provision under Part 7:
 
+  - **(ba)** any provision under Part 7A:
+
   - **(c)** any prescribed provision.
 
 - **(2)** Subsection (1) does not limit any other power of the FMA by or under this Act.
+
+## History
+
+- Section 474(1)﻿(ba): inserted, on 27 October 2022, by section 12 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).

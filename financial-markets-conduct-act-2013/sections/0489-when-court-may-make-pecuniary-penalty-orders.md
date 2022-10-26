@@ -14,11 +14,12 @@
 
   - **(a)** for a contravention, or involvement in a contravention, of section 19:
 
-  - **(b)** in the circumstances referred to in section 431U or 461C.
+  - **(b)** in the circumstances referred to in section 431U, 461C, or 461ZF.
 
 - **(4)** The court may make a pecuniary penalty order against a director who is treated as contravening a civil liability provision under section 534 (but only if the FMA has applied for the order against the director).
 
 ## History
 
 - Section 489(3): replaced, on 1 April 2014, by section 50 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 489(3)﻿(b): amended, on 27 October 2022, by section 14 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 489(3)﻿(b): amended, on 15 March 2021, by section 38 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
