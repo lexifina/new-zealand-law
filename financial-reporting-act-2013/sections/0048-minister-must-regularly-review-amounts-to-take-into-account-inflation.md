@@ -2,7 +2,7 @@
 
 - **(1)** The Minister—
 
-  - **(a)** must review the monetary amounts specified in sections 45 and 46 of this Act, section 42D of the Charities Act 2005, section 204(3) of the Companies Act 1993, and section 64(2) of the Friendly Societies and Credit Unions Act 1982 for the purpose of determining whether or not to recommend that an adjustment be made to those amounts in order to take into account any increase in the CPI during the period to which the review relates; and
+  - **(a)** must review the monetary amounts specified in sections 45 and 46 of this Act, section 42D of the Charities Act 2005, section 204(3) of the Companies Act 1993, section 64(2) of the Friendly Societies and Credit Unions Act 1982, and sections 461Q and 461S of the Financial Markets Conduct Act 2013 for the purpose of determining whether or not to recommend that an adjustment be made to those amounts in order to take into account any increase in the CPI during the period to which the review relates; and
 
   - **(b)** may, after conducting a review, make a recommendation for the purposes of section 49.
 
@@ -16,6 +16,7 @@
 
 ## History
 
+- Section 48(1)﻿(a): amended, on 27 October 2022, by section 44(1) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 48(1)﻿(a): amended, on 1 July 2015, by section 11 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 48(3): amended, on 28 October 2021, by section 44(2) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 48(5): replaced, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).

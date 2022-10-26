@@ -18,11 +18,17 @@
 
   - **(g)** amending the amounts specified in section 204(3) of the Companies Act 1993:
 
-  - **(h)** amending the amount in section 64(2) of the Friendly Societies and Credit Unions Act 1982.
+  - **(h)** amending the amount in section 64(2) of the Friendly Societies and Credit Unions Act 1982:
+
+  - **(i)** amending the amounts specified in sections 461Q and 461S of the Financial Markets Conduct Act 2013:
+
+  - **(j)** amending the amounts in the example in section 461S of the Financial Markets Conduct Act 2013.
 
 - **(2)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 49(1)﻿(ca): inserted, on 1 July 2015, by section 12 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 49(1)﻿(i): inserted, on 27 October 2022, by section 45 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 49(1)﻿(j): inserted, on 27 October 2022, by section 45 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 49(2): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
