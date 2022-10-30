@@ -1,0 +1,63 @@
+# Section 5: Section 72 amended (Dumping of fish prohibited)
+
+- **(1)** Replace section 72(1) to (4) with:
+
+  - **(1)** A commercial fisher must not return to or abandon in the sea or any other waters any fish or other animal that is aquatic life that is subject to the quota management system, except as provided in subsection (2) or (3).
+
+  - **(2)** A commercial fisher who takes any fish or other animal that is aquatic life subject to the quota management system must, if required by an instrument made under section 72A(2)﻿(c),—
+
+    - **(a)** immediately return it to, or abandon it in, the sea or waters from which it was taken; and
+
+    - **(b)** comply with the conditions and requirements (if any) specified in that instrument.
+
+  - **(3)** A commercial fisher who takes any fish or other animal that is aquatic life subject to the quota management system may return it to, or abandon it in, the sea or waters from which it was taken if—
+
+    - **(a)** the return is permitted by an instrument made under section 72A(2)﻿(a) or (b); and
+
+    - **(b)** they comply with the conditions and requirements (if any) specified in that instrument.
+
+  - **(4)** Every person commits an offence and is liable to the applicable penalty imposed by section 252(3A), (5)﻿(ba), or (5A) if the person,—
+
+    - **(a)** in contravention of subsection (1), in respect of fish or another animal that is aquatic life not listed in an instrument made under section 72A(2)﻿(c), returns or abandons—
+
+      - **(i)** 50 or fewer fish or other animals that are aquatic life in any 24-hour period; or
+
+      - **(ii)** more than 50 fish or other animals that are aquatic life in any 24-hour period; or
+
+    - **(b)** in contravention of subsection (2)﻿(a), fails to return or abandon—
+
+      - **(i)** 50 or fewer fish or other animals that are aquatic life in any 24-hour period; or
+
+      - **(ii)** more than 50 fish or other animals that are aquatic life in any 24-hour period; or
+
+    - **(c)** in contravention of subsection (2)﻿(b), fails to comply with conditions or requirements in respect of the return or abandonment of—
+
+      - **(i)** 50 or fewer fish or other animals that are aquatic life in any 24-hour period; or
+
+      - **(ii)** more than 50 fish or other animals that are aquatic life in any 24-hour period; or
+
+    - **(d)** in contravention of subsection (3)﻿(b), fails to comply with conditions or requirements in respect of the return or abandonment of—
+
+      - **(i)** 50 or fewer fish or other animals that are aquatic life in any 24-hour period; or
+
+      - **(ii)** more than 50 fish or other animals that are aquatic life in any 24-hour period.
+
+- **(2)** After section 72(5)﻿(b), insert:
+
+  - **(ba)** the commercial fisher believed on reasonable grounds that the return or abandonment of the fish or other animal that is aquatic life was necessary to ensure the safety of—
+
+    - **(i)** a marine mammal (as defined in section 2(1) of the Marine Mammals Protection Act 1978); or
+
+    - **(ii)** fish of the species of *Chordata* listed in Schedule 7A of the Wildlife Act 1953 as Chondrichthyes (cartilaginous fishes); or
+
+    - **(iii)** any other protected species specified by the Minister in an instrument made under this paragraph.
+
+- **(3)** Replace section 72(7) and (8) with:
+
+  - **(7)** In proceedings for an offence relating to a contravention of subsection (4),—
+
+    - **(a)** the prosecutor need not assert in the charging document that the exceptions set out in subsection (2) or (3) or the defence in subsection (5)﻿(ba) do not apply; and
+
+    - **(b)** the burden of proving that any of the exceptions set out in subsection (2) or (3) or the defence in subsection (5)﻿(ba) applies lies on the defendant.
+
+  - **(8)** An instrument made under subsection (5)﻿(ba)﻿(iii) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
