@@ -11,7 +11,7 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 2A: Meaning of term new organism](sections/0002a-meaning-of-term-new-organism.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
-- [Section 3A: Transitional and savings provisions relating to amendments to Act](sections/0003a-transitional-and-savings-provisions-relating-to-amendments-to-act.md)
+- [Section 3A: Transitional, savings, and related provisions](sections/0003a-transitional-savings-and-related-provisions.md)
 
 ### Part 2: Purpose of Act
 
@@ -44,6 +44,8 @@
 - [Section 19: Delegation by Authority](sections/0019-delegation-by-authority.md)
 - [Section 20: Obligation to prepare and maintain register](sections/0020-obligation-to-prepare-and-maintain-register.md)
 - [Section 20A: Register of exposure limits for substances with toxic or ecotoxic properties](sections/0020a-register-of-exposure-limits-for-substances-with-toxic-or-ecotoxic-prop.md)
+- [Section 20B: Publication of decisions](sections/0020b-publication-of-decisions.md)
+- [Section 20C: Reassessments work plan](sections/0020c-reassessments-work-plan.md)
 - [Section 21: Charges](sections/0021-charges.md)
 - [Section 22: Payments in advance](sections/0022-payments-in-advance.md)
 - [Section 23: Fees for local authorities](sections/0023-fees-for-local-authorities.md)
@@ -177,6 +179,7 @@
 
 - [Section 52: Applicant may be required to provide further information](sections/0052-applicant-may-be-required-to-provide-further-information.md)
 - [Section 53: Applications required to be publicly notified](sections/0053-applications-required-to-be-publicly-notified.md)
+- [Section 53AA: Notification and consultation for applications under Part 5](sections/0053aa-notification-and-consultation-for-applications-under-part-5.md)
 - [Section 53A: Method of public notification](sections/0053a-method-of-public-notification.md) *(repealed)*
 - [Section 54: Submission on application](sections/0054-submission-on-application.md)
 - [Section 55: Information held on behalf of applicant](sections/0055-information-held-on-behalf-of-applicant.md)
@@ -184,14 +187,17 @@
 - [Section 57: Authority to withhold information](sections/0057-authority-to-withhold-information.md)
 - [Section 58: Further information](sections/0058-further-information.md)
 - [Section 59: Time limits and waivers](sections/0059-time-limits-and-waivers.md)
+- [Section 59A: Joint processing and decision making on related applications](sections/0059a-joint-processing-and-decision-making-on-related-applications.md)
 - [Section 60: Obligation to hold hearing](sections/0060-obligation-to-hold-hearing.md)
 - [Section 61: Provisions relating to hearings](sections/0061-provisions-relating-to-hearings.md)
-- [Section 62: Grounds for reassessment of a substance or organism](sections/0062-grounds-for-reassessment-of-a-substance-or-organism.md)
+- [Section 62: Grounds for reassessment of substance or organism](sections/0062-grounds-for-reassessment-of-substance-or-organism.md)
 - [Section 63: Reassessment](sections/0063-reassessment.md)
 - [Section 63A: Modified reassessment procedure for amendments to approvals of hazardous substances](sections/0063a-modified-reassessment-procedure-for-amendments-to-approvals-of-hazardo.md)
 - [Section 63B: Proposal for group standard may be consulted on in same way as reassessment](sections/0063b-proposal-for-group-standard-may-be-consulted-on-in-same-way-as-reasses.md)
 - [Section 63C: Modified reassessment to change controls in other cases](sections/0063c-modified-reassessment-to-change-controls-in-other-cases.md)
+- [Section 63D: Modified reassessment to align classifications](sections/0063d-modified-reassessment-to-align-classifications.md)
 - [Section 64: Suspension of approvals during reassessment](sections/0064-suspension-of-approvals-during-reassessment.md)
+- [Section 64A: Temporary restriction of use during reassessment](sections/0064a-temporary-restriction-of-use-during-reassessment.md)
 - [Section 65: No compensation following reassessment](sections/0065-no-compensation-following-reassessment.md)
 - [Section 66: Requirement for disposing of substances](sections/0066-requirement-for-disposing-of-substances.md)
 - [Section 66A: Disposal of persistent organic pollutants](sections/0066a-disposal-of-persistent-organic-pollutants.md)
@@ -238,6 +244,7 @@
 - [Section 76B: Further provisions relating to EPA notices](sections/0076b-further-provisions-relating-to-epa-notices.md)
 - [Section 76C: Procedure for issuing EPA notices](sections/0076c-procedure-for-issuing-epa-notices.md)
 - [Section 76D: Application of Legislation Act 2019 to EPA notices](sections/0076d-application-of-legislation-act-2019-to-epa-notices.md)
+- [Section 76E: Authority may recognise overseas bodies as international regulators](sections/0076e-authority-may-recognise-overseas-bodies-as-international-regulators.md)
 - [Section 77: EPA controls on hazardous substances](sections/0077-epa-controls-on-hazardous-substances.md)
 - [Section 77A: Authority's power to impose EPA controls and vary specified controls](sections/0077a-authority-s-power-to-impose-epa-controls-and-vary-specified-controls.md)
 - [Section 77B: Exposure limits for substances with toxic or ecotoxic properties](sections/0077b-exposure-limits-for-substances-with-toxic-or-ecotoxic-properties.md)
@@ -579,4 +586,4 @@
 - [Schedule 4: Enactments amended](schedules/0004-enactments-amended.md)
 - [Schedule 5: Enactments repealed](schedules/0005-enactments-repealed.md)
 - [Schedule 6: Regulations and orders revoked](schedules/0006-regulations-and-orders-revoked.md)
-- [Schedule 7: Transitional and savings provisions relating to amendments to Act](schedules/0007-transitional-and-savings-provisions-relating-to-amendments-to-act/index.md)
+- [Schedule 7: Transitional, savings, and related provisions](schedules/0007-transitional-savings-and-related-provisions/index.md)

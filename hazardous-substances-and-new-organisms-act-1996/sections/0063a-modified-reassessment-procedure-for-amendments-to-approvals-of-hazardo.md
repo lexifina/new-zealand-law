@@ -12,17 +12,11 @@
 
   - **(b)** may not revoke an approval given to a hazardous substance under this Act to import or manufacture the substance.
 
-- **(3)** A reassessment under this section is deemed to be an application, and sections 55 to 61 apply with all necessary modifications.
+- **(3)** A reassessment under this section is deemed to be an application, and sections 53AA and 55 to 61 apply with all necessary modifications.
 
-- **(4)** The Authority may reassess a hazardous substance under this section without publicly notifying the reassessment in accordance with section 53.
+- **(4)**
 
-- **(5)** If the Authority does not publicly notify the reassessment in accordance with section 53, the Authority must—
-
-  - **(a)** do everything reasonably practicable on its part to consult with all persons who, in its opinion, may be affected by the reassessment; and
-
-  - **(b)** give those persons a reasonable opportunity to make submissions and comments to the Authority on the reassessment; and
-
-  - **(c)** consider all submissions and comments received.
+- **(5)**
 
 - **(6)** The Authority may approve or decline an application for reassessment under this section as it considers appropriate after taking into account—
 
@@ -38,4 +32,7 @@
 
 - Section 63A: inserted, on 22 December 2005, by section 16 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 63A(2)﻿(a): amended, on 1 December 2017, by section 17(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 63A(3): amended, on 1 November 2022, by section 23(1) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
+- Section 63A(4): repealed, on 1 November 2022, by section 23(2) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
+- Section 63A(5): repealed, on 1 November 2022, by section 23(2) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 - Section 63A(7): replaced, on 1 December 2017, by section 17(2) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).

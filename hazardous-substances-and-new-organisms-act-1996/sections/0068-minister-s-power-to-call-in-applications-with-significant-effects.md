@@ -6,7 +6,7 @@
 
   - **(b)** significant effects in an area in which the Authority lacks sufficient knowledge or experience.
 
-- **(1A)** However, a direction under this section applies to an application that relates to any hazardous substances only if the application is one referred to in section 53.
+- **(1A)** However, a direction under this section applies to an application that relates to any hazardous substances only if the application is one to which section 53(4) applies.
 
 - **(2)** The direction shall include the Minister's reasons for giving it.
 
@@ -20,5 +20,6 @@
 
 - Section 68(1): substituted, on 30 October 2003, by section 39 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 68(1A): inserted, on 1 December 2017, by section 21 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 68(1A): amended, on 1 November 2022, by section 27 of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 - Section 68(2A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 68(2B): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

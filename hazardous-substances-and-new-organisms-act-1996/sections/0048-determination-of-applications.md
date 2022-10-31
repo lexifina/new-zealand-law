@@ -22,4 +22,8 @@
 
     - **(iii)** the requirements for the eradication or control of any new organism.
 
-- **(3)** The Authority shall give its decision in writing, including reasons for the decision, give written notice of the decision to the applicant, and publicly notify it.
+- **(3)**
+
+## History
+
+- Section 48(3): repealed, on 1 November 2022, by section 20 of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).

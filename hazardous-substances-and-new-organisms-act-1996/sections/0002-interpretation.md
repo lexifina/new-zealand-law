@@ -168,7 +168,7 @@
 
   - **(b)** includes, but is not limited to, classification controls, content controls, disposal controls, and ecotoxic controls
 
-  **EPA notice** means a notice issued by the Authority under Part 6 or under any other provision of this Act that applies section 76C
+  **EPA notice** means a notice issued in the *Gazette* by the Authority under Part 6, or under any provision of this Act that applies section 76C, except a notice issued under section 76E
 
   **explosive** means capable of sudden expansion owing to a release of internal energy; and includes the capability to generate—
 
@@ -276,6 +276,8 @@
 
   **inseparable organism** means any organism which is unable to be separated from any other organism
 
+  **international regulator** means an overseas body recognised by a notice issued under section 76E
+
   **intrinsic values**, in relation to ecosystems, means those aspects of ecosystems and their constituent parts which have value in their own right, including—
 
   - **(a)** their biological and genetic diversity; and
@@ -361,6 +363,8 @@
   **regional council** means a regional council within the meaning of the Local Government Act 2002
 
   **regulations** means regulations in force under this Act
+
+  **related chemicals or substances** means chemicals or substances with the same or very similar active ingredients
 
   **release**, in relation to new organisms, means to allow the organism to move within New Zealand free of any restrictions other than those imposed in accordance with the Biosecurity Act 1993 or the Conservation Act 1987
 
@@ -450,8 +454,7 @@
 - Section 2(1) *environmental medium*: inserted, on 22 December 2005, by section 3(1) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 2(1) *environmentally sound disposal*: inserted, on 23 December 2004, by section 4 of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
 - Section 2(1) *EPA control*: inserted, on 1 December 2017, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
-- Section 2(1) *EPA notice*: inserted, on 5 September 2015, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
-- Section 2(1) *EPA notice*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(1) *EPA notice*: replaced, on 1 November 2022, by section 12(1) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 - Section 2(1) *exportation*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) *exposure limit*: inserted, on 22 December 2005, by section 3(1) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 2(1) *exposure limit*: amended, on 1 December 2017, by section 4(4) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
@@ -466,6 +469,7 @@
 - Section 2(1) *incidentally imported new organism*: inserted, on 9 April 2008, by section 4(2) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
 - Section 2(1) *innovative medicine application*: inserted, on 8 November 2016, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 2(1) *innovative TNP application*: inserted, on 8 November 2016, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 2(1) *international regulator*: inserted, on 1 November 2022, by section 12(2) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 - Section 2(1) *laboratory*: inserted, on 31 December 2000, by section 3(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 2(1) *landfill*: repealed, on 1 December 2017, by section 4(6) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *light rail vehicle*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
@@ -493,6 +497,7 @@
 - Section 2(1) *rail vehicle*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *railway line*: amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *regional council*: inserted, on 22 December 2005, by section 3(1) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 2(1) *related chemicals or substances*: inserted, on 1 November 2022, by section 12(2) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 - Section 2(1) *research and development*: substituted, on 22 December 2005, by section 3(2) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 2(1) *responsible chief executive*: inserted, on 30 October 2003, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 2(1) *road*: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).

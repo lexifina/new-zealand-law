@@ -28,10 +28,11 @@
 
 - **(4)** Every person who releases an organism in accordance with an approval given under this section within 5 years after the date of that approval shall, unless the requirement is waived by the Authority, notify the Authority within 1 month after the date of release.
 
-- **(5)** The Authority shall give its decision in writing, including reasons for the decision, give written notice of the decision to the applicant and every person who made a submission, and publicly notify it.
+- **(5)**
 
 ## History
 
 - Section 38(1): amended, on 30 October 2003, by section 19(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 38(2): substituted, on 30 October 2003, by section 19(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 38(3A): inserted, on 30 October 2003, by section 19(3) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 38(5): repealed, on 1 November 2022, by section 18 of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).

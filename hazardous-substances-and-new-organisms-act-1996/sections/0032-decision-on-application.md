@@ -8,8 +8,9 @@
 
   - **(b)** may include controls that provide for any other matters in order to give effect to the purpose of this Act.
 
-- **(3)** The Authority shall give its decision, in writing, including reasons for the decision, give written notice of the decision to the applicant and every person who made a submission, and publicly notify it.
+- **(3)**
 
 ## History
 
 - Section 32(2): substituted, on 2 July 2001, by section 13 of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 32(3): repealed, on 1 November 2022, by section 17 of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).

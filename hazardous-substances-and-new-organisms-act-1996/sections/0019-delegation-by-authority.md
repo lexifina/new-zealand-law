@@ -6,6 +6,8 @@
 
   - **(ab)** the issuing of an EPA notice; and
 
+  - **(ac)** the issuing of a notice under section 76E; and
+
   - **(b)** any power that may be delegated under subsection (2); and
 
   - **(c)** this power of delegation.
@@ -33,6 +35,8 @@
     - **(ii)** if there is no employee with relevant experience, any other person with relevant experience, whether or not that person is a member of the Authority:
 
   - **(cb)** the power to decide any application under section 28, if it is not publicly notified under section 53(2), to its chief executive:
+
+  - **(cc)** the power to decide any application under section 63D, if it is not publicly notified under section 53(2) or required to be consulted on by section 53AA(4), to its chief executive:
 
   - **(d)** the power to conduct a rapid assessment under section 28A to its chief executive:
 
@@ -74,6 +78,7 @@
 
 - Section 19(1): amended, on 20 April 2010, by section 7(1) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 19(1)﻿(ab): inserted, on 5 September 2015, by section 8(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 19(1)﻿(ac): inserted, on 1 November 2022, by section 15(1) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 - Section 19(1)﻿(b): substituted, on 20 April 2010, by section 7(2) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 19(2): amended, on 20 April 2010, by section 7(3) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 19(2)﻿(a): amended, on 20 April 2010, by section 7(4) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
@@ -87,6 +92,7 @@
 - Section 19(2)﻿(c): repealed, on 1 July 2011, by section 12 of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 19(2)﻿(ca): inserted, on 23 December 2004, by section 6 of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
 - Section 19(2)﻿(cb): inserted, on 20 April 2010, by section 7(5) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 19(2)﻿(cc): inserted, on 1 November 2022, by section 15(2) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 - Section 19(2)﻿(d): added, on 31 December 2000, by section 6(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 19(2)﻿(e): added, on 31 December 2000, by section 6(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 19(2)﻿(f): repealed, on 1 December 2017, by section 54 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).

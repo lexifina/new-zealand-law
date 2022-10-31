@@ -26,8 +26,9 @@
 
 - **(2)** The provisions of sections 77, 77A, and 77B shall apply to any substance approved by the Authority under subsection (1).
 
-- **(3)** The Authority shall give its decision in writing, including reasons for the decision, give written notice of the decision to the applicant and every person who made a submission, and publicly notify it.
+- **(3)**
 
 ## History
 
 - Section 29(2): amended, on 22 December 2005, by section 11 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 29(3): repealed, on 1 November 2022, by section 16 of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).

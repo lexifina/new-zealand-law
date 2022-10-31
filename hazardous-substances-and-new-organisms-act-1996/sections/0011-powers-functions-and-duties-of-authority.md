@@ -14,7 +14,7 @@
 
     - **(i)** the extent to which the Act reduces adverse effects on the environment or people from hazardous substances or new organisms:
 
-    - **(ii)** the enforcement of this Act including, but not limited to, the exercise of any power under section 103 by any enforcement officer:
+    - **(ii)** the enforcement of this Act including, but not limited to, the exercise of any power under section 103 or 103A by any enforcement officer:
 
   - **(ba)** carry out its enforcement functions under this Act:
 
@@ -44,6 +44,7 @@
 
 ## History
 
+- Section 11(1)﻿(b)﻿(ii): amended, on 1 November 2022, by section 14 of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 - Section 11(1)﻿(ba): inserted, on 1 December 2017, by section 7(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 11(1)﻿(bb): inserted, on 1 December 2017, by section 7(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 11(1)﻿(fa): inserted, on 31 December 2000, by section 5 of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
