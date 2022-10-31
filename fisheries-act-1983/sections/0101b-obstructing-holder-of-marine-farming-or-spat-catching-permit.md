@@ -2,7 +2,7 @@
 
 - **(1)** Every person commits an offence, and is liable to a fine not exceeding $5,000, who obstructs, hinders, or prevents any person—
 
-  - **(a)** who holds a marine farming permit issued under section 67J; or
+  - **(a)** who holds a marine farming permit issued under section 67J; or
 
   - **(b)** who is employed by or acting under the authority of a person who holds a marine farming permit issued under section 67J—
 
@@ -10,7 +10,7 @@
 
 - **(2)** Every person commits an offence, and is liable to a fine not exceeding $5,000, who obstructs, hinders, or prevents any person—
 
-  - **(a)** who holds a spat catching permit issued under section  67Q; or
+  - **(a)** who holds a spat catching permit issued under section 67Q; or
 
   - **(b)** who is employed by or acting under the authority of a person who holds a spat catching permit issued under section 67Q—
 

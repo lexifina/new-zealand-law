@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 98A: repealed, on 1 October 2001, by section 314(1)(zd) of the Fisheries Act 1996 (1996 No 88).
+- Section 98A: repealed, on 1 October 2001, by section 314(1)﻿(zd) of the Fisheries Act 1996 (1996 No 88).

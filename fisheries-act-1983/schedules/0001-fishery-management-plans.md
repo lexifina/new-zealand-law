@@ -6,4 +6,4 @@
 
 ## History
 
-- Schedule 1: repealed, on 1 October 1996, by section 314(1)(zm) of the Fisheries Act 1996 (1996 No 88).
+- Schedule 1: repealed, on 1 October 1996, by section 314(1)﻿(zm) of the Fisheries Act 1996 (1996 No 88).

@@ -28,7 +28,7 @@
 
 ### Part 2: Fisheries Authority
 
-> Part 2: repealed, on 1 October 2001, pursuant to section 314(1)(f) of the Fisheries Act 1996 (1996 No 88).
+> Part 2: repealed, on 1 October 2001, pursuant to section 314(1)﻿(f) of the Fisheries Act 1996 (1996 No 88).
 
 - [Section 13: Establishment of Fisheries Authority](sections/0013-establishment-of-fisheries-authority.md) *(repealed)*
 - [Section 14: Chairman not to be financially interested in fishing industry](sections/0014-chairman-not-to-be-financially-interested-in-fishing-industry.md) *(repealed)*
@@ -50,15 +50,15 @@
 
 ### Part 2A: Commercial fishing on quota management system
 
-> Part 2A: repealed, on 1 October 2001, by section 314(1)(m) of the Fisheries Act 1996 (1996 No 88).
+> Part 2A: repealed, on 1 October 2001, by section 314(1)﻿(m) of the Fisheries Act 1996 (1996 No 88).
 
-> Heading: repealed, on 1 October 2001, by section 314(1)(m) of the Fisheries Act 1996 (1996 No 88).
+> Heading: repealed, on 1 October 2001, by section 314(1)﻿(m) of the Fisheries Act 1996 (1996 No 88).
 
-> Heading: repealed, on 1 October 2001, by section 314(1)(m) of the Fisheries Act 1996 (1996 No 88).
+> Heading: repealed, on 1 October 2001, by section 314(1)﻿(m) of the Fisheries Act 1996 (1996 No 88).
 
-> Heading: repealed, on 1 October 2001, by section 314(1)(m) of the Fisheries Act 1996 (1996 No 88).
+> Heading: repealed, on 1 October 2001, by section 314(1)﻿(m) of the Fisheries Act 1996 (1996 No 88).
 
-> Heading: repealed, on 1 October 2001, by section 314(1)(m) of the Fisheries Act 1996 (1996 No 88).
+> Heading: repealed, on 1 October 2001, by section 314(1)﻿(m) of the Fisheries Act 1996 (1996 No 88).
 
 - [Section 28AB: Part 2A not to apply to Southern Scallop Fishery](sections/0028ab-part-2a-not-to-apply-to-southern-scallop-fishery.md) *(repealed)*
 - [Section 28B: Declaration that species or class of fish subject to quota fishing](sections/0028b-declaration-that-species-or-class-of-fish-subject-to-quota-fishing.md) *(repealed)*
@@ -139,15 +139,15 @@
 
 ### Part 2B: Quota management system for scallops in Southern Scallop Fishery
 
-> Part 2B: repealed, on 1 October 1996, by section 314(1)(o) of the Fisheries Act 1996 (1996 No 88).
+> Part 2B: repealed, on 1 October 1996, by section 314(1)﻿(o) of the Fisheries Act 1996 (1996 No 88).
 
-> Heading: repealed, on 1 October 1996, by section 314(1)(o) of the Fisheries Act 1996 (1996 No 88).
+> Heading: repealed, on 1 October 1996, by section 314(1)﻿(o) of the Fisheries Act 1996 (1996 No 88).
 
-> Heading: repealed, on 1 October 1996, by section 314(1)(o) of the Fisheries Act 1996 (1996 No 88).
+> Heading: repealed, on 1 October 1996, by section 314(1)﻿(o) of the Fisheries Act 1996 (1996 No 88).
 
-> Heading: repealed, on 1 October 1996, by section 314(1)(o) of the Fisheries Act 1996 (1996 No 88).
+> Heading: repealed, on 1 October 1996, by section 314(1)﻿(o) of the Fisheries Act 1996 (1996 No 88).
 
-> Heading: repealed, on 1 October 1996, by section 314(1)(o) of the Fisheries Act 1996 (1996 No 88).
+> Heading: repealed, on 1 October 1996, by section 314(1)﻿(o) of the Fisheries Act 1996 (1996 No 88).
 
 
 *Establishment of system*
@@ -190,13 +190,13 @@
 
 ### Part 3: Controlled fisheries
 
-> Part 3: repealed, on 11 July 2002, by section 314(1)(e) of the Fisheries Act 1996 (1996 No 88).
+> Part 3: repealed, on 11 July 2002, by section 314(1)﻿(e) of the Fisheries Act 1996 (1996 No 88).
 
-> Heading: repealed, on 11 July 2002, by section 314(1)(e) of the Fisheries Act 1996 (1996 No 88).
+> Heading: repealed, on 11 July 2002, by section 314(1)﻿(e) of the Fisheries Act 1996 (1996 No 88).
 
-> Heading: repealed, on 11 July 2002, by section 314(1)(e) of the Fisheries Act 1996 (1996 No 88).
+> Heading: repealed, on 11 July 2002, by section 314(1)﻿(e) of the Fisheries Act 1996 (1996 No 88).
 
-> Heading: repealed, on 11 July 2002, by section 314(1)(e) of the Fisheries Act 1996 (1996 No 88).
+> Heading: repealed, on 11 July 2002, by section 314(1)﻿(e) of the Fisheries Act 1996 (1996 No 88).
 
 
 *Register of controlled fishery licences*
@@ -236,7 +236,7 @@
 
 ### Part 3A: Taiapure-local fisheries
 
-> Part 3A: repealed, on 1 October 1996, by section 314(1)(p) of the Fisheries Act 1996 (1996 No 88).
+> Part 3A: repealed, on 1 October 1996, by section 314(1)﻿(p) of the Fisheries Act 1996 (1996 No 88).
 
 - [Section 54A: Object](sections/0054a-object.md) *(repealed)*
 - [Section 54B: Declaration of taiapure-local fisheries](sections/0054b-declaration-of-taiapure-local-fisheries.md) *(repealed)*
@@ -252,11 +252,11 @@
 
 ### Part 4: Fishing vessels and methods of fishing
 
-> Part 4: repealed, on 1 October 2001, pursuant to section 314(1)(v) of the Fisheries Act 1996 (1996 No 88).
+> Part 4: repealed, on 1 October 2001, pursuant to section 314(1)﻿(v) of the Fisheries Act 1996 (1996 No 88).
 
-> Heading: repealed, on 1 October 2001, pursuant to section 314(1)(v) of the Fisheries Act 1996 (1996 No 88).
+> Heading: repealed, on 1 October 2001, pursuant to section 314(1)﻿(v) of the Fisheries Act 1996 (1996 No 88).
 
-> Heading: repealed, on 1 October 2000, pursuant to section 314(1)(w) of the Fisheries Act 1996 (1996 No 88).
+> Heading: repealed, on 1 October 2000, pursuant to section 314(1)﻿(w) of the Fisheries Act 1996 (1996 No 88).
 
 - [Section 55: Provisions of this Part to apply](sections/0055-provisions-of-this-part-to-apply.md) *(repealed)*
 - [Section 56: Registration offices and Registrars](sections/0056-registration-offices-and-registrars.md) *(repealed)*
@@ -323,7 +323,7 @@
 
 ### Part 6: Appointment and powers of fishery officers
 
-> Part 6: repealed, on 1 October 2001, by section 314(1)(v) of the Fisheries Act 1996 (1996 No 88).
+> Part 6: repealed, on 1 October 2001, by section 314(1)﻿(v) of the Fisheries Act 1996 (1996 No 88).
 
 - [Section 76: Appointment of fishery officers](sections/0076-appointment-of-fishery-officers.md) *(repealed)*
 - [Section 77: Appointment of honorary fishery officers](sections/0077-appointment-of-honorary-fishery-officers.md) *(repealed)*
@@ -337,19 +337,19 @@
 
 ### Part 7: Miscellaneous provisions
 
-> Heading: repealed, on 1 October 2001, pursuant to section 314(1)(za) of the Fisheries Act 1996 (1996 No 88).
+> Heading: repealed, on 1 October 2001, pursuant to section 314(1)﻿(za) of the Fisheries Act 1996 (1996 No 88).
 
-> Heading: repealed, on 1 October 2001, by section 314(1)(zg) of the Fisheries Act 1996 (1996 No 88).
+> Heading: repealed, on 1 October 2001, by section 314(1)﻿(zg) of the Fisheries Act 1996 (1996 No 88).
 
-> Heading: repealed, on 1 October 2001, pursuant to section 314(1)(zj) of the Fisheries Act 1996 (1996 No 88).
+> Heading: repealed, on 1 October 2001, pursuant to section 314(1)﻿(zj) of the Fisheries Act 1996 (1996 No 88).
 
-> Heading: repealed, on 1 October 1996, pursuant to section 314(1)(zk) of the Fisheries Act 1996 (1996 No 88).
+> Heading: repealed, on 1 October 1996, pursuant to section 314(1)﻿(zk) of the Fisheries Act 1996 (1996 No 88).
 
 > Heading: repealed, on 1 October 1994, pursuant to section 8(1) of the Fisheries Amendment Act 1994 (1994 No 87).
 
-> Heading: repealed, on 1 October 2001, pursuant to section 314(1)(zj) of the Fisheries Act 1996 (1996 No 88).
+> Heading: repealed, on 1 October 2001, pursuant to section 314(1)﻿(zj) of the Fisheries Act 1996 (1996 No 88).
 
-> Heading: repealed, on 1 October 2001, pursuant to section 314(1)(zl) of the Fisheries Act 1996 (1996 No 88).
+> Heading: repealed, on 1 October 2001, pursuant to section 314(1)﻿(zl) of the Fisheries Act 1996 (1996 No 88).
 
 
 *Miscellaneous provisions*
@@ -452,11 +452,11 @@
 ### Schedules
 
 - [Schedule 1: Fishery management plans](schedules/0001-fishery-management-plans.md) *(repealed)*
-- [Schedule 1A: Species or classes of fish in respect of which any person may hold or take on lease 35% of total individual transferable quotas for New Zealand fisheries waters](schedules/0001a-species-or-classes-of-fish-in-respect-of-which-any-person-may-hold-or.md)
+- [Schedule 1A: Species or classes of fish in respect of which any person may hold or take on lease 35% of total individual transferable quotas for New Zealand fisheries waters](schedules/0001a-species-or-classes-of-fish-in-respect-of-which-any-person-may-hold-or.md) *(repealed)*
 - [Schedule 1B: Resource rentals under quota management system](schedules/0001b-resource-rentals-under-quota-management-system.md) *(repealed)*
 - [Schedule 1C: Resource rentals where no quota management system](schedules/0001c-resource-rentals-where-no-quota-management-system.md) *(repealed)*
 - [Schedule 1D: Southern Scallop Fishery](schedules/0001d-southern-scallop-fishery.md) *(repealed)*
 - [Schedule 1DA: Paua quota management areas and related total allowable commercial catches](schedules/0001da-paua-quota-management-areas-and-related-total-allowable-commercial-cat.md) *(repealed)*
 - [Schedule 1E: Fisheries related costs to be borne by Crown](schedules/0001e-fisheries-related-costs-to-be-borne-by-crown.md) *(repealed)*
-- [Schedule 2](schedules/0002.md)
-- [Schedule 3: Enactments amended](schedules/0003-enactments-amended.md)
+- [Schedule 2](schedules/0002.md) *(repealed)*
+- [Schedule 3: Enactments amended](schedules/0003-enactments-amended.md) *(repealed)*

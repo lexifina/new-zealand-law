@@ -6,4 +6,4 @@
 
 ## History
 
-- Schedule 1D: repealed, on 1 October 2001, by section 314(1)(zn) of the Fisheries Act 1996 (1996 No 88).
+- Schedule 1D: repealed, on 1 October 2001, by section 314(1)﻿(zn) of the Fisheries Act 1996 (1996 No 88).
