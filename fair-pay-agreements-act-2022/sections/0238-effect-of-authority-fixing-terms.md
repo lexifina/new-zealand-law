@@ -18,7 +18,7 @@
 
     - **(iii)** validated under subpart 5 of Part 8.
 
-- **(2)** If, when the Authority assesses terms for coverage overlap as required by subsection (1)﻿(b)﻿(ia) and (ii), the Authority decides there is coverage overlap,—
+- **(2)** If, when the Authority assesses terms for coverage overlap as required by subsection (1)﻿(b)﻿(i) and (ii), the Authority decides there is coverage overlap,—
 
   - **(a)** it must—
 

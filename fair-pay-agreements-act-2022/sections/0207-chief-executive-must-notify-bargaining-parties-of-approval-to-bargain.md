@@ -10,6 +10,6 @@
 
   - **(a)** the references to a proposed FPA must be read as references to a proposed renewal or a proposed replacement:
 
-  - **(b)** section 37(2)﻿(a)﻿(ii) does not apply.
+  - **(b)** section 37(2)﻿(b) does not apply.
 
 - **(3)** The chief executive must comply with subsection (1) within 5 working days of approving the application.

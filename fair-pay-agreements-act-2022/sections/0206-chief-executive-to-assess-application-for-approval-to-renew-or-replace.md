@@ -6,7 +6,7 @@
 
   - **(b)** as soon as practicable, notify the applicant in writing whether or not the chief executive has approved the application.
 
-- **(2)** For the purpose of subsection (1), sections 31(1)﻿(a)﻿(i) and (1)﻿(b), 32, 33(1), (2), (2), and (3)﻿(b)﻿(i) and (ii), 34, 35, and 36 apply with all necessary modifications, including that—
+- **(2)** For the purpose of subsection (1), sections 31(1)﻿(a)﻿(i) and (1)﻿(b), 32, 33(1), (2), and (3)﻿(b)﻿(i) and (ii), 34, 35, and 36 apply with all necessary modifications, including that—
 
   - **(a)** references to the union must be read as references to the applicant; and
 
