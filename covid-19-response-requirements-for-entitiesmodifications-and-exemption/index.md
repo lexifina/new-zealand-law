@@ -35,14 +35,14 @@
 *Electronic means*
 
 - [Section 10: When electronic means permitted despite constitution or rules](sections/0010-when-electronic-means-permitted-despite-constitution-or-rules.md) *(repealed)*
-- [Section 10A: When electronic means permitted despite constitution or rules](sections/0010a-when-electronic-means-permitted-despite-constitution-or-rules.md)
+- [Section 10A: When electronic means permitted despite constitution or rules](sections/0010a-when-electronic-means-permitted-despite-constitution-or-rules.md) *(repealed)*
 - [Section 11: Electronic voting](sections/0011-electronic-voting.md)
 - [Section 12: Conditions](sections/0012-conditions.md)
 
 *Modifications to constitution or rules*
 
 - [Section 13: Process for modifying certain requirements or restrictions in constitution or rules](sections/0013-process-for-modifying-certain-requirements-or-restrictions-in-constitu.md) *(repealed)*
-- [Section 13A: Process for modifying certain requirements or restrictions in constitution or rules](sections/0013a-process-for-modifying-certain-requirements-or-restrictions-in-constitu.md)
+- [Section 13A: Process for modifying certain requirements or restrictions in constitution or rules](sections/0013a-process-for-modifying-certain-requirements-or-restrictions-in-constitu.md) *(repealed)*
 - [Section 14: Matters that may be modified under section 13A](sections/0014-matters-that-may-be-modified-under-section-13a.md)
 - [Section 15: Matters that may not be modified under section 13A](sections/0015-matters-that-may-not-be-modified-under-section-13a.md)
 - [Section 16: Retrospective modifications](sections/0016-retrospective-modifications.md)
@@ -70,12 +70,12 @@
 *Powers*
 
 - [Section 26: Responsible Registrar or Minister may grant class exemptions](sections/0026-responsible-registrar-or-minister-may-grant-class-exemptions.md) *(repealed)*
-- [Section 26A: Responsible Registrar or Minister may grant class exemptions](sections/0026a-responsible-registrar-or-minister-may-grant-class-exemptions.md)
+- [Section 26A: Responsible Registrar or Minister may grant class exemptions](sections/0026a-responsible-registrar-or-minister-may-grant-class-exemptions.md) *(repealed)*
 - [Section 27: Restrictions on exemption powers](sections/0027-restrictions-on-exemption-powers.md)
 - [Section 28: Engagement about proposed exemption](sections/0028-engagement-about-proposed-exemption.md)
 - [Section 29: Description of provisions from which exemptions may be granted](sections/0029-description-of-provisions-from-which-exemptions-may-be-granted.md)
 - [Section 30: Chief Judge of Māori Land Court may grant relief without application](sections/0030-chief-judge-of-maori-land-court-may-grant-relief-without-application.md) *(repealed)*
-- [Section 30A: Chief Judge of Māori Land Court may grant relief without application](sections/0030a-chief-judge-of-maori-land-court-may-grant-relief-without-application.md)
+- [Section 30A: Chief Judge of Māori Land Court may grant relief without application](sections/0030a-chief-judge-of-maori-land-court-may-grant-relief-without-application.md) *(repealed)*
 
 *Time frames relevant to exemptions and relief*
 
@@ -103,6 +103,6 @@
 
 - [Section 41: Regulations may change Part 2 or Part 3 matters](sections/0041-regulations-may-change-part-2-or-part-3-matters.md) *(repealed)*
 - [Section 42: Order in Council may prescribe further period](sections/0042-order-in-council-may-prescribe-further-period.md) *(repealed)*
-- [Section 42A: Regulations may change Part 2 or Part 3 matters](sections/0042a-regulations-may-change-part-2-or-part-3-matters.md)
-- [Section 42B: Order in Council may prescribe further period](sections/0042b-order-in-council-may-prescribe-further-period.md)
+- [Section 42A: Regulations may change Part 2 or Part 3 matters](sections/0042a-regulations-may-change-part-2-or-part-3-matters.md) *(repealed)*
+- [Section 42B: Order in Council may prescribe further period](sections/0042b-order-in-council-may-prescribe-further-period.md) *(repealed)*
 - [Section 43: Repeals](sections/0043-repeals.md)
