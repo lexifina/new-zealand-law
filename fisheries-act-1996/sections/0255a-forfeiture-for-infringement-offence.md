@@ -1,6 +1,6 @@
 # Section 255A: Forfeiture for infringement offence
 
-- **(1)** Subsection (2) applies if an infringement notice is issued to a person in respect of an infringement offence against this Act and any of the following occurs:
+- **(1)** Subsection (2) applies if an infringement notice is issued to a person in respect of an infringement offence against this Act (other than an offence in respect of the taking or possession of fish or another animal that is aquatic life by a commercial fisher) and any of the following occurs:
 
   - **(a)** the infringement fee for the offence is paid; or
 
@@ -19,4 +19,5 @@
 ## History
 
 - Section 255A: inserted, on 1 October 2001, by section 59 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 255A(1): amended, on 1 November 2022, by section 12 of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 255A(1)﻿(b): substituted, on 1 March 2007, by section 33 of the Summary Proceedings Amendment Act 2006 (2006 No 13).

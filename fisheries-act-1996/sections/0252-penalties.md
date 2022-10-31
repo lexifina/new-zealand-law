@@ -20,7 +20,7 @@
 
   - **(a)**
 
-  - **(b)** section 72(4) (unlawfully dumping fish):
+  - **(b)**
 
   - **(c)** section 78(10) (fishing in breach of condition of permit or condition imposed by chief executive):
 
@@ -72,6 +72,8 @@
 
   - **(q)** section 296ZD(2) (failure by an approved service delivery organisation to have information audited).
 
+- **(3A)** Every person convicted, whether in the same or separate proceedings, of 2 or more offences against section 72(4)﻿(a), (b), (c), or (d) (unlawfully returning, abandoning, or retaining fish or other animals that are aquatic life in any 24-hour period) committed within a period of 3 years is liable to a fine not exceeding $250,000 in respect of the second offence and each subsequent offence committed within that period.
+
 - **(4)** Every person convicted of an offence against section 257(2) (prohibition of fishing activity in case of reoffending) is liable to imprisonment for a term not exceeding 1 year or to a fine not exceeding $100,000.
 
 - **(5)** Every person convicted of an offence against any of the following provisions of this Act is liable to a fine not exceeding $100,000:
@@ -79,6 +81,8 @@
   - **(a)** section 15(6) (fishing in contravention of a fishing-related mortality measures notice):
 
   - **(b)** section 16(6) (fishing in contravention of emergency measures):
+
+  - **(ba)** section 72(4)﻿(a)﻿(ii), (b)﻿(ii), (c)﻿(ii), or (d)﻿(ii) (unlawfully returning, abandoning, or retaining more than 50 fish or other animals that are aquatic life in any 24-hour period):
 
   - **(c)** section 74(12) (fishing without a minimum holding of annual catch entitlement):
 
@@ -118,6 +122,8 @@
 
   - **(o)** section 369 (taking Northland scallops outside fishery season).
 
+- **(5A)** Every person convicted of an offence against section 72(4)﻿(a)﻿(i), (b)﻿(i), (c)﻿(i), or (d)﻿(i) (unlawfully returning, abandoning, or retaining 50 or fewer fish or other animals that are aquatic life in any 24-hour period) is liable to a fine not exceeding $10,000.
+
 - **(6)** Every person convicted of an offence against any of the following provisions is liable to a fine not exceeding $5,000:
 
   - **(a)** section 113M(2) (failure by holder of high seas fishing permit to notify chief executive of change of vessel's ownership or operator):
@@ -140,11 +146,12 @@
 - Section 252(1)﻿(e): added, on 1 October 2001, by section 58(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(1)﻿(f): added, on 1 October 2001, by section 58(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(3)﻿(a): repealed, on 1 October 2001, by section 58(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 252(3)﻿(c): substituted, on 1 October 2001, by section 23(1) of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 252(3)﻿(ca): substituted, on 1 October 2001, by section 23(1) of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 252(3)﻿(cb): inserted, on 1 October 2001, by section 23(1) of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 252(3)﻿(cc): inserted, on 1 October 2001, by section 23(1) of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 252(3)﻿(cd): inserted, on 1 October 2001, by section 23(1) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 252(3)﻿(b): repealed, on 1 November 2022, by section 11(1) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 252(3)﻿(c): substituted, on 1 October 2001, by section 23(1) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 252(3)﻿(ca): substituted, on 1 October 2001, by section 23(1) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 252(3)﻿(cb): inserted, on 1 October 2001, by section 23(1) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 252(3)﻿(cc): inserted, on 1 October 2001, by section 23(1) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 252(3)﻿(cd): inserted, on 1 October 2001, by section 23(1) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 252(3)﻿(ha): inserted, on 1 October 2001, by section 25(1) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 252(3)﻿(hb): inserted, on 1 October 2001, by section 25(1) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 252(3)﻿(hc): inserted, on 1 October 2001, by section 25(1) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
@@ -155,6 +162,8 @@
 - Section 252(3)﻿(o): added on 1 October 2001, by section 58(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(3)﻿(p): added on 1 October 2001, by section 58(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(3)﻿(q): added on 1 October 2001, by section 58(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 252(3A): inserted, on 1 November 2022, by section 11(2) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 252(5)﻿(ba): inserted, on 1 November 2022, by section 11(3) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 252(5)﻿(ga): inserted, on 8 August 2014, by section 6 of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 252(5)﻿(h): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(5)﻿(ha): inserted, on 1 October 2001, by section 21(2) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
@@ -167,7 +176,8 @@
 - Section 252(5)﻿(la): inserted, on 1 October 2001, by section 21(3) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 252(5)﻿(m): added, on 1 April 1998, by section 9 of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 252(5)﻿(o): added, on 1 October 2001, by section 21(4) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
-- Section 252(6): substituted, on 1 October 2001, by section 23(3) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 252(5A): inserted, on 1 November 2022, by section 11(4) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 252(6): substituted, on 1 October 2001, by section 23(3) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 252(6)﻿(c): amended, on 1 October 2004, by section 47(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 252(6)﻿(ca): inserted, on 1 January 2005, by section 11(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 252(7): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).

@@ -2,7 +2,7 @@
 
 - **(1)** On 1 October 2004 green-lipped mussel in quota management area 9 become subject to the quota management system under Part 4.
 
-- **(2)** The fishing year for green-lipped mussel in quota management area 9 is the 12-month period commencing on 1 October.
+- **(2)** The fishing year for green-lipped mussel in quota management area 9 is the 12-month period commencing on 1 October.
 
 - **(3)** The total allowable commercial catch and annual catch entitlement for green-lipped mussel in quota management area 9 are to be expressed in greenweight.
 

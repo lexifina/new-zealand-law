@@ -28,7 +28,7 @@
 
   - **(m)** the placing of observers on the vessel and the payment of any associated prescribed fees and charges by the permit holder:
 
-  - **(n)** the installation and maintenance of equipment to monitor fishing or transportation under the permit and the payment of any associated prescribed fees and charges by the permit holder:
+  - **(n)** the provision, installation, and maintenance of electronic and other equipment to observe any fishing and related activities described in paragraph (e) of the definition of fisheries services in section 2(1), and the payment of any associated prescribed fees and charges by the permit holder:
 
   - **(o)** the installation on the vessel and the maintenance of any automatic location communicator or other equipment for the identification and location of the vessel, and of adequate navigational equipment to enable the vessel to fix its position, and the payment of any associated prescribed fees and charges by the permit holder:
 
@@ -51,3 +51,4 @@
 ## History
 
 - Section 113K: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113K(1)﻿(n): replaced, on 1 November 2022, by section 7 of the Fisheries Amendment Act 2022 (2022 No 56).

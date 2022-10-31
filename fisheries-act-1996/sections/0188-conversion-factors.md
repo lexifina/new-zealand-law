@@ -26,7 +26,7 @@
 
   - **(d)** such earlier date as may be agreed between the chief executive and the owner, operator, or master of the vessel.
 
-- **(5)** The chief executive may, for any purpose referred to in section 59(6A) or section 368A(11) of this Act or section 28W(10) of the Fisheries Act 1983, by notice in the *Gazette* or where appropriate by notice to an individual fisher or other person affected,—
+- **(5)** The chief executive may, for any purpose referred to in section 59(6A) or section 368A(11) of this Act, by notice in the *Gazette* or where appropriate by notice to an individual fisher or other person affected,—
 
   - **(a)** set conversion factors for translating numbers of Foveaux Strait dredge oysters into weights, or vice versa:
 
@@ -38,4 +38,5 @@
 
 - Section 188(1): amended, on 23 June 1998, by section 18 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 188(5): added, on 1 April 1998, by section 7 of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 188(5): amended, on 1 November 2022, by section 23 of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 188(6): added, on 1 April 1998, by section 7 of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).

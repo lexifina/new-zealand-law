@@ -184,7 +184,7 @@
 
   **fisheries resources** means any 1 or more stocks or species of fish, aquatic life, or seaweed
 
-  **fisheries services** means outputs produced for the purpose of this Act or the Fisheries Act 1983 as agreed between the Minister and the chief executive; and includes—
+  **fisheries services** means outputs produced for the purpose of this Act as agreed between the Minister and the chief executive; and includes—
 
   - **(a)** the management of fisheries resources, fishing and fish farming:
 
@@ -192,7 +192,17 @@
 
   - **(c)** research relating to fisheries resources, fishing, and fish farming, including stock assessment and the effects of fishing and fish farming on the aquatic environment:
 
-  - **(d)** the performance or exercise, by the Minister or the chief executive or any other person, of a function, duty, or power conferred or imposed relating to fisheries resources, fishing, or fish farming (including any observer performing or exercising a function, duty, or power in accordance with the observer programme)
+  - **(d)** the performance or exercise, by the Minister or the chief executive or any other person, of a function, duty, or power conferred or imposed relating to fisheries resources, fishing, or fish farming (including any observer performing or exercising a function, duty, or power in accordance with the observer programme):
+
+  - **(e)** the provision, installation, and maintenance of electronic and other equipment on fishing vessels to observe fishing and related activities, including—
+
+    - **(i)** the return, abandonment, processing, or sorting of fish:
+
+    - **(ii)** transportation connected with fishing:
+
+    - **(iii)** measures to avoid, remedy, or mitigate fishing-related mortality:
+
+  - **(f)** the submission, storage, and review of electronic and other data from activities described in paragraph (e)
 
   **fishery officer** means—
 
@@ -648,10 +658,13 @@
 - Section 2(1) *Fish Stocks Agreement*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 2(1) *fisheries services*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *fisheries services*: amended, on 1 January 2005, by section 4(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 2(1) *fisheries services*: amended, on 1 November 2022, by section 23 of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 2(1) *fisheries services* paragraph (c): amended, on 1 January 2005, by section 4(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 2(1) *fisheries services* paragraph (d): amended, on 8 August 2014, by section 10 of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
-- Section 2(1) *fishing year* paragraph (a): amended, on 23 June 1998, by section 2(1) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
-- Section 2(1) *fishing year* paragraph(aa): inserted, on 1 July 2000, by section 5 of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 2(1) *fisheries services* paragraph (e): inserted, on 1 November 2022, by section 4(1) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 2(1) *fisheries services* paragraph (f): inserted, on 1 November 2022, by section 4(1) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 2(1) *fishing year* paragraph (a): amended, on 23 June 1998, by section 2(1) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 2(1) *fishing year* paragraph (aa): inserted, on 1 July 2000, by section 5 of the Fisheries Amendment Act 2000 (2000 No 20).
 - Section 2(1) *foreign-owned New Zealand fishing vessel*: amended, on 1 May 2016, by section 7 of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 2(1) *Foveaux Strait dredge oyster*: inserted, on 1 April 1998, by section 3(1) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1) *Foveaux Strait dredge oyster fishery*: inserted, on 1 April 1998, by section 3(1) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).

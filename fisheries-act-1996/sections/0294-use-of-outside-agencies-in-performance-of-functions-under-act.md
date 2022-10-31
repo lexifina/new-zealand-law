@@ -20,7 +20,7 @@
 
 - **(4A)** The chief executive may, after consultation with the Minister and the other party to the arrangement or contract, amend or revoke contract standards and contract specifications set under subsection (4).
 
-- **(5)** No arrangement or contract under subsection (1)﻿(b) between the chief executive and any other party (other than an agency of the Crown or other instrument of the Crown) may provide for that other party (or person acting on behalf of that other party) to perform or exercise any power that is conferred or imposed on fishery officers (other than honorary fishery officers or examiners) by or under Part 6 of the Fisheries Act 1983 or by or under this Act.
+- **(5)** No arrangement or contract under subsection (1)﻿(b) between the chief executive and any other party (other than an agency of the Crown or other instrument of the Crown) may provide for that other party (or person acting on behalf of that other party) to perform or exercise any power that is conferred or imposed on fishery officers (other than honorary fishery officers or examiners) by or under this Act.
 
 - **(6)** Nothing in this section or in any arrangement or contract entered into under the authority of this section relieves the chief executive of the obligation to perform or ensure the performance of any function, duty, or power imposed on the chief executive by this Act or any other Act.
 
@@ -29,3 +29,4 @@
 - Section 294(4): amended, on 9 September 1999, by section 64(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 294(4A): inserted, on 1 October 2004, by section 52 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 294(5): substituted, on 9 September 1999, by section 64(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 294(5): amended, on 1 November 2022, by section 23 of the Fisheries Amendment Act 2022 (2022 No 56).

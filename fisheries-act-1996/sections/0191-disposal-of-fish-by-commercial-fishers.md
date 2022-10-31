@@ -2,7 +2,13 @@
 
 - **(1A)** In this section and section 192, **commercial fisher** includes a person who holds a high seas fishing permit issued under section 113H.
 
-- **(1)** No commercial fisher may sell or otherwise dispose of fish, aquatic life, or seaweed, taken by the commercial fisher in that capacity, except to a licensed fish receiver or as provided in subsection (2) or subsection (5).
+- **(1)** No commercial fisher may sell or otherwise dispose of fish, aquatic life, or seaweed, taken by the commercial fisher in that capacity, except—
+
+  - **(a)** to a licensed fish receiver; or
+
+  - **(b)** as provided in subsection (2) or (5); or
+
+  - **(c)** by an approved alternative method of disposal in accordance with regulations made under section 297.
 
 - **(2)** Any commercial fisher may sell or otherwise dispose of, in any one transaction, not more than—
 
@@ -45,6 +51,7 @@
 ## History
 
 - Section 191(1A): inserted, on 1 October 2001, by section 18(1) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 191(1): replaced, on 1 November 2022, by section 8 of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 191(2)﻿(b): substituted, on 1 April 1998, by section 8 of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 191(2)﻿(ba): inserted, on 1 April 1998, by section 8 of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 191(5)﻿(c): amended, on 1 October 2001, by section 18(2) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).

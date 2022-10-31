@@ -6,7 +6,7 @@
 
   - **(a)** is not operating, or is likely not to operate, in any material respect in accordance with—
 
-    - **(i)** the provisions of this Act or the Fisheries Act 1983 under which the organisation performs or exercises its functions, duties, or powers; or
+    - **(i)** the provisions of this Act under which the organisation performs or exercises its functions, duties, or powers; or
 
     - **(ii)** any applicable standards and specifications; or
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 296ZE: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 296ZE(2)﻿(a)﻿(i): amended, on 1 November 2022, by section 23 of the Fisheries Amendment Act 2022 (2022 No 56).

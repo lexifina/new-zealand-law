@@ -30,11 +30,23 @@
 
     - **(xiii)** regulating the methods by, or the circumstances under which, fish, aquatic life, or seaweed may be held, stored, conveyed, or identified, including the use of any containers, marks, or labels:
 
+    - **(xiv)** for the purposes of section 191(1)﻿(c),—
+
+      - **(A)** authorising the chief executive to approve alternative methods of disposal of fish, aquatic life, or seaweed:
+
+      - **(B)** providing for applications to use an approved alternative method of disposal and prescribing requirements relating to applications:
+
+      - **(C)** prescribing criteria that the chief executive must take into account in considering an application:
+
+      - **(D)** prescribing requirements relating to the disposal of fish, aquatic life, or seaweed by an approved method of disposal:
+
+      - **(E)** providing for, and prescribing requirements relating to, the verification of the alternative methods of disposal of fish, aquatic life, or seaweed.
+
   - **(b)**
 
   - **(c)** providing for the issue, refusal, renewal, suspension, revocation, surrender, or modification of licences to receive fish, aquatic life, or seaweed by the chief executive, and the imposing of conditions on such licences, whether by the chief executive or otherwise, for persons who wish to act as fish receivers and to purchase or otherwise acquire or be in possession, in prescribed circumstances, of fish, aquatic life, or seaweed taken for the purpose of sale:
 
-  - **(ca)** prescribing requirements or matters relating to the installation and maintenance of equipment (including electronic equipment) to observe fishing or transportation, and to the payment of any associated prescribed fees and charges:
+  - **(ca)** prescribing requirements relating to the provision, installation, and maintenance of electronic and other equipment (including, for the avoidance of doubt, the requirement for a class of person to provide, install, or maintain the equipment) to observe any fishing and related activities described in paragraph (e) of the definition of fisheries services in section 2(1), and the payment of any associated prescribed fees and charges:
 
   - **(d)** requiring, or authorising the chief executive to require,—
 
@@ -112,13 +124,23 @@
 
   - **(n)** creating offences in respect of the contravention of, or non-compliance with, any regulations made under this Act; and providing for the imposition of fines not exceeding $100,000, including the imposition of different fines in respect of a first offence, a second offence, and subsequent offences:
 
-  - **(na)** prescribing infringement offences against this Act (which offences may not be offences of taking or possession of fish by a commercial fisher):
+  - **(na)** prescribing infringement offences against this Act by commercial fishers and other persons, including—
+
+    - **(i)** offences in respect of fishing and related activities, such as offences in respect of—
+
+      - **(A)** the taking, possession, return, abandonment, processing, or sorting of fish or other animals that are aquatic life:
+
+      - **(B)** transportation connected with fishing:
+
+      - **(C)** measures to avoid, remedy, or mitigate fishing-related mortality:
+
+    - **(ii)** offences in respect of reporting and record-keeping requirements:
 
   - **(nb)** prescribing the form of infringement notices and infringement offence reminder notices:
 
   - **(nc)** setting the infringement fee payable in respect of an infringement offence, which fee may not exceed $3,000; and setting different infringement fees for different infringement offences:
 
-  - **(nd)** specifying serious non-commercial offences for the purposes of this Act, which offences must be offences against regulations made under this Act or the Fisheries Act 1983:
+  - **(nd)** specifying serious non-commercial offences for the purposes of this Act, which offences must be offences against regulations made under this Act:
 
   - **(o)** implementing any provisions of, or giving effect to, any bilateral or multilateral treaty, convention, or agreement to which New Zealand is a signatory or a party, or any understanding concluded by the Government of New Zealand and the Government of any other country; and declaring any such regulations to apply beyond the outer limits of New Zealand fisheries waters in respect of any New Zealand citizen, person entitled to reside in New Zealand indefinitely, body incorporated in New Zealand, or any New Zealand ship or vessel registered under this Act:
 
@@ -144,6 +166,12 @@
 
   - **(w)** closing an area or areas to commercial fishing, or prohibiting a method or methods of commercial fishing within an area or areas, for the purpose of better providing for recreational fishing for a stock under section 311:
 
+  - **(wa)** authorising the Minister to set or vary management controls in respect of recreational fishing, including—
+
+    - **(i)** daily limits, maximum legal sizes, and minimum legal sizes for any stocks, species, or fisheries management areas; and
+
+    - **(ii)** conditions and requirements relating to the controls:
+
   - **(x)** prescribing the matters required to be notified to commercial fishers under section 80(1):
 
   - **(y)** providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
@@ -159,6 +187,12 @@
   - **(a)** fishing to which Part 5 applies; and
 
   - **(b)** New Zealand nationals and New Zealand ships when they are outside New Zealand fisheries waters.
+
+- **(3A)** If the regulations authorise the Minister under subsection (1)﻿(wa) to set or vary management controls in respect of recreational fishing,—
+
+  - **(a)** the instrument by which that is done is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** the regulations must contain a statement to that effect.
 
 - **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
@@ -186,8 +220,9 @@
 
 ## History
 
+- Section 297(1)﻿(a)﻿(xiv): inserted, on 1 November 2022, by section 15(1) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 297(1)﻿(b): repealed, on 1 October 2004, by section 55(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 297(1)﻿(ca): replaced, on 8 August 2014, by section 15(1) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+- Section 279(1)﻿(ca): replaced, on 1 November 2022, by section 15(2) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 297(1)﻿(ga): inserted, on 9 September 1999, by section 66(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)﻿(ha): inserted, on 1 October 2004, by section 55(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 297(1)﻿(hb): inserted, on 1 October 2004, by section 55(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
@@ -195,11 +230,12 @@
 - Section 297(1)﻿(m): substituted, on 9 September 1999, by section 66(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)﻿(ma): inserted, on 1 October 2011, by section 25 of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 297(1)﻿(mb): inserted, on 8 August 2014, by section 15(2) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
-- Section 297(1)﻿(na): inserted, on 9 September 1999, by section 66(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 279(1)﻿(na): replaced, on 1 November 2022, by section 15(3) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 297(1)﻿(nb): inserted, on 9 September 1999, by section 66(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)﻿(nb): amended, on 1 October 2004, by section 55(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 297(1)﻿(nc): inserted, on 9 September 1999, by section 66(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)﻿(nd): inserted, on 9 September 1999, by section 66(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 297(1)﻿(nd): amended, on 1 November 2022, by section 23 of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 297(1)﻿(o): amended, on 1 October 2001, by section 30 of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 297(1)﻿(oa): inserted, on 1 May 2001, by section 26(2) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 297(1)﻿(p): repealed, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
@@ -209,7 +245,9 @@
 - Section 297(1)﻿(s): amended, on 1 May 2001, by section 26(3) of the Fisheries Act 1996 Amendment Act (No 2) Act 1999 (1999 No 103).
 - Section 297(1)﻿(sa): inserted, on 9 September 1999, by section 66(6) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)﻿(t): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 297(1)﻿(wa): inserted, on 1 November 2022, by section 15(4) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 297(3): substituted, on 1 May 2001, by section 26(4) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 297(3A): inserted, on 1 November 2022, by section 15(5) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 297(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 297(5): replaced, on 28 October 2021 (immediately after being inserted by section 3 of the Secondary Legislation Act 2021), by regulation 25 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 - Section 297(6): replaced, on 28 October 2021 (immediately after being inserted by section 3 of the Secondary Legislation Act 2021), by regulation 25 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).

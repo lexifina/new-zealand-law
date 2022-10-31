@@ -34,7 +34,9 @@
 
   - **(b)** a licensed fish receiver; or
 
-  - **(c)** a fish farmer.
+  - **(c)** a fish farmer; or
+
+  - **(d)** a person using an approved method of disposal in accordance with regulations made under section 297.
 
 - **(6)** Every person commits an offence and is liable to the penalty set out in section 252(3) who contravenes any provision of subsections (1) to (5).
 
@@ -77,5 +79,6 @@
 ## History
 
 - Section 192(3): repealed, on 1 January 2005, by section 9 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 192(5)﻿(d): inserted, on 1 November 2022, by section 9 of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 192(6A): inserted, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 192(10)﻿(b): amended, on 1 October 2001, by section 23 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).

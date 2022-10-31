@@ -189,6 +189,7 @@
 - [Section 70: Defences applicable to certain stock](sections/0070-defences-applicable-to-certain-stock.md) *(repealed)*
 - [Section 71: Defences applicable to individual fishers](sections/0071-defences-applicable-to-individual-fishers.md) *(repealed)*
 - [Section 72: Dumping of fish prohibited](sections/0072-dumping-of-fish-prohibited.md)
+- [Section 72A: Minister may require or permit fish or other animal that is aquatic life to be returned or abandoned](sections/0072a-minister-may-require-or-permit-fish-or-other-animal-that-is-aquatic-li.md)
 - [Section 73: Offence to transfer used annual catch entitlement](sections/0073-offence-to-transfer-used-annual-catch-entitlement.md) *(repealed)*
 - [Section 74: Minimum holdings of annual catch entitlement](sections/0074-minimum-holdings-of-annual-catch-entitlement.md)
 - [Section 74A: Orders under section 74(7) are confirmable instruments](sections/0074a-orders-under-section-74-7-are-confirmable-instruments.md) *(repealed)*
@@ -862,13 +863,14 @@
 
 - [Section 297: General regulations](sections/0297-general-regulations.md)
 - [Section 298: Regulations relating to sustainability measures](sections/0298-regulations-relating-to-sustainability-measures.md)
+- [Section 298A: Regulations relating to demerit points](sections/0298a-regulations-relating-to-demerit-points.md)
 - [Section 299: Regulations relating to foreign licensed access](sections/0299-regulations-relating-to-foreign-licensed-access.md)
 - [Section 299A: Amendments to update Schedule 1A](sections/0299a-amendments-to-update-schedule-1a.md)
 - [Section 300: Dockside monitoring](sections/0300-dockside-monitoring.md)
 - [Section 301: Regulations relating to freshwater fish farming](sections/0301-regulations-relating-to-freshwater-fish-farming.md)
 - [Section 302: General provisions as to regulations](sections/0302-general-provisions-as-to-regulations.md)
-- [Section 302A: *Gazette* notices may be consolidated](sections/0302a-gazette-notices-may-be-consolidated.md)
-- [Section 303: Certain secondary legislation may be consolidated](sections/0303-certain-secondary-legislation-may-be-consolidated.md)
+- [Section 302A: *Gazette* notices may be consolidated](sections/0302a-gazette-notices-may-be-consolidated.md) *(repealed)*
+- [Section 303: Certain secondary legislation or published instruments may be consolidated](sections/0303-certain-secondary-legislation-or-published-instruments-may-be-consolid.md)
 - [Section 304: Circulars](sections/0304-circulars.md)
 - [Section 305: Application of Commodity Levies Act 1990](sections/0305-application-of-commodity-levies-act-1990.md)
 - [Section 305A: Powers of chief executive when false or misleading information given](sections/0305a-powers-of-chief-executive-when-false-or-misleading-information-given.md)
@@ -900,7 +902,7 @@
 
 *Repeals and amendments*
 
-- [Section 314: Repeals of provisions of Fisheries Act 1983](sections/0314-repeals-of-provisions-of-fisheries-act-1983.md)
+- [Section 314: Repeals of provisions of Fisheries Act 1983](sections/0314-repeals-of-provisions-of-fisheries-act-1983.md) *(repealed)*
 - [Section 315: Change of name of Fishing Industry Board Act 1963](sections/0315-change-of-name-of-fishing-industry-board-act-1963.md) *(repealed)*
 - [Section 316: Amendments to other enactments](sections/0316-amendments-to-other-enactments.md)
 - [Section 317: Amendments to Fisheries (Catch Against Quota) Regulations 1993](sections/0317-amendments-to-fisheries-catch-against-quota-regulations-1993.md) *(repealed)*
@@ -1010,7 +1012,7 @@
 - [Schedule 4D: Species for which quota to be allocated on basis of provisional catch history, if brought into quota management system on or before 1 October 2009](schedules/0004d-species-for-which-quota-to-be-allocated-on-basis-of-provisional-catch.md)
 - [Schedule 5: Species in respect of which any person may own no more than 45% of combined total allowable commercial catches for New Zealand fisheries waters](schedules/0005-species-in-respect-of-which-any-person-may-own-no-more-than-45-of-comb.md)
 - [Schedule 5A: Stocks to which sections 67A and 340A do not apply](schedules/0005a-stocks-to-which-sections-67a-and-340a-do-not-apply.md)
-- [Schedule 6: Stocks which may be returned to the sea or other waters in accordance with stated requirements](schedules/0006-stocks-which-may-be-returned-to-the-sea-or-other-waters-in-accordance.md)
+- [Schedule 6: Stocks which may be returned to the sea or other waters in accordance with stated requirements](schedules/0006-stocks-which-may-be-returned-to-the-sea-or-other-waters-in-accordance.md) *(repealed)*
 - [Schedule 7: Authority to enter private dwelling house, enclosed garden, or curtilage, or Maori reservation](schedules/0007-authority-to-enter-private-dwelling-house-enclosed-garden-or-curtilage.md) *(repealed)*
 - [Schedule 8: Minimum annual holdings of annual catch entitlement for specified stocks](schedules/0008-minimum-annual-holdings-of-annual-catch-entitlement-for-specified-stoc.md)
 - [Schedule 8A: Harvestable spat](schedules/0008a-harvestable-spat.md)

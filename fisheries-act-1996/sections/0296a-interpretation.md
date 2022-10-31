@@ -16,7 +16,7 @@ In this Part, unless the context otherwise requires, **specified functions, duti
 
   - **(i)** any functions, duties, or powers of the Minister; or
 
-  - **(ii)** any power conferred on fishery officers, honorary fishery officers, or examiners by or under the Fisheries Act 1983 or by or under this Act.
+  - **(ii)** any power conferred on fishery officers, honorary fishery officers, or examiners by or under this Act.
 
 ## History
 
@@ -24,3 +24,4 @@ In this Part, unless the context otherwise requires, **specified functions, duti
 - Section 296A(a)﻿(ii): amended, on 1 January 2005, by section 14(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 296A(a)﻿(iii): added, on 1 January 2005, by section 14(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 296A(b): amended, on 1 January 2005, by section 14(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 296A(c)﻿(ii): amended, on 1 November 2022, by section 23 of the Fisheries Amendment Act 2022 (2022 No 56).

@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Fisheries Amendment Act 2022
+
 Maritime Powers Act 2022 (2022 No 23): section 54
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
@@ -150,8 +152,6 @@ Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278)
 
 Fisheries (Schedule 9A) Order 2004
 
-Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 (2004 No 109): section 19(2)
-
 Fisheries Amendment Act (No 3) 2004
 
 Maori Fisheries Act 2004 (2004 No 78): section 214
@@ -217,8 +217,6 @@ Interpretation Act 1999 (1999 No 85): section 38(1)
 Ngāi Tahu Claims Settlement Act 1998 (1998 No 97): sections 310, 311
 
 Fisheries Act Commencement Order 1998
-
-District Courts Amendment Act 1998 (1998 No 76): section 7
 
 Fisheries (Remedial Issues) Amendment Act 1998
 
