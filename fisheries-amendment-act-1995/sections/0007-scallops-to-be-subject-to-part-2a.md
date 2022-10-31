@@ -10,4 +10,4 @@
 
 ## History
 
-- Subsection (4) was amended, as from 1 October 1996, by section 316(1) Fisheries Act 1996 (1996 No 88) by substituting the words southern scallops, northland scallops, and Nelson-Marlborough dredge oysters, and the words to which any relevant, for the word scallops and for the words to which any.
+- Subsection (4) was amended, as from 1 October 1996, by section 316(1) Fisheries Act 1996 (1996 No 88) by substituting the words southern scallops, northland scallops, and Nelson-Marlborough dredge oysters, and the words to which any relevant, for the word scallops and for the words to which any.
