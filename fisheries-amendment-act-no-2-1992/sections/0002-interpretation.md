@@ -4,4 +4,4 @@ This section inserted the definitions of *Annual allowable catch*, *Meatweight*,
 
 ## History
 
-- Subsection (3) was consequentially repealed, as from 23 June 1998, by section 35(6) Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Subsection (3) was consequentially repealed, as from 23 June 1998, by section 35(6) Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).

@@ -2,7 +2,7 @@
 
 - **(1)** This subsection amended s 28ZA(2B) of the principal Act.
 
-- **(2)** This subsection inserted s 28ZA(4)(d) of the principal Act.
+- **(2)** This subsection inserted s 28ZA(4)﻿(d) of the principal Act.
 
 - **(3)** This subsection amended s 28ZA(4) of the principal Act.
 
