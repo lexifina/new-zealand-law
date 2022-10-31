@@ -30,7 +30,7 @@ For the purposes of this Part of this Schedule,—
 | Management of all Crown held fisheries quota | 100 percent |
 | Management of licensing of foreign licensed nations under the Territorial Sea and Exclusive Economic Zone Act 1977 | 100 percent |
 | Costs of all other required services as defined in section 107EC(7) of this Act (other than research relating to deep water and middle depth stock assessment research, and stock assessment methodologies) | 32.07 percent |
-| Costs of conservation services referred to in section 107EA(1)(d) of this Act | 00.00 percent |
+| Costs of conservation services referred to in section 107EA(1)﻿(d) of this Act | 00.00 percent |
 
 ### B: Tables of inshore and pelagic species specified for purposes of part A of this Schedule
 

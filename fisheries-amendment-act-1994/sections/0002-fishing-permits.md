@@ -8,7 +8,7 @@
 
   - **(b)** Where the Director-General issues a fishing permit to any person under this subsection, the special permit held by that person shall be deemed to be revoked as from the commencement of the day on which the fishing permit becomes effective.
 
-- **(3)** Subsection (2) of this section applies to every special permit issued pursuant to section 64(1)(c) of the principal Act during the period commencing on the 18th day of December 1992 and ending with the close of the 30th day of September 1994, being a special permit granted for one or more of the following purposes:
+- **(3)** Subsection (2) of this section applies to every special permit issued pursuant to section 64(1)﻿(c) of the principal Act during the period commencing on the 18th day of December 1992 and ending with the close of the 30th day of September 1994, being a special permit granted for one or more of the following purposes:
 
   - **(a)** To rectify an administrative error:
 
