@@ -4,7 +4,7 @@
 
   - **(a)** Any person either—
 
-    - **(i)** Has notified or notifies a Fishery Officer or any employee of the Ministry of the matters notifiable under section 88(1)(c)(i) of the principal Act (as added by section 22 of the Fisheries Amendment Act 1986) or section 105A(1)(c)(ii) of that Act or regulation 30A(3)(c) of the Fisheries (Commercial Fishing) Regulations 1986; or
+    - **(i)** Has notified or notifies a Fishery Officer or any employee of the Ministry of the matters notifiable under section 88(1)﻿(c)﻿(i) of the principal Act (as added by section 22 of the Fisheries Amendment Act 1986) or section 105A(1)﻿(c)﻿(ii) of that Act or regulation 30A(3)﻿(c) of the Fisheries (Commercial Fishing) Regulations 1986; or
 
     - **(ii)** Has furnished or furnishes the Director-General or the Ministry with a return in a form purporting to be required by the Director-General under section 66 of the principal Act or under the Fisheries (Reporting) Regulations 1990, being a return showing that, when the fish were taken, a quantity of fish was taken in excess of the quota (if any) held by that person for that class or species of fish or, in the case of salmon, showing a quantity of fish taken in contravention of regulation 30A of the Fisheries (Commercial Fishing) Regulations 1986; and
 
@@ -32,7 +32,7 @@
 
   - **(e)** The agreement or arrangement shall be deemed to have been validly made and all of the parties thereto shall be bound by it.
 
-- **(2)** Every request or demand referred to in subsection (1)(b)(ii)(B) of this section, not being a request or demand made in place of, and for the same amount as, a request or demand cancelled or withdrawn by the Crown, shall be for a sum calculated having regard to the basis on which any like requests or demands were calculated before the commencement of this Act.
+- **(2)** Every request or demand referred to in subsection (1)﻿(b)﻿(ii)﻿(B) of this section, not being a request or demand made in place of, and for the same amount as, a request or demand cancelled or withdrawn by the Crown, shall be for a sum calculated having regard to the basis on which any like requests or demands were calculated before the commencement of this Act.
 
 - **(3)** Section 13A of the Ministry of Agriculture and Fisheries Act 1953 shall apply to debts due under this section as if such debts are payable within 3 months after the date on which payment is demanded (being a demand made on or after the commencement of this Act).
 

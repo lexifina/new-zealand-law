@@ -1,10 +1,10 @@
 # Section 12: Manner and timing of payment of compensation
 
-- **(1)** This subsection substituted s 28OL(1)(a).
+- **(1)** This subsection substituted s 28OL(1)﻿(a).
 
 - **(2)**
 
-- **(3)** This section substituted s 28OL(3)(a) and inserted s 28OL(3)(aa) and (ab) of the principal Act.
+- **(3)** This section substituted s 28OL(3)﻿(a) and inserted s 28OL(3)﻿(aa) and (ab) of the principal Act.
 
 - **(4)** No person shall have any claim against the Crown, the Minister, the Association, the Federation, or the Commission by reason of any delay in the payment of compensation that became payable under the principal Act before the commencement of this Act.
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Subsection (2) was repealed, as from 1 October 1994, by section 8(3)(c) Fisheries Amendment Act 1994 (1994 No 87).
+- Subsection (2) was repealed, as from 1 October 1994, by section 8(3)﻿(c) Fisheries Amendment Act 1994 (1994 No 87).
