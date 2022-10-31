@@ -1,5 +1,5 @@
 # Section 1: Short Title and commencement
 
-- **(1)** This Act may be cited as the Fisheries Act 1983 Amendment Act (No 2) 1999, and is part of the Fisheries Act 1983 (*the principal Act*).
+- **(1)** This Act may be cited as the Fisheries Act 1983 Amendment Act (No 2) 1999, and is part of the Fisheries Act 1983 (*the principal Act*).
 
 - **(2)** This Act comes into force on the day after the date on which it receives the Royal assent.
