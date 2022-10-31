@@ -4,4 +4,4 @@
 
 - **(2)** Section 50 of the Maori Fisheries Act 1989 is hereby consequentially repealed.
 
-- **(3)** For the avoidance of doubt, it is hereby declared that the words appearing in section 28D(1)(a)(i) of the principal Act (as enacted by subsection (1) of this section) shall bear the same meaning as the same words bore in section 28C(1) of the principal Act immediately before its repeal by subsection (1) of this section, and that the use of the term *total allowable commercial catch* in the said section 28D(1) shall not, by reason of the word commercial appearing in that term, be construed as altering that meaning.
+- **(3)** For the avoidance of doubt, it is hereby declared that the words appearing in section 28D(1)﻿(a)﻿(i) of the principal Act (as enacted by subsection (1) of this section) shall bear the same meaning as the same words bore in section 28C(1) of the principal Act immediately before its repeal by subsection (1) of this section, and that the use of the term *total allowable commercial catch* in the said section 28D(1) shall not, by reason of the word commercial appearing in that term, be construed as altering that meaning.

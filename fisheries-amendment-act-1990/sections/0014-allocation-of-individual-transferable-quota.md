@@ -4,7 +4,7 @@
 
 - **(2)** *This subsection amended section 28O(2) of the principal Act*.
 
-- **(3)** *This subsection substituted paragraph for 28O(6)(a) of the principal Act*.
+- **(3)** *This subsection substituted paragraph for 28O(6)﻿(a) of the principal Act*.
 
 - **(4)** Notwithstanding anything in section 28O(1A) of the principal Act (as inserted by subsection (1) of this section), no quota for squid shall be deemed to be allocated to the Crown at any time when the interim order made by the High Court on the 2nd day of November 1987 in certain proceedings commenced by the filing of applications in the Wellington Registry under numbers CP559/87, 610/87, and 614/87, as subsequently varied by that Court, is in force, except to the extent that any variation to the order so allows; and, until that order is discharged or any variation so allows,—
 
