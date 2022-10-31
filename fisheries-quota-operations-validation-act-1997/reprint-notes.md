@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Fisheries Amendment Act 2022 (2022 No 56): section 22
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Fisheries (Quota Operations Validation Appointed Date) Order 1997
