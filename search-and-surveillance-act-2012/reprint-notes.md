@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Firearms Prohibition Orders Legislation Act 2022 (2022 No 41): sections 18, 19
+
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
 Maritime Powers Act 2022 (2022 No 23): section 59
@@ -52,8 +54,6 @@ National Animal Identification and Tracing Amendment Act 2019 (2019 No 74): sec
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): section 129
 
 Building Amendment Act 2019 (2019 No 27): section 34
-
-Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12): section 73
 
 Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48): section 40
 

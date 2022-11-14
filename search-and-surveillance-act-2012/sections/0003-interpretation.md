@@ -6,7 +6,7 @@
 
   **access information** includes codes, passwords, and encryption keys, and any related information that enables access to a computer system or any other data storage device
 
-  **arms** means any firearm, airgun, pistol, prohibited magazine, restricted weapon, imitation firearm, or explosive (as those terms are defined in the Arms Act 1983), or any ammunition
+  **arms** means any firearm, airgun, pistol, pistol carbine conversion kit, restricted weapon, prohibited magazine, non-prohibited magazine, part, imitation firearm, or explosive (as those terms are defined in the Arms Act 1983), or any ammunition
 
   **business context**, in relation to the acquisition of any information by a person, means the acquisition of the information in the person's capacity as—
 
@@ -206,7 +206,7 @@
 
 ## History
 
-- Section 3(1) *arms*: amended, on 12 April 2019, by section 73 of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 3(1) *arms*: replaced, on 15 November 2022, by section 18 of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
 - Section 3(1) *Customs officer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 3(1) *District Court Judge*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 3(1) *unlawfully at large* paragraph (g): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
