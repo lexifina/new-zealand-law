@@ -234,7 +234,20 @@
 - [Section 39: Loss, theft, or destruction](sections/0039-loss-theft-or-destruction.md) *(repealed)*
 - [Section 40: Person in possession of firearm, etc, must give identifying information to Police](sections/0040-person-in-possession-of-firearm-etc-must-give-identifying-information.md) *(repealed)*
 - [Section 41: Powers of Police to require surrender of airguns or antique firearms](sections/0041-powers-of-police-to-require-surrender-of-airguns-or-antique-firearms.md) *(repealed)*
-- [Section 41A: Marking of firearms](sections/0041a-marking-of-firearms.md)
+
+### Part 7A: Firearms prohibition orders
+
+> Part 7A: inserted, on 15 November 2022, by section 8 of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+
+- [Section 39: Interpretation](sections/0039-interpretation.md)
+- [Section 39A: When FPO may be made](sections/0039a-when-fpo-may-be-made.md)
+- [Section 39B: Effect of FPO](sections/0039b-effect-of-fpo.md)
+- [Section 39C: Standard conditions of FPO](sections/0039c-standard-conditions-of-fpo.md)
+- [Section 39D: Varying or modifying standard conditions of FPO](sections/0039d-varying-or-modifying-standard-conditions-of-fpo.md)
+- [Section 39E: Special conditions of FPO](sections/0039e-special-conditions-of-fpo.md)
+- [Section 39F: Commencement and duration of FPO](sections/0039f-commencement-and-duration-of-fpo.md)
+- [Section 39G: Modifying or replacing FPO on subsequent conviction](sections/0039g-modifying-or-replacing-fpo-on-subsequent-conviction.md)
+- [Section 39H: Appeal against decision to make or not make FPO is appeal against sentence](sections/0039h-appeal-against-decision-to-make-or-not-make-fpo-is-appeal-against-sent.md)
 
 ### Part 8: Offences
 
@@ -246,6 +259,8 @@
 *Offences*
 
 - [Section 42: Offences in respect of licences](sections/0042-offences-in-respect-of-licences.md)
+- [Section 42A: Offence to breach firearms prohibition order](sections/0042a-offence-to-breach-firearms-prohibition-order.md)
+- [Section 42B: Offence to supply firearms, etc, to person subject to firearms prohibition order](sections/0042b-offence-to-supply-firearms-etc-to-person-subject-to-firearms-prohibiti.md)
 - [Section 43: Selling or supplying firearm or airgun to unlicensed person](sections/0043-selling-or-supplying-firearm-or-airgun-to-unlicensed-person.md)
 - [Section 43AA: Selling or supplying prohibited ammunition](sections/0043aa-selling-or-supplying-prohibited-ammunition.md)
 - [Section 43A: Mail order or Internet sale of arms items or ammunition](sections/0043a-mail-order-or-internet-sale-of-arms-items-or-ammunition.md)
@@ -293,6 +308,8 @@
 
 > Part 9 heading: inserted, on 25 June 2020, by section 86 of the Arms Legislation Act 2020 (2020 No 23).
 
+> Heading: inserted, on 15 November 2022, by section 11 of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+
 > Heading: inserted, on 12 April 2019, by section 61 of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 
 > Heading: repealed, on 1 October 2012, by section 323(2) of the Search and Surveillance Act 2012 (2012 No 24).
@@ -311,6 +328,10 @@
 
 > Heading: inserted, on 25 June 2020, by section 104 of the Arms Legislation Act 2020 (2020 No 23).
 
+
+*Marking of firearms*
+
+- [Section 59AAA: Marking of firearms](sections/0059aaa-marking-of-firearms.md)
 
 *Surrender or delivery of firearms, etc*
 

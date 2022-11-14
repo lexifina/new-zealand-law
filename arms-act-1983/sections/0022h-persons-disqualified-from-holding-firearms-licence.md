@@ -16,9 +16,12 @@ A person is disqualified from holding a firearms licence if—
 
   - **(i)** section 79 of the Family Violence Act 2018; or
 
-  - **(ii)** section 14 of the Domestic Violence Act 1995.
+  - **(ii)** section 14 of the Domestic Violence Act 1995; or
+
+- **(c)** the person is subject to a firearms prohibition order.
 
 ## History
 
 - Section 22H: inserted, on 24 December 2020, by section 39 of the Arms Legislation Act 2020 (2020 No 23).
 - Section 22H(a)﻿(ii): replaced, on 16 August 2022, by section 12 of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
+- Section 22H(c): inserted, on 15 November 2022, by section 6 of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).

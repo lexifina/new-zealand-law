@@ -16,6 +16,8 @@
 
     - **(iv)** the Wild Animal Control Act 1977:
 
+  - **(ca)** the person has, or has had at any time, a firearms prohibition order made against them:
+
   - **(d)** the person has, or has had at any time, a temporary protection order made against them under—
 
     - **(i)** section 79 of the Family Violence Act 2018; or
@@ -91,3 +93,4 @@
 ## History
 
 - Section 24A: inserted, on 24 December 2020, by section 42 of the Arms Legislation Act 2020 (2020 No 23).
+- Section 24A(1)﻿(ca): inserted, on 15 November 2022, by section 7 of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).

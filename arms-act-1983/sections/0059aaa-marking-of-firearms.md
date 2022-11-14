@@ -1,4 +1,4 @@
-# Section 41A: Marking of firearms
+# Section 59AAA: Marking of firearms
 
 - **(1)** This section applies to all firearms, parts, pistol carbine conversion kits, and magazines possessed by firearms licence holders, including those manufactured in or imported into New Zealand, but does not apply to antique firearms.
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 41A: inserted, on 25 June 2020, by section 65 of the Arms Legislation Act 2020 (2020 No 23).
+- Section 59AAA (former section 41A): renumbered, on 15 November 2022, by section 9 of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).

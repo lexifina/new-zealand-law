@@ -56,11 +56,17 @@
 
   - **(d)** any requirement to record any particulars, whether in the registry or elsewhere.
 
-- **(6)** No prosecution for an offence against any of sections 55D, 55E, 55F, and 55G may be commenced or continued against any constable in respect of any act committed by them at a time or during a period when they were acting as an undercover officer, except with the leave of the Attorney-General.
+- **(6)** Except with the leave of the Attorney-General, no prosecution for any of the following offences may be commenced or continued against any constable in respect of any act they commit at a time or during a period when they are acting as an undercover officer:
+
+  - **(a)** an offence against section 42A, 42B, 55D, 55E, 55F, or 55G; or
+
+  - **(b)** an offence of conspiring to commit an offence against section 42A, 42B, 55D, 55E, 55F, or 55G; or
+
+  - **(c)** an offence of attempting to commit an offence against section 42A, 42B, 55D, 55E, 55F, or 55G.
 
 - **(7)** In subsection (6), **undercover officer**—
 
-  - **(a)** means a constable whose identity is for the time being concealed for the purpose of a particular investigation of any suspected offence against any of sections 55D, 55E, 55F, and 55G; and
+  - **(a)** means a constable whose identity is for the time being concealed for the purpose of a particular investigation of any suspected offence against any of sections 42A, 42B, 55D, 55E, 55F, and 55G; and
 
   - **(b)** includes any other constable who is for the time being directing or assisting that constable in the course of that investigation.
 
@@ -85,6 +91,7 @@
 - Section 3(3)﻿(b): amended, on 25 June 2020, by section 9(5) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 3(4): inserted, on 25 June 2020, by section 9(7) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 3(5): inserted, on 25 June 2020, by section 9(7) of the Arms Legislation Act 2020 (2020 No 23).
-- Section 3(6): inserted, on 25 June 2020, by section 9(7) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 3(6): replaced, on 15 November 2022, by section 5(1) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
 - Section 3(7): inserted, on 25 June 2020, by section 9(7) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 3(7)﻿(a): amended, on 15 November 2022, by section 5(2) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
 - Section 3(8): inserted, on 25 June 2020, by section 9(7) of the Arms Legislation Act 2020 (2020 No 23).

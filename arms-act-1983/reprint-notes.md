@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Firearms Prohibition Orders Legislation Act 2022 (2022 No 41):
+Part 1
+
 Three Strikes Legislation Repeal Act 2022 (2022 No 40): section 12
 
 Maritime Powers Act 2022 (2022 No 23): section 48

@@ -108,6 +108,8 @@
 
   **firearms licence** means a firearms licence issued under section 24
 
+  **firearms prohibition order** or **FPO** means an order made against a person by a court under section 39A
+
   **health practitioner** means a health practitioner registered with the Medical Council of New Zealand, a nurse practitioner registered with the Nursing Council of New Zealand, a psychologist registered with the New Zealand Psychologists Board, or a duly authorised officer under the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
   **imitation firearm** means anything that has the appearance of being a firearm capable of discharging any shot, bullet, missile, or other projectile, whether or not it is capable of discharging any shot, bullet, missile, or other projectile
@@ -277,6 +279,7 @@
 - Section 2(1) *exempt person*: inserted, on 12 April 2019, by section 4(1) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 2(1) *exempt person*: amended, on 25 June 2020, by section 6(4) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) *explosive* paragraph (d): substituted, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 2(1) *firearms prohibition order* or *FPO*: inserted, on 15 November 2022, by section 4 of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
 - Section 2(1) *health practitioner*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) *improvement notice*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) *manufacture*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
