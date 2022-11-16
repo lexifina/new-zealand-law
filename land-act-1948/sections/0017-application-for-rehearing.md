@@ -6,6 +6,9 @@
 
 - **(2)** Every application for a rehearing under this section shall be lodged with the Commissioner at the principal land office of the district in which the land concerned is situated.
 
+- **(3)** This section applies with the necessary modifications if a person is aggrieved by any decision of the Commissioner under the Crown Pastoral Land Act 1998.
+
 ## History
 
 - Section 17(1): replaced, on 19 October 1965, by section 4 of the Land Amendment Act 1965 (1965 No 48).
+- Section 17(3): inserted, on 17 November 2022, by section 20 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).

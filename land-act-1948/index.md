@@ -131,7 +131,7 @@
 - [Section 65: Purchases on deferred payments](sections/0065-purchases-on-deferred-payments.md)
 - [Section 66: Pastoral leases](sections/0066-pastoral-leases.md) *(repealed)*
 - [Section 66AA: Pastoral occupation licences](sections/0066aa-pastoral-occupation-licences.md) *(repealed)*
-- [Section 66A: Recreation permit](sections/0066a-recreation-permit.md)
+- [Section 66A: Commercial recreation permit](sections/0066a-commercial-recreation-permit.md)
 - [Section 67: Disposal of land in special cases](sections/0067-disposal-of-land-in-special-cases.md)
 - [Section 67A: Special leases may limit or exclude trespass rights](sections/0067a-special-leases-may-limit-or-exclude-trespass-rights.md)
 - [Section 68: Short tenancies for grazing or other purposes](sections/0068-short-tenancies-for-grazing-or-other-purposes.md)
@@ -171,7 +171,7 @@
 
 *Transfer, subdivision, and mortgage of leases or licences*
 
-- [Section 89: Board to consent to dealings with leases or licences](sections/0089-board-to-consent-to-dealings-with-leases-or-licences.md)
+- [Section 89: Commissioner to consent to dealings with leases or licences](sections/0089-commissioner-to-consent-to-dealings-with-leases-or-licences.md)
 - [Section 90: Transfers by executors and administrators](sections/0090-transfers-by-executors-and-administrators.md)
 - [Section 91: Notice to Commissioner of transfer by executor or administrator](sections/0091-notice-to-commissioner-of-transfer-by-executor-or-administrator.md)
 - [Section 91A: Transfer by trustees](sections/0091a-transfer-by-trustees.md)
