@@ -6,7 +6,7 @@
 
   - **(a)** section 62 (which requires the Commissioner to prepare a final plan of the land to which an accepted substantive proposal relates):
 
-  - **(b)** section 63 (which relates to the approval of a final plan by the Chief Surveyor):
+  - **(b)** section 63 (which relates to the approval of a final plan by the Surveyor-General):
 
   - **(c)** section 64 (which relates to the registration of an approved final plan and the substantive proposal out of which the plan arises).
 
@@ -14,3 +14,4 @@
 
 - Section 90(1): amended, on 18 May 2022, by section 18 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 90(2): amended, on 18 May 2022, by section 18 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 90(2)﻿(b): amended, on 17 November 2022, by section 14 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).

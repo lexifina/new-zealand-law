@@ -5,43 +5,137 @@
 ## Contents
 
 - [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 1A: Purpose](sections/0001a-purpose.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Transitional, savings, and related provisions](sections/0002a-transitional-savings-and-related-provisions.md)
 - [Section 3: Act binds the Crown](sections/0003-act-binds-the-crown.md)
 
 ### Part 1: Pastoral leases and occupation licences
 
+> Part 1: replaced, on 17 November 2022, by section 8 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
-*Pastoral leases*
 
-- [Section 4: Tenure](sections/0004-tenure.md)
-- [Section 5: Term](sections/0005-term.md)
+#### Subpart 1: Outcomes, activities on pastoral land, and decision-making process
+
+> Subpart 1 heading: inserted, on 17 November 2022, by section 8 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: replaced, on 17 November 2022, by section 8 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: inserted, on 17 November 2022, by section 8 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: inserted, on 17 November 2022, by section 8 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: inserted, on 17 November 2022, by section 8 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: inserted, on 17 November 2022, by section 8 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: inserted, on 17 November 2022, by section 8 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: repealed, on 17 November 2022, by section 8 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+
+*Outcomes*
+
+- [Section 4: Outcomes for decision makers](sections/0004-outcomes-for-decision-makers.md)
+- [Section 5: Māori interests](sections/0005-maori-interests.md)
+
+*Classification of activities on pastoral land*
+
+- [Section 6: Classification of pastoral activities on pastoral land](sections/0006-classification-of-pastoral-activities-on-pastoral-land.md)
 - [Section 6: Special provisions relating to calculation of rent payable for first 11 years of first renewal of pastoral lease granted before 30 November 1979](sections/0006-special-provisions-relating-to-calculation-of-rent-payable-for-first-1.md) *(repealed)*
+
+*Provision relating to burning*
+
+- [Section 7: Burning of vegetation](sections/0007-burning-of-vegetation.md)
 - [Section 7: Special provisions relating to calculation of rent payable for first 11 years of pastoral lease granted after 29 November 1979](sections/0007-special-provisions-relating-to-calculation-of-rent-payable-for-first-1.md) *(repealed)*
+
+*Provisions relating to disturbance of soil*
+
+- [Section 8: Activities affecting or disturbing soil](sections/0008-activities-affecting-or-disturbing-soil.md)
 - [Section 8: Calculation of rent payable under pastoral leases after first 11 years](sections/0008-calculation-of-rent-payable-under-pastoral-leases-after-first-11-years.md) *(repealed)*
-- [Section 9: Stock limitations](sections/0009-stock-limitations.md)
-- [Section 10: Renewal of lease after expiry](sections/0010-renewal-of-lease-after-expiry.md)
-- [Section 11: Belated exchange of pastoral leases for renewable leases](sections/0011-belated-exchange-of-pastoral-leases-for-renewable-leases.md)
+
+*Process for applications to undertake activities on pastoral land*
+
+- [Section 9: Application process](sections/0009-application-process.md)
+
+*Process for Commissioner’s decision*
+
+- [Section 10: Commissioner’s decision](sections/0010-commissioners-decision.md)
+- [Section 11: Decision-making criteria: consent for discretionary pastoral activity](sections/0011-decision-making-criteria-consent-for-discretionary-pastoral-activity.md)
 
 *Occupation licences*
 
-- [Section 12: Tenure](sections/0012-tenure.md)
-- [Section 13: Term and expiry](sections/0013-term-and-expiry.md)
-- [Section 14: Limited grant of further occupation licence](sections/0014-limited-grant-of-further-occupation-licence.md)
+- [Section 12: Decision-making criteria: grant of commercial recreation permit](sections/0012-decision-making-criteria-grant-of-commercial-recreation-permit.md)
+
+#### Subpart 2: Tenure and related provisions
+
+> Subpart 2 heading: inserted, on 17 November 2022, by section 8 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: inserted, on 17 November 2022, by section 8 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: repealed, on 17 November 2022, by section 8 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: inserted, on 17 November 2022, by section 8 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: inserted, on 17 November 2022, by section 8 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: inserted, on 17 November 2022, by section 8 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+
+*Pastoral leases*
+
+- [Section 13: Tenure](sections/0013-tenure.md)
+- [Section 14: Term](sections/0014-term.md)
 
 *Pastoral land generally*
 
-- [Section 15: Burning of vegetation](sections/0015-burning-of-vegetation.md)
-- [Section 16: Activities affecting or disturbing soil](sections/0016-activities-affecting-or-disturbing-soil.md)
-- [Section 17: Permission under other enactments still needed](sections/0017-permission-under-other-enactments-still-needed.md)
-- [Section 18: Discretionary actions](sections/0018-discretionary-actions.md)
-- [Section 19: Breaches of statutory or contractual provisions](sections/0019-breaches-of-statutory-or-contractual-provisions.md)
-- [Section 20: Boundary disputes](sections/0020-boundary-disputes.md)
-- [Section 21: Boundary adjustments](sections/0021-boundary-adjustments.md)
-- [Section 22: Travelling stock](sections/0022-travelling-stock.md)
+- [Section 15: Stock limitations](sections/0015-stock-limitations.md)
+- [Section 16: Renewal of lease after expiry](sections/0016-renewal-of-lease-after-expiry.md)
+- [Section 17: Belated exchange of pastoral leases for reviewable leases](sections/0017-belated-exchange-of-pastoral-leases-for-reviewable-leases.md)
+
+*Occupation licences*
+
+- [Section 18: Tenure](sections/0018-tenure.md)
+- [Section 19: Term and expiry](sections/0019-term-and-expiry.md)
+
+*Permission under other enactments*
+
+- [Section 20: Permission under other enactments still needed](sections/0020-permission-under-other-enactments-still-needed.md)
+
+*Provisions relating to boundaries and stock movement*
+
+- [Section 21: Boundary disputes](sections/0021-boundary-disputes.md)
+- [Section 22: Boundary adjustments](sections/0022-boundary-adjustments.md)
+
+#### Subpart 3: Monitoring, strategic intentions, and reporting
+
+> Subpart 3 heading: inserted, on 17 November 2022, by section 8 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: inserted, on 17 November 2022, by section 8 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: inserted, on 17 November 2022, by section 8 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+
+*Monitoring*
+
+- [Section 22A: Chief executive to prepare monitoring framework](sections/0022a-chief-executive-to-prepare-monitoring-framework.md)
+- [Section 22B: Commissioner to monitor compliance by holders of reviewable leases or licences](sections/0022b-commissioner-to-monitor-compliance-by-holders-of-reviewable-leases-or.md)
+
+*Crown’s pastoral land strategic intentions document and reporting requirements*
+
+- [Section 22C: Strategic intentions document](sections/0022c-strategic-intentions-document.md)
+- [Section 22D: Commissioner must report summary of certain decisions](sections/0022d-commissioner-must-report-summary-of-certain-decisions.md)
+
+#### Subpart 4: Application of Land Act 1948
+
+> Subpart 4 heading: inserted, on 17 November 2022, by section 8 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: repealed, on 17 November 2022, by section 8 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
 
 *Application of Land Act 1948*
 
-- [Section 23: Application of Land Act 1948](sections/0023-application-of-land-act-1948.md)
+- [Section 23: Application of Land Act 1948 to this Part](sections/0023-application-of-land-act-1948-to-this-part.md)
 
 ### Part 1A: Setting rents for pastoral leases
 
@@ -192,6 +286,7 @@
 
 - [Section 86: Commissioner to review certain Crown land](sections/0086-commissioner-to-review-certain-crown-land.md)
 - [Section 87: Provisional consent of Minister of Conservation needed for some designations](sections/0087-provisional-consent-of-minister-of-conservation-needed-for-some-design.md)
+- [Section 87A: Approval of Minister needed for some designations](sections/0087a-approval-of-minister-needed-for-some-designations.md)
 - [Section 88: Certain provisions of Part 2 relating to preliminary proposals to apply](sections/0088-certain-provisions-of-part-2-relating-to-preliminary-proposals-to-appl.md)
 - [Section 89: Commissioner may adopt substantive proposals](sections/0089-commissioner-may-adopt-substantive-proposals.md)
 - [Section 90: Certain provisions of Part 2 relating to substantive proposals to apply](sections/0090-certain-provisions-of-part-2-relating-to-substantive-proposals-to-appl.md)
@@ -212,6 +307,55 @@
 - [Section 99: Commissioner to meet certain official costs](sections/0099-commissioner-to-meet-certain-official-costs.md)
 - [Section 100: Application of sections 17 and 18 of Land Act 1948](sections/0100-application-of-sections-17-and-18-of-land-act-1948.md)
 
+### Part 4A: Miscellaneous provisions
+
+> Part 4A: inserted, on 17 November 2022, by section 16 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: inserted, on 17 November 2022, by section 16 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: inserted, on 17 November 2022, by section 16 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: inserted, on 17 November 2022, by section 16 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: inserted, on 17 November 2022, by section 16 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+> Heading: inserted, on 17 November 2022, by section 16 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+
+*Recovery of remedial costs*
+
+- [Section 100A: Costs of remedial action](sections/0100a-costs-of-remedial-action.md)
+
+*Enforceable undertakings*
+
+- [Section 100B: Commissioner may accept enforceable undertakings](sections/0100b-commissioner-may-accept-enforceable-undertakings.md)
+- [Section 100C: Commissioner must give notice of decision and reasons](sections/0100c-commissioner-must-give-notice-of-decision-and-reasons.md)
+
+*Infringement offences*
+
+- [Section 100D: Infringement offences](sections/0100d-infringement-offences.md)
+- [Section 100E: Proceedings for infringement offences](sections/0100e-proceedings-for-infringement-offences.md)
+- [Section 100F: Who may issue infringement notices](sections/0100f-who-may-issue-infringement-notices.md)
+- [Section 100G: When infringement notice may be issued](sections/0100g-when-infringement-notice-may-be-issued.md)
+- [Section 100H: Revocation of infringement notice before payment made](sections/0100h-revocation-of-infringement-notice-before-payment-made.md)
+- [Section 100I: What infringement notice must contain](sections/0100i-what-infringement-notice-must-contain.md)
+- [Section 100J: How infringement notice may be served](sections/0100j-how-infringement-notice-may-be-served.md)
+- [Section 100K: Reminder notices](sections/0100k-reminder-notices.md)
+- [Section 100L: Payment of infringement fees](sections/0100l-payment-of-infringement-fees.md)
+- [Section 100M: Penalties for infringement offences](sections/0100m-penalties-for-infringement-offences.md)
+
+*Breaches relating to reviewable instruments*
+
+- [Section 100N: Breaches of statutory or contractual provisions](sections/0100n-breaches-of-statutory-or-contractual-provisions.md)
+
+*Further provisions relating to activities and regulations*
+
+- [Section 100O: Power to amend Schedule 1AB](sections/0100o-power-to-amend-schedule-1ab.md)
+- [Section 100P: Power to amend Schedule 1ABA](sections/0100p-power-to-amend-schedule-1aba.md)
+- [Section 100Q: Chief executive to review Schedule 1AB](sections/0100q-chief-executive-to-review-schedule-1ab.md)
+- [Section 100R: Regulations](sections/0100r-regulations.md)
+- [Section 100S: Chief executive or Commissioner may set standards and issue directives](sections/0100s-chief-executive-or-commissioner-may-set-standards-and-issue-directives.md)
+
 ### Part 5: Savings, and consequential amendments and repeals
 
 - [Section 101: Savings](sections/0101-savings.md)
@@ -222,6 +366,8 @@
 ### Schedules
 
 - [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
+- [Schedule 1AB: Classification of pastoral activities on pastoral land](schedules/0001ab-classification-of-pastoral-activities-on-pastoral-land.md)
+- [Schedule 1ABA: Criteria for considering whether activity necessary to enable lessee or licensee to exercise rights and obligations under lease or licence](schedules/0001aba-criteria-for-considering-whether-activity-necessary-to-enable-lessee-o/index.md)
 - [Schedule 1AC: Provisions of former Part 2 referred to elsewhere in this Act](schedules/0001ac-provisions-of-former-part-2-referred-to-elsewhere-in-this-act/index.md)
 - [Schedule 1: Consequential amendments to Land Act 1948](schedules/0001-consequential-amendments-to-land-act-1948.md)
 - [Schedule 2: Consequential repeals](schedules/0002-consequential-repeals.md)

@@ -41,5 +41,3 @@ Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (20
 Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012
 
 Walking Access Act 2008 (2008 No 101): section 82
-
-Property Law Act 2007 (2007 No 91): section 364(1)

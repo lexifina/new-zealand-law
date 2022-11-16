@@ -1,4 +1,4 @@
-# Section 4: Tenure
+# Section 13: Tenure
 
 A pastoral lease gives the holder—
 
@@ -9,3 +9,7 @@ A pastoral lease gives the holder—
 - **(c)** no right to the soil:
 
 - **(d)** no right to acquire the fee simple of any of the land.
+
+## History
+
+- Section 13: replaced, on 17 November 2022, by section 8 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).

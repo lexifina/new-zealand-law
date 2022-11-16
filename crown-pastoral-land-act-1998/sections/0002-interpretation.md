@@ -6,11 +6,7 @@ Unless the context requires otherwise, in this Act,—
 
 **base carrying capacity**, in relation to a pastoral lease, means the base carrying capacity of land as assessed or determined under Part 1A and under any regulations or rules made under Part 1A and that is expressed in stock units
 
-**Chief Surveyor**—
-
-- **(a)** means a person for the time being appointed under section 9 of the Survey Act 1986; and includes the deputy of a Chief Surveyor; and
-
-- **(b)** in relation to any land, or any subject matter affecting any land, means the Chief Surveyor of the land district (constituted under section 22 of the Land Act 1948) in which the land is situated
+**chief executive** means the chief executive of the department
 
 **commencement**, in relation to a reviewable instrument,—
 
@@ -48,7 +44,25 @@ Unless the context requires otherwise, in this Act,—
 
 **department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
+**discretionary pastoral activity** means an activity by a lessee or licensee of pastoral land that requires the consent of the Commissioner under section 10
+
 **ecosystem** means a system of interacting living organisms and their environment
+
+**effect**—
+
+- **(a)** includes the following effects, regardless of the scale, intensity, duration, or frequency of the effect:
+
+  - **(i)** any positive or adverse effect:
+
+  - **(ii)** any temporary or permanent effect:
+
+  - **(iii)** any past, present, or future effect:
+
+  - **(iv)** any cumulative effect which arises over time or in combination with other effects; and
+
+- **(b)** includes any potential effect of high probability; and
+
+- **(c)** includes any potential effect of low probability which has a high potential impact
 
 **expert determiner** means a person appointed as an expert determiner under section 23F(1)﻿(a)﻿(i)
 
@@ -82,11 +96,15 @@ Unless the context requires otherwise, in this Act,—
 
 - **(b)** includes bridging; clearing of broom, bush, gorse, scrub, or sweetbriar; constructing border dykes, head races, irrigation works, sheep dips, water races, water supplies, or water tanks; cultivation; draining; erecting any building; fencing (including rabbit-proof fencing); improving in any way the character or fertility of the soil; installing any electric lighting, electric power plant, or telephone; laying out and cultivating gardens; making embankments or protective works of any kind; planting with trees or live hedges; reclamation from swamps; roading; and sinking wells or bores
 
-**inherent value**, in relation to any land, means a value arising from—
+**inherent value**, in relation to any land,—
 
-- **(a)** a cultural, ecological, historical, recreational, or scientific attribute or characteristic of a natural resource in, on, forming part of, or existing by virtue of the conformation of, the land; or
+- **(a)** means a value that arises from an ecological, a landscape, a cultural, a heritage, or a scientific attribute or characteristic of a natural resource that—
 
-- **(b)** a cultural, historical, recreational, or scientific attribute or characteristic of a historic place on or forming part of the land
+  - **(i)** is in or forms part of the land or exists by virtue of the natural character of the land; or
+
+  - **(ii)** relates to a historic place on or forming part of the land; but
+
+- **(b)** does not include a pastoral farming activity
 
 **land** means land that is subject to a pastoral lease
 
@@ -119,6 +137,10 @@ and **natural resource** has a corresponding meaning
 **pastoral land** means Crown land for the time being so classified under section 51 of the Land Act 1948
 
 **pastoral lease** means a pastoral lease granted under section 66 of the Land Act 1948, and includes any renewal of that lease
+
+**permitted pastoral activity** means an activity by a lessee or licensee of pastoral land that does not require the consent of the Commissioner under section 10
+
+**prohibited pastoral activity** means an activity by a lessee or licensee of pastoral land that must not be undertaken on pastoral land
 
 **proposed activity**, in relation to a proposed concession, means activity proposed to be carried out under the concession
 
@@ -182,7 +204,11 @@ and **natural resource** has a corresponding meaning
 
 **stock unit** means the standard stock unit for the purposes of Part 1A defined by the Valuer-General under section 23O(1)﻿(a)﻿(iii)
 
+**Surveyor-General** has the same meaning as in section 4 of the Cadastral Survey Act 2002
+
 **sustainable management covenant** means a covenant reserved under section 97(1)
+
+**te Tiriti o Waitangi/the Treaty of Waitangi** means the Treaty as defined in section 2 of the Treaty of Waitangi Act 1975
 
 **undertake** includes cause to be undertaken
 
@@ -210,20 +236,29 @@ and **natural resource** has a corresponding meaning
 
 - Section 2 *approved plan*: amended, on 18 May 2022, by section 18 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 2 *base carrying capacity*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
+- Section 2 *chief executive*: inserted, on 17 November 2022, by section 6(1) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 2 *Chief Surveyor*: repealed, on 17 November 2022, by section 6(3) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 2 *Commissioner*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
 - Section 2 *Crown assessor*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
 - Section 2 *current carrying capacity*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
 - Section 2 *department*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
+- Section 2 *discretionary pastoral activity*: inserted, on 17 November 2022, by section 6(1) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 2 *effect*: inserted, on 17 November 2022, by section 6(1) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 2 *expert determiner*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
+- Section 2 *inherent value*: replaced, on 17 November 2022, by section 6(2) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 2 *land*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
 - Section 2 *lessee's assessor*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
 - Section 2 *Minister*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
 - Section 2 *pastoral lease*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
+- Section 2 *permitted pastoral activity*: inserted, on 17 November 2022, by section 6(1) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 2 *prohibited pastoral activity*: inserted, on 17 November 2022, by section 6(1) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 2 *protective mechanism* paragraph (a): amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
 - Section 2 *protective mechanism* paragraph (b): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 2 *rent review date*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
 - Section 2 *rental value*: repealed, on 6 July 2012, by section 4(2) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
 - Section 2 *stock unit*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
+- Section 2 *Surveyor-General*: inserted, on 17 November 2022, by section 6(1) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 2 *te Tiriti o Waitangi/the Treaty of Waitangi*: inserted, on 17 November 2022, by section 6(1) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 2 *Valuer-General*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
 - Section 2 *working day*: replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2 *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
