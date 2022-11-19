@@ -30,8 +30,6 @@ Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Privacy Act 2020 (2020 No 31): section 217
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
-
 End of Life Choice Act 2019 (2019 No 67): section 41
 
 Contempt of Court Act 2019 (2019 No 44): section 29
@@ -74,3 +72,5 @@ Human Tissue Act 2008 (2008 No 28): section 92
 Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): section 26
 
 Coroners Act 2006 Amendment Act 2007
+
+Coroners Act 2006 (2006 No 38): section 21B(3)

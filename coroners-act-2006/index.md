@@ -45,7 +45,7 @@
 *Preliminary inspections*
 
 - [Section 21A: Coroner may direct preliminary inspection](sections/0021a-coroner-may-direct-preliminary-inspection.md)
-- [Section 21B: Preliminary inspection must include taking of swabs in certain circumstances relating to COVID-19](sections/0021b-preliminary-inspection-must-include-taking-of-swabs-in-certain-circums.md)
+- [Section 21B: Preliminary inspection must include taking of swabs in certain circumstances relating to COVID-19](sections/0021b-preliminary-inspection-must-include-taking-of-swabs-in-certain-circums.md) *(repealed)*
 
 *Interests of families and other relevant people or organisations*
 
