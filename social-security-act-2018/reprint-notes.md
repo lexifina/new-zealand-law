@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65):
+Part 1
+
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104

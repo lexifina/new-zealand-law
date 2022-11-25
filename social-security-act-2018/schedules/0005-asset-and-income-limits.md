@@ -27,6 +27,7 @@
 | 7 | For a person who is in a relationship with or without dependent children |  | $909.81 |
 | 8 | For a sole parent with 1 dependent child |  | $760.08 |
 | 9 | For any other sole parent |  | $800.78 |
+| 9A | For the purposes only of section 67(e), the income limit for a community spouse or partner (as defined in Schedule 2) is the income limit in item 5, 6, 8, or 9 that would apply to them if they were single (and their other circumstances were unchanged). |  |  |
 
 > Schedule 5 Part 2 clause 5: amended, on 1 April 2022, by clause 8(3) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 
@@ -37,6 +38,8 @@
 > Schedule 5 Part 2 clause 8: amended, on 1 April 2022, by clause 8(3) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 
 > Schedule 5 Part 2 clause 9: amended, on 1 April 2022, by clause 8(3) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
+
+> Schedule 5 Part 2 clause 9A: inserted, on 26 November 2022, by section 10 of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
 
 ### Part 3: Disability allowance income limits
 

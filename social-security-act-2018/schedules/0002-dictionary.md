@@ -176,6 +176,24 @@ In this Act, unless the context otherwise requires,—
 
 **child with a serious disability** is defined in section 79 for the purposes of subpart 13 of Part 2
 
+**community spouse or partner**,—
+
+- **(a)** in section 17A (which is a guide to specified abatement exemptions), means—
+
+  - **(i)** for the purposes of section 17(3) of the New Zealand Superannuation and Retirement Income Act 2001, a person to whom section 17 of that Act applies; and
+
+  - **(ii)** for the purposes of section 173(3) of the Veterans’ Support Act 2014, a person to whom section 173 of that Act applies; and
+
+- **(b)** in sections 67(e) and 69(2A) and (2B), item 6A of Part 7 of Schedule 4, and item 9A of Part 2 of Schedule 5 (which are provisions about eligibility for, and the rate of, an accommodation supplement), means a person—
+
+  - **(i)** who is not receiving long-term residential care in a hospital or rest home; and
+
+  - **(ii)** whose spouse or partner—
+
+    - **(A)** is receiving long-term residential care in a hospital or rest home; and
+
+    - **(B)** is, or is not, a resident assessed as requiring care in respect of whom a funder is paying some or all of the cost of contracted care services under section 54, 55, 56, 57, or 58 of the Residential Care and Disability Support Services Act 2018
+
 **compensation or damages** is defined in section 197(5) for the purposes of section 197
 
 **competent institution** is defined in section 382 for the purposes of subpart 7 of Part 6
@@ -858,6 +876,8 @@ In this Act, unless the context otherwise requires,—
 
 **source deduction payment** is defined in section 349 for the purposes of sections 349 to 352
 
+**specified abatement exemptions** is defined in section 17A for the purposes of that section (which is a guide to specified abatement exemptions)
+
 **specified beneficiary** is defined in section 169 for the purposes of sections 164 to 167, 268, and 344(3)﻿(a)
 
 **specified benefit**—
@@ -1082,6 +1102,8 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *average ordinary time weekly earnings*: inserted, on 6 June 2019, by section 11(1) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 
+> Schedule 2 *community spouse or partner*: inserted, on 26 November 2022, by section 8 of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+
 > Schedule 2 *COVID-19 income relief payment*: repealed, on 11 February 2021, by clause 80(2) of Schedule 1.
 
 > Schedule 2 *COVID-19 Income Relief Payment Programme*: repealed, on 11 February 2021, by clause 80(2) of Schedule 1.
@@ -1133,6 +1155,8 @@ In this Act, unless the context otherwise requires,—
 > Schedule 2 *residential care services* paragraph (g): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 > Schedule 2 *responsible department* paragraph (b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+
+> Schedule 2 *specified abatement exemptions*: inserted, on 26 November 2022, by section 8 of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
 
 > Schedule 2 *specified benefit* paragraph (aa): inserted, on 9 November 2020, by section 42(2) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 

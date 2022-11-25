@@ -20,9 +20,14 @@ A person (**P**) is ineligible for an accommodation supplement (on the ground of
 
   - **(ii)** P’s care (other than care in P’s own home) is funded wholly or partly under that Act; or
 
-- **(e)** P is receiving New Zealand superannuation or a veteran’s pension and the total income of P and P’s spouse or partner (if any) is more than the applicable amount specified in Part 2 of Schedule 5.
+- **(e)** P is receiving New Zealand superannuation or a veteran’s pension and—
+
+  - **(i)** if P is not a community spouse or partner (as defined in Schedule 2), the total income of P and P’s spouse or partner (if any) is more than the applicable amount specified in Part 2 of Schedule 5; or
+
+  - **(ii)** if P is a community spouse or partner (as so defined), the total income of P alone (disregarding any income of P’s spouse or partner who is receiving long-term residential care in a hospital or rest home) is more than the applicable amount specified in Part 2 of Schedule 5.
 
 ## History
 
 - Section 67(b)﻿(i): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 67(d)﻿(i): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 67(e): replaced, on 26 November 2022, by section 5 of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).

@@ -167,3 +167,10 @@
 - [Clause 90: How MSD must decide transition period benefit application](0090-how-msd-must-decide-transition-period-benefit-application.md)
 - [Clause 91: How MSD must, after the changeover, treat existing affected caregiver](0091-how-msd-must-after-the-changeover-treat-existing-affected-caregiver.md)
 - [Clause 92: How MSD must respond to transition period change of circumstances](0092-how-msd-must-respond-to-transition-period-change-of-circumstances.md)
+
+### Part 8: Provisions relating to Social Security (Accommodation Supplement) Amendment Act 2022
+
+> Schedule 1 Part 8: inserted, on 26 November 2022, by section 7(a) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+
+- [Clause 93: Definitions for this Part](0093-definitions-for-this-part.md)
+- [Clause 94: Amendments apply only to specified existing or new recipients or applicants](0094-amendments-apply-only-to-specified-existing-or-new-recipients-or-appli.md)

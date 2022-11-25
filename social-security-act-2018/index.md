@@ -30,6 +30,7 @@
 - [Section 15: What this Part does](sections/0015-what-this-part-does.md)
 - [Section 16: Residential requirement](sections/0016-residential-requirement.md)
 - [Section 17: Rates](sections/0017-rates.md)
+- [Section 17A: Guide to specified abatement exemptions](sections/0017a-guide-to-specified-abatement-exemptions.md)
 - [Section 18: General limitation on receiving more than 1 benefit](sections/0018-general-limitation-on-receiving-more-than-1-benefit.md)
 - [Section 19: General limitation on receiving benefit: persons unlawfully resident or present in New Zealand and persons holding temporary entry class visa](sections/0019-general-limitation-on-receiving-benefit-persons-unlawfully-resident-or.md)
 
