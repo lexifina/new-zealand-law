@@ -18,6 +18,12 @@
 
 - **(3)** Any benefit payable to a person to whom this section applies is not subject to abatement in respect of any income of the person that has been included in a means assessment of the person’s spouse or partner under the Residential Care and Disability Support Services Act 2018.
 
+- **(3A)** In subsection (3), any **benefit**,—
+
+  - **(a)** has, under section 4(2) of this Act, the same meaning as it has in the Social Security Act 2018 (*see* Schedule 2 of that Act); and so
+
+  - **(b)** includes, for example, an accommodation supplement (as is explained in the guide in section 17A of that Act).
+
 - **(4)** This section applies despite anything to the contrary in this Act (except sections 19 and 21 to 35).
 
 ## History
@@ -35,4 +41,5 @@
 - Section 17(3): substituted, on 1 July 2005, by section 12(2) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 17(3): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 17(3): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 17(3A): inserted, on 26 November 2022, by section 11 of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
 - Section 17(4): inserted, on 9 November 2020, by section 16(2) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
