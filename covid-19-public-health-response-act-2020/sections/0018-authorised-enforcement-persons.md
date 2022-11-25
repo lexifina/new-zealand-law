@@ -1,6 +1,20 @@
 # Section 18: Authorised enforcement persons
 
-- **(1)** The Director-General may authorise a suitably qualified and trained person who is employed or engaged by the Crown or a Crown entity (if specified in Part 1 of Schedule 1 of the Crown Entities Act 2004), or a class of suitably qualified and trained persons who are employed or engaged by the Crown or a Crown entity (if specified in Part 1 of Schedule 1 of the Crown Entities Act 2004), to carry out any functions and powers of an enforcement officer under this Act.
+- **(1)** The Director-General may authorise a suitably qualified and trained person or class of suitably qualified and trained persons to carry out any functions and powers of an enforcement officer under this Act if the person or class of persons is employed or engaged by any of the following agencies:
+
+  - **(a)** WorkSafe New Zealand:
+
+  - **(b)** the Aviation Security Service:
+
+  - **(c)** the New Zealand Customs Service:
+
+  - **(d)** the New Zealand Defence Force:
+
+  - **(e)** a maritime security organisation (as defined by section 5 of the Maritime Security Act 2004):
+
+  - **(f)** the Ministry of Health:
+
+  - **(g)** Health New Zealand.
 
 - **(2)** An authorisation under subsection (1) must—
 
@@ -29,6 +43,7 @@
 ## History
 
 - Section 18 heading: amended, on 26 November 2021, by section 11(1) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 18(1): replaced, on 26 November 2022, by section 15 of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
 - Section 18(2)﻿(b)﻿(i): amended, on 26 November 2021, by section 11(2) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
 - Section 18(2)﻿(b)﻿(ii): amended, on 26 November 2021, by section 11(2) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
 - Section 18(4)﻿(b): amended, on 26 November 2021, by section 11(2) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).

@@ -1,7 +1,7 @@
 # Section 39: Section 94E amended (Termination of transition periods)
 
-After section 94E(7), insert:
+*[repealed]*
 
-- **(8)** Subsection (7) does not terminate any national transition period that relates to COVID-19 if a state of local emergency is declared as a result of an emergency that is not related to COVID-19.
+## History
 
-- **(9)** Subsection (8) is repealed when the COVID-19 Public Health Response Act 2020 is repealed.
+- Section 39: repealed, on 26 November 2022, by section 28 of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).

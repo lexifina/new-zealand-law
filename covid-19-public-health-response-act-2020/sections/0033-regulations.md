@@ -16,13 +16,7 @@
 
       - **(B)** $15,000, for any other person:
 
-  - **(b)** prescribing different penalties for different infringement offences or classes of infringement offences, defined in any way (including by the seriousness of the offence or whether it is a repeat offence), so that (for example)—
-
-    - **(i)** the regulations may prescribe a fixed infringement fee or fine, or different infringement fees or fines, for an infringement offence under section 32P(6) or 32T(3):
-
-    - **(ii)** a COVID-19 order may specify that an infringement offence specified in a COVID-19 order belongs to a certain class (with corresponding penalties):
-
-    - **(iii)** a rule made under section 32Q may specify that an infringement offence for a breach of the rule belongs to a certain class (with corresponding penalties):
+  - **(b)** prescribing different penalties for different infringement offences or classes of infringement offences, defined in any way (including by the seriousness of the offence or whether it is a repeat offence), so that (for example) a COVID-19 order may specify that an infringement offence belongs to a certain class and has corresponding penalties:
 
   - **(c)** prescribing the form of infringement notices and reminder notices, and the information to be included in the notices:
 
@@ -43,3 +37,4 @@
 ## History
 
 - Section 33: replaced, on 20 November 2021, by section 23 of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Section 33(1)﻿(b): replaced, on 26 November 2022, by section 24(4) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).

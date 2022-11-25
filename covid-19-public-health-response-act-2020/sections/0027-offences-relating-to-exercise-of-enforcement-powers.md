@@ -4,13 +4,9 @@
 
 - **(2)** A person commits an offence if the person intentionally fails to comply with a direction, prohibition, or restriction given or imposed under any of sections 21 to 24.
 
-- **(3)** A person commits an offence if the person—
+- **(3)**
 
-  - **(a)** fails to stop as soon as practicable when required to do so by a constable exercising the power under section 22(3) to stop a vehicle; and
-
-  - **(b)** knows or ought reasonably to have known that the person exercising the power is a constable.
-
-- **(4)** A person who commits an offence against any of subsections (1) to (3) is liable on conviction to,—
+- **(4)** A person who commits an offence against subsection (1) or (2) is liable on conviction to,—
 
   - **(a)** for an individual,—
 
@@ -22,4 +18,6 @@
 
 ## History
 
+- Section 27(3): repealed, on 26 November 2022, by section 22(1) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
 - Section 27(4): replaced, on 20 November 2021, by section 14 of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Section 27(4): amended, on 26 November 2022, by section 22(2) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).

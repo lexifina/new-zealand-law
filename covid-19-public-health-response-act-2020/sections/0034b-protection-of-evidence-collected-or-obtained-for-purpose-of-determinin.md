@@ -1,8 +1,8 @@
-# Section 34B: Protection of evidence collected or obtained for purpose of determining whether person is vaccinated or has complied with Act or COVID-19 order
+# Section 34B: Protection of evidence collected or obtained for purpose of determining whether person has complied with Act or COVID-19 order
 
-- **(1)** Despite anything in the Privacy Act 2020, personal information about an identifiable individual that is collected or obtained by any person for the purpose of determining whether the individual is vaccinated, has been issued with a COVID-19 vaccination certificate, or has complied with this Act or a COVID-19 order may not be held, stored, used, or disclosed by the person except for the purposes of—
+- **(1)** Despite anything in the Privacy Act 2020, personal information about an identifiable individual that is collected or obtained by any person for the purpose of determining whether the individual has complied with this Act or a COVID-19 order may not be held, stored, used, or disclosed by the person except for the purposes of—
 
-  - **(a)** ascertaining whether the individual is vaccinated or has been issued with a COVID-19 vaccination certificate; or
+  - **(a)**
 
   - **(b)** demonstrating or ascertaining compliance with this Act or a COVID-19 order; or
 
@@ -27,3 +27,6 @@
 ## History
 
 - Section 34B: inserted, on 26 November 2021, by section 15 of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 34B heading: amended, on 26 November 2022, by section 27(1) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
+- Section 34B(1): amended, on 26 November 2022, by section 27(2) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
+- Section 34B(1)﻿(a): amended, on 26 November 2022, by section 27(3) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).

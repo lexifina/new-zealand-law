@@ -12,11 +12,7 @@
 
   - **(b)** for any other person, a fine not exceeding $15,000.
 
-- **(3)** A person commits an infringement offence if the person—
-
-  - **(a)** does anything specified as an infringement offence in this Act or a COVID-19 order; or
-
-  - **(b)** breaches a rule made under section 32Q.
+- **(3)** A person commits an infringement offence if the person does anything specified as an infringement offence in this Act or a COVID-19 order.
 
 - **(4)** A person who commits an infringement offence is liable to—
 
@@ -35,4 +31,5 @@
 ## History
 
 - Section 26: replaced, on 20 November 2021, by section 13 of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Section 26(3): replaced, on 26 November 2022, by section 21(2) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
 - Section 26(4): inserted, on 4 December 2021, by section 13 of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).

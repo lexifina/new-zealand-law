@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66):
+Part 1
+
 COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51):
 Part 1
 

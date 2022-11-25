@@ -1,9 +1,7 @@
 # Section 17A: Application of this subpart
 
-- **(1)** The duties set out in this subpart apply only if a COVID-19 order is made under section 11AB(1)﻿(a).
-
-- **(2)** Nothing in this subpart applies to a person to whom the same, or substantially the same, duty is imposed in relation to COVID-19 vaccinations by an order made under section 11.
+*[repealed]*
 
 ## History
 
-- Section 17A: inserted, on 26 November 2021, by section 9 of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 17A: repealed, on 26 November 2022, by section 14 of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).

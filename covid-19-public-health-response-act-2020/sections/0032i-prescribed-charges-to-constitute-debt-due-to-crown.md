@@ -1,7 +1,7 @@
 # Section 32I: Prescribed charges to constitute debt due to Crown
 
-A prescribed charge or part of a charge that is not paid by the due date is recoverable in a court of competent jurisdiction as a debt to the Crown.
+*[repealed]*
 
 ## History
 
-- Section 32I: inserted, on 6 August 2020, by section 8 of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 32I: repealed, on 26 November 2022, by section 23 of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).

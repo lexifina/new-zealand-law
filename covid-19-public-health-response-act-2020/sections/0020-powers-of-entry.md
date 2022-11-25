@@ -2,9 +2,9 @@
 
 - **(1)** An enforcement officer may enter, without a warrant, any land, building, craft, vehicle, place, or thing if they have reasonable grounds to believe that a person is failing to comply with any aspect of a COVID-19 order.
 
-- **(2)** However, subsection (1) does not apply to a private dwellinghouse.
+- **(2)** However, subsection (1) does not apply to a private dwellinghouse or marae.
 
-- **(3)** A constable may enter a private dwellinghouse without warrant only if they have reasonable grounds to believe that people have gathered there in contravention of a COVID-19 order and entry is necessary for the purpose of giving a direction under section 21.
+- **(3)**
 
 - **(4)** A constable exercising a power of entry under this section may use reasonable force in order to effect entry into or onto the land, building, craft, vehicle, place, or thing if, following a request, a person present refuses entry or does not allow entry within a reasonable time.
 
@@ -18,9 +18,11 @@
 
   - **(b)** a description of any other action undertaken.
 
-- **(8)** If a marae is entered under subsection (1), the person exercising the power must also send a copy of the report referred to in subsection (5) or (6) (as the case may be) to the committee of the relevant marae.
+- **(8)**
 
 ## History
 
 - Section 20(1): amended, on 6 August 2020, by section 10 of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
-- Section 20(3): amended, on 6 August 2020, by section 10 of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 20(2): amended, on 26 November 2022, by section 16(1) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
+- Section 20(3): repealed, on 26 November 2022, by section 16(2) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
+- Section 20(8): repealed, on 26 November 2022, by section 16(2) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).

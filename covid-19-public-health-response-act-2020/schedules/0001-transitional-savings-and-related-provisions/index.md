@@ -30,3 +30,9 @@
 - [Clause 11: Savings provision for COVID-19 Public Health Response (Air Border) Order (No 2) 2020](0011-savings-provision-for-covid-19-public-health-response-air-border-order.md)
 - [Clause 12: Transitional provision for specified COVID-19 vaccination exemption criteria](0012-transitional-provision-for-specified-covid-19-vaccination-exemption-cr.md)
 - [Clause 13: Penalties for infringement offences committed before commencement of section 26(4)](0013-penalties-for-infringement-offences-committed-before-commencement-of-s.md)
+
+### Part 4: Provisions relating to COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022
+
+> Schedule 1 Part 4: inserted, on 26 November 2022, by section 29(a) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
+
+- [Clause 14: Savings provision relating to cost recovery of MIQ charges](0014-savings-provision-relating-to-cost-recovery-of-miq-charges.md)

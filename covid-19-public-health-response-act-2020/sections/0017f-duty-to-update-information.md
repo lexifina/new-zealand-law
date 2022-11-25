@@ -1,7 +1,7 @@
 # Section 17F: Duty to update information
 
-If an affected worker has provided information to a PCBU under this subpart, the affected worker must ensure that the information is updated as soon as practicable after it changes.
+*[repealed]*
 
 ## History
 
-- Section 17F: inserted, on 26 November 2021, by section 9 of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 17F: repealed, on 26 November 2022, by section 14 of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).

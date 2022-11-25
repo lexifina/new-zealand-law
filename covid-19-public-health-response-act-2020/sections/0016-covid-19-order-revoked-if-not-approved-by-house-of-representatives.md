@@ -1,6 +1,6 @@
-# Section 16: COVID-19 order made by Minister revoked if not approved by House of Representatives
+# Section 16: COVID-19 order revoked if not approved by House of Representatives
 
-- **(1)** A COVID-19 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period.
+- **(1)** A COVID-19 order is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period.
 
 - **(2)** The **relevant period** is the longer of the following:
 
@@ -22,7 +22,9 @@
 
 ## History
 
+- Section 16 heading: amended, on 26 November 2022, by section 13(1) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
 - Section 16 heading: amended, on 6 August 2020, by section 10 of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 16(1): amended, on 26 November 2022, by section 13(2) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
 - Section 16(1): amended, on 6 August 2020, by section 10 of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 16(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 16(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

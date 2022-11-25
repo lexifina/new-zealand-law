@@ -10,7 +10,7 @@ The purpose of this Act is to support a public health response to COVID-19 that�
 
 - **(ca)** allows social, economic, and other factors to be taken into account where it is relevant to do so; and
 
-- **(cb)** is economically sustainable and allows for the recovery of MIQF costs; and
+- **(cb)** is economically sustainable; and
 
 - **(d)** has enforceable measures, in addition to the relevant voluntary measures and public health and other guidance that also support that response.
 
@@ -18,3 +18,4 @@ The purpose of this Act is to support a public health response to COVID-19 that�
 
 - Section 4(ca): inserted, on 6 August 2020, by section 4 of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 4(cb): inserted, on 6 August 2020, by section 4 of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 4(cb): amended, on 26 November 2022, by section 5 of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
