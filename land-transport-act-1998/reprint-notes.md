@@ -21,7 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Land Transport Act 1998 (1998 No 110): sections 139(13), 210(7)
+Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64):
+Part 1
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
@@ -169,3 +170,5 @@ Land Transport (Commencement of Repeals) Order (No 2) 1999
 Land Transport (Commencement of Provisions) Order 1999
 
 Land Transport (Commencement of Repeals) Order 1999
+
+Land Transport Act 1998 (1998 No 110): sections 139(13), 210(7)

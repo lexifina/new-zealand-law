@@ -67,6 +67,13 @@
 - [Clause 20: Interpretation](0020-interpretation.md)
 - [Clause 21: Transitional provision concerning regulations relating to motor vehicle labelling](0021-transitional-provision-concerning-regulations-relating-to-motor-vehicl.md)
 
+### Part 5: Provisions relating to Land Transport (Clean Vehicles) Amendment Act (No 2) 2022
+
+> Schedule 1 Part 5: inserted, on 26 November 2022, by section 8 of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
+
+- [Clause 22: Transitional provision applying to vehicles imported before 1 June 2023 by category 2 light vehicle importers](0022-transitional-provision-applying-to-vehicles-imported-before-1-june-202.md)
+- [Clause 23: Deferred date for transfer of credits under section 184](0023-deferred-date-for-transfer-of-credits-under-section-184.md)
+
 ## History
 
 - Schedule 1: inserted, on 11 August 2017, by section 109(1) of the Land Transport Amendment Act 2017 (2017 No 34).

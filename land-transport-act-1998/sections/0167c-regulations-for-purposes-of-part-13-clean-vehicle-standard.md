@@ -36,9 +36,9 @@
 
   - **(m)** prescribing procedures and requirements for deferring an obligation to meet carbon dioxide emissions targets:
 
-  - **(n)** providing for the refund or waiver, or enabling the refund or waiver, of charges imposed under section 177:
+  - **(n)** providing for the refund or waiver, or enabling the refund or waiver, of charges imposed under section 177 or 182:
 
-  - **(o)** providing for unpaid charges under section 177 to be recoverable as a debt due to the Crown:
+  - **(o)** providing for unpaid charges under section 177 or 182 to be recoverable as a debt due to the Crown:
 
   - **(p)** prescribing information to be contained in carbon dioxide accounts:
 
@@ -89,3 +89,5 @@
 ## History
 
 - Section 167C: inserted, on 23 February 2022, by section 8 of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 167C(1)﻿(n): amended, on 26 November 2022, by section 4(1) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
+- Section 167C(1)﻿(o): amended, on 26 November 2022, by section 4(2) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
