@@ -10,7 +10,7 @@
 
     - **(ii)** an NSI certificate issued under section 41 in respect of the information; or
 
-    - **(iii)** both the certification referred to in paragraph (a) and the certificate referred to in paragraph (b); or
+    - **(iii)** both the certification referred to in subparagraph (i) and the certificate referred to in subparagraph (ii); or
 
   - **(b)** the court, in any other case, is satisfied that the information to which the SI application relates is national security information.
 
