@@ -1,0 +1,3 @@
+# Section 23: Principal Act
+
+This subpart amends the Residential Tenancies Act 1986.
