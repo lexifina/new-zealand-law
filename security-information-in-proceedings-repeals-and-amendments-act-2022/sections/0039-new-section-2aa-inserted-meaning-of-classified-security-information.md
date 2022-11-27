@@ -22,7 +22,7 @@ After section 2, insert:
 
     - **(ii)** disclosure of the information would be disclosure of a kind specified in subsection (3).
 
-- **(2)** Information falls within subsection (1)﻿(b)﻿(i) if it—
+- **(2)** Information falls within subsection (1)﻿(c)﻿(i) if it—
 
   - **(a)** might lead to the identification of, or provide details of,—
 
@@ -36,7 +36,7 @@ After section 2, insert:
 
   - **(c)** has been provided to the specified agency by the Government of another country or by an agency of such a Government or by an international organisation, and is information that cannot be disclosed by the specified agency because the Government, agency, or organisation that provided the information will not consent to the disclosure.
 
-- **(3)** Disclosure of information falls within subsection (1)﻿(b)﻿(ii) if the disclosure would be likely—
+- **(3)** Disclosure of information falls within subsection (1)﻿(c)﻿(ii) if the disclosure would be likely—
 
   - **(a)** to prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand; or
 
