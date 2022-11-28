@@ -1,4 +1,4 @@
-# Clause 17: Penalties for forestry activities before 2023 with liability for lower amounts
+# Clause 17: Penalties for forestry activities before 2025 with liability for lower amounts
 
 - **(1)** This clause applies if—
 
@@ -6,7 +6,7 @@
 
   - **(b)** that liability to surrender or repay the units resulted from—
 
-    - **(i)** a forestry activity carried out before 1 January 2023; and
+    - **(i)** a forestry activity carried out before 1 January 2025; and
 
     - **(ii)** 1 or more of the following things in relation to the forestry activity:
 
@@ -14,7 +14,7 @@
 
       - **(B)** an emissions return without an emissions return period and under which the liability is less than 25,000 units:
 
-      - **(C)** any other requirement in this Act (for example, the requirement to repay units under section 125 or any requirement to surrender units equal to a unit balance) and under which the liability is less than 25,000 units.
+      - **(C)** any other requirement in this Act or secondary legislation made under this Act (for example, the requirement to repay units under section 125 or any requirement to surrender units equal to a unit balance) and under which the liability is less than 25,000 units.
 
 - **(2)** Under this clause, instead of new section 134 (and other new provisions of this Act that refer to that section) applying, the following provisions apply to the person with the modifications specified:
 
@@ -87,3 +87,6 @@
 ## History
 
 - Schedule 1AA clause 17: inserted, on 1 January 2021, by section 232(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Schedule 1AA clause 17 heading: amended, on 29 November 2022, by section 4(1) of the Climate Change Response (Extension of Penalty Transition for Forestry Activities with Low Volume Emissions Liabilities) Amendment Act 2022 (2022 No 68).
+- Schedule 1AA clause 17(1)﻿(b)﻿(i): amended, on 29 November 2022, by section 4(2) of the Climate Change Response (Extension of Penalty Transition for Forestry Activities with Low Volume Emissions Liabilities) Amendment Act 2022 (2022 No 68).
+- Schedule 1AA clause 17(1)﻿(b)﻿(ii)﻿(C): amended, on 29 November 2022, by section 4(3) of the Climate Change Response (Extension of Penalty Transition for Forestry Activities with Low Volume Emissions Liabilities) Amendment Act 2022 (2022 No 68).

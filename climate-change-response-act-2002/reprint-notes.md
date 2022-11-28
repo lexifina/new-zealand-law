@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Climate Change Response (Extension of Penalty Transition for Forestry Activities with Low Volume Emissions Liabilities) Amendment Act 2022
+
 COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42):
 Schedule 3 Part 1
 

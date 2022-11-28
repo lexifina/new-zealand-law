@@ -45,7 +45,7 @@
 
 - [Clause 15: Existing regulations about price of carbon](0015-existing-regulations-about-price-of-carbon.md)
 - [Clause 16: Penalties](0016-penalties.md)
-- [Clause 17: Penalties for forestry activities before 2023 with liability for lower amounts](0017-penalties-for-forestry-activities-before-2023-with-liability-for-lower.md)
+- [Clause 17: Penalties for forestry activities before 2025 with liability for lower amounts](0017-penalties-for-forestry-activities-before-2025-with-liability-for-lower.md)
 
 ## History
 
