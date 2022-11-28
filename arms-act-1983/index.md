@@ -147,6 +147,7 @@
 - [Section 24C: Special condition of firearms licence relating to sale or supply of ammunition](sections/0024c-special-condition-of-firearms-licence-relating-to-sale-or-supply-of-am.md)
 - [Section 24D: Breach of conditions to which firearms licence is subject](sections/0024d-breach-of-conditions-to-which-firearms-licence-is-subject.md)
 - [Section 25: Duration of firearms licence](sections/0025-duration-of-firearms-licence.md)
+- [Section 25A: Application for new firearms licence made by holder of current licence](sections/0025a-application-for-new-firearms-licence-made-by-holder-of-current-licence.md)
 - [Section 26: Production of firearms licence](sections/0026-production-of-firearms-licence.md)
 - [Section 27: Surrender and revocation of firearms licence](sections/0027-surrender-and-revocation-of-firearms-licence.md)
 - [Section 27A: Family violence and firearms licences](sections/0027a-family-violence-and-firearms-licences.md) *(repealed)*

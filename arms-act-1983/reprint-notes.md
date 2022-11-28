@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Arms (Licence Holders' Applications for New Licences) Amendment Act 2022
+
 Firearms Prohibition Orders Legislation Act 2022 (2022 No 41):
 Part 1
 

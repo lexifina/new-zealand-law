@@ -33,6 +33,13 @@
 - [Clause 18: Compensation for specified items delivered to Police](0018-compensation-for-specified-items-delivered-to-police.md)
 - [Clause 19: Regulations establishing compensation for delivery of specified items to Police](0019-regulations-establishing-compensation-for-delivery-of-specified-items.md)
 
+### Part 3: Provisions relating to Arms (Licence Holders' Applications for New Licences) Amendment Act 2022
+
+> Schedule 1 Part 3: inserted, on 29 November 2022, by section 6 of the Arms (Licence Holders' Applications for New Licences) Amendment Act 2022 (2022 No 69).
+
+- [Clause 20: Application made by firearms licence holder for new licence pending on commencement date](0020-application-made-by-firearms-licence-holder-for-new-licence-pending-on.md)
+- [Clause 21: Endorsements to continue in force](0021-endorsements-to-continue-in-force.md)
+
 ## History
 
 - Schedule 1: replaced, on 12 April 2019, by section 72 of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).

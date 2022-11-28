@@ -8,6 +8,8 @@
 
   - **(c)** posted in a letter addressed to that person by name at that person's last known place of abode or business or at an address specified by that person for the purpose of any application made under this Act; or
 
+  - **(ca)** transmitted to an electronic address that the person has provided as an address for service; or
+
   - **(d)** made available to that person electronically through the registry, so long as an email is sent to an address supplied by the person to tell them that the notice or other document has been made available and the person has agreed to receive notices or documents in that way.
 
 - **(2)** Without limiting the provisions of subsection (1), any notice or other document required or authorised by this Act to be served on or given to any person shall be deemed to have been duly served on or given to that person if it is given—
@@ -35,6 +37,7 @@
 ## History
 
 - Section 72A: inserted, on 1 November 1992, by section 30 of the Arms Amendment Act 1992 (1992 No 95).
+- Section 72A(1)﻿(ca): inserted, on 29 November 2022, by section 7 of the Arms (Licence Holders' Applications for New Licences) Amendment Act 2022 (2022 No 69).
 - Section 72A(1)﻿(d): inserted, on 25 June 2020, by section 98 of the Arms Legislation Act 2020 (2020 No 23).
 - Section 72A(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 72A(6): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
