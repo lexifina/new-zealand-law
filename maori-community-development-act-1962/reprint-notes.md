@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Māori Purposes Act 2022 (2022 No 73): section 33
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Public Service Act 2020 (2020 No 40): section 135
