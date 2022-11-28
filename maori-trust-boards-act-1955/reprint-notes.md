@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Māori Purposes Act 2022 (2022 No 73): sections 22–30
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Public Service Act 2020 (2020 No 40): section 135
@@ -72,8 +74,6 @@ Rural Banking and Finance Corporation Amendment Act 1982 (1982 No 28): section
 Maori Purposes Act 1981 (1981 No 112): section 7
 
 Judicature Amendment Act 1979 (1979 No 124): section 12
-
-Maori Purposes Act 1977 (1977 No 103): section 8
 
 Maori Purposes Act (No 2) 1973 (1973 No 106): section 21(b)
 

@@ -134,10 +134,12 @@
 - [Section 38: Mortgages to Boards](sections/0038-mortgages-to-boards.md)
 - [Section 39: Assignment of rents to Boards](sections/0039-assignment-of-rents-to-boards.md)
 - [Section 40: Change of name not to affect rights or obligations](sections/0040-change-of-name-not-to-affect-rights-or-obligations.md)
-- [Section 41: Fees and travelling allowances](sections/0041-fees-and-travelling-allowances.md)
+- [Section 41: Remuneration of members](sections/0041-remuneration-of-members.md)
 - [Section 41A: Payments to Maori Trust Boards by Crown not to constitute income for taxation purposes](sections/0041a-payments-to-maori-trust-boards-by-crown-not-to-constitute-income-for-t.md)
 
 ### Part 3: Elections
+
+> Heading: amended, on 29 November 2022, by section 26 of the Māori Purposes Act 2022 (2022 No 73).
 
 
 *Roll of beneficiaries*
@@ -154,12 +156,12 @@
 - [Section 48: Necessity for elections](sections/0048-necessity-for-elections.md)
 - [Section 49: Names of persons elected to be transmitted to chief executive of the Ministry of Maori Development](sections/0049-names-of-persons-elected-to-be-transmitted-to-chief-executive-of-the-m.md)
 
-*Election by postal ballot*
+*Election by postal ballot or electronic voting*
 
-- [Section 50: Elections to be by postal ballot unless regulations provide otherwise](sections/0050-elections-to-be-by-postal-ballot-unless-regulations-provide-otherwise.md)
-- [Section 51: Ballot papers to be sent out](sections/0051-ballot-papers-to-be-sent-out.md)
+- [Section 50: Elections to be by postal ballot or electronic vote unless regulations provide otherwise](sections/0050-elections-to-be-by-postal-ballot-or-electronic-vote-unless-regulations.md)
+- [Section 51: Ballot papers and electronic voting to be made available](sections/0051-ballot-papers-and-electronic-voting-to-be-made-available.md)
 - [Section 52: Returning Officer](sections/0052-returning-officer.md)
-- [Section 53: Results of ballots](sections/0053-results-of-ballots.md)
+- [Section 53: Results of voting](sections/0053-results-of-voting.md)
 - [Section 53A: Investigation of conduct and result of election](sections/0053a-investigation-of-conduct-and-result-of-election.md)
 
 *Minor irregularities at elections*
