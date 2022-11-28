@@ -10,7 +10,7 @@
 
 - [Section 2: Commencement](sections/0002-commencement.md)
 - [Section 3: Interpretation](sections/0003-interpretation.md)
-- [Section 4: Permit required to enter on lake or fish in lake or stream](sections/0004-permit-required-to-enter-on-lake-or-fish-in-lake-or-stream.md)
+- [Section 4: Permit required to enter Lake or fish in Lake](sections/0004-permit-required-to-enter-lake-or-fish-in-lake.md)
 - [Section 5: Fees for entry permits](sections/0005-fees-for-entry-permits.md)
 - [Section 6: Holder of entry permit not to enter on private land without consent](sections/0006-holder-of-entry-permit-not-to-enter-on-private-land-without-consent.md)
 - [Section 7: Wardens](sections/0007-wardens.md)

@@ -12,17 +12,17 @@
 
   - **(d)** prescribing the extent to which beneficial owners under the Trust and persons having a beneficial interest in any land bordering on the Lake or in the bed of the Lake may fish in and upon the Lake:
 
-  - **(e)** empowering the Trustees from time to time to fix the daily limits of numbers and types of fish to be taken in the Lake, and to specify the size, type, and numbers of fish that may be taken during any given period:
+  - **(e)** empowering the Trustees to—
 
-    provided that the Trustees shall not be entitled, pursuant to any such regulations, to fix a limit of numbers and types of fish that may be taken on any day or during any period in excess of the limit in that behalf for the time being fixed in respect of the Taupo Trout Fishing District by regulations made under any Act:
+    - **(i)** fix the daily limits of numbers and types of fish that may be taken in the Lake; and
 
-    provided also that the Trustees shall not be entitled, pursuant to any such regulations, to fix a size limit of fish that may be taken which differs from the limit in that behalf for the time being fixed in respect of the Taupo Trout Fishing District by regulations made under any Act:
+    - **(ii)** specify the size, type, and numbers of fish that may be taken during any given period:
 
   - **(f)** prescribing the powers of wardens and stipendiary rangers:
 
   - **(g)** prescribing the manner in which the Trustees shall give public notice of the number of entry permits that may from time to time be issued, the fees payable for entry permits, the conditions on which entry permits are issued and any alterations in those conditions, and such other matters as are specified in the regulations:
 
-  - **(h)** prescribing fines not exceeding $100 for offences against the regulations.
+  - **(h)** prescribing fines not exceeding $5,000 for offences against the regulations.
 
 - **(3)** No regulations made under this section shall be deemed to be invalid solely on the ground that they delegate to the Trustees any powers, including the power from time to time to impose or vary limits as to the size, species, and number of the fish that may be taken from the Lake during any prescribed period, or any other matters affecting the management and control of the Lake.
 
@@ -38,7 +38,8 @@
 
 - Section 15(2)﻿(a): amended, on 21 December 1977, by section 9(4) of the Maori Purposes Act 1977 (1977 No 103).
 - Section 15(2)﻿(d): substituted, on 21 December 1977, by section 9(4) of the Maori Purposes Act 1977 (1977 No 103).
-- Section 15(2)﻿(e): amended, on 21 December 1977, by section 9(4) of the Maori Purposes Act 1977 (1977 No 103).
+- Section 15(2)﻿(e): replaced, on 29 November 2022, by section 19(1) of the Māori Purposes Act 2022 (2022 No 73).
+- Section 15(2)﻿(h): amended, on 29 November 2022, by section 19(2) of the Māori Purposes Act 2022 (2022 No 73).
 - Section 15(3): amended, on 21 December 1977, by section 9(4) of the Maori Purposes Act 1977 (1977 No 103).
 - Section 15(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 15(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
