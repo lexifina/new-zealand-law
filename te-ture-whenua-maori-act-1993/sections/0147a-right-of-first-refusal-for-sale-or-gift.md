@@ -30,7 +30,7 @@
 
   - **(a)** reasonable; and
 
-  - **(b)** no less than 15 working days after the day on which the notice is first published.
+  - **(b)** no less than 20 working days after the day on which the notice is first published.
 
 - **(6)** For a sale,—
 
@@ -47,5 +47,6 @@
 - Section 147A(3): inserted, on 6 February 2021, by section 41 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 147A(4): inserted, on 6 February 2021, by section 41 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 147A(5): inserted, on 6 February 2021, by section 41 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 147A(5)﻿(b): amended, on 29 November 2022, by section 6 of the Māori Purposes Act 2022 (2022 No 73).
 - Section 147A(6): inserted, on 6 February 2021, by section 41 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 147A(7): inserted, on 6 February 2021, by section 41 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).

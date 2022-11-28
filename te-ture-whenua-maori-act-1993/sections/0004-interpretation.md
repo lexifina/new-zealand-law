@@ -44,6 +44,8 @@ In this Act, unless the context otherwise requires,—
 
 **applicable financial reporting standard** has the same meaning as in section 5 of the Financial Reporting Act 2013
 
+**audiovisual link** means facilities that enable both audio and visual communication
+
 **beneficial estate** or **beneficial interest** does not include an estate or interest vested in any person by way of trust, mortgage, or charge
 
 **block**, in relation to any Maori freehold land, means the whole parcel of land comprised and described in an instrument of title
@@ -174,6 +176,8 @@ In this Act, unless the context otherwise requires,—
 
 **roading powers**, in relation to a specified development project (or a road within one), has the same meaning as in section 9 of the Urban Development Act 2020
 
+**Ruapuha Uekaha Hapū Trust** means the trust of that name constituted by the Maori Land Court on 2 October 1990 under section 438 of the Maori Affairs Act 1953 and continued under section 354 of this Act
+
 **specified development project** has the same meaning as in section 9 of the Urban Development Act 2020
 
 **State Loan Department** means—
@@ -211,6 +215,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *alienation* paragraph (c)﻿(iv): amended, on 11 April 2001, by section 3(1) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
 - Section 4 *applicable auditing and assurance standard*: inserted, on 1 April 2014, by section 119 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 *applicable financial reporting standard*: inserted, on 1 April 2014, by section 119 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4 *audiovisual link*: inserted, on 29 November 2022, by section 5 of the Māori Purposes Act 2022 (2022 No 73).
 - Section 4 *Chief Surveyor*: repealed, on 6 February 2021, by section 4(1) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 4 *Chief Justice*: inserted, on 1 March 2017, by section 4 of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 - Section 4 *common marine and coastal area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -235,6 +240,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *order* paragraph (a)﻿(iv): amended, on 1 January 2005, by section 5(1) of Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
 - Section 4 *Registrar*: amended, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 4 *roading powers*: inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).
+- Section 4 *Ruapuha Uekaha Hapū Trust*: inserted, on 29 November 2022, by section 5 of the Māori Purposes Act 2022 (2022 No 73).
 - Section 4 *specified development project*: inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).
 - Section 4 *specified not-for-profit entity*: repealed, on 12 May 2017, by section 19(3) of the Māori Purposes Act 2017 (2017 No 18).
 - Section 4 *State Loan Department* paragraph (a): substituted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

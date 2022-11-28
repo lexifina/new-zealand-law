@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Māori Purposes Act 2022 (2022 No 73):
+Part 1
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): sections 80–81

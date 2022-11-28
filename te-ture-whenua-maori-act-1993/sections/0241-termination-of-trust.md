@@ -16,7 +16,10 @@
 
   - **(b)** any persons who, at the date of the order, are successors of any of the persons who were, at the creation of the trust, the beneficial owners of the land or the part of the land or the interest in the land.
 
+- **(3)** This section does not apply in respect of the Ruapuha Uekaha Hapū Trust.
+
 ## History
 
 - Section 241(1): amended, on 1 July 1994, by section 22 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
 - Section 241(1A): inserted, on 6 February 2021, by section 53 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 241(3): inserted, on 29 November 2022, by section 9 of the Māori Purposes Act 2022 (2022 No 73).

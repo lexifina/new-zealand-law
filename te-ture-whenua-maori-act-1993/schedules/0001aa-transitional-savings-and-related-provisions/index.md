@@ -18,6 +18,14 @@
 - [Clause 4: Judges are mediators until other mediators provided for](0004-judges-are-mediators-until-other-mediators-provided-for.md)
 - [Clause 5: Existing Maori reservations](0005-existing-maori-reservations.md)
 
+### Part 3: Provisions relating to Māori Purposes Act 2022
+
+> Schedule 1AA Part 3: inserted, on 29 November 2022, by section 12(a) of the Māori Purposes Act 2022 (2022 No 73).
+
+- [Clause 6: Meaning of commencement date](0006-meaning-of-commencement-date.md)
+- [Clause 7: Deadline for receiving tenders for land subject to right of first refusal](0007-deadline-for-receiving-tenders-for-land-subject-to-right-of-first-refu.md)
+- [Clause 8: Notice of general meeting specifying intention to propose special resolution](0008-notice-of-general-meeting-specifying-intention-to-propose-special-reso.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 12 May 2017, by section 25 of the Māori Purposes Act 2017 (2017 No 18).

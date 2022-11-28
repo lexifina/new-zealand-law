@@ -12,6 +12,9 @@
 
   - **(c)** terminate the trust if the court is satisfied that there is a sufficient degree of support for termination among the beneficiaries.
 
+- **(4)** Subsection (3)﻿(c) does not apply in respect of the Ruapuha Uekaha Hapū Trust.
+
 ## History
 
 - Section 231: substituted, on 1 July 2002, by section 34 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 231(4): inserted, on 29 November 2022, by section 8 of the Māori Purposes Act 2022 (2022 No 73).
