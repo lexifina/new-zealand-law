@@ -342,6 +342,8 @@
 
 > Heading: repealed, on 10 May 2015, by section 64 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 
+> Heading: inserted, on 30 November 2022, by section 9 of the Statutes Amendment Act 2022 (2022 No 75).
+
 
 *Exceptions in relation to hunting or killing*
 
@@ -373,6 +375,10 @@
 *Consultation*
 
 - [Section 184: Consultation](sections/0184-consultation.md)
+
+*Consolidation of secondary legislation or published instruments*
+
+- [Section 184A: Certain secondary legislation or published instruments may be consolidated](sections/0184a-certain-secondary-legislation-or-published-instruments-may-be-consolid.md)
 
 *Notices*
 
