@@ -361,6 +361,7 @@
 - [Section 119A: Scope of regulations](sections/0119a-scope-of-regulations.md)
 - [Section 120: Notices](sections/0120-notices.md)
 - [Section 120A: Notification of notices under section 120](sections/0120a-notification-of-notices-under-section-120.md)
+- [Section 120B: Certain secondary legislation or published instruments may be consolidated](sections/0120b-certain-secondary-legislation-or-published-instruments-may-be-consolid.md)
 - [Section 121: Incorporation of material by reference into regulations, notices, and orders](sections/0121-incorporation-of-material-by-reference-into-regulations-notices-and-or.md)
 - [Section 121A: Availability and proof of material incorporated by reference](sections/0121a-availability-and-proof-of-material-incorporated-by-reference.md)
 - [Section 121B: Application of Legislation Act 2012 to incorporating instrument and incorporated material](sections/0121b-application-of-legislation-act-2012-to-incorporating-instrument-and-in.md)

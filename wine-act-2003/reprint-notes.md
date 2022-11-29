@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Statutes Amendment Act 2022 (2022 No 75):
+Part 41
+
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulation 37
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
