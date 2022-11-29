@@ -1,6 +1,6 @@
-# Section 30: Information to be provided
+# Section 30: Operator must ensure information is provided
 
-- **(1)** Before any occupation right agreement can be entered into, the intending resident must receive—
+- **(1)** Before any occupation right agreement can be entered into, the operator must ensure that the intending resident has received—
 
   - **(a)** a disclosure statement that complies with Schedule 2; and
 
@@ -15,3 +15,8 @@
   - **(a)** it is for the operator to prove that the intending resident received the information or advice; but
 
   - **(b)** a written acknowledgement by the intending resident that he or she has received the information is, in the absence of evidence to the contrary, sufficient proof that the resident has received the information or advice.
+
+## History
+
+- Section 30 heading: replaced, on 30 November 2022, by section 112(1) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 30(1): amended, on 30 November 2022, by section 112(2) of the Statutes Amendment Act 2022 (2022 No 75).

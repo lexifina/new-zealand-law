@@ -66,7 +66,7 @@
 - [Section 27: Occupation right agreements](sections/0027-occupation-right-agreements.md)
 - [Section 28: Cooling-off period and cancellation for delay](sections/0028-cooling-off-period-and-cancellation-for-delay.md)
 - [Section 29: Deposits and other payments must be independently held](sections/0029-deposits-and-other-payments-must-be-independently-held.md)
-- [Section 30: Information to be provided](sections/0030-information-to-be-provided.md)
+- [Section 30: Operator must ensure information is provided](sections/0030-operator-must-ensure-information-is-provided.md)
 - [Section 31: Occupation right agreement voidable](sections/0031-occupation-right-agreement-voidable.md)
 
 *Code of residents' rights*
