@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Statutes Amendment Act 2022 (2022 No 75):
+Part 9
+
 COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42):
 Schedule 3 Part 2
 

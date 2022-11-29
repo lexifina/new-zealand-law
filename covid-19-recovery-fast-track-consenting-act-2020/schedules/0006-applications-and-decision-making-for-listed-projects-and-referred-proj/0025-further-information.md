@@ -12,7 +12,7 @@
 
   - **(b)** to prepare or commission a report (including a report from a relevant local authority) on an issue relevant to the consent application or notice of requirement.
 
-- **(2)** If further information is requested under subclause (1)﻿(a), the person or body requesting the information must—
+- **(2)** If further information is requested under subclause (1)﻿(a), the person or body requested to provide the information must—
 
   - **(a)** provide electronic copies of the information or report requested; or
 
@@ -31,3 +31,7 @@
 - **(5)** The persons and groups that receive the information or report under subclause (4)﻿(c) may not make further comments unless requested by the panel.
 
 - **(6)** If information requested under subclause (1) is not received by the panel in accordance with subclauses (2) and (3), the panel must proceed as if the request for further information had been declined.
+
+## History
+
+- Schedule 6 clause 25(2): amended, on 30 November 2022, by section 24 of the Statutes Amendment Act 2022 (2022 No 75).
