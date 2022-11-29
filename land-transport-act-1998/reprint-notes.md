@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Statutes Amendment Act 2022 (2022 No 75):
+Part 21
+
 Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64):
 Part 1
 

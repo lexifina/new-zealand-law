@@ -4,11 +4,11 @@
 
 - **(2)**
 
-- **(3)** In the case of a blood specimen taken under section 72, an enforcement officer must, within 7 days after the date on which the specimen was taken, deliver or cause to be delivered (whether by courier or otherwise), or post by registered post or cause to be posted by registered post, the blood specimen to an approved laboratory for its analysis and custody in accordance with the relevant blood specimen collecting procedure.
+- **(3)** In the case of a blood specimen taken under section 72, an enforcement officer must, within 7 days after the date on which the specimen was taken, deliver or cause to be delivered (whether by courier or otherwise), or post or cause to be posted, the blood specimen to an approved laboratory for its analysis and custody in accordance with the relevant blood specimen collecting procedure.
 
 - **(4)** In the case of a blood specimen taken under section 73, the health practitioner or medical officer by whom the specimen was taken must,—
 
-  - **(a)** within 7 days after the date on which the specimen was taken, deliver or cause to be delivered (whether by courier or otherwise), or post or cause to be posted by registered post, the blood specimen to an approved laboratory for its analysis and custody in accordance with the relevant blood specimen collecting procedure; and
+  - **(a)** within 7 days after the date on which the specimen was taken, deliver or cause to be delivered (whether by courier or otherwise), or post or cause to be posted, the blood specimen to an approved laboratory for its analysis and custody in accordance with the relevant blood specimen collecting procedure; and
 
   - **(b)** if, at the time the blood specimen is taken, there is more than 1 approved laboratory, give the Commissioner a written notification—
 
@@ -24,7 +24,7 @@
 
     - **(i)** the Commissioner, or a person authorised for the purpose by the Commissioner, must forward a copy of the application to the approved laboratory to whom the blood specimen taken from the person was delivered or posted under subsection (3) or subsection (4); and
 
-    - **(ii)** that laboratory must send by registered post, personal delivery, or delivery by courier the blood specimen, held for the purpose, to the private analyst specified in the application.
+    - **(ii)** that laboratory must send by post, personal delivery, or delivery by courier the blood specimen, held for the purpose, to the private analyst specified in the application.
 
 - **(6)** If an application under subsection (5) does not comply with subsection (7), the Commissioner or authorised person may refuse to forward a copy of the application to the approved laboratory.
 
@@ -50,14 +50,17 @@
 
 - Section 74(1): substituted, on 5 November 2011, by section 35(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(2): repealed, on 5 November 2011, by section 35(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 74(3): amended, on 30 November 2022, by section 65(1) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 74(3): amended, on 5 November 2011, by section 35(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(4): amended, on 7 November 2018, by section 13 of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 74(4): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 74(4)﻿(a): amended, on 30 November 2022, by section 65(2) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 74(4)﻿(a): amended, on 5 November 2011, by section 35(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(4)﻿(b): amended, on 5 November 2011, by section 35(4) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(4)﻿(b)﻿(i): substituted, on 5 November 2011, by section 35(5) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(5)﻿(b)﻿(i): amended, on 5 November 2011, by section 35(6) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(5)﻿(b)﻿(ii): substituted, on 5 November 2011, by section 35(7) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 74(5)﻿(b)﻿(ii): amended, on 30 November 2022, by section 65(3) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 74(6): amended, on 5 November 2011, by section 35(8) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(7)﻿(a)﻿(ii): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 74(7)﻿(a)﻿(iia): inserted, on 1 December 2014, by section 12 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).

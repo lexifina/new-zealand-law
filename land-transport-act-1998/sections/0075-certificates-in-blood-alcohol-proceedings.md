@@ -42,19 +42,19 @@
 
   - **(a)** all the matters referred to in paragraphs (a) to (d) of subsection (2); and
 
-  - **(b)** that the practitioner or medical officer sent or caused to be sent by registered post, personal delivery, or delivery by courier, on a specified date, the specimen to a specified approved laboratory in accordance with section 74; and
+  - **(b)** that the practitioner or medical officer sent or caused to be sent by post, personal delivery, or delivery by courier, on a specified date, the specimen to a specified approved laboratory in accordance with section 74; and
 
   - **(c)** that, if at the time the blood specimen was taken more than 1 approved laboratory exists, the practitioner or medical officer has notified the Commissioner in writing of the approved laboratory to which the specimen was delivered or posted.
 
 - **(5)** This section also applies to a certificate purporting to be signed by an approved analyst and certifying that—
 
-  - **(a)** a blood specimen in a sealed container was, on a specified date, delivered to an approved analyst (or a person employed by an approved laboratory and approved for the purpose by an approved analyst) for analysis, and was delivered by registered post or personal delivery or delivery by courier; and
+  - **(a)** a blood specimen in a sealed container was, on a specified date, delivered to an approved analyst (or a person employed by an approved laboratory and approved for the purpose by an approved analyst) for analysis, and was delivered by post or personal delivery or delivery by courier; and
 
   - **(b)** on analysis of the blood specimen by an analyst specified in the certificate, the presence or a specified proportion of alcohol or of a drug, or both (as the case may be), was found in the specimen; and
 
   - **(c)** no such deterioration or congealing was found as would prevent a proper analysis.
 
-- **(6)** This section also applies to a certificate purporting to be signed by an approved analyst and certifying that, following an application under section 74, a blood specimen was posted to a specified private analyst by registered post, personal delivery, or delivery by courier, and addressed to the private analyst at the address given in the application.
+- **(6)** This section also applies to a certificate purporting to be signed by an approved analyst and certifying that, following an application under section 74, a blood specimen was posted to a specified private analyst by post, personal delivery, or delivery by courier, and addressed to the private analyst at the address given in the application.
 
 - **(7)** For the purposes of this section, it is not necessary for the person making a certificate to specify his or her entitlement to give the certificate if the certificate indicates that the person belongs to the general category of persons who may make such a certificate.
 
@@ -71,9 +71,12 @@
 - Section 75(3)﻿(c): amended, on 7 November 2018, by section 14(2)﻿(b) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 75(4): amended, on 7 November 2018, by section 14(3) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 75(4): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 75(4)﻿(b): amended, on 30 November 2022, by section 66(1) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 75(4)﻿(b): amended, on 5 November 2011, by section 36(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 75(4)﻿(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 75(4)﻿(c): substituted, on 5 November 2011, by section 36(4) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 75(5)﻿(a): amended, on 30 November 2022, by section 66(2) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 75(5)﻿(a): amended, on 5 November 2011, by section 36(5) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 75(5)﻿(b): amended, on 1 November 2009, by section 19 of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 75(6): amended, on 30 November 2022, by section 66(3) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 75(6): amended, on 5 November 2011, by section 36(6) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

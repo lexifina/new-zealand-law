@@ -48,7 +48,7 @@
 
     - **(i)** specifying the vehicles or classes of vehicle that may be entitled to use any parking place or transport station:
 
-    - **(ii)** reserving any specified parking place or transport station for use, either generally or at specified times, only by members of the judiciary, medical practitioners, members of the diplomatic corps or consular corps, or disabled persons as defined in section 2 of the Disabled Persons Community Welfare Act 1975:
+    - **(ii)** reserving any specified parking place or transport station for use, either generally or at specified times, only by members of the judiciary, health practitioners, members of the diplomatic corps or consular corps, or disabled persons as defined in section 2 of the Disabled Persons Community Welfare Act 1975:
 
     - **(iii)** if in the relevant road controlling authority's opinion it would be reasonable to reserve parking places or transport stations for use by persons who reside in the vicinity,—
 
@@ -200,6 +200,7 @@
 - Section 22AB(1)﻿(m): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)﻿(n): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)﻿(o): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(o)﻿(ii): amended, on 30 November 2022, by section 64 of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 22AB(1)﻿(p) heading: added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)﻿(p): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)﻿(q): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
