@@ -28,6 +28,24 @@
 
   - **(b)** includes the self-governing state of the Cook Islands, the self-governing state of Niue, Tokelau, and the Ross Dependency
 
+  **overturned**, in relation to a conviction for an overseas jurisdiction offence (*see* sections 23A and 34A), means that the conviction is set aside—
+
+  - **(a)** without an order for retrial; or
+
+  - **(b)** with a retrial being ordered but—
+
+    - **(i)** not being proceeded with; or
+
+    - **(ii)** not resulting in a conviction; or
+
+    - **(iii)** being ended by a stay of proceedings
+
+  **pardoned**, in relation to a person and an overseas jurisdiction offence (*see* sections 23A and 34A), means that the person—
+
+  - **(a)** has been granted a free pardon for the offence; or
+
+  - **(b)** is, because of the exercise of other applicable legal powers of clemency or mercy, otherwise taken never to have committed the offence
+
   **Parole Act** means the Parole Act 2002
 
   **Police** means the New Zealand Police
@@ -52,3 +70,5 @@
 
 - Section 4(1) *Customs place*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4(1) *drug or alcohol condition*: inserted, on 15 May 2017, by section 4 of the Returning Offenders (Management and Information) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 87).
+- Section 4(1) *overturned*: inserted, on 30 November 2022, by section 114 of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 4(1) *pardoned*: inserted, on 30 November 2022, by section 114 of the Statutes Amendment Act 2022 (2022 No 75).

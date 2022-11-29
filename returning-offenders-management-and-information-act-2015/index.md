@@ -51,6 +51,7 @@
 - [Section 21: Entry to premises to serve determination notice](sections/0021-entry-to-premises-to-serve-determination-notice.md)
 - [Section 22: Review of Commissioner’s determination](sections/0022-review-of-commissioners-determination.md)
 - [Section 23: Review does not suspend release conditions](sections/0023-review-does-not-suspend-release-conditions.md)
+- [Section 23A: Commissioner must revoke determination if conviction overturned, or person pardoned, for overseas jurisdiction offence](sections/0023a-commissioner-must-revoke-determination-if-conviction-overturned-or-per.md)
 
 *Consequences of determination as returning prisoner*
 
@@ -68,6 +69,7 @@
 - [Section 32: Who subpart applies to](sections/0032-who-subpart-applies-to.md)
 - [Section 33: Court may impose conditions on returning offender](sections/0033-court-may-impose-conditions-on-returning-offender.md)
 - [Section 34: Sections 26 to 31 apply to returning offender to whom this subpart applies](sections/0034-sections-26-to-31-apply-to-returning-offender-to-whom-this-subpart-app.md)
+- [Section 34A: Application to court to revoke conditions imposed if conviction overturned, or person pardoned, for overseas jurisdiction offence](sections/0034a-application-to-court-to-revoke-conditions-imposed-if-conviction-overtu.md)
 
 #### Subpart 4: Amendments to other Acts and review
 
