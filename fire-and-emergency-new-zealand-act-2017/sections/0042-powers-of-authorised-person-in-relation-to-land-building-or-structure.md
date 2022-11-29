@@ -8,7 +8,7 @@
 
   - **(b)** break into any building or structure that may be on fire or otherwise endangered or that is near the emergency:
 
-  - **(c)** take or send any equipment or machine required to be used into, through, or upon any land, building, or structure:
+  - **(c)** take or send any equipment or machine required to be used into, through, upon, or over any land, building, or structure:
 
   - **(d)** remove from any land, building, or structure that is on fire or otherwise endangered, or that is near the emergency, any flammable, combustible, explosive, or dangerous material found in the building or structure:
 
@@ -25,3 +25,7 @@
   - **(a)** means any plant, appliance, or device belonging to or in the possession of FENZ; and
 
   - **(b)** includes any personal equipment or clothing provided by FENZ.
+
+## History
+
+- Section 42(2)﻿(c): amended, on 30 November 2022, by section 46 of the Statutes Amendment Act 2022 (2022 No 75).

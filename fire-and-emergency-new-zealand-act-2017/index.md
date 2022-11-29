@@ -62,7 +62,7 @@
 
 *Authorised person*
 
-- [Section 23: Authorised person for purposes of this Act and regulations under this Act](sections/0023-authorised-person-for-purposes-of-this-act-and-regulations-under-this.md)
+- [Section 23: Authorised person or class of persons for purposes of this Act and regulations under this Act](sections/0023-authorised-person-or-class-of-persons-for-purposes-of-this-act-and-reg.md)
 
 *Delegations by board*
 

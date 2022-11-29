@@ -6,7 +6,7 @@
 
 - **(3)** However, the owner of a relevant building is not required to provide or maintain an evacuation scheme for the building if—
 
-  - **(a)** the building is used for a purpose specified in section 75(1)﻿(b) or (c); and
+  - **(a)** the building is used only for either or both of the purposes specified in section 75(1)﻿(a)﻿(ii) and (iii); and
 
   - **(b)** the building has an automatic sprinkler system; and
 
@@ -23,3 +23,7 @@
   **automatic sprinkler system** means an automatic sprinkler system that satisfies the minimum standard required by regulations made under section 192(1)﻿(c)
 
   **evacuation scheme** means an evacuation scheme that complies with regulations made under section 192(1)﻿(b).
+
+## History
+
+- Section 76(3)﻿(a): replaced, on 30 November 2022, by section 49 of the Statutes Amendment Act 2022 (2022 No 75).
