@@ -6,4 +6,8 @@
 
   - **(b)** prescribing matters that must be taken into account when identifying comparable work under section 13ZE.
 
-- **(2)** Regulations may not be made under this section that require the comparators against which a pay equity claim is to be assessed to be ranked or weighted.
+- **(2)**
+
+## History
+
+- Section 24(2): repealed, on 30 November 2022, by section 36 of the Statutes Amendment Act 2022 (2022 No 75).
