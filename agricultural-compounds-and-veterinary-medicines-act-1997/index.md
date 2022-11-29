@@ -266,6 +266,7 @@
 - [Section 77: Warranties](sections/0077-warranties.md)
 - [Section 77A: Right of review of decisions made under delegated authority](sections/0077a-right-of-review-of-decisions-made-under-delegated-authority.md)
 - [Section 78: Consultation before making of Orders in Council](sections/0078-consultation-before-making-of-orders-in-council.md)
+- [Section 78A: Certain secondary legislation or published instruments may be consolidated](sections/0078a-certain-secondary-legislation-or-published-instruments-may-be-consolid.md)
 - [Section 79: Relationship with other Acts](sections/0079-relationship-with-other-acts.md)
 - [Section 80: Correction of errors](sections/0080-correction-of-errors.md)
 
