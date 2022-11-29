@@ -1,6 +1,6 @@
 # Section 20: Application of Act to related and associated companies
 
-- **(1)** Subject to subsection (2), sections 4 (except subsections (1), (3), (6), and (7)), 5, 6, 7, 15, and 18 shall apply to every company that is—
+- **(1)** Subject to subsection (2), sections 4, 5, 6, 7, 15, and 18 shall apply to every company that is—
 
   - **(a)** a related company (as defined in section 2(3) of the Companies Act 1993) to a port company; or
 
@@ -15,4 +15,5 @@
 ## History
 
 - Section 20: substituted, on 31 August 1990, by section 8 of the Port Companies Amendment Act 1990 (1990 No 120).
+- Section 20(1): amended, on 30 November 2022, by section 88 of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 20(1)﻿(a): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
