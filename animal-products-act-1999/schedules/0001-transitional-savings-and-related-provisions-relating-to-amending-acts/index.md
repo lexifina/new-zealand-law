@@ -16,6 +16,12 @@
 - [Clause 4: Transitional arrangement for other notices](0004-transitional-arrangement-for-other-notices.md)
 - [Clause 5: Order in Council declaring notices to be continuing notices](0005-order-in-council-declaring-notices-to-be-continuing-notices.md)
 
+### Part 2: Provision relating to Statutes Amendment Act 2022
+
+> Schedule 1 Part 2: inserted, on 30 November 2022, by section 7 of the Statutes Amendment Act 2022 (2022 No 75).
+
+- [Clause 6: No consolidation of existing notices that are not continuing notices](0006-no-consolidation-of-existing-notices-that-are-not-continuing-notices.md)
+
 ## History
 
 - Schedule 1: inserted, on 2 March 2018, by section 167 of the Food Safety Law Reform Act 2018 (2018 No 3).

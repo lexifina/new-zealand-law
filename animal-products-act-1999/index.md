@@ -440,6 +440,7 @@
 - [Section 166A: Scope of regulations](sections/0166a-scope-of-regulations.md)
 - [Section 167: Notices](sections/0167-notices.md)
 - [Section 167A: Notification of notices under section 167](sections/0167a-notification-of-notices-under-section-167.md)
+- [Section 167B: Certain secondary legislation or published instruments may be consolidated](sections/0167b-certain-secondary-legislation-or-published-instruments-may-be-consolid.md)
 - [Section 168: Incorporation of material by reference into regulations, notices, and orders](sections/0168-incorporation-of-material-by-reference-into-regulations-notices-and-or.md)
 - [Section 168A: Availability and proof of material incorporated by reference](sections/0168a-availability-and-proof-of-material-incorporated-by-reference.md)
 - [Section 168B: Application of Legislation Act 2019 to material incorporated by reference](sections/0168b-application-of-legislation-act-2019-to-material-incorporated-by-refere.md)
