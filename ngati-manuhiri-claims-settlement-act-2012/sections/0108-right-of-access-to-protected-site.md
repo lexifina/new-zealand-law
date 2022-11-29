@@ -15,3 +15,9 @@
     - **(i)** relate to the time, location, or manner of access; and
 
     - **(ii)** are reasonably required for the safety of people, for the protection of land, improvements, flora, fauna, plant, equipment, or livestock, or for operational reasons.
+
+- **(4)** The right of access described in this section does not apply to the land described in Schedule 5.
+
+## History
+
+- Section 108(4): inserted, on 30 November 2022, by section 82 of the Statutes Amendment Act 2022 (2022 No 75).

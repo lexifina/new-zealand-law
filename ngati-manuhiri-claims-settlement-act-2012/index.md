@@ -194,7 +194,7 @@
 - [Section 107: Interpretation](sections/0107-interpretation.md)
 - [Section 108: Right of access to protected site](sections/0108-right-of-access-to-protected-site.md)
 - [Section 109: Right of access subject to Crown forestry licence](sections/0109-right-of-access-subject-to-crown-forestry-licence.md)
-- [Section 110: Notation on computer freehold register](sections/0110-notation-on-computer-freehold-register.md)
+- [Section 110: Notation on record of title](sections/0110-notation-on-record-of-title.md)
 
 #### Subpart 4: Right of first refusal in relation to RFR land
 
@@ -259,3 +259,4 @@
 - [Schedule 2: Whenua rāhui sites](schedules/0002-whenua-rahui-sites.md)
 - [Schedule 3: Cultural redress properties](schedules/0003-cultural-redress-properties.md)
 - [Schedule 4: Notices in relation to RFR land](schedules/0004-notices-in-relation-to-rfr-land/index.md)
+- [Schedule 5: Land not subject to right of access](schedules/0005-land-not-subject-to-right-of-access.md)
