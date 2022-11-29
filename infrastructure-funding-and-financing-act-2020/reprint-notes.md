@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Statutes Amendment Act 2022 (2022 No 75):
+Part 20
+
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
