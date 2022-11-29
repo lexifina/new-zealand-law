@@ -14,7 +14,7 @@
 
 - **(2)** The claim must be—
 
-  - **(a)** in a form approved for the purpose by the Secretary; and
+  - **(a)** in a form approved for the purpose by the chief executive of the Ministry of Justice after consulting the Chief District Court Judge; and
 
   - **(b)** filed with the Secretary of the Tribunal; and
 
@@ -37,3 +37,4 @@
 ## History
 
 - Section 28(1)﻿(c)﻿(ii): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 28(2)﻿(a): replaced, on 30 November 2022, by section 92 of the Statutes Amendment Act 2022 (2022 No 75).
