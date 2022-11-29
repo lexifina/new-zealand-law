@@ -2,7 +2,7 @@
 
 - **(1)** On application made by—
 
-  - **(a)** a regional council that has navigational safety jurisdiction over the area or areas concerned under the Local Government Act 1974; or
+  - **(a)** a regional council that has navigational safety jurisdiction over the area or areas concerned under Part 3A; or
 
   - **(b)** any other person or organisation, if no regional council has such jurisdiction in that case,—
 
@@ -55,3 +55,4 @@
 ## History
 
 - Section 200A: inserted, on 19 December 1998, by section 2 of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).
+- Section 200A(1)﻿(a): amended, on 30 November 2022, by section 78 of the Statutes Amendment Act 2022 (2022 No 75).

@@ -20,7 +20,7 @@
 
 - **(3)** This section also applies to a certificate purporting to be signed by a medical practitioner and certifying that—
 
-  - **(a)** the person named in the certificate was in a hospital or doctor's surgery; and
+  - **(a)** the person named in the certificate was in a hospital or medical centre; and
 
   - **(b)** the medical practitioner, being a medical practitioner in immediate charge of the examination, care, or treatment of that person, took a blood specimen or caused a blood specimen to be taken by any other medical practitioner or any medical officer from the person under section 40M; and
 
@@ -28,7 +28,7 @@
 
     - **(i)** is a seafarer; and
 
-    - **(ii)** was in the hospital or doctor's surgery as a result of—
+    - **(ii)** was in the hospital or medical centre as a result of—
 
       - **(A)** an accident or incident involving a ship:
 
@@ -65,3 +65,5 @@
 ## History
 
 - Section 40O: inserted, on 23 October 2013, by section 12 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 40O(3)﻿(a): amended, on 30 November 2022, by section 76 of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 40O(3)﻿(c)﻿(ii): amended, on 30 November 2022, by section 76 of the Statutes Amendment Act 2022 (2022 No 75).

@@ -36,8 +36,9 @@
 
 - **(6)** An enforcement officer may arrest without warrant a seafarer who contravenes subsection (5).
 
-- **(7)** An enforcement officer may not require a seafarer who is in a hospital or doctor's surgery as a result of a safety, security, or marine environmental incident involving the use of a ship to undergo an evidential breath test.
+- **(7)** An enforcement officer may not require a seafarer who is in a hospital or medical centre as a result of a safety, security, or marine environmental incident involving the use of a ship to undergo an evidential breath test.
 
 ## History
 
 - Section 40I: inserted, on 23 October 2013, by section 12 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 40I(7): amended, on 30 November 2022, by section 74 of the Statutes Amendment Act 2022 (2022 No 75).

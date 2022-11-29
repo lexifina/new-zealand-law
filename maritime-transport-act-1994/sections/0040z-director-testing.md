@@ -42,7 +42,7 @@
 
 - **(6)** The statement required under subsection (5)﻿(e) must contain the following:
 
-  - **(a)** the matters set out in the document referred to in subsection (5)﻿(b):
+  - **(a)** the matters set out in the document referred to in subsection (5)﻿(a):
 
   - **(b)** the purpose of the test:
 
@@ -63,3 +63,4 @@
 ## History
 
 - Section 40Z: inserted, on 16 December 2017, by section 5 of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 40Z(6)﻿(a): amended, on 30 November 2022, by section 77 of the Statutes Amendment Act 2022 (2022 No 75).

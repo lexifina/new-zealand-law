@@ -199,7 +199,7 @@
 - [Section 40J: Seafarer may be required to undergo further evidential breath test if initial test fails to produce result](sections/0040j-seafarer-may-be-required-to-undergo-further-evidential-breath-test-if.md)
 - [Section 40K: Right to elect blood test](sections/0040k-right-to-elect-blood-test.md)
 - [Section 40L: Who must give blood specimen at places other than hospital or surgery](sections/0040l-who-must-give-blood-specimen-at-places-other-than-hospital-or-surgery.md)
-- [Section 40M: Who must give blood specimen in hospital or surgery](sections/0040m-who-must-give-blood-specimen-in-hospital-or-surgery.md)
+- [Section 40M: Who must give blood specimen in hospital or medical centre](sections/0040m-who-must-give-blood-specimen-in-hospital-or-medical-centre.md)
 - [Section 40N: Procedure for dealing with blood specimens](sections/0040n-procedure-for-dealing-with-blood-specimens.md)
 - [Section 40O: Certificates in proceedings](sections/0040o-certificates-in-proceedings.md)
 - [Section 40P: Certificates of compliance for evidential breath-testing devices](sections/0040p-certificates-of-compliance-for-evidential-breath-testing-devices.md)

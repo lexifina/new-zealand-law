@@ -40,8 +40,6 @@ In this Part, unless the context otherwise requires,—
 
 - **(c)** the employment contract for an individual seafarer
 
-**doctor's surgery** means a medical practitioner's surgery or any other place where a medical examination or medical care or treatment is carried out or given, including (but not limited to) a place on board a ship
-
 **enforcement officer** means—
 
 - **(a)** a constable:
@@ -55,6 +53,8 @@ In this Part, unless the context otherwise requires,—
 **hospital** means a hospital care institution within the meaning of section 58(4) of the Health and Disability Services (Safety) Act 2001
 
 **lawyer** has the same meaning as in section 6 of the Lawyers and Conveyancers Act 2006
+
+**medical centre** means any place where a medical examination or medical care or treatment is carried out or given, including a place on board a ship
 
 **medical expenses** means the expenses incurred by a medical practitioner or medical officer in taking a blood specimen
 
@@ -84,3 +84,5 @@ In this Part, unless the context otherwise requires,—
 
 - Section 40A: inserted, on 23 October 2013, by section 12 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 40A *court*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 40A *doctor’s surgery*: repealed, on 30 November 2022, by section 72(1) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 40A *medical centre*: inserted, on 30 November 2022, by section 72(2) of the Statutes Amendment Act 2022 (2022 No 75).

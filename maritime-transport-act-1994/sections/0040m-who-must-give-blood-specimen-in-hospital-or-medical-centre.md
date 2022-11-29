@@ -1,18 +1,18 @@
-# Section 40M: Who must give blood specimen in hospital or surgery
+# Section 40M: Who must give blood specimen in hospital or medical centre
 
-- **(1)** A person who is under examination, care, or treatment in a hospital or doctor's surgery must permit a blood specimen to be taken from the person by—
-
-  - **(a)** the medical practitioner who is in immediate charge of the examination, care, or treatment of the person; or
-
-  - **(b)** another medical practitioner or a medical officer.
-
-- **(2)** If a person under examination, care, or treatment in a hospital or doctor's surgery is unconscious, a blood specimen may be taken from the person under this section by—
+- **(1)** A person who is under examination, care, or treatment in a hospital or medical centre must permit a blood specimen to be taken from the person by—
 
   - **(a)** the medical practitioner who is in immediate charge of the examination, care, or treatment of the person; or
 
   - **(b)** another medical practitioner or a medical officer.
 
-- **(3)** Whether or not a person has consented to the taking of the specimen and whether or not the person is capable of giving consent, the medical practitioner who is in immediate charge of the examination, care, or treatment of the person in a hospital or doctor's surgery—
+- **(2)** If a person under examination, care, or treatment in a hospital or medical centre is unconscious, a blood specimen may be taken from the person under this section by—
+
+  - **(a)** the medical practitioner who is in immediate charge of the examination, care, or treatment of the person; or
+
+  - **(b)** another medical practitioner or a medical officer.
+
+- **(3)** Whether or not a person has consented to the taking of the specimen and whether or not the person is capable of giving consent, the medical practitioner who is in immediate charge of the examination, care, or treatment of the person in a hospital or medical centre—
 
   - **(a)** may take a blood specimen or cause a blood specimen to be taken by another medical practitioner or a medical officer; and
 
@@ -26,7 +26,7 @@
 
     - **(i)** is a seafarer; and
 
-    - **(ii)** is in the hospital or doctor's surgery as a result of—
+    - **(ii)** is in the hospital or medical centre as a result of—
 
       - **(A)** an accident or incident involving the use of a ship:
 
@@ -45,4 +45,9 @@
 ## History
 
 - Section 40M: inserted, on 23 October 2013, by section 12 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 40M heading: amended, on 30 November 2022, by section 75(1) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 40M(1): amended, on 30 November 2022, by section 75(2) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 40M(2): amended, on 30 November 2022, by section 75(2) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 40M(3): amended, on 30 November 2022, by section 75(2) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 40M(5)﻿(a)﻿(ii): amended, on 30 November 2022, by section 75(2) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 40M(7): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
