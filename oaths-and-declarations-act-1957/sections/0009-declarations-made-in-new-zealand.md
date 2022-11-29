@@ -14,6 +14,8 @@
 
   - **(e)** a Registrar or Deputy Registrar of the High Court or the District Court; or
 
+  - **(ea)** a Registrar (including the Chief Registrar) or Deputy Registrar of the Māori Land Court; or
+
   - **(f)** some other person authorised by law to administer an oath; or
 
   - **(g)** a member of Parliament; or
@@ -37,6 +39,7 @@
 - Section 9: replaced, on 27 September 2001, by section 3 of the Oaths and Declarations Amendment Act 2001 (2001 No 75).
 - Section 9(1)﻿(ca): inserted, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).
 - Section 9(1)﻿(e): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 9(1)﻿(ea): inserted, on 30 November 2022, by section 86 of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 9(1)﻿(i): replaced, on 19 December 2002, by section 4(1) of the Oaths and Declarations Amendment Act 2002 (2002 No 71).
 - Section 9(1)﻿(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 9(1)﻿(ia): inserted, on 19 December 2002, by section 4(1) of the Oaths and Declarations Amendment Act 2002 (2002 No 71).
