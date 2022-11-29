@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Statutes Amendment Act 2022 (2022 No 75):
+Part 13
+
 Dog Control (Schedule 5—K9 Search Medical Detection) Order 2021
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
