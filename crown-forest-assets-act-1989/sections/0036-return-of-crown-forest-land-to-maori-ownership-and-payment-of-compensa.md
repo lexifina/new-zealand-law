@@ -8,4 +8,8 @@
 
 - **(2)** Except as otherwise provided in this Act or any relevant Crown forestry licence, the return of any land to Maori ownership shall not affect any Crown forestry licence or the rights of the licensee or any other person under the licence.
 
-- **(3)** Any money required to be paid as compensation pursuant to this section may be paid without further appropriation than this section.
+- **(3)** Any expenses incurred in returning land to Māori ownership, or in paying compensation required to be paid, under this section may be incurred without further appropriation than this section.
+
+## History
+
+- Section 36(3): replaced, on 30 November 2022, by section 28 of the Statutes Amendment Act 2022 (2022 No 75).
