@@ -546,6 +546,7 @@
 - [Section 165: Regulations](sections/0165-regulations.md)
 - [Section 165A: Regulations relating to definition of Ministry-related border management function in section 41A(1)](sections/0165a-regulations-relating-to-definition-of-ministry-related-border-manageme.md)
 - [Section 166: General provisions as to regulations](sections/0166-general-provisions-as-to-regulations.md)
+- [Section 166A: Certain secondary legislation or published instruments may be consolidated](sections/0166a-certain-secondary-legislation-or-published-instruments-may-be-consolid.md)
 - [Section 167: Repeals and revocations](sections/0167-repeals-and-revocations.md)
 - [Section 168: Enactments amended](sections/0168-enactments-amended.md)
 
