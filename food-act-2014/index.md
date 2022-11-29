@@ -829,10 +829,16 @@
 
 #### Subpart 8: Miscellaneous
 
+> Heading: inserted, on 30 November 2022, by section 58 of the Statutes Amendment Act 2022 (2022 No 75).
+
 
 *Public registers*
 
 - [Section 443: Further provisions for public registers are in Schedule 5](sections/0443-further-provisions-for-public-registers-are-in-schedule-5.md)
+
+*Consolidation of secondary legislation or published instruments*
+
+- [Section 443A: Certain secondary legislation or published instruments may be consolidated](sections/0443a-certain-secondary-legislation-or-published-instruments-may-be-consolid.md)
 
 *Incorporation by reference*
 
