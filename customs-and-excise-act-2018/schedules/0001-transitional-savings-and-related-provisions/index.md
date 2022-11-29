@@ -65,3 +65,9 @@
 - [Clause 41: Interpretation](0041-interpretation.md)
 - [Clause 42: Water-pipe tobacco imported as at commencement](0042-water-pipe-tobacco-imported-as-at-commencement.md)
 - [Clause 43: Water-pipe tobacco en route to New Zealand as at commencement](0043-water-pipe-tobacco-en-route-to-new-zealand-as-at-commencement.md)
+
+### Part 5: Provisions relating to 2019 and 2020 increases in rates of excise duty for Excise item 99.44
+
+> Schedule 1 Part 5: inserted, on 30 November 2022, by section 30(a) of the Statutes Amendment Act 2022 (2022 No 75).
+
+- [Clause 44: Adjustment of rates of excise duty for Excise item 99.44](0044-adjustment-of-rates-of-excise-duty-for-excise-item-99-44.md)
