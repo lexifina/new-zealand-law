@@ -24,7 +24,7 @@
 
 - **(5)** Undue delay in making official information available in response to a request for that information shall be deemed, for the purposes of subsection (1), to be a refusal to make that information available.
 
-- **(6)** If an Ombudsman receives a complaint that a local authority has refused to make official information available for any of the reasons specified in section 17(1)﻿(e) to (g), the Ombudsman may notify the Chief Archivist appointed under the Public Records Act 2005.
+- **(6)** If an Ombudsman receives a complaint that a local authority has refused to make official information available for any of the reasons specified in section 17(e) to (g), the Ombudsman may notify the Chief Archivist appointed under the Public Records Act 2005.
 
 ## History
 
@@ -33,3 +33,4 @@
 - Section 27(3A): inserted, on 22 October 2003, by section 4 of the Local Government Official Information and Meetings Amendment Act 2003 (2003 No 82).
 - Section 27(4): replaced, on 26 March 2015, by section 11(1) of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
 - Section 27(6): inserted, on 26 March 2015, by section 11(2) of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
+- Section 27(6): amended, on 30 November 2022, by section 70 of the Statutes Amendment Act 2022 (2022 No 75).
