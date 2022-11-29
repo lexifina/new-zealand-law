@@ -10,7 +10,11 @@
 
     - **(ii)** the Earthquake Commission Act 1993.
 
-- **(2)** The Limitation Act 2010 and any other enactment that prescribes a limitation period or other limitation defence apply to a claim brought before the tribunal.
+- **(2)** For the purposes of the Limitation Act 2010 (and any other enactment that imposes a limitation period), each of the following has effect as if it were the filing of proceedings in a court:
+
+  - **(a)** the making of an application under section 12 of this Act:
+
+  - **(b)** the transfer of proceedings to the tribunal under section 16 of this Act.
 
 - **(3)** An order may require the payment of general damages in accordance with the general law of New Zealand.
 
@@ -31,3 +35,7 @@
 - **(9)** The agreement of all parties is not required before the tribunal records a settlement agreement as a decision under subsection (8)﻿(b).
 
 - **(10)** The resulting decision is enforceable under section 52.
+
+## History
+
+- Section 46(2): replaced, on 30 November 2022, by section 18 of the Statutes Amendment Act 2022 (2022 No 75).
