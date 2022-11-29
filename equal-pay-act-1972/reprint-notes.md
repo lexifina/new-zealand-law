@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Statutes Amendment Act 2022 (2022 No 75): section 34
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Equal Pay Amendment Act 2020
