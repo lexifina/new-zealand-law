@@ -114,6 +114,8 @@
 
 ### Part 5: Compliance and enforcement, immunities, cost recovery, regulation-making powers, and transitional, repeal, and amendment provisions
 
+> Heading: inserted, on 30 November 2022, by section 80 of the Statutes Amendment Act 2022 (2022 No 75).
+
 
 *Appointments*
 
@@ -148,6 +150,10 @@
 - [Section 68: Orders are confirmable instruments](sections/0068-orders-are-confirmable-instruments.md) *(repealed)*
 - [Section 69: Other regulations](sections/0069-other-regulations.md)
 - [Section 70: Incorporation of material by reference](sections/0070-incorporation-of-material-by-reference.md)
+
+*Consolidation of secondary legislation or published instruments*
+
+- [Section 70A: Certain secondary legislation or published instruments may be consolidated](sections/0070a-certain-secondary-legislation-or-published-instruments-may-be-consolid.md)
 
 *Transitional provisions*
 
