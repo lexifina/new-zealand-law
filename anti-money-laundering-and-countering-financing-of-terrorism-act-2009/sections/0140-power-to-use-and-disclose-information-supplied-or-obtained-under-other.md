@@ -1,6 +1,6 @@
 # Section 140: Power to use and disclose information supplied or obtained under other enactments for AML/CFT purposes
 
-- **(1)** A government agency or an AML/CFT supervisor may disclose to any other AML/CFT supervisor or government agency any information supplied or obtained under an enactment listed in subsection (2) if the disclosing entity has reasonable grounds to believe that the disclosure of that information is necessary or desirable for the purpose of ensuring compliance with this Act and regulations.
+- **(1)** A government agency, an AML/CFT supervisor, or a regulator may disclose to another government agency or AML/CFT supervisor any information supplied or obtained under an enactment listed in subsection (2) if the disclosing entity has reasonable grounds to believe that the disclosure of that information is necessary or desirable for the purpose of ensuring compliance with this Act and regulations.
 
 - **(2)** The enactments referred to in subsection (1) are—
 
@@ -8,9 +8,9 @@
 
   - **(b)** the Companies Act 1993:
 
-  - **(c)** the Customs and Excise Act 2018:
+  - **(c)** the Criminal Proceeds (Recovery) Act 2009:
 
-  - **(d)** the Customs and Excise Act 1996:
+  - **(d)** the Customs and Excise Act 2018:
 
   - **(e)**
 
@@ -60,9 +60,11 @@
 
 ## History
 
-- Section 140(1): amended, on 11 August 2017, by section 52(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 140(1): replaced, on 30 November 2022, by section 13(1) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 140(2): replaced, on 11 August 2017, by section 52(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 140(2)﻿(c): replaced, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 140(2)﻿(c): amended, on 30 November 2022, by section 13(2) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 140(2)﻿(d): amended, on 30 November 2022, by section 13(3) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 140(2)﻿(e): repealed, on 15 March 2021, by section 98 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 140(2)﻿(h): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 140(2)﻿(ha): inserted, on 24 October 2019, by section 5 of the Statutes Amendment Act 2019 (2019 No 56).

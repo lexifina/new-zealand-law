@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Statutes Amendment Act 2022 (2022 No 75):
+Part 4
+
 Russia Sanctions Act 2022 (2022 No 6): section 33
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulation 83

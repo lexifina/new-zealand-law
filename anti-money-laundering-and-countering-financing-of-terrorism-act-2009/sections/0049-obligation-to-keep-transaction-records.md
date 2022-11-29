@@ -18,7 +18,7 @@
 
     - **(i)** has face-to-face dealings in respect of the transaction with any of the parties to the transaction; and
 
-    - **(ii)** has formed a suspicion (of the kind referred to in section 40(1)﻿(b)) about the transaction:
+    - **(ii)** has formed a suspicion (of the kind referred to in paragraph (b) of the definition of suspicious activity in section 39A) about the transaction:
 
   - **(g)** any other information prescribed by regulations.
 
@@ -27,3 +27,7 @@
   - **(a)** a period of at least 5 years after the completion of that transaction; or
 
   - **(b)** any longer period that the AML/CFT supervisor for the reporting entity, or the Commissioner, specifies.
+
+## History
+
+- Section 49(2)﻿(f)﻿(ii): amended, on 30 November 2022, by section 12 of the Statutes Amendment Act 2022 (2022 No 75).
