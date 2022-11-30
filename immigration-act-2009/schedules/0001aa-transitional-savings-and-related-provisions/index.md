@@ -13,6 +13,12 @@
 - [Clause 2: Transitional provision relating to revocation of deemed entry permission](0002-transitional-provision-relating-to-revocation-of-deemed-entry-permissi.md)
 - [Clause 3: Suspension of ability to apply for visa or submit expression of interest does not affect existing applications or expressions of interest](0003-suspension-of-ability-to-apply-for-visa-or-submit-expression-of-intere.md)
 
+### Part 2: Provision relating to Remuneration Authority Legislation Act 2022
+
+> Schedule 1AA Part 2: inserted, on 1 December 2022, by section 21(a) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
+
+- [Clause 4: Remuneration of deputy chair and other members of Tribunal](0004-remuneration-of-deputy-chair-and-other-members-of-tribunal.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 16 May 2020, by section 17 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
