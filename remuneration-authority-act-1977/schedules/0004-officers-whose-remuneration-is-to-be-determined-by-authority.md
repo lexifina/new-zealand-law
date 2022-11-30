@@ -6,13 +6,15 @@ The adjudicator of the Motor Vehicle Disputes Tribunal appointed under section 8
 
 The chair of the tribunal under the Weathertight Homes Resolution Services Act 2006
 
+The Chairperson and Deputy Chairpersons of the Human Rights Review Tribunal
+
 The Chief of Air Force
 
 The Chief of Army
 
 The Chief Censor of Film and Literature and the Deputy Chief Censor of Film and Literature
 
-The Chief Community Magistrate
+The Chief Community Magistrate and the Community Magistrates
 
 The Chief of Defence Force
 
@@ -34,7 +36,11 @@ The Commissioners of Intelligence Warrants
 
 The Controller and Auditor-General and the Deputy Controller and Auditor-General
 
+The deputy chairs and members of the Immigration and Protection Tribunal
+
 The Deputy Health and Disability Commissioners
+
+The Environment Commissioners and Deputy Environment Commissioners of the Environment Court
 
 The Governor of the Reserve Bank of New Zealand
 
@@ -78,9 +84,9 @@ The Ombudsmen (including the Chief Ombudsman)
 
 The Parliamentary Commissioner for the Environment
 
-The Principal Disputes Referee
+The Principal Disputes Referee and the Referees of the Disputes Tribunal
 
-The Principal Tenancy Adjudicator and the Deputy Principal Tenancy Adjudicator
+The Principal Tenancy Adjudicator, the Deputy Principal Tenancy Adjudicator, and the Tenancy Adjudicators of the Tenancy Tribunal
 
 The Privacy Commissioner and the Deputy Privacy Commissioner
 
@@ -93,6 +99,10 @@ The Registrar of the Summary Appeal Court of New Zealand
 The Retirement Commissioner
 
 The Solicitor-General
+
+> Schedule 4: amended, on 1 December 2022, by section 4(1) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
+
+> Schedule 4: amended, on 1 December 2022, by section 4(2) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
 
 > Schedule 4: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
