@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Remuneration Authority Legislation Act 2022 (2022 No 74):
+Part 2 subpart 1
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Statutes Amendment Act 2019 (2019 No 56): section 45
@@ -53,8 +56,6 @@ Credit Contracts and Consumer Finance Act 2003 (2003 No 52): section 139
 Motor Vehicle Sales Act 2003 (2003 No 12): section 145
 
 Disputes Tribunals Amendment Act 2002
-
-Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54): section 4(1)
 
 Trade Marks Act 2002 (2002 No 49): section 201
 

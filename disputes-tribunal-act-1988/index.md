@@ -25,8 +25,8 @@
 - [Section 6D: Delegation by Principal Disputes Referee](sections/0006d-delegation-by-principal-disputes-referee.md)
 - [Section 7: Appointment of Referees](sections/0007-appointment-of-referees.md)
 - [Section 8: Selection of candidates for appointment or reappointment as Referees](sections/0008-selection-of-candidates-for-appointment-or-reappointment-as-referees.md)
-- [Section 8A: Salary and allowances of Principal Disputes Referee](sections/0008a-salary-and-allowances-of-principal-disputes-referee.md)
-- [Section 9: Salary and allowances](sections/0009-salary-and-allowances.md)
+- [Section 8A: Salary and allowances of Principal Disputes Referee](sections/0008a-salary-and-allowances-of-principal-disputes-referee.md) *(repealed)*
+- [Section 9: Remuneration of Principal Disputes Referee and Referees](sections/0009-remuneration-of-principal-disputes-referee-and-referees.md)
 
 ### Part 2: Jurisdiction, functions, and orders of Tribunal
 

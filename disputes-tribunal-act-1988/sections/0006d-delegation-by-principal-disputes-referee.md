@@ -16,8 +16,9 @@
 
 - **(4)** A person who appears to act under a delegation is presumed to be acting in accordance with its terms in the absence of evidence to the contrary.
 
-- **(5)** A person to whom any functions, duties, or powers are delegated must be paid remuneration and expenses (if any) determined in accordance with section 8A for work undertaken in that capacity.
+- **(5)** A person to whom any functions, duties, or powers are delegated must be paid remuneration and expenses (if any) determined in accordance with section 9 for work undertaken in that capacity.
 
 ## History
 
 - Section 6D: inserted, on 29 October 2019, by section 32 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 6D(5): amended, on 1 December 2022, by section 6 of the Remuneration Authority Legislation Act 2022 (2022 No 74).
