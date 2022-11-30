@@ -31,6 +31,8 @@
 
 - **(5)** Nothing in the Employment Relations Act 2000 applies to the conditions of service of members of the Armed Forces.
 
+- **(5A)** Nothing in the Fair Pay Agreements Act 2022 applies to members of the Armed Forces.
+
 - **(6)** Nothing in this section affects any conditions of service in force in respect of members of the Armed Forces immediately before 1 April 1988.
 
 ## History
@@ -44,3 +46,4 @@
 - Section 45(4)﻿(c): substituted, on 17 May 2005, by section 6 of the Defence Amendment Act 2005 (2005 No 49).
 - Section 45(4)﻿(d): substituted, on 17 May 2005, by section 6 of the Defence Amendment Act 2005 (2005 No 49).
 - Section 45(5): substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 45(5A): inserted, on 1 December 2022, by section 285 of the Fair Pay Agreements Act 2022 (2022 No 58).
