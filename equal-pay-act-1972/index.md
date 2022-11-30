@@ -128,6 +128,7 @@
 - [Section 13ZL: Offers of benefit of pay equity claim settlement to other employees](sections/0013zl-offers-of-benefit-of-pay-equity-claim-settlement-to-other-employees.md)
 - [Section 13ZM: Effect of pay equity claim settlement on employment agreements](sections/0013zm-effect-of-pay-equity-claim-settlement-on-employment-agreements.md)
 - [Section 13ZN: Relationship between pay equity claims and collective bargaining](sections/0013zn-relationship-between-pay-equity-claims-and-collective-bargaining.md)
+- [Section 13ZNA: Relationship between pay equity claims and fair pay agreements](sections/0013zna-relationship-between-pay-equity-claims-and-fair-pay-agreements.md)
 
 *Mediation*
 
