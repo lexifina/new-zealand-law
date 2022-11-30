@@ -13,7 +13,7 @@
 - [Section 4: Interpretation](sections/0004-interpretation.md)
 - [Section 5: Meaning of statutory power](sections/0005-meaning-of-statutory-power.md)
 - [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
-- [Section 7: This Act subject to certain provisions of Employment Relations Act 2000](sections/0007-this-act-subject-to-certain-provisions-of-employment-relations-act-200.md)
+- [Section 7: This Act subject to certain provisions of Employment Relations Act 2000 and Fair Pay Agreements Act 2022](sections/0007-this-act-subject-to-certain-provisions-of-employment-relations-act-200.md)
 
 *Judicial review*
 
