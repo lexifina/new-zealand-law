@@ -9,3 +9,7 @@
 - **(2)** One or more Orders in Council may set different dates for different provisions (and, for that purpose, may commence a provision only for the purpose of giving effect to some, but not other, parts of this Act).
 
 - **(3)** Orders made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 2(1)﻿(a): sections 12, 16, and 54(2) brought into force, on 9 December 2022, by clause 2(1) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 Commencement Order 2022 (SL 2022/281).
