@@ -21,11 +21,11 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19): sections 12, 16
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Residential Tenancies Amendment Act 2020 (2020 No 59): section 82
-
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
 
 Residential Tenancies Amendment Act 2019 (2019 No 37): section 25
 
