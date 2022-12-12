@@ -17,6 +17,10 @@
 
 ### Part 2: Provisions relating to treatment and rights of victims generally
 
+> Heading (formerly above section 28): repositioned, on 13 December 2022, by section 42 of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+> Heading: repealed, on 13 December 2022, by section 30 of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
 
 *Principles guiding treatment of victims*
 
@@ -38,29 +42,60 @@
 - [Section 16: Restriction on disclosing victim's contact details in evidence or information provided to court](sections/0016-restriction-on-disclosing-victim-s-contact-details-in-evidence-or-info.md)
 - [Section 16A: Criminal proceedings to which section 16 does not apply](sections/0016a-criminal-proceedings-to-which-section-16-does-not-apply.md)
 
+*Victim's views on application for order prohibiting permanently publication of name of accused or offender*
+
+- [Section 16B: Victim's views on application for order prohibiting permanently publication of name of accused or offender](sections/0016b-victim-s-views-on-application-for-order-prohibiting-permanently-public.md)
+
 *Victim impact statements*
 
+
+### Part 2AA: Victim impact statements
+
+> Part 2AA heading: inserted, on 13 December 2022, by section 30 of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+> Heading: inserted, on 13 December 2022, by section 30 of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+> Heading: inserted, on 13 December 2022, by section 32 of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+> Heading: inserted, on 13 December 2022, by section 34 of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+> Heading: inserted, on 13 December 2022, by section 35 of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+> Heading: inserted, on 13 December 2022, by section 40 of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+
+*Definitions and purpose*
+
 - [Section 17AA: Victim impact statement defined](sections/0017aa-victim-impact-statement-defined.md)
+- [Section 17AAB: Statements by others disadvantaged by offence](sections/0017aab-statements-by-others-disadvantaged-by-offence.md)
 - [Section 17AB: Purpose of victim impact statements](sections/0017ab-purpose-of-victim-impact-statements.md)
+
+*Information to be ascertained*
+
 - [Section 17: Information to be ascertained from victim](sections/0017-information-to-be-ascertained-from-victim.md)
 - [Section 18: Procedure before ascertaining information from victim](sections/0018-procedure-before-ascertaining-information-from-victim.md)
 - [Section 19: Form and verification of information ascertained](sections/0019-form-and-verification-of-information-ascertained.md)
-- [Section 20: Statements by others disadvantaged by offence](sections/0020-statements-by-others-disadvantaged-by-offence.md)
+
+*Sentence indication*
+
 - [Section 21AA: Victim impact statement may be used for purpose of sentence indication](sections/0021aa-victim-impact-statement-may-be-used-for-purpose-of-sentence-indication.md)
+
+*Use by judicial officer*
+
 - [Section 21: Victim impact statement to be submitted to judicial officer](sections/0021-victim-impact-statement-to-be-submitted-to-judicial-officer.md)
 - [Section 21A: Victim impact statement may be used for purpose of sentence indication](sections/0021a-victim-impact-statement-may-be-used-for-purpose-of-sentence-indication.md) *(repealed)*
 - [Section 22: Victim impact statement may be read to court](sections/0022-victim-impact-statement-may-be-read-to-court.md)
 - [Section 22A: Victim impact statement may be presented to court in some other manner](sections/0022a-victim-impact-statement-may-be-presented-to-court-in-some-other-manner.md)
 - [Section 22B: Weight to be given to victim impact statement](sections/0022b-weight-to-be-given-to-victim-impact-statement.md)
+- [Section 22C: Judicial officer not to take into account withheld part](sections/0022c-judicial-officer-not-to-take-into-account-withheld-part.md)
+
+*Distribution or disclosure*
+
 - [Section 23: Offender not to be given statement to keep](sections/0023-offender-not-to-be-given-statement-to-keep.md)
 - [Section 24: Return of statements at end of proceedings](sections/0024-return-of-statements-at-end-of-proceedings.md)
 - [Section 25: Judicial officer may withhold part of statement from offender to protect victim's physical safety or security](sections/0025-judicial-officer-may-withhold-part-of-statement-from-offender-to-prote.md)
-- [Section 26: Judicial officer not to take into account withheld part](sections/0026-judicial-officer-not-to-take-into-account-withheld-part.md)
+- [Section 26: Judicial officer not to take into account withheld part](sections/0026-judicial-officer-not-to-take-into-account-withheld-part.md) *(repealed)*
 - [Section 27: Directions or conditions on other disclosure or other distribution of statements](sections/0027-directions-or-conditions-on-other-disclosure-or-other-distribution-of.md)
-
-*Victim's views on application for order prohibiting permanently publication of name of accused or offender*
-
-- [Section 28: Victim's views on application for order prohibiting permanently publication of name of accused or offender](sections/0028-victim-s-views-on-application-for-order-prohibiting-permanently-public.md)
 
 ### Part 2A: Provisions relating to rights of victims who are sexual case complainants
 
@@ -76,6 +111,8 @@
 
 > Heading: replaced, on 6 December 2014, by section 16 of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 
+> Heading: inserted, on 13 December 2022, by section 43 of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
 > Heading: replaced, on 6 December 2014, by section 16 of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 
 > Heading: inserted, on 6 December 2014, by section 16 of the Victims’ Rights Amendment Act 2014 (2014 No 35).
@@ -89,6 +126,10 @@
 *Victim's views about release on bail of accused or offender*
 
 - [Section 30: Victim's views about release on bail of accused or offender](sections/0030-victim-s-views-about-release-on-bail-of-accused-or-offender.md)
+
+*Notice for victims of persons or offenders subject to mental health or intellectual disability care*
+
+- [Section 30A: Victims of persons or offenders subject to mental health or intellectual disability care must be notified of person’s or offender’s designation](sections/0030a-victims-of-persons-or-offenders-subject-to-mental-health-or-intellectu.md)
 
 *Duties in relation to informing victims about receiving notices under sections 34 to 39*
 

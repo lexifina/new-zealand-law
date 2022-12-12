@@ -4,6 +4,8 @@ In this Act, unless the context otherwise requires,—
 
 **accused** or **person accused of the offence**, in relation to a victim, means a person charged (whether as a principal or party or accessory after the fact or otherwise) with the commission of the offence that affected the victim
 
+**act proven but not criminally responsible on account of insanity** has the same meaning as in section 4(1) of the Criminal Procedure (Mentally Impaired Persons) Act 2003
+
 **address**, in relation to a victim or representative, means the address to which notices may be sent by post or electronic means (including by fax or email) and received by the victim or representative
 
 **audio record** means a recording on any medium from which a sound track may be produced by any means
@@ -56,11 +58,21 @@ In this Act, unless the context otherwise requires,—
 
   - **(iii)** that resulted in the death of a member of the victim's immediate family, or in a member of the victim's immediate family being incapable; and
 
-- **(b)** includes an alleged offence (whether or not a person is convicted of the offence) committed against the victim (or committed against a child or young person of whom the victim is a parent or legal guardian), or that has affected the victim (or a child or young person of whom the victim is a parent or legal guardian) in any of the ways referred to in paragraph (a)﻿(ii) or (iii)
+- **(b)** includes an alleged offence (whether or not a person is convicted of the offence) committed against the victim (or committed against a child or young person of whom the victim is a parent or legal guardian), or that has affected the victim (or a child or young person of whom the victim is a parent or legal guardian) in any of the ways referred to in paragraph (a)﻿(ii) or (iii); and
+
+- **(c)** includes an offence—
+
+  - **(i)** committed against the victim; and
+
+  - **(ii)** in respect of which the court recorded a finding of act proven but not criminally responsible on account of insanity under section 20 of the Criminal Procedure (Mentally Impaired Persons) Act 2003
 
 **offender**, in relation to a victim,—
 
-- **(a)** means a person convicted of the crime or offence that affected the victim; and
+- **(a)** means a person—
+
+  - **(i)** convicted of the crime or offence that affected the victim; or
+
+  - **(ii)** charged with the crime or offence that affected the victim, and in respect of which the court recorded a finding of act proven but not criminally responsible on account of insanity under section 20 of the Criminal Procedure (Mentally Impaired Persons) Act 2003; and
 
 - **(b)** in section 9 (which relates to meetings requested by victims) and sections 17AA to 27 (which relate to victim impact statements), includes a person found guilty of, or who pleads guilty to, that crime or offence
 
@@ -136,6 +148,7 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 4 *act proven but not criminally responsible on account of insanity*: inserted, on 13 December 2022, by section 28(3) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 - Section 4 *address*: inserted, on 6 December 2014, by section 4(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 *audio record*: inserted, on 21 December 2021, by section 26 of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 4 *child*: amended, on 1 July 2019, by section 60(1) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
@@ -144,7 +157,8 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *family violence*: inserted, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).
 - Section 4 *immediate family* paragraph (b): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 4 *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Section 4 *offender* paragraph (b): replaced, on 6 December 2014, by section 4(2) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 4 *offence* paragraph (c): inserted, on 13 December 2022, by section 28(1) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+- Section 4 *offender*: replaced, on 13 December 2022, by section 28(2) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 - Section 4 *representative*: inserted, on 6 December 2014, by section 4(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 *Secretary*: inserted, on 6 December 2014, by section 4(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 *sexual case*: inserted, on 21 December 2021, by section 26 of the Sexual Violence Legislation Act 2021 (2021 No 60).

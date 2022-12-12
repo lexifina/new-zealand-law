@@ -1,4 +1,4 @@
-# Section 28: Victim's views on application for order prohibiting permanently publication of name of accused or offender
+# Section 16B: Victim's views on application for order prohibiting permanently publication of name of accused or offender
 
 - **(1)** This section applies to a victim if the person accused of the offence or, as the case requires, the offender applies to a court under section 200 of the Criminal Procedure Act 2011 for an order or further order—
 
@@ -14,4 +14,5 @@
 
 ## History
 
-- Section 28(1): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by section 393 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 16B (former section 28): renumbered, on 13 December 2022, by section 42 of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+- Section 16B(1) (former section 28(1): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by section 393 of the Criminal Procedure Act 2011 (2011 No 81).

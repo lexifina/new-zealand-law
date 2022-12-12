@@ -26,6 +26,9 @@ Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 Sexual Violence Legislation Act 2021 (2021 No 60):
 Part 2
 
+Rights for Victims of Insane Offenders Act 2021 (2021 No 55):
+Part 4
+
 Privacy Act 2020 (2020 No 31): section 217
 
 Criminal Cases Review Commission Act 2019 (2019 No 66): section 54

@@ -1,6 +1,6 @@
 # Section 22: Victim impact statement may be read to court
 
-- **(1)** A victim may make a request to the judicial officer sentencing the offender to have all or any part of a victim impact statement submitted under section 21 read to the court by—
+- **(1)** A victim may make a request to the judicial officer sentencing the offender or making an order under section 24(1) or 25(1) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 in relation to a defendant who is acquitted on account of insanity to have all or any part of a victim impact statement submitted under section 21 read to the court by—
 
   - **(a)** the victim; or
 
@@ -31,3 +31,4 @@
 ## History
 
 - Section 22: replaced, on 6 December 2014, by section 15 of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 22(1): amended, on 13 December 2022, by section 37 of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
