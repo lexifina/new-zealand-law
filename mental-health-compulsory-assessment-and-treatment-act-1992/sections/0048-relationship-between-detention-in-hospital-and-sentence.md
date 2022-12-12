@@ -8,7 +8,7 @@
 
     - **(ii)** having been so detained, is on leave:
 
-  - **(b)** a reference to leave means leave under section 50 or section 52:
+  - **(b)** a reference to leave means leave under section 50A or section 52:
 
   - **(c)** a reference to a sentence means a sentence, an order of committal, or an order of detention:
 
@@ -48,6 +48,7 @@
 
 - Section 48: replaced, on 1 April 2000, by section 33 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 48(1)﻿(a)﻿(i): replaced, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 48(1)﻿(b): amended, on 13 December 2022, by section 19 of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 - Section 48(1)﻿(d): replaced, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 48(1)﻿(d)﻿(iv): inserted, on 12 December 2014, by section 144 of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
 - Section 48(3)﻿(ba): inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).

@@ -150,6 +150,16 @@
 
   - **(e)** a person who, in accordance with section 136(5)﻿(a) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003, must be held as a special patient
 
+  **victim** means (unless otherwise provided),—
+
+  - **(a)** in relation to a special patient, a person who has, under section 32B of the Victims’ Rights Act 2002,—
+
+    - **(i)** asked for notice, or for advice and copies; and
+
+    - **(ii)** given their address:
+
+  - **(b)** an individual appointed under section 40 of that Act
+
   **welfare guardian** has the same meaning as it has in section 2 of the Protection of Personal and Property Rights Act 1988.
 
 - **(2)**
@@ -188,4 +198,5 @@
 - Section 2(1) *special patient*: replaced, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 2(1) *special patient* paragraph (a)﻿(ii): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) *special patient* paragraph (da): inserted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *victim*: inserted, on 13 December 2022, by section 11 of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 - Section 2(2): repealed, on 1 April 2000, by section 2(6) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

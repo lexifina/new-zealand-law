@@ -9,6 +9,7 @@
 - [Section 2AA: Meaning of mental health practitioner during COVID-19 response](sections/0002aa-meaning-of-mental-health-practitioner-during-covid-19-response.md) *(repealed)*
 - [Section 2A: Meaning of proposed patient](sections/0002a-meaning-of-proposed-patient.md)
 - [Section 2B: Modification to section 2A during COVID-19 response](sections/0002b-modification-to-section-2a-during-covid-19-response.md) *(repealed)*
+- [Section 2C: Transitional, savings, and related provisions](sections/0002c-transitional-savings-and-related-provisions.md)
 - [Section 3: Act to bind Crown](sections/0003-act-to-bind-crown.md)
 - [Section 4: General rules relating to liability to assessment or treatment](sections/0004-general-rules-relating-to-liability-to-assessment-or-treatment.md)
 - [Section 5: Powers to be exercised with proper respect for cultural identity and personal beliefs](sections/0005-powers-to-be-exercised-with-proper-respect-for-cultural-identity-and-p.md)
@@ -97,10 +98,24 @@
 - [Section 47A: Removal of certain intellectually disabled patients to facilities](sections/0047a-removal-of-certain-intellectually-disabled-patients-to-facilities.md)
 - [Section 48: Relationship between detention in hospital and sentence](sections/0048-relationship-between-detention-in-hospital-and-sentence.md)
 - [Section 49: Transfer of special patients](sections/0049-transfer-of-special-patients.md)
-- [Section 50: Leave of special patients](sections/0050-leave-of-special-patients.md)
+- [Section 50: Special patient defined](sections/0050-special-patient-defined.md)
+- [Section 50A: Minister may grant leave to special patients](sections/0050a-minister-may-grant-leave-to-special-patients.md)
+- [Section 50B: When victims must be notified of impending decision under section 50A](sections/0050b-when-victims-must-be-notified-of-impending-decision-under-section-50a.md)
+- [Section 50C: Right of victims to make submissions on proposed leave of absence](sections/0050c-right-of-victims-to-make-submissions-on-proposed-leave-of-absence.md)
+- [Section 50D: Submissions from certain victims](sections/0050d-submissions-from-certain-victims.md)
+- [Section 50E: Victims must be notified of decisions made under section 50A](sections/0050e-victims-must-be-notified-of-decisions-made-under-section-50a.md)
+- [Section 50F: Information about victims not to be disclosed](sections/0050f-information-about-victims-not-to-be-disclosed.md)
+- [Section 50G: Minister may cancel leave of special patients](sections/0050g-minister-may-cancel-leave-of-special-patients.md)
 - [Section 51: Power to direct temporary return to hospital of special patients](sections/0051-power-to-direct-temporary-return-to-hospital-of-special-patients.md)
-- [Section 52: Director may grant short-term leave](sections/0052-director-may-grant-short-term-leave.md)
+- [Section 52: Director may grant short-term leave to special patients](sections/0052-director-may-grant-short-term-leave-to-special-patients.md)
 - [Section 52A: Special patients not to leave hospital or depart from New Zealand without permission](sections/0052a-special-patients-not-to-leave-hospital-or-depart-from-new-zealand-with.md)
+- [Section 52B: When victims must be notified of impending decision under section 52](sections/0052b-when-victims-must-be-notified-of-impending-decision-under-section-52.md)
+- [Section 52C: Right of victims to make submissions on proposed leave of absence](sections/0052c-right-of-victims-to-make-submissions-on-proposed-leave-of-absence.md)
+- [Section 52D: Submissions from certain victims](sections/0052d-submissions-from-certain-victims.md)
+- [Section 52E: Victims must be notified of decisions made under section 52](sections/0052e-victims-must-be-notified-of-decisions-made-under-section-52.md)
+- [Section 52F: Information about victims not to be disclosed](sections/0052f-information-about-victims-not-to-be-disclosed.md)
+- [Section 52G: Director may cancel short-term leave of special patients](sections/0052g-director-may-cancel-short-term-leave-of-special-patients.md)
+- [Section 52H: Director may authorise Director of Area Mental Health Services to exercise certain powers](sections/0052h-director-may-authorise-director-of-area-mental-health-services-to-exer.md)
 - [Section 53: Escape and absence without leave](sections/0053-escape-and-absence-without-leave.md)
 - [Section 53A: Transport of special patients](sections/0053a-transport-of-special-patients.md)
 
@@ -265,6 +280,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Procedural provisions relating to Review Tribunals](schedules/0001-procedural-provisions-relating-to-review-tribunals.md)
 - [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)
 - [Schedule 3: Enactments amended](schedules/0003-enactments-amended.md)

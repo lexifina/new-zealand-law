@@ -23,6 +23,9 @@ See also PCO editorial conventions for consolidations.
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
+Rights for Victims of Insane Offenders Act 2021 (2021 No 55):
+Part 2
+
 Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021
 
 Secondary Legislation Act 2021 (2021 No 7): section 3

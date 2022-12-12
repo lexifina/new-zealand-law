@@ -38,6 +38,12 @@ Where a Review Tribunal is to review the condition of any patient under any of t
 
 - **(2)** Without limiting anything in subclause (1), where the patient is present and appears capable of addressing the Tribunal, the Tribunal shall give the patient an opportunity to do so; and, in any such case, the Tribunal may, if it thinks it desirable to do so, require any parent or guardian of the patient, or any other person with whom the patient is living, or any barrister or solicitor representing any such parent, guardian, or other person, to withdraw from the Tribunal while the patient is addressing the Tribunal.
 
+## 3AAA: Right of victim to make a submission
+
+Any person notified under section 80(2B) may write to the Review Tribunal, by the date specified by the Tribunal, making submissions on the Tribunal’s review of the special patient’s condition.
+
+> Schedule 1 clause 3AAA: inserted, on 13 December 2022, by section 17 of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
 ## 3A: Attendance by remote technology
 
 - **(1)** A Review Tribunal may determine that a participant be permitted to appear at a hearing by remote technology if the Tribunal considers that it is not practicable for the participant to be physically present.
