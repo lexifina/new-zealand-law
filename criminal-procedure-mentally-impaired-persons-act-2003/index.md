@@ -39,7 +39,7 @@
 
 #### Subpart 2: Acquittals on account of insanity
 
-- [Section 20: Finding of insanity](sections/0020-finding-of-insanity.md)
+- [Section 20: Finding of act proven but not criminally responsible on account of insanity](sections/0020-finding-of-act-proven-but-not-criminally-responsible-on-account-of-ins.md)
 - [Section 21: Appeal against acquittal on account of insanity](sections/0021-appeal-against-acquittal-on-account-of-insanity.md)
 - [Section 22: Release on bail or detention of appellant pending appeal](sections/0022-release-on-bail-or-detention-of-appellant-pending-appeal.md)
 
@@ -62,6 +62,12 @@
 - [Section 31: Change of status from special patient to patient or special care recipient to care recipient where person unfit to stand trial](sections/0031-change-of-status-from-special-patient-to-patient-or-special-care-recip.md)
 - [Section 32: Proceedings stayed following certain directions under section 31](sections/0032-proceedings-stayed-following-certain-directions-under-section-31.md)
 - [Section 33: Duration of order for detention as special patient or special care recipient if person acquitted on account of insanity](sections/0033-duration-of-order-for-detention-as-special-patient-or-special-care-rec.md)
+- [Section 33A: Report by Director of Mental Health on defendant’s continued detention](sections/0033a-report-by-director-of-mental-health-on-defendants-continued-detention.md)
+- [Section 33B: When victims must be notified of impending decision under section 31 or 33](sections/0033b-when-victims-must-be-notified-of-impending-decision-under-section-31-o.md)
+- [Section 33C: Right of victims to make submissions on proposed change of status](sections/0033c-right-of-victims-to-make-submissions-on-proposed-change-of-status.md)
+- [Section 33D: Submissions from certain victims](sections/0033d-submissions-from-certain-victims.md)
+- [Section 33E: Victims must be notified of decisions made under sections 31 and 33](sections/0033e-victims-must-be-notified-of-decisions-made-under-sections-31-and-33.md)
+- [Section 33F: Information about victims not to be disclosed](sections/0033f-information-about-victims-not-to-be-disclosed.md)
 
 #### Subpart 4: Detention, treatment, and care of defendants who are convicted
 

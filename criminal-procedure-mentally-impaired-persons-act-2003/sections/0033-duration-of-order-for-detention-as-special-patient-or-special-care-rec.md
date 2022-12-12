@@ -24,8 +24,14 @@
 
   - **(b)** the safety of the public or the safety of a person or class of person.
 
+- **(4A)** In reaching a decision under subsection (3)﻿(a), the Minister must have regard to any report from the Director of Mental Health made under section 33A.
+
 - **(5)** A direction under this section—
 
   - **(a)** that the defendant be held as a patient is to be regarded as a compulsory treatment order for the purposes of the Mental Health (Compulsory Assessment and Treatment) Act 1992, and the provisions of that Act apply accordingly:
 
   - **(b)** that the defendant be held as a care recipient is to be regarded as a compulsory care order for the purposes of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003, and the provisions of that Act apply accordingly.
+
+## History
+
+- Section 33(4A): inserted, on 13 December 2022, by section 7 of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).

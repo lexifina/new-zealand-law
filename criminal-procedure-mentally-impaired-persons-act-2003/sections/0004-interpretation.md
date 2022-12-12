@@ -2,6 +2,12 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
+  **act proven but not criminally responsible on account of insanity**, in respect of a defendant charged with an offence, means—
+
+  - **(a)** the defendant is found to have caused the act or omission that forms the basis of the offence with which the defendant is charged; and
+
+  - **(b)** the defendant was insane at the time that the defendant caused that act or omission
+
   **care recipient** has the same meaning as that given to the expression care recipient no longer subject to the criminal justice system in the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
 
   **compulsory care order** has the same meaning as in the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
@@ -48,7 +54,9 @@
 
     - **(ii)** to adequately understand the nature or purpose or possible consequences of the proceedings:
 
-    - **(iii)** to communicate adequately with counsel for the purposes of conducting a defence.
+    - **(iii)** to communicate adequately with counsel for the purposes of conducting a defence
+
+  **victim** has the same meaning as in section 2(1) of the Mental Health (Compulsory Assessment and Treatment) Act 1992.
 
 - **(2)** If this Act comes into force before the commencement of section 114(1) of the Health Practitioners Competence Assurance Act 2003, then, until that commencement, subsection (1) must be read as if, for the definitions of *medical practitioner* and *psychologist*, there were substituted the following definitions:
 
@@ -59,3 +67,5 @@
 ## History
 
 - Section 4(1) *acquittal on account of insanity*: repealed, on 1 July 2013, by section 4 of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+- Section 4(1) *act proven but not criminally responsible on account of insanity*: inserted, on 13 December 2022, by section 4 of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+- Section 4(1) *victim*: inserted, on 13 December 2022, by section 4 of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).

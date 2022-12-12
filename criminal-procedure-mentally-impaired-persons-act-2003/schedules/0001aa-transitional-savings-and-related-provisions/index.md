@@ -9,6 +9,15 @@
 
 - [Clause 1: Proceedings part heard at commencement](0001-proceedings-part-heard-at-commencement.md)
 
+### Part 2: Provisions relating to Rights for Victims of Insane Offenders Act 2021
+
+> Schedule 1AA Part 2: inserted, on 13 December 2022, by section 9 of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+- [Clause 2: Interpretation](0002-interpretation.md)
+- [Clause 3: Proceedings started before commencement](0003-proceedings-started-before-commencement.md)
+- [Clause 4: Validity of proceedings under section 20](0004-validity-of-proceedings-under-section-20.md)
+- [Clause 5: Matters initiated under section 31 or 33](0005-matters-initiated-under-section-31-or-33.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 14 November 2018, by section 135 of the Courts Matters Act 2018 (2018 No 50).
