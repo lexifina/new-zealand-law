@@ -16,6 +16,7 @@
 - [Section 7: Meaning of intellectual disability](sections/0007-meaning-of-intellectual-disability.md)
 - [Section 8: Persons who do not have intellectual disability](sections/0008-persons-who-do-not-have-intellectual-disability.md)
 - [Section 9: Meaning of facility and secure facility](sections/0009-meaning-of-facility-and-secure-facility.md)
+- [Section 9A: Transitional, savings, and related provisions](sections/0009a-transitional-savings-and-related-provisions.md)
 - [Section 10: Act binds the Crown](sections/0010-act-binds-the-crown.md)
 
 ### Part 2: Principles and general duties
@@ -133,12 +134,24 @@
 *Leave for care recipients no longer subject to criminal justice system*
 
 - [Section 65: Care manager may grant leave](sections/0065-care-manager-may-grant-leave.md)
+- [Section 65A: When victims must be notified of impending decision under section 65](sections/0065a-when-victims-must-be-notified-of-impending-decision-under-section-65.md)
+- [Section 65B: Right of victims to make submissions on proposed leave](sections/0065b-right-of-victims-to-make-submissions-on-proposed-leave.md)
+- [Section 65C: Submissions from certain victims](sections/0065c-submissions-from-certain-victims.md)
+- [Section 65D: Victims must be notified of decisions made under section 65](sections/0065d-victims-must-be-notified-of-decisions-made-under-section-65.md)
+- [Section 65E: Information about victims not to be disclosed](sections/0065e-information-about-victims-not-to-be-disclosed.md)
 
 *Leave for special care recipients*
 
 - [Section 66: Minister may authorise leave for special care recipients](sections/0066-minister-may-authorise-leave-for-special-care-recipients.md)
 - [Section 67: Director-General may authorise short-term leave](sections/0067-director-general-may-authorise-short-term-leave.md)
 - [Section 67A: Special care recipients not to leave secure facility or depart from New Zealand without permission](sections/0067a-special-care-recipients-not-to-leave-secure-facility-or-depart-from-ne.md)
+- [Section 67B: When victims must be notified of impending decision under section 66](sections/0067b-when-victims-must-be-notified-of-impending-decision-under-section-66.md)
+- [Section 67C: When victims must be notified of impending decision under section 67](sections/0067c-when-victims-must-be-notified-of-impending-decision-under-section-67.md)
+- [Section 67D: Right of victims to make submissions on proposed leave](sections/0067d-right-of-victims-to-make-submissions-on-proposed-leave.md)
+- [Section 67E: Submissions from certain victims](sections/0067e-submissions-from-certain-victims.md)
+- [Section 67F: Victims must be notified of decisions made under section 66](sections/0067f-victims-must-be-notified-of-decisions-made-under-section-66.md)
+- [Section 67G: Victims must be notified of decisions made under section 67](sections/0067g-victims-must-be-notified-of-decisions-made-under-section-67.md)
+- [Section 67H: Information about victims not to be disclosed](sections/0067h-information-about-victims-not-to-be-disclosed.md)
 
 #### Subpart 4: Status of special care recipients subject to sentences
 
@@ -313,3 +326,7 @@
 - [Section 148: Director-General may promulgate guidelines and standards](sections/0148-director-general-may-promulgate-guidelines-and-standards.md)
 - [Section 149: Rules](sections/0149-rules.md)
 - [Section 150: Regulations](sections/0150-regulations.md)
+
+### Schedules
+
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)

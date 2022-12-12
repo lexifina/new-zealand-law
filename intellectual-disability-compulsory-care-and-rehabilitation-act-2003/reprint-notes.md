@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Rights for Victims of Insane Offenders Act 2021 (2021 No 55):
+Part 3
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42):

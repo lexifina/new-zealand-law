@@ -84,6 +84,16 @@
 
   - **(b)** trying to explain to the care recipient the recommendations and requirements of persons exercising authority over the care recipient
 
+  **victim** means (unless otherwise provided),—
+
+  - **(a)** in relation to a care recipient or a special care recipient, a person who has, under section 32B of the Victims’ Rights Act 2002,—
+
+    - **(i)** asked for notice, or for advice and copies; and
+
+    - **(ii)** given their address:
+
+  - **(b)** an individual appointed under section 40 of that Act
+
   **welfare guardian** has the same meaning as in section 2 of the Protection of Personal and Property Rights Act 1988
 
   **without notice**, in relation to an application, has the same meaning as *ex parte*
@@ -104,4 +114,5 @@
 - Section 5(1) *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 5(1) *prison*: substituted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 5(1) *prisoner*: inserted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 5(1) *victim*: inserted, on 13 December 2022, by section 21 of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 - Section 5(1) *young person*: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
