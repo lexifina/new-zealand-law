@@ -1,0 +1,7 @@
+# Section 156: Obligation to publish funding and pricing plan
+
+As soon as practicable after a funding and pricing plan is provided to the regional representative group, the chief executive must—
+
+- **(a)** make the plan publicly available by publishing a copy on an Internet site maintained by, or on behalf of, the entity in a format that is readily accessible; and
+
+- **(b)** prepare and publish a report on how the entity considered consumer and community, and territorial authority owner, input into, and feedback on, the plan and incorporated it into the plan.

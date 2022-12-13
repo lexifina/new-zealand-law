@@ -1,0 +1,13 @@
+# Clause 36: Support package payment made by water services entity
+
+- **(1)** On or before the establishment date, a water services entity must pay each local authority whose district is included in its service area an amount, if any, determined by the chief executive of the department relating to the support package payment made by a water services entity.
+
+- **(2)** In subclause (1), **support package payment made by a water services entity** means a payment—
+
+  - **(a)** made by a water services entity to a local authority; and
+
+  - **(b)** made under the Three Waters Reforms Programme—Support package (announced in July 2021); and
+
+  - **(c)** made under that package’s “better off” component or under that package’s “no worse off” component; and
+
+  - **(d)** arising from a funding proposal made or finalised before, on, or after the commencement of this clause.
