@@ -6,7 +6,7 @@
 
   - **(a)** may be avoided only within 3 months of the affected act being notified—
 
-    - **(i)** to the chairperson of the regional representative group, under section 103)﻿(a); or
+    - **(i)** to the chairperson of the regional representative group, under section 108(1)﻿(a); or
 
     - **(ii)** under section 108(1)﻿(b), and in accordance with the procedure specified, for the purposes of section 108(1)﻿(b), in the constitution; and
 

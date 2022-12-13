@@ -12,4 +12,4 @@
 
   - **(b)** the start and end dates of the Crown manager’s appointment; and
 
-  - **(c)** the start and dates of the management period.
+  - **(c)** the start and end dates of the management period.

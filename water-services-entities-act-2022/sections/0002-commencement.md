@@ -16,7 +16,7 @@
 
   - **(g)** section 223 (which amends the Local Government Act 2002 in respect of matters related to water services):
 
-  - **(h)** sections 234 and 225 (which amend the Taumata Arowai–the Water Services Regulator Act 2020 in respect of te Mana o te Wai):
+  - **(h)** section 234 (which amends the Taumata Arowai–the Water Services Regulator Act 2020 in respect of te Mana o te Wai):
 
   - **(i)** sections 236 and 237 (which amend the Water Services Act 2021 in respect of—
 
