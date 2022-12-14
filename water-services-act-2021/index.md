@@ -35,7 +35,7 @@
 
 #### Subpart 3: Key principles relating to functions, powers, and duties
 
-- [Section 14: Effect and interpretation of Te Mana o te Wai](sections/0014-effect-and-interpretation-of-te-mana-o-te-wai.md)
+- [Section 14: Te Mana o te Wai: meaning, application, effect](sections/0014-te-mana-o-te-wai-meaning-application-effect.md)
 - [Section 15: Duties not transferable](sections/0015-duties-not-transferable.md)
 - [Section 16: Person may have more than 1 duty](sections/0016-person-may-have-more-than-1-duty.md)
 - [Section 17: More than 1 person may have same duty](sections/0017-more-than-1-person-may-have-same-duty.md)
