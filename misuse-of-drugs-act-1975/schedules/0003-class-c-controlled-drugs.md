@@ -36,7 +36,11 @@ The following substances:
 
 **MBZP** (1-methyl-4-benzylpiperazine).
 
+**Flubromazolam**
+
 > Schedule 3 Part 1 clause 2: inserted, on 1 April 2008, by section 4 of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+
+> Schedule 3 Part 1 clause 2 *Flubromazolam*: inserted, on 15 December 2022, by clause 6(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 
 ## *3*
 

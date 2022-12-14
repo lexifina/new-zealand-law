@@ -6,31 +6,63 @@
 
 ## *1*: *The following substances, namely:*
 
+**AB-CHMINACA**
+
+**AB-FUBINACA**
+
+**AB-PINACA**
+
+**5F-AKB-48**
+
+**AM-2201**
+
+**Amphetamine** (2-amino-1-phenylpropane)
+
+**Cannabis** preparations: that is, any preparation containing any tetrahydrocannabinols, including cannabis resin (commonly known as hashish) and cannabis oil (commonly know as hash oil), produced by subjecting cannabis plant material to any kind of processing (but does not include a CBD product)
+
+**N-ethyl pentylone**
+
+**Ethylone**
+
+**JWH-018**
+
+**MDMA** (2-methylamino-1-(3,4-methylenedioxyphenyl) propane)
+
+**MDMB-CHMICA**
+
+**Methcathinone**
+
+**Morphine**
+
+**MT-45**
+
 **25B-NBOMe** (2-(4-bromo-2,5-dimethoxyphenyl)-N-(2-methoxybenzyl)ethanamine)
 
 **25C-NBOMe** (2-(4-chloro-2,5-dimethoxyphenyl)-N-(2-methoxybenzyl)ethanamine)
 
 **25I-NBOMe** (2-(4-iodo-2,5-dimethoxyphenyl)-N-(2-methoxybenzyl)ethanamine)
 
-**Amphetamine** (2-amino-1-phenylpropane)
-
-**Cannabis** preparations: that is, any preparation containing any tetrahydrocannabinols, including cannabis resin (commonly known as hashish) and cannabis oil (commonly know as hash oil), produced by subjecting cannabis plant material to any kind of processing (but does not include a CBD product)
-
-**MDMA** (2-methylamino-1-(3,4-methylenedioxyphenyl) propane)
-
-**Methcathinone**
-
-**Morphine**
-
 **Opium**
 
-**Tetrahydrocannabinols**, except when contained in a Class C controlled drug or a CBD product.
+**Para-methoxymethylamphetamine** (PMMA)
 
-> Schedule 2 Part 1 clause 1 *25B-NBOMe*: inserted, on 22 December 2016, by clause 3 of the Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016 (LI 2016/89).
+**5F-PB-22**
 
-> Schedule 2 Part 1 clause 1 *25C-NBOMe*: inserted, on 22 December 2016, by clause 3 of the Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016 (LI 2016/89).
+**Tetrahydrocannabinols**, except when contained in a Class C controlled drug or a CBD product
 
-> Schedule 2 Part 1 clause 1 *25I-NBOMe*: inserted, on 22 December 2016, by clause 3 of the Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016 (LI 2016/89).
+**UR-144**
+
+**XLR-11**.
+
+> Schedule 2 Part 1 clause 1 *AB-CHMINACA*: inserted, on 15 December 2022, by clause 5(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 2 Part 1 clause 1 *AB-FUBINACA*: inserted, on 15 December 2022, by clause 5(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 2 Part 1 clause 1 *AB-PINACA*: inserted, on 15 December 2022, by clause 5(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 2 Part 1 clause 1 *5F-AKB-48*: inserted, on 15 December 2022, by clause 5(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 2 Part 1 clause 1 *AM-2201*: inserted, on 15 December 2022, by clause 5(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 
 > Schedule 2 Part 1 clause 1 *Amphetamine*: inserted, on 9 September 2005, by clause 4(1) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175).
 
@@ -40,13 +72,37 @@
 
 > Schedule 2 Part 1 clause 1 *Cocaine*: repealed, on 13 January 1988, by section 9(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 
+> Schedule 2 Part 1 clause 1 *N-ethyl pentylone*: inserted, on 15 December 2022, by clause 5(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 2 Part 1 clause 1 *Ethylone*: inserted, on 15 December 2022, by clause 5(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 2 Part 1 clause 1 *JWH-018*: inserted, on 15 December 2022, by clause 5(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
 > Schedule 2 Part 1 clause 1 *MDMA*: inserted, on 9 September 2005, by clause 4(1) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175).
 
+> Schedule 2 Part 1 clause 1 *MDMB-CHMICA*: inserted, on 15 December 2022, by clause 5(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
 > Schedule 2 Part 1 clause 1 *Methcathinone*: inserted, on 30 May 2003, by clause 5(1) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47).
+
+> Schedule 2 Part 1 clause 1 *MT-45*: inserted, on 15 December 2022, by clause 5(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 2 Part 1 clause 1 *25B-NBOMe*: inserted, on 22 December 2016, by clause 3 of the Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016 (LI 2016/89).
+
+> Schedule 2 Part 1 clause 1 *25C-NBOMe*: inserted, on 22 December 2016, by clause 3 of the Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016 (LI 2016/89).
+
+> Schedule 2 Part 1 clause 1 *25I-NBOMe*: inserted, on 22 December 2016, by clause 3 of the Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016 (LI 2016/89).
+
+> Schedule 2 Part 1 clause 1 *Para-methoxymethylamphetamine*: inserted, on 15 December 2022, by clause 5(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 2 Part 1 clause 1 *5F-PB-22*: inserted, on 15 December 2022, by clause 5(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 
 > Schedule 2 Part 1 clause 1 *Tetrahydrocannabinols*: inserted, on 2 September 1996, by section 7(1) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
 > Schedule 2 Part 1 clause 1 *Tetrahydrocannabinols*: amended, on 18 December 2018, by section 11(1)﻿(b) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
+
+> Schedule 2 Part 1 clause 1 *UR-144*: inserted, on 15 December 2022, by clause 5(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 2 Part 1 clause 1 *XLR-11*: inserted, on 15 December 2022, by clause 5(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 
 ## *2*
 
@@ -122,11 +178,17 @@ The substance gamma-hydroxybutyrate (**GHB**) (commonly known as fantasy) and—
 
 **N-hydroxy MDA** (2-hydroxyamino-1-(3,4-methylenedioxyphenyl) propane)
 
+**Lisdexamfetamine**
+
 **Mefenorex** (2-(3-chloropropylamino)-1-phenylpropane)
+
+**Mephedrone**
 
 **Methaqualone** (2-methyl-3-(2-methylphenyl)-4(3H)-quinazolinone)
 
 **4-methylaminorex** (*cis*-2-amino-4-methyl-5-phenyl-2-oxazoline)
+
+**Methylone**
 
 **Methylphenidate** (α-phenyl-2-piperidineacetic acid methyl ester)
 
@@ -150,11 +212,17 @@ The substance gamma-hydroxybutyrate (**GHB**) (commonly known as fantasy) and—
 
 > Schedule 2 Part 2 clause 1 *N-hydroxy MDA*: inserted, on 2 September 1996, by section 7(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
+> Schedule 2 Part 2 clause 1 *Lisdexamfetamine*: inserted, on 15 December 2022, by clause 5(2) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
 > Schedule 2 Part 2 clause 1 *MDMA*: repealed, on 9 September 2005, by clause 4(2) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175).
+
+> Schedule 2 Part 2 clause 1 *Mephedrone*: inserted, on 15 December 2022, by clause 5(2) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 
 > Schedule 2 Part 2 clause 1 *Methamphetamine*: repealed, on 30 May 2003, by clause 5(2) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47).
 
 > Schedule 2 Part 2 clause 1 *4-methylaminorex*: inserted, on 2 September 1996, by section 7(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+
+> Schedule 2 Part 2 clause 1 *Methylone*: inserted, on 15 December 2022, by clause 5(2) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 
 > Schedule 2 Part 2 clause 1 *4-methylthioamphetamine*: inserted, on 30 May 2003, by clause 5(3) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47).
 

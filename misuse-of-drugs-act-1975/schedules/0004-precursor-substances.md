@@ -20,11 +20,25 @@
 
 **3, 4,-methylenedioxyphenyl-2-propanone**
 
+**Norfentanyl** and its salts
+
+**1-phenethyl-4-piperidone** (NPP) and its salts
+
+**1-phenethylpiperidin-4-ylidenephenylamine** and its salts
+
+**N-phenyl-1-(2-phenylethyl)piperidin-4-amine**
+
+**N-phenyl-4-piperidinamine** and its salts
+
 **1-phenyl-2 propanone**
+
+**4-piperidone** and its salts
 
 **Piperonal**
 
 **Potassium permanganate**
+
+**Propionyl chloride**
 
 **Safrole**.
 
@@ -32,7 +46,21 @@
 
 > Schedule 4 Part 1 clause 1 *Ephedrine*: repealed, on 8 September 2011, by section 10 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
+> Schedule 4 Part 1 clause 1 *Norfentanyl*: inserted, on 15 December 2022, by clause 7(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 4 Part 1 clause 1 *1-phenethyl-4-piperidone*: inserted, on 15 December 2022, by clause 7(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 4 Part 1 clause 1 *1-phenethylpiperidin-4-ylidenephenylamine*: inserted, on 15 December 2022, by clause 7(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 4 Part 1 clause 1 *N-phenyl-1-(2-phenylethyl)piperidin-4-amine*: inserted, on 15 December 2022, by clause 7(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 4 Part 1 clause 1 *N-phenyl-4-piperidinamine*: inserted, on 15 December 2022, by clause 7(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 4 Part 1 clause 1 *4-piperidone*: inserted, on 15 December 2022, by clause 7(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
 > Schedule 4 Part 1 clause 1 *Potassium permanganate*: inserted, on 22 June 2005, by section 21(a) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+
+> Schedule 4 Part 1 clause 1 *Propionyl chloride*: inserted, on 15 December 2022, by clause 7(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 
 > Schedule 4 Part 1 clause 1 *Pseudoephedrine*: repealed, on 8 September 2011, by section 10 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
@@ -50,13 +78,23 @@ The salts of the substances listed in clause 1 whenever the existence of such sa
 
 **Ethyl ether**
 
+**Hydriodic acid**
+
 **Hydrochloric acid**
+
+**Hypophosphorous acid**
+
+**Iodine**
 
 **Methyl ethyl ketone**
 
 **Phenylacetic acid**
 
+**Phosphorous acid**
+
 **Piperidine**
+
+**Red phosphorus**
 
 **Sulphuric acid**
 
@@ -64,7 +102,17 @@ The salts of the substances listed in clause 1 whenever the existence of such sa
 
 > Schedule 4 Part 2 clause 1 *Acetic anhydride*: repealed, on 22 June 2005, by section 21(b) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
+> Schedule 4 Part 2 clause 1 *Hydriodic acid*: inserted, on 15 December 2022, by clause 7(2) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 4 Part 2 clause 1 *Hypophosphorous acid*: inserted, on 15 December 2022, by clause 7(2) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 4 Part 2 clause 1 *Iodine*: inserted, on 15 December 2022, by clause 7(2) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 4 Part 2 clause 1 *Phosphorous acid*: inserted, on 15 December 2022, by clause 7(2) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
 > Schedule 4 Part 2 clause 1 *Potassium permanganate*: repealed, on 22 June 2005, by section 21(b) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+
+> Schedule 4 Part 2 clause 1 *Red phosphorus*: inserted, on 15 December 2022, by clause 7(2) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 
 ## *2*
 

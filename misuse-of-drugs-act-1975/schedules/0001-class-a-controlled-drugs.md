@@ -6,15 +6,27 @@
 
 **Acetorphine** (*0*3-acetyl-7,8-dihydro-7 α-[1 (*R*)-hydroxy-1-methylbutyl]-*0*6-methyl-6,14-*endo*ethenomorphine)
 
+**Acetylfentanyl**
+
+**Acryloylfentanyl**
+
 **5F-ADB** Methyl (2S)-2-{[1-(5-fluoropentyl)-1H-indazole-3-carbonyl]amino}-3,3-dimethylbutanoate
 
 **AMB-FUBINACA** Methyl (2S)-2-({1-[(4-fluorophenyl)methyl]-1H-indazole-3-carbonyl}amino)-3-methylbutanoate
 
+**Amides and carbamates of methamphetamine**
+
 **Bufotenine** (3-(2-dimethylaminoethyl)-5-hydroxyindole)
+
+**Butyrfentanyl**
 
 **Cantharidin** (hexahydro-3a,7a-dimethyl-4,7-epoxyisobenzofuran-1,3-dione)
 
+**Carfentanil**
+
 **Cocaine** (methyl ester of benzoylecgonine), except when contained in a Class C controlled drug
+
+**Cyclopropylfentanyl**
 
 **Desomorphine** (dihydrodeoxymorphine)
 
@@ -30,6 +42,10 @@
 
 **Etorphine** (7,8-dihydro-7 α-[1 (*R*)-hydroxy-1-methylbutyl]-*0*6-methyl-6,14-*endo*ethenomorphine)
 
+**4-Fluoroisobutyrfentanyl** (4-FIBF)
+
+**Furanylfentanyl**
+
 **Heroin** (diacetylmorphine)
 
 **Ketobemidone** (4-*meta*-hydroxyphenyl-1-methyl-4-propionylpiperidine)
@@ -44,6 +60,8 @@
 
 **Methamphetamine** (2-methylamino-1-phenylpropane)
 
+**Methoxyacetylfentanyl**
+
 **5-methoxydimethyltryptamine** (5-methoxy-*N*,*N*-dimethyltryptamine)
 
 **2-methoxy-4,5-methylenedioxyamphetamine** (2-amino-1-(2-methoxy-4,5-methylenedioxyphenyl) propane) (also known as MMDA or MMDA-2)
@@ -51,6 +69,8 @@
 **3-methoxy-4,5-methylenedioxyamphetamine** (2-amino-1-(3-methoxy-4,5-methylenedioxyphenyl) propane) (also known as MMDA)
 
 **MPTP** (1-methyl-4-phenyl-1,2,5,6-tetrahydropyridine)
+
+**Ocfentanil**
 
 **Parahexyl** (3-hexyl-1-hydroxy-7,8,9,10-tetrahydro-6,6,9-trimethyl-6*H*-dibenzo [*b*,*d*] pyran)
 
@@ -74,19 +94,41 @@
 
 **Psilocybine** (3-(2-dimethylaminoethyl) indol-4-yl dihydrogen phosphate)
 
+**α-Pyrrolidinovalerophenone** (α-PVP)
+
 **STP,DOM** (2-amino-1-(2,5-dimethoxy-4-methyl) phenylpropane)
 
 **TCP** (1-[1-(2-thienyl)cyclohexyl]piperidine)
 
-**TMA** (2-amino-1-(3,4,5-trimethoxyphenyl)propane).
+**Tetrahydrofuranylfentanyl** (THF-F)
+
+**TMA** (2-amino-1-(3,4,5-trimethoxyphenyl)propane)
+
+**U-47700**
+
+**U-48800**
+
+**U-49900**.
+
+> Schedule 1 clause 1 *Acetylfentanyl*: inserted, on 15 December 2022, by clause 4 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 1 clause 1 *Acryloylfentanyl*: inserted, on 15 December 2022, by clause 4 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 
 > Schedule 1 clause 1 *5F-ADB*: inserted, on 13 August 2019, by section 7 of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
 
 > Schedule 1 clause 1 *AMB-FUBINACA*: inserted, on 13 August 2019, by section 7 of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
 
+> Schedule 1 clause 1 *Amides and carbamates of methamphetamine*: inserted, on 15 December 2022, by clause 4 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
 > Schedule 1 clause 1 *4-bromo-2,5-dimethoxyamphetamine*: repealed, on 2 September 1996, by section 6(1)﻿(a) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
+> Schedule 1 clause 1 *Butyrfentanyl*: inserted, on 15 December 2022, by clause 4 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 1 clause 1 *Carfentanil*: inserted, on 15 December 2022, by clause 4 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
 > Schedule 1 clause 1 *Cocaine*: inserted, on 13 January 1988, by section 8 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+
+> Schedule 1 clause 1 *Cyclopropylfentanyl*: inserted, on 15 December 2022, by clause 4 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 
 > Schedule 1 clause 1 *2,5-dimethoxyamphetamine*: repealed, on 2 September 1996, by section 6(1)﻿(b) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
@@ -94,9 +136,15 @@
 
 > Schedule 1 clause 1 *DOB*: inserted, on 2 September 1996, by section 6(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
+> Schedule 1 clause 1 *4-Fluoroisobutyrfentanyl*: inserted, on 15 December 2022, by clause 4 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 1 clause 1 *Furanylfentanyl*: inserted, on 15 December 2022, by clause 4 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
 > Schedule 1 clause 1 *Lysergic acid*: inserted, on 2 September 1996, by section 6(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
 > Schedule 1 clause 1 *Methamphetamine*: inserted, on 30 May 2003, by clause 4 of the Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47).
+
+> Schedule 1 clause 1 *Methoxyacetylfentanyl*: inserted, on 15 December 2022, by clause 4 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 
 > Schedule 1 clause 1 *4-methoxyamphetamine*: repealed, on 2 September 1996, by section 6(1)﻿(c) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
@@ -105,6 +153,8 @@
 > Schedule 1 clause 1 *3-methoxy-4,5-methylenedioxyamphetamine*: replaced, on 2 September 1996, by section 6(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
 > Schedule 1 clause 1 *MPTP*: inserted, on 13 January 1988, by section 8 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+
+> Schedule 1 clause 1 *Ocfentanil*: inserted, on 15 December 2022, by clause 4 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 
 > Schedule 1 clause 1 *PCE*: inserted, on 21 May 1981, by clause 2 of the Misuse of Drugs Order 1981 (SR 1981/114).
 
@@ -116,15 +166,25 @@
 
 > Schedule 1 clause 1 *PMA*: inserted, on 2 September 1996, by section 6(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
+> Schedule 1 clause 1 *α-Pyrrolidinovalerophenone*: inserted, on 15 December 2022, by clause 4 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
 > Schedule 1 clause 1 *TCP*: inserted, on 21 May 1981, by clause 2 of the Misuse of Drugs Order 1981 (SR 1981/114).
 
 > Schedule 1 clause 1 *Tetrahydrocannabinols*: repealed, on 2 September 1996, by section 6(1)﻿(d) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+
+> Schedule 1 clause 1 *Tetrahydrofuranylfentanyl*: inserted, on 15 December 2022, by clause 4 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 
 > Schedule 1 clause 1 *Thalidomide*: repealed, on 9 August 2011, by section 7 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
 > Schedule 1 clause 1 *TMA*: inserted, on 2 September 1996, by section 6(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
 > Schedule 1 clause 1 *3,4,5-trimethoxyamphetamine*: repealed, on 2 September 1996, by section 6(1)﻿(e) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+
+> Schedule 1 clause 1 *U-47700*: inserted, on 15 December 2022, by clause 4 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 1 clause 1 *U-48800*: inserted, on 15 December 2022, by clause 4 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 1 clause 1 *U-49900*: inserted, on 15 December 2022, by clause 4 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 
 ## *2*
 

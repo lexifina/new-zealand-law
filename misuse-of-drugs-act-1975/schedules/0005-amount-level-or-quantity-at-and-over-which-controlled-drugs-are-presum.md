@@ -32,6 +32,21 @@ The controlled drugs listed in the first column are presumed to be for supply at
 | Methamphetamine |  | 5 grams, whether or not contained in a substance, preparation, or mixture |
 | Ephedrine |  | 10 grams, whether or not contained in a substance, preparation, or mixture |
 | Pseudoephedrine |  | 10 grams, whether or not contained in a substance, preparation, or mixture |
+| Ethylone and N-ethyl pentylone |  | 5 grams or 100 doses, whether or not contained in a substance, preparation, or mixture, or 25 flakes, tablets, capsules, or other drug forms, each containing some quantity of the drug |
+| Fentanyl analogues specified in Schedule 1 |  | 0.5 grams, whether or not contained in a substance, preparation, or mixture, or 25 flakes, tablets, capsules, or other drug forms, each containing some quantity of the drug |
+| Para-methoxymethylamphetamine (PMMA) |  | 5 grams, whether or not contained in a substance, preparation, or mixture |
+| Synthetic cannabinoids specified in Part 1 of Schedule 2 |  | 250 milligrams, whether or not contained in a substance, preparation, or mixture, except when contained in plant material, and 28 grams for plant material containing any of the specified synthetic cannabinoids |
+| Synthetic opioids specified in Schedule 1 |  | 0.5 grams whether or not contained in a substance, preparation, or mixture |
+
+> Schedule 5 clause 1 Ethylone and N-ethyl pentylone: inserted, on 15 December 2022, by clause 8 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 5 clause 1 Fentanyl analogues specified in Schedule 1: inserted, on 15 December 2022, by clause 8 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 5 clause 1 Para-methoxymethylamphetamine (PMMA): inserted, on 15 December 2022, by clause 8 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 5 clause 1 Synthetic cannabinoids specified in Part 1 of Schedule 2: inserted, on 15 December 2022, by clause 8 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 5 clause 1 Synthetic opioids specified in Schedule 1: inserted, on 15 December 2022, by clause 8 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 
 > Schedule 5 clause 1 25B-NBOMe: inserted, on 22 December 2016, by clause 4 of the Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016 (LI 2016/89).
 
@@ -39,7 +54,9 @@ The controlled drugs listed in the first column are presumed to be for supply at
 
 > Schedule 5 clause 1 25I-NBOMe: inserted, on 22 December 2016, by clause 4 of the Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016 (LI 2016/89).
 
-> Schedule 5 clause 1 Amphetamine: inserted, on 9 September 2005, by clause 4 of the Misuse of Drugs (Presumption of Supply—Amphetamine) Order 2005 (SR 2005/174).
+> Schedule 5 clause 1 Ephedrine: inserted, on 8 September 2011, by section 11 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+
+> Schedule 5 clause 1 Pseudoephedrine: inserted, on 8 September 2011, by section 11 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
 > Schedule 5 clause 1 Ketamine: inserted, on 1 December 2010, by clause 3 of the Misuse of Drugs (Presumption of Supply—Ketamine) Order 2009 (SR 2009/256).
 
@@ -55,9 +72,7 @@ The controlled drugs listed in the first column are presumed to be for supply at
 
 > Schedule 5 clause 1 MBZP: inserted, on 1 April 2008, by section 5 of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
 
-> Schedule 5 clause 1 Ephedrine: inserted, on 8 September 2011, by section 11 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
-
-> Schedule 5 clause 1 Pseudoephedrine: inserted, on 8 September 2011, by section 11 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+> Schedule 5 clause 1 Amphetamine: inserted, on 9 September 2005, by clause 4 of the Misuse of Drugs (Presumption of Supply—Amphetamine) Order 2005 (SR 2005/174).
 
 ## *2*
 
