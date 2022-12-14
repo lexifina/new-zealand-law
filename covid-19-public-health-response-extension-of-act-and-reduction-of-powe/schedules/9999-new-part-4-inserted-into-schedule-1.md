@@ -24,7 +24,7 @@
 
 - **(5)** In this clause,—
 
-  *2022***amendment Act** means the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022
+  **2022 amendment Act** means the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022
 
   **chief executive** has the meaning given in section 5(1) of the COVID-19 Public Health Response Act 2020 before the commencement of section 6 of the 2022 amendment Act
 
