@@ -18,7 +18,7 @@
 
     - **(i)** imprisonment for a term not exceeding 6 months; or
 
-    - **(ii)** a fine not exceeding $12,000:
+    - **(ii)** a fine not exceeding $5,000:
 
   - **(b)** for any other person, a fine not exceeding $15,000.
 
@@ -26,3 +26,4 @@
 
 - Section 34A: inserted, on 20 November 2021, by section 26 of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 34A(1): replaced, on 26 November 2021, by section 14 of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 34A(4)﻿(a)﻿(ii): amended, on 15 December 2022, by section 26 of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).

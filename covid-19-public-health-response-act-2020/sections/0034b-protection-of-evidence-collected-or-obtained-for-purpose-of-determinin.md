@@ -20,7 +20,7 @@
 
     - **(i)** imprisonment for a term not exceeding 6 months; or
 
-    - **(ii)** a fine not exceeding $12,000:
+    - **(ii)** a fine not exceeding $5,000:
 
   - **(b)** for any other person, a fine not exceeding $15,000.
 
@@ -30,3 +30,4 @@
 - Section 34B heading: amended, on 26 November 2022, by section 27(1) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
 - Section 34B(1): amended, on 26 November 2022, by section 27(2) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
 - Section 34B(1)﻿(a): amended, on 26 November 2022, by section 27(3) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
+- Section 34B(4)﻿(a)﻿(ii): amended, on 15 December 2022, by section 27(4) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).

@@ -6,15 +6,15 @@
 
     - **(i)** in the case of infringement fees, must not be more than—
 
-      - **(A)** $4,000, for an individual; or
+      - **(A)** $1,000, for an individual; or
 
-      - **(B)** $12,000, for any other person; and
+      - **(B)** $3,000, for any other person; and
 
     - **(ii)** in the case of fines, must not be more than—
 
-      - **(A)** $12,000, for an individual; or
+      - **(A)** $3,000, for an individual; or
 
-      - **(B)** $15,000, for any other person:
+      - **(B)** $9,000, for any other person:
 
   - **(b)** prescribing different penalties for different infringement offences or classes of infringement offences, defined in any way (including by the seriousness of the offence or whether it is a repeat offence), so that (for example) a COVID-19 order may specify that an infringement offence belongs to a certain class and has corresponding penalties:
 
@@ -37,4 +37,8 @@
 ## History
 
 - Section 33: replaced, on 20 November 2021, by section 23 of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Section 33(1)﻿(a)﻿(i)﻿(A): amended, on 15 December 2022, by section 24(1) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
+- Section 33(1)﻿(a)﻿(i)﻿(B): amended, on 15 December 2022, by section 24(2) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
+- Section 33(1)﻿(a)﻿(ii)﻿(A): amended, on 15 December 2022, by section 24(2) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
+- Section 33(1)﻿(a)﻿(ii)﻿(B): amended, on 15 December 2022, by section 24(3) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
 - Section 33(1)﻿(b): replaced, on 26 November 2022, by section 24(4) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
