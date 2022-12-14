@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Chemical Weapons (Prohibition) Act Schedule Amendment Order 2022
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
