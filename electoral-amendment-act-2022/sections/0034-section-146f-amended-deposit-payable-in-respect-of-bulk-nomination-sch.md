@@ -1,0 +1,5 @@
+# Section 34: Section 146F amended (Deposit payable in respect of bulk nomination schedule)
+
+Replace section 146F(2) with:
+
+- **(2)** The deposit must be paid in 1 lump sum by direct credit to a bank account nominated by the Electoral Commission.
