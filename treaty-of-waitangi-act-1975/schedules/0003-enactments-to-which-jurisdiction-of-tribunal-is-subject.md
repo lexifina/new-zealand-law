@@ -44,6 +44,8 @@ Ngāti Hauā Claims Settlement Act 2014, section 15(4) and (5)
 
 Ngāti Hinerangi Claims Settlement Act 2021, section 15(4) and (5)
 
+Ngāti Kahungunu ki Wairarapa Tāmaki nui-a-Rua Claims Settlement Act 2022, section 15(4) and (5)
+
 Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014, section 25(4) and (5)
 
 Ngāti Koroki Kahukura Claims Settlement Act 2014, section 15(6) and (7)
@@ -135,6 +137,8 @@ Waikato Raupatu Claims Settlement Act 1995, section 9(2)
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
 
 Waitaha Claims Settlement Act 2013, section 12(4) and (5)
+
+> Schedule 3: amended, on 17 December 2022, by section 16(2) of the Ngāti Kahungunu ki Wairarapa Tāmaki nui-a-Rua Claims Settlement Act 2022 (2022 No 78).
 
 > Schedule 3: amended, on 28 September 2022, by section 16(2) of the Maniapoto Claims Settlement Act 2022 (2022 No 50).
 
