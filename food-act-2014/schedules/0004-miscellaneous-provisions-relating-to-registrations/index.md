@@ -13,7 +13,7 @@
 ### Part 2: Renewal of registration
 
 - [Clause 3: Renewal of registration](0003-renewal-of-registration.md)
-- [Clause 3A: Renewal of registrations that expire during, or in 4 weeks after, COVID-19 lockdown period](0003a-renewal-of-registrations-that-expire-during-or-in-4-weeks-after-covid.md)
+- [Clause 3A: Renewal of registrations that expire during, or in 4 weeks after, COVID-19 lockdown period](0003a-renewal-of-registrations-that-expire-during-or-in-4-weeks-after-covid.md) *(repealed)*
 
 ### Part 3: Suspension of operations
 
