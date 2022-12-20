@@ -101,8 +101,10 @@
 
 > Part 2A: inserted, on 21 December 2021, by section 30 of the Sexual Violence Legislation Act 2021 (2021 No 60).
 
-- [Section 28A: Sections 28BA and 28D apply only to individual victims who are sexual case complainants](sections/0028a-sections-28ba-and-28d-apply-only-to-individual-victims-who-are-sexual.md)
+- [Section 28A: Sections 28B to 28D apply only to individual victims, or all victims, who are sexual case complainants](sections/0028a-sections-28b-to-28d-apply-only-to-individual-victims-or-all-victims-wh.md)
+- [Section 28B: Victim’s preferences on ways of giving evidence](sections/0028b-victims-preferences-on-ways-of-giving-evidence.md)
 - [Section 28BA: Victim’s preferences on presenting victim impact statement](sections/0028ba-victims-preferences-on-presenting-victim-impact-statement.md)
+- [Section 28C: Availability of appropriate facilities when attending court](sections/0028c-availability-of-appropriate-facilities-when-attending-court.md)
 - [Section 28D: Court may be cleared when victim impact statement read or otherwise presented to court](sections/0028d-court-may-be-cleared-when-victim-impact-statement-read-or-otherwise-pr.md)
 
 ### Part 3: Provisions relating to rights of victims of certain offences
