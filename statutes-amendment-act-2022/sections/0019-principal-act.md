@@ -1,0 +1,3 @@
+# Section 19: Principal Act
+
+This Part amends the Care of Children Act 2004.
