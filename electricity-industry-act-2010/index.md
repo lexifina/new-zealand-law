@@ -40,7 +40,7 @@
 - [Section 12: Authority established](sections/0012-authority-established.md)
 - [Section 13: Membership of Authority](sections/0013-membership-of-authority.md)
 - [Section 14: Independence of members of Authority](sections/0014-independence-of-members-of-authority.md)
-- [Section 15: Objective of Authority](sections/0015-objective-of-authority.md)
+- [Section 15: Objectives of Authority](sections/0015-objectives-of-authority.md)
 - [Section 16: Functions of Authority](sections/0016-functions-of-authority.md)
 - [Section 17: Statements of government policy](sections/0017-statements-of-government-policy.md)
 - [Section 18: Reviews on request by Minister](sections/0018-reviews-on-request-by-minister.md)
