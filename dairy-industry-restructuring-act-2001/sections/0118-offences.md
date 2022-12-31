@@ -6,7 +6,7 @@
 
   - **(a)** fails, without reasonable excuse, to comply with any information disclosure requirements prescribed in regulations made under section 116; or
 
-  - **(b)** fails, without reasonable excuse, to comply with the requirements of section 117(1) and (3).
+  - **(b)** fails, without reasonable excuse, to comply with the requirements of section 117(1) and (3):
 
   - **(c)**
 

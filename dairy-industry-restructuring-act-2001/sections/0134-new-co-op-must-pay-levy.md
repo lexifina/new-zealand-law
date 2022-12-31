@@ -1,6 +1,6 @@
 # Section 134: New co-op must pay levy
 
-- **(1)** New co-op must pay, in each financial year, a levy to the Minister that is determined in accordance with regulations made under subsection (2).
+- **(1)** New co-op must pay, for each financial year, a levy to the Minister that is determined in accordance with regulations made under subsection (2).
 
 - **(2)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations—
 
@@ -20,7 +20,7 @@
 
   - **(h)** exempting or providing for exemptions from, and providing for waivers of, the whole or any part of the levy.
 
-- **(3)** The regulations may provide for the levy to apply, and be calculated in respect of, 1 or more financial years (with the levy being collected in each of those years from new co-op).
+- **(3)** The regulations may provide for the levy to apply, and be calculated in respect of, 1 or more financial years (with the levy being collected for each of those years from new co-op).
 
 - **(4)** In calculating estimated costs for the purposes of subsection (2)﻿(a), the Commission—
 
@@ -55,4 +55,6 @@
 ## History
 
 - Section 134: replaced, on 1 June 2021, by section 32 of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 134(1): amended, on 1 January 2023, by section 9(1) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+- Section 134(3): amended, on 1 January 2023, by section 9(2) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 - Section 134(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

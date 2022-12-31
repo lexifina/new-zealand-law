@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022
+
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulation 20
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
