@@ -337,9 +337,10 @@
 - [Section 57: Applicant to be registered as participant in respect of activities listed in Schedule 4](sections/0057-applicant-to-be-registered-as-participant-in-respect-of-activities-lis.md)
 - [Section 58: Removal from register of participants in respect of activities listed in Schedule 4](sections/0058-removal-from-register-of-participants-in-respect-of-activities-listed.md)
 - [Section 59: Removal from register of participants in respect of activities listed in Schedules 3 and 4](sections/0059-removal-from-register-of-participants-in-respect-of-activities-listed.md)
+- [Section 59AA: Removal from register for persistent non-compliance (standard forestry participants only)](sections/0059aa-removal-from-register-for-persistent-non-compliance-standard-forestry.md)
 - [Section 59A: Removal from register if participant never carried out activity](sections/0059a-removal-from-register-if-participant-never-carried-out-activity.md)
 - [Section 60: Exemptions in respect of activities listed in Schedule 3](sections/0060-exemptions-in-respect-of-activities-listed-in-schedule-3.md)
-- [Section 60A: Exemption for participants in activity listed in Part 1 of Schedule 4](sections/0060a-exemption-for-participants-in-activity-listed-in-part-1-of-schedule-4.md)
+- [Section 60A: Exemption for participants in standard forestry or permanent forestry](sections/0060a-exemption-for-participants-in-standard-forestry-or-permanent-forestry.md)
 - [Section 60B: Incorporation by reference in order made under section 60 or 60A](sections/0060b-incorporation-by-reference-in-order-made-under-section-60-or-60a.md)
 - [Section 61: Requirement to have holding account](sections/0061-requirement-to-have-holding-account.md)
 - [Section 62: Monitoring of emissions and removals](sections/0062-monitoring-of-emissions-and-removals.md)
@@ -415,6 +416,8 @@
 
 > Heading: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
+> Heading: inserted, on 1 January 2023, by section 254 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
 
 *General administrative provisions*
 
@@ -474,6 +477,10 @@
 - [Section 126: Obligation to surrender or repay units not suspended by review or appeal](sections/0126-obligation-to-surrender-or-repay-units-not-suspended-by-review-or-appe.md)
 - [Section 127: Time bar for amendment of emissions returns](sections/0127-time-bar-for-amendment-of-emissions-returns.md)
 - [Section 128: Amendments and assessments made by electronic means](sections/0128-amendments-and-assessments-made-by-electronic-means.md)
+
+*Notices required from participants*
+
+- [Section 128A: EPA may act if participant fails to give notice](sections/0128a-epa-may-act-if-participant-fails-to-give-notice.md)
 
 #### Subpart 4: Offences and penalties
 
@@ -563,119 +570,353 @@
 
 ### Part 5: Sector-specific provisions: forestry
 
-> Part 5: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-
-> Part 5 heading: replaced, on 23 June 2020, by section 156(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+> Part 5: replaced, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 
 #### Subpart 1: Deforestation
 
-> Subpart 1: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-
-> Subpart 1 heading: replaced, on 23 June 2020, by section 156(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-
-> Heading: repealed, on 23 June 2020, by section 156(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-
-
-*General*
+> Subpart 1: replaced, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 - [Section 179: Forest land to be treated as deforested in certain cases](sections/0179-forest-land-to-be-treated-as-deforested-in-certain-cases.md)
 - [Section 179A: Forest land may not be treated as deforested in certain cases](sections/0179a-forest-land-may-not-be-treated-as-deforested-in-certain-cases.md)
 
 #### Subpart 2: Pre-1990 forest land
 
-> Subpart 2 heading: inserted, on 23 June 2020, by section 156(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-
-> Heading: repealed, on 23 June 2020, by section 156(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-
-
-*Pre-1990 forest land*
+> Subpart 2: replaced, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 - [Section 180: Participant in respect of pre-1990 forest land](sections/0180-participant-in-respect-of-pre-1990-forest-land.md)
-- [Section 181: When deforestation to be treated as occurring in respect of pre-1990 forest land](sections/0181-when-deforestation-to-be-treated-as-occurring-in-respect-of-pre-1990-f.md)
+- [Section 180A: When deforestation to be treated as occurring in respect of pre-1990 forest land](sections/0180a-when-deforestation-to-be-treated-as-occurring-in-respect-of-pre-1990-f.md)
+- [Section 180B: Applications for exemption for land holdings of less than 50 hectares of pre-1990 forest land](sections/0180b-applications-for-exemption-for-land-holdings-of-less-than-50-hectares.md)
+- [Section 180C: Certain applications not otherwise permitted by section 180B](sections/0180c-certain-applications-not-otherwise-permitted-by-section-180b.md)
+- [Section 180D: Applications for exemption for some Maori land or land with 10 or more owners](sections/0180d-applications-for-exemption-for-some-maori-land-or-land-with-10-or-more.md)
+- [Section 180E: Exemptions for deforestation of land with tree weeds](sections/0180e-exemptions-for-deforestation-of-land-with-tree-weeds.md)
+- [Section 180F: Effect of exemption](sections/0180f-effect-of-exemption.md)
+- [Section 180G: Regulations about exemptions for deforestation of land with tree weeds](sections/0180g-regulations-about-exemptions-for-deforestation-of-land-with-tree-weeds.md)
+- [Section 180H: Methodology for pre-1990 forest land cleared in 8 years or less](sections/0180h-methodology-for-pre-1990-forest-land-cleared-in-8-years-or-less.md)
+
+#### Subpart 3: P90 offsetting land
+
+> Subpart 3: replaced, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+- [Section 181: Interpretation](sections/0181-interpretation.md)
+
+*P90 offset application*
+
+- [Section 181A: Application to offset land for pre-1990 forest land](sections/0181a-application-to-offset-land-for-pre-1990-forest-land.md)
+- [Section 181B: Criteria for P90 offset application](sections/0181b-criteria-for-p90-offset-application.md)
+- [Section 181C: Effect of approval of P90 offset application](sections/0181c-effect-of-approval-of-p90-offset-application.md)
+- [Section 181D: Effect of P90 offset application being declined](sections/0181d-effect-of-p90-offset-application-being-declined.md)
+
+*Liability to surrender allocation*
+
+- [Section 181E: Allocations for pre-1990 forest land to be surrendered when application approved](sections/0181e-allocations-for-pre-1990-forest-land-to-be-surrendered-when-applicatio.md)
+
+*Offsetting on P90 offset date*
+
+- [Section 181F: P90 offset release criteria](sections/0181f-p90-offset-release-criteria.md)
+- [Section 181G: P90 release criteria notice](sections/0181g-p90-release-criteria-notice.md)
+- [Section 181H: Application to add area 2 (approved) land](sections/0181h-application-to-add-area-2-approved-land.md)
+- [Section 181I: Criteria for adding area 2 (approved) land](sections/0181i-criteria-for-adding-area-2-approved-land.md)
+- [Section 181J: Effect of approval of application to add area 2 (approved) land](sections/0181j-effect-of-approval-of-application-to-add-area-2-approved-land.md)
+- [Section 181K: Effect of application to add area 2 (approved) land being declined](sections/0181k-effect-of-application-to-add-area-2-approved-land-being-declined.md)
+- [Section 181L: Land that must be identified as area 1 (not offset) land](sections/0181l-land-that-must-be-identified-as-area-1-not-offset-land.md)
+- [Section 181M: Extension of time to add area 2 (approved) land](sections/0181m-extension-of-time-to-add-area-2-approved-land.md)
+- [Section 181N: Effect on P90 offset date](sections/0181n-effect-on-p90-offset-date.md)
+- [Section 181O: Reimbursement of surrendered allocation](sections/0181o-reimbursement-of-surrendered-allocation.md)
+
+*P90 offsetting land*
+
+- [Section 181P: Participant in respect of P90 offsetting land](sections/0181p-participant-in-respect-of-p90-offsetting-land.md)
+- [Section 181Q: Clearing or deforestation before required equivalence date](sections/0181q-clearing-or-deforestation-before-required-equivalence-date.md)
+- [Section 181R: Clearing before required equivalence date](sections/0181r-clearing-before-required-equivalence-date.md)
+- [Section 181S: Deforestation before required equivalence date](sections/0181s-deforestation-before-required-equivalence-date.md)
+- [Section 181T: P90 offsetting land becomes pre-1990 forest land](sections/0181t-p90-offsetting-land-becomes-pre-1990-forest-land.md)
+
+*Administrative matters*
+
+- [Section 181U: P90 offsetting land register](sections/0181u-p90-offsetting-land-register.md)
+- [Section 181V: EPA to give information on request](sections/0181v-epa-to-give-information-on-request.md)
+- [Section 181W: Regulations for P90 offsetting](sections/0181w-regulations-for-p90-offsetting.md)
+
+#### Subpart 4: Post-1989 forest land (standard and permanent forestry)
+
+> Subpart 4: replaced, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+- [Section 182: Standard and permanent forestry on post-1989 forest land](sections/0182-standard-and-permanent-forestry-on-post-1989-forest-land.md)
+- [Section 182A: Conditions on registration as participant in certain activities of standard or permanent forestry in respect of post-1989 forest land](sections/0182a-conditions-on-registration-as-participant-in-certain-activities-of-sta.md)
+- [Section 182B: EPA to give public notice of criteria for assessing risk of tree weed spread](sections/0182b-epa-to-give-public-notice-of-criteria-for-assessing-risk-of-tree-weed.md)
+- [Section 182C: Registration as participant in standard or permanent forestry](sections/0182c-registration-as-participant-in-standard-or-permanent-forestry.md)
+- [Section 182D: Notice to forestry participant if their registration added or removed](sections/0182d-notice-to-forestry-participant-if-their-registration-added-or-removed.md)
+- [Section 182E: Notice to interested party if forestry participant’s registration added or removed](sections/0182e-notice-to-interested-party-if-forestry-participants-registration-added.md)
+- [Section 182F: Removing registration as participant in standard or permanent forestry](sections/0182f-removing-registration-as-participant-in-standard-or-permanent-forestry.md)
+- [Section 182G: Removing registration as participant in standard or permanent forestry in certain natural events or clearance for forest management](sections/0182g-removing-registration-as-participant-in-standard-or-permanent-forestry.md)
 - [Section 182: Offsetting in relation to pre-1990 forest land](sections/0182-offsetting-in-relation-to-pre-1990-forest-land.md) *(repealed)*
-- [Section 183: Applications for exemption for land holdings of less than 50 hectares of pre-1990 forest land](sections/0183-applications-for-exemption-for-land-holdings-of-less-than-50-hectares.md)
-- [Section 183A: Certain applications not otherwise permitted by section 183](sections/0183a-certain-applications-not-otherwise-permitted-by-section-183.md)
-- [Section 183B: Applications for exemption for some Maori land or land with 10 or more owners](sections/0183b-applications-for-exemption-for-some-maori-land-or-land-with-10-or-more.md)
-- [Section 184: Exemptions for deforestation of land with tree weeds](sections/0184-exemptions-for-deforestation-of-land-with-tree-weeds.md)
-- [Section 185: Effect of exemption](sections/0185-effect-of-exemption.md)
-- [Section 186: Methodology for pre-1990 forest land cleared in 8 years or less](sections/0186-methodology-for-pre-1990-forest-land-cleared-in-8-years-or-less.md)
 
-#### Subpart 3: Pre-1990 offsetting forest land
+*Provisional and final forestry emissions returns*
 
-> Subpart 3 heading: inserted, on 23 June 2020, by section 156(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- [Section 183: Provisional forestry emissions return in any year](sections/0183-provisional-forestry-emissions-return-in-any-year.md)
+- [Section 183A: Final forestry emissions return at end of mandatory emissions return period](sections/0183a-final-forestry-emissions-return-at-end-of-mandatory-emissions-return-p.md)
+- [Section 183B: Preparing provisional or final forestry emissions return](sections/0183b-preparing-provisional-or-final-forestry-emissions-return.md)
 
-> Heading: repealed, on 23 June 2020, by section 156(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+*Calculations for provisional and final forestry emissions returns*
 
+- [Section 184: Gross liability or entitlement for each CAA1 in emissions return](sections/0184-gross-liability-or-entitlement-for-each-caa1-in-emissions-return.md)
+- [Section 184A: Net liability or entitlement for each CAA1 in final forestry emissions return](sections/0184a-net-liability-or-entitlement-for-each-caa1-in-final-forestry-emissions.md)
+- [Section 184B: Unit balance calculation for each CAA1 in emissions return](sections/0184b-unit-balance-calculation-for-each-caa1-in-emissions-return.md)
+- [Section 184C: Total liability or entitlement for all CAA1s in emissions return](sections/0184c-total-liability-or-entitlement-for-all-caa1s-in-emissions-return.md)
 
-*Pre-1990 offsetting forest land*
+*Total liability or entitlement and unit balance has effect for all emissions returns*
 
-- [Section 186A: Persons who own pre-1990 forest land may submit offsetting forest land applications to EPA](sections/0186a-persons-who-own-pre-1990-forest-land-may-submit-offsetting-forest-land.md)
-- [Section 186B: Criteria for approving offsetting forest land applications](sections/0186b-criteria-for-approving-offsetting-forest-land-applications.md)
-- [Section 186C: Conditions applicable to offsetting forest land](sections/0186c-conditions-applicable-to-offsetting-forest-land.md)
-- [Section 186D: Requirements relating to offsetting forest land](sections/0186d-requirements-relating-to-offsetting-forest-land.md)
-- [Section 186E: Deforesting pre-1990 offsetting forest land before usual rotation period of forest species on pre-1990 forest land](sections/0186e-deforesting-pre-1990-offsetting-forest-land-before-usual-rotation-peri.md)
-- [Section 186F: Regulations relating to offsetting](sections/0186f-regulations-relating-to-offsetting.md)
-- [Section 186G: EPA may revoke approval in certain circumstances](sections/0186g-epa-may-revoke-approval-in-certain-circumstances.md)
-- [Section 186H: Treatment of allocations in respect of pre-1990 forest land that is offset](sections/0186h-treatment-of-allocations-in-respect-of-pre-1990-forest-land-that-is-of.md)
-- [Section 186I: Participant in respect of pre-1990 offsetting forest land](sections/0186i-participant-in-respect-of-pre-1990-offsetting-forest-land.md)
-- [Section 186J: Methodology for pre-1990 offsetting forest land cleared after usual rotation period is completed](sections/0186j-methodology-for-pre-1990-offsetting-forest-land-cleared-after-usual-ro.md)
+- [Section 184D: Total liability or entitlement has effect, and unit balance updated, when emissions return submitted](sections/0184d-total-liability-or-entitlement-has-effect-and-unit-balance-updated-whe.md)
 
-#### Subpart 4: Post-1989 forest land
+*New unit balance report for certain applications or notices*
 
-> Subpart 4 heading: inserted, on 23 June 2020, by section 156(4) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- [Section 185: New unit balance report](sections/0185-new-unit-balance-report.md)
 
-> Heading: repealed, on 23 June 2020, by section 156(4) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+*Maximum liability is unit balance of carbon accounting area*
 
-> Heading: inserted, on 23 June 2020, by section 172 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- [Section 185A: Maximum liability is unit balance of carbon accounting area](sections/0185a-maximum-liability-is-unit-balance-of-carbon-accounting-area.md)
 
+*Ceasing participation in standard or permanent forestry*
 
-*Post-1989 forest land*
+- [Section 186: Ceasing participation for whole carbon accounting areas](sections/0186-ceasing-participation-for-whole-carbon-accounting-areas.md)
+- [Section 186A: Effect of ceasing participation for whole carbon accounting areas](sections/0186a-effect-of-ceasing-participation-for-whole-carbon-accounting-areas.md)
+- [Section 186B: Ceasing participation for part carbon accounting areas](sections/0186b-ceasing-participation-for-part-carbon-accounting-areas.md)
+- [Section 186C: Effect of ceasing participation for part carbon accounting areas](sections/0186c-effect-of-ceasing-participation-for-part-carbon-accounting-areas.md)
+- [Section 186D: If participant has never carried out activity in carbon accounting area](sections/0186d-if-participant-has-never-carried-out-activity-in-carbon-accounting-are.md)
+- [Section 186E: Deforesting pre-1990 offsetting forest land before usual rotation period of forest species on pre-1990 forest land](sections/0186e-deforesting-pre-1990-offsetting-forest-land-before-usual-rotation-peri.md) *(repealed)*
+- [Section 186F: Regulations relating to offsetting](sections/0186f-regulations-relating-to-offsetting.md) *(repealed)*
+- [Section 186G: EPA may revoke approval in certain circumstances](sections/0186g-epa-may-revoke-approval-in-certain-circumstances.md) *(repealed)*
+- [Section 186H: Treatment of allocations in respect of pre-1990 forest land that is offset](sections/0186h-treatment-of-allocations-in-respect-of-pre-1990-forest-land-that-is-of.md) *(repealed)*
+- [Section 186I: Participant in respect of pre-1990 offsetting forest land](sections/0186i-participant-in-respect-of-pre-1990-offsetting-forest-land.md) *(repealed)*
+- [Section 186J: Methodology for pre-1990 offsetting forest land cleared after usual rotation period is completed](sections/0186j-methodology-for-pre-1990-offsetting-forest-land-cleared-after-usual-ro.md) *(repealed)*
 
-- [Section 187: Conditions on registration as participant in respect of certain activities relating to post-1989 forest land](sections/0187-conditions-on-registration-as-participant-in-respect-of-certain-activi.md)
-- [Section 187A: EPA to give public notice of criteria for assessing risk of tree weed spread](sections/0187a-epa-to-give-public-notice-of-criteria-for-assessing-risk-of-tree-weed.md)
-- [Section 188: Registration as participant in respect of post-1989 forest land](sections/0188-registration-as-participant-in-respect-of-post-1989-forest-land.md)
-- [Section 188A: Person ceases to be participant in respect of post-1989 forest land if natural event permanently prevents re-establishing forest on that land](sections/0188a-person-ceases-to-be-participant-in-respect-of-post-1989-forest-land-if.md)
-- [Section 188B: Notice to forestry participant if their registration added or removed](sections/0188b-notice-to-forestry-participant-if-their-registration-added-or-removed.md)
-- [Section 188C: Notice to interested party if forestry participant’s registration added or removed](sections/0188c-notice-to-interested-party-if-forestry-participants-registration-added.md)
-- [Section 189: Emissions returns for post-1989 forest land activities](sections/0189-emissions-returns-for-post-1989-forest-land-activities.md)
-- [Section 190: Special rules regarding surrender of units in relation to post-1989 forest land](sections/0190-special-rules-regarding-surrender-of-units-in-relation-to-post-1989-fo.md)
-- [Section 191: Ceasing to be registered as participant in respect of post-1989 forest land](sections/0191-ceasing-to-be-registered-as-participant-in-respect-of-post-1989-forest.md)
-- [Section 191A: If participant has never carried out activity in carbon accounting area](sections/0191a-if-participant-has-never-carried-out-activity-in-carbon-accounting-are.md)
-- [Section 192: Effect of transmission of interest in post-1989 forest land](sections/0192-effect-of-transmission-of-interest-in-post-1989-forest-land.md)
-- [Section 193: Emissions returns in relation to transmitted interests](sections/0193-emissions-returns-in-relation-to-transmitted-interests.md)
+*Transmission of interest relating to standard or permanent forestry*
 
-*Information about status of forest land*
+- [Section 187: Transmission of interest in post-1989 forest land](sections/0187-transmission-of-interest-in-post-1989-forest-land.md)
+- [Section 187A: Effect of transmission of interest in post-1989 forest land](sections/0187a-effect-of-transmission-of-interest-in-post-1989-forest-land.md)
 
-- [Section 194: Information about status of forest land](sections/0194-information-about-status-of-forest-land.md)
+*Non-compliance for transmitted interests*
 
-#### Subpart 5: General
+- [Section 187B: EPA may act if person fails to give notice of transmitted interest](sections/0187b-epa-may-act-if-person-fails-to-give-notice-of-transmitted-interest.md)
+- [Section 187C: How EPA may act](sections/0187c-how-epa-may-act.md)
+- [Section 187D: EPA may attribute liability and entitlement to final transferee after earlier non-compliant transmission](sections/0187d-epa-may-attribute-liability-and-entitlement-to-final-transferee-after.md)
 
-> Subpart 5 heading: inserted, on 23 June 2020, by section 156(5) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+*Application to reconfigure carbon accounting areas for standard or permanent forestry*
 
-> Heading: repealed, on 23 June 2020, by section 156(5) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- [Section 188: Application to reconfigure carbon accounting areas for standard or permanent forestry](sections/0188-application-to-reconfigure-carbon-accounting-areas-for-standard-or-per.md)
+- [Section 188A: Criteria to reconfigure carbon accounting areas for standard or permanent forestry](sections/0188a-criteria-to-reconfigure-carbon-accounting-areas-for-standard-or-perman.md)
+- [Section 188B: Approval of application to reconfigure carbon accounting areas for standard or permanent forestry](sections/0188b-approval-of-application-to-reconfigure-carbon-accounting-areas-for-sta.md)
+- [Section 188C: Restriction start date of reconfigured carbon accounting area for permanent forestry](sections/0188c-restriction-start-date-of-reconfigured-carbon-accounting-area-for-perm.md)
 
-> Heading: inserted, on 23 June 2020, by section 173 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+*Application to change activity on post-1989 forest land*
 
-> Heading: inserted, on 23 June 2020, by section 173 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- [Section 189: Application to change activity on post-1989 forest land](sections/0189-application-to-change-activity-on-post-1989-forest-land.md)
+- [Section 189A: Criteria to change activity on post-1989 forest land](sections/0189a-criteria-to-change-activity-on-post-1989-forest-land.md)
+- [Section 189B: Approval of application to change activity on post-1989 forest land](sections/0189b-approval-of-application-to-change-activity-on-post-1989-forest-land.md)
+- [Section 189C: Emissions return for application to change from PFSI activity](sections/0189c-emissions-return-for-application-to-change-from-pfsi-activity.md)
+- [Section 189D: New unit balance reports for application to change from PFSI activity](sections/0189d-new-unit-balance-reports-for-application-to-change-from-pfsi-activity.md)
+- [Section 189E: Liability to surrender units on transfer from PFSI activity to standard forestry in carbon accounting area (averaging)](sections/0189e-liability-to-surrender-units-on-transfer-from-pfsi-activity-to-standar.md)
+- [Section 189F: Liability to surrender units on transfer from permanent forestry to standard forestry in carbon accounting area (averaging)](sections/0189f-liability-to-surrender-units-on-transfer-from-permanent-forestry-to-st.md)
+- [Section 189G: Liability to surrender units on transfer from standard forestry in carbon accounting area (averaging) to permanent forestry](sections/0189g-liability-to-surrender-units-on-transfer-from-standard-forestry-in-car.md)
 
-> Heading: replaced, on 23 June 2020, by section 174 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+*Restrictions for permanent forestry land*
 
-> Heading: inserted, on 23 June 2020, by section 174 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- [Section 190: Permanent forestry period for land](sections/0190-permanent-forestry-period-for-land.md)
+- [Section 190A: Restriction on ceasing to be registered for permanent forestry](sections/0190a-restriction-on-ceasing-to-be-registered-for-permanent-forestry.md)
+- [Section 190B: Minister may approve removal of land from permanent forestry](sections/0190b-minister-may-approve-removal-of-land-from-permanent-forestry.md)
+- [Section 190C: Exception from prohibition on clear-felling and deforestation](sections/0190c-exception-from-prohibition-on-clear-felling-and-deforestation.md)
+- [Section 190D: Permanent forestry land must not be clear-felled](sections/0190d-permanent-forestry-land-must-not-be-clear-felled.md)
+- [Section 190E: Pecuniary penalty for clear-felling of permanent forestry land](sections/0190e-pecuniary-penalty-for-clear-felling-of-permanent-forestry-land.md)
+- [Section 190F: Regulations for pecuniary penalty for clear-felling](sections/0190f-regulations-for-pecuniary-penalty-for-clear-felling.md)
+- [Section 190G: Permanent forestry land must not be deforested](sections/0190g-permanent-forestry-land-must-not-be-deforested.md)
+- [Section 190H: Pecuniary penalty for deforestation of permanent forestry land](sections/0190h-pecuniary-penalty-for-deforestation-of-permanent-forestry-land.md)
+- [Section 190I: Due dates for payment of penalties and recovery of EPA’s costs](sections/0190i-due-dates-for-payment-of-penalties-and-recovery-of-epas-costs.md)
+- [Section 190J: Option must be chosen at end of permanent forestry period](sections/0190j-option-must-be-chosen-at-end-of-permanent-forestry-period.md)
+- [Section 190K: Removal of carbon accounting area from permanent forestry](sections/0190k-removal-of-carbon-accounting-area-from-permanent-forestry.md)
 
+#### Subpart 5: Averaging accounting methodology
 
-*Post-1989 forest land and pre-1990 forest land*
+> Subpart 5: replaced, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+- [Section 191: Interpretation](sections/0191-interpretation.md)
+- [Section 191A: Overview of averaging accounting methodology](sections/0191a-overview-of-averaging-accounting-methodology.md)
+- [Section 191B: Averaging accounting applies to carbon accounting areas (averaging)](sections/0191b-averaging-accounting-applies-to-carbon-accounting-areas-averaging.md)
+- [Section 191C: First rotation forest and subsequent rotation forest](sections/0191c-first-rotation-forest-and-subsequent-rotation-forest.md)
+- [Section 191D: Carbon stock measures for land](sections/0191d-carbon-stock-measures-for-land.md)
+- [Section 191E: Entitlement to receive units](sections/0191e-entitlement-to-receive-units.md)
+- [Section 191F: Liability to surrender units](sections/0191f-liability-to-surrender-units.md)
+- [Section 191G: Calculating and reporting emissions and removals](sections/0191g-calculating-and-reporting-emissions-and-removals.md)
+- [Section 191H: Restriction on reconfiguration](sections/0191h-restriction-on-reconfiguration.md)
+- [Section 191I: Regulations for averaging](sections/0191i-regulations-for-averaging.md)
+
+#### Subpart 6: P89 offsetting
+
+> Subpart 6: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+- [Section 192: Interpretation](sections/0192-interpretation.md)
+
+*P89 offset applications*
+
+- [Section 192A: Application to offset land for land in carbon accounting area (averaging)](sections/0192a-application-to-offset-land-for-land-in-carbon-accounting-area-averagin.md)
+- [Section 192B: Criteria for P89 offset application](sections/0192b-criteria-for-p89-offset-application.md)
+- [Section 192C: Effect of approval of P89 offset application](sections/0192c-effect-of-approval-of-p89-offset-application.md)
+
+*P89 offsetting (approved) land*
+
+- [Section 192D: Duration of P89 offsetting (approved) land status](sections/0192d-duration-of-p89-offsetting-approved-land-status.md)
+- [Section 192E: Effect of being P89 offsetting (approved) land](sections/0192e-effect-of-being-p89-offsetting-approved-land.md)
+- [Section 192F: Subsequent rotation forest](sections/0192f-subsequent-rotation-forest.md)
+- [Section 192G: Reconfiguration restrictions](sections/0192g-reconfiguration-restrictions.md)
+- [Section 192H: No transfers to permanent forestry](sections/0192h-no-transfers-to-permanent-forestry.md)
+
+*Offsetting on P89 offset date*
+
+- [Section 192I: P89 offset release criteria](sections/0192i-p89-offset-release-criteria.md)
+- [Section 192J: P89 release criteria notice](sections/0192j-p89-release-criteria-notice.md)
+- [Section 192K: Liability to surrender units if P89 offset release criteria not met](sections/0192k-liability-to-surrender-units-if-p89-offset-release-criteria-not-met.md)
+- [Section 192L: Maximum liability and apportionment](sections/0192l-maximum-liability-and-apportionment.md)
+- [Section 192M: P89 offset date unit balance report](sections/0192m-p89-offset-date-unit-balance-report.md)
+- [Section 192N: Effect on P89 offset date](sections/0192n-effect-on-p89-offset-date.md)
+
+*Action if criteria for initial P89 offset application not met*
+
+- [Section 192O: EPA may take action if original criteria not met](sections/0192o-epa-may-take-action-if-original-criteria-not-met.md)
+- [Section 192P: Effect of declaration after P89 offset date](sections/0192p-effect-of-declaration-after-p89-offset-date.md)
+- [Section 192Q: Remedial action: land substitution](sections/0192q-remedial-action-land-substitution.md)
+- [Section 192R: Criteria for land substitution](sections/0192r-criteria-for-land-substitution.md)
+- [Section 192S: Effect of approval of land substitution](sections/0192s-effect-of-approval-of-land-substitution.md)
+- [Section 192T: Effect of application to substitute land being declined](sections/0192t-effect-of-application-to-substitute-land-being-declined.md)
+
+*Regulations*
+
+- [Section 192U: Regulations for P89 offsetting](sections/0192u-regulations-for-p89-offsetting.md)
+
+#### Subpart 7: Temporary adverse events
+
+> Subpart 7: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+- [Section 193: Interpretation for this subpart](sections/0193-interpretation-for-this-subpart.md)
+
+*Application*
+
+- [Section 193A: Application for temporary adverse event suspension](sections/0193a-application-for-temporary-adverse-event-suspension.md)
+- [Section 193B: Criteria of temporary adverse event suspension](sections/0193b-criteria-of-temporary-adverse-event-suspension.md)
+- [Section 193C: Approval of temporary adverse event suspension](sections/0193c-approval-of-temporary-adverse-event-suspension.md)
+
+*Temporary adverse event land*
+
+- [Section 193D: Duration of temporary adverse event land status](sections/0193d-duration-of-temporary-adverse-event-land-status.md)
+- [Section 193E: Effect of being temporary adverse event land](sections/0193e-effect-of-being-temporary-adverse-event-land.md)
+- [Section 193F: No liability or entitlement](sections/0193f-no-liability-or-entitlement.md)
+- [Section 193G: First rotation forest](sections/0193g-first-rotation-forest.md)
+- [Section 193H: Reconfiguration restrictions](sections/0193h-reconfiguration-restrictions.md)
+- [Section 193I: Damage to land turns out to be permanent](sections/0193i-damage-to-land-turns-out-to-be-permanent.md)
+
+*Re-establishment*
+
+- [Section 193J: Re-establishment criteria](sections/0193j-re-establishment-criteria.md)
+- [Section 193K: Notice of achievement of re-establishment](sections/0193k-notice-of-achievement-of-re-establishment.md)
+- [Section 193L: Effect on re-establishment date](sections/0193l-effect-on-re-establishment-date.md)
+
+*Carbon recovery*
+
+- [Section 193M: Carbon recovery criteria](sections/0193m-carbon-recovery-criteria.md)
+- [Section 193N: Notice when land achieves carbon recovery](sections/0193n-notice-when-land-achieves-carbon-recovery.md)
+
+*Ceasing to be temporary adverse event land before recovery*
+
+- [Section 193O: Cancellation for breach of conditions](sections/0193o-cancellation-for-breach-of-conditions.md)
+- [Section 193P: Other circumstances causing land to cease to be temporary adverse event land](sections/0193p-other-circumstances-causing-land-to-cease-to-be-temporary-adverse-even.md)
+- [Section 193Q: Consequences if land ceases to be temporary adverse event land](sections/0193q-consequences-if-land-ceases-to-be-temporary-adverse-event-land.md)
+
+*Regulations*
+
+- [Section 193R: Regulations for temporary adverse events](sections/0193r-regulations-for-temporary-adverse-events.md)
+
+#### Subpart 8: General
+
+> Subpart 8: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: replaced, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: replaced, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: replaced, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: replaced, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: replaced, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 
 *Input returns may be submitted before actual emissions returns*
 
-- [Section 194A: Input returns may be submitted for certain emissions returns for forestry activities](sections/0194a-input-returns-may-be-submitted-for-certain-emissions-returns-for-fores.md)
-- [Section 194B: EPA may do calculations based on input return](sections/0194b-epa-may-do-calculations-based-on-input-return.md)
-- [Section 194C: Regulations for input returns](sections/0194c-regulations-for-input-returns.md)
+- [Section 194: Input returns may be submitted for certain emissions returns for forestry activities](sections/0194-input-returns-may-be-submitted-for-certain-emissions-returns-for-fores.md)
+- [Section 194A: EPA may do calculations based on input return](sections/0194a-epa-may-do-calculations-based-on-input-return.md)
+- [Section 194B: Regulations for input returns](sections/0194b-regulations-for-input-returns.md)
+- [Section 194C: Regulations for input returns](sections/0194c-regulations-for-input-returns.md) *(repealed)*
 
 *Notification of status of forest land*
 
 - [Section 195: Notification of status of forest land](sections/0195-notification-of-status-of-forest-land.md)
+
+*Information about status of forest land*
+
+- [Section 195A: Information about status of forest land](sections/0195a-information-about-status-of-forest-land.md)
 
 *Forestry classifications of land*
 
@@ -771,9 +1012,7 @@
 
 ### Part 6: Targets
 
-> Part 6: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-
-> Part 6 heading: replaced, on 1 January 2013, by section 98 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+> Part 6: repealed, on 14 November 2019, pursuant to section 11 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 
 - [Section 223: Establishment of Household Fund](sections/0223-establishment-of-household-fund.md) *(repealed)*
 - [Section 224: Gazetting of targets](sections/0224-gazetting-of-targets.md) *(repealed)*

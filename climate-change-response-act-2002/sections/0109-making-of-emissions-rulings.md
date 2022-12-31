@@ -12,7 +12,7 @@
 
 > Example
 >
-> The EPA may rule that a person is eligible to register as a participant in an activity listed in Part 1 of Schedule 4 on the condition that the relevant land is planted in forest species and meets the definition of forest land.
+> The EPA may rule that a person is eligible to register as a participant in an activity of standard forestry on the condition that the relevant land is planted in forest species and meets the definition of forest land.
 
 - **(4)** Subsection (1) is subject to section 108 and the EPA’s discretion in section 107A(3)﻿(b) to make a ruling on only part of a matter.
 
@@ -24,4 +24,5 @@
 - Section 109(1)﻿(b): amended, on 23 June 2020, by section 110(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 109(1)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 109(3): replaced, on 23 June 2020, by section 110(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 109(3) example: amended, on 1 January 2023, by section 251 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 109(4): replaced, on 23 June 2020, by section 110(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

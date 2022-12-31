@@ -46,6 +46,8 @@ Privacy Act 2020 (2020 No 31): section 217
 
 Climate Change Response (Emissions Trading Reform) Amendment Act 2020
 
+Secondary Legislation Act 2021
+
 Climate Change Response (Zero Carbon) Amendment Act 2019
 
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
@@ -62,8 +64,6 @@ Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section
 
 Standards and Accreditation Act 2015 (2015 No 91): section 45(1)
 
-Climate Change Response (Unit Restriction) Amendment Act 2014
-
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)
@@ -73,8 +73,6 @@ Crown Minerals Amendment Act 2013 (2013 No 14): section 65
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012
-
-Biosecurity Law Reform Act 2012 (2012 No 73): section 93
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 

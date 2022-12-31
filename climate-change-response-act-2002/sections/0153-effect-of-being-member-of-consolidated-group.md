@@ -38,7 +38,7 @@
 
     - **(i)** a quarterly emissions return under section 66 for other removal activities of the consolidated group; or
 
-    - **(ii)** submitting an emissions return under section 187 in respect of an entity who is a member of the consolidated group; and
+    - **(ii)** submitting an emissions return under section 182A in respect of an entity who is a member of the consolidated group; and
 
   - **(b)** applies with any necessary modifications to the period of an emissions return in either of those circumstances.
 
@@ -54,5 +54,6 @@
 - Section 153(5): replaced, on 23 June 2020, by section 126 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 153(5A): inserted, on 23 June 2020, by section 126 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 153(5B): inserted, on 23 June 2020, by section 126 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 153(6)﻿(a)﻿(ii): amended, on 1 January 2023, by section 263 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 153(6)﻿(a)﻿(ii): amended, on 8 December 2009, by section 51(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 153(7): added, on 8 December 2009, by section 51(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

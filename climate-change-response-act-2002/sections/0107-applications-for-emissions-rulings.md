@@ -14,13 +14,13 @@
 
     - **(ii)** would be either of those things if certain proposals were carried out or events happened:
 
-  - **(c)** the correct application of any provision contained in regulations made under section 161A, 161G, 163, 164, 167, 168, 186F, 194C, 196F, or 197A in respect of a particular matter specified in the person’s application:
+  - **(c)** the correct application of any provision contained in regulations made under section 161A, 161G, 163, 164, 167, 168, 180G, 181W, 190F, 191I, 192U, 193R, 194B, 196F, or 197A in respect of a particular matter specified in the person’s application:
 
   - **(ca)** whether any of this Act’s requirements that relate to a decision that the EPA can make about forest land on land that the person has, or will have, an interest in are satisfied, or would be satisfied if certain proposals were carried out or events happened—for example, the requirements that must be satisfied—
 
     - **(i)** for any forest land that is cleared to not be treated as deforested (for the purposes of this Act) under section 179A:
 
-    - **(ii)** for pre-1990 forest land to be eligible for a decision to be made under section 184(5)﻿(a) (exemptions for deforestation of land with tree weeds):
+    - **(ii)** for pre-1990 forest land to be eligible for a decision to be made under section 180E(3)﻿(a) (exemptions for deforestation of land with tree weeds):
 
     - **(iii)** for the EPA to approve an application relating to forest land:
 
@@ -48,5 +48,7 @@
 - Section 107(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 107(1)﻿(b): replaced, on 23 June 2020, by section 107(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 107(1)﻿(c): replaced, on 23 June 2020, by section 107(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 107(1)﻿(c): amended, on 1 January 2023, by section 250(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 107(1)﻿(ca): inserted, on 23 June 2020, by section 107(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 107(1)﻿(ca)﻿(ii): amended, on 1 January 2023, by section 250(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 107(3): repealed, on 23 June 2020, by section 107(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

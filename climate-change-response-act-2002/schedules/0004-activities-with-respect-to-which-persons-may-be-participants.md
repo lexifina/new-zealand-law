@@ -2,15 +2,27 @@
 
 *Made under s 2A*
 
-### Part 1: Forestry removal activities
+### Part 1: Standard forestry removal activities
+
+> Schedule 4 Part 1: replaced, on 1 January 2023, by section 276 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 ### (applies on and after 1 January 2008)
 
-Owning post-1989 forest land, other than post-1989 forest land that is subject to a forest sink covenant registered under section 67ZD of the Forests Act 1949.
+Any of the following activities in respect of post-1989 forest land, where the person carrying out the activity has chosen this Part (instead of Part 1A) to apply to the land:
 
-Holding a registered forestry right or being the leaseholder under a registered lease of post-1989 forest land, other than post-1989 forest land that is subject to a forest sink covenant registered under section 67ZD of the Forests Act 1949.
+- **(a)** owning the land, other than post-1989 forest land that is subject to a forest sink covenant:
 
-Being a party to a Crown conservation contract.
+- **(b)** holding a registered forestry right for the land or being the leaseholder under a registered lease of the land, other than post-1989 forest land that is subject to a forest sink covenant:
+
+- **(c)** being a party to a Crown conservation contract in respect of the land.
+
+### Part 1A: Permanent forestry removal activities
+
+> Schedule 4 Part 1A: inserted, on 1 January 2023, by section 276 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+### (applies on and after 1 January 2023)
+
+Any of the activities specified in Part 1 in respect of post-1989 forest land, where the person carrying out the activity has chosen this Part (instead of Part 1) to apply to the land.
 
 ### Part 2: Other removal activities
 

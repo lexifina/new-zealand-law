@@ -4,9 +4,9 @@ In this Act, **forestry classification** means 1 or more classifications of an a
 
 - **(a)** classifies the area by whether or how—
 
-  - **(i)** a definition or matter in the Act that relates to forestry applies to the area; or
+  - **(i)** a definition or matter in this Act that relates to forestry applies to the area; or
 
-  - **(ii)** the area is eligible to have a definition or matter in the Act apply to it if certain requirements are satisfied; and
+  - **(ii)** the area is eligible to have a definition or matter in this Act apply to it if certain requirements are satisfied; and
 
 - **(b)** is given—
 
@@ -24,11 +24,15 @@ In this Act, **forestry classification** means 1 or more classifications of an a
 >
 > land that is eligible to become post-1989 forest land (if it becomes forest land):
 >
-> pre-1990 offsetting forest land:
+> P90 offsetting land:
 >
 > land that has been deforested, or deforested on specified dates:
 >
-> land that is eligible to be declared exempt land under section 184 (because of tree weeds):
+> land that is eligible to be declared exempt land under section 180E (because of tree weeds):
+>
+> post-1989 forest land for which a participant is registered for standard forestry that is or is not a carbon accounting area (averaging):
+>
+> post-1989 forest land for which a participant is registered for permanent forestry:
 >
 > land that was forest land on 31 December 1989:
 >
@@ -40,4 +44,4 @@ In this Act, **forestry classification** means 1 or more classifications of an a
 
 ## History
 
-- Section 196: replaced, on 23 June 2020, by section 174 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 196: replaced, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

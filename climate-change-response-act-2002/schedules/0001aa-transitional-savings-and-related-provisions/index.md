@@ -47,6 +47,70 @@
 - [Clause 16: Penalties](0016-penalties.md)
 - [Clause 17: Penalties for forestry activities before 2025 with liability for lower amounts](0017-penalties-for-forestry-activities-before-2025-with-liability-for-lower.md)
 
+#### Subpart 4: Provisions that commence on 1 January 2023
+
+> Schedule 1AA subpart 4: inserted, on 1 January 2023, by section 274(6) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 274(6) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 274(6) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 274(6) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 274(6) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 274(6) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 274(6) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 274(6) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Heading: inserted, on 1 January 2023, by section 274(6) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+
+*Persistent non-compliance*
+
+- [Clause 18: Deregistering participants for persistent non-compliance](0018-deregistering-participants-for-persistent-non-compliance.md)
+
+*Time bar for amendment of emissions returns*
+
+- [Clause 19: Time bar for amendment of emissions returns](0019-time-bar-for-amendment-of-emissions-returns.md)
+
+*Tree weeds*
+
+- [Clause 20: Existing exemptions for deforestation of land with tree weeds](0020-existing-exemptions-for-deforestation-of-land-with-tree-weeds.md)
+- [Clause 21: Carbon accounting areas with tree weeds already added to post-1989 forest land](0021-carbon-accounting-areas-with-tree-weeds-already-added-to-post-1989-for.md)
+
+*Existing emissions returns*
+
+- [Clause 22: Emissions returns already submitted or assessed](0022-emissions-returns-already-submitted-or-assessed.md)
+
+*P90 offsetting land*
+
+- [Clause 23: Interpretation](0023-interpretation.md)
+- [Clause 24: New offsetting provisions apply to existing offsets](0024-new-offsetting-provisions-apply-to-existing-offsets.md)
+- [Clause 25: Existing approved applications may be amended to include new land](0025-existing-approved-applications-may-be-amended-to-include-new-land.md)
+- [Clause 26: Approval of application](0026-approval-of-application.md)
+- [Clause 27: Change of terminology: pre-1990 offsetting forest land to P90 offsetting land](0027-change-of-terminology-pre-1990-offsetting-forest-land-to-p90-offsettin.md)
+
+*Non-compliance for transmitted interests*
+
+- [Clause 28: Non-compliance for transmitted interests](0028-non-compliance-for-transmitted-interests.md)
+
+*Changing of activity on post-1989 forest land*
+
+- [Clause 29: Previous changing of activity on post-1989 forest land](0029-previous-changing-of-activity-on-post-1989-forest-land.md)
+- [Clause 30: Application to change from standard to permanent forestry](0030-application-to-change-from-standard-to-permanent-forestry.md)
+- [Clause 31: All PFSI activity is changed to permanent forestry in 2024](0031-all-pfsi-activity-is-changed-to-permanent-forestry-in-2024.md)
+
+*Carbon accounting areas (averaging)*
+
+- [Clause 32: Emissions returns for carbon accounting area (averaging) in third mandatory emissions return period](0032-emissions-returns-for-carbon-accounting-area-averaging-in-third-mandat.md)
+- [Clause 33: Carbon accounting areas constituted in 2019–2022: opting in to averaging](0033-carbon-accounting-areas-constituted-in-20192022-opting-in-to-averaging.md)
+- [Clause 34: Preparing emissions return for carbon accounting areas changing to averaging](0034-preparing-emissions-return-for-carbon-accounting-areas-changing-to-ave.md)
+- [Clause 35: Calculations for CAA1s changing to averaging](0035-calculations-for-caa1s-changing-to-averaging.md)
+- [Clause 36: Effect of changing to carbon accounting areas (averaging)](0036-effect-of-changing-to-carbon-accounting-areas-averaging.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 14 November 2019, by section 9 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).

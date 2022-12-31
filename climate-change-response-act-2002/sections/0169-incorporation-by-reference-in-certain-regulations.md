@@ -14,7 +14,7 @@
 
 - **(3)** Material incorporated by reference in regulations has legal effect as part of the regulations.
 
-- **(4)** In this section and sections 170 to 174, **relevant empowering section** means section 161A, 161G, 163, 164, 167, 168, 186F, 194C, 196F, or 197A.
+- **(4)** In this section and sections 170 to 174, **relevant empowering section** means section 161A, 161G, 163, 164, 167, 168, 180G, 181W, 190F, 191I, 192U, 193R, 194B, 196F, or 197A.
 
 ## History
 
@@ -22,3 +22,4 @@
 - Section 169 heading: amended, on 23 June 2020, by section 147(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 169(1): amended, on 23 June 2020, by section 147(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 169(4): inserted, on 23 June 2020, by section 147(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 169(4): amended, on 1 January 2023, by section 269 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

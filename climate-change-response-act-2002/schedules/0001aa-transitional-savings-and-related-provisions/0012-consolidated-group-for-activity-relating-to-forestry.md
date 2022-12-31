@@ -10,7 +10,7 @@
 
 - **(3)** The nominated entity of an existing forestry consolidated group—
 
-  - **(a)** may submit a single emissions return under section 189(3) in respect of 1 or more of the activities listed in Part 1 of Schedule 4 carried out by a member of the group in a year; and
+  - **(a)** may submit a single emissions return under section 183 in respect of 1 or more of the activities of standard forestry carried out by a member of the group in a year; and
 
   - **(b)** must submit any emissions return required under a provision of Part 5 on behalf of any member of the group when the member is required to do so; and
 
@@ -23,3 +23,4 @@
 ## History
 
 - Schedule 1AA clause 12: inserted, on 23 June 2020, by section 198 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Schedule 1AA clause 12(3)﻿(a): replaced, on 1 January 2023, by section 274(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

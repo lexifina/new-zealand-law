@@ -8,7 +8,7 @@
 
 - **(2)** In particular,—
 
-  - **(a)** subsections (3) to (5) apply if the emissions return is for an activity listed in Part 1 of Schedule 4 (for post-1989 forestry):
+  - **(a)** subsections (3) to (5) apply if the emissions return is for an activity of standard forestry or permanent forestry:
 
   - **(b)** subsections (6) to (8) apply if the emissions return is for any other activity.
 
@@ -126,3 +126,4 @@
 ## History
 
 - Section 134C: inserted, on 1 January 2021, by section 220 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 134C(2)﻿(a): amended, on 1 January 2023, by section 257 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

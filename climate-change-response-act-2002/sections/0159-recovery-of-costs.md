@@ -26,7 +26,7 @@
 
   - **(C)** is the price, in dollars, of carbon per tonne on the relevant date, as set by or in accordance with regulations made under section 30W.
 
-- **(4)** Any administrative costs incurred in the recovery of costs under subsection (2) and any penalties incurred under section 134 to 134D constitute a debt to the Crown and are recoverable by the chief executive in a court of competent jurisdiction.
+- **(4)** Any administrative costs incurred in the recovery of costs under subsection (2) and any penalties incurred under section 134 to 134D, 190E, or 190H constitute a debt to the Crown and are recoverable by the chief executive in a court of competent jurisdiction.
 
 - **(5)** In this section,—
 
@@ -44,5 +44,6 @@
 - Section 159(1)﻿(a): amended, on 1 January 2021, by section 224(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 159(2)﻿(b): amended, on 23 June 2020, by section 132 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 159(3) formula item C: replaced, on 1 January 2021, by section 224(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 159(4): amended, on 1 January 2023, by section 265 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 159(4): amended, on 1 January 2021, by section 224(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 159(5): replaced, on 1 January 2021, by section 224(4) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

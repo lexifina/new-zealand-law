@@ -4,7 +4,7 @@
 
   - **(a)** the activities carried out by the participant; and
 
-  - **(b)** the emissions and removals from those activities as calculated and, if required, as verified under section 62(b) and (c); and
+  - **(b)** the emissions and removals from those activities as calculated and, if required, as verified under section 62(1)﻿(b) and (c); and
 
   - **(c)** the participant’s assessment of the participant’s—
 
@@ -16,9 +16,9 @@
 
 - **(2)** The records specified in subsection (1) must—
 
-  - **(a)** include the records specified in section 62(d); and
+  - **(a)** include the records specified in section 62(1)﻿(d); and
 
-  - **(b)** in the case where they relate to an activity listed in Part 1 of Schedule 3 or 4, be retained for a period of at least 20 years after the end of the year to which they relate; and
+  - **(b)** in the case where they relate to a forestry activity, be retained for a period of at least 20 years after the end of the year to which they relate; and
 
   - **(c)** in every other case, be retained for a period of at least 7 years after the end of the year to which they relate.
 
@@ -26,3 +26,6 @@
 
 - Section 67: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 67(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 67(1)﻿(b): amended, on 1 January 2023, by section 246(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 67(2)﻿(a): amended, on 1 January 2023, by section 246(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 67(2)﻿(b): amended, on 1 January 2023, by section 246(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

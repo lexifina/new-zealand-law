@@ -8,13 +8,13 @@
 
       - **(A)** as a result of submitting an emissions return; or
 
-      - **(B)** under section 123(3) or (6) or 183A(2)﻿(b); or
+      - **(B)** under section 123(3) or (6) or 180C(2)﻿(b); or
 
     - **(ii)** the EPA is required by this Act to reimburse units to any person; and
 
   - **(b)** the units that must be surrendered, repaid, or reimbursed are in respect of,—
 
-    - **(i)** for an activity on post-1989 forest land, emissions or removals that are attributed by section 178C(3) to a calendar year that ends before the start date for auctions; or
+    - **(i)** for an activity of standard forestry, emissions or removals that are attributed by section 178C(3) to a calendar year that ends before the start date for auctions; or
 
     - **(ii)** for any other activity, emissions or removals that occurred in a calendar year that ends before the start date for auctions; or
 
@@ -55,6 +55,8 @@
 - Section 178A: inserted, on 1 January 2013, by section 71 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 178A heading: amended, on 23 June 2020, by section 153(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 178A(1): replaced, on 23 June 2020, by section 153(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 178A(1)﻿(a)﻿(i)﻿(B): amended, on 1 January 2023, by section 270(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 178A(1)﻿(b)﻿(i): amended, on 1 January 2023, by section 270(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 178A(1A): inserted, on 23 June 2020, by section 153(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 178A(2)﻿(a)﻿(i): amended, on 23 June 2020, by section 153(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 178A(2)﻿(a)﻿(ii): amended, on 23 June 2020, by section 153(4) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

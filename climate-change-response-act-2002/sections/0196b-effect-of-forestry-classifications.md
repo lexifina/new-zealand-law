@@ -1,6 +1,6 @@
 # Section 196B: Effect of forestry classifications
 
-- **(1)** The forestry classification of an area of land is conclusive evidence of how the relevant definition or matter in the Act applies to the area.
+- **(1)** The forestry classification of an area of land is conclusive evidence of how the relevant definition or matter in this Act applies to the area.
 
 - **(2)** The EPA must apply this Act to the area in accordance with the forestry classification.
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 196B: inserted, on 23 June 2020, by section 174 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 196B: replaced, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

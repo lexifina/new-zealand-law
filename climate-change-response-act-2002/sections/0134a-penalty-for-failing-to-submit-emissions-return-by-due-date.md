@@ -14,7 +14,7 @@
 
   - **(d)** the person fails to submit the emissions return within 20 working days after the notice is given.
 
-- **(2)** If the emissions return is for an activity listed in Part 1 of Schedule 4 (for post-1989 forestry), the person has either—
+- **(2)** If the emissions return is for an activity of standard forestry or permanent forestry, the person has either—
 
   - **(a)** **emissions** equal to the carbon dioxide equivalent tonnes of emissions, less removals (if any), assessed for the return to the extent they match a net liability to surrender or repay units; or
 
@@ -86,3 +86,4 @@
 ## History
 
 - Section 134A: replaced, on 1 January 2021, by section 220 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 134A(2): amended, on 1 January 2023, by section 256 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

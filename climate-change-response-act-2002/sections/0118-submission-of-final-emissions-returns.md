@@ -32,6 +32,8 @@
 
   - **(d)** a participant who has become bankrupt or has been put into liquidation.
 
+- **(3A)** However, subsections (1) and (3) do not apply to a participant in an activity of standard forestry or permanent forestry (on post-1989 forest land), who must instead submit emissions returns as required by Part 5.
+
 - **(4)** A final emissions return submitted under subsection (2) or (3) must—
 
   - **(a)** contain all of the information required in an annual emissions return under section 65(2), but only in respect of the following periods, as relevant:
@@ -69,6 +71,7 @@
 - Section 118(1)﻿(ba): inserted, on 1 January 2013, by section 47 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 118(2): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 118(3)﻿(a): substituted, on 8 December 2009, by section 37(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 118(3A): inserted, on 1 January 2023, by section 252 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 118(4)﻿(a): substituted, on 8 December 2009, by section 37(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 118(4)﻿(a)﻿(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 118(6): added, on 8 December 2009, by section 37(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

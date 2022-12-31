@@ -14,7 +14,7 @@
 
 - **(3)** Section 89A—
 
-  - **(a)** applies in respect of emissions returns submitted under section 189, 191, or 193 for emissions or removals on or after 1 January 2020; but
+  - **(a)** applies in respect of emissions returns for an activity of standard forestry or permanent forestry for emissions or removals on or after 1 January 2023; but
 
   - **(b)** does not apply in respect of any other emissions returns in relation to post-1989 forest land during a mandatory emissions returns period commencing before 1 January 2023.
 
@@ -23,4 +23,5 @@
 ## History
 
 - Schedule 1AA clause 10: inserted, on 23 June 2020, by section 198 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Schedule 1AA clause 10(3): replaced, on 1 January 2023, by section 274(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Schedule 1AA clause 10(4): inserted, on 1 January 2021, by section 232(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

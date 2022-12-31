@@ -1,6 +1,6 @@
 # Section 135A: Deferred payment arrangements for payments of penalties
 
-- **(1)** A person who is liable to pay a penalty imposed under sections 134 to 134D may request to enter into an arrangement with the EPA for the person to pay the penalty after the date required by section 135(1), either in a single payment or in instalments.
+- **(1)** A person who is liable to pay a penalty imposed under sections 134 to 134D, 190E, or 190H may request to enter into an arrangement with the EPA for the person to pay the penalty after the date required by section 135(1) or 190I(3)﻿(a), either in a single payment or in instalments.
 
 - **(2)** The EPA must consider the request, taking into account the person’s financial position on the date on which the request is made.
 
@@ -44,3 +44,5 @@
 ## History
 
 - Section 135A: inserted, on 1 January 2021, by section 220 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 135A(1): amended, on 1 January 2023, by section 258(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 135A(1): amended, on 1 January 2023, by section 258(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

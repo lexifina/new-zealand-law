@@ -60,7 +60,9 @@
 
   - **(a)** a penalty imposed under section 134; or
 
-  - **(b)** a penalty imposed under sections 134A to 134D, if the EPA is satisfied that the penalty was imposed for behaviour that was grossly careless or knowing.
+  - **(b)** a penalty imposed under sections 134A to 134D, if the EPA is satisfied that the penalty was imposed for behaviour that was grossly careless or knowing; or
+
+  - **(c)** a penalty imposed under section 190E or 190H.
 
 - **(2)** The EPA—
 
@@ -90,6 +92,7 @@
 - Section 89(1A): inserted, on 1 January 2021, by section 213(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 89(1B): inserted, on 1 January 2021, by section 213(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 89(1C): inserted, on 1 January 2021, by section 213(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 89(1C)﻿(c): inserted, on 1 January 2023, by section 247 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 89(2): replaced, on 1 January 2013, by section 41(3) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 89(2)﻿(a): amended, on 1 January 2021, by section 213(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 89(2)﻿(b): amended, on 1 January 2021, by section 213(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

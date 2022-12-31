@@ -4,7 +4,7 @@
 
   - **(a)** in the case of pre-1990 forest land, pre-1990 forest land that is cleared may not be treated as deforested for the purposes of this Act if the cleared land is exempt land or—
 
-    - **(i)** is contiguous with the edge of pre-1990 forest land that existed on 31 December 2007; and
+    - **(i)** is contiguous with the edge of pre-1990 forest land that existed on 31 December 2007; and
 
     - **(ii)** is an area that is less than 1 hectare or that is less than 30 metres wide at its widest point; and
 
@@ -12,23 +12,15 @@
 
     - **(iv)** is used only for the purpose of implementing New Zealand's best practice forest management:
 
-  - **(b)** in the case of pre-1990 forest land that is the subject of an offsetting forest land application that the EPA has approved under section 186B, the pre-1990 forest land that is cleared may not be treated as deforested if cleared,—
+  - **(b)** in the case of pre-1990 forest land in relation to which a P90 offset application has been submitted under section 181A, the land may not be treated as deforested during the period—
 
-    - **(i)** in the case where the land is converted to a use other than forest land (for example, dairy), in the period—
+    - **(i)** starting on the date on which the application is submitted; and
 
-      - **(A)** beginning on the date that the approval is given; and
-
-      - **(B)** ending with the earlier of 2 years after the date that the approval was given or 4 years after the date that the pre-1990 forest land was cleared; or
-
-    - **(ii)** in the case where the land is not converted to another land use and remains forest land, in the period—
-
-      - **(A)** beginning on the date that the pre-1990 forest land was cleared; and
-
-      - **(B)** ending 4 years after the date that the pre-1990 forest land was cleared:
+    - **(ii)** ending on the P90 offset date for the land under section 181F(3):
 
   - **(c)** in the case of post-1989 forest land, the post-1989 forest land that is cleared may not be treated as deforested if the cleared land—
 
-    - **(i)** is contiguous with the edge of post-1989 forest land that existed on the date of registration; and
+    - **(i)** is contiguous with the edge of post-1989 forest land that existed on the date of the first registration of any person as a participant in standard forestry or permanent forestry in respect of the cleared land; and
 
     - **(ii)** is an area that is less than 1 hectare or that is less than 30 metres wide at its widest point; and
 
@@ -36,13 +28,14 @@
 
     - **(iv)** is used only for the purpose of implementing New Zealand's best practice forest management.
 
-- **(2)** Subsection (1)﻿(b) does not apply if the EPA revokes its approval of an offsetting forest land application under section 186G(1).
+- **(2)** However, in relation to subsection (1)﻿(b), *see*section 181D, under which the effect of subsection (1)﻿(b) may be reversed.
 
-- **(3)** This section applies to land that was cleared before, on, or after the commencement of this section.
+- **(3)** If subsection (1)﻿(c) applies (where land is cleared for forest management), *see* sections 182G, 186A, and 186C.
 
-- **(4)** If regulations prescribe any meaning for **New Zealand’s best practice forest management**, then that term has or includes that meaning in this section.
+- **(4)** This section applies to land that was cleared before, on, or after the commencement of this section.
+
+- **(5)** If regulations prescribe any meaning for New Zealand’s best practice forest management, then that term has (or includes) that meaning in this section.
 
 ## History
 
-- Section 179A: inserted, on 1 January 2013, by section 73 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 179A(4): inserted, on 23 June 2020, by section 157 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 179A: replaced, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

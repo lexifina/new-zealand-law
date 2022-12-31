@@ -2,7 +2,7 @@
 
 - **(1)** This section applies if—
 
-  - **(a)** a person is liable to pay a penalty imposed under sections 134 to 134D; and
+  - **(a)** a person is liable to pay a penalty imposed under sections 134 to 134D, 190E, or 190H; and
 
   - **(b)** the person has not paid the penalty by the date on which the penalty was due (as stated in the notice issued under the relevant section); and
 
@@ -48,6 +48,7 @@
 
 - Section 137: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 137(1): replaced, on 1 January 2021, by section 221(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 137(1)﻿(a): amended, on 1 January 2023, by section 260 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 137(2): amended, on 1 January 2021, by section 221(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 137(2)﻿(b): replaced, on 1 January 2021, by section 221(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 137(3): repealed, on 1 January 2021, by section 221(4) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

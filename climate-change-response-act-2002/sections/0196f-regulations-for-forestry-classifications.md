@@ -18,11 +18,11 @@
 
   - **(c)** providing for when a forestry classification comes into effect, which may, for example,—
 
-    - **(i)** subject to section 196E, be before the date of the decision if the classification is changed under section 196C or 196D, on review by the EPA under section 144, or on appeal to the court under section 145 or 146:
+    - **(i)** subject to section 196E, be before the date on which the classification is given if the classification is changed under section 196C or 196D, on review by the EPA under section 144, or on appeal to the court under section 145 or 146:
 
     - **(ii)** differ for different forestry classifications or circumstances, such as whether a person is responsible for a material change described in section 196D(1)﻿(a):
 
-  - **(d)** specifying matters for the purposes of section 196E(2)﻿(b) (in respect of which a forestry classification is ignored for the period before the date of the decision):
+  - **(d)** specifying matters for the purposes of section 196E(2)﻿(b) (in respect of which a forestry classification is ignored for the period before the date on which it is given):
 
   - **(e)** providing for the publication of the following in 1 or more notices, instruments, maps, or tools, which may be electronic:
 
@@ -46,6 +46,4 @@
 
 ## History
 
-- Section 196F: inserted, on 23 June 2020, by section 174 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 196F(5): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 196F(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 196F: replaced, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

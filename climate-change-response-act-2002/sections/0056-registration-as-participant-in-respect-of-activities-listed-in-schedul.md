@@ -38,11 +38,7 @@
 
 - **(4)** If the EPA receives a notice under subsection (1)﻿(a) from a person whose name is already on the register kept in accordance with subsection (3), the EPA need not re-enter the person’s name on the register, but must enter next to the person’s name the activity that is specified in the notice, and notify the person that the activity has been entered on the register next to the person's name.
 
-- **(5)** To avoid doubt, a person does not carry out an activity listed in Schedule 3, and so does not have to notify the EPA under subsection (1)﻿(a), merely because they—
-
-  - **(a)** deforest pre-1990 forest land that may not be treated as deforested under section 179A(1)﻿(b); or
-
-  - **(b)** deforest land that has ceased to be forest land (and pre-1990 forest land) because it has been offset by pre-1990 offsetting forest land.
+- **(5)** To avoid doubt, a person carrying out an activity on land to which section 179A applies (and which therefore may not be treated as deforested) is not carrying out an activity listed in Schedule 3, and so does not have to notify the EPA under subsection (1)﻿(a).
 
 ## History
 
@@ -55,4 +51,4 @@
 - Section 56(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 56(3)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 56(4): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 56(5): inserted, on 23 June 2020, by section 67 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 56(5): replaced, on 1 January 2023, by section 237 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

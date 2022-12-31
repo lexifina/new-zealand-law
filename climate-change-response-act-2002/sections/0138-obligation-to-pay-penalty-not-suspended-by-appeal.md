@@ -1,6 +1,6 @@
 # Section 138: Obligation to pay penalty not suspended by appeal
 
-- **(1)** The obligation to pay and the right to receive and recover any penalty imposed under sections 134 to 134D or interest imposed under section 137 are not suspended by any review or appeal.
+- **(1)** The obligation to pay and the right to receive and recover any penalty imposed under sections 134 to 134D, 190E, or 190H or interest imposed under section 137 are not suspended by any review or appeal.
 
 - **(2)** If the applicant or appellant is successful in the review or appeal, the amount of any penalty or interest paid by the applicant must be refunded to the applicant or appellant by the EPA, and any units not required to be transferred to a Crown holding account or surrendered must be reimbursed in accordance with the procedure specified in section 124.
 
@@ -26,6 +26,7 @@
 
 - Section 138: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 138(1): replaced, on 1 January 2021, by section 222(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 138(1): amended, on 1 January 2023, by section 261 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 138(2): substituted, on 8 December 2009, by section 47(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 138(2): amended, on 1 January 2021, by section 222(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 138(2): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

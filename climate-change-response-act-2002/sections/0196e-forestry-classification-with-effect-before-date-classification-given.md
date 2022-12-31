@@ -6,7 +6,7 @@
 
   - **(b)** by the decision of a court on appeal under section 145 or 146.
 
-- **(2)** The forestry classification must be ignored in respect of the period before the date of the decision—
+- **(2)** The forestry classification must be ignored in respect of the period before the date on which the classification is given—
 
   - **(a)** to the extent that it would increase the number of units that a person is required to surrender, or decrease the number of New Zealand units that a person is entitled to receive, in respect of that period; and
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 196E: inserted, on 23 June 2020, by section 174 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 196E: replaced, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

@@ -12,13 +12,17 @@ Deforesting pre-1990 forest land other than forest land that under section 179A 
 
 > Schedule 3 Part 1: amended, on 1 January 2013, by section 101(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
-### Part 1A: Pre-1990 offsetting forest land
+### Part 1A: P90 offsetting land
+
+> Schedule 3 Part 1A heading: replaced, on 1 January 2023, by section 275(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 ### (applies on and after 1 January 2013)
 
 > Schedule 3 Part 1A: inserted, on 1 January 2013, by section 101(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
-Deforesting pre-1990 offsetting forest land, but excluding any pre-1990 offsetting forest land that is affected by a natural event that permanently prevents re-establishing a forest on that land.
+Deforesting P90 offsetting land, but excluding any P90 offsetting land that is affected by a natural event that permanently prevents re-establishing a forest on that land.
+
+> Schedule 3 Part 1A: amended, on 1 January 2023, by section 275(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 ### Part 2: Liquid fossil fuels
 

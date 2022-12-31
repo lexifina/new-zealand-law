@@ -40,29 +40,43 @@
 
   **cancel**, in relation to a unit, means the transfer of the unit to a cancellation account in the Registry with the effect specified in section 18CA(1)
 
-  **carbon accounting area** means an area of post-1989 forest land that—
+  **carbon accounting area** means an area of post-1989 forest land—
 
-  - **(a)** is defined by a person who is registered or has applied to register as a participant under section 57 in relation to an activity listed in Part 1 of Schedule 4; and
+  - **(a)** that—
 
-  - **(b)** meets any relevant criteria specified in regulations made under this Act; or
+    - **(i)** is defined by a person who is registered, or has applied to register, as a participant under section 57 in relation to an activity of standard forestry or permanent forestry; and
 
-  - **(c)** is constituted as a carbon accounting area by operation of section 188(7)﻿(b) or 192(3)﻿(b)
+    - **(ii)** meets any relevant criteria specified in regulations made under this Act; or
+
+  - **(b)** that is constituted as a carbon accounting area by a provision of this Act
+
+  **carbon accounting area (averaging)** has the meaning given in section 191B(2)
 
   **carbon dioxide equivalent**, in relation to a greenhouse gas, means the amount of carbon dioxide (in tonnes) that would produce the same global warming as the amount of that gas, calculated in accordance with international climate change obligations
 
-  **carbon equivalence**, in relation to land that is the subject of an offsetting forest land application under section 186A, means that the offsetting forest land achieves, within the usual rotation period for forest species on the pre-1990 forest land, the same carbon stock as was contained in the pre-1990 forest land at the time of the clearing as determined in accordance with regulations made under section 186F
-
   **chief executive** means the chief executive of the department that is, with the authority of the Prime Minister, responsible for the administration of this Act
 
-  **clear**, in relation to a tree,—
+  **clear**,—
 
-  - **(a)** includes—
+  - **(a)** in relation to a tree,—
 
-    - **(i)** felling, harvesting, burning, removing by mechanical means, spraying with a herbicide intended to kill the tree, or undertaking any other form of human activity that kills the tree; and
+    - **(i)** includes—
 
-    - **(ii)** felling, burning, killing, uprooting, or destroying by a natural cause or event; but
+      - **(A)** felling, harvesting, burning, removing by mechanical means, spraying with a herbicide intended to kill the tree, or undertaking any other form of human activity that kills the tree; and
 
-  - **(b)** does not include pruning or thinning
+      - **(B)** felling, burning, killing, uprooting, or destroying by a natural cause or event; but
+
+    - **(ii)** does not include pruning or thinning; and
+
+  - **(b)** in relation to land, means to clear (as defined in paragraph (a)) the forest species that are on the land
+
+  **clear-felled**, in relation to an area of land, means an area—
+
+  - **(a)** of at least 1 hectare; and
+
+  - **(b)** on which any trees are cleared or killed by any form of human activity, including by felling, harvesting, burning, removing by mechanical means, or spraying with a herbicide intended to kill the tree; and
+
+  - **(c)** that, after that type of clearing or killing, has tree crown cover from forest species of 30% or less in each hectare
 
   **Climate Change Commission** and **Commission** mean the Climate Change Commission established under section 5A
 
@@ -71,6 +85,14 @@
   **Conference of the Parties** means the Conference of the Parties to the Convention
 
   **consolidated group** means a consolidated group formed under section 150
+
+  **constitution date**, in relation to a carbon accounting area, means,—
+
+  - **(a)** for a carbon accounting area that is defined in an application referred to in section 182C(1), the date the applicant’s registration takes effect under section 57(8); or
+
+  - **(b)** for a carbon accounting area that a participant applies to add under section 182C(3), the date of the notice given under section 182C(6)﻿(b)﻿(ii); or
+
+  - **(c)** for any other carbon accounting area, the date on which a person becomes a participant in an activity in the carbon accounting area under a provision of Part 5
 
   **Convention**—
 
@@ -92,7 +114,7 @@
 
   **deforest**, in relation to forest land,—
 
-  - **(a)** means to convert forest land to land that is not forest land (*see* section 181, for example); and
+  - **(a)** means to convert forest land to land that is not forest land (*see* section 180A, for example); and
 
   - **(b)** includes deforestation after forest land is cleared, where section 179 applies
 
@@ -204,11 +226,11 @@
 
   - **(a)** means pre-1990 forest land that has been declared to be exempt land—
 
-    - **(i)** under section 183 or 183B; or
+    - **(i)** under section 180B or 180D; or
 
-    - **(ii)** under section 184 and in respect of which the conditions in section 184(6) have been met; but
+    - **(ii)** under section 180E, as long as the EPA has not declared otherwise (because a requirement or condition has been breached); but
 
-  - **(b)** does not include any forest land that met the definition in paragraph (a), but has been deforested, and in respect of which the number of units that would have been required to be surrendered in relation to an activity listed in Part 1 of Schedule 3, had the land not been exempt land, have been surrendered under section 187(2)
+  - **(b)** does not include any forest land that met the definition in paragraph (a), but has been deforested, and in respect of which the number of units that would have been required to be surrendered in relation to an activity listed in Part 1 of Schedule 3, had the land not been exempt land, have been surrendered under section 182A(2)
 
   **exotic forest species** means a forest species that is not an indigenous forest species
 
@@ -217,6 +239,8 @@
   **farm dairy** has the same meaning as in section 4(1) of the Animal Products Act 1999
 
   **financial year** has the same meaning as in section 2(1) of the Public Finance Act 1989
+
+  **first rotation forest** has the meaning given in section 191C(3) and (4)
 
   **Food Standards Code** has the same meaning as in section 4(1) of the Animal Products Act 1999
 
@@ -232,13 +256,15 @@
 
     - **(ii)** an area of land where the forest species have, or are likely to have, a tree crown cover of an average width of less than 30 metres, unless the area is contiguous with land that meets the requirements specified in paragraph (a) or (b)
 
+  **forest sink covenant** means a forest sink covenant that is or was registered against land under section 67ZD of the Forests Act 1949
+
   **forest species** means a tree species capable of reaching at least 5 metres in height at maturity in the place where it is located, but does not include tree species grown or managed primarily for the production of fruit or nut crops
 
   **forestry activity** means—
 
-  - **(a)** an activity listed in Part 1 or 1A of Schedule 3 (deforesting certain pre-1990 forest land or pre-1990 offsetting forest land); or
+  - **(a)** an activity listed in Part 1 or 1A of Schedule 3 (deforesting certain pre-1990 forest land or P90 offsetting land); or
 
-  - **(b)** an activity listed in Part 1 of Schedule 4 (forestry on post-1989 forest land)
+  - **(b)** an activity listed in Part 1 or 1A of Schedule 4 (standard forestry or permanent forestry on post-1989 forest land)
 
   **forestry classification** has the meaning given in section 196
 
@@ -378,8 +404,6 @@
 
   **obligation jet fuel** means any jet fuel specified as obligation jet fuel in regulations made under this Act
 
-  **offsetting forest land** means land that the EPA has approved as offsetting forest land under section 186B
-
   **offshore mitigation** means emissions reductions and removals, or allowances from emissions trading schemes,—
 
   - **(a)** that originate from outside New Zealand; and
@@ -410,6 +434,8 @@
 
   **performance**, in relation to ruminants and other farmed livestock, means the production statistics with respect to those animals, including, but not limited to, weight, milk production, lambing and calving percentage, and wool weight
 
+  **permanent forestry** has the meaning given in section 182
+
   **post-1989 forest land** means forest land that—
 
   - **(a)** is one of the following:
@@ -424,39 +450,49 @@
 
       - **(B)** in respect of which any liability to surrender units arising in relation to an activity listed in Part 1 of Schedule 3 has been satisfied:
 
-    - **(iv)** land that was pre-1990 forest land, other than exempt land, that was deforested on or after 1 January 2013 and offset by pre-1990 offsetting forest land:
+    - **(iv)** land—
 
-    - **(v)** land that was pre-1990 offsetting forest land that was deforested after 1 January 2013 and in respect of which any liability to surrender units arising in relation to an activity listed in Part 1A of Schedule 3 has been satisfied:
+      - **(A)** that was pre-1990 forest land that was the subject of a P90 offset application; and
+
+      - **(B)** that ceased to be forest land while section 179A(1)﻿(b) applied to it (so it could not be treated as deforested); and
+
+      - **(C)** in respect of which a liability to surrender units arose under section 181D (because the P90 offset application was declined) or section 181N(3) (because the land became area 1 (not offset) land),—
+
+      but only if that liability has been satisfied:
+
+    - **(v)** land that was P90 offsetting land that was deforested after 1 January 2013 and in respect of which any liability to surrender units arising in relation to an activity listed in Part 1A of Schedule 3 has been satisfied:
 
     - **(vi)** land that was exempt land—
 
       - **(A)** that has been deforested; and
 
-      - **(B)** in respect of which the number of units that would have been required to be surrendered in relation to an activity listed in Part 1 of Schedule 3, had the land not been exempt land, have been surrendered under section 187(2):
+      - **(B)** in respect of which the number of units that would have been required to be surrendered in relation to an activity listed in Part 1 of Schedule 3, had the land not been exempt land, have been surrendered under section 182A(2):
 
     - **(vii)** land that was exempt land that has been deforested more than 8 years ago; and
 
-  - **(b)** is not offsetting forest land or pre-1990 offsetting forest land
+  - **(b)** is not area 1 (approved) land (as defined in section 181) or P90 offsetting land
 
-  **pre-1990 forest land**—
+  **pre-1990 forest land** means forest land that—
 
-  - **(a)** means forest land—
+  - **(a)** is either of the following:
 
-    - **(i)** that was forest land on 31 December 1989; and
+    - **(i)** land—
 
-    - **(ii)** that remained as forest land on 31 December 2007 (taking into account subsection (5)); and
+      - **(A)** that was forest land on 31 December 1989; and
 
-    - **(iii)** where the forest species on the forest land on 31 December 2007 consisted predominantly of exotic forest species; but
+      - **(B)** that remained as forest land on 31 December 2007 (taking into account subsection (5)); and
 
-  - **(b)** does not include any forest land that met the definition in paragraph (a), but—
+      - **(C)** where the forest species on the forest land on 31 December 2007 consisted predominantly of exotic forest species; or
 
-    - **(i)** has been deforested and in respect of which any liability to surrender units arising in respect of an activity listed in Part 1 of Schedule 3 has been satisfied; or
+    - **(ii)** land that has become pre-1990 forest land under section 181T; and
 
-    - **(ii)** was declared to be exempt land, has been deforested, and the number of units that would have been required to be surrendered in respect of an activity listed in Part 1 of Schedule 3 had the land not been exempt land have been surrendered under section 187(2)﻿(b)
+  - **(b)** is not either of the following:
+
+    - **(i)** land that has been deforested and in respect of which any liability to surrender units arising in respect of an activity listed in Part 1 of Schedule 3 has been satisfied; or
+
+    - **(ii)** land that was declared to be exempt land and has been deforested, and in respect of which the number of units that would have been required to be surrendered in respect of an activity listed in Part 1 of Schedule 3, had the land not been exempt land, have been surrendered under section 182A(2)﻿(b)
 
   **pre-1990 forest land allocation plan** means the allocation plan issued under section 70 in respect of pre-1990 forest land
-
-  **pre-1990 offsetting forest land** means offsetting forest land that the EPA has noted as pre-1990 offsetting forest land on the register under section 186D(3)
 
   **primary representative** means an individual appointed by an account holder as a primary representative of the account holder in accordance with any regulations made under Part 2
 
@@ -502,7 +538,11 @@
 
   **Registry** means the Registry established in New Zealand for the purpose set out in section 10
 
-  **removal activity** means an activity that is listed in Part 1 or 2 of Schedule 4
+  **removal activity** means—
+
+  - **(a)** an activity of standard forestry or permanent forestry (on post-1989 forest land); or
+
+  - **(b)** an activity that is listed in Part 2 of Schedule 4 (other removal activities)
 
   **removals**,—
 
@@ -534,6 +574,10 @@
 
   **specified synthetic greenhouse gas** means a hydrofluorocarbon or perfluorocarbon specified in regulations made under section 246(1)﻿(a)
 
+  **standard forestry** has the meaning given in section 182
+
+  **subsequent rotation forest** has the meaning given in section 191C(6)
+
   **surrender** means the transfer of a unit to a surrender account in the Registry with the effect specified in section 18CA(2)
 
   **surrender account** means an account in the Registry for the purpose of holding units that account holders have surrendered
@@ -546,9 +590,11 @@
 
   **synthetic greenhouse gas levy** or **levy** means the levy imposed by section 227
 
+  **temporary adverse event land** has the meaning given in section 193(1)
+
   **the Customs** has the same meaning as Customs in section 5(1) of the Customs and Excise Act 2018
 
-  **tree weed** means a tree that is defined or designated as—
+  **tree weed** means a forest species that is defined or designated as—
 
   - **(a)** a pest in a pest management strategy under the Biosecurity Act 1993; or
 
@@ -585,8 +631,6 @@
     - **(iv)** parties to a Crown conservation contract
 
   **unit** means a New Zealand unit or an approved overseas unit
-
-  **usual rotation period**, in relation to a forest species on land that is the subject of an offsetting forest land application under section 186A, means the usual rotation period prescribed for a forest species in any regulations made under this Act
 
   **waste** means any thing that has been disposed of or discarded—
 
@@ -638,7 +682,7 @@
 
   - **(b)** each trust has the same trustee or trustees; and
 
-  - **(c)** the trustees hold land A and land B in their capacity as professional trustees (as defined in section 183(7)).
+  - **(c)** the trustees hold land A and land B in their capacity as professional trustees (as defined in section 180B(7)).
 
 ## History
 
@@ -659,23 +703,24 @@
 - Section 4(1) *Australian eligible industrial activity*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *biogenic methane*: inserted, on 14 November 2019, by section 6(1) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 4(1) *cancel*: substituted, on 26 September 2008, by section 6(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *carbon accounting area*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *carbon accounting area* paragraph (b): amended, on 8 December 2009, by section 8(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 4(1) *carbon accounting area* paragraph (c): added, on 8 December 2009, by section 8(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(1) *carbon accounting area*: replaced, on 1 January 2023, by section 235(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 4(1) *carbon accounting area (averaging)*: inserted, on 1 January 2023, by section 235(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *carbon dioxide equivalent*: replaced, on 23 June 2020, by section 9(1), (2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 4(1) *carbon equivalence*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 4(1) *carbon equivalence*: repealed, on 1 January 2023, by section 235(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *carry-over*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *CDM registry*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *certified emission reduction unit*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *chief executive*: substituted, on 5 December 2011, by section 4(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 4(1) *chief executive responsible for the administration of this Act*: repealed, on 5 December 2011, by section 4(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 4(1) *clean development mechanism project*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 4(1) *clear*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *clear*: replaced, on 1 January 2023, by section 235(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 4(1) *clear-felled*: inserted, on 1 January 2023, by section 235(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *Climate Change Commission* and *Commission*: inserted, on 14 November 2019, by section 6(1) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 4(1) *coal*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *commitment period*: repealed, on 1 August 2003, by section 5(3) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *commitment period reserve*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *consolidated group*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(1) *constitution date*: inserted, on 1 January 2023, by section 235(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *Convention*: substituted, on 8 December 2009, by section 8(5) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *conversion account*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *convert*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -684,6 +729,7 @@
 - Section 4(1) *Crown land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *dairy processing*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *deforest*: replaced, on 1 January 2021, by section 211 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 4(1) *deforest*: amended, on 1 January 2023, by section 235(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *designated operational entity*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *disposal facility*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *dispose*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -708,8 +754,7 @@
 - Section 4(1) *Environmental Protection Authority* or *EPA*: inserted, on 5 December 2011, by section 4(2) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 4(1) *ETS participant provisions*: inserted, on 23 June 2020, by section 9(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *executive board*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 4(1) *exempt land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *exempt land* paragraph (a)﻿(i): replaced, on 23 June 2020, by section 9(5) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 4(1) *exempt land*: replaced, on 1 January 2023, by section 235(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *exotic forest species*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *expire* or *expiry*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *export*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -717,15 +762,17 @@
 - Section 4(1) *farm dairy*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *financial year*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *first commitment period*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 4(1) *first rotation forest*: inserted, on 1 January 2023, by section 235(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *fishing allocation plan*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *Food Standards Code*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *forest land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *forest land* paragraph (a): amended, on 8 December 2009, by section 8(7) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *forest land* paragraph (c)﻿(i): amended, on 8 December 2009, by section 8(8) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *forest land* paragraph (c)﻿(ii): amended, on 8 December 2009, by section 8(9) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(1) *forest sink covenant*: inserted, on 1 January 2023, by section 235(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *forest species*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *forest species*: amended, on 8 December 2009, by section 8(10) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 4(1) *forestry activity*: inserted, on 23 June 2020, by section 9(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 4(1) *forestry activity*: replaced, on 1 January 2023, by section 235(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *forestry classification*: inserted, on 23 June 2020, by section 9(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *fugitive coal seam gas*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *general cancellation account*: amended, on 23 June 2020, by section 9(6) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -778,17 +825,22 @@
 - Section 4(1) *non-compliance cancellation account*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *obligation fuel*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *obligation jet fuel*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *offsetting forest land*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 4(1) *offsetting forest land*: repealed, on 1 January 2023, by section 235(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *offshore mitigation*: inserted, on 14 November 2019, by section 6(1) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 4(1) *operating*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *overseas registry*: replaced, on 23 June 2020, by section 9(1), (2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *Paris Agreement*: replaced, on 23 June 2020, by section 9(1), (2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *participant*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *Party*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 4(1) *permanent forestry*: inserted, on 1 January 2023, by section 235(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *post-1989 forest land*: replaced, on 23 June 2020, by section 9(1), (2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 4(1) *pre-1990 forest land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *post-1989 forest land* paragraph (a)﻿(iv): replaced, on 1 January 2023, by section 235(4) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 4(1) *post-1989 forest land* paragraph (a)﻿(v): amended, on 1 January 2023, by section 235(5) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 4(1) *post-1989 forest land* paragraph (a)﻿(vi)﻿(B): amended, on 1 January 2023, by section 235(6) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 4(1) *post-1989 forest land* paragraph (b): replaced, on 1 January 2023, by section 235(7) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 4(1) *pre-1990 forest land*: replaced, on 1 January 2023, by section 235(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *pre-1990 forest land allocation plan*: replaced, on 23 June 2020, by section 9(1), (2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 4(1) *pre-1990 offsetting forest land*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 4(1) *pre-1990 offsetting forest land*: repealed, on 1 January 2023, by section 235(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *previous commitment period*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *primary representative*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *Protocol*: substituted, on 8 December 2009, by section 8(12) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
@@ -803,7 +855,7 @@
 - Section 4(1) *Registrar*: inserted, on 5 December 2011, by section 4(2) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 4(1) *Registrar of Motor Vehicles*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *relevant commitment period*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 4(1) *removal activity*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *removal activity*: replaced, on 1 January 2023, by section 235(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *removal unit*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *removals*: replaced, on 14 November 2019, by section 6(3) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 4(1) *representative identifier*: repealed, on 26 September 2008, by section 6(19) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -813,21 +865,25 @@
 - Section 4(1) *sink cancellation account*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *solid biofuel*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *specified synthetic greenhouse gas*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 4(1) *standard forestry*: inserted, on 1 January 2023, by section 235(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *subsequent commitment period*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 4(1) *subsequent rotation forest*: inserted, on 1 January 2023, by section 235(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *supervisory committee*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *surrender*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *surrender*: amended, on 23 June 2020, by section 9(8) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *surrender account*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *synthetic greenhouse gas*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *synthetic greenhouse gas levy* or *levy*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 4(1) *temporary adverse event land*: inserted, on 1 January 2023, by section 235(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *temporary certified emission reduction replacement account*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *temporary certified emission reduction unit*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *the Customs*: inserted, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4(1) *tree weed*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 4(1) *tree weed*: amended, on 1 January 2023, by section 235(8) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *tree weed spread*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *unincorporated body*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *unit*: replaced, on 23 June 2020, by section 9(1), (2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 4(1) *usual rotation period*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 4(1) *usual rotation period*: repealed, on 1 January 2023, by section 235(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *waste*: substituted, on 8 December 2009, by section 8(13) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *year*: added, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(2): amended, on 23 June 2020, by section 9(9) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -837,3 +893,4 @@
 - Section 4(6): inserted, on 1 January 2013, by section 7(5) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(6): amended, on 23 June 2020, by section 9(10) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(7): inserted, on 1 January 2013, by section 7(5) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 4(7)﻿(c): amended, on 1 January 2023, by section 235(9) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

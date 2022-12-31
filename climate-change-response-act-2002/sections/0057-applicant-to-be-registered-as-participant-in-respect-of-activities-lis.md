@@ -32,6 +32,8 @@
 
   - **(ba)** has met any eligibility criteria prescribed in relation to the activity; and
 
+  - **(bb)** if the activity is standard forestry or permanent forestry, has met any obligations incurred while previously registered (if ever) in respect of an activity of standard forestry; and
+
   - **(c)** has paid any prescribed fees or charges.
 
 - **(5)** The EPA registers a person by entering on a register kept by the EPA for the purpose of this section—
@@ -66,6 +68,7 @@
 - Section 57(4)﻿(b): amended, on 23 June 2020, by section 68(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 57(4)﻿(b): amended, on 8 December 2009, by section 24(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 57(4)﻿(ba): inserted, on 1 January 2013, by section 24(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 57(4)﻿(bb): inserted, on 1 January 2023, by section 238 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 57(4)﻿(c): added, on 8 December 2009, by section 24(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 57(5): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 57(6): replaced, on 23 June 2020, by section 68(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

@@ -20,7 +20,7 @@
 
   - **(c)**
 
-- **(4)** The EPA must remove the name of an applicant under subsection (1) from the register in respect of the activity specified in the application immediately or on any later date required by section 188(7), 198(3), or 209(3).
+- **(4)** The EPA must remove the name of an applicant under subsection (1) from the register in respect of the activity specified in the application immediately or on any later date required by section 186A, 198(3), or 209(3).
 
 ## History
 
@@ -28,5 +28,6 @@
 - Section 58(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 58(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 58(3)﻿(c): repealed, on 23 June 2020, by section 69(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 58(4): amended, on 1 January 2023, by section 239 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 58(4): amended, on 23 June 2020, by section 69(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 58(4): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

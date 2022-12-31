@@ -4,4 +4,4 @@ The EPA may give 1 or more forestry classifications to an area of land in accord
 
 ## History
 
-- Section 196A: inserted, on 23 June 2020, by section 174 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 196A: replaced, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

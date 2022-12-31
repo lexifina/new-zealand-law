@@ -22,7 +22,7 @@
 
     - **(iv)** fails to notify the EPA of a matter that is required to be notified under section 112; or
 
-    - **(v)** fails to notify the EPA, within the time required, of a matter required to be notified under section 84(2)﻿(b) or 192(3).
+    - **(v)** fails to notify the EPA, within the time required, of a matter required to be notified under section 84(2)﻿(b) or 187(4).
 
 - **(2)** Every person who is convicted of an offence against subsection (1) is liable on conviction,—
 
@@ -46,5 +46,6 @@
 - Section 129(1)﻿(b)﻿(iii)﻿(C): amended, on 23 June 2020, by section 116(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 129(1)﻿(b)﻿(iv): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 129(1)﻿(b)﻿(v): substituted, on 8 December 2009, by section 42(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 129(1)﻿(b)﻿(v): amended, on 1 January 2023, by section 255 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 129(1)﻿(b)﻿(v): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 129(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

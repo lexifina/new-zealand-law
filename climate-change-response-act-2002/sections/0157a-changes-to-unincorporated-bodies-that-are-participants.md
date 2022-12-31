@@ -42,7 +42,7 @@
 
   - **(c)** be accompanied by the prescribed fee (if any).
 
-- **(4)** For the purposes of subsection (1), the following transfers must be treated as changes in the membership of an unincorporated body and not as the transfer of an interest for the purposes of section 192(1)﻿(a):
+- **(4)** For the purposes of subsection (1), the following transfers must be treated as changes in the membership of an unincorporated body and not as the transfer of an interest for the purposes of section 187(1)﻿(a):
 
   - **(a)** the transfer of land from members of an unincorporated body to members of an unincorporated body if at least 60% of the members of an unincorporated body are the same following the transfer; and
 
@@ -58,3 +58,4 @@
 - Section 157A(2)﻿(b)﻿(i)﻿(A): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 157A(2)﻿(b)﻿(iii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 157A(3)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 157A(4): amended, on 1 January 2023, by section 264 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

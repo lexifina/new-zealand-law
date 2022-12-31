@@ -76,7 +76,11 @@
 
 ### EPA to publish certain information
 
-  - **(m)** new section 89, as if a penalty imposed under former section 134, 134A, or 136 were a qualifying penalty.
+  - **(m)** new section 89, as if a penalty imposed under former section 134, 134A, or 136 were a qualifying penalty:
+
+### Removal from register for persistent non-compliance (by standard forestry participant)
+
+  - **(n)** new section 59AA(1)﻿(c), (3), and (4), as if a penalty imposed under former section 134, 134A, or 136 were imposed under new section 134, but only if the deadline to pay the penalty under new section 59AA(1)﻿(c) is on or after 1 January 2023.
 
 - **(3)** In this section,—
 
@@ -90,3 +94,5 @@
 - Schedule 1AA clause 17 heading: amended, on 29 November 2022, by section 4(1) of the Climate Change Response (Extension of Penalty Transition for Forestry Activities with Low Volume Emissions Liabilities) Amendment Act 2022 (2022 No 68).
 - Schedule 1AA clause 17(1)﻿(b)﻿(i): amended, on 29 November 2022, by section 4(2) of the Climate Change Response (Extension of Penalty Transition for Forestry Activities with Low Volume Emissions Liabilities) Amendment Act 2022 (2022 No 68).
 - Schedule 1AA clause 17(1)﻿(b)﻿(ii)﻿(C): amended, on 29 November 2022, by section 4(3) of the Climate Change Response (Extension of Penalty Transition for Forestry Activities with Low Volume Emissions Liabilities) Amendment Act 2022 (2022 No 68).
+- Schedule 1AA clause 17(2)﻿(n) heading: inserted, on 1 January 2023, by section 274(5) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Schedule 1AA clause 17(2)﻿(n): inserted, on 1 January 2023, by section 274(5) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

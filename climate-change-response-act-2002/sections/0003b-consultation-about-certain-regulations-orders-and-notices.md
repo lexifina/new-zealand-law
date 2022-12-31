@@ -16,7 +16,7 @@
 
   - **(f)** section 60 (exemptions in respect of activities listed in Schedule 3), unless the Crown has signed a negotiated greenhouse agreement with the person exempted:
 
-  - **(g)** section 60A (exemptions for participants in activity listed in Part 1 of Schedule 4):
+  - **(g)** section 60A (exemptions for participants in standard forestry or permanent forestry):
 
   - **(h)** section 84A or 84B (phase-out rates for eligible industrial activities):
 
@@ -36,9 +36,19 @@
 
   - **(n)** section 168(1)﻿(nb) (New Zealand’s best practice forest management):
 
-  - **(o)** section 186F (pre-1990 offsetting forest land):
+  - **(na)** section 180G (exemptions for deforestation of land with tree weeds):
 
-  - **(p)** section 194C (input returns):
+  - **(o)** section 181W (P90 offsetting):
+
+  - **(oa)** section 190F (pecuniary penalty for clear-felling):
+
+  - **(ob)** section 191I (averaging):
+
+  - **(oc)** section 192U (P89 offsetting):
+
+  - **(od)** section 193R (temporary adverse event suspensions):
+
+  - **(p)** section 194B (input returns):
 
   - **(q)** section 196F (forestry classifications):
 
@@ -85,4 +95,12 @@
 - Section 3B: inserted, on 23 June 2020, by section 8 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3B(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 3B(1)﻿(ea): inserted, on 1 January 2021, by section 210(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3B(1)﻿(g): replaced, on 1 January 2023, by section 234(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3B(1)﻿(na): inserted, on 1 January 2023, by section 234(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3B(1)﻿(o): replaced, on 1 January 2023, by section 234(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3B(1)﻿(oa): inserted, on 1 January 2023, by section 234(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3B(1)﻿(ob): inserted, on 1 January 2023, by section 234(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3B(1)﻿(oc): inserted, on 1 January 2023, by section 234(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3B(1)﻿(od): inserted, on 1 January 2023, by section 234(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3B(1)﻿(p): replaced, on 1 January 2023, by section 234(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3B(1)﻿(s): repealed, on 1 January 2021, by section 210(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
