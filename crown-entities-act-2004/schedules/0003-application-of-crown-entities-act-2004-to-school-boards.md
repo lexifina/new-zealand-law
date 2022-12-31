@@ -19,13 +19,13 @@
 | Section 135 |  | Officials for the purposes of sections of the Crimes Act 1961 |
 | Section 136 |  | Interpretation for Part 4 |
 | Section 137 |  | Application of subpart 2 of Part 4 |
-| Section 155, with the variation specified in section 87(4) of the Education Act 1989 |  | Statement of responsibility for financial statements |
+| Section 155, with the variation specified in section 134(5) of the Education and Training Act 2020 |  | Statement of responsibility for financial statements |
 | Section 157 |  | Variation of reporting requirements of multi-parent subsidiaries |
 | Section 158 |  | Bank accounts |
 | Section 159 |  | Application of acquisition of financial products, borrowing, guarantees, indemnities, and derivatives rules |
 | Sections 160 to 164 |  | Restrictions on acquisition of financial products, borrowing, guarantees, indemnities, and derivatives |
 | Section 167 |  | Gifts |
-| Section 168(1) and (2), except that the reference to section 154 must be read as a reference to section 87(3) of the Education Act 1989 |  | Accounting records |
+| Section 168(1) and (2), except that the reference to section 154 must be read as a reference to section 134(3) of the Education and Training Act 2020 |  | Accounting records |
 | Section 173 |  | Regulations |
 | Section 176 |  | Application of provisions of the Public Finance Act 1989 |
 | Section 178 |  | Application of Archives Act 1957 |
@@ -34,6 +34,8 @@
 | Sections 181, 188, 191, 193, 194, 195, 196, 197, 198, 199, 200 |  | Transitional and savings provisions and associated consequential amendments |
 
 > Schedule 3 heading: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+
+> Schedule 3: amended, on 1 January 2023, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 3: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 

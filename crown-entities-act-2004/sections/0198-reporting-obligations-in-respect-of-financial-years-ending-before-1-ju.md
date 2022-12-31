@@ -6,8 +6,12 @@
 
 - **(3)** Despite subsections (1) and (2),—
 
-  - **(a)** section 87(2)﻿(ca)﻿(iv) and (v) of the Education Act 1989 applies in respect of each financial year that ends on or after 31 December 2004; and
+  - **(a)** section 134(2)﻿(d)﻿(iv) and (v) of the Education and Training Act 2020 applies in respect of each financial year that ends on or after 31 December 2004; and
 
   - **(b)** section 152 applies in respect of the financial year commencing on 1 July 2005 and each subsequent financial year.
 
 - **(4)** In this section, **Crown entity** includes any entity that is required by any other Act to report as though it were a Crown entity.
+
+## History
+
+- Section 198(3)﻿(a): amended, on 1 January 2023, by section 668 of the Education and Training Act 2020 (2020 No 38).
