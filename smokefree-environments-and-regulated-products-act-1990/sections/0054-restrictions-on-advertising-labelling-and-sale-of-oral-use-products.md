@@ -4,7 +4,7 @@
 
 - **(2)** A person must not import for sale, sell, pack, or distribute any regulated product labelled or otherwise described as suitable for chewing, or for any other oral use.
 
-- **(3)** A person must not import for sale, sell, pack, or distribute any oral nicotine product unless the Minister of Health has given consent or provisional consent to the distribution of the product under the Medicines Act 1981.
+- **(3)** A person must not import for sale, sell, pack, or distribute any regulated product suitable for chewing or for any other oral use unless the Minister of Health has given consent or provisional consent to the distribution of the product under the Medicines Act 1981.
 
 - **(4)** A person who, without reasonable excuse, contravenes subsection (1), (2), or (3) commits an offence and is liable,—
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 54: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 54(3): amended, on 1 January 2023, by section 31 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).

@@ -14,7 +14,7 @@
 
   - **(b)** the charge for distribution or supply of the product is not reduced or purports not to be reduced, but some other item is supplied free of charge or at a reduced charge, together with the product.
 
-- **(4)** Subsections (1)﻿(a) and (2) do not apply to the distribution of vaping products by a specialist vape retailer from their approved vaping premises or approved Internet site.
+- **(4)** Subsection (2) does not apply to the supply of vaping products by a specialist vape retailer from their approved vaping premises or approved Internet site.
 
 - **(5)** Subsections (1) and (2) do not apply in relation to vaping products that are distributed or supplied free of charge or at a reduced charge as part of a smoking cessation programme.
 
@@ -43,3 +43,4 @@
 ## History
 
 - Section 33: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 33(4): replaced, on 1 January 2023, by section 19 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).

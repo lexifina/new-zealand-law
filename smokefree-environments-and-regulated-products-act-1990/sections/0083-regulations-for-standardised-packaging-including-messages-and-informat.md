@@ -14,6 +14,8 @@
 
     - **(iii)** the circumstances and manner in which the messages, information, photographs, and pictures must be displayed:
 
+    - **(iv)** the constituents in a smoked tobacco product or its emissions that must be listed:
+
   - **(d)** prescribing for the purposes of section 50(2)﻿(b) requirements, or options permitted, for the display of the brand or company name on the package for a regulated product, including the circumstances and manner in which the name is to be displayed:
 
   - **(e)** prescribing for the purposes of section 50(2)﻿(c) requirements, or options permitted, for all or any other aspects of the appearance of the package for a regulated product.
@@ -59,4 +61,5 @@
 ## History
 
 - Section 83: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 83(1)﻿(c)﻿(iv): inserted, on 1 January 2023, by section 43 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 83(4A): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

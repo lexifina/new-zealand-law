@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022
+
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
 Secondary Legislation Act 2021 (2021 No 7): section 3

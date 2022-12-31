@@ -18,15 +18,9 @@
 
     - **(ii)** complies with any requirements in regulations:
 
-  - **(c)** display the retailer’s name or trade name at the outside of the retailer’s place of business so long as the name is not and does not include—
+  - **(c)** display the retailer’s name or trade name at the outside of the retailer’s place of business or on their Internet site so long as the name is not and does not include a reserved name.
 
-    - **(i)** any word or expression signifying that a regulated product is available for purchase in that place; or
-
-    - **(ii)** the trade mark of a regulated product; or
-
-    - **(iii)** the company name of a manufacturer or an importer of regulated products.
-
-- **(2)** Subsection (1)﻿(c)﻿(i) does not apply to a specialist vape retailer whose name or trade name includes the word vape, vaping, or any name derived from the word vape.
+- **(2)**
 
 ### Vending machine exemption
 
@@ -52,6 +46,31 @@
 
 - **(5)** Subsections (1)﻿(a) and (b) and (4) do not limit the exemption in section 24(g) relating to the display of, and provision of information relating to, vaping products.
 
+- **(6)** In this section, **reserved name** means,—
+
+  - **(a)** in respect of a name displayed on the outside of a specialist vape retailer’s approved vaping premises or on their approved Internet site, a name that includes—
+
+    - **(i)** any word or expression signifying that a regulated product other than a vaping product is available for purchase in that place; or
+
+    - **(ii)** the trade mark of a regulated product, other than a trade mark registered by the specialist vape retailer relating to—
+
+      - **(A)** a vaping product manufactured by the specialist vape retailer; or
+
+      - **(B)** the specialist vape retailer’s retail vaping business; or
+
+    - **(iii)** the company name of a manufacturer or an importer of regulated products, unless it is also the company name of the specialist vape retailer; and
+
+  - **(b)** in respect of a name that is displayed on the outside of the place of business or the approved Internet site of any other retailer of regulated products, a name that includes—
+
+    - **(i)** any word or expression signifying that a regulated product is available for purchase in that place; or
+
+    - **(ii)** the trade mark of a regulated product; or
+
+    - **(iii)** the company name of a manufacturer or an importer of regulated products.
+
 ## History
 
 - Section 25: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 25(1)﻿(c): replaced, on 1 January 2023, by section 18(1) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 25(2): repealed, on 1 January 2023, by section 18(2) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 25(6): inserted, on 1 January 2023, by section 18(3) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).

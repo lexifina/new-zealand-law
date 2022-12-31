@@ -2,7 +2,7 @@
 
 - **(1)** An employer may permit smoking or vaping by patients or residents of a workplace that is, or is part of, a hospital care institution, a residential disability care institution, or a rest home if—
 
-  - **(a)** the smoking or vaping takes place only in 1 or more dedicated rooms for smoking or vaping; and
+  - **(a)** the smoking takes place only in 1 or more dedicated rooms for smoking; and
 
   - **(aa)** the vaping takes place only in 1 or more dedicated rooms for vaping; and
 
@@ -35,7 +35,7 @@
 - Section 6: amended, on 11 November 2020, by section 12(2) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 6(1): amended, on 11 November 2020, by section 12(4) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 6(1)﻿(a): replaced, on 11 November 2020, by section 12(3) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
-- Section 6(1)﻿(a): amended, on 11 November 2020, by section 12(4) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 6(1)﻿(a): amended, on 1 January 2023, by section 8 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 6(1)﻿(aa): inserted, on 11 November 2020, by section 12(3) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 6(1)﻿(b): amended, on 11 November 2020, by section 12(2) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 6(1)﻿(c): amended, on 11 November 2020, by section 12(2) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).

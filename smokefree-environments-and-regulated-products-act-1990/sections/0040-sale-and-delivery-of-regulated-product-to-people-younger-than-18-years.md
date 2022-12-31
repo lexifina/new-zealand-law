@@ -20,6 +20,8 @@
 
 - **(4)** A person charged with contravening subsection (1)﻿(a) satisfies the requirements of subsection (3)﻿(a) and (b) if the person proves that they have sighted an evidence of age document of the person to whom the product was sold that indicated that the person was of or over the age of 18 years.
 
+- **(4A)** A person charged with contravening subsection (1)﻿(a) does not satisfy the requirements of subsection (3)﻿(a) and (b) if the person relies solely on a statement (given orally or in written form) from the person to whom the product was sold that indicated that the person was of or over the age of 18 years.
+
 - **(5)** Subsection (4) does not affect the generality of subsection (3).
 
 - **(6)** It is not a defence to a charge under subsection (2)—
@@ -28,10 +30,13 @@
 
   - **(b)** that the person charged believed on reasonable grounds that the person to whom the product was sold was buying it for or on behalf of, or as agent for, a person of or over the age of 18 years.
 
-- **(7)** Anything done by a person (**A**) as the employee of another person (**B**) is, for the purposes of an offence against subsection (2), to be treated as done by B as well as by A, whether or not it was done with B’s knowledge or approval.
+- **(7)**
 
-- **(8)** Anything done by a person (**A**) as the agent of another person (**B**) is, for the purposes of an offence against subsection (2), to be treated as done by B as well as by A, unless it is done without B's express or implied authority, precedent or subsequent.
+- **(8)**
 
 ## History
 
 - Section 40: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 40(4A): inserted, on 1 January 2023, by section 21(3) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 40(7): repealed, on 1 January 2023, by section 21(4) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 40(8): repealed, on 1 January 2023, by section 21(4) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).

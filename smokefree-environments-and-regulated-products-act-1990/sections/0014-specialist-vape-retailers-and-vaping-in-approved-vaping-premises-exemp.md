@@ -1,6 +1,6 @@
 # Section 14: Specialist vape retailers and vaping in approved vaping premises exempt
 
-- **(1)** This Part does not apply to—
+- **(1)** Section 5 does not apply to—
 
   - **(a)** a person who vapes in any approved vaping premises of a specialist vape retailer; and
 
@@ -19,3 +19,4 @@
 ## History
 
 - Section 14: replaced, on 11 November 2020, by section 21 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 14(1): amended, on 1 January 2023, by section 9 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).

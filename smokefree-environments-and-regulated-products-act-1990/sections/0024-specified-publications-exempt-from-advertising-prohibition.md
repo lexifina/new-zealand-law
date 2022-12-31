@@ -30,7 +30,7 @@ Section 23 does not apply to—
 
 - **(g)** the following activities:
 
-  - **(i)** the display, in accordance with any regulations, of vaping products within any retail premises or on any Internet site of a retailer; and
+  - **(i)** the display, in accordance with any regulations, of vaping products that are available for sale within the retail premises or on the Internet site of the retailer; and
 
   - **(ii)** if regulations made under section 81(1)﻿(5)﻿(ii) are in force and apply to the retailer, a retailer providing within their retail premises or on their Internet site information (in any medium) relating to vaping products in accordance with regulations; and
 
@@ -57,5 +57,6 @@ Section 23 does not apply to—
 ## History
 
 - Section 24: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 24(g)﻿(i): amended, on 1 January 2023, by section 17 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 24(g)﻿(ii): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 24(g)﻿(iii): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

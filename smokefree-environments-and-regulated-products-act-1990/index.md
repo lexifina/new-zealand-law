@@ -8,13 +8,15 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act binds the Crown](sections/0003-act-binds-the-crown.md)
 - [Section 3A: Purposes of this Act](sections/0003a-purposes-of-this-act.md)
+- [Section 3AA: Guide to this Act](sections/0003aa-guide-to-this-act.md)
+- [Section 3AB: Te Tiriti o Waitangi (the Treaty of Waitangi)](sections/0003ab-te-tiriti-o-waitangi-the-treaty-of-waitangi.md)
 - [Section 3B: Transitional, savings, and related provisions](sections/0003b-transitional-savings-and-related-provisions.md)
 
 ### Part 1: Smoking and vaping prohibited in workplaces and public areas
 
 > Part 1 heading: replaced, on 11 November 2020, by section 8 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 
-- [Section 4: Purposes of this Part](sections/0004-purposes-of-this-part.md)
+- [Section 4: Purposes of this Part](sections/0004-purposes-of-this-part.md) *(repealed)*
 - [Section 5: Smoking and vaping in workplaces prohibited](sections/0005-smoking-and-vaping-in-workplaces-prohibited.md)
 - [Section 5A: Employer may permit smoking or vaping in vehicle with consent of users](sections/0005a-employer-may-permit-smoking-or-vaping-in-vehicle-with-consent-of-users.md)
 - [Section 6: Dedicated rooms in hospital care institutions, residential disability care institutions, and rest homes](sections/0006-dedicated-rooms-in-hospital-care-institutions-residential-disability-c.md)
@@ -30,12 +32,12 @@
 - [Section 13A: Smoking and vaping in casinos](sections/0013a-smoking-and-vaping-in-casinos.md)
 - [Section 13B: Smoking and vaping in certain gaming machine venues](sections/0013b-smoking-and-vaping-in-certain-gaming-machine-venues.md)
 - [Section 14: Specialist vape retailers and vaping in approved vaping premises exempt](sections/0014-specialist-vape-retailers-and-vaping-in-approved-vaping-premises-exemp.md)
-- [Section 14A: Application for approval as specialist vape retailer](sections/0014a-application-for-approval-as-specialist-vape-retailer.md)
+- [Section 14A: Application for approval as specialist vape retailer](sections/0014a-application-for-approval-as-specialist-vape-retailer.md) *(repealed)*
 - [Section 15: Complaints relating to smoking or vaping in workplace](sections/0015-complaints-relating-to-smoking-or-vaping-in-workplace.md)
 - [Section 16: Complaints to Director-General](sections/0016-complaints-to-director-general.md)
 - [Section 17: Offences in respect of smoking and vaping](sections/0017-offences-in-respect-of-smoking-and-vaping.md)
 - [Section 17A: Penalties](sections/0017a-penalties.md)
-- [Section 18: Prosecution of offences](sections/0018-prosecution-of-offences.md)
+- [Section 18: Prosecution of offences](sections/0018-prosecution-of-offences.md) *(repealed)*
 - [Section 19: Protection of persons acting under authority of Act](sections/0019-protection-of-persons-acting-under-authority-of-act.md) *(repealed)*
 - [Section 20: Saving of powers to make bylaws](sections/0020-saving-of-powers-to-make-bylaws.md)
 - [Section 20A: Health and Safety at Work Act 2015 not affected](sections/0020a-health-and-safety-at-work-act-2015-not-affected.md)
@@ -46,7 +48,7 @@
 
 > Heading: inserted, on 28 November 2021, by section 9 of the Smoke-free Environments (Prohibiting Smoking in Motor Vehicles Carrying Children) Amendment Act 2020 (2020 No 19).
 
-- [Section 20B: Purpose of this Part](sections/0020b-purpose-of-this-part.md)
+- [Section 20B: Purpose of this Part](sections/0020b-purpose-of-this-part.md) *(repealed)*
 - [Section 20C: Interpretation for this Part](sections/0020c-interpretation-for-this-part.md)
 - [Section 20D: Smoking or vaping prohibited in motor vehicle carrying child occupant](sections/0020d-smoking-or-vaping-prohibited-in-motor-vehicle-carrying-child-occupant.md)
 - [Section 20E: Constable’s powers](sections/0020e-constables-powers.md)
@@ -55,12 +57,45 @@
 
 - [Section 20F: Offences in respect of constables](sections/0020f-offences-in-respect-of-constables.md)
 
+### Part 1B: Regulation of entry into smoked tobacco and vaping products markets
+
+> Part 1B: inserted, on 1 January 2023, by section 14 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+
+
+#### Subpart 1: Approval as smoked tobacco retailer
+
+> Subpart 1: inserted, on 1 January 2023, by section 14 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+
+- [Section 20G: Sale of smoked tobacco products other than by approved smoked tobacco retailer prohibited](sections/0020g-sale-of-smoked-tobacco-products-other-than-by-approved-smoked-tobacco.md)
+- [Section 20H: Application for approval as smoked tobacco retailer](sections/0020h-application-for-approval-as-smoked-tobacco-retailer.md)
+- [Section 20I: Grant of approval as smoked tobacco retailer](sections/0020i-grant-of-approval-as-smoked-tobacco-retailer.md)
+- [Section 20J: Director-General may suspend approval](sections/0020j-director-general-may-suspend-approval.md)
+- [Section 20K: Director-General may cancel approval](sections/0020k-director-general-may-cancel-approval.md)
+- [Section 20L: Director-General to determine and publish application process](sections/0020l-director-general-to-determine-and-publish-application-process.md)
+- [Section 20M: Director-General must set maximum numbers of approved smoked tobacco retail premises](sections/0020m-director-general-must-set-maximum-numbers-of-approved-smoked-tobacco-r.md)
+- [Section 20N: Consultation with Māori](sections/0020n-consultation-with-maori.md)
+- [Section 20O: Director-General to ensure maximum numbers of approved smoked tobacco retail premises not exceeded](sections/0020o-director-general-to-ensure-maximum-numbers-of-approved-smoked-tobacco.md)
+
+#### Subpart 2: Approval as specialist vape retailer
+
+> Subpart 2: inserted, on 1 January 2023, by section 14 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+
+- [Section 20P: Application for approval as specialist vape retailer](sections/0020p-application-for-approval-as-specialist-vape-retailer.md)
+- [Section 20Q: Conditions of approval granted under section 20P](sections/0020q-conditions-of-approval-granted-under-section-20p.md)
+
+#### Subpart 3: Notification obligations
+
+> Subpart 3: inserted, on 1 January 2023, by section 14 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+
+- [Section 20R: Obligation of person selling notifiable products](sections/0020r-obligation-of-person-selling-notifiable-products.md)
+- [Section 20S: Obligation of distributor in respect of smoked tobacco products](sections/0020s-obligation-of-distributor-in-respect-of-smoked-tobacco-products.md)
+
 ### Part 2: Restrictions on advertising, promotion, sale, and distribution of regulated products
 
 > Part 2: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 
-- [Section 21: Outline of this Part](sections/0021-outline-of-this-part.md)
-- [Section 22: Purposes of this Part](sections/0022-purposes-of-this-part.md)
+- [Section 21: Outline of this Part](sections/0021-outline-of-this-part.md) *(repealed)*
+- [Section 22: Purposes of this Part](sections/0022-purposes-of-this-part.md) *(repealed)*
 
 #### Subpart 1: Restrictions on advertising of regulated products and related communications
 
@@ -125,7 +160,7 @@
 > Subpart 8: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 
 - [Section 46: Regulated product (other than vaping product) must not be visible from outside automatic vending machines](sections/0046-regulated-product-other-than-vaping-product-must-not-be-visible-from-o.md)
-- [Section 47: Automatic vending machines must not be located where public have access](sections/0047-automatic-vending-machines-must-not-be-located-where-public-have-acces.md)
+- [Section 47: Automatic vending machines must not be located in public place](sections/0047-automatic-vending-machines-must-not-be-located-in-public-place.md)
 - [Section 48: Automatic vending machines must display health messages required by or under this Act](sections/0048-automatic-vending-machines-must-display-health-messages-required-by-or.md)
 
 ### Part 2: Control of smoking products
@@ -215,11 +250,13 @@
 - [Section 41E: Offences in respect of enforcement officers](sections/0041e-offences-in-respect-of-enforcement-officers.md) *(repealed)*
 - [Section 41F: Enforcement](sections/0041f-enforcement.md) *(repealed)*
 
-### Part 3: Packaging, labelling, and constituents of regulated products
+### Part 3: Packaging and labelling of regulated products
 
 > Part 3: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 
-- [Section 49: Purposes of this Part](sections/0049-purposes-of-this-part.md)
+> Part 3 heading: replaced, on 1 January 2023, by section 28 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+
+- [Section 49: Purposes of this Part](sections/0049-purposes-of-this-part.md) *(repealed)*
 
 #### Subpart 1: Packaging and labelling requirements
 
@@ -233,11 +270,11 @@
 
 #### Subpart 2: Constituents of regulated products
 
-> Subpart 2: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+> Subpart 2: repealed, on 1 January 2023, by section 32 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 
-- [Section 55: Limits on harmful constituents of tobacco products and herbal smoking products](sections/0055-limits-on-harmful-constituents-of-tobacco-products-and-herbal-smoking.md)
-- [Section 56: Annual testing for constituents of prescribed regulated products](sections/0056-annual-testing-for-constituents-of-prescribed-regulated-products.md)
-- [Section 57: Director-General may require testing or further testing](sections/0057-director-general-may-require-testing-or-further-testing.md)
+- [Section 55: Limits on harmful constituents of tobacco products and herbal smoking products](sections/0055-limits-on-harmful-constituents-of-tobacco-products-and-herbal-smoking.md) *(repealed)*
+- [Section 56: Annual testing for constituents of prescribed regulated products](sections/0056-annual-testing-for-constituents-of-prescribed-regulated-products.md) *(repealed)*
+- [Section 57: Director-General may require testing or further testing](sections/0057-director-general-may-require-testing-or-further-testing.md) *(repealed)*
 
 ### Part 3: Transitional provisions for certain amendments
 
@@ -275,12 +312,36 @@
 - [Section 64: Ombudsmen Act 1975 amended](sections/0064-ombudsmen-act-1975-amended.md) *(repealed)*
 - [Section 65: Films Act 1983 amended](sections/0065-films-act-1983-amended.md) *(repealed)*
 
+### Part 3A: Requirements for smoked tobacco products
+
+> Part 3A: inserted, on 1 January 2023, by section 33 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+
+> Heading: inserted, on 1 January 2023, by section 33 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+
+> Heading: inserted, on 1 January 2023, by section 33 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+
+
+*Smoked tobacco products must be approved*
+
+- [Section 57A: Interpretation](sections/0057a-interpretation.md)
+- [Section 57B: Smoked tobacco products must be approved](sections/0057b-smoked-tobacco-products-must-be-approved.md)
+- [Section 57C: Application for approval for sale or import of smoked tobacco products](sections/0057c-application-for-approval-for-sale-or-import-of-smoked-tobacco-products.md)
+- [Section 57D: Director-General may suspend approval or temporary approval](sections/0057d-director-general-may-suspend-approval-or-temporary-approval.md)
+- [Section 57E: Director-General may cancel approval or temporary approval](sections/0057e-director-general-may-cancel-approval-or-temporary-approval.md)
+
+*Constituents of smoked tobacco products*
+
+- [Section 57F: Limits on constituents of smoked tobacco products](sections/0057f-limits-on-constituents-of-smoked-tobacco-products.md)
+- [Section 57G: Annual testing for constituents of smoked tobacco products](sections/0057g-annual-testing-for-constituents-of-smoked-tobacco-products.md)
+- [Section 57H: Director-General may require testing or further testing](sections/0057h-director-general-may-require-testing-or-further-testing.md)
+- [Section 57I: Limits on nicotine for smoked tobacco products](sections/0057i-limits-on-nicotine-for-smoked-tobacco-products.md)
+
 ### Part 4: Regulated products that must be notified
 
 > Part 4: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 
-- [Section 58: Purpose of this Part](sections/0058-purpose-of-this-part.md)
-- [Section 59: Defined terms](sections/0059-defined-terms.md)
+- [Section 58: Purpose of this Part](sections/0058-purpose-of-this-part.md) *(repealed)*
+- [Section 59: Defined terms](sections/0059-defined-terms.md) *(repealed)*
 - [Section 60: Notifier must not sell product unless it has been notified](sections/0060-notifier-must-not-sell-product-unless-it-has-been-notified.md)
 - [Section 61: Notifier must be New Zealand resident or company registered in New Zealand](sections/0061-notifier-must-be-new-zealand-resident-or-company-registered-in-new-zea.md)
 - [Section 62: Pre-notification requirements](sections/0062-pre-notification-requirements.md)
@@ -291,16 +352,18 @@
 - [Section 67: When notifiable product must be renotified](sections/0067-when-notifiable-product-must-be-renotified.md)
 - [Section 68: Notifiable product must not contain prohibited substance, prohibited flavour, or colouring substance](sections/0068-notifiable-product-must-not-contain-prohibited-substance-prohibited-fl.md)
 - [Section 69: Substances in notifiable product must not exceed maximum limits](sections/0069-substances-in-notifiable-product-must-not-exceed-maximum-limits.md)
+- [Section 69A: Annual testing for constituents of notifiable products](sections/0069a-annual-testing-for-constituents-of-notifiable-products.md)
+- [Section 69B: Director-General may require testing or further testing of notifiable product](sections/0069b-director-general-may-require-testing-or-further-testing-of-notifiable.md)
 - [Section 70: Declaration of prohibited substance](sections/0070-declaration-of-prohibited-substance.md)
 - [Section 71: Director-General may require notifier to provide information about safety of notifiable product](sections/0071-director-general-may-require-notifier-to-provide-information-about-saf.md)
 - [Section 72: Director-General may issue warning](sections/0072-director-general-may-issue-warning.md)
 - [Section 73: Recall](sections/0073-recall.md)
 - [Section 74: Director-General may suspend product notification](sections/0074-director-general-may-suspend-product-notification.md)
 - [Section 75: Cancellation of product notification](sections/0075-cancellation-of-product-notification.md)
-- [Section 76: Appeals against decision to suspend or cancel product notification](sections/0076-appeals-against-decision-to-suspend-or-cancel-product-notification.md)
+- [Section 76: Appeals against decision to suspend or cancel product notification](sections/0076-appeals-against-decision-to-suspend-or-cancel-product-notification.md) *(repealed)*
 - [Section 77: Establishment of database and confidentiality of certain information](sections/0077-establishment-of-database-and-confidentiality-of-certain-information.md)
 - [Section 78: Technical advisory committee](sections/0078-technical-advisory-committee.md)
-- [Section 79: Appeals committee](sections/0079-appeals-committee.md)
+- [Section 79: Appeals committee](sections/0079-appeals-committee.md) *(repealed)*
 
 ### Part 5: Regulations, enforcement, and other matters
 
@@ -316,6 +379,8 @@
 
 - [Section 81: Regulations](sections/0081-regulations.md)
 - [Section 82: Regulations under section 81](sections/0082-regulations-under-section-81.md)
+- [Section 82A: Regulations for sale and distribution of smoked tobacco products](sections/0082a-regulations-for-sale-and-distribution-of-smoked-tobacco-products.md)
+- [Section 82B: Regulations relating to requirements for smoked tobacco products](sections/0082b-regulations-relating-to-requirements-for-smoked-tobacco-products.md)
 - [Section 83: Regulations for standardised packaging (including messages and information)](sections/0083-regulations-for-standardised-packaging-including-messages-and-informat.md)
 
 *Notifiable products*
@@ -324,14 +389,28 @@
 - [Section 85: Regulations imposing fees](sections/0085-regulations-imposing-fees.md)
 - [Section 86: Regulations imposing levies](sections/0086-regulations-imposing-levies.md)
 
-#### Subpart 2: Infringement offences
+#### Subpart 2: Offences
 
 > Subpart 2: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+
+> Subpart 2 heading: replaced, on 1 January 2023, by section 47 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+
+> Heading: inserted, on 1 January 2023, by section 48 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+
+> Heading: inserted, on 1 January 2023, by section 50 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+
+
+*Infringement offences*
 
 - [Section 87: Infringement offences](sections/0087-infringement-offences.md)
 - [Section 88: Commission of infringement offences](sections/0088-commission-of-infringement-offences.md)
 - [Section 89: Infringement notices](sections/0089-infringement-notices.md)
 - [Section 90: Payment of infringement fees](sections/0090-payment-of-infringement-fees.md)
+
+*Other offence provisions*
+
+- [Section 90A: Liability for action of employee](sections/0090a-liability-for-action-of-employee.md)
+- [Section 90B: Burden of proof of reasonable excuse](sections/0090b-burden-of-proof-of-reasonable-excuse.md)
 
 #### Subpart 3: Enforcement officers
 
@@ -351,7 +430,27 @@
 
 > Subpart 4: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 
-- [Section 100: Annual reporting requirements for manufacturers, importers, and specialist vape retailers](sections/0100-annual-reporting-requirements-for-manufacturers-importers-and-speciali.md)
+- [Section 100: Annual reporting requirements for manufacturers, importers, distributors, and retailers of regulated products](sections/0100-annual-reporting-requirements-for-manufacturers-importers-distributors.md)
+- [Section 101: Record-keeping requirements for regulated products](sections/0101-record-keeping-requirements-for-regulated-products.md)
+
+#### Subpart 5: Appeals
+
+> Subpart 5: inserted, on 1 January 2023, by section 55 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+
+- [Section 102: Appeals against decision to suspend or cancel product approval or notification](sections/0102-appeals-against-decision-to-suspend-or-cancel-product-approval-or-noti.md)
+- [Section 103: Appeals committee](sections/0103-appeals-committee.md)
+
+#### Subpart 6: Direct access to information by government agencies
+
+> Subpart 6: inserted, on 1 January 2023, by section 55 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+
+- [Section 104: Direct access to information by government agencies](sections/0104-direct-access-to-information-by-government-agencies.md)
+
+#### Subpart 7: Review of certain provisions of Act
+
+> Subpart 7: inserted, on 1 January 2023, by section 55 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+
+- [Section 105: Ministry must review certain provisions of Act](sections/0105-ministry-must-review-certain-provisions-of-act.md)
 
 ### Schedules
 

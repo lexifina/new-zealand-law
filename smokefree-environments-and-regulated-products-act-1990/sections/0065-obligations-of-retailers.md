@@ -1,6 +1,6 @@
 # Section 65: Obligations of retailers
 
-- **(1)** A retailer must not sell a notifiable product in New Zealand—
+- **(1)** A retailer must not sell or supply a notifiable product in New Zealand—
 
   - **(a)** unless it has been notified in accordance with this Part; or
 
@@ -12,7 +12,7 @@
 
   - **(e)** that has been recalled under section 73.
 
-- **(2)** A retailer must not, unless subsection (3) applies, sell a notifiable product that contains a flavour that is not listed in Part 1 of Schedule 2.
+- **(2)** A retailer must not, unless subsection (3) applies, sell a vaping product or smokeless tobacco product that contains a flavour that is not listed in Part 1 of Schedule 2.
 
 - **(3)** A specialist vape retailer—
 
@@ -20,7 +20,7 @@
 
   - **(b)** if the vaping product contains a flavour that is not from a class of flavour listed in Part 1 of Schedule 2, must sell the product only from the retailer’s approved vaping premises or the retailer’s approved Internet site.
 
-- **(4)** A retailer must comply with any requirements in regulations (if any) relating to the sale of notifiable products that contain a flavour.
+- **(4)** A retailer must comply with any requirements in regulations (if any) relating to the sale of vaping products or smokeless tobacco products that contain a flavour.
 
 - **(5)** However, subsections (2) to (4) do not apply to vaping products that are part of a smoking cessation programme.
 
@@ -29,3 +29,6 @@
 ## History
 
 - Section 65: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 65(1): amended, on 1 January 2023, by section 36(1) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 65(2): amended, on 1 January 2023, by section 36(2) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 65(4): amended, on 1 January 2023, by section 36(3) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
