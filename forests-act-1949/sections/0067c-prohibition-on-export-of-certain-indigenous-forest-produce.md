@@ -26,7 +26,9 @@
 
     - **(ii)** other than indigenous timber to which subparagraph (i) applies, if the Secretary has stated in writing that he or she is satisfied that the timber has been harvested from a planted indigenous forest; or
 
-    - **(iii)** harvested from a forest subject to a forest sink covenant established in accordance with Part 3B.
+    - **(iii)** harvested from a forest subject to a forest sink covenant established in accordance with Part 3B; or
+
+    - **(iv)** harvested from a forest on land in respect of which a person is registered as a participant in permanent forestry under the Climate Change Response Act 2002.
 
 - **(2)** Before giving approval under subsection (1)﻿(f)﻿(ii), the Secretary must be satisfied that the area concerned can continue to supply an annual or periodic non-diminishing yield of tree fern trunks in perpetuity.
 
@@ -57,5 +59,6 @@
 - Section 67C(1)﻿(g): inserted, on 20 May 2004, by section 5(1) of the Forests Amendment Act 2004 (2004 No 49).
 - Section 67C(1)﻿(g)﻿(ii): amended, on 14 November 2006, by section 31(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 67C(1)﻿(g)﻿(iii): inserted, on 14 November 2006, by section 31(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 67C(1)﻿(g)﻿(iv): inserted, on 1 January 2023, by section 281 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 67C(3): replaced, on 20 May 2004, by section 5(2) of the Forests Amendment Act 2004 (2004 No 49).
 - Section 67C(4): replaced, on 30 March 1995, by section 3(2) of the Forests Amendment Act 1995 (1995 No 10).

@@ -35,6 +35,8 @@ Secondary Legislation Act 2021
 
 Public Service Act 2020 (2020 No 40): section 135
 
+Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): section 281
+
 Land Transfer Act 2017 (2017 No 30): section 250
 
 Forests Amendment Act 2015
