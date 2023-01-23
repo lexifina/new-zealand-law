@@ -24,6 +24,8 @@ See also PCO editorial conventions for consolidations.
 Remuneration Authority Legislation Act 2022 (2022 No 74):
 Part 2 subpart 1
 
+Plant Variety Rights Act 2022 (2022 No 61): section 159
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Statutes Amendment Act 2019 (2019 No 56): section 45
