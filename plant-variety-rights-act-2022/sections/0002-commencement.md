@@ -25,3 +25,7 @@
   - **(b)** until a date later than the date on which Part 4 is brought into force.
 
 - **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 2(2)﻿(a): the rest of this Act (except subpart 3 of Part 5) brought into force, on 24 January 2023, by clause 2 of the Plant Variety Rights Act 2022 Commencement Order 2022 (SL 2022/345).
