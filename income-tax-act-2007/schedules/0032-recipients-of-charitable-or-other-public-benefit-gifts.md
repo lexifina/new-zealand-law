@@ -536,9 +536,9 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *The Band Aid Box*: repealed, on 30 March 2022, by section 178(5)﻿(g) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
-> Schedule 32 *The Bouganville Library Trust*: inserted, on 1 April 2011 (applying for the 2011–12 to 2016–17 tax years), by section 139(1)﻿(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+> Schedule 32 *The Bouganville Library Trust*: inserted, on 1 April 2011 (applying for the 2011–12 to 2018–19 tax years), by section 139(1)﻿(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
-> Schedule 32 *The Branch Foundation*: inserted, on 1 April 2011 (applying for the 2011–12 to 2016–17 tax years), by section 139(1)﻿(c) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+> Schedule 32 *The Branch Foundation*: inserted, on 1 April 2011, by section 139(1)﻿(c) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 > Schedule 32 *The Cambodia Charitable Trust*: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by section 138(1)﻿(f) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
