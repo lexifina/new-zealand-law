@@ -56,7 +56,7 @@ Layout Designs Act 1994
 
 Patents Act 2013
 
-Plant Variety Rights Act 1987
+Plant Variety Rights Act 2022
 
 Trade Marks Act 2002
 
@@ -92,6 +92,8 @@ Goods and Services Tax Act 1985
 
 Stamp and Cheque Duties Act 1971
 
+> Schedule 1: amended, on 24 January 2023, by section 159 of the Plant Variety Rights Act 2022 (2022 No 61).
+
 > Schedule 1: amended, on 1 July 2020, by section 17(2) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
 
 > Schedule 1: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
@@ -105,5 +107,3 @@ Stamp and Cheque Duties Act 1971
 > Schedule 1: amended, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).
 
 > Schedule 1: amended, on 16 September 2011, by section 29(2) of the Trade Marks Amendment Act 2011 (2011 No 71).
-
-> Schedule 1: amended, on 7 July 2010, by section 4 of the Trans-Tasman Mutual Recognition Amendment Act 2010 (2010 No 91).
