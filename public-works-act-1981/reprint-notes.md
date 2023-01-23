@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Plant Variety Rights Act 2022 (2022 No 61): section 159
+
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
@@ -151,8 +153,6 @@ Public Works Amendment Act (No 2) 1987 (1987 No 67)
 Conservation Act 1987 (1987 No 65): section 65(1)
 
 Public Works Amendment Act 1987 (1987 No 62)
-
-Plant Variety Rights Act 1987 (1987 No 5): section 41(1)
 
 Airport Authorities Amendment Act 1986 (1986 No 128): section 9
 

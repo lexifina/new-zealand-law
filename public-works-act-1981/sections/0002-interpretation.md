@@ -30,7 +30,7 @@ In this Act, unless the context otherwise requires,—
 
 **Government work** means a work or an intended work that is to be constructed, undertaken, established, managed, operated, or maintained by or under the control of the Crown or any Minister of the Crown for any public purpose; and includes land held or to be acquired for the purposes of the Conservation Act 1987 or any of the Acts specified in Schedule 1 of that Act (except the common marine and coastal area), even where the purpose of holding or acquiring the land is to ensure that it remains in an undeveloped state
 
-**intellectual property** includes all property rights constituted by the Patents Act 2013, the Designs Act 1953, the Trade Marks Act 2002, and the Plant Variety Rights Act 1987, and includes any trade secret; but does not include any property rights constituted by the Copyright Act 1994
+**intellectual property** includes all property rights constituted by the Patents Act 2013, the Designs Act 1953, the Trade Marks Act 2002, and the Plant Variety Rights Act 2022, and includes any trade secret; but does not include any property rights constituted by the Copyright Act 1994
 
 **land** includes any estate or interest in land
 
@@ -131,10 +131,10 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *Government work*: amended, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 2 *Government work*: amended, on 10 April 1990, by section 37 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2 *intellectual property*: inserted, on 31 March 1987, by section 2(3) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 2 *intellectual property*: amended, on 24 January 2023, by section 159 of the Plant Variety Rights Act 2022 (2022 No 61).
 - Section 2 *intellectual property*: amended, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).
 - Section 2 *intellectual property*: amended, on 20 August 2003, by section 201 of the Trade Marks Act 2002 (2002 No 49).
 - Section 2 *intellectual property*: amended, on 1 January 1995, by section 236(1) of the Copyright Act 1994 (1994 No 143).
-- Section 2 *intellectual property*: amended, on 16 June 1988, pursuant to section 41(1) of the Plant Variety Rights Act 1987 (1987 No 5).
 - Section 2 *local authority*: replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2 *local authority* paragraph (b)﻿(iv): amended, on 25 September 2020, by clause 4(2) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Section 2 *local SPV work*: inserted, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
