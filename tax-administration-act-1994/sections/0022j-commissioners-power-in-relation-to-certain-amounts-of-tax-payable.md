@@ -28,6 +28,8 @@
 
 - **(4)** Before the Minister makes a recommendation under subsection (3), a consultative process must be undertaken that includes the distribution of the proposed amendments to schedule 8 to persons or representatives of persons that it is considered reasonable to consult for the purposes of this section.
 
+### *Flowchart 2: Process for writing off amounts of tax to pay*
+
 ## History
 
 - Section 22J: inserted, on 1 April 2019, by section 16(1) (and see section 16(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

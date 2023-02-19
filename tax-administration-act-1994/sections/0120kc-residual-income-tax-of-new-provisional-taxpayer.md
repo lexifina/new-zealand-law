@@ -14,45 +14,6 @@
 
 - **(2)** In this section, a reference to an instalment classified by the alphanumeric designations A to F1 is a reference to an instalment date in the table in Schedule 3, Part A of the Income Tax Act 2007 on which an instalment of provisional tax is payable by a provisional taxpayer for an income year that corresponds to a tax year.
 
-> Example
->
-> ### Section 120KD
->
-> Mr Yellow, who has a March balance date, decides to change to a May balance date.
-> The transitional year is 14 months long.
-> He starts business on 31 July, estimating provisional tax at $15,000 for the income year.
-> At the end of the year, Mr Yellow's residual income tax is $20,000.
-> He is not subject to GST.
->
-> Instalments in transitional year: 28th day of 5th, 9th, and 13th months after balance date, and final instalment on 28th day of month following final month in transitional year (s MB 20(2) and Schedule 13, Part B Income Tax Act 2004).
-> But first business day falls within 30 days of the date that would be the first instalment, 28 August (s MB 20(4)﻿(a) of that Act), so no instalment is due.
-> The April instalment only is due on 7 May.
->
-> Amounts payable on the instalment dates are calculated under s MB 22 of that Act.
->
-> First instalment due 15 January: $15,000 × 4/14 = $4,285
->
-> Second instalment due 7 May: $15,000 × 8/14 − $4,285 = $4,286
->
-> Final instalment due 28 June: $15,000 − $8,571 = $6,429.
->
-> Three interest start dates apply: 16 January, 8 May, and 29 June (s 120KD(2)).
->
-> First instalment 15 January on RIT: $20,000 × 4/14 = $5,714
->
-> interest payable from 16 January on:
-> ($5,714 − $4,285) = $1,429
->
-> Second instalment 7 May on RIT: $20,000 × 4/14 = $5,714
->
-> interest payable from 8 May on:
-> ($5,714 − $4,286) = $1,428
->
-> Final instalment 28 June on RIT: $20,000 − ($5,714 + $5,714) = $8,572
->
-> interest payable from 29 June on RIT:
-> ($8,572 − $6,429) = $2,143.
-
 ## History
 
 - Section 120KC: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 243(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

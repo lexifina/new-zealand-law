@@ -50,6 +50,7 @@
 ## History
 
 - Section 68CC: replaced, on 1 April 2020, by section 45 (and see section 38 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section 68CC: deadline to submit application for approval, or variation of approval, extended to 31 March 2023, on 20 February 2023, by clause 4(2) (and see clauses 4(1) and 5 for application) of the Tax Administration (Research and Development Tax Credit Deadlines for Taxpayers Affected by Weather Events) Order 2023 (SL 2023/11).
 - Section 68CC(2)﻿(a): repealed, on 1 April 2020, by section 207(1) (and see section 207(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 68CC(2)﻿(b)﻿(iv): amended (with effect on 1 April 2020), on 30 March 2021, by section 164(1) (and see section 164(3) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 68CC(3): amended (with effect on 1 April 2020), on 30 March 2022, by section 196(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

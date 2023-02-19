@@ -22,8 +22,6 @@
 
 - **(4)** The Commissioner must notify an individual affected when an assessment is treated as having been made under subsection (2) or (3).
 
-### *Flowchart 2: Process for writing off amounts of tax to pay*
-
 ## History
 
 - Section 22I: inserted, on 1 April 2019, by section 16(1) (and see section 16(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

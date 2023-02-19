@@ -23,35 +23,42 @@
 
 > Example
 >
-> ### Section 120KE
+> ### Section 120KD
 >
-> Dr Beige starts the income year (March balance date) using a GST ratio to determine the amount of provisional tax payable.
-> He makes payments in June and August.
-> On 10 September 2007, Dr Beige decides to change his determination method.
-> He must then estimate his residual income tax for the income year (s MB 17(5) Income Tax Act 2004), and pay 2 instalments under the estimation method on instalment dates D and F (s MB 6(5) of that Act).
-> Dr Beige provides a return for the income year that shows residual income tax of $30,000.
+> Mr Yellow, who has a March balance date, decides to change to a May balance date.
+> The transitional year is 14 months long.
+> He starts business on 31 July, estimating provisional tax at $15,000 for the income year.
+> At the end of the year, Mr Yellow's residual income tax is $20,000.
+> He is not subject to GST.
 >
-> Four interest start dates apply:
+> Instalments in transitional year: 28th day of 5th, 9th, and 13th months after balance date, and final instalment on 28th day of month following final month in transitional year (s MB 20(2) and Schedule 13, Part B Income Tax Act 2004).
+> But first business day falls within 30 days of the date that would be the first instalment, 28 August (s MB 20(4)﻿(a) of that Act), so no instalment is due.
+> The April instalment only is due on 7 May.
 >
-> for credit interest, the interest start date is 11 September 2007 (s 120KE(6)):
+> Amounts payable on the instalment dates are calculated under s MB 22 of that Act.
 >
-> for debit interest, the interest start dates are:
+> First instalment due 15 January: $15,000 × 4/14 = $4,285
 >
-> 11 September for unpaid instalments under the GST ratio method (s 120KE(7))
+> Second instalment due 7 May: $15,000 × 8/14 − $4,285 = $4,286
 >
-> 16 January 2008 for unpaid instalments under estimation method (s 120C(1)﻿(a)﻿(i)﻿(A))
+> Final instalment due 28 June: $15,000 − $8,571 = $6,429.
 >
-> 8 May 2008 for unpaid instalments under estimation method (s 120C(1)﻿(a)﻿(i)﻿(A)).
+> Three interest start dates apply: 16 January, 8 May, and 29 June (s 120KD(2)).
 >
-> Files return for year and RIT is $30,000
+> First instalment 15 January on RIT: $20,000 × 4/14 = $5,714
 >
-> Balance is $25,500 ($30,000 − $4,500)
+> interest payable from 16 January on:
+> ($5,714 − $4,285) = $1,429
 >
-> Estimation instalments: interest calculated on unpaid tax of:
+> Second instalment 7 May on RIT: $20,000 × 4/14 = $5,714
 >
-> on 16 Jan 2008 on $9,750 ($12,750 − $3,000) (s 120C(2)﻿(b))
+> interest payable from 8 May on:
+> ($5,714 − $4,286) = $1,428
 >
-> on 8 May 2008 on $9,750 ($12,750 − $3,000) (s 120C(2)﻿(b)).
+> Final instalment 28 June on RIT: $20,000 − ($5,714 + $5,714) = $8,572
+>
+> interest payable from 29 June on RIT:
+> ($8,572 − $6,429) = $2,143.
 
 ## History
 

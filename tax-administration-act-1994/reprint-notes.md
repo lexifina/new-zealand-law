@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Tax Administration (Research and Development Tax Credit Deadlines for Taxpayers Affected by Weather Events) Order 2023
+
 Tax Administration (COVID-19 Response Variations) Order 2022 (SL 2022/245): clause 3
 
 Tax Administration (Extension of Notification Deadline for Research and Development Tax Credits) Order 2022
