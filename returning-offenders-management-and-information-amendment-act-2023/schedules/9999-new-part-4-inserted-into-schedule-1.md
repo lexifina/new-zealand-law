@@ -30,7 +30,7 @@ In this Part, **Amendment Act** means the Returning Offenders (Management and In
 
   - **(a)** making, amending, revoking, or revoking and replacing, a determination or other decision:
 
-  - **(b)** requesting a person to provide identifying particulars and taking them if the person provides them in response to a request, detaining the person (using reasonable force if necessary) if the person refuses, taking the identifying particulars of a person who been detained for the purpose of taking them, giving a direction related to exercising those powers, or entering, recording, and storing on a Police information recording system the identifying particulars of a person that are provided in response to a request or otherwise taken:
+  - **(b)** requesting a person to provide identifying particulars and taking them if the person provides them in response to a request, detaining the person (using reasonable force if necessary) if the person refuses, taking the identifying particulars of a person who has been detained for the purpose of taking them, giving a direction related to exercising those powers, or entering, recording, and storing on a Police information recording system the identifying particulars of a person that are provided in response to a request or otherwise taken:
 
   - **(c)** issuing, amending, revoking, revoking and replacing, or serving a notice (for example, a databank compulsion notice under section 14, or a determination notice):
 
