@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Returning Offenders (Management and Information) Amendment Act 2023
+
 Statutes Amendment Act 2022 (2022 No 75):
 Part 37
 

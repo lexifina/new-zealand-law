@@ -22,3 +22,12 @@
 
 - [Clause 4: Commencement](0004-commencement.md)
 - [Clause 5: Application of Part 1 of Schedule 1AA of Criminal Investigations (Bodily Samples) Act 1995 to certain returning offenders](0005-application-of-part-1-of-schedule-1aa-of-criminal-investigations-bodil.md)
+
+### Part 4: Provisions relating to Returning Offenders (Management and Information) Amendment Act 2023
+
+> Schedule 1 Part 4: inserted, on 28 February 2023, by section 9 of the Returning Offenders (Management and Information) Amendment Act 2023 (2023 No 3).
+
+- [Clause 6: Interpretation](0006-interpretation.md)
+- [Clause 7: Application of amendments](0007-application-of-amendments.md)
+- [Clause 8: Validations of specified conduct and specified determinations](0008-validations-of-specified-conduct-and-specified-determinations.md)
+- [Clause 9: Exception for particular applicant and decision as it relates to them](0009-exception-for-particular-applicant-and-decision-as-it-relates-to-them.md)

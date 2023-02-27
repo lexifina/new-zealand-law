@@ -10,6 +10,8 @@
 ### Part 1: Preliminary provisions
 
 - [Section 3: Purpose](sections/0003-purpose.md)
+- [Section 3A: Act’s provisions apply retrospectively](sections/0003a-acts-provisions-apply-retrospectively.md)
+- [Section 3B: Act’s provisions override inconsistent other law](sections/0003b-acts-provisions-override-inconsistent-other-law.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
 - [Section 5: Transitional, savings, and related provisions](sections/0005-transitional-savings-and-related-provisions.md)
 - [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
@@ -46,6 +48,7 @@
 *Commissioner’s determination that person is returning prisoner*
 
 - [Section 18: Time for Commissioner to determine that person is returning prisoner](sections/0018-time-for-commissioner-to-determine-that-person-is-returning-prisoner.md)
+- [Section 18A: Notice and right to be heard](sections/0018a-notice-and-right-to-be-heard.md)
 - [Section 19: Determination notice](sections/0019-determination-notice.md)
 - [Section 20: Content of determination notice](sections/0020-content-of-determination-notice.md)
 - [Section 21: Entry to premises to serve determination notice](sections/0021-entry-to-premises-to-serve-determination-notice.md)
@@ -73,9 +76,11 @@
 
 #### Subpart 4: Amendments to other Acts and review
 
-- [Section 35: Parole Act 2002 amended](sections/0035-parole-act-2002-amended.md)
-- [Section 36: Public Safety (Public Protection Orders) Act 2014 amended](sections/0036-public-safety-public-protection-orders-act-2014-amended.md)
-- [Section 37: Review by select committee](sections/0037-review-by-select-committee.md)
+> Subpart 4: repealed, on 28 February 2023, by section 8 of the Returning Offenders (Management and Information) Amendment Act 2023 (2023 No 3).
+
+- [Section 35: Parole Act 2002 amended](sections/0035-parole-act-2002-amended.md) *(repealed)*
+- [Section 36: Public Safety (Public Protection Orders) Act 2014 amended](sections/0036-public-safety-public-protection-orders-act-2014-amended.md) *(repealed)*
+- [Section 37: Review by select committee](sections/0037-review-by-select-committee.md) *(repealed)*
 
 ### Schedules
 

@@ -8,7 +8,7 @@
 
   - **(c)** the determination notice was served more than 6 months after a person’s return to New Zealand.
 
-- **(2)** The application must be made within 15 working days after service on the returning prisoner of the determination notice.
+- **(2)** The application must be made at any time after service on the returning prisoner of the determination notice.
 
 - **(3)** The review must be a factual inquiry only and must be completed within 20 working days after receipt of the application.
 
@@ -21,3 +21,7 @@
   - **(c)** notify the applicant of his or her decision in writing without unreasonable delay.
 
 - **(5)** Nothing in this section affects the right of a returning prisoner to apply for judicial review of the Commissioner’s determination under section 17.
+
+## History
+
+- Section 22(2): amended, on 28 February 2023, by section 7 of the Returning Offenders (Management and Information) Amendment Act 2023 (2023 No 3).

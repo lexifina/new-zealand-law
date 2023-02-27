@@ -62,7 +62,15 @@
 
   **special condition** means a condition imposed by a court under section 26(1) or 27(1)
 
-  **standard release condition** means a condition that is set out or referred to in section 25.
+  **standard release condition** means a condition that is set out or referred to in section 25
+
+  **the provision’s commencement** or **this provision’s commencement**, for a provision of this Act inserted, amended, or replaced after this Act’s commencement, includes—
+
+  - **(a)** this Act’s commencement; and
+
+  - **(b)** the commencement of any other related provision of this Act inserted, amended, or replaced after this Act’s commencement; and
+
+  - **(c)** the commencement of any legislation inserting, amending, or replacing the provision.
 
 - **(2)** In this Act, unless the context otherwise requires, a term that is used but not defined, but that is defined in the Parole Act, has the same meaning as in that Act.
 
@@ -72,3 +80,4 @@
 - Section 4(1) *drug or alcohol condition*: inserted, on 15 May 2017, by section 4 of the Returning Offenders (Management and Information) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 87).
 - Section 4(1) *overturned*: inserted, on 30 November 2022, by section 114 of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 4(1) *pardoned*: inserted, on 30 November 2022, by section 114 of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 4(1) *the provision’s commencement* or *this provision’s commencement*: inserted, on 28 February 2023, by section 5 of the Returning Offenders (Management and Information) Amendment Act 2023 (2023 No 3).
