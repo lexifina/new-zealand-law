@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2023
+
 Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2022
 
 Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): section 59

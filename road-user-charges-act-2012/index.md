@@ -93,9 +93,9 @@
 
 *Temporary reduction in rates of road user charges*
 
-- [Section 42A: Meaning of temporary reduction period](sections/0042a-meaning-of-temporary-reduction-period.md)
+- [Section 42A: Meaning of temporary reduction period and second temporary reduction period](sections/0042a-meaning-of-temporary-reduction-period-and-second-temporary-reduction-p.md)
 - [Section 42B: Temporary reduction in rate of road user charges](sections/0042b-temporary-reduction-in-rate-of-road-user-charges.md)
-- [Section 42C: Road user charges that apply after end of temporary reduction period](sections/0042c-road-user-charges-that-apply-after-end-of-temporary-reduction-period.md)
+- [Section 42C: Road user charges that apply after end of temporary reduction period or second temporary reduction period](sections/0042c-road-user-charges-that-apply-after-end-of-temporary-reduction-period-o.md)
 
 *Assessments for unpaid road user charges*
 
