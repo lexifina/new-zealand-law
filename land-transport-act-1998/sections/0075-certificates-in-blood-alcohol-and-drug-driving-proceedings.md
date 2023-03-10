@@ -1,4 +1,4 @@
-# Section 75: Certificates in blood-alcohol proceedings
+# Section 75: Certificates in blood-alcohol and drug-driving proceedings
 
 - **(1)** Except as provided in section 79, production of a certificate to which this section applies in proceedings for an offence against this Part is sufficient evidence, in the absence of proof to the contrary, of such of the matters as are stated in the certificate and of the sufficiency of the authority and qualifications of the person by whom the certificate is made and, in the case of a certificate referred to in subsection (5), of the person who carried out the analysis.
 
@@ -60,6 +60,7 @@
 
 ## History
 
+- Section 75 heading: amended, on 11 March 2023, by section 24 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 75(2): substituted, on 5 November 2011, by section 36(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 75(2): amended, on 7 November 2018, by section 14(1) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 75(3): amended, on 7 November 2018, by section 14(2)﻿(a) of the Land Transport Amendment Act 2016 (2016 No 77).

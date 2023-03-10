@@ -26,7 +26,7 @@
 
   - **(b)** an alcohol interlock sentence is ordered under section 65AC(1).
 
-- **(4)** If a person is convicted of a third or subsequent offence against subsection (1) or subsection (2), or any of sections 57A(1), 58(1), 60(1), or 61(1) or (2) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions),—
+- **(4)** If a person is convicted of a third or subsequent offence against subsection (1) or (2) or any of sections 57A(1), 57B(1), 57C(1), 58(1), 60(1), or 61(1) or (2) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions),—
 
   - **(a)** the maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
 
@@ -49,5 +49,6 @@
 - Section 56(2B): inserted, on 1 December 2014, by section 5(2) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 56(3A): inserted, on 1 July 2018, by section 15(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 56(4): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 56(4): amended, on 11 March 2023, by section 9 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 56(4A): replaced, on 1 July 2018, by section 15(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 56(6): replaced, on 1 July 2018, by section 15(3) of the Land Transport Amendment Act 2017 (2017 No 34).

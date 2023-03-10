@@ -31,7 +31,7 @@
 *Responsibilities concerning use of alcohol or drugs*
 
 - [Section 11: Drivers not to exceed specified alcohol limits](sections/0011-drivers-not-to-exceed-specified-alcohol-limits.md)
-- [Section 11A: Persons may not drive or attempt to drive while impaired and their blood contains evidence of use of qualifying drug](sections/0011a-persons-may-not-drive-or-attempt-to-drive-while-impaired-and-their-blo.md)
+- [Section 11A: Persons not to drive or attempt to drive while blood contains evidence of, or oral fluid indicates, use of qualifying drug](sections/0011a-persons-not-to-drive-or-attempt-to-drive-while-blood-contains-evidence.md)
 - [Section 12: Persons not to drive while under influence of alcohol or drugs](sections/0012-persons-not-to-drive-while-under-influence-of-alcohol-or-drugs.md)
 
 *Responsibilities of drivers and other road users concerning enforcement officers*
@@ -180,7 +180,11 @@
 
 - [Section 30ZI: Evidence in proceedings for offences against subpart 1 or subpart 2](sections/0030zi-evidence-in-proceedings-for-offences-against-subpart-1-or-subpart-2.md)
 
-### Part 5: Offences relating to driving (other than alcohol-related offences) and penalties
+### Part 5: Offences relating to driving (other than alcohol- and drug-related offences) and penalties
+
+> Part 5 heading: amended, on 11 March 2023, by section 7 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+
+> Heading: amended, on 11 March 2023, by section 8 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 
 
 *Offences relating to driver licensing*
@@ -190,7 +194,7 @@
 - [Section 33: Contravention of section 5(2) or (3)](sections/0033-contravention-of-section-5-2-or-3.md)
 - [Section 33A: Offence to operate as driving instructor without authorisation](sections/0033a-offence-to-operate-as-driving-instructor-without-authorisation.md)
 
-*Offences relating to driving (other than offences involving alcohol)*
+*Offences relating to driving (other than offences involving alcohol or drugs)*
 
 - [Section 34: Contravention of section 6](sections/0034-contravention-of-section-6.md)
 - [Section 35: Contravention of section 7, or section 22 where no injury or death involved](sections/0035-contravention-of-section-7-or-section-22-where-no-injury-or-death-invo.md)
@@ -241,13 +245,20 @@
 
 > Heading: repealed, on 5 March 2012, pursuant to section 393 of the Criminal Procedure Act 2011 (2011 No 81).
 
+> Heading: inserted, on 11 March 2023, by section 21 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+
+> Heading: inserted, on 11 March 2023, by section 21 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+
 
 *Offences and penalties*
 
 - [Section 56: Contravention of specified breath or blood-alcohol limit](sections/0056-contravention-of-specified-breath-or-blood-alcohol-limit.md)
 - [Section 57: Contravention of specified breath or blood-alcohol limit by person younger than 20](sections/0057-contravention-of-specified-breath-or-blood-alcohol-limit-by-person-you.md)
 - [Section 57AA: Contravention of specified breath or blood alcohol limit by holder of alcohol interlock licence or zero alcohol licence](sections/0057aa-contravention-of-specified-breath-or-blood-alcohol-limit-by-holder-of.md)
-- [Section 57A: Driving while impaired and with blood that contains evidence of use of qualifying drug](sections/0057a-driving-while-impaired-and-with-blood-that-contains-evidence-of-use-of.md)
+- [Section 57A: Driving with blood that contains evidence of, or oral fluid that indicates, use of 1 qualifying drug](sections/0057a-driving-with-blood-that-contains-evidence-of-or-oral-fluid-that-indica.md)
+- [Section 57B: Driving while blood contains evidence of, or oral fluid indicates, use of 2 or more qualifying drugs](sections/0057b-driving-while-blood-contains-evidence-of-or-oral-fluid-indicates-use-o.md)
+- [Section 57C: Driving while blood or breath contains alcohol and blood contains evidence of, or oral fluid indicates, use of 1 qualifying drug](sections/0057c-driving-while-blood-or-breath-contains-alcohol-and-blood-contains-evid.md)
+- [Section 57D: Penalties for offences against sections 57A(1), 57B(1), and 57C(1)](sections/0057d-penalties-for-offences-against-sections-57a-1-57b-1-and-57c-1.md)
 - [Section 58: Contravention of section 12](sections/0058-contravention-of-section-12.md)
 - [Section 59: Failure or refusal to remain at specified place or to accompany enforcement officer](sections/0059-failure-or-refusal-to-remain-at-specified-place-or-to-accompany-enforc.md)
 - [Section 60: Failure or refusal to permit blood specimen to be taken or to undergo compulsory impairment test](sections/0060-failure-or-refusal-to-permit-blood-specimen-to-be-taken-or-to-undergo.md)
@@ -294,20 +305,33 @@
 - [Section 68: Who must undergo breath screening test](sections/0068-who-must-undergo-breath-screening-test.md)
 - [Section 69: Who must undergo evidential breath test](sections/0069-who-must-undergo-evidential-breath-test.md)
 - [Section 70: Person may be required to undergo further evidential breath test if initial test fails to produce result](sections/0070-person-may-be-required-to-undergo-further-evidential-breath-test-if-in.md)
-- [Section 70A: Right to elect blood test](sections/0070a-right-to-elect-blood-test.md)
+- [Section 70A: Who has right to elect blood test after positive evidential breath test](sections/0070a-who-has-right-to-elect-blood-test-after-positive-evidential-breath-tes.md)
 - [Section 71: Meaning of apparently younger than 20](sections/0071-meaning-of-apparently-younger-than-20.md)
-- [Section 71A: Requirement to undergo compulsory impairment test](sections/0071a-requirement-to-undergo-compulsory-impairment-test.md)
+
+*Enforcement procedures for offences involving use of qualifying drugs*
+
+- [Section 71A: Who must undergo first oral fluid test](sections/0071a-who-must-undergo-first-oral-fluid-test.md)
+- [Section 71B: Who must undergo second oral fluid test](sections/0071b-who-must-undergo-second-oral-fluid-test.md)
+- [Section 71C: Person must undergo further oral fluid test if either first or second oral fluid test fails to produce result](sections/0071c-person-must-undergo-further-oral-fluid-test-if-either-first-or-second.md)
+- [Section 71D: Person has right to elect blood test after 2 positive oral fluid tests](sections/0071d-person-has-right-to-elect-blood-test-after-2-positive-oral-fluid-tests.md)
+- [Section 71E: Person may be required to accompany enforcement officer to undergo blood test](sections/0071e-person-may-be-required-to-accompany-enforcement-officer-to-undergo-blo.md)
+- [Section 71F: Who must undergo compulsory impairment test](sections/0071f-who-must-undergo-compulsory-impairment-test.md)
+- [Section 71G: Approval of oral fluid tests and oral fluid testing devices](sections/0071g-approval-of-oral-fluid-tests-and-oral-fluid-testing-devices.md)
+
+*Enforcement procedures involving taking of blood specimens*
+
 - [Section 72: Who must give blood specimen at places other than hospital or medical centre](sections/0072-who-must-give-blood-specimen-at-places-other-than-hospital-or-medical.md)
 - [Section 73: Who must give blood specimen in hospital or medical centre](sections/0073-who-must-give-blood-specimen-in-hospital-or-medical-centre.md)
-- [Section 73A: Evidence of controlled drug in blood sample taken under section 72 or 73 may not be used as evidence of use of controlled drugs in prosecutions under Misuse of Drugs Act 1975](sections/0073a-evidence-of-controlled-drug-in-blood-sample-taken-under-section-72-or.md)
+- [Section 73A: Purposes for which blood specimen taken under section 72 or 73 may be used as evidence](sections/0073a-purposes-for-which-blood-specimen-taken-under-section-72-or-73-may-be.md)
 - [Section 74: Procedure for dealing with blood specimens](sections/0074-procedure-for-dealing-with-blood-specimens.md)
 
 *Evidential provisions*
 
-- [Section 75: Certificates in blood-alcohol proceedings](sections/0075-certificates-in-blood-alcohol-proceedings.md)
+- [Section 75: Certificates in blood-alcohol and drug-driving proceedings](sections/0075-certificates-in-blood-alcohol-and-drug-driving-proceedings.md)
 - [Section 75A: Certificates of compliance for evidential breath-testing devices](sections/0075a-certificates-of-compliance-for-evidential-breath-testing-devices.md)
 - [Section 76: Presumptions relating to blood specimens](sections/0076-presumptions-relating-to-blood-specimens.md)
 - [Section 77: Presumptions relating to alcohol-testing](sections/0077-presumptions-relating-to-alcohol-testing.md)
+- [Section 77A: Presumptions relating to drug testing](sections/0077a-presumptions-relating-to-drug-testing.md)
 - [Section 78: Presumptions as to age of driver](sections/0078-presumptions-as-to-age-of-driver.md)
 - [Section 79: Circumstances in which certificate not admissible in proceedings](sections/0079-circumstances-in-which-certificate-not-admissible-in-proceedings.md)
 
@@ -371,6 +395,8 @@
 
 > Heading: inserted, on 1 November 2013, by section 7 of the Land Transport Amendment Act 2011 (2011 No 31).
 
+> Heading: inserted, on 11 March 2023, by section 27 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+
 > Heading: inserted, on 1 December 2009, by section 26 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 
 
@@ -427,6 +453,10 @@
 - [Section 92: Compulsory attendance at driving improvement course or dangerous goods course](sections/0092-compulsory-attendance-at-driving-improvement-course-or-dangerous-goods.md)
 - [Section 93: Court may order compulsory driving test](sections/0093-court-may-order-compulsory-driving-test.md)
 - [Section 94: Substitution of community-based sentences](sections/0094-substitution-of-community-based-sentences.md)
+
+*Mandatory prohibition from driving following 2 positive oral fluid tests*
+
+- [Section 94A: Mandatory prohibition from driving for 12-hour period if results of 2 oral fluid tests are positive](sections/0094a-mandatory-prohibition-from-driving-for-12-hour-period-if-results-of-2.md)
 
 *Mandatory suspension of driver licence*
 
@@ -620,6 +650,8 @@
 *Regulations*
 
 - [Section 167: Regulations](sections/0167-regulations.md)
+- [Section 167AAA: Setting or amending high-risk and tolerance blood concentration levels for drug-driving offences](sections/0167aaa-setting-or-amending-high-risk-and-tolerance-blood-concentration-levels.md)
+- [Section 167AAB: Ministers may appoint independent experts for purposes of section 167AAA](sections/0167aab-ministers-may-appoint-independent-experts-for-purposes-of-section-167a.md)
 - [Section 167A: Regulations imposing fees and charges for purposes of clean vehicle discount scheme](sections/0167a-regulations-imposing-fees-and-charges-for-purposes-of-clean-vehicle-di.md)
 - [Section 167B: Regulations setting fees and charges for purpose of Part 13 (clean vehicle standard) requirements to import vehicles with zero carbon dioxide emissions](sections/0167b-regulations-setting-fees-and-charges-for-purpose-of-part-13-clean-vehi.md)
 - [Section 167C: Regulations for purposes of Part 13 (clean vehicle standard)](sections/0167c-regulations-for-purposes-of-part-13-clean-vehicle-standard.md)
@@ -832,7 +864,7 @@
 - [Section 208A: Agency is enforcement officer for certain infringement offences](sections/0208a-agency-is-enforcement-officer-for-certain-infringement-offences.md)
 - [Section 209: Taking of blood specimens for statistical or research purposes](sections/0209-taking-of-blood-specimens-for-statistical-or-research-purposes.md)
 - [Section 209AA: Expiry and repeal of section 209(2A) to (2C)](sections/0209aa-expiry-and-repeal-of-section-209-2a-to-2c.md)
-- [Section 209A: Analysing blood specimens for statistical or research purposes related to use of drugs or alcohol](sections/0209a-analysing-blood-specimens-for-statistical-or-research-purposes-related.md)
+- [Section 209A: Analysing oral fluid or blood specimens for statistical or research purposes related to use of drugs or alcohol](sections/0209a-analysing-oral-fluid-or-blood-specimens-for-statistical-or-research-pu.md)
 - [Section 210: Service of notices](sections/0210-service-of-notices.md)
 - [Section 210A: Transfer of responsibilities between regional councils and territorial authorities](sections/0210a-transfer-of-responsibilities-between-regional-councils-and-territorial.md)
 - [Section 211: Commissioner to provide traffic accident reports](sections/0211-commissioner-to-provide-traffic-accident-reports.md)
@@ -981,3 +1013,4 @@
 - [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)
 - [Schedule 3: Enactments amended](schedules/0003-enactments-amended.md)
 - [Schedule 4: New Parts 1, 2, 5, 7, 8, 9, and 10 substituted in Schedule 2 of Transport Act 1962](schedules/0004-new-parts-1-2-5-7-8-9-and-10-substituted-in-schedule-2-of-transport-ac.md)
+- [Schedule 5: Blood concentration levels for offences related to drug driving](schedules/0005-blood-concentration-levels-for-offences-related-to-drug-driving.md)

@@ -10,15 +10,15 @@
 
   - **(a)** while under the influence of drink or a drug, or both, to such an extent as to be incapable of having proper control of the vehicle; or
 
-  - **(b)** if the blood of the person in charge, as ascertained from an analysis of a blood specimen subsequently taken under section 73, contains evidence of the use of a controlled drug specified in Schedule 1 of the Misuse of Drugs Act 1975; or
+  - **(b)** if, as ascertained from an analysis of a blood specimen subsequently taken from the person under section 72 or 73, the blood of the person in charge—
 
-  - **(c)** if—
+    - **(i)** contains evidence of use of a listed qualifying drug and the blood concentration level of the drug exceeds the high-risk level for the drug; or
 
-    - **(i)** the person does not complete a compulsory impairment test in a manner satisfactory to an enforcement officer, who is trained to give the test, when required to do so by an enforcement officer under section 71A; and
+    - **(ii)** contains evidence of use of an unlisted qualifying drug and the blood specimen was taken after the person failed to complete a compulsory impairment test in a manner satisfactory to an enforcement officer who is trained to give the test when the person was required to do so under section 71F.
 
-    - **(ii)** the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken under section 72 or 73, contains evidence of the use of a qualifying drug.
+  - **(c)**
 
-- **(2A)** To avoid doubt, subsection (2)﻿(b) or (2)﻿(c) does not limit subsection (2)﻿(a).
+- **(2A)** To avoid doubt, subsection (2)﻿(b) does not limit subsection (2)﻿(a).
 
 - **(3)** If a person is convicted of an offence against subsection (1) or (2) that causes bodily injury to another person,—
 
@@ -32,7 +32,7 @@
 
   - **(b)** the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more in the case of a first or second offence against this section or section 56(1) or (2), 58(1), or 60(1).
 
-- **(3A)** If a person is convicted of a third or subsequent offence against this section or section 56(1) or (2), or section 57A(1), or section 58(1), or section 60(1) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions), the court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
+- **(3A)** If a person is convicted of a third or subsequent offence against this section any of sections 56(1), 56(2), 57A(1), 57B(1), 57C(1), 58(1), and 60(1) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions), the court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
 
 - **(3B)** Subsection (3A) does not apply if an order is made under section 65.
 
@@ -50,16 +50,15 @@
 - Section 61(1): amended, on 16 January 2006, by section 34(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 61(2): substituted, on 1 November 2009, by section 11 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 61(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 61(2)﻿(b): amended, on 9 August 2011, by section 12(4) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
-- Section 61(2)﻿(b): amended, on 10 May 2011, by section 27(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 61(2)﻿(c): added, on 10 May 2011, by section 27(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 61(2)﻿(b): replaced, on 11 March 2023, by section 14(1) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 61(2)﻿(c): repealed, on 11 March 2023, by section 14(1) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 61(2A): inserted, on 1 November 2009, by section 11 of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 61(2A): amended, on 10 May 2011, by section 27(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 61(2A): amended, on 11 March 2023, by section 14(2) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 61(3): amended, on 10 May 2011, by section 27(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 61(3)﻿(b): substituted, on 16 January 2006, by section 34(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 61(3AA): inserted, on 10 May 2011, by section 27(4) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 61(3A): inserted, on 16 January 2006, by section 34(3) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 61(3A): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 61(3A): amended, on 11 March 2023, by section 14(3) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 61(3B): inserted, on 16 January 2006, by section 34(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 61(3BA): inserted, on 1 July 2018, by section 21(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 61(3BB): inserted, on 1 July 2018, by section 21(1) of the Land Transport Amendment Act 2017 (2017 No 34).

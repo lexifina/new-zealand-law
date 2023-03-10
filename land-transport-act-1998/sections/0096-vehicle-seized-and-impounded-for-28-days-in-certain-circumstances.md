@@ -10,17 +10,17 @@
 
   - **(c)** in the case of a person who was previously forbidden to drive because the person was an unlicensed driver or his or her driver licence had expired, the person did not hold a driver licence; or
 
-  - **(d)** the person—
+  - **(d)** the person, if they had previously been convicted of 2 or more offences against any of sections 56(1) and (2), 57, 57AA, 57A(1), 57B(1), 57C(1), 58(1), 60(1), and 61(1) and (2) within the last 4 years,—
 
-    - **(i)** had a—
+    - **(i)** had a breath alcohol concentration exceeding 400 micrograms of alcohol per litre of breath; or
 
-      - **(A)** breath alcohol concentration exceeding 400 micrograms of alcohol per litre of breath; or
+    - **(ii)** had a blood alcohol concentration exceeding 80 milligrams of alcohol per 100 millilitres of blood; or
 
-      - **(B)** blood alcohol concentration exceeding 80 milligrams of alcohol per 100 millilitres of blood; or
+    - **(iii)** had a blood concentration level of a listed qualifying drug exceeding the high-risk level for the drug; or
 
-      - **(C)** failed or refused to undergo a blood test, after having been required or requested to do so under section 72 or section 73; and
+    - **(iv)** had any presence of an unlisted qualifying drug in their blood after failing to complete a compulsory impairment test in a manner satisfactory to an enforcement officer who is trained to give the test when the person was required to do so under section 71F; or
 
-    - **(ii)** had received convictions for 2 or more previous offences against any of sections 56(1) or (2), 57, 57AA, 57A, 58(1), 60(1), or 61(1) or (2) within the last 4 years.
+    - **(v)** failed or refused to undergo a blood test, after having been required or requested to do so under section 72 or 73.
 
 - **(1AA)** An enforcement officer must, if practicable, seize and impound, or seize and authorise the impoundment of, a motor vehicle for 28 days if the officer believes on reasonable grounds that—
 
@@ -163,8 +163,7 @@
 - Section 96 heading: amended, on 2 May 2003, by section 8(1) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 96(1)﻿(ba): inserted, on 10 September 2012, by section 59(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 96(1)﻿(c): amended, on 16 January 2006, by section 50(1) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 96(1)﻿(d): added, on 16 January 2006, by section 50(1) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 96(1)﻿(d)﻿(ii): substituted, on 10 May 2011, by section 59(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 96(1)﻿(d): replaced, on 11 March 2023, by section 29 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 96(1AA): inserted, on 1 December 2009, by section 22(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(1A): inserted, on 2 May 2003, by section 8(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 96(1A): amended, on 1 December 2009, by section 22(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).

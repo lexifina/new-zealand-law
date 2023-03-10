@@ -74,6 +74,11 @@
 - [Clause 22: Transitional provision applying to vehicles imported before 1 June 2023 by category 2 light vehicle importers](0022-transitional-provision-applying-to-vehicles-imported-before-1-june-202.md)
 - [Clause 23: Deferred date for transfer of credits under section 184](0023-deferred-date-for-transfer-of-credits-under-section-184.md)
 
+### Part 6: Provision relating to Land Transport (Drug Driving) Amendment Act 2022
+
+- [Clause 24: Review of amendments made by Land Transport (Drug Driving) Amendment Act 2022](0024-review-of-amendments-made-by-land-transport-drug-driving-amendment-act.md)
+- [Clause 25: Order for review to not consider matters](0025-order-for-review-to-not-consider-matters.md)
+
 ## History
 
 - Schedule 1: inserted, on 11 August 2017, by section 109(1) of the Land Transport Amendment Act 2017 (2017 No 34).

@@ -6,7 +6,7 @@
 
   - **(b)** for an offence against any of sections 35, 36, 38, and 39 (which relate to reckless or dangerous driving, careless or inconsiderate driving causing injury or death, and failing to stop after an accident); or
 
-  - **(c)** for an offence against any of sections 56, 57A, 58, 60, 61, and 62 (which relate to offences involving alcohol or drugs); or
+  - **(c)** for an offence against any of sections 56, 57A, 57B, 57C, 58, 60, 61, and 62 (which relate to offences involving alcohol or drugs); or
 
   - **(d)** for an offence against section 33(1) (which relates to applying for or obtaining a driver licence while disqualified from doing so); or
 
@@ -24,6 +24,6 @@
 
 ## History
 
-- Section 104(1)﻿(c): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 104(1)﻿(c): amended, on 11 March 2023, by section 32 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 104(2): amended, on 10 May 2011, by section 65 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 104(3): substituted, on 22 June 2005, by section 58 of the Land Transport Amendment Act 2005 (2005 No 77).

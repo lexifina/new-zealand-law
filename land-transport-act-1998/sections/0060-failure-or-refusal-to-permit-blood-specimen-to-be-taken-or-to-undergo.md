@@ -8,7 +8,7 @@
 
   - **(c)** is a person from whom a health practitioner or medical officer may take a blood specimen under section 73 and refuses or fails to permit such a person to take a blood specimen; or
 
-  - **(d)** fails or refuses to undergo a compulsory impairment test under section 71A.
+  - **(d)** fails or refuses to undergo a compulsory impairment test under section 71F.
 
 - **(2)** If a person is convicted of a first or second offence against subsection (1),—
 
@@ -22,7 +22,7 @@
 
   - **(b)** an alcohol interlock sentence is ordered under section 65AC(1).
 
-- **(3)** If a person is convicted of a third or subsequent offence against subsection (1) or any of sections 56(1), 56(2), 57A(1), 58(1), and 61(1) and (2) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions),—
+- **(3)** If a person is convicted of a third or subsequent offence against subsection (1) or any of sections 56(1), 56(2), 57A(1), 57B(1), 57C(1), 58(1), and 61(1) and (2) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions),—
 
   - **(a)** the maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
 
@@ -55,8 +55,10 @@
 - Section 60(1)﻿(c): amended, on 1 November 2009, by section 10(2) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 60(1)﻿(c): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 60(1)﻿(d): added, on 1 November 2009, by section 10(2) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 60(1)﻿(d): amended, on 11 March 2023, by section 13(1) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 60(2A): inserted, on 1 July 2018, by section 20(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 60(3): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 60(3): amended, on 11 March 2023, by section 13(2) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 60(3A): replaced, on 1 July 2018, by section 20(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 60(3B): inserted, on 1 December 2014, by section 6 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 60(3C): inserted, on 1 December 2014, by section 6 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).

@@ -1,6 +1,6 @@
 # Section 65AB: Qualifying offences
 
-- **(1)** Section 65AC applies if a court convicts a person of an offence in relation to alcohol against any of sections 56(1), 56(2), 57(1), 57(2), 57AA, 58(1)﻿(a), 60(1)﻿(a) to (c), 61(1), 61(2)﻿(a), and 62(1)﻿(a) and either—
+- **(1)** Section 65AC applies if a court convicts a person of an offence in relation to alcohol against any of sections 56(1), 56(2), 57(1), 57(2), 57AA, 57C(1), 58(1)﻿(a), 60(1)﻿(a) to (c), 61(1), 61(2)﻿(a), and 62(1)﻿(a) and either—
 
   - **(a)** the person convicted has previously been convicted of such an offence committed within 5 years of the date of the commission of the offence being dealt with by the court (whether or not section 65(2) or (4) also applies); or
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section 65AB: inserted, on 1 July 2018, by section 26 of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 65AB(1): amended, on 11 March 2023, by section 17 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).

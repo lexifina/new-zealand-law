@@ -94,6 +94,8 @@
 
 - **(2)** The maximum number of demerit points that may be set by regulations made under subsection (1) in respect of any offence—
 
+  - **(aaa)** is 75 demerit points in the case of an offence against section 57B(2) or (3) or 57C(2), (3), or (4):
+
   - **(a)** is 60 demerit points in the case of—
 
     - **(i)** an offence against any of sections 35(1), 36(1), 38(1), and 39(1) (which relate to reckless or dangerous driving, careless or inconsiderate driving causing injury or death, and failing to stop after an accident):
@@ -132,6 +134,7 @@
 - Section 167(1)﻿(md): inserted, on 2 January 2020, by section 6 of the Land Transport (Wheel Clamping) Amendment Act 2019 (2019 No 70).
 - Section 167(1)﻿(me): inserted, on 2 January 2020, by section 6 of the Land Transport (Wheel Clamping) Amendment Act 2019 (2019 No 70).
 - Section 167(1)﻿(mf): inserted, on 1 September 2020, by section 118(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 167(2)﻿(aaa): inserted, on 11 March 2023, by section 36 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 167(2)﻿(a)﻿(ii): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 167(2)﻿(a)﻿(ii): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 167(2)﻿(a)﻿(ii): amended, on 1 November 2009, by section 39(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).

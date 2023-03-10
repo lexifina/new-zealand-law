@@ -28,15 +28,19 @@
 
     - **(iii)** was suitable for analysis and that analysis was carried out but, for specified reasons, the results of the analysis are not available; or
 
-  - **(c)** the blood specimen received by the private analyst relating to the defendant has been analysed and found to contain,—
+  - **(c)** the blood specimen received by the private analyst relating to the defendant has been analysed and found to contain, in the case of a certificate that certified the presence of or a specified proportion of alcohol,—
 
     - **(i)** in the case of a defendant who (at the time of the commission of the offence) was younger than 20 or held an alcohol interlock licence or a zero alcohol licence, no alcohol; or
 
     - **(ii)** in any other case, not more than 50 milligrams of alcohol per 100 millilitres of blood; or
 
-  - **(d)** the blood specimen received by the private analyst relating to the defendant has been analysed and found to contain 20 milligrams or more of alcohol per 100 millilitres of blood more or less than the proportion of alcohol per 100 millilitres of blood specified in the certificate referred to in section 75(5); or
+  - **(d)** the blood specimen received by the private analyst relating to the defendant has been analysed and found to contain, in the case of a certificate that certified the presence of or a specified proportion of alcohol, 20 milligrams or more of alcohol per 100 millilitres of blood more or less than the proportion of alcohol per 100 millilitres of blood specified in the certificate referred to in section 75(5); or
 
-  - **(e)** if a certificate certifies that there is evidence of a qualifying drug, the defendant’s blood specimen has been received and analysed by the private analyst and found to contain no evidence of a qualifying drug.
+  - **(e)** the blood specimen received by the private analyst relating to the defendant has been analysed and found to contain,—
+
+    - **(i)** if a certificate certified that there is evidence of use of a listed qualifying drug, a blood concentration level equal to or less than the tolerance level for the drug; or
+
+    - **(ii)** if a certificate certified that there is evidence of use of an unlisted qualifying drug, no presence of the qualifying drug.
 
 - **(5)** Where a blood specimen is destroyed in accordance with section 74(8), that act does not affect the admissibility in proceedings of a certificate given in respect of the specimen by an approved analyst for the purposes of this Act.
 
@@ -50,8 +54,6 @@
 - Section 79(3): amended, on 5 November 2011, by section 39(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 79(3): amended, on 1 November 2009, by section 20(2) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 79(3)﻿(b): amended, on 5 November 2011, by section 39(4) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 79(4)﻿(c)﻿(i): substituted, on 5 November 2011, by section 39(5) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 79(4)﻿(c)﻿(ii): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
-- Section 79(4)﻿(d): amended, on 1 November 2009, by section 20(3) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 79(4)﻿(e): added, on 1 November 2009, by section 20(3) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 79(4)﻿(e): amended, on 1 November 2009, by section 16 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 79(4)﻿(c): replaced, on 11 March 2023, by section 26 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 79(4)﻿(d): replaced, on 11 March 2023, by section 26 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 79(4)﻿(e): replaced, on 11 March 2023, by section 26 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).

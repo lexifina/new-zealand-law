@@ -29,6 +29,9 @@ Part 1
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
+Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5):
+Part 1
+
 Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2):
 Part 1
 
@@ -106,8 +109,6 @@ Road User Charges Act 2012 (2012 No 1): section 94
 
 Criminal Procedure Act 2011 (2011 No 81): sections 393, 413
 
-Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54): section 12
-
 Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227): clause 8(2)
 
 Land Transport Amendment Act 2011
@@ -128,8 +129,6 @@ Policing Act 2008 (2008 No 72): sections 116(a)﻿(ii), (vii), (b), (d), 124, 1
 
 Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1), Schedule 2 clause 40(2)
 
-Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): section 18
-
 Land Transport Amendment Act 2007
 
 Sentencing Amendment Act 2007 (2007 No 27): section 58
@@ -137,8 +136,6 @@ Sentencing Amendment Act 2007 (2007 No 27): section 58
 Evidence Act 2006 (2006 No 69): section 216
 
 Land Transport Amendment Act (No 2) 2006
-
-Summary Proceedings Amendment Act 2006 (2006 No 13): section 35
 
 Land Transport Amendment Act 2006
 

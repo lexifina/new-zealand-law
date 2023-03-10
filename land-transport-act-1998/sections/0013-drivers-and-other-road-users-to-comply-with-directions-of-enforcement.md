@@ -2,9 +2,9 @@
 
 - **(1AA)** A person driving a motor vehicle that has a warning notice given under section 22AF attached to it must comply with that notice.
 
-- **(1)** A person must comply with sections 68, 69, 70, 71A, 72, and 73 (which relate to the administration of breath screening tests, evidential breath tests, and blood tests).
+- **(1)** A person must comply with sections 68, 69, 70, 71A, 71B, 71C, 71E, 71F, 72, and 73 (which relate to the administration of breath screening tests, evidential breath tests, oral fluid tests, compulsory impairment tests, and blood tests).
 
-- **(2)** A person must comply with all lawful requirements, directions, and requests made by an enforcement officer under any of sections 68, 69, 70, 71A, 72, and 73.
+- **(2)** A person must comply with all lawful requirements, directions, and requests made by an enforcement officer under any of sections 68, 69, 70, 71A, 71B, 71C, 71E, 71F, 72, and 73.
 
 - **(3)** A person must comply with all lawful requirements and requests made by a health practitioner or medical officer under section 72 or section 73 (which relate to the administration of blood tests).
 
@@ -20,8 +20,8 @@
 
 - Section 13(1AA): inserted, on 1 December 2009, by section 6 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 13(1AA): amended, on 10 May 2011, by section 7 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 13(1): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 13(2): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 13(1): replaced, on 11 March 2023, by section 6 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 13(2): replaced, on 11 March 2023, by section 6 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 13(3): amended, on 7 November 2018, by section 5 of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 13(3): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 13(4)﻿(a): amended, on 2 May 2003, by section 4 of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).

@@ -20,6 +20,10 @@
 
     - **(via)** section 57A(1):
 
+    - **(viaa)** section 57B(1):
+
+    - **(viab)** section 57C(1):
+
     - **(vii)** section 58(1):
 
     - **(viii)** section 60(1):
@@ -68,6 +72,8 @@
 - Section 99(1): substituted, on 16 January 2006, by section 53(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 99(1)﻿(b)﻿(iv): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 99(1)﻿(b)﻿(via): inserted, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 99(1)﻿(b)﻿(viaa): inserted, on 11 March 2023, by section 30 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 99(1)﻿(b)﻿(viab): inserted, on 11 March 2023, by section 30 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 99(1)﻿(b)﻿(x): amended, on 1 November 2009, by section 39(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 99(1A): inserted, on 16 January 2006, by section 53(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 99(2)﻿(a): amended, on 16 January 2006, by section 53(3) of the Land Transport Amendment Act 2005 (2005 No 77).

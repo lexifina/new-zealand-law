@@ -1,12 +1,8 @@
 # Section 58: Contravention of section 12
 
-- **(1)** A person commits an offence if the person drives or attempts to drive a motor vehicle on a road—
+- **(1)** A person commits an offence if the person drives or attempts to drive a motor vehicle on a road while under the influence of drink or a drug, or both, to such an extent as to be incapable of having proper control of the vehicle.
 
-  - **(a)** while under the influence of drink or a drug, or both, to such an extent as to be incapable of having proper control of the vehicle; or
-
-  - **(b)** if the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken under section 73, contains evidence of the use of a controlled drug specified in Schedule 1 of the Misuse of Drugs Act 1975.
-
-- **(1A)** To avoid doubt, subsection (1)﻿(b) does not limit subsection (1)﻿(a).
+- **(1A)**
 
 - **(2)** If a person is convicted of a first or second offence against subsection (1),—
 
@@ -22,7 +18,7 @@
 
 - **(2B)** If an offence against subsection (1) is a concurrent offence in relation to a qualifying offence for an alcohol interlock sentence, then the mandatory disqualification in subsection (3)﻿(b) does not apply and section 65AH(3)﻿(b) applies.
 
-- **(3)** If a person is convicted of a third or subsequent offence against subsection (1) or any of sections 56(1), 56(2), 57A(1), 60(1), and 61(1) and (2) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions),—
+- **(3)** If a person is convicted of a third or subsequent offence against subsection (1) or any of sections 56(1), 56(2), 57A(1), 57B(1), 57C(1), 60(1), and 61(1) and (2) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions),—
 
   - **(a)** the maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
 
@@ -42,12 +38,12 @@
 
 ## History
 
-- Section 58(1): substituted, on 1 November 2009, by section 8 of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 58(1)﻿(b): amended, on 9 August 2011, by section 12(3) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
-- Section 58(1A): inserted, on 1 November 2009, by section 8 of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 58(1): replaced, on 11 March 2023, by section 11(1) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 58(1A): repealed, on 11 March 2023, by section 11(1) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 58(2A): inserted, on 1 July 2018, by section 19(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 58(2B): inserted, on 1 July 2018, by section 19(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 58(3): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 58(3): amended, on 11 March 2023, by section 11(2) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 58(3A): replaced, on 1 July 2018, by section 19(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 58(3B): inserted, on 1 July 2018, by section 19(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 58(5): replaced, on 1 July 2018, by section 19(3) of the Land Transport Amendment Act 2017 (2017 No 34).

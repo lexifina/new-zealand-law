@@ -12,7 +12,7 @@
 
 - **(2)** The enforcement officer may, without warrant, in the course of the pursuit enter, by force if necessary, any premises which the person has entered, for either or both of the following purposes:
 
-  - **(a)** determining whether or not a power conferred on an enforcement officer by section 68 or section 69 should be exercised in respect of that person:
+  - **(a)** determining whether or not a power conferred on an enforcement officer by section 68, 69, or 71A should be exercised in respect of that person:
 
   - **(b)** exercising or completing the exercise of any such power in respect of that person (as if the person were in a motor vehicle on a road).
 
@@ -40,6 +40,7 @@
 
 ## History
 
+- Section 119(2)﻿(a): amended, on 11 March 2023, by section 33 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 119(2A): inserted, on 1 October 2012, by section 268(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 119(3): replaced, on 1 October 2012, by section 268(3) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 119(3)﻿(a)﻿(iii): amended, on 17 December 2016, by section 61(1) of the Statutes Amendment Act 2016 (2016 No 104).

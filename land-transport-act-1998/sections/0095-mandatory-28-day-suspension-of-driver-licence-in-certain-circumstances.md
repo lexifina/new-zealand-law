@@ -4,11 +4,15 @@
 
   - **(a)** undergone an evidential breath test or blood test under this Act and been found,—
 
-    - **(i)** for an offence, where the person has previously been convicted of an offence against any of sections 56(1) or (2), 57A, 58(1), 60(1), or 61(1) or (2) within the last 4 years,—
+    - **(i)** for an offence, where the person has previously been convicted of an offence against any of sections 56(1) or (2), 57A(1), 57B(1), 57C(1), 58(1), 60(1), or 61(1) or (2) within the last 4 years,—
 
       - **(A)** to have a breath alcohol concentration exceeding 400 micrograms of alcohol per litre of breath; or
 
-      - **(B)** to have a blood alcohol concentration exceeding 80 milligrams of alcohol per 100 millilitres of blood:
+      - **(B)** to have a blood alcohol concentration exceeding 80 milligrams of alcohol per 100 millilitres of blood; or
+
+      - **(C)** to have a blood concentration level of a listed qualifying drug exceeding the high-risk level for the drug; or
+
+      - **(D)** to have an unlisted qualifying drug in the person’s blood after the person failed to complete a compulsory impairment test in a manner satisfactory to an enforcement officer who is trained to give the test when the person was required to do so under section 71F:
 
     - **(ii)** in any other case,—
 
@@ -71,7 +75,9 @@
 ## History
 
 - Section 95(1)﻿(a): substituted, on 16 January 2006, by section 49(1) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 95(1)﻿(a)﻿(i): amended, on 10 May 2011, by section 57(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 95(1)﻿(a)﻿(i): amended, on 11 March 2023, by section 28(1) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 95(1)﻿(a)﻿(i)﻿(C): inserted, on 11 March 2023, by section 28(2) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 95(1)﻿(a)﻿(i)﻿(D): inserted, on 11 March 2023, by section 28(2) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 95(1)﻿(a)﻿(ii)﻿(B): amended, on 10 May 2011, by section 57(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 95(1)﻿(c): substituted, on 16 January 2006, by section 49(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 95(1)﻿(c)﻿(i): amended, on 1 April 2021, by section 89 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

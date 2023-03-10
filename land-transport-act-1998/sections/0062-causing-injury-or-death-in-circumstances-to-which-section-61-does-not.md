@@ -4,17 +4,15 @@
 
   - **(a)** while under the influence of drink or a drug, or both; or
 
-  - **(b)** if the blood of the person driving, as ascertained from an analysis of a blood specimen subsequently taken under section 73, contains evidence of the use of a controlled drug specified in Schedule 1 of the Misuse of Drugs Act 1975.
+  - **(b)** if, as ascertained from an analysis of a blood specimen subsequently taken from the person under section 72 or 73, the blood of the person driving contains evidence of use of a listed qualifying drug and the blood concentration level of the drug equals or is less than the high-risk level (if any) for the drug.
 
 - **(1A)** To avoid doubt, subsection (1)﻿(b) does not limit subsection (1)﻿(a).
 
-- **(1B)** A person commits an offence if—
+- **(1B)** A person commits an offence if the person causes bodily injury to, or the death of, a person by driving or attempting to drive a vehicle if, as ascertained from an analysis of a blood specimen subsequently taken from the person under section 72 or 73, the blood of the person driving—
 
-  - **(a)** the person causes bodily injury to, or the death of, a person by driving or attempting to drive a motor vehicle; and
+  - **(a)** contains evidence of use of a listed qualifying drug and the blood concentration level of the drug exceeds the high-risk level for the drug; or
 
-  - **(b)** the person does not complete a compulsory impairment test in a manner satisfactory to an enforcement officer, who is trained to give the test, when required to do so by an enforcement officer under section 71A; and
-
-  - **(c)** the person's blood, as ascertained from an analysis of a blood specimen subsequently taken under section 72 or 73, contains evidence of the use of a qualifying drug.
+  - **(b)** contains evidence of use of an unlisted qualifying drug and the blood specimen was taken after the person failed to complete a compulsory impairment test in a manner satisfactory to an enforcement officer who is trained to give the test when the person was required to do so under section 71F.
 
 - **(2)** If a person commits an offence against subsection (1) or (1B),—
 
@@ -34,11 +32,9 @@
 
 - Section 62(1): substituted, on 1 November 2009, by section 12(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 62(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 62(1)﻿(b): amended, on 9 August 2011, by section 12(5) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Section 62(1)﻿(b): replaced, on 11 March 2023, by section 15(1) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 62(1A): inserted, on 1 November 2009, by section 12(1) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 62(1B): inserted, on 1 November 2009, by section 12(1) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 62(1B): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 62(1B)﻿(c): substituted, on 1 November 2009, by section 14 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 62(1B): replaced, on 11 March 2023, by section 15(2) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 62(2): amended, on 1 November 2009, by section 12(2) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 62(3): replaced, on 1 July 2018, by section 22 of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 62(4): inserted, on 1 July 2018, by section 22 of the Land Transport Amendment Act 2017 (2017 No 34).
