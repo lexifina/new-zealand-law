@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Severe Weather Emergency Legislation Act 2023 (2023 No 4):
+Part 2 subpart 1
+
 Statutes Amendment Act 2022 (2022 No 75):
 Part 18
 
