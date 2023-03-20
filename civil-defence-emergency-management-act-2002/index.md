@@ -65,12 +65,14 @@
 - [Section 26: Appointment of Group Controllers](sections/0026-appointment-of-group-controllers.md)
 - [Section 27: Appointment of Local Controllers](sections/0027-appointment-of-local-controllers.md)
 - [Section 28: Functions of Group Controllers](sections/0028-functions-of-group-controllers.md)
+- [Section 28A: Application of temporary provision in Part 1 of Schedule 3](sections/0028a-application-of-temporary-provision-in-part-1-of-schedule-3.md)
 
 *Group Recovery Managers and Local Recovery Managers*
 
 - [Section 29: Appointment of Group Recovery Managers](sections/0029-appointment-of-group-recovery-managers.md)
 - [Section 30: Appointment of Local Recovery Managers](sections/0030-appointment-of-local-recovery-managers.md)
 - [Section 30A: Functions of Recovery Managers](sections/0030a-functions-of-recovery-managers.md)
+- [Section 30B: Application of temporary provision in Part 2 of Schedule 3](sections/0030b-application-of-temporary-provision-in-part-2-of-schedule-3.md)
 
 ### Part 3: Civil defence emergency management planning and civil defence emergency management duties
 
@@ -162,6 +164,7 @@
 - [Section 71: Extension of duration of state of emergency](sections/0071-extension-of-duration-of-state-of-emergency.md)
 - [Section 72: Termination of state of emergency](sections/0072-termination-of-state-of-emergency.md)
 - [Section 73: Form and publication of declaration of state of emergency and declaration extending or terminating state of emergency](sections/0073-form-and-publication-of-declaration-of-state-of-emergency-and-declarat.md)
+- [Section 73A: Application of temporary provisions in Part 3 of Schedule 3](sections/0073a-application-of-temporary-provisions-in-part-3-of-schedule-3.md)
 
 ### Part 5: Powers in relation to civil defence emergency management
 
@@ -198,6 +201,7 @@
 - [Section 94D: Extension of transition periods](sections/0094d-extension-of-transition-periods.md)
 - [Section 94E: Termination of transition periods](sections/0094e-termination-of-transition-periods.md)
 - [Section 94F: Content and publication of transition period notices and their extensions](sections/0094f-content-and-publication-of-transition-period-notices-and-their-extensi.md)
+- [Section 94FA: Application of temporary provisions in Part 4 of Schedule 3](sections/0094fa-application-of-temporary-provisions-in-part-4-of-schedule-3.md)
 
 ### Part 5B: Powers in relation to transition periods
 
@@ -257,3 +261,4 @@
 - [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Lifeline utilities](schedules/0001-lifeline-utilities.md)
 - [Schedule 2: Acts amended](schedules/0002-acts-amended.md)
+- [Schedule 3: Temporary Provisions](schedules/0003-temporary-provisions/index.md)
