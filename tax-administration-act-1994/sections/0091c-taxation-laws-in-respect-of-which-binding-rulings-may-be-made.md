@@ -101,13 +101,7 @@
 
   - **(d)** recover any debt owing by any person.
 
-- **(4)** Despite subsection (1), the Commissioner may not make a binding ruling on the following provisions and matters:
-
-  - **(a)** whether a person meets the eligibility requirements in section LH 3 of the Income Tax Act 2007:
-
-  - **(b)** whether expenditure or depreciation loss meets the requirements of the definition of eligible expenditure in section LH 4 of that Act:
-
-  - **(c)** whether an activity meets the requirements of the definition of research and development activities in section LH 7 of that Act.
+- **(4)**
 
 ## History
 
@@ -133,4 +127,4 @@
 - Section 91C(1B): replaced, on 1 April 2019, by section 54(4) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91C(1B)﻿(a): repealed, on 1 April 2020, by section 54(5) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91C(1B)﻿(h): repealed, on 1 April 2020, by section 54(5) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 91C(4): inserted, on 19 December 2007 (applying for 2008–09 income year and later income years), by section 230(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 91C(4): repealed (with effect on 1 April 2009), on 31 March 2023, by section 190(1) (and see section 190(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

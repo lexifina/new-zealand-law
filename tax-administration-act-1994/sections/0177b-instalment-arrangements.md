@@ -24,10 +24,11 @@
 
   - **(b)** the taxpayer is not meeting their obligations under the arrangement.
 
-- **(7)** Despite sections LA 6(2) and LH 2(6) of the Income Tax Act 2007, a taxpayer with an instalment arrangement who is meeting their obligations under it may choose to have an amount of refundable tax credit remaining for a tax year paid to them rather than used under the ordering rules set out in those sections.
+- **(7)** Despite section LA 6(2) of the Income Tax Act 2007, a taxpayer with an instalment arrangement who is meeting their obligations under it may choose to have an amount of refundable tax credit remaining for a tax year paid to them rather than used under the ordering rules set out in those sections.
 
 ## History
 
 - Section 177B: inserted, on 17 October 2002, by section 92(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 177B(1): amended, on 30 June 2014, by section 180 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 177B(7): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 693(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 177B(7): amended (with effect on 1 April 2009), on 31 March 2023, by section 207(1) (and see section 207(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

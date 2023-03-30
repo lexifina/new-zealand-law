@@ -28,9 +28,9 @@
 
 - **(3)** A trustee of a trust who is required to file a return for a tax year under subsection (1) is not required to file a return in the form required by subsection (2) if—
 
-  - **(a)** the trustee is excluded from the requirement to make a return by section 43B (which relates to non-active trusts):
+  - **(a)** the trustee is excluded from the requirement to make a return by section 43B:
 
-  - **(b)** the trust is a foreign trust:
+  - **(b)** the trust is a foreign exemption trust:
 
   - **(c)** the trustees of the trust are incorporated as a board under the Charitable Trusts Act 1957:
 
@@ -60,6 +60,8 @@
 - Section 59BA(2)﻿(d): replaced, on 31 March 2022, by section 194(1) (and see section 194(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 59BA(2)﻿(db): inserted, on 31 March 2022, by section 194(1) (and see section 194(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 59BA(3): replaced, on 30 March 2021, by section 162(3) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 59BA(3)﻿(a): amended (with effect on 1 April 2021), on 31 March 2023, by section 175(1) (and see section 175(3) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 59BA(3)﻿(b): replaced, on 31 March 2022, by section 194(2) (and see section 194(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 59BA(3)﻿(b): amended (with effect on 1 April 2021), on 31 March 2023, by section 175(2) (and see section 175(3) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 59BA(5): inserted, on 30 March 2021, by section 162(4) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 59BA(6): inserted, on 30 March 2021, by section 162(4) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

@@ -37,7 +37,7 @@
 
 - **(4)** Despite subsection (2), the Commissioner may reinstate all or part of the outstanding tax written off if the Commissioner receives, by operation of law, additional funds in respect of a taxpayer after the taxpayer becomes bankrupt, is liquidated or if additional funds due to the taxpayer's estate are discovered after the taxpayer's estate has been distributed.
 
-- **(5)** If the Commissioner writes off outstanding tax for a taxpayer who has a tax loss, the Commissioner must extinguish all or part of the taxpayer's tax loss, by—
+- **(5)** If the Commissioner writes off outstanding tax for a taxpayer who has a tax loss, other than a write-off under section 22J or 174AA, the Commissioner must extinguish all or part of the taxpayer's tax loss, by—
 
   - **(a)** dividing the amount written off by 0.33 and reducing the tax loss by that amount, if the taxpayer is not a company; or
 
@@ -70,7 +70,8 @@
 - Section 177C(1B): inserted (with effect on 1 April 2008), on 15 December 2008, by section 40 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 177C(1C): inserted (with effect on 1 April 2008), on 15 December 2008, by section 40 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 177C(1D): inserted (with effect on 1 April 2010), on 20 May 2010, by section 100 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section 77C(5): replaced, on 2 November 2012, by section 204 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 177C(5): replaced, on 2 November 2012, by section 204 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 177C(5): amended (with effect on 1 April 2018), on 31 March 2023, by section 208(1) (and see section 208(5) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 177C(5B): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 177C(5C): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 177C(6): replaced, on 21 December 2004 (applying to tax that is written off on and after 21 December 2004), by section 135(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

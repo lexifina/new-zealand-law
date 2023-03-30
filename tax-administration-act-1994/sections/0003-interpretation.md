@@ -338,6 +338,8 @@
 
   - **(c)** a device associated with a thing referred to in paragraph (a) and required for the expression, in any form, of an item of information held in or on the thing
 
+  **DRCD deferral date** has the meaning given by section RA 6(6) of the Income Tax Act 2007
+
   **due date** means the last day on which a taxpayer is able—
 
   - **(a)** to pay tax; or
@@ -506,7 +508,7 @@
 
   - **(b)** has a member resident in a country or territory other than New Zealand; and
 
-  - **(c)** in the preceding income year or period, has annual consolidated group revenue equal to or exceeding the exemption threshold referred to in paragraph 5.53 of the OECD transfer pricing guidelines
+  - **(c)** in the preceding income year or period, has annual consolidated group revenue equal to or exceeding the exemption threshold referred to in paragraph 5.52 of the OECD transfer pricing guidelines
 
   **late filing penalty** means a civil penalty imposed under section 139A or 139AAA for not providing on time a tax return described in section 139A(1) or 139AAA(1), as applicable
 
@@ -1311,6 +1313,7 @@
 - Section 3(1) *dividend*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(17) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *dividend treated as interest*: repealed, on 1 April 2020, by section 261(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) *document*: inserted, on 29 August 2011, by section 142(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 3(1) *DRCD deferral date*: inserted (with effect on 30 August 2022), on 31 March 2023, by section 162(3) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 3(1) *due date*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(18) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *duty of the Commissioner*: repealed, on 18 March 2019, by section 5(16) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *earnings as a self-employed person*: inserted, on 18 March 2019, by section 5(17) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -1401,6 +1404,7 @@
 - Section 3(1) *issuing officer*: replaced, on 18 March 2019, by section 5(31) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *judicial officer*: repealed, on 1 September 2013, by section 302(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 3(1) *large multinational group*: inserted, on 18 March 2019, by section 5(32) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *large multinational group* paragraph (c): amended (with effect on 20 January 2022), on 31 March 2023, by section 162(6) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 3(1) *late filing penalty*: replaced (with effect on 1 April 2008), on 6 October 2009, by section 596(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 3(1) *late payment penalty*: replaced, on 20 May 1999 (applying on and after 1 April 1997), by section 62(1)﻿(d) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) *late payment penalty* paragraph (b): amended, on 27 March 2001 (applying on and after 1 April 2002), by section 44(4) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).

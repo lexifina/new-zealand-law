@@ -6,7 +6,7 @@
 
 ### Certificates by other officers
 
-- **(2)** For the purposes of section 18(2), a person, other than a revenue officer, who acquires, obtains, or has access to revenue information must complete a certificate of confidentiality as prescribed by the Commissioner.
+- **(2)** For the purposes of section 18(2), a person, other than a revenue officer, who acquires, obtains, or has access to sensitive revenue information must complete a certificate of confidentiality as prescribed by the Commissioner.
   The certificate must be kept in a form acceptable to the Commissioner by the person, entity, or agency that employs, appoints, or contracts services from the person.
 
 ### Making declarations
@@ -30,3 +30,4 @@
 ## History
 
 - Section 18B: inserted, on 18 March 2019, by section 10 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 18B(2): amended (with effect on 18 March 2019), on 31 March 2023, by section 164 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

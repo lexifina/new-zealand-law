@@ -21,15 +21,16 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5):
+Part 4
+
 Tax Administration (Research and Development Tax Credit Deadlines for Taxpayers Affected by Weather Events) Order 2023
 
 Tax Administration (COVID-19 Response Variations) Order 2022 (SL 2022/245): clause 3
 
-Tax Administration (Extension of Notification Deadline for Research and Development Tax Credits) Order 2022
-
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
-Income Insurance Scheme (Enabling Development) Act 2022 (SL 2022 No 26): section 20
+Income Insurance Scheme (Enabling Development) Act 2022 (2022 No 26): section 20
 
 Taxation (Cost of Living Payments) Act 2022 (2022 No 25):
 Part 1

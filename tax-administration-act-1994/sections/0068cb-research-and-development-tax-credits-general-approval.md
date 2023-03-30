@@ -6,9 +6,9 @@
 
   - **(b)** the person complies with any conditions in the Commissioner’s approval; and
 
-  - **(c)** there is no material change in the provisions in subpart LY of that Act and any associated provisions; and
+  - **(c)** there is no material change in the provisions in subpart LY of that Act and any associated provisions.
 
-  - **(d)** if the Commissioner approves a person and their activities for more than 1 income year, the person has given the Commissioner, on or before the 7th day of the 2nd month after the end of the relevant income year, notice that there have been no material changes for their business for the relevant income year.
+  - **(d)**
 
 - **(2)** The Commissioner may, in accordance with this section, approve a person’s research and development activities for an income year (the *first income year*), the income year immediately before (the *prior year*), and up to 2 income years immediately after, if the person makes an application in accordance with subsection (3) on or before the 7th day of the 2nd month after the end of the first income year.
   For a prior year, the Commissioner may only approve supporting research and development activities described in section LY 5(1)﻿(ab)﻿(i) of the Income Tax Act 2007.
@@ -20,6 +20,8 @@
   - **(b)** the income years for which approval is sought; and
 
   - **(c)** any other information required by the Commissioner.
+
+- **(3B)** If a person’s research and development activities materially change during the period of an approval, and they want the change to be covered by the approval, they must apply to the Commissioner for a variation of the approval by the deadline in subsection (7) or (7B), as applicable.
 
 - **(4)** The Commissioner may only approve a person’s activities to the extent to which, in the opinion of the Commissioner, the relevant activity is a core research and development activity or a supporting research and development activity.
 
@@ -42,9 +44,11 @@
 
 - Section 68CB: replaced, on 1 April 2020, by section 45 (and see section 38 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section 68CB: deadline to submit application for approval, or variation of approval, extended to 31 March 2023, on 20 February 2023, by clause 4(2) (and see clauses 4(1) and 5 for application) of the Tax Administration (Research and Development Tax Credit Deadlines for Taxpayers Affected by Weather Events) Order 2023 (SL 2023/11).
-- Section 68CB(1)﻿(d): deadline to submit a notice extended to 30 April 2023, on 1 September 2022, by clause 3(2) (and see clause 3(1) for application) of the Tax Administration (Extension of Notification Deadline for Research and Development Tax Credits) Order 2022 (SL 2022/244).
+- Section 68CB(1)﻿(c): amended (with effect on 1 April 2020), on 31 March 2023, by section 183(1) (and see section 183(4) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 68CB(1)﻿(d): repealed (with effect on 1 April 2020), on 31 March 2023, by section 183(2) (and see section 183(4) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 68CB(2): amended (with effect on 1 April 2020), on 30 March 2022, by section 195(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CB(2): amended (with effect on 1 April 2020), on 30 March 2022, by section 195(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 68CB(3B): inserted (with effect on 1 April 2020), on 31 March 2023, by section 183(3) (and see section 183(4) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 68CB(7B): inserted (with effect on 1 April 2020), on 30 March 2022, by section 195(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CB(7C): inserted (with effect on 1 April 2020), on 30 March 2022, by section 195(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CB(8): inserted, on 1 April 2020, by section 206(1) (and see section 206(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

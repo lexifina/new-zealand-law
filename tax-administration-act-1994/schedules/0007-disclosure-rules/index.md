@@ -69,6 +69,7 @@
 - [Clause 38: Agencies for research and development](0038-agencies-for-research-and-development.md)
 - [Clause 39: Agencies for Australian wine producer rebate](0039-agencies-for-australian-wine-producer-rebate.md)
 - [Clause 39B: Regulator under Overseas Investment Act 2005](0039b-regulator-under-overseas-investment-act-2005.md)
+- [Clause 39C: Chief executive responsible for administration of the Residential Tenancies Act 1986](0039c-chief-executive-responsible-for-administration-of-the-residential-tena.md)
 
 #### Subpart 2: Disclosures in provisions related to exchanges of information
 

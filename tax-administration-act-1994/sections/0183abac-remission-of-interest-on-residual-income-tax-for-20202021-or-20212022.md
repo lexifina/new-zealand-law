@@ -46,5 +46,5 @@
 - Section 183ABAC(1)﻿(c)﻿(ii): amended, on 30 March 2022, by section 227(5) (and see section 227(8) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 183ABAC(1)﻿(d): amended, on 30 March 2022, by section 227(5) (and see section 227(8) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 183ABAC(2): amended, on 30 March 2022, by section 227(6) (and see section 227(8) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section 183ABAC(3)﻿(b): amended, on 30 March 2022, by section 227(7)﻿(a) (and see section 227(8) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 183ABAC(3)﻿(b): amended (with effect on 7 August 2020), on 31 March 2023, by section 209 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 183ABAC(3)﻿(b): amended, on 30 March 2022, by section 227(7)﻿(b) (and see section 227(8) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

@@ -36,15 +36,19 @@
 
 - **(1C)** The company must give the shareholder dividend statement to the shareholder—
 
-  - **(a)** at the time of payment of the dividend, if paragraph (b) does not apply; or
+  - **(a)** at the time of payment of the dividend, if neither of paragraphs (b) and (c) applies; or
 
-  - **(b)** before the date that is 3 months after the time of emigration, if the company is treated under section FL 2 of the Income Tax Act 2007 (which relates to an emigrating company) as paying the dividend.
+  - **(b)** before the date that is 3 months after the time of emigration, if the company is treated under section FL 2 of the Income Tax Act 2007 as paying the dividend; or
+
+  - **(c)** before the date that is 3 months after the earliest of the events described in section FL 3(1)﻿(a) to (c) of that Act occurs, if the company is treated under that section as paying the dividend.
 
 - **(2)** For the purposes of this section, a shareholder dividend statement is treated as given to a shareholder if it is delivered in a way described in section 14F(4) to—
 
   - **(a)** the shareholder; or
 
   - **(b)** a person authorised to act on behalf of the shareholder.
+
+- **(3)** For the purposes of this section, a company that pays to a shareholder a dividend described in section CD 1(3) of the Income Tax Act 2007 is treated as paying the dividend on the DRCD deferral date.
 
 ## History
 
@@ -63,6 +67,6 @@
 - Section 29(1)﻿(ie): amended, on 1 April 2008, by section 193(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 29(1B): inserted (with effect on 1 April 2003), on 25 November 2003, by section 106 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 29(1B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 29(1C): inserted, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 213(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 29(1C)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 29(1C): replaced (with effect on 30 August 2022), on 31 March 2023, by section 173(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 29(2): replaced, on 2 June 2016, by section 98 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 29(3): inserted (with effect on 30 August 2022), on 31 March 2023, by section 173(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

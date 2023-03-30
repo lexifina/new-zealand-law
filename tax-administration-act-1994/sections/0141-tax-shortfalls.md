@@ -1,6 +1,6 @@
 # Section 141: Tax shortfalls
 
-- **(1)** Tax shortfalls are to be calculated by the Commissioner in accordance with this section.
+- **(1)** Tax shortfalls are to be calculated by the Commissioner in accordance with this section unless otherwise specified in a provision of an Inland Revenue Act.
 
 - **(2)** A tax shortfall calculation is required each time a taxpayer is liable to pay a shortfall penalty, subject to sections 141AA(1) and 141EE(4).
 
@@ -52,23 +52,9 @@
 
   - **(c)** the taxpayer's tax position is not an abusive tax position and does not involve evasion or a similar act.
 
-- **(7C)** Subsection (7D) applies if—
+- **(7C)**
 
-  - **(a)** the Commissioner makes an adjustment to a taxpayer's tax position (**taxpayer A**) for a tax credit under section LH 2 of the Income Tax Act 2007 relating to internal software development as that term is defined in section LH 17 of that Act; and
-
-  - **(b)** the adjustment described in paragraph (a) results in a tax shortfall; and
-
-  - **(c)** the Commissioner makes an adjustment to another taxpayer's tax position (**taxpayer B**) for a tax credit under section LH 2 of that Act relating to internal software development as defined in section LH 17 of that Act; and
-
-  - **(d)** the adjustment described in paragraph (c) is for the same tax year as the adjustment described in paragraph (a); and
-
-  - **(e)** for taxpayer B, an entitlement to an amount of refund or increased refund of tax (the **refund amount**) results from the adjustment described in paragraph (c); and
-
-  - **(f)** for the period to which the adjustments described in paragraphs (a) and (c) relate, taxpayer A and taxpayer B are members of the same internal software development group, as that term is defined in section LH 17 of that Act; and
-
-  - **(g)** the tax credits described in paragraphs (a) and (c) relate to expenditure or depreciation loss under subpart LH incurred while taxpayer A and taxpayer B are members of the same internal software development group, as that term is defined in section LH 17 of that Act.
-
-- **(7D)** If this subsection applies because of subsection (7C), then, for the purposes of imposing a penalty, the Commissioner may treat an amount that is less than or equal to taxpayer B's refund amount, described in subsection (7C)﻿(e), as an amount of tax paid by taxpayer A. Treating the amount as tax paid by taxpayer A for the purposes of imposing a penalty reduces taxpayer A's shortfall.
+- **(7D)**
 
 - **(8)** The Commissioner may treat the companies in a wholly-owned group as if they were a single taxpayer for the purposes of determining a tax shortfall.
 
@@ -115,6 +101,7 @@
 ## History
 
 - Section 141: replaced, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 141(1): amended (with effect on 1 April 2009), on 31 March 2023, by section 197(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 141(2): amended, on 30 March 2022, by section 214 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 141(2): amended, on 21 December 2004 (applying for withholding payments made on or after 1 April 2005), by section 125(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 141(3): replaced (with effect on 1 April 1997), on 23 September 1997, by section 92(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
@@ -123,9 +110,8 @@
 - Section 141(7)﻿(b): amended, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by section 250(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141(7)﻿(c): replaced, on 1 April 2010, by section 679(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 141(7B): inserted, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by section 250(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 141(7C): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by section 250(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 141(7D): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by section 250(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 141(7D): amended, on 1 April 2010, by section 679(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 141(7C): repealed (with effect on 1 April 2009), on 31 March 2023, by section 197(2) (and see section 197(3) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 141(7D): repealed (with effect on 1 April 2009), on 31 March 2023, by section 197(2) (and see section 197(3) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 141(9): amended (with effect on 1 April 1997), on 23 September 1997, by section 92(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 141(11): repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by section 227(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 141(12A): inserted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 474(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
