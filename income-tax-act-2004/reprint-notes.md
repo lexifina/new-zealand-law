@@ -1,16 +1,18 @@
 # Income Tax Act 2004: reprint notes
 
-### Reprint notes
+### Consolidation notes
 
 ### 1: General
 
-This is a reprint of the Income Tax Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Income Tax Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2: About this reprint
+### 2: About this consolidation
 
-This reprint is not an official version of the legislation under section 18 of the Legislation Act 2012.
+This consolidation is not an official version of the legislation under section 78 of the Legislation Act 2019.
 
-### 3: Amendments incorporated in this reprint
+### 3: Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5): section 221
 
 Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): sections 256–259
 

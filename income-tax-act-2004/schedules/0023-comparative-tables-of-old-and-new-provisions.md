@@ -4662,4 +4662,4 @@ Notes
 | 113B | CF 2(8)﻿(a)﻿(i) |
 | 113C | CF 2(17)﻿(d) |
 
-> Schedule 23 Part C was variously amended, as from 1 April 2005, by section 269(2) and 269(5) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+> Schedule 23 Part C was variously amended, as from 1 April 2005, by section 269(2) and 269(5)Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

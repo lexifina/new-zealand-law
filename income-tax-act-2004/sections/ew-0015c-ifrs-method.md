@@ -40,7 +40,11 @@
 
 - **(4)** In this section, **impaired credit adjustment** means,—
 
-  - **(a)** for a financial arrangement accounted for using the fair value method, the movement in fair value due to the decline in credit quality of the arrangement:
+  - **(a)** for a financial arrangement accounted for under the fair value method, a movement in fair value—
+
+    - **(i)** through a decline in the credit quality of the arrangement; or
+
+    - **(ii)** through an improvement in the credit quality of the arrangement to the extent to which it offsets earlier movements in fair value described in subparagraph (i):
 
   - **(b)** for a financial arrangement not accounted for using the fair value method, credit impairment adjustments made under IFRSs.
 
@@ -54,5 +58,6 @@
 - Section EW 15C(2B)﻿(b): substituted (with effect on 1 April 2007), on 29 August 2011, by section 200(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EW 15C(3)﻿(a): substituted (with effect on 1 April 2007), on 6 October 2009, by section 781(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15C(3)﻿(ab): inserted (with effect on 1 April 2007), on 6 October 2009, by section 781(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15C(4)﻿(a): replaced (with effect on 1 April 2007), on 31 March 2023, by section 221(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section EW 15C list of defined terms *derivative instrument*: inserted (with effect on 1 April 2007), on 6 October 2009, by section 781(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15C list of defined terms *NZIAS 23*: inserted (with effect on 1 April 2007), on 6 October 2009, by section 781(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

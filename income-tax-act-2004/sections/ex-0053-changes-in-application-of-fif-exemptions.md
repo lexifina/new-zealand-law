@@ -46,7 +46,7 @@
 
     - **(i)** the interest ceases to be an attributing interest in a FIF because 1 of the exemptions in sections EX 32 to EX 37 starts to apply; or
 
-    - **(ii)** the person ceases having FIF income or loss from the interest because they dispose of an attributing interest in a FIF and fall below the $50,000 threshold in sections CQ 5(1)﻿(d) or (db)(When FIF income arises) and DN 6(1)﻿(d) or (db) (When FIF loss arises).
+    - **(ii)** the person ceases having FIF income or loss from the interest because they dispose of an attributing interest in a FIF and fall below the $50,000 threshold in sections CQ 5(1)﻿(d) or (db) (When FIF income arises) and DN 6(1)﻿(d) or (db) (When FIF loss arises).
 
 ### Market value for cost-based methods
 
