@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a local authority or a public authority makes a payment to a person for a business that the person carries on; and
+  - **(a)** a local authority, a public authority, or a public purpose Crown-controlled company makes a payment to a person for a business that the person carries on; and
 
   - **(b)** the payment—
 
@@ -50,11 +50,12 @@
 
 - **(5)** This section does not apply to an RDTI transition support payment.
 
-*Defined in this Act: amount, business, deduction, depreciation loss, excluded income, grant-related suspensory loan, local authority, pay, public authority*
+*Defined in this Act: amount, business, deduction, depreciation loss, excluded income, grant-related suspensory loan, local authority, pay, public authority, public purpose Crown-controlled company*
 
 ## History
 
 - Section CX 47(1)﻿(a): substituted (with effect on 1 October 2010), on 21 December 2010, by section 35(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CX 47(1)﻿(a): amended (with effect on 18 March 2019), on 31 March 2023, by section 30(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CX 47(1)﻿(b): substituted (with effect on 1 October 2010), on 21 December 2010, by section 35(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CX 47(1)﻿(c): substituted (with effect on 1 October 2010), on 21 December 2010, by section 35(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CX 47(1)﻿(d): substituted (with effect on 1 October 2010), on 21 December 2010, by section 35(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -66,3 +67,4 @@
 - Section CX 47(5) heading: inserted (with effect on 1 April 2019), on 30 March 2022, by section 60(1) (and see section 60(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CX 47(5): inserted (with effect on 1 April 2019), on 30 March 2022, by section 60(1) (and see section 60(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CX 47 list of defined terms *large budget screen production grant*: repealed (with effect on 1 October 2009), on 6 October 2009, by section 52(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CX 47 list of defined terms *public purpose Crown-controlled company*: inserted (with effect on 18 March 2019), on 31 March 2023, by section 30(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

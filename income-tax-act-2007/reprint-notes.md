@@ -21,6 +21,11 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5):
+Part 2
+
+Tax Administration (Extension of Period of Relief for Certain Disposals of Trading Stock) Order 2023
+
 Plant Variety Rights Act 2022 (2022 No 61): section 159
 
 Data and Statistics Act 2022 (2022 No 39): section 107(1)

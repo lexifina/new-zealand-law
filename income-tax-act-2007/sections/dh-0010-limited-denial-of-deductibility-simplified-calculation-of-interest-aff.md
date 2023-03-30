@@ -48,10 +48,11 @@
 
   - **(d)** *unrelated advances* is the total amount of the loan that is not a grandparented transitional loan in the period between the start date and the balance time:
 
-  - **(e)** *unrelated repayments* is the total amount of the loan repayments applied under section DH 7(4) against the notional loan principal in the period between the start date and the balance time.
+  - **(e)** *unrelated repayments* is the total amount of the loan repayments applied under section DH 7(4), other than against the notional loan principal, in the period between the start date and the balance time.
 
 *Defined in this Act: disallowed residential property, interest, loan*
 
 ## History
 
 - Section DH 10: inserted (with effect on 27 March 2021), on 30 March 2022, by section 75 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section DH 10(6)﻿(e): amended (with effect on 27 March 2021), on 31 March 2023, by section 46 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

@@ -6,7 +6,7 @@
 
   - **(a)** the company has an asset to which this subpart applies; and
 
-  - **(b)** the company incurs interest expenditure for the income year that is not for disallowed residential property nor to acquire an ownership interest in, or become a beneficiary of, an interposed residential property holder.
+  - **(b)** the company incurs interest expenditure for the income year.
 
 ### Determining values and deductions
 
@@ -134,12 +134,12 @@
 > The remaining interest expenditure of $4,000 is not subject to apportionment under subpart DG and is allowed as a deduction under section DB 7 (section DG 11(6B)–(6D)).
 > The formula is $10,000−$6,000 = $4,000.
 
-*Defined in this Act: adjusted tax value, amount, asset, asset value, associated person, beneficiary, close company, cost, debt value, deduction, income, disallowed residential property, income year, interest, interposed residential property holder, interest expenditure, land, market value, net asset balance, pay*
+*Defined in this Act: adjusted tax value, amount, asset, asset value, associated person, close company, cost, debt value, deduction, income, income year, interest, interest expenditure, land, market value, net asset balance, pay*
 
 ## History
 
 - Section DG 11: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section DG 11(1)﻿(b): replaced (with effect on 27 March 2021), on 30 March 2022, by section 73(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section DG 11(1)﻿(b): replaced (with effect on 27 March 2021), on 31 March 2023, by section 42(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section DG 11(3): replaced (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 24 February 2016, by section 103(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DG 11(3B) heading: inserted (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 24 February 2016, by section 103(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DG 11(3B): inserted (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 24 February 2016, by section 103(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -160,6 +160,6 @@
 - Section DG 11(8B)﻿(c): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section DG 11(8B)﻿(c)﻿(i): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section DG 11 example: replaced (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 24 February 2016, by section 103(7) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section DG 11 list of defined terms *beneficiary*: inserted (with effect on 27 March 2021), on 30 March 2022, by section 73(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section DG 11 list of defined terms *disallowed residential property*: inserted (with effect on 27 March 2021), on 30 March 2022, by section 73(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section DG 11 list of defined terms *interposed residential property holder*: inserted (with effect on 27 March 2021), on 30 March 2022, by section 73(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section DG 11 list of defined terms *beneficiary*: repealed (with effect on 27 March 2021), on 31 March 2023, by section 42(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section DG 11 list of defined terms *disallowed residential property*: repealed (with effect on 27 March 2021), on 31 March 2023, by section 42(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section DG 11 list of defined terms *interposed residential property holder*: repealed (with effect on 27 March 2021), on 31 March 2023, by section 42(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

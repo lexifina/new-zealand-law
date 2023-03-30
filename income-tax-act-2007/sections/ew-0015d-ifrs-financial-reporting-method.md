@@ -35,7 +35,11 @@
 
 - **(3)** For the purposes of this section, **impaired credit adjustment** means—
 
-  - **(a)** for a financial arrangement accounted for under the fair value method, the movement in fair value through the decline in credit quality of the arrangement:
+  - **(a)** for a financial arrangement accounted for under the fair value method, a movement in fair value—
+
+    - **(i)** through a decline in the credit quality of the arrangement; or
+
+    - **(ii)** through an improvement in the credit quality of the arrangement to the extent to which it offsets earlier movements in fair value described in subparagraph (i):
 
   - **(b)** for a financial arrangement not accounted for under the fair value method, credit impairment adjustments made under IFRSs.
 
@@ -55,6 +59,7 @@
 - Section EW 15D(2B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 135(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15D(2B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 135(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15D(2B)﻿(b): replaced (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the *first income year*) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by section 76(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 15D(3)﻿(a): replaced (with effect on 1 April 2008), on 31 March 2023, by section 54 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section EW 15D list of defined terms *derivative instrument*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 135(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15D list of defined terms *foreign ASAP*: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the *first income year*) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by section 76(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EW 15D list of defined terms *FX hedge*: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the *first income year*) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by section 76(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

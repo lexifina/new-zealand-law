@@ -100,7 +100,7 @@
 
     - **(i)** consist of fixed-rate foreign equities, or financial arrangements providing funds to a person; and
 
-    - **(ii)** are denominated in New Zealand dollars or, under IFRS 9, are hedged items having a value in New Zealand dollars governed by a hedging instrument that is highly effective:
+    - **(ii)** are denominated in New Zealand dollars or are assets having a value in New Zealand dollars that is governed by 1 or more related financial arrangements that remove 80% to 125% of foreign currency risk for the assets and are entered with the sole purpose and net effect of offsetting exposure to foreign currency exchange rate movement in the value of the assets:
 
   - **(cb)** an interest in a non-resident if—
 
@@ -108,7 +108,7 @@
 
     - **(ii)** the non-resident is not listed on a recognised exchange or is listed on a recognised exchange but is a foreign PIE equivalent, ignoring section HL 10(4) (Further eligibility requirements relating to investments) for the purposes of this subparagraph; and
 
-    - **(iii)** the interest is, under IFRS 9, a hedged item having a value in New Zealand dollars governed by a hedging instrument that is highly effective:
+    - **(iii)** the interest has a value in New Zealand dollars that is governed by 1 or more related financial arrangements that remove 80% to 125% of foreign currency risk for the interest and are entered with the sole purpose and net effect of offsetting exposure to foreign currency exchange rate movement in the value of the interest:
 
   - **(d)** a share that involves an obligation—
 
@@ -172,11 +172,11 @@
 - Section EX 46(10)﻿(a): amended, on 29 March 2018 (with effect on 30 June 2009), by section 88(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 46(10)﻿(c): substituted, on 1 April 2008, by section 392(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 46(10)﻿(c)﻿(i): amended (with effect on 1 April 2009), on 7 December 2009, by section 30 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section EX 46(10)﻿(c)﻿(ii): amended, on 26 June 2019, by section 80 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EX 46(10)﻿(c)﻿(ii): replaced (with effect on 26 June 2019), on 31 March 2023, by section 61(a) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section EX 46(10)﻿(cb): inserted (with effect on 1 April 2009), on 6 October 2009, by section 173(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(10)﻿(cb)﻿(i): amended (with effect on 1 April 2009), on 7 December 2009, by section 30 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 46(10)﻿(cb)﻿(ii): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 173(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 46(10)﻿(cb)﻿(iii): amended, on 26 June 2019, by section 80 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EX 46(10)﻿(cb)﻿(iii): replaced (with effect on 26 June 2019), on 31 March 2023, by section 61(b) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section EX 46(10)﻿(db): inserted, on 1 July 2018, by section 15(2) (and see section 15(4) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 46(11) heading: amended, on 1 April 2008, by section 392(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 46(11): amended (with effect on 1 April 2008), on 30 June 2014, by section 94 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

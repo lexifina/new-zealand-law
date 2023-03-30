@@ -9,6 +9,10 @@
 
   - **(b)** a person’s disposal of an estate or interest in residential land that the person acquired as the result of the completion of a land development or subdivision, if before 29 March 2018 the person entered into the agreement under which they acquired the estate or interest upon the completion of the land development or subdivision.
 
+### When this section does not apply
+
+- **(1B)** This section does not apply to a person’s disposal of residential land if the land meets the requirements of section CB 6AB, CB 6AC, CB 6AE, or FB 3A (which relate to residential land), and the transferor first acquired an estate or interest in the land before 29 March 2018.
+
 ### Disposal within 5 years
 
 - **(2)** An amount that a person derives from disposing of residential land is income of the person, if the bright-line date for the residential land is within 5 years of—
@@ -43,15 +47,15 @@
 
 ### Joint tenancy converted to tenancy in common
 
-- **(5B)** Despite subsection (2), for residential land transferred in the case and to the extent to which the residential land is held as a tenant in common in a share equal to all joint owners, acquired subsequent to, and to the extent to which it was previously being held as a joint tenant nominally in the same share equal to the same joint owners, an amount that a person derives from disposing of the residential land is income of the person if the bright-line disposal date for the residential land is within 5 years of the date (the *bright-line acquisition date*) that the joint tenancy was acquired.
+- **(5B)** Despite subsection (2), for residential land transferred in the case and to the extent to which the residential land is held as a tenant in common in a share equal to all joint owners, converted subsequent to, and to the extent to which it was previously being held as a joint tenant nominally in the same share equal to the same joint owners, an amount that a person derives from disposing of the residential land is income of the person if the bright-line disposal date for the residential land is within 5 years of the date (the *bright-line acquisition date*) that was the person’s bright-line acquisition date for the land prior to the conversion.
 
 ### Tenancy in common converted to joint tenancy
 
-- **(5C)** Despite subsection (2), for residential land transferred in the case and to the extent to which the residential land is held as a joint tenant nominally in a share equal to all joint owners, acquired subsequent to, and to the extent to which it was previously being held as a tenant in common in the same share equal to the same joint owners, an amount that a person derives from disposing of the residential land is income of the person if the bright-line disposal date for the residential land is within 5 years of the date (the *bright-line acquisition date*) that the tenancy in common was acquired.
+- **(5C)** Despite subsection (2), for residential land transferred in the case and to the extent to which the residential land is held as a joint tenant nominally in a share equal to all joint owners, converted subsequent to, and to the extent to which it was previously being held as a tenant in common in the same share equal to the same joint owners, an amount that a person derives from disposing of the residential land is income of the person if the bright-line disposal date for the residential land is within 5 years of the date (the *bright-line acquisition date*) that was the person’s bright-line acquisition date for the land prior to the conversion.
 
-### Dividing from and merging with pre-existing land
+### Land-owning person
 
-- **(5D)** To the extent to which land (*land A*) is either transferred by a person and, before transfer from them, was part of other land (*pre-existing land*) that a person owned, or is transferred to a person and, after transfer to them, merges with other land (also *pre-existing land*) that the person owns, an instrument of transfer for the transfer is treated as not being for the pre-existing land.
+- **(5D)** In the case and to the extent to which a person who owns land (*pre-existing land*) has more land transferred to them (the *transfer land*) or transfers part of their pre-existing land (also, the *transfer land*), the instrument of transfer for the transfer land is for the transfer land only and is treated as not being for the pre-existing land, for the purposes of the definition of *bright-line acquisition date*.
 
 ### Beginning of 5-year period for transfers by registration if trustees change
 
@@ -83,7 +87,7 @@
 
 ### Exception: disposal of land by executor, administrator, or beneficiary
 
-- **(7)** This section does not apply to an amount that an executor or administrator described in section FC 1(1)﻿(a) (Disposals to which this subpart applies), or a beneficiary described in section FC 1(1)﻿(b), derives from disposing of residential land that was transferred to them on the death of a person.
+- **(7)** This section does not apply to an amount that an executor or administrator described in section FC 1(1)﻿(a) (Disposals to which this subpart applies), or a beneficiary described in section FC 1(1)﻿(b), derives from disposing of residential land that was transferred to them on the death of a person (*see also*: section FC 9 (Residential land transferred to executor, administrator, or beneficiary on death of person).
 
 ### Relationship with subject matter
 
@@ -98,6 +102,8 @@
 ## History
 
 - Section CZ 39: inserted (with effect on 27 March 2021), on 30 March 2021, by section 26 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CZ 39(1B) heading: inserted (with effect on 27 March 2021), on 31 March 2023, by section 35(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CZ 39(1B): inserted (with effect on 27 March 2021), on 31 March 2023, by section 35(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CZ 39(2)﻿(a): amended (with effect on 27 March 2021), on 30 March 2022, by section 61(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CZ 39(2)﻿(b): amended (with effect on 27 March 2021), on 30 March 2022, by section 61(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CZ 39(3)﻿(a): amended (with effect on 27 March 2021), on 30 March 2022, by section 61(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
@@ -106,14 +112,19 @@
 - Section CZ 39(5): amended (with effect on 27 March 2021), on 30 March 2022, by section 61(6) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CZ 39(5B) heading: inserted (with effect on 27 March 2021), on 30 March 2022, by section 61(7) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CZ 39(5B): inserted (with effect on 27 March 2021), on 30 March 2022, by section 61(7) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section CZ 39(5B): amended (with effect on 27 March 2021), on 31 March 2023, by section 35(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CZ 39(5B): amended (with effect on 27 March 2021), on 31 March 2023, by section 35(3) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CZ 39(5C) heading: inserted (with effect on 27 March 2021), on 30 March 2022, by section 61(7) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CZ 39(5C): inserted (with effect on 27 March 2021), on 30 March 2022, by section 61(7) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section CZ 39(5D) heading: inserted (with effect on 27 March 2021), on 30 March 2022, by section 61(7) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section CZ 39(5D): inserted (with effect on 27 March 2021), on 30 March 2022, by section 61(7) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section CZ 39(5C): amended (with effect on 27 March 2021), on 31 March 2023, by section 35(4) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CZ 39(5C): amended (with effect on 27 March 2021), on 31 March 2023, by section 35(5) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CZ 39(5D) heading: replaced (with effect on 27 March 2021), on 31 March 2023, by section 35(7) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CZ 39(5D): replaced (with effect on 27 March 2021), on 31 March 2023, by section 35(7) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CZ 39(6B) heading: inserted (with effect on 27 March 2021), on 30 March 2022, by section 61(8) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CZ 39(6B): inserted (with effect on 27 March 2021), on 30 March 2022, by section 61(8) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CZ 39(6C) heading: inserted (with effect on 27 March 2021), on 30 March 2022, by section 61(8) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CZ 39(6C): inserted (with effect on 27 March 2021), on 30 March 2022, by section 61(8) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CZ 39(6D) heading: inserted (with effect on 27 March 2021), on 30 March 2022, by section 61(8) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CZ 39(6D): inserted (with effect on 27 March 2021), on 30 March 2022, by section 61(8) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section CZ 39(7): amended (with effect on 27 March 2021), on 31 March 2023, by section 35(6) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CZ 39 list of defined terms *bright-line acquisition date*: inserted (with effect on 27 March 2021), on 30 March 2022, by section 61(9) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

@@ -63,7 +63,7 @@
 
 ### A definition
 
-- **(7)** In this section, and in sections CZ 40 and EL 9 (which relate to the main home exclusion), **principal settlor** means, for a trust, a settlor whose settlements for the trust are the greatest or greatest equal, by market value.
+- **(7)**
 
 *Defined in this Act: beneficiary, bright-line date, bright-line period, dispose, dwelling, exempt main home, exempt main home period limit, exempted predominant main home day, land, main home, main home person, person, principal settlor, residential land, settlement, settlor, trustee, year*
 
@@ -85,6 +85,8 @@
 - Section CB 16A(5)﻿(a): amended (with effect on 27 March 2021), on 30 March 2022, by section 49(4) (and see section 49(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CB 16A(6) heading: repealed (with effect on 27 March 2021), on 30 March 2022, pursuant to section 49(5) (and see section 49(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CB 16A(6): repealed (with effect on 27 March 2021), on 30 March 2022, by section 49(5) (and see section 49(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section CB 16A(7) heading: repealed (with effect on 27 March 2021), on 31 March 2023, pursuant to section 9 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 16A(7): repealed (with effect on 27 March 2021), on 31 March 2023, by section 9 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 16A list of defined terms *exempt main home*: inserted (with effect on 27 March 2021), on 30 March 2022, by section 49(6) (and see section 49(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CB 16A list of defined terms *exempt main home period limit*: inserted (with effect on 27 March 2021), on 30 March 2022, by section 49(6) (and see section 49(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CB 16A list of defined terms *exempted predominant main home day*: inserted (with effect on 27 March 2021), on 30 March 2022, by section 49(6) (and see section 49(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

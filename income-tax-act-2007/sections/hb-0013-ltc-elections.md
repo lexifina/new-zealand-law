@@ -46,7 +46,7 @@
 
 ### Valuation transfer
 
-- **(6)** An entity that ceases to be a company upon becoming an LTC is treated as having, as an LTC, the same status, intention, purpose, and tax book values it had as a company for its assets, liabilities, and associated legal rights and obligations.
+- **(6)** An entity that ceases to be a company upon becoming an LTC is treated as having, as an LTC, the same status, intention, purpose, and tax book timings and values it had as a company for its assets, liabilities, and associated legal rights and obligations.
 
 *Defined in this Act: Commissioner, company, director, income year, look-through company, look-through interest, notice, qualifying company, return of income*
 
@@ -57,3 +57,4 @@
 - Section HB 13(5): amended (with effect on 1 April 2011), on 2 November 2012, by section 81 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HB 13(6) heading: inserted (with effect on 1 April 2011), on 30 March 2017, by section 132 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HB 13(6): inserted (with effect on 1 April 2011), on 30 March 2017, by section 132 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HB 13(6): amended (with effect on 1 April 2011), on 31 March 2023, by section 76 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

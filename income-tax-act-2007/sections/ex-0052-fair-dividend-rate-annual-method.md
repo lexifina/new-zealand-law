@@ -26,15 +26,13 @@
 
 ### Opening value
 
-- **(5)** *Opening value* is the total of the market values of the FDR interests that—
+- **(5)** *Opening value* is the total of the market values of the FDR interests held by the person at the start of the income year that are not, at the start of the income year, included in a direct income interest of 10% or more in a FIF that, at the start of the income year,—
 
-  - **(a)** the person holds at the start of the income year; and
+  - **(a)** meets the requirements of section EX 35(b)﻿(i) to (iii); and
 
-  - **(b)** are not, at the beginning of the income year, included in a direct income interest of 10% or more in a FIF that, at the beginning of the year,—
+  - **(b)** does not have its liability for income tax reduced by an exemption, allowance, or relief referred to in section EX 35(c)﻿(i) or (ii); and
 
-    - **(i)** meets the requirements of section EX 35(b)﻿(i) to (iii); and
-
-    - **(ii)** does not have its liability for income tax reduced by an exemption, allowance, or relief referred to in section EX 35(c)﻿(i) or (ii).
+  - **(c)** is not a unit trust or is a unit trust subject under Australian law to income tax on its income in the same way as a company.
 
 ### Exclusion for certain managed funds
 
@@ -140,10 +138,7 @@
 - Section EX 52(1)﻿(c): inserted, on 1 April 2016 (applying for the 2016–17 and later income years), by section 150(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 52(2): substituted (with effect on 1 April 2008), on 6 October 2009, by section 177(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(2): amended, on 1 April 2016 (applying for the 2016–17 and later income years), by section 150(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section EX 52(5): amended (with effect on 1 April 2008), on 6 October 2009, by section 177(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 52(5): amended, on 1 April 2008, by section 394(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 52(5)﻿(a): added, on 1 April 2008, by section 394(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 52(5)﻿(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 37(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 52(5): replaced (with effect on 1 July 2014), on 31 March 2023, by section 62(1) (and see section 62(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section EX 52(5B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(5B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(5B)﻿(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 177(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -632,6 +632,7 @@
 - [Section CW 2: Forestry encouragement agreements](sections/cw-0002-forestry-encouragement-agreements.md)
 - [Section CW 3: Forestry companies and Maori investment companies](sections/cw-0003-forestry-companies-and-maori-investment-companies.md)
 - [Section CW 3B: Pre-1990 forest land units: emissions trading scheme](sections/cw-0003b-pre-1990-forest-land-units-emissions-trading-scheme.md) *(repealed)*
+- [Section CW 3C: Certain subdivisions of land](sections/cw-0003c-certain-subdivisions-of-land.md)
 
 *Income from holding property (excluding equity)*
 
@@ -960,13 +961,16 @@
 - [Section CZ 22: Geothermal wells between 31 March 2003 and 17 May 2006](sections/cz-0022-geothermal-wells-between-31-march-2003-and-17-may-2006.md)
 - [Section CZ 23: Insurance or compensation for buildings replaced as revenue account property affected by Canterbury earthquakes](sections/cz-0023-insurance-or-compensation-for-buildings-replaced-as-revenue-account-pr.md) *(repealed)*
 - [Section CZ 23: Employee benefits for Canterbury earthquake relief: exempt income](sections/cz-0023-employee-benefits-for-canterbury-earthquake-relief-exempt-income.md)
+- [Section CZ 23B: Employee benefits for North Island flooding events: exempt income](sections/cz-0023b-employee-benefits-for-north-island-flooding-events-exempt-income.md)
 - [Section CZ 24: Employee benefits for Canterbury earthquake relief: not fringe benefits](sections/cz-0024-employee-benefits-for-canterbury-earthquake-relief-not-fringe-benefits.md)
+- [Section CZ 24B: Employee benefits for North Island flooding events relief: not fringe benefits](sections/cz-0024b-employee-benefits-for-north-island-flooding-events-relief-not-fringe-b.md)
 - [Section CZ 25: Land and buildings as revenue account property affected by Canterbury earthquakes and replaced—insurance or compensation, Government purchase](sections/cz-0025-land-and-buildings-as-revenue-account-property-affected-by-canterbury.md)
 - [Section CZ 25B: Land and buildings as revenue account property affected by Hurunui/Kaikōura earthquakes and replaced—insurance or compensation](sections/cz-0025b-land-and-buildings-as-revenue-account-property-affected-by-hurunui-kai.md)
 - [Section CZ 26: Land and buildings affected by Canterbury earthquakes—sections CB 9 to CB 11 and CB 14 overridden for Crown purchases](sections/cz-0026-land-and-buildings-affected-by-canterbury-earthquakessections-cb-9-to.md)
 - [Section CZ 27: Prior bad debt deductions clawback](sections/cz-0027-prior-bad-debt-deductions-clawback.md)
 - [Section CZ 28: Transitional provision for mineral mining: previously appropriated mining expenditure](sections/cz-0028-transitional-provision-for-mineral-mining-previously-appropriated-mini.md)
 - [Section CZ 29: Accommodation expenditure: Canterbury earthquake relief](sections/cz-0029-accommodation-expenditure-canterbury-earthquake-relief.md)
+- [Section CZ 29B: Accommodation expenditure: North Island flooding events](sections/cz-0029b-accommodation-expenditure-north-island-flooding-events.md)
 - [Section CZ 30: Transitional provision: application of certain accommodation provisions](sections/cz-0030-transitional-provision-application-of-certain-accommodation-provisions.md)
 - [Section CZ 31: Accommodation expenditure: New Zealand Defence Force](sections/cz-0031-accommodation-expenditure-new-zealand-defence-force.md)
 - [Section CZ 32: Treatment of certain petroleum storage facilities](sections/cz-0032-treatment-of-certain-petroleum-storage-facilities.md)
@@ -1018,6 +1022,8 @@
 > Heading: added (with effect on 20 May 2010), on 28 May 2010 (applying for capital contributions derived after 20 May 2010), by section 76(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 > Heading: inserted (with effect on 1 April 2020), on 30 March 2021, by section 32(1) (and see section 32(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+> Heading: inserted (with effect on 1 April 2008), on 31 March 2023, by section 38(1) (and see section 38(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 
 *Taxes and other amounts*
@@ -1193,6 +1199,10 @@
 - [Section DB 66: Feasibility expenditure: spread deduction](sections/db-0066-feasibility-expenditure-spread-deduction.md)
 - [Section DB 67: Feasibility expenditure: immediate deduction](sections/db-0067-feasibility-expenditure-immediate-deduction.md)
 
+*Utilities distribution assets*
+
+- [Section DB 68: Amounts paid for utilities distribution assets](sections/db-0068-amounts-paid-for-utilities-distribution-assets.md)
+
 #### Subpart DC: Employee or contractor expenditure
 
 - [Section DC 1: Lump sum payments on retirement](sections/dc-0001-lump-sum-payments-on-retirement.md)
@@ -1330,7 +1340,7 @@
 - [Section DH 6: Interposed residential property percentage](sections/dh-0006-interposed-residential-property-percentage.md)
 - [Section DH 7: Grandparented residential interest](sections/dh-0007-grandparented-residential-interest.md)
 - [Section DH 8: Deduction not allowed](sections/dh-0008-deduction-not-allowed.md)
-- [Section DH 9: Exception to limited denial of deductions: loans denominated in foreign currencies](sections/dh-0009-exception-to-limited-denial-of-deductions-loans-denominated-in-foreign.md)
+- [Section DH 9: Exception to limited denial of deductions: loans denominated in foreign currencies](sections/dh-0009-exception-to-limited-denial-of-deductions-loans-denominated-in-foreign.md) *(repealed)*
 - [Section DH 10: Limited denial of deductibility: simplified calculation of interest affected](sections/dh-0010-limited-denial-of-deductibility-simplified-calculation-of-interest-aff.md)
 - [Section DH 11: Denied amounts: treatment upon disposal of disallowed residential property](sections/dh-0011-denied-amounts-treatment-upon-disposal-of-disallowed-residential-prope.md)
 - [Section DH 12: Valuation](sections/dh-0012-valuation.md)
@@ -3106,7 +3116,8 @@
 #### Subpart FL: Emigration of resident companies
 
 - [Section FL 1: What this subpart does](sections/fl-0001-what-this-subpart-does.md)
-- [Section FL 2: Treatment of emigrating companies and their shareholders](sections/fl-0002-treatment-of-emigrating-companies-and-their-shareholders.md)
+- [Section FL 2: Treatment of companies that become non-resident and their shareholders](sections/fl-0002-treatment-of-companies-that-become-non-resident-and-their-shareholders.md)
+- [Section FL 3: Treatment of companies that start being treated as non-resident and their shareholders](sections/fl-0003-treatment-of-companies-that-start-being-treated-as-non-resident-and-th.md)
 
 #### Subpart FM: Consolidated groups of companies
 
@@ -4009,7 +4020,7 @@
 - [Section HM 37: When income cannot be attributed](sections/hm-0037-when-income-cannot-be-attributed.md)
 - [Section HM 38: When superannuation fund investor has conditional entitlement](sections/hm-0038-when-superannuation-fund-investor-has-conditional-entitlement.md)
 - [Section HM 39: New investors in existing investor classes](sections/hm-0039-new-investors-in-existing-investor-classes.md)
-- [Section HM 40: Deductions for attributed PIE losses for zero-rated and exiting investors](sections/hm-0040-deductions-for-attributed-pie-losses-for-zero-rated-and-exiting-invest.md)
+- [Section HM 40: Deductions for attributed PIE losses for zero-rated and exiting investors equal to amount attributed](sections/hm-0040-deductions-for-attributed-pie-losses-for-zero-rated-and-exiting-invest.md)
 
 *Calculating and paying tax liability*
 
@@ -4180,6 +4191,7 @@
 
 - [Section IB 1: Purpose](sections/ib-0001-purpose.md)
 - [Section IB 2: Meaning of ownership continuity breach](sections/ib-0002-meaning-of-ownership-continuity-breach.md)
+- [Section IB 2B: When subsequent ownership continuity breach regarded as occurring](sections/ib-0002b-when-subsequent-ownership-continuity-breach-regarded-as-occurring.md)
 - [Section IB 3: When tax loss components of companies carried forward despite ownership continuity breach](sections/ib-0003-when-tax-loss-components-of-companies-carried-forward-despite-ownershi.md)
 - [Section IB 4: Business continuity period](sections/ib-0004-business-continuity-period.md)
 - [Section IB 5: When group companies treated as single company](sections/ib-0005-when-group-companies-treated-as-single-company.md)
@@ -4198,7 +4210,7 @@
 
 - [Section IC 5: Company B using company A’s tax loss](sections/ic-0005-company-b-using-company-as-tax-loss.md)
 - [Section IC 6: Common ownership for period](sections/ic-0006-common-ownership-for-period.md)
-- [Section IC 7: Residence of company A](sections/ic-0007-residence-of-company-a.md)
+- [Section IC 7: Place of incorporation or carrying on business](sections/ic-0007-place-of-incorporation-or-carrying-on-business.md)
 - [Section IC 8: Limitations on amounts used](sections/ic-0008-limitations-on-amounts-used.md)
 - [Section IC 9: Date for payment and notice to Commissioner](sections/ic-0009-date-for-payment-and-notice-to-commissioner.md)
 - [Section IC 10: When companies have different balance dates](sections/ic-0010-when-companies-have-different-balance-dates.md)
@@ -4298,6 +4310,7 @@
 - [Section IZ 5: Companies’ tax losses for tax years before 1991–92 tax year](sections/iz-0005-companies-tax-losses-for-tax-years-before-199192-tax-year.md)
 - [Section IZ 6: Companies’ tax losses for 1990–91 and 1991–92 tax years](sections/iz-0006-companies-tax-losses-for-199091-and-199192-tax-years.md)
 - [Section IZ 7: Grouping tax losses for tax years before 1981–82 and between 1981–82 and 1991–92](sections/iz-0007-grouping-tax-losses-for-tax-years-before-198182-and-between-198182-and.md)
+- [Section IZ 7B: Grouping tax losses for commonality periods starting before 15 March 2017 for tax years after 1990–91](sections/iz-0007b-grouping-tax-losses-for-commonality-periods-starting-before-15-march-2.md)
 - [Section IZ 8: Election to use net loss for 2019–20 or 2020–21 year as tax loss in preceding year](sections/iz-0008-election-to-use-net-loss-for-201920-or-202021-year-as-tax-loss-in-prec.md)
 
 ### Part L: Tax credits and other credits
@@ -4886,7 +4899,7 @@
 *Introductory provisions*
 
 - [Section OB 1: General rules for companies with imputation credit accounts](sections/ob-0001-general-rules-for-companies-with-imputation-credit-accounts.md)
-- [Section OB 2: Australian companies choosing to have imputation credit accounts](sections/ob-0002-australian-companies-choosing-to-have-imputation-credit-accounts.md)
+- [Section OB 2: Australian companies with imputation credit accounts](sections/ob-0002-australian-companies-with-imputation-credit-accounts.md)
 - [Section OB 3: Imputation credit accounts](sections/ob-0003-imputation-credit-accounts.md)
 - [Section OB 3B: General rule for life insurer's policyholder base](sections/ob-0003b-general-rule-for-life-insurer-s-policyholder-base.md)
 
@@ -4917,6 +4930,7 @@
 - [Section OB 21: ICA balance of Maori authority credit account](sections/ob-0021-ica-balance-of-maori-authority-credit-account.md)
 - [Section OB 22: ICA replacement payment to company under share-lending arrangement](sections/ob-0022-ica-replacement-payment-to-company-under-share-lending-arrangement.md)
 - [Section OB 23: ICA credit transfer to company](sections/ob-0023-ica-credit-transfer-to-company.md)
+- [Section OB 23B: ICA transfer from consolidated imputation group to departing member for unused tax payment](sections/ob-0023b-ica-transfer-from-consolidated-imputation-group-to-departing-member-fo.md)
 - [Section OB 24: ICA credit on resident’s restricted amalgamation](sections/ob-0024-ica-credit-on-residents-restricted-amalgamation.md)
 - [Section OB 25: ICA reversal of tax advantage arrangement](sections/ob-0025-ica-reversal-of-tax-advantage-arrangement.md)
 - [Section OB 26: ICA elimination of double debit](sections/ob-0026-ica-elimination-of-double-debit.md)
@@ -5448,6 +5462,10 @@
 
 > Table O20 row 12: repealed (with effect on 30 June 2009), on 6 October 2009, by section 460(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+> Table O20 row 15B: inserted (with effect on 1 April 2021), on 31 March 2023, by section 98(1) (and see section 98(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+
+> Table O20 row 15C: inserted (with effect on 1 April 2021), on 31 March 2023, by section 98(1) (and see section 98(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+
 > Table O20 row 16: amended (with effect on 1 April 2008), on 7 December 2009, by section 96 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 > Table O20 row 18: substituted, on 1 July 2010, by section 460(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -5538,6 +5556,7 @@
 - [Section OP 14: Consolidated ICA payment of FDP](sections/op-0014-consolidated-ica-payment-of-fdp.md) *(repealed)*
 - [Section OP 15: Consolidated ICA replacement payment to company under share-lending arrangement](sections/op-0015-consolidated-ica-replacement-payment-to-company-under-share-lending-ar.md)
 - [Section OP 16: Consolidated ICA credit transfer to company](sections/op-0016-consolidated-ica-credit-transfer-to-company.md)
+- [Section OP 16B: Consolidated ICA credit transfer to departing consolidated imputation group for unused tax payment](sections/op-0016b-consolidated-ica-credit-transfer-to-departing-consolidated-imputation.md)
 - [Section OP 17: Consolidated ICA resident withholding tax withheld](sections/op-0017-consolidated-ica-resident-withholding-tax-withheld.md)
 - [Section OP 18: Consolidated ICA transfer from group company’s FDP account](sections/op-0018-consolidated-ica-transfer-from-group-companys-fdp-account.md) *(repealed)*
 - [Section OP 19: Consolidated ICA transfer from group’s FDP account](sections/op-0019-consolidated-ica-transfer-from-groups-fdp-account.md) *(repealed)*
@@ -5567,6 +5586,8 @@
 - [Section OP 39: Consolidated ICA replacement payment by company under share-lending arrangement](sections/op-0039-consolidated-ica-replacement-payment-by-company-under-share-lending-ar.md)
 - [Section OP 40: Consolidated ICA returning share transfer](sections/op-0040-consolidated-ica-returning-share-transfer.md)
 - [Section OP 41: Consolidated ICA credit transfer by company](sections/op-0041-consolidated-ica-credit-transfer-by-company.md)
+- [Section OP 41B: Consolidated ICA debit for unused tax payment of departing member](sections/op-0041b-consolidated-ica-debit-for-unused-tax-payment-of-departing-member.md)
+- [Section OP 41C: Consolidated ICA debit for unused tax payment of departing part of group](sections/op-0041c-consolidated-ica-debit-for-unused-tax-payment-of-departing-part-of-gro.md)
 - [Section OP 42: Consolidated ICA debit for loss of shareholder continuity](sections/op-0042-consolidated-ica-debit-for-loss-of-shareholder-continuity.md)
 - [Section OP 43: Consolidated ICA breach of imputation ratio](sections/op-0043-consolidated-ica-breach-of-imputation-ratio.md)
 - [Section OP 44: Consolidated ICA debit for policyholder base imputation credits](sections/op-0044-consolidated-ica-debit-for-policyholder-base-imputation-credits.md)
@@ -6116,6 +6137,7 @@
 - [Section RF 10: Non-cash dividends](sections/rf-0010-non-cash-dividends.md)
 - [Section RF 11: Dividends paid to companies associated with non-residents](sections/rf-0011-dividends-paid-to-companies-associated-with-non-residents.md)
 - [Section RF 11B: Dividends paid by companies in certain situations](sections/rf-0011b-dividends-paid-by-companies-in-certain-situations.md)
+- [Section RF 11BB: Certain dividends paid to dual resident companies](sections/rf-0011bb-certain-dividends-paid-to-dual-resident-companies.md)
 - [Section RF 11C: Interest paid by non-resident companies to non-residents](sections/rf-0011c-interest-paid-by-non-resident-companies-to-non-residents.md)
 - [Section RF 12: Interest paid by approved issuers or transitional residents](sections/rf-0012-interest-paid-by-approved-issuers-or-transitional-residents.md)
 - [Section RF 12B: Interest derived jointly with residents](sections/rf-0012b-interest-derived-jointly-with-residents.md)

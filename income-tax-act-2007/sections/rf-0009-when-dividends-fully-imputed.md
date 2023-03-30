@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of sections RF 8, RF 10, and RF 11B to determine the extent to which a dividend is fully imputed.
+- **(1)** This section applies for the purposes of sections RF 8, RF 10, RF 11B, and RF 11BB to determine the extent to which a dividend is fully imputed.
 
 ### Fully imputed
 
@@ -41,6 +41,7 @@
 ## History
 
 - Section RF 9 heading: amended, on 1 April 2017, by section 276(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RF 9(1): amended (with effect on 30 August 2022), on 31 March 2023, by section 110 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section RF 9(1): amended, on 1 April 2017, by section 276(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RF 9(1): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 129(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RF 9(1): amended, on 1 February 2010, by section 114 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

@@ -1,23 +1,30 @@
 # Section CB 6AC: Residential land transferred in relation to certain Māori family trusts
 
-### Transfer to trustee
+### Transfers to trusts
 
-- **(1)** If a Māori trustee holds land on a Māori rollover trust, the bright-line acquisition date for the land, when the Māori trustee disposes of it, is the bright-line acquisition date that the settlor had for the land before transfer to the Māori trustee.
-  The transfer to the trustee must be on or after 1 April 2022.
+- **(1)** The bright-line acquisition date for land, when a Māori trustee of a trust (*trust A*) disposes of the land, is the bright-line acquisition date that the transferors (the *transferors*) of the land to the Māori trustee had, if the transferors transfer the land to the Māori trustee on or after 1 April 2022 and—
 
-### Transfer to original settlor
+  - **(a)** trust A is a Māori rollover trust and the transferors are settlors and, at the time that the transferors transfer the land to the trustee, the transferors are beneficiaries of trust A:
 
-- **(2)** If a person (an *original settlor*) holds land that was transferred back to them from a Māori trustee of a trust that the original settlor originally settled, and the trust is a Māori rollover trust, the bright-line acquisition date for the land, when the original settlor disposes of it, is the bright-line acquisition date that the Māori trustee had for the land before transfer to the original settlor.
-  The transfer to the original settlor must be on or after 1 April 2022.
+  - **(b)** the transferors are Māori trustees of a trust (*trust B*) that is a Māori rollover trust, and, for trust A, all the beneficiaries are the same as for trust B, and trust A is also a Māori rollover trust.
 
-### Transfer to or from different capacity, proportionality
+### Transfers from trusts
 
-- **(3)** For the purposes of applying subsections (1) and (2) for a person who is a settlor in the case of subsection (1) or an original settlor in the case of subsection (2), the person may have a capacity other than settlor or original settlor (for example:
-  LTC owner), but in the case of an original settlor, subsection (2) does not apply unless the land transferred back to them from the relevant trustee is—
+- **(2)** When persons (the *transferees*) dispose of land that was transferred to them from a Māori trustee of a trust (*trust A*), the bright-line acquisition date for the land is the bright-line acquisition date that the Māori trustee of trust A had for the land, if the Māori trustee transfers the land to the transferees on or after 1 April 2022 and—
 
-  - **(a)** the same land that they originally settled and all other original settlors also get back their land; or
+  - **(a)** the transferees are settlors of trust A and had transferred the land to the Māori trustee; and
 
-  - **(b)** in part the same land that they originally settled if that part and all other transfers back to other original settlors are in the same proportions as in the original settlement.
+  - **(b)** the transferees acquire proportionally the same amount of land they had transferred to the Māori trustee and, at the time that the Māori trustee transfers the land to the transferees,—
+
+    - **(i)** the transferees are beneficiaries of trust A; and
+
+    - **(ii)** trust A is a Māori rollover trust; and
+
+    - **(iii)** the transferees are settlors of trust A.
+
+### Other capacities
+
+- **(3)** For the purposes of applying subsections (1)﻿(a) and (2), the transferors and transferees may have different capacities in relation to the different criteria in those subsections (*for example*: a transferee may be a settlor in their personal capacity and be a beneficiary as an LTC owner).
 
 ### Key term: Māori rollover trust
 
@@ -35,8 +42,15 @@
 
 ### Key term: Māori trustee
 
-- **(5)** **Māori trustee** means a trustee of a trust that is either a Maori authority, or eligible to elect to be a Maori authority, under section HF 2(3)﻿(e)﻿(i) (Who is eligible to be a Maori authority?).
+- **(5)** **Māori trustee** means a trustee of a trust that is either a Maori authority, or eligible to elect to be a Maori authority.
 
 ## History
 
 - Section CB 6AC: inserted (with effect on 27 March 2021), on 30 March 2022, by section 48(1) (and see section 48(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section CB 6AC(1) heading: replaced (with effect on 27 March 2021), on 31 March 2023, by section 8(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6AC(1): replaced (with effect on 27 March 2021), on 31 March 2023, by section 8(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6AC(2) heading: replaced (with effect on 27 March 2021), on 31 March 2023, by section 8(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6AC(2): replaced (with effect on 27 March 2021), on 31 March 2023, by section 8(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6AC(3) heading: replaced (with effect on 27 March 2021), on 31 March 2023, by section 8(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6AC(3): replaced (with effect on 27 March 2021), on 31 March 2023, by section 8(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6AC(5): amended (with effect on 27 March 2021), on 31 March 2023, by section 8(3) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

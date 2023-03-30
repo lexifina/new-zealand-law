@@ -4,7 +4,7 @@
 
 - **(1)** The amount of a dividend includes—
 
-  - **(a)** an imputation credit attached to the dividend:
+  - **(a)** an imputation credit attached to the dividend subject to any limitation to the imputation credit made under section LE 5 where the person is a beneficiary:
 
   - **(b)** an amount of RWT or NRWT, as applicable, withheld from or paid in relation to the dividend.
 
@@ -38,6 +38,7 @@
 
 - Section CD 15(1) heading: replaced, on 29 March 2018, by section 10(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 15(1): replaced, on 29 March 2018, by section 10(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 15(1)﻿(a): amended (with effect on 1 April 2008), on 31 March 2023, by section 12(1) (and see section 12(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CD 15(3B) heading: inserted, on 29 March 2018 (with effect on 1 April 2008), by section 10(2) (and see section 10(4) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 15(3B): inserted, on 29 March 2018 (with effect on 1 April 2008), by section 10(2) (and see section 10(4) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 15 list of defined terms *FDP credit*: repealed, on 1 April 2017, by section 17(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

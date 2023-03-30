@@ -9,7 +9,7 @@
   - **(b)** if the loan (the *underlying loan*) is for both disallowed residential property and property that is allowed property described in subsection (3)﻿(b), and the portion incurred for disallowed residential property cannot reasonably be determined, the portion of underlying interest calculated by reference to a notional loan principal (the *notional loan principal*) that the person is treated as having used to acquire, on 26 March 2021, the disallowed residential property to which the underlying loan relates.
     The initial notional loan principal is calculated using the formula in subsection (2) and the treatment of repayments is provided in subsection (4).
 
-### Grandparented residential interest: loan portion when tracing cannot reasonably be determined: initial notional loan balance
+### Grandparented residential interest: loan portion when tracing cannot reasonably be determined: initial notional loan principal
 
 - **(2)** For the purpose of subsection (1)﻿(b), the notional loan principal is calculated using the following formula, treating a negative amount as zero:
 
@@ -37,3 +37,4 @@
 ## History
 
 - Section DH 7: inserted (with effect on 27 March 2021), on 30 March 2022, by section 75 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section DH 7(2) heading: amended (with effect on 27 March 2021), on 31 March 2023, by section 44 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

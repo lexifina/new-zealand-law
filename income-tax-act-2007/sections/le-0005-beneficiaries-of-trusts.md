@@ -6,7 +6,7 @@
 
 ### Limitation on amount of credit
 
-- **(2)** The person’s credit is limited to an amount calculated using the formula—
+- **(2)** The person’s credit and imputation credit is limited to an amount calculated using the formula—
 
 > (person's distributions ÷ trust distributions)× (total beneficiary credits − person's supplementary dividend).
 
@@ -23,3 +23,7 @@
   - **(d)** **person’s supplementary dividend** is the total supplementary dividends for the tax year paid to the person in their capacity as beneficiary of the trust.
 
 *Defined in this Act: amount, distribution, dividend, imputation credit, pay, supplementary dividend, tax credit, tax year*
+
+## History
+
+- Section LE 5(2): amended (with effect on 1 April 2008), on 31 March 2023, by section 88(1) (and see section 88(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

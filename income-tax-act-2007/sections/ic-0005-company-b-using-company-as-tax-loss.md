@@ -6,7 +6,7 @@
 
   - **(a)** company A and company B have minimum common ownership for the relevant period as set out in sections IC 2(2) and IC 6; and
 
-  - **(b)** company A meets the residence requirements of section IC 7; and
+  - **(b)** company A meets the requirements of section IC 7; and
 
   - **(c)** company A has the required continuity of ownership or business activities under section IC 2(1) and, if it applies, section IC 10(2)﻿(a); and
 
@@ -50,8 +50,16 @@
 
   - **(c)** subsection (1)﻿(a) for a tax loss component that arises in tax years before the 1981–82 tax year.
 
-*Defined in this Act: amount, Commissioner, company, dividend, net income, notify, pay, tax loss, tax loss component, tax year*
+### Commonality periods starting before 15 March 2017 for tax years after 1990–91
+
+- **(8)** Section IZ 7B (Grouping tax losses for commonality periods starting before 15 March 2017 for tax years after 1990–91) modifies the requirements of subsection (1)﻿(b) for a commonality period starting before 15 March 2017 for a tax loss component that arises after the 1990–91 tax year.
+
+*Defined in this Act: amount, Commissioner, commonality period, company, dividend, net income, notify, pay, tax loss, tax loss component, tax year*
 
 ## History
 
+- Section IC 5(1)﻿(b): amended (with effect on 15 March 2017), on 31 March 2023, by section 85(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section IC 5(1)﻿(c): amended (with effect on 1 April 2020), on 30 March 2021, by section 101(1) (and see section 101(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section IC 5(8) heading: inserted (with effect on 15 March 2017), on 31 March 2023, by section 85(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section IC 5(8): inserted (with effect on 15 March 2017), on 31 March 2023, by section 85(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section IC 5 list of defined terms *commonality period*: inserted (with effect on 15 March 2017), on 31 March 2023, by section 85(3) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

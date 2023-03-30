@@ -18,7 +18,7 @@
 
     - **(ii)** owns, directly or indirectly, the person’s employer; and
 
-  - **(f)** the person acquires the shares under a employee share scheme; and
+  - **(f)** the person acquires the shares under an employee share scheme; and
 
   - **(g)** the employee share scheme includes a restriction on the disposal of the shares; and
 
@@ -46,7 +46,7 @@
 
 - Section EX 38 heading: replaced, on 29 September 2018, by section 87(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 38(1) heading: inserted, on 29 September 2018, by section 87(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section EX 38(1)﻿(f): amended, on 29 September 2018, by section 87(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EX 38(1)﻿(f): amended (with effect on 29 September 2018), on 31 March 2023, by section 60 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section EX 38(1)﻿(g): substituted (with effect on 1 April 2008), on 6 October 2009, by section 172 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 38(1)﻿(g): amended, on 29 September 2018, by section 87(4) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 38(2) heading: inserted, on 29 September 2018, by section 87(5) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

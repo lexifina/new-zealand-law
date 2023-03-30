@@ -243,7 +243,7 @@
 
 ### Subscriptions amount: emigrating company
 
-- **(16)** If a company has been treated under section FL 2 (Treatment of emigrating companies and their shareholders) as paying a distribution to shareholders, the subscriptions amount includes the amount of the distribution that is a dividend.
+- **(16)** If a company has been treated under section FL 2 or FL 3 (which relate to the treatment of emigrating companies and their shareholders) as paying a distribution to shareholders, the subscriptions amount includes the amount of the distribution that is a dividend.
 
 ### Subscriptions amount: Maori authority
 
@@ -365,6 +365,7 @@
 - Section CD 43(8)﻿(a)﻿(ii): repealed, on 1 April 2017, by section 22(5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43(8)﻿(b): substituted (with effect on 30 June 2009), on 6 October 2009, by section 20(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 43(9)﻿(b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 10(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CD 43(16): amended (with effect on 30 August 2022), on 31 March 2023, by section 15 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CD 43(19) heading: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CD 43(20B) heading: inserted, on 29 September 2018, by section 15(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 43(20B): inserted, on 29 September 2018, by section 15(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

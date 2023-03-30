@@ -56,7 +56,7 @@
 
 - **(4D)** In the formula in subsection (4)﻿(b), the item *exploration abandonment excess* is the greater of zero and,—
 
-  - **(a)** if the amount of the net loss described in subsection (1)﻿(c) is less than or equal to the total amount of the deductions described in subsection (1)﻿(a)﻿(i) and (ii), zero; or
+  - **(a)** if the amount described in subsection (1)﻿(a)﻿(iii) is zero or the amount of the net loss described in subsection (1)﻿(c) is less than or equal to the total amount of the deductions described in subsection (1)﻿(a)﻿(i) and (ii), zero; or
 
   - **(b)** if the amount of the net loss described in subsection (1)﻿(c) is equal to or exceeds the total amount of the deductions described in subsection (1)﻿(a)﻿(i) to (iii) and the amount described in subsection (1)﻿(a)﻿(iii) is greater than zero, the amount calculated by multiplying the amount referred to in subsection (1)﻿(a)﻿(iii) for the income year by the tax rate referred to in subsection (3)﻿(b) and subtracting the amount of income tax (the *post-abandonment tax*) paid by,—
 
@@ -128,6 +128,7 @@
 - Section LT 1(4C): inserted, on 30 March 2022, by section 130(5) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section LT 1(4D) heading: inserted, on 30 March 2022, by section 130(5) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section LT 1(4D): inserted, on 30 March 2022, by section 130(5) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section LT 1(4D)﻿(a): amended (with effect on 30 March 2022), on 31 March 2023, by section 90 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section LT 1(4E) heading: inserted, on 30 March 2022, by section 130(5) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section LT 1(4E): inserted, on 30 March 2022, by section 130(5) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section LT 1(5): amended, on 30 March 2022, by section 130(6) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

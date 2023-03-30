@@ -1,29 +1,43 @@
 # Section CB 6AB: Residential land transferred in relation to certain family trusts and other capacities
 
-### Transfer to trustee
+### Family trusts: transfers to trusts
 
-- **(1)** If a trustee holds land on a rollover trust, then the bright-line acquisition date for the land, when the trustee disposes of it, is the bright-line acquisition date that the settlor had for the land before transfer to the trustee.
-  The transfer to the trustee must be on or after 1 April 2022.
+- **(1)** The bright-line acquisition date for land, when a trustee of a trust (*trust A*) disposes of the land, is the bright-line acquisition date that the transferors (the *transferors*) of the land to the trustee had, if the transferors transfer the land to the trustee on or after 1 April 2022 and—
 
-### Transfer to original settlor
+  - **(a)** trust A is a rollover trust and the transferors are settlors and, at the time that the transferors transfer the land to the trustee,—
 
-- **(2)** If a person (an *original settlor*) holds land that was transferred back to them from a trustee of a trust that the original settlor originally settled, and the trust is a rollover trust, then the bright-line acquisition date for the land, when the original settlor disposes of it, is the bright-line acquisition date that the trustee had for the land before transfer to the original settlor.
-  The transfer to the original settlor must be on or after 1 April 2022.
+    - **(i)** the transferors are beneficiaries of trust A; and
 
-### Transfer to or from different capacity, proportionality
+    - **(ii)** at least 1 transferor is a principal settlor of trust A:
 
-- **(3)** For the purposes of applying subsections (1) and (2) for a person who is a settlor in the case of subsection (1) or an original settlor in the case of subsection (2), the person may have a capacity other than settlor or original settlor (for example:
-  LTC owner).
-  However, in the case of an original settlor, subsection (2) does not apply unless the land transferred back to them from the relevant trustee is—
+  - **(b)** the transferors are trustees of a trust (*trust B*) that is a rollover trust, and, for trust A,—
 
-  - **(a)** the same land that they originally settled and all other original settlors also get back their land; or
+    - **(i)** all the beneficiaries are the same as for trust B, and trust A is also a rollover trust:
 
-  - **(b)** in part the same land that they originally settled if that part and all other transfers back to other original settlors are in the same proportions as in the original settlement.
+    - **(ii)** all the natural person beneficiaries are either the same as, or close family associates of a principal settlor of, trust B, and trust A is also a rollover trust.
+
+### Family trusts: transfers from trusts
+
+- **(2)** When persons (the *transferees*) dispose of land that was transferred to them from a trustee of a trust (*trust A*), the bright-line acquisition date for the land is the bright-line acquisition date that the trustee of trust A had for the land, if the trustee transfers the land to the transferees on or after 1 April 2022 and—
+
+  - **(a)** the transferees are settlors of trust A and had transferred the land to the trustee; and
+
+  - **(b)** the transferees acquire proportionally the same amount of land they had transferred to the trustee and, at the time that the trustee transfers the land to the transferees,—
+
+    - **(i)** the transferees are beneficiaries of trust A; and
+
+    - **(ii)** at least 1 transferee is a principal settlor of trust A; and
+
+    - **(iii)** trust A is a rollover trust.
+
+### Other capacities
+
+- **(3)** For the purposes of applying subsections (1)﻿(a) and (2), the transferors and transferees may have different capacities in relation to the different criteria in those subsections (*for example*: a transferee may be a settlor in their personal capacity and be a beneficiary as an LTC owner).
 
 ### Transfer to self
 
-- **(4)** If a person transfers the same land to themselves in a different capacity, and there is no intervening transfer to a third party, then the bright-line acquisition date for the land when they dispose of it to a third party in that different capacity is the bright-line acquisition date that the person first had for the land.
-  The transfer to the different capacity must be on or after 1 April 2022, and must not be to or from a person in their capacity of settlor, beneficiary, or trustee.
+- **(4)** If a person in 1 capacity transfers land to themselves in a different capacity, then the bright-line acquisition date for the land when they dispose of it to a third party in that different capacity is the bright-line acquisition date that the person first had for the land.
+  The transfer to the different capacity must be on or after 1 April 2022.
 
 ### Key term: rollover trust
 
@@ -35,13 +49,17 @@
 
   - **(c)** all principal settlors are close family associates; and
 
-  - **(d)** all beneficiaries are either close family beneficiaries, or trustees of another trust and at least 1 beneficiary of the other trust is a close family associate of a beneficiary of the relevant trust.
+  - **(d)** all beneficiaries are close family beneficiaries.
 
 ### Key term: close family beneficiary
 
 - **(6)** **Close family beneficiary** means, for the relevant trust, a beneficiary that is 1 or more of the following:
 
   - **(a)** a principal settlor:
+
+  - **(ab)** a trustee of another trust and at least 1 beneficiary of the other trust is a close family associate of a beneficiary of the relevant trust:
+
+  - **(ac)** any association, club, institution, society, organisation, or trust not carried on for the private profit of any person whose funds are applied wholly or principally to any civic, community, charitable, philanthropic, religious, benevolent, or cultural purpose, whether in New Zealand or elsewhere, and, in the case of it having 1 principal settlor only, the trust has 1 or more beneficiaries who are close family associates of the principal settlor:
 
   - **(b)** a close family associate of another beneficiary who is also a principal settlor:
 
@@ -66,3 +84,14 @@
 ## History
 
 - Section CB 6AB: inserted (with effect on 27 March 2021), on 30 March 2022, by section 48(1) (and see section 48(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section CB 6AB(1) heading: replaced (with effect on 27 March 2021), on 31 March 2023, by section 7(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6AB(1): replaced (with effect on 27 March 2021), on 31 March 2023, by section 7(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6AB(2) heading: replaced (with effect on 27 March 2021), on 31 March 2023, by section 7(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6AB(2): replaced (with effect on 27 March 2021), on 31 March 2023, by section 7(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6AB(3) heading: replaced (with effect on 27 March 2021), on 31 March 2023, by section 7(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6AB(3): replaced (with effect on 27 March 2021), on 31 March 2023, by section 7(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6AB(4): amended (with effect on 27 March 2021), on 31 March 2023, by section 7(3) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6AB(4): amended (with effect on 27 March 2021), on 31 March 2023, by section 7(4) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6AB(5)﻿(d): replaced (with effect on 27 March 2021), on 31 March 2023, by section 7(6) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6AB(6)﻿(ab): inserted (with effect on 27 March 2021), on 31 March 2023, by section 7(7) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6AB(6)﻿(ac): inserted (with effect on 27 March 2021), on 31 March 2023, by section 7(7) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

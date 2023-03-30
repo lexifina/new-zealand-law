@@ -16,7 +16,15 @@
 
 - **(4)** An amount of tax withheld under subsections (1) and (2) must be withheld at the time the person makes the payment.
 
-*Defined in this Act: Commissioner, company, non-resident passive income, NRWT, pay, resident passive income, RWT*
+### Certain dividends paid to dual residents
+
+- **(5)** For the purposes of subsections (2) and (4) and sections OB 9, OB 30, RA 15, and RF 3 (which relate to imputation credit accounts and withholding and payment obligations), a person who makes a payment of a dividend described in section CD 1(3) (Dividend) is treated as making the payment on the DRCD deferral date.
+
+### Meaning of DRCD deferral date
+
+- **(6)** For the purposes of this section and sections CD 1, OB 9, OB 30, RA 15, RF 3, and RF 11BB, the **DRCD deferral date** is the day that is the second anniversary of the date on which the dividend was actually paid.
+
+*Defined in this Act: Commissioner, company, dividend, DRCD deferral date, non-resident passive income, NRWT, pay, resident passive income, RWT*
 
 ## History
 
@@ -24,5 +32,11 @@
 - Section RA 6(3): repealed (with effect on 30 June 2009), on 6 October 2009, by section 490(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 6(4) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 490(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 6(4): inserted (with effect on 1 April 2008), on 6 October 2009, by section 490(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 6(5) heading: inserted (with effect on 30 August 2022), on 31 March 2023, by section 99(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section RA 6(5): inserted (with effect on 30 August 2022), on 31 March 2023, by section 99(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section RA 6(6) heading: inserted (with effect on 30 August 2022), on 31 March 2023, by section 99(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section RA 6(6): inserted (with effect on 30 August 2022), on 31 March 2023, by section 99(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section RA 6 list of defined terms *dividend*: inserted (with effect on 30 August 2022), on 31 March 2023, by section 99(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section RA 6 list of defined terms *DRCD deferral date*: inserted (with effect on 30 August 2022), on 31 March 2023, by section 99(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section RA 6 list of defined terms *FDP*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 490(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 6 list of defined terms *foreign dividend*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 490(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

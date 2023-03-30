@@ -6,20 +6,24 @@
 
 ### Standard method: 5% uplift
 
-- **(2)** Under the standard method, the amount of provisional tax payable for the tax year is 105% of the person’s residual income tax for the preceding tax year, determined under section RC 6.
+- **(2)** Under the standard method, the amount of provisional tax payable for the tax year is, for the purpose of determining the amount of any particular instalment of provisional tax payable under section RC 9, 105% of the person’s residual income tax for the preceding tax year, determined under section RC 6.
   Subsection (3) overrides this subsection.
 
 ### Standard method: 10% uplift
 
-- **(3)** Despite subsection (2), the amount of provisional tax payable for the tax year is 110% of the person’s residual income tax for the tax year before the preceding tax year if—
+- **(3)** Despite subsection (2), the amount of provisional tax payable for the tax year is, for the purpose of determining the amount of any particular instalment of provisional tax payable under section RC 9, 110% of the person’s residual income tax for the tax year before the preceding tax year if—
 
   - **(a)** they are required to provide a return of income for the preceding tax year; and
 
-  - **(b)** the return is not due on or before the date on which the first payment of provisional tax for the tax year is required through the application of section 37 of the Tax Administration Act 1994, or an extension granted under that section; and
+  - **(b)** the return is not due on or before the relevant instalment date through the application of section 37 of the Tax Administration Act 1994, or an extension granted under that section; and
 
-  - **(c)** they have not provided the return on or before that date; and
+  - **(c)** they have not provided the return on or before the relevant instalment date; and
 
-  - **(d)** the date is not the date of instalment F for the corresponding income year.
+  - **(d)** the relevant instalment date is not the date of instalment F for the corresponding income year.
+
+### Non-working days
+
+- **(3B)** For the purposes of subsection (3)﻿(c), if the relevant instalment date falls on a day that is not a working day, a return for the preceding tax year provided on the first working day after that instalment date is deemed to have been provided on the instalment date.
 
 ### Relationships and modification of standard method
 
@@ -85,6 +89,13 @@
 
 ## History
 
+- Section RC 5(2): replaced (with effect on 1 October 2007), on 31 March 2023, by section 102(1) (and see section 102(7) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section RC 5(3): amended (with effect on 1 October 2007), on 31 March 2023, by section 102(2) (and see section 102(7) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section RC 5(3)﻿(b): amended (with effect on 1 April 2017), on 31 March 2023, by section 102(3) (and see section 102(8) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section RC 5(3)﻿(c): amended (with effect on 1 April 2017), on 31 March 2023, by section 102(4) (and see section 102(8) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section RC 5(3)﻿(d): amended (with effect on 1 April 2017), on 31 March 2023, by section 102(5) (and see section 102(8) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section RC 5(3B) heading: inserted (with effect on 1 April 2017), on 31 March 2023, by section 102(6) (and see section 102(8) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section RC 5(3B): inserted (with effect on 1 April 2017), on 31 March 2023, by section 102(6) (and see section 102(8) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section RC 5(4): amended (with effect on 1 April 2019), on 23 March 2020, by section 169(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section RC 5(4): amended (with effect on 1 October 2010), on 21 December 2010, by section 121 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RC 5(4): amended, on 1 October 2010, by section 25 of the Taxation (Budget Measures) Act 2010 (2010 No 27).

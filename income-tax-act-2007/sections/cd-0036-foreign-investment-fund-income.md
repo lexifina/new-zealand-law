@@ -26,7 +26,9 @@
 
   - **(a)** meets the requirements of section EX 35(b)﻿(i) to (iii) (Exemption for interest in FIF resident in Australia); and
 
-  - **(b)** does not have its liability for income tax reduced by an exemption, allowance, or relief referred to in section EX 35(c)﻿(i) or (ii).
+  - **(b)** does not have its liability for income tax reduced by an exemption, allowance, or relief referred to in section EX 35(c)﻿(i) or (ii); and
+
+  - **(c)** is not a unit trust or is a unit trust subject under Australian law to income tax on its income in the same way as a company.
 
 ### Application of rule for certain managed funds
 
@@ -47,6 +49,8 @@
 - Section CD 36(1)﻿(d): inserted, on 29 March 2018, by section 13(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 36(2) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 5(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CD 36(2): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 5(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section CD 36(2)﻿(b): amended (with effect on 1 July 2014), on 31 March 2023, by section 14(1)﻿(a) (and see section 14(3) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CD 36(2)﻿(c): inserted (with effect on 1 July 2014), on 31 March 2023, by section 14(1)﻿(b) (and see section 14(3) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CD 36(3) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 19(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36(3): added (with effect on 1 April 2008), on 6 October 2009, by section 19(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36(3)﻿(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 19(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -16,7 +16,7 @@
 
   - **(c)** for a foreign trust for which a resident trustee applies for registration within the period (the *application period*) given by section 59C of the Tax Administration Act 1994 and that is registered by the end of the income year (the *post-deadline year*) beginning next after the end of the application period,—
 
-    - **(i)** the trust has a trust deed; and
+    - **(i)** the trust has a trust deed or a will or other document that creates and governs the trust; and
 
     - **(ii)** the income year ends after the day on which the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 receives the Royal assent; and
 
@@ -28,7 +28,7 @@
 
   - **(d)** for a foreign trust to which paragraph (c) does not apply,—
 
-    - **(i)** the trust has a trust deed; and
+    - **(i)** the trust has a trust deed or a will or other document that creates and governs the trust; and
 
     - **(ii)** the trust is registered at the beginning of the income year; and
 
@@ -67,7 +67,9 @@
 - Section HC 26(1)﻿(ab): inserted, on 23 March 2020, by section 140(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 26(1)﻿(b)﻿(ii): amended, on 21 February 2017, by section 6(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section HC 26(1)﻿(c): inserted, on 21 February 2017, by section 6(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26(1)﻿(c)﻿(i): amended (with effect on 21 February 2017), on 31 March 2023, by section 78(3) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section HC 26(1)﻿(d): inserted, on 21 February 2017, by section 6(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26(1)﻿(d)﻿(i): amended (with effect on 21 February 2017), on 31 March 2023, by section 78(5) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section HC 26(1)﻿(d)﻿(iv): amended, on 23 March 2020, by section 140(4) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 26(1)﻿(e): inserted, on 23 March 2020, by section 140(5) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 26(1B) heading: inserted, on 21 February 2017, by section 6(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

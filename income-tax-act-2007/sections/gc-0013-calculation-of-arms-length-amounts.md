@@ -20,7 +20,7 @@
 
 ### No transaction or differing transaction
 
-- **(1C)** If the requirements of the OECD transfer pricing guidelines, paragraph 1.122, are met, the approach described in the OECD transfer pricing guidelines, chapter I, section D﻿.﻿2 must be used to treat a transfer pricing arrangement involving a supply and acquisition as instead involving—
+- **(1C)** If the requirements of the OECD transfer pricing guidelines, paragraph 1.142, are met, the approach described in the OECD transfer pricing guidelines, chapter I, section D﻿.﻿2 must be used to treat a transfer pricing arrangement involving a supply and acquisition as instead involving—
 
   - **(a)** no supply and acquisition; or
 
@@ -74,6 +74,7 @@
 - Section GC 13(1B): inserted, on 1 July 2018, by section 41(1) (and see section 41(7) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section GC 13(1C) heading: inserted, on 1 July 2018, by section 41(1) (and see section 41(7) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section GC 13(1C): inserted, on 1 July 2018, by section 41(1) (and see section 41(7) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 13(1C): amended (with effect on 20 January 2022), on 31 March 2023, by section 74 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section GC 13(2) heading: replaced, on 1 July 2018, by section 41(2) (and see section 41(7) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section GC 13(2): replaced, on 1 July 2018, by section 41(2) (and see section 41(7) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section GC 13(3)﻿(a): replaced, on 1 July 2018, by section 41(3) (and see section 41(7) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).

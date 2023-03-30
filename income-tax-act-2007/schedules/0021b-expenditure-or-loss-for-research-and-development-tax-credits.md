@@ -80,6 +80,7 @@ Expenditure or loss is ignored for the purposes of this clause to the extent to 
 - **(21)** Expenditure or loss that is a precondition to, subject to the terms of, or required by, a grant made by the Crown or a local authority.
   However, this expenditure does not include an amount funded through a loan made under the research and development loan scheme.
   Nor does it include an amount related to a Callaghan Innovation project grant, to the extent to which the amount exceeds the estimated cost of the project specified in the contract for the Callaghan Innovation project grant.
+  Nor does it include an amount spent by a recipient of a New to R&D Grant, to the extent to which the amount exceeds the amount covered by the New to R&D Grant contract.
   Nor does it include an amount related to an RDTI transition support payment.
 
 - **(22)** Expenditure or loss incurred in acquiring or producing goods, including expenditure or loss for energy (*inputs*), to the extent to which the expenditure or loss does not exceed the market value of goods that result from the total inputs being used in, or subject to, a process or transformation.
@@ -103,6 +104,8 @@ Expenditure or loss is ignored for the purposes of this clause to the extent to 
 > Schedule 21B Part B clause 20B: inserted (with effect on 1 April 2019), on 30 March 2021, by section 137(7) (and see section 137(9) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 > Schedule 21B Part B clause 20C: inserted (with effect on 1 April 2019), on 30 March 2021, by section 137(7) (and see section 137(9) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+> Schedule 21B Part B clause 21: amended (with effect on 6 December 2022), on 31 March 2023, by section 118 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 > Schedule 21B Part B clause 21: amended (with effect on 1 April 2019), on 30 March 2022, by section 177(1) (and see section 177(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 

@@ -12,9 +12,9 @@
 
   - **(a)** *disqualified assets* is the value of the person’s property that is disallowed residential property, but excluding—
 
-    - **(i)** property described in section DH 4(1) to (3); and
+    - **(i)** property described in section DH 4; and
 
-    - **(ii)** for a close company, property that is subject to subpart DG (Expenditure related to use of certain assets):
+    - **(ii)**
 
   - **(b)** *total assets* is the value of the person’s assets.
 
@@ -31,3 +31,5 @@
 ## History
 
 - Section DH 6: inserted (with effect on 27 March 2021), on 30 March 2022, by section 75 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section DH 6(2)﻿(a)﻿(i): amended (with effect on 27 March 2021), on 31 March 2023, by section 43(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section DH 6(2)﻿(a)﻿(ii): repealed (with effect on 27 March 2021), on 31 March 2023, by section 43(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

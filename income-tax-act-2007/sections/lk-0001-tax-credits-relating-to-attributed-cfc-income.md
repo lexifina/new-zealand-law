@@ -18,9 +18,9 @@
 
 - **(1B)** For the purposes of this section and sections LK 2, LK 3, and LK 6, a company that is part of a group of companies that includes a person with attributed CFC income has a tax credit for the tax year corresponding to the income year of an amount that is equal to an amount of foreign income tax paid by the group company in relation to the CFC from which the income is derived.
 
-### Residence requirements
+### Place of incorporation or carrying on business
 
-- **(1C)** For the purposes of subsection (1B), the residence requirements set out in section IC 7 (Residence of company A) do not apply to disallow the use of the tax credit by group companies under section LK 6.
+- **(1C)** For the purposes of subsection (1B), the requirements set out in section IC 7 (Place of incorporation or carrying on business) do not apply to disallow the use of the tax credit by group companies under section LK 6.
 
 ### Amount adjusted
 
@@ -81,8 +81,8 @@
 - Section LK 1(1)﻿(e): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 70(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LK 1(1B) heading: inserted, on 29 March 2018 (with effect on 1 July 2009), by section 160(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section LK 1(1B): inserted, on 29 March 2018 (with effect on 1 July 2009), by section 160(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section LK 1(1C) heading: inserted, on 29 March 2018 (with effect on 1 July 2009), by section 160(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section LK 1(1C): inserted, on 29 March 2018 (with effect on 1 July 2009), by section 160(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LK 1(1C) heading: replaced (with effect on 15 March 2017), on 31 March 2023, by section 89 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section LK 1(1C): replaced (with effect on 15 March 2017), on 31 March 2023, by section 89 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section LK 1(3): amended (with effect on 30 June 2009), on 6 October 2009, by section 340(2)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LK 1(3): amended (with effect on 30 June 2009), on 6 October 2009, by section 340(2)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LK 1(4): replaced, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by section 160(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

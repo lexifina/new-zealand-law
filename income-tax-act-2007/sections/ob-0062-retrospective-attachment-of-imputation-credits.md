@@ -2,11 +2,13 @@
 
 ### When this section applies
 
-- **(1)** This section applies in relation to a dividend arising from a transfer pricing arrangement or under subpart FL (Emigration of resident companies) when—
+- **(1)** This section applies in relation to a dividend—
 
-  - **(a)** an ICA company pays a non-cash dividend whose amount is later adjusted under section GC 7 or GC 8 (which relate to transfer pricing arrangements):
+  - **(a)** arising from a transfer pricing arrangement when an ICA company pays a non-cash dividend whose amount is later adjusted under section GC 7 or GC 8 (which relate to transfer pricing arrangements); or
 
-  - **(b)** an emigrating company that was an ICA company immediately before the time of emigration and is treated under section FL 2 (Treatment of emigrating companies and their shareholders) as paying a distribution to shareholders.
+  - **(b)** arising under subpart FL (Emigration of resident companies) when an emigrating company that was an ICA company immediately before the time of emigration is treated under section FL 2 or FL 3 (which relate to the treatment of emigrating companies and their shareholders) as paying a distribution to shareholders; or
+
+  - **(c)** that an ICA company pays and that is described in section CD 1(3) (Dividend).
 
 ### Imputation credits attached retrospectively
 
@@ -14,7 +16,7 @@
 
 ### Limit for ICA company
 
-- **(3)** The amount of all imputation credits attached retrospectively by a company referred to in subsection (1)﻿(a) during a tax year must not be more than the lesser of—
+- **(3)** The amount of all imputation credits attached retrospectively by a company referred to in subsection (1)﻿(a) or (c) during a tax year must not be more than the lesser of—
 
   - **(a)** the credit balance of the company’s imputation credit account at the end of the tax year in which the dividend is paid; or
 
@@ -61,3 +63,8 @@
   - **(c)** the company notifies the Commissioner when providing the company dividend statement.
 
 *Defined in this Act: amount, amount of tax, annual ICA return, arrangement, Commissioner, company dividend statement, dividend, emigrating company, ICA company, imputation credit, imputation credit account, imputation penalty tax, income, income tax, non-cash dividend, notify, pay, shareholder, shareholder dividend statement, tax year, time of emigration*
+
+## History
+
+- Section OB 62(1): replaced (with effect on 30 August 2022), on 31 March 2023, by section 93(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section OB 62(3): amended (with effect on 30 August 2022), on 31 March 2023, by section 93(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

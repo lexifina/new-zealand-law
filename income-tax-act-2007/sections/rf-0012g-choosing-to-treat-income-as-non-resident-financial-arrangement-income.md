@@ -20,7 +20,7 @@
 
 - **(4)** The election must be made by notifying the Commissioner by the earlier of—
 
-  - **(a)** the first day on which interest described in section RF 2(1)﻿(d) is paid:
+  - **(a)** the first day on which interest described in section RF 2(1)﻿(a)﻿(iv) is paid:
 
   - **(b)** the last day of the income year in which the arrangement becomes a related-party debt.
 
@@ -39,3 +39,4 @@
 ## History
 
 - Section RF 12G: inserted, on 30 March 2017, by section 279 (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RF 12G(4)﻿(a): amended (with effect on 30 August 2022), on 31 March 2023, by section 112 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

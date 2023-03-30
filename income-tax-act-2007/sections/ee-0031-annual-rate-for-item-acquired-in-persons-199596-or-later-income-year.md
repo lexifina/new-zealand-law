@@ -2,7 +2,7 @@
 
 ### What this section is about
 
-- **(1)** This section is about the annual rate that applies to an item of depreciable property that a person acquires, other than under section FL 2(2) (Treatment of emigrating companies and their shareholders), in their 1995–96 income year or a later income year (not including fixed life intangible property or excluded depreciable property, for which rates are set in sections EE 33 and EZ 15 (Annual rate for excluded depreciable property: 1992–93 tax year)).
+- **(1)** This section is about the annual rate that applies to an item of depreciable property that a person acquires, other than under section FL 2(2) or FL 3(2) (which relate to the treatment of emigrating companies and their shareholders), in their 1995–96 income year or a later income year (not including fixed life intangible property or excluded depreciable property, for which rates are set in sections EE 33 and EZ 15 (Annual rate for excluded depreciable property: 1992–93 tax year)).
   Subsection (2) applies to specify the annual rate for the item if the requirements in subsection (2A) are met, and subsection (3) applies to specify the annual rate for the item if subsections (2A) and (2) do not apply and the requirements in subsection (3A) are met.
 
 ### Requirements for subsection (2) rate
@@ -71,6 +71,7 @@
 
 ## History
 
+- Section EE 31(1): amended (with effect on 30 August 2022), on 31 March 2023, by section 52 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section EE 31(1): amended (with effect on 20 May 2010), on 21 December 2010, by section 49(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 31(1): amended (with effect on 20 May 2010), on 28 May 2010, by section 77(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 31(2A) heading: inserted (with effect on 20 May 2010), on 21 December 2010, by section 49(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

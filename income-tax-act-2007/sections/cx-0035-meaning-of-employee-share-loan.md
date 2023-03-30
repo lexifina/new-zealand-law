@@ -24,8 +24,13 @@
 
   - **(a)** to shares, rights, or options in a qualifying company:
 
-  - **(b)** to a loan made under a share purchase scheme:
+  - **(b)** to a loan made under an exempt ESS:
 
   - **(c)** to an employer and an employee who are associated persons.
 
-*Defined in this Act: associated person, company, dividend, employee, employee share loan, employer, pay, qualifying company, share*
+*Defined in this Act: associated person, company, dividend, employee, employee share loan, employer, exempt ESS, pay, qualifying company, share*
+
+## History
+
+- Section CX 35(2)﻿(b): amended (with effect on 29 March 2018), on 31 March 2023, by section 29(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CX 35 list of defined terms *exempt ESS*: inserted (with effect on 29 March 2018), on 31 March 2023, by section 29(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

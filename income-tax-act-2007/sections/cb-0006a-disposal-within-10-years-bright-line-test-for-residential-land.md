@@ -4,6 +4,14 @@
 
 - **(1A)** This section applies if none of sections CB 6 to CB 12 apply.
 
+### When this section does not apply
+
+- **(1AB)** This section does not apply to a person’s disposal of residential land if—
+
+  - **(a)** the person first acquired an estate or interest in the land before 27 March 2021:
+
+  - **(b)** the land meets the requirements of section CB 6AB, CB 6AC, CB 6AE, or FB 3A (Residential land), and the transferor first acquired an estate or interest in the land before 27 March 2021.
+
 ### Some definitions
 
 - **(1)** In this section,—
@@ -76,11 +84,11 @@
 
 ### Joint tenancy converted to tenancy in common
 
-- **(5B)** In the case and to the extent to which the residential land is held as a tenant in common in a share equal to all joint owners, acquired subsequent to, and to the extent to which it was previously being held as a joint tenant nominally in the same share equal to the same joint owners, the bright-line acquisition date for the purposes of the definitions of *10-year test land* and *5-year test land* is the date the joint tenancy was acquired.
+- **(5B)** In the case and to the extent to which the residential land is held as a tenant in common in a share equal to all joint owners, converted subsequent to, and to the extent to which it was previously being held as a joint tenant nominally in the same share equal to the same joint owners, the bright-line acquisition date for the purposes of the definitions of *10-year test land* and *5-year test land* is the same as prior to the conversion.
 
 ### Tenancy in common converted to joint tenancy
 
-- **(5C)** In the case and to the extent to which the residential land is held as a joint tenant nominally in a share equal to all joint owners, acquired subsequent to, and to the extent to which it was previously being held as a tenant in common in the same share equal to the same joint owners, the bright-line acquisition date for the purposes of the definitions of *10-year test land* and *5-year test land* is the date the tenancy in common in equal shares was acquired.
+- **(5C)** In the case and to the extent to which the residential land is held as a joint tenant nominally in a share equal to all joint owners, converted subsequent to, and to the extent to which it was previously being held as a tenant in common in the same share equal to the same joint owners, the bright-line acquisition date for the purposes of the definitions of *10-year test land* and *5-year test land* is the same as prior to the conversion.
 
 ### Dividing from and merging with pre-existing land
 
@@ -155,3 +163,9 @@
 ## History
 
 - Section CB 6A: replaced (with effect on 27 March 2021), on 30 March 2022, by section 48(1) (and see section 48(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section CB 6A(1AB) heading: inserted (with effect on 27 March 2021), on 31 March 2023, by section 6(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6A(1AB): inserted (with effect on 27 March 2021), on 31 March 2023, by section 6(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6A(5B): amended (with effect on 27 March 2021), on 31 March 2023, by section 6(3) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6A(5B): amended (with effect on 27 March 2021), on 31 March 2023, by section 6(4) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6A(5C): amended (with effect on 27 March 2021), on 31 March 2023, by section 6(5) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6A(5C): amended (with effect on 27 March 2021), on 31 March 2023, by section 6(6) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

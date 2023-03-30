@@ -73,13 +73,13 @@
 
 - **(6)** For the purposes of this section,—
 
-  **nominal shares** are shares held by the trustee of a share purchase scheme, or employees or former employees of the debtor, if the total of those shares represent voting interests in the debtor that add up to no more than 3%, or, as applicable, market value interests in the company that add up to no more than 3%
+  **nominal shares** are shares held by the trustee of an exempt ESS, or employees or former employees of the debtor, if the total of those shares represent voting interests in the debtor that add up to no more than 3%, or, as applicable, market value interests in the company that add up to no more than 3%
 
   **proportional debt ratio** means, for a creditor and an amount of debt, the percentage that the creditor’s amount bears to the total amounts of debt to which this section applies remitted at the time the creditor’s debt is remitted
 
   **proportional ownership ratio** means the creditor’s percentage of the ownership interests or, as applicable, market value interests, total partner’s interests, or total effective look-through interests for the debtor, ignoring nominal shares.
 
-*Defined in this Act: amount, consideration, employee, group of persons, income, look-through company, look-through interest, market value interest, New Zealand resident, nominal share, non-resident, partnership, partner’s interests, pay, proportional debt ratio, proportional ownership ratio, share, trustee, voting interest, wholly-owned group of companies*
+*Defined in this Act: amount, consideration, employee, exempt ESS, group of persons, income, look-through company, look-through interest, market value interest, New Zealand resident, nominal share, non-resident, partnership, partner’s interests, pay, proportional debt ratio, proportional ownership ratio, share, trustee, voting interest, wholly-owned group of companies*
 
 ## History
 
@@ -101,4 +101,6 @@
 - Section EW 46C(5): amended (with effect on 1 April 2008), on 18 March 2019, by section 181(2)﻿(a) (and see section 181(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section EW 46C(5)﻿(a): amended (with effect on 1 April 2008), on 18 March 2019, by section 181(2)﻿(b) (and see section 181(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section EW 46C(5)﻿(b): amended (with effect on 1 April 2008), on 18 March 2019, by section 181(2)﻿(c) (and see section 181(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EW 46C(6) *nominal shares*: amended (with effect on 29 March 2018), on 31 March 2023, by section 56(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section EW 46C(6) *proportional debt ratio*: amended (with effect on 1 April 2008), on 30 March 2022, by section 97(11) (and see section 97(12) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EW 46C list of defined terms *exempt ESS*: inserted (with effect on 29 March 2018), on 31 March 2023, by section 56(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
