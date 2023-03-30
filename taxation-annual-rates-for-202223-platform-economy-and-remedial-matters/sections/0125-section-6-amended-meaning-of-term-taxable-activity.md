@@ -12,7 +12,7 @@
 
     - **(iv)** the goods were not acquired as zero-rated supplies under section 11(1)﻿(m) or (mb).
 
-- **(2)** In section 6(e)﻿(iv), after (mb), insert , unless the person has chosen to return the nominal GST component as output tax under section 20(3J)﻿(a)﻿(iv).
+- **(2)** In section 6(3)﻿(e)﻿(iv), after (mb), insert , unless the person has chosen to return the nominal GST component as output tax under section 20(3J)﻿(a)﻿(iv).
 
 - **(3)** Subsection (1) applies to supplies made on or after 1 April 2011, but not to supplies for which an assessment has been made prior to 30 August 2022.
 

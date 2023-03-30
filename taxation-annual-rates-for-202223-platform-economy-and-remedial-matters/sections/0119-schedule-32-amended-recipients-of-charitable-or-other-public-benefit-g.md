@@ -1,6 +1,6 @@
 # Section 119: Schedule 32 amended (Recipients of charitable or other public benefit gifts)
 
-- **(1)** In schedule 32, insert, in appropriate alphabetical order, Cotton On Foundation Limited, Engineers Without Borders New Zealand Incorporated, Family for Every Child New Zealand Trust, Forest for People Limited, Joyya Trust, and Solomon Island Medical Mission Charitable Trust.
+- **(1)** In schedule 32, insert, in appropriate alphabetical order, Cotton On Foundation Limited, Engineers Without Borders New Zealand Incorporated, Family for Every Child New Zealand Trust, Forests for People Limited, Joyya Trust, and Solomon Island Medical Mission Charitable Trust.
 
 - **(2)** In schedule 32, insert, in appropriate alphabetical order, Heilala Vanilla Foundation.
 

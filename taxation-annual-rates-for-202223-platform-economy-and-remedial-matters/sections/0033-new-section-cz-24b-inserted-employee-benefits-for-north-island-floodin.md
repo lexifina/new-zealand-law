@@ -18,7 +18,7 @@
 
   - **(e)** does not depend on the seniority of the employee; and
 
-  - **(f)** is available to another employee, who is not an associated person of the employer and is or was immediately before the relevant North Island flood event in full-time employment with the employer, if the employee is an associated person of the employer; and
+  - **(f)** is available to another employee, who is not an associated person of the employer and is or was immediately before the relevant North Island flooding event in full-time employment with the employer, if the employee is an associated person of the employer; and
 
   - **(g)** is treated by the employer as not being a fringe benefit.
 
