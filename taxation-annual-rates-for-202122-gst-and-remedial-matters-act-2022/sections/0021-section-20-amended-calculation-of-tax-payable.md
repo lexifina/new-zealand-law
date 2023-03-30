@@ -1,26 +1,6 @@
 # Section 21: Section 20 amended (Calculation of tax payable)
 
-- **(1)** Replace section 20(2) with:
-
-  - **(2)** A registered person, when including an amount for a supply of goods or services as a deduction in a calculation of an amount of tax payable by the registered person, must—
-
-    - **(a)** for a taxable supply, meet the requirements of section 75; and
-
-    - **(b)** for a supply, other than a taxable supply, of secondhand goods, meet the requirements of section 24(7); and
-
-    - **(c)** for a supply that the registered person treats as being within section 5B, have a record of the supply showing that—
-
-      - **(i)** the supply meets the requirements for treatment under section 5B as being made by the registered person; and
-
-      - **(ii)** the registered person accounts for the output tax charged in respect of the supply; and
-
-    - **(d)** for a supply that the registered person treats as being made to the registered person as a nominated person under section 60B, have a record of the supply showing that—
-
-      - **(i)** the registered person is nominated to be the recipient of the supply by another person (the *nominator*) under a contract with the supplier to which the registered person is not a party; and
-
-      - **(ii)** the nominator and the registered person agree that the supply is to be treated as being made to the registered person and record the agreement; and
-
-      - **(iii)** the registered person pays to the supplier the full consideration for the supply.
+- **(1)**
 
 - **(2)** In section 20(2),—
 
@@ -73,3 +53,7 @@
 - **(10)** Subsection (1) applies for taxable periods starting on or after the day on which this Act receives the Royal assent.
 
 - **(11)** Subsections (2), (3), and (4) apply for taxable periods starting on or after 1 April 2023.
+
+## History
+
+- Section 21(1): repealed (with effect on 30 March 2022), on 31 March 2023, by section 217 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

@@ -72,7 +72,7 @@
 
     - **(a)** the name of the recipient; and
 
-    - **(b)** one or more of the following items of information that are peculiar to the recipient:
+    - **(b)** one or more of the following items of information that are relevant to the recipient:
 
       - **(i)** an address of a physical location for the person such as a mailing or billing address:
 
@@ -98,7 +98,7 @@
 
     - **(a)** the name and registration number of the supplier; and
 
-    - **(b)** the date of the supply; and
+    - **(b)** the date of the invoice or, where no invoice is issued, the time of supply; and
 
     - **(c)** a description of the goods or services; and
 
@@ -109,3 +109,8 @@
     **taxable supply information**, for a taxable supply of goods or services, is defined in section 19E
 
 - **(5)** Subsection (4) applies for taxable periods starting on or after 1 April 2023.
+
+## History
+
+- Section 5(4)﻿(b): amended (with effect on 30 March 2022), on 31 March 2023, by section 215(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 5(4)﻿(e): amended (with effect on 30 March 2022), on 31 March 2023, by section 215(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
