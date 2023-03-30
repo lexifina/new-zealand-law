@@ -34,6 +34,8 @@
 
   **district** means the district of a local authority; and includes a region
 
+  **dormant roll** means a dormant roll referred to in section 109 of the Electoral Act 1993
+
   **election** means election to any office in, under, or in connection with any local authority, local board, community board, or other body required by law to be filled by the election of the electors of any local government area
 
   **elector** means any person entitled under any law for the time being in force to vote at an election or poll, as the case may be, held under this Act
@@ -58,6 +60,8 @@
 
   **general constituency**, in relation to a region, means every constituency of the region that is not a Māori constituency
 
+  **General electoral district** has the meaning given in section 3(1) of the Electoral Act 1993
+
   **general electoral population** has the same meaning as in section 3(1) of the Electoral Act 1993
 
   **general ward**, in relation to the district of a territorial authority, means every ward of the district that is not a Māori ward
@@ -70,11 +74,29 @@
 
   **local government area** means the area comprised within the jurisdiction of a local authority; and includes a subdivision of that area
 
+  **Māori** has the meaning given in section 3(1) of the Electoral Act 1993
+
   **Māori constituency** means a Māori constituency created in accordance with Schedule 1A
 
   **Māori electoral district** has the same meaning as in section 3(1) of the Electoral Act 1993
 
-  **Māori electoral population** has the same meaning as in section 3(1) of the Electoral Act 1993
+  **Māori electoral population** means a figure representing both the persons registered as electors of the Māori electoral districts and a proportion of Māori persons who are not registered as electors of any electoral district and a proportion of Māori persons under the age of 18 years, which figure must be fixed—
+
+  - **(a)** by ascertaining a proportion determined by dividing—
+
+    - **(i)** the total number of persons, on census day, either—
+
+      - **(A)** registered as electors of Māori electoral districts; or
+
+      - **(B)** named on the dormant rolls for Māori electoral districts; by
+
+    - **(ii)** the total number of Māori persons, on census day, either—
+
+      - **(A)** registered as electors of Māori electoral districts or General electoral districts; or
+
+      - **(B)** named on the dormant rolls for Māori electoral districts or General electoral districts; and
+
+  - **(b)** by applying the proportion ascertained under paragraph (a) to the total number of ordinarily resident Māori persons on census day
 
   **Māori ward** means a Māori ward created in accordance with Schedule 1A
 
@@ -99,6 +121,8 @@
   - **(d)** apply for enrolment or for amendment of the electoral roll; or
 
   - **(e)** lodge nominations of candidates for an election
+
+  **on census day**, in relation to a number or information, means that number or information as determined by the last periodic census
 
   **poll** means the submission to the vote of electors for decision of a proposal or the provision of opinion on a proposal or other matter, other than an election, that is required to be submitted under this Act or any other Act to which this Act, or any of its predecessors, is applied or has been made to apply
 
@@ -164,24 +188,28 @@
 - Section 5(1) *constituency*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) *counting program*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) *district*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 5(1) *dormant roll*: inserted, on 31 March 2023, by section 14(1) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
 - Section 5(1) ***election***: amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) *Electoral Commission*: inserted, on 1 July 2012, by section 58(3) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 5(1) *electoral system* paragraph (b): amended, on 25 December 2002, by section 4(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) *First Past the Post*: inserted, on 7 July 2004, by section 3(1) of the Local Electoral Amendment Act 2004 (2004 No 62).
 - Section 5(1) *general constituency*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) *General electoral district*: inserted, on 31 March 2023, by section 14(1) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
 - Section 5(1) *general electoral population*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) *general ward*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) ***local authority***: amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) ***local board***: inserted, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) ***local board area***: inserted, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 5(1) *Māori*: inserted, on 31 March 2023, by section 14(1) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
 - Section 5(1) *Māori constituency*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) *Māori electoral district*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 5(1) *Māori electoral population*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) *Māori electoral population*: replaced, on 31 March 2023, by section 14(2) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
 - Section 5(1) *Māori ward*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) *Meek's method of counting votes*: repealed, on 25 December 2002, by section 4(3) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) *New Zealand method of counting single transferable votes*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) *New Zealand method of counting single transferable votes*: amended, on 7 July 2004, by section 3(2) of the Local Electoral Amendment Act 2004 (2004 No 62).
 - Section 5(1) *nomination day*: amended, on 29 June 2013, by section 4(3) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 5(1) *on census day*: inserted, on 31 March 2023, by section 14(1) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
 - Section 5(1) *region*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 5(1) *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 5(1) *Registrar of Electors*: repealed, on 21 March 2017, by section 114 of the Electoral Amendment Act 2017 (2017 No 9).

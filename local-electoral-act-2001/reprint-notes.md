@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62):
+Part 2
+
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
 Local Electoral (Advertising) Amendment Act 2022
