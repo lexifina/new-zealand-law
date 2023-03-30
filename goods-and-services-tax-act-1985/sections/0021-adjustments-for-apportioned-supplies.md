@@ -18,7 +18,9 @@
 
   - **(c)** the difference between the percentage intended use on acquisition and the percentage actual use for the relevant adjustment period is less than 10 percentage points, but this paragraph does not apply if the adjustment amounts to more than $1,000:
 
-  - **(d)** the difference between the previous actual use calculated for the most recent adjustment period in which an adjustment was made and the percentage actual use for the relevant adjustment period is less than 10 percentage points, but this paragraph does not apply if the adjustment amounts to more than $1,000.
+  - **(d)** the difference between the previous actual use calculated for the most recent adjustment period in which an adjustment was made and the percentage actual use for the relevant adjustment period is less than 10 percentage points, but this paragraph does not apply if the adjustment amounts to more than $1,000:
+
+  - **(e)** they intend to apply section 6(3)﻿(e) or 91 to the supply.
 
 - **(3)** An adjustment arises on the last day of the relevant adjustment period.
 
@@ -47,6 +49,8 @@
 - Section 21(2): amended, on 18 March 2019, by section 303 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 21(2)﻿(ab): inserted, on 30 March 2017, by section 358(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 21(2)﻿(ac): inserted, on 30 March 2022, by section 23(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 21(2)﻿(d): amended (with effect on 1 April 2011), on 31 March 2023, by section 139(2) (and see section 139(7) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 21(2)﻿(e): inserted (with effect on 1 April 2011), on 31 March 2023, by section 139(3) (and see section 139(7) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 21(4B): inserted, on 30 March 2017, by section 358(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 21(4B)﻿(b)﻿(i): replaced, on 30 March 2022, by section 23(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 21(5): inserted (with effect on 1 April 2011), on 2 November 2012, by section 216 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

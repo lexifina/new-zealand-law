@@ -213,6 +213,7 @@
 - [Section 79: Disclosure of information](sections/0079-disclosure-of-information.md)
 - [Section 80: Power to extend time for doing anything under Act](sections/0080-power-to-extend-time-for-doing-anything-under-act.md) *(repealed)*
 - [Section 81: Regulations](sections/0081-regulations.md) *(repealed)*
+- [Section 81B: Limitation on amending assessments for legislative charges](sections/0081b-limitation-on-amending-assessments-for-legislative-charges.md)
 
 ### Part 12: Transitional provisions
 

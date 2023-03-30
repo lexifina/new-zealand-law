@@ -6,7 +6,7 @@
 
     - **(i)** means the extent to which the goods or services are actually used by the person for making taxable supplies; and
 
-    - **(ii)** is calculated for the period that starts when the goods or services are acquired and finishes at the end of the relevant adjustment period; and
+    - **(ii)** is calculated for the period that starts when the goods or services are acquired, or if section 21FB has been applied to the goods or services, from the point of the calculation made under that section and finishes at the end of the relevant adjustment period; and
 
     - **(iii)** is expressed as a percentage of total use:
 
@@ -18,7 +18,7 @@
 
     - **(ii)** for a subsequent adjustment period following a period in which a person has made an adjustment, the previous actual use of the goods or services in the earlier period.
 
-- **(2)** For the purposes of this section and sections 20G, 21 to 21F, and 21H,—
+- **(2)** For the purposes of this section and sections 20G, 21 to 21F, 21FB, and 21H,—
 
   - **(a)** the first adjustment period is a period that—
 
@@ -66,6 +66,8 @@
 - Section 21G: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 15(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 21G(1): amended, on 1 October 2016, by section 61 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 21G(1): amended (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by section 134(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 21G(1)﻿(a)﻿(ii): amended (with effect on 30 June 2014), on 31 March 2023, by section 144(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 21G(2): amended (with effect on 30 June 2014), on 31 March 2023, by section 144(4) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 21G(2): amended (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by section 134(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 21G(4): amended (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by section 134(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 21G(7B): inserted, on 2 November 2012, by section 220 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

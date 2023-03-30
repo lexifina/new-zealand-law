@@ -173,11 +173,11 @@
 
   - **(a)** if the supply is a supply of remote services or of distantly taxable goods; or
 
-  - **(b)** when a supply does not meet the requirements of paragraph (a), if—
+  - **(b)** when a supply does not meet the requirements of paragraph (a)—
 
-    - **(i)** it is not practical to treat the issue or sale as a supply of goods and services; and
+    - **(i)** if it is not practical to treat the issue or sale as a supply of goods and services; and
 
-    - **(ii)** the supplier of the goods and services and the issuer or seller of the token, stamp, or voucher are, or could be, different persons, the issuer and the supplier, or the seller and the supplier, agree, or are parties to an agreement.
+    - **(ii)** if the supplier of the goods and services and the issuer or seller of the token, stamp, or voucher are, or could be, different persons, the issuer and the supplier, or the seller and the supplier, agree or are parties to an agreement.
 
 - **(11GA)** For the purpose of subsection (11G)﻿(a), a situation in which it may not be practical to treat the issue or sale as a supply of goods and services includes one in which the issuer or seller of a token, stamp or voucher and the supplier of the goods and services for which the token, stamp or voucher is redeemed may be different persons.
 
@@ -235,7 +235,9 @@
 
   - **(a)** a supply of a principal place of residence:
 
-  - **(b)** a supply referred to in section 14(1)﻿(d).
+  - **(b)** a supply referred to in section 14(1)﻿(d):
+
+  - **(c)** a supply that a person elects to apply section 6(3)﻿(e):
 
 - **(16)** Where a registered person has claimed a deduction in accordance with section 20(3) in respect of the supply of a dwelling, any subsequent supply by the registered person of—
 
@@ -379,7 +381,7 @@
 - Section 5(11G): amended, on 1 December 2019, by section 8(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 5(11G): amended, on 24 October 2001 (applying on and after 10 October 2000), by section 238(1)﻿(a) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 5(11G)﻿(a): replaced, on 1 December 2019, by section 8(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
-- Section 5(11G)﻿(b): replaced, on 1 December 2019, by section 8(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 5(11G)﻿(b): replaced (with effect on 1 December 2019), on 31 March 2023, by section 124(6) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(11GA): inserted, on 27 March 2001 (applying on and after 10 October 2000), by section 62(5) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 5(11GA): amended (with effect on 10 October 2000), on 24 February 2016, by section 274(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 5(11H): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 86(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
@@ -404,6 +406,7 @@
 - Section 5(14): substituted, on 6 October 2009, by section 705 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 5(14B): inserted, on 3 April 2006 (applying for supplies of financial services that are made on or after 3 April 2006), by section 285(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 5(15): substituted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 236(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 5(15)﻿(c): inserted (with effect on 1 April 2011), on 31 March 2023, by section 124(7) (and see section 124(15) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(16): added, on 12 December 1995, by section 3(1) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
 - Section 5(17): repealed, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 6(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 5(18): repealed (with effect on 24 February 2020), on 30 March 2022, by section 8(4) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

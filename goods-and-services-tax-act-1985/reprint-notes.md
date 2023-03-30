@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5):
+Part 3
+
 Water Services Entities Act 2022 (2022 No 77): section 218
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104

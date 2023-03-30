@@ -16,10 +16,11 @@
 
   - **(d)** The Commissioner has not invalidated the agreement because the Commissioner considers that the members of the supplier group have failed to satisfy the requirements of the agreement and this section.
 
-- **(3)** The issuing member of a supplier group is responsible for the obligations under this Act of a supplying member making a supply.
+- **(3)** The issuing member of a supplier group is responsible for the GST record-keeping obligations under this Act of a supplying member making a supply that the issuing member has agreed to be responsible for under subsection (1).
 
 - **(4)** When the members of a supplier group agree to have, or to change, the issuing member for the supplier group, the issuing member must notify the Commissioner of the member’s role and provide the Commissioner with an undertaking to meet the obligations of an issuing member for the supplier group.
 
 ## History
 
 - Section 55B: inserted, on 30 March 2022, by section 38(1) (and see section 38(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 55B(3): amended (with effect on 30 March 2022), on 31 March 2023, by section 149(1) (and see section 149(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

@@ -34,9 +34,9 @@
 
   - **(a)** if the supplier and the recipient are associated persons, the lesser of—
 
-    - **(i)** for goods received by the supplier from a person who, at the time of the receipt, is not an associated person, the tax fraction of the purchase price for the supplier; and
+    - **(i)** the tax fraction of the original purchase price of the goods when they were received by the supplier; and
 
-    - **(ib)** for goods received by the supplier from a person who, at the time of the receipt, is an associated person, the tax fraction of the purchase price for the most recent acquisition of the supply by a person who, at the time of the acquisition, is an associated person from a person who, at the time of the acquisition, is not an associated person; and
+    - **(ib)**
 
     - **(ii)** the tax fraction of the purchase price; and
 
@@ -86,8 +86,8 @@
 - Section 3A(2)﻿(b): replaced (with effect on 14 September 2011), on 2 November 2012, by section 208(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 3A(2)﻿(b)﻿(i): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 3A(2)﻿(c): substituted, on 1 April 2011, by section 5(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 3A(3)﻿(a)﻿(i): replaced, on 30 March 2022, by section 7(2) (and see section 7(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section 3A(3)﻿(a)﻿(ib): inserted, on 30 March 2022, by section 7(2) (and see section 7(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 3A(3)﻿(a)﻿(i): replaced (with effect on 30 March 2022), on 31 March 2023, by section 123(1) (and see section 123(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 3A(3)﻿(a)﻿(ib): repealed (with effect on 30 March 2022), on 31 March 2023, by section 123(1) (and see section 123(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 3A(3B): inserted, on 1 April 2011, by section 5(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3A(3C): inserted, on 1 April 2011, by section 5(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3A(3C): amended (with effect on 1 April 2011), on 2 November 2012, by section 208(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
