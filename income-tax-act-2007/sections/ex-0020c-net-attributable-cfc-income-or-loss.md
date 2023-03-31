@@ -94,7 +94,7 @@
 
   - **(a)** would be a deduction of the CFC relating to a financial arrangement to which the CFC is a party and which provides funds for the CFC:
 
-  - **(b)** is a distribution relating to fixed-rate foreign equity or a deductible foreign equity distribution of the CFC and is paid by the CFC to a company resident in New Zealand, to another CFC, or to a FIF for which the interest holder uses the attributable FIF income method.
+  - **(b)** is a distribution relating to fixed-rate foreign equity or a deductible foreign equity distribution of the CFC, other than a deductible foreign equity distribution (the *distribution*) to the extent to which the distribution is funded directly or indirectly from an attributing interest that is an income interest in a FIF meeting the requirements of section EX 59(1), and is paid by the CFC to a company resident in New Zealand, to another CFC, or to a FIF for which the interest holder uses the attributable FIF income method.
 
 ### Cost fraction
 
@@ -163,6 +163,7 @@
 - Section EX 20C(9B): repealed (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(10) heading: replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(10): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 20C(10)﻿(b): amended, on 1 April 2023, by section 59(1) (and see section 59(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section EX 20C(10)﻿(b): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 42(5) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(11) heading: replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(11): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

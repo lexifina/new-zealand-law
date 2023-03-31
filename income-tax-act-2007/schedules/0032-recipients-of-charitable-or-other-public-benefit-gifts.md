@@ -322,8 +322,6 @@ Toraja Rural Development Charitable Trust
 
 Triyog Himalaya Trust
 
-UNHCR (United Nations High Commissioner for Refugees)
-
 UN Women Aotearoa New Zealand Incorporated
 
 Valehead Community Health Centre Trust
@@ -608,7 +606,7 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Triyog Himalaya Trust*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 32 *UNHCR (United Nations High Commissioner for Refugees)*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 32 *UNHCR (United Nations High Commissioner for Refugees)*: repealed, on 1 April 2023, by section 119(5) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 > Schedule 32 *UN Women Aotearoa New Zealand Incorporated*: inserted (with effect on 4 May 2020), on 30 March 2022, by section 178(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 

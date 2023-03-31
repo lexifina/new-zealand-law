@@ -28,7 +28,13 @@
 
     - **(ii)** at least 1 transferee is a principal settlor of trust A; and
 
-    - **(iii)** trust A is a rollover trust.
+    - **(iii)** trust A is a rollover trust; and
+
+  - **(c)** trust A is a rollover trust and—
+
+    - **(i)** the transferees had not transferred the land to the trustee; and
+
+    - **(ii)** all transferees are principal settlors at the time that the trustee transfers the land to the transferees and also at the time that the trustee acquired the land.
 
 ### Other capacities
 
@@ -43,7 +49,7 @@
 
 - **(5)** **Rollover trust** means, at the time of a relevant transfer to or from a relevant trust,—
 
-  - **(a)** all relevant transfers to either trustees in the case of subsection (1) or to original settlors in the case of subsection (2) are either by people who are beneficiaries or to people who are beneficiaries, as applicable, 1 of whom is a principal settlor (for example: if the land is transferred to 2 people who are original settlors, then they must be beneficiaries of the trust, in addition to any other capacity they might have, and 1 of them must be a principal settlor); and
+  - **(a)**
 
   - **(b)** all principal settlors are beneficiaries of the trust; and
 
@@ -63,7 +69,11 @@
 
   - **(b)** a close family associate of another beneficiary who is also a principal settlor:
 
-  - **(c)** a company in which a 50% or more voting interest, or a 50% or more market value interest if a market value circumstance exists, is owned by a beneficiary of the trust that is a close family associate of another beneficiary that does meet the principal settlor requirements for the trust:
+  - **(c)** a company in which a 50% or more voting interest, or a 50% or more market value interest if a market value circumstance exists, is owned by a beneficiary of the trust that is—
+
+    - **(i)** a principal settlor of the trust:
+
+    - **(ii)** a close family associate of another beneficiary that is a principal settlor of the trust:
 
   - **(d)** a charity registered under the Charities Act 2005.
 
@@ -88,10 +98,13 @@
 - Section CB 6AB(1): replaced (with effect on 27 March 2021), on 31 March 2023, by section 7(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6AB(2) heading: replaced (with effect on 27 March 2021), on 31 March 2023, by section 7(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6AB(2): replaced (with effect on 27 March 2021), on 31 March 2023, by section 7(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6AB(2)﻿(c): inserted, on 1 April 2023, by section 7(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6AB(3) heading: replaced (with effect on 27 March 2021), on 31 March 2023, by section 7(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6AB(3): replaced (with effect on 27 March 2021), on 31 March 2023, by section 7(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6AB(4): amended (with effect on 27 March 2021), on 31 March 2023, by section 7(3) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6AB(4): amended (with effect on 27 March 2021), on 31 March 2023, by section 7(4) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6AB(5)﻿(a): repealed, on 1 April 2023, by section 7(5) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6AB(5)﻿(d): replaced (with effect on 27 March 2021), on 31 March 2023, by section 7(6) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6AB(6)﻿(ab): inserted (with effect on 27 March 2021), on 31 March 2023, by section 7(7) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6AB(6)﻿(ac): inserted (with effect on 27 March 2021), on 31 March 2023, by section 7(7) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6AB(6)﻿(c): replaced, on 1 April 2023, by section 7(8) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

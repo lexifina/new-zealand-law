@@ -663,6 +663,8 @@ Australian wine producer rebate) for the purposes of that section
 
 **building society** is defined in section 2 of the Building Societies Act 1965
 
+**bus service** is defined in section CX 19C (Certain public transport) for the purposes of that section
+
 **business**—
 
 - **(a)** includes any profession, trade, or undertaking carried on for profit:
@@ -1353,6 +1355,8 @@ Canterbury earthquake relief) for the purposes of that section
 - **(a)** a compromise, as that term is defined in section 227 of the Companies Act 1993, in writing that, for the parties to the financial arrangement, is binding under Part 14, 15, or 15A of that Act, or is otherwise legally binding, to the extent to which the compromise does not cancel all of a debt:
 
 - **(b)** a suspension in part of the repayment of any deposit, the payment of any debt, or the discharge of any obligation, under section 44 of the Corporations (Investigation and Management) Act 1989
+
+**cross-border employee** is defined in section CE 1F(4) (Treatment of amounts derived by cross-border employees for the purposes of that section and sections CE 1(3B), RA 15(4B), RD 62B, RD 65, and RD 71B (which relate to amounts derived by employees)
 
 **cross-border related borrowing** is defined in section GC 6(3B) (Purpose and application of rules and nature of arrangements)
 
@@ -5773,6 +5777,8 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 - **(b)** a company (the *wholly-owned subsidiary*) that has 100% of its shares owned directly or indirectly by a company that is listed in schedule 35 if the wholly-owned subsidiary’s primary purpose is the carrying out of a public policy objective of the Government of New Zealand
 
+**public transport fare** is defined in section CX 19C (Certain public transport) for the purposes of that section
+
 **public unit trust** means—
 
 - **(a)** a unit trust that has 100 or more unit holders, treating all associated persons as 1 person, who are—
@@ -5899,6 +5905,8 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 **R&D repayment tax** means a tax liability payable under section MX 7 (Reinstatement of R&D tax losses and R&D repayment tax)
 
+**rail vehicle** is defined in section CX 19C (Certain public transport) for the purposes of that section
+
 **Railways assets** is defined in section EZ 68 (Definitions) for the purposes of sections EZ 64 to EZ 67 (which relate to New Zealand Railways Corporation restructure)
 
 **Railways assets and liabilities** is defined in section EZ 68 (Definitions) for the purposes of sections EZ 64 to EZ 67 (which relate to New Zealand Railways Corporation restructure)
@@ -6020,7 +6028,7 @@ PAYE, RWT, and certain other items)
 
   - **(iii)** being in a marriage, civil union, or de facto relationship with a person who is within the second degree of blood relationship to the other:
 
-  - **(iv)** being adopted as a child of the other or as a child of a person who is within the first degree of relationship to the other:
+  - **(iv)**
 
   - **(v)** being the trustee of a trust under which a relative has benefited or is eligible to benefit:
 
@@ -6112,7 +6120,7 @@ PAYE, RWT, and certain other items)
 
 **research and development tax credit** means a tax credit under section LY 1 (Research and development tax credits)
 
-**resident foreign trustee** is defined in section 3(1) of the Tax Administration Act 1994
+**resident foreign trustee**
 
 **resident group member** is defined in section IQ 2B(9) (Effect of attributed CFC net loss and some FIF net loss from before first affected year) for the purposes of that section and section LK 5B (Credits from tax year before first affected year)
 
@@ -7400,7 +7408,7 @@ and **trustee** has a corresponding meaning and includes—
 
 - **(gc)** section YD 3BA (Country of residence of joint trustees):
 
-- **(h)** sections 43B, 59, 59BA, 59BAB, and 93B of the Tax Administration Act 1994
+- **(h)** sections 43B, 59, 59BA, 59BAB, 59B, 59C, 59D, 59DB, 93B, and 139AC of the Tax Administration Act 1994
 
 **trustee**,—
 
@@ -7760,6 +7768,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *bright-line period* paragraph (a): amended (with effect on 27 March 2021), on 30 March 2022, by section 171(7) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 *build-to-rent land*: inserted (with effect on 1 October 2021), on 31 March 2023, by section 114(3) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section YA 1 *building*: repealed, on 1 April 2020, by section 29(2) (and see section 29(10) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section YA 1 *bus service*: inserted, on 1 April 2023, by section 114(4) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section YA 1 *business premises*: replaced (with effect on 27 March 2021), on 31 March 2023, by section 114(5) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section YA 1 *calculation method*: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 132(9) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 *calculation period*: inserted, on 1 April 2010, by section 557(24) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -7872,6 +7881,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *creditable membership* paragraph (b)﻿(i): amended (with effect on 1 April 2008), on 6 October 2009, by section 557(36)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *creditable membership* paragraph (b)﻿(ib): inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(36)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *creditor workout*: substituted (with effect on 1 April 2008), on 7 December 2009, by section 118(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 *cross-border employee*: inserted, on 1 April 2023, by section 114(8) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section YA 1 *cross-border related borrowing*: inserted, on 1 July 2018, by section 49(7) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 *cryptoasset*: inserted (with effect on 1 January 2009), on 30 March 2022, by section 171(10) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 *cryptocurrency*: inserted, on 30 March 2022, by section 171(11) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
@@ -8760,6 +8770,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *public project debt*: inserted, on 1 July 2018, by section 49(21) (and see section 49(31) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 *public project participant debt*: inserted, on 1 July 2018, by section 49(21) (and see section 49(31) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 *public purpose Crown-controlled company*: inserted, on 18 March 2019, by section 278(30) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section YA 1 *public transport fare*: inserted, on 1 April 2023, by section 114(25)of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section YA 1 *public unit trust* paragraph (a): amended, on 24 February 2016, by section 235(49)﻿(a) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *public unit trust* paragraph (b)﻿(vi): replaced, on 24 February 2016, by section 235(49)﻿(b) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *public unit trust* paragraph (b)﻿(vii): replaced, on 24 February 2016, by section 235(49)﻿(b) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -8777,6 +8788,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *R&D loss tax credit*: inserted (with effect on 1 April 2015), on 24 February 2016, by section 235(53) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *R&D material*: inserted (with effect on 1 April 2015), on 24 February 2016, by section 235(54) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *R&D repayment tax*: inserted (with effect on 1 April 2015), on 24 February 2016, by section 235(55) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section YA 1 *rail vehicle*: inserted, on 1 April 2023, by section 114(26) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section YA 1 *Railways assets*: inserted (with effect on 31 December 2012), on 17 July 2013, by section 98(35) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 *Railways assets and liabilities*: inserted (with effect on 31 December 2012), on 17 July 2013, by section 98(36) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 *Railways liabilities*: inserted (with effect on 31 December 2012), on 17 July 2013, by section 98(37) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -8805,6 +8817,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *relative*: substituted, on 1 April 2010, by section 557(180) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *relative* paragraph (a): amended, on 2 November 2012 (applying for income years beginning on or after the date on which the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 receives the Royal assent), by section 154(34) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *relative* paragraph (a): amended, on 1 April 2010, by section 118(23)﻿(a) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 *relative* paragraph (a)﻿(iv): repealed, on 1 April 2023, by section 114(27) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section YA 1 *relative* paragraph (b): amended, on 1 April 2010, by section 118(23)﻿(b) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *relative* paragraph (bb): inserted, on 2 November 2012 (applying for income years beginning on or after the date on which the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 receives the Royal assent), by section 154(35) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *relative* paragraph (c): repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -8827,6 +8840,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *research and development loan scheme*: inserted (with effect on 1 July 2020), on 6 August 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Section YA 1 *research and development project*: repealed, on 1 October 2009, by section 20(6) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 *research and development tax credit*: inserted, on 1 April 2019, by section 21(17) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section YA 1 *resident foreign trustee*: repealed, on 1 April 2023, by section 114(28) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section YA 1 *resident group member*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 557(183) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *resident group member*: amended (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by section 130(8) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *resident in Australia*: amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -9046,6 +9060,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *trust rules* paragraph (gb): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 288(116) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *trust rules* paragraph (gc): inserted, on 23 March 2020, by section 185(30)﻿(b) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 *trust rules* paragraph (h): replaced (with effect on 1 October 2015), on 16 November 2015, by section 19(15) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section YA 1 *trust rules* paragraph (h): amended, on 1 April 2023, by section 114(31) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section YA 1 *trust rules* paragraph (h): amended, on 7 December 2020, by section 38 of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section YA 1 *trustee* paragraph (f): replaced, on 29 March 2018, by section 243(86) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *turnover*: amended, on 1 April 2008, by section 23(14) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

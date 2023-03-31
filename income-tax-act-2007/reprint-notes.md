@@ -28,6 +28,8 @@ Tax Administration (Extension of Period of Relief for Certain Disposals of Tradi
 
 Plant Variety Rights Act 2022 (2022 No 61): section 159
 
+Income Tax (Tax Credit) Order 2022
+
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104

@@ -30,7 +30,11 @@
 
   - **(b)** a dividend that is paid by a company resident in New Zealand to the extent to which the dividend is not fully imputed:
 
-  - **(c)** an amount that is a deductible foreign equity distribution or a distribution for fixed-rate equity and is not a distribution from an associated non-attributing active CFC:
+  - **(c)** an amount that is not a distribution from an associated non-attributing active CFC and is—
+
+    - **(i)** a deductible foreign equity distribution (the *distribution)*, to the extent to which the distribution is not from, or funded directly or indirectly from, an attributing interest that is an income interest in a FIF meeting the requirements of section EX 59(1):
+
+    - **(ii)** a distribution for fixed-rate foreign equity:
 
   - **(d)** a royalty of a type referred to in subsection (5):
 
@@ -316,7 +320,7 @@
 - Section EX 20B(1) formula: replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20B(2): amended (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20B(3)﻿(a): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 20B(3)﻿(c): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20B(3)﻿(c): replaced, on 1 April 2023, by section 58(1) (and see section 58(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section EX 20B(3)﻿(f): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 41(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20B(3)﻿(m)﻿(ii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B(3)﻿(n): amended, on 29 August 2011, by section 36(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

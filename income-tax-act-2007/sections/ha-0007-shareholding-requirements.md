@@ -19,7 +19,7 @@
 
 - **(3)** When the shares in a qualifying company that has 5 or fewer shareholders are held by relatives, other companies, and trustees, the following special rules apply:
 
-  - **(a)** if a shareholder in a qualifying company is connected within the first degree of relationship to another shareholder in the company by either blood relationship, marriage, civil union or de facto relationship, or adoption, they are treated as a single shareholder, and this treatment continues while they remain a shareholder in the company despite any later death or dissolution:
+  - **(a)** if a shareholder in a qualifying company is connected within the first degree of relationship to another shareholder in the company by either blood relationship, marriage, civil union or de facto relationship, they are treated as a single shareholder, and this treatment continues while they remain a shareholder in the company despite any later death or dissolution:
 
   - **(b)** shares in a qualifying company that are held by another company are treated as held by the shareholders in that other company:
 
@@ -38,6 +38,7 @@
 ## History
 
 - Section HA 7(1)﻿(a): amended, on 29 March 2018, by section 258 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HA 7(3)﻿(a): amended, on 1 April 2023, by section 75 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section HA 7(4) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 251(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HA 7(4): added (with effect on 1 April 2008), on 6 October 2009, by section 251(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HA 7 list of defined terms *memorandum account*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 251(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

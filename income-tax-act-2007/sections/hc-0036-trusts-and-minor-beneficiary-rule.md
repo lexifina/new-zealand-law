@@ -47,7 +47,7 @@
 
   - **(d)** section 7(4) of the Adoption Act 1955
 
-  **relative** means a person referred to in paragraph (a) of the definition of **relative** in section YA 1 (Definitions) extended to include being in a marriage, civil union, or de facto relationship with a person connected to the other through adoption, as described in paragraph (a)(iv), or guardianship.
+  **relative** means a person referred to in paragraph (a) of the definition of **relative** in section YA 1 (Definitions) extended to include being in a marriage, civil union, or de facto relationship with a person connected to the other through guardianship.
 
 *Defined in this Act: agent, amount, associated person, beneficiary income, financial assistance, guardian, income year, loan, minor, pay, relative, settlement, settlor*
 
@@ -58,4 +58,5 @@
 - Section HC 36(5) *associated person* or *person associated*: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 267(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 36(5) *financial assistance*: repealed, on 23 March 2020, by section 145 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 36(5) *guardian* paragraph (a): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section HC 36(5) *relative*: amended, on 1 April 2023, by section 79 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section HC 36(5) *relative*: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 267(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -32,7 +32,7 @@
 
     - **(i)** $75,000; or
 
-    - **(ii)** 25% or more of the associated entity’s total income from services for the income year; and
+    - **(ii)** 25% of the associated entity’s total income from services for the income year; and
 
   - **(b)** is not for private use.
 
@@ -61,6 +61,7 @@
 ## History
 
 - Section GB 28(2): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 239(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 28(6)﻿(a)﻿(ii): amended, on 1 April 2023, by section 73 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section GB 28 list of defined terms *1973 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 28 list of defined terms *1988 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 28 list of defined terms *1990 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

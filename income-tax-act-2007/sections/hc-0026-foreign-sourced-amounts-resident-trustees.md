@@ -2,7 +2,7 @@
 
 ### Exempt income
 
-- **(1)** A foreign-sourced amount that a New Zealand resident trustee derives in an income year, and is included in trustee income for the income year, is exempt income under section CW 54 (Foreign-sourced amounts derived by trustees) if—
+- **(1)** A foreign-sourced amount that a resident trustee of a foreign trust derives in an income year, and is included in trustee income for the income year, is exempt income under section CW 54 (Foreign-sourced amounts derived by trustees) if—
 
   - **(a)** no settlor of the trust is at any time in the income year a New Zealand resident who is not a transitional resident or, if no settlor exists in the income year, the last surviving settlor was a non-resident when that settlor ceased to exist; and
 
@@ -14,7 +14,7 @@
 
     - **(ii)** a testamentary trust or an inter vivos trust of which a settlor died resident in New Zealand (whether or not they died in the income year); and
 
-  - **(c)** for a foreign trust for which a resident trustee applies for registration within the period (the *application period*) given by section 59C of the Tax Administration Act 1994 and that is registered by the end of the income year (the *post-deadline year*) beginning next after the end of the application period,—
+  - **(c)** for a trust for which a resident trustee applies for registration within the period (the *application period*) given by section 59C of the Tax Administration Act 1994 and that is registered by the end of the income year (the *post-deadline year*) beginning next after the end of the application period,—
 
     - **(i)** the trust has a trust deed or a will or other document that creates and governs the trust; and
 
@@ -26,7 +26,7 @@
 
     - **(v)** the trustee complies with the requirements under sections 22, 59B, 59C, and 59D of the Tax Administration Act 1994 that the trustee must meet during the income year; and
 
-  - **(d)** for a foreign trust to which paragraph (c) does not apply,—
+  - **(d)** for a trust to which paragraph (c) does not apply,—
 
     - **(i)** the trust has a trust deed or a will or other document that creates and governs the trust; and
 
@@ -40,11 +40,11 @@
 
 ### Time for compliance with requirements
 
-- **(1B)** For a trustee to satisfy subsection (1)﻿(c)﻿(v) or (d)﻿(iv) for an income year, the trustee must—
+- **(1B)** For a trustee to satisfy subsection (1)﻿(c)﻿(iii), (iv), or (v) or (d)﻿(ii), (iii), or (iv) for an income year, the trustee must—
 
   - **(a)** comply in the income year with the requirements referred to in the subparagraph:
 
-  - **(b)** satisfy the Commissioner that the trustee made reasonable efforts in the income year to comply with the requirements referred to in the subparagraph and corrected the failure to comply within a reasonable period of time after the trustee became aware of the failure.
+  - **(b)** satisfy the Commissioner that the trustee made reasonable efforts in the income year to comply with the requirements referred to in the subparagraph and to remedy the non-compliance.
 
 ### When subsection (3) applies
 
@@ -62,18 +62,23 @@
 
 ## History
 
+- Section HC 26(1): amended, on 1 April 2023, by section 78(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section HC 26(1): amended, on 23 March 2020, by section 140(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 26(1)﻿(a): amended, on 23 March 2020, by section 140(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 26(1)﻿(ab): inserted, on 23 March 2020, by section 140(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 26(1)﻿(b)﻿(ii): amended, on 21 February 2017, by section 6(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section HC 26(1)﻿(c): inserted, on 21 February 2017, by section 6(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26(1)﻿(c): amended, on 1 April 2023, by section 78(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section HC 26(1)﻿(c)﻿(i): amended (with effect on 21 February 2017), on 31 March 2023, by section 78(3) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section HC 26(1)﻿(d): inserted, on 21 February 2017, by section 6(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26(1)﻿(d): amended, on 1 April 2023, by section 78(4) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section HC 26(1)﻿(d)﻿(i): amended (with effect on 21 February 2017), on 31 March 2023, by section 78(5) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section HC 26(1)﻿(d)﻿(iv): amended, on 23 March 2020, by section 140(4) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 26(1)﻿(e): inserted, on 23 March 2020, by section 140(5) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 26(1B) heading: inserted, on 21 February 2017, by section 6(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section HC 26(1B): inserted, on 21 February 2017, by section 6(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26(1B): amended, on 1 April 2023, by section 78(6) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section HC 26(1B)﻿(b): replaced, on 1 April 2023, by section 78(7) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section HC 26(2) heading: repealed, on 21 February 2017, pursuant to section 6(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section HC 26(2): repealed, on 21 February 2017, by section 6(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section HC 26(3) heading: repealed, on 21 February 2017, pursuant to section 6(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

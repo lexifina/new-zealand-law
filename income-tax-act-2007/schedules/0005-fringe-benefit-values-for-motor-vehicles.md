@@ -90,6 +90,18 @@ For the purposes of this schedule, if a person who owns a motor vehicle to which
 
 > Schedule 5 clause 7B: inserted (with effect on 1 July 2021), on 22 February 2022, by section 27(1) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
 
+## 7C
+
+For the purposes of this schedule, if a person who owns a motor vehicle to which this schedule applies receives a payment under the State Sector Decarbonisation Fund for the vehicle,—
+
+- **(a)** the cost price of the vehicle to the person on the first acquisition of it by them is the cost price before the payment is taken into account; and
+
+- **(b)** the cost of the vehicle to the person on the first acquisition of it by them is the cost before the payment is taken into account; and
+
+- **(c)** when determining the tax value of the vehicle under subpart EE, the cost for the purposes of section EE 57 is not reduced by the payment under section DF 1.
+
+> Schedule 5 clause 7C: inserted, on 1 April 2023, by section 116(1) (and see section 116(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+
 ## 8
 
 To determine the value of a benefit under clause 1—

@@ -30,7 +30,7 @@
 
 - **(4)** **Māori rollover trust** means, at the time of a relevant transfer to or from a relevant trust,—
 
-  - **(a)** all relevant transfers to either trustees in the case of subsection (1) or to original settlors in the case of subsection (2) are either by people who are beneficiaries or to people who are beneficiaries, as applicable (for example: if the land is transferred to 2 people who are original settlors, then they must be beneficiaries of the trust, in addition to any other capacity they might have); and
+  - **(a)**
 
   - **(b)** all beneficiaries are—
 
@@ -53,4 +53,5 @@
 - Section CB 6AC(2): replaced (with effect on 27 March 2021), on 31 March 2023, by section 8(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6AC(3) heading: replaced (with effect on 27 March 2021), on 31 March 2023, by section 8(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6AC(3): replaced (with effect on 27 March 2021), on 31 March 2023, by section 8(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6AC(4)﻿(a): repealed, on 1 April 2023, by section 8(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6AC(5): amended (with effect on 27 March 2021), on 31 March 2023, by section 8(3) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

@@ -42,7 +42,7 @@
 
   - **(c)** assets that are not money and are gifted or bequeathed to the person when they met the requirements to derive exempt income under section CW 41 or CW 42:
 
-  - **(d)** assets that are land set apart in a Maori reservation for the purposes of a marae or meeting place under Part 17 of the Te Ture Whenua Maori Act 1993:
+  - **(d)** assets that are land set apart in a Maori reservation for the purposes of a marae or meeting place under Part 17 of Te Ture Whenua Maori Act 1993:
 
   - **(e)** assets that are shares in companies, if this section applies to the companies and their end dates are the same as the person’s end date.
 
@@ -95,6 +95,7 @@
 - Section HR 12(3)﻿(a)﻿(ii): replaced, on 1 April 2019, by section 226(5) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HR 12(3)﻿(c): amended, on 1 April 2019, by section 226(6) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HR 12(3)﻿(d): inserted (with effect on 14 April 2014), on 18 March 2019, by section 226(7) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HR 12(3)﻿(d): amended, on 1 April 2023, by section 82 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section HR 12(3)﻿(e): inserted, on 1 April 2019, by section 226(8) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HR 12(4) heading: repealed, on 1 April 2019, pursuant to section 226(9) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HR 12(4): repealed, on 1 April 2019, by section 226(9) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

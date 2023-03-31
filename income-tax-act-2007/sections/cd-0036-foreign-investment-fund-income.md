@@ -38,6 +38,20 @@
 
   - **(b)** the FIF is a foreign PIE equivalent.
 
+### Distribution by Australian unit trust of funds from attributing interest in a foreign investment fund
+
+- **(4)** An amount paid by a CFC to a person (the *CFC distribution*) is not a dividend—
+
+  - **(a)** if the CFC—
+
+    - **(i)** is a unit trust that is not subject under Australian law to income tax on its income in the same way as a company; and
+
+    - **(ii)** has an interest in a foreign investment fund (the *FIF*); and
+
+  - **(b)** if the interest of the CFC in the FIF is an attributing interest of the person (the *indirect FIF interest*) that meets the requirements of section EX 59(1) in all the time that the interest is an attributing interest of the person or of an associated person; and
+
+  - **(c)** to the extent to which the CFC distribution is funded directly or indirectly from the indirect FIF interest.
+
 *Defined in this Act: amount, attributing interest, company, comparative value method, cost method, deemed rate of return method, direct income interest, dividend, excluded income, fair dividend rate method, FIF income, foreign investment fund, foreign PIE equivalent, income year, life insurance, liquidation, loss, pay, portfolio investment entity*
 
 ## History
@@ -54,6 +68,8 @@
 - Section CD 36(3) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 19(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36(3): added (with effect on 1 April 2008), on 6 October 2009, by section 19(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36(3)﻿(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 19(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 36(4) heading: inserted, on 1 April 2023, by section 14(2) (and see section 14(4) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CD 36(4): inserted, on 1 April 2023, by section 14(2) (and see section 14(4) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CD 36 list of defined terms *direct income interest*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 19(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36 list of defined terms *excluded income*: inserted, on 29 March 2018, by section 13(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 36 list of defined terms *foreign investment vehicle*: repealed, on 1 April 2010, by section 19(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

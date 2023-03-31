@@ -44,6 +44,11 @@ For the relevant person, employee accommodation.
 10.
 Māori excepted land.
 
+11.
+Land to the extent to which the Commissioner has received notice from the Chief Executive of the department responsible for the administration of the Residential Tenancies Act 1986 that the Chief Executive is satisfied that the land meets the definition of *build-to-rent land*, and the Commissioner has not received notice from the Chief Executive that the land no longer meets that definition.
+
+> Schedule 15 item 11: inserted, on 1 April 2023, by section 117 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+
 ## History
 
 - Schedule 15: inserted (with effect on 27 March 2021), on 30 March 2022, by section 176 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

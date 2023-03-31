@@ -36,7 +36,7 @@
 
 ### Exception: death
 
-- **(2B)** This section does not apply to an amount that an executor or administrator described in section FC 1(1)﻿(a) (Disposals to which this subpart applies), or a beneficiary described in section FC 1(1)﻿(b), derives from disposing of residential land that was transferred to them on the death of a person.
+- **(2B)** This section does not apply to an amount that an executor or administrator described in section FC 1(1)﻿(a) (Disposals to which this subpart applies), or a beneficiary described in section FC 1(1)﻿(b), derives from disposing of residential land that was transferred to them on the death of a person (*see also*: section FC 9 (Residential land transferred to executor, administrator, or beneficiary on death of person).
 
 ### Disposal
 
@@ -90,9 +90,9 @@
 
 - **(5C)** In the case and to the extent to which the residential land is held as a joint tenant nominally in a share equal to all joint owners, converted subsequent to, and to the extent to which it was previously being held as a tenant in common in the same share equal to the same joint owners, the bright-line acquisition date for the purposes of the definitions of *10-year test land* and *5-year test land* is the same as prior to the conversion.
 
-### Dividing from and merging with pre-existing land
+### Land-owning person
 
-- **(5D)** To the extent to which land (*land A*) is either transferred by a person and, before transfer from them, was part of other land (*pre-existing land*) that a person owned, or is transferred to a person and, after transfer to them, merges with other land (also *pre-existing land*) that the person owns, an instrument of transfer for the transfer is treated as not being for the pre-existing land.
+- **(5D)** In the case and to the extent to which a person who owns land (*pre-existing land*) has more land transferred to them (the *transfer land*) or transfers part of their pre-existing land (also, the *transfer land*), the instrument of transfer for the transfer land is for the transfer land only and is treated as not being for the pre-existing land, for the purposes of the definition of *bright-line acquisition date*.
 
 ### Estate or interest acquired upon completion of land development or subdivision
 
@@ -165,7 +165,10 @@
 - Section CB 6A: replaced (with effect on 27 March 2021), on 30 March 2022, by section 48(1) (and see section 48(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CB 6A(1AB) heading: inserted (with effect on 27 March 2021), on 31 March 2023, by section 6(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6A(1AB): inserted (with effect on 27 March 2021), on 31 March 2023, by section 6(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6A(2B): amended, on 1 April 2023, by section 6(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6A(5B): amended (with effect on 27 March 2021), on 31 March 2023, by section 6(3) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6A(5B): amended (with effect on 27 March 2021), on 31 March 2023, by section 6(4) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6A(5C): amended (with effect on 27 March 2021), on 31 March 2023, by section 6(5) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6A(5C): amended (with effect on 27 March 2021), on 31 March 2023, by section 6(6) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6A(5D) heading: replaced, on 1 April 2023, by section 6(7) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6A(5D): replaced, on 1 April 2023, by section 6(7) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

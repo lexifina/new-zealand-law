@@ -334,6 +334,7 @@
 - [Section CE 1C: Exception: overseas accommodation](sections/ce-0001c-exception-overseas-accommodation.md)
 - [Section CE 1D: Exception: accommodation provided by Defence Force](sections/ce-0001d-exception-accommodation-provided-by-defence-force.md)
 - [Section CE 1E: Exception: accommodation provided to ministers of religion](sections/ce-0001e-exception-accommodation-provided-to-ministers-of-religion.md)
+- [Section CE 1F: Treatment of amounts derived by cross-border employees](sections/ce-0001f-treatment-of-amounts-derived-by-cross-border-employees.md)
 - [Section CE 2: Benefits under employee share schemes](sections/ce-0002-benefits-under-employee-share-schemes.md)
 - [Section CE 3: Restrictions on disposal of shares under share purchase agreements](sections/ce-0003-restrictions-on-disposal-of-shares-under-share-purchase-agreements.md) *(repealed)*
 - [Section CE 4: Adjustments to value of benefits under share purchase agreements](sections/ce-0004-adjustments-to-value-of-benefits-under-share-purchase-agreements.md) *(repealed)*
@@ -812,6 +813,8 @@
 
 - [Section CX 19: Benefits provided instead of allowances](sections/cx-0019-benefits-provided-instead-of-allowances.md)
 - [Section CX 19B: Transport in vehicle other than motor vehicle](sections/cx-0019b-transport-in-vehicle-other-than-motor-vehicle.md)
+- [Section CX 19C: Certain public transport](sections/cx-0019c-certain-public-transport.md)
+- [Section CX 19D: Certain self-powered and low-powered vehicles and vehicle-share services](sections/cx-0019d-certain-self-powered-and-low-powered-vehicles-and-vehicle-share-servic.md)
 - [Section CX 20: Benefits to enable performance of duties](sections/cx-0020-benefits-to-enable-performance-of-duties.md)
 - [Section CX 21: Business tools](sections/cx-0021-business-tools.md)
 - [Section CX 22: Benefits to non-executive directors](sections/cx-0022-benefits-to-non-executive-directors.md)
@@ -2345,6 +2348,7 @@
 - [Section EW 46: Consideration when debtor released as condition of new start grant](sections/ew-0046-consideration-when-debtor-released-as-condition-of-new-start-grant.md) *(repealed)*
 - [Section EW 46B: Consideration when party changes from fair value method](sections/ew-0046b-consideration-when-party-changes-from-fair-value-method.md)
 - [Section EW 46C: Consideration when debt remitted within economic group](sections/ew-0046c-consideration-when-debt-remitted-within-economic-group.md)
+- [Section EW 46D: Consideration when insolvent company’s debt repaid with consideration received for issuing shares](sections/ew-0046d-consideration-when-insolvent-companys-debt-repaid-with-consideration-r.md)
 
 *Consideration when legal defeasance has occurred*
 
@@ -6031,6 +6035,7 @@
 - [Section RD 60: Close company option](sections/rd-0060-close-company-option.md)
 - [Section RD 61: Small business option](sections/rd-0061-small-business-option.md)
 - [Section RD 62: Changes in payment periods](sections/rd-0062-changes-in-payment-periods.md)
+- [Section RD 62B: Obligations of cross-border employees when FBT liability not paid](sections/rd-0062b-obligations-of-cross-border-employees-when-fbt-liability-not-paid.md)
 - [Section RD 63: When employer stops employing staff](sections/rd-0063-when-employer-stops-employing-staff.md)
 
 *Employer’s superannuation contribution tax (ESCT) rules and employer’s superannuation contributions*
@@ -6050,6 +6055,7 @@
 - [Section RD 69: Choosing different rates for employer's superannuation cash contributions](sections/rd-0069-choosing-different-rates-for-employer-s-superannuation-cash-contributi.md) *(repealed)*
 - [Section RD 70: Calculating amounts of tax on failure to withhold](sections/rd-0070-calculating-amounts-of-tax-on-failure-to-withhold.md)
 - [Section RD 71: Amounts of tax treated as paid to and received by superannuation funds](sections/rd-0071-amounts-of-tax-treated-as-paid-to-and-received-by-superannuation-funds.md)
+- [Section RD 71B: Obligations of cross-border employees when amounts of tax not paid](sections/rd-0071b-obligations-of-cross-border-employees-when-amounts-of-tax-not-paid.md)
 
 *Tax on certain withdrawals from superannuation funds*
 

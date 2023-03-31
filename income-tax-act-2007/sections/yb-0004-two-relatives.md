@@ -16,7 +16,7 @@
 
 ### Treatment of adoption
 
-- **(3)** For the purposes of this section, a child by adoption is treated as a natural child of the adoptive parents and not as a natural child of the birth parents.
+- **(3)**
 
 ### Exception
 
@@ -31,3 +31,5 @@
 ## History
 
 - Section YB 4: substituted, on 1 April 2010, by section 563(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YB 4(3) heading: repealed, on 1 April 2023, pursuant to section 115 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section YB 4(3): repealed, on 1 April 2023, by section 115 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

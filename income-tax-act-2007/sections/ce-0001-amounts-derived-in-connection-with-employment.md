@@ -80,7 +80,7 @@
 
 ### Persons on shadow payrolls
 
-- **(3B)** A PAYE income payment that is paid by a non-resident employer to a person who undertakes employment services in New Zealand but who remains on the employer’s payroll system in a country or territory outside New Zealand is treated as derived by the person on the 20th day after payment when the employer chooses to deliver their employment income information under section 23J(3) of the Tax Administration Act 1994.
+- **(3B)** For the treatment of PAYE income payments made to a cross-border employee who undertakes employment services in New Zealand, see section CE 1F.
 
 ### Amendment of exclusions by Order in Council
 
@@ -102,7 +102,7 @@
 
   - **(b)** commences in accordance with subsection (5), even if it is not yet published.
 
-*Defined in this Act: accommodation, amount, employee share scheme, employer, employment income information, expenditure on account of an employee, extra pay, income, income year, New Zealand, non-resident, payday, PAYE income payment, PAYE-related overpayment, salary or wages, unrepaid PAYE income overpayment*
+*Defined in this Act: accommodation, amount, cross-border employee, employee share scheme, employer, employment income information, expenditure on account of an employee, extra pay, income, income year, New Zealand, non-resident, payday, PAYE income payment, PAYE-related overpayment, salary or wages, unrepaid PAYE income overpayment*
 
 ## History
 
@@ -121,7 +121,7 @@
 - Section CE 1(3) heading: inserted, on 1 April 2015, by section 14(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(3): inserted, on 1 April 2015, by section 14(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(3B) heading: inserted, on 1 April 2019, by section 17(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section CE 1(3B): inserted, on 1 April 2019, by section 17(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 1(3B): replaced, on 1 April 2023, by section 16(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CE 1(4) heading: inserted, on 1 April 2015, by section 14(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(4): inserted, on 1 April 2015, by section 14(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(5) heading: inserted, on 1 April 2015, by section 14(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -129,6 +129,7 @@
 - Section CE 1(6) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section CE 1(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section CE 1 list of defined terms *accommodation*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 24(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CE 1 list of defined terms *cross-border employee*: inserted, on 1 April 2023, by section 16(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CE 1 list of defined terms *employee share scheme*: inserted, on 29 September 2018, by section 17(3)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CE 1 list of defined terms *employer*: inserted, on 1 April 2019, by section 17(3)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CE 1 list of defined terms *employment income information*: inserted, on 1 April 2019, by section 17(3)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
