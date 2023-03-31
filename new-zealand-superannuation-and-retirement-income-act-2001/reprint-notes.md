@@ -21,13 +21,13 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Social Security (Rates of Benefits and Allowances) Order 2023 (SL 2023/38): clauses 7, 8(3)
+
 Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65): section 11
 
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
-
-Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28): clauses 7, 8(4)
 
 New Zealand Superannuation and Retirement Income (Fair Residency) Amendment Act 2021 (2021 No 46):
 Part 1
