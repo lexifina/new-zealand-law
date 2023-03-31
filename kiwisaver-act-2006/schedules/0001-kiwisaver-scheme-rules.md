@@ -206,11 +206,21 @@ A manager may reasonably require a member who applies to make a permitted withdr
 
 - **(1)** The manager must comply with the provisions of any enactment that requires the manager to release funds from the KiwiSaver scheme in accordance with that enactment.
 
-- **(2)** A requirement to release funds from the KiwiSaver scheme under any enactment includes a requirement by order of any court under any enactment (including an order made under section 31 of the Property (Relationships) Act 1976).
+- **(2)** A requirement to release funds from the KiwiSaver scheme under any enactment includes a requirement to release funds from the KiwiSaver scheme by or because of an order of any court under any enactment.
+
+- **(3)** Examples of an order of a court referred to in subsection (2) are—
+
+  - **(a)** an order made under section 31 of the Property (Relationships) Act 1976; and
+
+  - **(b)** a civil forfeiture order within the meaning of section 5(1) of the Criminal Proceeds (Recovery) Act 2009 (*see* section 84A of that Act).
 
 > Schedule 1 clause 7(1): amended, on 1 December 2014, by section 108(6) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 > Schedule 1 clause 7(1): amended, on 1 December 2014, by section 108(7) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Schedule 1 clause 7(2): replaced, on 1 April 2023, by section 48 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+> Schedule 1 clause 7(3): inserted, on 1 April 2023, by section 48 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 
 ## 8: Withdrawal for purpose of purchase of first home
 

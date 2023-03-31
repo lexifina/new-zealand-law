@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6):
+Part 2 subpart 1
+
 Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10): sections 246–263
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)

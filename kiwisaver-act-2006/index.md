@@ -13,6 +13,7 @@
 - [Section 4: Interpretation](sections/0004-interpretation.md)
 - [Section 5: Meaning of provider](sections/0005-meaning-of-provider.md)
 - [Section 6: Application](sections/0006-application.md)
+- [Section 6A: Transitional, savings, and related provisions](sections/0006a-transitional-savings-and-related-provisions.md)
 - [Section 7: Act binds the Crown](sections/0007-act-binds-the-crown.md)
 - [Section 8: Outline](sections/0008-outline.md)
 
@@ -528,6 +529,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: KiwiSaver scheme rules](schedules/0001-kiwisaver-scheme-rules.md)
 - [Schedule 2: Matters to be specified in application for registration or registration proposal](schedules/0002-matters-to-be-specified-in-application-for-registration-or-registratio.md) *(repealed)*
 - [Schedule 3: Amendments to other Acts](schedules/0003-amendments-to-other-acts.md) *(repealed)*
