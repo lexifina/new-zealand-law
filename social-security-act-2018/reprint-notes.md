@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Social Security (Rates of Benefits and Allowances) Order 2023
+
 Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65):
 Part 1
 
