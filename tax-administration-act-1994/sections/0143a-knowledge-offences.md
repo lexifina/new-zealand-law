@@ -18,9 +18,9 @@
 
   - **(f)**
 
-  - **(fb)** knowingly does not issue a receipt relating to a supply of distantly taxable goods as required by section 24BAB(3) of the Goods and Services Tax Act 1985; or
+  - **(fb)** knowingly does not issue a receipt relating to a supply of distantly taxable goods as required by section 19M(4) of the Goods and Services Tax Act 1985; or
 
-  - **(fc)** knowingly does not provide information relating to a supply of distantly taxable goods as required by section 24BAC of the Goods and Services Tax Act 1985; or
+  - **(fc)** knowingly does not provide information relating to a supply of distantly taxable goods as required by section 12C of the Goods and Services Tax Act 1985; or
 
   - **(g)** in relation to a recipient of a supply of distantly taxable goods or of remote services from a non-resident supplier, and for the purposes of avoiding the payment of goods and services tax, knowingly provides altered, false, or misleading information relating to their residence in New Zealand or their status as a registered person; or
 
@@ -94,7 +94,9 @@
 - Section 143A(1)﻿(ac): inserted, on 1 July 2017, by section 19(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 143A(1)﻿(f): repealed, on 30 March 2022, by section 220(1) (and see section 220(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 143A(1)﻿(fb): inserted, on 1 December 2019, by section 102 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 143A(1)﻿(fb): amended, on 1 April 2023, by section 220(2) (and see section 220(5) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 143A(1)﻿(fc): inserted, on 1 December 2019, by section 102 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 143A(1)﻿(fc): amended, on 1 April 2023, by section 220(3) (and see section 220(5) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 143A(1)﻿(g): inserted, on 1 October 2016, by section 83 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 143A(1)﻿(g): amended, on 23 March 2020, by section 234(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 143A(1)﻿(g): amended, on 23 March 2020, by section 234(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

@@ -12,7 +12,7 @@
 
   - **(b)** in all other cases, on the date the Commissioner notifies the taxpayer to be the due date for payment of the penalty.
 
-- **(2)** Subsection (1)﻿(a) does not apply for a shortfall penalty assessed under section 141A if section 141A(5) determines the time at which liability for the shortfall penalty is treated as arising.
+- **(2)**
 
 - **(3)** A shortfall penalty that is an electronic sales suppression penalty under section 141EE is due and payable on the relevant date set out in subsection (1)﻿(a), treating the electronic sales suppression penalty as if it were an amount of unpaid tax.
 
@@ -21,5 +21,5 @@
 - Section 142B: inserted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 142B(1)﻿(a)﻿(ii): replaced (with effect on 5 February 2017), on 21 February 2017, by section 124 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 142B(1)﻿(a)﻿(iii): inserted (with effect on 5 February 2017), on 21 February 2017, by section 124 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-- Section 142B(2): inserted, on 3 April 2006 (applying for a tax position taken by a taxpayer after 1 April 2003), by section 253(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 142B(2): repealed, on 1 April 2023, by section 200 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 142B(3): inserted, on 30 March 2022, by section 218 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

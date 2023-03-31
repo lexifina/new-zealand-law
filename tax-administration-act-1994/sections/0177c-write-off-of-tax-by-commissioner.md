@@ -43,9 +43,15 @@
 
   - **(b)** dividing the amount written off by 0.28 and reducing the tax loss by that amount, if the taxpayer is a company.
 
+- **(5BA)** If the Commissioner writes off outstanding tax for a taxpayer who has an excess amount under section EL 4 of the Income Tax Act 2007, the Commissioner must extinguish all or part of the taxpayer’s excess amount by—
+
+  - **(a)** dividing the amount written off by 0.33 and reducing the excess amount by that amount, if the taxpayer is not a company; or
+
+  - **(b)** dividing the amount written off by 0.28 and reducing the excess amount by that amount, if the taxpayer is a company.
+
 - **(5B)** If the Commissioner writes off outstanding tax for a taxpayer who has a tax credit carried forward under section LE 3 of the Income Tax Act 2007, the Commissioner must extinguish an amount of the tax credit on a one-for-one basis.
 
-- **(5C)** If a taxpayer has both a tax loss to which subsection (5) applies and a tax credit to which subsection (5B) applies, the Commissioner must extinguish the tax loss before extinguishing the tax credit.
+- **(5C)** For a taxpayer for which the Commissioner writes off outstanding tax, subsection (5) applies before subsection (5BA), and subsection (5BA) applies before subsection (5B).
 
 - **(6)** For the purpose of subsection (5), the tax loss that may be extinguished is the tax loss of the taxpayer at the time at which the outstanding tax is written off and the Commissioner may use a figure for that tax loss based on the most recent return of income furnished by the taxpayer.
 
@@ -72,8 +78,9 @@
 - Section 177C(1D): inserted (with effect on 1 April 2010), on 20 May 2010, by section 100 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 177C(5): replaced, on 2 November 2012, by section 204 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 177C(5): amended (with effect on 1 April 2018), on 31 March 2023, by section 208(1) (and see section 208(5) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 177C(5BA) inserted, on 1 April 2023, by section 208(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 177C(5B): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 177C(5C): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 177C(5C) replaced, on 1 April 2023, by section 208(4) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 177C(6): replaced, on 21 December 2004 (applying to tax that is written off on and after 21 December 2004), by section 135(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 177C(6): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 177C(7)﻿(a): amended, on 30 June 2014, by section 181(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

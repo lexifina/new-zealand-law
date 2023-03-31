@@ -62,7 +62,7 @@
 
   - **(c)** a natural person that satisfies paragraph (a) and an organisation or a trust that satisfies paragraph (b)
 
-  **relative** means, in relation to a person, another person connected with the person by blood relationship, marriage, civil union or de facto relationship, or adoption.
+  **relative** means, in relation to a person, another person connected with the person by blood relationship, marriage, civil union or de facto relationship.
 
 - **(6)** For the purpose of the **relative** definition—
 
@@ -70,7 +70,7 @@
 
   - **(b)** persons are connected by marriage, civil union or de facto relationship if one person is in a marriage, civil union or de facto relationship with the other:
 
-  - **(c)** persons are connected by adoption if one has been adopted as the child of the other.
+  - **(c)**
 
 - **(7)**
 
@@ -84,6 +84,8 @@
 - Section 173M(4): amended (with effect on 5 February 2017), on 21 February 2017, by section 126(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 173M(4)﻿(ab): inserted, on 6 October 2009, by section 692(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 173M(5) *family trust* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 173M(5) *relative*: amended, on 1 April 2023, by section 206(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 173M(5) *relative*: amended, on 26 April 2005, by section 3(1) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 173M(6)﻿(b): replaced, on 26 April 2005, by section 3(1) of the Tax Administration Amendment Act 2005 (2005 No 22).
+- Section 173M(6)﻿(c): amended, on 1 April 2023, by section 206(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 173M(7): repealed, on 26 April 2005, by section 3(1) of the Tax Administration Amendment Act 2005 (2005 No 22).

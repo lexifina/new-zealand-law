@@ -8,23 +8,19 @@
 
   - **(b)** does not provide information (including tax returns and tax forms) to the Commissioner or any other person when required to do so by a tax law; or
 
-  - **(ba)** does not provide a tax invoice as required by section 24 of the Goods and Services Tax Act 1985; or
+  - **(ba)** does not provide taxable supply information as required by section 19K or 19L of the Goods and Services Tax Act 1985; or
 
   - **(c)** does not apply for registration as required under section 51 of the Goods and Services Tax Act 1985; or
 
   - **(d)** claims, under section 20(3) of the Goods and Services Tax Act 1985, more than 1 amount of input tax for a taxable supply to the person, resulting in a total amount of input tax claimed by the person for the taxable supply that exceeds the output tax charged to the person for the taxable supply.
 
-- **(1B)** No person who is a resident foreign trustee may be convicted of an offence against subsection (1)﻿(a) for not keeping documents required to be kept under section 22 if the person proves that—
+- **(1B)** No person who is a trustee of a foreign trust may be convicted of an offence against subsection (1)﻿(a) for not keeping documents required to be kept under section 22 if the person proves that—
 
   - **(a)** the person did not know of the requirements of section 22:
 
-  - **(b)** another resident foreign trustee has been appointed under section 22(2C) as agent of the resident foreign trustees for the purposes of section 22 and the Commissioner has been notified of the appointment.
+  - **(b)** another trustee has been appointed under section 22(2C) as agent of the resident foreign trustees for the purposes of section 22 and the Commissioner has been notified of the appointment.
 
-- **(1C)** No person who is a resident foreign trustee may be convicted of an offence against subsection (1)﻿(b) for not disclosing information required to be disclosed under section 59B if the person proves that—
-
-  - **(a)** the person did not know of the requirements of section 59B:
-
-  - **(b)** another resident foreign trustee has been appointed under section 59B(7) as agent of the resident foreign trustees for the purposes of section 59B and the Commissioner has been notified of the appointment.
+- **(1C)** No person who is a trustee of a foreign exemption trust may be convicted of an offence against subsection (1)﻿(b) for not disclosing information required to be disclosed under section 59B or 59D if the person proves that the person did not know of the requirements of the section.
 
 - **(2)** No person may be convicted of an offence against subsection (1)﻿(b) for not providing information (other than tax returns and tax forms) to the Commissioner if the person proves that, as and when the person was required by the Commissioner to provide the information—
 
@@ -59,11 +55,15 @@
 - Section 143(1)﻿(a): amended, on 29 August 2011, by section 182(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 143(1)﻿(ab): inserted, on 1 July 2014, by section 174(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 143(1)﻿(ba): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 75(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 143(1)﻿(ba): amended, on 1 April 2023, by section 219(2)﻿(a) (and see section 219(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 143(1)﻿(ba): amended, on 1 April 2023, by section 219(2)﻿(b) (and see section 219(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 143(1)﻿(c): amended, on 30 March 2022, by section 219(3) (and see section 219(6) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 143(1)﻿(d): inserted, on 30 March 2022, by section 219(4) (and see section 219(6) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 143(1B): inserted, on 1 October 2006, by section 254 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 143(1B): amended, on 1 April 2023, by section 202(1)﻿(a) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 143(1B): amended, on 29 August 2011, by section 182(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 143(1C): inserted, on 1 October 2006, by section 254 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 143(1B)﻿(b): amended, on 1 April 2023, by section 202(1)﻿(b) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 143(1C): replaced, on 1 April 2023, by section 202(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 143(2): replaced, on 25 November 2003, by section 133 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 143(2)﻿(b): amended, on 18 March 2019, by section 113 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 143(2B): inserted, on 1 July 2014, by section 174(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

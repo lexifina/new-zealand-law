@@ -20,6 +20,12 @@
 
   - **(c)** subsection (3) does not apply to the taxpayer.
 
+- **(1B)** This section and sections 139A and 139B (which relate to late filing and late payment penalties) do not apply when a non-resident employer incorrectly concludes that they do not have to withhold and pay, or pay, an amount of tax for an amount of tax for a PAYE income payment to a cross-border employee to the Commissioner in an income year, if the employer—
+
+  - **(a)** has either 2 or fewer employees present in New Zealand during the income year or pays $500,000 or less of employment-related taxes for the income year; and
+
+  - **(b)** has, within 60 days of a relevant failure to withhold and pay, or pay, taken reasonable measures to manage their employment-related tax obligations.
+
 - **(2)** Before giving to the taxpayer the first Commissioner's notice in relation to the required amount, the Commissioner must give to the taxpayer a notice that a penalty may be imposed under this section if the unpaid amount is not paid.
 
 - **(3)** A taxpayer is not liable to pay an employers’ withholding payment penalty in relation to an unpaid amount if—
@@ -79,6 +85,7 @@
 - Section 141ED: inserted, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by section 255(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141ED heading: replaced, on 1 April 2019, by section 355(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 141ED(1): replaced, on 1 April 2019, by section 355(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 141ED(1B): inserted, on 1 April 2023, by section 198 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 141ED(2): amended, on 1 April 2019, by section 355(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 141ED(3): amended, on 1 April 2019, by section 355(4)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 141ED(3)﻿(a)﻿(i): replaced, on 1 April 2019, by section 355(4)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

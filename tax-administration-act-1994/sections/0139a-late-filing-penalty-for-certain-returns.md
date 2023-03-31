@@ -36,9 +36,9 @@
 
   - **(b)** publicly notify that a late filing penalty may be imposed on taxpayers who omit to file the required return.
 
-- **(6)** Subsections (7) to (9) apply in relation to a late filing penalty when a taxpayer fails to provide employment income information to the Commissioner by a due date when, for the 12-month period before the due date, the taxpayer has delivered on time all the required income information.
+- **(6)** Subsections (7) and (8) apply in relation to a late filing penalty when a taxpayer fails to provide employment income information to the Commissioner by a due date when, for the 12-month period before the due date, the taxpayer has delivered on time all the required income information.
 
-- **(7)** Subject to subsection (9), the Commissioner must notify the taxpayer,—
+- **(7)** The Commissioner must notify the taxpayer,—
 
   - **(a)** first, that a late filing penalty will be payable for a further failure to provide income information on time:
 
@@ -46,12 +46,7 @@
 
 - **(8)** For employment income information, the maximum penalty that may be imposed in relation to a month, regardless of the number of failures to provide employment income information, is $250.
 
-- **(9)** Despite subsection (7), a taxpayer is not liable to pay a late filing penalty in relation to employment income information if the Commissioner considers that, in a particular case or class of cases, a penalty should not be imposed.
-  However, the Commissioner’s discretion may be exercised only if—
-
-  - **(a)** it is necessary because of resource constraints imposed on the Commissioner during the period of co-existence of 2 Inland Revenue software platforms; and
-
-  - **(b)** the taxpayer’s non-compliance is not serious or unreasonable.
+- **(9)**
 
 - **(10)**
 
@@ -82,7 +77,9 @@
 - Section 139A(5): amended, on 1 April 2008 (applying for a tax return required to be furnished under sections 16–18 of the Goods and Services Tax Act 1985 and due on or after 1 April 2008), by section 241(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139A(5)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 139A(6): replaced, on 1 April 2019, by section 352(5) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 139A(6): amended, on 1 April 2023, by section 195(1) (and see section 195(4) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 139A(7): inserted, on 1 April 2019, by section 352(5) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 139A(7): amended, on 1 April 2023, by section 195(2) (and see section 195(4) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 139A(8): inserted, on 1 April 2019, by section 352(5) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 139A(9): inserted, on 1 April 2019, by section 352(5) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 139A(9): repealed, on 1 April 2023, by section 195(3) (and see section 195(4) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 139A(10): repealed, on 1 April 2022, by section 211(1) (and see section 211(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

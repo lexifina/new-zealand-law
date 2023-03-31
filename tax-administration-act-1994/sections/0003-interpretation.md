@@ -146,7 +146,7 @@
 
   - **(cb)** a promoter penalty; or
 
-  - **(cc)** a penalty under section 142H or 142I; or
+  - **(cc)** a penalty under section 142H, 142I, 142J, or 142K; or
 
   - **(cd)** a penalty under section 141EE; or
 
@@ -417,6 +417,16 @@
   **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
   **foreign account information-sharing agreement** has the same meaning as in section YA 1 of the Income Tax Act 2007
+
+  **foreign exemption trust**, for an income year or part of an income year (the *test period*), means a trust for which a trustee is resident in New Zealand in the test period, no election under section HC 33 of the Income Tax Act 2007 is effective for the trust and the test period, and either or both—
+
+  - **(a)** no settlor is resident in New Zealand at any time in the period—
+
+    - **(i)** starting on the later of 17 December 1987 and the date on which a settlement was first made on the trust; and
+
+    - **(ii)** ending at the end of the test period:
+
+  - **(b)** the trustee takes a tax position that an amount of income derived by the trustee in or before the test period is exempt income under section HC 26 of the Income Tax Act 2007
 
   **fringe benefit**, in section 22, has the meaning given by section CX 2 of the Income Tax Act 2007
 
@@ -720,7 +730,7 @@
 
   **proceedings** means proceedings commenced before a hearing authority under Part 8 or Part 8A; and includes a document that a tax law requires to be filed with a hearing authority, or to be served on a person, in connection with the proceedings
 
-  **professional trustee**, in section 43B, means a person whose profession, employment, or business is or includes acting as a trustee or investing money on behalf of others
+  **professional trustee** means a person whose profession, employment, or business is or includes acting or investing money on behalf of others
 
   **promoter** is defined in section 141EC
 
@@ -807,12 +817,6 @@
   **request**, for a mode of communication, has the meaning set out in section 14B
 
   **research and development certificate** means a research and development certificate described in section 124ZI
-
-  **resident foreign trustee** means a person who,—
-
-  - **(a)** either alone or jointly with another person, acts as a trustee of a foreign trust; and
-
-  - **(b)** is resident in New Zealand within the meaning of section YD 1, YD 2, or YD 3 (excluding section YD 2(2)) of the Income Tax Act 2007
 
   **residual income tax**—
 
@@ -1236,6 +1240,7 @@
 - Section 3(1) *civil penalty* paragraph (c): amended, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 3(1)﻿(b) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) *civil penalty* paragraph (cb): inserted, on 26 March 2003, by section 82(6) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) *civil penalty* paragraph (cc): inserted, on 1 July 2017, by section 9(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 3(1) *civil penalty* paragraph (cc): amended, on 1 April 2023, by section 162(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 3(1) *civil penalty* paragraph (cd): inserted, on 30 March 2022, by section 180(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 3(1) *civil penalty* paragraph (d): replaced, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
 - Section 3(1) *civil penalty* paragraph (e): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
@@ -1351,6 +1356,7 @@
 - Section 3(1) *floating charge*: repealed, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 3(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 3(1) *foreign account information-sharing agreement*: inserted, on 1 July 2014, by section 151(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 3(1) *foreign exemption trust*: inserted, on 1 April 2023, by section 162(5) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 3(1) *foreign tax*: repealed, on 24 October 2001 (applying on first day of 2002–03 income years), by section 189(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) *fringe benefit*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *fringe benefit*: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
@@ -1482,6 +1488,8 @@
 - Section 3(1) *private dwelling*: replaced, on 18 March 2019, by section 5(45) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *proceedings*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(46) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *professional trustee*: inserted, on 16 November 2015, by section 20 of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section 3(1) *professional trustee*: amended, on 1 April 2023, by section 162(8)﻿(a) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 3(1) *professional trustee*: amended, on 1 April 2023, by section 162(8)﻿(b) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 3(1) *promoter*: inserted, on 7 September 2010, by section 126(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) *property*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *property*: amended, on 20 May 1999 (applying on and after 20 May 1999), by section 62(1)﻿(e) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
@@ -1521,9 +1529,7 @@
 - Section 3(1) *representative*: inserted, on 18 March 2019, by section 5(53) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *request*: inserted, on 2 June 2016, by section 76(8) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) *research and development certificate*: inserted, on 1 April 2020, by section 43(2) (and see section 38 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
-- Section 3(1) *resident foreign trustee*: inserted, on 1 October 2006, by section 210(11) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 3(1) *resident foreign trustee* paragraph (a): amended, on 1 April 2019, by section 5(54) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 3(1) *resident foreign trustee* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *resident foreign trustee*: repealed, on 1 April 2023, by section 162(10) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 3(1) *residual income tax*: replaced, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(51) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *residual income tax* paragraph (a): amended, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 210(12) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) *residual income tax* paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

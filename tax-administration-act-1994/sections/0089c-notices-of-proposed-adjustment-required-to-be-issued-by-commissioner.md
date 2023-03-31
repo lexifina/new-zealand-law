@@ -42,6 +42,8 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 
 - **(lb)** the assessment extinguishes all or part of a taxpayer's tax loss in accordance with section 177C(5); or
 
+- **(lbb)** the assessment extinguishes all or part of a taxpayer’s excess amount under section EL 4 of the Income Tax Act 2007 in accordance with section 177C(5BA); or
+
 - **(m)** the assessment includes a calculation by the Commissioner of a tax credit under the family scheme.
 
 ## History
@@ -62,6 +64,7 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 - Section 89C(lbaa): inserted (with effect on 1 April 2019), on 23 March 2020, by section 211 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 89C(lba): inserted, on 1 July 2017, by section 13 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 89C(lb): inserted, on 29 August 2011, by section 166 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 89C(lbb): inserted, on 1 April 2023, by section 188(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 89C(m): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 202(4) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89C(m): amended, on 1 July 2018, by section 39 of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 89C(m): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

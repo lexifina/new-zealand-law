@@ -8,7 +8,7 @@
 
   provided that, unless the Commissioner requires, no person shall be required to disclose a control interest to the extent to which such control interest exists only by virtue of the application of section EX 3(1)﻿(b) or (d) of the Income Tax Act 2007.
 
-- **(1B)** A resident foreign trustee of a foreign trust who makes the disclosure required by section 59B is exempt from the requirements of subsection (1).
+- **(1B)** A trustee of a foreign trust who makes the disclosure required by section 59B is exempt from the requirements of subsection (1).
 
 - **(1C)** A multi-rate PIE that does not calculate and pay tax using the provisional tax calculation option under section HM 44 of the Income Tax Act 2007 must make a disclosure under subsection (1) in the prescribed form within the time allowed by section 37 for filing its return for the corresponding tax year under section 25J.
 
@@ -24,5 +24,6 @@
 - Section 61(1) proviso: amended (with effect on 1 April 2008), on 6 October 2009, by section 628(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 61(1) proviso: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 61(1B): inserted, on 1 October 2006, by section 222 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 61(1B): amended, on 1 April 2023, by section 181 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 61(1C): replaced, on 1 April 2010 (applying for 2010–11 and later income years), by section 628(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 61(1C): amended (with effect on 1 April 2020), on 30 March 2021, by section 163 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

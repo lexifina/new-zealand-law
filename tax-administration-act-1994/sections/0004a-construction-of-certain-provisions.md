@@ -50,7 +50,7 @@
 
   - **(bb)** deductions under the KiwiSaver Act 2006; or
 
-  - **(bc)** amounts of KiwiSaver Act 2006 employer contributions paid or to be paid to the Commissioner, including an amount of compulsory employer contributions unpaid, specified in a notice under section 141(5) of that Act; or
+  - **(bc)** amounts of KiwiSaver Act 2006 employer contributions paid or to be paid to the Commissioner, including an amount of compulsory employer contributions unpaid and specified in a notice under section 141(5) of that Act; or
 
   - **(c)** salary or wage deductions under the Student Loan Scheme Act 2011,—
 
@@ -100,6 +100,7 @@
 - Section 4A(3)﻿(aa): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 4A(3)﻿(bb): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
 - Section 4A(3)﻿(bc): replaced, on 1 April 2021, by section 145 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 4A(3)﻿(bc): amended, on 1 April 2023, by section 163 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 4A(3)﻿(c): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 4A(4): replaced (with effect on 1 April 1997), on 23 September 1997, by section 69(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 4A(4): amended (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by section 597(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -12,7 +12,7 @@
 
 - **(2)** An employee, agent, or officer who does or carries out the act or omission, or has the knowledge or intent referred to in subsection (1), is liable on conviction for up to the same maximum fine or term of imprisonment, or both, that could apply to an individual, if an individual had committed the principal offence.
 
-- **(2B)** A natural person is not liable under this section in relation to an offence by a resident foreign trustee that is a body corporate if section 147B imposes liability for an offence relating to the offence of the resident foreign trustee.
+- **(2B)** A natural person is not liable under this section in relation to an offence by a trustee of a foreign trust that is a body corporate if section 147B imposes liability for an offence relating to the offence of the trustee.
 
 - **(3)** An employee or officer of a body corporate includes a person who, by reason of the person's employment with, or position in relation to, the body corporate, is responsible by law, contract, or otherwise for undertaking an action on behalf of the body corporate.
 
@@ -20,3 +20,5 @@
 
 - Section 147: replaced, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 147(2B): inserted, on 1 October 2006, by section 255 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 147(2B): amended, on 1 April 2023, by section 203(a) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 147(2B): amended, on 1 April 2023, by section 203(b) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

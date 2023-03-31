@@ -34,7 +34,7 @@
 
   - **(a)** a spouse, civil union partner, or de facto partner:
 
-  - **(b)** a relative, that is, another person connected with the person within 2 degrees of a relationship, whether by blood relationship or by adoption.
+  - **(b)** a relative, that is, another person connected with the person within 2 degrees of a relationship.
 
 ### Notification of refusal to list
 
@@ -70,6 +70,7 @@
 ## History
 
 - Section 124G: inserted, on 18 March 2019, by section 84 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124G(4)﻿(b): amended, on 1 April 2023, by section 194 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 124G(6)﻿(a): amended, on 23 March 2020, by section 226(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 124G(6)﻿(b): amended, on 23 March 2020, by section 226(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 124G(7) heading: replaced, on 23 March 2020, by section 226(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
