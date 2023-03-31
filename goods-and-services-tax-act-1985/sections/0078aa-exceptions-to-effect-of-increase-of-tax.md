@@ -90,25 +90,25 @@
 
   - **(a)** the supply is treated as being made on the day before the rate change day; and
 
-  - **(b)** the registered person is treated as issuing a tax invoice as required by section 24 for the supply on the day before the rate change day.
+  - **(b)** the registered person is treated as issuing taxable supply information as required by section 24 for the supply on the day before the rate change day.
 
-- **(12)** Despite section 25(3) and (3C), and section 143A(1)﻿(f) of the Tax Administration Act 1994, subsection (13) applies to a supply by a registered person who has provided a tax invoice in relation to the supply if—
+- **(12)** Despite section 25(3) and (3C), and section 143A(1)﻿(f) of the Tax Administration Act 1994, subsection (13) applies to a supply by a registered person who has provided taxable supply information in relation to the supply if—
 
-  - **(a)** the rate change day occurs after the registered person provides the tax invoice for the supply; and
+  - **(a)** the rate change day occurs after the registered person provides the taxable supply information for the supply; and
 
-  - **(b)** in the absence of this subsection and subsection (13), the registered person would be required to provide after the rate change day a credit note or debit note for the supply; and
+  - **(b)** in the absence of this subsection and subsection (13), the registered person would be required to provide after the rate change day supply correction information for the supply; and
 
   - **(c)** the registered person elects that subsection (13) apply to the supply by including on that basis the supply in a return provided to the Commissioner.
 
-- **(13)** If, in the absence of this subsection, the registered person would be required to provide a—
+- **(13)** If, in the absence of this subsection, the registered person would be required to provide supply correction information—
 
-  - **(a)** credit note for a supply,—
+  - **(a)** for an excess of tax charged in the taxable supply information for a supply,—
 
-    - **(i)** the registered person may provide a replacement tax invoice for the supply; and
+    - **(i)** the registered person may provide replacement taxable supply information for the supply; and
 
-    - **(ii)** goods and services tax is charged on the supply under that invoice at the original rate:
+    - **(ii)** goods and services tax is charged on the supply under the replacement taxable supply information at the original rate:
 
-  - **(b)** debit note for a supply, the registered person may provide a replacement tax invoice for the supply.
+  - **(b)** for a deficiency of tax charged in the taxable supply information for a supply, the registered person may provide replacement taxable supply information for the supply.
 
 - **(14)** Despite section 5(13)﻿(a), a supply of services under section 5(13) by a registered person who receives a payment under a contract of insurance on or after the rate change day is treated as being made on the day before the rate change day if—
 
@@ -121,4 +121,9 @@
 - Section 78AA: inserted, on 7 September 2010, by section 193 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 78AA(5): amended (with effect on 7 September 2010), on 21 December 2010, by section 23(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 78AA(6): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 78AA(11)﻿(b): amended, on 1 April 2023, by section 42(1) (and see section 42(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 78AA(12): amended, on 1 April 2023, by section 42(2)﻿(a) (and see section 42(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 78AA(12): amended (with effect on 7 September 2010), on 21 December 2010, by section 23(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 78AA(12)﻿(a): amended, on 1 April 2023, by section 42(2)﻿(b) (and see section 42(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 78AA(12)﻿(b): amended, on 1 April 2023, by section 42(2)﻿(c) (and see section 42(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 78AA(13): replaced, on 1 April 2023, by section 42(3) (and see section 42(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

@@ -22,9 +22,9 @@
 
   - **(c)** **previous use** is the percentage intended use or the previous actual use in the period before the period in which the disposal occurs.
 
-- **(6)** If the disposal is of land that the person uses in the course or furtherance of a taxable activity of developing land or dividing land into lots, the final adjustment given by subsection (4) must not exceed—
+- **(6)** If the disposal is of land that the person uses in the course or furtherance of a taxable activity of developing land or dividing land into lots, or if section 5(16B) applies, the final adjustment given by subsection (4) must not exceed—
 
-  - **(a)** for a disposal of land that the person acquired as a zero-rated supply, the amount of output tax that is accounted for by the person under section 20(3J)﻿(a)﻿(iii), taking into account any later adjustments made under the apportionment rules in sections 21 to 21H; or
+  - **(a)** for a disposal that the person acquired as a zero-rated supply under section 11(1)﻿(m) or (mb), the amount of output tax that is accounted for by the person under section 20(3J)﻿(a)﻿(iii), taking into account any later adjustments made under the apportionment rules in sections 21 to 21H; or
 
   - **(b)** for a disposal to which paragraph (a) does not apply, the amount that, when added to any deduction already claimed, produces a total amount equal to the amount of the full input tax deduction on acquisition referred to in section 21D(2).
 
@@ -39,5 +39,7 @@
 - Section 21F(4): amended (with effect on 24 February 2020), on 30 March 2022, by section 25(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 21F(5): added (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 240(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 21F(6): replaced (with effect on 24 February 2020), on 30 March 2022, by section 25(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 21F(6): amended, on 1 April 2023, by section 142(1) (and see section 142(3) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 21F(6)﻿(a): amended, on 1 April 2023, by section 142(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 21F(7): added (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 240(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 21F(7): amended (with effect on 24 February 2020), on 30 March 2022, by section 25(4) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

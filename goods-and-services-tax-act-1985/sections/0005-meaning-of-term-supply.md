@@ -73,7 +73,7 @@
 
 - **(6D)** For the purposes of this Act, where any payment in the nature of a grant or subsidy is made on behalf of the Crown or by any public authority to—
 
-  - **(a)** any person (not being a public authority) in relation to or in respect of that person's taxable activity; or
+  - **(a)** any person in relation to or in respect of that person's taxable activity; or
 
   - **(b)** any person for the benefit and on behalf of another person in relation to or in respect of that other person's taxable activity,—
 
@@ -239,23 +239,49 @@
 
   - **(c)** a supply that a person elects to apply section 6(3)﻿(e):
 
-- **(16)** Where a registered person has claimed a deduction in accordance with section 20(3) in respect of the supply of a dwelling, any subsequent supply by the registered person of—
+  - **(d)** the supply described in section 91(4).
 
-  - **(a)** the dwelling; or
+- **(16)** Subsection (16C) applies where a person—
 
-  - **(b)** any land or other part of the dwelling that has ceased or will by reason of the supply cease to be appurtenant to or enjoyed with the dwelling,—
+  - **(a)** has either—
 
-  will, for the avoidance of doubt but subject to subsections (17), (18), and (19)﻿(b), be deemed to be a taxable supply.
+    - **(i)** claimed a deduction under section 20(3) for goods or services; or
+
+    - **(ii)** acquired goods or services that were zero-rated under section 11(1)﻿(mb); or
+
+    - **(iii)** acquired goods or services that were zero-rated under section 11(1)﻿(m); and
+
+  - **(b)** disposed of the goods or services or ceased to be a registered person; and
+
+  - **(c)** is not using the goods or services in the course or furtherance of a taxable activity at the time the goods or services are disposed of or deemed to be supplied; and
+
+  - **(d)** has not previously returned output tax for the goods or services that is equal to or greater than—
+
+    - **(i)** the deduction under section 20(3), for goods or services where a deduction was claimed; or
+
+    - **(ii)** the nominal GST component under section 20(3J), for goods or services that were acquired as zero-rated supplies.
+
+- **(16B)** Subsection (16C) also applies where—
+
+  - **(a)** the registered person has disposed of the goods or services or the person ceased to be a registered person; and
+
+  - **(b)** the Commissioner considered that the person, prior to disposal,—
+
+    - **(i)** increased their non-taxable use of the goods or services; and
+
+    - **(ii)** applied section 21FB in contemplation of disposing of the goods or services, or ceasing their taxable activity.
+
+- **(16C)** A disposal of the goods or services referred to in subsection (16) or (16B) by the person—
+
+  - **(a)** is deemed to be made in the course or furtherance of a taxable activity carried on by the person; and
+
+  - **(b)** where the person ceases to be a registered person, the goods or services are deemed to be supplied by the person immediately before the person ceases to be a registered person.
 
 - **(17)**
 
 - **(18)**
 
-- **(19)** A registered person who has claimed a deduction in accordance with section 20(3) in respect of the supply of a dwelling that is not used by the person principally for the purpose of making taxable supplies may, by notification to the Commissioner in such form as the Commissioner may approve made before 1 August 1996, elect to treat that dwelling as being supplied by the registered person in the taxable period in which that notification is given; in which case—
-
-  - **(a)** that supply will be treated by virtue of subsection (16) as a taxable supply; but
-
-  - **(b)** without prejudice to the application of any other provision of this Act, subsection (16) will not apply to any subsequent supply of the dwelling by the registered person.
+- **(19)**
 
 - **(20)** A supply of services to which section 11A(1)﻿(ma) applies is treated as the only supply of services for the consideration provided by the warrantor.
 
@@ -263,7 +289,15 @@
 
 - **(22)** In relation to a supply to which subsection (2) applies, if the supply by the first person would be zero-rated under section 11(1)﻿(mb), the second person must zero-rate the supply in the same way.
 
-- **(23)** If section 11(1)﻿(mb) is treated as applying to a taxable supply of goods and, after the date on which the relevant transaction is settled, it is found that the provision does not apply, the recipient of the supply is treated as if they were a supplier making, on the date on which the error is found, a supply of those goods that is chargeable with tax under section 8(1).
+- **(23)** Subsection (23B) applies if—
+
+  - **(a)** section 11(1)﻿(mb) is treated as applying to a taxable supply of goods in a return provided by the supplier; and
+
+  - **(b)** after the date on which the relevant transaction is settled, it is found by the supplier of the goods or the Commissioner that section 11(1)﻿(mb) does not apply; and
+
+  - **(c)** the recipient of the goods did not provide the supplier with correct or sufficient information under section 78F to enable the supplier to determine whether the supply should be zero-rated.
+
+- **(23B)** The recipient of the supply of the goods referred to in subsection (23) is treated as if they were a supplier making, on the date on which the error referred to in subsection (23)﻿(b) is found, a taxable supply of the goods.
 
 - **(24)** If a supply that wholly or partly consists of land is made, and the supply includes the provision of services, the supply of the services is treated as a supply of goods for the purposes of section 11(1)﻿(mb).
 
@@ -338,6 +372,7 @@
 - Section 5(6C): substituted, on 28 February 2002, by section 102(1) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 5(6CA): inserted, on 28 February 2002, by section 102(1) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 5(6D): inserted (with effect on 1 October 1986), on 28 June 1991, by section 2(1) of the Goods and Services Tax Amendment Act (No 3) 1991 (1991 No 48).
+- Section 5(6D)﻿(a): amended, on 1 April 2023, by section 124(3) (and see section 124(12) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(6E): inserted (with effect on 1 October 1986), on 28 June 1991, by section 2(1) of the Goods and Services Tax Amendment Act (No 3) 1991 (1991 No 48).
 - Section 5(6E)﻿(b)﻿(i): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 5(6E)﻿(b)﻿(i): amended, on 1 October 1998, by section 57 of the Social Security Amendment Act 1998 (1998 No 19).
@@ -407,16 +442,18 @@
 - Section 5(14B): inserted, on 3 April 2006 (applying for supplies of financial services that are made on or after 3 April 2006), by section 285(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 5(15): substituted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 236(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 5(15)﻿(c): inserted (with effect on 1 April 2011), on 31 March 2023, by section 124(7) (and see section 124(15) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
-- Section 5(16): added, on 12 December 1995, by section 3(1) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
+- Section 5(15)﻿(d): inserted, on 1 April 2023, by section 124(8) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 5(16): replaced, on 1 April 2023, by section 124(9) (and see section 124(16) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 5(16B): inserted, on 1 April 2023, by section 124(9) (and see section 124(16) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 5(16C): inserted, on 1 April 2023, by section 124(9) (and see section 124(16) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(17): repealed, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 6(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 5(18): repealed (with effect on 24 February 2020), on 30 March 2022, by section 8(4) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section 5(19): added, on 12 December 1995, by section 3(1) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
+- Section 5(19): repealed, on 1 April 2023, by section 124(10) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(20): added, on 17 October 2002 (applying on and after 1 August 2002), by section 98(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 5(21): added, on 17 October 2002 (applying on and after 1 August 2002), by section 98(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 5(22): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 6(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 5(23): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 6(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 5(23): amended, on 30 March 2022, by section 8(5)﻿(a) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section 5(23): amended, on 30 March 2022, by section 8(5)﻿(b) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 5(23): replaced, on 1 April 2023, by section 124(11) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 5(23B): inserted, on 1 April 2023, by section 124(11) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(24): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 6(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 5(24B): inserted (with effect on 15 May 2018), on 18 March 2019, by section 297(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 5(25): inserted (with effect on 1 April 2003), on 2 November 2012, by section 209(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

@@ -108,10 +108,10 @@
 
   - **(b)** nil, if the person would not have a deduction under section 20(3) relating to the supply of the fringe benefit if the consideration in money for the supply were given by paragraph (a).
 
-- **(7A)** If goods and services are deemed to be supplied by a person under section 5(3) or (3B), the consideration in money for the supply is treated as being the open market value of the supply.
+- **(7A)** If goods and services are deemed to be supplied by a person under section 5(3) or (3B), or section 5(16C)﻿(b) applies, the consideration in money for the supply is treated as being the open market value of the supply.
   A supply of common property by a unit title body corporate has a zero value.
 
-- **(7B)** If goods and services are treated as supplied by a person under section 5(23), the value of the supply is an amount equal to the consideration for the supply first made to the recipient.
+- **(7B)** If goods and services are treated as supplied by a person under section 5(23B), the value of the supply is an amount equal to the consideration for the supply first made to the recipient.
 
 - **(7C)** Where a redeliverer makes a supply of distantly taxable goods to a recipient under section 60E, the value of the supply is an amount equal to the consideration paid for the goods by the recipient.
 
@@ -260,10 +260,12 @@
 - Section 10(7)﻿(a): amended, on 1 April 2008, by section 272(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 10(7)﻿(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(7A): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 89(6) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 10(7A): amended, on 1 April 2023, by section 132(2) (and see section 132(6) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 10(7A): amended (with effect on 1 April 2014), on 24 February 2016, by section 275(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 10(7A): amended (with effect on 26 February 2015), on 24 February 2016, by section 275(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 10(7A): amended, on 1 April 2014, by section 124 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 10(7B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 9(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 10(7B): amended, on 1 April 2023, by section 132(3) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 10(7C): inserted, on 1 December 2019, by section 13(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 10(7D): inserted, on 1 December 2019, by section 13(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 10(7E): inserted, on 1 December 2019, by section 13(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

@@ -1,10 +1,10 @@
 # Section 75: Keeping of records
 
-- **(1)** For the purposes of this section, the term **records** includes books of account (whether contained in a manual, mechanical, or electronic format) recording receipts or payments or income or expenditure, and also includes vouchers, bank statements, invoices, tax invoices, credit notes, debit notes, receipts, and such other documents as are necessary to verify the entries in any such books of account.
+- **(1)** For the purposes of this section, the term **records** includes books of account (whether contained in a manual, mechanical, or electronic format) recording receipts or payments or income or expenditure, and also includes vouchers, bank statements, invoices, taxable supply information, supply correction information, receipts, and such other documents as are necessary to verify the entries in any such books of account.
 
 - **(2)** Without limiting the generality of subsection (1), the records required to be kept and retained, pursuant to subsection (3), shall contain—
 
-  - **(a)** a record of all goods and services supplied by or to that registered person showing the goods and services, and the suppliers or their agents, in sufficient detail to enable the goods and services, the suppliers, or the agents to be readily identified by the Commissioner, and all invoices, tax invoices, credit notes, and debit notes relating thereto; and
+  - **(a)** a record of all goods and services supplied by or to that registered person showing the goods and services, and the suppliers or their agents, in sufficient detail to enable the goods and services, the suppliers, or the agents to be readily identified by the Commissioner, and all invoices, taxable supply information and supply correction information relating thereto; and
 
   - **(b)** the charts and codes of account, the accounting instruction manuals, and the system and programme documentation which describes the accounting system used in each taxable period in the supply of goods and services; and
 
@@ -50,6 +50,8 @@
 
   - **(b)** of a company which has been liquidated.
 
+- **(4B)** A registered person is not required to keep a record of the GST registration number of the supplier if the amount of consideration for the supply is $200 or less.
+
 - **(5)** The Commissioner may, by notice given before the expiry of the 7-year retention period specified in subsection (3), require a registered person to retain the records specified in that subsection for a further period not exceeding 3 years following the expiry of the 7-year period where—
 
   - **(a)** the affairs of the registered person are or have been under audit or investigation by the Commissioner; or
@@ -86,6 +88,8 @@
 
 ## History
 
+- Section 75(1): amended, on 1 April 2023, by section 40(1) (and see section 40(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 75(2)﻿(a): amended, on 1 April 2023, by section 40(2) (and see section 40(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 75(2)﻿(c): amended, on 1 April 1991, by section 5(9) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 75(2)﻿(c): amended, on 28 July 1988, by section 4(2) of the Goods and Services Tax Amendment Act (No 3) 1988 (1988 No 125).
 - Section 75(3): replaced (with effect on 2 November 2012), on 17 July 2013, by section 144(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -103,6 +107,7 @@
 - Section 75(3F)﻿(a): amended, on 26 June 2019, by section 40(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 75(4)﻿(a): amended, on 2 June 2016, by section 201(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 75(4)﻿(b): amended (with effect on 1 July 1994), on 14 September 1994, by section 9 of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
+- Section 75(4B): inserted, on 1 April 2023, by section 40(3) (and see section 40(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 75(5): added, on 1 April 1992, by section 10(2) of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
 - Section 75(5): amended, on 2 June 2016, by section 201(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 75(6): inserted (with effect on 2 November 2012), on 17 July 2013, by section 144(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

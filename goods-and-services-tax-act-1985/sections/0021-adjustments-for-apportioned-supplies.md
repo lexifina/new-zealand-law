@@ -14,7 +14,7 @@
 
   - **(ac)** the person has made an adjustment under section 21FB for a change in use of the goods or services and has not changed the use of the goods or services since that change:
 
-  - **(b)** the value of the goods or services, excluding GST, is $5,000 or less:
+  - **(b)** the value of the goods or services, excluding GST, is 10,000 or less:
 
   - **(c)** the difference between the percentage intended use on acquisition and the percentage actual use for the relevant adjustment period is less than 10 percentage points, but this paragraph does not apply if the adjustment amounts to more than $1,000:
 
@@ -25,21 +25,15 @@
 - **(3)** An adjustment arises on the last day of the relevant adjustment period.
 
 - **(4)** For an adjustment to which sections 21A to 21H apply, a registered person who principally makes supplies of financial services may choose to use a fair and reasonable method, as agreed with the Commissioner, for making adjustments in subsequent adjustment periods.
-  For this purpose,—
+  For this purpose, the person may include a group of companies.
 
-  - **(a)** the method must have regard to the tenor of sections 21A to 21H:
+- **(4B)** A registered person may choose to use, for making adjustments to which sections 21A to 21H apply, a fair and reasonable method of calculating adjustments that is—
 
-  - **(b)** the person may include a group of companies.
+  - **(a)** agreed with the Commissioner by the registered person:
 
-- **(4B)** A registered person may choose to use, for making adjustments to which sections 21A to 21H apply, a fair and reasonable method of calculating adjustments that—
+  - **(b)** agreed with the Commissioner by an industry association, if the method is intended by the Commissioner and the industry association to be available to a person such as the registered person:
 
-  - **(a)** has regard to the tenor of sections 21A to 21H; and
-
-  - **(b)** is agreed with the Commissioner by—
-
-    - **(i)** the registered person:
-
-    - **(ii)** an industry association, if the method is intended by the Commissioner and the industry association to be available to a person such as the registered person.
+  - **(c)** published by the Commissioner and is available to the person in that publication.
 
 - **(5)** In determining the extent of percentage actual use and percentage intended use of a motor vehicle, a registered person may refer to a logbook as provided for in sections DE 6 to DE 11 of the Income Tax Act 2007.
 
@@ -49,8 +43,9 @@
 - Section 21(2): amended, on 18 March 2019, by section 303 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 21(2)﻿(ab): inserted, on 30 March 2017, by section 358(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 21(2)﻿(ac): inserted, on 30 March 2022, by section 23(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 21(2)﻿(b): amended, on 1 April 2023, by section 139(1) (and see section 139(6) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 21(2)﻿(d): amended (with effect on 1 April 2011), on 31 March 2023, by section 139(2) (and see section 139(7) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 21(2)﻿(e): inserted (with effect on 1 April 2011), on 31 March 2023, by section 139(3) (and see section 139(7) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
-- Section 21(4B): inserted, on 30 March 2017, by section 358(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 21(4B)﻿(b)﻿(i): replaced, on 30 March 2022, by section 23(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 21(4): replaced, on 1 April 2023, by section 139(4) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 21(4B): replaced, on 1 April 2023, by section 139(5) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 21(5): inserted (with effect on 1 April 2011), on 2 November 2012, by section 216 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

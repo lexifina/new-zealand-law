@@ -164,19 +164,11 @@
 
 - **(8D)** For the purposes of the zero-rating of land rules,—
 
-  - **(a)** a supply that wholly or partly consists of an assignment or surrender of an interest in land is a supply under subsection (1)﻿(mb) if it meets the requirements set out in that subsection:
+  - **(a)** a supply that wholly or partly consists of an assignment, grant, or surrender of an interest in land is a supply under subsection (1)﻿(mb) if it meets the requirements set out in that subsection:
 
   - **(ab)** a supply that wholly or partly consists of a surrender of a right to a payment under an agreement for the supply of an interest in land is a supply under subsection (1)﻿(mb) if the supply of the interest in land meets the requirements set out in that subsection:
 
-  - **(b)** a supply that is wholly or partly of an interest in land that meets the requirements of subsection (1)﻿(mb), and is made under an agreement providing for periodic payments for supplies of the interest in land, is not a supply under that subsection for the purposes of a payment for the supply paid or payable under the agreement if—
-
-    - **(i)** each amount payable under the agreement that is not a regular payment is anticipated, when the agreement is entered, to be 25% or less of the consideration specified in the agreement (the *term consideration*) for all supplies of the interest in land during the period referred to in subparagraph (iv); and
-
-    - **(ii)** the payment, if not a regular payment, is 25% or less of the term consideration; and
-
-    - **(iii)** each amount that is paid or payable before the payment, and is not a regular payment, is 25% or less of the term consideration; and
-
-    - **(iv)** the term consideration is treated as being the amount of consideration calculated under the agreement for supplies anticipated to be made during a period that is the longer of 1 year and the shortest possible fixed term of the agreement:
+  - **(b)** a supply that is wholly or partly of an interest in land that meets the requirements of subsection (1)﻿(mb) that is made under a lease agreement of at least 1 year is only a supply under that subsection to the extent to which there is a lump sum payment, that is not a regular payment, of more than 25% of the total consideration specified under the agreement:
 
   - **(c)** a supply by a person who is the lessee under a lease agreement is a supply under subsection (1)﻿(mb), despite paragraph (b), if—
 
@@ -201,6 +193,8 @@
   **fishing ship** has the meaning set out in section 2 of the Maritime Transport Act 1994
 
   **foreign-going ship** means a ship on a voyage, or going, to a destination outside New Zealand, other than a pleasure craft or a fishing ship
+
+  **lump sum payment** includes irregular payments made before or after another irregular payment if the payments added together equal more than 25% of the total consideration specified under the lease agreement
 
   **New Zealand fisheries waters** has the meaning set out in section 2 of the Fisheries Act 1996
 
@@ -263,12 +257,12 @@
 - Section 11(8C): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 10(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11(8C): amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 238(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 11(8D): replaced (with effect on 30 June 2014), on 30 March 2017, by section 352(5) (and see section 352(8)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 11(8D)﻿(a): amended, on 1 April 2023, by section 133(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 11(8D)﻿(a): amended (with effect on 30 June 2014), on 30 March 2021, by section 184(1)﻿(a) (and see section 184(5) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 11(8D)﻿(a): amended (with effect on 30 June 2014), on 30 March 2021, by section 184(1)﻿(b) (and see section 184(5) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 11(8D)﻿(ab): inserted (with effect on 1 April 2011), on 30 March 2017, by section 352(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11(8D)﻿(ab): amended (with effect on 30 June 2014), on 30 March 2021, by section 184(2) (and see section 184(5) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
-- Section 11(8D)﻿(b): replaced (with effect on 1 April 2011), on 30 March 2017, by section 352(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 11(8D)﻿(b): amended (with effect on 30 June 2014), on 30 March 2021, by section 184(3) (and see section 184(5) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 11(8D)﻿(b): replaced, on 1 April 2023, by section 133(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 11(8D)﻿(c)﻿(ii): amended (with effect on 30 June 2014), on 30 March 2021, by section 184(4)﻿(a) (and see section 184(5) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 11(8D)﻿(c)﻿(ii): amended (with effect on 30 June 2014), on 30 March 2021, by section 184(4)﻿(b) (and see section 184(5) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 11(8D)﻿(c)﻿(iii): amended, on 30 March 2017, by section 352(6) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -277,5 +271,6 @@
 - Section 11(9) *consumable stores*: inserted, on 24 October 2001 (applying on and after 24 October 2001), by section 240(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 11(9) *consumable stores* paragraph (a): amended (with effect on 24 October 2001), on 19 December 2007, by section 273(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(9) *foreign-going ship*: substituted (with effect on 24 October 2001), on 19 December 2007, by section 273(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(9) *lump sum payment*: inserted, on 1 April 2023, by section 133(3) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 11(9) *pleasure craft*: inserted, on 24 October 2001 (applying on and after 24 October 2001), by section 240(5) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 11(9) *ship*: added, on 24 October 2001 (applying on and after 24 October 2001), by section 240(6) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

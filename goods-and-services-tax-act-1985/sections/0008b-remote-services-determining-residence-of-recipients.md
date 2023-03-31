@@ -1,6 +1,12 @@
 # Section 8B: Remote services: determining residence of recipients
 
-- **(1)** Subsection (2) applies to determine whether a supply is made in New Zealand under section 8(3)﻿(c), or for the purposes of sections 10(14B), 11A(1)﻿(j), 60(1AB), 60C, and 60D, when remote services are supplied to a person resident in New Zealand.
+- **(1)** Subsection (2) applies to determine—
+
+  - **(a)** whether a supply is made in New Zealand under section 8(3)﻿(c); or
+
+  - **(b)** for the purposes of sections 10(14B), 11A(1)﻿(j), 60(1AB), 60C, and 60D, when remote services are supplied to a person resident in New Zealand; or
+
+  - **(c)** for the purposes of section 11A(1)﻿(k) to (m), when remote services are supplied to a person who is outside New Zealand at the time the services are performed.
 
 - **(2)** A supplier must treat the recipient of the supply as a person resident in New Zealand if 2 of the following items are non-contradictory and support the conclusion that the person is resident in New Zealand:
 
@@ -32,7 +38,7 @@
 
   - **(b)** the availability to the supplier of information about the recipient’s residence.
 
-- **(5)** Section 8BB(1) applies to determine the treatment of a supply to a registered person of remote services described in section 8(3)﻿(c) when section 8(4D) applies, and for the purposes of sections 11A(1)﻿(j), 60C, and 60D.
+- **(5)** Section 8BB(1B) applies to determine the treatment of a supply to a registered person of remote services described in section 8(3)﻿(c) when section 8(4D) applies, and for the purposes of sections 11A(1)﻿(j), 60C, and 60D.
 
 - **(6)**
 
@@ -44,9 +50,8 @@
 
 - Section 8B: inserted, on 1 October 2016, by section 55 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 8B heading: amended, on 1 December 2019, by section 11(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
-- Section 8B(1): amended, on 1 December 2019, by section 11(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
-- Section 8B(1): amended (with effect on 1 October 2016), on 30 March 2017, by section 349(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 8B(5): amended, on 1 December 2019, by section 11(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 8B(1): replaced, on 1 April 2023, by section 127(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 8B(5): amended, on 1 April 2023, by section 127(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 8B(5): amended (with effect on 1 October 2016), on 30 March 2017, by section 349(2)﻿(a) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 8B(5): amended (with effect on 1 October 2016), on 30 March 2017, by section 349(2)﻿(b) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 8B(6): repealed, on 1 December 2019, by section 11(4) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

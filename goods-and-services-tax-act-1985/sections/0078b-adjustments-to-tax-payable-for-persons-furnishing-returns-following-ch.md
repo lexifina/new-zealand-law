@@ -68,11 +68,11 @@
 
   - **(f)** the supply, in the case of a supply made to the registered person, is a supply in respect of which—
 
-    - **(i)** a tax invoice or debit note or credit note has been provided in accordance with sections 24 and 25 and is held by that registered person at the time the prescribed form is furnished in accordance with subsection (2); or
+    - **(i)** taxable supply information or supply correction information has been provided in accordance with sections 19K to 19N and is held by the registered person at the time the prescribed form is furnished in accordance with subsection (2); or
 
-    - **(ii)** a tax invoice is not required to be issued pursuant to section 24(5) or section 24(6), or a debit note or credit note is not required to be issued pursuant to section 25; or
+    - **(ii)** section 19K(7) provides that taxable supply information is not required to be issued or section 19N provides that supply correction information is not required to be issued; or
 
-    - **(iii)** sufficient records are maintained as required pursuant to section 24(7), where the supply is a supply of secondhand goods to which that section relates.
+    - **(iii)** the registered person meets record-keeping requirements of section 19H, where the supply is a supply of secondhand goods to which that section relates.
 
 - **(2B)** For the purposes of this section, a taxable supply made by a registered person on or after the date on which the new rate of tax comes into force is treated as being made before that date if—
 
@@ -154,6 +154,9 @@
 - Section 78B(2A)﻿(b): substituted, on 7 September 2010, by section 194(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 78B(2A)﻿(b)﻿(i): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 78B(2A)﻿(e): substituted, on 7 September 2010, by section 194(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 78B(2A)﻿(f)﻿(i): replaced, on 1 April 2023, by section 43(1) (and see section 43(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 78B(2A)﻿(f)﻿(ii): replaced, on 1 April 2023, by section 43(1) (and see section 43(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 78B(2A)﻿(f)﻿(iii): replaced, on 1 April 2023, by section 43(1) (and see section 43(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 78B(2B): inserted, on 7 September 2010, by section 194(5) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 78B(2B)﻿(a): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 78B(4): amended, on 20 May 2010, by section 53(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

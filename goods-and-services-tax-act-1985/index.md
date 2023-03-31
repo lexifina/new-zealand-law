@@ -25,6 +25,7 @@
 - [Section 8A: Certain supplies of telecommunications services](sections/0008a-certain-supplies-of-telecommunications-services.md)
 - [Section 8B: Remote services: determining residence of recipients](sections/0008b-remote-services-determining-residence-of-recipients.md)
 - [Section 8BB: Certain supplies by non-residents: determining whether recipient is registered person](sections/0008bb-certain-supplies-by-non-residents-determining-whether-recipient-is-reg.md)
+- [Section 8BC: Optional use of place of supply rules for certain suppliers required to determine residence or registration status](sections/0008bc-optional-use-of-place-of-supply-rules-for-certain-suppliers-required-t.md)
 - [Section 9: Time of supply](sections/0009-time-of-supply.md)
 - [Section 10: Value of supply of goods and services](sections/0010-value-of-supply-of-goods-and-services.md)
 - [Section 10B: Estimating value of goods in supply for treatment as distantly taxable goods](sections/0010b-estimating-value-of-goods-in-supply-for-treatment-as-distantly-taxable.md)
@@ -36,10 +37,15 @@
 - [Section 11C: Treatment of supplies by operators of loyalty programmes](sections/0011c-treatment-of-supplies-by-operators-of-loyalty-programmes.md)
 - [Section 12: Imposition of goods and services tax on imports](sections/0012-imposition-of-goods-and-services-tax-on-imports.md)
 - [Section 12B: Reimbursement of tax by supplier if recipient charged tax on both supply and importation](sections/0012b-reimbursement-of-tax-by-supplier-if-recipient-charged-tax-on-both-supp.md)
+- [Section 12C: Information for importation of goods including distantly taxable goods](sections/0012c-information-for-importation-of-goods-including-distantly-taxable-goods.md)
 - [Section 13: Imposition of goods and services tax on goods liable to excise duty and supplied at in bond prices](sections/0013-imposition-of-goods-and-services-tax-on-goods-liable-to-excise-duty-an.md) *(repealed)*
 - [Section 14: Exempt supplies](sections/0014-exempt-supplies.md)
 
 ### Part 3: Returns and payment of tax
+
+> Heading: inserted, on 1 April 2023, by section 19(1) (and see section 19(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+> Heading: inserted, on 1 April 2023, by section 19(1) (and see section 19(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 > Heading: inserted, on 30 March 2022, by section 20 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
@@ -61,6 +67,25 @@
 - [Section 19C: Tax payable, or refund, where change in accounting basis](sections/0019c-tax-payable-or-refund-where-change-in-accounting-basis.md)
 - [Section 19D: Invoice basis for supplies over $225,000](sections/0019d-invoice-basis-for-supplies-over-225-000.md)
 
+*Records of supplies*
+
+- [Section 19E: Definitions of types of record](sections/0019e-definitions-of-types-of-record.md)
+- [Section 19F: Records of supplies](sections/0019f-records-of-supplies.md)
+- [Section 19G: Records of imported supplies received by registered person](sections/0019g-records-of-imported-supplies-received-by-registered-person.md)
+- [Section 19H: Records of secondhand goods received by registered person](sections/0019h-records-of-secondhand-goods-received-by-registered-person.md)
+- [Section 19I: Records of supplies to nominated recipients](sections/0019i-records-of-supplies-to-nominated-recipients.md)
+- [Section 19J: Records of supplies by members of GST group or supplier group](sections/0019j-records-of-supplies-by-members-of-gst-group-or-supplier-group.md)
+
+*Supply information and supply correction information*
+
+- [Section 19K: Taxable supply information: supplies by registered person](sections/0019k-taxable-supply-information-supplies-by-registered-person.md)
+- [Section 19L: Taxable supply information: supplies by member of GST group or supplier group](sections/0019l-taxable-supply-information-supplies-by-member-of-gst-group-or-supplier.md)
+- [Section 19M: Taxable supply information: goods included in supplies of distantly taxable goods](sections/0019m-taxable-supply-information-goods-included-in-supplies-of-distantly-tax.md)
+- [Section 19N: Supply correction information](sections/0019n-supply-correction-information.md)
+- [Section 19O: Treatment of fractional amounts of cent in information](sections/0019o-treatment-of-fractional-amounts-of-cent-in-information.md)
+- [Section 19P: Commissioner may approve use of symbols, etc, on electronically transmitted information](sections/0019p-commissioner-may-approve-use-of-symbols-etc-on-electronically-transmit.md)
+- [Section 19Q: References to tax invoice, credit note, and debit note](sections/0019q-references-to-tax-invoice-credit-note-and-debit-note.md)
+
 *Calculation of tax payable: deductions, apportionment, other adjustments*
 
 - [Section 20: Calculation of tax payable](sections/0020-calculation-of-tax-payable.md)
@@ -80,7 +105,7 @@
 - [Section 21D: Calculating amount of adjustment](sections/0021d-calculating-amount-of-adjustment.md)
 - [Section 21E: Concurrent uses of land](sections/0021e-concurrent-uses-of-land.md)
 - [Section 21F: Treatment on disposal](sections/0021f-treatment-on-disposal.md)
-- [Section 21FB: Treatment when use changes to total taxable or non-taxable use](sections/0021fb-treatment-when-use-changes-to-total-taxable-or-non-taxable-use.md)
+- [Section 21FB: Treatment when percentage of taxable use permanently changes](sections/0021fb-treatment-when-percentage-of-taxable-use-permanently-changes.md)
 - [Section 21G: Definitions and requirements for apportioned supplies and adjustment periods](sections/0021g-definitions-and-requirements-for-apportioned-supplies-and-adjustment-p.md)
 - [Section 21H: Transitional accounting rules](sections/0021h-transitional-accounting-rules.md)
 - [Section 21HB: Transitional rules related to treatment of dwellings](sections/0021hb-transitional-rules-related-to-treatment-of-dwellings.md)
@@ -89,15 +114,15 @@
 - [Section 22: Goods and services acquired before incorporation](sections/0022-goods-and-services-acquired-before-incorporation.md)
 - [Section 23: Payment of tax](sections/0023-payment-of-tax.md)
 - [Section 23A: Payment of tax relating to fringe benefits](sections/0023a-payment-of-tax-relating-to-fringe-benefits.md)
-- [Section 24: Tax invoices](sections/0024-tax-invoices.md)
-- [Section 24BA: Shared tax invoices](sections/0024ba-shared-tax-invoices.md)
-- [Section 24BAB: Receipts for supplies](sections/0024bab-receipts-for-supplies.md)
-- [Section 24BAC: Information for importation of goods including distantly taxable goods](sections/0024bac-information-for-importation-of-goods-including-distantly-taxable-goods.md)
-- [Section 24B: Records to be kept by recipient of imported goods and services](sections/0024b-records-to-be-kept-by-recipient-of-imported-goods-and-services.md)
+- [Section 24: Tax invoices](sections/0024-tax-invoices.md) *(repealed)*
+- [Section 24BA: Shared tax invoices](sections/0024ba-shared-tax-invoices.md) *(repealed)*
+- [Section 24BAB: Receipts for supplies](sections/0024bab-receipts-for-supplies.md) *(repealed)*
+- [Section 24BAC: Information for importation of goods including distantly taxable goods](sections/0024bac-information-for-importation-of-goods-including-distantly-taxable-goods.md) *(repealed)*
+- [Section 24B: Records to be kept by recipient of imported goods and services](sections/0024b-records-to-be-kept-by-recipient-of-imported-goods-and-services.md) *(repealed)*
 - [Section 25: Adjustments for inaccuracies](sections/0025-adjustments-for-inaccuracies.md)
 - [Section 25AA: Consequences of change in contract for imported goods and services](sections/0025aa-consequences-of-change-in-contract-for-imported-goods-and-services.md)
 - [Section 25AB: Consequences of change in contract for secondhand goods](sections/0025ab-consequences-of-change-in-contract-for-secondhand-goods.md)
-- [Section 25A: Commissioner may approve use of symbols, etc, on electronically transmitted invoices, receipts, and credit and debit notes](sections/0025a-commissioner-may-approve-use-of-symbols-etc-on-electronically-transmit.md)
+- [Section 25A: Commissioner may approve use of symbols, etc, on electronically transmitted invoices, receipts, and credit and debit notes](sections/0025a-commissioner-may-approve-use-of-symbols-etc-on-electronically-transmit.md) *(repealed)*
 - [Section 26: Bad debts](sections/0026-bad-debts.md)
 - [Section 26AA: Marketplace operators: bad debts for amounts of tax](sections/0026aa-marketplace-operators-bad-debts-for-amounts-of-tax.md)
 - [Section 26A: Factored debts](sections/0026a-factored-debts.md)
@@ -202,7 +227,7 @@
 - [Section 78AA: Exceptions to effect of increase of tax](sections/0078aa-exceptions-to-effect-of-increase-of-tax.md)
 - [Section 78A: Returns to be furnished in 2 parts for taxable period in which change in rate of tax occurs](sections/0078a-returns-to-be-furnished-in-2-parts-for-taxable-period-in-which-change.md)
 - [Section 78B: Adjustments to tax payable for persons furnishing returns following change in rate of tax](sections/0078b-adjustments-to-tax-payable-for-persons-furnishing-returns-following-ch.md)
-- [Section 78BA: Adjustments to tax payable in relation to credit and debit notes following change in rate of tax](sections/0078ba-adjustments-to-tax-payable-in-relation-to-credit-and-debit-notes-follo.md)
+- [Section 78BA: Adjustments to tax payable in relation to supply correction information following change in rate of tax](sections/0078ba-adjustments-to-tax-payable-in-relation-to-supply-correction-informatio.md)
 - [Section 78C: Change in accounting basis coinciding with or occurring after change in rate of tax](sections/0078c-change-in-accounting-basis-coinciding-with-or-occurring-after-change-i.md)
 - [Section 78D: Liability to pay past tax, etc, not affected by alteration in the law](sections/0078d-liability-to-pay-past-tax-etc-not-affected-by-alteration-in-the-law.md)
 - [Section 78E: Alteration of agreed price in relation to supply mistakenly believed to be of a going concern](sections/0078e-alteration-of-agreed-price-in-relation-to-supply-mistakenly-believed-t.md)
@@ -224,7 +249,14 @@
 - [Section 85: Certain contracts entered into on or before 20 August 1985](sections/0085-certain-contracts-entered-into-on-or-before-20-august-1985.md)
 - [Section 85B: Certain contracts entered into before 1 October 2016](sections/0085b-certain-contracts-entered-into-before-1-october-2016.md)
 - [Section 85C: Certain contracts entered into before 1 December 2019](sections/0085c-certain-contracts-entered-into-before-1-december-2019.md)
+- [Section 85D: Transitional provision for certain supplies of listed services](sections/0085d-transitional-provision-for-certain-supplies-of-listed-services.md)
 - [Section 86: Alternative method of accounting for transitional supplies](sections/0086-alternative-method-of-accounting-for-transitional-supplies.md)
 - [Section 87: Change of accounting basis: transitional provision for certain local authorities](sections/0087-change-of-accounting-basis-transitional-provision-for-certain-local-au.md)
 - [Section 88: Valuation: non-profit body making certain supplies, deregistering, or acquiring certain assets of non-profit body](sections/0088-valuation-non-profit-body-making-certain-supplies-deregistering-or-acq.md)
 - [Section 89: COVID-19-related payments made before commencement of Goods and Services Tax (Grants and Subsidies) Amendment Order 2020](sections/0089-covid-19-related-payments-made-before-commencement-of-goods-and-servic.md)
+- [Section 90: Transitional regulation-making power: legislative charges](sections/0090-transitional-regulation-making-power-legislative-charges.md)
+- [Section 91: Certain private goods removed from tax base before 1 April 2025](sections/0091-certain-private-goods-removed-from-tax-base-before-1-april-2025.md)
+
+### Schedules
+
+- [Schedule : Non-taxable legislative charges](schedules/9999-non-taxable-legislative-charges.md)

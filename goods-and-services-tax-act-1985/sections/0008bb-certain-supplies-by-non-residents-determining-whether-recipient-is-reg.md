@@ -1,6 +1,14 @@
 # Section 8BB: Certain supplies by non-residents: determining whether recipient is registered person
 
-- **(1)** A non-resident registered person (the *supplier*) that makes a supply to a person (the *recipient*) of distantly taxable goods to which section 8(3)﻿(ab) applies and involving delivery at a place in New Zealand, or of remote services to which section 8(3)﻿(c) applies, must not treat the supply as being made to a registered person for use in the course or furtherance of the registered person’s taxable activity if the recipient does not meet the requirements of this section.
+- **(1)** This section applies when a non-resident registered person (the *supplier*) makes a supply to a person (the *recipient*) of—
+
+  - **(a)** distantly taxable goods to which section 8(3)﻿(ab) applies:
+
+  - **(b)** remote services to which section 8(3)﻿(c) applies:
+
+  - **(c)** goods and services to which section 8(4) applies.
+
+- **(1B)** The supplier must not treat the supply as being made to a registered person for use in the course or furtherance of the registered person’s taxable activity if the recipient does not meet the requirements of this section.
 
 - **(2)** A recipient meets the requirements of this section if the recipient notifies the supplier that the recipient is a registered person or provides the supplier with the recipient’s registration number or New Zealand Business Number.
 
@@ -17,3 +25,5 @@
 ## History
 
 - Section 8BB: inserted, on 1 December 2019, by section 12 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 8BB(1): replaced, on 1 April 2023, by section 128 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 8BB(1B): inserted, on 1 April 2023, by section 128 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

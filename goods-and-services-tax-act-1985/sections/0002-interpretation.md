@@ -168,7 +168,7 @@
 
   **invoice** means a document notifying an obligation to make payment
 
-  **issuing member** means the member responsible under section 55 or 55B for issuing the tax invoice, credit note, or debit note for each supply made by a member of a GST group or supplier group
+  **issuing member** means the member responsible under section 55 or 55B for issuing the taxable supply information or supply correction information for each supply made by a member of a GST group or supplier group
 
   **land**, in the zero-rating of land rules,—
 
@@ -342,6 +342,24 @@
 
   **recipient**, in relation to any supply of goods and services, means the person receiving the supply
 
+  **recipient details**, for a taxable supply of goods or services, means—
+
+  - **(a)** the name of the recipient; and
+
+  - **(b)** one or more of the following items of information that are relevant to the recipient:
+
+    - **(i)** an address of a physical location for the person such as a mailing or billing address:
+
+    - **(ii)** a telephone number:
+
+    - **(iii)** an email address:
+
+    - **(iv)** a trading name other than the name of the recipient:
+
+    - **(v)** a New Zealand business number:
+
+    - **(vi)** a Uniform Resource Locator address for a web site
+
   **redeliverer**, for a supply of goods and a recipient of the supply, means a person who, under an arrangement with the recipient, delivers the goods from outside New Zealand at a place in New Zealand or arranges or assists the delivery of the goods from outside New Zealand at a place in New Zealand and—
 
   - **(a)** provides the use of an address outside New Zealand to which the goods are delivered:
@@ -418,7 +436,19 @@
 
   - **(b)** for a supply that is subject to a provision in Part 9, the person who is treated by the provision as making the supply
 
-  **supplier group** means a group of 2 or more registered persons who enter an agreement meeting the requirements of section 55B that 1 supplier is to issue the tax invoice, credit note, or debit note for each supply of goods and services by 1 or more members of the group
+  **supplier group** means a group of 2 or more registered persons who enter an agreement meeting the requirements of section 55B that 1 supplier is to issue the taxable supply information or supply correction information for each supply of goods and services by 1 or more members of the group
+
+  **supply correction information** is defined in section 19E
+
+  **supply information**, for a supplier and a recipient of a supply of goods or services, means information for the supply that includes—
+
+  - **(a)** the name and registration number of the supplier; and
+
+  - **(b)** the date of the invoice or, where no invoice is issued, the time of supply; and
+
+  - **(c)** a description of the goods or services; and
+
+  - **(d)** the amount of the consideration for the supply
 
   **tax** means goods and services tax
 
@@ -447,6 +477,8 @@
   **taxable period**, in relation to a registered person, means a taxable period determined under sections 15 to 15E
 
   **taxable supply** means a supply of goods and services in New Zealand that is charged with tax under section 8 and includes a supply that section 11, 11A, 11AB or 11B requires to be charged at the rate of 0%
+
+  **taxable supply information**, for a taxable supply of goods or services, is defined in section 19E
 
   **taxable use**, for goods or services, means use of the goods or services for making taxable supplies
 
@@ -533,6 +565,7 @@
 - Section 2(1) *inform*: inserted, on 2 June 2016, by section 182 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) *input tax*: repealed, on 10 October 2000 (applying on 10 October 2000), by section 82(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *issuing member*: inserted, on 30 March 2022, by section 5(1)﻿(b) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 2(1) *issuing member*: amended, on 1 April 2023, by section 5(4)﻿(a) (and see section 5(5) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) *land*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) *land*: amended (with effect on 1 April 2011), on 2 November 2012, by section 207(2)﻿(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 2(1) *land* paragraph (a)﻿(iv): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
@@ -588,6 +621,7 @@
 - Section 2(1) *quarter*: inserted, on 1 December 2019, by section 5(4) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 2(1) *Railways assets and liabilities, Railways assets*, and *Railways liabilities*: inserted (with effect on 31 December 2012), on 17 July 2013, by section 120(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 2(1) *Railways vesting*: inserted (with effect on 31 December 2012), on 17 July 2013, by section 120(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 2(1) *recipient details*: inserted, on 1 April 2023, by section 5(4)﻿(b) (and see section 5(5) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) *redeliverer*: inserted, on 1 December 2019, by section 5(5) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 2(1) *refiner of fine metal*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *regional fuel tax*: inserted, on 27 June 2018, by section 7(2) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
@@ -610,6 +644,9 @@
 - Section 2(1) *shortfall penalty*: inserted, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by section 2(5) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) *supplier*: replaced, on 30 March 2022, by section 5(1)﻿(g) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) *supplier group*: inserted, on 30 March 2022, by section 5(1)﻿(h) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 2(1) *supplier group*: amended, on 1 April 2023, by section 5(4)﻿(d) (and see section 5(5) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 2(1) *supply correction information*: inserted, on 1 April 2023, by section 5(4)﻿(c) (and see section 5(5) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 2(1) *supply information*: inserted, on 1 April 2023, by section 5(4)﻿(e) (and see section 5(5) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) *tax file number*: inserted, on 23 September 1997, by section 109 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 2(1) *tax file number*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *tax invoice*: amended, on 19 December 2007, by section 271(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -624,6 +661,7 @@
 - Section 2(1) *taxable period*: amended, on 1 October 2007, by section 283(9) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) *taxable supply*: substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 82(8) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *taxable supply*: amended, on 1 July 2003, by section 152(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 2(1) *taxable supply information*: inserted, on 1 April 2023, by section 5(4)﻿(f) (and see section 5(5) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) *taxable use*: inserted, on 30 March 2017, by section 345(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 2(1) *Taxation Review Authority*: amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 2(1) *telecommunications services*: inserted, on 1 July 2003, by section 152(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

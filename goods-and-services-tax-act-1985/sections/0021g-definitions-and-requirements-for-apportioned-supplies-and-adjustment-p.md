@@ -37,17 +37,17 @@
 
 - **(4)** The number of adjustment periods in which a registered person must determine whether an adjustment is required under sections 20G and 21A, as applicable, may, as the person chooses, be limited to—
 
-  - **(a)** one of the following based on the value of the goods or services, excluding GST:
+  - **(a)** 1 of the following based on the value of the goods or services, excluding GST:
 
-    - **(i)** 2 adjustment periods for goods or services valued at more than $5,000 but not more than $10,000:
+    - **(i)** 2 adjustment periods for goods or services valued at more than $10,000 but not more than $20,000:
 
-    - **(ii)** 5 adjustment periods for goods or services valued at more than $10,000 but not more than $500,000:
+    - **(ii)** 5 adjustment periods for goods or services valued at more than $20,000 but not more than $500,000:
 
-    - **(iii)** 10 adjustment periods for goods or services valued at more than $500,000; or
+    - **(iii)** 10 adjustment periods for land, or goods or services valued at more than $500,000; or
 
   - **(b)** the relevant adjustment periods that is equal to the number of years for the estimated useful life of the relevant asset as determined under the Tax Depreciation Rates Determinations set by the Commissioner under section 91AAF of the Tax Administration Act 1994.
 
-- **(5)** Subsection (4) does not apply in relation to a supply of land.
+- **(5)** Subsection (4)﻿(a)﻿(i) and (ii) does not apply in relation to a supply of land.
 
 - **(6)** An election by a registered person under subsection (4) to limit the number of adjustment periods applying to goods or services acquired by them cannot subsequently be changed.
 
@@ -70,4 +70,6 @@
 - Section 21G(2): amended (with effect on 30 June 2014), on 31 March 2023, by section 144(4) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 21G(2): amended (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by section 134(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 21G(4): amended (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by section 134(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 21G(4)﻿(a): replaced, on 1 April 2023, by section 144(6) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 21G(5): amended, on 1 April 2023, by section 144(7) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 21G(7B): inserted, on 2 November 2012, by section 220 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

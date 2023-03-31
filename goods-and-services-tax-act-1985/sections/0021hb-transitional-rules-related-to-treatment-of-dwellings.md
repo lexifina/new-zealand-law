@@ -27,7 +27,7 @@
 
   - **(a)** continue to treat the supply as a taxable supply for that period and for subsequent periods; or
 
-  - **(b)** treat the supply as an exempt supply for that period and for subsequent periods, and for this purpose, the election to treat the supply as an exempt supply does not constitute a change of use for the purposes of section 21FB(4).
+  - **(b)** treat the supply as an exempt supply for that period and for subsequent periods, and for this purpose, the election to treat the supply as an exempt supply does not constitute a change of use for the purposes of section 21FB(4)﻿(b).
 
 ## History
 
@@ -40,3 +40,4 @@
 - Section 21HB(5): replaced (with effect on 1 April 2011), on 24 February 2016, by section 278 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 21HB(6): inserted, on 1 April 2015 (applying to supplies of accommodation in dwellings affected by the amendments that are acquired before that date), by section 192(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 21HB(7): inserted, on 1 April 2015 (applying to supplies of accommodation in dwellings affected by the amendments that are acquired before that date), by section 192(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 21HB(7)﻿(b): amended, on 1 April 2023, by section 145 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

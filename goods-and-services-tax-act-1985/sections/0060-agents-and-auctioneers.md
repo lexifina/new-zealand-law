@@ -2,7 +2,7 @@
 
 - **(1)** Subject to this section, for the purposes of this Act, where an agent makes a supply of goods and services for and on behalf of any other person who is the principal of that agent, that supply shall be deemed to be made by that principal and not by that agent:
 
-  provided that, where that supply is a taxable supply, that agent, being a registered person, may, notwithstanding anything in this Act, issue a tax invoice or a credit note or a debit note in relation to that supply as if that agent had made a taxable supply, and to the extent that that tax invoice or credit note or debit note relates to that supply, that principal shall not also issue, as the case may be, a tax invoice or a credit note or a debit note.
+  provided that, where that supply is a taxable supply, that agent, being a registered person, may, notwithstanding anything in this Act, issue taxable supply information or supply correction information in relation to that supply as if that agent had made a taxable supply, and to the extent that the taxable supply information or supply correction information relates to that supply, that principal shall not also issue, as the case may be, taxable supply information or supply correction information.
 
 - **(1A)** Despite subsection (1), subsection (1AB) applies to an agent who—
 
@@ -26,7 +26,7 @@
 
 - **(2)** Subject to this section, for the purposes of this Act, where any registered person makes a taxable supply of goods and services to an agent who is acting on behalf of another person who is the principal for the purposes of that supply, that supply shall be deemed to be made to that principal and not to that agent:
 
-  provided that that agent may nevertheless request that that agent be issued with a tax invoice and that registered person may issue a tax invoice or a credit note or a debit note as if the supply were made to that agent.
+  provided that that agent may nevertheless request that that agent be issued with taxable supply information and that registered person may issue taxable supply information or supply correction information as if the supply were made to that agent.
 
 - **(2B)** Despite subsection (2), when a principal and their agent agree, and record their agreement in a document, either in relation to a particular supply or for a type of supply, that this subsection applies to a supply of goods or services, the supply by a person is treated for the purposes of the Act as 2 separate supplies, being—
 
@@ -34,7 +34,7 @@
 
   - **(b)** a supply of those goods and services from the agent to the principal.
 
-- **(3)** Where a tax invoice or a credit note or a debit note in relation to a supply has been issued—
+- **(3)** Where taxable supply information or supply correction information in relation to a supply has been issued—
 
   - **(a)** by an agent pursuant to subsection (1); or
 
@@ -69,6 +69,8 @@
 ## History
 
 - Section 60(1): substituted (with effect on 3 December 1985), on 8 August 1986, by section 31(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 60(1) proviso: amended, on 1 April 2023, by section 39(1)﻿(a) (and see section 39(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 60(1) proviso: amended, on 1 April 2023, by section 39(1)﻿(b) (and see section 39(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 60(1A): inserted, on 1 October 2016, by section 71(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 60(1A)﻿(b): amended, on 1 December 2019, by section 36(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 60(1AB): inserted, on 1 October 2016, by section 71(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -78,9 +80,10 @@
 - Section 60(1C): amended, on 1 December 2019, by section 36(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 60(1C)﻿(a): amended, on 1 December 2019, by section 36(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 60(1C)﻿(b): amended, on 1 December 2019, by section 36(4) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
-- Section 60(2) proviso: amended (with effect on 3 December 1985), on 8 August 1986, by section 31(2)﻿(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 60(2) proviso: amended, on 1 April 2023, by section 39(2)﻿(a) (and see section 39(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 60(2) proviso: amended, on 1 April 2023, by section 39(2)﻿(b) (and see section 39(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 60(2B): inserted, on 30 March 2017, by section 370 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 60(3): amended (with effect on 3 December 1985), on 8 August 1986, by section 31(2)﻿(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 60(3): amended, on 1 April 2023, by section 39(3) (and see section 39(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 60(6): added (with effect on 3 December 1985), on 8 August 1986, by section 31(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 60(6): amended, on 1 July 2003, by section 161 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 60(6): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 113(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

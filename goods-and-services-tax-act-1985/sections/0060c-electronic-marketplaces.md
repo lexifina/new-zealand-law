@@ -10,7 +10,7 @@
 
   - **(c)** the supply is of services made to a person resident in New Zealand or of goods made to a person involving delivery at a place in New Zealand.
 
-- **(2)** The operator of the marketplace is treated as making, in the course of furtherance of a taxable activity, a supply to a person (the *recipient*) of—
+- **(2)** The operator of the marketplace is treated as making, in the course or furtherance of a taxable activity, a supply to a person (the *recipient*) of—
 
   - **(a)** remote services if the recipient is resident in New Zealand:
 
@@ -57,6 +57,7 @@
 - Section 60C(1)﻿(b): repealed, on 1 December 2019, by section 37(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 60C(1)﻿(c): replaced, on 1 December 2019, by section 37(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 60C(2): replaced, on 1 December 2019, by section 37(4) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 60C(2): amended, on 1 April 2023, by section 152(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 60C(2B): inserted, on 1 December 2019, by section 37(4) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 60C(2C): inserted, on 1 December 2019, by section 37(4) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 60C(3): amended, on 1 December 2019, by section 37(5) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

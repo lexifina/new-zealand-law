@@ -10,9 +10,9 @@
 
     - **(ii)** making or receiving each supply that each member, as part of an activity, would be treated in the absence of this section as making to, or receiving from, a person who is not a member; and
 
-    - **(iii)** acting through the representative member in making elections, giving information other than tax invoices, credit notes, or debit notes, keeping records, and making payments required by the Act; and
+    - **(iii)** acting through the representative member in making elections, giving information other than taxable supply information or supply correction information, keeping records, and making payments required by the Act; and
 
-    - **(iv)** acting through the issuing member, or the representative member if the GST group does not have an issuing member, in giving tax invoices, credit notes, or debit notes; and
+    - **(iv)** acting through the issuing member, or the representative member if the GST group does not have an issuing member, in giving taxable supply information or supply correction information; and
 
   - **(b)** as the GST group, sharing the responsibilities and liabilities under the Act of the single company; and
 
@@ -60,7 +60,7 @@
 
   - **(c)** responsible for paying the tax payable by the members of the GST group, subject to subsection (1AO)﻿(a).
 
-- **(1AM)** A GST group may choose that the tax invoice, credit note, or debit note, for a taxable supply that would in the absence of this section be made by a member (the *active member*), be issued—
+- **(1AM)** A GST group may choose that the taxable supply information or supply correction information, for a taxable supply that would in the absence of this section be made by a member (the *active member*), be issued—
 
   - **(a)** in the name of the active member, by the active member; or
 
@@ -70,7 +70,7 @@
 
     - **(ii)** a member (the *issuing member*) whose identity and role are notified to the Commissioner by the representative member.
 
-- **(1AN)** The representative member, and an issuing member or active member, of a GST group must meet the requirements of sections 24, 25, and 75 for tax invoices, credit notes, debit notes, and other records relating to supplies.
+- **(1AN)** The representative member, and an issuing member or active member, of a GST group must meet the requirements of sections 19J and 19L for taxable supply information and supply correction information.
 
 - **(1AO)** A person who is, or has been, a member of the GST group has the following responsibilities and liabilities:
 
@@ -183,6 +183,8 @@
 - Section 55 heading: replaced, on 30 March 2022, by section 37(1) (and see section 37(19) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 55(1A): inserted, on 30 March 2022, by section 37(2) (and see section 37(20) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 55(1AB): inserted, on 30 March 2022, by section 37(2) (and see section 37(20) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 55(1AB)﻿(a)﻿(iii): amended, on 1 April 2023, by section 37(6) (and see section 37(21) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 55(1AB)﻿(a)﻿(iv): amended, on 1 April 2023, by section 37(6) (and see section 37(21) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 55(1AC): inserted, on 30 March 2022, by section 37(2) (and see section 37(20) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 55(1AD): inserted, on 30 March 2022, by section 37(2) (and see section 37(20) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 55(1AE): inserted, on 30 March 2022, by section 37(2) (and see section 37(20) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
@@ -194,7 +196,10 @@
 - Section 55(1AK): inserted, on 30 March 2022, by section 37(2) (and see section 37(20) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 55(1AL): inserted, on 30 March 2022, by section 37(2) (and see section 37(20) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 55(1AM): inserted, on 30 March 2022, by section 37(2) (and see section 37(20) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 55(1AM): amended, on 1 April 2023, by section 37(7) (and see section 37(21) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 55(1AN): inserted, on 30 March 2022, by section 37(2) (and see section 37(20) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 55(1AN): amended, on 1 April 2023, by section 37(8)﻿(a) (and see section 37(21) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 55(1AN): amended, on 1 April 2023, by section 37(8)﻿(b) (and see section 37(21) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 55(1AO): inserted, on 30 March 2022, by section 37(2) (and see section 37(20) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 55(1AP): inserted, on 30 March 2022, by section 37(2) (and see section 37(20) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 55(1AQ): inserted, on 30 March 2022, by section 37(2) (and see section 37(20) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

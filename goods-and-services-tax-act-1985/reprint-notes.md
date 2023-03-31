@@ -31,7 +31,7 @@ Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
 
 Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10):
-Part 2
+Part 2 (as amended by Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5))
 
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): sections 182–187
 
@@ -224,8 +224,6 @@ Customs Amendment Act 1995 (1995 No 7): section 3(5)
 Income Tax Act 1994 (1994 No 164): section YB 1
 
 Goods and Services Tax Amendment Act 1994
-
-Goods and Services Tax Amendment Act (No 2) 1993 (1993 No 131)
 
 Privacy Act 1993 (1993 No 28): section 129(1)
 
