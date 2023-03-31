@@ -9,6 +9,8 @@
 
 ### Part 1: Preliminary provisions
 
+> Heading: inserted, on 1 April 2023, by section 7 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
 
 *Purpose*
 
@@ -23,6 +25,10 @@
 - [Section 5: Interpretation](sections/0005-interpretation.md)
 - [Section 6: Meaning of significant criminal activity](sections/0006-meaning-of-significant-criminal-activity.md)
 - [Section 7: Meaning of unlawfully benefited from significant criminal activity](sections/0007-meaning-of-unlawfully-benefited-from-significant-criminal-activity.md)
+
+*Savings, transitional, and related provisions*
+
+- [Section 7A: Transitional, savings, and related provisions](sections/0007a-transitional-savings-and-related-provisions.md)
 
 *Application*
 
@@ -188,6 +194,8 @@
 
 #### Subpart 5: Official Assignee
 
+> Heading: inserted, on 1 April 2023, by section 32 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
 
 *Preserving value of certain property*
 
@@ -205,6 +213,10 @@
 
 - [Section 83: Discharge of profit forfeiture order by Official Assignee](sections/0083-discharge-of-profit-forfeiture-order-by-official-assignee.md)
 - [Section 84: Bankruptcy in relation to profit forfeiture order](sections/0084-bankruptcy-in-relation-to-profit-forfeiture-order.md)
+
+*Discharge of civil forfeiture order applying to interests in KiwiSaver scheme*
+
+- [Section 84A: Discharge of civil forfeiture order applying to interests in KiwiSaver scheme](sections/0084a-discharge-of-civil-forfeiture-order-applying-to-interests-in-kiwisaver.md)
 
 *Discharge of instrument forfeiture order by Official Assignee*
 
@@ -292,8 +304,8 @@
 
 - [Section 110: Official Assignee may apply for warrant to search for and seize property](sections/0110-official-assignee-may-apply-for-warrant-to-search-for-and-seize-proper.md)
 - [Section 111: Official Assignee to hold property](sections/0111-official-assignee-to-hold-property.md)
-- [Section 112: Return of seized property](sections/0112-return-of-seized-property.md)
-- [Section 113: Retention of seized property if forfeiture order made](sections/0113-retention-of-seized-property-if-forfeiture-order-made.md)
+- [Section 112: Return of seized property that is not subject of forfeiture order](sections/0112-return-of-seized-property-that-is-not-subject-of-forfeiture-order.md)
+- [Section 113: Disputed ownership, etc, of seized property to which section 112 applies](sections/0113-disputed-ownership-etc-of-seized-property-to-which-section-112-applies.md)
 
 *General rules about search warrants*
 
@@ -393,7 +405,7 @@
 *Admissibility of evidence*
 
 - [Section 164: Admissibility of evidence](sections/0164-admissibility-of-evidence.md)
-- [Section 165: Admissibility of self-incriminating statements](sections/0165-admissibility-of-self-incriminating-statements.md)
+- [Section 165: Admissibility of self-incriminating statement made in response to production or examination order](sections/0165-admissibility-of-self-incriminating-statement-made-in-response-to-prod.md)
 - [Section 166: Admissibility of evidence given to court or Official Assignee](sections/0166-admissibility-of-evidence-given-to-court-or-official-assignee.md)
 
 *Arrangements to avoid operation of this Act or Sentencing Act 2002*
@@ -513,3 +525,7 @@
 - [Section 223: New section 57 substituted](sections/0223-new-section-57-substituted.md)
 - [Section 224: New section 71 substituted](sections/0224-new-section-71-substituted.md)
 - [Section 225: Section 81 repealed](sections/0225-section-81-repealed.md)
+
+### Schedules
+
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)

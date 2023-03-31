@@ -12,8 +12,12 @@
 
     - **(i)** a proceeding for giving false evidence in the course of the examination or, as the case may require, for making any false statement in any statement so furnished; or
 
-    - **(ii)** the prosecution of that person for an offence against section 108 of the Crimes Act 1961 (which relates to perjury) or under this Act in relation to any evidence given by the person that is inconsistent with the statement or disclosure; or
+    - **(ii)** the prosecution of that person for an offence against section 109 of the Crimes Act 1961 (which relates to perjury), or under this Act, relating to any evidence given by the person that is inconsistent with the statement or disclosure; or
 
     - **(iii)** the proceedings in relation to which the statement was made or the document was given:
 
   - **(b)** any other evidence provided by the person is admissible in civil or criminal proceedings, subject to any enactment or rule of law to the contrary.
+
+## History
+
+- Section 166(2)﻿(a)﻿(ii): amended, on 1 April 2023, by section 40 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
