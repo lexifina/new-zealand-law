@@ -1,0 +1,37 @@
+# Section 25: Section 132 replaced (Chief coroner may issue practice notes)
+
+Replace section 132 with:
+
+## 132: Chief coroner may issue practice notes
+
+- **(1)** To help inform, and to achieve consistency in, coronial decision making and other coronial conduct, the chief coroner may issue to coroners and associate coroners written practice notes (not inconsistent with this Act).
+
+- **(2)** Practice notes under this section may specify matters—
+
+  - **(a)** to which coroners and associate coroners must have regard when—
+
+    - **(i)** making recommendations or comments (*see* section 57A):
+
+    - **(ii)** calling for investigations or examinations, or commissioning reports (*see* section 118(2)):
+
+    - **(iii)** determining the format of their written findings:
+
+    - **(iv)** co-ordinating with other investigating authorities, official bodies, and statutory officers who investigate deaths:
+
+  - **(b)** to which coroners must have regard when—
+
+    - **(i)** recommending to the chief coroner that a specialist adviser be appointed to sit with and help the coroner at an inquest (*see* section 83(2)):
+
+    - **(ii)** holding joint inquests (*see* section 84(3)):
+
+    - **(iii)** managing the disclosure of evidence to witnesses appearing at a hearing:
+
+    - **(iv)** determining whether to hold a pre-hearing:
+
+    - **(v)** determining whether a person is appropriately regarded as an expert in a particular area.
+
+- **(3)** Subsection (2) does not limit subsection (1).
+
+- **(4)** Before issuing a practice note (or an amendment, revocation, or replacement of a practice note) under this section, the chief coroner must take all reasonable steps to consult coroners and associate coroners about the terms and effect of that practice note (or of that amendment, revocation, or replacement of a practice note).
+
+- **(5)** The chief coroner must regularly review any practice notes issued under this section.
