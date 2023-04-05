@@ -12,9 +12,9 @@
 
   - **(e)** the driver drove the vehicle in a serious medical emergency (which for the purpose of this paragraph includes carrying a person who is about to give birth); or
 
-  - **(f)** if section 96(1A), (1AA), or (1AB) applies, the owner did not know and could not reasonably be expected to know that the operator of the vehicle would contravene section 22A(1) or (3), 22AF, or 114 (whichever applies); or
+  - **(f)** if section 96(1A), (1AA), (1AAB), or (1AB) applies, the owner did not know and could not reasonably be expected to know that the operator of the vehicle would contravene section 22A(1) or (3), 22AF, 35(1)﻿(a) or (b), 39(1), or 114 (whichever applies); or
 
-  - **(g)** if section 96(1A), (1AA), or (1AB) applies, the owner took all reasonable steps to prevent the operator of the vehicle from contravening section 22A(1) or (3), 22AF, or 114 (whichever applies); or
+  - **(g)** if section 96(1A), (1AA), (1AAB), or (1AB) applies, the owner took all reasonable steps to prevent the operator of the vehicle from contravening section 22A(1) or (3), 22AF, 35(1)﻿(a) or (b), 39(1), or 114 (whichever applies); or
 
   - **(ga)** if section 96(1AB) applies, the owner—
 
@@ -56,10 +56,8 @@
 - Section 102(1)﻿(b): amended, on 1 October 2007, by section 56(2)﻿(a) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 102(1)﻿(b): amended, on 1 October 2007, by section 56(2)﻿(b) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 102(1)﻿(e): amended, on 2 May 2003, by section 9(1) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
-- Section 102(1)﻿(f): substituted, on 1 December 2009, by section 27(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 102(1)﻿(f): amended, on 11 August 2017, by section 43(1) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 102(1)﻿(g): substituted, on 1 December 2009, by section 27(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 102(1)﻿(g): amended, on 11 August 2017, by section 43(2) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 102(1)﻿(f): replaced, on 5 April 2023, by section 17 of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
+- Section 102(1)﻿(g): replaced, on 5 April 2023, by section 17 of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
 - Section 102(1)﻿(ga): inserted, on 11 August 2017, by section 43(3) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 102(1)﻿(h): added, on 1 October 2007, by section 56(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 102(2): amended, on 1 December 2009, by section 27(3) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).

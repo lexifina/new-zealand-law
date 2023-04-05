@@ -28,6 +28,8 @@
 
   - **(b)** the vehicle is subject to a warning notice attached under section 22AF.
 
+- **(1AAB)** An enforcement officer must, if practicable, seize and impound, or seize and authorise the impoundment of, a motor vehicle for 28 days if the officer believes on reasonable grounds that the driver has committed an offence against section 35(1)﻿(a) or (b) or 39(1).
+
 - **(1A)** An enforcement officer must, if practicable, seize and impound, or seize and authorise the impoundment of, a motor vehicle for 28 days if the officer believes on reasonable grounds that a person—
 
   - **(a)** operated the vehicle in a race, or in an unnecessary exhibition of speed or acceleration, on a road in contravention of section 22A(1); or
@@ -165,6 +167,7 @@
 - Section 96(1)﻿(c): amended, on 16 January 2006, by section 50(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(1)﻿(d): replaced, on 11 March 2023, by section 29 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 96(1AA): inserted, on 1 December 2009, by section 22(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96(1AAB): inserted, on 5 April 2023, by section 16 of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
 - Section 96(1A): inserted, on 2 May 2003, by section 8(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 96(1A): amended, on 1 December 2009, by section 22(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(1AB): inserted, on 1 December 2009, by section 22(3) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
