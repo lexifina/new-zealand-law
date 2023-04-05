@@ -13,3 +13,13 @@
 - **(4)** The coroner must notify the Registrar-General of any additional information relating to the date, place, or cause of the death or the identity of the deceased person as soon as practicable after becoming aware of it.
 
 - **(5)** A coroner must not include in the information provided under subsections (2) to (4) any information that tends to incriminate any person of any offence.
+
+- **(6)** For the purposes of this section,—
+
+  **associate coroner** means a person who holds office as an associate coroner under the Coroners Act 2006
+
+  **coroner** includes an associate coroner to the extent that they have the jurisdiction of a coroner under the Coroners Act 2006.
+
+## History
+
+- Section 42(6): inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).

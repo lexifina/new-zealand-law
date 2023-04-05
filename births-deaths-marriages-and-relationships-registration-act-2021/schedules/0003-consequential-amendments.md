@@ -376,7 +376,7 @@ In rule 7(1)﻿(a), replace 1995 with 2021.
 
 In rule 28(2)﻿(a), replace section 15A(2), section 17(2), or section 18(5) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 with section 30 of the Births, Deaths, Marriages, and Relationships Registration Act 2021.
 
-Replace clause 38(a) with:
+Replace rule 38(a) with:
 
 - **(a)** Births, Deaths, Marriages, and Relationships Registration Act 2021 (*see*, for example, sections 30(2)﻿(a) and 133(3)﻿(a) of that Act):
 
