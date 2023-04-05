@@ -2,6 +2,8 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
+  **associate coroner** means a person who holds office as an associate coroner under the Coroners Act 2006
+
   **body** means a dead human body and includes the body of a stillborn child
 
   **burial ground** means a denominational burial ground or a private burial ground; but does not include a Maori burial ground
@@ -13,6 +15,8 @@
   **closed cemetery** means a cemetery which has been closed by a closing order and **closed burial ground** has a corresponding meaning
 
   **closing order** means an order made under paragraph (a) of subsection (1) of section 41 before 1 January 1969, or a notice published under that paragraph after that date, or an Order in Council made under any corresponding former provision
+
+  **coroner** includes an associate coroner to the extent that they have the jurisdiction of a coroner under the Coroners Act 2006
 
   **coroner's authorisation**, in relation to a body, means an authorisation by a coroner under section 42 of the Coroners Act 2006 for the release of the body
 
@@ -86,9 +90,11 @@
 
 ## History
 
+- Section 2(1) *associate coroner*: inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 2(1) *certificate of cause of death*: inserted, on 31 January 2018, by section 4(2) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 2(1) *certificate of cause of death*: amended, on 6 November 2021, by section 41 of the End of Life Choice Act 2019 (2019 No 67).
 - Section 2(1) *closing order*: amended, on 1 January 1969, by section 2 of the Burial and Cremation Amendment Act 1968 (1968 No 71).
+- Section 2(1) *coroner*: inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 2(1) *coroner's authorisation*: inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2(1) *corporation*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *dead foetus*: inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
