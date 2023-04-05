@@ -4,6 +4,8 @@
 
   **approved laboratory** means a laboratory for the time being approved under section 5A
 
+  **associate coroner** means a person who holds office as an associate coroner under the Coroners Act 2006
+
   **carrier** includes every person engaged in carrying goods (including mail) for hire or reward by any means, and whether by land, water, or air
 
   **CBD product** has the meaning given in section 2A
@@ -25,6 +27,8 @@
   - **(c)** an approved product within the meaning of the Psychoactive Substances Act 2013
 
   - **(d)** a non-psychoactive THC analogue
+
+  **coroner** includes an associate coroner to the extent that they have the jurisdiction of a coroner under the Coroners Act 2006
 
   **cultivate** includes sow or plant; and **cultivation** has a corresponding meaning
 
@@ -163,6 +167,7 @@
 ## History
 
 - Section 2(1) *approved laboratory*: inserted, on 1 July 1992, by section 2 of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
+- Section 2(1) *associate coroner*: inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 2(1) *carrier*: amended, on 1 April 1998, by section 62(1) of the Postal Services Act 1998 (1998 No 2).
 - Section 2(1) *CBD product*: inserted, on 18 December 2018, by section 4(1) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 - Section 2(1) *Class A controlled drug*: inserted, on 2 September 1996, by section 2(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
@@ -175,6 +180,7 @@
 - Section 2(1) *controlled drug analogue* paragraph (b): amended, on 18 July 2013, by section 110(1) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 2(1) *controlled drug analogue* paragraph (c): inserted, on 18 July 2013, by section 110(1) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 2(1) *controlled drug analogue* paragraph (d): inserted, on 18 December 2018, by section 4(2) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
+- Section 2(1) *coroner*: inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 2(1) *dentist*: replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *designated prescriber*: inserted, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 2(1) *drug and substance checking service provider* or *service provider*: inserted, on 7 December 2021, by section 4 of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).

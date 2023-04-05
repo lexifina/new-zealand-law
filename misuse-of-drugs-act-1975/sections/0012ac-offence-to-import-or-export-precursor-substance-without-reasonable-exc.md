@@ -6,9 +6,9 @@
 
   - **(a)** he or she imports a precursor substance into New Zealand in order that—
 
-    - **(i)** a medical practitioner, dentist, or veterinarian may, in the circumstances referred to in section 8(2)﻿(a), produce or manufacture a controlled drug from the precursor substance; or
+    - **(i)** a medical practitioner, dentist, or veterinarian may, in the circumstances referred to in section 8(1)﻿(a), produce or manufacture a controlled drug from the precursor substance; or
 
-    - **(ii)** a pharmacist or any person with the authority and under the immediate supervision of a pharmacist may, in any of the circumstances referred to in section 8(2)﻿(b), produce or manufacture a controlled drug from the precursor substance; or
+    - **(ii)** a pharmacist or any person with the authority and under the immediate supervision of a pharmacist may, in any of the circumstances referred to in section 8(1)﻿(b), produce or manufacture a controlled drug from the precursor substance; or
 
     - **(iii)** the precursor substance be used for a lawful purpose (including, without limitation, an agricultural, commercial, or industrial purpose); or
 
