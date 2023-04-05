@@ -20,7 +20,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** proceedings before any court or tribunal named in the Schedule; and
 
-- **(b)** proceedings before any coroner; and
+- **(b)** proceedings before any coroner or associate coroner; and
 
 - **(c)** proceedings to inquire into and report on any matter of particular interest to the Deaf community before—
 
@@ -46,4 +46,5 @@ that is required to inquire into and report upon any matter of particular intere
 
 ## History
 
+- Section 4 *legal proceedings* paragraph (b): amended, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 4 *legal proceedings* paragraph (c): replaced, on 27 August 2013, by section 39 of the Inquiries Act 2013 (2013 No 60).
