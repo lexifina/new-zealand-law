@@ -20,8 +20,11 @@
 
   - **(d)** authorise a chief executive or any other specified class of person to include additional information in a prescribed form of warrant or order.
 
+- **(2A)** The Governor-General may, by Order in Council, make regulations prescribing, for the purposes of the definition of cash seizure threshold amount in section 123A(1), an amount of New Zealand dollars that is more or less than $10,000.
+
 - **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
+- Section 342(2A): inserted, on 5 April 2023, by section 36 of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
 - Section 342(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

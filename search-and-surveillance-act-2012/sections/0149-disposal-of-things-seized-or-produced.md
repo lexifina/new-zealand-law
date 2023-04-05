@@ -9,3 +9,9 @@
   - **(b)** subpart 5 of this Part (which relates to privilege and confidentiality); and
 
   - **(c)** any other enactment.
+
+- **(3)** This subpart does not apply to cash seized under section 123B of this Act.
+
+## History
+
+- Section 149(3): inserted, on 5 April 2023, by section 35 of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).

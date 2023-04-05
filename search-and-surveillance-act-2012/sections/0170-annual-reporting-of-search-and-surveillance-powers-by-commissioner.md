@@ -6,6 +6,8 @@
 
   - **(b)** the number of occasions on which warrantless surveillance powers under Part 3 of this Act were exercised in the period covered by the report that involved the use of a surveillance device:
 
+  - **(ba)** the matters set out in section 171A in relation to warrants under subpart 6A of Part 2 of this Act:
+
   - **(c)** the number of applications for an examination order that were granted or refused in the period covered by the report:
 
   - **(d)** in respect of each kind of surveillance device used without a warrant under Part 3 of this Act in the period covered by the report, the numbers of that kind of device used—
@@ -41,3 +43,4 @@
 ## History
 
 - Section 170(1): amended, on 1 July 2014, by section 104 of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 170(1)﻿(ba): inserted, on 5 April 2023, by section 24 of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).

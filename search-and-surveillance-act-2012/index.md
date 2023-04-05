@@ -50,6 +50,18 @@
 
 - [Section 18: Warrantless searches associated with arms](sections/0018-warrantless-searches-associated-with-arms.md)
 
+#### Subpart 6A: Warrants to search and seize weapons when there is gang conflict
+
+> Subpart 6A: inserted, on 5 April 2023, by section 20 of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
+
+- [Section 18A: Interpretation](sections/0018a-interpretation.md)
+- [Section 18B: Application for warrant to search places and vehicles and seize weapons](sections/0018b-application-for-warrant-to-search-places-and-vehicles-and-seize-weapon.md)
+- [Section 18C: Content of application](sections/0018c-content-of-application.md)
+- [Section 18D: Issue of warrant to search places and vehicles in specified area and seize weapons](sections/0018d-issue-of-warrant-to-search-places-and-vehicles-in-specified-area-and-s.md)
+- [Section 18E: Places and vehicles may be searched on more than 1 occasion](sections/0018e-places-and-vehicles-may-be-searched-on-more-than-1-occasion.md)
+- [Section 18F: Form and content of warrant](sections/0018f-form-and-content-of-warrant.md)
+- [Section 18G: Judge may require warrant report](sections/0018g-judge-may-require-warrant-report.md)
+
 #### Subpart 7: Police powers in relation to Misuse of Drugs Act 1975 offences
 
 - [Section 19: Search of persons in relation to Misuse of Drugs Act 1975 offence search warrants](sections/0019-search-of-persons-in-relation-to-misuse-of-drugs-act-1975-offence-sear.md)
@@ -253,6 +265,8 @@
 
 #### Subpart 4: Carrying out search powers
 
+> Heading: inserted, on 5 April 2023, by section 33 of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
+
 - [Section 110: Search powers](sections/0110-search-powers.md)
 - [Section 111: Remote access search of thing authorised by warrant](sections/0111-remote-access-search-of-thing-authorised-by-warrant.md)
 - [Section 112: Items of uncertain status may be seized](sections/0112-items-of-uncertain-status-may-be-seized.md)
@@ -288,6 +302,14 @@
 *Seizure of items in plain view*
 
 - [Section 123: Seizure of items in plain view](sections/0123-seizure-of-items-in-plain-view.md)
+
+*Seizure of cash found in suspicious circumstances*
+
+- [Section 123A: Interpretation](sections/0123a-interpretation.md)
+- [Section 123B: Seizure of cash of or over cash seizure threshold amount](sections/0123b-seizure-of-cash-of-or-over-cash-seizure-threshold-amount.md)
+- [Section 123C: Application to retain cash seized for further period](sections/0123c-application-to-retain-cash-seized-for-further-period.md)
+- [Section 123D: Return or release of cash seized](sections/0123d-return-or-release-of-cash-seized.md)
+- [Section 123E: Application to District Court for return or release of cash seized](sections/0123e-application-to-district-court-for-return-or-release-of-cash-seized.md)
 
 *Search of persons*
 
@@ -367,6 +389,7 @@
 - [Section 158: Application to District Court for access to thing seized or produced](sections/0158-application-to-district-court-for-access-to-thing-seized-or-produced.md)
 - [Section 159: Application to District Court for release of thing seized or produced](sections/0159-application-to-district-court-for-release-of-thing-seized-or-produced.md)
 - [Section 160: Disposal of unlawful items](sections/0160-disposal-of-unlawful-items.md)
+- [Section 160A: Disposal of weapons](sections/0160a-disposal-of-weapons.md)
 - [Section 161: Disposal of forensic copies](sections/0161-disposal-of-forensic-copies.md)
 - [Section 162: Other copies and generated material may be retained](sections/0162-other-copies-and-generated-material-may-be-retained.md)
 - [Section 163: Application to District Court to dispose of seized property](sections/0163-application-to-district-court-to-dispose-of-seized-property.md)
@@ -384,6 +407,7 @@
 - [Section 169: Reporting of exercise of powers within law enforcement agency](sections/0169-reporting-of-exercise-of-powers-within-law-enforcement-agency.md)
 - [Section 170: Annual reporting of search and surveillance powers by Commissioner](sections/0170-annual-reporting-of-search-and-surveillance-powers-by-commissioner.md)
 - [Section 171: Annual reporting of search and surveillance powers by agencies other than Police](sections/0171-annual-reporting-of-search-and-surveillance-powers-by-agencies-other-t.md)
+- [Section 171A: Information to be included in report on warrants under subpart 6A of Part 2](sections/0171a-information-to-be-included-in-report-on-warrants-under-subpart-6a-of-p.md)
 - [Section 172: Information to be included in report on surveillance device warrants and declaratory orders](sections/0172-information-to-be-included-in-report-on-surveillance-device-warrants-a.md)
 
 #### Subpart 9: Offences
