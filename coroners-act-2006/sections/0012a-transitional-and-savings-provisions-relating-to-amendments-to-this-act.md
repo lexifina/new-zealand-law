@@ -1,7 +1,7 @@
 # Section 12A: Transitional and savings provisions relating to amendments to this Act
 
-Schedule 1 contains transitional and savings provisions relating to amendments made to this Act that affect this Act’s other provisions (*see* section 143A).
+*[repealed]*
 
 ## History
 
-- Section 12A: inserted, on 21 July 2016, by section 9 of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 12A: repealed, on 5 April 2023, by section 33 of the Coroners Amendment Act 2023 (2023 No 8).

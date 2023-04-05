@@ -2,6 +2,10 @@
 
 In this Act, unless the context otherwise requires,—
 
+**approved form** means a form approved and issued under section 140B
+
+**associate coroner** means a person appointed under section 104A
+
 **bodily sample**, in relation to a body,—
 
 - **(a)** means a sample or specimen (whether of a body part, or of any other thing that is in or on the body, or of both) taken from the body by a pathologist after the death of the person concerned; and so
@@ -208,6 +212,8 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 9 *approved form*: inserted, on 5 April 2023, by section 4 of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 9 *associate coroner*: inserted, on 5 April 2023, by section 4 of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 9 *body* paragraph (b): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 9 *chief coroner*: replaced, on 21 July 2016, by section 7(1) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 *death*: amended, on 21 July 2016, by section 7(2) of the Coroners Amendment Act 2016 (2016 No 29).

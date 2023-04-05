@@ -1,6 +1,6 @@
 # Section 139A: Publication of information in contravention of section 74
 
-- **(1)** A person commits an offence if the person publishes or permits to be published any information in contravention of a prohibition under section 74 (which empowers the coroner to prohibit the making public of evidence given at any part of inquiry proceedings).
+- **(1)** A person commits an offence if the person publishes or permits to be published any information in contravention of a prohibition under section 74.
 
 - **(2)** A person who commits an offence against subsection (1) is liable on conviction,—
 
@@ -13,3 +13,4 @@
 ## History
 
 - Section 139A: inserted, on 21 July 2016, by section 71 of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 139A(1): amended, on 5 April 2023, by section 30 of the Coroners Amendment Act 2023 (2023 No 8).

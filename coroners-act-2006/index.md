@@ -18,8 +18,9 @@
 - [Section 9: Interpretation](sections/0009-interpretation.md)
 - [Section 10: Coroner defined](sections/0010-coroner-defined.md)
 - [Section 11: Application of Act to deaths of members of visiting forces](sections/0011-application-of-act-to-deaths-of-members-of-visiting-forces.md)
+- [Section 11A: Transitional, savings, and related provisions](sections/0011a-transitional-savings-and-related-provisions.md)
 - [Section 12: Act binds the Crown](sections/0012-act-binds-the-crown.md)
-- [Section 12A: Transitional and savings provisions relating to amendments to this Act](sections/0012a-transitional-and-savings-provisions-relating-to-amendments-to-this-act.md)
+- [Section 12A: Transitional and savings provisions relating to amendments to this Act](sections/0012a-transitional-and-savings-provisions-relating-to-amendments-to-this-act.md) *(repealed)*
 
 ### Part 2: Deaths to be reported and post-mortems
 
@@ -122,7 +123,8 @@
 - [Section 74: Coroner may prohibit making public of evidence given at any part of inquiry proceedings](sections/0074-coroner-may-prohibit-making-public-of-evidence-given-at-any-part-of-in.md)
 - [Section 75: Review of decisions relating to publication of details, evidence, etc](sections/0075-review-of-decisions-relating-to-publication-of-details-evidence-etc.md)
 - [Section 76: People from whom evidence generally to be heard](sections/0076-people-from-whom-evidence-generally-to-be-heard.md)
-- [Section 77: Hearings on papers and chambers findings](sections/0077-hearings-on-papers-and-chambers-findings.md)
+- [Section 77: Coroner may hold hearing on papers and make chambers findings](sections/0077-coroner-may-hold-hearing-on-papers-and-make-chambers-findings.md)
+- [Section 77A: Associate coroner holds hearing on papers or refers death to chief coroner](sections/0077a-associate-coroner-holds-hearing-on-papers-or-refers-death-to-chief-cor.md)
 - [Section 78: Protection for witnesses and counsel](sections/0078-protection-for-witnesses-and-counsel.md)
 - [Section 79: Admission and verification of evidence](sections/0079-admission-and-verification-of-evidence.md)
 
@@ -171,18 +173,20 @@
 
 - [Section 103: Coroners](sections/0103-coroners.md)
 - [Section 104: Relief coroners](sections/0104-relief-coroners.md)
+- [Section 104A: Associate coroners](sections/0104a-associate-coroners.md)
+- [Section 104B: Coroners, relief coroners, and associate coroners may continue in office to complete investigations](sections/0104b-coroners-relief-coroners-and-associate-coroners-may-continue-in-office.md)
 - [Section 105: Chief coroner](sections/0105-chief-coroner.md)
 - [Section 105A: Deputy chief coroner](sections/0105a-deputy-chief-coroner.md)
 - [Section 106: Acting chief coroner](sections/0106-acting-chief-coroner.md)
 - [Section 106A: Attorney-General to publish information concerning coronial appointment process](sections/0106a-attorney-general-to-publish-information-concerning-coronial-appointmen.md)
 - [Section 107: Concurrent office or employment](sections/0107-concurrent-office-or-employment.md)
 - [Section 107A: Recusal](sections/0107a-recusal.md)
-- [Section 108: Coroners act full-time unless authorised to act part-time](sections/0108-coroners-act-full-time-unless-authorised-to-act-part-time.md)
+- [Section 108: Coroners and associate coroners act full-time unless authorised to act part-time](sections/0108-coroners-and-associate-coroners-act-full-time-unless-authorised-to-act.md)
 - [Section 109: Maximum number of coroners](sections/0109-maximum-number-of-coroners.md)
 - [Section 110: Salaries and allowances](sections/0110-salaries-and-allowances.md)
 - [Section 111: When determination under section 110(1) comes into force](sections/0111-when-determination-under-section-110-1-comes-into-force.md)
 - [Section 112: Resignation](sections/0112-resignation.md)
-- [Section 113: Complaints about coroners](sections/0113-complaints-about-coroners.md)
+- [Section 113: Complaints](sections/0113-complaints.md)
 - [Section 114: Removal](sections/0114-removal.md)
 
 *Administration*
@@ -194,6 +198,7 @@
 *Powers*
 
 - [Section 117: Coroners' powers and immunities generally](sections/0117-coroners-powers-and-immunities-generally.md)
+- [Section 117A: Functions, powers, duties, and immunities of associate coroners](sections/0117a-functions-powers-duties-and-immunities-of-associate-coroners.md)
 - [Section 118: Coroner may call for investigations or examinations or commission reports](sections/0118-coroner-may-call-for-investigations-or-examinations-or-commission-repo.md)
 - [Section 119: Coroner may refer death to other investigating authorities](sections/0119-coroner-may-refer-death-to-other-investigating-authorities.md)
 - [Section 120: Coroner may by written notice require person to supply information or documents or other things](sections/0120-coroner-may-by-written-notice-require-person-to-supply-information-or.md)
@@ -214,7 +219,7 @@
 
 *Offences and penalties*
 
-- [Section 134: Failure to supply information or documents or other things as required by coroner's notice under section 120](sections/0134-failure-to-supply-information-or-documents-or-other-things-as-required.md)
+- [Section 134: Failure to supply information or documents or other things as required by notice under section 120](sections/0134-failure-to-supply-information-or-documents-or-other-things-as-required.md)
 - [Section 135: False or misleading statements and omissions in certain documents](sections/0135-false-or-misleading-statements-and-omissions-in-certain-documents.md)
 - [Section 136: Non-compliance with direction about removal of body](sections/0136-non-compliance-with-direction-about-removal-of-body.md)
 - [Section 137: Failure or refusal to give report required](sections/0137-failure-or-refusal-to-give-report-required.md)
@@ -225,17 +230,19 @@
 *Technical provisions*
 
 - [Section 140: Regulations](sections/0140-regulations.md)
+- [Section 140A: Rules](sections/0140a-rules.md)
+- [Section 140B: Secretary may approve forms](sections/0140b-secretary-may-approve-forms.md)
 - [Section 141: Transitional provisions: amendments to Coroners Act 1988 effective day after assent are in Schedule 1](sections/0141-transitional-provisions-amendments-to-coroners-act-1988-effective-day.md) *(repealed)*
 - [Section 142: Transitional provisions: functions or powers available day after assent are in Schedule 2](sections/0142-transitional-provisions-functions-or-powers-available-day-after-assent.md) *(repealed)*
 - [Section 143: Coroners Act 1988 repealed](sections/0143-coroners-act-1988-repealed.md)
-- [Section 143A: Transitional and savings provisions: arrangements effective after commencement of Coroners Amendment Act 2016 are in Schedule 1](sections/0143a-transitional-and-savings-provisions-arrangements-effective-after-comme.md)
+- [Section 143A: Transitional and savings provisions: arrangements effective after commencement of Coroners Amendment Act 2016 are in Part 1 of Schedule 1](sections/0143a-transitional-and-savings-provisions-arrangements-effective-after-comme.md)
 - [Section 144: Transitional provisions: arrangements effective on and after 1 July 2007 are in Schedule 3](sections/0144-transitional-provisions-arrangements-effective-on-and-after-1-july-200.md)
 - [Section 145: Amendments relating to complaints against coroners are in Schedule 4](sections/0145-amendments-relating-to-complaints-against-coroners-are-in-schedule-4.md)
 - [Section 146: Consequential amendments are in Schedule 5](sections/0146-consequential-amendments-are-in-schedule-5.md)
 
 ### Schedules
 
-- [Schedule 1: Transitional and savings provisions effective after commencement of Coroners Amendment Act 2016](schedules/0001-transitional-and-savings-provisions-effective-after-commencement-of-co/index.md)
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
 - [Schedule 2: Functions or powers available day after assent](schedules/0002-functions-or-powers-available-day-after-assent.md) *(repealed)*
 - [Schedule 3: Arrangements effective on and after 1 July 2007](schedules/0003-arrangements-effective-on-and-after-1-july-2007/index.md)
 - [Schedule 4: Amendments to Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](schedules/0004-amendments-to-judicial-conduct-commissioner-and-judicial-conduct-panel.md)

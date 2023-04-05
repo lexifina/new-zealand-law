@@ -6,9 +6,11 @@
 
   - **(b)** as soon as is reasonably practicable, and in light of the purposes stated in section 57, complete and sign a certificate of findings in relation to the death concerned.
 
-- **(2)** The certificate of findings must be in the prescribed form, which must require the coroner to state in writing the reasons for his or her findings.
+- **(1A)** Despite section 57(2)﻿(e), the coroner is not required to make findings in relation to the circumstances of the death concerned if the coroner considers there is no public interest in doing so.
 
-- **(3)** The certificate of findings may differ from, and once issued supersedes, any certificate of interim findings issued by the coroner in relation to the death concerned.
+- **(2)** The certificate of findings must be in an approved form, which must require the coroner to state in writing the reasons for his or her findings.
+
+- **(3)** The certificate of findings may differ from, and once issued supersedes, any certificate of interim findings issued by a coroner in relation to the death concerned.
 
 - **(4)** The coroner must send the completed and signed certificate of findings to the Secretary, together with—
 
@@ -29,6 +31,9 @@
 ## History
 
 - Section 94(1): replaced, on 21 July 2016, by section 53(1) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 94(1A): inserted, on 5 April 2023, by section 14(1) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 94(2): amended, on 5 April 2023, by section 14(2) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 94(3): amended, on 5 April 2023, by section 14(3) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 94(4)﻿(c): replaced, on 21 July 2016, by section 53(2) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 94(4)﻿(d): repealed, on 21 July 2016, by section 53(2) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 94(5): inserted, on 21 July 2016, by section 53(3) of the Coroners Amendment Act 2016 (2016 No 29).
