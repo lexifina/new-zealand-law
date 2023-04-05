@@ -8,6 +8,8 @@
 
   **Armed Forces of New Zealand** has the same meaning as Armed Forces has in section 2(1) of the Defence Act 1990
 
+  **associate coroner** means a person who holds office as an associate coroner under the Coroners Act 2006
+
   **civilian component**, in relation to a visiting force, means the civilian personnel who are neither New Zealand citizens nor ordinarily resident in New Zealand, and who—
 
   - **(a)** are employed by or in the service of the visiting force; or
@@ -15,6 +17,8 @@
   - **(b)** are serving with an organisation that, with the approval of the Government of New Zealand, is accompanying the visiting force; or
 
   - **(c)** are attached to or accompanying the visiting force
+
+  **coroner** includes an associate coroner to the extent that they have the jurisdiction of a coroner under the Coroners Act 2006
 
   **dependant**, in relation to a visiting force, means a person who—
 
@@ -72,4 +76,6 @@
 
 ## History
 
+- Section 4(1) *associate coroner*: inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 4(1) *coroner*: inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 4(1) *Registrar*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

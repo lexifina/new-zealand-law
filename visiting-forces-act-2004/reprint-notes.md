@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Coroners Amendment Act 2023 (2023 No 8): section 36
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Coroners Amendment Act 2016 (2016 No 29): section 75
