@@ -14,7 +14,7 @@
 
     - **(i)** ensure the privacy and security of user information (including Crown-held data) and protect it from unauthorised use; and
 
-    - **(ii)** provide opportunities for Māori engagement in the trust framework.
+    - **(ii)** provide opportunities for Māori engagement in the trust framework; and
 
   - **(d)** consideration of whether, taking into account the matters in paragraphs (a) to (c) and any other relevant matters, the board should be established as a Crown entity.
 
