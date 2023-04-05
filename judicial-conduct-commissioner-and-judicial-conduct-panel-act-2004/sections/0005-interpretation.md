@@ -2,6 +2,8 @@
 
 In this Act, unless the context otherwise requires,—
 
+**associate coroner** means a person who holds office as an associate coroner under the Coroners Act 2006
+
 **complaint** or **complaint about a Judge**—
 
 - **(a)** means a complaint under section 11 about the conduct of a Judge; and
@@ -44,7 +46,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(h)** in relation to the Maori Land Court, the Chief Judge of the Maori Land Court:
 
-- **(i)** in relation to a coroner, the chief coroner
+- **(i)** in relation to a coroner or an associate coroner, the chief coroner
 
 **Judge**—
 
@@ -68,7 +70,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(viii)** a Judge of the Maori Land Court; or
 
-  - **(ix)** a coroner; and
+  - **(ix)** a coroner or an associate coroner; and
 
 - **(b)** includes a person who holds office as an acting Judge, or an acting Associate Judge; but
 
@@ -84,6 +86,7 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 5 *associate coroner*: inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 5 *coroner*: inserted, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
 - Section 5 *coroner*: amended, on 21 July 2016, by section 75 of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 5 *Deputy Commissioner*: inserted, on 23 March 2010, by section 4(1) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
@@ -95,10 +98,10 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *Head of Bench* paragraph (f): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 5 *Head of Bench* paragraph (g): amended, on 1 July 2020, by section 109 of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 5 *Head of Bench* paragraph (h): substituted, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
-- Section 5 *Head of Bench* paragraph (i): added, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
+- Section 5 *Head of Bench* paragraph (i): replaced, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 5 *Judge* paragraph (a)﻿(iva): inserted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 - Section 5 *Judge* paragraph (a)﻿(v): amended, on 1 July 2009, by section 35 of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 5 *Judge* paragraph (a)﻿(viii): substituted, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
-- Section 5 *Judge* paragraph (a)﻿(ix): added, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
+- Section 5 *Judge* paragraph (a)﻿(ix): replaced, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 5 *Judge* paragraph (b): replaced, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
 - Section 5 *Judicial Conduct Commissioner* or *Commissioner*: substituted, on 23 March 2010, by section 4(2) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
