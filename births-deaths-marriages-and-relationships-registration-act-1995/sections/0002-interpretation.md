@@ -8,6 +8,8 @@ In this Act, unless the context otherwise requires,—
 
 **approved information sharing agreement** and **information sharing agreement** have the meanings given to them by section 138 of the Privacy Act 2020
 
+**associate coroner** means a person who holds office as an associate coroner under the Coroners Act 2006
+
 **birth** includes a still-birth; but does not include a miscarriage
 
 **birth certificate** means a document—
@@ -51,6 +53,8 @@ and, in relation to any person, means a birth certificate containing registered 
   - **(i)** the Registrar-General or a Registrar; or
 
   - **(ii)** a person (other than the Registrar-General or a Registrar) who has the function of managing, on behalf of the Registrar-General, information recorded under this Act or a former Act
+
+**coroner** includes an associate coroner to the extent that they have the jurisdiction of a coroner under the Coroners Act 2006
 
 **coroner's authorisation**, in relation to a body, means an authorisation by a coroner under section 42 of the Coroners Act 2006 for the release of the body
 
@@ -176,10 +180,12 @@ and, in relation to any marriage, means a marriage certificate containing regist
 
 - Section 2 *approved information sharing agreement* and *information sharing agreement*: inserted, on 22 August 2017, by section 11 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 2 *approved information sharing agreement* and *information sharing agreement*: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
+- Section 2 *associate coroner*: inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 2 *celebrant*: substituted, on 26 April 2005, by section 38(1) of the Civil Union Act 2004 (2004 No 102).
 - Section 2 *Chief Archivist*: amended, on 21 April 2005, by section 67(1) of the Public Records Act 2005 (2005 No 40).
 - Section 2 *civil union certificate*: inserted, on 26 April 2005, by section 38(2) of the Civil Union Act 2004 (2004 No 102).
 - Section 2 *civil union information*: inserted, on 26 April 2005, by section 38(2) of the Civil Union Act 2004 (2004 No 102).
+- Section 2 *coroner*: inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 2 *coroner's authorisation*: inserted, on 24 January 2009, by section 7(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 *coroner’s order*: repealed, on 24 January 2009, by section 7(1) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 *delivery*: repealed, on 7 July 2010, by section 4 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010 (2010 No 49).
