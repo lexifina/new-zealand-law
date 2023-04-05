@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Criminal Activity Intervention Legislation Act 2023 (2023 No 7):
+Part 1 subpart 2
+
 Arms (Licence Holders' Applications for New Licences) Amendment Act 2022
 
 Firearms Prohibition Orders Legislation Act 2022 (2022 No 41):

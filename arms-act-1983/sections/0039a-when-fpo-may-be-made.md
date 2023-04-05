@@ -8,7 +8,7 @@
 
     - **(ii)** a specified violent offence as defined in section 4 of the Victims’ Orders Against Violent Offenders Act 2014; or
 
-    - **(iii)** an offence under section 98A or 189A of the Crimes Act 1961; or
+    - **(iii)** an offence under section 98A, 189A, or 308A of the Crimes Act 1961; or
 
     - **(iv)** an offence under any of sections 6A to 10 or sections 12 to 13E of the Terrorism Suppression Act 2002; and
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 39A: inserted, on 15 November 2022, by section 8 of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+- Section 39A(1)﻿(a)﻿(iii): replaced, on 5 April 2023, by section 8 of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
