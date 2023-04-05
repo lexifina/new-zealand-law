@@ -164,13 +164,16 @@
 | Possession of offensive weapons or disabling substances |  | section 202A |
 | Assault with weapon |  | section 202C |
 | Receiving (if the value of the property does not exceed $1,000) |  | section 246 |
-| Threatening acts |  | section 308 |
+| Threatening acts in relation to dwellinghouses and persons in dwellinghouses |  | section 308 |
+| Discharging firearm to intimidate |  | section 308A |
 |  |  | *Land Transport Act 1998* |
 | Contravention of section 7 or section 22 involving injury |  | section 36 |
 | Contravention of section 7 by causing death of another person |  | section 36AA |
 | Person in charge of motor vehicle causing injury or death |  | section 61 |
 |  |  | *Summary Offences Act 1981* |
 | Peeping or peering into dwellinghouse |  | section 30 |
+
+> Schedule 1 Part 3: amended, on 5 April 2023, by section 14 of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
 
 > Schedule 1 Part 3: amended, on 25 June 2020, by section 109 of the Arms Legislation Act 2020 (2020 No 23).
 

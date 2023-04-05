@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Criminal Activity Intervention Legislation Act 2023 (2023 No 7):
+Part 1 subpart 5
+
 Counter-Terrorism Legislation Act 2021 (2021 No 37): section 57
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
