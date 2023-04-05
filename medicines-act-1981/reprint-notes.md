@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Coroners Amendment Act 2023 (2023 No 8): section 36
+
 Medicines Amendment Act 2022
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104

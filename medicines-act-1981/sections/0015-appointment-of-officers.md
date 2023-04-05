@@ -8,7 +8,7 @@
 
 - **(4)** There may be paid out of money appropriated by Parliament for the purpose to any person appointed under subsection (2) such remuneration as may be fixed by the Director-General.
 
-- **(5)** No person appointed under subsection (2) shall be deemed by reason of that appointment to be employed in the service of Her Majesty the Queen for the purposes of the Public Service Act 2020 or the Government Superannuation Fund Act 1956.
+- **(5)** No person appointed under subsection (2) shall be deemed by reason of that appointment to be employed in the service of the Sovereign for the purposes of the Public Service Act 2020 or the Government Superannuation Fund Act 1956.
 
 ## History
 
@@ -17,4 +17,5 @@
 - Section 15(2): substituted, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 15(2): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 15(4): amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 15(5): editorial change made by the PCO, on 5 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 15(5): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
