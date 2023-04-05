@@ -28,8 +28,11 @@
 
   - **(c)** any death of a person to whom the person was providing the services, or occurring in any premises in which they were provided, that is required to be reported to a coroner under the Coroners Act 2006.
 
+- **(6)** For the purposes of subsection (5)﻿(c), a coroner includes an associate coroner to the extent that they have the jurisdiction of a coroner under the Coroners Act 2006.
+
 ## History
 
 - Section 31(4)﻿(a): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 31(5)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 31(5)﻿(c): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 31(6): inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
