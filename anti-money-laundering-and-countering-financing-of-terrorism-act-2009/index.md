@@ -128,6 +128,12 @@
 - [Section 66: Proof of codes of practice](sections/0066-proof-of-codes-of-practice.md)
 - [Section 67: Legal effect of codes of practice](sections/0067-legal-effect-of-codes-of-practice.md)
 
+#### Subpart 5A: Cash transactions above applicable threshold value
+
+> Subpart 5A: inserted, on 5 April 2023, by section 27 of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
+
+- [Section 67A: Prohibition on certain cash transactions](sections/0067a-prohibition-on-certain-cash-transactions.md)
+
 #### Subpart 6: Cross-border transportation of cash
 
 - [Section 68: Reports about movement of cash into or out of New Zealand](sections/0068-reports-about-movement-of-cash-into-or-out-of-new-zealand.md)
@@ -190,6 +196,8 @@
 
 > Heading: amended, on 11 August 2017, by section 34 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 
+> Heading: inserted, on 5 April 2023, by section 31 of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
+
 > Heading: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 
 > Heading: replaced, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
@@ -218,6 +226,10 @@
 - [Section 103: Offence to provide false or misleading information to AML/CFT supervisor](sections/0103-offence-to-provide-false-or-misleading-information-to-aml-cft-supervis.md)
 - [Section 104: Time limit for prosecution of offences relating to non-compliance with AML/CFT requirements](sections/0104-time-limit-for-prosecution-of-offences-relating-to-non-compliance-with.md)
 - [Section 105: Penalties](sections/0105-penalties.md)
+
+*Offence relating to cash transactions*
+
+- [Section 105A: Contravention of section 67A](sections/0105a-contravention-of-section-67a.md)
 
 *Offences relating to cross-border transportation of cash*
 
