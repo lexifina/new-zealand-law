@@ -10,6 +10,8 @@ In this Act, unless the context otherwise requires,—
 
 **approved form** means a form provided by Taumata Arowai
 
+**associate coroner** means a person who holds office as an associate coroner under the Coroners Act 2006
+
 **backflow** means the unplanned reversal of flow of water or mixtures of water and contaminants into the water supply system
 
 **backflow prevention device** means a device that prevents backflow
@@ -23,6 +25,8 @@ In this Act, unless the context otherwise requires,—
 **compliance rules** means compliance rules made under section 49
 
 **consumer** means a person who consumes or uses drinking water supplied by a drinking water supplier
+
+**coroner** includes an associate coroner to the extent that they have the jurisdiction of a coroner under the Coroners Act 2006
 
 **council-controlled organisation** has the meaning given to it by section 6 of the Local Government Act 2002
 
@@ -183,3 +187,8 @@ In this Act, unless the context otherwise requires,—
 - **(c)** an organisation or individual involved in the operation of a wastewater network if the organisation or individual is authorised or included on a register in accordance with regulations made under section 200
 
 **water carrier** means a drinking water supplier that transports drinking water (other than by reticulation) for the purpose of supplying it to consumers or another drinking water supplier.
+
+## History
+
+- Section 5 *associate coroner*: inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 5 *coroner*: inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
