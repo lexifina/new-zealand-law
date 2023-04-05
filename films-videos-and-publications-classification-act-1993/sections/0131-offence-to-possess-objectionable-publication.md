@@ -38,7 +38,7 @@
 
   - **(i)** any officer of the Customs:
 
-  - **(j)** any Judge of the High Court, or District Court Judge, Coroner, Justice, or Community Magistrate:
+  - **(j)** any Judge of the High Court, or District Court Judge, Coroner, associate coroner, Justice, or Community Magistrate:
 
   - **(k)** in relation to any publication delivered to the National Librarian pursuant to Part 4 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003, the National Librarian, any other employee in the department responsible for the administration of that Act, or any person employed in the Parliamentary Library:
 
@@ -80,6 +80,7 @@
 - Section 131(2B): amended, on 1 February 2022, by section 13 of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
 - Section 131(2C): inserted, on 7 May 2015, by section 5(3) of the Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015 (2015 No 42).
 - Section 131(4)﻿(h): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 131(4)﻿(j): amended, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 131(4)﻿(j): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 131(4)﻿(k): amended, on 1 February 2011, by section 18 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
 - Section 131(4)﻿(k): amended, on 6 May 2003, by section 47 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 No 19).
