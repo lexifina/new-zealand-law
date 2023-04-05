@@ -4,6 +4,8 @@ In this Act, unless the context otherwise requires,—
 
 **anatomical examination** means examination of a body, or any part of a body, for the purpose of the study and practice of the science of anatomy
 
+**associate coroner** means a person who holds office as an associate coroner under the Coroners Act 2006
+
 **authorised person** means a person who is not the Director-General but is authorised in writing by the Director-General to enter and inspect premises for the purposes of this Act
 
 **body** means a dead human body
@@ -23,6 +25,8 @@ In this Act, unless the context otherwise requires,—
 **consumer** means a health consumer or a disability services consumer, as those terms are defined in section 2(1) of the Health and Disability Commissioner Act 1994
 
 **controlled drug** means a controlled drug within the meaning of the Misuse of Drugs Act 1975
+
+**coroner** includes an associate coroner to the extent that they have the jurisdiction of a coroner under the Coroners Act 2006
 
 **dead foetus** means a foetus that does not breathe or show any other sign of life (such as beating of the heart, pulsation of the umbilical cord, or definite movement of the voluntary muscles), whether or not all or any of the following apply:
 
@@ -158,6 +162,8 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 6 *associate coroner*: inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 6 *coroner*: inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 6 *Director-General*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 6 *exportation*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 6 *importation*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
