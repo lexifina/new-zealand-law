@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Coroners Amendment Act 2023 (2023 No 8): section 36
+
 Companies Office Registers Funding Validation Act 2022 (2022 No 27): section 15
 
 Financial Reporting (Inflation Adjustments) Regulations 2021 (LI 2021/307): regulation 11
