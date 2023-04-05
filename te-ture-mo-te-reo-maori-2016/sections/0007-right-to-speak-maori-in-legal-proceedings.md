@@ -36,7 +36,7 @@
 
   - **(a)** proceedings before a court or tribunal named in Schedule 2:
 
-  - **(b)** proceedings before a coroner:
+  - **(b)** proceedings before a coroner or an associate coroner:
 
   - **(c)** proceedings to inquire into and report on any matter of particular interest to iwi and Māori before—
 
@@ -51,3 +51,7 @@
   - **(a)** giving written expression in English of words written in Māori; and
 
   - **(b)** giving written expression in Māori of words written in English.
+
+## History
+
+- Section 7(7) *legal proceedings* paragraph (b): amended, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
