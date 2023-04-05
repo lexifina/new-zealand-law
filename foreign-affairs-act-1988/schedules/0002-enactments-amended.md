@@ -1,4 +1,4 @@
-# Schedule : Enactments amended
+# Schedule 2: Enactments amended
 
 *Made under s 14(1)*
 
@@ -69,3 +69,7 @@
 ### Tokelau Amendment Act 1974 (1974 No 124) (Reprinted 1976, Vol 5, p 4520)
 
 *Amendment(s) incorporated in the Act(s).*
+
+## History
+
+- Schedule 2 heading: amended, on 5 April 2023, by section 8 of the Foreign Affairs (Consular Loans) Amendment Act 2023 (2023 No 9).
