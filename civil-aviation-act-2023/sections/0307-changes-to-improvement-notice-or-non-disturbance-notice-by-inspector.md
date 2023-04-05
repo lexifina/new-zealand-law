@@ -1,0 +1,9 @@
+# Section 307: Changes to improvement notice or non-disturbance notice by inspector
+
+An inspector may make minor changes to a notice—
+
+- **(a)** for clarification; or
+
+- **(b)** to correct errors or references; or
+
+- **(c)** to reflect changes of address or other circumstances.
