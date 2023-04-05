@@ -16,7 +16,9 @@
 
   - **(e)** the Associate Judges of the High Court; and
 
-  - **(f)** the chief coroner, the deputy chief coroner, and the other coroners (other than a person who (under section 22(a) of the District Court Act 2016) is a coroner by virtue of holding office as a District Court Judge).
+  - **(f)** the chief coroner, the deputy chief coroner, and the other coroners (other than a person who (under section 22(a) of the District Court Act 2016) is a coroner by virtue of holding office as a District Court Judge); and
+
+  - **(g)** associate coroners appointed under section 104A of the Coroners Act 2006.
 
 - **(2)** The Authority shall have the function of considering and making determinations with respect to—
 
@@ -55,6 +57,7 @@
 - Section 12B(1)﻿(f): amended, on 8 September 2018, by section 29(2) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 12B(1)﻿(f): inserted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
 - Section 12B(1)﻿(f): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 12B(1)﻿(g): inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 12B(2): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12B(2)﻿(b): replaced, on 1 October 1995, by section 32(2) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Section 12B(3): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
