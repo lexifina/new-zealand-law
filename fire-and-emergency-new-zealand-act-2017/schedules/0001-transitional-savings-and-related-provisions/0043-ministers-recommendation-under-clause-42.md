@@ -1,6 +1,6 @@
 # Clause 43: Minister’s recommendation under clause 42
 
-- **(1)** The Minister may recommend the making of regulations under clause 42 only if the Minister is satisfied that the regulations are necessary or desirable to ensure that the specified policyholders are not subject to an unreasonable burden because of any increase in the amount of levy payable by the policyholders as a consequence of the commencement of Part 3 (and the calculation of the levy amount on the amount insured or the declared value of property rather than on the basis set out in section 48 of the Fire Service Act 1975).
+- **(1)** The Minister may recommend the making of regulations under clause 42 only if the Minister is satisfied that the regulations are necessary or desirable to ensure that the specified policyholders are not subject to an unreasonable burden because of any increase in the amount of levy payable by the policyholders as a consequence of the commencement of Part 3 (and the calculation of the levy amount on the sum insured rather than on the basis set out in section 48 of the Fire Service Act 1975).
 
 - **(2)** The Minister may recommend the making of regulations under clause 42 only after having regard to—
 
@@ -19,3 +19,7 @@
   - **(c)** consider any comments received under paragraph (b).
 
 - **(5)** Regulations made under clause 42 are not invalid on the grounds that subclause (4) of this clause was not complied with before the Minister recommended the making of the regulations.
+
+## History
+
+- Schedule 1 clause 43(1): amended, on 6 April 2023, by section 15(6) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).

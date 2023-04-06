@@ -22,7 +22,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** that relates to firefighting water supplies, including standards of water supply and access to, and volume and pressure of, water supply
 
-**contract of fire insurance** means an agreement under which any property is insured against loss or damage from fire, whether the agreement includes other risks or not, but does not include any contract of marine insurance (as defined in section 81(1)) or any contract of reinsurance
+**contract of fire insurance** has the meaning given in section 81(1)
 
 **contractor**, in relation to FENZ,—
 
@@ -300,6 +300,7 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 6 *contract of fire insurance*: replaced, on 6 April 2023, by section 5 of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
 - Section 6 *relevant fire safety legislation* paragraph (a) replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 6 *relevant fire safety legislation* paragraph (b) amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 6 *relevant fire safety legislation* paragraph (b)﻿(vii) amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

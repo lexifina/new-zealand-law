@@ -28,9 +28,9 @@
 
   - **(c)** clause 39 of Schedule 1 (which relates to transitional provisions concerning the removal of fire hazards).
 
-- **(5)** Sections 80 to 140 (which relate to levies) come into force on a date, not earlier than 1 July 2018, appointed by the Governor-General by Order in Council.
+- **(5)** Sections 80 to 140 (which relate to levies) come into force on 1 July 2026 unless earlier brought into force on a date appointed by the Governor-General by Order in Council.
 
-- **(6)** If sections 80 to 140 are not previously brought into force under subsection (5), those sections come into force on 1 July 2024.
+- **(6)**
 
 - **(7)** The rest of this Act comes into force on 1 July 2017.
 
@@ -38,5 +38,6 @@
 
 ## History
 
-- Section 2(6): amended, on 8 May 2019, by section 4 of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
+- Section 2(5): replaced, on 6 April 2023, by section 4(1) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 2(6): repealed, on 6 April 2023, by section 4(2) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
 - Section 2(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

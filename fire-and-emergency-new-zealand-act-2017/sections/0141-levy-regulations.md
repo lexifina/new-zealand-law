@@ -1,12 +1,12 @@
 # Section 141: Levy regulations
 
-- **(1)** For the purpose of this Part, the Governor-General may, by Order in Council made on the recommendation of the Minister in accordance with sections 142 and 143, make regulations prescribing a levy in respect of property that is insured against physical loss or damage.
+- **(1)** For the purpose of this Part, the Governor-General may, by Order in Council made on the recommendation of the Minister in accordance with sections 142 and 143, make regulations prescribing a levy in respect of property that is insured under a contract of insurance.
 
 - **(2)** The regulations must,—
 
-  - **(a)** for every motor vehicle that is insured against physical loss or damage, prescribe an annual rate of levy per vehicle:
+  - **(a)** in respect of every motor vehicle that is insured under a contract of motor vehicle insurance, prescribe an annual levy amount per vehicle:
 
-  - **(b)** for all other property that is insured against physical loss or damage, prescribe an annual rate of levy as a proportion of the amount insured.
+  - **(b)** in respect of all other property that is insured under a contract of fire insurance, prescribe an annual rate of levy as a proportion of the sum insured.
 
 - **(3)** The regulations may—
 
@@ -78,6 +78,8 @@
 
 ## History
 
+- Section 141(1): amended, on 6 April 2023, by section 13(1) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
 - Section 141(1): amended, on 8 May 2019, by section 5(1) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
+- Section 141(2): replaced, on 6 April 2023, by section 13(2) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
 - Section 141(4A): inserted, on 8 May 2019, by section 5(2) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
 - Section 141(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

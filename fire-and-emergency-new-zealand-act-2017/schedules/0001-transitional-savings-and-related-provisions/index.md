@@ -86,6 +86,8 @@
 
 #### Subpart 4: Miscellaneous provisions
 
+> Heading: amended, on 6 April 2023, by section 15(1) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+
 
 *Code of practice for firefighting water supplies*
 
@@ -113,10 +115,10 @@
 
 - [Clause 40: Bylaws to prevent the spread of fires involving vegetation](0040-bylaws-to-prevent-the-spread-of-fires-involving-vegetation.md)
 
-*Levy relief in period ending with close of 30 June 2025*
+*Levy relief in period ending with close of 30 June 2030*
 
 - [Clause 41: Interpretation in clauses 42 to 44](0041-interpretation-in-clauses-42-to-44.md)
-- [Clause 42: Levy relief in period ending with close of 30 June 2025](0042-levy-relief-in-period-ending-with-close-of-30-june-2025.md)
+- [Clause 42: Levy relief in period ending with close of 30 June 2030](0042-levy-relief-in-period-ending-with-close-of-30-june-2030.md)
 - [Clause 43: Minister’s recommendation under clause 42](0043-ministers-recommendation-under-clause-42.md)
 - [Clause 44: FENZ’s consideration of exemption by agreement](0044-fenzs-consideration-of-exemption-by-agreement.md)
 

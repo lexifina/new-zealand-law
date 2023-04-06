@@ -14,7 +14,7 @@
 
   - **(a)** an estimate of the total number of motor vehicles in respect of which the levy is payable and the likelihood of any change in that number:
 
-  - **(b)** an estimate of the total amount insured for insured properties and the likelihood of any change in that amount:
+  - **(b)** an estimate of the total sum insured for property insured under contracts of fire insurance and the likelihood of any change in that amount:
 
   - **(c)** an estimate of the total amount of exemptions and waivers from the payment of the levy that are expected to apply in relation to the period:
 
@@ -36,4 +36,5 @@
 
 - Section 142(1): amended, on 8 May 2019, by section 6(1) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
 - Section 142(4): replaced, on 8 May 2019, by section 6(2) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
+- Section 142(4)﻿(b): replaced, on 6 April 2023, by section 14 of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
 - Section 142(5): replaced, on 8 May 2019, by section 6(2) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).

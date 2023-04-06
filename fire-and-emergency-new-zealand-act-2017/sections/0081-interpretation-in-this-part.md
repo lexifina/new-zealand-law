@@ -4,47 +4,29 @@
 
   **adjudicator** means an adjudicator appointed under section 131
 
-  **amount insured** has the meaning given in section 82
-
   **carries on insurance business in New Zealand** has the same meaning as in section 8 of the Insurance (Prudential Supervision) Act 2010
 
-  **contract of insurance**—
+  **contract of fire insurance**—
 
-  - **(a)** means a contract of insurance (within the meaning of section 7 of the Insurance (Prudential Supervision) Act 2010)—
+  - **(a)** means a contract of insurance, within the meaning of section 7 of the Insurance (Prudential Supervision) Act 2010, relating to property under which the property is insured against loss or damage by fire (whether or not the property is insured against other risks under the contract); but
 
-    - **(i)** relating to a motor vehicle in New Zealand under which—
+  - **(b)** does not include a contract of reinsurance within the meaning of section 6(1) of that Act
 
-      - **(A)** the motor vehicle is insured against physical loss or damage; or
+  **contract of insurance** means—
 
-      - **(B)** any person is insured against third party liability; or
+  - **(a)** a contract of fire insurance:
 
-    - **(ii)** relating to any property other than a motor vehicle under which the property is insured against physical loss or damage (whatever the cause of the loss or damage), including—
+  - **(b)** a contract of motor vehicle insurance
 
-      - **(A)** temporary or reparable loss or damage; and
+  **contract of motor vehicle insurance**—
 
-      - **(B)** any consequential loss or damage; but
+  - **(a)** means a contract of insurance, within the meaning of section 7 of the Insurance (Prudential Supervision) Act 2010, relating to a motor vehicle under which either or both of the following apply:
 
-  - **(b)** does not include—
+    - **(i)** the motor vehicle is insured against physical loss or damage:
 
-    - **(i)** a contract for reinsurance:
+    - **(ii)** any person is insured against third party liability in connection with the use of the vehicle; but
 
-    - **(ii)** a contract of marine insurance:
-
-    - **(iii)** a contract of insurance under which an aircraft that performs a scheduled international air service (within the meaning of section 87A of the Civil Aviation Act 1990) is insured
-
-  **contract of marine insurance** has the same meaning as in section 3 of the Marine Insurance Act 1908, except that it does not include—
-
-  - **(a)** a contract of insurance in respect of any cargo after any of the following has occurred:
-
-    - **(i)** the delivery of the cargo to the consignee’s or any other final warehouse or place of storage at the destination named in the contract of insurance:
-
-    - **(ii)** the delivery of the cargo to any other warehouse or place of storage, whether or not at the destination named in the contract of insurance, that the insured elects to use either for storage other than in the ordinary course of transit, or for allocation or distribution:
-
-    - **(iii)** the expiry of 60 days after completion of discharge overside of the cargo from an overseas vessel at the final port of discharge; or
-
-  - **(b)** a contract of insurance in respect of any ship or vessel normally or customarily removed from the water and transported or stored on land when not in use
-
-  **declared value** means the value determined in accordance with section 83
+  - **(b)** does not include a contract of reinsurance within the meaning of section 6(1) of that Act
 
   **insurance intermediary** has the same meaning as in section 2(1) of the Insurance Intermediaries Act 1994
 
@@ -88,7 +70,7 @@
 
   - **(b)** a levy payer is not required to file a return in respect of the property; or
 
-  - **(c)** the property has a particular amount insured or declared value
+  - **(c)** the property has a particular sum insured
 
   **levy shortfall** means, in relation to a levy position that results in too little levy being paid or payable by the levy payer, the difference in the amount of levy payable under—
 
@@ -113,18 +95,6 @@
   - **(b)** includes any person who is entitled to any indemnity or benefit under the contract of insurance
 
   **property** means any real or personal property in New Zealand
-
-  **qualified person**, in relation to any property, means any of the following persons who has the qualifications and experience suitable for valuing the property:
-
-  - **(a)** a chartered professional engineer (within the meaning of section 6 of the Chartered Professional Engineers of New Zealand Act 2002):
-
-  - **(b)** a plant and machinery valuer:
-
-  - **(c)** a quantity surveyor:
-
-  - **(d)** a registered architect (within the meaning of section 6 of the Registered Architects Act 2005):
-
-  - **(e)** a registered valuer (within the meaning of section 2 of the Valuers Act 1948)
 
   **relevant court**, in relation to a dispute under subpart 5, means—
 
@@ -160,6 +130,59 @@
 
   **specialised accommodation** means a building that is specified, in regulations made under section 141, as specialised accommodation for the purposes of this Part
 
+  **sum insured** means—
+
+  - **(a)** the insured value of the property as stated in the schedule of the contract of fire insurance, this being the amount that will be paid out in the event of a total loss before taking into account the following:
+
+    - **(i)** any amounts to be deducted before payment is made to the policyholder:
+
+    - **(ii)** additional limits, sub-limits, clauses, or extensions to the contract of fire insurance that cannot be accurately identified as part of a total loss until the event has occurred; and
+
+  - **(b)** if no insured value is stated in the schedule of the contract of fire insurance, the insured value of the property as calculated by the insurer, this being the amount that will be paid out in the event of a total loss before taking into account the following:
+
+    - **(i)** any amounts to be deducted before payment is made to the policyholder:
+
+    - **(ii)** additional limits, sub-limits, clauses, or extensions to the contract of fire insurance that cannot be accurately identified as part of a total loss until the event has occurred
+
+> Example 1
+>
+> A single contract of fire insurance insures several different types of property, such as buildings, plant and contents, and stock.
+> Each type of property has an individual insured value in the contract of fire insurance.
+> There is no overall insured value specified under the contract of fire insurance.
+> The individual insured values are—
+>
+> buildings: $2,000,000
+>
+> plant and contents: $500,000
+>
+> stock: $800,000
+>
+> The sum insured is the amount paid out in the event of a total loss (before considering deductions or additional limits in paragraph (a)﻿(i) and (ii)).
+> In this example, the insurer will pay up to each individual insured value for each property type for loss or damage from any 1 event.
+>
+> The sum insured is $3,300,000 ($2,000,000 + $500,000 + $800,000).
+>
+> Note:
+> If the contract of fire insurance specifies a total amount to be paid out in the event of a total loss, refer to example 2.
+
+> Example 2
+>
+> A contract of fire insurance contains multiple properties.
+> Adding the maximum insured values of each individual property comes to $2,000,000.
+> However, the schedule of the contract of fire insurance specifies that the insurer will pay for loss or damage for any 1 event up to an amount of $700,000.
+>
+> The sum insured is $700,000.
+
+> Example 3
+>
+> The schedule of a contract of fire insurance does not specify the insured value of the property under the contract.
+> Under paragraph (b), the insurer calculates they would pay up to $800,000 in the event of a total loss of the property.
+> However, the final amount that will be paid is dependent on several additional limits in the contract of fire insurance that cannot be accurately identified until the event causing the total loss has occurred, and a deductible amount.
+>
+> Calculations for the deductible and additional limits are not required under paragraph (b)﻿(i) and (ii) respectively.
+>
+> The sum insured is $800,000.
+
   **third party liability** means a person’s liability to any other person arising from or in connection with a motor vehicle
 
   **working day** means a day of the week other than—
@@ -174,4 +197,13 @@
 
 ## History
 
+- Section 81(1) *amount insured*: repealed, on 6 April 2023, by section 6(1) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 81(1) *contract of fire insurance*: inserted, on 6 April 2023, by section 6(3) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 81(1) *contract of insurance*: replaced, on 6 April 2023, by section 6(2) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 81(1) *contract of marine insurance*: repealed, on 6 April 2023, by section 6(1) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 81(1) *contract of motor vehicle insurance*: inserted, on 6 April 2023, by section 6(3) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 81(1) *declared value*: repealed, on 6 April 2023, by section 6(4) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 81(1) *levy position* paragraph (c): amended, on 6 April 2023, by section 6(5) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 81(1) *qualified person*: repealed, on 6 April 2023, by section 6(6) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 81(1) *sum insured*: inserted, on 6 April 2023, by section 6(3) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
 - Section 81(1) *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
