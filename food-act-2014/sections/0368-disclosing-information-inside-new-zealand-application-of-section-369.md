@@ -68,6 +68,8 @@
 
   - **(x)** the Psychoactive Substances Act 2013; or
 
+  - **(xa)** the Organic Products and Production Act 2023; or
+
   - **(y)** any other Act enacted in substitution for any of the Acts specified in paragraphs (a) to (x); or
 
   - **(z)** any other Act that is declared by the Governor-General, by Order in Council made under section 394, to be an Act for the purposes of this subsection.
@@ -101,3 +103,4 @@
 - Section 368(2)﻿(a): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 368(3)﻿(g): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 368(3)﻿(l): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 368(3)﻿(xa): inserted, on 6 April 2023, by section 162(2) of the Organic Products and Production Act 2023 (2023 No 14).
