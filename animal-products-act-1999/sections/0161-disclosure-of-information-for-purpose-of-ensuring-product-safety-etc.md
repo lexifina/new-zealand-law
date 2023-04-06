@@ -62,6 +62,8 @@
 
     - **(xie)** the Food Act 2014:
 
+    - **(xif)** Organic Products and Production Act 2023:
+
     - **(xii)** any other Act enacted in substitution for any of the above enactments:
 
   - **(b)** any primary producer, processor, transporter of animal material or product, or exporter:
@@ -93,6 +95,7 @@
 - Section 161(5)﻿(a)﻿(xic): inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 161(5)﻿(a)﻿(xid): inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 161(5)﻿(a)﻿(xie): inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 161(5)﻿(a)﻿(xif): inserted, on 6 April 2023, by section 160(2) of the Organic Products and Production Act 2023 (2023 No 14).
 - Section 161(5)﻿(c): amended, on 2 March 2018, by section 158 of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 161(5)﻿(c): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 161(5)﻿(e): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).

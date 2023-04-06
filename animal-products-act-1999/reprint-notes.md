@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Organic Products and Production Act 2023 (2023 No 14): section 160
+
 Statutes Amendment Act 2022 (2022 No 75):
 Part 2
 
