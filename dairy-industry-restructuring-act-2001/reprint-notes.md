@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Organic Products and Production Act 2023 (2023 No 14): section 161
+
 Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulation 20

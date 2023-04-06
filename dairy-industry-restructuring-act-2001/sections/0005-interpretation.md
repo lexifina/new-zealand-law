@@ -80,6 +80,8 @@
 
   - **(c)** the published price on the date that an application is made or a notice of withdrawal is given less 7.5% if the June price referred to in paragraph (a) is less than the lowest price in the price range
 
+  **described as organic** has the meaning given in section 9 of the Organic Products and Production Act 2023
+
   **designated market** means,—
 
   - **(a)** for the initial and interim licences, a market listed in Schedule 5; and
@@ -216,7 +218,19 @@
 
   **new entrant** means a dairy farmer who is not a shareholding farmer who applies to become a shareholding farmer under section 73
 
-  **organic milk** means raw milk certified as organic milk by a certifying entity or person prescribed by regulations made under section 115
+  **operator** has the meaning given in section 6 of the Organic Products and Production Act 2023
+
+  **organic milk**—
+
+  - **(a)** means milk that is described as organic and restricted by an organic standard; or
+
+  - **(b)** if milk is not restricted by an organic standard, means raw milk—
+
+    - **(i)** produced by an operator complying voluntarily with a relevant organic standard (as referred to in section 12(c) of the Organic Products and Production Act 2023); or
+
+    - **(ii)** certified as organic milk by a certifying entity or person prescribed by regulations made under section 115(1)﻿(fa)
+
+  **organic standard** has the meaning given in section 6 of the Organic Products and Production Act 2023
 
   **panel** means the Milk Price Panel established under section 150D
 
@@ -275,6 +289,8 @@
   - **(g)** a parent, step-parent, brother, or sister, including a stepbrother or stepsister, of that person's spouse, civil union partner, or de facto partner
 
   **relevant interest** has the same meaning as in sections 235 to 238 of the Financial Markets Conduct Act 2013
+
+  **restricted by an organic standard** has the meaning given in section 10 of the Organic Products and Production Act 2023
 
   **season** means a period of 12 months beginning on 1 June in a year and ending on 31 May in the following year
 
@@ -340,6 +356,7 @@
 - Section 5(1) *constitution*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *conversion date*: replaced, on 27 July 2012, by section 4(2) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) *core database*: replaced, on 1 June 2021, by section 5(2) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 5(1) *described as organic*: inserted, on 6 April 2023, by section 161(2) of the Organic Products and Production Act 2023 (2023 No 14).
 - Section 5(1) *designated market*: substituted, on 15 December 2007, by section 4(3) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) *eligible participant*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) *entity*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
@@ -364,7 +381,9 @@
 - Section 5(1) *Ministry*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) *new co-op fund*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) *new co-op fund securities*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
-- Section 5(1) *organic milk*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 5(1) *operator*: inserted, on 6 April 2023, by section 161(2) of the Organic Products and Production Act 2023 (2023 No 14).
+- Section 5(1) *organic milk*: replaced, on 6 April 2023, by section 161(3) of the Organic Products and Production Act 2023 (2023 No 14).
+- Section 5(1) *organic standard*: inserted, on 6 April 2023, by section 161(2) of the Organic Products and Production Act 2023 (2023 No 14).
 - Section 5(1) *panel* first definition: repealed, on 1 June 2021, by section 5(3) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *panel* second definition: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) *peak note price*: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
@@ -381,6 +400,7 @@
 - Section 5(1) *registered market*: repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) *relative*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) *relevant interest*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1) *restricted by an organic standard*: inserted, on 6 April 2023, by section 161(2) of the Organic Products and Production Act 2023 (2023 No 14).
 - Section 5(1) *specified subpart 5 provisions*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) *total cost of milk*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *total organic milk premium*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
