@@ -136,6 +136,8 @@
 
   - **(jg)** section 20D or 89 of the Smokefree Environments and Regulated Products Act 1990; or
 
+  - **(jga)** section 97 of the Organic Products and Production Act 2023; or
+
   - **(jh)** section 30 of the COVID-19 Public Health Response Act 2020; or
 
   - **(ji)** section 70 of the Data and Statistics Act 2022; or
@@ -203,6 +205,7 @@
 - Section 2(1) *infringement notice* paragraph (jf): inserted, on 23 June 2020, by section 279 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 2(1) *infringement notice* paragraph (jg): inserted, on 11 November 2020, by section 30 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) *infringement notice* paragraph (jg): amended, on 28 November 2021, by section 11(2) of the Smoke-free Environments (Prohibiting Smoking in Motor Vehicles Carrying Children) Amendment Act 2020 (2020 No 19).
+- Section 2(1) *infringement notice* paragraph (jga): inserted, on 6 April 2023, by section 166(2) of the Organic Products and Production Act 2023 (2023 No 14).
 - Section 2(1) *infringement notice* paragraph (jh): inserted, on 20 November 2021, by section 30 of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 2(1) *infringement notice* paragraph (ji): inserted, on 1 September 2022, by section 106 of the Data and Statistics Act 2022 (2022 No 39).
 - Section 2(1) *infringement notice* paragraph (k): inserted, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).

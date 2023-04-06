@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Organic Products and Production Act 2023 (2023 No 14): section 166
+
 Data and Statistics Act 2022 (2022 No 39): section 106
 
 Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53): section 29
