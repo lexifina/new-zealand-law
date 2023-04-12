@@ -1,0 +1,90 @@
+# Severe Weather Emergency Recovery Legislation Act 2023
+
+- Act 2023 No 17
+
+## Contents
+
+- [Section 1: Title](sections/0001-title.md)
+- [Section 2: Commencement](sections/0002-commencement.md)
+
+### Part 1: Preliminary provisions
+
+- [Section 3: Purposes](sections/0003-purposes.md)
+- [Section 4: Interpretation](sections/0004-interpretation.md)
+- [Section 5: Transitional, savings, and related provisions](sections/0005-transitional-savings-and-related-provisions.md)
+- [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
+
+### Part 2: Orders in Council
+
+- [Section 7: Governor-General may make Orders in Council](sections/0007-governor-general-may-make-orders-in-council.md)
+
+*Key restrictions on orders*
+
+- [Section 8: Relevant Minister may recommend order only for 1 or more purposes of Act, etc](sections/0008-relevant-minister-may-recommend-order-only-for-1-or-more-purposes-of-a.md)
+- [Section 9: Engagement about proposal](sections/0009-engagement-about-proposal.md)
+- [Section 10: Reasons for order](sections/0010-reasons-for-order.md)
+- [Section 11: Further restrictions on orders](sections/0011-further-restrictions-on-orders.md)
+- [Section 12: Orders must be kept under review](sections/0012-orders-must-be-kept-under-review.md)
+
+*Severe Weather Events Recovery Review Panel*
+
+- [Section 13: Severe Weather Events Recovery Review Panel](sections/0013-severe-weather-events-recovery-review-panel.md)
+- [Section 14: Matters relating to appointment](sections/0014-matters-relating-to-appointment.md)
+- [Section 15: Panel may act by division](sections/0015-panel-may-act-by-division.md)
+- [Section 16: Functions of Panel](sections/0016-functions-of-panel.md)
+
+*Further provisions about orders*
+
+- [Section 17: Orders revoked on close of 31 March 2028](sections/0017-orders-revoked-on-close-of-31-march-2028.md)
+- [Section 18: Validity of orders](sections/0018-validity-of-orders.md)
+
+*Other orders*
+
+- [Section 19: Order in Council may specify additional Acts](sections/0019-order-in-council-may-specify-additional-acts.md)
+- [Section 20: Order in Council to add Acts revoked if not approved by House](sections/0020-order-in-council-to-add-acts-revoked-if-not-approved-by-house.md)
+- [Section 21: Reasons for order](sections/0021-reasons-for-order.md)
+
+### Part 3: Amendments to other legislation
+
+
+#### Subpart 1: Amendments to Local Government Act 2002
+
+- [Section 22: Principal Act](sections/0022-principal-act.md)
+
+*Special consultative procedure*
+
+- [Section 23: New sections 83B and 83C inserted](sections/0023-new-sections-83b-and-83c-inserted.md)
+
+*Amendment of long-term plans*
+
+- [Section 24: New section 93DA inserted (Amendments to long-term plan after severe weather events)](sections/0024-new-section-93da-inserted-amendments-to-long-term-plan-after-severe-we.md)
+- [Section 25: New section 94A inserted (Long-term plan amended during recovery from severe weather events)](sections/0025-new-section-94a-inserted-long-term-plan-amended-during-recovery-from-s.md)
+- [Section 26: New section 95AAA inserted (2023/2024 annual plan due date)](sections/0026-new-section-95aaa-inserted-2023-2024-annual-plan-due-date.md)
+- [Section 27: Schedule 8 amended](sections/0027-schedule-8-amended.md)
+
+#### Subpart 2: Amendment to Local Government (Auckland Council) Act 2009
+
+- [Section 28: Principal Act](sections/0028-principal-act.md)
+- [Section 29: New section 96A inserted (Timing of public meeting for shareholder feedback on 2023/2024 statement of intent)](sections/0029-new-section-96a-inserted-timing-of-public-meeting-for-shareholder-feed.md)
+
+#### Subpart 3: Amendments to Resource Management Act 1991
+
+- [Section 30: Principal Act](sections/0030-principal-act.md)
+- [Section 31: Section 329A amended (Interpretation)](sections/0031-section-329a-amended-interpretation.md)
+- [Section 32: Section 331B amended (Owner or occupier of rural land may take emergency preventive or remedial measures)](sections/0032-section-331b-amended-owner-or-occupier-of-rural-land-may-take-emergenc.md)
+
+### Part 4: Reporting on and repeal of this Act
+
+
+*Report on operation of this Act*
+
+- [Section 33: Reports on operation of this Act](sections/0033-reports-on-operation-of-this-act.md)
+
+*Repeal*
+
+- [Section 34: Repeal of this Act](sections/0034-repeal-of-this-act.md)
+
+### Schedules
+
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
+- [Schedule 2: Enactments to which order may relate](schedules/0002-enactments-to-which-order-may-relate.md)
