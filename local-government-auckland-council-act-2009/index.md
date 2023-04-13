@@ -269,6 +269,7 @@
 *Council-controlled organisations must hold specified meetings in public*
 
 - [Section 96: Council-controlled organisations must hold specified meetings in public](sections/0096-council-controlled-organisations-must-hold-specified-meetings-in-publi.md)
+- [Section 96A: Timing of public meeting for shareholder feedback on 2023/2024 statement of intent](sections/0096a-timing-of-public-meeting-for-shareholder-feedback-on-2023-2024-stateme.md)
 
 *Disputes between local boards and governing body*
 
