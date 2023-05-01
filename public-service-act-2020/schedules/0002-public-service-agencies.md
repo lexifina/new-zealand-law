@@ -74,12 +74,15 @@ The Treasury
 
 | *Departmental agency* |  | *Host department* |  | *Chief executive may operate outside strategic and policy framework of host department**(*see* section 24(2)﻿(a))* | *Chief executive may manage assets and liabilities**(*see* section 24(2)﻿(b))* |
 | --- | --- | --- | --- | --- | --- |
+| Aroturuki Tamariki—Independent Children’s Monitor |  | Education Review Office |  | ✓ |  |
 | Cancer Control Agency |  | Ministry of Health |  |  |  |
 | Ministry for Disabled People |  | Ministry of Social Development |  |  |  |
 | Ministry for Ethnic Communities |  | Department of Internal Affairs |  |  |  |
 | National Emergency Management Agency |  | Department of the Prime Minister and Cabinet |  |  |  |
 | Office for Māori Crown Relations—Te Arawhiti |  | Ministry of Justice |  |  |  |
 | Social Wellbeing Agency |  | Public Service Commission |  |  |  |
+
+> Schedule 2 Part 2 Aroturuki Tamariki—Independent Children’s Monitor: inserted, on 1 May 2023, by clause 4 of the Public Service (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023 (SL 2023/32).
 
 > Schedule 2 Part 2 Health New Zealand: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
