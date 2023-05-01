@@ -272,12 +272,15 @@ Treasury
 
 | *Departmental agency* |  | *Host department* |
 | --- | --- | --- |
+| Aroturuki Tamariki—Independent Children’s Monitor |  | Education Review Office |
 | Cancer Control Agency |  | Ministry of Health |
 | Ministry for Disabled People |  | Ministry of Social Development |
 | Ministry for Ethnic Communities |  | Department of Internal Affairs |
 | National Emergency Management Agency |  | Department of the Prime Minister and Cabinet |
 | Office for Māori Crown Relations—Te Arawhiti |  | Ministry of Justice |
 | Social Wellbeing Agency |  | Public Service Commission |
+
+> Schedule 1 Part 1A Aroturuki Tamariki—Independent Children’s Monitor: inserted, on 1 May 2023, by clause 4 of the Ombudsmen (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023 (SL 2023/33).
 
 > Schedule 1 Part 1A Health New Zealand: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
@@ -354,6 +357,8 @@ Broadcasting Standards Authority
 Building Practitioners Board
 
 Callaghan Innovation
+
+Care or custody providers within the meaning of section 8(1) of the Oversight of Oranga Tamariki System Act 2022
 
 Chartered Professional Engineers Council and every subsidiary of the Chartered Professional Engineers Council
 
@@ -686,6 +691,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Callaghan Innovation: inserted, on 1 February 2013, by section 21 of the Callaghan Innovation Act 2012 (2012 No 94).
 
 > Schedule 1 Part 2 Canteen Fund Board: repealed, on 1 October 1987, by section 5(3) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+
+> Schedule 1 Part 2 Care or custody providers within the meaning of section 8(1) of the Oversight of Oranga Tamariki System Act 2022: inserted, on 1 May 2023, by section 63 of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 
 > Schedule 1 Part 2 Career Development and Transition Education Service: repealed, on 25 June 1993, by section 21(4) of the Education Amendment Act 1993 (1993 No 51).
 

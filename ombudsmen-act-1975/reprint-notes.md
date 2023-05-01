@@ -21,9 +21,13 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Ombudsmen (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023
+
 Ombudsmen (Auckland Light Rail Limited) Order 2022
 
 Electricity Industry Amendment Act 2022 (2022 No 46): section 55
+
+Oversight of Oranga Tamariki System Act 2022 (2022 No 43): sections 62, 63
 
 Ombudsmen (Digital Executive Board) Order 2022
 
