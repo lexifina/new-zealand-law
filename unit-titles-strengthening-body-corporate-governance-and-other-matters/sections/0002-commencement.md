@@ -13,3 +13,4 @@
 ## History
 
 - Section 2(1)﻿(a): sections 12, 16, and 54(2) brought into force, on 9 December 2022, by clause 2(1) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 Commencement Order 2022 (SL 2022/281).
+- Section 2(1)﻿(a): the rest of this Act, except for sections 10(2), 17, 23, 24, 26, 29, 34 (in respect of new section 157C), 35(4) and (5), 37 to 41, 42(1), 57 (in respect of new regulation 28C), 58 and 59, brought into force, on 9 May 2023, by clause 2(2) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 Commencement Order 2022 (SL 2022/281).
