@@ -26,9 +26,19 @@
 
 - **(5)** Any reassessment of the ownership interest of a unit must be made by a registered valuer assessing the value of each of the units relative to each other.
 
-- **(5A)** A reassessment of the utility interest may be made by the body corporate on a fair and equitable basis, having regard to the relevant benefits and the costs to units.
+- **(5A)** A reassessment of the utility interests may be made by the body corporate on a fair and equitable basis, having regard to the relevant benefits and the costs to units.
 
-- **(6)** If, as a result of a reassessment, a utility interest is to be assigned other than on the basis of the value of the unit relative to each other unit, the body corporate must, by special resolution, approve the method of apportionment of the utility interest.
+- **(5B)** A reassessment of the utility interests made by a body corporate created before the commencement of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 may be of—
+
+  - **(a)** a single uniform interest; or
+
+  - **(b)** a multiple set of interests,—
+
+    - **(i)** each targeted at a particular service or amenity; and
+
+    - **(ii)** which may be, for a specific interest targeted at a particular service or amenity, assigned to some units only.
+
+- **(6)** If, as a result of a reassessment, utility interests are to be assigned other than on the basis of the value of the unit relative to each other unit, the body corporate must, by special resolution, approve the method of apportionment of the utility interests.
 
 - **(7)** Sections 212 to 216 (which provide for an objection process) apply to a resolution made in accordance with subsection (6).
 
@@ -49,4 +59,8 @@
 - Section 41(4): replaced, on 30 May 2017, by section 20(3) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 - Section 41(5): replaced, on 30 May 2017, by section 20(3) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 - Section 41(5A): inserted, on 30 May 2017, by section 20(3) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 41(5A): amended, on 9 May 2023, by section 7(1) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Section 41(5B): inserted, on 9 May 2023, by section 7(2) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
 - Section 41(6): replaced, on 30 May 2017, by section 20(3) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 41(6): amended, on 9 May 2023, by section 7(3)﻿(a) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Section 41(6): amended, on 9 May 2023, by section 7(3)﻿(b) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).

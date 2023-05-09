@@ -2,16 +2,20 @@
 
 - **(1)** Except as provided in subsection (2), a body corporate may delegate any of its duties or powers, either generally or specifically, to the body corporate committee by special resolution and written notice.
 
-- **(2)** The body corporate must not delegate any of the powers or duties set out in—
+- **(2)** The body corporate must not delegate—
 
-  - **(a)** subsection (1) (which is the general power of delegation):
+  - **(a)** any of the powers or duties set out in—
 
-  - **(b)** section 41 (which provides for the reassessment of ownership interests and utility interests):
+    - **(i)** subsection (1) (which is the general power of delegation):
 
-  - **(c)** section 105(4) (which requires the body corporate to comply with the body corporate operational rules):
+    - **(ii)** section 41 (which provides for the reassessment of ownership interests and utility interests):
 
-  - **(d)** section 136(4) (which relates to the application of insurance monies in or towards reinstatement of the development).
+    - **(iii)** section 105(4) (which requires the body corporate to comply with the body corporate operational rules):
+
+    - **(iv)** section 136(4) (which relates to the application of insurance moneys in or towards reinstatement of the development); and
+
+  - **(b)** a matter if the Act provides for the matter to be decided by the body corporate by special resolution.
 
 ## History
 
-- Section 108(2)﻿(c): amended, on 30 May 2017, by section 36 of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 108(2): replaced, on 9 May 2023, by section 18 of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).

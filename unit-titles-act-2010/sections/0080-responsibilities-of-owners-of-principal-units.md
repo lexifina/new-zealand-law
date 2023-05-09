@@ -26,7 +26,7 @@
 
   - **(h)** must notify the body corporate of his or her intention to carry out any additions or structural alterations before the commencement of any work:
 
-  - **(i)** must not make any additions or structural alterations to the unit that materially affect any other unit or the common property without the written consent of the body corporate:
+  - **(i)** must not make any additions or structural alterations to the unit that materially affect the use, enjoyment, or ownership interest of any other unit or the common property without the written consent of the body corporate:
 
   - **(j)** must comply with the body corporate operational rules:
 
@@ -41,3 +41,7 @@
   - **(b)** a reference to a **unit** includes any unit in the subsidiary unit title development.
 
 - **(4)** Subsection (1)﻿(b) does not affect the right of an owner to apply for minority relief under section 210 or to object to a designated resolution under sections 212 to 216.
+
+## History
+
+- Section 80(1)﻿(i): amended, on 9 May 2023, by section 9 of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).

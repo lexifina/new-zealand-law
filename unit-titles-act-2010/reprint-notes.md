@@ -21,7 +21,11 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19): sections 12, 16
+Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022
+
+Part 1
+
+subpart 1
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 

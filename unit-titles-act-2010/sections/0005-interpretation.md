@@ -42,6 +42,8 @@
 
   **body corporate committee** means a committee established by a body corporate under section 112
 
+  **body corporate manager** has the meaning given by section 114G
+
   **body corporate operational rules**, in relation to a particular body corporate, means the rules that apply to that body corporate under section 105(2) as altered from time to time by the body corporate under section 105(3)
 
   **building elements** includes the external and internal components of any part of a building or land on a unit plan that are necessary to the structural integrity of the building, the exterior aesthetics of the building, or the health and safety of persons who occupy or use the building and including, without limitation, the roof, balconies, decks, cladding systems, foundations systems (including all horizontal slab structures between adjoining units or underneath the lowest level of the building), retaining walls, and any other walls or other features for the support of the building
@@ -88,6 +90,8 @@
 
   **land** means land within the meaning of the Land Transfer Act 2017
 
+  **large unit title development** means a unit title development that includes 10 or more principal units
+
   **layered unit title development** has the meaning given to it in section 19(1)
 
   **long-term financial and maintenance planning regime**, in relation to a body corporate, means the body corporate’s funds and the body corporate’s long-term maintenance plan
@@ -130,11 +134,15 @@
 
   **regulations** means regulations in force under this Act
 
+  **remediation report** means a report prepared by a suitably qualified building professional that reviews and reports on investigations of any defects within the unit title development
+
   **seller** has the meaning given to it in section 144
 
   **service contract** means a contract between a body corporate and another person (the **service contractor**) engaging the service contractor (other than as an employee of the body corporate) for a term of at least 1 year to supply services to the body corporate or to the unit owners
 
   **settlement date** has the meaning given to it in section 144
+
+  **signage agreement** means a contract or an agreement (including a licence) between a body corporate and another person that permits that person to display a sign of any kind on the unit title development
 
   **special resolution** means a resolution passed in accordance with section 98(4)
 
@@ -181,14 +189,18 @@
 ## History
 
 - Section 5(1) *access lot*: replaced, on 5 December 2013, by section 4 of the Unit Titles Amendment Act 2013 (2013 No 140).
+- Section 5(1) *body corporate manager*: inserted, on 9 May 2023, by section 4 of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
 - Section 5(1) *body corporate operational rules*: replaced, on 30 May 2017, by section 10(1) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 - Section 5(1) *computer register*: repealed, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 5(1) *land*: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 5(1) *large unit title development*: inserted, on 9 May 2023, by section 4 of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
 - Section 5(1) *owner* paragraph (a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 5(1) *ownership interest*: inserted, on 30 May 2017, by section 10(2) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 - Section 5(1) *ownership interest* and *proposed ownership interest*: repealed, on 30 May 2017, by section 10(2) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 - Section 5(1) *proposed ownership interest*: replaced, on 30 May 2017, by section 10(3) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 - Section 5(1) *Registrar*: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 5(1) *remediation report*: inserted, on 9 May 2023, by section 4 of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Section 5(1) *signage agreement*: inserted, on 9 May 2023, by section 4 of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
 - Section 5(1) *to register*: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 5(1) *unit plan*: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 5(1) *utility interest*: replaced, on 30 May 2017, by section 10(4) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).

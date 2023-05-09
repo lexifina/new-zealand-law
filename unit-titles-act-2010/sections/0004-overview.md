@@ -76,6 +76,11 @@
 
     - **(ii)** the original owner of the unit title development (that is, the developer of it) must disclose certain information to the body corporate at the point where the original owner and any associates have sold sufficient units in the development that the original owner and any associates have ceased to have control of 75% of the votes of the body corporate:
 
+### Special provisions for large unit title developments
+
+  - **(fa)** Part 2A applies to large unit title developments.
+    The Part imposes extra or more specific obligations, or both, on those types of developments over and above the general obligations in the rest of the Act and the regulations, although, in most cases, the body corporate of a large unit title development may opt out of the requirements by special resolution:
+
 ### Special provisions relating to leasehold land
 
   - **(g)** Part 3 sets out certain provisions that apply where the estate in the underlying land that the deposited unit plan of subdivision relates to is an estate as lessee or licensee:
@@ -114,4 +119,6 @@
 
 ## History
 
+- Section 4(1)﻿(fa) heading: inserted, on 9 May 2023, by section 45 of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Section 4(1)﻿(fa): inserted, on 9 May 2023, by section 45 of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
 - Section 4(1)﻿(l): amended, on 30 May 2017, by section 9 of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).

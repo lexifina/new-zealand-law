@@ -16,8 +16,12 @@
 
   - **(a)** the body corporate referred to is the head body corporate; and
 
-  - **(b)** a unit owner is a unit owner in any unit title development that is part of the layered title development.
+  - **(b)** a unit owner is a unit owner in any unit title development that is part of the layered unit title development.
 
 - **(5)** The body corporate must, by notice in writing, inform the insurer and keep the insurer informed of the name and address of every unit owner and mortgagee.
 
 - **(6)** Nothing in subsection (5) prevents a unit owner or mortgagee from giving notice to an insurer.
+
+## History
+
+- Section 134(4)﻿(b): amended, on 9 May 2023, by section 46 of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).

@@ -12,11 +12,13 @@
 
   - **(e)** specifying the information to be included in the register of unit owners:
 
-  - **(f)** prescribing matters relating to the administration of a body corporate and a body corporate committee:
+  - **(f)** prescribing matters relating to the administration of a body corporate and a body corporate committee, including in relation to meeting requirements and procedures for participation by remote access:
+
+  - **(fa)** specifying matters associated with the functions and duties that a body corporate manager may perform or exercise, including any terms that must be included in a manager’s terms of employment or engagement:
 
   - **(g)** specifying matters associated with the functions, powers, and duties of a body corporate and a body corporate committee:
 
-  - **(h)** prescribing the manner and form of voting procedures and all other matters relating to voting:
+  - **(h)** prescribing the manner and form of voting procedures and all other matters relating to voting, including in relation to electronic voting:
 
   - **(i)** prescribing body corporate operational rules:
 
@@ -28,11 +30,17 @@
 
   - **(m)** prescribing for matters relating to the register and requirements for depositing unit plans and amendments to unit plans with the Registrar:
 
-  - **(n)** imposing fees and charges for anything authorised by this Act:
+  - **(n)** imposing fees and charges for anything authorised by this Act, including in relation to the settling of disputes:
 
   - **(o)** prescribing the rate of interest payable on money owing to a body corporate:
 
   - **(p)** regulating the practice and conduct of business under this Act:
+
+  - **(pa)** prescribing codes of conduct for—
+
+    - **(i)** body corporate committee members; and
+
+    - **(ii)** body corporate managers:
 
   - **(q)** prescribing forms for the purposes of this Act:
 
@@ -42,5 +50,10 @@
 
 ## History
 
+- Section 217(1)﻿(f): amended, on 9 May 2023, by section 42(2) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Section 217(1)﻿(fa): inserted, on 9 May 2023, by section 42(3) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Section 217(1)﻿(h): amended, on 9 May 2023, by section 42(4) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
 - Section 217(1)﻿(m): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 217(1)﻿(n): amended, on 9 May 2023, by section 42(5) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Section 217(1)﻿(pa): inserted, on 9 May 2023, by section 42(6) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
 - Section 217(2): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -153,6 +153,8 @@
 
 #### Subpart 12: Management structures and arrangements
 
+> Heading: inserted, on 9 May 2023, by section 22 of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
 
 *Establishment and constitution of body corporate*
 
@@ -172,6 +174,7 @@
 *Powers and duties of body corporate*
 
 - [Section 84: Powers and duties of body corporate](sections/0084-powers-and-duties-of-body-corporate.md)
+- [Section 84A: Records to be kept](sections/0084a-records-to-be-kept.md)
 - [Section 85: Register of unit owners](sections/0085-register-of-unit-owners.md)
 - [Section 86: Power of body corporate to sign document](sections/0086-power-of-body-corporate-to-sign-document.md)
 - [Section 87: Payment of ground rental by body corporate](sections/0087-payment-of-ground-rental-by-body-corporate.md)
@@ -213,8 +216,22 @@
 *Body corporate committees*
 
 - [Section 112: Establishment of body corporate committee](sections/0112-establishment-of-body-corporate-committee.md)
+- [Section 112A: Chairperson of body corporate committee](sections/0112a-chairperson-of-body-corporate-committee.md)
 - [Section 113: Decision-making of body corporate committee](sections/0113-decision-making-of-body-corporate-committee.md)
 - [Section 114: Body corporate committee to report to body corporate](sections/0114-body-corporate-committee-to-report-to-body-corporate.md)
+- [Section 114A: Body corporate committee to comply with code of conduct](sections/0114a-body-corporate-committee-to-comply-with-code-of-conduct.md)
+- [Section 114B: Conflicts of interest of members of body corporate committee](sections/0114b-conflicts-of-interest-of-members-of-body-corporate-committee.md)
+- [Section 114C: Duty to disclose conflicts of interest](sections/0114c-duty-to-disclose-conflicts-of-interest.md)
+- [Section 114D: Consequences of being interested in matter](sections/0114d-consequences-of-being-interested-in-matter.md)
+- [Section 114E: Consequences of failure to disclose interest](sections/0114e-consequences-of-failure-to-disclose-interest.md)
+- [Section 114F: Interests register](sections/0114f-interests-register.md)
+
+*Body corporate managers*
+
+- [Section 114G: Definition of body corporate manager](sections/0114g-definition-of-body-corporate-manager.md)
+- [Section 114H: Functions and duties of body corporate manager](sections/0114h-functions-and-duties-of-body-corporate-manager.md)
+- [Section 114I: Conflicts of interest of body corporate managers](sections/0114i-conflicts-of-interest-of-body-corporate-managers.md)
+- [Section 114J: Body corporate manager to comply with code of conduct](sections/0114j-body-corporate-manager-to-comply-with-code-of-conduct.md)
 
 #### Subpart 13: Financial and property management
 
@@ -263,8 +280,8 @@
 
 *Review of service contracts*
 
-- [Section 139: Original owner’s obligation in relation to service contracts](sections/0139-original-owners-obligation-in-relation-to-service-contracts.md)
-- [Section 140: Compensation for, or termination of, service contracts](sections/0140-compensation-for-or-termination-of-service-contracts.md)
+- [Section 139: Original owner’s obligation in relation to service contracts and signage agreements](sections/0139-original-owners-obligation-in-relation-to-service-contracts-and-signag.md)
+- [Section 140: Compensation for, or termination of, service contracts or signage agreements](sections/0140-compensation-for-or-termination-of-service-contracts-or-signage-agreem.md)
 
 *Appointment of administrator*
 
@@ -284,10 +301,12 @@
 - [Section 145: Prohibition on contracting out](sections/0145-prohibition-on-contracting-out.md)
 - [Section 146: Pre-contract disclosure to prospective buyer](sections/0146-pre-contract-disclosure-to-prospective-buyer.md)
 - [Section 147: Pre-settlement disclosure to buyer](sections/0147-pre-settlement-disclosure-to-buyer.md)
-- [Section 148: Buyer may request additional disclosure](sections/0148-buyer-may-request-additional-disclosure.md)
-- [Section 149: Buyer may delay settlement if disclosure late or not made](sections/0149-buyer-may-delay-settlement-if-disclosure-late-or-not-made.md)
+- [Section 148: Buyer may request additional disclosure](sections/0148-buyer-may-request-additional-disclosure.md) *(repealed)*
+- [Section 149: Buyer may delay settlement if pre-contract disclosure late, incomplete, inaccurate, or not made at all](sections/0149-buyer-may-delay-settlement-if-pre-contract-disclosure-late-incomplete.md)
+- [Section 149A: Buyer may cancel agreement for sale and purchase if pre-contract disclosure late, incomplete, inaccurate, or not made at all](sections/0149a-buyer-may-cancel-agreement-for-sale-and-purchase-if-pre-contract-discl.md)
 - [Section 150: Seller must rectify inaccuracies in disclosure statement](sections/0150-seller-must-rectify-inaccuracies-in-disclosure-statement.md)
-- [Section 151: Cancellation by buyer](sections/0151-cancellation-by-buyer.md)
+- [Section 151: Buyer may delay settlement if pre-settlement disclosure late, incomplete, inaccurate, or not made at all](sections/0151-buyer-may-delay-settlement-if-pre-settlement-disclosure-late-incomplet.md)
+- [Section 151A: Buyer may cancel agreement for sale and purchase if pre-settlement disclosure late, incomplete, inaccurate, or not made at all](sections/0151a-buyer-may-cancel-agreement-for-sale-and-purchase-if-pre-settlement-dis.md)
 - [Section 152: Further requirements concerning disclosure statements](sections/0152-further-requirements-concerning-disclosure-statements.md)
 - [Section 153: Buyer may rely on information](sections/0153-buyer-may-rely-on-information.md)
 
@@ -297,6 +316,13 @@
 - [Section 155: Body corporate must convene meeting when time for turn-over disclosure reached](sections/0155-body-corporate-must-convene-meeting-when-time-for-turn-over-disclosure.md)
 - [Section 156: Turn-over disclosure by original owner to body corporate](sections/0156-turn-over-disclosure-by-original-owner-to-body-corporate.md)
 - [Section 157: Original owner must rectify inaccuracies in information provided under section 156](sections/0157-original-owner-must-rectify-inaccuracies-in-information-provided-under.md)
+
+### Part 2A: Special provisions for large unit title developments
+
+> Part 2A: inserted, on 9 May 2023, by section 34 of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+- [Section 157A: Application of this Part](sections/0157a-application-of-this-part.md)
+- [Section 157B: Employment or engagement of body corporate manager or managers](sections/0157b-employment-or-engagement-of-body-corporate-manager-or-managers.md)
 
 ### Part 3: Special provisions relating to leasehold land
 

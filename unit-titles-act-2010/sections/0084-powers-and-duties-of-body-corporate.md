@@ -6,6 +6,8 @@
 
   - **(b)** section 81 (which permits the body corporate to act as an agent for the unit owners who lease or licence their principal unit and are absent for the purpose of enforcing the body corporate operational rules):
 
+  - **(ba)** section 84A (which requires the body corporate to keep records to enable information disclosure obligations to be met):
+
   - **(c)** section 85 (which requires the body corporate to keep and maintain a register of all the owners of principal units and accessory units on the plan):
 
   - **(d)** section 86 (which relates to the body corporate's power to sign documents on behalf of the owner):
@@ -43,4 +45,5 @@
 ## History
 
 - Section 84(1)﻿(a): replaced, on 30 May 2017, by section 31(1) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 84(1)﻿(ba): inserted, on 9 May 2023, by section 10(1) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
 - Section 84(1)﻿(g): amended, on 30 May 2017, by section 31(2) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).

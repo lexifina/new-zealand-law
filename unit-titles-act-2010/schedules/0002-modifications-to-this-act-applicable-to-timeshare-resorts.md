@@ -68,13 +68,13 @@ Omit and substitute:
 
 ## 95: Quorum
 
-- **(1)** At a general meeting of a body corporate, the timeshare owners of not less than 5% of the timeshare entitlements or their proxies constitute a quorum.
+- **(1)** A quorum for a general meeting of a body corporate is the number of timeshare owners attending in accordance with section 88(3) (including proxies) who are entitled to exercise not less than 5% of the timeshare entitlements and also satisfy the eligibility requirements to exercise that voting power (for example, have no outstanding levy amounts owing to the body corporate).
 
-- **(2)** However, in the case of a timeshare resort comprising both timeshare units and non-timeshare units, the following constitutes a quorum:
+- **(2)** However, in the case of a timeshare resort comprising both timeshare units and non-timeshare units, a quorum for a general meeting of the body corporate is—
 
-  - **(a)** the persons entitled to exercise not less than 25% of the votes able to be exercised in respect of the non-timeshare units or their proxies; and
+  - **(a)** the number of non-timeshare owners attending in accordance with section 88(3) (including proxies) who are entitled to exercise not less than 25% of the votes able to be exercised in respect of non-timeshare units and who also satisfy the eligibility requirements to exercise that voting power; and
 
-  - **(b)** the owners of not less than 5% of the timeshare entitlements or their proxies.
+  - **(b)** the number of persons attending in accordance with section 88(3) (including proxies) who are entitled to exercise not less than 5% of the votes able to be exercised in respect of timeshare unit entitlements and who also satisfy the eligibility requirements to exercise that voting power.
 
 - **(3)** Except as otherwise provided for in this Act and the regulations, no business may be transacted at a general meeting of the body corporate unless a quorum is present at the time.
 
@@ -106,7 +106,7 @@ Omit and substitute:
 
 - **(1)** This section and section 100 apply to a timeshare resort comprising both timeshare units and non-timeshare units.
 
-- **(2)** A poll may be requested by any eligible voter who is an owner of a non-timeshare unit voting on a motion passed by ordinary resolution under section 97 or special resolution under section 98.
+- **(2)** A poll may be requested by any eligible voter who is an owner of a non-timeshare unit or their proxy voting on a motion passed by ordinary resolution under section 97 or special resolution under section 98.
 
 ### Section 100
 
@@ -157,6 +157,10 @@ Omit and substitute:
 ## 119: Capital improvement fund
 
 A body corporate of a timeshare resort must establish a capital improvement fund to provide for costs referred to in section 84A(c).
+
+> Schedule 2: amended, on 9 May 2023, by section 48(1) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+> Schedule 2: amended, on 9 May 2023, by section 48(2) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
 
 > Schedule 2: amended, on 30 May 2017, by section 48(1) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 
