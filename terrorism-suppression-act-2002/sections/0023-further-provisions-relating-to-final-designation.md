@@ -30,10 +30,11 @@ A designation under section 22—
 
 - **(g)**
 
-- **(h)** operates until it expires or is revoked but, if it is made the subject of any judicial review (whether under the Judicial Review Procedure Act 2016 or otherwise) or other proceedings before a court and is not sooner revoked under section 34, continues to operate until those proceedings are withdrawn or finally determined.
+- **(h)** operates until it expires or is revoked but, if it is made the subject of any judicial review (whether under the Judicial Review Procedure Act 2016 or otherwise) or other proceedings before a court and is not sooner revoked under section 34 or 35D, continues to operate until those proceedings are withdrawn or finally determined.
 
 ## History
 
 - Section 23(g): repealed, on 20 November 2007, by section 16(a) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 23(h): amended, on 10 May 2023, by section 5 of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 - Section 23(h): amended, on 1 March 2017, by section 24 of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 23(h): amended, on 20 November 2007, by section 16(b) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

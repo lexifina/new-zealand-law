@@ -36,6 +36,10 @@
 
 > Heading: inserted, on 5 October 2021, by section 16 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
+> Heading: inserted, on 10 May 2023, by section 8 of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+> Heading: inserted, on 10 May 2023, by section 8 of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
 > Heading: inserted, on 12 December 2003, by section 9(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
 
@@ -137,6 +141,19 @@
 - [Section 33: Judicial review of designations](sections/0033-judicial-review-of-designations.md)
 - [Section 34: Revocation of designations](sections/0034-revocation-of-designations.md)
 - [Section 35: Designations under section 22 to expire after 3 years unless renewed by Prime Minister](sections/0035-designations-under-section-22-to-expire-after-3-years-unless-renewed-b.md)
+
+*Effect on final designation if entity imprisoned*
+
+- [Section 35A: Effect on final designation if entity imprisoned](sections/0035a-effect-on-final-designation-if-entity-imprisoned.md)
+- [Section 35B: Certain revocation applications stopped](sections/0035b-certain-revocation-applications-stopped.md)
+- [Section 35C: Duration of designation extended (3-year period until expiry paused)](sections/0035c-duration-of-designation-extended-3-year-period-until-expiry-paused.md)
+- [Section 35D: Periodic review whether designation no longer justified](sections/0035d-periodic-review-whether-designation-no-longer-justified.md)
+- [Section 35E: Periodic review: when designation no longer justified](sections/0035e-periodic-review-when-designation-no-longer-justified.md)
+- [Section 35F: Periodic review: procedure](sections/0035f-periodic-review-procedure.md)
+- [Section 35G: Definition: when entity is imprisoned](sections/0035g-definition-when-entity-is-imprisoned.md)
+
+*Classified security information, and notification*
+
 - [Section 36: Applications under section 35 and related proceedings](sections/0036-applications-under-section-35-and-related-proceedings.md) *(repealed)*
 - [Section 37: Grounds for orders under section 35(2)](sections/0037-grounds-for-orders-under-section-35-2.md) *(repealed)*
 - [Section 38: Procedure in proceedings involving classified security information](sections/0038-procedure-in-proceedings-involving-classified-security-information.md)

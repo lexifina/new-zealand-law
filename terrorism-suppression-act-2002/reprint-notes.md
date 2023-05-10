@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18):
+Part 1
+
 Counter-Terrorism Legislation Act 2021 (2021 No 37):
 Part 1
 

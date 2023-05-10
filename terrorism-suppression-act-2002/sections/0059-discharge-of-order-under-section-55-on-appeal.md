@@ -2,7 +2,7 @@
 
 - **(1)**
 
-- **(2)** The revocation, under section 34, of a designation that has been renewed by an order made under section 35(2), does not discharge any order made under section 55 against property of the entity who was the subject of the designation.
+- **(2)** The revocation, under section 34 or 35D, of a designation that has been renewed by an order made under section 35(2), does not discharge any order made under section 55 against property of the entity who was the subject of the designation.
 
 - **(3)** If an order under section 55 in respect of any property is discharged by a court hearing an appeal, under section 58, against the making of the order, the Attorney-General must,—
 
@@ -24,6 +24,7 @@
 
 - Section 59 heading: amended, on 20 November 2007, by section 32(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 59(1): repealed, on 20 November 2007, by section 32(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 59(2): amended, on 10 May 2023, by section 10 of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 - Section 59(2): amended, on 20 November 2007, by section 32(3) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 59(3): amended, on 20 November 2007, by section 32(4) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 59(5): amended, on 20 November 2007, by section 32(5) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

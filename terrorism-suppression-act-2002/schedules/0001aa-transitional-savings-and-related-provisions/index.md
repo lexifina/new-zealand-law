@@ -12,6 +12,15 @@
 - [Clause 1: Definitions](0001-definitions.md)
 - [Clause 2: Amendments apply only to conduct after commencement](0002-amendments-apply-only-to-conduct-after-commencement.md)
 
+### Part 2: Provisions relating to Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023
+
+> Schedule 1AA Part 2: inserted, on 10 May 2023, by section 11(a) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+- [Clause 3: Definitions](0003-definitions.md)
+- [Clause 4: New sections apply to designations in force after commencement](0004-new-sections-apply-to-designations-in-force-after-commencement.md)
+- [Clause 5: New sections also apply to revocation applications made, but not withdrawn or determined, before commencement](0005-new-sections-also-apply-to-revocation-applications-made-but-not-withdr.md)
+- [Clause 6: Validation of pre-commencement refusals of revocation applications](0006-validation-of-pre-commencement-refusals-of-revocation-applications.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 5 October 2021, by section 35 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).

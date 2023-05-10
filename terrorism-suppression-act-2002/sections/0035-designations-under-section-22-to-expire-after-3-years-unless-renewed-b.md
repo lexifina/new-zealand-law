@@ -2,7 +2,7 @@
 
 - **(1)** A designation under section 22 expires 3 years after the date on which it takes effect, unless it is earlier—
 
-  - **(a)** revoked under section 34; or
+  - **(a)** revoked under section 34 or 35D; or
 
   - **(b)** renewed by an order under subsection (2) or (3).
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 35: substituted, on 20 November 2007, by section 20 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 35(1)﻿(a): amended, on 10 May 2023, by section 7 of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).

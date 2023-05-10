@@ -96,6 +96,8 @@
 
   - **(b)** includes legal documents or instruments (for example, bank credits, travellers' cheques, bank cheques, money orders, shares, securities, bonds, drafts, and letters of credit) in any form (for example, in electronic or digital form) evidencing title to, or an interest in, assets of any kind
 
+  **imprisoned**, in relation to an entity, has, in sections 35A to 35E (and in Part 2 of Schedule 1AA), the meaning given to it in section 35G
+
   **infrastructure facility** means a facility (whether publicly or privately owned) providing or distributing basic services for a population (for example, water, sewage disposal, energy, fuel, or communications)
 
   **intelligence and security agency** means—
@@ -322,6 +324,7 @@
 - Section 4(1) *facility* and *financial institution*: repealed, on 5 October 2021, by section 5(5) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) *financing of, or provision of material support for, terrorism* (previously *financing of terrorism*): amended, on 5 October 2021, by section 5(6) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) *financing of, or provision of material support for, terrorism* (previously *financing of terrorism*) paragraph (a): amended, on 5 October 2021, by section 5(7) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) *imprisoned*: inserted, on 10 May 2023, by section 4 of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 - Section 4(1) *intelligence and security agency* paragraph (c): repealed, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4(1) *ISIL (Da’esh)*: inserted, on 5 October 2021, by section 5(8) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) *ISIL (Da’esh) and Al-Qaida Sanctions Resolutions*: inserted, on 5 October 2021, by section 5(8) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
