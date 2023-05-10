@@ -160,7 +160,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(iii)** section 101 of the Telecommunications (Interception Capability and Security) Act 2013:
 
-  - **(iv)** section 38 of the Terrorism Suppression Act 2002; and
+  - **(iv)** section 34 of the Terrorism Suppression Act 2002; and
 
 - **(b)** in any other proceeding, national security information
 
@@ -183,3 +183,7 @@ In this Act, unless the context otherwise requires,—
 **specified proceeding** has the meaning given by section 8(3)
 
 **unsatisfactory conduct** has the meaning given by section 12 of the Lawyers and Conveyancers Act 2006.
+
+## History
+
+- Section 4 *security information* or *SI* paragraph (a)﻿(iv): amended, on 10 May 2023, by section 13 of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).

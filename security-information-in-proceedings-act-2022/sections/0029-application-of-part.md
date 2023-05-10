@@ -10,6 +10,10 @@ This Part applies in relation to the following civil proceedings:
 
   - **(iii)** section 101(1) of the Telecommunications (Interception Capability and Security) Act 2013:
 
-  - **(iv)** section 38(1) of the Terrorism Suppression Act 2002:
+  - **(iv)** section 34(1) of the Terrorism Suppression Act 2002:
 
 - **(b)** any civil proceeding in which NSI is or may be at issue in the proceeding.
+
+## History
+
+- Section 29(a)﻿(iv): editorial change made by the PCO, on 8 May 2025, under sections 86(1) and 87(l)﻿(iii) and (iv) of the Legislation Act 2019 (2019 No 58).
