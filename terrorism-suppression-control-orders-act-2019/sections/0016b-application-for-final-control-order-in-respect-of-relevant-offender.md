@@ -6,7 +6,7 @@
 
     - **(i)** after they become a relevant offender; and
 
-    - **(ii)** on or before their statutory release date, or their last day as an offender who is subject to release conditions, for the 1 or more sentences of imprisonment mentioned in section 6(5)﻿(c); or
+    - **(ii)** on or before their statutory release date, or their last day as an offender who is subject to release conditions, for the 1 or more sentences of imprisonment mentioned in section 6(5)﻿(c) or, as the case requires, on or before their last day as an offender who is subject to the sentence of home detention (including while subject to post-detention conditions), or the community-based sentence, mentioned in section 6(6)﻿(c); or
 
   - **(b)** an interim control order in respect of the relevant offender was applied for and made, and the application for the final control order is made—
 
@@ -18,7 +18,7 @@
 
     - **(i)** after they become a relevant offender; and
 
-    - **(ii)** on or before their statutory release date, or their last day as an offender who is subject to release conditions, for the 1 or more sentences of imprisonment mentioned in section 6(5)﻿(c); and
+    - **(ii)** on or before their statutory release date, or their last day as an offender who is subject to release conditions, for the 1 or more sentences of imprisonment mentioned in section 6(5)﻿(c) or, as the case requires, on or before their last day as an offender who is subject to the sentence of home detention (including while subject to post-detention conditions), or the community-based sentence, mentioned in section 6(6)﻿(c); and
 
     - **(iii)** because of a material change in circumstances since the interim control order was declined.
 
@@ -35,3 +35,5 @@
 ## History
 
 - Section 16B: inserted, on 5 October 2021, by section 51 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 16B(1)﻿(a)﻿(ii): amended, on 10 May 2023, by section 32 of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 16B(1)﻿(c)﻿(ii): amended, on 10 May 2023, by section 32 of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).

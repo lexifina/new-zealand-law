@@ -22,7 +22,7 @@ The Commissioner must prepare, and serve with an interim control order made with
 
   - **(i)** by applying to the High Court under this Act to vary or discharge the order, its requirements, or both:
 
-  - **(ii)** by opposing an application made (no later than the date stated in or directed under section 16(1)﻿(b)) by the Commissioner to the High Court for a final control order in respect of the relevant person and to replace the interim order:
+  - **(ii)** by opposing an application made (no later than the date stated in or directed under section 16(1)﻿(b) or 16B(1)﻿(b)) by the Commissioner to the High Court for a final control order in respect of the relevant person and to replace the interim order:
 
   - **(iii)** by appealing under the Senior Courts Act 2016 to the Court of Appeal, or the Supreme Court, or both against the order, its requirements, or both (or, if the order is replaced by a final control order, against the final control order, its requirements, or both); and
 
@@ -31,3 +31,7 @@ The Commissioner must prepare, and serve with an interim control order made with
 - **(k)** an explanation of the relevant person’s related rights to apply for legal aid; and
 
 - **(l)** a general explanation of the effect of automatic suppression under this Act of the identity of the relevant person.
+
+## History
+
+- Section 22(i)﻿(ii): amended, on 10 May 2023, by section 39 of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).

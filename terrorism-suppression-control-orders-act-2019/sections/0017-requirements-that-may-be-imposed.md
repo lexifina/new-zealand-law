@@ -24,7 +24,7 @@ A control order may impose on a relevant person only requirements that do all or
 
 ### Other requirements
 
-- **(j)** require the relevant person to reside at a specified address agreed between the relevant person and the Police (or as otherwise specified by the court) and to remain at that address between specified times each day, or on specified days (*see also* section 18):
+- **(j)** require the relevant person to reside at a specified address agreed between the relevant person and the Police (or as otherwise specified by the court) and to remain at that address (except as authorised by or under section 18) between specified times each day, or on specified days (*see also* section 18):
 
 - **(k)** require the relevant person to report to specified constables at specified times and places (for example, meeting a constable twice a week):
 
@@ -32,8 +32,20 @@ A control order may impose on a relevant person only requirements that do all or
 
 - **(m)** require that the relevant person allow themselves to be photographed and impressions made of their fingerprints:
 
-- **(n)** require that the relevant person submits to electronic monitoring of compliance with the requirements of the control order concerned and does not tamper with, or damage, or do anything to interfere with the functioning of the electronic monitoring device (*see also* section 19):
+- **(n)** require that the relevant person submits to electronic monitoring of compliance with the requirements of the control order concerned and complies with their other obligations under section 17A (*see also* section 19(1)):
 
 - **(o)** require that the relevant person undertake alcohol and drug assessments, and rehabilitative or reintegrative needs assessments:
 
-- **(p)** require that the relevant person, if they have given and not withdrawn their informed consent to do so, engage with specified rehabilitative services (for example, alcohol and drug treatment services) (*see also* section 20).
+- **(p)** require that the relevant person, if they have given and not withdrawn their informed consent to do so, engage with specified rehabilitative services (for example, alcohol and drug treatment services) (*see also* section 20):
+
+- **(q)** require that the relevant person comply with any requirements that are not of a kind specified in paragraphs (a) to (p), that are specified in the order, and that are imposed under section 12(2)﻿(b) and (c) and (3) for (as the case requires)—
+
+  - **(i)** the main purposes stated in section 3(a) and (b); or
+
+  - **(ii)** 1 or both of the incidental purposes stated in section 3(c).
+
+## History
+
+- Section 17(j): amended, on 10 May 2023, by section 34(1) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 17(n): replaced, on 10 May 2023, by section 34(2) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 17(q): inserted, on 10 May 2023, by section 34(3) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).

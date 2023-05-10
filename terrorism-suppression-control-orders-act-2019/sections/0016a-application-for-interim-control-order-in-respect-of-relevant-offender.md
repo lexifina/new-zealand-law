@@ -6,7 +6,7 @@
 
     - **(i)** after they become a relevant offender; and
 
-    - **(ii)** on or before their statutory release date, or their last day as an offender who is subject to release conditions, for the 1 or more sentences of imprisonment mentioned in section 6(5)﻿(c); and
+    - **(ii)** on or before their statutory release date, or their last day as an offender who is subject to release conditions, for the 1 or more sentences of imprisonment mentioned in section 6(5)﻿(c) or, as the case requires, on or before their last day as an offender who is subject to the sentence of home detention (including while subject to post-detention conditions), or the community-based sentence, mentioned in section 6(6)﻿(c); and
 
   - **(b)** the Commissioner believes on reasonable grounds that it is necessary and appropriate that the interim control order is made as soon as practicable in order to manage the real risks posed by the relevant offender of engagement in terrorism-related activities in a country.
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 16A: inserted, on 5 October 2021, by section 51 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 16A(1)﻿(a)﻿(ii): amended, on 10 May 2023, by section 31 of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).

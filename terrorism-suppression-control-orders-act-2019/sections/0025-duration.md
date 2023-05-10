@@ -18,10 +18,17 @@
 
 - **(5)** Those 2 years exclude, for a final control order, any period during which both the order and its requirements are wholly suspended under section 28.
 
-- **(6)** A final control order expires (subject to earlier variation, discharge, or expiry of the order or its requirements and to section 26(2)) at the end of its duration, but its expiry does not prevent another control order being applied for and made in respect of the same relevant person but based on engagement in later and different terrorism-related activities in a foreign country or terrorism-related New Zealand offence.
+- **(6)** A final control order expires (subject to earlier variation, discharge, or expiry of the order or its requirements and to section 26(2)) at the end of its duration.
+
+- **(7)** However, the expiry of a final control order does not prevent another control order being applied for and made in respect of the same relevant person, but based on—
+
+  - **(a)** engagement in later and different terrorism-related activities in a foreign country; or
+
+  - **(b)** commission of a later and different terrorism-related New Zealand offence.
 
 ## History
 
 - Section 25(1)﻿(b): amended, on 5 October 2021, by section 53(1) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 25(4A): inserted, on 5 October 20212, by section 53(2) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
-- Section 25(6): amended, on 5 October 2021, by section 53(3) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 25(6): replaced, on 10 May 2023, by section 40 of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 25(7): inserted, on 10 May 2023, by section 40 of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).

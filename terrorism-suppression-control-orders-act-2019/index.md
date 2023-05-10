@@ -22,6 +22,8 @@
 
 ### Part 2: Control orders
 
+> Heading: inserted, on 10 May 2023, by section 37 of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
 
 *Making and content*
 
@@ -35,16 +37,24 @@
 - [Section 16: Application for final control order in respect of relevant returner](sections/0016-application-for-final-control-order-in-respect-of-relevant-returner.md)
 - [Section 16A: Application for interim control order in respect of relevant offender](sections/0016a-application-for-interim-control-order-in-respect-of-relevant-offender.md)
 - [Section 16B: Application for final control order in respect of relevant offender](sections/0016b-application-for-final-control-order-in-respect-of-relevant-offender.md)
+- [Section 16C: Report on whether EM requirement practicable and appropriate](sections/0016c-report-on-whether-em-requirement-practicable-and-appropriate.md)
+- [Section 16D: EM address for EM requirement for residential requirement](sections/0016d-em-address-for-em-requirement-for-residential-requirement.md)
+- [Section 16E: Use of information obtained for report](sections/0016e-use-of-information-obtained-for-report.md)
 
 *Requirements that may be imposed*
 
 - [Section 17: Requirements that may be imposed](sections/0017-requirements-that-may-be-imposed.md)
+- [Section 17A: Relevant person’s obligations under EM requirement](sections/0017a-relevant-persons-obligations-under-em-requirement.md)
 
 *Limits on requirements*
 
-- [Section 18: Limit on requiring relevant person to remain at specified address](sections/0018-limit-on-requiring-relevant-person-to-remain-at-specified-address.md)
-- [Section 19: Limit on requiring electronic monitoring](sections/0019-limit-on-requiring-electronic-monitoring.md)
+- [Section 18: Limits on residential requirement](sections/0018-limits-on-residential-requirement.md)
+- [Section 19: Limits on EM requirement](sections/0019-limits-on-em-requirement.md)
 - [Section 20: Limit on requiring relevant person to engage with specified rehabilitative services](sections/0020-limit-on-requiring-relevant-person-to-engage-with-specified-rehabilita.md)
+
+*Management of EM requirement*
+
+- [Section 20A: Management of EM requirement](sections/0020a-management-of-em-requirement.md)
 
 *Service*
 
@@ -62,6 +72,8 @@
 
 - [Section 27: Variation or discharge](sections/0027-variation-or-discharge.md)
 - [Section 28: Suspension](sections/0028-suspension.md)
+- [Section 28A: Discharge if conviction or sentence overturned on criminal appeal](sections/0028a-discharge-if-conviction-or-sentence-overturned-on-criminal-appeal.md)
+- [Section 28B: Expiry if relevant person recalled to prison and remains in prison because of that recall for at least 2 years](sections/0028b-expiry-if-relevant-person-recalled-to-prison-and-remains-in-prison-bec.md)
 - [Section 29: Expiry if relevant person sentenced to long-term sentence](sections/0029-expiry-if-relevant-person-sentenced-to-long-term-sentence.md)
 
 *Appeals*
@@ -83,3 +95,4 @@
 
 - [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
 - [Schedule 2: Overview of decisions in making control order](schedules/0002-overview-of-decisions-in-making-control-order.md)
+- [Schedule 3: Management of EM requirement](schedules/0003-management-of-em-requirement/index.md)
