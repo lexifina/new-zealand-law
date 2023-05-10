@@ -1,8 +1,8 @@
-# Section 79: Section 38 replaced (Procedure in proceedings involving classified security information)
+# Section 76A: New section 34 inserted (Proceedings involving classified security information)
 
-Replace section 38 with:
+After section 33, insert:
 
-## 38: Proceedings involving classified security information
+## 34: Proceedings involving classified security information
 
 - **(1)** This section applies to any civil proceedings (including public law and judicial review proceedings) in a court relating to the administration or enforcement of this Act.
 
@@ -19,3 +19,7 @@ Replace section 38 with:
   **2022 Act** means the Security Information in Proceedings Act 2022
 
   **authorised court**, **national security information**, **NSI certificate**, and **security information order** have the meanings given to them in section 4 of the 2022 Act.
+
+## History
+
+- Section 76A: inserted, on 10 May 2023, by section 18 of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
