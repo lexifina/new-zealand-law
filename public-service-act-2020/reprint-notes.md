@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Public Service (Climate Change Chief Executives Board) Order 2023
+
 Public Service (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023
 
 Public Service (Chief Executive, Cyclone Recovery) Order 2023
