@@ -29,8 +29,6 @@ Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matari
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37): section 57
 
-Immigration (COVID-19 Response) Amendment Act 2021
-
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Public Service Act 2020 (2020 No 40): section 135
@@ -88,3 +86,5 @@ Immigration Act 2009 Commencement Order (No 2) 2010
 Immigration Act 2009 Commencement Order 2010
 
 Immigration Act 2009 Amendment Act 2010
+
+Immigration Act 2009 (2009 No 51): sections 50(4E), 52(4E), 53(4E), 57(7), 61A(7), 78(2B), 78A(7), 86(4C), 113A(8), 378(2A), 380(1A), 401A(8), 401B(4), 403B(2)

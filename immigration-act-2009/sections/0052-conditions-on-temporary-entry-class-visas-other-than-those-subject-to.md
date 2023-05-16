@@ -24,61 +24,22 @@
 
     - **(ii)** from the date specified in the notice (being a date not earlier than the date of notification), in any other case.
 
-- **(4A)** The Minister may, by special direction in relation to a class or classes of persons holding temporary entry class visas,—
+- **(4A)**
 
-  - **(a)** impose further conditions on the visas, whether or not the conditions are specified in the temporary entry instructions in relation to visas of the relevant types:
+- **(4B)**
 
-  - **(b)** vary or cancel conditions that would otherwise apply to visas of the relevant types or that were imposed under this section.
+- **(4C)**
 
-- **(4B)** However, the Minister may not make a special direction under subsection (4A) unless satisfied that—
+- **(4D)**
 
-  - **(a)** doing so is reasonably necessary to manage the effects, or deal with the consequences, of—
-
-    - **(i)** the outbreak of COVID-19; or
-
-    - **(ii)** measures taken under this Act or any other enactment to contain or mitigate the outbreak of COVID-19 or its effects; or
-
-    - **(iii)** any other measures (whether in New Zealand or elsewhere) to contain or mitigate the outbreak of COVID-19 or its effects; and
-
-  - **(b)** the direction—
-
-    - **(i)** does not materially disadvantage the class or classes of persons to which it relates; or
-
-    - **(ii)** relates to compliance with directions, orders, or requirements of the Minister of Health, the Director-General of Health, any medical officer of health, or a District Court Judge given or imposed—
-
-      - **(A)** under the Health Act 1956 or any other Act (whether enacted before or after the Immigration (COVID-19 Response) Amendment Act 2020); and
-
-      - **(B)** in response to COVID-19.
-
-- **(4C)** A special direction under subsection (4A) may, without limiting the generality of the manner in which persons may be classified, classify persons to whom a further visa condition, or a variation or cancellation of a visa condition, applies by reference to all or any of the following:
-
-  - **(a)** their nationality:
-
-  - **(b)** the country or place from which they are travelling or have travelled (whether it be their original or an intermediate point of departure):
-
-  - **(c)** whether or not they hold, or are required to hold, any particular type of travel or immigration documentation, by whomever issued:
-
-  - **(d)** the type of visa concerned:
-
-  - **(e)** any other type of visa that they have applied for.
-
-- **(4D)** A special direction under subsection (4A)—
-
-  - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
-
-  - **(b)** commences in accordance with section 378(3), even if it is not yet published; and
-
-  - **(c)** must be published together with an explanation of the effect of the special direction.
-
-- **(4E)** This subsection and subsections (4A) to (4D) are repealed at the close of 15 May 2023.
+- **(4E)**
 
 - **(5)** Nothing in this section applies to a temporary entry class visa that is subject to restricted temporary entry instructions.
 
 ## History
 
-- Section 52(4A): inserted, on 16 May 2020, by section 6 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
-- Section 52(4B): inserted, on 16 May 2020, by section 6 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
-- Section 52(4C): inserted, on 16 May 2020, by section 6 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
-- Section 52(4D): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 52(4E): inserted, on 16 May 2020, by section 6 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
-- Section 52(4E): amended, on 11 May 2021, by section 5 of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
+- Section 52(4A): repealed, on the close of 15 May 2023, by section 52(4E).
+- Section 52(4B): repealed, on the close of 15 May 2023, by section 52(4E).
+- Section 52(4C): repealed, on the close of 15 May 2023, by section 52(4E).
+- Section 52(4D): repealed, on the close of 15 May 2023, by section 52(4E).
+- Section 52(4E): repealed, on the close of 15 May 2023, by section 52(4E).

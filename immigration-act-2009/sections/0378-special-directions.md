@@ -8,25 +8,25 @@
 
 - **(2)** The Minister may give in writing a special direction—
 
-  - **(aaa)** varying or cancelling conditions of resident visas in relation to any class of persons, in accordance with section 50(4A):
+  - **(aaa)**
 
-  - **(aab)** imposing, varying, or cancelling conditions of temporary entry class visas in relation to any class of persons, in accordance with section 52(4A) or 53(4A):
+  - **(aab)**
 
-  - **(aac)** waiving 1 or more prescribed requirements for applying for a visa in relation to any class of persons, in accordance with section 57(3):
+  - **(aac)**
 
-  - **(aad)** granting, at any time and of the Minister’s own volition, visas of any type to any class of persons, in accordance with section 61A(2):
+  - **(aad)**
 
   - **(a)** waiving the requirement to hold a visa permitting travel to New Zealand in relation to any class of persons, in accordance with section 69(2)﻿(a):
 
   - **(b)** suspending, under section 69(2)﻿(b), a visa waiver made in accordance with section 69(1):
 
-  - **(ba)** extending temporary entry class visas in relation to any class of persons, in accordance with section 78A(1):
+  - **(ba)**
 
   - **(c)** classifying persons to whom a transit visa waiver applies, in accordance with section 86(4)﻿(a):
 
   - **(d)** suspending, under section 86(4)﻿(b), a transit visa waiver made in accordance with section 86(2)﻿(a).
 
-- **(2A)** This subsection and subsection (2)﻿(aaa) to (aad) and (ba) are repealed at the close of 15 May 2023.
+- **(2A)**
 
 - **(3)** A special direction comes into force on the day on which it is made, or any later date specified in the direction.
 
@@ -44,11 +44,10 @@
 
 ## History
 
-- Section 378(2)﻿(aaa): inserted, on 16 May 2020, by section 14(1) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
-- Section 378(2)﻿(aab): inserted, on 16 May 2020, by section 14(1) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
-- Section 378(2)﻿(aac): inserted, on 16 May 2020, by section 14(1) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
-- Section 378(2)﻿(aad): inserted, on 16 May 2020, by section 14(1) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
-- Section 378(2)﻿(ba): inserted, on 16 May 2020, by section 14(2) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
-- Section 378(2A): inserted, on 16 May 2020, by section 14(3) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
-- Section 378(2A): amended, on 11 May 2021, by section 13 of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
+- Section 378(2)﻿(aaa): repealed, on the close of 15 May 2023, by section 378(2A).
+- Section 378(2)﻿(aab): repealed, on the close of 15 May 2023, by section 378(2A).
+- Section 378(2)﻿(aac): repealed, on the close of 15 May 2023, by section 378(2A).
+- Section 378(2)﻿(aad): repealed, on the close of 15 May 2023, by section 378(2A).
+- Section 378(2)﻿(ba): repealed, on the close of 15 May 2023, by section 378(2A).
+- Section 378(2A): repealed, on the close of 15 May 2023, by section 378(2A).
 - Section 378(9): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

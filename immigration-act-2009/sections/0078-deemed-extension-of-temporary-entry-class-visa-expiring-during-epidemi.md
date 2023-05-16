@@ -12,9 +12,9 @@
 
   - **(b)** the expiration of 3 months after the day on which the epidemic management notice expires.
 
-- **(2A)** Subsection (2) is subject to any extension of the visa by special direction under section 78A.
+- **(2A)**
 
-- **(2B)** This subsection and subsection (2A) are repealed at the close of 15 May 2023.
+- **(2B)**
 
 - **(3)** Subsection (2) does not require—
 
@@ -26,6 +26,5 @@
 
 ## History
 
-- Section 78(2A): inserted, on 16 May 2020, by section 10 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
-- Section 78(2B): inserted, on 16 May 2020, by section 10 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
-- Section 78(2B): amended, on 11 May 2021, by section 9 of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
+- Section 78(2A): repealed, on the close of 15 May 2023, by section 78(2B).
+- Section 78(2B): repealed, on the close of 15 May 2023, by section 78(2B).

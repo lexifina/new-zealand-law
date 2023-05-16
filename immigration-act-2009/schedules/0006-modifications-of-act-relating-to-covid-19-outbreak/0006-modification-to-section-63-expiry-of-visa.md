@@ -1,9 +1,7 @@
 # Clause 6: Modification to section 63 (Expiry of visa)
 
-Section 63 must be read as if after subsection (2) the following subsection were inserted:
-
-- **(“(3))** Subsections (1) and (2) are subject to any extension of the visa under section 78A.”
+*[repealed]*
 
 ## History
 
-- Schedule 6 clause 6: inserted, on 16 May 2020, by section 19 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Schedule 6 clause 6: repealed, on the close of 15 May 2023, by section 403B(2).

@@ -28,21 +28,11 @@
 
   - **(b)** suspend any transit visa waiver specified in regulations for any class or classes of person.
 
-- **(4A)** The Minister may, by special direction,—
+- **(4A)**
 
-  - **(a)** waive, in any individual case, the requirement to hold a transit visa:
+- **(4B)**
 
-  - **(b)** suspend, in any individual case, a transit visa waiver made by regulations referred to in subsection (2)﻿(a).
-
-- **(4B)** However, the Minister may not make a special direction under subsection (4A) unless satisfied that doing so is reasonably necessary to manage the effects, or deal with the consequences, of—
-
-  - **(a)** the outbreak of COVID-19; or
-
-  - **(b)** measures taken under this Act or any other enactment to contain or mitigate the outbreak of COVID-19 or its effects; or
-
-  - **(c)** any other measures (whether in New Zealand or elsewhere) to contain or mitigate the outbreak of COVID-19 or its effects.
-
-- **(4C)** This subsection and subsections (4A) and (4B) are repealed at the close of 15 May 2023.
+- **(4C)**
 
 - **(5)** A special direction made under subsection (4)—
 
@@ -58,10 +48,9 @@
 
 ## History
 
-- Section 86(4A): inserted, on 16 May 2020, by section 12 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
-- Section 86(4B): inserted, on 16 May 2020, by section 12 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
-- Section 86(4C): inserted, on 16 May 2020, by section 12 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
-- Section 86(4C): amended, on 11 May 2021, by section 11 of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
+- Section 86(4A): repealed, on the close of 15 May 2023, by section 86(4C).
+- Section 86(4B): repealed, on the close of 15 May 2023, by section 86(4C).
+- Section 86(4C): repealed, on the close of 15 May 2023, by section 86(4C).
 - Section 86(5)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 86(5)﻿(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 86(5)﻿(c): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

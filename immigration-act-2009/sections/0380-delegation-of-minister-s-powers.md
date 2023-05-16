@@ -8,17 +8,17 @@
 
   - **(c)** the powers referred to in section 33(1) and (2) (which relate to the use of classified information); and
 
-  - **(ca)** the power to make a special direction under section 50(4A) (relating to varying or cancelling resident visa conditions in relation to any class of persons); and
+  - **(ca)**
 
-  - **(cb)** the power to make a special direction under section 52(4A) or 53(4A) (relating to imposing, varying, or cancelling temporary entry class visa conditions in relation to any class of persons); and
+  - **(cb)**
 
-  - **(cc)** the power to make a special direction under section 57(3) (which relates to waiving 1 or more prescribed requirements for applying for a visa in relation to any class of persons); and
+  - **(cc)**
 
-  - **(cd)** the power to make a special direction under section 61A(2) (which relates to granting visas of the Minister’s own volition to any class of persons who are outside New Zealand or who are in New Zealand with temporary entry class visas); and
+  - **(cd)**
 
   - **(d)** the power to make a special direction under section 69(2)﻿(a) or (b) (which relates to waiving the requirement for classes of persons to hold a visa permitting travel to New Zealand); and
 
-  - **(da)** the power to make a special direction under section 78A(1) (which relates to extending temporary entry class visas in relation to any class of persons); and
+  - **(da)**
 
   - **(e)** the power to make a special direction under section 86(4) in relation to transit visas; and
 
@@ -26,7 +26,7 @@
 
   - **(g)** the power to make a decision of a kind referred to in section 139 or 199 in relation to a protected person who has committed certain crimes or been guilty of certain acts.
 
-- **(1A)** This subsection and subsection (1)﻿(ca) to (cd) and (da) are repealed at the close of 15 May 2023.
+- **(1A)**
 
 - **(2)** The immigration officer to whom a delegation may be made may be an officer referred to by name or the officer who for the time being holds a specified position.
 
@@ -42,10 +42,9 @@
 
 ## History
 
-- Section 380(1)﻿(ca): inserted, on 16 May 2020, by section 15(1) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
-- Section 380(1)﻿(cb): inserted, on 16 May 2020, by section 15(1) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
-- Section 380(1)﻿(cc): inserted, on 16 May 2020, by section 15(1) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
-- Section 380(1)﻿(cd): inserted, on 16 May 2020, by section 15(1) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
-- Section 380(1)﻿(da): inserted, on 16 May 2020, by section 15(2) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
-- Section 380(1A): inserted, on 16 May 2020, by section 15(3) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
-- Section 380(1A): amended, on 11 May 2021, by section 14 of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
+- Section 380(1)﻿(ca): repealed, on the close of 15 May 2023, by section 380(1A).
+- Section 380(1)﻿(cb): repealed, on the close of 15 May 2023, by section 380(1A).
+- Section 380(1)﻿(cc): repealed, on the close of 15 May 2023, by section 380(1A).
+- Section 380(1)﻿(cd): repealed, on the close of 15 May 2023, by section 380(1A).
+- Section 380(1)﻿(da): repealed, on the close of 15 May 2023, by section 380(1A).
+- Section 380(1A): repealed, on the close of 15 May 2023, by section 380(1A).
