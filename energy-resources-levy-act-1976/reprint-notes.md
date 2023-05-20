@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Energy Resources Levy Amendment Act 2023
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Property Law Amendment Act 2016 (2016 No 66): section 8

@@ -6,6 +6,7 @@
 
 - [Section 1: Short Title](sections/0001-short-title.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Transitional, savings, and related provisions](sections/0002a-transitional-savings-and-related-provisions.md)
 - [Section 3: Act to bind Crown](sections/0003-act-to-bind-crown.md)
 
 ### Part 1: Imposition of levy
@@ -64,3 +65,7 @@
 - [Section 36: Measurement of energy resources and keeping of records](sections/0036-measurement-of-energy-resources-and-keeping-of-records.md)
 - [Section 37: Regulations](sections/0037-regulations.md)
 - [Section 38: Amendments to Ministry of Energy Resources Act 1972](sections/0038-amendments-to-ministry-of-energy-resources-act-1972.md) *(repealed)*
+
+### Schedules
+
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
