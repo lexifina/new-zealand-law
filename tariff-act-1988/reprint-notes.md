@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59): sections 22, 23
+
 Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40):
 Part 2
 

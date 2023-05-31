@@ -26,7 +26,9 @@ In this section and sections 15B to 15H, unless the context otherwise requires,�
 
 - **(g)** the TPP; or
 
-- **(h)** the RCEP
+- **(h)** the RCEP; or
+
+- **(i)** the UK FTA
 
 **industry**, in relation to any goods, means—
 
@@ -52,7 +54,9 @@ In this section and sections 15B to 15H, unless the context otherwise requires,�
 
 **transitional safeguard investigation** means a transitional safeguard investigation started under section 15B(1)
 
-**transitional safeguard measure** means a transitional safeguard measure applied under section 15F.
+**transitional safeguard measure** means a transitional safeguard measure applied under section 15F
+
+**UK FTA** means the Free Trade Agreement between New Zealand and the United Kingdom of Great Britain and Northern Ireland, done at London on 28 February 2022.
 
 ## History
 
@@ -69,7 +73,9 @@ In this section and sections 15B to 15H, unless the context otherwise requires,�
 - Section 15A *free trade agreement* paragraph (f): inserted, on 30 December 2018, by section 82(1) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 15A *free trade agreement* paragraph (g): inserted, on 30 December 2018, by section 82(1) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 15A *free trade agreement* paragraph (h): inserted, on 1 January 2022, by section 8 of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40).
+- Section 15A *free trade agreement* paragraph (i): inserted, on 31 May 2023, by section 22(1) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Section 15A *Malaysia FTA*: inserted, on 1 August 2010, by section 4(2) of the Tariff (Malaysia Free Trade Agreement) Amendment Act 2010 (2010 No 45).
 - Section 15A *Republic of Korea FTA*: inserted, on 20 December 2015, by section 4(2) of the Tariff (Free Trade Agreement between New Zealand and the Republic of Korea) Amendment Act 2015 (2015 No 88).
 - Section 15A *Thai FTA*: inserted, on 1 October 2008, by section 7(2) of the Tariff Amendment Act 2008 (2008 No 49).
 - Section 15A *transitional safeguard investigation*: inserted, on 30 December 2018, by section 82(2) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 15A *UK FTA*: inserted, on 31 May 2023, by section 22(2) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
