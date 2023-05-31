@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59): section 14
+
 Overseas Investment (Forestry) Amendment Act 2022
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
