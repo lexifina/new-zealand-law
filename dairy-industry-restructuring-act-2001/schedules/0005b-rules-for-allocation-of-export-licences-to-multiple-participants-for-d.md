@@ -22,13 +22,15 @@ To be eligible to receive a share of export licences, participants must collect 
 
 ## 3
 
-For the purposes of assessing the share of export licences, each participant must submit milk collection data to the chief executive or a person authorised by the chief executive by statutory declaration (as set out in Schedule 5C), including—
+For the purposes of assessing the share of export licences, each participant must submit milk solids collection data to the chief executive or a person authorised by the chief executive by statutory declaration (as set out in Schedule 5C), including—
 
 - **(a)** data from the most recent season; and
 
 - **(b)** data from the previous season (if a participant wishes to use an average of the most recent 2 seasons for the purpose of assessing his or her share of export licences); and
 
 - **(c)** data from the season immediately prior to the season referred to in paragraph (b) (if a participant wishes to use an average of the most recent 3 seasons for the purpose of assessing his or her share of export licences).
+
+> Schedule 5B clause 3: amended, on 31 May 2023, by section 12 of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 
 ## 4
 

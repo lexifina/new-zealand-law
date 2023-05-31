@@ -25,6 +25,9 @@ Organic Products and Production Act 2023 (2023 No 14): section 161
 
 Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022
 
+United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59):
+Part 2
+
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulation 20
 
 Secondary Legislation Act 2021 (2021 No 7): section 3

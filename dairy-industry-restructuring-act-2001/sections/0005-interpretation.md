@@ -252,7 +252,7 @@
 
   **quota year** means, for designated markets in—
 
-  - **(a)** the European Communities, the United States of America, and the Dominican Republic, a period of 12 months beginning on 1 January and ending on 31 December; and
+  - **(a)** the European Communities, the United States of America, the Dominican Republic, and the United Kingdom, a period of 12 months beginning on 1 January and ending on 31 December; and
 
   - **(b)** Japan, a period of 12 months beginning on 1 April and ending on 31 March in the following year
 
@@ -395,6 +395,7 @@
 - Section 5(1) *qualifying company*: repealed, on 1 June 2021, by section 5(4) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *qualifying products or services*: repealed, on 1 June 2021, by section 5(4) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *quota year*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *quota year* paragraph (a): amended, on 31 May 2023, by section 6 of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Section 5(1) *quoted*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) *raw milk*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *registered market*: repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

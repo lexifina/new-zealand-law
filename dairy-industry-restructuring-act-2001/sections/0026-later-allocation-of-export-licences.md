@@ -8,7 +8,9 @@
 
   - **(c)** any quantities that become available as a result of increases in rights in respect of designated markets listed in Schedule 5A after the initial periods, except where the quantities are reallocated in accordance with section 27A(2):
 
-  - **(d)** any rights in respect of designated markets listed in Schedule 5A that become available at the expiry of any other allocations.
+  - **(d)** any rights in respect of designated markets listed in Schedule 5A that become available at the expiry of any other allocations:
+
+  - **(e)** any rights in respect of the United Kingdom listed in Schedule 5A that become available at the expiry of any other allocations.
 
 - **(2)** Following the expiry of the initial and interim licences, export licences for the designated markets listed in Schedule 5A must be allocated or reallocated by, or on behalf of, the Crown.
 
@@ -35,4 +37,5 @@
 ## History
 
 - Section 26: substituted, on 15 December 2007, by section 10 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 26(1)﻿(e): inserted, on 31 May 2023, by section 7 of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Section 26(10): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
