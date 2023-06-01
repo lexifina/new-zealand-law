@@ -1,8 +1,8 @@
 # Section 34: Time frame for chief executive
 
-- **(1)** The chief executive must comply with section 33(1) as soon as is reasonably practicable.
+- **(1)**
 
-- **(2)** This subsection and subsection (1) expire on the date that is 6 months after section 33 comes into force.
+- **(2)**
 
 - **(3)** The chief executive must comply with section 33(1)—
 
@@ -19,3 +19,8 @@
   - **(a)** if the chief executive invites public submissions under section 36, a working day between the date on which the chief executive invites submissions and the date by which the chief executive must receive any submissions is not a working day for the purposes of subsection (3)﻿(b):
 
   - **(b)** the chief executive may extend the 30-working-day period to 45 working days if satisfied that it is appropriate to do so in the circumstances.
+
+## History
+
+- Section 34(1): expired, on 1 June 2023, by section 34(2).
+- Section 34(2): expired, on 1 June 2023, by section 34(2).
