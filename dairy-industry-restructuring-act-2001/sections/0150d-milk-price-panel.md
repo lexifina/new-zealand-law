@@ -6,7 +6,7 @@
 
 - **(3)** The panel must, for each season,—
 
-  - **(a)** supervise the calculation of the base milk price; and
+  - **(a)** supervise the calculation of the base milk price carried out by the person or persons engaged under section 150EA; and
 
   - **(b)** advise new co-op as necessary on the application of the milk price manual; and
 
@@ -21,4 +21,5 @@
 ## History
 
 - Section 150D: inserted, on 27 July 2012, by section 14 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 150D(3)﻿(a): amended, on 1 June 2023, by section 15 of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 - Section 150D(6): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).

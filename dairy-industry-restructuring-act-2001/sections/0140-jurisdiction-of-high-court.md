@@ -1,9 +1,7 @@
 # Section 140: Jurisdiction of High Court
 
-The High Court may hear and determine the following matters:
+*[repealed]*
 
-- **(a)** proceedings for recovering pecuniary penalties under section 141:
+## History
 
-- **(b)** applications for injunctions under section 142:
-
-- **(c)** actions for damages under section 143.
+- Section 140: repealed, on 1 June 2023, by section 11 of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).

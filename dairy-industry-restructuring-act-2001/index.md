@@ -216,9 +216,15 @@
 
 #### Subpart 5: Regulation of dairy markets and obligations of new co-op
 
+> Heading: amended, on 1 June 2023, by section 23 of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+> Heading: repealed, on 1 June 2023, by section 28 of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
 > Heading: inserted, on 27 July 2012, by section 7 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 
 > Heading: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+
+> Heading: repealed, on 1 June 2023, by section 11 of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 
 > Heading: inserted, on 1 June 2021, by section 34 of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
@@ -231,9 +237,9 @@
 - [Section 71: Statement of principles](sections/0071-statement-of-principles.md)
 - [Section 72: Overview](sections/0072-overview.md)
 
-*New co-op must accept supply*
+*New co-op may accept supply*
 
-- [Section 73: New co-op must accept application](sections/0073-new-co-op-must-accept-application.md)
+- [Section 73: New co-op’s obligations relating to applications by shareholding farmers and discretion to accept new entrants](sections/0073-new-co-ops-obligations-relating-to-applications-by-shareholding-farmer.md)
 - [Section 74: Commencement and terms of supply](sections/0074-commencement-and-terms-of-supply.md)
 - [Section 75: Application periods](sections/0075-application-periods.md)
 - [Section 76: Publication of application period](sections/0076-publication-of-application-period.md)
@@ -262,9 +268,9 @@
 
 *Exceptions*
 
-- [Section 94: Minimal supply: first exception](sections/0094-minimal-supply-first-exception.md)
-- [Section 95: Transport costs: second exception](sections/0095-transport-costs-second-exception.md)
-- [Section 96: Order in Council may terminate second exception](sections/0096-order-in-council-may-terminate-second-exception.md)
+- [Section 94: Minimal supply: first exception](sections/0094-minimal-supply-first-exception.md) *(repealed)*
+- [Section 95: Transport costs: second exception](sections/0095-transport-costs-second-exception.md) *(repealed)*
+- [Section 96: Order in Council may terminate second exception](sections/0096-order-in-council-may-terminate-second-exception.md) *(repealed)*
 
 *New co-op must allow withdrawal*
 
@@ -299,6 +305,8 @@
 - [Section 109J: Chief executive may give new co-op notice requiring verification](sections/0109j-chief-executive-may-give-new-co-op-notice-requiring-verification.md)
 - [Section 109K: When sections 109L to 109N apply](sections/0109k-when-sections-109l-to-109n-apply.md)
 - [Section 109L: New co-op's obligations in relation to market in co-operative shares and to new co-op fund](sections/0109l-new-co-op-s-obligations-in-relation-to-market-in-co-operative-shares-a.md)
+- [Section 109LA: New co-op must commission financial markets research and analysis about its performance](sections/0109la-new-co-op-must-commission-financial-markets-research-and-analysis-abou.md)
+- [Section 109LB: New co-op must keep list of financial markets research and analysis about its performance](sections/0109lb-new-co-op-must-keep-list-of-financial-markets-research-and-analysis-ab.md)
 - [Section 109M: Restrictions on new co-op](sections/0109m-restrictions-on-new-co-op.md)
 - [Section 109N: Expiry of sections 109A to 109M](sections/0109n-expiry-of-sections-109a-to-109m.md)
 
@@ -343,6 +351,7 @@
 *General*
 
 - [Section 135: Constitution of new co-op](sections/0135-constitution-of-new-co-op.md)
+- [Section 135A: Dividends and retentions policy](sections/0135a-dividends-and-retentions-policy.md)
 - [Section 136: Making and giving applications or notices](sections/0136-making-and-giving-applications-or-notices.md)
 - [Section 137: Post](sections/0137-post.md)
 - [Section 138: Facsimile](sections/0138-facsimile.md)
@@ -350,13 +359,13 @@
 
 *Enforcement*
 
-- [Section 140: Jurisdiction of High Court](sections/0140-jurisdiction-of-high-court.md)
-- [Section 141: Pecuniary penalties](sections/0141-pecuniary-penalties.md)
-- [Section 142: Injunctions](sections/0142-injunctions.md)
-- [Section 143: Actions for damages](sections/0143-actions-for-damages.md)
-- [Section 144: Miscellaneous](sections/0144-miscellaneous.md)
-- [Section 145: Application of Commerce Act 1986 provisions](sections/0145-application-of-commerce-act-1986-provisions.md)
-- [Section 146: Additional proceedings](sections/0146-additional-proceedings.md)
+- [Section 140: Jurisdiction of High Court](sections/0140-jurisdiction-of-high-court.md) *(repealed)*
+- [Section 141: Pecuniary penalties](sections/0141-pecuniary-penalties.md) *(repealed)*
+- [Section 142: Injunctions](sections/0142-injunctions.md) *(repealed)*
+- [Section 143: Actions for damages](sections/0143-actions-for-damages.md) *(repealed)*
+- [Section 144: Miscellaneous](sections/0144-miscellaneous.md) *(repealed)*
+- [Section 145: Application of Commerce Act 1986 provisions](sections/0145-application-of-commerce-act-1986-provisions.md) *(repealed)*
+- [Section 146: Additional proceedings](sections/0146-additional-proceedings.md) *(repealed)*
 
 *Regular reports on operation of subparts 5 and 5A*
 
@@ -394,7 +403,9 @@
 
 > Heading: inserted, on 27 July 2012, by section 14 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 
-> Heading: inserted, on 27 July 2012, by section 14 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+> Heading: inserted, on 1 June 2023, by section 25 of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+> Heading: repealed, on 1 June 2023, by section 26 of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 
 
 *Purpose of subpart*
@@ -411,6 +422,7 @@
 
 - [Section 150D: Milk Price Panel](sections/0150d-milk-price-panel.md)
 - [Section 150E: Appointment of members of panel](sections/0150e-appointment-of-members-of-panel.md)
+- [Section 150EA: Calculation of base milk price](sections/0150ea-calculation-of-base-milk-price.md)
 
 *Milk price manual*
 
@@ -422,6 +434,7 @@
 - [Section 150H: Commission must review milk price manual](sections/0150h-commission-must-review-milk-price-manual.md)
 - [Section 150I: Commission's report](sections/0150i-commission-s-report.md)
 - [Section 150J: Commission must make final report publicly available](sections/0150j-commission-must-make-final-report-publicly-available.md)
+- [Section 150JA: Milk price manual review information to be published](sections/0150ja-milk-price-manual-review-information-to-be-published.md)
 
 *Procedure for Commission's review of milk price manual*
 
@@ -435,6 +448,7 @@
 - [Section 150O: Commission must review calculation of base milk price](sections/0150o-commission-must-review-calculation-of-base-milk-price.md)
 - [Section 150P: Commission's report](sections/0150p-commission-s-report.md)
 - [Section 150Q: Commission must make final report publicly available](sections/0150q-commission-must-make-final-report-publicly-available.md)
+- [Section 150QA: Base milk price calculation review information to be published](sections/0150qa-base-milk-price-calculation-review-information-to-be-published.md)
 - [Section 150R: Steps new co-op must take if base milk price changed after Commission report](sections/0150r-steps-new-co-op-must-take-if-base-milk-price-changed-after-commission.md)
 
 *Procedure for Commission's review of base milk price calculation*
@@ -443,9 +457,32 @@
 - [Section 150T: New co-op must provide Commission with certain information](sections/0150t-new-co-op-must-provide-commission-with-certain-information.md)
 - [Section 150U: Draft Commission report](sections/0150u-draft-commission-report.md)
 
+*Directions relating to Commission reviews*
+
+- [Section 150UA: Commission may give directions in relation to reviews](sections/0150ua-commission-may-give-directions-in-relation-to-reviews.md)
+- [Section 150UB: Criteria for giving directions](sections/0150ub-criteria-for-giving-directions.md)
+- [Section 150UC: Process for giving directions](sections/0150uc-process-for-giving-directions.md)
+- [Section 150UD: Amendment and revocation of directions](sections/0150ud-amendment-and-revocation-of-directions.md)
+
 *Application of Commerce Act 1986*
 
-- [Section 150V: Application of Commerce Act 1986 to review by Commission under this subpart](sections/0150v-application-of-commerce-act-1986-to-review-by-commission-under-this-su.md)
+- [Section 150V: Application of Commerce Act 1986 to review by Commission under this subpart](sections/0150v-application-of-commerce-act-1986-to-review-by-commission-under-this-su.md) *(repealed)*
+
+#### Subpart 5B: Enforcement
+
+> Subpart 5B: inserted, on 1 June 2023, by section 27 of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+- [Section 150W: Jurisdiction of High Court](sections/0150w-jurisdiction-of-high-court.md)
+- [Section 150X: Meaning of relevant provision](sections/0150x-meaning-of-relevant-provision.md)
+- [Section 150Y: Court may order new co-op to comply with direction](sections/0150y-court-may-order-new-co-op-to-comply-with-direction.md)
+- [Section 150Z: Pecuniary penalties](sections/0150z-pecuniary-penalties.md)
+- [Section 150ZA: Defences for person in contravention of relevant provision](sections/0150za-defences-for-person-in-contravention-of-relevant-provision.md)
+- [Section 150ZB: Defences for person involved in contravention of relevant provision](sections/0150zb-defences-for-person-involved-in-contravention-of-relevant-provision.md)
+- [Section 150ZC: Injunctions](sections/0150zc-injunctions.md)
+- [Section 150ZD: Actions for damages](sections/0150zd-actions-for-damages.md)
+- [Section 150ZE: Miscellaneous](sections/0150ze-miscellaneous.md)
+- [Section 150ZF: Application of Commerce Act 1986 provisions](sections/0150zf-application-of-commerce-act-1986-provisions.md)
+- [Section 150ZG: Additional proceedings](sections/0150zg-additional-proceedings.md)
 
 #### Subpart 6: Taxation
 

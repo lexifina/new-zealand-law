@@ -236,9 +236,13 @@
 
   **person eligible to hold an export licence** means a natural person, unincorporated body, or body corporate who is registered to export under Part 5 of the Animal Products Act 1999
 
+  **personal information** has the meaning given by section 7(1) of the Privacy Act 2020
+
   **previous manager**, in relation to the core database, means an entity (or the Crown) replaced as manager of the core database by regulations made under section 65A
 
   **price range**, in relation to an application under section 73 or a notice of withdrawal under section 97, means the range of prices from 7.5% more than the published price at the time that the application is made or the notice is given to 7.5% less than the published price at that time
+
+  **publicly accessible**, in relation to making a document or information accessible, means that the document or information is available for inspection, free of charge, on an Internet site that is accessible to the public at all reasonable times (except to the extent that making the document or information available would infringe copyright in the material in question or is inconsistent with any enactment or rule of law)
 
   **publicly available**, in relation to making a document or information available, means that—
 
@@ -390,7 +394,9 @@
 - Section 5(1) *peak note standard*: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) *peak notes*: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) *person eligible to hold an export licence*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *personal information*: inserted, on 1 June 2023, by section 13 of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 - Section 5(1) *previous manager*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 5(1) *publicly accessible*: inserted, on 1 June 2023, by section 13 of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 - Section 5(1) *publicly available*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) *qualifying company*: repealed, on 1 June 2021, by section 5(4) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *qualifying products or services*: repealed, on 1 June 2021, by section 5(4) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).

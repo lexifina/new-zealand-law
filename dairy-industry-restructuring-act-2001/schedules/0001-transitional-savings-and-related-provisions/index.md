@@ -30,6 +30,13 @@
 
 - [Clause 5: Effect of changes to open entry provisions on existing shareholding farmers](0005-effect-of-changes-to-open-entry-provisions-on-existing-shareholding-fa.md)
 
+### Part 2: Provisions relating to Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022
+
+> Schedule 1 Part 2: inserted, on 1 June 2023, by section 28(2)﻿(a) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+- [Clause 6: Interpretation](0006-interpretation.md)
+- [Clause 7: Calculation of base milk price](0007-calculation-of-base-milk-price.md)
+
 ## History
 
 - Schedule 1: inserted, on 1 June 2021, by section 39 of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).

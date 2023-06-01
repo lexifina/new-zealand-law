@@ -1,3 +1,7 @@
 # Section 142: Injunctions
 
-If the court is satisfied, on the application of the Commission or any other person, that a person has contravened this subpart or regulations made under section 115, the court may grant an injunction restraining a person from continuing the contravention.
+*[repealed]*
+
+## History
+
+- Section 142: repealed, on 1 June 2023, by section 11 of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).

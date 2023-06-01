@@ -4,7 +4,7 @@ The intention of this subpart is to promote the following principles:
 
 - **(a)** independent processors must be able to obtain raw milk, and other dairy goods and services, necessary for them to compete in dairy markets:
 
-- **(b)** new co-op must accept applications by new entrants and shareholding farmers to supply it with milk, as shareholding farmers:
+- **(b)** new co-op must accept applications by shareholding farmers to supply it with milk:
 
 - **(c)** new co-op must not discriminate between new entrants and shareholding farmers whose circumstances are the same:
 
@@ -16,4 +16,5 @@ The intention of this subpart is to promote the following principles:
 
 ## History
 
+- Section 71(b): replaced, on 1 June 2023, by section 20 of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 71(f): repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).

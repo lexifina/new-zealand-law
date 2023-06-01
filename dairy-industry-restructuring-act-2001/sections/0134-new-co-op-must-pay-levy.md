@@ -26,11 +26,11 @@
 
   - **(a)** may include—
 
-    - **(i)** the cost of making determinations; and
+    - **(i)** the cost of making determinations and directions; and
 
     - **(ii)** the cost of enforcing this subpart or subpart 5A; and
 
-    - **(iii)** the cost of enforcing determinations in the High Court; and
+    - **(iii)** the cost of enforcing determinations and directions in the High Court; and
 
     - **(iv)** over-recoveries or under-recoveries of actual costs; and
 
@@ -40,7 +40,7 @@
 
     - **(i)** the cost of taking other proceedings in the High Court, or defending proceedings against the Commission in the High Court; and
 
-    - **(ii)** the cost of investigations that are not related to complaints or determinations made under this subpart; and
+    - **(ii)** the cost of investigations that are not related to complaints or determinations made under this subpart, or directions made under subpart 5A; and
 
     - **(iii)** the cost of providing input for the reports under section 147 on the operation of subparts 5 and 5A; and
 
@@ -57,4 +57,7 @@
 - Section 134: replaced, on 1 June 2021, by section 32 of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 134(1): amended, on 1 January 2023, by section 9(1) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 - Section 134(3): amended, on 1 January 2023, by section 9(2) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+- Section 134(4)﻿(a)﻿(i): amended, on 1 June 2023, by section 9(3) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+- Section 134(4)﻿(a)﻿(iii): amended, on 1 June 2023, by section 9(4) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+- Section 134(4)﻿(b)﻿(ii): amended, on 1 June 2023, by section 9(5) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 - Section 134(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

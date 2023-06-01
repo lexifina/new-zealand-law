@@ -4,7 +4,7 @@ New co-op must, not later than 1 August in each year,—
 
 - **(a)** provide the Commission with the milk price manual for the current season; and
 
-- **(b)** provide the Commission with any recommendations by the panel in relation to the setting of the base milk price; and
+- **(b)** provide the Commission with any recommendations by the panel in relation to the milk price manual; and
 
 - **(c)** notify the Commission of any change in the economic and business environment that, in new co-op's view, requires a change to the milk price manual; and
 
@@ -15,3 +15,4 @@ New co-op must, not later than 1 August in each year,—
 ## History
 
 - Section 150L: inserted, on 27 July 2012, by section 14 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 150L(b): amended, on 1 June 2023, by section 20 of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).

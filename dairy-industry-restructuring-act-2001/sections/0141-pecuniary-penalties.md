@@ -1,7 +1,7 @@
 # Section 141: Pecuniary penalties
 
-- **(1)** If the court is satisfied, on the application of the Commission, that a person has contravened this subpart or regulations made under section 115, the court may order the person to pay to the Crown a pecuniary penalty that the court determines to be appropriate.
+*[repealed]*
 
-- **(2)** The maximum amount of a pecuniary penalty under subsection (1) is the same as the amount that applies under section 80 of the Commerce Act 1986.
+## History
 
-- **(3)** Despite section 145, section 79 of the Commerce Act 1986 does not apply to proceedings under this section.
+- Section 141: repealed, on 1 June 2023, by section 11 of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
