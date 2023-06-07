@@ -42,6 +42,8 @@ The Deputy Health and Disability Commissioners
 
 The Environment Commissioners and Deputy Environment Commissioners of the Environment Court
 
+The Family Court Associates
+
 The Governor of the Reserve Bank of New Zealand
 
 The Health and Disability Commissioner
@@ -99,6 +101,8 @@ The Registrar of the Summary Appeal Court of New Zealand
 The Retirement Commissioner
 
 The Solicitor-General
+
+> Schedule 4: amended, on 7 June 2023, by section 94 of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 > Schedule 4: amended, on 1 December 2022, by section 4(1) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
 
