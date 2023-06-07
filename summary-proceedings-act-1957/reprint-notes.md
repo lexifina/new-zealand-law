@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24): section 58
+
 Organic Products and Production Act 2023 (2023 No 14): section 166
 
 Data and Statistics Act 2022 (2022 No 39): section 106
