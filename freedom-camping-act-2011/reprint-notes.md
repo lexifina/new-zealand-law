@@ -21,9 +21,10 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Secondary Legislation Act 2021 (2021 No 7): section 3
+Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24):
+Part 1
 
-Local Government Act 2002 Amendment Act 2019 (2019 No 54): section 43
+Secondary Legislation Act 2021 (2021 No 7): section 3
 
 District Court Act 2016 (2016 No 49): section 261
 

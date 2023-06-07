@@ -20,26 +20,20 @@
 
   - **(c)** the bylaw is not inconsistent with the New Zealand Bill of Rights Act 1990.
 
-- **(3)** A bylaw made under subsection (1) must define a restricted or prohibited area in either or both of the following ways:
+- **(3)** A local authority must obtain the written consent of the NZTA before making a bylaw under subsection (1) that applies to an area of NZTA land that has been declared, by a bylaw made under section 10A, to be a local authority area.
 
-  - **(a)** by a map:
+- **(4)**
 
-  - **(b)** by a description of its locality (other than just its legal description).
+- **(5)**
 
-- **(4)** However, where a bylaw contains both a map and a description and there is an inconsistency between the map and the description, the description prevails.
+- **(6)**
 
-- **(5)** The local authority must use the special consultative procedure set out in section 83 of the Local Government Act 2002 (as modified by section 86 of that Act) in—
+- **(7)**
 
-  - **(a)** making a bylaw under this section; or
+## History
 
-  - **(b)** amending a bylaw made under this section; or
-
-  - **(c)** revoking a bylaw made under this section.
-
-- **(6)** Despite subsection (5)﻿(b), a local authority may, by resolution publicly notified, make minor changes to, or correct errors in, a bylaw made under this section, but only if the changes or corrections do not affect—
-
-  - **(a)** an existing right, interest, title, immunity, or duty of any person to whom the bylaw applies; or
-
-  - **(b)** an existing status or capacity of any person to whom the bylaw applies.
-
-- **(7)** In subsection (6), **publicly notified** means a notice given in accordance with the requirements of the definition of public notice in section 5(1) of the Local Government Act 2002.
+- Section 11(3): replaced, on 7 June 2023, by section 11 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 11(4): repealed, on 7 June 2023, by section 11 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 11(5): repealed, on 7 June 2023, by section 11 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 11(6): repealed, on 7 June 2023, by section 11 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 11(7): repealed, on 7 June 2023, by section 11 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).

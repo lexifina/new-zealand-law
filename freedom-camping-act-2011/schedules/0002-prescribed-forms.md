@@ -1,10 +1,10 @@
 # Schedule 2: Prescribed forms
 
-*Made under ss 27(6), 28(3), 37(3), 47(3), 48(4)*
+*Made under ss 27B(2), 28(3), 37(3), 47(3), 48(4)*
 
 ## 1: Infringement notice (default form)
 
-Section 27(6)
+Section 27B(2)
 
 ### (Front page)
 
@@ -34,13 +34,11 @@ Approximate time:
 
 ### Payment of infringement fee
 
-The infringement fee is payable to the enforcement authority within 28 days after [*date notice is delivered personally or posted or attached to vehicle*].
+The infringement fee is payable to the enforcement authority within 28 days after [*date notice is delivered personally or emailed or posted or attached to vehicle*].
 
 The infringement fee is payable to the enforcement authority at [*address at which fee may be paid*].
 
 The contact details of the enforcement authority are as follows:
-
-Payments by cheque should be crossed Not transferable.
 
 Date:
 
@@ -115,7 +113,7 @@ If you do not understand it, you should consult a lawyer immediately.
   - **(c)** you adequately remedied or mitigated the effects of the act or omission after the alleged offence occurred.
 
 - **(10)** This paragraph describes a defence additional to the defences described in paragraphs 7 to 9.
-  This defence is available only if you are charged with an infringement offence against section 20(1)﻿(b)﻿(ii), (d), (h)﻿(ii), or (k) of the Freedom Camping Act 2011.
+  This defence is available only if you are charged with an infringement offence against section 20(1)﻿(e)﻿(ii), 20A(c)﻿(ii), or 20B(d)﻿(ii) of the Freedom Camping Act 2011.
   You must prove the following to have the defence:
 
   - **(a)** that the act giving rise to the alleged offence to which the infringement notice relates was necessary in the circumstances; and
@@ -150,10 +148,20 @@ If you do not understand it, you should consult a lawyer immediately.
 
   - **(d)** your full address for replies (if you are not paying all of the infringement fees for all of the alleged offences).
 
-Full details of your rights and obligations are set out in sections 22 to 28 of the Freedom Camping Act 2011 and section 21 of the Summary Proceedings Act 1957.
+Full details of your rights and obligations are set out in sections 20E and 22 to 28 of the Freedom Camping Act 2011 and section 21 of the Summary Proceedings Act 1957.
 
 *Note*:
 All payments, queries, and correspondence regarding this infringement notice must be directed to the enforcement authority at the address shown on the front page of this notice.
+
+> Schedule 2 form 1: amended, on 7 June 2023, by section 41(2)﻿(a) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+
+> Schedule 2 form 1: amended, on 7 June 2023, by section 41(2)﻿(b)﻿(i) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+
+> Schedule 2 form 1: amended, on 7 June 2023, by section 41(2)﻿(b)﻿(ii) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+
+> Schedule 2 form 1: amended, on 7 June 2023, by section 41(2)﻿(c) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+
+> Schedule 2 form 1: amended, on 7 June 2023, by section 41(2)﻿(d) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 
 ## 2: Reminder notice (default form)
 
@@ -185,13 +193,11 @@ Approximate time:
 
 ### Payment of infringement fee
 
-The infringement fee was payable to the enforcement authority within 28 days after [*date infringement notice was delivered personally or posted or attached to vehicle*].
+The infringement fee was payable to the enforcement authority within 28 days after [*date infringement notice was delivered personally or emailed or posted or attached to vehicle*].
 
 The infringement fee remains payable to the enforcement authority at [*full address at which fee may be paid*].
 
 The contact details of the enforcement authority are as follows:
-
-Payments by cheque should be crossed Not transferable.
 
 Date:
 
@@ -246,7 +252,7 @@ If you do not understand it, you should consult a lawyer immediately.
   - **(c)** you adequately remedied or mitigated the effects of the act or omission after the alleged offence occurred.
 
 - **(5)** This paragraph describes a defence additional to the defences described in paragraphs 3 and 4.
-  This defence is available only if you are charged with an infringement offence against section 20(1)﻿(b)﻿(ii), (d), (h)﻿(ii), or (k) of the Freedom Camping Act 2011.
+  This defence is available only if you are charged with an infringement offence against section 20(1)﻿(e)﻿(ii), 20A(c)﻿(ii), or 20B(d)﻿(ii) of the Freedom Camping Act 2011.
   You must prove the following to have the defence:
 
   - **(a)** that the act giving rise to the alleged offence to which the infringement notice relates was necessary in the circumstances; and
@@ -287,10 +293,18 @@ If you do not understand it, you should consult a lawyer immediately.
 
   - **(d)** your full address for replies.
 
-Full details of your rights and obligations are set out in sections 22 to 28 of the Freedom Camping Act 2011 and section 21 of the Summary Proceedings Act 1957.
+Full details of your rights and obligations are set out in sections 20E and 22 to 28 of the Freedom Camping Act 2011 and section 21 of the Summary Proceedings Act 1957.
 
 *Note*:
 All payments, queries, and correspondence regarding the infringement notice or this reminder notice must be directed to the enforcement authority at the address shown on the front page of this notice.
+
+> Schedule 2 form 2: amended, on 7 June 2023, by section 41(3)﻿(a)﻿(i) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+
+> Schedule 2 form 2: amended, on 7 June 2023, by section 41(3)﻿(a)﻿(ii) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+
+> Schedule 2 form 2: amended, on 7 June 2023, by section 41(3)﻿(b) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+
+> Schedule 2 form 2: amended, on 7 June 2023, by section 41(3)﻿(c) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 
 ## 3: Seizure and impounding notice (default form)
 
@@ -331,3 +345,7 @@ Name:
 (Enforcement officer)
 
 > Schedule 2 form 3 paragraph 4: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+
+## History
+
+- Schedule 2 heading: amended, on 7 June 2023, by section 41(1) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).

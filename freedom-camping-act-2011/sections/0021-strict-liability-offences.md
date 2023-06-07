@@ -1,7 +1,7 @@
 # Section 21: Strict liability offences
 
-In prosecuting an offence under section 20(1), the prosecution does not need to prove that the defendant—
+*[repealed]*
 
-- **(a)** intentionally or recklessly committed the offence; or
+## History
 
-- **(b)** knew that the offence occurred in, or in relation to, a local authority area or conservation land.
+- Section 21: repealed, on 7 June 2023, by section 19 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).

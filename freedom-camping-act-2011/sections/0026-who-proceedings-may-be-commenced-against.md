@@ -4,11 +4,7 @@
 
   - **(a)** the person who allegedly committed the offence:
 
-  - **(b)** if a vehicle was used in the commission of the offence, the person who, at the time of the alleged offence,—
-
-    - **(i)** was registered as the owner, or one of the owners, of the vehicle in the register kept under section 18 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986; or
-
-    - **(ii)** was the registered person in respect of the vehicle under Part 17 of the Land Transport Act 1998:
+  - **(b)** if a motor vehicle was used in the commission of the offence, the person who, at the time of the alleged offence, was the registered person in respect of the motor vehicle under Part 17 of the Land Transport Act 1998:
 
   - **(c)** if a vehicle was used in the commission of the offence, the person who, at the time of the alleged offence, was lawfully entitled to possession of the vehicle (whether or not jointly with any other person).
 
@@ -21,3 +17,7 @@
   - **(c)** was the person in charge of the vehicle; or
 
   - **(d)** was the user of the vehicle.
+
+## History
+
+- Section 26(1)﻿(b): replaced, on 7 June 2023, by section 24 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).

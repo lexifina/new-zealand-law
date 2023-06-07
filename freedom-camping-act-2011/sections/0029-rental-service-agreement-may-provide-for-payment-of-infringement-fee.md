@@ -22,6 +22,8 @@
 
   **costs** includes the administration fee that is, as permitted by section 30(4), specified in a rental service agreement
 
-  **credit card** includes a debit card
+  **credit card** includes a debit card.
 
-  **rental company** means the holder of a rental service licence under the Land Transport Act 1998.
+## History
+
+- Section 29(4) *rental company*: repealed, on 7 June 2023, by section 26 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).

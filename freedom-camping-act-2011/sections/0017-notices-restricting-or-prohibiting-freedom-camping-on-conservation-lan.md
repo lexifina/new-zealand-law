@@ -1,4 +1,4 @@
-# Section 17: Freedom camping notices
+# Section 17: Notices restricting or prohibiting freedom camping on conservation land
 
 - **(1)** The Director-General may, by notice published in accordance with subsection (5) and section 18,—
 
@@ -36,5 +36,6 @@
 
 ## History
 
+- Section 17 heading: replaced, on 7 June 2023, by section 15 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 17(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 17(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

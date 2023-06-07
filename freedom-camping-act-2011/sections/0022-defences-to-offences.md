@@ -22,7 +22,7 @@
 
   - **(c)** the effects of the act or omission were adequately remedied or mitigated by the defendant after the offence occurred.
 
-- **(3)** It is a defence to an offence against section 20(1)﻿(b)﻿(ii), (d), (h)﻿(ii), or (k) if the court concerned is satisfied that—
+- **(3)** It is a defence to an offence against section 20(1)﻿(e)﻿(ii), 20A(c)﻿(ii), or 20B(d)﻿(ii) if the court concerned is satisfied that—
 
   - **(a)** the act giving rise to the offence was necessary in the circumstances; and
 
@@ -35,3 +35,7 @@
 - **(5)** The defences available under section 133A(3) and (4) of the Land Transport Act 1998 apply to the person as if the offence were a stationary vehicle offence within the meaning of section 2(1) of that Act.
 
 - **(6)** The defences available under this section do not limit any other defences that may be available.
+
+## History
+
+- Section 22(3): amended, on 7 June 2023, by section 20 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
