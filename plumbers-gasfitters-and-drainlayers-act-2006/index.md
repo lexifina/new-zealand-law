@@ -286,6 +286,9 @@
 *Regulations*
 
 - [Section 172: Regulations](sections/0172-regulations.md)
+- [Section 172A: Regulations relating to fees and charges for appointment as self-containment certification authority](sections/0172a-regulations-relating-to-fees-and-charges-for-appointment-as-self-conta.md)
+- [Section 172B: Levy of owners of motor vehicles with certificate of self-containment](sections/0172b-levy-of-owners-of-motor-vehicles-with-certificate-of-self-containment.md)
+- [Section 172C: Requirements before making certain regulations](sections/0172c-requirements-before-making-certain-regulations.md)
 
 *Transitional provisions*
 

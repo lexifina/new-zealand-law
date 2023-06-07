@@ -42,9 +42,11 @@
 
   - **(l)** prescribing transitional or savings provisions relating to the coming into force of this Act:
 
-  - **(m)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+  - **(m)** providing for anything incidental that is necessary for carrying out, or giving full effect to, this Act.
 
-- **(2)** Any regulation made under subsection (1) may make different provisions in respect of different classes of persons.
+- **(1A)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations providing for anything that Part 2A of this Act says may or must be provided for by regulations.
+
+- **(2)** Any regulation made under subsection (1) or (1A) may make different provisions in respect of different classes of persons.
 
 - **(3)** Any transitional or savings provisions prescribed in regulations made under subsection (1)﻿(l) are in addition to the provisions of sections 173 to 184.
 
@@ -54,4 +56,7 @@
 
 ## History
 
+- Section 172(1)﻿(m): replaced, on 7 June 2023, by section 52(1) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 172(1A): inserted, on 7 June 2023, by section 52(2) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 172(2): amended, on 7 June 2023, by section 52(3) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 172(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
