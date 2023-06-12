@@ -1,0 +1,3 @@
+# Health and Safety at Work (Health and Safety Representatives and Committees) Amendment Act 2023: long title
+
+The Parliament of New Zealand enacts as follows:
