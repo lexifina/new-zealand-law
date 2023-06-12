@@ -1,0 +1,16 @@
+# Section 49: Schedule 4, Part 6 amended
+
+- **(1)** In Schedule 4, Part 6, clauses 1, 2, and 3, replace clause 11 with clauses 11 and 11A.
+
+- **(2)** In Schedule 4, Part 6, clauses 4 and 5(a) and (b), replace clause 12 with clauses 12 and 12A.
+
+- **(3)** In Schedule 4, Part 6, replace clauses 11 to 13 with:
+
+| 11The applicable rate of youth payment or young parent payment in clause 1, 2, or 3 must be reduced by $1 for every $1 of the young person’s weekly income (excluding any 1 or more information share child support payments) that exceeds $258.08, but no amount of youth payment or young parent payment or incentive payment is payable if the young person’s weekly income (excluding any 1 or more information share child support payments) exceeds $308.08. |  |
+| --- | --- |
+| 11AIf, after complying with clause 11, an amount of youth payment or young parent payment or incentive payment is payable, the applicable rate of youth payment or young parent payment in clause 1, 2, or 3 must also be reduced by $1 for every $1 of any of the young person’s relevant weekly income (as defined in clause 11B). |  |
+| 11BIn clause 11A, the **young person’s relevant weekly income** means their weekly income—that is 1 or more information share child support payments; andthat exceeds $258.08 of their weekly income that is 1 or both of—any weekly income (excluding any 1 or more information share child support payments):any 1 or more information share child support payments. |  |
+| 12The applicable rate of youth payment or young parent payment in clause 4 or 5 must be reduced by 50 cents for every $1 of the combined weekly income of the young person and the young person’s spouse or partner (excluding any 1 or more information share child support payments) that exceeds $258.08, but no amount of youth payment or young parent payment or incentive payment is payable if that combined weekly income (excluding any 1 or more information share child support payments) exceeds $358.08. |  |
+| 12AIf, after complying with clause 12, an amount of youth payment or young parent payment or incentive payment is payable, the applicable rate of youth payment or young parent payment in clause 4 or 5 must also be reduced by 50 cents for every $1 of the relevant combined weekly income of the young person and the young person’s spouse or partner (as defined in clause 12B) that exceeds $258.08. |  |
+| 12BIn clause 12A, the **relevant combined weekly income of the young person and the young person’s spouse or partner** means their combined weekly income—that is 1 or more information share child support payments; andthat exceeds $258.08 of their combined weekly income that is 1 or both of—any weekly income (excluding any 1 or more information share child support payments):any 1 or more information share child support payments. |  |
+| 13For the purposes of clause 11, 11A, 12, or 12A and a rate of young parent payment, MSD may disregard up to $20 a week of the personal earnings of the young person (excluding any that are the young person’s weekly income that is 1 or more information share child support payments) used to meet the costs of childcare for any of the person’s dependent children (*see* clause 6). |  |
