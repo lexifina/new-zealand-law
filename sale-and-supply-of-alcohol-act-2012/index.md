@@ -391,6 +391,7 @@
 - [Section 233: Sales by unlicensed persons](sections/0233-sales-by-unlicensed-persons.md)
 - [Section 234: Allowing unlicensed premises to be used for sale of alcohol](sections/0234-allowing-unlicensed-premises-to-be-used-for-sale-of-alcohol.md)
 - [Section 235: Use of unlicensed premises as place of resort for consumption of alcohol](sections/0235-use-of-unlicensed-premises-as-place-of-resort-for-consumption-of-alcoh.md)
+- [Section 235A: Exemption to section 235 for certain race meetings](sections/0235a-exemption-to-section-235-for-certain-race-meetings.md)
 - [Section 236: People found on unlicensed premises kept as place of resort for consumption of alcohol](sections/0236-people-found-on-unlicensed-premises-kept-as-place-of-resort-for-consum.md)
 
 *Irresponsible promotion of alcohol*
