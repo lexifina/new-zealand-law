@@ -36,6 +36,8 @@ Social Security (Rates of Benefits and Allowances) Order (No 2) 2022
 
 Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28): clauses 4, 5, 6, 8
 
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): section 147
+
 Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38): sections 4–10, 16
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulation 87

@@ -12,7 +12,7 @@
 
   - **(c)** any non-assessable assets, if section 91 or 93 applies
 
-  **child** includes a still-born child as defined in section 2 of the Births, Deaths, Marriages, and Relationships Registration Act 1995
+  **child** includes a still-born child as defined in section 4 of the Births, Deaths, Marriages, and Relationships Registration Act 2021
 
   **non-assessable assets**, in relation to a deceased person, a spouse or partner, or the parents or any other person who was liable in law to maintain a deceased child on the date of death, are—
 
@@ -29,3 +29,7 @@
 - **(3)** In sections 91 and 93, the annual income of any person is that person’s estimated income for the 52-week period commencing on the day following the date of death of the deceased in respect of whom the application is made.
 
 - **(4)** This section is subject to section 94 (restrictions on payments).
+
+## History
+
+- Section 90(2) *child*: amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
