@@ -12,7 +12,7 @@
 
   - **(c)** the person has been registered as a result of an error and the Council is informed of or discovers the error.
 
-- **(2)** On the registration of the death of any person who is stated to be a veterinarian, or who is registered under this Act, every Registrar (within the meaning of section 2 of the Births, Deaths, Marriages, and Relationships Registration Act 1995)—
+- **(2)** On the registration of the death of any person who is stated to be a veterinarian, or who is registered under this Act, every Registrar (within the meaning of section 4 of the Births, Deaths, Marriages, and Relationships Registration Act 2021)—
 
   - **(a)** must notify the Council in writing of the death of the person and particulars of the date and place of death; and
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 17(2): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 17(2): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).

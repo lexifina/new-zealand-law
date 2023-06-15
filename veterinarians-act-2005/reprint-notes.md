@@ -23,6 +23,8 @@ See also PCO editorial conventions for consolidations.
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulations 30 to 35
 
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): section 147
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Privacy Act 2020 (2020 No 31): section 217
@@ -38,7 +40,5 @@ Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 Veterinarians Amendment Act 2012
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
-
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
 
 Veterinarians Amendment Act 2008
