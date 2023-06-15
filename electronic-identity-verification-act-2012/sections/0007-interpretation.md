@@ -44,7 +44,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** means any or all of the following:
 
-  - **(i)** adoption information, birth information, death information, marriage information, civil union information, and name change information under the Births, Deaths, Marriages, and Relationships Registration Act 1995:
+  - **(i)** adoption information, birth information, death information, marriage information, civil union information, and name change information under the Births, Deaths, Marriages, and Relationships Registration Act 2021:
 
   - **(ii)** citizenship information (within the meaning of section 26A(6) of the Citizenship Act 1977):
 
@@ -92,7 +92,7 @@ In this Act, unless the context otherwise requires,—
 
 **record of usage history** means the record that the chief executive is required to keep under section 44 about the usage history of each electronic identity credential and each electronic identity photograph
 
-**Registrar-General** has the meaning given to it by section 2 of the Births, Deaths, Marriages, and Relationships Registration Act 1995
+**Registrar-General** has the meaning given to it by section 4 of the Births, Deaths, Marriages, and Relationships Registration Act 2021
 
 **Service** means the Electronic Identity Verification Service described in section 55
 
@@ -142,10 +142,12 @@ In this Act, unless the context otherwise requires,—
 
 - Section 7 *conviction on indictment*: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 7 *electronic identity photograph*: inserted, on 16 December 2017, by section 28(1) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 7 *identity-related information* paragraph (a)﻿(i): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 7 *organisation* paragraph (a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 7 *personal information*: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 7 *Privacy Commissioner*: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 7 *record of usage history*: amended, on 16 December 2017, by section 28(2) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 7 *Registrar-General*: amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 7 *State services*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 7 *usage history* paragraph (a): amended, on 16 December 2017, by section 28(3) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 7 *usage history* paragraph (b): amended, on 16 December 2017, by section 28(3) of the Electronic Interactions Reform Act 2017 (2017 No 50).

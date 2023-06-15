@@ -1,6 +1,6 @@
 # Section 12: Exception to section 11 for certain individuals with new identity information
 
-- **(1)** Section 11 does not apply to an individual who is specified in subsection (2) for whom new identity information has been created under section 65 of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (which relates to the protection of certain witnesses, undercover police officers, and other protected persons).
+- **(1)** Section 11 does not apply to an individual who is specified in subsection (2) for whom new identity information has been created under sections 75 and 76 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (which relates to the protection of certain witnesses, undercover police officers, and other protected persons).
 
 - **(2)** An individual referred to in subsection (1) (a **specified individual**) is—
 
@@ -32,9 +32,10 @@
 
   **intelligence and security agency** has the meaning given to it by section 4 of the Intelligence and Security Act 2017
 
-  **undercover Police officer** has the meaning given to it by section 65(5) of the Births, Deaths, Marriages, and Relationships Registration Act 1995.
+  **undercover Police officer** has the meaning given to it by section 75(2) of the Births, Deaths, Marriages, and Relationships Registration Act 2021.
 
 ## History
 
+- Section 12(1): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 12(2): replaced, on 28 September 2017, by section 262(1) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 12(9): replaced, on 28 September 2017, by section 262(2) of the Intelligence and Security Act 2017 (2017 No 10).
