@@ -1,8 +1,8 @@
 # Section 5: Certificates for persons adopted before commencement of Act
 
-- **(1)** The Registrar-General shall inform every applicant to whom this subsection is applied by section 4(1)﻿(b) of the existence, effect, and date of expiry of the endorsements concerned, and, notwithstanding section 63 of the Births, Deaths, Marriages, and Relationships Registration Act 1995, shall send the applicant an original birth certificate from which there have been removed all details relating to the applicant's birth parents, and every reference to any surname registered for the applicant.
+- **(1)** The Registrar-General shall inform every applicant to whom this subsection is applied by section 4(1)﻿(b) of the existence, effect, and date of expiry of the endorsements concerned, and, notwithstanding section 83 of the Births, Deaths, Marriages, and Relationships Registration Act 2021, shall send the applicant an original birth certificate from which there have been removed all details relating to the applicant's birth parents, and every reference to any surname registered for the applicant.
 
-- **(2)** Notwithstanding section 63 of the Births, Deaths, Marriages, and Relationships Registration Act 1995, but subject to subsection (3), the following provisions shall apply to every application under section 4(1) made by an applicant to whom this subsection is applied by section 4(1)﻿(c):
+- **(2)** Notwithstanding section 83 of the Births, Deaths, Marriages, and Relationships Registration Act 2021, but subject to subsection (3), the following provisions shall apply to every application under section 4(1) made by an applicant to whom this subsection is applied by section 4(1)﻿(c):
 
   - **(a)** the Registrar-General shall notify the applicant in writing,—
 
@@ -36,8 +36,8 @@
 
 ## History
 
-- Section 5(1): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 5(1): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 5(1): amended, on 1 September 1995, by section 95 of the Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).
-- Section 5(2): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 5(2): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 5(2)﻿(d): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 5(4): added, on 1 September 1995, by section 95 of the Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).

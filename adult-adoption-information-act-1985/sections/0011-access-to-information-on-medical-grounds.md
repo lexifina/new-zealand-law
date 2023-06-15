@@ -22,7 +22,7 @@
 
 - **(4)** A social worker may produce a notice under subsection (2) or subsection (3)—
 
-  - **(a)** to the Registrar-General; and in that case, notwithstanding section 63 of the Births, Deaths, Marriages, and Relationships Registration Act 1995, the social worker shall be entitled to obtain an original birth certificate of the adopted person concerned:
+  - **(a)** to the Registrar-General; and in that case, notwithstanding section 83 of the Births, Deaths, Marriages, and Relationships Registration Act 2021, the social worker shall be entitled to obtain an original birth certificate of the adopted person concerned:
 
   - **(b)** to the Registrar of the court where the court file relating to the adoption concerned is held; and in that case the social worker shall be entitled to search, inspect, and take a copy of any document on the file concerned.
 
@@ -35,5 +35,4 @@
 - Section 11(1) *doctor*: substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 11(2): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 11(3): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 11(4)﻿(a): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 11(4)﻿(a): amended, on 1 September 1995, by section 95 of the Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).
+- Section 11(4)﻿(a): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57)

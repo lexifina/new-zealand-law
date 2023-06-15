@@ -1,6 +1,6 @@
 # Section 6: Certificates for persons adopted after commencement of Act
 
-Notwithstanding section 63 of the Births, Deaths, Marriages, and Relationships Registration Act 1995, the following provisions shall apply to every application under section 4(1) by an applicant to whom this section is applied by section 4(1)﻿(d):
+Notwithstanding section 83 of the Births, Deaths, Marriages, and Relationships Registration Act 2021, the following provisions shall apply to every application under section 4(1) by an applicant to whom this section is applied by section 4(1)﻿(d):
 
 - **(a)** the Registrar-General shall notify the applicant in writing—
 
@@ -30,4 +30,4 @@ as the case requires; and the applicant shall be entitled to uplift it at any re
 
 ## History
 
-- Section 6: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 6: amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
