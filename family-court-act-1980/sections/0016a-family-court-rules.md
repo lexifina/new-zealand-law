@@ -28,7 +28,7 @@
 
   - **(a)** the Adoption Act 1955:
 
-  - **(b)** the Births, Deaths, Marriages, and Relationships Registration Act 1995:
+  - **(b)** the Births, Deaths, Marriages, and Relationships Registration Act 2021:
 
   - **(c)** the Child Support Act 1991:
 
@@ -71,6 +71,7 @@
 - Section 16A(2)﻿(b): repealed, on 18 May 2009, by section 8 of the Family Courts Amendment Act 2008 (2008 No 78).
 - Section 16A(2)﻿(g): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 16A(2)﻿(i): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 16A(4)﻿(b): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 16A(4)﻿(b): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 16A(4)﻿(d): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 16A(4)﻿(da): inserted, on 26 April 2005, by section 46 of the Civil Union Act 2004 (2004 No 102).
