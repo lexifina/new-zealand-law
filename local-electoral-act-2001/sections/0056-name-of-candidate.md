@@ -4,7 +4,7 @@ An electoral officer must not accept the nomination of a candidate if the electo
 
 - **(a)** the name under which the candidate's birth was registered; or
 
-- **(b)** the name which the candidate adopted by deed poll or by statutory declaration under Part 3 of the Births, Deaths, Marriages, and Relationships Registration Act 1995, at least 6 months before nomination day; or
+- **(b)** the name registered for the candidate under subpart 6 of Part 2 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 at least 6 months before nomination day; or
 
 - **(c)** the name by which the candidate was commonly known during the 6 months before nomination day, not being a name that—
 
@@ -18,5 +18,5 @@ An electoral officer must not accept the nomination of a candidate if the electo
 
 ## History
 
-- Section 56(b): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 56(b): replaced, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 56(c)﻿(iii): substituted, on 25 December 2002, by section 20 of the Local Electoral Amendment Act 2002 (2002 No 85).

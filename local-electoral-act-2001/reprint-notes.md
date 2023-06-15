@@ -30,6 +30,8 @@ Local Electoral (Advertising) Amendment Act 2022
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): section 147
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021
@@ -61,8 +63,6 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 Electoral (Administration) Amendment Act 2011 (2011 No 57): section 58
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): section 113(1)
-
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
 
 Local Electoral Amendment Act 2006
 
