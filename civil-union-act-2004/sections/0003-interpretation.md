@@ -16,9 +16,9 @@ In this Act, unless the context otherwise requires,—
 
 **prohibited degrees of civil union** means the degrees of relationship set out in Schedule 2
 
-**Registrar** and **Registrar-General** have the meanings given in section 2 of the Births, Deaths, Marriages, and Relationships Registration Act 1995.
+**Registrar** and **Registrar-General** have the meanings given in section 4 of the Births, Deaths, Marriages, and Relationships Registration Act 2021.
 
 ## History
 
 - Section 3 *guardian*: amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
-- Section 3 *Registrar* and *Registrar-General*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 3 *Registrar* and *Registrar-General*: amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).

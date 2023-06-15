@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): section 147
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22):

@@ -10,7 +10,7 @@
 
 - **(2)** A civil union may be solemnised by a Registrar or, if a Registrar has issued a licence, by a civil union celebrant or an exempt body.
 
-- **(3)** After a civil union is solemnised, it is registered as a civil union under Part 7A of the Births, Deaths, Marriages, and Relationships Registration Act 1995.
+- **(3)** After a civil union is solemnised, it is registered as a civil union under subpart 5 of Part 2 of the Births, Deaths, Marriages, and Relationships Registration Act 2021.
 
 - **(4)** The dissolution of a civil union is governed by the Family Proceedings Act 1980.
 
@@ -19,4 +19,4 @@
 
 ## History
 
-- Section 4(3): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 4(3): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).

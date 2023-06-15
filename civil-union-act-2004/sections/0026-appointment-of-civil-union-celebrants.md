@@ -6,7 +6,7 @@
 
   - **(a)** the person is of good character; and
 
-  - **(b)** the person will conscientiously perform the duties of a civil union celebrant under this Act and under the Births, Deaths, Marriages, and Relationships Registration Act 1995; and
+  - **(b)** the person will conscientiously perform the duties of a civil union celebrant under this Act and under the Births, Deaths, Marriages, and Relationships Registration Act 2021; and
 
   - **(c)** it is in the interests of the public generally, or of a particular community (whether defined by geography, interest, belief, or some other factor) that the person be appointed as a civil union celebrant.
 
@@ -16,4 +16,5 @@
 
 ## History
 
+- Section 26(2)﻿(b): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 26(2)﻿(b): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
