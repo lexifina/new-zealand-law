@@ -6,7 +6,7 @@ A registrar of a court in New Zealand who knows that a person convicted in the c
 
 - **(b)** an offence against—
 
-  - **(i)** the Births, Deaths, Marriages, and Relationships Registration Act 1995; or
+  - **(i)** the Births, Deaths, Marriages, and Relationships Registration Act 2021; or
 
   - **(ii)** the Burial and Cremation Act 1964; or
 
@@ -32,6 +32,7 @@ A registrar of a court in New Zealand who knows that a person convicted in the c
 
 ## History
 
+- Section 67(b)﻿(i): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 67(b)﻿(i): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 67(b)﻿(iv): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
 - Section 67(b)﻿(vii): amended, on 1 November 2008, by section 92 of the Human Tissue Act 2008 (2008 No 28).

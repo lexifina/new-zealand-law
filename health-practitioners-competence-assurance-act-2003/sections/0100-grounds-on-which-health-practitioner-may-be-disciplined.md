@@ -20,7 +20,7 @@
 
   - **(a)** is for an offence against—
 
-    - **(i)** the Births, Deaths, Marriages, and Relationships Registration Act 1995; or
+    - **(i)** the Births, Deaths, Marriages, and Relationships Registration Act 2021; or
 
     - **(ii)** the Burial and Cremation Act 1964; or
 
@@ -54,6 +54,7 @@
 
 ## History
 
+- Section 100(2)﻿(a)﻿(i): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 100(2)﻿(a)﻿(i): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 100(2)﻿(a)﻿(iv): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
 - Section 100(2)﻿(a)﻿(vii): amended, on 1 November 2008, pursuant to section 92 of the Human Tissue Act 2008 (2008 No 28).
