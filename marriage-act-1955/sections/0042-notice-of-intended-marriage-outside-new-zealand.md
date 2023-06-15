@@ -12,7 +12,7 @@
 
 - **(2A)** The information in subsection (2) may be verified—
 
-  - **(a)** electronically in a manner specified by the Registrar-General (*see also* section 82A of the Births, Deaths, Marriages, and Relationships Registration Act 1995); or
+  - **(a)** electronically in a manner specified by the Registrar-General (*see also* section 128 of the Births, Deaths, Marriages, and Relationships Registration Act 2021); or
 
   - **(b)** by the person giving notice appearing personally before the Registrar and making a statutory declaration.
 
@@ -27,5 +27,6 @@
 - Section 42(1): amended, on 16 December 2017, by section 23(1) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 42(2): replaced, on 16 December 2017, by section 23(2) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 42(2A): inserted, on 16 December 2017, by section 23(2) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 42(2A)﻿(a): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 42(3): amended, on 14 August 2018, by section 9 of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 42(3): amended, on 1 January 1971, by section 6 of the Age of Majority Act 1970 (1970 No 137).

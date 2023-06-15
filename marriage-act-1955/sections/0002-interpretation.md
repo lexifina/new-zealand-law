@@ -18,7 +18,7 @@
 
   - **(b)** in the case only of a marriage solemnised before 1 September 1995, is a person duly authorised to solemnise it.
 
-- **(2)** In this Act, unless the context otherwise requires, the terms **Registrar-General**, **Deputy Registrar-General**, and **Registrar** have the meanings assigned to them by section 2 of the Births, Deaths, Marriages, and Relationships Registration Act 1995.
+- **(2)** In this Act, unless the context otherwise requires, the terms **Registrar-General**, **Deputy Registrar-General**, and **Registrar** have the meanings assigned to them by section 4 of the Births, Deaths, Marriages, and Relationships Registration Act 2021.
 
 ## History
 
@@ -27,4 +27,4 @@
 - Section 2(1) *Minister*: inserted, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2(1) *minor*: repealed, on 14 August 2018, by section 4 of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 2(1) *service marriage* paragraph (b): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 2(2): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2(2): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).

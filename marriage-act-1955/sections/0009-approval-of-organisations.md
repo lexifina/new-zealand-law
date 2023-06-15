@@ -12,7 +12,7 @@
 
   - **(a)** signed by the persons specified in subsection (2B), each of whom must state his or her age and address; or
 
-  - **(b)** approved electronically by, or on behalf of, the persons specified in subsection (2B) in a manner specified by the Registrar-General (*see also* section 82A of the Births, Deaths, Marriages, and Relationships Registration Act 1995).
+  - **(b)** approved electronically by, or on behalf of, the persons specified in subsection (2B) in a manner specified by the Registrar-General (*see also* section 128 of the Births, Deaths, Marriages, and Relationships Registration Act 2021).
 
 - **(2B)** The persons are—
 
@@ -20,7 +20,7 @@
 
   - **(b)** in the case of an organisation whose constitution or tenets do not recognise a chief office bearer, at least 10 members of the organisation who are of or over the age of 18.
 
-- **(3)** Another person must verify, either electronically in a manner specified by the Registrar-General or by statutory declaration, that the signatories to a statement signed under subsection (2A)﻿(a) are who they claim to be and are members of the organisation (*see also* section 82A of the Births, Deaths, Marriages, and Relationships Registration Act 1995).
+- **(3)** Another person must verify, either electronically in a manner specified by the Registrar-General or by statutory declaration, that the signatories to a statement signed under subsection (2A)﻿(a) are who they claim to be and are members of the organisation (*see also* section 128 of the Births, Deaths, Marriages, and Relationships Registration Act 2021).
 
 - **(4)** If the Registrar-General is satisfied that the principal object or one of the principal objects of the organisation is to uphold or promote religious beliefs or philosophical or humanitarian convictions, he or she may by notice in the *Gazette* declare the organisation to be an approved organisation.
 
@@ -73,8 +73,10 @@
 - Section 9: replaced, on 1 January 1977, by section 3(1) of the Marriage Amendment Act 1976 (1976 No 8).
 - Section 9(2): replaced, on 16 December 2017, by section 19 of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 9(2A): inserted, on 16 December 2017, by section 19 of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 9(2A)﻿(b): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 9(2B): inserted, on 16 December 2017, by section 19 of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 9(3): replaced, on 16 December 2017, by section 19 of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 9(3): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 9(4): replaced, on 6 November 1986, by section 2(1) of the Marriage Amendment Act 1986 (1986 No 97).
 - Section 9(4A): inserted, on 6 November 1986, by section 2(1) of the Marriage Amendment Act 1986 (1986 No 97).
 - Section 9(4A): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
