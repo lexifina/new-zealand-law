@@ -48,7 +48,7 @@
 
     - **(ii)** New Zealand and the sending State have mutually determined, under an agreement between them, that the person is not to be regarded as a member of a visiting force
 
-  **Registrar** has the same meaning as in section 2 of the Births, Deaths, Marriages, and Relationships Registration Act 1995
+  **Registrar** has the same meaning as in section 4 of the Births, Deaths, Marriages, and Relationships Registration Act 2021
 
   **sending State**, in relation to a visiting force, means the State to which the visiting force belongs
 
@@ -78,4 +78,4 @@
 
 - Section 4(1) *associate coroner*: inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 4(1) *coroner*: inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
-- Section 4(1) *Registrar*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 4(1) *Registrar*: amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
