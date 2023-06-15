@@ -1,27 +1,17 @@
 # Births, Deaths, and Marriages Registration Amendment Act 1997: reprint notes
 
-### Contents
-
-- **(1)** General
-
-- **(2)** About this eprint
-
-- **(3)** List of amendments incorporated in this eprint (most recent first)
-
-### Notes
+### Consolidation notes
 
 ### 1: General
 
-This is an eprint of the Births, Deaths, and Marriages Registration Amendment Act 1997.
-It incorporates all the amendments to the Act as at 24 January 2009.
-The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a consolidation of the Births, Deaths, and Marriages Registration Amendment Act 1997 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2: About this eprint
+### 2: About this consolidation
 
-This eprint has not been officialised.
-For more information about officialisation, please see Making online legislation official under Status of legislation on this site in the About section of this website.
+This consolidation is not an official version of the legislation under section 78 of the Legislation Act 2019.
 
-### 3: List of amendments incorporated in this eprint(most recent first)
+### 3: Amendments incorporated in this consolidation
 
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): section 146
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
