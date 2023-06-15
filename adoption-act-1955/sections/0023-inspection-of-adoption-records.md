@@ -4,7 +4,7 @@
 
 - **(2)** Adoption records are open to inspection by—
 
-  - **(a)** any Registrar (as defined in section 2 of the Births, Deaths, Marriages, and Relationships Registration Act 1995) or marriage celebrant under the Marriage Act 1955 for the purpose of investigating forbidden degrees of relationship under the Marriage Act 1955; and
+  - **(a)** any Registrar (as defined in section 4 of the Births, Deaths, Marriages, and Relationships Registration Act 2021) or marriage celebrant under the Marriage Act 1955 for the purpose of investigating forbidden degrees of relationship under the Marriage Act 1955; and
 
   - **(b)** any Registrar (as so defined) or civil union celebrant under the Civil Union Act 2004 for the purpose of investigating prohibited degrees of civil union under the Civil Union Act 2004.
 
@@ -26,7 +26,7 @@
 
 - Section 23: replaced, on 1 March 1986, by section 15 of the Adult Adoption Information Act 1985 (1985 No 127).
 - Section 23(2): replaced, on 26 April 2005, by section 40(2) of the Civil Union Act 2004 (2004 No 102).
-- Section 23(2)﻿(a): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 23(2)﻿(a): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 23(2A): inserted, on 15 November 2000, by section 3(1) of the Adoption Amendment Act 2000 (2000 No 49).
 - Section 23(3)﻿(a): amended, on 15 November 2000, by section 3(2) of the Adoption Amendment Act 2000 (2000 No 49).
 - Section 23(3)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
