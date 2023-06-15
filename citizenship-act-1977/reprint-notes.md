@@ -23,6 +23,8 @@ See also PCO editorial conventions for consolidations.
 
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): section 147
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Public Service Act 2020 (2020 No 40): section 135
@@ -39,8 +41,6 @@ Identity Information Confirmation Act 2012 (2012 No 124): section 22
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Immigration Act 2009 (2009 No 51): section 406(1)
-
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
 
 Overseas Investment Act 2005 (2005 No 82): section 75
 

@@ -5,15 +5,15 @@
 | *Agency* |  | *Purpose* |
 | --- | --- | --- |
 | Department of Internal Affairs |  | To verify whether a person is eligible to hold a New Zealand passport |
-| Registrar-General appointed under section 79(1) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 |  | For the Registrar-General to be satisfied whether or not a person is a New Zealand citizen |
+| Registrar-General appointed under section 124(1) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 |  | For the Registrar-General to be satisfied whether or not a person is a New Zealand citizen |
 | Department of Inland Revenue |  | To verify the identity of a person to establish—athe tax file number of the person:bthe details of an applicant for child support |
 | Department of Labour |  | To verify—aa person's citizenship status:ba person's entitlement to reside in New Zealand |
 | Ministry of Social Development |  | To—averify a person's eligibility or continuing eligibility for benefits, war pensions, grants, loans, or allowances:bverify a person's eligibility or continuing eligibility for a community services card |
 | Ministry of Education |  | To verify and update student information on the National Student Index |
 
-> Schedule 4: amended, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).
+> Schedule 4: amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
-> Schedule 4: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+> Schedule 4: amended, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).
 
 > Schedule 4: amended, on 21 April 2005, by section 15 of the Citizenship Amendment Act 2005 (2005 No 43).
 
