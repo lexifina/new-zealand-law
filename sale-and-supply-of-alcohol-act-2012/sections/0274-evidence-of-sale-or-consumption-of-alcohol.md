@@ -12,8 +12,12 @@
 
   - **(b)** the age of any person may be proved by the production of—
 
-    - **(i)** a birth certificate (within the meaning of section 2 of the Births, Deaths, Marriages, and Relationships Registration Act 1995) relating to the person; or
+    - **(i)** a birth certificate (within the meaning of section 4 of the Births, Deaths, Marriages, and Relationships Registration Act 2021) relating to the person; or
 
     - **(ii)** an approved evidence of age document; or
 
     - **(iii)** a passport relating to the person.
+
+## History
+
+- Section 274(4)﻿(b)﻿(i): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
