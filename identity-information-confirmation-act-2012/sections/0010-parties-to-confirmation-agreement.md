@@ -14,7 +14,7 @@
 
 - **(2)** For the purposes of subsection (1), a confirmation agreement must be entered into by—
 
-  - **(a)** the Registrar-General, if the agreement relates to identity information checks against any recorded information under the Births, Deaths, Marriages, and Relationships Registration Act 1995:
+  - **(a)** the Registrar-General, if the agreement relates to identity information checks against any recorded information under the Births, Deaths, Marriages, and Relationships Registration Act 2021:
 
   - **(b)** the chief executive, if the agreement relates to identity information checks against any recorded information under either or both of the Citizenship Act 1977 and the Passports Act 1992.
 
@@ -23,3 +23,7 @@
   - **(a)** have the sole discretion to decide whether to enter into a confirmation agreement with an agency or intermediary; and
 
   - **(b)** may decide not to do so if either or both of them, as the case may be, are not satisfied in accordance with subsection (1).
+
+## History
+
+- Section 10(2)﻿(a): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).

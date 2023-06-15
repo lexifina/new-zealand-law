@@ -10,7 +10,7 @@
 
 - **(5)** However, subsection (4) does not limit or prevent the disclosure of—
 
-  - **(a)** information, under section 78K of the Births, Deaths, Marriages, and Relationships Registration Act 1995, that the individual is dead or that name change information exists in relation to the individual:
+  - **(a)** information, under section 117 of the Births, Deaths, Marriages, and Relationships Registration Act 2021, that the individual is dead or that name change information exists in relation to the individual:
 
   - **(b)** any information about the status of any other recorded information in relation to the individual (for example, whether a passport has been cancelled).
 
@@ -31,3 +31,7 @@
 > The name Michele is treated as consistent with the name Michèle despite the accent written above the first letter e in the latter.
 >
 > The name Steel-Baker is treated as consistent with the name Steel Baker despite the absence of the hyphen in the latter.
+
+## History
+
+- Section 9(5)﻿(a): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).

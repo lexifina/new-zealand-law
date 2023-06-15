@@ -6,10 +6,14 @@
 
   - **(a)** this Act:
 
-  - **(b)** the Births, Deaths, Marriages, and Relationships Registration Act 1995:
+  - **(b)** the Births, Deaths, Marriages, and Relationships Registration Act 2021:
 
   - **(c)** the Citizenship Act 1977:
 
   - **(d)** the Passports Act 1992.
 
 - **(3)** A person is not exempted from liability under subsection (1) for any act or omission to act that constitutes bad faith or gross negligence on the part of that person.
+
+## History
+
+- Section 20(2)﻿(b): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).

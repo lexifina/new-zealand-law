@@ -18,7 +18,7 @@ In this Act, unless the context otherwise requires,—
 
 **applicable database** means any file, register, device, or computer system in or on which information is recorded under each of the following:
 
-- **(a)** the Births, Deaths, Marriages, and Relationships Registration Act 1995:
+- **(a)** the Births, Deaths, Marriages, and Relationships Registration Act 2021:
 
 - **(b)** the Citizenship Act 1977:
 
@@ -58,7 +58,7 @@ In this Act, unless the context otherwise requires,—
 
 **recorded information** means information that is recorded in or on any or all of the applicable databases
 
-**Registrar-General** has the meaning given to it in section 2 of the Births, Deaths, Marriages, and Relationships Registration Act 1995
+**Registrar-General** has the meaning given to it in section 4 of the Births, Deaths, Marriages, and Relationships Registration Act 2021
 
 **responsible officials** means either or both of the following (as the case may be):
 
@@ -68,4 +68,6 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 5 *applicable-database* paragraph (a): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 5 *Privacy Commissioner*: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
+- Section 5 *Registrar-General*: amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
