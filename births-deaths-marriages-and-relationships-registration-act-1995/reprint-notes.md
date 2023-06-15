@@ -27,6 +27,8 @@ Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): section 146
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Public Service Act 2020 (2020 No 40): section 135
