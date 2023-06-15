@@ -96,9 +96,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** includes a successor provider
 
-**Registrar-General** means the person for the time being appointed to that office under section 79(1) of the Births, Deaths, Marriages, and Relationships Registration Act 1995
+**Registrar-General** means the person for the time being appointed to that office under section 124(1) of the Births, Deaths, Marriages, and Relationships Registration Act 2021
 
-**still-born child** has the meaning given to it by section 2 of the Births, Deaths, Marriages, and Relationships Registration Act 1995
+**still-born child** has the meaning given to it by section 4 of the Births, Deaths, Marriages, and Relationships Registration Act 2021
 
 **successor provider** means the successor, receiver, or liquidator of any provider or successor provider
 
@@ -109,5 +109,5 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 5 *Customs officer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
-- Section 5 *Registrar-General*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 5 *still-born child*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 5 *Registrar-General*: amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Section 5 *still-born child*: amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).

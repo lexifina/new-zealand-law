@@ -23,6 +23,8 @@ See also PCO editorial conventions for consolidations.
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): section 147
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Privacy Act 2020 (2020 No 31): section 217
@@ -36,8 +38,6 @@ Search and Surveillance Act 2012 (2012 No 24): section 257
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Human Assisted Reproductive Technology (Storage) Amendment Act 2010
-
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
 
 Human Tissue Act 2008 (2008 No 28): section 91(2)
 
