@@ -74,7 +74,7 @@
 
   **referendum roll** means the list of electors described in section 21(1)
 
-  **Registrar of Births and Deaths** means a registrar within the meaning of the Births, Deaths, Marriages, and Relationships Registration Act 1995
+  **Registrar of Births and Deaths** means a registrar within the meaning of the Births, Deaths, Marriages, and Relationships Registration Act 2021
 
   **Registrar of the court** means the Registrar of the High Court in Wellington
 
@@ -129,6 +129,7 @@
 - Section 3(1) *electoral roll* paragraph (a): amended, on 21 March 2017, by section 114 of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 3(1) *electoral roll* paragraph (b): amended, on 25 March 2014, by section 49 of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 3(1) *Registrar*: repealed, on 21 March 2017, by section 114 of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 3(1) *Registrar of Births and Deaths*: amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 3(1) *Registrar of Births and Deaths*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 3(1) *roll identifier number*: amended, on 1 July 2012, by section 60(4) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 3(1) *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
