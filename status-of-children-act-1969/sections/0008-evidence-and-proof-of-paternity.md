@@ -2,11 +2,11 @@
 
 - **(1)** If, pursuant to—
 
-  - **(a)** any provision of the Births, Deaths, Marriages, and Relationships Registration Act 1995 or the corresponding provision of any former Act (within the meaning of that Act); or
+  - **(a)** any provision of the Births, Deaths, Marriages, and Relationships Registration Act 2021 or the corresponding provision of any former Act (as defined in Schedule 1 of that Act); or
 
   - **(b)** any provision of any law of any country to which section 141, or any of sections 145 to 149 of the Evidence Act 2006 applies,—
 
-  the name of the father of the child to whom an entry relates has been entered (whether before or after the commencement of this Act) in the Register of Births, or, in the case of any country to which section 141, or any of sections 145 to 149 of the Evidence Act 2006 applies, in a register of that country relating to births, a certified copy of the entry made or given and purporting to be signed or sealed in accordance with that Act or that law shall be prima facie evidence that the person named as the father is the father of the child.
+  the name of the father of the child to whom an entry relates has been entered (whether before or after the commencement of this Act) in the child’s birth record, or, in the case of any country to which section 141, or any of sections 145 to 149 of the Evidence Act 2006 applies, in a register of that country relating to births, a certified copy of the entry made or given and purporting to be signed or sealed in accordance with that Act or that law shall be prima facie evidence that the person named as the father is the father of the child.
 
 - **(2)** Any instrument signed by the mother of a child and by any person acknowledging that he is the father of the child shall, if executed as a deed or by each of those persons in the presence of a solicitor, be prima facie evidence that the person named as the father is the father of the child.
 
@@ -24,8 +24,10 @@
 ## History
 
 - Section 8(1): replaced, on 19 March 1990, by section 2 of the Status of Children Amendment Act 1990 (1990 No 15).
+- Section 8(1): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 8(1): amended, on 1 August 2007, by section 216 of the Evidence Act 2006 (2006 No 69).
 - Section 8(1)﻿(a): replaced, on 1 September 1995, by section 95 of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16).
+- Section 8(1)﻿(a): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 8(1)﻿(a): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 8(1)﻿(b): amended, on 1 August 2007, by section 216 of the Evidence Act 2006 (2006 No 69).
 - Section 8(3): amended, on 1 January 1981 (applying for the purposes of any proceeding commenced on or after 1 January 1981, but shall not apply for the purposes of any proceeding commenced before that date or any appeal, review, or other proceeding relating to the determination of any such proceeding), by section 25 of the Evidence Amendment Act (No 2) 1980 (1980 No 27).
