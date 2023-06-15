@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): section 147
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Privacy Act 2020 (2020 No 31): section 217
@@ -49,15 +51,11 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Policing Act 2008 (2008 No 72): sections 123(2), 130(1)
 
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
-
 Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98): section 81
 
 Sentencing Amendment Act 2007 (2007 No 27): section 58
 
 Crimes Amendment Act 2005 (2005 No 41): section 10
-
-Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 
 Corrections Act 2004 (2004 No 50): section 206
 
