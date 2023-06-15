@@ -4,8 +4,6 @@
 
   - **(ba)** providing for cardholders' photographs to be affixed to or imaged into a category of entitlement cards and prescribing procedures, requirements, and other matters in relation to those photographs:
 
-  .
-
 - **(2)** Section 132A(2) is amended by omitting a magnetic stripe on them, and substituting all or any of a magnetic stripe or a barcode on them, or a microchip embedded in them,.
 
 - **(3)** Section 132A is amended by adding the following subsections:
