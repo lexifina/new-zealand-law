@@ -25,6 +25,8 @@ Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
 Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10): sections 234–244
 
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): section 147
+
 Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 
 Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19):
@@ -93,8 +95,6 @@ Limitation Act 2010 (2010 No 110): section 58
 Child Support Amendment Act 2008
 
 Policing Act 2008 (2008 No 72): section 130(1)
-
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 

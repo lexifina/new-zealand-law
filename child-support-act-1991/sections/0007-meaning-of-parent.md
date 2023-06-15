@@ -2,7 +2,7 @@
 
 - **(1)** For the purposes of this Act, a person is a **parent** of a child if—
 
-  - **(a)** the person's name is entered in the Register of Births pursuant to the Births, Deaths, Marriages, and Relationships Registration Act 1995, or is entered in a register of births or parentage information kept under the law of any overseas jurisdiction, as a parent of the child; or
+  - **(a)** the person's name is entered in the child’s birth record under the Births, Deaths, Marriages, and Relationships Registration Act 2021, or is entered in a register of births or parentage information kept under the law of any overseas jurisdiction, as a parent of the child; or
 
   - **(b)** the person is or was a party to a legal marriage and the child was conceived by or born to the person, or the other party to the marriage, during the legal marriage; or
 
@@ -42,7 +42,7 @@
 
 ## History
 
-- Section 7(1)﻿(a): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 7(1)﻿(a): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 7(1)﻿(a): amended, on 26 September 2006, by section 5(1) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 7(1)﻿(d): amended, on 26 September 2006, by section 5(1) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 7(1)﻿(e): amended, on 26 September 2006, by section 5(2) of the Child Support Amendment Act 2006 (2006 No 42).
