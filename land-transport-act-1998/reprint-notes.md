@@ -38,6 +38,8 @@ Part 1
 Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2):
 Part 1
 
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): section 147
+
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulation 91
 
 Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9):
