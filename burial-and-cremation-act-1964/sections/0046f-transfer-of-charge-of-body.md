@@ -4,7 +4,7 @@
 
   - **(a)** gives the other person a certificate of cause of death or coroner's authorisation; and
 
-  - **(b)** gets from the other person a notice, in the standard form, taking responsibility for notifying a Registrar under section 42 of the Births, Deaths, Marriages, and Relationships Registration Act 1995 of the death of the person whose body it is, and (except where the body is being removed by the other person for anatomical examination under the Human Tissue Act 2008)—
+  - **(b)** gets from the other person a notice taking responsibility for notifying a Registrar under section 40 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 of the death of the person whose body it is, and (except where the body is being removed by the other person for anatomical examination under the Human Tissue Act 2008)—
 
     - **(i)** taking responsibility for disposing of the body; and
 
@@ -26,12 +26,14 @@
 
 - **(4)** A person must not take charge of a body for anatomical examination under the Human Tissue Act 2008, or removal from New Zealand for disposal outside New Zealand, without first obtaining a certificate of cause of death or coroner's authorisation.
 
-- **(5)** In this section, **standard form** has the same meaning as in section 2 of the Births, Deaths, Marriages, and Relationships Registration Act 1995.
+- **(5)** A notice under subsection (1)﻿(b) must be provided in accordance with any directions issued by the Registrar-General under the Births, Deaths, Marriages, and Relationships Registration Act 2021.
 
 ## History
 
 - Section 46F: inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 46F(1)﻿(a): amended, on 31 January 2018, by section 9 of the Burial and Cremation Amendment Act 2016 (2016 No 74).
+- Section 46F(1)﻿(b): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 46F(2)﻿(b)﻿(i): amended, on 24 January 2009, by section 130(2) of the Policing Act 2008 (2008 No 72).
 - Section 46F(3): amended, on 31 January 2018, by section 9 of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 46F(4): amended, on 31 January 2018, by section 9 of the Burial and Cremation Amendment Act 2016 (2016 No 74).
+- Section 46F(5): replaced, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).

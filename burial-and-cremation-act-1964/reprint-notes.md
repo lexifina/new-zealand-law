@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): section 147
+
 Coroners Amendment Act 2023 (2023 No 8): section 36
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)

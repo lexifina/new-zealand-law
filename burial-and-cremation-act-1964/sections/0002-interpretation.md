@@ -26,7 +26,7 @@
 
   **crematorium** means appliances and machinery and furnaces for effecting cremation, and includes any building in which any such appliances, machinery, or furnaces are fixed
 
-  **dead foetus** has the meaning given to it in section 2 of the Births, Deaths, Marriages, and Relationships Registration Act 1995
+  **dead foetus** has the meaning given to it in section 4 of the Births, Deaths, Marriages, and Relationships Registration Act 2021
 
   **denominational burial ground** means any land, outside the boundaries of a cemetery, held, purchased, acquired, set apart, or dedicated, under the provisions of any Act or before the commencement of this Act, for the burial of the dead belonging to 1 or more religious denominations
 
@@ -78,7 +78,7 @@
 
   **specified not-for-profit entity** has the same meaning as in section 46 of the Financial Reporting Act 2013
 
-  **stillborn child** has the same meaning as in section 2 of the Births, Deaths, Marriages, and Relationships Registration Act 1995
+  **stillborn child** has the same meaning as in section 4 of the Births, Deaths, Marriages, and Relationships Registration Act 2021
 
   **tablet** includes a plaque
 
@@ -98,6 +98,7 @@
 - Section 2(1) *coroner's authorisation*: inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2(1) *corporation*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *dead foetus*: inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2(1) *dead foetus*: amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 2(1) *disposal*: inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2(1) *doctor*: repealed, on 31 January 2018, by section 4(1) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 2(1) *doctor's certificate*: repealed, on 31 January 2018, by section 4(1) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
@@ -116,5 +117,5 @@
 - Section 2(1) *registered bank*: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 2(1) *specified not-for-profit entity*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *stillborn child*: substituted, on 28 July 1997, by section 2 of the Burial and Cremation Amendment Act 1997 (1997 No 36).
-- Section 2(1) *stillborn child*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2(1) *stillborn child*: amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 2(1) *unavailable*: added, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
