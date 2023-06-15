@@ -25,6 +25,8 @@ Coroners Amendment Act 2023
 
 Coroners (Coronial Cap) Amendment Act 2022
 
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): section 147
+
 COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42):
 Schedule 6 Part 1
 
@@ -64,8 +66,6 @@ Coroners Amendment Act 2010
 Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5): section 15(2)
 
 Policing Act 2008 (2008 No 72): section 130(1)
-
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
 
 Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
 

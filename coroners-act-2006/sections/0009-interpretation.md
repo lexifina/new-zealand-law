@@ -24,7 +24,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** discovered in such circumstances or such a state that it is probable that the person is dead; and
 
-- **(b)** does not include a dead foetus or a still-born child (as those terms are defined in section 2 of the Births, Deaths, Marriages, and Relationships Registration Act 1995); and
+- **(b)** does not include a dead foetus or a stillborn child (as those terms are defined in section 4 of the Births, Deaths, Marriages, and Relationships Registration Act 2021); and
 
 - **(c)** for the purposes of an authorisation for release under section 42, does not include any body part or bodily sample retained in accordance with section 48(2)
 
@@ -214,7 +214,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 9 *approved form*: inserted, on 5 April 2023, by section 4 of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 9 *associate coroner*: inserted, on 5 April 2023, by section 4 of the Coroners Amendment Act 2023 (2023 No 8).
-- Section 9 *body* paragraph (b): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 9 *body* paragraph (b): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 9 *chief coroner*: replaced, on 21 July 2016, by section 7(1) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 *death*: amended, on 21 July 2016, by section 7(2) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 *death in official custody or care*: replaced, on 21 July 2016, by section 7(3) of the Coroners Amendment Act 2016 (2016 No 29).

@@ -16,7 +16,7 @@
 
 - **(3)** A coroner who has under subsection (2) postponed or adjourned an inquiry must not open or proceed with it until criminal proceedings against the person have been finally concluded (as defined in subsection (6)).
 
-- **(4)** Subsections (2) and (3) do not limit or affect sections 44 and 45 of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (which require the coroner to notify a Registrar of the death).
+- **(4)** Subsections (2) and (3) do not limit or affect section 42 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (which requires the coroner to notify a Registrar of the death).
 
 - **(5)** Despite subsection (3), a coroner who has under subsection (2) postponed or adjourned an inquiry may later open or resume it if satisfied that—
 
@@ -29,4 +29,4 @@
 ## History
 
 - Section 68(1): amended, on 21 July 2016, by section 44 of the Coroners Amendment Act 2016 (2016 No 29).
-- Section 68(4): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 68(4): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
