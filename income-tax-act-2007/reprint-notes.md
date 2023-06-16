@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2022–23 Income Year) Order 2023
+
 Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5):
 Part 2
 
@@ -36,8 +38,6 @@ Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
 Taxation (Cost of Living Payments) Act 2022 (2022 No 25):
 Part 2
-
-Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2021–22 Income Year) Order 2022
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
 
