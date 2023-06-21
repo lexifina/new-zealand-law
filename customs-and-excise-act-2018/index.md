@@ -33,6 +33,8 @@
 
 #### Subpart 1: Arrival and departure of goods, persons, and craft
 
+> Heading: inserted, on 21 June 2023, by section 8 of the Customs and Excise (Arrival Information) Amendment Act 2023 (2023 No 21).
+
 
 *Pre-arrival of craft in New Zealand*
 
@@ -59,6 +61,8 @@
 *Arrival and departure of persons*
 
 - [Section 28: Persons arriving in New Zealand to report to Customs officer or Police station](sections/0028-persons-arriving-in-new-zealand-to-report-to-customs-officer-or-police.md)
+- [Section 28A: Persons arriving in New Zealand to provide information](sections/0028a-persons-arriving-in-new-zealand-to-provide-information.md)
+- [Section 28B: Offences in relation to providing information](sections/0028b-offences-in-relation-to-providing-information.md)
 - [Section 29: Disembarkation](sections/0029-disembarkation.md)
 - [Section 30: Baggage to be presented on disembarkation, etc](sections/0030-baggage-to-be-presented-on-disembarkation-etc.md)
 - [Section 31: Persons departing from New Zealand to depart from Customs place](sections/0031-persons-departing-from-new-zealand-to-depart-from-customs-place.md)
@@ -90,6 +94,10 @@
 - [Section 51: Disposal of craft or PNR information](sections/0051-disposal-of-craft-or-pnr-information.md)
 - [Section 52: Offence in relation to failure to provide Customs with PNR information](sections/0052-offence-in-relation-to-failure-to-provide-customs-with-pnr-information.md)
 - [Section 53: Other provision about arrival and departure information](sections/0053-other-provision-about-arrival-and-departure-information.md)
+
+*Power to collect other arrival information*
+
+- [Section 53A: Power to collect information designated as arrival information](sections/0053a-power-to-collect-information-designated-as-arrival-information.md)
 
 *Defences*
 

@@ -71,3 +71,9 @@
 > Schedule 1 Part 5: inserted, on 30 November 2022, by section 30(a) of the Statutes Amendment Act 2022 (2022 No 75).
 
 - [Clause 44: Adjustment of rates of excise duty for Excise item 99.44](0044-adjustment-of-rates-of-excise-duty-for-excise-item-99-44.md)
+
+### Part 6: Provisions relating to Customs and Excise (Arrival Information) Amendment Act 2023
+
+> Schedule 1 Part 6: inserted, on 21 June 2023, by section 7 of the Customs and Excise (Arrival Information) Amendment Act 2023 (2023 No 21).
+
+- [Clause 45: Application of section 28A to arrivals on Defence Force ships and cruise ships](0045-application-of-section-28a-to-arrivals-on-defence-force-ships-and-crui.md)
