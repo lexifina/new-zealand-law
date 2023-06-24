@@ -236,6 +236,21 @@
 - [Section 40: Person in possession of firearm, etc, must give identifying information to Police](sections/0040-person-in-possession-of-firearm-etc-must-give-identifying-information.md) *(repealed)*
 - [Section 41: Powers of Police to require surrender of airguns or antique firearms](sections/0041-powers-of-police-to-require-surrender-of-airguns-or-antique-firearms.md) *(repealed)*
 
+### Part 7: Direct access by certain government agencies to registry
+
+> Part 7: inserted, on 24 June 2023, by section 63 of the Arms Legislation Act 2020 (2020 No 23).
+
+- [Section 38Y: Interpretation](sections/0038y-interpretation.md)
+- [Section 38Z: Relationship between this Part and other law](sections/0038z-relationship-between-this-part-and-other-law.md)
+- [Section 38ZA: Direct access to licence information](sections/0038za-direct-access-to-licence-information.md)
+- [Section 38ZB: Direct access to import and export information recorded in registry](sections/0038zb-direct-access-to-import-and-export-information-recorded-in-registry.md)
+- [Section 38ZC: Direct access must be in accordance with direct access agreement](sections/0038zc-direct-access-must-be-in-accordance-with-direct-access-agreement.md)
+- [Section 38ZD: Matters to which Ministers must have regard before entering into direct access agreement](sections/0038zd-matters-to-which-ministers-must-have-regard-before-entering-into-direc.md)
+- [Section 38ZE: Consultation before entering into direct access agreement](sections/0038ze-consultation-before-entering-into-direct-access-agreement.md)
+- [Section 38ZF: Content of direct access agreements](sections/0038zf-content-of-direct-access-agreements.md)
+- [Section 38ZG: Variation of direct access agreement](sections/0038zg-variation-of-direct-access-agreement.md)
+- [Section 38ZH: Publication of direct access agreements](sections/0038zh-publication-of-direct-access-agreements.md)
+
 ### Part 7A: Firearms prohibition orders
 
 > Part 7A: inserted, on 15 November 2022, by section 8 of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
@@ -303,6 +318,7 @@
 - [Section 56: Obstruction of member of Police](sections/0056-obstruction-of-member-of-police.md)
 - [Section 57: Offences committed by corporations](sections/0057-offences-committed-by-corporations.md)
 - [Section 58: Reporting of injuries caused by firearms, airguns, pistols, or restricted weapons](sections/0058-reporting-of-injuries-caused-by-firearms-airguns-pistols-or-restricted.md)
+- [Section 58A: Offences relating to registry](sections/0058a-offences-relating-to-registry.md)
 - [Section 59: Unsafe firearms or pistols](sections/0059-unsafe-firearms-or-pistols.md)
 
 ### Part 9: Miscellaneous provisions
@@ -326,6 +342,8 @@
 > Heading: inserted, on 25 June 2020, by section 104 of the Arms Legislation Act 2020 (2020 No 23).
 
 > Heading: inserted, on 24 December 2020, by section 104 of the Arms Legislation Act 2020 (2020 No 23).
+
+> Heading: inserted, on 24 June 2023, by section 104 of the Arms Legislation Act 2020 (2020 No 23).
 
 > Heading: inserted, on 25 June 2020, by section 104 of the Arms Legislation Act 2020 (2020 No 23).
 
@@ -424,6 +442,12 @@
 *Medical assessments*
 
 - [Section 92: Health practitioners may give Police medical reports of persons unfit to use firearm](sections/0092-health-practitioners-may-give-police-medical-reports-of-persons-unfit.md)
+
+*Registration of firearms and dealings*
+
+- [Section 93: Commissioner to keep registry](sections/0093-commissioner-to-keep-registry.md)
+- [Section 94: Content of registry](sections/0094-content-of-registry.md)
+- [Section 95: Obligation to provide information to registry](sections/0095-obligation-to-provide-information-to-registry.md)
 
 *Review of operation of this Act*
 

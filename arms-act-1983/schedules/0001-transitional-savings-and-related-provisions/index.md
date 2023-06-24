@@ -27,6 +27,7 @@
 - [Clause 11: Kea guns](0011-kea-guns.md)
 - [Clause 12: Shooting clubs](0012-shooting-clubs.md)
 - [Clause 13: Shooting ranges](0013-shooting-ranges.md)
+- [Clause 14: Obligations relating to registry](0014-obligations-relating-to-registry.md)
 - [Clause 15: Permits to import issued for purposes of section 16(1) of Act before commencement date revoked](0015-permits-to-import-issued-for-purposes-of-section-16-1-of-act-before-co.md)
 - [Clause 16: Specified prohibited firearms subject to the control of Customs at commencement date](0016-specified-prohibited-firearms-subject-to-the-control-of-customs-at-com.md)
 - [Clause 17: Temporary amnesty for persons possessing specified items before commencement date](0017-temporary-amnesty-for-persons-possessing-specified-items-before-commen.md)
