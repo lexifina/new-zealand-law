@@ -8,7 +8,7 @@
 
 - **(2)** Appeals begun under section 12K of the Social Security Act 1964 and not withdrawn or finally determined at the changeover must be completed under subpart 3 of Part 7.
 
-- **(3)** Every appeal authority established by or under section 12A or 12D of the Social Security Act 1964 and existing at the changeover continues as if it were established by or under Schedule 8.
+- **(3)** Every appeal authority established by or under section 12A or 12D of the Social Security Act 1964 and existing at the changeover continues as if it were established by or under Schedule 8.
 
 - **(4)** Despite subclause (3), members of a special appeal authority under section 12D of the Social Security Act 1964 who hold office at the changeover—
 

@@ -68,6 +68,8 @@ In this Act, unless the context otherwise requires,—
 
 **assessable estate** is defined in section 90(2) for the purposes of subpart 15 of Part 2 (funeral grants)
 
+**automated electronic system** is defined in section 304A for the purposes of that section
+
 **average ordinary time weekly earnings** is defined in section 452A(6) for the purposes of section 452A
 
 **bank account** is defined in section 111(2) for the purposes of section 111(1)
@@ -174,7 +176,27 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** is defined in section 90(2) for the purposes of subpart 15 of Part 2 (funeral grants)
 
+**child support** has the meaning given to it in section 2(1) of the Child Support Act 1991
+
+**child support debt recovery by reduced further payments of child support**, for a person who owes an amount of child support as a debt due to the Crown, means any recovery of the amount of the debt due to the Crown—
+
+- **(a)** under the Child Support Act 1991; and
+
+- **(b)** by reduced further payments of child support that the person is entitled to receive (for example, under section 151(3) or 151AA(8) of that Act)
+
+**child support deduction**, for a receiving carer who is a UCB beneficiary, means any money received by the Commissioner of Inland Revenue by way of child support that is not required to be paid to the receiving carer under the Child Support Act 1991 because that money is a deduction made under section 142(2)﻿(c) or 143(3)﻿(c) of that Act
+
+**child support excess payment**, for a receiving carer who is a UCB beneficiary, means a payment to that receiving carer that is—
+
+- **(a)** money received by the Commissioner of Inland Revenue by way of child support and that is required to be paid to the receiving carer under section 142(2)﻿(d) of the Child Support Act 1991; or
+
+- **(b)** a mixed child support payment
+
+**child support year** has the same meaning as in section 2(1) of the Child Support Act 1991
+
 **child with a serious disability** is defined in section 79 for the purposes of subpart 13 of Part 2
+
+**Commissioner of Inland Revenue** means the Commissioner of Inland Revenue as defined in section 3(1) of the Tax Administration Act 1994
 
 **community spouse or partner**,—
 
@@ -254,6 +276,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** a department (as defined in section 5 of the Public Service Act 2020) or an interdepartmental venture (as defined in section 5 of that Act) in respect of salary or wages payable to a debtor as an employee of the department or interdepartmental venture
 
+**deemed receipt**, of an information share child support payment, has the meaning given to it in clause 15D of Schedule 3
+
 **de facto partner** and **de facto relationship** have the same meanings as in sections 29 and 29A of the Interpretation Act 1999
 
 **dependent child**,—
@@ -283,6 +307,8 @@ In this Act, unless the context otherwise requires,—
 - **(b)** for the purposes of clause 1(a) and (b) of Part 8 of Schedule 4 (rates of winter energy payment), has the meaning given to it by clause 2 of Part 8 of Schedule 4
 
 **disability** is defined in section 84 for the purposes of subpart 14 of Part 2
+
+**disruption**, to an automated electronic system, is defined in section 304A for the purposes of that section
 
 **document** means any of the following:
 
@@ -380,6 +406,16 @@ In this Act, unless the context otherwise requires,—
 
 **friendly society** means a friendly society, or a friendly society’s branch, registered under the Friendly Societies and Credit Unions Act 1982
 
+**foreign child support payment**, for a person, and in relation to a country or territory outside New Zealand, means a payment that is—
+
+- **(a)** made to the person; and
+
+- **(b)** required under the laws of the country or territory; and
+
+- **(c)** of the same nature as child support; and
+
+- **(d)** the subject of an agreement (as defined in section 214 of the Child Support Act 1991) made between the government of the country or territory and the Government of New Zealand
+
 **full employment** or **full-time employment**, in relation to any person, means—
 
 - **(a)** employment under a contract of service or an apprenticeship, and that requires the person to work, whether on time or piece rates, no less than an average of 30 hours each week; or
@@ -413,6 +449,42 @@ In this Act, unless the context otherwise requires,—
   - **(ii)** corresponding replacement regulations made under all or any of sections 645 and 646 and clause 3 of Schedule 9 of the Education and Training Act 2020; or
 
 - **(b)** who, during an academic year that has just ended or is about to end, was so enrolled, and who intends to so enrol in the next academic year
+
+**general provisions child support payment**, for the purposes of this Act (for example, in clause 7A(6) of Schedule 3), and for a person, means a payment that is money received by the person that is child support and that is all or any of the following:
+
+- **(a)** paid to the person in a manner other than by direct credit to a bank account nominated by the person under section 148 of the Child Support Act 1991:
+
+- **(b)** paid to the person when, and only to the extent that, the benefit, or other assistance under this Act, that the person is receiving is—
+
+  - **(i)** payable before the time of MSD’s decision to grant the benefit or other assistance under this Act; and
+
+  - **(ii)** subject to testing based on any person’s assets, income, or other means of any kind (however described):
+
+- **(c)** a child support excess payment (which includes, without limitation, a mixed child support payment):
+
+- **(d)** a payment made under section 143(2)﻿(b) or (3)﻿(d) of the Child Support Act 1991:
+
+- **(e)** a payment made under an order made by the Family Court under section 109 of the Child Support Act 1991 (orders for provision of child support in form of lump sum):
+
+- **(f)** a foreign child support payment:
+
+- **(g)** a payment made to a receiving carer who is a person being paid, while that person is absent from New Zealand, a benefit that is any of the following:
+
+  - **(i)** New Zealand superannuation being paid overseas under section 26 of the New Zealand Superannuation and Retirement Income Act 2001 (*see* section 29(4A) of that Act):
+
+  - **(ii)** New Zealand superannuation payable to a person resident in a specified Pacific country under section 31 of the New Zealand Superannuation and Retirement Income Act 2001 (*see* section 35(2) of that Act):
+
+  - **(iii)** a veteran’s pension being paid overseas under section 182 of the Veterans’ Support Act 2014 (*see* section 189(3) of that Act):
+
+  - **(iv)** a veteran’s pension payable to a person resident in a specified Pacific country under section 191 of the Veterans’ Support Act 2014 (see section 195(2) of that Act):
+
+  - **(v)** a benefit payable under any reciprocity agreement with another country adopted by an order made under section 380:
+
+- **(h)** a payment after 30 June 2023 of child support in respect of a period (whether all, or any part, of a child support year) before 1 July 2023:
+
+- **(i)** a payment that is not disclosed to MSD under a specified approved information sharing agreement (as that term is defined in this schedule):
+
+- **(j)** a child support payment of any other kind that is specified for the purposes of this paragraph by regulations made under section 418(1)﻿(na)
 
 **goods or services**, in sections 339, 341, 366 to 372, and 442, clause 41(7) of Schedule 1, and this schedule, includes goods and services
 
@@ -520,6 +592,12 @@ In this Act, unless the context otherwise requires,—
 
 **Income Test 4** means that the applicable rate of benefit must be reduced by 35 cents for every $1 of the total income of the beneficiary and the beneficiary’s spouse or partner that is more than $160 a week
 
+**information share child support payment**, for the purposes of this Act (for example, in clause 7A(5) of Schedule 3), and for a person, means a payment that is—
+
+- **(a)** money received by the person that is child support; and
+
+- **(b)** not a general provisions child support payment (as that term is defined in this schedule)
+
 **institution for the treatment of alcoholism or drug addiction** is defined in section 208(3) for the purposes of section 208(1)
 
 **institutional care** is defined in section 40(3) for the purposes of subpart 4 of Part 2 (supported living payment)
@@ -527,6 +605,8 @@ In this Act, unless the context otherwise requires,—
 **job-search activity** means an activity undertaken by a work-tested beneficiary for the purpose of seeking or obtaining employment
 
 **lawyer** is defined in clause 4(7) of Schedule 6 for the purposes of clauses 4 and 9 of Schedule 6
+
+**liable parent** has the same meaning as in section 2(1) of the Child Support Act 1991
 
 **living with a parent** is defined in clause 8 of, for the purposes of clause 1(a)﻿(i) of, Part 1 of Schedule 4 (rates of jobseeker support)
 
@@ -557,6 +637,26 @@ In this Act, unless the context otherwise requires,—
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
 **Minister**, for the provisions of this Act, means (except so far as any other enactment overrides this definition) the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of those provisions
+
+**mixed child support payment**, made to a receiving carer who is a UCB beneficiary, means money received by the receiving carer that is child support if—
+
+- **(a)** the receiving carer is—
+
+  - **(i)** a UCB beneficiary for a child or children (the **UCB child or children**); and
+
+  - **(ii)** caring for 1 or more children for each of whom an unsupported child’s benefit is not payable (the **non-UCB child or children**); and
+
+- **(b)** the same liable parent is liable to pay the receiving carer child support for both of the following:
+
+  - **(i)** the UCB child or children:
+
+  - **(ii)** the non-UCB child or children; and
+
+- **(c)** the child support is from that liable parent, and may be child support for 1 or both of the following:
+
+  - **(i)** the UCB child or children:
+
+  - **(ii)** the non-UCB child or children
 
 **money management manner of payment**, in relation to payment of a benefit, means a manner of payment, prescribed in regulations made under section 418(1)﻿(k), that is designed to assist certain young people to manage their money effectively
 
@@ -623,6 +723,12 @@ In this Act, unless the context otherwise requires,—
 - **(a)** is defined in section 210 for the purposes of section 209; and
 
 - **(b)** is defined in section 214 for the purposes of section 213
+
+**offset child support payment**, for a person, means an amount of child support that another person is liable to pay to the person, but that is not paid, or required to be paid, to the person because—
+
+- **(a)** the amount is offset under section 152B of the Child Support Act 1991; and
+
+- **(b)** the offsetting of the amount has not been reversed
 
 **open employment** means employment that is—
 
@@ -770,6 +876,8 @@ In this Act, unless the context otherwise requires,—
 
 **reasonable cause** is defined in clause 9(2) of Schedule 6 for the purposes of clause 9(1)﻿(b) of Schedule 6
 
+**receiving carer** has the same meaning as in section 2(1) of the Child Support Act 1991
+
 **reciprocity agreement** is defined in section 382 for the purposes of subpart 7 of Part 6
 
 **recognised voluntary work** means work—
@@ -878,6 +986,12 @@ In this Act, unless the context otherwise requires,—
 
 **specified abatement exemptions** is defined in section 17A for the purposes of that section (which is a guide to specified abatement exemptions)
 
+**specified approved information sharing agreement**, for the purposes of section 113(4) and of the definitions in this schedule of information share child support payment and general provisions child support payment, means an approved information sharing agreement (as defined in section 138 of the Privacy Act 2020) between—
+
+- **(a)** the Inland Revenue Department (as the department responsible for the administration of the Child Support Act 1991); and
+
+- **(b)** the responsible department (as the department responsible for the administration of provisions of this Act)
+
 **specified beneficiary** is defined in section 169 for the purposes of sections 164 to 167, 268, and 344(3)﻿(a)
 
 **specified benefit**—
@@ -892,11 +1006,19 @@ In this Act, unless the context otherwise requires,—
 
 **specified offence** is defined in section 291(5) for the purposes of section 291(4)﻿(b)
 
+**specified person** is defined in section 363A(2) for the purposes of subpart 5A of Part 6
+
 **specified provision**,—
 
 - **(a)** in relation to a source deduction payment, is defined in section 349 for the purposes of sections 349, 350, 351, and 352; and
 
-- **(b)** in relation to a reference to income for a period, is defined in clause 11 of Schedule 3 for the purposes of clauses 12 to 14 of Schedule 3
+- **(b)** in relation to use of automated electronic systems to make decisions, exercise powers, comply with obligations, and take related actions, is defined in section 363A(2) for the purposes of subpart 5A of Part 6; and
+
+- **(c)** in relation to a reference to income for a period,—
+
+  - **(i)** is defined in clause 11 of Schedule 3 for the purposes of clauses 12 to 14 of Schedule 3; and
+
+  - **(ii)** is defined in clause 15C of Schedule 3 for the purposes of Part 3A of Schedule 3
 
 **specified termination payments** means any of the following payments that a person receives in relation to the termination of the person’s employment:
 
@@ -957,6 +1079,8 @@ In this Act, unless the context otherwise requires,—
 - **(b)** is defined in section 268 for the purposes of subpart 3 of Part 5
 
 **trust account** is defined in clause 4(7) of Schedule 6 for the purposes of clause 4 of Schedule 6
+
+**UCB beneficiary** has the same meaning as in section 2(1) of the Child Support Act 1991
 
 **union** has the same meaning as in section 5 of the Employment Relations Act 2000
 
@@ -1100,7 +1224,21 @@ In this Act, unless the context otherwise requires,—
 
 **youth support payment** means a young parent payment or youth payment.
 
+> Schedule 2 *automated electronic system*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
 > Schedule 2 *average ordinary time weekly earnings*: inserted, on 6 June 2019, by section 11(1) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+
+> Schedule 2 *child support*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+> Schedule 2 *child support debt recovery by reduced further payments of child support*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+> Schedule 2 *child support deduction*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+> Schedule 2 *child support excess payment*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+> Schedule 2 *child support year*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+> Schedule 2 *Commissioner of Inland Revenue*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 > Schedule 2 *community spouse or partner*: inserted, on 26 November 2022, by section 8 of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
 
@@ -1110,11 +1248,19 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *debtor’s payer* paragraph (c): replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 
+> Schedule 2 *deemed receipt*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+> Schedule 2 *disruption*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
 > Schedule 2 *earner levies*: inserted, on 6 June 2019, by section 11(1) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 
 > Schedule 2 *financially independent* paragraph (b)﻿(ii): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
+> Schedule 2 *foreign child support payment*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
 > Schedule 2 *full-time student* paragraph (a)﻿(ii): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+
+> Schedule 2 *general provisions child support payment*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 > Schedule 2 *hospital* paragraph (b): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
@@ -1144,13 +1290,23 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *information-matching programme*: repealed, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 
+> Schedule 2 *information share child support payment*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+> Schedule 2 *liable parent*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
 > Schedule 2 *main benefit under this Act* or *main benefit*: replaced, on 30 March 2021, by section 142 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+> Schedule 2 *mixed child support payment*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 > Schedule 2 *MSD* paragraph (b)﻿(ii): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 
 > Schedule 2 *NCEA level 2*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
+> Schedule 2 *offset child support payment*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
 > Schedule 2 *principal temporary caregiver*: inserted, on 1 July 2021, by section 6 of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+
+> Schedule 2 *receiving carer*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 > Schedule 2 *residential care services* paragraph (g): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
@@ -1158,13 +1314,23 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *specified abatement exemptions*: inserted, on 26 November 2022, by section 8 of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
 
+> Schedule 2 *specified approved information sharing agreement*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
 > Schedule 2 *specified benefit* paragraph (aa): inserted, on 9 November 2020, by section 42(2) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+> Schedule 2 *specified person*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+> Schedule 2 *specified provision* paragraph (b): replaced, on 1 July 2023, by section 37(2) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+> Schedule 2 *specified provision* paragraph (c): inserted, on 1 July 2023, by section 37(2) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 > Schedule 2 *standard tax*: inserted, on 6 June 2019, by section 11(1) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 
 > Schedule 2 *student allowance*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 2 *temporary OB or UCB caregiver*: inserted, on 1 July 2021, by section 6 of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+
+> Schedule 2 *UCB beneficiary*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 > Schedule 2 *working day* paragraph (a)﻿(i): amended, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 

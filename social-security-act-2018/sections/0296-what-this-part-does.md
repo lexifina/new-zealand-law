@@ -10,8 +10,14 @@ This Part contains provisions on the following matters:
 
 - **(d)** how a benefit is paid, tax on benefits, and how debts can be recovered (including by way of deductions):
 
+- **(da)** the use of automated electronic systems to make decisions, exercise powers, comply with obligations, and take related actions:
+
 - **(e)** notices and communications, services, and preferred suppliers:
 
 - **(f)** reciprocity agreements with other countries:
 
 - **(g)** prosecutions for offences, debt-recovery proceedings, and maintenance proceedings.
+
+## History
+
+- Section 296(da): inserted, on 1 July 2023, by section 31 of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).

@@ -32,6 +32,8 @@
 
 ### Part 6—Administration
 
+  - **(ja)** section 304A(1)﻿(g) (additional grounds for review of whether person’s information share child support payment is or was all or any of their weekly income):
+
   - **(k)** sections 341(1) and (3)﻿(d) and 342(1)﻿(b) (which relate to youth support payments):
 
   - **(l)** section 344(2) (young person beneficiaries may elect money management):
@@ -41,6 +43,8 @@
   - **(n)** section 374(1)﻿(c) (administration service providers: contents and form of contracts):
 
 ### Schedules
+
+  - **(na)** paragraph (j) of the definition of general provisions child support payment in Schedule 2 (additional kinds of payments that are general provisions child support payments):
 
   - **(o)** clause 11 of Schedule 3, definition of appropriate number of weeks, paragraph (b) (calculation of income: interpretation):
 
@@ -57,5 +61,7 @@
 ## History
 
 - Section 418(1)﻿(i): repealed, on 1 April 2020, by section 7 of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Subpart 418(1)﻿(ja): inserted, on 1 July 2023, by section 35(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Subpart 418(1)﻿(na): inserted, on 1 July 2023, by section 35(2) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 418(1)﻿(p): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 418(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

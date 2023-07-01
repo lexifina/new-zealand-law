@@ -607,6 +607,7 @@
 #### Subpart 3: Review of entitlement to, or rate of, benefit granted
 
 - [Section 304: Review of entitlement and rate payable](sections/0304-review-of-entitlement-and-rate-payable.md)
+- [Section 304A: Grounds for review of whether person’s information share child support payment is or was their weekly income](sections/0304a-grounds-for-review-of-whether-persons-information-share-child-support.md)
 - [Section 305: Information for review](sections/0305-information-for-review.md)
 - [Section 306: No entitlement, or entitlement only at different rate](sections/0306-no-entitlement-or-entitlement-only-at-different-rate.md)
 - [Section 307: Benefit on another eligibility ground more appropriate](sections/0307-benefit-on-another-eligibility-ground-more-appropriate.md)
@@ -693,6 +694,15 @@
 - [Section 361: Recovery from spouse or partner of unapportioned excess amount beneficiary obtained by fraud](sections/0361-recovery-from-spouse-or-partner-of-unapportioned-excess-amount-benefic.md)
 - [Section 362: MSD’s duty to recover debts](sections/0362-msds-duty-to-recover-debts.md)
 - [Section 363: Duty unaffected by law on mistaken payments](sections/0363-duty-unaffected-by-law-on-mistaken-payments.md)
+
+#### Subpart 5A: Use of automated electronic systems in respect of information share child support payments
+
+> Subpart 5A: inserted, on 1 July 2023, by section 34 of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+- [Section 363A: Use of automated electronic systems to make decisions, exercise powers, comply with obligations, and take related actions](sections/0363a-use-of-automated-electronic-systems-to-make-decisions-exercise-powers.md)
+- [Section 363B: Publication of details of arrangements for use of automated electronic systems](sections/0363b-publication-of-details-of-arrangements-for-use-of-automated-electronic.md)
+- [Section 363C: Variation and substitution of decisions made by automated electronic systems](sections/0363c-variation-and-substitution-of-decisions-made-by-automated-electronic-s.md)
+- [Section 363D: Appeals and reviews unaffected](sections/0363d-appeals-and-reviews-unaffected.md)
 
 #### Subpart 6: Notices and communications, services, and preferred suppliers
 

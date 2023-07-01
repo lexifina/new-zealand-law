@@ -24,6 +24,8 @@
 
   - **(b)** prescribing the circumstances in which those rules apply.
 
+- **(1A)** However, neither subclause (1) nor rules made under subclause (1) apply to any information share child support payment (*see* Part 3A of this schedule).
+
 - **(2)** Rules made under subclause (1) may prescribe for the purposes of this Act all or any of the following:
 
   - **(a)** the kinds of deduction from income allowed under the Income Tax Act 2007 that are to be disregarded in determining income, and—
@@ -78,4 +80,5 @@
 
 ## History
 
+- Schedule 3 clause 15(1A): inserted, on 1 July 2023, by section 45 of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 3 clause 15(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

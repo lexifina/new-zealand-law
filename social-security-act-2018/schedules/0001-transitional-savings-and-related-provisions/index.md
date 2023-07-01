@@ -174,3 +174,12 @@
 
 - [Clause 93: Definitions for this Part](0093-definitions-for-this-part.md)
 - [Clause 94: Amendments apply only to specified existing or new recipients or applicants](0094-amendments-apply-only-to-specified-existing-or-new-recipients-or-appli.md)
+
+### Part 9: Provisions relating to Child Support (Pass On) Acts Amendment Act 2023
+
+> Schedule 1 Part 9: inserted, on 1 July 2023, by section 36(a) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+- [Clause 95: Application of amendments](0095-application-of-amendments.md)
+- [Clause 96: MSD must exclude as income specified child support notified to MSD](0096-msd-must-exclude-as-income-specified-child-support-notified-to-msd.md)
+- [Clause 97: MSD must ensure beneficiary’s allowable costs for temporary additional support or special benefit during specified period include certain child support liability](0097-msd-must-ensure-beneficiarys-allowable-costs-for-temporary-additional.md)
+- [Clause 98: Regulations for transitional and savings purposes](0098-regulations-for-transitional-and-savings-purposes.md)
