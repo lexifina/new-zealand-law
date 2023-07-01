@@ -300,7 +300,7 @@ Treasury
 | Climate Change Chief Executives Board |  | Ministry for the Environment |  |
 | Digital Executive Board |  | Department of Internal Affairs |  |
 | Executive Board for the Elimination of Family Violence and Sexual Violence |  | Ministry of Justice |  |
-| Strategic Planning Reform Board |  | Ministry for the Environment |  |
+| Spatial Planning Board |  | Ministry for the Environment |  |
 
 > Schedule 1 Part 1B Border Executive Board: inserted, on 11 January 2021, by clause 3 of the Ombudsmen (Border Executive Board) Order 2020 (LI 2020/306).
 
@@ -310,7 +310,9 @@ Treasury
 
 > Schedule 1 Part 1B Executive Board for the Elimination of Family Violence and Sexual Violence: inserted, on 24 March 2022, by clause 4 of the Ombudsmen (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022 (SL 2022/43).
 
-> Schedule 1 Part 1B Strategic Planning Reform Board: inserted, on 29 April 2021, by clause 3 of the Ombudsmen (Strategic Planning Reform Board) Order 2021 (LI 2021/55).
+> Schedule 1 Part 1B Spatial Planning Board: inserted, on 1 July 2023, by clause 4 of the Ombudsmen (Spatial Planning Board) Order 2023 (SL 2023/73).
+
+> Schedule 1 Part 1B Strategic Planning Reform Board: repealed, on 1 July 2023, by clause 4 Ombudsmen (Spatial Planning Board) Order 2023 (SL 2023/73).
 
 ### Part 1C: Interdepartmental ventures
 
@@ -362,7 +364,7 @@ Care or custody providers within the meaning of section 8(1) of the Oversight of
 
 Chartered Professional Engineers Council and every subsidiary of the Chartered Professional Engineers Council
 
-Children's Commissioner
+Children and Young People’s Commission
 
 Civil Aviation Authority of New Zealand
 
@@ -708,7 +710,9 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Chartered Professional Engineers Council and every subsidiary of the Chartered Professional Engineers Council: inserted, on 1 July 2002, by section 69(1) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
 
-> Schedule 1 Part 2 Children's Commissioner: inserted, on 26 November 2003, by section 37 of the Children's Commissioner Act 2003 (2003 No 121).
+> Schedule 1 Part 2 Children and Young People’s Commission: inserted, on 1 July 2023, by section 41 of the Children and Young People’s Commission Act 2022 (2022 No 44).
+
+> Schedule 1 Part 2 Children's Commissioner: repealed, on 1 July 2023, by section 41 of the Children and Young People’s Commission Act 2022 (2022 No 44).
 
 > Schedule 1 Part 2 Children's Health Camps Board: repealed, on 1 April 2000, by section 7 of the Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
 

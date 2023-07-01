@@ -21,11 +21,15 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Ombudsmen (Spatial Planning Board) Order 2023
+
 Ombudsmen (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023
 
 Ombudsmen (Auckland Light Rail Limited) Order 2022
 
 Electricity Industry Amendment Act 2022 (2022 No 46): section 55
+
+Children and Young People’s Commission Act 2022 (2022 No 44): section 41
 
 Oversight of Oranga Tamariki System Act 2022 (2022 No 43): sections 62, 63
 
@@ -50,8 +54,6 @@ Water Services Act 2021 (2021 No 36): section 206(1)
 Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 
 Ombudsmen (Ministry for Ethnic Communities) Order 2021
-
-Ombudsmen (Strategic Planning Reform Board) Order 2021
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
