@@ -16,7 +16,7 @@
 
   - **(f)** a Human Rights Commissioner:
 
-  - **(g)** in the case of a patient who is a child or young person, the Children’s Commissioner:
+  - **(g)** in the case of a patient who is a child or young person, a board member of the Children and Young People’s Commission:
 
   - **(h)** the Director-General of Health:
 
@@ -27,3 +27,7 @@
   - **(k)** a lawyer:
 
   - **(l)** an approved specialist from whom the patient has sought a second opinion about the patient's condition.
+
+## History
+
+- Section 63(2)﻿(g): amended, on 1 July 2023, by section 41 of the Children and Young People's Commission Act 2022 (2022 No 44).
