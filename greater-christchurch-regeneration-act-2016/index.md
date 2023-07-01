@@ -4,22 +4,26 @@
 
 ## Contents
 
-- [Section 1: Title](sections/0001-title.md)
+- [Section 1: Title](sections/0001-title.md) *(repealed)*
 - [Section 2: Commencement](sections/0002-commencement.md) *(repealed)*
 
 ### Part 1: Preliminary provisions
 
-- [Section 3: Purposes](sections/0003-purposes.md)
-- [Section 4: Interpretation](sections/0004-interpretation.md)
-- [Section 5: Transitional, savings, and related provisions](sections/0005-transitional-savings-and-related-provisions.md)
-- [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
-- [Section 7: Application of Ngāi Tahu Claims Settlement Act 1998](sections/0007-application-of-ngai-tahu-claims-settlement-act-1998.md)
-- [Section 8: Geographical application of Act](sections/0008-geographical-application-of-act.md)
+> Part 1: repealed, on the close of 30 June 2023, pursuant to section 151(3).
+
+- [Section 3: Purposes](sections/0003-purposes.md) *(repealed)*
+- [Section 4: Interpretation](sections/0004-interpretation.md) *(repealed)*
+- [Section 5: Transitional, savings, and related provisions](sections/0005-transitional-savings-and-related-provisions.md) *(repealed)*
+- [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md) *(repealed)*
+- [Section 7: Application of Ngāi Tahu Claims Settlement Act 1998](sections/0007-application-of-ngai-tahu-claims-settlement-act-1998.md) *(repealed)*
+- [Section 8: Geographical application of Act](sections/0008-geographical-application-of-act.md) *(repealed)*
 - [Section 9: Effect of Plans on exercise of powers under Act](sections/0009-effect-of-plans-on-exercise-of-powers-under-act.md) *(repealed)*
-- [Section 10: Effect of Act on other powers](sections/0010-effect-of-act-on-other-powers.md)
-- [Section 11: Conditions applying to exercise of powers by Minister or chief executive](sections/0011-conditions-applying-to-exercise-of-powers-by-minister-or-chief-executi.md)
+- [Section 10: Effect of Act on other powers](sections/0010-effect-of-act-on-other-powers.md) *(repealed)*
+- [Section 11: Conditions applying to exercise of powers by Minister or chief executive](sections/0011-conditions-applying-to-exercise-of-powers-by-minister-or-chief-executi.md) *(repealed)*
 
 ### Part 2: Functions, powers, and processes relating to regeneration of greater Christchurch
+
+> Part 2: repealed, on the close of 30 June 2023, pursuant to section 151(3).
 
 
 #### Subpart 1: Development and implementation of planning instruments
@@ -131,7 +135,7 @@
 
 #### Subpart 2: Dealing with land and other property
 
-> Heading: repealed, on the close of 30 June 2021, by section 151(1).
+> Subpart 2: repealed, on the close of 30 June 2023, pursuant to section 151(3).
 
 > Heading: repealed, on the close of 30 June 2021, by section 151(1).
 
@@ -140,13 +144,21 @@
 > Heading: repealed, on the close of 30 June 2021, by section 151(1).
 
 > Heading: repealed, on the close of 30 June 2021, by section 151(1).
+
+> Heading: repealed, on the close of 30 June 2023, by section 151(3).
+
+> Heading: repealed, on the close of 30 June 2023, by section 151(3).
+
+> Heading: repealed, on the close of 30 June 2021, by section 151(1).
+
+> Heading: repealed, on the close of 30 June 2023, by section 151(3).
 
 
 *Surveys*
 
 - [Section 74: Approval of cadastral survey datasets](sections/0074-approval-of-cadastral-survey-datasets.md) *(repealed)*
-- [Section 75: New surveys](sections/0075-new-surveys.md)
-- [Section 76: Disputes](sections/0076-disputes.md)
+- [Section 75: New surveys](sections/0075-new-surveys.md) *(repealed)*
+- [Section 76: Disputes](sections/0076-disputes.md) *(repealed)*
 
 *Building works, etc*
 
@@ -163,7 +175,7 @@
 *Access and roads*
 
 - [Section 86: Access to areas or buildings](sections/0086-access-to-areas-or-buildings.md) *(repealed)*
-- [Section 87: Prohibiting and restricting public access, closing and stopping roads, etc](sections/0087-prohibiting-and-restricting-public-access-closing-and-stopping-roads-e.md)
+- [Section 87: Prohibiting and restricting public access, closing and stopping roads, etc](sections/0087-prohibiting-and-restricting-public-access-closing-and-stopping-roads-e.md) *(repealed)*
 - [Section 88: Offences relating to access and roads](sections/0088-offences-relating-to-access-and-roads.md) *(repealed)*
 
 *Power to direct owner to act*
@@ -173,20 +185,20 @@
 
 *Acquisition and other dealing with property*
 
-- [Section 91: Acquisition and other dealing with property](sections/0091-acquisition-and-other-dealing-with-property.md)
+- [Section 91: Acquisition and other dealing with property](sections/0091-acquisition-and-other-dealing-with-property.md) *(repealed)*
 
 *Other dealing with land*
 
-- [Section 92: Declarations by Minister concerning land](sections/0092-declarations-by-minister-concerning-land.md)
-- [Section 93: Subdividing land, etc](sections/0093-subdividing-land-etc.md)
-- [Section 94: Amalgamation of land](sections/0094-amalgamation-of-land.md)
-- [Section 95: Minister must consult Minister of Conservation in certain cases](sections/0095-minister-must-consult-minister-of-conservation-in-certain-cases.md)
-- [Section 96: Notice of intention to vest land in the Crown](sections/0096-notice-of-intention-to-vest-land-in-the-crown.md)
-- [Section 97: Effect of notice of intention to vest land in the Crown](sections/0097-effect-of-notice-of-intention-to-vest-land-in-the-crown.md)
-- [Section 98: Notice of intention to amalgamate land](sections/0098-notice-of-intention-to-amalgamate-land.md)
-- [Section 99: Effect of notice of intention to amalgamate land](sections/0099-effect-of-notice-of-intention-to-amalgamate-land.md)
-- [Section 100: Minister may publish vesting notice and amalgamation notice together](sections/0100-minister-may-publish-vesting-notice-and-amalgamation-notice-together.md)
-- [Section 101: Notice to be registered](sections/0101-notice-to-be-registered.md)
+- [Section 92: Declarations by Minister concerning land](sections/0092-declarations-by-minister-concerning-land.md) *(repealed)*
+- [Section 93: Subdividing land, etc](sections/0093-subdividing-land-etc.md) *(repealed)*
+- [Section 94: Amalgamation of land](sections/0094-amalgamation-of-land.md) *(repealed)*
+- [Section 95: Minister must consult Minister of Conservation in certain cases](sections/0095-minister-must-consult-minister-of-conservation-in-certain-cases.md) *(repealed)*
+- [Section 96: Notice of intention to vest land in the Crown](sections/0096-notice-of-intention-to-vest-land-in-the-crown.md) *(repealed)*
+- [Section 97: Effect of notice of intention to vest land in the Crown](sections/0097-effect-of-notice-of-intention-to-vest-land-in-the-crown.md) *(repealed)*
+- [Section 98: Notice of intention to amalgamate land](sections/0098-notice-of-intention-to-amalgamate-land.md) *(repealed)*
+- [Section 99: Effect of notice of intention to amalgamate land](sections/0099-effect-of-notice-of-intention-to-amalgamate-land.md) *(repealed)*
+- [Section 100: Minister may publish vesting notice and amalgamation notice together](sections/0100-minister-may-publish-vesting-notice-and-amalgamation-notice-together.md) *(repealed)*
+- [Section 101: Notice to be registered](sections/0101-notice-to-be-registered.md) *(repealed)*
 
 *Compulsory acquisition of land*
 
@@ -198,9 +210,9 @@
 
 *Disposal of land*
 
-- [Section 107: Disposal of land](sections/0107-disposal-of-land.md)
-- [Section 108: Certain land to be disposed of under section 107 subject to offer back provisions in Public Works Act 1981](sections/0108-certain-land-to-be-disposed-of-under-section-107-subject-to-offer-back.md)
-- [Section 109: Certain compulsorily acquired land to be disposed of under section 107 must be offered back](sections/0109-certain-compulsorily-acquired-land-to-be-disposed-of-under-section-107.md)
+- [Section 107: Disposal of land](sections/0107-disposal-of-land.md) *(repealed)*
+- [Section 108: Certain land to be disposed of under section 107 subject to offer back provisions in Public Works Act 1981](sections/0108-certain-land-to-be-disposed-of-under-section-107-subject-to-offer-back.md) *(repealed)*
+- [Section 109: Certain compulsorily acquired land to be disposed of under section 107 must be offered back](sections/0109-certain-compulsorily-acquired-land-to-be-disposed-of-under-section-107.md) *(repealed)*
 
 #### Subpart 3: Compensation under this Act
 
@@ -217,9 +229,11 @@
 
 #### Subpart 4: Appeal rights
 
-- [Section 118: Appeal](sections/0118-appeal.md)
-- [Section 119: Exceptions to exclusion of appeals](sections/0119-exceptions-to-exclusion-of-appeals.md)
-- [Section 120: Appeal from High Court and in some cases from Court of Appeal](sections/0120-appeal-from-high-court-and-in-some-cases-from-court-of-appeal.md)
+> Subpart 4: repealed, on the close of 30 June 2023, pursuant to section 151(3).
+
+- [Section 118: Appeal](sections/0118-appeal.md) *(repealed)*
+- [Section 119: Exceptions to exclusion of appeals](sections/0119-exceptions-to-exclusion-of-appeals.md) *(repealed)*
+- [Section 120: Appeal from High Court and in some cases from Court of Appeal](sections/0120-appeal-from-high-court-and-in-some-cases-from-court-of-appeal.md) *(repealed)*
 
 #### Subpart 5: Regenerate Christchurch
 
@@ -277,13 +291,15 @@
 
 #### Subpart 7: Miscellaneous provisions
 
+> Subpart 7: repealed, on the close of 30 June 2023, pursuant to section 151(3).
+
 > Heading: repealed, on the close of 30 June 2021, by section 151(1).
 
 > Heading: repealed, on 30 June 2020, by section 16 of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
 
 > Heading: repealed, on the close of 30 June 2021, by section 151(1).
 
-- [Section 145: Protection from liability](sections/0145-protection-from-liability.md)
+- [Section 145: Protection from liability](sections/0145-protection-from-liability.md) *(repealed)*
 
 *Repeal of Canterbury Earthquake Recovery Act 2011 and related matters*
 
@@ -298,7 +314,7 @@
 
 *Repeal, amendments, and revocations*
 
-- [Section 151: Repeal of this Act and revocations](sections/0151-repeal-of-this-act-and-revocations.md)
+- [Section 151: Repeal of this Act and revocations](sections/0151-repeal-of-this-act-and-revocations.md) *(repealed)*
 - [Section 152: Consequential amendments and revocation](sections/0152-consequential-amendments-and-revocation.md) *(repealed)*
 
 ### Schedules

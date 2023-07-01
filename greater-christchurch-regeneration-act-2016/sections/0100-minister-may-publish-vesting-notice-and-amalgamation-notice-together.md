@@ -1,3 +1,7 @@
 # Section 100: Minister may publish vesting notice and amalgamation notice together
 
-The Minister may publish the information required by sections 96 and 98 relating to the same piece of land in a single *Gazette* notice.
+*[repealed]*
+
+## History
+
+- Section 100: repealed, on the close of 30 June 2023, by section 151(3).

@@ -1,7 +1,7 @@
 # Section 97: Effect of notice of intention to vest land in the Crown
 
-On the date specified in the *Gazette* notice under section 96,—
+*[repealed]*
 
-- **(a)** the land specified in the notice is vested in fee simple in the Crown; and
+## History
 
-- **(b)** each estate, interest, status, restriction, charge, or any other encumbrance referred to in the notice in accordance with section 96(b)﻿(i) or (ii) is extinguished.
+- Section 97: repealed, on the close of 30 June 2023, by section 151(3).
