@@ -126,17 +126,21 @@ The Treasury
 |  |  | New Zealand Police |  |  |
 |  |  | Oranga Tamariki—Ministry for Children |  |  |
 |  |  | Public Service Commission |  |  |
-| Strategic Planning Reform Board |  | Department of Conservation |  | Ministry for the Environment |
+| Spatial Planning Board |  | Department of Conservation |  | Ministry for the Environment |
 |  | Department of Internal Affairs |  |  |  |
 |  |  | Ministry for Culture and Heritage |  |  |
 |  |  | Ministry for Primary Industries |  |  |
 |  |  | Ministry for the Environment |  |  |
 |  |  | Ministry of Business, Innovation, and Employment |  |  |
+|  |  | Ministry of Education |  |  |
+|  |  | Ministry of Health |  |  |
 |  |  | Ministry of Housing and Urban Development |  |  |
 |  |  | Ministry of Māori Development—Te Puni Kōkiri |  |  |
 |  |  | Ministry of Transport |  |  |
 |  |  | Office for Māori Crown Relations—Te Arawhiti |  |  |
 |  |  | The Treasury |  |  |
+
+> Schedule 2 Part 3: amended, on 1 July 2023, by clause 4 of the Public Service (Spatial Planning Board) Order 2023 (SL 2023/72).
 
 > Schedule 2 Part 3: amended, on 12 May 2023, by clause 4 of the Public Service (Climate Change Chief Executives Board) Order 2023 (SL 2023/51).
 
@@ -145,8 +149,6 @@ The Treasury
 > Schedule 2 Part 3: amended, on 29 July 2022, by clause 4 of the Public Service (Climate Change Chief Executives Board) Order 2022 (SL 2022/197).
 
 > Schedule 2 Part 3: amended, on 24 March 2022, by clause 4 of the Public Service (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022 (SL 2022/25).
-
-> Schedule 2 Part 3: amended, on 29 April 2021, by clause 3 of the Public Service (Strategic Planning Reform Board) Order 2021 (LI 2021/54).
 
 > Schedule 2 Part 3: amended, on 11 January 2021, by clause 3 of the Public Service (Border Executive Board) Order 2020 (LI 2020/307).
 

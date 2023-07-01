@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Public Service (Spatial Planning Board) Order 2023
+
 Public Service (Climate Change Chief Executives Board) Order 2023
 
 Public Service (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023
@@ -40,8 +42,6 @@ Public Service (Ministry for Disabled People) Order 2022
 Public Service (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022
 
 Public Service (Ministry for Ethnic Communities) Order 2021
-
-Public Service (Strategic Planning Reform Board) Order 2021
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
