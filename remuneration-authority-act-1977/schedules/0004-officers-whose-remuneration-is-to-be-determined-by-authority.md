@@ -4,6 +4,8 @@
 
 The adjudicator of the Motor Vehicle Disputes Tribunal appointed under section 83 of the Motor Vehicle Sales Act 2003
 
+The board members of the Children and Young People’s Commission
+
 The chair of the tribunal under the Weathertight Homes Resolution Services Act 2006
 
 The Chairperson and Deputy Chairpersons of the Human Rights Review Tribunal
@@ -25,8 +27,6 @@ The Chief Executive of the Parliamentary Service
 The Chief of Navy
 
 The Chief Parliamentary Counsel
-
-The Children's Commissioner
 
 The Clerk of the House of Representatives and the Deputy Clerk of the House of Representatives
 
@@ -101,6 +101,8 @@ The Registrar of the Summary Appeal Court of New Zealand
 The Retirement Commissioner
 
 The Solicitor-General
+
+> Schedule 4: amended, on 1 July 2023, by section 41 of the Children and Young People's Commission Act 2022 (2022 No 44).
 
 > Schedule 4: amended, on 7 June 2023, by section 94 of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 

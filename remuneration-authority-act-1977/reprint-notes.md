@@ -28,6 +28,8 @@ Coroners Amendment Act 2023 (2023 No 8): section 36
 Remuneration Authority Legislation Act 2022 (2022 No 74):
 Part 1
 
+Children and Young People's Commission Act 2022 (2022 No 44): section 41
+
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
