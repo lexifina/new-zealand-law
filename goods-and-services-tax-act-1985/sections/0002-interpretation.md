@@ -464,6 +464,8 @@
 
   **tax invoice** means a document provided pursuant to sections 24 and 24BA
 
+  **tax law** has the meaning set out in section 3(1) of the Tax Administration Act 1994
+
   **tax payable** means an amount of tax calculated in accordance with section 19C and section 20; and includes—
 
   - **(a)** any amount referred to in section 17(2) or section 51B:
@@ -650,6 +652,7 @@
 - Section 2(1) *tax file number*: inserted, on 23 September 1997, by section 109 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 2(1) *tax file number*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *tax invoice*: amended, on 19 December 2007, by section 271(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 2(1) *tax law*: inserted, on 1 July 2023, by section 121(8) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 2(1) *tax payable*: amended, on 1 April 1991, by section 2(4) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 2(1) *tax payable* paragraph (a): amended, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by section 144(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 2(1) *tax payable* paragraph (b): substituted, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by section 2(6) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).

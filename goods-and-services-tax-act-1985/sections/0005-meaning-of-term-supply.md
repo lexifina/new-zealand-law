@@ -97,6 +97,32 @@
 
 - **(6EB)** An order under subsection (6E)﻿(a)﻿(ii) or (b)﻿(iii) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
+- **(6EC)** A charge, including a fee or a levy, payable under legislation is deemed to be consideration for a supply of goods and services.
+
+- **(6ED)** Subsection (6EC) does not apply to a charge—
+
+  - **(a)** listed in the schedule:
+
+  - **(b)** that is, or is in the nature of,—
+
+    - **(i)** a fine:
+
+    - **(ii)** a penalty:
+
+    - **(iii)** interest:
+
+    - **(iv)** a general tax.
+
+- **(6EE)** For the purposes of subsection (6ED), a general tax means a charge in the nature of a tax imposed by a tax law where the revenue is not earmarked in legislation for a particular purpose or function.
+
+> Examples
+>
+> For the purposes of section 5(6ED) and (6EE), an example of a charge that is—
+>
+> a general tax is income tax:
+>
+> not a general tax is a levy used to fund the performance of regulatory functions.
+
 - **(6F)** For the purposes of this Act, the amount payable by the Crown or the agency under the Public and Community Housing Management Act 1992 under a reimbursement agreement or a tailored agreement under that Act is treated as consideration for the supply of accommodation in a dwelling by way of hire.
 
 - **(7)** For the purposes of this Act—
@@ -380,6 +406,9 @@
 - Section 5(6E)﻿(b)﻿(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 5(6E)﻿(b)﻿(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 5(6EB): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 5(6EC): inserted, on 1 July 2023, by section 124(4) (and see section 124(13) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 5(6ED): inserted, on 1 July 2023, by section 124(4) (and see section 124(13) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 5(6EE): inserted, on 1 July 2023, by section 124(4) (and see section 124(13) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(6F): inserted, on 28 May 2015, by section 4 of the Taxation (Social Housing Reform) Act 2015 (2015 No 51).
 - Section 5(6F): amended (with effect on 28 May 2015), on 23 March 2020, by section 242 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 5(6F): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
