@@ -26,7 +26,7 @@
 
     - **(vi)** a member of the Independent Police Conduct Authority; or
 
-    - **(vii)** the Children's Commissioner; or
+    - **(vii)** a board member of the Children and Young People’s Commission; or
 
     - **(viii)** a Justice of the Peace; or
 
@@ -44,4 +44,5 @@
 
 ## History
 
+- Section 53(2)﻿(c)﻿(vii): amended, on 1 July 2023, by section 41 of the Children and Young People's Commission Act 2022 (2022 No 44).
 - Section 53(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
