@@ -21,9 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Data and Statistics Act 2022 (2022 No 39): section 107(1)
+Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2023
 
-Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2022
+Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
 Pae Ora (Healthy Futures) Act 2022
 

@@ -32,14 +32,14 @@ but does not include the following:
 
 **income-from-assets exemption** means the amount of income derived from assets each year not exceeding the following (or any other amount or amounts as may be prescribed by regulations made under section 74):
 
-- **(a)** $1,114, if the person is single; or
+- **(a)** $1,188, if the person is single; or
 
-- **(b)** $2,228, if the person's spouse or partner is a resident assessed as requiring care; or
+- **(b)** $2,376, if the person's spouse or partner is a resident assessed as requiring care; or
 
-- **(c)** $3,341 if the person's spouse or partner is not a resident assessed as requiring care.
+- **(c)** $3,564 if the person's spouse or partner is not a resident assessed as requiring care.
 
 ## History
 
-- Schedule 2 clause 5 *income-from-assets exemption* paragraph (a): amended, on 1 July 2022, by regulation 4(3)﻿(a) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2022 (SL 2022/149).
-- Schedule 2 clause 5 *income-from-assets exemption* paragraph (b): amended, on 1 July 2022, by regulation 4(3)﻿(b) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2022 (SL 2022/149).
-- Schedule 2 clause 5 *income-from-assets exemption* paragraph (a): amended, on 1 July 2022, by regulation 4(3)﻿(c) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2022 (SL 2022/149).
+- Schedule 2 clause 5 *income-from-assets exemption* paragraph (a): amended, on 1 July 2023, by regulation 4(3)﻿(a) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2023 (SL 2023/88).
+- Schedule 2 clause 5 *income-from-assets exemption* paragraph (b): amended, on 1 July 2023, by regulation 4(3)﻿(b) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2023 (SL 2023/88).
+- Schedule 2 clause 5 *income-from-assets exemption* paragraph (c): amended, on 1 July 2023, by regulation 4(3)﻿(c) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2023 (SL 2023/88).
