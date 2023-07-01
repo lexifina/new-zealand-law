@@ -142,7 +142,7 @@ In this Act, unless the context otherwise requires,—
 
 **other investigating authority**, in relation to a death, means an authority (other than a coroner) permitted or required by law to investigate the death; and includes, without limitation, any of the following authorities:
 
-- **(a)** the Commissioner as defined in section 4(1) of the Children's Commissioner Act 2003:
+- **(a)**
 
 - **(b)** the Civil Aviation Authority of New Zealand established by section 72A of the Civil Aviation Act 1990:
 
@@ -230,6 +230,7 @@ In this Act, unless the context otherwise requires,—
 - Section 9 *Justice*: inserted, on 21 July 2016, by section 7(6) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 *listed pathologist*: repealed, on 21 July 2016, by section 7(7) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 *medical procedure*: inserted, on 21 July 2016, by section 7(6) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 *other investigating authority* paragraph (a): repealed, on 1 July 2023, by section 41 of the Children and Young People's Commission Act 2022 (2022 No 44).
 - Section 9 *other investigating authority* paragraph (c): amended, on 21 July 2016, by section 7(5) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 *other investigating authority* paragraph (g): replaced, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 9 *other investigating authority* paragraph (h): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).

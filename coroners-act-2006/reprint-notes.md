@@ -23,6 +23,8 @@ See also PCO editorial conventions for consolidations.
 
 Coroners Amendment Act 2023
 
+Children and Young People's Commission Act 2022 (2022 No 44): section 41
+
 Coroners (Coronial Cap) Amendment Act 2022
 
 Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): section 147
