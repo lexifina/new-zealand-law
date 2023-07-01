@@ -24,6 +24,8 @@
 
 **Ethylone**
 
+**Fentanyl**
+
 **JWH-018**
 
 **MDMA** (2-methylamino-1-(3,4-methylenedioxyphenyl) propane)
@@ -75,6 +77,8 @@
 > Schedule 2 Part 1 clause 1 *N-ethyl pentylone*: inserted, on 15 December 2022, by clause 5(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 
 > Schedule 2 Part 1 clause 1 *Ethylone*: inserted, on 15 December 2022, by clause 5(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 2 Part 1 clause 1 *Fentanyl*: inserted, on 1 July 2023, by clause 5(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 
 > Schedule 2 Part 1 clause 1 *JWH-018*: inserted, on 15 December 2022, by clause 5(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 
@@ -320,8 +324,6 @@ Substances containing any proportion of a substance mentioned in clause 1, claus
 
 **Etoxeridine** (1-[2-(2-hydroxyethoxy)ethyl]-4-phenylpiperidine-4-carboxylic acid ethyl ester)
 
-**Fentanyl** (1-phenethyl-4-(*N*-propionylanilino)piperidine)
-
 *p***-fluorofentanyl** (4′-fluoro-*N*-1-(phenethyl-4-piperidyl) propionanilide)
 
 **Furethidine** (1-(2-tetrahydrofurfuryloxyethyl)-4-phenylpiperidine-4-carboxylic acid ethyl ester)
@@ -461,6 +463,8 @@ Substances containing any proportion of a substance mentioned in clause 1, claus
 > Schedule 2 Part 3 clause 1 *Acetyl-α-methylfentanyl*: inserted, on 2 September 1996, by section 7(4) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
 > Schedule 2 Part 3 clause 1 *Alfentanil*: inserted, on 6 November 1986, by section 4 of the Misuse of Drugs Amendment Act 1986 (1986 No 102).
+
+> Schedule 2 Part 3 clause 1 *Fentanyl* (1-phenethyl-4-(*N*-propionylanilino)piperidine): repealed, on 1 July 2023, by clause 5(3) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 
 > Schedule 2 Part 3 clause 1 **p*-fluorofentanyl*: inserted, on 2 September 1996, by section 7(4) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 

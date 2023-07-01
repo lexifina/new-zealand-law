@@ -282,6 +282,10 @@ Substances containing any proportion of a substance mentioned in clause 1, claus
 
 **Triazolam**.
 
+**Zolpidem**
+
+**Zopiclone**
+
 > Schedule 3 Part 5 clause 1 *Alprazolam*: inserted, on 1 January 1999, by clause 2 of the Misuse of Drugs Order 1998 (SR 1998/351).
 
 > Schedule 3 Part 5 clause 1 *Aminorex*: inserted, on 30 May 2003, by clause 6 of the Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47).
@@ -363,6 +367,10 @@ Substances containing any proportion of a substance mentioned in clause 1, claus
 > Schedule 3 Part 5 clause 1 *Tetrazepam*: inserted, on 1 January 1999, by clause 2 of the Misuse of Drugs Order 1998 (SR 1998/351).
 
 > Schedule 3 Part 5 clause 1 *Triazolam*: inserted, on 1 January 1999, by clause 2 of the Misuse of Drugs Order 1998 (SR 1998/351).
+
+> Schedule 3 Part 5 clause 1 *Zolpidem*: inserted, on 1 July 2023, by clause 6(3) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 3 Part 5 clause 1 *Zopiclone*: inserted, on 1 July 2023, by clause 6(3) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 
 ## *2*
 
