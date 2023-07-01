@@ -57,4 +57,4 @@ Food Regulations 2015 (LI 2015/310):
 Schedule 1 clause 7
 
 Food Act 2014 (2014 No 32):
-Schedule 4 clause 3A(7)
+Schedule 4 clauses 3A(6), 3A(7)
