@@ -26,12 +26,11 @@ Part 10
 
 Crown Entities (Auckland Light Rail Limited) Order 2022
 
+Children and Young People's Commission Act 2022 (2022 No 44): section 41
+
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
-
-Annual Reporting and Audit Time Frames Extensions Legislation Act 2021 (2021 No 29):
-Part 1
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 

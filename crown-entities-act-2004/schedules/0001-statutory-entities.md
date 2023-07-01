@@ -150,7 +150,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | s 161 | s 162 | s 163 | s 164 |  |  |
 | Broadcasting Standards Authority |  |  |  |  |  |  |  |
-| Children's Commissioner |  |  |  |  |  |  |  |
+| Children and Young People’s Commission |  |  |  |  |  |  |  |
 | Climate Change Commission |  |  |  |  |  |  |  |
 | Commerce Commission |  |  |  |  |  |  |  |
 | Criminal Cases Review Commission |  |  |  |  |  |  |  |
@@ -173,6 +173,10 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 > Schedule 1 Part 3 table heading: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 > Schedule 1 Part 3 Accounting Standards Review Board: repealed, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
+
+> Schedule 1 Part 3 Children and Young People’s Commission: inserted, on 1 July 2023, by section 41 of the Children and Young People's Commission Act 2022 (2022 No 44).
+
+> Schedule 1 Part 3 Children’s Commissioner: repealed, on 1 July 2023, by section 41 of the Children and Young People's Commission Act 2022 (2022 No 44).
 
 > Schedule 1 Part 3 Climate Change Commission: inserted, on 14 November 2019, by section 12 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 
