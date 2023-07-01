@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Children and Young People's Commission Act 2022 (2022 No 44): section 41
+
 Education and Training Amendment Act 2022 (2022 No 38): section 76
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
