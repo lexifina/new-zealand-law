@@ -48,8 +48,6 @@ In this Part, unless the context otherwise requires,—
 
 - **(b)** for an exemption from any other child support payable under this Act or from domestic maintenance, $520
 
-**social security benefit** means any benefit as defined in Schedule 2 of the Social Security Act 2018.
-
 ## History
 
 - Section 89B: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
@@ -59,4 +57,4 @@ In this Part, unless the context otherwise requires,—
 - Section 89B *income* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 89B *period of illness*: inserted, on 26 October 2021, by section 23(3) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 89B *prisoner* paragraph (c): inserted, on 26 October 2021, by section 23(4) of the Child Support Amendment Act 2021 (2021 No 6).
-- Section 89B *social security benefit*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 89B *social security benefit*: repealed, on 1 July 2023, by section 10 of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).

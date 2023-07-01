@@ -8,11 +8,11 @@
 
 - **(2)** This section does not entitle an election to be made in relation to an amount of child support payable to a payee, other than pursuant to a lump sum order made under section 109,—
 
-  - **(a)** under subsection (1)﻿(a), if the amount of child support was payable in respect of a period during which the payee was a social security beneficiary (as defined in section 2(1)); or
+  - **(a)** under subsection (1)﻿(a), if the amount of child support was payable in respect of a period during which the payee was a UCB beneficiary); or
 
-  - **(b)** under subsection (1)﻿(b), if the payee is a social security beneficiary (as so defined) at the time of the making of the election; or
+  - **(b)** under subsection (1)﻿(b), if the payee is a UCB beneficiary at the time of the making of the election; or
 
-  - **(c)** under subsection (1)﻿(b), if the payee is not a social security beneficiary (as so defined) at the time of the making of the election, unless, at that time,—
+  - **(c)** under subsection (1)﻿(b), if the payee is not a UCB beneficiary at the time of the making of the election, unless, at that time,—
 
     - **(i)** the Commissioner has accepted an election under section 27 that covers the liability of the liable parent to pay child support; or
 
@@ -33,5 +33,8 @@
 - Section 180: substituted, on 24 July 1999, by section 31 of the Child Support Amendment Act 1999 (1999 No 81).
 - Section 180(1): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 180(2): replaced, on 1 April 2016, by section 59 of the Child Support Amendment Act 2013 (2013 No 12) (as amended by section 65 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1)).
+- Section 180(2)﻿(a): amended, on 1 July 2023, by section 17(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 180(2)﻿(b): amended, on 1 July 2023, by section 17(2) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 180(2)﻿(c): amended, on 1 July 2023, by section 17(2) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 180(3)﻿(c): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 180(4): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).

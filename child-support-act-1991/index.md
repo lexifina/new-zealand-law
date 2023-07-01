@@ -39,13 +39,13 @@
 *Application for formula assessment*
 
 - [Section 8: Who may apply for formula assessment](sections/0008-who-may-apply-for-formula-assessment.md)
-- [Section 9: Social security beneficiaries must apply for formula assessment](sections/0009-social-security-beneficiaries-must-apply-for-formula-assessment.md)
+- [Section 9: UCB beneficiaries must apply for formula assessment](sections/0009-ucb-beneficiaries-must-apply-for-formula-assessment.md)
 - [Section 10: Form of application](sections/0010-form-of-application.md)
 
 *Persons who are principal providers of care or who share care substantially equally*
 
 - [Section 11: Multiple applications in single form](sections/0011-multiple-applications-in-single-form.md)
-- [Section 12: Deemed application by beneficiary](sections/0012-deemed-application-by-beneficiary.md)
+- [Section 12: Deemed application by UCB beneficiary](sections/0012-deemed-application-by-ucb-beneficiary.md)
 - [Section 13: Notification by Commissioner of application](sections/0013-notification-by-commissioner-of-application.md)
 - [Section 13A: Cases where formula assessment to be refused](sections/0013a-cases-where-formula-assessment-to-be-refused.md)
 
@@ -166,7 +166,7 @@
 
 - [Section 48: Voluntary agreements that qualify for acceptance](sections/0048-voluntary-agreements-that-qualify-for-acceptance.md)
 - [Section 49: Minimum instalment required before agreement can be accepted](sections/0049-minimum-instalment-required-before-agreement-can-be-accepted.md)
-- [Section 50: Exception where payee is social security beneficiary](sections/0050-exception-where-payee-is-social-security-beneficiary.md)
+- [Section 50: Exception where payee is UCB beneficiary](sections/0050-exception-where-payee-is-ucb-beneficiary.md)
 - [Section 51: Exception in respect of child support voluntary agreement where formula assessment applies](sections/0051-exception-in-respect-of-child-support-voluntary-agreement-where-formul.md)
 - [Section 52: Exception in respect of spousal voluntary agreement where court order in force](sections/0052-exception-in-respect-of-spousal-voluntary-agreement-where-court-order.md)
 - [Section 53: Dual-purpose voluntary agreements](sections/0053-dual-purpose-voluntary-agreements.md)
@@ -471,7 +471,7 @@
 
 - [Section 120: Appeal from decisions of courts](sections/0120-appeal-from-decisions-of-courts.md)
 - [Section 121: Evidence on hearing of appeal against disallowance](sections/0121-evidence-on-hearing-of-appeal-against-disallowance.md)
-- [Section 122: Social security beneficiary to be compellable witness against liable parent](sections/0122-social-security-beneficiary-to-be-compellable-witness-against-liable-p.md)
+- [Section 122: UCB beneficiary is compellable witness against liable parent](sections/0122-ucb-beneficiary-is-compellable-witness-against-liable-parent.md)
 - [Section 123: Conduct of proceedings](sections/0123-conduct-of-proceedings.md)
 - [Section 124: Publication of reports of proceedings](sections/0124-publication-of-reports-of-proceedings.md)
 - [Section 125: Intervention in proceedings](sections/0125-intervention-in-proceedings.md)
@@ -570,9 +570,9 @@
 
 *Payments by Commissioner*
 
-- [Section 141: Payment to receiving carers who are not social welfare beneficiaries](sections/0141-payment-to-receiving-carers-who-are-not-social-welfare-beneficiaries.md)
-- [Section 142: Payment of formula assessment child support to receiving carers who are social security beneficiaries](sections/0142-payment-of-formula-assessment-child-support-to-receiving-carers-who-ar.md)
-- [Section 143: Payment of voluntary agreement child support to receiving carers who are social security beneficiaries](sections/0143-payment-of-voluntary-agreement-child-support-to-receiving-carers-who-a.md)
+- [Section 141: Payment to receiving carers who are not UCB beneficiaries](sections/0141-payment-to-receiving-carers-who-are-not-ucb-beneficiaries.md)
+- [Section 142: Payment of formula assessment child support to receiving carers who are UCB beneficiaries](sections/0142-payment-of-formula-assessment-child-support-to-receiving-carers-who-ar.md)
+- [Section 143: Payment of voluntary agreement child support to receiving carers who are UCB beneficiaries](sections/0143-payment-of-voluntary-agreement-child-support-to-receiving-carers-who-a.md)
 - [Section 144: Payment of lump sum and other child support](sections/0144-payment-of-lump-sum-and-other-child-support.md)
 - [Section 145: Payment to spouses or other partners](sections/0145-payment-to-spouses-or-other-partners.md)
 - [Section 146: Time at which payments are to be made](sections/0146-time-at-which-payments-are-to-be-made.md)
@@ -630,7 +630,7 @@
 - [Section 179: Payee has no right to take action to recover financial support payments](sections/0179-payee-has-no-right-to-take-action-to-recover-financial-support-payment.md)
 - [Section 179A: Waiver of right to payment](sections/0179a-waiver-of-right-to-payment.md)
 - [Section 180: Payee may uplift financial support debt](sections/0180-payee-may-uplift-financial-support-debt.md)
-- [Section 180A: Commissioner may write off benefit component of child support debt if receiving carer was social security beneficiary and recovery would cause serious hardship or be inefficient use of Commissioner's resources](sections/0180a-commissioner-may-write-off-benefit-component-of-child-support-debt-if.md)
+- [Section 180A: Commissioner may write off benefit component of child support debt if receiving carer was UCB beneficiary and recovery would cause serious hardship or be inefficient use of Commissioner's resources](sections/0180a-commissioner-may-write-off-benefit-component-of-child-support-debt-if.md)
 - [Section 180B: Commissioner may write off child support debt if liable person has died and his or her estate is insufficient](sections/0180b-commissioner-may-write-off-child-support-debt-if-liable-person-has-die.md)
 - [Section 180C: Commissioner may write off child support debt if receiving carer has died and debt is likely to be unable to be recovered](sections/0180c-commissioner-may-write-off-child-support-debt-if-receiving-carer-has-d.md)
 - [Section 180D: Sections 180B and 180C to cover child support penalties](sections/0180d-sections-180b-and-180c-to-cover-child-support-penalties.md)

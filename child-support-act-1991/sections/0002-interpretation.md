@@ -52,8 +52,6 @@
 
   **Consumers Price Index** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index
 
-  **COVID-19 New Zealanders Stranded Overseas Support Programme** means the welfare programme of that name approved and established under section 101 of the Social Security Act 2018 on 17 April 2020
-
   **domestic maintenance** means any payment required to be made under this Act by any person towards the support of another person under section 58(2) or section 68(2)
 
   **employee** has the same meaning as in paragraph (a) of the definition of employee in section YA 1 of the Income Tax Act 2007
@@ -164,31 +162,15 @@
 
   **social security beneficiary** means a person who is in receipt of a social security benefit
 
-  **social security benefit** means—
-
-  - **(a)** sole parent support under section 29 of the Social Security Act 2018:
-
-  - **(b)** an unsupported child’s benefit under section 46 of that Act:
-
-  - **(c)** any of the following benefits under that Act, but only if granted to a sole parent (within the meaning of that Act):
-
-    - **(i)** a supported living payment under section 34 on the ground of restricted work capacity or total blindness:
-
-    - **(ii)** jobseeker support (other than jobseeker support under section 25(3) or (4) of that Act):
-
-    - **(iii)** young parent payment:
-
-  - **(d)** an emergency benefit under section 63 of that Act, but only if granted to a sole parent (within the meaning of that Act):
-
-  - **(e)** special assistance under the COVID-19 New Zealanders Stranded Overseas Support Programme that corresponds to a benefit of a kind specified in paragraph (a), (c), or (d), but only if granted to a sole parent (within the meaning of that Act):
-
-  - **(f)** special assistance under that programme that corresponds to a benefit of the kind specified in paragraph (b)
+  **social security benefit** means any benefit as defined in Schedule 2 of the Social Security Act 2018
 
   **source deduction payment** means a PAYE income payment (as defined in section RD 3 of the Income Tax Act 2007)
 
   **step-parent**, in relation to any child, means, in applying any provision of this Act relating to the liability of a person to pay child support, any person who has been declared to be a step-parent of the child by the Family Court under section 99
 
   **tax year** has the meaning in section YA 1 of the Income Tax Act 2007
+
+  **UCB beneficiary**, in respect of a child, means a person who is in receipt of an unsupported child’s benefit for the child
 
   **unincorporated body of persons** includes—
 
@@ -197,6 +179,8 @@
   - **(b)** a joint venture:
 
   - **(c)** the trustees of a trust
+
+  **unsupported child’s benefit** means unsupported child’s benefit under section 46 of the Social Security Act 2018
 
   **withholding income** means—
 
@@ -236,7 +220,7 @@
 - Section 2(1) *Commissioner*: amended, on 23 September 1997, by section 2(1) of the Child Support Amendment Act (No 3) 1997 (1997 No 76).
 - Section 2(1) *Commissioner*: amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 2(1) *Consumers Price Index*: inserted, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
-- Section 2(1) *COVID-19 New Zealanders Stranded Overseas Support Programme*: inserted (with effect on 20 April 2020), on 30 April 2020, by section 25(1) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 2(1) *COVID-19 New Zealanders Stranded Overseas Support Programme*: repealed, on 1 July 2023, by section 4(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 2(1) *domestic maintenance*: inserted, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) *election period*: repealed, on 1 April 2015, by section 206 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 2(1) *eligible applicant*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
@@ -287,15 +271,15 @@
 - Section 2(1) *relevant average weekly earnings amount*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *shared custody child*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *social security beneficiary*: inserted (with effect on 26 November 2018), on 24 March 2021, by section 4(2) of the Child Support Amendment Act 2021 (2021 No 6).
-- Section 2(1) *social security benefit*: replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
-- Section 2(1) *social security benefit* paragraph (e): inserted (with effect on 20 April 2020), on 30 April 2020, by section 25(2) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
-- Section 2(1) *social security benefit* paragraph (f): inserted (with effect on 20 April 2020), on 30 April 2020, by section 25(2) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 2(1) *social security benefit*: replaced, on 1 July 2023, by section 4(2) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 2(1) *source deduction payment*: substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *spousal maintenance*: repealed, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) *step-parent*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2(1) *substantially equal sharing of ongoing daily care*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *tax year*: inserted, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *taxable income*: repealed, on 1 April 2022, by section 4(3) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 2(1) *UCB beneficiary*: inserted, on 1 July 2023, by section 4(3) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 2(1) *unsupported child’s benefit*: inserted, on 1 July 2023, by section 4(3) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 2(1) *withholding income*: added (with effect on 1 April 2001), on 7 November 2001, by section 3(1)﻿(b) of the Child Support Amendment Act 2001 (2001 No 90).
 - Section 2(1) *withholding income* paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *withholding income* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

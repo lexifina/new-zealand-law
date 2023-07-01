@@ -4,7 +4,7 @@
 
 - **(1A)** The Commissioner may at any time offset one amount against the other if the Commissioner is satisfied that it would be just and equitable to do so.
 
-- **(2)** However, the Commissioner cannot exercise this power in respect of any amount in respect of a period if during that period the other parent is expected to be a social security beneficiary (as defined in section 2(1)).
+- **(2)** However, the Commissioner cannot exercise this power in respect of any amount in respect of a period if during that period the other parent is expected to be a UCB beneficiary).
 
 - **(3)** Subsection (4) applies if—
 
@@ -20,6 +20,7 @@
 - Section 152B(1): replaced, on 26 October 2021, by section 55(1) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 152B(1): amended (with effect on 26 October 2021), on 30 March 2022, by section 241 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 152B(1A): inserted, on 26 October 2021, by section 55(1) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 152B(2): amended, on 1 July 2023, by section 15 of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 152B(2): amended, on 26 October 2021, by section 55(2) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 152B(2): amended, on 25 February 2016, by section 49 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 152B(3): inserted, on 26 October 2021, by section 55(3) of the Child Support Amendment Act 2021 (2021 No 6).

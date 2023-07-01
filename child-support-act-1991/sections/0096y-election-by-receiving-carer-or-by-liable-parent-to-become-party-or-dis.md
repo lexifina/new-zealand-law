@@ -4,9 +4,9 @@
 
 - **(2)** A relevant person may elect to discontinue proceedings in relation to a formula assessment of child support that was or will become payable, except that—
 
-  - **(a)** a receiving carer who was a social security beneficiary during a particular period may not elect to discontinue proceedings in respect of child support that was payable during that period; and
+  - **(a)** a receiving carer who was a UCB beneficiary during a particular period may not elect to discontinue proceedings in respect of child support that was payable during that period; and
 
-  - **(b)** a receiving carer who is a social security beneficiary may not elect to discontinue proceedings in respect of child support that will become payable.
+  - **(b)** a receiving carer who is a UCB beneficiary may not elect to discontinue proceedings in respect of child support that will become payable.
 
 - **(3)** If a relevant person makes an election under subsection (1) or (2), the election must be—
 
@@ -37,6 +37,8 @@
 - Section 96Y(1): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 96Y(2): replaced, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 96Y(2): amended, on 25 February 2016, by section 33(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 96Y(2)﻿(a): amended, on 1 July 2023, by section 11 of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 96Y(2)﻿(b): amended, on 1 July 2023, by section 11 of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 96Y(3): amended, on 25 February 2016, by section 33(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 96Y(3)﻿(b): amended, on 25 February 2016, by section 33(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 96Y(4): amended, on 25 February 2016, by section 33(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

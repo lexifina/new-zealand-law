@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27):
+Part 1 subpart 1
+
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
 Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10): sections 234–244
@@ -44,11 +47,7 @@ COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020
 
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): sections 108–113
 
-Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23): sections 14, 16
-
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): sections 323–326
-
-Family Violence Act 2018 (2018 No 46): section 259(1)
 
 Social Security Act 2018 (2018 No 32): section 459
 
@@ -71,8 +70,6 @@ Taxation (Transformation:
 First Phase Simplification and Other Measures) Act 2016 (2016 No 27): sections 220–222
 
 Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): sections 4–55
-
-Veterans’ Support Act 2014 (2014 No 56): section 278
 
 Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39): sections 206–215
 
@@ -113,8 +110,6 @@ Child Support Amendment Act (No 2) 2003
 Supreme Court Act 2003 (2003 No 53): section 47
 
 State Sector Amendment Act 2003 (2003 No 41): section 14
-
-War Pensions Amendment Act 2003 (2003 No 18): section 12(1)
 
 Child Support Amendment Act 2003
 
