@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27):
+Part 2 Subpart 3
+
 Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
@@ -42,8 +45,6 @@ Social Security Act 2018 (2018 No 32): section 459
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): section 259
 
-Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): section 41
-
 Land Transfer Act 2017 (2017 No 30): section 250
 
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
@@ -52,29 +53,13 @@ District Court Act 2016 (2016 No 49): section 261
 
 Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015
 
-Veterans' Support Act 2014 (2014 No 56): section 278
-
 Companies Amendment Act 2013 (2013 No 111): section 14
 
 Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
-Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)﻿(b)
-
-Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): section 295
-
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
-
-New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): section 9(1)
-
 Relationships (Statutory References) Act 2005 (2005 No 3): section 7
-
-War Pensions Amendment Act 2003 (2003 No 18): section 12(1)
-
-New Zealand Superannuation Act 2001 (2001 No 84): section 77
-
-Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49): sections 337(1), 339(1)
 
 Housing Corporation Amendment Act 2001 (2001 No 37): sections 24(1), 25(1)﻿(c)
 

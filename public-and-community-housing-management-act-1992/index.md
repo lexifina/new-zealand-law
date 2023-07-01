@@ -337,6 +337,7 @@
 *Administrative matters and review*
 
 - [Section 115: Tenant's duty to advise changes of circumstances](sections/0115-tenant-s-duty-to-advise-changes-of-circumstances.md)
+- [Section 115A: How duty to advise satisfied for information share child support payment made to person](sections/0115a-how-duty-to-advise-satisfied-for-information-share-child-support-payme.md)
 - [Section 116: Reviews of income-related rents](sections/0116-reviews-of-income-related-rents.md)
 - [Section 117: Agency may review housing eligibility](sections/0117-agency-may-review-housing-eligibility.md)
 - [Section 118: Agency may review housing needs of tenant](sections/0118-agency-may-review-housing-needs-of-tenant.md)
@@ -502,6 +503,6 @@
 ### Schedules
 
 - [Schedule 1: Enactments amended](schedules/0001-enactments-amended.md)
-- [Schedule 2: Prescribed elements of calculation mechanism](schedules/0002-prescribed-elements-of-calculation-mechanism/index.md)
+- [Schedule 2: Prescribed elements of calculation mechanism](schedules/0002-prescribed-elements-of-calculation-mechanism/index.md) *(repealed)*
 - [Schedule 3: Transitional matters relating to certain Kāinga Ora–Homes and Communities tenants](schedules/0003-transitional-matters-relating-to-certain-kainga-orahomes-and-communiti/index.md)
 - [Schedule 4: Transitional, savings, and related provisions](schedules/0004-transitional-savings-and-related-provisions/index.md)

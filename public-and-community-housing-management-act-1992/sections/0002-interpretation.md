@@ -32,11 +32,11 @@
 
   **calculate** includes ascertain
 
-  **calculation mechanism**,—
+  **calculation mechanism** means—
 
-  - **(a)** before the commencement of the regulations first made under section 114, means sections 107 to 113 and the provisions of Schedule 2; and
+  - **(a)** sections 107 to 113; and
 
-  - **(b)** after that commencement, means sections 107 to 113 and the regulations for the time being in force under section 114
+  - **(b)** the regulations for the time being in force under section 114
 
   **code of conduct**,—
 
@@ -166,7 +166,7 @@
 - Section 2(1) ***authority***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) *board*: repealed, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) ***calculate***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-- Section 2(1) ***calculation mechanism***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) ***calculation mechanism***: replaced, on 1 July 2023, by section 63 of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 2(1) ***code of conduct***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) ***community housing***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) ***community housing provider***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).

@@ -1,7 +1,7 @@
 # Clause 12: Period for estimating income
 
-The period of 52 weeks is prescribed for the purposes of section 113.
+*[repealed]*
 
 ## History
 
-- Schedule 2 clause 12: amended, on 14 April 2014, by section 23(14) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 2 clause 12: repealed, on 1 July 2023, by section 66 of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
