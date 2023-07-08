@@ -28,3 +28,5 @@ COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42):
 Schedule 3 Part 2
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
+
+COVID-19 Recovery (Fast-track Consenting) Act 2020 (2020 No 35): section 3(1)
