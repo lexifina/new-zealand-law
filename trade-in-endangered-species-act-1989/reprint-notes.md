@@ -21,11 +21,11 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Trade in Endangered Species Order 2023 (SL 2023/139): clause 4
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Public Service Act 2020 (2020 No 40): section 135
-
-Trade in Endangered Species Order 2019
 
 Conservation (Infringement System) Act 2018 (2018 No 61):
 Part 6

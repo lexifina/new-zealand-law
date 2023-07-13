@@ -5,6 +5,8 @@
 The classes, families, and species listed in this schedule are arranged in descending order by class, then in alphabetical order by order, family, and species.
 This order of arrangement is adopted in the Convention.
 
+When a species is included in this schedule the whole, live or dead, animal or plant is always included.
+
 The entries in the column headed *Exceptions/limitations* have the effect of—
 
 - **(a)** excluding nominated populations in the listed species; or
@@ -53,7 +55,7 @@ The entries in the column headed *Exceptions/limitations* have the effect of—
 |  |  |  |  | *Ovis vignei* |  | Ladakh Urial, Red Sheep |  |  |
 |  |  |  |  | *Pantholops hodgsonii* |  | Chiru, Tibetan Antelope |  |  |
 |  |  |  |  | *Pseudoryx nghetinhensis* |  | Vu Quang Ox |  |  |
-|  |  | Camelidae—Camels, guanacos, vicunas |  | *Vicugna vicugna* |  | Vicugna |  | Except populations of Argentina (populations of provinces of Jujuy, Salta, and Catamarca and semi-captive populations of provinces of Jujuy, Salta, Catamarca, La Rioja, and San Juan), Chile (populations of the region of Tarapacá and of the region of Arica and Parinacota), Ecuador (whole population), Peru (whole population), and the Plurinational State of Bolivia (whole population), which are included in Schedule 2 |
+|  |  | Camelidae—Camels, guanacos, vicunas |  | *Vicugna vicugna* |  | Vicugna |  | Except populations of Argentina (populations of provinces of Jujuy, Salta, and Catamarca and semi-captive populations of provinces of Jujuy, Salta, Catamarca, La Rioja, and San Juan), Chile (populations of the region of Arica and of the region of Parinacota and Tarapacá), Ecuador (whole population), Peru (whole population), and the Plurinational State of Bolivia (whole population), which are included in Schedule 2 |
 |  |  | Cervidae—Deer, huemuls, muntjacs, pudus |  | *Axis calamianensis* |  | Calamian Hog Deer |  |  |
 |  |  |  | *Axis kuhlii* |  | Bawean Hog Deer |  |  |  |
 |  |  |  |  | *Axis porcinus annamiticus* |  | Ganges Hog Deer, Indo-Chinese Hog Deer |  |  |
@@ -83,28 +85,27 @@ The entries in the column headed *Exceptions/limitations* have the effect of—
 |  |  |  |  | *Felis nigripes* |  | Black-footed Cat |  |  |
 |  |  |  |  | *Herpailurus yagouaroundi* |  | Jaguarundi |  | Only populations of Central and North America. All other populations are included in Schedule 2 |
 |  |  |  |  | *Leopardus geoffroyi* |  | Geoffroy's Cat |  |  |
-|  |  |  |  | *Leopardus guttulus* |  | Southern tiger cat |  |  |
+|  |  |  |  | *Leopardus guttulus* |  | Southern Tiger Cat |  |  |
 |  |  |  |  | *Leopardus jacobita* |  | Andean Mountain Cat |  |  |
 |  |  |  |  | *Leopardus pardalis* |  | Ocelot |  |  |
 |  |  |  |  | *Leopardus tigrinus* |  | Little Spotted Cat |  |  |
 |  |  |  |  | *Leopardus wiedii* |  | Margay |  |  |
 |  |  |  |  | *Lynx pardinus* |  | Spanish Lynx |  |  |
-|  |  |  |  | *Neofelis diardi* |  | Sunda clouded leopard |  |  |
+|  |  |  |  | *Neofelis diardi* |  | Sunda Clouded Leopard |  |  |
 |  |  |  |  | *Neofelis nebulosa* |  | Clouded Leopard |  |  |
 |  |  |  |  | *Panthera leo* |  | Asiatic Lion |  | Only populations of India. All other populations are included in Schedule 2 |
 |  |  |  |  | *Panthera onca* |  | Jaguar |  |  |
 |  |  |  |  | *Panthera pardus* |  | Leopard |  |  |
 |  |  |  |  | *Panthera tigris* |  | Tiger |  |  |
-|  |  |  |  | *Panthera uncia* |  | Snow leopard |  |  |
+|  |  |  |  | *Panthera uncia* |  | Snow Leopard |  |  |
 |  |  |  |  | *Pardofelis marmorata* |  | Marbled Cat |  |  |
 |  |  |  |  | *Prionailurus bengalensis bengalensis* |  | Leopard Cat |  | Only populations of Bangladesh, India, and Thailand. All other populations are included in Schedule 2 |
 |  |  |  |  | *Prionailurus planiceps* |  | Flat-headed Cat |  |  |
 |  |  |  |  | *Prionailurus rubiginosus* |  | Rusty-spotted Cat |  | Only population of India. All other populations are included in Schedule 2 |
 |  |  |  |  | *Puma concolor* |  | Costa Rica Cougar |  | Only populations of Costa Rica and Panama. All other populations are included in Schedule 2 |
 |  |  |  |  | *Puma yagouaroundi* |  | Jaguarundi |  | Only populations of Central and North America. All other populations are included in Schedule 2 |
-|  |  |  |  | *Uncia uncia* |  | Snow Leopard |  |  |
 |  |  | Lutrinae—Otters |  | *Aonyx capensis microdon* |  | African Clawless Otter |  | Only populations of Cameroon and Nigeria. All other populations are included in Schedule 2 |
-|  |  |  |  | *Aonyx cinerea* |  | Small-clawed Otter |  |  |
+|  |  |  |  | *Aonyx cinereus* |  | Small-clawed Otter |  |  |
 |  |  |  |  | *Enhydra lutris nereis* |  | Southern Sea Otter |  |  |
 |  |  |  |  | *Lontra felina* |  | Marine Otter |  |  |
 |  |  |  |  | *Lontra longicaudis* |  | Long-tailed Otter |  |  |
@@ -143,9 +144,9 @@ The entries in the column headed *Exceptions/limitations* have the effect of—
 |  |  | Neobalaenidae—Pygmy right whale |  | *Caperea marginata* |  | Pygmy Right Whale |  |  |
 |  |  | Phocoenidae—Porpoises |  | *Neophocaena asiaeorientalis* |  | Finless Porpoise, Narrow-ridged Finless Porpoise |  |  |
 |  |  |  |  | *Neophocaena phocaenoides* |  | Black Finless Porpoise |  |  |
-|  |  |  |  | *Phocoena sinus* |  | Pacific Harbour Porpoise |  |  |
+|  |  |  |  | *Phocoena sinus* |  | Vaquita |  |  |
 |  |  | Physeteridae—Sperm whales |  | *Physeter macrocephalus* |  | Sperm Whale |  |  |
-|  |  | Platanistidae—River dolphins |  | *Platanista* spp |  | Ganges and Indus dolphins |  |  |
+|  |  | Platanistidae—River dolphins |  | *Platanista* spp |  | Ganges and Indus Dolphins |  |  |
 |  |  | Ziphiidae—Beaked whales, bottle-nosed whales |  | *Berardius* spp |  | Beaked Whales |  |  |
 |  |  |  | *Hyperoodon* spp |  | Bottle-nose Whales |  |  |  |
 | Chiroptera |  | Pteropodidae—Fruit bats, flying foxes |  | *Acerodon jubatus* |  | Golden-capped Fruit Bat |  |  |
@@ -173,10 +174,11 @@ The entries in the column headed *Exceptions/limitations* have the effect of—
 |  |  |  |  |  |  |  |  |  |
 |  |  | Thylacomyidae—Bilbies |  | *Macrotis lagotis* |  | Bilby |  |  |
 | Perissodactyla |  | Equidae—Horses, wild asses, zebras |  | *Equus africanus* |  | African Wild Ass |  | Excludes domesticated form, referenced as *Equus asinus* |
-|  |  | *Equus grevyi* |  | Grevy's Zebra |  |  |  |  |
+|  |  | *Equus grevyi* |  | Grevy’s Zebra |  |  |  |  |
 |  |  |  | *Equus hemionus hemionus* |  | Mongolian Wild Ass |  |  |  |
 |  |  |  |  | *Equus hemionus khur* |  | Indian Wild Ass |  |  |
-|  |  |  |  | *Equus przewalskii* |  | Przewalski's Wild Horse |  |  |
+|  |  |  |  | *Equus hemionus luteus* |  | North Mongolian Kulan, Mongolian Wild Ass, Dziggetai |  |  |
+|  |  |  |  | *Equus przewalskii* |  | Przewalski’s Wild Horse |  |  |
 |  |  | Rhinocerotidae—Rhinoceroses |  | Rhinocerotidae spp |  | Rhinoceroses |  | Except subspecies included in Schedule 2 |
 |  |  | Tapiridae—Tapirs |  | Tapiridae spp |  | Tapirs |  | Except species included in Schedule 2 |
 | Pholidota |  | Manidae—Pangolins |  | *Manis crassicaudata* |  | Indian Pangolin |  |  |
@@ -187,8 +189,7 @@ The entries in the column headed *Exceptions/limitations* have the effect of—
 |  |  |  |  | *Manis temminckii* |  | South African Pangolin |  |  |
 |  |  |  |  | *Manis tetradactyla* |  | Long-tailed Pangolin |  |  |
 |  |  |  |  | *Manis tricuspis* |  | White-bellied Pangolin |  |  |
-| Primates—Apes, monkeys |  | Atelidae—Howler monkeys, spider monkeys |  | *Alouatta coibensis* |  | Coiba Island Howler Monkey |  |  |
-|  |  | *Alouatta palliata* |  | Mantled Howler Monkey |  |  |  |  |
+| Primates—Apes, monkeys |  | Atelidae—Howler monkeys, spider monkeys |  | *Alouatta palliata* |  | Mantled Howler Monkey |  |  |
 |  |  |  |  | *Alouatta pigra* |  | Guatemalan Mantled Howler Monkey |  |  |
 |  |  |  |  | *Ateles geoffroyi frontatus* |  | Black-browed Spider Monkey |  |  |
 |  |  |  |  | *Ateles geoffroyi ornatus* |  | Red Spider Monkey |  |  |
@@ -236,6 +237,7 @@ The entries in the column headed *Exceptions/limitations* have the effect of—
 |  |  |  |  | *Pan* spp |  | Chimpanzees |  |  |
 |  |  |  |  | *Pongo abelii* |  | Sumatran Orang-utan |  |  |
 |  |  |  |  | *Pongo pygmaeus* |  | Orang-utan |  |  |
+|  |  |  |  | *Pongo tapanuliensis* |  | Tapanuli Orangutan |  |  |
 |  |  | Hylobatidae—Gibbons |  | Hylobatidae spp |  | Gibbons |  |  |
 |  |  | Indriidae—Indris, sifakas, woolly lemurs |  | Indriidae spp |  | Sifakas, Indris |  |  |
 |  |  | Lemuridae—Large lemurs |  | Lemuridae spp |  | Lemurs |  |  |
@@ -246,7 +248,6 @@ The entries in the column headed *Exceptions/limitations* have the effect of—
 | Proboscidea |  | Elephantidae—Elephants |  | *Elephas maximus* |  | Asiatic Elephant |  |  |
 |  |  | *Loxodonta africana* |  | African Elephant |  | Except populations of Botswana, Namibia, South Africa, and Zimbabwe, which are included in Schedule 2 |  |  |
 | Rodentia |  | Chinchillidae—Chinchillas |  | *Chinchilla* spp |  | Chinchillas |  | Except all specimens of domesticated form |
-|  |  | Sciuridae—Ground squirrels, tree squirrels |  | *Cynomys mexicanus* |  | Mexican Prairie Dog |  |  |
 | Sirenia |  | Dugongidae—Dugong |  | *Dugong dugon* |  | Dugong |  |  |
 |  | Trichechidae—Manatees |  | *Trichechus inunguis* |  | South American Manatee |  |  |  |
 |  |  |  | *Trichechus manatus* |  | West Indian Manatee |  |  |  |
@@ -261,7 +262,6 @@ The entries in the column headed *Exceptions/limitations* have the effect of—
 |  |  |  |  | *Anas laysanensis* |  | Laysan Duck |  |  |
 |  |  |  |  | *Anas nesiotis* |  | Campbell Island Teal |  |  |
 |  |  |  |  | *Asarcornis scutulata* |  | White-winged Wood Duck |  |  |
-|  |  |  |  | *Branta canadensis leucopareia* |  | Aleutian Canada Goose |  |  |
 |  |  |  |  | *Branta sandvicensis* |  | Hawaiian Goose, Nene |  |  |
 |  |  |  |  | *Rhodonessa caryophyllacea* (possibly extinct) |  | Pink-headed Duck |  |  |
 | Apodiformes |  | Trochilidae—Hummingbirds |  | *Glaucis dohrnii* |  | Hook-billed Hermit |  |  |
@@ -282,7 +282,7 @@ The entries in the column headed *Exceptions/limitations* have the effect of—
 |  |  |  |  | *Rhyticeros subruficollis* |  | Plain-pouched Hornbill |  |  |
 | Falconiformes—Eagles, falcons, hawks, vultures |  | Accipitridae—Hawks, eagles |  | *Aquila adalberti* |  | Spanish Imperial Eagle |  |  |
 |  |  | *Aquila heliaca* |  | Imperial Eagle |  |  |  |  |
-|  |  |  | *Chondrohierax uncinatus wilsonii* |  | Cuban Hook-billed Kite |  |  |  |
+|  |  |  | *Chondrohierax wilsonii* |  | Cuban Hook-billed Kite |  |  |  |
 |  |  |  |  | *Haliaeetus albicilla* |  | White-tailed Sea Eagle |  |  |
 |  |  |  |  | *Harpia harpyja* |  | Harpy Eagle |  |  |
 |  |  |  |  | *Pithecophaga jefferyi* |  | Monkey-eating Eagle |  |  |
@@ -291,7 +291,6 @@ The entries in the column headed *Exceptions/limitations* have the effect of—
 |  |  | Falconidae—Falcons |  | *Falco araeus* |  | Seychelles Kestrel |  |  |
 |  |  |  |  | *Falco jugger* |  | Laggar Falcon |  |  |
 |  |  |  |  | *Falco newtoni* |  | Aldabra Kestrel |  | Only population of Seychelles |
-|  |  |  |  | *Falco pelegrinoides* |  | Barbary Falcon |  |  |
 |  |  |  |  | *Falco peregrinus* |  | Peregrine Falcon |  |  |
 |  |  |  |  | *Falco punctatus* |  | Mauritius Kestrel |  |  |
 |  |  |  |  | *Falco rusticolus* |  | Gyrfalcon |  |  |
@@ -321,20 +320,20 @@ The entries in the column headed *Exceptions/limitations* have the effect of—
 |  |  |  |  | *Tragopan blythii* |  | Blyth's Tragopan, Grey-bellied Tragopan |  |  |
 |  |  |  |  | *Tragopan caboti* |  | Cabot's Tragopan, Yellow-billed Tragopan |  |  |
 |  |  |  |  | *Tragopan melanocephalus* |  | Western Tragopan, Western Horned Pheasant |  |  |
-| Gruiformes |  | Gruidae—Cranes |  | *Balearica pavonina* |  | Black-crowned Crane |  |  |
+| Gruiformes |  | Gruidae—Cranes |  | *Antigone canadensis nesiotes* |  | Cuban Sandhill Crane |  |  |
+|  |  |  | *Antigone canadensis pulla* |  | Mississippi Sandhill Crane |  |  |  |
+|  |  |  | *Antigone vipio* |  | White-naped Crane, White-necked Crane |  |  |  |
+|  |  |  | *Balearica pavonina* |  | Black-crowned Crane |  |  |  |
 |  |  |  | *Grus americana* |  | Whooping Crane |  |  |  |
-|  |  |  | *Grus canadensis nesiotes* |  | Cuban Sandhill Crane |  |  |  |
-|  |  |  |  | *Grus canadensis pulla* |  | Mississippi Sandhill Crane |  |  |
 |  |  |  |  | *Grus japonensis* |  | Manchurian Crane |  |  |
-|  |  |  |  | *Grus leucogeranus* |  | Siberian White Crane |  |  |
 |  |  |  |  | *Grus monacha* |  | Hooded Crane |  |  |
 |  |  |  |  | *Grus nigricollis* |  | Black-necked Crane |  |  |
-|  |  |  |  | *Grus vipio* |  | White-naped Crane |  |  |
+|  |  |  |  | *Leucogeranus leucogeranus* |  | Siberian White Crane, Siberian Crane, Snow Crane |  |  |
 |  |  | Otididae—Bustards |  | *Ardeotis nigriceps* |  | Great Indian Bustard |  |  |
 |  |  |  |  | *Chlamydotis macqueenii* |  | Macqueen's Bustard |  |  |
 |  |  |  |  | *Chlamydotis undulata* |  | Houbara Bustard |  |  |
 |  |  |  |  | *Houbaropsis bengalensis* |  | Bengal Bustard |  |  |
-|  |  | Rallidae—Rails |  | *Gallirallus sylvestris* |  | Lord Howe Woodrail |  |  |
+|  |  | Rallidae—Rails |  | *Hypotaenidia sylvestris* |  | Lord Howe Woodrail |  |  |
 |  |  | Rhynochetidae—Kagu |  | *Rhynochetos jubatus* |  | Kagu |  |  |
 | Passeriformes |  | Atrichornithidae—Scrub-birds |  | *Atrichornis clamosus* |  | Noisy Scrub-bird |  |  |
 |  | Cotingidae—Cotingas |  | *Cotinga maculata* |  | Banded Cotinga |  |  |  |
@@ -346,14 +345,13 @@ The entries in the column headed *Exceptions/limitations* have the effect of—
 |  |  |  | *Picathartes oreas* |  | Grey-necked Rockfowl |  |  |  |
 |  |  | Pittidae—Pittas |  | *Pitta gurneyi* |  | Guerney's Pitta |  |  |
 |  |  |  |  | *Pitta kochi* |  | Koch's Pitta |  |  |
-|  |  | Sturnidae—Mynas, starlings |  | *Leucopsar rothschildi* |  | Bali Starling, Rothschild's Mynah |  |  |
+|  |  | Sturnidae—Mynas, starlings |  | *Leucopsar rothschildi* |  | Bali Starling, Rothschild's Myna |  |  |
 |  |  | Zosteropidae—White-eyes |  | *Zosterops albogularis* |  | Norfolk White-throated White-eye |  |  |
 | Pelecaniformes |  | Fregatidae—Frigatebirds |  | *Fregata andrewsi* |  | Christmas Island Frigatebird |  |  |
 |  | Pelecanidae—Pelicans |  | *Pelecanus crispus* |  | Dalmatian Pelican |  |  |  |
 |  | Sulidae—Gannets |  | *Papasula abbotti* |  | Abbott's Booby |  |  |  |
 | Piciformes |  | Picidae—Woodpeckers |  | *Dryocopus javensis richardsi* |  | Tristram's Woodpecker |  |  |
 | Podicipediformes |  | Podicipedidae—Grebes |  | *Podilymbus gigas* |  | Atitlan Grebe |  |  |
-| Procellariiformes |  | Diomedeidae—Albatrosses |  | *Phoebastria albatrus* |  | Short-tailed Albatross |  |  |
 | Psittaciformes |  | Cacatuidae—Cockatoos |  | *Cacatua goffiniana* |  | Goffin's Cockatoo |  |  |
 |  |  |  | *Cacatua haematuropygia* |  | Red-vented Cockatoo |  |  |  |
 |  |  |  |  | *Cacatua moluccensis* |  | Moluccan Cockatoo, Salmon-crested Cockatoo |  |  |
@@ -387,20 +385,21 @@ The entries in the column headed *Exceptions/limitations* have the effect of—
 |  |  |  |  | *Cyanoramphus cookii* |  | Norfolk Island Green Parrot, Norfolk Island Parakeet |  |  |
 |  |  |  |  | *Cyanoramphus forbesi* |  | Forbes's Yellow-fronted Parakeet, Chatham Island Yellow-fronted Parakeet |  |  |
 |  |  |  |  | *Cyanoramphus novaezelandiae* |  | Red-crowned Parakeet |  |  |
-|  |  |  |  | *Cyanoramphus saisseti* |  | Red-crowned Parakeet |  |  |
+|  |  |  |  | *Cyanoramphus saisseti* |  | New Caledonian Red-crowned Parakeet |  |  |
 |  |  |  |  | *Cyclopsitta diophthalma coxeni* |  | Coxen's Double-eyed Fig Parrot |  |  |
 |  |  |  |  | *Eunymphicus cornutus* |  | Horned Parakeet |  |  |
 |  |  |  |  | *Guarouba guarouba* |  | Golden Conure, Golden Parakeet |  |  |
 |  |  |  |  | *Neophema chrysogaster* |  | Orange-bellied Parakeet |  |  |
 |  |  |  |  | *Ognorhynchus icterotis* |  | Yellow-eared Conure |  |  |
+|  |  |  |  | *Pezoporus flaviventris* |  | Western Ground Parrot, Ground Parakeet, Swamp Parakeet |  |  |
 |  |  |  |  | *Pezoporus occidentalis* (possibly extinct) |  | Night Parrot |  |  |
 |  |  |  |  | *Pezoporus wallicus* |  | Ground Parrot |  |  |
 |  |  |  |  | *Pionopsitta pileata* |  | Pileated Parrot |  |  |
 |  |  |  |  | *Primolius couloni* |  | Blue-headed Macaw |  |  |
 |  |  |  |  | *Primolius maracana* |  | Blue-winged Macaw |  |  |
-|  |  |  |  | *Psephotus chrysopterygius* |  | Golden-shouldered Parrot |  |  |
-|  |  |  |  | *Psephotus dissimilis* |  | Hooded Parrot |  |  |
-|  |  |  |  | *Psephotus pulcherrimus* (possibly extinct) |  | Paradise Parrot |  |  |
+|  |  |  |  | *Psephotellus chrysopterygius* |  | Golden-shouldered Parrot |  |  |
+|  |  |  |  | *Psephotellus dissimilis* |  | Hooded Parrot |  |  |
+|  |  |  |  | *Psephotellus pulcherrimus* (possibly extinct) |  | Paradise Parrot |  |  |
 |  |  |  |  | *Psittacula echo* |  | Mauritius Parakeet |  |  |
 |  |  |  |  | *Psittacus erithacus* |  | African Gray Parrot |  |  |
 |  |  |  |  | *Pyrrhura cruentata* |  | Blue-throated Conure |  |  |
@@ -412,7 +411,7 @@ The entries in the column headed *Exceptions/limitations* have the effect of—
 |  |  |  |  | *Mimizuku gurneyi* |  | Giant Scops Owl |  |  |
 |  |  |  |  | *Ninox natalis* |  | Christmas Island Hawk-owl |  |  |
 |  |  | Tytonidae—Barn owls |  | *Tyto soumagnei* |  | Madagascar Owl |  |  |
-| Struthioniformes |  | Struthionidae—Ostriches |  | *Struthio camelus* |  | Ostrich |  | Only populations of Algeria, Burkina Faso, Cameroon, Central African Republic, Chad, Mali, Mauritania, Morocco, Niger, Nigeria, Senegal, and Sudan. No other populations are included in the schedules |
+| Struthioniformes |  | Struthionidae—Ostriches |  | *Struthio camelus* |  | Ostrich |  | Only populations of Algeria, Burkina Faso, Cameroon, Central African Republic, Chad, Mali, Mauritania, Morocco, Niger, Nigeria, Senegal, and Sudan. No other population is included in the schedules |
 | Tinamiformes |  | Tinamidae—Tinamous |  | *Tinamus solitarius* |  | Solitary Tinamou |  |  |
 | Trogoniformes |  | Trogonidae—Quetzals |  | *Pharomachrus mocinno* |  | Resplendent Quetzal |  |  |
 
@@ -422,7 +421,7 @@ The entries in the column headed *Exceptions/limitations* have the effect of—
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Crocodylia—Alligators, caimans, crocodiles |  | Alligatoridae—Alligators, caimans |  | *Alligator sinensis* |  | Chinese Alligator |  |  |
 |  |  | *Caiman crocodilus apaporiensis* |  | Rio Apaporis Spectacled Caiman |  |  |  |  |
-|  |  | *Caiman latirostris* |  | Broad-snouted Caiman |  | Except population of Argentina, which is included in Schedule 2 |  |  |
+|  |  | *Caiman latirostris* |  | Broad-snouted Caiman |  | Except population of Argentina, which is included in Schedule 2, and population of Brazil, which is included in Schedule 2 subject to zero annual export quota for wild specimens traded for commercial purposes |  |  |
 |  |  |  |  | *Melanosuchus niger* |  | Black Caiman |  | Except population of Brazil, which is included in Schedule 2, and population of Ecuador, which is included in Schedule 2 and is subject to zero annual export quota until annual export quota has been approved by CITES Secretariat and IUCN/SSC Crocodile Specialist Group |
 |  |  | Crocodylidae—Crocodiles |  | *Crocodylus acutus* |  | American Crocodile |  | Except population of Integrated Management District of Mangroves of the Bay of Cispata, Tinajones, La Balsa and Surrounding Areas, Department of Córdoba, Colombia, and population of Cuba, which are included in Schedule 2, and population of Mexico, which is included in Schedule 2 and is subject to a zero export quota for wild specimens for commercial purposes |
 |  |  |  |  | *Crocodylus cataphractus* |  | African Slender-snouted Crocodile |  |  |
@@ -431,7 +430,7 @@ The entries in the column headed *Exceptions/limitations* have the effect of—
 |  |  |  |  | *Crocodylus moreletii* |  | Belize Crocodile |  | Except population of Belize, which is included in Schedule 2 with a zero quota for wild specimens traded for commercial purposes, and population of Mexico, which is included in Schedule 2 |
 |  |  |  |  | *Crocodylus niloticus* |  | Nile Crocodile |  | Except populations of Botswana, Egypt (subject to zero quota for wild specimens traded for commercial purposes), Ethiopia, Kenya, Madagascar, Malawi, Mozambique, Namibia, South Africa, Uganda, United Republic of Tanzania (subject to annual export quota of no more than 1,600 wild specimens, including hunting trophies, in addition to ranched specimens), Zambia, and Zimbabwe, which are included in Schedule 2 |
 |  |  |  |  | *Crocodylus palustris* |  | Marsh Crocodile |  |  |
-|  |  |  |  | *Crocodylus porosus* |  | Saltwater Crocodile |  | Except populations of Australia, Indonesia, Malaysia (wild harvest restricted to the State of Sarawak and a zero quota for wild specimens for the other States of Malaysia (Sabah and Peninsular Malaysia), with no change in the zero quota unless approved by the Parties) and Papua New Guinea, which are included in Schedule 2 |
+|  |  |  |  | *Crocodylus porosus* |  | Saltwater Crocodile |  | Except populations of Australia, Indonesia, Malaysia (wild harvest restricted to the State of Sarawak and a zero quota for wild specimens for the other States of Malaysia (Sabah and Peninsular Malaysia), with no change in the zero quota unless approved by the Parties), Papua New Guinea, and the Philippines population of the Palawan Islands (subject to a zero annual export quota for wild specimens traded for commercial purposes), which are included in Schedule 2 |
 |  |  |  |  | *Crocodylus rhombifer* |  | Cuban Crocodile |  |  |
 |  |  |  |  | *Crocodylus siamensis* |  | Siamese Crocodile |  |  |
 |  |  |  |  | *Osteolaemus tetraspis* |  | Dwarf Crocodile |  |  |
@@ -445,7 +444,7 @@ The entries in the column headed *Exceptions/limitations* have the effect of—
 |  |  |  |  | *Cophotis dumbara* |  | Knuckles Pygmy Lizard |  |  |
 |  |  | Anguidae—Alligator lizards |  | *Abronia anzuetoi* |  | Anzuetoi Alligator Lizard |  |  |
 |  |  |  |  | *Abronia campbelli* |  | Campbell's Alligator Lizard |  |  |
-|  |  |  |  | *Abronia fimbriata* |  |  |  |  |
+|  |  |  |  | *Abronia fimbriata* |  | Cáquipec Arboreal Alligator Lizard |  |  |
 |  |  |  |  | *Abronia frosti* |  | Frost's Alligator Lizard |  |  |
 |  |  |  |  | *Abronia meledona* |  | Meledona Alligator Lizard |  |  |
 |  |  | Chamaeleonidae—Chameleons |  | *Brookesia perarmata* |  | Antsingy Leaf Chameleon |  |  |
@@ -457,6 +456,7 @@ The entries in the column headed *Exceptions/limitations* have the effect of—
 |  |  |  |  | *Cyclura* spp |  | Ground Iguanas |  |  |
 |  |  |  |  | *Sauromalus varius* |  | Piebald Chuckwalla |  |  |
 |  |  | Lacertidae—Lizards |  | *Gallotia simonyi* |  | Hierro Giant Lizard |  |  |
+|  |  | Scincidae |  | *Tiliqua adelaidensis* |  | Pygmy Blue-tongue Lizard |  |  |
 |  |  | Varanidae—Monitor lizards |  | *Varanus bengalensis* |  | Indian Monitor |  |  |
 |  |  |  | *Varanus flavescens* |  | Yellow Monitor |  |  |  |
 |  |  |  |  | *Varanus griseus* |  | Desert Monitor |  |  |
@@ -465,13 +465,12 @@ The entries in the column headed *Exceptions/limitations* have the effect of—
 |  |  | Xenosauridae—Chinese crocodile lizard |  | *Shinisaurus crocodilurus* |  | Chinese Crocodile Lizard |  |  |
 | Serpentes |  | Boidae—Boas |  | *Acrantophis* spp |  | Madagascar Boas |  |  |
 |  |  |  |  | *Boa constrictor occidentalis* |  | Argentine Boa Constrictor |  |  |
-|  |  |  |  | *Epicrates inornatus* |  | Puerto Rican Boa |  |  |
-|  |  |  |  | *Epicrates monensis* |  | Mona Island Boa, Virgin Islands Tree Boa |  |  |
-|  |  |  |  | *Epicrates subflavus* |  | Jamaican Boa, Yellow Snake |  |  |
+|  |  |  |  | *Chilabothrus monensis* |  | Mona Island Boa, Virgin Islands Tree Boa |  |  |
+|  |  |  |  | *Chilabothrus subflavus* |  | Jamaican Boa, Yellow Snake |  |  |
 |  |  |  |  | *Sanzinia madagascariensis* |  | Madagascar Tree Boa |  |  |
 |  |  | Bolyeriidae—Round Island boas |  | *Bolyeria multocarinata* |  | Round Island Burrowing Boa |  |  |
 |  |  |  | *Casarea dussumieri* |  | Round Island Keel-scaled Boa |  |  |  |
-|  |  | Pythonidae—Pythons |  | *Python molurus molurus* |  | Indian Python, Rock Python |  |  |
+|  |  | Pythonidae—Pythons |  | *Python molurus* |  | Indian Python, Rock Python |  |  |
 |  |  | Viperidae—Vipers |  | *Vipera ursinii* |  | Orsini's Viper |  | Only population of Europe, except area that formerly constituted USSR (populations in that area, and all other areas, are not included in the schedules) |
 | Testudines |  | Chelidae—Austro-American sideneck turtles |  | *Pseudemydura umbrina* |  | Western Swamp Turtle |  |  |
 |  |  | Cheloniidae—Sea turtles |  | Cheloniidae spp |  | Sea Turtles |  |  |
@@ -480,13 +479,17 @@ The entries in the column headed *Exceptions/limitations* have the effect of—
 |  |  |  | *Terrapene coahuila* |  | Aquatic Box Turtle |  |  |  |
 |  |  | Geoemydidae—Box turtles, freshwater turtles |  | *Batagur affinis* |  | Southern River Terrapin |  |  |
 |  |  |  | *Batagur baska* |  | Batagur, Four-toed Terrapin, River Terrapin |  |  |  |
+|  |  |  |  | *Batagur kachuga* |  | Bengal Roof Turtle, Red-crowned Roofed Turtle, Sail Terrapin |  |  |
 |  |  |  |  | *Cuora bourreti* |  | Bourret’s Box Turtle |  |  |
+|  |  |  |  | *Cuora galbinifrons* |  | Indochinese Box Turtle |  |  |
 |  |  |  |  | *Cuora picturata* |  | Vietnamese Box Turtle |  |  |
 |  |  |  |  | *Geoclemys hamiltonii* |  | Black Pond Turtle |  |  |
 |  |  |  |  | *Mauremys annamensis* |  | Annam Leaf Turtle |  |  |
 |  |  |  |  | *Melanochelys tricarinata* |  | Three-keeled Land Tortoise |  |  |
 |  |  |  |  | *Morenia ocellata* |  | Bengal Eyed Terrapin |  |  |
 |  |  |  |  | *Pangshura tecta* |  | Indian Sawback Turtle, Dura Turtle, Indian Pond Turtle |  |  |
+|  |  | Kinosternidae—Mud turtles |  | *Kinosternon cora* |  | Cora Mud Turtle |  |  |
+|  |  |  |  | *Kinosternon vogti* |  | Vallarta Mud Turtle |  |  |
 |  |  | Platysternidae—Big-headed turtles |  | Platysternidae spp |  | Big-headed Turtle |  |  |
 |  |  | Testudinidae—Tortoises |  | *Astrochelys radiata* |  | Radiated Tortoise |  |  |
 |  |  |  |  | *Astrochelys yniphora* |  | Madagascar Tortoise |  |  |
@@ -504,19 +507,20 @@ The entries in the column headed *Exceptions/limitations* have the effect of—
 |  |  |  |  | *Chitra vandijki* |  | Burmese Narrow-headed Softshell Turtle |  |  |
 |  |  |  |  | *Nilssonia gangetica* |  | Indian Softshell Turtle |  |  |
 |  |  |  |  | *Nilssonia hurum* |  | Indian Peacock Softshell Turtle |  |  |
+|  |  |  |  | *Nilssonia leithii* |  | Leith’s Softshell Turtle |  |  |
 |  |  |  |  | *Nilssonia nigricans* |  | Dark Softshell Turtle |  |  |
 
 ### Class—Amphibia (amphibians)
 
 | *Order* |  | *Family* |  | *Genus, species, or subspecies* |  | *Common name* |  | *Exceptions/limitations* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Anura |  | Bufonidae—Toads |  | *Amietophrynus channingi* |  | Channing's Toad |  |  |
-|  |  |  |  | *Amietophrynus superciliaris* |  | Cameroon Toad, Zaire Toad |  |  |
-|  |  |  |  | *Altiphrynoides* spp |  | Ethiopian Toads |  |  |
+| Anura |  | Bufonidae—Toads |  | *Altiphrynoides* spp |  | Ethiopian Toads |  |  |
 |  |  |  |  | *Atelopus zeteki* |  | Golden Arrow Poison Frog |  |  |
 |  |  |  |  | *Incilius periglenes* |  | Golden Toad |  |  |
 |  |  |  |  | *Nectophrynoides* spp |  | Viviparous Toads |  |  |
 |  |  |  |  | *Nimbaphrynoides* spp |  | Nimba Toads |  |  |
+|  |  |  |  | *Sclerophrys channingi* |  | Zaire Toad, Cameroon Toad |  |  |
+|  |  |  |  | *Sclerophrys superciliaris* |  | Cameroon Toad, Zaire Toad |  |  |
 |  |  | Telmatobiidae—Andean water frogs |  | *Telmatobius culeus* |  | Titicaca Water Frog |  |  |
 | Caudata |  | Cryptobranchidae—Giant salamanders |  | *Andrias* spp |  | Giant Salamanders |  |  |
 |  |  | Salamandridae—Newts and salamanders |  | *Neurergus kaiseri* |  | Kaiser's Spotted Newt |  |  |
@@ -596,7 +600,7 @@ The entries in the column headed *Exceptions/limitations* have the effect of—
 | *Order* |  | *Family* |  | *Genus, species, or subspecies* |  | *Common name* |  | *Exceptions/limitations* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Stylommatophora |  | Achatinellidae—Agate snails, Oahu tree snails |  | *Achatinella* spp |  | Agate Shells, Tree Snails |  |  |
-|  | Cepolidae—Helicoid terrestrial snails |  | *Polymita* spp |  | Cuban land snails |  |  |  |
+|  | Cepolidae—Helicoid terrestrial snails |  | *Polymita* spp |  | Cuban Land Snails |  |  |  |
 
 ### Part 2: Flora (plants)
 
@@ -606,6 +610,7 @@ The entries in the column headed *Exceptions/limitations* have the effect of—
 | Apocynaceae—Elephant trunks, hoodias |  | *Pachypodium ambongense* |  |  |  |  |
 |  | *Pachypodium baronii* |  |  |  |  |  |
 |  |  | *Pachypodium decaryi* |  |  |  |  |
+|  |  | *Pachypodium windsorii* |  |  |  |  |
 | Araucariaceae—Monkey-puzzle trees |  | *Araucaria araucana* |  | Monkey-puzzle Tree |  |  |
 | Cactaceae—Cacti |  | *Ariocarpus* spp |  | Living Rock Cactus |  |  |
 |  |  | *Astrophytum asterias* |  | Star Cactus |  |  |
@@ -710,4 +715,4 @@ The entries in the column headed *Exceptions/limitations* have the effect of—
 
 ## History
 
-- Schedule 1: replaced, on 9 January 2020, by clause 4 of the Trade in Endangered Species Order 2019 (LI 2019/313).
+- Schedule 1: replaced, on 13 July 2023, by clause 4 of the Trade in Endangered Species Order 2023 (SL 2023/139).
