@@ -51,5 +51,5 @@
 - Section 5(2A): inserted, on 7 June 2023, by section 6(3) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 5(3): amended, on 7 June 2023, by section 6(4) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 5(3) *camping ground* paragraph (a): amended, on 7 June 2023, by section 6(5) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
-- Section 5(3) *immigration instructions*: inserted, on 7 June 2023, by section 6(6) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 5(3) *immigration instructions*: inserted, on 7 June 2023, by section 6(6) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 5(3) *residential accommodation*: inserted, on 7 June 2023, by section 6(6) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).

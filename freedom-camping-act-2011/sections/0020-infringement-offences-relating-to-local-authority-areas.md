@@ -6,6 +6,8 @@
 
   - **(b)** freedom camps in a local authority area, other than a local authority area defined in a bylaw made under section 11A as permitting motor vehicles that are not self-contained, using a motor vehicle that is not self-contained; or
 
+  - **(c)** fails to display a warrant card in a motor vehicle that the person is using to freedom camp in a local authority area, other than a local authority area defined in a bylaw made under section 11A; or
+
   - **(d)** freedom camps in a local authority area in a self-contained motor vehicle with more people than the vehicle is certified for; or
 
   - **(e)** while freedom camping in a local authority area,—
@@ -31,3 +33,4 @@
 ## History
 
 - Section 20: replaced, on 7 June 2023, by section 18 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 20(1)﻿(c): inserted, on 13 July 2023, by section 18 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).

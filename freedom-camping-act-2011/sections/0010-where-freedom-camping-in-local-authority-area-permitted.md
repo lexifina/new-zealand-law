@@ -20,8 +20,11 @@
 
   - **(c)** under any other legislation.
 
+- **(4)** A person must display a warrant card in a motor vehicle if the person is using the motor vehicle to freedom camp in a local authority area, other than a local authority area defined in a bylaw made under section 11A.
+
 - **(5)** *See* subpart 3 of Part 1 of Schedule 1AA for the applicable law during the transitional period.
 
 ## History
 
 - Section 10: replaced, on 7 June 2023, by section 10 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 10(4): inserted, on 13 July 2023, by section 10 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
