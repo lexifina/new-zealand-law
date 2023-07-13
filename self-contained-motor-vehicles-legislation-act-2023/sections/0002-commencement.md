@@ -21,3 +21,7 @@
   - **(a)** on a date or dates set by Order in Council; or
 
   - **(b)** to the extent not commenced earlier, 6 months after Royal assent.
+
+## History
+
+- Section 2(2)﻿(a): sections 10, 14(3), 17, and 18 (to the extent specified) brought into force, on 13 July 2023, by clause 2 of the Self-contained Motor Vehicles Legislation Act 2023 Commencement Order 2023 (SL 2023/135).
