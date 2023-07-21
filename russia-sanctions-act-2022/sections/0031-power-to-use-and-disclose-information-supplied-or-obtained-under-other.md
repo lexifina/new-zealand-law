@@ -42,6 +42,8 @@
 
   - **(k)** the Goods and Services Tax Act 1985:
 
+  - **(ka)** the Immigration Act 2009:
+
   - **(l)** the Income Tax Act 2007:
 
   - **(m)** the Insurance (Prudential Supervision) Act 2010:
@@ -73,4 +75,5 @@
 ## History
 
 - Section 31(3)﻿(ia): inserted, on 17 May 2022, by regulation 8(1) of the Russia Sanctions Amendment Regulations (No 5) 2022 (SL 2022/137).
+- Section 31(3)﻿(ka): inserted, on 21 July 2023, by regulation 8 of the Russia Sanctions Amendment Regulations (No 6) 2023 (SL 2023/174).
 - Section 31(3)﻿(na): inserted, on 17 May 2022, by regulation 8(2) of the Russia Sanctions Amendment Regulations (No 5) 2022 (SL 2022/137).

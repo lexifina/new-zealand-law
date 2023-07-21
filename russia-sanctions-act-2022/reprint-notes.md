@@ -21,4 +21,6 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Russia Sanctions Amendment Regulations (No 6) 2023 (SL 2023/174): regulation 8
+
 Russia Sanctions Amendment Regulations (No 5) 2022 (SL 2022/137): regulation 8
