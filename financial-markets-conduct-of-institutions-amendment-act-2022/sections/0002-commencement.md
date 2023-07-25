@@ -7,3 +7,7 @@
 - **(3)** However, any provision that has not earlier been brought into force comes into force on the third anniversary of the date of Royal assent.
 
 - **(4)** An Order in Council made under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 2(2): section 23 brought into force, on 25 July 2023, by clause 2(1) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 Commencement Order 2023 (SL 2023/122).
