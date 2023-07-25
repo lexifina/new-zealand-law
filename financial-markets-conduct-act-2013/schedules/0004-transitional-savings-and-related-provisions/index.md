@@ -211,6 +211,15 @@
 - [Clause 93: Climate-related disclosures for climate reporting entities under section 461O(1)](0093-climate-related-disclosures-for-climate-reporting-entities-under-secti.md)
 - [Clause 94: Climate-related disclosures relating to registered schemes](0094-climate-related-disclosures-relating-to-registered-schemes.md)
 
+### Part 8: Provisions relating to Financial Markets (Conduct of Institutions) Amendment Act 2022
+
+> Schedule 4 Part 8: inserted, on 25 July 2023, by section 23 of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+- [Clause 95: Dealing with applications to act as financial institution from existing banks, insurers, and NBDTs](0095-dealing-with-applications-to-act-as-financial-institution-from-existin.md)
+- [Clause 96: Regulations may provide that licensing requirement does not apply until particular date](0096-regulations-may-provide-that-licensing-requirement-does-not-apply-unti.md)
+- [Clause 97: Applications for financial institution licence may be made before commencement](0097-applications-for-financial-institution-licence-may-be-made-before-comm.md)
+- [Clause 98: Incentives regulations may apply to existing agreements](0098-incentives-regulations-may-apply-to-existing-agreements.md)
+
 ## History
 
 - Schedule 4 heading: amended, on 9 April 2019, by section 59(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).

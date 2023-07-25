@@ -14,7 +14,9 @@
 
   - **(f)** Part 6 provides for transitional provisions relating to the Financial Services Legislation Amendment Act 2019:
 
-  - **(g)** Part 7 provides for transitional provisions relating to Part 1 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021.
+  - **(g)** Part 7 provides for transitional provisions relating to Part 1 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021:
+
+  - **(h)** Part 8 provides for transitional provisions relating to the Financial Markets (Conduct of Institutions) Amendment Act 2022.
 
 - **(2)** Subclause (1) is only a guide to the general scheme and effect of this schedule.
 
@@ -24,3 +26,4 @@
 - Schedule 4 clause 1(1)﻿(e): inserted, on 9 August 2017, by section 97(1) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Schedule 4 clause 1(1)﻿(f): inserted, on 9 April 2019, by section 59(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Schedule 4 clause 1(1)﻿(g): inserted, on 27 October 2022, by section 21(1) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Schedule 4 clause 1(1)﻿(h): inserted, on 25 July 2023, by section 23 of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
