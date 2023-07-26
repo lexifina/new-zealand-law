@@ -4,7 +4,7 @@
 
   **advisory panel** means a panel appointed under section 48
 
-  **assessment function** has the meaning given in section 8(1)﻿(b) and **assessment** has a corresponding meaning
+  **assessment function** has the meaning given in section 8(b) and **assessment** has a corresponding meaning
 
   **Auditor-General** means the Controller and Auditor-General appointed under section 7 of the Public Audit Act 2001
 
@@ -32,7 +32,7 @@
 
   **Inspector-General** means the Inspector-General of Defence appointed under section 7(2) (but *see also* sections 12(2) and 52(4)﻿(b), which provide for some references to the Inspector-General to be read as including references to the Deputy Inspector-General or a delegate)
 
-  **investigation function** has the meaning given in section 8(1)﻿(a) and **investigation** has a corresponding meaning
+  **investigation function** has the meaning given in section 8(a) and **investigation** has a corresponding meaning
 
   **member of the Defence Force** has the meaning given in section 2(1) of the Defence Act 1990
 
@@ -67,3 +67,8 @@
   **WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013.
 
 - **(2)** In this Act, unless the context otherwise requires, a reference to an activity, act, or omission of the Defence Force includes a reference to an activity, act, or omission of a person working for the Defence Force.
+
+## History
+
+- Section 4(1) *assessment function*: editorial change made by the PCO, on 19 November 2024, under sections 86(1) and 87(l)﻿(iii) of the Legislation Act 2019 (2019 No 58).
+- Section 4(1) *investigation function*: editorial change made by the PCO, on 19 November 2024, under sections 86(1) and 87(l)﻿(iii) of the Legislation Act 2019 (2019 No 58).

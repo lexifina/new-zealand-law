@@ -20,10 +20,14 @@
 
   - **(c)** finalise the terms of reference, having regard to any comments provided by the Secretary of Defence and the Chief of Defence Force; and
 
-  - **(d)** notify the Minister, the Secretary of Defence, and the Chief of Defence Force of the Inspector-General’s intention to begin the investigation or assessment, unless it is in included in the Inspector-General’s annual work programme under section 53.
+  - **(d)** notify the Minister, the Secretary of Defence, and the Chief of Defence Force of the Inspector-General’s intention to begin the investigation or assessment, unless it is included in the Inspector-General’s annual work programme under section 53.
 
 - **(2)** A notification under subsection (1)﻿(d) must include—
 
   - **(a)** the finalised terms of reference; and
 
   - **(b)** at least 5 working days’ notice of any public announcement of the investigation or assessment.
+
+## History
+
+- Section 16(1)﻿(d): editorial change made by the PCO, on 19 November 2024, under sections 86(1) and 87(l)﻿(i) of the Legislation Act 2019 (2019 No 58).
