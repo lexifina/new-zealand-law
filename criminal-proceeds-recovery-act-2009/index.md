@@ -23,6 +23,8 @@
 *Interpretation*
 
 - [Section 5: Interpretation](sections/0005-interpretation.md)
+- [Section 5A: Meanings of associate and organised criminal group](sections/0005a-meanings-of-associate-and-organised-criminal-group.md)
+- [Section 5B: Meanings of legitimate property, convertible legitimate property, and exempt proportion](sections/0005b-meanings-of-legitimate-property-convertible-legitimate-property-and-ex.md)
 - [Section 6: Meaning of significant criminal activity](sections/0006-meaning-of-significant-criminal-activity.md)
 - [Section 7: Meaning of unlawfully benefited from significant criminal activity](sections/0007-meaning-of-unlawfully-benefited-from-significant-criminal-activity.md)
 
@@ -48,6 +50,7 @@
 - [Section 15: No criminal proceedings required for civil forfeiture order or in registering foreign forfeiture order](sections/0015-no-criminal-proceedings-required-for-civil-forfeiture-order-or-in-regi.md)
 - [Section 16: Quashing criminal proceedings does not impact on civil forfeiture](sections/0016-quashing-criminal-proceedings-does-not-impact-on-civil-forfeiture.md)
 - [Section 17: Multiple forfeiture orders and foreign forfeiture orders](sections/0017-multiple-forfeiture-orders-and-foreign-forfeiture-orders.md)
+- [Section 17A: Court may treat effective control over property as interest in property](sections/0017a-court-may-treat-effective-control-over-property-as-interest-in-propert.md)
 
 #### Subpart 2: Restraining orders
 
@@ -69,7 +72,8 @@
 
 *Making restraining orders*
 
-- [Section 24: Making restraining order relating to specific property](sections/0024-making-restraining-order-relating-to-specific-property.md)
+- [Section 24: Making restraining order relating to specific property that is potentially tainted](sections/0024-making-restraining-order-relating-to-specific-property-that-is-potenti.md)
+- [Section 24A: Making restraining order relating to specific property of associates of certain persons connected to organised criminal group](sections/0024a-making-restraining-order-relating-to-specific-property-of-associates-o.md)
 - [Section 25: Making restraining order relating to all or part of respondent’s property](sections/0025-making-restraining-order-relating-to-all-or-part-of-respondents-proper.md)
 - [Section 26: Making restraining order relating to instrument of crime](sections/0026-making-restraining-order-relating-to-instrument-of-crime.md)
 
@@ -112,6 +116,18 @@
 
 #### Subpart 3: Civil forfeiture orders
 
+> Heading: replaced, on 27 July 2023, by section 17 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+> Heading: repealed, on 27 July 2023, by section 19 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+> Heading: inserted, on 27 July 2023, by section 21 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+> Heading: inserted, on 27 July 2023, by section 22 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+> Heading: replaced, on 27 July 2023, by section 24 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+> Heading: repealed, on 27 July 2023, by section 25 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
 
 *Applications for civil forfeiture orders*
 
@@ -128,16 +144,26 @@
 - [Section 47: Amending application for civil forfeiture order](sections/0047-amending-application-for-civil-forfeiture-order.md)
 - [Section 48: Notice of application for civil forfeiture order may be recorded on registers](sections/0048-notice-of-application-for-civil-forfeiture-order-may-be-recorded-on-re.md)
 
-*Application for assets forfeiture order*
+*Type 1 assets forfeiture order: application and making*
 
-- [Section 49: Application for assets forfeiture order to specify proposed forfeited property, grounds, respondent (if any), and persons with interests (if known)](sections/0049-application-for-assets-forfeiture-order-to-specify-proposed-forfeited.md)
+- [Section 49: Contents of application for type 1 assets forfeiture order](sections/0049-contents-of-application-for-type-1-assets-forfeiture-order.md)
 
 *Making assets forfeiture order*
 
-- [Section 50: Making assets forfeiture order](sections/0050-making-assets-forfeiture-order.md)
+- [Section 50: Making type 1 assets forfeiture order](sections/0050-making-type-1-assets-forfeiture-order.md)
+
+*Type 2 assets forfeiture order: application and making*
+
+- [Section 50A: Contents of application for type 2 assets forfeiture order](sections/0050a-contents-of-application-for-type-2-assets-forfeiture-order.md)
+- [Section 50B: Convertible legitimate property presumed to be property stated in application](sections/0050b-convertible-legitimate-property-presumed-to-be-property-stated-in-appl.md)
+- [Section 50C: Making type 2 assets forfeiture order](sections/0050c-making-type-2-assets-forfeiture-order.md)
+- [Section 50D: Matters to be specified in type 2 assets forfeiture order](sections/0050d-matters-to-be-specified-in-type-2-assets-forfeiture-order.md)
+
+*Exclusion from type 1 or type 2 assets forfeiture order*
+
 - [Section 51: Exclusion of respondent’s property from assets forfeiture order because of undue hardship](sections/0051-exclusion-of-respondents-property-from-assets-forfeiture-order-because.md)
 
-*Application for profit forfeiture order*
+*Profit forfeiture order: application and making*
 
 - [Section 52: Contents of application for profit forfeiture order](sections/0052-contents-of-application-for-profit-forfeiture-order.md)
 
@@ -148,7 +174,6 @@
 - [Section 55: Making profit forfeiture order](sections/0055-making-profit-forfeiture-order.md)
 - [Section 56: Exclusion of respondent’s property from profit forfeiture order because of undue hardship](sections/0056-exclusion-of-respondents-property-from-profit-forfeiture-order-because.md)
 - [Section 57: Profit forfeiture order if respondent has absconded](sections/0057-profit-forfeiture-order-if-respondent-has-absconded.md)
-- [Section 58: Court may treat effective control over property as interest in property](sections/0058-court-may-treat-effective-control-over-property-as-interest-in-propert.md)
 
 *Matters associated with making civil forfeiture order*
 
@@ -271,6 +296,8 @@
 
 > Heading: repealed, on 25 February 2012, by section 12 of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
 
+> Heading: inserted, on 27 July 2023, by section 33 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
 - [Section 100: Interpretation](sections/0100-interpretation.md)
 
 *Police powers*
@@ -299,6 +326,10 @@
 
 - [Section 108: Power to obtain search warrant for non-compliance with production order or examination order](sections/0108-power-to-obtain-search-warrant-for-non-compliance-with-production-orde.md)
 - [Section 109: Immunity from liability for disclosure of information under this Act](sections/0109-immunity-from-liability-for-disclosure-of-information-under-this-act.md)
+
+*Disclosure of source orders*
+
+- [Section 109A: High Court may make disclosure of source order](sections/0109a-high-court-may-make-disclosure-of-source-order.md)
 
 *Official Assignee’s powers*
 
@@ -406,6 +437,7 @@
 
 - [Section 164: Admissibility of evidence](sections/0164-admissibility-of-evidence.md)
 - [Section 165: Admissibility of self-incriminating statement made in response to production or examination order](sections/0165-admissibility-of-self-incriminating-statement-made-in-response-to-prod.md)
+- [Section 165A: Admissibility of self-incriminating statement made in response to disclosure of source order](sections/0165a-admissibility-of-self-incriminating-statement-made-in-response-to-disc.md)
 - [Section 166: Admissibility of evidence given to court or Official Assignee](sections/0166-admissibility-of-evidence-given-to-court-or-official-assignee.md)
 
 *Arrangements to avoid operation of this Act or Sentencing Act 2002*
@@ -436,57 +468,81 @@
 
 #### Subpart 10: Consequential amendments to other enactments
 
+> Subpart 10: repealed, on 27 July 2023, by section 42 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+> Heading: repealed, on 27 July 2023, by section 42 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+> Heading: repealed, on 27 July 2023, by section 42 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+> Heading: repealed, on 27 July 2023, by section 42 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+> Heading: repealed, on 27 July 2023, by section 42 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+> Heading: repealed, on 27 July 2023, by section 42 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+> Heading: repealed, on 27 July 2023, by section 42 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
 > Heading: repealed, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
+
+> Heading: repealed, on 27 July 2023, by section 42 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+> Heading: repealed, on 27 July 2023, by section 42 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+> Heading: repealed, on 27 July 2023, by section 42 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+> Heading: repealed, on 27 July 2023, by section 42 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+> Heading: repealed, on 27 July 2023, by section 42 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 
 
 *Amendments to Crimes Act 1961*
 
-- [Section 175: Amendments to Crimes Act 1961](sections/0175-amendments-to-crimes-act-1961.md)
-- [Section 176: Defence of enforcement of enactment](sections/0176-defence-of-enforcement-of-enactment.md)
-- [Section 177: Destruction of relevant records made by use of interception device](sections/0177-destruction-of-relevant-records-made-by-use-of-interception-device.md)
-- [Section 178: Restriction on admissibility of evidence of private communications lawfully intercepted](sections/0178-restriction-on-admissibility-of-evidence-of-private-communications-law.md)
+- [Section 175: Amendments to Crimes Act 1961](sections/0175-amendments-to-crimes-act-1961.md) *(repealed)*
+- [Section 176: Defence of enforcement of enactment](sections/0176-defence-of-enforcement-of-enactment.md) *(repealed)*
+- [Section 177: Destruction of relevant records made by use of interception device](sections/0177-destruction-of-relevant-records-made-by-use-of-interception-device.md) *(repealed)*
+- [Section 178: Restriction on admissibility of evidence of private communications lawfully intercepted](sections/0178-restriction-on-admissibility-of-evidence-of-private-communications-law.md) *(repealed)*
 
 *Amendments to Customs and Excise Act 1996*
 
-- [Section 179: Amendments to Customs and Excise Act 1996](sections/0179-amendments-to-customs-and-excise-act-1996.md)
-- [Section 180: Detention of goods suspected to be tainted property](sections/0180-detention-of-goods-suspected-to-be-tainted-property.md)
-- [Section 181: Further provisions about detention under section 166A](sections/0181-further-provisions-about-detention-under-section-166a.md)
-- [Section 182: Return of goods detained under section 166A](sections/0182-return-of-goods-detained-under-section-166a.md)
+- [Section 179: Amendments to Customs and Excise Act 1996](sections/0179-amendments-to-customs-and-excise-act-1996.md) *(repealed)*
+- [Section 180: Detention of goods suspected to be tainted property](sections/0180-detention-of-goods-suspected-to-be-tainted-property.md) *(repealed)*
+- [Section 181: Further provisions about detention under section 166A](sections/0181-further-provisions-about-detention-under-section-166a.md) *(repealed)*
+- [Section 182: Return of goods detained under section 166A](sections/0182-return-of-goods-detained-under-section-166a.md) *(repealed)*
 
 *Amendments to Evidence Act 2006*
 
-- [Section 183: Amendment to Evidence Act 2006](sections/0183-amendment-to-evidence-act-2006.md)
-- [Section 184: Undercover police officers](sections/0184-undercover-police-officers.md)
+- [Section 183: Amendment to Evidence Act 2006](sections/0183-amendment-to-evidence-act-2006.md) *(repealed)*
+- [Section 184: Undercover police officers](sections/0184-undercover-police-officers.md) *(repealed)*
 
 *Amendments to Financial Transactions Reporting Act 1996*
 
-- [Section 185: Amendments to Financial Transactions Reporting Act 1996](sections/0185-amendments-to-financial-transactions-reporting-act-1996.md)
-- [Section 186: Title amended](sections/0186-title-amended.md)
-- [Section 187: Verification of identity where money laundering or proceeds of crime suspected](sections/0187-verification-of-identity-where-money-laundering-or-proceeds-of-crime-s.md)
-- [Section 188: Offences](sections/0188-offences.md)
-- [Section 189: Financial institutions to report suspicious transactions](sections/0189-financial-institutions-to-report-suspicious-transactions.md)
-- [Section 190: Auditors may report suspicious transactions](sections/0190-auditors-may-report-suspicious-transactions.md)
-- [Section 191: Protection of identity of persons making suspicious transaction reports](sections/0191-protection-of-identity-of-persons-making-suspicious-transaction-report.md)
-- [Section 192: Offences](sections/0192-offences.md)
-- [Section 193: Commissioner to issue guidelines relating to reporting of suspicious transactions](sections/0193-commissioner-to-issue-guidelines-relating-to-reporting-of-suspicious-t.md)
-- [Section 194: Application of Privacy Act 1993](sections/0194-application-of-privacy-act-1993.md)
-- [Section 195: Application of Privacy Act 1993](sections/0195-application-of-privacy-act-1993.md)
+- [Section 185: Amendments to Financial Transactions Reporting Act 1996](sections/0185-amendments-to-financial-transactions-reporting-act-1996.md) *(repealed)*
+- [Section 186: Title amended](sections/0186-title-amended.md) *(repealed)*
+- [Section 187: Verification of identity where money laundering or proceeds of crime suspected](sections/0187-verification-of-identity-where-money-laundering-or-proceeds-of-crime-s.md) *(repealed)*
+- [Section 188: Offences](sections/0188-offences.md) *(repealed)*
+- [Section 189: Financial institutions to report suspicious transactions](sections/0189-financial-institutions-to-report-suspicious-transactions.md) *(repealed)*
+- [Section 190: Auditors may report suspicious transactions](sections/0190-auditors-may-report-suspicious-transactions.md) *(repealed)*
+- [Section 191: Protection of identity of persons making suspicious transaction reports](sections/0191-protection-of-identity-of-persons-making-suspicious-transaction-report.md) *(repealed)*
+- [Section 192: Offences](sections/0192-offences.md) *(repealed)*
+- [Section 193: Commissioner to issue guidelines relating to reporting of suspicious transactions](sections/0193-commissioner-to-issue-guidelines-relating-to-reporting-of-suspicious-t.md) *(repealed)*
+- [Section 194: Application of Privacy Act 1993](sections/0194-application-of-privacy-act-1993.md) *(repealed)*
+- [Section 195: Application of Privacy Act 1993](sections/0195-application-of-privacy-act-1993.md) *(repealed)*
 
 *Amendments to International Crimes and International Criminal Court Act 2000*
 
-- [Section 196: Amendments to International Crimes and International Criminal Court Act 2000](sections/0196-amendments-to-international-crimes-and-international-criminal-court-ac.md)
-- [Section 197: Interpretation](sections/0197-interpretation.md)
-- [Section 198: Attorney-General may authorise measures](sections/0198-attorney-general-may-authorise-measures.md)
-- [Section 199: Method of registration of order](sections/0199-method-of-registration-of-order.md)
-- [Section 200: New sections 130 and 131 substituted](sections/0200-new-sections-130-and-131-substituted.md)
-- [Section 201: Cancellation of registration order](sections/0201-cancellation-of-registration-order.md)
+- [Section 196: Amendments to International Crimes and International Criminal Court Act 2000](sections/0196-amendments-to-international-crimes-and-international-criminal-court-ac.md) *(repealed)*
+- [Section 197: Interpretation](sections/0197-interpretation.md) *(repealed)*
+- [Section 198: Attorney-General may authorise measures](sections/0198-attorney-general-may-authorise-measures.md) *(repealed)*
+- [Section 199: Method of registration of order](sections/0199-method-of-registration-of-order.md) *(repealed)*
+- [Section 200: New sections 130 and 131 substituted](sections/0200-new-sections-130-and-131-substituted.md) *(repealed)*
+- [Section 201: Cancellation of registration order](sections/0201-cancellation-of-registration-order.md) *(repealed)*
 
 *Amendments to International War Crimes Tribunals Act 1995*
 
-- [Section 202: Amendments to International War Crimes Tribunals Act 1995](sections/0202-amendments-to-international-war-crimes-tribunals-act-1995.md)
-- [Section 203: New section 43 substituted](sections/0203-new-section-43-substituted.md)
-- [Section 204: Registered forfeiture orders](sections/0204-registered-forfeiture-orders.md)
-- [Section 205: Cancellation of registration of forfeiture order](sections/0205-cancellation-of-registration-of-forfeiture-order.md)
+- [Section 202: Amendments to International War Crimes Tribunals Act 1995](sections/0202-amendments-to-international-war-crimes-tribunals-act-1995.md) *(repealed)*
+- [Section 203: New section 43 substituted](sections/0203-new-section-43-substituted.md) *(repealed)*
+- [Section 204: Registered forfeiture orders](sections/0204-registered-forfeiture-orders.md) *(repealed)*
+- [Section 205: Cancellation of registration of forfeiture order](sections/0205-cancellation-of-registration-of-forfeiture-order.md) *(repealed)*
 
 *Amendment to Judicature Act 1908*
 
@@ -495,36 +551,36 @@
 
 *Amendments to Legal Services Act 2000*
 
-- [Section 208: Amendments to Legal Services Act 2000](sections/0208-amendments-to-legal-services-act-2000.md)
-- [Section 209: When legal aid may be granted: civil matters](sections/0209-when-legal-aid-may-be-granted-civil-matters.md)
-- [Section 210: Schedule 1 amended](sections/0210-schedule-1-amended.md)
+- [Section 208: Amendments to Legal Services Act 2000](sections/0208-amendments-to-legal-services-act-2000.md) *(repealed)*
+- [Section 209: When legal aid may be granted: civil matters](sections/0209-when-legal-aid-may-be-granted-civil-matters.md) *(repealed)*
+- [Section 210: Schedule 1 amended](sections/0210-schedule-1-amended.md) *(repealed)*
 
 *Amendment to Misuse of Drugs Act 1975*
 
-- [Section 211: Amendment to Misuse of Drugs Act 1975](sections/0211-amendment-to-misuse-of-drugs-act-1975.md)
-- [Section 212: Laundering proceeds of drug offences](sections/0212-laundering-proceeds-of-drug-offences.md)
+- [Section 211: Amendment to Misuse of Drugs Act 1975](sections/0211-amendment-to-misuse-of-drugs-act-1975.md) *(repealed)*
+- [Section 212: Laundering proceeds of drug offences](sections/0212-laundering-proceeds-of-drug-offences.md) *(repealed)*
 
 *Amendment to Summary Proceedings Act 1957*
 
-- [Section 213: Amendment to Summary Proceedings Act 1957](sections/0213-amendment-to-summary-proceedings-act-1957.md)
-- [Section 214: Part 2 of Schedule 1 amended](sections/0214-part-2-of-schedule-1-amended.md)
+- [Section 213: Amendment to Summary Proceedings Act 1957](sections/0213-amendment-to-summary-proceedings-act-1957.md) *(repealed)*
+- [Section 214: Part 2 of Schedule 1 amended](sections/0214-part-2-of-schedule-1-amended.md) *(repealed)*
 
 *Amendments to Tax Administration Act 1994*
 
-- [Section 215: Amendments to Tax Administration Act 1994](sections/0215-amendments-to-tax-administration-act-1994.md)
-- [Section 216: Officers to maintain secrecy](sections/0216-officers-to-maintain-secrecy.md)
-- [Section 217: Further secrecy requirements](sections/0217-further-secrecy-requirements.md)
+- [Section 215: Amendments to Tax Administration Act 1994](sections/0215-amendments-to-tax-administration-act-1994.md) *(repealed)*
+- [Section 216: Officers to maintain secrecy](sections/0216-officers-to-maintain-secrecy.md) *(repealed)*
+- [Section 217: Further secrecy requirements](sections/0217-further-secrecy-requirements.md) *(repealed)*
 
 *Amendments to Terrorism Suppression Act 2002*
 
-- [Section 218: Amendments to Terrorism Suppression Act 2002](sections/0218-amendments-to-terrorism-suppression-act-2002.md)
-- [Section 219: Prohibition on dealing with property of, or derived or generated from property of, terrorist and associated entities](sections/0219-prohibition-on-dealing-with-property-of-or-derived-or-generated-from-p.md)
-- [Section 220: Further provisions about detention under section 47A](sections/0220-further-provisions-about-detention-under-section-47a.md)
-- [Section 221: Variation, revocation, or expiry of direction](sections/0221-variation-revocation-or-expiry-of-direction.md)
-- [Section 222: New section 51 substituted](sections/0222-new-section-51-substituted.md)
-- [Section 223: New section 57 substituted](sections/0223-new-section-57-substituted.md)
-- [Section 224: New section 71 substituted](sections/0224-new-section-71-substituted.md)
-- [Section 225: Section 81 repealed](sections/0225-section-81-repealed.md)
+- [Section 218: Amendments to Terrorism Suppression Act 2002](sections/0218-amendments-to-terrorism-suppression-act-2002.md) *(repealed)*
+- [Section 219: Prohibition on dealing with property of, or derived or generated from property of, terrorist and associated entities](sections/0219-prohibition-on-dealing-with-property-of-or-derived-or-generated-from-p.md) *(repealed)*
+- [Section 220: Further provisions about detention under section 47A](sections/0220-further-provisions-about-detention-under-section-47a.md) *(repealed)*
+- [Section 221: Variation, revocation, or expiry of direction](sections/0221-variation-revocation-or-expiry-of-direction.md) *(repealed)*
+- [Section 222: New section 51 substituted](sections/0222-new-section-51-substituted.md) *(repealed)*
+- [Section 223: New section 57 substituted](sections/0223-new-section-57-substituted.md) *(repealed)*
+- [Section 224: New section 71 substituted](sections/0224-new-section-71-substituted.md) *(repealed)*
+- [Section 225: Section 81 repealed](sections/0225-section-81-repealed.md) *(repealed)*
 
 ### Schedules
 

@@ -8,6 +8,11 @@
 
   - **(b)** the nature and extent of any person’s interest in the property; and
 
-  - **(c)** the degree, if any, to which the person had knowledge of the significant criminal activity to which the property relates; and
+  - **(c)** the degree, if any, to which the person had knowledge of any significant criminal activity to which the civil forfeiture order or proposed civil forfeiture order relates; and
 
-  - **(d)** the circumstances of the significant criminal activity to which the property or order relates.
+  - **(d)** the circumstances of any significant criminal activity to which the civil forfeiture order or proposed civil forfeiture order relates.
+
+## History
+
+- Section 67(2)﻿(c): amended, on 27 July 2023, by section 30(1) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 67(2)﻿(d): amended, on 27 July 2023, by section 30(2) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).

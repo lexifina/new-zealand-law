@@ -1,3 +1,7 @@
 # Section 199: Method of registration of order
 
-Section 128(3) and (4) are amended by omitting Proceeds of Crimes Act 1991 and substituting in each case Criminal Proceeds (Recovery) Act 2009.
+*[repealed]*
+
+## History
+
+- Section 199: repealed, on 27 July 2023, by section 42 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).

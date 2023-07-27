@@ -1,3 +1,7 @@
 # Section 179: Amendments to Customs and Excise Act 1996
 
-Sections 180 to 182 amend the Customs and Excise Act 1996.
+*[repealed]*
+
+## History
+
+- Section 179: repealed, on 27 July 2023, by section 42 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).

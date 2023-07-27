@@ -4,7 +4,13 @@
 
   **all or part of a respondent’s property** means all or part of the property in which an identifiable respondent has an interest
 
-  **assets forfeiture order** means an order made under section 50(1)
+  **assets forfeiture order** means—
+
+  - **(a)** a type 1 assets forfeiture order; or
+
+  - **(b)** a type 2 assets forfeiture order
+
+  **associate**, in relation to a member of or participant in an organised criminal group, has the meaning given to it in section 5A
 
   **benefit** includes proceeds and property
 
@@ -13,6 +19,8 @@
   **Commissioner** means the Commissioner of Police
 
   **convert** means, in relation to property, to change it from one form to another, whether by sale or by some other means (for example, selling a car and buying a boat with the proceeds of the sale)
+
+  **convertible legitimate property** of a respondent has the meaning given to it in section 5B
 
   **dealing with**, in relation to property,—
 
@@ -29,6 +37,8 @@
     - **(iv)** registering an interest in property
 
   **department** has the same meaning as in section 5 of the Public Service Act 2020
+
+  **disclosure of source order** means an order made under section 109A(1)
 
   **document**—
 
@@ -47,6 +57,8 @@
     - **(v)** books, maps, plans, graphs, or drawings:
 
     - **(vi)** photographs, films, negatives, tapes, or any other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
+
+  **exempt proportion**, in relation to specific property of a respondent, has the meaning given to it in section 5B
 
   **financial institution** means either a person within the meaning of financial institution as defined in section 3 of the Financial Transactions Reporting Act 1996 or as defined in section 5 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
@@ -88,9 +100,13 @@
 
   **lawyer** means a lawyer within the meaning of section 6 of the Lawyers and Conveyancers Act 2006
 
+  **legitimate property** of a respondent has the meaning given to it in section 5B
+
   **Official Assignee** means the Official Assignee of New Zealand
 
   **organisation** means an organisation listed in Part 2 of Schedule 1 of the Ombudsmen Act 1975
+
+  **organised criminal group** has the meaning given to it in section 5A
 
   **profit forfeiture order** means an order made under section 55
 
@@ -140,13 +156,13 @@
 
   **restrained property** means property that is the subject of a restraining order
 
-  **restraining order** means an order made under section 24, 25, or 26
+  **restraining order** means an order made under section 24, 24A, 25, or 26
 
   **significant criminal activity** has the meaning given to it in section 6
 
   **significant foreign criminal activity** has the same meaning as in section 2(1) of the Mutual Assistance in Criminal Matters Act 1992
 
-  **specific property** means identifiable property in relation to which there may, but need not, be a person who is an identifiable owner
+  **specific property** means identifiable property in relation to which there may, but need not, be a person who is an identifiable owner (subject to section 13)
 
   **tainted property**—
 
@@ -158,6 +174,12 @@
 
   - **(b)** includes any property that has been acquired as a result of, or directly or indirectly derived from, more than 1 activity if at least 1 of those activities is a significant criminal activity
 
+  **threshold amount**, for the purposes of sections 6(1)﻿(b), 24A(1)﻿(d) and (e), and 50C(1)﻿(d) and (e), means $30,000 or a prescribed amount that exceeds $30,000
+
+  **type 1 assets forfeiture order** means an order made under section 50
+
+  **type 2 assets forfeiture order** means an order made under section 50C
+
   **unlawfully benefited from significant criminal activity** has the meaning given to it in section 7.
 
 - **(2)** A reference in this Act to benefits, proceeds, or property being derived by a person (**person A**) includes benefits, proceeds, or property derived—
@@ -168,9 +190,21 @@
 
 ## History
 
+- Section 5(1) *assets forfeiture order*: replaced, on 27 July 2023, by section 4(1) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 5(1) *associate*: inserted, on 27 July 2023, by section 4(2) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 5(1) *convertible legitimate property*: inserted, on 27 July 2023, by section 4(2) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 - Section 5(1) *department*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 5(1) *disclosure of source order*: inserted, on 27 July 2023, by section 4(2) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 5(1) *exempt proportion*: inserted, on 27 July 2023, by section 4(2) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 - Section 5(1) *financial institution*: substituted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 5(1) *instrument of crime* paragraph (b): replaced, on 5 October 2021, by section 57 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 5(1) *lawyer*: replaced, on 25 February 2012, by section 4 of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+- Section 5(1) *legitimate property*: inserted, on 27 July 2023, by section 4(2) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 5(1) *organised criminal group*: inserted, on 27 July 2023, by section 4(2) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 - Section 5(1) *prosecutor* paragraph (b)﻿(ii): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 5(1) *prosecutor* paragraph (b)﻿(iii): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 5(1) *restraining order*: amended, on 27 July 2023, by section 4(3) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 5(1) *specific property*: amended, on 27 July 2023, by section 4(4) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 5(1) *threshold amount*: inserted, on 27 July 2023, by section 4(2) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 5(1) *type 1 assets forfeiture order*: inserted, on 27 July 2023, by section 4(2) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 5(1) *type 2 assets forfeiture order*: inserted, on 27 July 2023, by section 4(2) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).

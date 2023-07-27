@@ -2,7 +2,7 @@
 
 An application for a restraining order must be made to,—
 
-- **(a)** in the case of an application made under section 24 or 25, the High Court; and
+- **(a)** in the case of an application made under section 24, 24A, or 25, the High Court; and
 
 - **(b)** in the case of an application made under section 26,—
 
@@ -12,4 +12,5 @@ An application for a restraining order must be made to,—
 
 ## History
 
+- Section 20(a): amended, on 27 July 2023, by section 13 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 - Section 20(b): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

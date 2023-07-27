@@ -1,3 +1,7 @@
 # Section 188: Offences
 
-Section 13(1)﻿(j)﻿(ii)﻿(B) is amended by omitting Proceeds of Crime Act 1991 and substituting Criminal Proceeds (Recovery) Act 2009.
+*[repealed]*
+
+## History
+
+- Section 188: repealed, on 27 July 2023, by section 42 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).

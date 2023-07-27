@@ -1,7 +1,7 @@
 # Section 217: Further secrecy requirements
 
-- **(1)** Section 87(4) is amended by inserting the following paragraph after paragraph (db):
+*[repealed]*
 
-  - **(dc)** where it is given to any authorised person (as defined in section 98(1) of the Criminal Proceeds (Recovery) Act 2009), be kept by the Commissioner as a permanent record:
+## History
 
-- **(2)** Section 87(5)﻿(a)﻿(i) is amended by inserting (gc), after (gb),.
+- Section 217: repealed, on 27 July 2023, by section 42 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).

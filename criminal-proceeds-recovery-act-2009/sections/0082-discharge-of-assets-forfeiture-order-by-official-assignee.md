@@ -28,7 +28,17 @@
 
   - **(b)** must, if he or she does so, hold the proceeds of realising those assets until the expiry of the specified period.
 
+- **(4)** If the assets forfeiture order is a type 2 assets forfeiture order, the property may be disposed of only to the extent of the interest specified in the order.
+
+- **(5)** If that interest is not severable from the property to which it relates, that property may be wholly disposed of, but—
+
+  - **(a)** the money resulting from the disposal that is to be applied under subsection (1) is limited to the proportion of the realised amount that is equal to the proportion referred to in section 50D(2); and
+
+  - **(b)** any remaining money must be paid to the former interest holder.
+
 ## History
 
 - Section 82(1)﻿(b): amended, on 24 October 2019, by section 34 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 82(1)﻿(c): replaced, on 1 August 2012, by section 4 of the Criminal Proceeds (Recovery) Amendment Act 2011 (2011 No 35).
+- Section 82(4): inserted, on 27 July 2023, by section 31 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 82(5): inserted, on 27 July 2023, by section 31 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).

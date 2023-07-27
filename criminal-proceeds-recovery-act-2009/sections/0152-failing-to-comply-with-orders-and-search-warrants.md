@@ -1,6 +1,6 @@
 # Section 152: Failing to comply with orders and search warrants
 
-- **(1)** Every person commits an offence who, being a person against whom an examination order or production order is made,—
+- **(1)** Every person commits an offence who, being a person against whom an examination order, a production order, or a disclosure of source order is made,—
 
   - **(a)** fails, without reasonable excuse, to comply with that order; or
 
@@ -16,4 +16,5 @@
 
 ## History
 
+- Section 152(1): amended, on 27 July 2023, by section 35 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 - Section 152(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -1,7 +1,7 @@
 # Section 224: New section 71 substituted
 
-Section 71 is repealed and the following section substituted:
+*[repealed]*
 
-## 71: Criminal Proceeds (Recovery) Act 2009 not affected
+## History
 
-Nothing in this Act affects the Criminal Proceeds (Recovery) Act 2009.
+- Section 224: repealed, on 27 July 2023, by section 42 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).

@@ -8,4 +8,8 @@
 
   - **(b)** the nature and extent of the respondent’s interest in the property; and
 
-  - **(c)** the circumstances of the significant criminal activity to which the order relates.
+  - **(c)** in the case of a type 1 assets forfeiture order, the circumstances of the significant criminal activity to which the order relates.
+
+## History
+
+- Section 51(2)﻿(c): amended, on 27 July 2023, by section 23 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).

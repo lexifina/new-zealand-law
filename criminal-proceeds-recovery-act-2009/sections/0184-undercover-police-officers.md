@@ -1,9 +1,7 @@
 # Section 184: Undercover police officers
 
-Section 108 is amended by adding the following subsection:
+*[repealed]*
 
-- **(6)** This section also applies, with any necessary modifications, in any case where a person is being, or is to be, proceeded against under—
+## History
 
-  - **(a)** the Criminal Proceeds (Recovery) Act 2009; or
-
-  - **(b)** sections 142A to 142Q of the Sentencing Act 2002.
+- Section 184: repealed, on 27 July 2023, by section 42 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).

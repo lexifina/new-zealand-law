@@ -1,7 +1,7 @@
 # Section 180: Detention of goods suspected to be tainted property
 
-- **(1)** Section 166A is amended by omitting the heading and substituting the following heading: *Detention of goods suspected to be instrument of crime or tainted property*.
+*[repealed]*
 
-- **(2)** Section 166A is amended by repealing paragraph (c) and substituting the following paragraph:
+## History
 
-  - **(c)** he or she has good cause to suspect that the goods are an instrument of crime or tainted property (as those terms are defined in section 5(1) of the Criminal Proceeds (Recovery) Act 2009).
+- Section 180: repealed, on 27 July 2023, by section 42 of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
