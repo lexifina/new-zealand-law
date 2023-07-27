@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6):
+Part 2 subpart 2
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Maritime Crimes Amendment Act 2017 (2017 No 49): section 24
