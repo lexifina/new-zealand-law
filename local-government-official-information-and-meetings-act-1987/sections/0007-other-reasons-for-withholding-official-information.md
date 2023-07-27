@@ -26,7 +26,7 @@
 
   - **(f)** maintain the effective conduct of public affairs through—
 
-    - **(i)** the free and frank expression of opinions by or between or to members or officers or employees of any local authority, or any persons to whom section 2(5) applies, in the course of their duty; or
+    - **(i)** the free and frank expression of opinions by or between or to members or officers or employees of any local authority in the course of their duty; or
 
     - **(ii)** the protection of such members, officers, employees, and persons from improper pressure or harassment; or
 
@@ -41,3 +41,4 @@
 ## History
 
 - Section 7(2)﻿(ba): inserted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 7(2)﻿(f)﻿(i): amended, on 27 July 2023, by section 12 of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
