@@ -18,7 +18,7 @@
 
   - **(a)** the person did not know of the requirements of section 22:
 
-  - **(b)** another trustee has been appointed under section 22(2C) as agent of the resident foreign trustees for the purposes of section 22 and the Commissioner has been notified of the appointment.
+  - **(b)** another trustee has been appointed under section 22(2C) as agent of the trustees for the purposes of section 22 and the Commissioner has been notified of the appointment.
 
 - **(1C)** No person who is a trustee of a foreign exemption trust may be convicted of an offence against subsection (1)﻿(b) for not disclosing information required to be disclosed under section 59B or 59D if the person proves that the person did not know of the requirements of the section.
 

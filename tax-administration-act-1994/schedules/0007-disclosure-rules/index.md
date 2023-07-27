@@ -53,6 +53,7 @@
 - [Clause 23B: Government agencies: COVID-19 response purposes](0023b-government-agencies-covid-19-response-purposes.md)
 - [Clause 24: New Zealand Customs Service: value of imported goods](0024-new-zealand-customs-service-value-of-imported-goods.md)
 - [Clause 25: Business, Innovation, and Employment: New Zealand business number](0025-business-innovation-and-employment-new-zealand-business-number.md)
+- [Clause 25B: Business, Innovation, and Employment: Registrar of Business Payment Practices](0025b-business-innovation-and-employment-registrar-of-business-payment-pract.md)
 - [Clause 26: Agencies for workplace safety](0026-agencies-for-workplace-safety.md)
 - [Clause 27: Agencies for charities regulation](0027-agencies-for-charities-regulation.md)
 - [Clause 28: Agencies for foreign trusts regulation](0028-agencies-for-foreign-trusts-regulation.md)
