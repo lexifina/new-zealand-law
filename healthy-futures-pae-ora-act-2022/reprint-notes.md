@@ -21,4 +21,6 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Pae Ora (Iwi-Māori Partnership Boards) Order 2023
+
 Pae Ora (Iwi-Māori Partnership Boards) Order 2022
