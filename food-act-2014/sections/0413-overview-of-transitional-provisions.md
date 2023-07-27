@@ -9,7 +9,7 @@
 
   - **(a)** the Food Hygiene Regulations 1974 and the Food (Safety) Regulations 2002 continue in force until the end of this Act’s introductory period unless revoked earlier by regulations made under this Act; and
 
-  - **(b)** the Dietary Supplements Regulations 1985 continue in force until 1 March 2026 unless revoked earlier by regulations made under this Act.
+  - **(b)** the Dietary Supplements Regulations 1985 continue in force until section 398 of the Therapeutic Products Act 2023 commences unless revoked earlier by regulations made under this Act.
 
 - **(4)** Each food sector will have an authorised period to make the transition from the requirements of the Food Act 1981 and the Food Hygiene Regulations 1974 to the new requirements of this Act.
   That period will start on the relevant appointed date and end on a date that the Governor-General, by Order in Council, may specify by regulations made under this Act.
@@ -39,4 +39,4 @@
 ## History
 
 - Section 413(3): replaced, on 2 March 2018, by section 50 of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 413(3)﻿(b): amended, on 23 February 2021, by section 4 of the Food (Continuation of Dietary Supplements Regulations) Amendment Act 2021 (2021 No 2).
+- Section 413(3)﻿(b): amended, on 27 July 2023, by section 401 of the Therapeutic Products Act 2023 (2023 No 37).

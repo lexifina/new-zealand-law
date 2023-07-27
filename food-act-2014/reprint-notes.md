@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Therapeutic Products Act 2023 (2023 No 37):
+Part 11 subpart 2
+
 Organic Products and Production Act 2023 (2023 No 14): section 162
 
 Severe Weather Emergency Legislation Act 2023 (2023 No 4):
@@ -30,8 +33,6 @@ Statutes Amendment Act 2022 (2022 No 75):
 Part 18
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
-
-Food (Continuation of Dietary Supplements Regulations) Amendment Act 2021
 
 Public Service Act 2020 (2020 No 40): section 135
 
