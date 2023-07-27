@@ -8,6 +8,8 @@ In this Act, unless the context otherwise requires,—
 
 **Commission** means the Commerce Commission
 
+**competition** means workable or effective competition
+
 **dealer** means a reseller that sells and supplies engine fuel through its own retail fuel sites using a brand owned by another person that is not an interconnected body corporate of the reseller
 
 **distributor** means a reseller that is not a dealer
@@ -63,3 +65,7 @@ In this Act, unless the context otherwise requires,—
 **wholesale contract** means a contract between a wholesale supplier and a reseller for the sale and supply of engine fuel
 
 **wholesale supplier** means a person that sells and supplies engine fuel, as the whole or part of its business, to persons other than end users.
+
+## History
+
+- Section 4 *competition*: inserted, on 27 July 2023, by section 5 of the Fuel Industry Amendment Act 2023 (2023 No 38).

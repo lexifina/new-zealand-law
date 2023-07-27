@@ -8,7 +8,9 @@
 
     - **(ii)** section 15, 16, 18(2), or 19(1) (wholesale contractual terms):
 
-    - **(iii)** section 22 (consumer information requirements); or
+    - **(iii)** section 22 (consumer information requirements):
+
+    - **(iv)** requirements imposed by a determination made under section 29L (which relates to Part 2A price regulation of terminal gate prices); or
 
   - **(b)** has attempted to contravene any of those provisions; or
 
@@ -73,3 +75,7 @@
 - **(7)** Where conduct by any person constitutes a contravention of 2 or more provisions referred to in subsection (1)﻿(a), proceedings may be instituted under this Act against that person in relation to the contravention of any 1 or more of the provisions.
 
 - **(8)** However, no person is liable to more than 1 pecuniary penalty under this section in respect of the same conduct.
+
+## History
+
+- Section 30(1)﻿(a)﻿(iv): inserted, on 27 July 2023, by section 7 of the Fuel Industry Amendment Act 2023 (2023 No 38).

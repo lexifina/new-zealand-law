@@ -52,6 +52,56 @@
 - [Section 28: Publication of analysis or summary](sections/0028-publication-of-analysis-or-summary.md)
 - [Section 29: Information sharing between Commission and chief executive](sections/0029-information-sharing-between-commission-and-chief-executive.md)
 
+### Part 2A: Price regulation of terminal gate prices
+
+> Part 2A: inserted, on 27 July 2023, by section 4 of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+
+#### Subpart 1: Preliminary provisions
+
+> Subpart 1: inserted, on 27 July 2023, by section 4 of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+- [Section 29A: Interpretation and overview](sections/0029a-interpretation-and-overview.md)
+- [Section 29B: Effect of terminal gate prices being subject to price regulation](sections/0029b-effect-of-terminal-gate-prices-being-subject-to-price-regulation.md)
+- [Section 29C: When terminal gate prices may be regulated](sections/0029c-when-terminal-gate-prices-may-be-regulated.md)
+
+#### Subpart 2: How price regulation may be imposed
+
+> Subpart 2: inserted, on 27 July 2023, by section 4 of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+> Heading: inserted, on 27 July 2023, by section 4 of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+> Heading: inserted, on 27 July 2023, by section 4 of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+> Heading: inserted, on 27 July 2023, by section 4 of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+
+*Commission inquiry*
+
+- [Section 29D: How inquiry triggered](sections/0029d-how-inquiry-triggered.md)
+- [Section 29E: Commission inquiry into particular terminal gate prices](sections/0029e-commission-inquiry-into-particular-terminal-gate-prices.md)
+- [Section 29F: Process of inquiry](sections/0029f-process-of-inquiry.md)
+- [Section 29G: Commission's recommendation following inquiry](sections/0029g-commission-s-recommendation-following-inquiry.md)
+
+*Order in Council imposing regulation*
+
+- [Section 29H: Minister's consideration](sections/0029h-minister-s-consideration.md)
+- [Section 29I: Minister's decision and recommendation](sections/0029i-minister-s-decision-and-recommendation.md)
+- [Section 29J: Order in Council imposing regulation](sections/0029j-order-in-council-imposing-regulation.md)
+- [Section 29K: Revocation or amendment of Order in Council](sections/0029k-revocation-or-amendment-of-order-in-council.md)
+
+*Commission determination about how regulation applies*
+
+- [Section 29L: Commission determination about how regulation applies](sections/0029l-commission-determination-about-how-regulation-applies.md)
+- [Section 29M: Amendment of determination made under section 29L](sections/0029m-amendment-of-determination-made-under-section-29l.md)
+
+#### Subpart 3: Miscellaneous provisions
+
+> Subpart 3: inserted, on 27 July 2023, by section 4 of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+- [Section 29N: Commerce Act 1986 not limited](sections/0029n-commerce-act-1986-not-limited.md)
+- [Section 29O: Application of Commerce Act 1986 to this Part](sections/0029o-application-of-commerce-act-1986-to-this-part.md)
+
 ### Part 3: Proceedings and miscellaneous provisions
 
 
@@ -84,7 +134,7 @@
 
 *Offences*
 
-- [Section 42: Offences in respect of sections 98 and 98A of Commerce Act 1986](sections/0042-offences-in-respect-of-sections-98-and-98a-of-commerce-act-1986.md)
+- [Section 42: Offences in respect of provisions of Commerce Act 1986](sections/0042-offences-in-respect-of-provisions-of-commerce-act-1986.md)
 
 *Other matters*
 
