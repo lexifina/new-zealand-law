@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Family Court (Supporting Children in Court) Legislation Act 2021 (2021 No 33): section 11
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Family Violence Act 2018 (2018 No 46): section 259(1)
