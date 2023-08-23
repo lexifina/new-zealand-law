@@ -1,0 +1,13 @@
+# Section 769: Powers of hearings commissioner considering objection under section 765(1)﻿(d) or (e)
+
+- **(1)** This section applies if a hearings commissioner is considering an objection made under section 765(1)﻿(d) or (e).
+
+- **(2)** The hearings commissioner may do 1 or more of the following:
+
+  - **(a)** require the person or body making the objection to provide further information:
+
+  - **(b)** require the consent authority to provide further information:
+
+  - **(c)** commission a report on any matter raised in the objection.
+
+- **(3)** However, the hearings commissioner must not require further information or commission a report unless they consider that the information or report will assist the hearings commissioner to make a decision on the objection.
