@@ -52,7 +52,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** has the meaning set out in the National Policy Statement for Freshwater Management issued in 2020 under section 52 of the Resource Management Act 1991 and any statement issued under that section that amends or replaces the 2020 statement (and *see also* sections 5, 10, 17, and 18 of this Act):
 
-- **(b)** applies, for the purposes of this Act, to water (as that term is defined in section 2(1) of the Resource Management Act 1991)
+- **(b)** applies, for the purposes of this Act, to water (as that term is defined in this section)
 
 **urban area**—
 
@@ -84,7 +84,13 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** any person who operates a wastewater network, or any aspect of a wastewater network, for, or on behalf of, an organisation specified in paragraph (a); and
 
-- **(c)** an organisation or individual involved in the operation of a wastewater network if the organisation or individual is authorised or included on a register in accordance with regulations made under section 200 of the Water Services Act 2021.
+- **(c)** an organisation or individual involved in the operation of a wastewater network if the organisation or individual is authorised or included on a register in accordance with regulations made under section 200 of the Water Services Act 2021
+
+**water**—
+
+- **(a)** has the same meaning as in section 2(1) of the Resource Management Act 1991; but
+
+- **(b)** includes water in any form while in any pipe, tank, or cistern.
 
 ## History
 
@@ -96,5 +102,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *stormwater network*: replaced, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 - Section 4 *stormwater network operator*: replaced, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 - Section 4 *Te Mana o te Wai*: replaced, on 15 December 2022, by section 234 of the Water Services Entities Act 2022 (2022 No 77).
+- Section 4 *Te Mana o te Wai* paragraph (b): amended, on 23 August 2023, by section 46(1) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 - Section 4 *wastewater network*: replaced, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 - Section 4 *wastewater network operator*: replaced, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
+- Section 4 *water*: inserted, on 23 August 2023, by section 46(2) of the Water Services Entities Amendment Act 2023 (2023 No 44).

@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Water Services Entities Amendment Act 2023 (2023 No 44): section 46
+
 Water Services Entities Act 2022 (2022 No 77): section 234
 
 Taumata Arowai–the Water Services Regulator Act Commencement Order (No 2) 2021
