@@ -8,10 +8,11 @@
 
   - **(b)** made under the Three Waters Reforms Programme—Support package (announced in July 2021); and
 
-  - **(c)** made under that package’s better off component or under that package’s no worse off component; and
+  - **(c)** made under that package’s “no worse off” component; and
 
   - **(d)** arising from a funding proposal made or finalised before, on, or after the commencement of this section.
 
 ## History
 
 - Section 78I: inserted, on 15 December 2022, by section 218 of the Water Services Entities Act 2022 (2022 No 77).
+- Section 78I(2)﻿(c): replaced, on 23 August 2023, by section 33 of the Water Services Entities Amendment Act 2023 (2023 No 44).
