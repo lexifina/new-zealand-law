@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Education and Training Amendment Act 2023 (2023 No 45): section 41
+
 Statutes Amendment Act 2022 (2022 No 75):
 Part 10
 
