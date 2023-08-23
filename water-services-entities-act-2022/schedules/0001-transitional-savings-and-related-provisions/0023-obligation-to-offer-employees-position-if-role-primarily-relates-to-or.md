@@ -6,6 +6,16 @@
 
   - **(b)** the employee does not have a senior management role.
 
+- **(1B)** The chief executive of a water services entity may, with the prior written approval of the chief executive of the department, offer an employment position under subclause (1) to an employee of another water services entity if the employee works at all or any times in the service area of the entity with which the position will be offered.
+
+- **(1C)** This clause, and clauses 24 to 30, apply to an employee of another water services entity offered under subclause (1B) an employment position under subclause (1) as if—
+
+  - **(a)** a reference to an existing employer (as that term is defined in clause 22) includes a reference to that other water services entity; and
+
+  - **(b)** a reference to any kind of employment agreement includes a reference to that employee’s employment agreement with that other water services entity.
+
+- **(1D)** Sections 19 to 25 of the Employment Relations Act 2000 apply to the workplace of an employee who is or may be offered an employment position under subclause (1).
+
 - **(2)** If the employee is covered by an individual employment agreement, the employee may—
 
   - **(a)** choose to remain on the terms of their existing agreement; or
@@ -51,3 +61,9 @@
   - **(a)** imposes any obligation on an employee of an existing employer to accept an offer under this schedule; or
 
   - **(b)** prevents the chief executive of a water services entity from offering a position to any other employee of the existing employer on any terms and conditions the chief executive considers appropriate.
+
+## History
+
+- Schedule 1 clause 23(1B): inserted, on 23 August 2023, by section 27(17) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Schedule 1 clause 23(1C): inserted, on 23 August 2023, by section 27(17) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Schedule 1 clause 23(1D): inserted, on 23 August 2023, by section 27(17) of the Water Services Entities Amendment Act 2023 (2023 No 44).

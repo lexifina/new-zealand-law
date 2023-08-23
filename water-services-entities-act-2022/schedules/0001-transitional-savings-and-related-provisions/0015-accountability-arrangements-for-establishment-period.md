@@ -8,6 +8,8 @@
 
 - **(2)** However, if the period from the start of the establishment period to the end of the financial year is less than 4 months, that period must be covered in the entity’s next establishment period annual report.
 
+- **(2A)** Nothing in this clause requires an establishment period annual report to be provided in respect of any period before the date on which the appointment of the entity’s establishment board under clause 3 of this schedule takes effect.
+
 - **(3)** The establishment period annual report referred to in subclause (1) must—
 
   - **(a)** describe, accessibly, the entity’s activities during the relevant period; and
@@ -43,3 +45,7 @@
   - **(b)** comply with generally accepted accounting practice; and
 
   - **(c)** are free from material misstatement.
+
+## History
+
+- Schedule 1 clause 15(2A): inserted, on 23 August 2023, by section 27(14) of the Water Services Entities Amendment Act 2023 (2023 No 44).

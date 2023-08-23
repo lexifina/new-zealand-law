@@ -13,6 +13,7 @@
 - [Section 4: Te Tiriti o Waitangi/the Treaty of Waitangi and Te Mana o Te Wai](sections/0004-te-tiriti-o-waitangi-the-treaty-of-waitangi-and-te-mana-o-te-wai.md)
 - [Section 5: Provisions on Te Tiriti o Waitangi/the Treaty of Waitangi](sections/0005-provisions-on-te-tiriti-o-waitangi-the-treaty-of-waitangi.md)
 - [Section 6: Interpretation](sections/0006-interpretation.md)
+- [Section 6A: Act applies to water services entity, and its service area, only on and after that entity’s establishment date](sections/0006a-act-applies-to-water-services-entity-and-its-service-area-only-on-and.md)
 - [Section 7: Transitional, savings, and related provisions](sections/0007-transitional-savings-and-related-provisions.md)
 - [Section 8: Act binds the Crown](sections/0008-act-binds-the-crown.md)
 - [Section 9: Treaty settlement obligations prevail](sections/0009-treaty-settlement-obligations-prevail.md)
@@ -32,6 +33,12 @@
 - [Section 17: Core things water services entities can do](sections/0017-core-things-water-services-entities-can-do.md)
 - [Section 18: Other things water services entities can do](sections/0018-other-things-water-services-entities-can-do.md)
 - [Section 19: Acts must be for purpose of functions](sections/0019-acts-must-be-for-purpose-of-functions.md)
+
+#### Subpart 1A: Merger of water services entities
+
+> Subpart 1A: inserted, on 23 August 2023, by section 11 of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+- [Section 19A: Merger of water services entities](sections/0019a-merger-of-water-services-entities.md)
 
 #### Subpart 2: Validity of acts
 
@@ -280,6 +287,15 @@
 - [Section 136: Amending Government policy statement](sections/0136-amending-government-policy-statement.md)
 - [Section 137: Obligation to publish and present Government policy statement](sections/0137-obligation-to-publish-and-present-government-policy-statement.md)
 
+#### Subpart 2A: Directions for shared services
+
+> Subpart 2A: inserted, on 23 August 2023, by section 16 of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+- [Section 137A: Directions for shared services](sections/0137a-directions-for-shared-services.md)
+- [Section 137B: Process for giving directions under section 137A](sections/0137b-process-for-giving-directions-under-section-137a.md)
+- [Section 137C: Obligation to give effect to direction](sections/0137c-obligation-to-give-effect-to-direction.md)
+- [Section 137D: Certain arrangements or agreements exempt from specified sections of Commerce Act 1986](sections/0137d-certain-arrangements-or-agreements-exempt-from-specified-sections-of-c.md)
+
 #### Subpart 3: Regional representative group’s statement of strategic and performance expectations
 
 - [Section 138: Regional representative group must issue and review, and may replace, statement of strategic and performance expectations](sections/0138-regional-representative-group-must-issue-and-review-and-may-replace-st.md)
@@ -293,6 +309,16 @@
 - [Section 143: Mana whenua may provide Te Mana o te Wai statements for water services](sections/0143-mana-whenua-may-provide-te-mana-o-te-wai-statements-for-water-services.md)
 - [Section 144: Water services entity must respond to Te Mana o te Wai statement for water services](sections/0144-water-services-entity-must-respond-to-te-mana-o-te-wai-statement-for-w.md)
 - [Section 145: Obligation to publish response to Te Mana o te Wai statement for water services](sections/0145-obligation-to-publish-response-to-te-mana-o-te-wai-statement-for-water.md)
+
+#### Subpart 4A: Community priority statements for water services
+
+> Subpart 4A: inserted, on 23 August 2023, by section 17 of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+- [Section 145A: Making of statement](sections/0145a-making-of-statement.md)
+- [Section 145AB: Who is eligible person](sections/0145ab-who-is-eligible-person.md)
+- [Section 145AC: Regional representative group may set, and notify publicly, current deadline for statements](sections/0145ac-regional-representative-group-may-set-and-notify-publicly-current-dead.md)
+- [Section 145B: Other requirements for making statement](sections/0145b-other-requirements-for-making-statement.md)
+- [Section 145C: What regional representative group must or may do in response to statement](sections/0145c-what-regional-representative-group-must-or-may-do-in-response-to-state.md)
 
 #### Subpart 5: Reporting obligations
 
@@ -360,6 +386,66 @@
 #### Subpart 8: Borrowing
 
 - [Section 173: Borrowing in foreign currency](sections/0173-borrowing-in-foreign-currency.md)
+
+#### Subpart 9: Water Services Entities Funding Agency
+
+> Subpart 9: inserted, on 23 August 2023, by section 18 of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+> Heading: inserted, on 23 August 2023, by section 18 of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+> Heading: inserted, on 23 August 2023, by section 18 of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+> Heading: inserted, on 23 August 2023, by section 18 of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+> Heading: inserted, on 23 August 2023, by section 18 of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+> Heading: inserted, on 23 August 2023, by section 18 of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+> Heading: inserted, on 23 August 2023, by section 18 of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+> Heading: inserted, on 23 August 2023, by section 18 of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+
+*Preliminary provisions*
+
+- [Section 173A: Purpose](sections/0173a-purpose.md)
+- [Section 173B: Definitions](sections/0173b-definitions.md)
+- [Section 173C: Application](sections/0173c-application.md)
+
+*Application of Non-bank Deposit Takers Act 2013*
+
+- [Section 173D: Funding Agency not non-bank deposit taker](sections/0173d-funding-agency-not-non-bank-deposit-taker.md)
+
+*Application of Financial Markets Conduct Act 2013*
+
+- [Section 173E: Financial Markets Conduct Act 2013 applies to Funding Agency as if it were local authority](sections/0173e-financial-markets-conduct-act-2013-applies-to-funding-agency-as-if-it.md)
+
+*Prohibitions and restrictions relating to subsidiaries*
+
+- [Section 173F: Exemptions from prohibitions and restrictions applying to subsidiaries](sections/0173f-exemptions-from-prohibitions-and-restrictions-applying-to-subsidiaries.md)
+
+*Additional requirements for water services entity’s funding and pricing plan*
+
+- [Section 173G: Additional requirements to be specified in water services entity’s funding and pricing plan](sections/0173g-additional-requirements-to-be-specified-in-water-services-entitys-fund.md)
+
+*Protected transactions*
+
+- [Section 173H: Certain kinds of arrangements and transactions to be treated as protected transactions](sections/0173h-certain-kinds-of-arrangements-and-transactions-to-be-treated-as-protec.md)
+
+*Crown relationship with Funding Agency*
+
+- [Section 173I: Crown may lend money to Funding Agency](sections/0173i-crown-may-lend-money-to-funding-agency.md)
+- [Section 173J: No Crown guarantee for debts of Funding Agency](sections/0173j-no-crown-guarantee-for-debts-of-funding-agency.md)
+
+#### Subpart 10: Protected transactions
+
+> Subpart 10: inserted, on 23 August 2023, by section 18 of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+- [Section 173K: Definitions](sections/0173k-definitions.md)
+- [Section 173L: Protected transactions](sections/0173l-protected-transactions.md)
+- [Section 173M: Certificate of compliance](sections/0173m-certificate-of-compliance.md)
+- [Section 173N: Good faith in relation to protected transactions](sections/0173n-good-faith-in-relation-to-protected-transactions.md)
+- [Section 173O: Savings provision in respect of power of court](sections/0173o-savings-provision-in-respect-of-power-of-court.md)
 
 ### Part 5: Monitoring
 
@@ -429,6 +515,7 @@
 #### Subpart 2: Engagement
 
 - [Section 206: Engagement requirements](sections/0206-engagement-requirements.md)
+- [Section 206A: Report on engagement](sections/0206a-report-on-engagement.md)
 
 *Consumer engagement*
 
@@ -504,6 +591,7 @@
 
 - [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
 - [Schedule 2: Water services entities and their service areas](schedules/0002-water-services-entities-and-their-service-areas.md)
+- [Schedule 2A: Merger of water services entities](schedules/0002a-merger-of-water-services-entities/index.md)
 - [Schedule 3: Preparation of planning documents](schedules/0003-preparation-of-planning-documents/index.md)
 - [Schedule 4: Divestment proposals](schedules/0004-divestment-proposals/index.md)
 - [Schedule 5: Amendments to Local Government Act 2002](schedules/0005-amendments-to-local-government-act-2002.md)

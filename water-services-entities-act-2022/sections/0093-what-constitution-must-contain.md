@@ -6,7 +6,7 @@ The constitution of a water services entity must provide for the following matte
 
 - **(a)** the composition of the regional representative group, including—
 
-  - **(i)** the group’s number (which must be a whole number and an even number) of regional representatives (*see* section 27(2) and (3)); and
+  - **(i)** the group’s number (which must be a whole number and an even number) of regional representatives (*see* section 27(2) to (4)); and
 
   - **(ii)** the procedures for the appointment of territorial authority representatives to the group (*see* section 32), which must include procedures for ensuring that appointed representatives achieve equitable and reasonable representation of relevant metropolitan, provincial, and rural authorities; and
 
@@ -181,3 +181,7 @@ The constitution of a water services entity must provide for the following matte
 ### Procedures for reviewing, amending, or replacing the constitution
 
 - **(q)** procedures for reviewing, amending, or replacing the constitution (*see* sections 97 and 98).
+
+## History
+
+- Section 93(a)﻿(i): amended, on 23 August 2023, by section 13 of the Water Services Entities Amendment Act 2023 (2023 No 44).

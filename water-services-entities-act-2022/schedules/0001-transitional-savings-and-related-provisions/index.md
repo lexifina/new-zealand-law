@@ -9,15 +9,22 @@
 
 - [Clause 1: Interpretation](0001-interpretation.md)
 
+#### Subpart 1A: Disestablishment of former entities
+
+> Subpart 1A: inserted, on 23 August 2023, by section 27(2) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+- [Clause 1A: Disestablishment of former entities](0001a-disestablishment-of-former-entities.md)
+
 #### Subpart 1: Transitional provisions relating to establishment and governance of water services entities
 
 - [Clause 2: Establishment functions and objectives of water services entities](0002-establishment-functions-and-objectives-of-water-services-entities.md)
 - [Clause 3: Establishment board of water services entity](0003-establishment-board-of-water-services-entity.md)
 - [Clause 4: Appointment of establishment chief executive](0004-appointment-of-establishment-chief-executive.md)
-- [Clause 5: Establishment chief executive must prepare allocation schedule](0005-establishment-chief-executive-must-prepare-allocation-schedule.md)
+- [Clause 5: Establishment board must prepare allocation schedule](0005-establishment-board-must-prepare-allocation-schedule.md)
 - [Clause 6: Guiding principle for treatment in allocation schedule of secondary water services assets or property](0006-guiding-principle-for-treatment-in-allocation-schedule-of-secondary-wa.md)
 - [Clause 7: Role of Minister during establishment period](0007-role-of-minister-during-establishment-period.md)
 - [Clause 8: Government policy statement during establishment period](0008-government-policy-statement-during-establishment-period.md)
+- [Clause 8A: Directions for shared services](0008a-directions-for-shared-services.md)
 
 #### Subpart 2: Transitional arrangements relating to reporting obligations
 
@@ -29,6 +36,7 @@
 - [Clause 14: Quarterly reports](0014-quarterly-reports.md)
 - [Clause 15: Accountability arrangements for establishment period](0015-accountability-arrangements-for-establishment-period.md)
 - [Clause 16: First infrastructure strategy of water services entity](0016-first-infrastructure-strategy-of-water-services-entity.md)
+- [Clause 16A: First consumer engagement stocktake of water services entity](0016a-first-consumer-engagement-stocktake-of-water-services-entity.md)
 - [Clause 17: Duty of local government organisations to co-operate with department and water services entities](0017-duty-of-local-government-organisations-to-co-operate-with-department-a.md)
 - [Clause 18: Duty of water services entity to co-operate](0018-duty-of-water-services-entity-to-co-operate.md)
 - [Clause 19: Chief executive of department may issue direction of non-compliance](0019-chief-executive-of-department-may-issue-direction-of-non-compliance.md)
@@ -49,17 +57,21 @@
 - [Clause 25: Transfer of employment positions](0025-transfer-of-employment-positions.md)
 - [Clause 26: Employees not entitled to redundancy or other compensation just because position or employer ceases to exist](0026-employees-not-entitled-to-redundancy-or-other-compensation-just-becaus.md)
 - [Clause 27: Compensation deferred, and may cease to be payable, if permanent employee accepts fixed term employment with water services entity](0027-compensation-deferred-and-may-cease-to-be-payable-if-permanent-employe.md)
+- [Clause 27A: Staff retention payment](0027a-staff-retention-payment.md)
+- [Clause 27B: References in conditions on visas granted under Immigration Act 2009](0027b-references-in-conditions-on-visas-granted-under-immigration-act-2009.md)
 
 *Collective bargaining and collective agreements*
 
+- [Clause 27C: Collective bargaining on behalf of water services entity with no establishment chief executive or chief executive](0027c-collective-bargaining-on-behalf-of-water-services-entity-with-no-estab.md)
 - [Clause 28: Collective bargaining before establishment date for new collective agreement to come into force on that date](0028-collective-bargaining-before-establishment-date-for-new-collective-agr.md)
 - [Clause 29: Application of existing collective agreements on and from establishment date](0029-application-of-existing-collective-agreements-on-and-from-establishmen.md)
 
 #### Subpart 4: Oversight powers of department
 
 - [Clause 30: Decisions subject to department’s oversight powers](0030-decisions-subject-to-departments-oversight-powers.md)
-- [Clause 31: Review of local government organisation decisions and meeting agendas during establishment period](0031-review-of-local-government-organisation-decisions-and-meeting-agendas.md)
-- [Clause 32: Decision making during establishment period](0032-decision-making-during-establishment-period.md)
+- [Clause 30A: Clauses 31 to 33 apply only for 2-year period](0030a-clauses-31-to-33-apply-only-for-2-year-period.md)
+- [Clause 31: Review of local government organisation decisions and meeting agendas during 2-year period](0031-review-of-local-government-organisation-decisions-and-meeting-agendas.md)
+- [Clause 32: Decision making during 2-year period](0032-decision-making-during-2-year-period.md)
 - [Clause 33: Confirmation of decisions of local government organisations](0033-confirmation-of-decisions-of-local-government-organisations.md)
 
 #### Subpart 5: Transitional tax relief, and recovery of costs

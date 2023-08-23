@@ -2,51 +2,37 @@
 
 *Made under s 11*
 
-### 1: Northern Water Services Entity
+### 1: Northland and Auckland Water Services Entity
 
-The Northern Water Services Entity’s service area includes the districts of the following territorial authorities:
+> Schedule 2 Part 1: replaced, on 23 August 2023, by section 28 of the Water Services Entities Amendment Act 2023 (2023 No 44).
 
-Auckland Council:
+The Northland and Auckland Water Services Entity’s service area is the districts of the following territorial authorities:
 
 Far North District Council:
 
 Kaipara District Council:
 
-Whangarei District Council.
+Whangarei District Council:
 
-### 2: Western-Central Water Services Entity
+Auckland Council.
 
-The Western-Central Water Services Entity’s service area includes the districts of the following territorial authorities:
+### 2: Waikato Water Services Entity
+
+> Schedule 2 Part 2: replaced, on 23 August 2023, by section 28 of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+The Waikato Water Services Entity’s service area is the districts of the following territorial authorities:
 
 Hamilton City Council:
 
 Hauraki District Council:
 
-Kawerau District Council:
-
 Matamata-Piako District Council:
-
-New Plymouth District Council:
-
-Ōpōtiki District Council:
 
 Ōtorohanga District Council:
 
-Rangitikei District Council:
-
-Rotorua District Council:
-
-Ruapehu District Council:
-
-South Taranaki District Council:
-
 South Waikato District Council:
 
-Stratford District Council:
-
 Taupo District Council:
-
-Tauranga City Council:
 
 Thames-Coromandel District Council:
 
@@ -54,108 +40,168 @@ Waikato District Council:
 
 Waipa District Council:
 
-Waitomo District Council:
+Waitomo District Council.
+
+### 3: Bay of Plenty Water Services Entity
+
+> Schedule 2 Part 3: replaced, on 23 August 2023, by section 28 of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+The Bay of Plenty Water Services Entity’s service area is the districts of the following territorial authorities:
+
+Rotorua District Council:
+
+Kawerau District Council:
+
+Ōpōtiki District Council:
+
+Tauranga City Council:
 
 Western Bay of Plenty District Council:
 
-Whakatane District Council:
+Whakatane District Council.
 
-Whanganui District Council.
+### 4: Taranaki Water Services Entity
 
-### 3: Eastern-Central Water Services Entity
+> Schedule 2 Part 4: replaced, on 23 August 2023, by section 28 of the Water Services Entities Amendment Act 2023 (2023 No 44).
 
-The Eastern-Central Water Services Entity’s service area includes the districts of the following territorial authorities:
+The Taranaki Water Services Entity’s service area is the districts of the following territorial authorities:
 
-Carterton District Council:
+New Plymouth District Council:
 
-Central Hawke’s Bay District Council:
+South Taranaki District Council:
 
-Chatham Islands Council:
+Stratford District Council.
 
-Gisborne District Council:
+### 5: Manawatū-Whanganui Water Services Entity
 
-Hastings District Council:
+> Schedule 2 Part 5: inserted, on 23 August 2023, by section 28 of the Water Services Entities Amendment Act 2023 (2023 No 44).
 
-Horowhenua District Council:
+The Manawatū-Whanganui Water Services Entity’s service area is the districts of the following territorial authorities:
 
-Hutt City Council:
+Ruapehu District Council:
 
-Kapiti Coast District Council:
+Whanganui District Council:
+
+Rangitikei District Council:
 
 Manawatu District Council:
 
-Marlborough District Council (excluding those parts included in the service area of the Southern Water Services Entity under Part 4 of this schedule):
-
-Masterton District Council:
-
-Napier City Council:
-
-Nelson City Council:
-
 Palmerston North City Council:
-
-Porirua City Council:
-
-South Wairarapa District Council:
 
 Tararua District Council:
 
-Tasman District Council (excluding those parts included in the service area of the Southern Water Services Entity under Part 4 of this schedule):
+Horowhenua District Council.
 
-Upper Hutt City Council:
+### 6: Gisborne and Hawke’s Bay Water Services Entity
+
+> Schedule 2 Part 6: inserted, on 23 August 2023, by section 28 of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+The Gisborne and Hawke’s Bay Water Services Entity’s service area is the districts of the following territorial authorities:
+
+Gisborne District Council:
 
 Wairoa District Council:
 
-Wellington City Council.
+Central Hawke’s Bay District Council:
 
-### 4: Southern Water Services Entity
+Hastings District Council:
 
-The service area of the Southern Water Services Entity is the takiwā of Ngāi Tahu as described in section 5 of Te Runanga o Ngai Tahu Act 1996, and including—
+Napier City Council.
+
+### 7: Wellington Water Services Entity
+
+> Schedule 2 Part 7: inserted, on 23 August 2023, by section 28 of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+The Wellington Water Services Entity’s service area is the districts of the following territorial authorities:
+
+Wellington City Council:
+
+Porirua City Council:
+
+Kapiti Coast District Council:
+
+South Wairarapa District Council:
+
+Carterton District Council:
+
+Masterton District Council:
+
+Hutt City Council:
+
+Upper Hutt City Council.
+
+### 8: Nelson, Tasman, and Marlborough Water Services Entity
+
+> Schedule 2 Part 8: inserted, on 23 August 2023, by section 28 of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+The Nelson, Tasman, and Marlborough Water Services Entity’s service area is the districts of the following territorial authorities:
+
+Tasman District Council (excluding those parts included in the service area of the Canterbury and the West Coast Water Services Entity under Part 9 of this schedule):
+
+Nelson City Council:
+
+Marlborough District Council (excluding those parts included in the service area of the Canterbury and the West Coast Water Services Entity under Part 9 of this schedule).
+
+### 9: Canterbury and the West Coast Water Services Entity
+
+> Schedule 2 Part 9: inserted, on 23 August 2023, by section 28 of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+The Canterbury and the West Coast Water Services Entity’s service area is the following:
+
+the parts of the districts of the following territorial authorities within the boundaries of the takiwā of Ngāi Tahu as described in section 5 of Te Runanga o Ngai Tahu Act 1996:
+
+Tasman District Council:
+
+Marlborough District Council; and
 
 the districts of the following territorial authorities:
 
-Ashburton District Council:
-
 Buller District Council:
-
-Central Otago District Council:
-
-Christchurch City Council:
-
-Clutha District Council:
-
-Dunedin City Council:
-
-Gore District Council:
 
 Grey District Council:
 
-Hurunui District Council:
-
-Invercargill City Council:
+Westland District Council:
 
 Kaikoura District Council:
 
-Mackenzie District Council:
-
-Queenstown-Lakes District Council:
-
-Selwyn District Council:
-
-Southland District Council:
-
-Timaru District Council:
+Hurunui District Council:
 
 Waimakariri District Council:
 
+Christchurch City Council:
+
+Selwyn District Council:
+
+Ashburton District Council:
+
+Timaru District Council:
+
 Waimate District Council:
 
-Waitaki District Council:
+Mackenzie District Council:
 
-Westland District Council; and
+Waitaki District Council.
 
-the parts of the districts of the following territorial authorities within the boundaries of the takiwā of Ngāi Tahu as described in section 5 of Te Runanga o Ngai Tahu Act 1996:
+### 10: Otago and Southland Water Services Entity
 
-Marlborough District Council:
+> Schedule 2 Part 10: inserted, on 23 August 2023, by section 28 of the Water Services Entities Amendment Act 2023 (2023 No 44).
 
-Tasman District Council.
+The Otago and Southland Water Services Entity’s service area is the districts of the following territorial authorities:
+
+Dunedin City Council:
+
+Clutha District Council:
+
+Central Otago District Council:
+
+Queenstown-Lakes District Council:
+
+Gore District Council:
+
+Southland District Council:
+
+Invercargill City Council.
+
+## History
+
+- Schedule 2: replaced, on 23 August 2023, by section 28 of the Water Services Entities Amendment Act 2023 (2023 No 44).

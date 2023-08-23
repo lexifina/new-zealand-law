@@ -1,8 +1,8 @@
 # Clause 6: Guiding principle for treatment in allocation schedule of secondary water services assets or property
 
-- **(1)** The establishment chief executive of a water services entity must, in preparing or updating the entity’s allocation schedule, have regard to the principle stated in this clause.
+- **(1)** The establishment board of a water services entity must, in preparing or updating the entity’s allocation schedule, have regard to the principle stated in this clause.
 
-- **(2)** The principle is that secondary water services assets or property of a local government organisation should be specified in the should-not-transfer part of the entity’s allocation schedule, unless the organisation and the establishment chief executive agree otherwise.
+- **(2)** The principle is that secondary water services assets or property of a local government organisation should be specified in the should-not-transfer part of the entity’s allocation schedule, unless the organisation and the establishment board agree otherwise.
 
 - **(3)** In this clause,—
 
@@ -20,4 +20,10 @@
 
   - **(a)** is prepared under clause 5(4); and
 
-  - **(b)** specifies assets, liabilities, or other matters that, in the opinion of the establishment chief executive of the entity, should not transfer to the entity.
+  - **(b)** specifies assets, liabilities, or other matters that, in the opinion of the establishment board of the entity, should not transfer to the entity.
+
+## History
+
+- Schedule 1 clause 6(1): amended, on 23 August 2023, by section 27(8) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Schedule 1 clause 6(2): amended, on 23 August 2023, by section 27(8) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Schedule 1 clause 6(3) *should-not-transfer part* paragraph (b): amended, on 23 August 2023, by section 27(9) of the Water Services Entities Amendment Act 2023 (2023 No 44).

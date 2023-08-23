@@ -2,7 +2,7 @@
 
 - **(1)** The Minister must, in the relevant period, commission a review of the need for, and the operation and effectiveness of, the governance and accountability arrangements under this Act.
 
-- **(2)** The relevant period starts on the fifth anniversary, and ends on the sixth anniversary, of the establishment date (as defined in clause 1 of Schedule 1).
+- **(2)** The relevant period starts on the fifth anniversary, and ends on the sixth anniversary, of 1 July 2026.
 
 - **(3)** The interim review required by this section must include consideration of the following matters:
 
@@ -51,3 +51,7 @@
   - **(g)** any other relevant matters identified by the Minister.
 
 - **(4)** Before commissioning the review required by this section, the Minister must consult any other Ministers of the Crown (for example, any whose portfolio responsibilities are affected by or relevant to the review) that the Minister thinks fit.
+
+## History
+
+- Section 200(2): amended, on 23 August 2023, by section 19 of the Water Services Entities Amendment Act 2023 (2023 No 44).

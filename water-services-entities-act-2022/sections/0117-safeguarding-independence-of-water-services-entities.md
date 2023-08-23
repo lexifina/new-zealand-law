@@ -10,4 +10,12 @@
 
 - **(3)** This section also prevents a constitution of a water services entity from conferring a power of direction that would contravene this section.
 
-- **(4)** However, nothing in this section affects the performance or exercise of a territorial authority’s regulatory duties, functions, or powers under legislation other than this Act.
+- **(4)** However, nothing in this section affects the following:
+
+  - **(a)** the giving of a direction under section 137A (directions for shared services):
+
+  - **(b)** the performance or exercise of a territorial authority’s regulatory duties, functions, or powers under legislation other than this Act.
+
+## History
+
+- Section 117(4): replaced, on 23 August 2023, by section 14 of the Water Services Entities Amendment Act 2023 (2023 No 44).

@@ -8,7 +8,7 @@
 
   - **(b)** ends at the first end of a financial year after the establishment date.
 
-- **(3)** The chief executive of the department must, before approving a plan under subclause (1), consult with the relevant water services entity.
+- **(3)**
 
 - **(4)** A plan approved under subclause (1) for a water services entity must include—
 
@@ -29,3 +29,7 @@
 - **(5)** The plan may include any other matters that the Minister considers relevant and asks the chief executive of the department to include in the plan.
 
 - **(6)** The chief executive of the department must make the plan publicly available, as soon as practicable, by publishing a copy on an Internet site maintained by, or on behalf of, the department in a format that is readily accessible.
+
+## History
+
+- Schedule 1 clause 9(3): repealed, on 23 August 2023, by section 27(11) of the Water Services Entities Amendment Act 2023 (2023 No 44).

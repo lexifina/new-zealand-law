@@ -6,7 +6,13 @@
 
   - **(a)** capture consumer and community feedback on, and satisfaction with, how the entity is performing; and
 
-  - **(b)** set out how the water services entity will respond to consumer and community needs and address consumer and community concerns.
+  - **(b)** set out how the water services entity will respond to consumer and community needs and address consumer and community concerns; and
+
+  - **(c)** to set out how the entity will respond to views and priorities—
+
+    - **(i)** about 1 or more water bodies in the entity’s service area; and
+
+    - **(ii)** stated in 1 or more community priority statements for water services (*see* subpart 4A of Part 4).
 
 - **(3)** A consumer engagement stocktake must cover,—
 
@@ -21,3 +27,7 @@
   - **(b)** whether the water services entity, in preparing the stocktake, has given effect to the principles of engagement in section 209.
 
 - **(5)** The chief executive must, by the end of a financial year, make the consumer engagement stocktake publicly available as soon as practicable after it is issued by publishing a copy on an Internet site maintained by, or on behalf of, the entity in a format that is readily accessible.
+
+## History
+
+- Section 208(2)﻿(c): inserted, on 23 August 2023, by section 25 of the Water Services Entities Amendment Act 2023 (2023 No 44).

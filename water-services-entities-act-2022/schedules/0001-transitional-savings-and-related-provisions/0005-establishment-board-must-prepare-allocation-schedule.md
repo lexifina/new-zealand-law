@@ -1,6 +1,6 @@
-# Clause 5: Establishment chief executive must prepare allocation schedule
+# Clause 5: Establishment board must prepare allocation schedule
 
-- **(1)** During the establishment period, the establishment chief executive of a water services entity must prepare, and may update, an allocation schedule for the entity.
+- **(1)** During the establishment period, the establishment board of a water services entity must prepare, and may update, an allocation schedule for the entity.
 
 - **(2)** A local government organisation must, under clause 17(1) and (2)﻿(c), co-operate with a relevant water services entity to facilitate the water services reform and, in particular, must comply with any reasonable request by the entity for information that—
 
@@ -22,7 +22,7 @@
 
   - **(a)** relate wholly to 1 or more relevant local government organisations; and
 
-  - **(b)** in the opinion of the establishment chief executive of the entity, should not transfer to the entity (*see also* clause 6).
+  - **(b)** in the opinion of the establishment board of the entity, should not transfer to the entity (*see also* clause 6).
 
 - **(5)** The allocation schedule for a water services entity must be not inconsistent with a plan approved under clause 9(1) (*see* clause 9(4)﻿(a) and (b)).
 
@@ -33,3 +33,9 @@
   - **(b)** must list the shares in that mixed-shareholder CCO that are held by the 1 or more shareholders that are local government organisations.
 
 - **(7)** Subclause (6) overrides subclauses (1) to (5) and clause 6.
+
+## History
+
+- Schedule 1 clause 5 heading: amended, on 23 August 2023, by section 27(6) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Schedule 1 clause 5(1): amended, on 23 August 2023, by section 27(7) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Schedule 1 clause 5(4)﻿(b): amended, on 23 August 2023, by section 27(7) of the Water Services Entities Amendment Act 2023 (2023 No 44).

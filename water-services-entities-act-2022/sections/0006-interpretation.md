@@ -136,7 +136,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** has the meaning set out in the National Policy Statement for Freshwater Management issued in 2020 under section 52 of the Resource Management Act 1991 and any statement issued under that section that amends or replaces the 2020 statement (and *see also* sections 4, 5, and 14 of this Act); and
 
-- **(b)** applies, for the purposes of this Act, to water (as that term is defined in section 2(1) of the Resource Management Act 1991)
+- **(b)** applies, for the purposes of this Act, to water (as that term is defined in this section)
 
 **Te Mana o te Wai statement for water services** means a statement provided by mana whenua to a water services entity under section 143
 
@@ -169,6 +169,22 @@ In this Act, unless the context otherwise requires,—
 - **(b)** Treaty settlement deeds
 
 **wastewater network** means the infrastructure owned or operated by, or processes used by, a water services entity to collect, store, transmit through reticulation, treat, or discharge wastewater
+
+**water**—
+
+- **(a)** has the same meaning as in section 2(1) of the Resource Management Act 1991; but
+
+- **(b)** includes water in any form while in any pipe, tank, or cistern
+
+**water body**—
+
+- **(a)** has the same meaning as in section 2(1) of the Resource Management Act 1991; but
+
+- **(b)** includes water—
+
+  - **(i)** in, or in any part of, a river, lake, stream, pond, wetland, or aquifer; and
+
+  - **(ii)** that is located within the coastal marine area (as that term is defined in that section 2(1))
 
 **water services** means services relating to water supply, wastewater, and stormwater
 
@@ -207,3 +223,9 @@ In this Act, unless the context otherwise requires,—
   - **(ii)** any end-point treatment device:
 
   - **(iii)** any backflow prevention device.
+
+## History
+
+- Section 6 *Te Mana o te Wai* paragraph (b): amended, on 23 August 2023, by section 6(1) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section 6 *water*: inserted, on 23 August 2023, by section 6(2) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section 6 *water body*: inserted, on 23 August 2023, by section 6(2) of the Water Services Entities Amendment Act 2023 (2023 No 44).

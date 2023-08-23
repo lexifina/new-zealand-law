@@ -12,6 +12,10 @@
 
   - **(b)** informs and guides agencies involved in, and the activities necessary or desirable for, water services.
 
+### Directions for shared services
+
+- **(2A)** Subpart 2A is about directions to require entities to share services provided to those entities.
+
 ### Statement of strategic and performance expectations
 
 - **(3)** Subpart 3 is about a regional representative group’s statement of strategic and performance expectations that—
@@ -25,6 +29,20 @@
 - **(4)** Subpart 4 is about a Te Mana o te Wai statement for water services provided to a water services entity by mana whenua.
   The entity must prepare, in accordance with engagement requirements (*see* sections 206 to 209), a response to the statement.
   That response must include a plan that sets out how the entity intends to give effect to Te Mana o te Wai, to the extent that it applies to the entity’s duties, functions, and powers.
+
+### Community priority statements for water services
+
+- **(4A)** Subpart 4A is about a community priority statement for water services made—
+
+  - **(a)** about a water body in the service area of a water services entity; and
+
+  - **(b)** by an eligible person (*see* section 145AB); and
+
+  - **(c)** to the entity’s regional representative group; and
+
+  - **(d)** by any current deadline for community priority statements that has been set by the group and notified to the public (*see* section 145AC); and
+
+  - **(e)** to state to the group the person’s views about, and priorities for, how water services provided by, or other activities of, the entity do or could affect or relate to the water body.
 
 ### Reporting obligations
 
@@ -48,6 +66,24 @@
 
 - **(8)** Subpart 8 contains provisions about borrowing.
 
+### Funding Agency and protected transactions
+
+- **(9)** Subpart 9 contains provisions related to the Water Services Entities Funding Agency.
+
+- **(10)** Subpart 10 contains provisions related to protected transactions.
+
 ### Status of outline
 
-- **(9)** This outline is only a guide to this Part’s general scheme and effect.
+- **(11)** This outline is only a guide to this Part’s general scheme and effect.
+
+## History
+
+- Section 131(2A) heading: inserted, on 23 August 2023, by section 15(1) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section 131(2A): inserted, on 23 August 2023, by section 15(1) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section 131(4A) heading: inserted, on 23 August 2023, by section 15(2) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section 131(4A): inserted, on 23 August 2023, by section 15(2) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section 131(9) heading: replaced, on 23 August 2023, by section 15(3) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section 131(9): replaced, on 23 August 2023, by section 15(3) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section 131(10): inserted, on 23 August 2023, by section 15(3) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section 131(11) heading: inserted, on 23 August 2023, by section 15(3) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section 131(11): inserted, on 23 August 2023, by section 15(3) of the Water Services Entities Amendment Act 2023 (2023 No 44).
