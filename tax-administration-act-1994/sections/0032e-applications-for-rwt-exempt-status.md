@@ -48,7 +48,7 @@
 
   - **(kb)** a board that is constituted under subpart 5 of Part 3 of the Education and Training Act 2020 and is not carried on for the private pecuniary profit of any individual:
 
-  - **(kc)** a tertiary education institution that is established under subpart 3 of Part 4 of the Education and Training Act 2020 and is not carried on for the private pecuniary profit of any individual:
+  - **(kc)** a tertiary education institution that is established under subpart 3 of Part 4 or Part 4A of the Education and Training Act 2020 and is not carried on for the private pecuniary profit of any individual:
 
   - **(kd)** a tertiary education subsidiary that derives exempt income under section CW 55BA of the Income Tax Act 2007:
 
@@ -78,6 +78,7 @@
 - Section 32E(2)﻿(kb): inserted, on 1 July 2008, by section 55 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 32E(2)﻿(kb): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 32E(2)﻿(kc): inserted, on 1 July 2008, by section 55 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 32E(2)﻿(kc): amended, on 23 August 2023, by section 51 of the Education and Training Amendment Act 2023 (2023 No 45).
 - Section 32E(2)﻿(kc): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 32E(2)﻿(kd): inserted (with effect on 1 July 2008), on 29 March 2018, by section 293(4) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 32E(3): amended, on 2 June 2016, by section 103 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
