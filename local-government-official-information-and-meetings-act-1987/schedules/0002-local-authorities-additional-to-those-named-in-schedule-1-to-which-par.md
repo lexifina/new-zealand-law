@@ -26,6 +26,8 @@ Regional Co-ordinating Committees established under section 22 of the Noxious Pl
 
 ### Part 2: Particular local authorities
 
+Councils of wānanga established under Part 4A of the Education and Training Act 2020
+
 Game Animal Council
 
 National Animal Ethics Advisory Committee
@@ -37,6 +39,8 @@ Te Pūkenga—New Zealand Institute of Skills and Technology continued by sectio
 The New Zealand Conservation Authority
 
 The New Zealand Fish and Game Council
+
+> Schedule 2 Part 2: amended, on 23 August 2023, by section 45 of the Education and Training Amendment Act 2023 (2023 No 45).
 
 > Schedule 2 Part 2: amended, on 25 September 2020, by clause 4(2) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 

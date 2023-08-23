@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Education and Training Amendment Act 2023 (2023 No 45): section 45
+
 Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41):
 Part 2
 
