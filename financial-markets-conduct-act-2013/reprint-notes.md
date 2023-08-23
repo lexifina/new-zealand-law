@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Water Services Entities Amendment Act 2023 (2023 No 44): section 31
+
 Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36): sections 21, 22, 23
 
 Companies Office Registers Funding Validation Act 2022 (2022 No 27): section 11
