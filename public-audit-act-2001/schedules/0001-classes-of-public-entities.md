@@ -42,7 +42,9 @@ Sinking Fund Commissioners whose establishment is preserved by section 21(1)﻿(
 
 State enterprises as listed in Schedule 1 of the State-Owned Enterprises Act 1986.
 
-Trustees as defined in section 2 of the Burial and Cremation Act 1964.
+Trustees as defined in section 2 of the Burial and Cremation Act 1964
+
+Wānanga that are not Crown entities.
 
 > Schedule 1 Community trusts continued in existence by section 298 of the Local Government Act 2002: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 
@@ -85,3 +87,5 @@ Trustees as defined in section 2 of the Burial and Cremation Act 1964.
 > Schedule 1 Recognised bodies: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 > Schedule 1 Security and intelligence departments: repealed, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+
+> Schedule 1 Wānanga that are not Crown entities: inserted, on 23 August 2023, by section 49 of the Education and Training Amendment Act 2023 (2023 No 45).
