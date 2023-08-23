@@ -186,9 +186,16 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** an organisation or individual involved in the operation of a wastewater network if the organisation or individual is authorised or included on a register in accordance with regulations made under section 200
 
+**water**—
+
+- **(a)** has the same meaning as in section 2(1) of the Resource Management Act 1991; but
+
+- **(b)** includes water in any form while in any pipe, tank, or cistern
+
 **water carrier** means a drinking water supplier that transports drinking water (other than by reticulation) for the purpose of supplying it to consumers or another drinking water supplier.
 
 ## History
 
 - Section 5 *associate coroner*: inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 5 *coroner*: inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 5 *water*: inserted, on 23 August 2023, by section 48 of the Water Services Entities Amendment Act 2023 (2023 No 44).

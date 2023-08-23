@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Water Services Entities Amendment Act 2023 (2023 No 44):
+Part 2 subpart 8
+
 Coroners Amendment Act 2023 (2023 No 8): section 36
 
 Water Services Entities Act 2022 (2022 No 77): sections 236, 237
