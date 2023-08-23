@@ -614,6 +614,8 @@ Veterans' Affairs New Zealand
 
 Vice-Chancellors Committee
 
+Wānanga established under Part 4A of the Education and Training Act 2020
+
 Workforce development councils established under section 363 of the Education and Training Act 2020
 
 WorkSafe New Zealand
@@ -1275,6 +1277,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Vocational Training Council: repealed, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
 
 > Schedule 1 Part 2 Waikato SOE Limited: repealed, on 16 April 1999, by clause 3 of the State-Owned Enterprises (Mighty River Power Limited) Order 1999 (SR 1999/102).
+
+> Schedule 1 Part 2 Wānanga established under Part 4A of the Education and Training Act 2020: inserted, on 23 August 2023, by section 47 of the Education and Training Amendment Act 2023 (2023 No 45).
 
 > Schedule 1 Part 2 Water Resources Council: repealed, on 1 April 1984, by section 2(4) of the Water and Soil Conservation Amendment Act 1983 (1983 No 151).
 
