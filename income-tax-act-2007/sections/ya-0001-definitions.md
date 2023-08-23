@@ -3934,6 +3934,8 @@ Canterbury earthquake relief) for the purposes of that section
 
   - **(ix)** the New Zealand Local Government Funding Agency Limited while it is a council-controlled organisation within the meaning of section 6(1) of the Local Government Act 2002:
 
+  - **(ixa)** the Funding Agency as defined in section 173B of the Water Services Entities Act 2022 while it is a subsidiary of 1 or more water services entities (as defined in section 6 of that Act):
+
   - **(x)** the Auckland Council Independent Maori Statutory Board established by section 81 of the Local Government (Auckland Council) Act 2009
 
 **logbook term** is defined in section DE 8 (Logbook term)
@@ -7202,7 +7204,7 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 **tertiary education institution** means an institution that is—
 
-- **(a)** established or continued under subpart 3 or 4 of Part 4 of the Education and Training Act 2020 and has not been disestablished under that Act; and
+- **(a)** established or continued under subpart 3 or 4 of Part 4 or Part 4A of the Education and Training Act 2020 and has not been disestablished under that Act; and
 
 - **(b)** not carried on for the private pecuniary profit of any individual
 
@@ -8382,6 +8384,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *loan* paragraph (c): repealed, on 1 April 2014, by section 127(18) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 *local authority* paragraph (b)﻿(vii): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section YA 1 *local authority* paragraph (b)﻿(ix): added, on 2 December 2011, by section 14(2) of the Local Government Borrowing Act 2011 (2011 No 77).
+- Section YA 1 *local authority* paragraph (b)﻿(ixa): inserted, on 23 August 2023, by section 35 of the Water Services Entities Amendment Act 2023 (2023 No 44).
 - Section YA 1 *local authority* paragraph (b)﻿(x): inserted (with effect on 1 November 2010), on 2 November 2012, by section 154(22) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *look-through company*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(24) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *look-through company* paragraph (eb): replaced, on 29 March 2018 (with effect on 1 April 2017), by section 243(45) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -9019,6 +9022,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *temporary building* paragraph (a): repealed, on 1 April 2011 (applying for the 2011–12 and later income years), by section 96(9) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 *tertiary education institution*: inserted (with effect on 1 July 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 235(63) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *tertiary education institution* paragraph (a): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section YA 1 *tertiary education institution* paragraph (a): amended, on 23 August 2023, by section 43 of the Education and Training Amendment Act 2023 (2023 No 45).
 - Section YA 1 *tertiary education subsidiary*: inserted (with effect on 1 July 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 235(63) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *tertiary institution*: repealed, on 1 October 2009, by section 20(7) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 *timber*: substituted (with effect on 1 April 2008), on 7 December 2009, by section 118(33) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
