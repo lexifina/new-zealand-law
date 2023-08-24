@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Natural and Built Environment Act 2023 (2023 No 46): section 805(1)
+
 Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25): section 94
 
 Coroners Amendment Act 2023 (2023 No 8): section 36
