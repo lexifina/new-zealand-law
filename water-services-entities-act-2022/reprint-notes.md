@@ -21,5 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Spatial Planning Act 2023 (2023 No 47): section 75
+
+Natural and Built Environment Act 2023 (2023 No 46): section 805(1)
+
 Water Services Entities Amendment Act 2023 (2023 No 44):
 Part 1

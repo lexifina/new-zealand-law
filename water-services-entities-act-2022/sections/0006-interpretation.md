@@ -118,6 +118,8 @@ In this Act, unless the context otherwise requires,—
 
 **regional representative group** means, in relation to a water services entity, the regional representative group established for the entity under section 27
 
+**regional spatial strategy** has the meaning set out in section 8 of the Spatial Planning Act 2023
+
 **regulations** means regulations made under section 210
 
 **service area** means, in relation to a water services entity, the area identified in Schedule 2 as the service area of the entity
@@ -134,9 +136,9 @@ In this Act, unless the context otherwise requires,—
 
 **Te Mana o te Wai**—
 
-- **(a)** has the meaning set out in the National Policy Statement for Freshwater Management issued in 2020 under section 52 of the Resource Management Act 1991 and any statement issued under that section that amends or replaces the 2020 statement (and *see also* sections 4, 5, and 14 of this Act); and
+- **(a)** has the meaning set out in the national planning framework made by Order in Council under section 103 of the Natural and Built Environment Act 2023 (and *see also* sections 4, 5, and 14 of this Act); and
 
-- **(b)** applies, for the purposes of this Act, to water (as that term is defined in this section)
+- **(b)** applies, for the purposes of this Act, to water (as that term is defined in section 11(1) of the Natural and Built Environment Act 2023)
 
 **Te Mana o te Wai statement for water services** means a statement provided by mana whenua to a water services entity under section 143
 
@@ -226,6 +228,7 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
-- Section 6 *Te Mana o te Wai* paragraph (b): amended, on 23 August 2023, by section 6(1) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section 6 *regional spatial strategy*: inserted, on 24 August 2023, by section 75 of the Spatial Planning Act 2023 (2023 No 47).
+- Section 6 *Te Mana o te Wai*: replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 6 *water*: inserted, on 23 August 2023, by section 6(2) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 - Section 6 *water body*: inserted, on 23 August 2023, by section 6(2) of the Water Services Entities Amendment Act 2023 (2023 No 44).

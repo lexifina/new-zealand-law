@@ -27,3 +27,9 @@
   - **(a)** in detail for each of the first 3 financial years covered by the statement; and
 
   - **(b)** in outline for each of the later financial years covered by the statement.
+
+- **(7)** In preparing a statement of intent, the board must take into account each regional spatial strategy and implementation plan (as defined in section 8 of the Spatial Planning Act 2023) that applies within the entity’s service area.
+
+## History
+
+- Section 148(7): inserted, on 24 August 2023, by section 75 of the Spatial Planning Act 2023 (2023 No 47).
