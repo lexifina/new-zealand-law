@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Natural and Built Environment Act 2023 (2023 No 46): section 805(1)
+
 Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24): section 58
 
 Organic Products and Production Act 2023 (2023 No 14): section 166
