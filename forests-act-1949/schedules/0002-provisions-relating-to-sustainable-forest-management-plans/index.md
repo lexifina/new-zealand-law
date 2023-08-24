@@ -7,7 +7,7 @@
 - [Clause 1: Description of land](0001-description-of-land.md)
 - [Clause 2: Description of forest areas](0002-description-of-forest-areas.md)
 - [Clause 3: Owner](0003-owner.md)
-- [Clause 4: Plan to specify relevant requirements under Resource Management Act 1991](0004-plan-to-specify-relevant-requirements-under-resource-management-act-19.md)
+- [Clause 4: Plan to specify relevant requirements under Natural and Built Environment Act 2023](0004-plan-to-specify-relevant-requirements-under-natural-and-built-environm.md)
 - [Clause 5: Term](0005-term.md)
 - [Clause 6: Forestry inventory and produce to be removed](0006-forestry-inventory-and-produce-to-be-removed.md)
 - [Clause 7: Management](0007-management.md)

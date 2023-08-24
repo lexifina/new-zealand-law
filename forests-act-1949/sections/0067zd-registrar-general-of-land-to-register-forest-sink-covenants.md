@@ -46,7 +46,7 @@
 
 - **(9)** If a plan is deposited under section 224 of the Land Transfer Act 2017 with respect to a forest sink covenant, the Registrar-General of Land must, if necessary, endorse, on any relevant record of title, a memorial that indicates that the boundaries of the land subject to the covenant, as defined, have been surveyed.
 
-- **(10)** A forest sink covenant may not be treated as a subdivision of land for the purposes of the Resource Management Act 1991.
+- **(10)** A forest sink covenant may not be treated as a subdivision of land for the purposes of the Natural and Built Environment Act 2023.
 
 ## History
 
@@ -60,3 +60,4 @@
 - Section 67ZD(7)﻿(b): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 67ZD(8): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 67ZD(9): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 67ZD(10): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
