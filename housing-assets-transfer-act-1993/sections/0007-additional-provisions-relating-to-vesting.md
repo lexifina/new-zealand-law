@@ -16,7 +16,7 @@
 
 - **(3)** A certificate, signed by the Chief Surveyor for the land district in which the land is situated, that land described in the certificate, or described in any document on which the certificate appears, is land vested in Kāinga Ora–Homes and Communities pursuant to this Act, shall be sufficient evidence, in the absence of proof to the contrary, that the land was so vested.
 
-- **(4)** The vesting of housing assets pursuant to this Act shall take effect notwithstanding any enactment or rule of law or agreement and, in particular, but without limitation, the vesting shall take effect notwithstanding any provision contained in the Land Act 1948, the Local Government Act 2002, the Reserves Act 1977, the Public Works Act 1981, the Resource Management Act 1991, or any other enactment relating to land.
+- **(4)** The vesting of housing assets pursuant to this Act shall take effect notwithstanding any enactment or rule of law or agreement and, in particular, but without limitation, the vesting shall take effect notwithstanding any provision contained in the Land Act 1948, the Local Government Act 2002, the Reserves Act 1977, the Public Works Act 1981, the Natural and Built Environment Act 2023, or any other enactment relating to land.
 
 - **(5)** Where, by virtue of this Act, any land vests in Kāinga Ora–Homes and Communities, the land shall vest in Kāinga Ora–Homes and Communities for an estate in fee simple subject to and together with all agreements for sale, licences, leases, agreements to lease, and mortgages thereof, and to all trusts, reservations, encumbrances, and interests existing in respect of any part of that land immediately before the land vests in Kāinga Ora–Homes and Communities.
 
@@ -31,6 +31,7 @@
 - Section 7(2): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 7(2): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 7(3): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 7(4): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 7(4): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 7(5): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 7(6): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
