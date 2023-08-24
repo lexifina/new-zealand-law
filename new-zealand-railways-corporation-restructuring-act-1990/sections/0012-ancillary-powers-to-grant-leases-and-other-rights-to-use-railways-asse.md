@@ -4,9 +4,10 @@
 
 - **(2)**
 
-- **(3)** Section 11(1) of the Resource Management Act 1991 does not apply in respect of the granting of a lease to a railway operator under subsection (1) unless the land in respect of which the lease is granted is used, or is intended to be used, solely or principally for car parking, or for administration or residential purposes, or for any purpose that is not connected with the operation of a railway.
+- **(3)** Section 22 of the Natural and Built Environment Act 2023 does not apply in respect of the granting of a lease to a railway operator under subsection (1) unless the land in respect of which the lease is granted is used, or is intended to be used, solely or principally for car parking, or for administration or residential purposes, or for any purpose that is not connected with the operation of a railway.
 
 ## History
 
 - Section 12(2): repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 12(3): added, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 12(3): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
