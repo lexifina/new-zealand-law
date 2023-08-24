@@ -14,7 +14,7 @@
 
   - **(a)** the Commissioner may lodge for deposit with the Registrar-General of Land a plan of survey of definition or subdivision of the land in the lease or licence; and
 
-  - **(b)** where on the deposit of a plan of subdivision any land on the plan will vest pursuant to sections 238 or 239 of the Resource Management Act 1991, the Commissioner shall request the Registrar-General of Land to issue a record of title under the Land Transfer Act 2017 in the name of Her Majesty the Queen for the land comprised in the lease or licence at the time of the lodging of the plan for deposit, and the Registrar-General of Land must issue a record of title accordingly.
+  - **(b)** where on the deposit of a plan of subdivision any land on the plan will vest pursuant to section 592 or 593 of the Natural and Built Environment Act 2023, the Commissioner shall request the Registrar-General of Land to issue a record of title under the Land Transfer Act 2017 in the name of Her Majesty the Queen for the land comprised in the lease or licence at the time of the lodging of the plan for deposit, and the Registrar-General of Land must issue a record of title accordingly.
 
 - **(4)** This section shall not apply to a pastoral lease or pastoral occupation licence under this Act, nor to a licence under section 68, nor to any lease or licence under Part 11, nor, unless the Board otherwise determines, to any lease or licence under section 67 or section 69.
 
@@ -27,5 +27,6 @@
 - Section 82(3A): inserted, on 1 April 1979, by section 3(5) of the Local Government Amendment Act 1978 (1978 No 43).
 - Section 82(3A): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 82(3A)﻿(a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 82(3A)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 82(3A)﻿(b): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 82(3A)﻿(b): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

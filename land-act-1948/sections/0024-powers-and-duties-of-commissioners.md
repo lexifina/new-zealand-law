@@ -27,7 +27,7 @@
 - **(2)** Subject to any general or special directions given by the Board, the Commissioner may delegate to any officer of the department any of the powers set out in the last preceding subsection.
   The provisions of subsections (3), (4), (5), and (6) of section 15 shall apply, with the necessary modifications, to any delegation by the Commissioner under this subsection.
 
-- **(2A)** The Commissioner may comment on, or provide input for, processes and decisions that may affect the Crown’s interest as landowner of Crown land (for example, district plan changes).
+- **(2A)** The Commissioner may comment on, or provide input for, processes and decisions that may affect the Crown’s interest as landowner of Crown land (for example, plan changes under the Natural and Built Environment Act 2023).
 
 - **(3)** All actions and proceedings by or on behalf of Her Majesty respecting Crown land within any district or respecting any contract relating thereto, or any breach of any such contract, or any trespass thereon, or any damages accruing by reason of trespass thereon, or for the recovery of any rents, purchase moneys, or other moneys in respect of Crown land, or in respect of any damages or wrongs whatsoever in any way suffered by the Crown in respect of Crown land, and any proceedings for the breach of any provision of this Act, may be commenced, prosecuted, and carried on by and in the name of the Commissioner on behalf of Her Majesty, and the Commissioner may be plaintiff, or defendant, or prosecutor, as the case may require, in any such action or proceeding.
 
@@ -40,5 +40,6 @@
 - Section 24(1)﻿(e): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Section 24(1)﻿(ia): inserted, on 17 November 2022, by section 21(1) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 24(2A): inserted, on 17 November 2022, by section 21(2) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 24(2A): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 24(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 24(5): inserted, on 17 November 2022, by section 21(3) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).

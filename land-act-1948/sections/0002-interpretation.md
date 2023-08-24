@@ -22,7 +22,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(e)** land purchased for general settlement by the Maori Land Board under the Maori Affairs Act 1953; and
 
-- **(f)** land (other than a road) which has become the property of the Crown under Part 10 of the Resource Management Act 1991,—
+- **(f)** land (other than a road) which has become the property of the Crown under Part 10 of the Natural and Built Environment Act 2023,—
 
 but does not include any Maori land or any land held by Her Majesty in trust under any other Act or any land held, taken, purchased, acquired, or set apart by Her Majesty under any other Act, unless that Act declares that the land so held, taken, purchased, acquired, or set apart is Crown land subject to this Act or to any former Land Act
 
@@ -96,7 +96,7 @@ but does not include any Maori land or any land held by Her Majesty in trust und
 - Section 2 *Crown land* paragraph (d): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2 *Crown land* paragraph (e): amended, on 1 April 1975, pursuant to section 11(2) of the Maori Affairs Amendment Act 1974 (1974 No 73).
 - Section 2 *Crown land* paragraph (e): amended, on 1 April 1954, pursuant to section 473(1) of the Maori Affairs Act 1953 (1953 No 94).
-- Section 2 *Crown land* paragraph (f): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 2 *Crown land* paragraph (f): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 2 *department*: replaced, on 1 June 2002, by section 68(1) of the Cadastral Survey Act 2002 (2002 No 12).
 - Section 2 *deputy*: inserted, on 14 October 1981, by section 2(2) of the Land Amendment Act 1981 (1981 No 44).
 - Section 2 *Deputy Director-General*: repealed, on 1 February 1990, by section 6 of the Survey Amendment Act (No 3) 1989 (1989 No 139).
