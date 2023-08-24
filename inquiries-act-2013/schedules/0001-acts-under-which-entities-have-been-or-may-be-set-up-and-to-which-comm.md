@@ -37,7 +37,6 @@
 | Reserves and Other Lands Disposal and Public Bodies Empowering Act 1915 |  | s 38 |
 | Reserves and Other Lands Disposal and Public Bodies Empowering Act 1917 |  | ss 110, 129 |
 | Reserves and Other Lands Disposal and Public Bodies Empowering Act 1920 |  | ss 91, 108 |
-| Resource Management Act 1991 |  | s 41 |
 | River Boards Amendment Act 1913 |  | s 4 |
 | Rotorua Borough Act 1922 |  | s 10 |
 | Sale and Supply of Alcohol Act 2012 |  | s 201 |
@@ -54,6 +53,8 @@
 | Treaty of Waitangi Act 1975 |  | cl 8 of Schedule 2 |
 | Veterinarians Act 2005 |  | s 48 |
 | War Pensions Act 1954 |  | s 13 |
+
+> Schedule 1: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 > Schedule 1: amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
