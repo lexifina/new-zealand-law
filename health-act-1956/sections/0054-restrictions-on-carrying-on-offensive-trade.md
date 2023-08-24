@@ -16,7 +16,7 @@
 
 - **(6)** Every person who acts in contravention of or fails to comply in any respect with any provision of this section or any condition prescribed under this section commits an offence and is liable on conviction to a fine not exceeding $1,000 and, in the case of a continuing offence, to a further fine not exceeding $100 for every day on which the offence has continued.
 
-- **(7)** Nothing in this section relating to local authorities (including consents and registration) shall apply to any offensive trade where a resource consent for that activity has been granted under the Resource Management Act 1991.
+- **(7)** Nothing in this section relating to local authorities (including consents and registration) shall apply to any offensive trade where a resource consent for that activity has been granted under the Natural and Built Environment Act 2023.
 
 ## History
 
@@ -26,3 +26,4 @@
 - Section 54(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 54(6): amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
 - Section 54(7): replaced, on 23 July 1993, by section 3 of the Health Amendment Act (No 3) 1993 (1993 No 71).
+- Section 54(7): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
