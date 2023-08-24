@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Natural and Built Environment Act 2023 (2023 No 46): section 805(1)
+
 Statutes Amendment Act 2022 (2022 No 75):
 Part 11
 
@@ -30,7 +32,7 @@ Land Transfer Act 2017 (2017 No 30): section 250
 
 Ngāi Tahu Claims Settlement Act 1998 (1998 No 97): section 42
 
-State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122): clause 3
+State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122): clause 3
 
 Crown Forest Assets Amendment Act 1995
 
