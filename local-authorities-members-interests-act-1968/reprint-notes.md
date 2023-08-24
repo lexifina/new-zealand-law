@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Natural and Built Environment Act 2023 (2023 No 46): section 805(1)
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Education and Training Act 2020 (2020 No 38): section 668
@@ -88,8 +90,6 @@ Energy Companies Act 1992 (1992 No 56): sections 79(2), 95(2), 96(1)
 Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19): section 36
 
 Selwyn Plantation Board Empowering Act 1992 (1992 No 4 (L)): section 20(2)
-
-Resource Management Act 1991 (1991 No 69): section 373(1)
 
 Health Research Council Act 1990 (1990 No 68): section 53(2)
 

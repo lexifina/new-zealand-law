@@ -46,6 +46,8 @@
 |  |  |  |
 | Regional Planning Authorities |  | Town and Country Planning Act 1977 (1977 No 121) |
 |  |  |  |
+| Regional planning committees |  | Natural and Built Environment Act 2023 and Spatial Planning Act 2023 |
+|  |  |  |
 | Regional Water Boards |  | Water and Soil Conservation Act 1967 (1967 No 135) |
 |  |  |  |
 | River Boards |  | River Boards Act 1908 (1908 No 165) |
@@ -54,6 +56,8 @@
 |  |  |  |
 | Town Councils |  | Local Government Act 1974 (1974 No 66) |
 |  |  |  |
+
+> Schedule 1 Part 1: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 > Schedule 1 Part 1: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
