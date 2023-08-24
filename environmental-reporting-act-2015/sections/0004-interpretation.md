@@ -70,7 +70,7 @@ In this Act, unless the context otherwise requires,—
 
 **Statistics New Zealand** means the department of State continued by the Data and Statistics Act 2022
 
-**structure** has the meaning given in section 2(1) of the Resource Management Act 1991
+**structure** has the meaning given in section 11 of the Natural and Built Environment Act 2023
 
 **synthesis report** means a report of a kind required to be produced by section 7
 
@@ -83,3 +83,4 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *Government Statistician*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 4 *Minister of Statistics*: amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 4 *Statistics New Zealand*: amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 4 *structure*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
