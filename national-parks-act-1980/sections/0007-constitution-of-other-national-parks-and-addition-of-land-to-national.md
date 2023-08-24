@@ -32,7 +32,7 @@
 
 - **(5)**
 
-- **(6)** No foreshore shall be declared to be a park or to be added to any park, except on the joint recommendation of the Minister and the Minister of Transport, and, where the foreshore is under the control of a regional council under the Resource Management Act 1991, except with the consent of that body.
+- **(6)** No foreshore shall be declared to be a park or to be added to any park, except on the joint recommendation of the Minister and the Minister of Transport, and, where the foreshore is under the control of a regional council under the Natural and Built Environment Act 2023, except with the consent of that body.
 
 ## History
 
@@ -42,3 +42,4 @@
 - Section 7(3): repealed, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 7(5): repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 7(6): replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 7(6): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
