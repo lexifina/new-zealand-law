@@ -10,7 +10,7 @@
 ### Part 1: New Zealand Railways Corporation
 
 - [Section 3: Minister of Railways](sections/0003-minister-of-railways.md) *(repealed)*
-- [Section 3A: Relationship to Resource Management Act 1991](sections/0003a-relationship-to-resource-management-act-1991.md)
+- [Section 3A: Relationship to Natural and Built Environment Act 2023](sections/0003a-relationship-to-natural-and-built-environment-act-2023.md)
 - [Section 4: New Zealand Railways Corporation](sections/0004-new-zealand-railways-corporation.md)
 - [Section 5: Transfer of property contracts and liabilities to Corporation](sections/0005-transfer-of-property-contracts-and-liabilities-to-corporation.md)
 - [Section 6: Meetings of directors](sections/0006-meetings-of-directors.md)
