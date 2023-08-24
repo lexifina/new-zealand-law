@@ -1,6 +1,6 @@
 # Schedule 8: Description of Taipari Roa (Elizabeth Island) Marine Reserve
 
-*Made under s 7(1)(e)*
+*Made under s 7(1)﻿(e)*
 
 *Description of Taipari Roa (Elizabeth Island) Marine Reserve*
 

@@ -1,6 +1,6 @@
 # Schedule 7: Description of Kutu Parera (Gaer Arm) Marine Reserve
 
-*Made under s 7(1)(d)*
+*Made under s 7(1)﻿(d)*
 
 *Description of Kutu Parera (Gaer Arm) Marine Reserve*
 

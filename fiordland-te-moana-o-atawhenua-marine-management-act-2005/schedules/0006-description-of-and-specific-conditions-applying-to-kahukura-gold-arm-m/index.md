@@ -1,6 +1,6 @@
 # Schedule 6: Description of, and specific conditions applying to, Kahukura (Gold Arm) Marine Reserve
 
-*Made under s 7(1)(c)*
+*Made under s 7(1)﻿(c)*
 
 ## Contents
 

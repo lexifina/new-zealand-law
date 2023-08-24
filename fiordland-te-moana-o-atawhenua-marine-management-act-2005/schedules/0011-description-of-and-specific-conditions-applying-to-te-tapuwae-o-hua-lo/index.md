@@ -1,6 +1,6 @@
 # Schedule 11: Description of, and specific conditions applying to, Te Tapuwae o Hua (Long Sound) Marine Reserve
 
-*Made under s 7(1)(h)*
+*Made under s 7(1)﻿(h)*
 
 ## Contents
 

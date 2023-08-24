@@ -12,8 +12,12 @@
 
   - **(d)** do not require the Minister of Conservation's approval under clause 18 or clause 19 of Schedule 1 of the Resource Management Act 1991.
 
-- **(3)** Nothing in this section prevents the Southland Regional Coastal Plan being varied or amended in accordance with Part 1 of Schedule 1 of the Resource Management Act 1991.
+- **(3)** Nothing in this section prevents the Southland Regional Coastal Plan being varied or amended in accordance with Part 1 of Schedule 6 of the Natural and Built Environment Act 2023.
 
-- **(4)** Subsection (2)(d) does not apply to subsequent variations or amendments to the amendments referred to in subsection (1).
+- **(4)** Subsection (2)﻿(d) does not apply to subsequent variations or amendments to the amendments referred to in subsection (1).
 
 - **(5)** Subsections (3) and (4) are for the avoidance of doubt.
+
+## History
+
+- Section 11(3): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

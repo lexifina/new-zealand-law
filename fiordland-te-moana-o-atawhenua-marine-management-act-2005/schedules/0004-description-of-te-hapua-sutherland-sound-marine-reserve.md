@@ -1,6 +1,6 @@
 # Schedule 4: Description of Te Hapua (Sutherland Sound) Marine Reserve
 
-*Made under s 7(1)(a)*
+*Made under s 7(1)﻿(a)*
 
 *Description of Te Hapua (Sutherland Sound) Marine Reserve*
 

@@ -30,7 +30,7 @@
 
   - **(f)** to perform any other functions given to them under this or any other Act.
 
-- **(2)** Advice and recommendations under subsection (1)(a) may be given on the Guardians' own initiative or at the request of—
+- **(2)** Advice and recommendations under subsection (1)﻿(a) may be given on the Guardians' own initiative or at the request of—
 
   - **(a)** a management agency; or
 

@@ -1,6 +1,6 @@
 # Schedule 10: Description of, and specific conditions applying to, Taumoana (Five Finger Peninsula) Marine Reserve
 
-*Made under s 7(1)(g)*
+*Made under s 7(1)﻿(g)*
 
 ## Contents
 

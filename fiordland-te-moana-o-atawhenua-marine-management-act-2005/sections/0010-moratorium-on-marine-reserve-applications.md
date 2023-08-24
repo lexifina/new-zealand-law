@@ -12,7 +12,7 @@
 
     - **(ii)** on completion of the Ministerial review conducted under section 25(1).
 
-- **(3)** If, during the period referred to in subsection (2), the Director-General receives an application under section 5(1)(a) of the Marine Reserves Act 1971 in relation to an area in the Fiordland (Te Moana o Atawhenua) Marine Area, the Director-General—
+- **(3)** If, during the period referred to in subsection (2), the Director-General receives an application under section 5(1)﻿(a) of the Marine Reserves Act 1971 in relation to an area in the Fiordland (Te Moana o Atawhenua) Marine Area, the Director-General—
 
   - **(a)** must not process the application; and
 

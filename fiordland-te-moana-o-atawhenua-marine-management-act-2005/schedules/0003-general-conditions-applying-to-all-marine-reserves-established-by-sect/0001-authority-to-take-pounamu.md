@@ -6,16 +6,20 @@
 
 - **(3)** Subclause (1) is subject to—
 
-  - **(a)** any prohibition, or requirement for a resource consent, under the Resource Management Act 1991; and
+  - **(a)** any prohibition, or requirement for a resource consent, under the Natural and Built Environment Act 2023; and
 
   - **(b)** authorisation by the kaitiaki rūnaka; and
 
   - **(c)** the conditions specified in subclause (4).
 
-- **(4)** The conditions referred to in subclause (3)(c) are that—
+- **(4)** The conditions referred to in subclause (3)﻿(c) are that—
 
   - **(a)** no person may, in any one day, take a greater weight of pounamu than they can carry on their own in one trip; and
 
   - **(b)** the method of collection must not involve the use of machinery or cutting equipment; and
 
   - **(c)** collection must not disturb the foreshore, seabed, or marine life in more than a minor way.
+
+## History
+
+- Schedule 3 clause 1(3)﻿(a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

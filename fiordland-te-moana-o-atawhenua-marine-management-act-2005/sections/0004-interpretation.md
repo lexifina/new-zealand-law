@@ -16,7 +16,7 @@
 
   - **(d)** the Ministry of Fisheries:
 
-  - **(e)** the Southland Regional Council
+  - **(e)** the joint planning committee for the region under the Natural and Built Environment Act 2023
 
   **Minister** means the Minister for the Environment
 
@@ -26,4 +26,9 @@
 
   **Southland Regional Coastal Plan** means the version of the proposed Southland Regional Coastal Plan as at 1 December 2004.
 
-- **(2)** Unless the context otherwise requires, terms and expressions used and not defined in this Act, but defined in the Resource Management Act 1991, have the same meaning as in that Act.
+- **(2)** Unless the context otherwise requires, terms and expressions used and not defined in this Act, but defined in the Natural and Built Environment Act 2023, have the same meaning as in that Act.
+
+## History
+
+- Section 4(1) *management agency* paragraph (e): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4(2): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

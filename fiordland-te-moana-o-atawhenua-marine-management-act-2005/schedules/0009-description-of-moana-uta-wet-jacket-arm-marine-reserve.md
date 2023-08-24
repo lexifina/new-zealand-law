@@ -1,6 +1,6 @@
 # Schedule 9: Description of Moana Uta (Wet Jacket Arm) Marine Reserve
 
-*Made under s 7(1)(f)*
+*Made under s 7(1)﻿(f)*
 
 *Description of Moana Uta (Wet Jacket Arm) Marine Reserve*
 

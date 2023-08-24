@@ -1,6 +1,6 @@
 # Schedule 5: Description of, and specific conditions applying to, Hawea (Clio Rocks) Marine Reserve
 
-*Made under s 7(1)(b)*
+*Made under s 7(1)﻿(b)*
 
 ## Contents
 
