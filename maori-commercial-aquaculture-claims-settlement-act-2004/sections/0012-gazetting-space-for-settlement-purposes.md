@@ -8,7 +8,7 @@
 
   - **(b)** must, if the Crown’s obligations are settled in respect of a region, remove, by notice in the *Gazette*, the space from an aquaculture settlement area that is not required to meet the obligations.
 
-- **(3)** Section 165E of the Resource Management Act 1991 applies in respect of applications for coastal permits made in an aquaculture settlement area.
+- **(3)** Section 444 of the Natural and Built Environment Act 2023 applies in respect of applications for coastal permits made in an aquaculture settlement area.
 
 - **(4)** In determining whether an aquaculture settlement area will be representative for the purposes of meeting the Crown's obligations under section 9, the Minister must take into account—
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 12: substituted, on 1 October 2011, by section 7(1) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
+- Section 12(3): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

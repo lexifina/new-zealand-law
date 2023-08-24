@@ -14,8 +14,9 @@
 
 - **(5)** Clause 3(1)﻿(b) of Schedule 1 does not apply to the provision of authorisations under this section.
 
-- **(6)** To avoid doubt, section 165R of the Resource Management Act 1991 applies in relation to the provision of authorisations under this section.
+- **(6)** To avoid doubt, section 458 of the Natural and Built Environment Act 2023 applies in relation to the provision of authorisations under this section.
 
 ## History
 
 - Section 13: substituted, on 1 October 2011, by section 7(1) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
+- Section 13(6): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

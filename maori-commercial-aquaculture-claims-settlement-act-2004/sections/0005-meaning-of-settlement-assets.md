@@ -4,7 +4,7 @@
 
   - **(a)** means authorisations relating to aquaculture activities, coastal permits to occupy space for aquaculture activities, or the financial equivalent of the authorisations or the permits, transferred or paid or to be transferred or paid to the trustee under this Act or the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004; and
 
-  - **(aa)** includes any authorisations provided to the trustee by a regional council in accordance with an Order in Council under section 165K, or a notice in the *Gazette* under section 165N, of the Resource Management Act 1991, for the purpose of giving effect to the Crown's obligations under this Act; and
+  - **(aa)** includes any authorisations provided to the trustee by a regional council in accordance with an Order in Council under section 451, or a notice in the *Gazette* under section 454, of the Natural and Built Environment Act 2023, for the purpose of giving effect to the Crown's obligations under this Act; and
 
   - **(ab)** includes payments of money and the transfer of any other benefit to the trustee or an iwi aquaculture organisation under a regional agreement; and
 
@@ -40,4 +40,5 @@
 
 - Section 5(1)﻿(a): amended, on 1 October 2011, by section 5(1) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
 - Section 5(1)﻿(aa): inserted, on 1 October 2011, by section 5(2) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
+- Section 5(1)﻿(aa): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 5(1)﻿(ab): inserted, on 30 March 2010, by section 6 of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).

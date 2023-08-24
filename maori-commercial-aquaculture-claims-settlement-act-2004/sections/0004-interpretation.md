@@ -10,17 +10,17 @@ In this Act, unless the context otherwise requires,—
 
 **anticipated new space** means the amount of space in the coastal marine area that the Minister anticipates will become new space after the commencement of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011
 
-**aquaculture activities** has the same meaning as in section 2(1) of the Resource Management Act 1991
+**aquaculture activities** has the same meaning as in section 11 of the Natural and Built Environment Act 2023
 
 **aquaculture agreement** has the same meaning as in section 186ZD of the Fisheries Act 1996
 
 **aquaculture settlement area** means space in the coastal marine area declared in a *Gazette* notice under section 12 to be an aquaculture settlement area
 
-**authorisation** has the same meaning as in section 165C of the Resource Management Act 1991
+**authorisation** has the same meaning as in section 442 of the Natural and Built Environment Act 2023
 
-**coastal marine area** has the same meaning as in section 2(1) of the Resource Management Act 1991
+**coastal marine area** has the same meaning as in section 11 of the Natural and Built Environment Act 2023
 
-**coastal permit** has the same meaning as in section 2(1) of the Resource Management Act 1991
+**coastal permit** has the same meaning as in section 220(c) of the Natural and Built Environment Act 2023
 
 **commercial aquaculture** means an aquaculture activity undertaken for the purpose of sale
 
@@ -34,7 +34,7 @@ In this Act, unless the context otherwise requires,—
 
 **new space**—
 
-- **(a)** means space that, after the commencement of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011, first becomes subject to a coastal permit to occupy the space for the purpose of aquaculture activities that has commenced under section 116A of the Resource Management Act 1991; and
+- **(a)** means space that, after the commencement of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011, first becomes subject to a coastal permit to occupy the space for the purpose of aquaculture activities that has commenced under section 324 of the Natural and Built Environment Act 2023; and
 
 - **(b)** does not include—
 
@@ -44,9 +44,9 @@ In this Act, unless the context otherwise requires,—
 
   - **(iii)** any space that has been transferred to the trustee as a settlement asset before the commencement of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011
 
-**occupy** has the same meaning as in section 2(1) of the Resource Management Act 1991
+**occupy** has the same meaning as in section 11 of the Natural and Built Environment Act 2023
 
-**public notice** has the same meaning as in section 2(1) of the Resource Management Act 1991
+**public notice** has the same meaning as in section 11 of the Natural and Built Environment Act 2023
 
 **recognised iwi organisation** has the same meaning as in section 5 of the Maori Fisheries Act 2004
 
@@ -54,7 +54,7 @@ In this Act, unless the context otherwise requires,—
 
 **regional agreement** means an agreement of a kind described in section 29A (whether entered into before, on, or after the date of commencement of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010)
 
-**regional council** has the same meaning as in section 2(1) of the Resource Management Act 1991
+**regional council** has the same meaning as in section 11 of the Natural and Built Environment Act 2023
 
 **relevant iwi**, in relation to an allocation of assets, means those iwi in a region who, in the trustee's opinion, are directly affected by the allocation
 
@@ -74,20 +74,29 @@ In this Act, unless the context otherwise requires,—
 
 - **(f)** any other use by a person of fish, aquatic life, or seaweed as part of that person's commercial activities
 
-**space** has the same meaning as in section 2(1) of the Resource Management Act 1991
+**space** has the same meaning as in section 11 of the Natural and Built Environment Act 2023
 
 **trustee** means Te Ohu Kai Moana Trustee Limited, a company established in accordance with section 33 of the Maori Fisheries Act 2004.
 
 ## History
 
 - Section 4 *anticipated new space*: inserted, on 1 October 2011, by section 4(2) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
+- Section 4 *aquaculture activities*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 4 *aquaculture management area*: repealed, on 1 October 2011, by section 4(1) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
 - Section 4 *aquaculture settlement area*: inserted, on 1 October 2011, by section 4(2) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
 - Section 4 *authorisation*: substituted, on 1 October 2011, by section 4(2) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
+- Section 4 *authorisation*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4 *coastal marine area*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4 *coastal permit*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 4 *iwi*: inserted, on 1 October 2011, by section 4(2) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
 - Section 4 *Minister*: inserted, on 1 October 2011, by section 4(2) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
 - Section 4 *new space*: substituted, on 1 October 2011, by section 4(3) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
+- Section 4 *new space* paragraph (a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4 *occupy*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4 *public notice*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 4 *region*: inserted, on 1 October 2011, by section 4(2) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
 - Section 4 *regional agreement*: inserted, on 30 March 2010, by section 5 of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).
 - Section 4 *regional council*: inserted, on 28 September 2008, by section 4(6) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
+- Section 4 *regional council*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 4 *relevant iwi*: inserted, on 12 April 2022, by section 4 of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2022 (2022 No 15).
+- Section 4 *space*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

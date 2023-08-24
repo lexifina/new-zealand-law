@@ -18,7 +18,7 @@
 
     - **(i)** within 3 years after the commencement of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011; or
 
-    - **(ii)** within 2 years after the receipt of the first resource consent application for the purpose of aquaculture activities after the commencement of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (not being an application to which section 165ZH of the Resource Management Act 1991 applies).
+    - **(ii)** within 2 years after the receipt of the first resource consent application for the purpose of aquaculture activities after the commencement of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (not being an application to which section 487 of the Natural and Built Environment Act 2023 applies).
 
 - **(3)** The Minister may, by notice in the *Gazette*, extend a period specified in subsection (2).
 
@@ -37,4 +37,5 @@
 ## History
 
 - Section 11: substituted, on 1 October 2011, by section 7(1) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
+- Section 11(2)﻿(b)﻿(ii): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 11(5)﻿(a): amended, on 5 December 2013, by section 4 of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2013 (2013 No 125).
