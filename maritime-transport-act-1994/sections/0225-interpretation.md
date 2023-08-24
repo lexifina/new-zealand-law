@@ -18,7 +18,7 @@ In this Part, unless the context otherwise requires,—
 
 **noxious liquid substance** means any substance specified as a noxious liquid substance for the purposes of this definition by the marine protection rules
 
-**pollution incident** means an event involving the probable discharge or escape into the sea or seabed of a harmful substance in contravention of this Act or the Resource Management Act 1991 or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012
+**pollution incident** means an event involving the probable discharge or escape into the sea or seabed of a harmful substance in contravention of this Act or the Natural and Built Environment Act 2023 or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012
 
 **transfer facility** means any facility, structure, or building for transferring liquids to or from a ship or an offshore installation; and includes any storage tanks or pipelines connected to the facility.
 
@@ -28,5 +28,6 @@ In this Part, unless the context otherwise requires,—
 - Section 225 *marine protection product*: repealed, on 16 November 2021, by section 6 of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 225 *mining activity*: inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 225 *mining discharge*: inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 225 *pollution incident*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 225 *pollution incident*: amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 225 *reception facility*: repealed, on 16 November 2021, by section 6 of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).

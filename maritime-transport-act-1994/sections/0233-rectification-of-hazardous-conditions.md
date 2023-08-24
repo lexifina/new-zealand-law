@@ -2,7 +2,7 @@
 
 - **(1)** This section applies if the Director believes on reasonable grounds that the conditions on a ship, offshore installation, or pipeline—
 
-  - **(a)** have been or are likely to be responsible for a discharge or escape of a harmful substance into the sea or onto or into the seabed in breach of this Act, the Resource Management Act 1991, or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
+  - **(a)** have been or are likely to be responsible for a discharge or escape of a harmful substance into the sea or onto or into the seabed in breach of this Act, the Natural and Built Environment Act 2023, or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
 
   - **(b)** pose an unreasonable threat of harm to the marine environment.
 
@@ -13,5 +13,6 @@
 ## History
 
 - Section 233(1): replaced, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 233(1)﻿(a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 233(1A): inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 233(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

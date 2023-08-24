@@ -20,9 +20,9 @@
 
     - **(ii)** any regulations or marine protection rules made under this Act; or
 
-    - **(iii)** section 15A or section 15B or section 15C of the Resource Management Act 1991; or
+    - **(iii)** any provision of the national planning framework made under the Natural and Built Environment Act 2023; or
 
-    - **(iv)** any regulations made under any of paragraphs (ha) to (he) of section 360(1) of the Resource Management Act 1991; or
+    - **(iv)** any regulations made under section 801 of the Natural and Built Environment Act 2023; or
 
     - **(v)** section 20B or 20C of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
 
@@ -45,6 +45,8 @@
 ## History
 
 - Section 272(1)﻿(aa): inserted, on 8 September 2017, by section 86(7) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 272(1)﻿(e)﻿(iii): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 272(1)﻿(e)﻿(iv): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 272(1)﻿(e)﻿(v): inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 272(1)﻿(e)﻿(vi): inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 272(1)﻿(ea): inserted, on 16 November 2021, by section 10 of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).

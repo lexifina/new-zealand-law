@@ -24,10 +24,11 @@
 
 - **(4)** This section is subject to—
 
-  - **(a)** the Resource Management Act 1991; and
+  - **(a)** the Natural and Built Environment Act 2023; and
 
   - **(b)** anything to the contrary in the Marine and Coastal Area (Takutai Moana) Act 2011.
 
 ## History
 
 - Section 33I: inserted, on 23 October 2013, by section 7 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 33I(4)﻿(a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

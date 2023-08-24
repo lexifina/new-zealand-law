@@ -12,7 +12,7 @@
 
   - **(b)** such other marine oil spill contingency plans as it considers appropriate:
 
-  - **(c)** any regional coastal plan applying to that region and prepared under the Resource Management Act 1991:
+  - **(c)** any plan under the Natural and Built Environment Act 2023:
 
   - **(d)** any conservation management strategies and conservation management plans approved under section 17F or section 17G of the Conservation Act 1987 in respect of the coastal resources in its region:
 
@@ -31,3 +31,7 @@
   - **(c)** such persons who use the coastal resources within its region as the regional council considers appropriate; and
 
   - **(d)** any other persons whom the regional council considers appropriate.
+
+## History
+
+- Section 291(2)﻿(c): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

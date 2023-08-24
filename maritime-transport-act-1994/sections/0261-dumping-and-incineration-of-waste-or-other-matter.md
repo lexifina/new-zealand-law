@@ -26,7 +26,7 @@
 
 - **(5)** No person may take waste or other matter on board a ship or an aircraft in New Zealand, or within the internal waters of New Zealand or New Zealand continental waters, for the purpose of dumping that waste or other matter within any of those waters unless the dumping is authorised by—
 
-  - **(a)** a resource consent granted under the Resource Management Act 1991; or
+  - **(a)** a resource consent granted under the Natural and Built Environment Act 2023; or
 
   - **(b)** a marine consent granted under the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
 
@@ -41,4 +41,5 @@
 ## History
 
 - Section 261: replaced, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 261(5)﻿(a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 261(5)﻿(b): amended on 1 June 2017, by section 286(2) of the Resource Legislation Amendment Act 2017 (2017 No 15).
