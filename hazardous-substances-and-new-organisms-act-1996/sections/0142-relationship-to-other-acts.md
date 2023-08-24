@@ -10,13 +10,13 @@
 
   - **(a)** a land use consent relating to the storage, use, disposal, or transportation of any hazardous substance; or
 
-  - **(b)** a coastal permit to do something that would otherwise contravene section 15 of the Resource Management Act 1991; or
+  - **(b)** a coastal permit to do something that would otherwise contravene section 26 of the Natural and Built Environment Act 2023; or
 
   - **(c)** a discharge permit,—
 
-  where that resource consent was granted before the coming into force of any regulations made under this Act (other than regulations made under Parts 11 to 16) until such time as the conditions on the resource consent are reviewed in accordance with section 128 of the Resource Management Act 1991.
+  where that resource consent was granted before the coming into force of any regulations made under this Act (other than regulations made under Parts 11 to 16) until such time as the conditions on the resource consent are reviewed in accordance with section 337 of the Natural and Built Environment Act 2023.
 
-- **(5)** For the purposes of this section, **resource consent** has the same meaning as in the Resource Management Act 1991.
+- **(5)** For the purposes of this section, **resource consent** has the same meaning as in the Natural and Built Environment Act 2023.
 
 - **(6)** Any controls prescribed under any other Act for any hazardous substance shall not contravene the provisions of EPA notices issued under sections 75 and 76 unless—
 
@@ -30,6 +30,9 @@
 
 - Section 142(2): repealed, on 19 April 2017, by section 123 of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 142(3): repealed, on 19 April 2017, by section 123 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 142(4): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 142(4)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 142(5): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 142(6): amended, on 1 December 2017, by section 54 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 142(6)﻿(a): amended, on 1 December 2017, by section 54 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 142(7): inserted, on 1 December 2017, by section 50 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
