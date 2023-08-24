@@ -13,7 +13,7 @@
 #### Subpart 1: Purpose and principles
 
 - [Section 3: Purpose of this Act](sections/0003-purpose-of-this-act.md)
-- [Section 4: Treaty of Waitangi](sections/0004-treaty-of-waitangi.md)
+- [Section 4: Tiriti o Waitangi](sections/0004-tiriti-o-waitangi.md)
 
 *Specified development projects*
 
@@ -98,8 +98,8 @@
 *Project assessment report*
 
 - [Section 37: Kāinga Ora prepares project assessment report](sections/0037-kainga-ora-prepares-project-assessment-report.md)
-- [Section 38: Contents of report: recommendation to establish specified development project](sections/0038-contents-of-report-recommendation-to-establish-specified-development-p.md)
-- [Section 39: Contents of report: recommendation not to establish](sections/0039-contents-of-report-recommendation-not-to-establish.md)
+- [Section 38: Contents of report: project should be established](sections/0038-contents-of-report-project-should-be-established.md)
+- [Section 39: Contents of report: project should not be established](sections/0039-contents-of-report-project-should-not-be-established.md)
 - [Section 40: Territorial authorities invited to indicate support](sections/0040-territorial-authorities-invited-to-indicate-support.md)
 - [Section 41: Territorial authorities must respond to invitation](sections/0041-territorial-authorities-must-respond-to-invitation.md)
 - [Section 42: Territorial authority not required to consult before responding](sections/0042-territorial-authority-not-required-to-consult-before-responding.md)
@@ -142,7 +142,7 @@
 - [Section 61: Further contents of development plan: infrastructure](sections/0061-further-contents-of-development-plan-infrastructure.md)
 - [Section 62: Further contents of development plan: funding](sections/0062-further-contents-of-development-plan-funding.md)
 - [Section 63: Further contents of development plan: targeted rates](sections/0063-further-contents-of-development-plan-targeted-rates.md)
-- [Section 64: Provisions that modify planning instruments](sections/0064-provisions-that-modify-planning-instruments.md)
+- [Section 64: Provisions that modify natural and built environment plans](sections/0064-provisions-that-modify-natural-and-built-environment-plans.md)
 
 *Inclusion of designations in draft development plan*
 
@@ -192,8 +192,8 @@
 *Effect of development plan*
 
 - [Section 86: Effect of development plan becoming operative](sections/0086-effect-of-development-plan-becoming-operative.md)
-- [Section 87: Continuing application of planning instruments in project area](sections/0087-continuing-application-of-planning-instruments-in-project-area.md)
-- [Section 88: When development plan and planning instruments may be inconsistent](sections/0088-when-development-plan-and-planning-instruments-may-be-inconsistent.md)
+- [Section 87: Continuing application of natural and built environment plan in project area](sections/0087-continuing-application-of-natural-and-built-environment-plan-in-projec.md)
+- [Section 88: When development plan and natural and built environment plan may be inconsistent](sections/0088-when-development-plan-and-natural-and-built-environment-plan-may-be-in.md)
 - [Section 89: Status and relevance of iwi planning documents](sections/0089-status-and-relevance-of-iwi-planning-documents.md)
 
 *Review and amendment of development plans*
@@ -211,18 +211,20 @@
 
 #### Subpart 1: Transitional period and general
 
+> Heading: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+
 - [Section 94: Overview of this subpart](sections/0094-overview-of-this-subpart.md)
 
 *Planning and consenting: general*
 
-- [Section 95: Continuing application of planning instruments and role of local authorities in project area](sections/0095-continuing-application-of-planning-instruments-and-role-of-local-autho.md)
-- [Section 96: Local authorities must include map of project area, etc, in planning instruments](sections/0096-local-authorities-must-include-map-of-project-area-etc-in-planning-ins.md)
+- [Section 95: Continuing application of natural and built environment plans and role of local authorities in project area](sections/0095-continuing-application-of-natural-and-built-environment-plans-and-role.md)
+- [Section 96: Local authorities must include map of project area, etc, in natural and built environment plans](sections/0096-local-authorities-must-include-map-of-project-area-etc-in-natural-and.md)
 - [Section 97: Local authority may transfer consenting functions to Kāinga Ora](sections/0097-local-authority-may-transfer-consenting-functions-to-kainga-ora.md)
 
-*Regional or district plan changes in transitional period*
+*Natural and built environment plan changes in transitional period*
 
 - [Section 98: Local authority preparing or changing plan must have regard to certain additional matters](sections/0098-local-authority-preparing-or-changing-plan-must-have-regard-to-certain.md)
-- [Section 99: Relevant local authority must notify Kāinga Ora before final consideration of plan change](sections/0099-relevant-local-authority-must-notify-kainga-ora-before-final-considera.md)
+- [Section 99: Regional planning committee must notify Kāinga Ora before final consideration of plan change](sections/0099-regional-planning-committee-must-notify-kainga-ora-before-final-consid.md)
 - [Section 100: Power to decline plan change in project area by notice](sections/0100-power-to-decline-plan-change-in-project-area-by-notice.md)
 - [Section 101: Appeal rights in relation to exercise of section 100 power](sections/0101-appeal-rights-in-relation-to-exercise-of-section-100-power.md)
 
@@ -241,6 +243,8 @@
 
 #### Subpart 2: Resource consenting and designations for specified development project
 
+> Heading: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+
 
 *Role of Kāinga Ora as consent authority*
 
@@ -248,12 +252,13 @@
 - [Section 110: Monitoring and enforcement of subdivision consents](sections/0110-monitoring-and-enforcement-of-subdivision-consents.md)
 - [Section 111: Governance principle applying to Kāinga Ora acting as consent authority](sections/0111-governance-principle-applying-to-kainga-ora-acting-as-consent-authorit.md)
 - [Section 112: Certain obligations to post-settlement governance entities continue under this Act](sections/0112-certain-obligations-to-post-settlement-governance-entities-continue-un.md)
+- [Section 112A: Kāinga Ora may transfer consenting functions to relevant territorial authorities](sections/0112a-kainga-ora-may-transfer-consenting-functions-to-relevant-territorial-a.md)
 
 *Basis of decision making in relation to resource consent applications under this Part*
 
 - [Section 113: Resource consents: decision-making framework](sections/0113-resource-consents-decision-making-framework.md)
 
-*Application of provisions of Resource Management Act 1991*
+*Application of provisions of Natural and Built Environment Act 2023*
 
 - [Section 114: Resource consents required for activities relating to specified development project](sections/0114-resource-consents-required-for-activities-relating-to-specified-develo.md)
 
@@ -295,13 +300,13 @@
 
 - [Section 128: Rights of objection under this Act](sections/0128-rights-of-objection-under-this-act.md)
 - [Section 129: Appeal rights in relation to resource consents in project area](sections/0129-appeal-rights-in-relation-to-resource-consents-in-project-area.md)
-- [Section 130: Right of appeal against direction given under section 85 of Resource Management Act 1991](sections/0130-right-of-appeal-against-direction-given-under-section-85-of-resource-m.md)
+- [Section 130: Right of appeal against direction given under section 206 of Natural and Built Environment Act 2023](sections/0130-right-of-appeal-against-direction-given-under-section-206-of-natural-a.md)
 
 *Designations*
 
 - [Section 131: Kāinga Ora is requiring authority](sections/0131-kainga-ora-is-requiring-authority.md)
 - [Section 132: Notices of requirements for designations](sections/0132-notices-of-requirements-for-designations.md)
-- [Section 133: Further modifications to Part 8 of Resource Management Act 1991](sections/0133-further-modifications-to-part-8-of-resource-management-act-1991.md)
+- [Section 133: Further modifications to Part 9 of Natural and Built Environment Act 2023](sections/0133-further-modifications-to-part-9-of-natural-and-built-environment-act-2.md)
 - [Section 134: Approval of Kāinga Ora to lodge notice of requirement for new designations](sections/0134-approval-of-kainga-ora-to-lodge-notice-of-requirement-for-new-designat.md)
 - [Section 135: Notice of requirement for proposals of national significance](sections/0135-notice-of-requirement-for-proposals-of-national-significance.md)
 - [Section 136: Process applying to new or modified designations after development plan becomes operative](sections/0136-process-applying-to-new-or-modified-designations-after-development-pla.md)

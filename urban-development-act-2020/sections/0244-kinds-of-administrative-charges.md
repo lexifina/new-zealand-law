@@ -28,17 +28,17 @@
 
     - **(i)** at the request of the consent holder; or
 
-    - **(ii)** under section 128(1)﻿(a) or (c) of the Resource Management Act 1991; or
+    - **(ii)** under section 337 of the Natural and Built Environment Act 2023:
 
-    - **(iii)** in accordance with section 128(2) of the Resource Management Act 1991:
+    - **(iii)**
 
-  - **(h)** charges payable by a person who carries out a permitted activity in a project area, for the monitoring of the activity, if a local authority is empowered to charge for the monitoring in accordance with section 43A(8) of the Resource Management Act 1991:
+  - **(h)**
 
   - **(i)** charges for providing information or documents, payable by the person requesting the information or documents:
 
   - **(j)** any kind of charge that—
 
-    - **(i)** is authorised by regulations made for the purposes of section 36 of the Resource Management Act 1991 (*see* section 36(1)﻿(g) of that Act); and
+    - **(i)** is authorised by regulations made for the purposes of section 757 of the Natural and Built Environment Act 2023; and
 
     - **(ii)** relates to functions, powers, or duties of a local authority that correspond with those of Kāinga Ora under subpart 2 of Part 3 of this Act.
 
@@ -49,3 +49,10 @@
   - **(b)** a request for a private plan change.
 
 - **(3)** In subsection (1), a reference to a requiring authority does not include Kāinga Ora.
+
+## History
+
+- Section 244(1)﻿(g)﻿(ii): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 244(1)﻿(g)﻿(iii): repealed, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 244(1)﻿(h): repealed, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 244(1)﻿(j)﻿(i): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

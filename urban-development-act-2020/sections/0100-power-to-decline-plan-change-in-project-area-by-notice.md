@@ -2,11 +2,11 @@
 
 ### Decision
 
-- **(1)** Kāinga Ora may, within 15 working days of receiving a notice under section 99 (or of otherwise becoming aware of an approval, adoption, or submission of information under clause 17, 18, or 83(1) of Schedule 1 of the Resource Management Act 1991 for which it should have received that notice),—
+- **(1)** Kāinga Ora may, within 15 working days of receiving a notice under section 99 (or of otherwise becoming aware of a decision under clause 44 of Schedule 6 of the Natural and Built Environment Act 2023 for which it should have received that notice),—
 
   - **(a)** decide that the plan change, or a part of the plan change, will not apply in the project area; and
 
-  - **(b)** give written notice to the relevant local authority of its decision.
+  - **(b)** give written notice to the regional planning committee of its decision.
 
 - **(2)** However, Kāinga Ora may only make and give notice of its decision under subsection (1) if Kāinga Ora considers that, in order to achieve the project objectives for the relevant specified development project, it is reasonably necessary to make that decision.
 
@@ -14,7 +14,7 @@
 
 - **(3)** A decision of Kāinga Ora under subsection (1)—
 
-  - **(a)** has the effects set out in subsection (5) only if the written notice is given to the relevant local authority within the time frame in subsection (1); and
+  - **(a)** has the effects set out in subsection (5) only if the written notice is given to the regional planning committee within the time frame in subsection (1); and
 
   - **(b)** otherwise, has no effects.
 
@@ -34,4 +34,11 @@
 
   - **(b)** in the case of a notice that relates to a specified part of the plan change, the rest of the plan change being approved and becoming operative in respect of the project area.
 
-- **(7)** This section applies despite anything to the contrary in this Act or the Resource Management Act 1991.
+- **(7)** This section applies despite anything to the contrary in this Act or the Natural and Built Environment Act 2023.
+
+## History
+
+- Section 100(1): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 100(1)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 100(3)﻿(a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 100(7): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

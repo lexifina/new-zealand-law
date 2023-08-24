@@ -9,7 +9,7 @@
 - **(2)** Most of the functions, powers, rights, and duties set out in Parts 3 and 4 are available to Kāinga Ora only after a project’s development plan becomes operative.
   Broadly, they relate to—
 
-  - **(a)** resource consenting and designations under the Resource Management Act 1991 (*see* subpart 2 of Part 3):
+  - **(a)** resource consenting and designations under the Natural and Built Environment Act 2023 (*see* subpart 2 of Part 3):
 
   - **(b)** the use and reconfiguration of reserves, and the use of land that is subject to conservation interests (*see* subpart 3 of Part 3):
 
@@ -24,3 +24,7 @@
   - **(a)** section 48(1) for an overview of the effect of a specified development project being established; and
 
   - **(b)** section 86 as to the effect of a development plan becoming operative.
+
+## History
+
+- Section 7(2)﻿(a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

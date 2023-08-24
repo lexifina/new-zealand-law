@@ -14,7 +14,7 @@
 
     - **(iii)** changes or cancellations of conditions of resource consents in the project area:
 
-  - **(c)** a consent authority may transfer its consenting functions in the project area to Kāinga Ora as if Kāinga Ora were a public authority under section 33 of the Resource Management Act 1991:
+  - **(c)** a consent authority may transfer its consenting functions in the project area to Kāinga Ora as if Kāinga Ora were a public authority under section 57 of the Natural and Built Environment Act 2023:
 
   - **(d)** various other powers, rights, and duties under this Act apply to Kāinga Ora, for example,—
 
@@ -29,3 +29,7 @@
 ### Appointment of identified project governance body
 
 - **(3)** If an establishment order identifies an entity as the project governance body for a project, that entity is appointed as the project governance body for the project on the commencement of the establishment order.
+
+## History
+
+- Section 48(1)﻿(c): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

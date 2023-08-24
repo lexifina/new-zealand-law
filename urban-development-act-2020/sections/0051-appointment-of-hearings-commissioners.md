@@ -6,8 +6,12 @@
 
   - **(b)** to hear resource consent applications, objections, and other matters as provided for in this Act.
 
-- **(2)** Kāinga Ora may only appoint a person as a hearings commissioner if the person is accredited (within the meaning of section 2(1) of the Resource Management Act 1991).
+- **(2)** Kāinga Ora may only appoint a person as a hearings commissioner if the person is accredited (within the meaning of section 11 of the Natural and Built Environment Act 2023).
 
 - **(3)** Kāinga Ora must establish processes for managing any conflicts of interest of hearings commissioners in relation to particular matters.
 
 - **(4)** Persons who are members of any iwi or hapū or other group of Māori with an interest in a project area or in land adjoining a project area are not, by virtue only of that fact, disqualified from appointment as hearings commissioners.
+
+## History
+
+- Section 51(2): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

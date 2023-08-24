@@ -8,10 +8,17 @@
 
 - **(2)** A review of a development plan must be publicly notified as if it were an amendment to that plan.
 
-- **(3)** If under any iwi participation legislation, a local authority—
+- **(3)** If under any iwi and hapū participation legislation, a local authority—
 
-  - **(a)** is required to review a planning instrument, the requirement applies to Kāinga Ora when it reviews the development plan:
+  - **(a)** is required to review a natural and built environment plan, the requirement applies to Kāinga Ora when it reviews the development plan:
 
-  - **(b)** is required to prepare or change a planning instrument, the requirement applies to Kāinga Ora when it starts to prepare or change the development plan:
+  - **(b)** is required to prepare or change a natural and built environment plan, the requirement applies to Kāinga Ora when it starts to prepare or change the development plan:
 
-  - **(c)** must notify a planning instrument, the requirement applies to Kāinga Ora when it notifies the draft development plan for public consultation (*see* section 73).
+  - **(c)** must notify a natural and built environment plan, the requirement applies to Kāinga Ora when it notifies the draft development plan for public consultation (*see* section 73).
+
+## History
+
+- Section 90(3): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 90(3)﻿(a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 90(3)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 90(3)﻿(c): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

@@ -8,8 +8,6 @@ In this Act, unless the context otherwise requires,—
 
 **alter** is defined in section 150(2) for the purposes of water-related infrastructure powers
 
-**amenity values** has the same meaning as in section 2(1) of the Resource Management Act 1991
-
 **Auckland Transport** means the entity established by section 38 of the Local Government (Auckland Council) Act 2009
 
 **authorised person** is defined in section 279 for the purposes of subpart 1 of Part 6
@@ -26,9 +24,7 @@ In this Act, unless the context otherwise requires,—
 
 **claimant group**, in relation to the definitions of **post-settlement governance entity**, **Treaty settlement Act**, and **Treaty settlement deed**, means a group of Māori with Treaty of Waitangi claims against the Crown, whether or not those claims have been lodged with, or heard by, the Waitangi Tribunal under the Treaty of Waitangi Act 1975
 
-**coastal marine area** has the same meaning as in section 2(1) of the Resource Management Act 1991
-
-**combined planning instrument** means a document of the kind described in section 80 of the Resource Management Act 1991
+**coastal marine area** has the same meaning as in section 11 of the Natural and Built Environment Act 2023
 
 **committee** is defined in section 286 for the purposes of subpart 2 of Part 6
 
@@ -70,13 +66,15 @@ In this Act, unless the context otherwise requires,—
 
 **Crown protected area** has the same meaning as in section 4 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008
 
+**cultural heritage** has the same meaning as in section 11 of the Natural and Built Environment Act 2023
+
 **customary marine title** and **customary marine title group** have the same meanings as in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
 **deed of recognition** means the redress of that name included in certain Treaty settlement Acts
 
 **designation**—
 
-- **(a)** has the same meaning as in section 166 of the Resource Management Act 1991; and
+- **(a)** has the same meaning as in section 11 of the Natural and Built Environment Act 2023; and
 
 - **(b)** if the context requires, also includes a designation included in a development plan under this Act
 
@@ -84,7 +82,7 @@ In this Act, unless the context otherwise requires,—
 
 **development contribution** means a contribution comprising money or land (or both), where land—
 
-- **(a)** includes a specified reserve or esplanade reserve (other than in relation to a subdivision consent within the meaning of section 87(b) of the Resource Management Act 1991); and
+- **(a)** includes a specified reserve or esplanade reserve (other than in relation to a subdivision consent within the meaning of section 220(b) of the Natural and Built Environment Act 2023); and
 
 - **(b)** excludes protected land described in section 17(2)
 
@@ -92,11 +90,9 @@ In this Act, unless the context otherwise requires,—
 
 **disestablishment order** means an Order in Council made under clause 7 of Schedule 2 that disestablishes a specified development project
 
-**district plan** has the same meaning as in section 43AA of the Resource Management Act 1991
-
 **draft development plan** means a development plan that is in the process of being prepared before its approval and notification under section 83
 
-**dwelling house** has the same meaning as dwellinghouse in section 2(1) of the Resource Management Act 1991
+**dwelling house** has the same meaning as in section 11 of the Natural and Built Environment Act 2023
 
 **establishment date**, in relation to a specified development project, means the commencement date of its establishment order
 
@@ -132,15 +128,15 @@ In this Act, unless the context otherwise requires,—
 
 **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
-**historic heritage** has the same meaning as in section 2(1) of the Resource Management Act 1991
-
 **holder**, in relation to a right of first refusal or a right of second refusal, means the 1 or more post-settlement governance entities that have the right of first refusal or the right of second refusal in relation to the RFR land
 
 **housing** is defined in section 251 for the purposes of Part 5
 
 **IHP** means an independent hearing panel established in accordance with Schedule 3
 
-**infrastructure** has the same meaning as in section 2(1) of the Resource Management Act 1991
+**implementation plan** has the same meaning as in section 8 of the Spatial Planning Act 2023
+
+**infrastructure** has the same meaning as in section 11 of the Natural and Built Environment Act 2023
 
 **infrastructure and service charge** means a charge that may be fixed under section 241
 
@@ -148,7 +144,7 @@ In this Act, unless the context otherwise requires,—
 
 **interest**, in relation to a Māori entity, means—
 
-- **(a)** any right or interest held by, or granted to, a Māori entity under a Treaty settlement deed, Treaty settlement Act, or other iwi participation legislation:
+- **(a)** any right or interest held by, or granted to, a Māori entity under a Treaty settlement deed, Treaty settlement Act, or other iwi and hapū participation legislation:
 
 - **(b)** an ownership interest in land:
 
@@ -156,19 +152,21 @@ In this Act, unless the context otherwise requires,—
 
 - **(d)** a customary marine title or a protected customary right
 
-**iwi authority** has the same meaning as in section 2(1) of the Resource Management Act 1991
+**iwi and hapū participation legislation** has the same meaning as in section 11 of the Natural and Built Environment Act 2023
 
-**iwi participation legislation** has the same meaning as in section 58L of the Resource Management Act 1991
+**iwi authority** has the same meaning as in section 11 of the Natural and Built Environment Act 2023
 
 **iwi planning document** means a plan, including a management plan or a strategy, prepared in whole or in part by a Māori entity under legislation, including under—
 
 - **(a)** the Resource Management Act 1991; or
 
-- **(b)** a Treaty settlement Act or other iwi participation legislation; or
+- **(b)** a Treaty settlement Act or other iwi and hapū participation legislation; or
 
 - **(c)** a Treaty settlement deed; or
 
-- **(d)** the Marine and Coastal Area (Takutai Moana) Act 2011
+- **(d)** the Marine and Coastal Area (Takutai Moana) Act 2011; or
+
+- **(e)** Natural and Built Environment Act 2023
 
 **joint Ministers** means the responsible Minister and the Minister of Finance, acting jointly
 
@@ -180,13 +178,13 @@ In this Act, unless the context otherwise requires,—
 
 **land**,—
 
-- **(a)** except in Parts 4 and 5, has the same meaning as in section 2(1) of the Resource Management Act 1991:
+- **(a)** except in Parts 4 and 5, has the same meaning as in section 11 of the Natural and Built Environment Act 2023:
 
 - **(b)** is defined in section 182(1) for the purposes of Part 4:
 
 - **(c)** is defined in section 251 for the purposes of Part 5
 
-**limited notification** is the form of notification described in section 95B of the Resource Management Act 1991
+**limited notification** has the same meaning as in section 11 of the Natural and Built Environment Act 2023
 
 **local authority**,—
 
@@ -214,7 +212,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(g)** the Māori Trustee:
 
-- **(h)** a board, committee, authority, or other body, incorporated or unincorporated, recognised in, or established under, iwi participation legislation:
+- **(h)** a board, committee, authority, or other body, incorporated or unincorporated, recognised in, or established under, iwi and hapū participation legislation:
 
 - **(i)** a body corporate, the trustees of a trust, or any other entity or persons who have an ownership interest in Māori land:
 
@@ -234,6 +232,8 @@ In this Act, unless the context otherwise requires,—
 
 **Minister for Land Information** means the Minister who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of the Public Works Act 1981
 
+**national planning framework** has the same meaning as in section 11 of the Natural and Built Environment Act 2023
+
 **nationally significant infrastructure** means any of the following:
 
 - **(a)** State highways:
@@ -248,13 +248,15 @@ In this Act, unless the context otherwise requires,—
 
 - **(f)** the New Zealand rail network (including light rail):
 
-- **(g)** land and airspace designated for defence purposes under the Resource Management Act 1991:
+- **(g)** land and airspace designated for defence purposes under the Natural and Built Environment Act 2023:
 
 - **(h)** airports used for regular air transport services by aeroplanes capable of carrying more than 30 passengers:
 
 - **(i)** the port companies referred to in item 6 of Part A of Schedule 1 of the Civil Defence Emergency Management Act 2002
 
-**network utility operator** has the same meaning as in section 166 of the Resource Management Act 1991
+**natural and built environment plan** has the same meaning as plan in section 11 of the Natural and Built Environment Act 2023
+
+**network utility operator** has the same meaning as in section 11 of the Natural and Built Environment Act 2023
 
 **New Zealand Transport Agency** means the Agency established by section 93 of the Land Transport Management Act 2003
 
@@ -270,15 +272,13 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** does not include land that is held as a reserve, or part of a reserve, under the Reserves Act 1977
 
-**participation arrangement** means an arrangement entered into under a Treaty settlement Act, Treaty settlement deed, or other enactment such as the Resource Management Act 1991 or the Local Government Act 2002 that provides a right for a Māori entity to participate in processes, including a right—
+**participation arrangement** means an arrangement entered into under a Treaty settlement Act, Treaty settlement deed, or other enactment such as the Resource Management Act 1991, the Natural and Built Environment Act 2023, or the Local Government Act 2002 that provides a right for a Māori entity to participate in processes, including a right—
 
-- **(a)** to produce, or participate in producing, a planning instrument, iwi planning document, strategy, or management plan that relates to a project area:
+- **(a)** to produce, or participate in producing, a natural and built environment plan, iwi planning document, strategy, or management plan that relates to a project area:
 
 - **(b)** to appoint members to a standing committee of a territorial authority under the Local Government Act 2002 that operates in a project area:
 
 - **(c)** to appoint persons to hear and determine resource consent applications for activities within the project area
-
-**planning instrument** means a regional or district plan, a combined planning instrument, or a regional policy statement
 
 **post-settlement governance entity—**
 
@@ -310,7 +310,7 @@ In this Act, unless the context otherwise requires,—
 
 **public housing** has the same meaning as in section 5(1) of the Kāinga Ora–Homes and Communities Act 2019
 
-**public notice** has the same meaning as in section 2AB of the Resource Management Act 1991
+**public notice** has the same meaning as in section 12 of the Natural and Built Environment Act 2023
 
 **public transport infrastructure** is defined in section 182(1) for the purposes of Part 4
 
@@ -336,9 +336,9 @@ In this Act, unless the context otherwise requires,—
 
 **regional park** has the same meaning as in section 139(1) of the Local Government Act 2002
 
-**regional plan** has the same meaning as in section 43AA of the Resource Management Act 1991
+**regional planning committee** has the same meaning as in section 11 of the Natural and Built Environment Act 2023
 
-**regional policy statement** has the same meaning as in section 43AA of the Resource Management Act 1991
+**regional spatial strategy** has the same meaning as in section 8 of the Spatial Planning Act 2023
 
 **register of land** has the same meaning as register in section 5(1) of the Land Transfer Act 2017
 
@@ -358,11 +358,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** for the purposes of subpart 4 of Part 3, is defined in section 142(1) as including, in Auckland, Auckland Transport
 
-**requiring authority** has the same meaning as in section 166 of the Resource Management Act 1991 and includes Kāinga Ora, subject to section 131(2) and (3)
+**requiring authority** has the same meaning as in section 11 of the Natural and Built Environment Act 2023 and includes Kāinga Ora, subject to section 131(2) and (3)
 
 **reserve** has the same meaning as in section 2(1) of the Reserves Act 1977
 
-**resource consent** has the same meaning as in section 2(1) of the Resource Management Act 1991
+**resource consent** has the same meaning as in section 11 of the Natural and Built Environment Act 2023
 
 **responsible Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
@@ -420,6 +420,8 @@ In this Act, unless the context otherwise requires,—
 
 **territorial authority** has the same meaning as in section 5(1) of the Local Government Act 2002
 
+**te Tiriti o Waitangi** has the same meaning as Treaty in section 2 of the Treaty of Waitangi Act 1975
+
 **three waters services** includes services associated with drinking water, wastewater, and stormwater
 
 **transfer order** means an order made under clause 4 of Schedule 2
@@ -462,4 +464,43 @@ In this Act, unless the context otherwise requires,—
 
 **water-related infrastructure powers** has the meaning set out in section 150(1)
 
-**working day** has the same meaning as in section 2(1) of the Resource Management Act 1991.
+**working day** has the same meaning as in section 11 of the Natural and Built Environment Act 2023.
+
+## History
+
+- Section 9 *amenity values*: repealed, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *coastal marine area*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *combined planning instrument*: repealed, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *cultural heritage*: inserted, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *designation* paragraph (a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *development contribution* paragraph (a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *district plan*: repealed, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *dwelling house*: replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *historic heritage*: repealed, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *implementation plan*: inserted, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *infrastructure*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *interest* paragraph (a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *iwi and hapū participation legislation*: inserted, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *iwi authority*: replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *iwi participation legislation*: repealed, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *iwi planning document* paragraph (b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *iwi planning document* paragraph (e): inserted, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *land* paragraph (a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *limited notification*: replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *Māori entity* paragraph (h): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *national planning framework*: inserted, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *nationally significant infrastructure* paragraph (g): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *natural and built environment plan*: inserted, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *network utility operator*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *participation arrangement*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *participation arrangement* paragraph (a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *planning instrument*: repealed, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *public notice*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *regional plan*: repealed, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *regional planning committee*: inserted, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *regional policy statement*: repealed, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *regional spatial strategy*: inserted, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *requiring authority*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *resource consent*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *te Tiriti o Waitangi*: inserted, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *working day*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

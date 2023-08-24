@@ -34,14 +34,20 @@
 
     - **(ii)** contaminated land within the proposed project area; and
 
-  - **(e)** the Māori cultural, archaeological, and historic heritage values of land within the proposed project area; and
+  - **(e)** the Māori cultural, archaeological, and cultural heritage values of land within the proposed project area; and
 
-  - **(f)** the extent to which the project (including any infrastructure requirements identified), in general terms, aligns with any documents that are published by a relevant local authority and that set out its plans (whether alone or with other local authorities or entities) for urban growth; and
+  - **(f)** the extent to which the project (including any infrastructure requirements identified), in general terms, aligns with any documents that are published by a relevant local authority and that set out its plans (whether alone or with other local authorities or entities) for urban growth, including how the project aligns with the regional spatial strategy; and
 
   - **(g)** potential funding options for any infrastructure requirements identified.
 
 - **(2)** Kāinga Ora must also identify—
 
-  - **(a)** the existing planning instruments and iwi planning documents that apply to the proposed project area; and
+  - **(a)** the iwi planning documents that apply to the proposed project area; and
 
   - **(b)** any publicly available reports on climate change matters, prepared in accordance with the Climate Change Response Act 2002 or New Zealand’s obligations under an international treaty, that are relevant to the proposed project area.
+
+## History
+
+- Section 32(1)﻿(e): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 32(1)﻿(f): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 32(2)﻿(a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

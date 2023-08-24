@@ -6,7 +6,7 @@
 
   - **(b)** if relevant, a statement as to how the following matters have been provided for in the draft development plan:
 
-    - **(i)** the Māori cultural, archaeological, and historic heritage values identified in accordance with section 32(1)﻿(e) as part of the project assessment under subpart 1:
+    - **(i)** the Māori cultural, archaeological, and cultural heritage values identified in accordance with section 32(1)﻿(e) as part of the project assessment under subpart 1:
 
     - **(ii)** the recommendations of Heritage New Zealand Pouhere Taonga received as part of that assessment; and
 
@@ -19,3 +19,7 @@
     - **(ii)** any emissions reduction plan or national adaptation plan (as provided for in Parts 1B and 1C of the Climate Change Response Act 2002 that applies within the project area).
 
 - **(2)** Section 69(5) and (6) applies in relation to the matters that must be included in an evaluation report under this section.
+
+## History
+
+- Section 70(1)﻿(b)﻿(i): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

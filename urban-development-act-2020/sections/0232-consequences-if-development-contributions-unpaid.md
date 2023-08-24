@@ -4,9 +4,9 @@
 
   - **(a)** in the case of a development contribution required when a resource consent is granted,—
 
-    - **(i)** withhold a certificate under section 224(c) of the Resource Management Act 1991; or
+    - **(i)** withhold a certificate under section 587 of the Natural and Built Environment Act 2023; or
 
-    - **(ii)** prevent the commencement of a resource consent under the Resource Management Act 1991; or
+    - **(ii)** prevent the commencement of a resource consent under the Natural and Built Environment Act 2023; or
 
   - **(b)** in the case of a development contribution required when a building consent is granted, require that a code compliance certificate under section 95 of the Building Act 2004 be withheld; or
 
@@ -19,3 +19,8 @@
 - **(3)** A relevant territorial authority or a building consent authority may, as appropriate and by agreement with Kāinga Ora, exercise the powers under subsection (1) on Kāinga Ora's behalf.
 
 - **(4)** Section 99AA of the Building Act 2004 applies if a certificate of acceptance is withheld under subsection (1)﻿(c).
+
+## History
+
+- Section 232(1)﻿(a)﻿(i): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 232(1)﻿(a)﻿(ii): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

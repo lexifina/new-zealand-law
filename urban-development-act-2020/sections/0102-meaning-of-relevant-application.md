@@ -20,4 +20,8 @@
 
   - **(c)** the application is not complete.
 
-- **(4)** In this section, **local authority** means the local authority as consent authority under the Resource Management Act 1991.
+- **(4)** In this section, **local authority** means the local authority as consent authority under the Natural and Built Environment Act 2023.
+
+## History
+
+- Section 102(4): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

@@ -36,16 +36,30 @@
 
     - **(iii)** the use of any part of other land in the project area that is integral to the conditions stipulated in subparagraphs (i) and (ii); and
 
-  - **(b)** if Kāinga Ora adopts any participation arrangement or other measure provided by or under any iwi participation legislation to protect the interests of an iwi, hapū, or other group of Māori, a description of the arrangement or other measure.
+  - **(b)** if Kāinga Ora adopts any participation arrangement or other measure provided by or under any iwi and hapū participation legislation to protect the interests of an iwi, hapū, or other group of Māori, a description of the arrangement or other measure.
 
-### Modification of planning instruments
+### Modification of natural and built environment plans
 
 - **(5)** A development plan must set out the following:
 
-  - **(a)** any modifications to be made to objectives, policies, methods, and rules in planning instruments to enable the project objectives to be achieved; and
+  - **(a)** any provisions that override, add to, or suspend any plan outcomes or policies, rules, or other methods in natural and built environment plans to enable the project objectives to be achieved; and
 
-  - **(b)** if any iwi participation legislation requires a local authority to include a statement of every resource management issue of significance to a Māori entity within the district or region, that statement must be included; and
+  - **(b)** if any iwi and hapū participation legislation requires a local authority to include a statement of every resource management issue of significance to a Māori entity within the district or region, that statement must be included; and
 
-  - **(c)** the rules for public notification of a controlled or restricted discretionary activity, unless the evaluation report justifies not doing so; and
+  - **(c)** the rules for public notification of a controlled activity, unless the evaluation report justifies not doing so; and
 
   - **(d)** any designations that apply, wholly or in part, in the project area.
+
+### Modification of consent authority identity
+
+- **(6)** A development plan may provide that Kāinga Ora will not become the consent authority for the project area (*see* section 109 for the effect of this).
+
+## History
+
+- Section 60(4)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 60(5) heading: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 60(5)﻿(a): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 60(5)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 60(5)﻿(c): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 60(6) heading: inserted, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 60(6): inserted, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

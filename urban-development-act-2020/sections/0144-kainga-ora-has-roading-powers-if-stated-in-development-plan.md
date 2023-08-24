@@ -14,7 +14,7 @@
 
   - **(b)** as if references in those enactments to a district included references to the project area; and
 
-  - **(c)** as if references in those enactments to a scheme plan, an operative district scheme, or a district plan included references to the development plan; and
+  - **(c)** as if references in those enactments to a natural and built environment plan included references to the development plan; and
 
   - **(d)** with all other necessary modifications.
 
@@ -25,3 +25,7 @@
 - **(6)** Nothing in this section vests ownership of any road, land, or other property in Kāinga Ora or affects the operation of section 316(1) of the Local Government Act 1974.
 
 - **(7)** Subsection (2) is subject to section 147.
+
+## History
+
+- Section 144(3)﻿(c): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

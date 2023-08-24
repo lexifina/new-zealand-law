@@ -1,6 +1,6 @@
 # Section 69: Evaluation report: general matters
 
-- **(1)** Kāinga Ora must prepare an evaluation report on the provisions of the draft development plan, with particular attention to any proposal that would change the planning instruments otherwise applying in the project area.
+- **(1)** Kāinga Ora must prepare an evaluation report on the provisions of the draft development plan, with particular attention to any proposal that would override, add to, or suspend the natural and built environment plan otherwise applying in the project area.
 
 - **(2)** An evaluation report prepared under this section must be notified under section 73 at the same time, and in the same manner, as the draft development plan is notified.
 
@@ -8,23 +8,25 @@
 
 - **(4)** The report must—
 
-  - **(a)** examine whether the proposals in the draft development plan are the most appropriate way to achieve the project objectives by—
+  - **(a)** examine the extent to which the objectives of the proposal in the draft development plan are the most appropriate way to achieve the project objectives, by—
 
-    - **(i)** identifying other reasonably practicable options for achieving the project objectives; and
+    - **(i)** identifying other reasonably practicable options for achieving the objectives; and
 
-    - **(ii)** assessing the efficiency and effectiveness of the provisions in the draft development plan in achieving the project objectives; and
+    - **(ii)** assessing the efficiency and effectiveness of the provisions in achieving the objectives; and
 
-    - **(iii)** providing the reasons for preferring those provisions over the other options examined; and
+    - **(iii)** summarising the reasons for deciding on the provisions; and
 
-  - **(b)** identify and assess the benefits and costs of the environmental, economic, social, and cultural effects that are anticipated from implementing the provisions of the draft development plan, including the economic growth or reduction of growth that is anticipated from implementation of the development plan; and
+  - **(b)** contain a level of detail that corresponds to the scale and significance of the environmental, economic, social, and cultural effects that are anticipated from the implementation of the provisions of the draft development plan; and
 
-  - **(c)** assess the risk of acting or not acting if the information on the relevant matters is insufficient or uncertain; and
+  - **(c)** identify and assess the benefits and costs of the environmental, economic, social, and cultural effects that are anticipated from the implementation of the provisions of the draft development plan, including the opportunities for—
 
-  - **(d)** identify how the draft development plan or a proposed amendment to a development plan, as the case may be,—
+    - **(i)** economic growth that are anticipated to be provided or reduced; and
 
-    - **(i)** is consistent with a relevant national environmental standard; and
+    - **(ii)** employment that are anticipated to be provided or reduced; and
 
-    - **(ii)** takes into account any applicable iwi participation arrangements; and
+  - **(d)** if practicable, quantify the benefits and costs referred to in paragraph (c); and
+
+  - **(da)** assess the risk of acting or not acting if there is uncertain or insufficient information about the subject matter of the provisions; and
 
   - **(e)** summarise the recommendations and comments received on the draft development plan from Māori entities and the response, including any provisions that give effect to the recommendations or comments received; and
 
@@ -41,3 +43,12 @@
 - **(5)** If practicable, the benefits and costs referred to in subsection (4)﻿(b) should be quantified.
 
 - **(6)** The detail provided in an evaluation report must correspond to the scale and significance of the environmental, economic, social, and cultural effects that are anticipated from implementing the provisions of the development plan.
+
+## History
+
+- Section 69(1): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 69(4)﻿(a): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 69(4)﻿(b): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 69(4)﻿(c): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 69(4)﻿(d): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 69(4)﻿(da): inserted, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

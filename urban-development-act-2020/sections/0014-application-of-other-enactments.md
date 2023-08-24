@@ -4,7 +4,7 @@
 
   - **(a)** all persons performing functions or exercising powers under this Act must comply with any provisions of any other enactment that apply to that function or power; and
 
-  - **(b)** the provisions of the Resource Management Act 1991 continue to apply in relation to a project area.
+  - **(b)** the provisions of the Natural and Built Environment Act 2023 and the Spatial Planning Act 2023 continue to apply in relation to a project area.
 
 - **(2)** Nothing in this Act limits or otherwise affects the following enactments:
 
@@ -23,3 +23,7 @@
   - **(b)** the setting apart of a part of the marine and coastal area under section 255 of this Act for a specified work.
 
 - **(4)** In this section, **applicant group** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011.
+
+## History
+
+- Section 14(1)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

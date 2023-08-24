@@ -1,6 +1,6 @@
 # Section 131: Kāinga Ora is requiring authority
 
-- **(1)** Kāinga Ora is to be treated as being approved as a network utility operator and a requiring authority under section 167 of the Resource Management Act 1991 for the purpose of carrying out—
+- **(1)** Kāinga Ora is to be treated as being approved as a network utility operator and a requiring authority under section 513 of the Natural and Built Environment Act 2023 for the purpose of carrying out—
 
   - **(a)** certain activities within a project area, in accordance with the requirements of subsection (2); and
 
@@ -31,3 +31,7 @@
   - **(b)** land transport within the meaning of the Land Transport Management Act 2003; and
 
   - **(c)** public transport services within the meaning of the Land Transport Management Act 2003.
+
+## History
+
+- Section 131(1): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

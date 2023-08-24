@@ -2,7 +2,7 @@
 
 - **(1)** Kāinga Ora may require a development contribution to be made to Kāinga Ora—
 
-  - **(a)** on the date that a resource consent is granted under this Act or the Resource Management Act 1991 for a development within a project area; or
+  - **(a)** on the date that a resource consent is granted under this Act or the Natural and Built Environment Act 2023 for a development within a project area; or
 
   - **(b)** on the date that a building consent is granted under the Building Act 2004 for building work situated within a project area; or
 
@@ -17,3 +17,7 @@
 - **(4)** A relevant territorial authority or a building consent authority may, as appropriate and by agreement with Kāinga Ora, exercise the powers under subsections (1) and (3) on Kāinga Ora's behalf.
 
 - **(5)** Section 198(3) and (4) of the Local Government Act 2002 applies in relation to a requirement for a development contribution under subsection (1)﻿(a) or (b).
+
+## History
+
+- Section 223(1)﻿(a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

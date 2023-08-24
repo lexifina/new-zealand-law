@@ -6,6 +6,10 @@
 
   - **(b)** the relevant local authority:
 
-  - **(c)** any person who made a submission under the Resource Management Act 1991 on the plan change.
+  - **(c)** any person who made a submission under the Natural and Built Environment Act 2023 on the plan change.
 
 - **(2)** A person who has a right of appeal under subsection (1)﻿(c) may appeal only in respect of a matter raised in the person’s submission.
+
+## History
+
+- Section 101(1)﻿(c): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

@@ -18,10 +18,14 @@
 
   - **(c)** issue a code of compliance under the Building Act 2004; or
 
-  - **(d)** grant a certificate under section 244 of the Resource Management Act 1991; or
+  - **(d)** grant a certificate under section 587 of the Natural and Built Environment Act 2023; or
 
   - **(e)** issue an authorisation for a service connection.
 
 - **(5)** A person may not refuse to grant or issue anything referred to in subsection (4) on the basis that a development agreement has not been entered into under this section.
 
 - **(6)** *See* section 224 (limits on power to require development contribution) if a development agreement is entered into in addition to requiring a development contribution.
+
+## History
+
+- Section 235(4)﻿(d): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

@@ -38,7 +38,7 @@
 
 - **(8)** Kāinga Ora must—
 
-  - **(a)** submit to the Minister of Conservation for approval any provisions in a draft development plan that override, add to, or suspend provisions in a regional coastal plan; and
+  - **(a)** submit to the Minister of Conservation for approval any provisions in a draft development plan that override, add to, or suspend provisions in a natural and built environment plan; and
 
   - **(b)** if the draft development plan provides for the revocation or cancellation of a conservation interest in land that is not owned by Kāinga Ora, obtain the land owner’s agreement to the revocation or cancellation, subject to any conditions that the Minister of Conservation may impose on the use of the land.
 
@@ -50,7 +50,7 @@
 
     - **(ii)** that relates to a covenant over land; and
 
-  - **(b)** approval of any provisions of the draft development plan that override, add to, or suspend the provisions of a regional coastal plan.
+  - **(b)** approval of any provisions of the draft development plan that override, add to, or suspend the provisions of a natural and built environment plan.
 
 - **(10)** In approving the matters specified in subsections (8) and (9), the Minister of Conservation must—
 
@@ -66,9 +66,9 @@
 
     - **(ii)** offsetting the loss of all or part of the reserve by providing new reserve land in reasonable proximity to the community served by the original reserve and with the same purpose and values as the original reserve; and
 
-  - **(e)** in the case of historic reserves, be satisfied that adequate provision will be made for public visual appreciation of, and appropriate public access to, the historic heritage values of the reserve; and
+  - **(e)** in the case of historic reserves, be satisfied that adequate provision will be made for public visual appreciation of, and appropriate public access to, the cultural heritage values of the reserve; and
 
-  - **(f)** in the case of esplanade reserves and esplanade strips, be satisfied that approval will not compromise the purposes of esplanade reserves and esplanade strips, as set out in section 229 of the Resource Management Act 1991; and
+  - **(f)** in the case of esplanade reserves and esplanade strips, be satisfied that approval will not compromise the purposes of esplanade reserves and esplanade strips, as set out in section 609 of the Natural and Built Environment Act 2023; and
 
   - **(g)** in the case of a proposed reserve that is to become a Crown protected area, be satisfied that the proposed reserve name complies with any rules, standards, or guidelines developed under section 12(b) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 for naming Crown protected areas.
 
@@ -87,3 +87,10 @@
 ### Approvals by Responsible Minister
 
 - **(13)** Kāinga Ora must obtain approval in writing from the responsible Minister before giving public notice of the draft development plan.
+
+## History
+
+- Section 72(8)﻿(a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 72(9)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 72(10)﻿(e): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 72(10)﻿(f): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
