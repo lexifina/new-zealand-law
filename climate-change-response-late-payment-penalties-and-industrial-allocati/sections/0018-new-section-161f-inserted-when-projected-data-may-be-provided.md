@@ -22,7 +22,7 @@ After section 161E, insert:
 
 - **(4)** Subsection (3) is subject to section 84AA(2).
 
-- **(5)** The Minister must issue a notice under section 161D for the purpose described in section 161D(3)﻿(a) in the second relevant financial year for an activity for which regulations were made under section 161A on the basis of data obtained in accordance with section 161F(1).
+- **(5)** The Minister must issue a notice under section 161D for the purpose described in section 161D(3)﻿(a) in the second relevant financial year for an activity for which regulations were made under section 161A on the basis of data obtained in accordance with subsection (2).
 
 - **(6)** The notice must require the information described in section 161D(1)﻿(e) in respect of the first financial year of operation.
 
@@ -30,7 +30,7 @@ After section 161E, insert:
 
   **first relevant financial year**, in relation to an activity, means the first full financial year that commences after—
 
-  - **(a)** regulations have been made under section 161A on the basis of data obtained in accordance with section 161F(1)—
+  - **(a)** regulations have been made under section 161A on the basis of data obtained in accordance with subsection (2)—
 
     - **(i)** prescribing a new activity as an eligible industrial activity; or
 

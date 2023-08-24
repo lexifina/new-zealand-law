@@ -80,7 +80,7 @@ After section 134, insert:
 
     - **(ii)** any grounds and information on which the decision was based:
 
-    - **(iii)** the advice that the person may seek a review of the decision under section 144:
+    - **(iii)** the advice that the person may seek a review of the decision under section 144; and
 
   - **(f)** if a penalty is payable,—
 
