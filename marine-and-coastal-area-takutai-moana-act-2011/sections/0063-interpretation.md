@@ -4,7 +4,7 @@ In this section and in sections 64 and 65,—
 
 **accommodated activities** are activities that are—
 
-- **(a)** expressly excluded under section 64(1) from the exercise of an RMA permission right or a conservation permission right by a customary marine title group; and
+- **(a)** expressly excluded under section 64(1) from the exercise of an NBEA permission right or a conservation permission right by a customary marine title group; and
 
 - **(b)** within the scope of the activities provided for by section 64(1)
 
@@ -18,13 +18,15 @@ In this section and in sections 64 and 65,—
 
   - **(ii)** a local authority or a council-controlled organisation:
 
-  - **(iii)** a network utility operator (within the meaning of section 166 of the Resource Management Act 1991):
+  - **(iii)** a network utility operator:
 
   - **(iv)** an electricity generator (as defined in section 2(1) of the Electricity Act 1992):
 
   - **(v)** a port company (as defined in section 2(1) of the Port Companies Act 1988):
 
   - **(vi)** a port operator (as defined in Part 3A of the Maritime Transport Act 1994):
+
+  - **(vii)** each of the water service entities established by section 11 of the Water Services Entities Act 2022:
 
 - **(c)** reasonably necessary for—
 
@@ -34,7 +36,7 @@ In this section and in sections 64 and 65,—
 
 **associated operations** means activities that are necessary for the functioning of an accommodated infrastructure, including—
 
-- **(a)** an activity carried out under a resource consent granted under the Resource Management Act 1991 to permit existing accommodated infrastructure to continue in the same location; and
+- **(a)** an activity carried out under a resource consent granted under the Natural and Built Environment Act 2023 to permit existing accommodated infrastructure to continue in the same location; and
 
 - **(b)** maintenance, remedial, and restoration work; and
 
@@ -76,11 +78,16 @@ In this section and in sections 64 and 65,—
 
   - **(v)** an emergency within the meaning of section 6 of the Fire and Emergency New Zealand Act 2017; or
 
-  - **(vi)** emergency works described in section 330 of the Resource Management Act 1991
+  - **(vi)** emergency works described in sections 692 and 694 of the Natural and Built Environment Act 2023
 
 **existing**, in relation to an activity, means an activity for which, before the effective date, any necessary resource consents have been granted, whether or not any or all of them have been given effect to before the effective date.
 
 ## History
 
+- Section 63 *accommodated activities* paragraph (a): amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 63 *accommodated infrastructure* paragraph (b)﻿(iii): amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 63 *accommodated infrastructure* paragraph (b)﻿(vi): replaced, on 23 October 2013, by section 90 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 63 *accommodated infrastructure* paragraph (b)﻿(vii): inserted, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 63 *associated operations* paragraph (a): amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 63 *emergency activity* paragraph (c)﻿(v): amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 63 *emergency activity* paragraph (c)﻿(vi): amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).

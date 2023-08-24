@@ -14,7 +14,7 @@
 
 - **(3)** The Registrar may require the deposit of any survey plan necessary for the issue of a record of title under subsection (2)﻿(b).
 
-- **(4)** To avoid doubt, no action taken under this section is subject to Part 10 of the Resource Management Act 1991.
+- **(4)** To avoid doubt, no action taken under this section is subject to Part 10 of the Natural and Built Environment Act 2023.
 
 ## History
 
@@ -25,3 +25,4 @@
 - Section 23(2)﻿(b): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 23(2)﻿(c): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 23(2)﻿(d): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 23(4): amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).

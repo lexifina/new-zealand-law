@@ -16,7 +16,7 @@
 
   - **(a)** from the Crown, any royalties due to the Crown under the Crown Minerals Act 1991 in respect of minerals (other than petroleum, gold, silver, and uranium existing in their natural condition) that are subject to any privilege referred to in subsection (1)﻿(a) to (d) that applies to its customary marine title area; and
 
-  - **(b)** from the regional council, any royalties for sand and shingle taken from the customary marine title area imposed by regulations made under the Resource Management Act 1991.
+  - **(b)** from the regional council, any royalties for sand and shingle taken from the customary marine title area imposed by regulations made under the Natural and Built Environment Act 2023.
 
 - **(3)** Royalties due under subsection (2)—
 
@@ -31,3 +31,7 @@
     - **(i)** a recognition agreement under section 95; or
 
     - **(ii)** a recognition order under section 100.
+
+## History
+
+- Section 84(2)﻿(b): replaced, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).

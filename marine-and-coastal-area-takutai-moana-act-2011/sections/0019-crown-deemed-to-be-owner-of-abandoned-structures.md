@@ -14,7 +14,7 @@
 
   - **(a)** undertake an inquiry under subsection (2); or
 
-  - **(b)** remove the structure under section 12(7) of the Resource Management Act 1991.
+  - **(b)** remove the structure under section 23(6) of the Natural and Built Environment Act 2023.
 
 - **(3B)** The regional council may take action under subsection (3A)﻿(b) if, in the opinion of the council, an inquiry under subsection (2) is not warranted because—
 
@@ -28,9 +28,9 @@
 
 - **(3C)** A regional council may determine whether to remove a structure, in whole or in part,—
 
-  - **(a)** in accordance with the provisions of the regional coastal plan; or
+  - **(a)** in accordance with the provisions of the plan; or
 
-  - **(b)** without complying with any conditions in the regional coastal plan or obtaining a resource consent if, in the council’s opinion, any adverse effects of removing the structure would be no more than minor.
+  - **(b)** without complying with any conditions in the plan or obtaining a resource consent if, in the council’s opinion, any adverse effects of removing the structure would be no more than minor.
 
 - **(4)** Every inquiry under subsection (2) must be undertaken in accordance with regulations made under section 118.
 
@@ -46,5 +46,8 @@
 
 - Section 19(3): replaced, on 19 April 2017, by section 123 of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 19(3A): inserted, on 19 April 2017, by section 123 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 19(3A)﻿(b): amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 19(3B): inserted, on 19 April 2017, by section 123 of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 19(3C): inserted, on 19 April 2017, by section 123 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 19(3C)﻿(a): amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 19(3C)﻿(b): amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).

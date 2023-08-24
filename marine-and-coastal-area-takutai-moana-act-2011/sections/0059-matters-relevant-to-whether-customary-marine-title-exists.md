@@ -22,7 +22,7 @@
 
     - **(i)** a marginal strip (as defined in section 2(1) of the Conservation Act 1987) that directly abuts the specified area:
 
-    - **(ii)** an esplanade reserve (as defined in section 2(1) of the Resource Management Act 1991), but only to the extent that it directly abuts the specified area:
+    - **(ii)** an esplanade reserve (as defined in section 11 of the Natural and Built Environment Act 2023), but only to the extent that it directly abuts the specified area:
 
     - **(iii)** a reserve (as defined in section 2(1) of the Reserves Act 1977), but only to the extent that it directly abuts the specified area:
 
@@ -31,3 +31,7 @@
     - **(v)** a road that directly abuts the specified area:
 
     - **(vi)** a railway line that directly abuts the specified area.
+
+## History
+
+- Section 59(4)﻿(b)﻿(ii): amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
