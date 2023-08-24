@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Natural and Built Environment Act 2023 (2023 No 46): section 805(1)
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Social Security Act 2018(2018 No 32): section 459
@@ -35,6 +37,6 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Immigration Act 2009 (2009 No 51): section 406(1)
 
-Policing Act 2003 (2008 No 72): section 116(a)﻿(ii)
+Policing Act 2003 (2008 No 72): section 116(a)﻿(ii)
 
-Misuse of Drugs Amendment Act 2005 (2005 No 81): section 23
+Misuse of Drugs Amendment Act 2005 (2005 No 81): section 23

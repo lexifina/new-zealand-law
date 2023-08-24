@@ -17,4 +17,4 @@
 ## History
 
 - Section 27(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
-- Section 27(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 27(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

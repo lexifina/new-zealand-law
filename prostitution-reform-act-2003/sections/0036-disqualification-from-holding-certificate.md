@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 36(2)﻿(d)﻿(ii): amended, on 22 June 2005, by section 23 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 36(2)﻿(d)﻿(ii): amended, on 22 June 2005, by section 23 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
