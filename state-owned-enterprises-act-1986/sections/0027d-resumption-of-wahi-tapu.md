@@ -20,10 +20,11 @@
 
 - **(4)** Upon its resumption pursuant to subsection (1)﻿(a), the land or interest in land shall be dealt with in accordance with an agreement made between the Crown and the relevant tribe or, if they fail to agree, in accordance with any recommendation of the Waitangi Tribunal pursuant to an application made under section 6 of the Treaty of Waitangi Act 1975.
 
-- **(5)** A resumption of land or of an interest in land pursuant to subsection (1)﻿(a) is not a subdivision within the meaning of the Resource Management Act 1991.
+- **(5)** A resumption of land or of an interest in land pursuant to subsection (1)﻿(a) is not a subdivision within the meaning of the Natural and Built Environment Act 2023.
 
 ## History
 
 - Section 27D: inserted (with effect on 9 December 1987), on 30 June 1988, by section 10(1) of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
 - Section 27D(1): amended, on 10 April 1992, by section 9 of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
+- Section 27D(5): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 27D(5): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

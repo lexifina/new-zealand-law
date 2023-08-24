@@ -6,7 +6,7 @@
 
   - **(b)** authorise the State enterprise to act on behalf of the Crown in providing goods or services, or in managing assets or liabilities of the Crown:
 
-  - **(ba)** vest in the State enterprise any rights conferred by designations under operative district schemes applying to land transferred to the State enterprise:
+  - **(ba)** vest in the State enterprise any rights conferred by designations under operative plans under the Natural and Built Environment Act 2023 applying to land transferred to the State enterprise:
 
   - **(c)** grant to the State enterprise leases, licences, easements, permits, or rights of any kind in respect of any assets or liabilities of the Crown—
 
@@ -93,6 +93,7 @@
 ## History
 
 - Section 23(1)﻿(ba): inserted (with effect on 1 April 1987), on 1 July 1987, by section 6(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 23(1)﻿(ba): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 23(5)﻿(d): substituted, on 28 March 1990, by section 3 of the State-Owned Enterprises Amendment Act 1990 (1990 No 23).
 - Section 23(6A): inserted, on 4 July 1990, by section 2(1) of the State-Owned Enterprises Amendment Act (No 3) 1990 (1990 No 83).
 - Section 23(6B): inserted, on 4 July 1990, by section 2(1) of the State-Owned Enterprises Amendment Act (No 3) 1990 (1990 No 83).
