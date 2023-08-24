@@ -8,7 +8,7 @@
 
   - **(c)** must be accompanied by a declaration, in the prescribed form, that—
 
-    - **(i)** any action taken by the applicant since 1 January 2008 in relation to the post-1989 forest land in respect of which the application is submitted (including, but not limited to, removal of any existing vegetation before planting of a forest species on the land) complied with the Resource Management Act 1991, including any plan under that Act or the Forests Act 1949 that was in force at the time the action was taken; and
+    - **(i)** any action taken by the applicant since 1 January 2008 in relation to the post-1989 forest land in respect of which the application is submitted (including, but not limited to, removal of any existing vegetation before planting of a forest species on the land) complied with the Natural and Built Environment Act 2023, including any plan under that Act or the Forests Act 1949 that was in force at the time the action was taken; and
 
     - **(ii)** if the post-1989 forest land is subject to a pest management plan under the Biosecurity Act 1993 that imposes requirements in respect of any forest species on the land, the applicant has—
 
@@ -57,3 +57,4 @@
 ## History
 
 - Section 182C: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 182C(1)﻿(c)﻿(i): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

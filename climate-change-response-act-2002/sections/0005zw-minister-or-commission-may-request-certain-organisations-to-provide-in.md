@@ -32,6 +32,8 @@
 
   - **(c)** council-controlled organisations, as defined in section 6(1) of the Local Government Act 2002:
 
+  - **(ca)** regional planning committees, as defined in section 11 of the Natural and Built Environment Act 2023:
+
   - **(d)** Crown entities, as defined in section 7(1) of the Crown Entities Act 2004, but excluding school boards:
 
   - **(e)** companies listed in Schedule 4A of the Public Finance Act 1989:
@@ -48,4 +50,5 @@
 
 - Section 5ZW: inserted, on 14 November 2019, by section 8 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 5ZW(8)﻿(a): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 5ZW(8)﻿(ca): inserted, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 5ZW(8)﻿(d): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).

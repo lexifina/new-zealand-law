@@ -38,7 +38,7 @@
 
 - **(4)** A person may not be registered as a participant under section 57 in respect of an activity of standard forestry or permanent forestry in relation to post-1989 forest land unless—
 
-  - **(a)** any action taken by the person in respect of the post-1989 forest land since 1 January 2008 (including, but not limited to, removal of any existing vegetation before planting of a forest species on the land) complied with the Resource Management Act 1991, including any plan under that Act, or the Forests Act 1949 that was in force at the time the action was taken; and
+  - **(a)** any action taken by the person in respect of the post-1989 forest land since 1 January 2008 (including, but not limited to, removal of any existing vegetation before planting of a forest species on the land) complied with the Natural and Built Environment Act 2023, including any plan under that Act, or the Forests Act 1949 that was in force at the time the action was taken; and
 
   - **(b)** if the post-1989 forest land is subject to a pest management plan under the Biosecurity Act 1993 that imposes requirements in respect of any forest species on the land, the person has—
 
@@ -53,3 +53,4 @@
 ## History
 
 - Section 182A: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 182A(4)﻿(a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
