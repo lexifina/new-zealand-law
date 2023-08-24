@@ -2,7 +2,7 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **allotment** has the meaning given by section 218(2) of the Resource Management Act 1991
+  **allotment** has the meaning given by section 575 of the Natural and Built Environment Act 2023
 
   **candidate**—
 
@@ -177,6 +177,7 @@
 ## History
 
 - Section 5(1) *allotment*: inserted, on 29 June 2013, by section 4(2) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 5(1) *allotment*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 5(1) *anonymous*: repealed, on 29 June 2013, by section 4(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 5(1) *candidate*: inserted, on 29 June 2013, by section 4(2) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 5(1) *census*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
