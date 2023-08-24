@@ -10,7 +10,7 @@
 
   - **(d)** identify the effects of the activity on the environment and existing interests (including cumulative effects and effects that may occur in New Zealand or in the sea above or beyond the continental shelf beyond the outer limits of the exclusive economic zone); and
 
-  - **(e)** identify the effects of the activity on the biological diversity and integrity of marine species, ecosystems, and processes; and
+  - **(e)** identify the effects of the activity on the indigenous biodiversity and integrity of marine species, ecosystems, and processes; and
 
   - **(f)** identify the effects of the activity on rare and vulnerable ecosystems and habitats of threatened species; and
 
@@ -47,3 +47,4 @@
 ## History
 
 - Section 39: replaced, on 1 June 2017, by section 227 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 39(1)﻿(e): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

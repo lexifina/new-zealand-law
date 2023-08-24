@@ -4,7 +4,7 @@
 
   - **(a)** the application for a marine consent is for a section 20 activity; and
 
-  - **(b)** the application for a resource consent that is or is part of a proposal of national significance is to be referred to a board of inquiry under section 142(2)﻿(a) or 147(1)﻿(a) of the Resource Management Act 1991.
+  - **(b)** the application for a resource consent that is or is part of a proposal of national significance is to be referred to a board of inquiry under clause 55(2)﻿(a) or 63(1)﻿(a) of Schedule 10 of the Natural and Built Environment Act 2023.
 
 - **(2)** The responsible Ministers must, as soon as practicable after being notified in accordance with section 46(1)﻿(a), appoint a board of inquiry to—
 
@@ -20,7 +20,7 @@
 
   - **(a)** knowledge, skill, and experience relating to—
 
-    - **(i)** this Act and the Resource Management Act 1991; and
+    - **(i)** this Act and the Natural and Built Environment Act 2023; and
 
     - **(ii)** the matter or type of matter that the board will be considering; and
 
@@ -42,24 +42,28 @@
 
 - **(8)** Despite subsection (7), clauses 1 to 4 and 14 of Schedule 4 do apply to the processing of the application for a marine consent.
 
-- **(9)** The following provisions of the Resource Management Act 1991 apply to the processing of the application for a marine consent as if the application were part of the associated application for a resource consent:
+- **(9)** The following provisions of the Natural and Built Environment Act 2023 apply to the processing of the application for a marine consent as if the application were part of the associated application for a resource consent:
 
-  - **(a)** section 149L (which deals with the conduct of the inquiry):
+  - **(a)** clause 78 of Schedule 10 (which deals with the conduct of the inquiry):
 
-  - **(b)** section 149R (which requires the board to produce a final report), but not subsections (3)﻿(e) and (f) and (4)﻿(b) and (c):
+  - **(b)** clause 81 of Schedule 10 (which requires the board to produce a final report), but not subclauses (4)﻿(e) and (f) and (5)﻿(b), (c), and (d):
 
-  - **(c)** section 149RA(1) and (2) (which allows the board to make minor corrections to board decisions and resource consents):
+  - **(c)** clause 82 of Schedule 10 (which allows the board to make minor corrections to board decisions and resource consents):
 
-  - **(d)** section 149S (which allows the Minister for the Environment to extend the time by which the board must report), but not subsection (4)﻿(b):
+  - **(d)** clause 83 of Schedule 10 (which allows the Minister for the Environment to extend the time by which the board must report), but not subclause (5)﻿(b) and (c):
 
-  - **(e)** section 149V (which provides for appeals against decisions to be on questions of law only) as if the reference in that section to section 149R(4)﻿(a) to (f) were a reference to section 149R(4)﻿(a), (d), (e), and (f).
+  - **(e)** clause 86 of Schedule 10 (which provides for appeals against decisions to be on questions of law only) as if the reference in that clause to clause 81(5)﻿(a) to (f) of Schedule 10 were a reference to clause 81(5)﻿(a), (e), (f), and (g) of Schedule 10.
 
 - **(10)** In this section, **responsible Ministers** means—
 
   - **(a)** the Minister; and
 
-  - **(b)** the Minister for the time being responsible for the administration of the Resource Management Act 1991.
+  - **(b)** the Minister for the time being responsible for the administration of the Natural and Built Environment Act 2023.
 
 ## History
 
 - Section 99A: inserted, on 1 June 2017, by section 259 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 99A(1)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 99A(5)﻿(a)﻿(i): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 99A(9): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 99A(10)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

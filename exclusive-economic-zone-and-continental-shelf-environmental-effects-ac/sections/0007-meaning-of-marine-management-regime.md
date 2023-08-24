@@ -1,6 +1,6 @@
 # Section 7: Meaning of marine management regime
 
-- **(1)** In this Act, unless the context otherwise requires, **marine management regime** includes the regulations, rules, and policies made and the functions, duties, and powers conferred under an Act that applies to any 1 or more of the following:
+- **(1)** In this Act, unless the context otherwise requires, **marine management regime** includes the regulations, rules, policies, and regional spatial strategies made and the functions, duties, and powers conferred under an Act that applies to any 1 or more of the following:
 
   - **(a)** territorial sea:
 
@@ -34,12 +34,20 @@
 
   - **(k)** Maritime Transport Act 1994:
 
-  - **(l)** Resource Management Act 1991:
+  - **(l)** Natural and Built Environment Act 2023:
+
+  - **(la)** Spatial Planning Act 2023:
 
   - **(m)** Submarine Cables and Pipelines Protection Act 1996:
 
   - **(n)** Wildlife Act 1953.
 
+- **(3)** In subsection (1), **regional spatial strategy** has the same meaning as in section 8 of the Spatial Planning Act 2023.
+
 ## History
 
+- Section 7(1): amended, on 24 August 2023, by section 75 of the Spatial Planning Act 2023 (2023 No 47).
 - Section 7(2)﻿(ga): inserted, on 8 August 2014, by section 30 of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
+- Section 7(2)﻿(l): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 7(2)﻿(la): inserted, on 24 August 2023, by section 75 of the Spatial Planning Act 2023 (2023 No 47).
+- Section 7(3): inserted, on 24 August 2023, by section 75 of the Spatial Planning Act 2023 (2023 No 47).

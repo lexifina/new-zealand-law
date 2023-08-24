@@ -22,8 +22,13 @@
 
 - **(5)** On the date that a direction prohibiting or restricting the publication or communication of information is given under subsection (3)﻿(b), the provisions of the Official Information Act 1982 cease to apply to the information while the direction remains in effect.
 
-- **(6)** Any party to any proceedings or class of proceedings before the EPA may apply to the Environment Court for an order under section 279(3)﻿(a) of the Resource Management Act 1991 cancelling or varying any direction given by the EPA.
+- **(6)** Any party to any proceedings or class of proceedings before the EPA may apply to the Environment Court for an order under clause 17 of Schedule 13 of the Natural and Built Environment Act 2023 cancelling or varying any direction given by the EPA.
 
-- **(7)** Where, on the application of any party to any proceedings or class of proceedings, the EPA has refused to give a direction described in subsection (3), that party may apply to the Environment Court for an order under section 279(3)﻿(b) of the Resource Management Act 1991.
+- **(7)** Where, on the application of any party to any proceedings or class of proceedings, the EPA has refused to give a direction described in subsection (3), that party may apply to the Environment Court for an order under clause 17(1)﻿(b) of Schedule 13 of the Natural and Built Environment Act 2023.
 
 - **(8)** In this section, **information** includes any document or evidence.
+
+## History
+
+- Section 158(6): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 158(7): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

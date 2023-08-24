@@ -20,7 +20,7 @@
 
   - **(c)** the effects on human health that may arise from effects on the environment; and
 
-  - **(d)** the importance of protecting the biological diversity and integrity of marine species, ecosystems, and processes; and
+  - **(d)** the importance of protecting the indigenous biodiversity and integrity of marine species, ecosystems, and processes; and
 
   - **(e)** the importance of protecting rare and vulnerable ecosystems and the habitats of threatened species; and
 
@@ -41,4 +41,5 @@
 ## History
 
 - Section 33 heading: amended, on 28 February 2014, by section 18(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 33(3)﻿(d): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 33(3)﻿(k): amended, on 28 February 2014, by section 18(2) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
