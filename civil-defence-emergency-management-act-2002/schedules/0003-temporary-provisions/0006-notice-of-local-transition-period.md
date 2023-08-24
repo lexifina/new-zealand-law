@@ -1,6 +1,6 @@
 # Clause 6: Notice of local transition period
 
-- **(1)** A person who is authorised to give notice of a local transition period by being appointed for the purpose under section 25(1)﻿(b) or otherwise authorised by section 25(4) or (5) may, after a state of emergency has been declared for the area of the Civil Defence Emergency Management Group concerned, give notice of a local transition period for the area of the Civil Defence Management Group concerned, or for 1 or more districts or wards within the area, if it appears to the person that a local transition period is required.
+- **(1)** A person who is authorised to give notice of a local transition period by being appointed for the purpose under section 25(1)﻿(b) or otherwise authorised by section 25(4) or (5) may, after a state of emergency has been declared for the area of the Civil Defence Emergency Management Group concerned, give notice of a local transition period for the area of the Civil Defence Emergency Management Group concerned, or for 1 or more districts or wards within the area, if it appears to the person that a local transition period is required.
 
 - **(2)** After an emergency arises, for which a state of emergency has not been declared, a person who is appointed or otherwise authorised under section 25 to give notice of a local transition period may do so in accordance with subclause (1) with the approval of the Minister.
 
