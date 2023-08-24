@@ -23,7 +23,7 @@
 *Contents and term of strategy*
 
 - [Section 10: Purpose and contents of strategy](sections/0010-purpose-and-contents-of-strategy.md)
-- [Section 11: Consistency with national policy statements](sections/0011-consistency-with-national-policy-statements.md)
+- [Section 11: Consistency with National Planning Framework](sections/0011-consistency-with-national-planning-framework.md)
 - [Section 12: Term of strategy](sections/0012-term-of-strategy.md)
 
 *Procedure for implementing strategy*
