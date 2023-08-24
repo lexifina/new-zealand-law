@@ -29,5 +29,5 @@
 ## History
 
 - Section 13: substituted, on 27 July 1996, by section 9 of the Local Government Amendment Act (No 3) 1996 (1996 No 83).
-- Section 13(2)(f)(iii): amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 13(2)(g): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 13(2)﻿(f)﻿(iii): amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 13(2)﻿(g): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

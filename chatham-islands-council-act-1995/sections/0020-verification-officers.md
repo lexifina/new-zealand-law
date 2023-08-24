@@ -1,6 +1,6 @@
 # Section 20: Verification Officers
 
-- **(1)** The Chatham Islands Council may, for the purposes of section 19, from time to time appoint any officer or agent of the Council as a Verification Officer.
+- **(1)** The Chatham Islands Council may, for the purposes of section 19, from time to time appoint any officer or agent of the Council as a Verification Officer.
 
 - **(2)** Where any Verification Officer has reasonable cause to believe that any goods on which council dues are payable are being transported, or have been transported, or are to be transported by ship or aircraft to or from the Chatham Islands Territory, that Verification Officer may, for the purpose of verifying the accuracy of any information provided to the Chatham Islands Council or its officer or agent under section 18,—
 

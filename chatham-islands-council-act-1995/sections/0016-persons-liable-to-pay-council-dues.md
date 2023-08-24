@@ -26,7 +26,7 @@
 
   - **(b)** may, with the agreement of the Chatham Islands Council, retain, in payment of the reimbursement to which that person is entitled under paragraph (a), an agreed amount or proportion of any council dues collected by that person.
 
-- **(5)** Where any person is required by a notice given under subsection (3), to collect council dues payable in respect of goods carried on any ship or aircraft, that person shall, within 28 days after the end of each month in which any council dues are collected by that person, pay to the Chatham Islands Council the amount of the council dues so collected (less any amount retained by that person in accordance with any agreement entered into under subsection (4)(b)) and shall deliver to the Chatham Islands Council, at the same time, a return setting forth—
+- **(5)** Where any person is required by a notice given under subsection (3), to collect council dues payable in respect of goods carried on any ship or aircraft, that person shall, within 28 days after the end of each month in which any council dues are collected by that person, pay to the Chatham Islands Council the amount of the council dues so collected (less any amount retained by that person in accordance with any agreement entered into under subsection (4)﻿(b)) and shall deliver to the Chatham Islands Council, at the same time, a return setting forth—
 
   - **(a)** particulars of the goods in respect of which the council dues were paid; and
 
@@ -38,7 +38,7 @@
 
   - **(e)** particulars of the ships or aircraft on which the goods were carried; and
 
-  - **(f)** the amounts (if any) retained by that person in accordance with any agreement entered into under subsection (4)(b); and
+  - **(f)** the amounts (if any) retained by that person in accordance with any agreement entered into under subsection (4)﻿(b); and
 
   - **(g)** such other relevant particulars as the Chatham Islands Council may from time to time require.
 

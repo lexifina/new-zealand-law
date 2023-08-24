@@ -1,6 +1,6 @@
 # Section 28: Enforcement officers
 
-Notwithstanding section 38 of the Resource Management Act 1991, the Chatham Islands Council may authorise—
+Notwithstanding section 725 of the Natural and Built Environment Act 2023, the Chatham Islands Council may authorise—
 
 - **(a)** any of its officers; or
 
@@ -10,4 +10,5 @@ to carry out all or any of the functions and powers as an enforcement officer un
 
 ## History
 
-- Section 28(b): amended, on 1 March 1998, pursuant to section 5(1)(c) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
+- Section 28: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 28(b): amended, on 1 March 1998, pursuant to section 5(1)﻿(c) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
