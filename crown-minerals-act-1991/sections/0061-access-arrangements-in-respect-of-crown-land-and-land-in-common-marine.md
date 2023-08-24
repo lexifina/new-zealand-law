@@ -60,7 +60,7 @@
 
   - **(e)** any other matters that that Minister or those Ministers consider relevant.
 
-- **(3)** Where a permit holder has secured the right, under the Resource Management Act 1991, to exclusive occupation of Crown land in the coastal marine area (as defined in section 2(1) of that Act), it shall not be necessary for the permit holder to enter into an access arrangement in respect of that land.
+- **(3)** Where a permit holder has secured the right, under the Natural and Built Environment Act 2023, to exclusive occupation of Crown land in the coastal marine area (as defined in section 11 of that Act), it shall not be necessary for the permit holder to enter into an access arrangement in respect of that land.
 
 - **(4)** Subject to subsections (6) to (9), the Governor-General may from time to time, by Order in Council made on the recommendation of the Minister and the Minister of Conservation, amend Schedule 4.
 
@@ -90,7 +90,7 @@
 
 - **(10)** To avoid doubt, subsection (9) does not limit or affect—
 
-  - **(a)** any provision of any other enactment that has the effect of excluding land from clauses 1 to 8 of Schedule 4 ; or
+  - **(a)** any provision of any other enactment that has the effect of excluding land from clauses 1 to 8 of Schedule 4; or
 
   - **(b)** any action taken under a provision of any other enactment that has the effect of excluding land from clauses 1 to 8 of Schedule 4.
 
@@ -117,6 +117,7 @@
 - Section 61(2)﻿(db): inserted, on 24 May 2013, by section 41(9) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 61(2)﻿(e): replaced, on 19 February 2019, by section 17(4) of the Crown Minerals Amendment Act 2019 (2019 No 2).
 - Section 61(3): added, on 28 September 1993, by section 12 of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 61(3): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 61(4): added, on 26 November 1997, by section 2(2) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
 - Section 61(4): amended, on 24 May 2013, by section 41(11) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 61(5): added, on 26 November 1997, by section 2(2) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).

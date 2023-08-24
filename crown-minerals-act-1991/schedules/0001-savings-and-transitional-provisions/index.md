@@ -27,7 +27,7 @@
 - [Clause 12: Existing privileges continue](0012-existing-privileges-continue.md)
 - [Clause 13: Operators for existing privileges](0013-operators-for-existing-privileges.md)
 - [Clause 14: New sections apply to existing privileges](0014-new-sections-apply-to-existing-privileges.md)
-- [Clause 15: Administration of existing privileges in respect of Resource Management Act 1991 and Health and Safety at Work Act 2015 matters](0015-administration-of-existing-privileges-in-respect-of-resource-managemen.md)
+- [Clause 15: Administration of existing privileges in respect of Natural and Built Environment Act 2023 and Health and Safety at Work Act 2015 matters](0015-administration-of-existing-privileges-in-respect-of-natural-and-built.md)
 - [Clause 16: Bonds and monetary deposits](0016-bonds-and-monetary-deposits.md)
 - [Clause 17: Fees payable by holders of existing privileges](0017-fees-payable-by-holders-of-existing-privileges.md)
 - [Clause 18: Data lodgement requirements for certain existing privileges](0018-data-lodgement-requirements-for-certain-existing-privileges.md)

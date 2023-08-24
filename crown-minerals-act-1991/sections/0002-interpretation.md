@@ -28,11 +28,11 @@
 
   **coal** means anthracite, bituminous coal, sub-bituminous coal, lignite, and peat; and includes every other substance worked or normally worked with coal
 
-  **coastal marine area** has the meaning given in section 2(1) of the Resource Management Act 1991
+  **coastal marine area** has the meaning given in section 11 of the Natural and Built Environment Act 2023
 
   **common marine and coastal area** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
-  **consent authority** has the same meaning as in section 2(1) of the Resource Management Act 1991
+  **consent authority** has the same meaning as in section 11 of the Natural and Built Environment Act 2023
 
   **continental shelf** has the same meaning as in section 2(1) of the Continental Shelf Act 1964
 
@@ -328,7 +328,7 @@
 
   **sand** does not include ironsand
 
-  **serve** means serve in accordance with section 352 or section 353 of the Resource Management Act 1991
+  **serve** means serve in accordance with section 742 or 744 of the Natural and Built Environment Act 2023
 
   **ship** has the same meaning as in section 2(1) of the Maritime Transport Act 1994
 
@@ -342,7 +342,7 @@
 
   - **(b)** Maritime Transport Act 1994:
 
-  - **(c)** Resource Management Act 1991:
+  - **(c)** Natural and Built Environment Act 2023:
 
   - **(d)** Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012
 
@@ -395,8 +395,10 @@
 - Section 2(1) *chief executive*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *coal*: amended, on 24 May 2013, by section 9(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *coastal marine area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) *coastal marine area*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 2(1) *common marine and coastal area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) *consent authority*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 2(1) *consent authority*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 2(1) *continental shelf*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *customary marine title agreement*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) *customary marine title group*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -441,10 +443,12 @@
 - Section 2(1) *relevant minerals programme*: replaced, on 24 May 2013, by section 9(14) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *royalties*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *Secretary*: repealed, on 24 May 2013, by section 9(15) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 2(1) *serve*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 2(1) *ship*: inserted, on 2 December 2021, by section 4(1) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 2(1) *special purpose mining activity*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *specified Act*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *specified Act* paragraph (a): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 2(1) *specified Act* paragraph (c): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 2(1) *speculative prospector*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *territorial sea*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) *Tier 1 permit*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
