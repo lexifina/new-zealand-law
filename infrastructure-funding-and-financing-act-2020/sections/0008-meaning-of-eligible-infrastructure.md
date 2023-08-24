@@ -28,7 +28,7 @@
 
   - **(b)** environmental restoration generally
 
-  **natural hazard** has the same meaning as in section 2(1) of the Resource Management Act 1991
+  **natural hazard** has the same meaning as in section 11 of the Natural and Built Environment Act 2023
 
   **transport infrastructure** means—
 
@@ -37,3 +37,7 @@
   - **(b)** infrastructure that facilitates coastal shipping (including transport by means of harbour ferries, or ferries or barges on rivers or lakes)
 
   **water services infrastructure** means infrastructure relating to water supply, sewerage, treatment and disposal of sewage, or stormwater drainage.
+
+## History
+
+- Section 8(3) *natural hazard*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

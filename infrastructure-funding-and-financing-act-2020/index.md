@@ -190,6 +190,8 @@
 
 #### Subpart 2: Excess levy, uncollected levy, and previous contributions
 
+> Heading: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+
 
 *Excess levy at end of levy period*
 
@@ -200,7 +202,7 @@
 
 - [Section 93: Responsible SPV may assign uncollected levy to responsible levy authority](sections/0093-responsible-spv-may-assign-uncollected-levy-to-responsible-levy-author.md)
 
-*Previous development contributions and financial contributions*
+*Previous development contributions and environmental contributions*
 
 - [Section 94: Application and interpretation](sections/0094-application-and-interpretation.md)
 - [Section 95: Responsible levy authority to inform responsible SPV about previous contributions](sections/0095-responsible-levy-authority-to-inform-responsible-spv-about-previous-co.md)

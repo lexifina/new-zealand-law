@@ -68,7 +68,7 @@
 
   **local authority** has the same meaning as in section 5(1) of the Local Government Act 2002
 
-  **mana whenua** has the same meaning as in section 2(1) of the Resource Management Act 1991
+  **mana whenua** has the same meaning as in section 11 of the Natural and Built Environment Act 2023
 
   **Maori** has the same meaning as in section 4 of Te Ture Whenua Maori Act 1993
 
@@ -119,3 +119,7 @@
   - **(a)** that is signed for and on behalf of the Crown by 1 or more Ministers of the Crown and by representatives of a claimant group; and
 
   - **(b)** that is in settlement of the Treaty of Waitangi claims of the members of that group, or in express anticipation, or on account, of that settlement.
+
+## History
+
+- Section 11(2) *mana whenua*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

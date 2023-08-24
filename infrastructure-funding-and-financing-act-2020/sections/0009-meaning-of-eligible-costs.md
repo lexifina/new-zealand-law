@@ -54,7 +54,7 @@
 
   - **(a)** costs incurred in the establishment of a responsible SPV; and
 
-  - **(b)** costs incurred in relation to the acquisition and preparation of land on which eligible infrastructure is to be constructed, including the costs of purchasing or otherwise acquiring land and the costs of procuring designations under the Resource Management Act 1991; and
+  - **(b)** costs incurred in relation to the acquisition and preparation of land on which eligible infrastructure is to be constructed, including the costs of purchasing or otherwise acquiring land and the costs of procuring designations under the Natural and Built Environment Act 2023; and
 
   - **(c)** costs incurred by a responsible SPV in relation to planning and arranging for the commencement of construction work and in relation to any levy proposal; and
 
@@ -69,3 +69,7 @@
   - **(a)** the proposer of a levy that is authorised by a levy order; or
 
   - **(b)** the recommender or any other person acting on behalf of the Crown in relation to any levy proposal.
+
+## History
+
+- Section 9(6) *establishment costs* paragraph (b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
