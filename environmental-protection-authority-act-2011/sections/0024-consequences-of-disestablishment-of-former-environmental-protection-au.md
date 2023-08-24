@@ -10,7 +10,7 @@
 
   - **(d)** all directions to the former EPA in effect immediately before the commencement of this section become directions to the EPA; and
 
-  - **(e)** any delegation to the former EPA by the Minister under section 29(4) of the Resource Management Act 1991 that is in effect immediately before the commencement of this section has effect as if it were a delegation to the EPA; and
+  - **(e)** any delegation to the former EPA by the Minister under section 46(1) of the Natural and Built Environment Act 2023 that is in effect immediately before the commencement of this section has effect as if it were a delegation to the EPA; and
 
   - **(f)** anything done, or omitted to be done, or that is to be done, by, or in relation to, the former EPA is to be treated as having been done, or omitted to be done, or to be done, by, or in relation to, the EPA; and
 
@@ -24,4 +24,5 @@
 
 ## History
 
+- Section 24(1)﻿(e): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 24(2): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
