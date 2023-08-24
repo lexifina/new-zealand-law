@@ -8,7 +8,7 @@
 
   - **(b)** to the extent that those enactments are expressly amended by section 168(1),—
 
-  this Act must not be construed so as to affect or derogate in any way from the provisions of the Soil Conservation and Rivers Control Act 1941, the Forests Act 1949, the Wildlife Act 1953, the Health Act 1956, the Animal Welfare Act 1999, the Wild Animal Control Act 1977, the Reserves Act 1977, the National Parks Act 1980, the Fisheries Act 1983, the Fisheries Act 1996, the Conservation Act 1987, the Te Urewera Act 2014, the Trade in Endangered Species Act 1989, the Resource Management Act 1991, or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012.
+  this Act must not be construed so as to affect or derogate in any way from the provisions of the Soil Conservation and Rivers Control Act 1941, the Forests Act 1949, the Wildlife Act 1953, the Health Act 1956, the Animal Welfare Act 1999, the Wild Animal Control Act 1977, the Reserves Act 1977, the National Parks Act 1980, the Fisheries Act 1983, the Fisheries Act 1996, the Conservation Act 1987, the Te Urewera Act 2014, the Trade in Endangered Species Act 1989, the Natural and Built Environment Act 2023, or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012.
 
 - **(3)** This Act must not be construed so as to affect or derogate in any way from the provisions of the Customs and Excise Act 2018 and, in particular, the provisions of this Act do not affect the obligations of any person under the Customs and Excise Act 2018 in relation to goods.
 
@@ -31,6 +31,7 @@
 ## History
 
 - Section 7: replaced, on 26 November 1997, by section 4 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 7(2): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 7(2): amended, on 8 September 2018, by section 13 of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 7(2): amended, on 28 July 2014, by section 138 of the Te Urewera Act 2014 (2014 No 51).
 - Section 7(2): amended, on 28 June 2013, by section 169(2) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
