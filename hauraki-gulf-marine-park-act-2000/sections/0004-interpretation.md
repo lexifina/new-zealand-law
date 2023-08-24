@@ -92,8 +92,8 @@ In this Act, unless the context otherwise requires,—
 
 **wildlife sanctuary** has the same meaning as in the Wildlife Act 1953.
 
-> Section 4 *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+## History
 
-> Section 4 *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-
-> Section 4 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 4 *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 4 *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 4 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

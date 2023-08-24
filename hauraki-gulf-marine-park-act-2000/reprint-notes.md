@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Natural and Built Environment Act 2023 (2023 No 46): section 805(1)
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Ngāi Tai ki Tāmaki Claims Settlement Act 2018 (2018 No 18): sections 71, 72

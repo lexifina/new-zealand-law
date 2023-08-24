@@ -30,13 +30,15 @@ National Parks Act 1980
 
 Native Plants Protection Act 1934
 
+Natural and Built Environment Act 2023
+
 Queen Elizabeth the Second National Trust Act 1977
 
 Reserves Act 1977
 
-Resource Management Act 1991
-
 Soil Conservation and Rivers Control Act 1941
+
+Spatial Planning Act 2023
 
 Trade in Endangered Species Act 1989
 
@@ -45,6 +47,8 @@ Walking Access Act 2008
 Wild Animal Control Act 1977
 
 Wildlife Act 1953
+
+> Schedule 1: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 > Schedule 1: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
