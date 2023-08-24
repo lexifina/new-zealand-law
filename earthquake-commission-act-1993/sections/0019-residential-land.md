@@ -4,7 +4,7 @@ Subject to any regulations made under this Act and to Schedule 3, where a reside
 
 - **(a)** the value, at the site of the damage, of—
 
-  - **(i)** if there is a district plan operative in respect of the residential land, an area of land equal to the minimum area allowable under the district plan for land used for the same purpose that the residential land was being used at the time of the damage; or
+  - **(i)** if there is a plan under the Natural and Built Environment Act 2023 operative in respect of the residential land, an area of land equal to the minimum area allowable under that plan for land used for the same purpose that the residential land was being used at the time of the damage; or
 
   - **(ii)** an area of land of 4 000 square metres; or
 
@@ -13,3 +13,7 @@ Subject to any regulations made under this Act and to Schedule 3, where a reside
   whichever is the smallest; and
 
 - **(b)** the indemnity value of any property referred to in paragraphs (d) and (e) of the definition of the term residential land in section 2(1) that is lost or damaged.
+
+## History
+
+- Section 19(a)﻿(i): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
