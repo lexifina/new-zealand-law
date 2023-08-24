@@ -6,7 +6,7 @@
 
 - [Section 1: Short title, etc](sections/0001-short-title-etc.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 2A: Relationship to Resource Management Act 1991](sections/0002a-relationship-to-resource-management-act-1991.md)
+- [Section 2A: Relationship with Natural and Built Environment Act 2023](sections/0002a-relationship-with-natural-and-built-environment-act-2023.md)
 
 ### Part 1: Drainage districts and boards
 
