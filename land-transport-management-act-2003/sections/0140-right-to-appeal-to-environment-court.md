@@ -16,10 +16,12 @@
 
 - **(6)** The court may not direct a regional council to modify a plan in a manner that would impose an additional financial obligation on the regional council or any other person, unless the regional council or other person consents to that modification of the plan.
 
-- **(7)** Part 11 of the Resource Management Act 1991, and any regulations made under that Act that relate to that Part, apply to an appeal under this section with all necessary modifications.
+- **(7)** Schedule 13 of the Natural and Built Environment Act 2023, and any regulations made under that Act that relate to that Part, apply to an appeal under this section with all necessary modifications.
 
-- **(8)** A notice of appeal must state any matters that regulations made under the Resource Management Act 1991 require to be stated in the case of an appeal under section 120 of that Act.
+- **(8)** A notice of appeal must state any matters that regulations made under the Natural and Built Environment Act 2023 require to be stated in the case of an appeal under section 313 of that Act.
 
 ## History
 
 - Section 140: inserted, on 13 June 2013, by section 70 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 140(7): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 140(8): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

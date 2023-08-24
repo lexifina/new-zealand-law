@@ -24,7 +24,7 @@
 
 - **(5)** While the written agreement has effect, the grant of the lease—
 
-  - **(a)** is not a subdivision for the purposes of section 218 of the Resource Management Act 1991; and
+  - **(a)** is not a subdivision for the purposes of section 574 of the Natural and Built Environment Act 2023; and
 
   - **(b)** is not subject to sections 40 to 42 of the Public Works Act 1981.
 
@@ -42,4 +42,5 @@
 - Section 63(4)﻿(a): repealed, on 13 June 2013, by section 52(4) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 63(4)﻿(b): amended, on 13 June 2013, by section 52(5) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 63(5): amended, on 13 June 2013, by section 52(6) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 63(5)﻿(a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 63(8): inserted, on 13 June 2013, by section 52(7) of the Land Transport Management Amendment Act 2013 (2013 No 35).

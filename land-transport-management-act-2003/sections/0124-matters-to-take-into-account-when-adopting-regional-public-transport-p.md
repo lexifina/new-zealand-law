@@ -16,7 +16,7 @@ A regional council must, before adopting a regional public transport plan,—
 
   - **(i)** any national energy efficiency and conservation strategy; and
 
-  - **(ii)** any relevant regional policy statement, regional plan, district plan, or proposed regional plan or district plan under the Resource Management Act 1991; and
+  - **(ii)** any relevant plans in force under the Natural and Built Environment Act 2023; and
 
   - **(iii)** the public transport funding likely to be available within the region; and
 
@@ -29,3 +29,4 @@ A regional council must, before adopting a regional public transport plan,—
 ## History
 
 - Section 124: inserted, on 13 June 2013, by section 70 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 124(c)﻿(ii): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

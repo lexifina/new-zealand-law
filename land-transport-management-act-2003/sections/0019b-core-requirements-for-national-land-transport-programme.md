@@ -20,7 +20,7 @@ The Agency must, in preparing a national land transport programme,—
 
   - **(iv)** national energy efficiency and conservation strategy; and
 
-  - **(v)** relevant national policy statement and any relevant regional policy statements or plans that are for the time being in force under the Resource Management Act 1991; and
+  - **(v)** relevant national planning framework or plans in force under the Natural and Built Environment Act 2023; and
 
   - **(vi)**
 
@@ -33,5 +33,5 @@ The Agency must, in preparing a national land transport programme,—
 - Section 19B(b)﻿(i): repealed, on 13 June 2013, by section 29(4) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 19B(b)﻿(ii): repealed, on 13 June 2013, by section 29(4) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 19B(b)﻿(iii): amended, on 13 June 2013, by section 29(5) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 19B(b)﻿(v): amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 19B(b)﻿(v): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 19B(b)﻿(vi): repealed, on 13 June 2013, by section 29(4) of the Land Transport Management Amendment Act 2013 (2013 No 35).

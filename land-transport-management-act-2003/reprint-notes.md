@@ -21,6 +21,10 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Spatial Planning Act 2023 (2023 No 47): section 75
+
+Natural and Built Environment Act 2023 (2023 No 46): section 805(1)
+
 Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2): sections 17–22
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulation 95
