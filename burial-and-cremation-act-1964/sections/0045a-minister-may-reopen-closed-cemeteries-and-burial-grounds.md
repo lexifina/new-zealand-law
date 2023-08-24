@@ -6,7 +6,7 @@
 
   - **(b)** the local authority has consulted the appropriate persons or organisations; and
 
-  - **(c)** the reopening complies with the Resource Management Act 1991.
+  - **(c)** the reopening complies with the Natural and Built Environment Act 2023.
 
 - **(2)** The reopening order must specify—
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 45A: inserted, on 15 November 2000, by section 3 of the Burial and Cremation Amendment Act 2000 (2000 No 55).
+- Section 45A(1)﻿(c): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
