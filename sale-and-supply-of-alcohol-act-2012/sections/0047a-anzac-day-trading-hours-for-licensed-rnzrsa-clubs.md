@@ -10,12 +10,14 @@
 
 - **(3)** Any one-way door restriction applicable to the premises does not operate during the hours specified in subsection (2).
 
-- **(4)** An RNZRSA club’s use of land at its licensed premises during the hours specified in subsection (2) must be treated as not contravening section 9 of the Resource Management Act 1991 if—
+- **(4)** An RNZRSA club’s use of land at its licensed premises during the hours specified in subsection (2) must be treated as not contravening section 21 of the Natural and Built Environment Act 2023 if—
 
   - **(a)** this section applies to the premises; and
 
-  - **(b)** the use would comply with section 9 of the Resource Management Act 1991 if it occurred during any other permitted trading hours.
+  - **(b)** the use would comply with section 21 of the Natural and Built Environment Act 2023 if it occurred during any other permitted trading hours.
 
 ## History
 
 - Section 47A: inserted, on 14 April 2016, by section 7 of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
+- Section 47A(4): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 47A(4)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
