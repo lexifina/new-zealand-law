@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Natural and Built Environment Act 2023 (2023 No 46): section 805(1)
+
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
 Public Service Act 2020 (2020 No 40): sections 110, 135
