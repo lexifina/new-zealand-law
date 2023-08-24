@@ -40,9 +40,9 @@
 
 - **(11)** A record of title must be created under subsection (9) as soon as is reasonably practicable after the transfer date.
 
-### Application of Resource Management Act 1991
+### Application of Natural and Built Environment Act 2023
 
-- **(12)** Section 11 and Part 10 of the Resource Management Act 1991 do not apply to—
+- **(12)** Section 22 and Part 10 of the Natural and Built Environment Act 2023 do not apply to—
 
   - **(a)** the vesting of a surplus venue under this subpart; or
 
@@ -63,3 +63,8 @@
   - **(d)** releases a surety wholly or in part from any obligation; or
 
   - **(e)** invalidates or discharges any contract.
+
+## History
+
+- Section 32(12) heading: replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 32(12): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
