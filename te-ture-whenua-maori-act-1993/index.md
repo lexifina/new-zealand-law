@@ -563,7 +563,7 @@
 - [Section 298: Partition of combined areas](sections/0298-partition-of-combined-areas.md)
 - [Section 299: Registration of partition orders](sections/0299-registration-of-partition-orders.md)
 - [Section 300: Plan approved by court prerequisite to partition of Maori land](sections/0300-plan-approved-by-court-prerequisite-to-partition-of-maori-land.md)
-- [Section 301: Compliance with provisions of Resource Management Act 1991 relating to subdivisions](sections/0301-compliance-with-provisions-of-resource-management-act-1991-relating-to.md)
+- [Section 301: Compliance with provisions of Natural and Built Environment Act 2023 relating to subdivisions](sections/0301-compliance-with-provisions-of-natural-and-built-environment-act-2023-r.md)
 - [Section 302: Contributions for reserve purposes](sections/0302-contributions-for-reserve-purposes.md)
 - [Section 303: Subdivision consent and conditions of subdivision consent](sections/0303-subdivision-consent-and-conditions-of-subdivision-consent.md)
 - [Section 304: Power to impose restrictions in respect of other partitions](sections/0304-power-to-impose-restrictions-in-respect-of-other-partitions.md)

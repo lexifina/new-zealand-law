@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 98M: inserted (except for subsections (2)-(5)), on 6 February 2021, by section 22 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 98M: inserted (except for subsections (2)–(5)), on 6 February 2021, by section 22 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).

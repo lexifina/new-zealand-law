@@ -8,9 +8,9 @@
 
   - **(a)** may, if it considers it appropriate, publicly notify the application and invite submissions from the territorial authority and any other person who is likely to be affected by the application; and
 
-  - **(b)** may confirm or refuse to confirm the sale under section 152, having regard to sections 229 to 237H of the Resource Management Act 1991 and the fact that the land has previously been partitioned without a subdivision consent being obtained under that Act.
+  - **(b)** may confirm or refuse to confirm the sale under section 152, having regard to sections 609 to 619 and Schedule 11 of the Natural and Built Environment Act 2023 and the fact that the land has previously been partitioned without a subdivision consent being obtained under that Act.
 
-- **(4)** If an application involves the sale of land to persons who are not members of the same hapu, and the court decides under subsection (3) that land is required to be set apart, reserved, or vested in another person, the court must set that land apart as a Maori reservation, for the common use and benefit of the people of New Zealand, despite anything in the Resource Management Act 1991.
+- **(4)** If an application involves the sale of land to persons who are not members of the same hapu, and the court decides under subsection (3) that land is required to be set apart, reserved, or vested in another person, the court must set that land apart as a Maori reservation, for the common use and benefit of the people of New Zealand, despite anything in the Natural and Built Environment Act 2023.
 
 - **(5)** Land to which subsection (4) applies must be treated—
 
@@ -30,7 +30,9 @@
 
 - Section 304(2): amended, on 1 July 2002, by section 48(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 304(3): substituted, on 1 July 2002, by section 48(2) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 304(3)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 304(4): substituted, on 1 July 2002, by section 48(2) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 304(4): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 304(5): substituted, on 1 July 2002, by section 48(2) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 304(6): substituted, on 1 July 2002, by section 48(2) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 304(7): repealed, on 1 July 2002, by section 48(2) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).

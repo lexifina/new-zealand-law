@@ -12,7 +12,7 @@
 
 - **(6)** Notwithstanding anything in this section or in the Land Transfer Act 2017, no separate record of title shall be issued under that Act in respect of any undivided interest in any Maori freehold land.
 
-- **(6A)** Nothing in subsection (6) shall prevent the issue of a separate record of title in respect of any cross lease within the meaning of section 2 of the Resource Management Act 1991.
+- **(6A)** Nothing in subsection (6) shall prevent the issue of a separate record of title in respect of any cross lease within the meaning of section 11 of the Natural and Built Environment Act 2023.
 
 - **(7)** In the case of an aggregation order made under section 308, the Registrar-General of Land shall enter on each instrument of title affected by the order a memorial to the effect that alienation of the interests comprised in that instrument is restricted by section 148(4).
 
@@ -30,6 +30,7 @@
 - Section 123(5): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 123(6): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 123(6A): inserted, on 1 July 1994, by section 4 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 123(6A): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 123(6A): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 123(7): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 123(7A): inserted, on 24 June 1996, by section 2(2) of Te Ture Whenua Maori Amendment Act 1996 (1996 No 35).
