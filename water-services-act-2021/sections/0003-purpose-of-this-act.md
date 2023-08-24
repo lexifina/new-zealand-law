@@ -8,7 +8,7 @@
 
     - **(ii)** comply with legislative requirements (such as drinking water standards) on a consistent basis; and
 
-  - **(b)** providing a source water risk management framework that, together with the Resource Management Act 1991, regulations made under that Act, and the National Policy Statement for Freshwater Management, enables risks to source water to be properly identified, managed, and monitored; and
+  - **(b)** providing a source water risk management framework that, together with the Natural and Built Environment Act 2023, regulations made under that Act, and the relevant part of the national planning framework under that Act, enables risks to source water to be properly identified, managed, and monitored; and
 
   - **(c)** providing mechanisms that enable the regulation of drinking water to be proportionate to the scale, complexity, and risk profile of each drinking water supply.
 
@@ -19,3 +19,7 @@
   - **(b)** to provide mechanisms that build and maintain capability among drinking water suppliers and across the wider water services sector; and
 
   - **(c)** to establish a framework for the continuous and progressive improvement of the quality of water services in New Zealand.
+
+## History
+
+- Section 3(1)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

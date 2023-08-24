@@ -119,7 +119,7 @@
 - [Section 62: Special powers of Taumata Arowai during drinking water emergency](sections/0062-special-powers-of-taumata-arowai-during-drinking-water-emergency.md)
 - [Section 63: Exemption during drinking water emergency](sections/0063-exemption-during-drinking-water-emergency.md)
 - [Section 64: Compensation for property requisitioned or destroyed](sections/0064-compensation-for-property-requisitioned-or-destroyed.md)
-- [Section 65: Actions taken under emergency powers may be exempted from requirements of Part 3 of Resource Management Act 1991](sections/0065-actions-taken-under-emergency-powers-may-be-exempted-from-requirements.md)
+- [Section 65: Actions taken under emergency powers may be exempted from requirements of Part 2 of Natural and Built Environment Act 2023](sections/0065-actions-taken-under-emergency-powers-may-be-exempted-from-requirements.md)
 - [Section 66: Regulations relating to emergency situations](sections/0066-regulations-relating-to-emergency-situations.md)
 - [Section 67: Effect of exemption](sections/0067-effect-of-exemption.md)
 
