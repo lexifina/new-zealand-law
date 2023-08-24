@@ -12,7 +12,7 @@
 
     - **(ii)** would be likely unreasonably to prejudice the commercial position of the person who supplied or who is the subject of the information; or
 
-  - **(ba)** in the case only of an application for a resource consent, or water conservation order, or a requirement for a designation or heritage order, under the Resource Management Act 1991, to avoid serious offence to tikanga Maori, or to avoid the disclosure of the location of waahi tapu; or
+  - **(ba)** in the case only of an application for a resource consent, or water conservation order, or a requirement for a designation or heritage protection order, under the Natural and Built Environment Act 2023, to avoid serious offence to tikanga Maori, or to avoid the disclosure of the location of waahi tapu; or
 
   - **(c)** protect information which is subject to an obligation of confidence or which any person has been or could be compelled to provide under the authority of any enactment, where the making available of the information—
 
@@ -41,4 +41,5 @@
 ## History
 
 - Section 7(2)﻿(ba): inserted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 7(2)﻿(ba): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 7(2)﻿(f)﻿(i): amended, on 27 July 2023, by section 12 of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
