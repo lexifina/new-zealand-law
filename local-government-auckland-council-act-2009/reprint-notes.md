@@ -21,6 +21,10 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Spatial Planning Act 2023 (2023 No 47): section 75
+
+Natural and Built Environment Act 2023 (2023 No 46): section 805(1)
+
 Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17): section 29
 
 Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): section 175(1)

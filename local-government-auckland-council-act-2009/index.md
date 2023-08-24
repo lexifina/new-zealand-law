@@ -213,10 +213,10 @@
 
 ### Part 6: Spatial planning for Auckland
 
-> Part 6: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+> Part 6: repealed, on 24 August 2023, by section 75 of the Spatial Planning Act 2023 (2023 No 47).
 
-- [Section 79: Spatial plan for Auckland](sections/0079-spatial-plan-for-auckland.md)
-- [Section 80: Development, adoption, and implementation of spatial plan](sections/0080-development-adoption-and-implementation-of-spatial-plan.md)
+- [Section 79: Spatial plan for Auckland](sections/0079-spatial-plan-for-auckland.md) *(repealed)*
+- [Section 80: Development, adoption, and implementation of spatial plan](sections/0080-development-adoption-and-implementation-of-spatial-plan.md) *(repealed)*
 
 ### Part 7: Board promoting issues of significance for mana whenua groups and mataawaka of Tamaki Makaurau
 
@@ -308,6 +308,6 @@
 
 ### Schedules
 
-- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions.md)
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Matters to be addressed by Local Government Commission when making determination in relation to southern boundary of Auckland](schedules/0001-matters-to-be-addressed-by-local-government-commission-when-making-det/index.md)
 - [Schedule 2: Provisions relating to board promoting issues of significance for mana whenua groups and mataawaka of Tamaki Makaurau](schedules/0002-provisions-relating-to-board-promoting-issues-of-significance-for-mana/index.md)

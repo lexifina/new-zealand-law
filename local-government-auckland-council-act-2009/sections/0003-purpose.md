@@ -10,7 +10,7 @@ The purpose of this Act is—
 
 - **(d)** to establish arrangements for the management of transport and water supply and wastewater services for Auckland; and
 
-- **(e)** to require the Auckland Council to adopt a spatial plan for Auckland; and
+- **(e)**
 
 - **(f)** to establish arrangements to promote issues of significance for mana whenua groups and mataawaka for Tamaki Makaurau; and
 
@@ -19,3 +19,4 @@ The purpose of this Act is—
 ## History
 
 - Section 3: substituted, on 15 June 2010, by section 6 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 3(e): repealed, on 24 August 2023, by section 75 of the Spatial Planning Act 2023 (2023 No 47).
