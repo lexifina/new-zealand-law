@@ -62,6 +62,8 @@ Maritime Transport Act 1994
 
 National Parks Act 1980
 
+Natural and Built Environment Act 2023
+
 Public Works Act 1981
 
 Radiation Safety Act 2016
@@ -127,6 +129,8 @@ Wildlife Act 1953
 > Schedule Mining Act 1971: repealed, on 1 October 1991, by section 121 of the Crown Minerals Act 1991 (1991 No 70).
 
 > Schedule National Roads Act 1953: repealed, on 1 October 1989, by section 116(4) of the Transit New Zealand Act 1989 (1989 No 75).
+
+> Schedule Natural and Built Environment Act 2023: inserted, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 > Schedule Noise Control Act 1982: repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 

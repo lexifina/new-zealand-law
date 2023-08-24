@@ -10,7 +10,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** any regulation, rule, Order in Council, Proclamation, notice, or bylaw in force under any of those Acts:
 
-- **(c)** any operative regional plan or district plan or proposed plan under the Resource Management Act 1991—
+- **(c)** any plan or proposed plan under the Natural and Built Environment Act 2023
 
 and which it is necessary to obtain before the lawful commencement of any undertaking or activity which may affect the environment
 
@@ -64,7 +64,7 @@ and which it is necessary to obtain before the lawful commencement of any undert
 
 ## History
 
-- Section 2 *consent* paragraph (c): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 2 *consent* paragraph (c): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 2 *contaminant*: substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 2 *environment* paragraph (a): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 2 *environment* paragraph (c): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
