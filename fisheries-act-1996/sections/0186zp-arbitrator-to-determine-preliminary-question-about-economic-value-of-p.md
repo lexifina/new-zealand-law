@@ -10,7 +10,7 @@
 
 - **(3)** The arbitrator must determine the question on the basis of data and analysis provided by—
 
-  - **(a)** the holder of the coastal permit; and
+  - **(a)** the holder of the coastal permit or the negotiator, as the case may be; and
 
   - **(b)** the quota owners concerned.
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 186ZP: inserted, on 1 October 2011, by section 24 of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZP(3)﻿(a): amended, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).

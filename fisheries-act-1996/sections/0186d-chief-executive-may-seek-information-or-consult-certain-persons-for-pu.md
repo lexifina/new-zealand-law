@@ -1,6 +1,6 @@
 # Section 186D: Chief executive may seek information or consult certain persons for purposes of making aquaculture decision
 
-- **(1)** After receiving a copy of an application for a coastal permit forwarded by a regional council to the chief executive under section 107F of the Resource Management Act 1991, the chief executive may, for the purpose of making an aquaculture decision that may be requested under that Act seek information relevant to the application from—
+- **(1)** After receiving a copy of an application for a coastal permit forwarded by a regional council to the chief executive under section 293 of the Natural and Built Environment Act 2023, the chief executive may, for the purpose of making an aquaculture decision that may be requested under that Act seek information relevant to the application from—
 
   - **(a)** the applicant for or the holder of the coastal permit:
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 186D: substituted, on 1 October 2011, by section 8 of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186D(1): amended, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).

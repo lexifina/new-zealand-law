@@ -21,6 +21,10 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Spatial Planning Act 2023 (2023 No 47): section 75
+
+Natural and Built Environment Act 2023 (2023 No 46): section 805(2)
+
 Fisheries Amendment Act 2022
 
 Maritime Powers Act 2022 (2022 No 23): section 54

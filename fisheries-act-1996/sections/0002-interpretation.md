@@ -16,7 +16,7 @@
 
   **approved service delivery organisation** means a person declared to be an approved service delivery organisation, and to whom any specified functions, duties, or powers of the chief executive have been transferred, under section 296B
 
-  **aquaculture activities** has the same meaning as in the Resource Management Act 1991
+  **aquaculture activities** has the same meaning as in the Natural and Built Environment Act 2023
 
   **aquaculture decision** has the meaning given to it by section 186C
 
@@ -50,7 +50,7 @@
 
   **chief executive** means, subject to section 296C and any other enactment, the chief executive for the time being of the Ministry, which chief executive has, with the authority of the Prime Minister, assumed responsibility for this Act
 
-  **coastal marine area** and **coastal permit** have the meanings given to those terms by section 2(1) of the Resource Management Act 1991
+  **coastal marine area** and **coastal permit** have the meanings given to those terms by section 11 of the Natural and Built Environment Act 2023
 
   **commercial fisher**—
 
@@ -342,6 +342,8 @@
 
   **multi-species stock** means a quota management stock that consists of 2 or more species
 
+  **NBEA plan** means a plan for a region under the Natural and Built Environment Act 2023
+
   **Nelson-Marlborough dredge oyster** means any mollusc of the species *Tiostrea chilensis lutaria* found in the Nelson-Marlborough dredge oyster fishery
 
   **Nelson-Marlborough dredge oyster fishery** means those New Zealand fisheries waters defined as OYS7 in Schedule 1
@@ -458,7 +460,7 @@
 
   - **(b)** includes a unitary authority within the meaning of that Act
 
-  **regional plan** has the meaning given to it by section 2(1) of the Resource Management Act 1991
+  **regional planning committee** has the meaning set out in section 11 of the Natural and Built Environment Act 2023
 
   **registered fish carrier** means any fish carrier registered under section 105
 
@@ -633,12 +635,14 @@
 - Section 2(1) *appointed day*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 2(1) *approved service delivery organisation*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *aquaculture activities*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 2(1) *aquaculture activities*: amended, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 2(1) *aquaculture decision*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 2(1) *aquaculture management area*: repealed, on 1 October 2011, by section 4(1) of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 2(1) *asset-holding company*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 2(1) *authorised stock*: repealed, on 1 October 2004, by section 3(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) *beach cast seaweed*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *chief executive*: amended, on 9 September 1999, by section 2(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *coastal marine area* and *coastal permit*: amended, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 2(1) *commercial fisher*: substituted, on 1 October 2004, by section 3(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) *conservation services*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *court*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
@@ -688,6 +692,7 @@
 - Section 2(1) *long-term viability*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *mandated iwi organisation*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 2(1) *multi-species stock*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *NBEA plan*: inserted, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 2(1) *New Zealand national*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 2(1) *ordinarily resident in New Zealand*: substituted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(1) *outputs*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -701,6 +706,8 @@
 - Section 2(1) *publicly notify*: amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *quota weight equivalent*: amended, on 1 April 1998, by section 3(2) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1) *regional council*: inserted, on 1 October 2011, by section 4(2) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 2(1) *regional plan*: repealed, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 2(1) *regional planning committee*: inserted, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 2(1) *Registrar*: repealed, on 9 September 1999, by section 2(6) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *relevant Ministers*: inserted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(1) *reservation*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).

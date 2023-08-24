@@ -6,7 +6,7 @@
 
   - **(a)** the chief executive is not satisfied that—
 
-    - **(i)** the applicant has a resource consent or certificate of compliance under the Resource Management Act 1991 to use the space concerned for aquaculture activities; or
+    - **(i)** the applicant has a resource consent or certificate of compliance under the Natural and Built Environment Act 2023 to use the space concerned for aquaculture activities; or
 
     - **(ii)** the applicant has the consent of a person who has a resource consent or certificate of compliance under the Resource Management Act 1991 to use the space concerned for aquaculture activities; or
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section 186S: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186S(2)﻿(a)﻿(i): amended, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).

@@ -1,12 +1,12 @@
 # Section 186ZL: Memorials
 
-- **(1)** Subsection (2) applies if the chief executive makes a reservation in relation to commercial fishing for stocks subject to the quota management system under section 186E or section 38 of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004.
+- **(1)** Subsection (2) applies if the chief executive makes a reservation in relation to commercial fishing for stocks subject to the quota management system under section 186E or 186JB or section 38 of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004.
 
-- **(2)** The chief executive must ensure that a memorial is recorded in the appropriate register against all quota for the stocks specified in a notice given by the chief executive under section 186H or section 41 of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 in relation to the reservation on the date of the notification under section 186H(2)﻿(a).
+- **(2)** The chief executive must ensure that a memorial is recorded in the appropriate register against all quota for the stocks specified in a notice given by the chief executive under section 186H or 186JF or section 41 of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 in relation to the reservation on the date of the notification under section 186H(2)﻿(a).
 
 - **(3)** A memorial must be to the effect that—
 
-  - **(a)** the chief executive has made a reservation in relation to commercial fishing for stocks subject to the quota management system under section 186E or section 38 of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004; and
+  - **(a)** the chief executive has made a reservation in relation to commercial fishing for stocks subject to the quota management system under section 186E or 186JB or section 38 of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004; and
 
   - **(b)** as a result, an aquaculture agreement, or compensation declaration, can be registered under this Part; and
 
@@ -20,7 +20,10 @@
 
 - Section 186ZL: substituted, on 28 September 2008, by section 8 of the Fisheries Amendment Act (No 2) 2008 (2008 No 93).
 - Section 186ZL(1): substituted, on 1 October 2011, by section 23(1) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZL(1): amended, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186ZL(2): amended, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 186ZL(2): amended, on 1 October 2011, by section 23(2) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZL(3): amended, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 186ZL(3)﻿(a): amended, on 1 October 2011, by section 23(3) of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 186ZL(3)﻿(b): amended, on 1 October 2011, by section 23(4) of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 186ZL(3)﻿(c): amended, on 1 October 2011, by section 23(5) of the Fisheries Amendment Act 2011 (2011 No 68).

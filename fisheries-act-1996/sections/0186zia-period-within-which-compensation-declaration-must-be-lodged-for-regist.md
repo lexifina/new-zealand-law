@@ -4,7 +4,11 @@
 
   - **(a)** on the approved form and be accompanied by the prescribed fees; and
 
-  - **(b)** within 6 months after the date of the notification of the reservation under section 186H(2)﻿(a) in relation to the coastal permit concerned.
+  - **(b)** within 6 months after the date of the notification of—
+
+    - **(i)** the reservation under section 186H(2)﻿(a) in relation to the coastal permit concerned; or
+
+    - **(ii)** the reservation under section 186JF(2)﻿(a) in relation to an aquaculture area.
 
 - **(2)** However, the chief executive may give a person a further 3 months to lodge a compensation declaration if the chief executive is satisfied that—
 
@@ -24,8 +28,10 @@
 
   - **(b)** the period beginning on the day on which arbitration proceedings are commenced and ending on the day on which the arbitrator makes a determination under section 186ZP(5) or, if the arbitrator does not make a determination under that provision, the day on which the arbitrator makes a determination or decision under section 186ZP(6)﻿(a) or (b); and
 
-  - **(c)** the period beginning with the day on which proceedings are brought seeking judicial review of the chief executive's aquaculture decision and ending on the day on which the proceedings are finally disposed of.
+  - **(c)** the period beginning with the day on which proceedings are brought seeking judicial review of the chief executive's aquaculture decision or aquaculture area decision and ending on the day on which the proceedings are finally disposed of.
 
 ## History
 
 - Section 186ZIA: inserted, on 1 October 2011, by section 20 of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZIA(1)﻿(b): replaced, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186ZIA(4)﻿(c): amended, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).

@@ -13,7 +13,7 @@
 - [Section 3A: Meaning of associated person in relation to issue of fishing permits](sections/0003a-meaning-of-associated-person-in-relation-to-issue-of-fishing-permits.md) *(repealed)*
 - [Section 4: Meaning of terms overseas person, ordinarily resident in New Zealand, and nominee](sections/0004-meaning-of-terms-overseas-person-ordinarily-resident-in-new-zealand-an.md) *(repealed)*
 - [Section 5: Application of international obligations and Treaty of Waitangi (Fisheries Claims) Settlement Act 1992](sections/0005-application-of-international-obligations-and-treaty-of-waitangi-fisher.md)
-- [Section 6: Application of Resource Management Act 1991](sections/0006-application-of-resource-management-act-1991.md)
+- [Section 6: Application of Natural and Built Environment Act 2023](sections/0006-application-of-natural-and-built-environment-act-2023.md)
 - [Section 6A: Transitional, savings, and related provisions](sections/0006a-transitional-savings-and-related-provisions.md)
 - [Section 7: Act to bind the Crown](sections/0007-act-to-bind-the-crown.md)
 
@@ -498,10 +498,25 @@
 - [Section 186F: Order in which requests for aquaculture decisions to be processed](sections/0186f-order-in-which-requests-for-aquaculture-decisions-to-be-processed.md)
 - [Section 186G: Provision of fisheries information relating to stock](sections/0186g-provision-of-fisheries-information-relating-to-stock.md)
 - [Section 186GA: Aquaculture decisions must not be made in relation to certain areas](sections/0186ga-aquaculture-decisions-must-not-be-made-in-relation-to-certain-areas.md)
+- [Section 186GAA: Aquaculture decisions must not be made in relation to certain areas](sections/0186gaa-aquaculture-decisions-must-not-be-made-in-relation-to-certain-areas.md)
 - [Section 186GB: Matters to be considered before aquaculture decision made](sections/0186gb-matters-to-be-considered-before-aquaculture-decision-made.md)
 - [Section 186H: Requirements for aquaculture decision](sections/0186h-requirements-for-aquaculture-decision.md)
 - [Section 186I: Appeal against aquaculture decision](sections/0186i-appeal-against-aquaculture-decision.md) *(repealed)*
 - [Section 186J: Judicial review of aquaculture decision](sections/0186j-judicial-review-of-aquaculture-decision.md)
+
+#### Subpart 1A: Aquaculture area decisions
+
+> Subpart 1A: inserted, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+- [Section 186JA: Chief executive may seek information or consult certain persons for purposes of making aquaculture area decision](sections/0186ja-chief-executive-may-seek-information-or-consult-certain-persons-for-pu.md)
+- [Section 186JB: Chief executive to make aquaculture area decision](sections/0186jb-chief-executive-to-make-aquaculture-area-decision.md)
+- [Section 186JC: Order in which requests for aquaculture area decisions to be processed](sections/0186jc-order-in-which-requests-for-aquaculture-area-decisions-to-be-processed.md)
+- [Section 186JD: Provision of fisheries information relating to stock](sections/0186jd-provision-of-fisheries-information-relating-to-stock.md)
+- [Section 186JE: Matters to be considered before aquaculture area decision made](sections/0186je-matters-to-be-considered-before-aquaculture-area-decision-made.md)
+- [Section 186JF: Requirements for aquaculture area decision](sections/0186jf-requirements-for-aquaculture-area-decision.md)
+- [Section 186JG: Judicial review of aquaculture area decision](sections/0186jg-judicial-review-of-aquaculture-area-decision.md)
+- [Section 186JH: Expiry of aquaculture area decision](sections/0186jh-expiry-of-aquaculture-area-decision.md)
+- [Section 186JI: Extension of duration of aquaculture area decision](sections/0186ji-extension-of-duration-of-aquaculture-area-decision.md)
 
 #### Subpart 2: Fish farmers
 
@@ -549,6 +564,7 @@
 
 - [Section 186ZD: Interpretation](sections/0186zd-interpretation.md)
 - [Section 186ZE: Registers of aquaculture agreements, pre-request aquaculture agreements, and compensation declarations](sections/0186ze-registers-of-aquaculture-agreements-pre-request-aquaculture-agreements.md)
+- [Section 186ZEA: Negotiator in respect of aquaculture area decisions](sections/0186zea-negotiator-in-respect-of-aquaculture-area-decisions.md)
 - [Section 186ZF: Quota owners whose consent is necessary for aquaculture agreement](sections/0186zf-quota-owners-whose-consent-is-necessary-for-aquaculture-agreement.md)
 - [Section 186ZG: High Court may consent to aquaculture agreement on behalf of non-consenting persons](sections/0186zg-high-court-may-consent-to-aquaculture-agreement-on-behalf-of-non-conse.md)
 - [Section 186ZH: Lodging aquaculture agreements with chief executive for registration](sections/0186zh-lodging-aquaculture-agreements-with-chief-executive-for-registration.md)
@@ -566,6 +582,7 @@
 *Compensation*
 
 - [Section 186ZN: Compensation to be provided by coastal permit holder to affected quota owners if aquaculture agreement not lodged](sections/0186zn-compensation-to-be-provided-by-coastal-permit-holder-to-affected-quota.md)
+- [Section 186ZNA: Compensation to be provided by negotiator if aquaculture agreement not lodged in respect of aquaculture area](sections/0186zna-compensation-to-be-provided-by-negotiator-if-aquaculture-agreement-not.md)
 - [Section 186ZO: Submission to arbitration](sections/0186zo-submission-to-arbitration.md)
 - [Section 186ZP: Arbitrator to determine preliminary question about economic value of proposed aquaculture activities](sections/0186zp-arbitrator-to-determine-preliminary-question-about-economic-value-of-p.md)
 - [Section 186ZQ: Determination of compensation](sections/0186zq-determination-of-compensation.md)

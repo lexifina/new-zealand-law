@@ -1,6 +1,6 @@
-# Section 6: Application of Resource Management Act 1991
+# Section 6: Application of Natural and Built Environment Act 2023
 
-- **(1)** No provision in any regional plan or coastal permit is enforceable to the extent that it provides for—
+- **(1)** No provision in any natural and built environment plan or coastal permit is enforceable to the extent that it provides for—
 
   - **(a)** the allocation to 1 or more fishing sectors in preference to any other fishing sector of access to any fisheries resources in the coastal marine area; or
 
@@ -8,7 +8,7 @@
 
 - **(2)** Subsection (1) does not—
 
-  - **(a)** prevent a regional council from taking into account the effects of aquaculture activities on fishing or fisheries resources when carrying out its functions under section 30(1)﻿(d) of the Resource Management Act 1991; or
+  - **(a)** prevent a regional council from taking into account the effects of aquaculture activities on fishing or fisheries resources when carrying out its functions under section 50(b) of the Natural and Built Environment Act 2023; or
 
   - **(b)** prevent any coastal permit authorising aquaculture activities from being granted.
 
@@ -26,13 +26,16 @@
 
   - **(e)** other fishers authorised under this Act to take fish, aquatic life, or seaweed
 
-  **occupy** has the same meaning as in section 2(1) of the Resource Management Act 1991.
+  **occupy** has the same meaning as in section 11 of the Natural and Built Environment Act 2023.
 
 - **(4)**
 
 ## History
 
+- Section 6 heading: amended, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 6(1): amended, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 6(2): substituted, on 1 October 2011, by section 5(1) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 6(2)﻿(a): amended, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 6(3) *fishing sector* paragraph (d): repealed, on 1 October 2011, by section 5(2) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 6(3) *occupy*: amended, on 1 January 2005, by section 5(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 6(3) *occupy*: amended, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 6(4): repealed, on 1 January 2005, by section 5(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
