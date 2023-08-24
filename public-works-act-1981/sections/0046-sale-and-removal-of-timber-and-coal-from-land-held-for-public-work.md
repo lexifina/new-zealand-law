@@ -4,8 +4,9 @@
 
 - **(2)** Nothing in subsection (1) shall limit the liability of the Crown for any damage that may be caused by reason of the removal of any such timber or coal.
 
-- **(3)** Nothing in this section shall derogate from the provisions of the Resource Management Act 1991.
+- **(3)** Nothing in this section shall derogate from the provisions of the Natural and Built Environment Act 2023.
 
 ## History
 
 - Section 46(3): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 46(3): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

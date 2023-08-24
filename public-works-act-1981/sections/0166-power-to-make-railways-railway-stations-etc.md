@@ -10,11 +10,11 @@ Subject to the restrictions specified in this Part, the Minister may do the foll
 
 - **(d)** make the railway on, across, over, or under any road, motorway, access way, service lane, railway, or tramway along the defined middle line; and alter the level of any road, access way, motorway, service lane, railway, or tramway for that purpose:
 
-- **(e)** subject to compliance with the Resource Management Act 1991, make the railway across any arm of the sea or any river, stream, lake, or water (whether navigable or not) by means of a bridge, causeway, or tunnel:
+- **(e)** subject to compliance with the Natural and Built Environment Act 2023, make the railway across any arm of the sea or any river, stream, lake, or water (whether navigable or not) by means of a bridge, causeway, or tunnel:
 
-- **(f)** subject to compliance with the Resource Management Act 1991, alter the course or the level of any river that is not navigable, or of any stream, watercourse, ditch, or drain:
+- **(f)** subject to compliance with the Natural and Built Environment Act 2023, alter the course or the level of any river that is not navigable, or of any stream, watercourse, ditch, or drain:
 
-- **(g)** subject to compliance with the Resource Management Act 1991, make drains or conduits on or under any land adjacent to the railway for the purpose of carrying water off the railway, and at all times maintain them in good repair:
+- **(g)** subject to compliance with the Natural and Built Environment Act 2023, make drains or conduits on or under any land adjacent to the railway for the purpose of carrying water off the railway, and at all times maintain them in good repair:
 
 - **(h)** remove or alter any drain or sewer or any pipes, wire, cable, or duct, together with any associated equipment, belonging to any person within or beyond the defined limits of the railway:
 
@@ -28,7 +28,10 @@ Subject to the restrictions specified in this Part, the Minister may do the foll
 
 ## History
 
+- Section 166(e): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 166(e): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 166(f): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 166(f): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 166(g): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 166(g): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 166(ia): inserted, on 31 March 1987, by section 12 of the Public Works Amendment Act (No 2) 1987 (1987 No 67).

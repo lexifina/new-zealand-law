@@ -4,7 +4,7 @@
 
   - **(a)** the date on which notification was given under section 18(1)﻿(a); or
 
-  - **(b)** the date on which a requirement was notified under section 167 of the Resource Management Act 1991,—
+  - **(b)** the date on which a requirement was notified under section 515 of the Natural and Built Environment Act 2023,—
 
   as the case may be.
 
@@ -37,13 +37,14 @@
 
 - **(8)** Any person whose application is declined under subsection (7) may, within 15 working days after the receipt by him of the notice declining the application, appeal to the Environment Court against the declining of his application.
 
-- **(9)** Every such appeal shall be made and determined by the Environment Court in the manner prescribed by the Resource Management Act 1991 and any regulations made under that Act.
+- **(9)** Every such appeal shall be made and determined by the Environment Court in the manner prescribed by the Natural and Built Environment Act 2023 and any regulations made under that Act.
 
 - **(10)** The decision of the Environment Court on any such appeal shall be final and binding.
 
 ## History
 
 - Section 71(1): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 71(1)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 71(2): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 71(5)﻿(b): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 71(6): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
@@ -52,5 +53,6 @@
 - Section 71(7): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 71(8): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 71(9): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 71(9): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 71(9): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 71(10): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).

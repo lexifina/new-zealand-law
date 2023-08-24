@@ -60,7 +60,7 @@
 
 - **(19)** Notwithstanding anything to the contrary in this Act, any land taken, acquired, or used for any undertaking in respect of which an agreement has been made under this section may be transferred or leased to any party to the agreement, or sold or otherwise disposed of, and the proceeds thereof shared or distributed, in accordance with the provisions of the agreement.
 
-- **(20)** For the purposes of any agreement under this section, any party to the agreement which is a requiring authority within the meaning of the Resource Management Act 1991, in his or its own name or on behalf of all parties, may make any requirement under Part 8 of the Resource Management Act 1991, and make an application under any statutory provision for consent, authorisation, permission, a licence, a permit, a right, or any other type of approval.
+- **(20)** For the purposes of any agreement under this section, any party to the agreement which is a requiring authority within the meaning of the Natural and Built Environment Act 2023, in their or its own name or on behalf of all parties, may make any requirement under subpart 1 of Part 9 of that Act, and make an application under any statutory provision for consent, authorisation, permission, a licence, a permit, a right, or any other type of approval.
 
 ## History
 
@@ -79,4 +79,5 @@
 - Section 224(18): substituted, on 1 April 1988, by section 70(5) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 224(18): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 224(18): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 224(20): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 224(20): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

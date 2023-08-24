@@ -34,7 +34,7 @@
 
 - **(7)** If it appears to the court that the taking proposed is unreasonable or unnecessary, the court may order that natural material from the land in question shall not be taken, or shall not be taken in the manner proposed; or the court may order that natural material be taken from such land in such manner and to such extent only and subject to such limitations and restrictions as the court thinks fit; and all persons concerned shall be bound by any such order.
 
-- **(8)** Nothing in this section shall derogate from the provisions of Part 3 of the Resource Management Act 1991.
+- **(8)** Nothing in this section shall derogate from the provisions of Part 2 of the Natural and Built Environment Act 2023.
 
 ## History
 
@@ -43,3 +43,4 @@
 - Section 27(5): amended, on 1 April 1988, by section 9(2) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 27(5)﻿(g): substituted, on 1 April 1988, by section 9(3) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 27(8): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 27(8): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

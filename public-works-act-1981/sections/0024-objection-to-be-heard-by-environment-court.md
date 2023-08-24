@@ -20,7 +20,7 @@
 
 - **(6A)** The Environment Court may, whether or not the parties consent,—
 
-  - **(a)** accept evidence that was presented at a hearing described in section 39(1) of the Resource Management Act 1991, or at a related inquiry or appeal heard by the court; and
+  - **(a)** accept evidence that was presented at a hearing described in clause 78 of Schedule 6 of the Natural and Built Environment Act 2023, or at a related inquiry or appeal heard by the court; and
 
   - **(b)** direct how evidence is to be given to the court.
 
@@ -50,7 +50,7 @@
 
 - **(13)** The Environment Court may award such costs as it considers just either in favour of or against the objector, the Crown, or the local authority.
 
-- **(14)** Subject to sections 299 and 308 of the Resource Management Act 1991, no appeal shall lie from any report or recommendation of the Environment Court under this section.
+- **(14)** Subject to clauses 79 to 88 of Schedule 13 of the Natural and Built Environment Act 2023, no appeal shall lie from any report or recommendation of the Environment Court under this section.
 
 ## History
 
@@ -62,6 +62,7 @@
 - Section 24(5): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(6): amended, on 1 April 1988, by section 8 of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 24(6A): inserted, on 19 April 2017, by section 192 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 24(6A)﻿(a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 24(7): substituted, on 31 March 1987, by section 8(1) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 24(7): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(7)﻿(c): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
@@ -77,5 +78,6 @@
 - Section 24(12): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(13): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(14): substituted, on 16 December 1983, by section 38(1) of the Town and Country Planning Amendment Act 1983 (1983 No 149).
+- Section 24(14): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 24(14): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(14): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
