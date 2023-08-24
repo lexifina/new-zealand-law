@@ -6,7 +6,7 @@
 
   - **(a)** may continue to use, in relation to himself or herself, the words Senior Counsel and the abbreviation SC; or
 
-  - **(b)** may instead use, in relation to himself or herself, the words Queen's Counsel and the abbreviation QC.
+  - **(b)** may instead use, in relation to himself or herself, the words King’s Counsel and the abbreviation KC.
 
 - **(3)** The precedence to which the person is entitled is not affected by sections 118 to 119C (as substituted by section 6 of the Lawyers and Conveyancers Amendment Act 2012).
 
@@ -26,7 +26,7 @@
 
   - **(b)** any regulations made under section 119(1)﻿(c) and (e) to (g) (as so substituted).
 
-- **(6)** Subsections (3), (4), and (5) apply to the person whether or not after 2 December 2012 and under subsection (2) he or she uses, in relation to himself or herself, the words Queen's Counsel and the abbreviation QC.
+- **(6)** Subsections (3), (4), and (5) apply to the person whether or not after 2 December 2012 and under subsection (2) he or she uses, in relation to himself or herself, the words King’s Counsel and the abbreviation KC.
 
 ## History
 

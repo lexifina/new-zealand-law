@@ -1,6 +1,6 @@
 # Section 118B: Restrictions on practice of specified category of lawyers who hold rank
 
-- **(1)** A person who holds the rank of Queen's Counsel, and who when appointed to that rank was in the category in section 118A(1),—
+- **(1)** A person who holds the rank of King’s Counsel, and who when appointed to that rank was in the category in section 118A(1),—
 
   - **(a)** must not practise, or in the course of his or her practice provide regulated services, as a barrister and solicitor, or in partnership with any other lawyer; and
 
@@ -12,7 +12,7 @@
 
 - **(2)** Subsection (1) is subject to sections 118C(5) and 118D(4), but overrides other provisions of this Act.
 
-- **(3)** A person who is subject to, and who contravenes, subsection (1) must be treated as having surrendered at the time of the contravention the rank of Queen's Counsel.
+- **(3)** A person who is subject to, and who contravenes, subsection (1) must be treated as having surrendered at the time of the contravention the rank of King’s Counsel.
 
 ## History
 

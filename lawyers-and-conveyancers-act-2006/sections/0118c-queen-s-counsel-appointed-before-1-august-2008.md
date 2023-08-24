@@ -6,7 +6,7 @@
 
   - **(a)** may continue to use, in relation to himself or herself, those words and that abbreviation; or
 
-  - **(b)** may use instead, in relation to himself or herself, the words Queen's Counsel and the abbreviation QC.
+  - **(b)** may use instead, in relation to himself or herself, the words King’s Counsel and the abbreviation KC.
 
 - **(3)** The precedence to which the person is entitled is not affected by sections 118 to 119C (as substituted by section 6 of the Lawyers and Conveyancers Amendment Act 2012).
 
