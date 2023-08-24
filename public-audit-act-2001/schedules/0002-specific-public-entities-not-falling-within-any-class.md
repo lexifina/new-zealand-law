@@ -44,6 +44,8 @@ Montfort Trimble Foundation
 
 Museum of Transport and Technology
 
+National Māori Entity
+
 New Zealand Council for Educational Research
 
 New Zealand Defence Force
@@ -137,6 +139,8 @@ Workforce development councils established under section 363 of the Education an
 > Schedule 2 Maori Trustee: repealed, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 
 > Schedule 2 Montfort Trimble Foundation: inserted, on 11 December 2003, by section 26 of the Masterton District Council (Montfort Trimble Foundation) Act 2003 (2003 No 5 (L)).
+
+> Schedule 2 National Māori Entity: inserted, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 > Schedule 2 New Zealand Historic Places Trust: repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
