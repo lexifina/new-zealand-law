@@ -1,7 +1,7 @@
 # Section 13: Activity permitted as of right
 
-For the purposes of section 375(1)﻿(a)﻿(iii) of the Resource Management Act 1991 and for the avoidance of doubt, where any irrigation scheme is sold or otherwise disposed of under this Part, any use for irrigation purposes of the land upon which the irrigation scheme is situated shall be deemed to be a permitted activity within the meaning of that Act, and section 375 of that Act shall apply accordingly.
+To avoid doubt, if any irrigation scheme is sold or otherwise disposed of under this Part, any use for irrigation purposes of the land upon which the irrigation scheme is situated is deemed to be a permitted activity within the meaning of the Natural and Built Environment Act 2023.
 
 ## History
 
-- Section 13: substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 13: replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
