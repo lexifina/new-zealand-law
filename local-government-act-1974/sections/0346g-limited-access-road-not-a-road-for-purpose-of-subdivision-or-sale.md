@@ -8,16 +8,18 @@
 
   - **(b)** any condition subject to which any such notice is issued—
 
-  may object in writing to the Environment Court within 1 month after being notified of that refusal or condition, or within such further time as the Environment Court may allow, and the objection shall be made and determined by the Environment Court in the manner prescribed by the Resource Management Act 1991 and the regulations under that Act.
+  may object in writing to the Environment Court within 1 month after being notified of that refusal or condition, or within such further time as the Environment Court may allow, and the objection shall be made and determined by the Environment Court in the manner prescribed by the Natural and Built Environment Act 2023 and the regulations under that Act.
 
-- **(3)** Subject to section 299 of the Resource Management Act 1991, the decision of the Environment Court on any such objection shall be final.
+- **(3)** Subject to clause 79 of Schedule 13 of the Natural and Built Environment Act 2023, the decision of the Environment Court on any such objection shall be final.
 
 ## History
 
 - Section 346G: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
 - Section 346G(1): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 346G(2): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 346G(2): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 346G(2): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 346G(2)﻿(a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 346G(3): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 346G(3): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 346G(3): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

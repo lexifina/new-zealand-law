@@ -22,11 +22,11 @@
 
 - **(3)** Any person may, within 1 month after the making of a declaration, or within such further time as the Environment Court may allow, appeal to the Environment Court against the declaration.
 
-- **(4)** The appeal must be made and determined by the Environment Court in accordance with the Resource Management Act 1991 and any regulations made under that Act and the court may quash or affirm the declaration, or affirm the declaration with modification.
+- **(4)** The appeal must be made and determined by the Environment Court in accordance with the Natural and Built Environment Act 2023 and any regulations made under that Act and the court may quash or affirm the declaration, or affirm the declaration with modification.
 
 - **(5)** The decision of the Environment Court under subsection (4) is final.
 
-- **(6)** Subsections (2)﻿(b) and (3) to (5) do not apply to a declaration that gives effect to the provisions of an operative district plan under the Resource Management Act 1991.
+- **(6)** Subsections (2)﻿(b) and (3) to (5) do not apply to a declaration that gives effect to the provisions of an NBEA plan.
 
 - **(7)** Every person commits an offence who drives, rides, or parks any vehicle or rides any animal, or causes or permits any vehicle to be driven, ridden, or parked or any animal to be ridden, in contravention of a declaration (including a declaration modified by the Environment Court).
 
@@ -45,4 +45,6 @@
 ## History
 
 - Section 336: replaced, on 7 July 2004, by section 9 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 336(4): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 336(6): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 336(9): replaced, on 21 March 2019, by section 12 of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).

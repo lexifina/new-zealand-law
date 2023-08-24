@@ -24,14 +24,17 @@ The transfer proposal must—
 
 - **(h)** propose a procedure for the transfer of such of the scheme assets and scheme liabilities as are proposed to be transferred with the scheme and a timetable for their transfer; and
 
-- **(i)** identify any rights conferred by designations under operative district plans applying to any land relating to the scheme; and
+- **(i)** identify any rights conferred by designations under operative NBEA plans applying to any land relating to the scheme; and
 
-- **(j)** identify any rules or proposed rules in any regional plan or proposed regional plan relating to the scheme; and
+- **(j)** identify any rules or proposed rules in any NBEA plan or proposed NBEA plan relating to the scheme; and
 
-- **(k)** identify any resource consents relating to the scheme, including any water permits or discharge permits that have become resource consents under section 386 of the Resource Management Act 1991; and
+- **(k)** identify any resource consents relating to the scheme, including any water permits or discharge permits that are resource consents under the Natural and Built Environment Act 2023; and
 
 - **(l)** identify any leases, easements, permits, or rights of any kind in respect of any scheme assets or scheme liabilities.
 
 ## History
 
 - Section 517I: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517I(i): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 517I(j): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 517I(k): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

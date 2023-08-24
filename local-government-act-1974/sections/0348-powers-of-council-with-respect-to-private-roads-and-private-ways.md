@@ -25,7 +25,7 @@
 
 - **(5)** Subsection (4) shall apply to every private way which for the time being serves as an approach to 2 or more allotments that are separately owned or separately occupied or to any allotment on which there are 2 or more buildings that are separately occupied.
 
-- **(6)** Nothing in this section applies to a private road or right of way lawfully created as part of a subdivision under the Resource Management Act 1991.
+- **(6)** Nothing in this section applies to a private road or right of way lawfully created as part of a subdivision under the Natural and Built Environment Act 2023.
 
 ## History
 
@@ -34,3 +34,4 @@
 - Section 348(2)﻿(b)﻿(i): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 348(3): amended, on 30 March 1985, by section 39(1) of the Local Government Amendment Act 1985 (1985 No 60).
 - Section 348(6): inserted, on 1 August 2003, by section 98(2) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 348(6): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
