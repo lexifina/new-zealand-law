@@ -1,6 +1,6 @@
 # Section 77: Power to prevent damage to railway
 
-- **(1)** Subject to the provisions of the Resource Management Act 1991, for the purposes of protecting a railway, or preventing or lessening the risk of damage to any railway infrastructure or railway premises, a licensed access provider or railway premises owner may—
+- **(1)** Subject to the provisions of the Natural and Built Environment Act 2023, for the purposes of protecting a railway, or preventing or lessening the risk of damage to any railway infrastructure or railway premises, a licensed access provider or railway premises owner may—
 
   - **(a)** construct, maintain, alter, or reconstruct an embankment, groyne, or other protective work on any land or on the bank of a river or stream; or
 
@@ -27,3 +27,7 @@
     - **(ii)** to lower that fence or wall:
 
   - **(c)** to take effective measures to prevent damage to land on which the railway infrastructure or railway premises is situated, whether caused by grazing animals or otherwise.
+
+## History
+
+- Section 77(1): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
