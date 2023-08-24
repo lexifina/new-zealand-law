@@ -18,7 +18,7 @@
 
   - **(a)**
 
-  - **(b)** takes effect on a date specified in the order (which may be on or before the date that the permits are transferred to Genesis under the Resource Management Act 1991 but may not be before the date of the notice in the *Gazette*); and
+  - **(b)** takes effect on a date specified in the order (which may be on or before the date that the permits are transferred to Genesis under the Natural and Built Environment Act 2023 but may not be before the date of the notice in the *Gazette*); and
 
   - **(c)** takes effect as if it were a change to a condition that had been made by the consent authority.
 
@@ -29,5 +29,6 @@
 ## History
 
 - Section 122(3)﻿(a): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 122(3)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 122(3)﻿(d): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 122(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
