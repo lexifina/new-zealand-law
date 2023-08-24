@@ -10,7 +10,7 @@
 
 - **(3)** The land to which the designation applies is shown in figure 1 of Schedule 9.
 
-- **(4)** The provisions of the Resource Management Act 1991 apply to the designation provided for by this section (other than as excluded by subsection (5)).
+- **(4)** The provisions of the Natural and Built Environment Act 2023 apply to the designation provided for by this section.
 
 - **(5)** The following provisions of the Resource Management Act 1991 do not apply in relation to the designation provided by this section:
 
@@ -21,3 +21,7 @@
   - **(c)** section 176A (which requires that an outline plan of work to be carried out on designated land be submitted to the territorial authority).
 
 - **(6)** The designation provided for by subsection (1) has effect on and after the commencement of this Act.
+
+## History
+
+- Section 9(4): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

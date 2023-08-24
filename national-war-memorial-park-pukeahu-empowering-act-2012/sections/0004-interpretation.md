@@ -20,27 +20,27 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** section 24, in relation to statutory authorisations granted to the chief executive of the Ministry
 
-**consent authority** has the meaning given in section 2(1) of the Resource Management Act 1991
+**consent authority** has the meaning given in section 11 of the Natural and Built Environment Act 2023
 
-**designation** has the meaning given in section 166 of the Resource Management Act 1991
+**designation** has the meaning given in section 11 of the Natural and Built Environment Act 2023
 
-**discharge permit** has the meaning given in section 87(e) of the Resource Management Act 1991
+**discharge permit** has the meaning given in section 11 of the Natural and Built Environment Act 2023
 
 **district plan**—
 
-- **(a)** means the Wellington City District Plan as approved by the Wellington City Council under Schedule 1 of the Resource Management Act 1991; and
+- **(a)** means the plan for the Wellington Region as approved under Schedule 6 of the Natural and Built Environment Act 2023; and
 
 - **(b)** includes all operative changes to that plan; and
 
 - **(c)** includes a proposed plan, to the extent that—
 
-  - **(i)** it has legal effect under section 86B of the Resource Management Act 1991; or
+  - **(i)** it has legal effect under section 198 of the Natural and Built Environment Act 2023; or
 
-  - **(ii)** must be treated as operative under section 86F of that Act; and
+  - **(ii)** it must be treated as operative under section 202 of that Act; and
 
-- **(d)** includes any changes to the district plan notified before 1 October 2009
+- **(d)** includes any changes to the former district plan notified before 1 October 2009
 
-**land use consent** has the meaning given in section 87(a) of the Resource Management Act 1991
+**land use consent** has the meaning given in section 220 of the Natural and Built Environment Act 2023
 
 **local authority** has the meaning given in section 5(1) of the Local Government Act 2002
 
@@ -58,9 +58,9 @@ In this Act, unless the context otherwise requires,—
 
 **Park land** has the meaning given in section 5
 
-**requiring authority** has the meaning given in section 166 of the Resource Management Act 1991
+**requiring authority** has the meaning given in section 11 of the Natural and Built Environment Act 2023
 
-**resource consent** has the meaning given in section 2(1) of the Resource Management Act 1991
+**resource consent** has the meaning given in section 11 of the Natural and Built Environment Act 2023
 
 **roading network** means the roading network that is reconstructed or otherwise altered under the designation provided by section 9
 
@@ -84,4 +84,15 @@ In this Act, unless the context otherwise requires,—
 
 **territorial authority** has the meaning given in section 5(1) of the Local Government Act 2002
 
-**water permit** has the meaning given in section 87(d) of the Resource Management Act 1991.
+**water permit** has the meaning given in section 220 of the Natural and Built Environment Act 2023.
+
+## History
+
+- Section 4 *consent authority*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4 *designation*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4 *discharge permit*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4 *district plan*: replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4 *land use consent*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4 *requiring authority*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4 *resource consent*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4 *water permit*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
