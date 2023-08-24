@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Natural and Built Environment Act 2023 (2023 No 46): section 805(1)
+
 Education and Training Amendment Act 2023 (2023 No 45): section 47
 
 Ombudsmen (Spatial Planning Board) Order 2023
