@@ -342,6 +342,8 @@
 
 > Heading: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 51 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
+> Heading: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+
 > Heading: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 51 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 > Heading: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 51 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
@@ -351,10 +353,10 @@
 
 - [Section 69XH: Application of Public Works Act 1981](sections/0069xh-application-of-public-works-act-1981.md)
 
-*Resource Management Act 1991 issues*
+*Natural and Built Environment Act 2023 issues*
 
-- [Section 69XI: Requiring authority status under Resource Management Act 1991](sections/0069xi-requiring-authority-status-under-resource-management-act-1991.md)
-- [Section 69XJ: Designations under Resource Management Act 1991](sections/0069xj-designations-under-resource-management-act-1991.md)
+- [Section 69XI: Requiring authority status under Natural and Built Environment Act 2023](sections/0069xi-requiring-authority-status-under-natural-and-built-environment-act-202.md)
+- [Section 69XJ: Designations under Natural and Built Environment Act 2023](sections/0069xj-designations-under-natural-and-built-environment-act-2023.md)
 
 *Restrictive covenants*
 

@@ -20,14 +20,16 @@
 
 - **(2)** Nothing in subsection (1) limits a local authority's or other person's ability to impose reasonable conditions under section 135(2) or section 142(2)﻿(b).
 
-- **(3)** However, a condition requiring a network operator to increase amenity values (rather than to merely maintain them) must not be imposed unless the work to be done is in an area identified in a district plan as an area in relation to which, under the district plan, there are particular considerations, or rules or requirements, relating to amenity values.
+- **(3)** However, a condition requiring a network operator to increase amenity values (rather than to merely maintain them) must not be imposed unless the work to be done is in an area identified in a plan under the Natural and Built Environment Act 2023 as an area in relation to which, under that plan, there are particular considerations, or rules or requirements, relating to amenity values.
 
 - **(4)** If the cost to the network operator of complying with a condition referred to in subsection (3) is higher than it would have been if there were not a requirement to increase amenity values, then the person imposing the condition must pay that increase in cost.
 
-- **(5)** In subsection (3), a reference to a district plan includes a reference to a development plan under the Urban Development Act 2020.
+- **(5)** In subsection (3), a reference to a plan under the Natural and Built Environment Act 2023 includes a reference to a development plan under the Urban Development Act 2020.
 
 ## History
 
 - Section 119(3): added, on 6 August 2010, by section 5 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
+- Section 119(3): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 119(4): added, on 6 August 2010, by section 5 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
 - Section 119(5): inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).
+- Section 119(5): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
