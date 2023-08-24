@@ -21,7 +21,7 @@
 - [Section 10: Act binds the Crown](sections/0010-act-binds-the-crown.md)
 - [Section 11: Application of Act to retirement villages](sections/0011-application-of-act-to-retirement-villages.md)
 - [Section 12: Application of Act to timeshare resorts](sections/0012-application-of-act-to-timeshare-resorts.md)
-- [Section 13: General relationship to Resource Management Act 1991](sections/0013-general-relationship-to-resource-management-act-1991.md)
+- [Section 13: General relationship with Natural and Built Environment Act 2023](sections/0013-general-relationship-with-natural-and-built-environment-act-2023.md)
 - [Section 14: Certain Acts not restricted](sections/0014-certain-acts-not-restricted.md)
 - [Section 15: Relationship with Public Works Act 1981](sections/0015-relationship-with-public-works-act-1981.md)
 
@@ -54,8 +54,8 @@
 - [Section 25: Requirements for plans deposited in stages](sections/0025-requirements-for-plans-deposited-in-stages.md)
 - [Section 26: Grounds for principal administrative officer’s refusal to give certificate in staged development](sections/0026-grounds-for-principal-administrative-officers-refusal-to-give-certific.md)
 - [Section 27: Future development units](sections/0027-future-development-units.md)
-- [Section 28: Application of Resource Management Act 1991 to staged development](sections/0028-application-of-resource-management-act-1991-to-staged-development.md)
-- [Section 29: Stage unit plan or complete unit plan and certificate under section 224(c) of Resource Management Act 1991](sections/0029-stage-unit-plan-or-complete-unit-plan-and-certificate-under-section-22.md)
+- [Section 28: Application of Natural and Built Environment Act 2023 to staged development](sections/0028-application-of-natural-and-built-environment-act-2023-to-staged-develo.md)
+- [Section 29: Stage unit plan or complete unit plan and certificate under section 587 of Natural and Built Environment Act 2023](sections/0029-stage-unit-plan-or-complete-unit-plan-and-certificate-under-section-58.md)
 - [Section 30: Alteration of proposed unit development plan](sections/0030-alteration-of-proposed-unit-development-plan.md)
 
 #### Subpart 4: Requirements relating to unit plans
