@@ -21,6 +21,10 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Spatial Planning Act 2023 (2023 No 47): section 75
+
+Natural and Built Environment Act 2023 (2023 No 46): section 805(1)
+
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulations 4, 5

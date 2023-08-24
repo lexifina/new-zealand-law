@@ -22,7 +22,7 @@
 
 - **(4)** Nothing in this section shall affect any right, title, or interest any person may have in respect of any assets or improvements lawfully existing on any marginal strip at the commencement of this section.
 
-- **(5)** Nothing in this section shall limit or affect section 230 of the Resource Management Act 1991.
+- **(5)** Nothing in this section shall limit or affect section 611 of the Natural and Built Environment Act 2023.
 
 - **(6)** Every disposition of any land by the Crown to a State enterprise pursuant to the State-Owned Enterprises Act 1986, on or after the commencement of this section (whether the agreement to dispose of that land was entered into before that date or is entered into after that date), shall be deemed to be a disposition of land for the purposes of this section.
 
@@ -54,6 +54,7 @@
 - Section 24(1)﻿(c): amended, on 14 May 1999, by section 100 of the Electricity Industry Reform Act 1998 (1998 No 88).
 - Section 24(2A): inserted, on 13 March 1996, by section 9(1) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 24(5): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 24(5): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 24(7): amended, on 12 April 2001, by clause 4 of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
 - Section 24(7): amended, on 13 March 1996, by section 9(2) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 24(7A): inserted, on 1 July 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).

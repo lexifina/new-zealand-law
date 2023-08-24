@@ -34,7 +34,21 @@
 
 - **(5)** For the purposes of this section, a person shall be deemed to allow a contaminant or water containing a contaminant to enter into water if that person places or discharges or causes or permits to be placed or discharged any contaminant or water containing any contaminant, in a position where that contaminant or any other contaminant emanating as a result of a natural process from that contaminant is liable to flow, fall, or descend into, or to be washed or percolate into, or to be carried by wind, tide, or current into, any water.
 
-- **(6)** Where any person is convicted of an offence under subsection (4) that person shall be liable to imprisonment for a term not exceeding 2 years or a fine not exceeding $100,000, or both, and to a further fine of $10,000 per day if the offence is a continuing one; but it shall be a defence to the charge if the defendant can show that the contaminant was discharged in terms of the conditions of a current discharge permit granted under the Resource Management Act 1991 or was a permitted activity in the relevant regional plan under that Act, and for this purpose it shall be a sufficient defence to produce a certificate to that effect from the regional council in the area of which the permit was purported to be granted or activity otherwise permitted.
+- **(6)** Where any person is convicted of an offence under subsection (4) that person shall be liable to imprisonment for a term not exceeding 2 years or a fine not exceeding $100,000, or both, and to a further fine of $10,000 per day if the offence is a continuing one.
+
+- **(6A)** However, it is a defence to a charge under subsection (4) if the defendant—
+
+  - **(a)** can show that the discharge of the contaminant was authorised by and carried out in accordance with—
+
+    - **(i)** a discharge permit granted under the Natural and Built Environment Act 2023; or
+
+    - **(ii)** a framework rule in the national planning framework made under that Act; or
+
+    - **(iii)** a rule in the relevant natural and built environment plan made under that Act; or
+
+    - **(iv)** a provision (including any exemption) in regulations made under that Act; and
+
+  - **(b)** produces a certificate to that effect from the relevant regional council.
 
 - **(7)** Subsection (4) shall apply in respect of any marine and coastal area administered or managed by the Department, and all freshwater in New Zealand.
 
@@ -53,8 +67,8 @@
 - Section 39(4): amended, on 13 March 1996, by section 34(7) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(5): substituted, on 13 March 1996, by section 34(8) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(6): added, on 10 April 1990, by section 22 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 39(6): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 39(6): amended, on 25 October 2013, by section 5(3) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
-- Section 39(6): amended, on 13 March 1996, by section 34(9) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 39(6): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 39(6A): inserted, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 39(7): added, on 10 April 1990, by section 22 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 39(7): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).

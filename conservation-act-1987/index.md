@@ -101,7 +101,7 @@
 > Part 3B: inserted, on 1 July 1996, by section 7(1) of the of the Conservation Amendment Act 1996 (1996 No 1).
 
 - [Section 17O: Application](sections/0017o-application.md)
-- [Section 17P: Relationship with the Resource Management Act 1991](sections/0017p-relationship-with-the-resource-management-act-1991.md)
+- [Section 17P: Relationship with Natural and Built Environment Act 2023](sections/0017p-relationship-with-natural-and-built-environment-act-2023.md)
 - [Section 17Q: Powers to grant concessions](sections/0017q-powers-to-grant-concessions.md)
 - [Section 17R: Applications for leases, licences, etc](sections/0017r-applications-for-leases-licences-etc.md)
 - [Section 17S: Contents of application](sections/0017s-contents-of-application.md)
