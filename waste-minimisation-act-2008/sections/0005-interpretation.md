@@ -16,7 +16,7 @@
 
   **enforcement officer** means a person appointed as an enforcement officer under section 76(1) or (2)
 
-  **environment** has the same meaning as in section 2(1) of the Resource Management Act 1991
+  **environment** has the same meaning as in section 11 of the Natural and Built Environment Act 2023
 
   **financial year** means a period of 12 months ending with 30 June
 
@@ -128,4 +128,5 @@
 
 ## History
 
+- Section 5(1) *environment*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 5(1) *judicial officer*: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
