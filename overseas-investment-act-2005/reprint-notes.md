@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Natural and Built Environment Act 2023 (2023 No 46): section 805(1)
+
 United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59): section 14
 
 Overseas Investment (Forestry) Amendment Act 2022
