@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person who incurs expenditure for the purpose of applying for the grant of a resource consent under the Resource Management Act 1991—
+- **(1)** This section applies when a person who incurs expenditure for the purpose of applying for the grant of a resource consent under the Natural and Built Environment Act 2023—
 
   - **(a)** does not obtain the grant because the application is not lodged or is withdrawn, or because the grant is refused:
 
@@ -38,6 +38,7 @@
 - Section DB 19 heading: replaced (with effect on 1 April 2014), on 30 June 2014, by section 43(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section DB 19(1) heading: replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by section 43(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section DB 19(1): replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by section 43(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DB 19(1): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section DB 19(1B) heading: inserted (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by section 43(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section DB 19(1B): inserted (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by section 43(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section DB 19(2): replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by section 43(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

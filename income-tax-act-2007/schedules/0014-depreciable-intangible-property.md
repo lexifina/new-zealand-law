@@ -20,11 +20,11 @@
 
 - **(9)** management rights and licence rights created under the Radiocommunications Act 1989
 
-- **(10)** a consent granted under the Resource Management Act 1991 to do something that otherwise would contravene sections 12 to 15B of that Act (other than a consent for a reclamation), being a consent granted in or after—
+- **(10)** a consent granted under the Resource Management Act 1991 to do something that otherwise would contravene sections 12 to 15B of that Act or under the Natural and Built Environment Act 2023 that would otherwise contravene sections 23 to 28 of that Act (in either case, other than a consent for a reclamation), being a consent granted in or after—
 
-  - **(a)** the 1996–97 tax year, if the consent relates to sections 12 to 15 of that Act; or
+  - **(a)** the 1996–97 tax year, if the consent relates to sections 12 to 15 of the Resource Management Act 1991 or sections 23 to 26 of the Natural and Built Environment Act 2023; or
 
-  - **(b)** the 2014–15 income year, if the consent relates to sections 15A and 15B of that Act
+  - **(b)** the 2014–15 income year, if the consent relates to sections 15A and 15B of the Resource Management Act 1991 or sections 27 and 28 of the Natural and Built Environment Act 2023
 
 - **(11)** the copyright in a sound recording, if the copyright was produced or acquired by the taxpayer on or after 1 July 1997, and copies of the recording have been sold or offered for sale to the public
 
@@ -38,7 +38,7 @@
 
 - **(16)** industrial artistic copyright
 
-> Schedule 14 item 10: replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by section 147(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+> Schedule 14 item 10: replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 > Schedule 14 item 11: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
