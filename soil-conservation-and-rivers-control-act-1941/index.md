@@ -20,7 +20,7 @@
 - [Section 8: Travelling expenses and allowances](sections/0008-travelling-expenses-and-allowances.md) *(repealed)*
 - [Section 9: Officers of Council](sections/0009-officers-of-council.md) *(repealed)*
 - [Section 10: Objects of Act](sections/0010-objects-of-act.md)
-- [Section 10A: Relationship to Resource Management Act 1991](sections/0010a-relationship-to-resource-management-act-1991.md)
+- [Section 10A: Relationship to Natural and Built Environment Act 2023](sections/0010a-relationship-to-natural-and-built-environment-act-2023.md)
 - [Section 11: Functions of the Authority](sections/0011-functions-of-the-authority.md) *(repealed)*
 - [Section 12: Authority to have powers of Commission of Inquiry](sections/0012-authority-to-have-powers-of-commission-of-inquiry.md) *(repealed)*
 - [Section 13: Catchment territory, catchment areas, and Catchment Commissions](sections/0013-catchment-territory-catchment-areas-and-catchment-commissions.md) *(repealed)*
