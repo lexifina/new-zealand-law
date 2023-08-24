@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Natural and Built Environment Act 2023 (2023 No 46): section 805(1)
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Public Service Act 2020 (2020 No 40): section 135
@@ -65,8 +67,6 @@ Protected Objects Amendment Act 2006 (2006 No 37): section 35
 Reserves Amendment Act 2005
 
 Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
-
-Resource Management Amendment Act 2003 (2003 No 23): section 99
 
 Local Government Act 2002 (2002 No 84): section 262
 

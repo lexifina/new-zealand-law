@@ -8,7 +8,7 @@
 
   - **(a)** is in conformity with and contemplated by the approved management plan for the reserve; or
 
-  - **(b)** is made following the granting of any appropriate resource consent granted by the territorial authority or regional council in accordance with Part 6 of the Resource Management Act 1991.
+  - **(b)** is made following the granting of any appropriate resource consent granted by the territorial authority or regional council in accordance with Part 6 of the Natural and Built Environment Act 2023.
 
 - **(4)** A lease granted pursuant to subsection (1) shall be subject to the following conditions:
 
@@ -25,4 +25,5 @@
 - Section 58A(2): amended, on 27 December 1983, by section 7(2) of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 58A(3)﻿(a): amended, on 1 July 1996, by section 10(1)﻿(c) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 58A(3)﻿(b): replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 58A(3)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 58A(3)﻿(b): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

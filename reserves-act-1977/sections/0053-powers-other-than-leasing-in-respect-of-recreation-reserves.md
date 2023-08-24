@@ -48,9 +48,9 @@
 
   - **(i)** make, stop, divert, widen, or alter any bridges, ways, or watercourses in, upon, through, across, or over any part of the reserve, subject to the payment of compensation for damage thereby to adjacent land:
 
-    provided that any such power in relation to watercourses shall be exercised subject to the Resource Management Act 1991:
+    provided that any such power in relation to watercourses shall be exercised subject to the Natural and Built Environment Act 2023:
 
-  - **(j)** with the prior consent of the Minister and subject to the Resource Management Act 1991, and having regard to the need to conserve the natural beauty of any sea, lake, river, or stream bounding the reserve or of any lake, river, or stream within the reserve, do all such things on the reserve as it considers necessary, including the erection of buildings and structures on the reserve, to enable the public to obtain the maximum recreational use and enjoyment of that sea, lake, river, or stream:
+  - **(j)** with the prior consent of the Minister and subject to the Natural and Built Environment Act 2023, and having regard to the need to conserve the natural beauty of any sea, lake, river, or stream bounding the reserve or of any lake, river, or stream within the reserve, do all such things on the reserve as it considers necessary, including the erection of buildings and structures on the reserve, to enable the public to obtain the maximum recreational use and enjoyment of that sea, lake, river, or stream:
 
   - **(k)** with the prior consent of the Minister, set apart and use any part of the reserve as sites for residences for officers or servants of the administering body or of rangers or for other buildings considered desirable or necessary for the proper and beneficial management, administration, control, protection, and maintenance of the reserve:
 
@@ -69,4 +69,6 @@
 ## History
 
 - Section 53(1)﻿(i) proviso: replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 53(1)﻿(i): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 53(1)﻿(j): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 53(1)﻿(j): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

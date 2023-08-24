@@ -26,7 +26,7 @@
 
   - **(f)** created under Part 20 of the Local Government Act 1974; or
 
-  - **(g)** created under Part 10 of the Resource Management Act 1991—
+  - **(g)** created under Part 10 of the Natural and Built Environment Act 2023—
 
   and is or remains vested in a local authority, that local authority shall, by resolution, classify the reserve according to its principal or primary purpose, as defined in sections 17 to 23.
 
@@ -84,7 +84,7 @@
 
   - **(a)** the classification proposed for any reserve is substantially the same as the purpose for which the reserve was held and administered immediately before the commencement of this Act; or
 
-  - **(b)** the intended use of the land is in conformity with the relevant operative district plan under the Resource Management Act 1991; or
+  - **(b)** the intended use of the land is in conformity with the relevant operative plan under the Natural and Built Environment Act 2023; or
 
   - **(c)** the classification proposed is a condition subject to which the land was acquired for reserve purposes; or
 
@@ -138,6 +138,7 @@
 - Section 16(2): replaced, on 27 December 1983, by section 3(1) of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 16(2A): inserted, on 27 December 1983, by section 3(1) of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 16(2A)﻿(g): inserted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 16(2A)﻿(g): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 16(2B): inserted, on 27 December 1983, by section 3(1) of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 16(2C): inserted, on 13 March 1996, by section 3(1) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 16(2D): inserted, on 13 March 1996, by section 3(1) of the Reserves Amendment Act 1996 (1996 No 3).
@@ -146,6 +147,7 @@
 - Section 16(2G): inserted, on 13 March 1996, by section 3(1) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 16(2H): inserted, on 13 March 1996, by section 3(1) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 16(5)﻿(b): replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 16(5)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 16(5)﻿(c): amended, on 13 March 1996, by section 3(2) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 16(5)﻿(d): inserted, on 13 March 1996, by section 3(2) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 16(8): amended, on 27 December 1983, by section 3(2) of the Reserves Amendment Act 1983 (1983 No 43).

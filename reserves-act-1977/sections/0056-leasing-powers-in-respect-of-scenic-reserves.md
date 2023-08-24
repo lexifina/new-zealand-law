@@ -17,7 +17,7 @@
 
   - **(a)** is in conformity with and contemplated by the approved management plan for the reserve; or
 
-  - **(b)** is made following the granting of any appropriate resource consent in accordance with Part 6 of the Resource Management Act 1991.
+  - **(b)** is made following the granting of any appropriate resource consent in accordance with Part 6 of the Natural and Built Environment Act 2023.
 
 ## History
 
@@ -26,3 +26,4 @@
 - Section 56(3): inserted, on 1 January 1980, by section 18(2) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 56(3)﻿(a): amended, on 1 July 1996, by section 9(1)﻿(c) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 56(3)﻿(b): replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 56(3)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

@@ -39,7 +39,7 @@
 
 - **(6)** Subsection (2) shall not apply to any government purpose reserve, but no change of classification or purpose or revocation of the reservation of such a reserve or any part of such a reserve shall be made without the prior approval of the Minister appointed under section 22 or section 36 to control and manage that reserve.
 
-- **(7)** Subsection (2) shall not apply to any local purpose reserve, other than a reserve made on a subdivision of land under section 13 of the Land Subdivision in Counties Act 1946 or a reserve vested in the Corporation of a borough pursuant to the Municipal Corporations Act 1954 or the Corporation of a county pursuant to Part 2 of the Counties Amendment Act 1961 or section 16 of the Land Act 1924 or section 17 of the Land Laws Amendment Act 1920 or Part 20 of the Local Government Act 1974 (as enacted by section 2 of the Local Government Amendment Act 1978) or as a condition of any resource consent under the Resource Management Act 1991:
+- **(7)** Subsection (2) shall not apply to any local purpose reserve, other than a reserve made on a subdivision of land under section 13 of the Land Subdivision in Counties Act 1946 or a reserve vested in the Corporation of a borough pursuant to the Municipal Corporations Act 1954 or the Corporation of a county pursuant to Part 2 of the Counties Amendment Act 1961 or section 16 of the Land Act 1924 or section 17 of the Land Laws Amendment Act 1920 or Part 20 of the Local Government Act 1974 (as enacted by section 2 of the Local Government Amendment Act 1978) or as a condition of any resource consent under the Natural and Built Environment Act 2023:
 
   provided that the Minister may, after considering such evidence as may be submitted to him or her, direct that the proposals be publicly notified, and in that case subsection (2) shall apply.
 
@@ -69,6 +69,7 @@
 - Section 24(2)﻿(c) proviso: inserted, on 1 January 1980, by section 9 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 24(4): repealed, on 24 May 2013, by section 8(1) of the Reserves Amendment Act 2013 (2013 No 17).
 - Section 24(5): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 24(7): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 24(7): amended, on 17 December 1997, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 24(7): amended, on 1 April 1979, by section 3(5) of the Local Government Amendment Act 1978 (1978 No 43).
 - Section 24(8): inserted, on 24 May 2013, by section 8(2) of the Reserves Amendment Act 2013 (2013 No 17).

@@ -1,6 +1,6 @@
 # Section 48: Grants of rights of way and other easements
 
-- **(1)** Subject to subsection (2) and to the Resource Management Act 1991, in the case of reserves vested in an administering body, the administering body, with the consent of the Minister and on such conditions as the Minister thinks fit, may grant rights of way and other easements over any part of the reserve for—
+- **(1)** Subject to subsection (2) and to the Natural and Built Environment Act 2023, in the case of reserves vested in an administering body, the administering body, with the consent of the Minister and on such conditions as the Minister thinks fit, may grant rights of way and other easements over any part of the reserve for—
 
   - **(a)** any public purpose; or
 
@@ -33,6 +33,7 @@
 ## History
 
 - Section 48: replaced, on 1 July 1996, by section 6(1) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 48(1): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 48(1)﻿(c): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 48(4): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 48(5): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
