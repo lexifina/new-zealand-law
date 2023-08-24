@@ -18,10 +18,15 @@
 
   - **(b)** may confirm or reverse the decision appealed against or modify the decision in the manner that the Environment Court thinks fit.
 
-- **(2)** Subsection (1) does not limit the powers of the Environment Court under the Resource Management Act 1991.
+- **(2)** Subsection (1) does not limit the powers of the Environment Court under the Natural and Built Environment Act 2023.
 
 - **(3)** For the purposes of subsection (1)﻿(a)﻿(v), if the Environment Court has regard to a statutory acknowledgement, it must do so in accordance with the provisions of the relevant Act.
 
 - **(4)** If the decision appealed against relates to a customary marine title area in respect of which a planning document has been lodged with Heritage New Zealand Pouhere Taonga under section 86(1)﻿(b) of the Marine and Coastal Area (Takutai Moana) Act 2011, the Environment Court must comply with section 89(b) of that Act.
 
-- **(5)** Nothing in this section limits or affects the power of Heritage New Zealand Pouhere Taonga to issue a requirement for a heritage order under the Resource Management Act 1991.
+- **(5)** Nothing in this section limits or affects the power of Heritage New Zealand Pouhere Taonga to issue a requirement for a heritage protection order under the Natural and Built Environment Act 2023.
+
+## History
+
+- Section 59(2): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 59(5): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

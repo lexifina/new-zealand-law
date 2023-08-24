@@ -10,7 +10,7 @@
 
   - **(b)** to notify the owners of historic places, historic areas, wāhi tūpuna, wāhi tapu, and wāhi tapu areas, as needed, for the purposes of this Act:
 
-  - **(c)** to be a source of information about historic places, historic areas, wāhi tūpuna, wāhi tapu, and wāhi tapu areas for the purposes of the Resource Management Act 1991.
+  - **(c)** to be a source of information about historic places, historic areas, wāhi tūpuna, wāhi tapu, and wāhi tapu areas for the purposes of the Natural and Built Environment Act 2023.
 
 - **(4)** The New Zealand Heritage List/Rārangi Kōrero must—
 
@@ -31,3 +31,7 @@
   - **(b)** considered by Heritage New Zealand Pouhere Taonga to contribute to the significance of that place; and
 
   - **(c)** proposed by Heritage New Zealand Pouhere Taonga for inclusion on the New Zealand Heritage List/Rārangi Kōrero.
+
+## History
+
+- Section 65(3)﻿(c): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

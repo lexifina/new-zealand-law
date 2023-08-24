@@ -40,7 +40,7 @@ In this Act, unless the context otherwise requires,—
 
 **emergency authority** means an authority granted by Heritage New Zealand Pouhere Taonga under subpart 3 of Part 3
 
-**Environment Court** has the meaning given in section 2(1) of the Resource Management Act 1991
+**Environment Court** means the Environment Court continued by clause 3 of Schedule 13 of the Natural and Built Environment Act 2023
 
 **exploratory investigation** means a physically invasive investigation of any site or locality for exploratory purposes so as to determine whether the site or locality is an archaeological site, and, if so, the nature and extent of the archaeological site
 
@@ -48,9 +48,9 @@ In this Act, unless the context otherwise requires,—
 
 **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9
 
-**heritage order** has the meaning given in section 187 of the Resource Management Act 1991
+**heritage protection authority** has the meaning given in section 11 of the Natural and Built Environment Act 2023
 
-**heritage protection authority** has the meaning given in section 187 of the Resource Management Act 1991
+**heritage protection order** has the meaning given in section 11 of the Natural and Built Environment Act 2023
 
 **historic area** means an area of land that—
 
@@ -132,7 +132,7 @@ In this Act, unless the context otherwise requires,—
 
 **site of interest to Māori** means an archaeological site or other place in which an iwi or a hapū has, or at any time has had, an interest
 
-**statutory acknowledgement** means a statutory acknowledgement made by the Crown under an Act specified in Schedule 11 of the Resource Management Act 1991
+**statutory acknowledgement** means a statutory acknowledgement made by the Crown under an Act specified in Schedule 14 of the Natural and Built Environment Act 2023
 
 **structure**—
 
@@ -166,5 +166,10 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 6 *Environment Court*: replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 6 *heritage order*: repealed, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 6 *heritage protection authority*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 6 *heritage protection order*: inserted, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 6 *registered interest* paragraph (a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 6 *statutory acknowledgement*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 6 *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).

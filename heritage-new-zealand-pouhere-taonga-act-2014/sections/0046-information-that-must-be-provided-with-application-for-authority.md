@@ -36,8 +36,13 @@
 
   - **(b)** provide evidence of that consent in the information given under subsection (2).
 
-- **(5)** An applicant who provides the information required under subsection (2) for the purposes of a resource consent application or notice of requirement for a designation under the Resource Management Act 1991 (the *planning application*)—
+- **(5)** An applicant who provides the information required under subsection (2) for the purposes of a resource consent application or notice of requirement for a designation under the Natural and Built Environment Act 2023 (the *planning application*)—
 
-  - **(a)** may provide the same information to Heritage New Zealand Pouhere Taonga as that provided for the planning application under the Resource Management Act 1991; but
+  - **(a)** may provide the same information to Heritage New Zealand Pouhere Taonga as that provided for the planning application under the Natural and Built Environment Act 2023; but
 
   - **(b)** must ensure that all of the information required by subsection (2) is also provided.
+
+## History
+
+- Section 46(5): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 46(5)﻿(a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
