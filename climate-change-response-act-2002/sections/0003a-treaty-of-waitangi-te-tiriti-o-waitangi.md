@@ -36,6 +36,8 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
   - **(x)** section 161D(1)﻿(a) (notice specifying description of activity in relation to industrial allocations), unless the only purpose of the notice is to require persons to provide electricity-related contracts or any information related to those contracts:
 
+  - **(xa)** section 161FA(6) (assumptions for the model used to determine the electricity allocation factor):
+
   - **(xi)** section 161G (eligible agricultural activities):
 
   - **(xii)** section 162 (adding further activity to Part 2 of Schedule 4):
@@ -102,6 +104,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - Section 3A(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 3A(b)﻿(via): inserted, on 1 January 2021, by section 209 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(b)﻿(viii): replaced, on 1 January 2023, by section 233(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3A(b)﻿(xa): inserted, on 25 August 2023, by section 10 of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
 - Section 3A(b)﻿(xva): inserted, on 1 January 2023, by section 233(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(b)﻿(xvi): replaced, on 1 January 2023, by section 233(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(b)﻿(xvia): inserted, on 1 January 2023, by section 233(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

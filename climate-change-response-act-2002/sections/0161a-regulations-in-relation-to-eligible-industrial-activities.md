@@ -38,21 +38,97 @@
 
   - **(e)** prescribing information that must be kept for the purposes of section 86D.
 
-- **(2)** A regulation made under subsection (1) may permit persons to apply for and receive an allocation in respect of a period beginning on—
+- **(2)** Before recommending the making of regulations under subsection (1)﻿(a) that prescribe an activity as an eligible industrial activity, the Minister must be satisfied that—
 
-  - **(a)** 1 January of the year in which the regulation is made even if the regulation comes into force on a later date in that year:
+  - **(a)** the effect of those regulations is—
 
-  - **(b)** 1 January or 1 July in a year before the year in which the regulation is made provided the regulation comes into force on or before 31 December 2012.
+    - **(i)** likely to contribute to achieving—
 
-- **(3)** The Minister may recommend the making of regulations under subsection (1)﻿(a) that prescribe an activity as an eligible industrial activity if the Minister is satisfied that the activity is—
+      - **(A)** any targets or budgets set for reducing emissions of greenhouse gases; and
 
-  - **(a)** moderately emissions-intensive or highly emissions-intensive; and
+      - **(B)** New Zealand’s nationally determined contributions under the Paris Agreement; and
 
-  - **(b)** trade-exposed.
+    - **(ii)** more likely to contribute to those targets, budgets, and nationally determined contributions than the current allocation that is provided in accordance with regulations made under this section; and
+
+    - **(iii)** that the anticipated cost to the taxpayer of providing the allocation for the activity is likely to be less than the cost to the taxpayer of the current allocation that is provided in accordance with regulations made under this section; and
+
+  - **(b)** the activity is—
+
+    - **(i)** moderately emissions-intensive or highly emissions-intensive; and
+
+    - **(ii)** trade-exposed.
+
+- **(2A)** However, subsection (2)﻿(a) does not apply to regulations made under subsection (1)﻿(a) to the extent that they relate to an eligible industrial activity prescribed before 1 July 2023.
+
+- **(3)** The Minister may recommend the making of regulations under subsection (1) that have the effect of removing an activity from the regulations only if, in relation to the activity, the Minister is no longer satisfied of 1 or both of the matters described in subsection (2)﻿(b).
+
+- **(3A)** Regulations made under subsection (1) must not amend an allocative baseline for a prescribed product of an eligible industrial activity that has been prescribed under subsection (1)﻿(c) unless—
+
+  - **(a)** at least 5 years have passed—
+
+    - **(i)** since the baseline was most recently amended after the Minister issued a notice under section 161D(1) in respect of the industrial activity; or
+
+    - **(ii)** if subparagraph (i) does not apply, since the baseline for the product was first prescribed; and
+
+  - **(b)** before recommending the making of the regulations that amend the baseline, the Minister has issued a notice under section 161D(1) for the purpose described in section 161D(3)﻿(a)﻿(ii) in respect of the industrial activity; and
+
+  - **(c)** the Minister is satisfied that the current allocation setting for the product, as calculated in accordance with the formula in subsection (4C)﻿(a), is equal to or greater than the prospective allocation setting for the product, as calculated in accordance with the formula in subsection (4C)﻿(b).
+
+- **(3B)** However, subsection (3A) does not apply to an amendment of an allocative baseline—
+
+  - **(a)** due to a change to any 1 or more of the following:
+
+    - **(i)** an emissions factor:
+
+    - **(ii)** an electricity allocation factor:
+
+    - **(iii)** an exemption set out in an order made under section 60:
+
+  - **(b)** on the basis of information received in response to a notice issued in accordance with section 161F(5) (after the first year of an activity being prescribed as an eligible industrial activity or after the first year of a new product or new allocative baseline being prescribed as part of an eligible industrial activity).
 
 - **(4)** Despite anything in this section or section 161C, a regulation may not be made under subsection (1) that prescribes electricity generation as an eligible industrial activity.
 
-- **(5)** The following regulations made under subsection (1) come into force on the day 5 years after the date of their publication under the Legislation Act 2019 or any later date that may be set by the regulations:
+- **(4A)** The Minister may recommend the making of regulations under subsection (1)﻿(d)﻿(i) that prescribe an electricity allocation factor only if the allocation factor has been notified to the Minister under section 161FA.
+
+- **(4B)** Regulations made under subsection (1)—
+
+  - **(a)** may permit persons to apply for and receive an allocation in respect of a period beginning on 1 January of the year in which regulations are made even if the regulations come into force on a later date in that year:
+
+  - **(b)** may affect the level of allocation a person is entitled to receive for a year in which the person has received a provisional allocation even if the regulations come into force in the year following the year for which the person received the provisional allocation:
+
+  - **(c)** may, if they are of a kind described in section 84AA(1)﻿(b), affect the level of allocation a person is entitled to receive for a year to which section 84AA applies regardless of when the regulations come into force.
+
+- **(4C)** For the purposes of subsection (3A)﻿(c),—
+
+  - **(a)** the current allocation setting for the product must be calculated in accordance with the following formula:
+
+> CAS = AB × LA
+
+    where—
+
+    - **(CAS)** is the current allocation setting
+
+    - **(AB)** is the allocative baseline for the product prescribed in regulations made under this section as in force immediately before the recommendation is made
+
+    - **(LA)** is the level of assistance for the eligible industrial activity for the current year, which is the level of assistance described in item LA in the formula in section 83(2):
+
+  - **(b)** the prospective allocation setting for the product must be calculated in accordance with the following formula:
+
+> PAS = PB × OLA
+
+    where—
+
+    - **(PAS)** is the prospective allocation setting
+
+    - **(PB)** is the prospective allocative baseline for the product as calculated in accordance with section 161C(2) to (5) on the basis of information provided to the Minister as a result of the notice referred to in subsection (3A)﻿(b)
+
+    - **(OLA)** is the original level of assistance for the activity, which is,—
+
+      - **(i)** for a moderately emissions-intensive eligible industrial activity, 0.6:
+
+      - **(ii)** for a highly emissions-intensive eligible industrial activity, 0.9.
+
+- **(5)** The following regulations made under subsection (1) come into force on the day 2 years after the date of their publication under the Legislation Act 2019 or any later date that may be set by the regulations:
 
   - **(a)** a regulation that revokes a regulation prescribing an activity as an eligible industrial activity:
 
@@ -64,7 +140,15 @@
 
 - Section 161A: inserted, on 8 December 2009, by section 56 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 161A(1)﻿(d): replaced, on 23 June 2020, by section 135(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 161A(3): replaced, on 23 June 2020, by section 135(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 161A(2): replaced, on 25 August 2023, by section 14(1) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+- Section 161A(2A): inserted, on 25 August 2023, by section 14(1) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+- Section 161A(3): replaced, on 25 August 2023, by section 14(1) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+- Section 161A(3A): inserted, on 25 August 2023, by section 14(1) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+- Section 161A(3B): inserted, on 25 August 2023, by section 14(1) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
 - Section 161A(4): amended, on 23 June 2020, by section 135(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 161A(4A): inserted, on 25 August 2023, by section 14(2) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+- Section 161A(4B): inserted, on 25 August 2023, by section 14(2) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+- Section 161A(4C): inserted, on 25 August 2023, by section 14(2) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+- Section 161A(5): amended, on 25 August 2023, by section 14(3) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
 - Section 161A(5): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 161A(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

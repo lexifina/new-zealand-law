@@ -52,13 +52,13 @@
 
   - **(d)** the date on which the last payment for the penalty was due and, if the penalty has been paid in full, the date on which it was paid in full; and
 
-  - **(e)** in the case of a penalty imposed under section 134, the provision under which the person was liable to surrender or repay units; and
+  - **(e)** in the case of a penalty imposed under section 134 or 134AA, the provision under which the person was liable to surrender or repay units; and
 
   - **(f)** in the case of a penalty imposed under sections 134A to 134D, whether the penalty was imposed for behaviour that was grossly careless or behaviour that was knowing.
 
 - **(1C)** In subsection (1A), **qualifying penalty** means—
 
-  - **(a)** a penalty imposed under section 134; or
+  - **(a)** a penalty imposed under section 134 or 134AA; or
 
   - **(b)** a penalty imposed under sections 134A to 134D, if the EPA is satisfied that the penalty was imposed for behaviour that was grossly careless or knowing; or
 
@@ -91,7 +91,9 @@
 - Section 89(1)﻿(k): inserted, on 1 January 2013, by section 41(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 89(1A): inserted, on 1 January 2021, by section 213(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 89(1B): inserted, on 1 January 2021, by section 213(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 89(1B)﻿(e): amended, on 25 August 2023, by section 4(1) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
 - Section 89(1C): inserted, on 1 January 2021, by section 213(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 89(1C)﻿(a): amended, on 25 August 2023, by section 4(2) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
 - Section 89(1C)﻿(c): inserted, on 1 January 2023, by section 247 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 89(2): replaced, on 1 January 2013, by section 41(3) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 89(2)﻿(a): amended, on 1 January 2021, by section 213(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

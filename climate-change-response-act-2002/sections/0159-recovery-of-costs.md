@@ -2,7 +2,7 @@
 
 - **(1)** This section applies if a person—
 
-  - **(a)** is required to surrender or repay units and does not do so, or does not surrender or repay the total number of units required to be surrendered or repaid, within 90 days after the date of a penalty notice given under section 134 in relation to the units; or
+  - **(a)** is required to surrender or repay units and does not do so, or does not surrender or repay the total number of units required to be surrendered or repaid, within 90 days after the date of a penalty notice given under section 134 or a notice under section 134AA(2) in relation to the units; or
 
   - **(b)** is a participant and enters into an insolvency process.
 
@@ -41,6 +41,7 @@
 ## History
 
 - Section 159: replaced, on 1 January 2013, by section 60 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 159(1)﻿(a): amended, on 25 August 2023, by section 9 of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
 - Section 159(1)﻿(a): amended, on 1 January 2021, by section 224(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 159(2)﻿(b): amended, on 23 June 2020, by section 132 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 159(3) formula item C: replaced, on 1 January 2021, by section 224(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

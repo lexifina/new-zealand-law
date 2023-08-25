@@ -1,10 +1,14 @@
-# Section 134: Penalty for failing to surrender or repay units by due date
+# Section 134: Penalty for failing to surrender or repay units by due date (general rule)
 
-- **(1)** This section applies if a person fails, by the due date,—
+- **(1)** This section applies if—
 
-  - **(a)** to surrender units that the person is required to surrender; or
+  - **(a)** a person fails, by the due date,—
 
-  - **(b)** to repay units that the person is required to repay.
+    - **(i)** to surrender units that the person is required to surrender; or
+
+    - **(ii)** to repay units that the person is required to repay; and
+
+  - **(b)** section 134AA does not apply to the person.
 
 - **(2)** The person must (in addition to surrendering or repaying the units) pay to the EPA a penalty calculated as follows:
 
@@ -35,3 +39,5 @@
 ## History
 
 - Section 134: replaced, on 1 January 2021, by section 220 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 134 heading: amended, on 25 August 2023, by section 6(1) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+- Section 134(1): replaced, on 25 August 2023, by section 6(2) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).

@@ -46,7 +46,7 @@
 
 - **(3)** The purpose for which a notice may be issued under subsection (1) is to provide the Minister with the information necessary to determine any 1 or more of the following matters:
 
-  - **(a)** whether an activity meets the criteria listed in section 161A(3) and, if so, determine—
+  - **(a)** whether an activity meets the criteria listed in section 161A(2) and, if so, determine—
 
     - **(i)** whether the activity is highly emissions-intensive or moderately emissions-intensive; and
 
@@ -56,7 +56,11 @@
 
   - **(c)** any other matter listed in section 161A(1) in respect of an activity:
 
-  - **(d)** whether any matter should be considered by a review under section 160.
+  - **(d)** whether any matter should be considered by a review under section 160:
+
+  - **(e)** whether the current allocation setting for the product is equal to or greater than the prospective allocation setting for the product (as described in section 161A(3A)﻿(c) and calculated in accordance with the formulas in section 161A(4C)).
+
+- **(3A)** The Minister must, for the purpose described in subsection (3)﻿(e), issue a notice under this section in respect of an eligible industrial activity at least once in every 10-year period.
 
 - **(4)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
@@ -78,5 +82,7 @@
 
 - Section 161D: inserted, on 8 December 2009, by section 56 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 161D(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 161D(3)﻿(a): amended, on 23 June 2020, by section 138 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 161D(3)﻿(a): amended, on 25 August 2023, by section 16(1) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+- Section 161D(3)﻿(e): inserted, on 25 August 2023, by section 16(2) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+- Section 161D(3A): inserted, on 25 August 2023, by section 16(3) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
 - Section 161D(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

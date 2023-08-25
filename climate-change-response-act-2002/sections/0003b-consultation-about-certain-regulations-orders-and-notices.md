@@ -26,6 +26,8 @@
 
     - **(ii)** to provide the Minister with the information necessary to determine whether any matter should be considered by a review under section 160:
 
+  - **(ia)** section 161FA(6) (assumptions for the model used to determine the electricity allocation factor):
+
   - **(j)** section 161G(1)﻿(a)﻿(ii) (allocative baseline of eligible agricultural activity):
 
   - **(k)** section 162 (adding further activity to Part 2 of Schedule 4):
@@ -96,6 +98,7 @@
 - Section 3B(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 3B(1)﻿(ea): inserted, on 1 January 2021, by section 210(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3B(1)﻿(g): replaced, on 1 January 2023, by section 234(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3B(1)﻿(ia): inserted, on 25 August 2023, by section 11 of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
 - Section 3B(1)﻿(na): inserted, on 1 January 2023, by section 234(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3B(1)﻿(o): replaced, on 1 January 2023, by section 234(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3B(1)﻿(oa): inserted, on 1 January 2023, by section 234(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

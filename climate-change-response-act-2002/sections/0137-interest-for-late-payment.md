@@ -6,13 +6,13 @@
 
   - **(b)** the person has not paid the penalty by the date on which the penalty was due (as stated in the notice issued under the relevant section); and
 
-  - **(c)** in the case of a penalty imposed under section 134, the person has not surrendered or repaid the units to which the penalty relates.
+  - **(c)** in the case of a penalty imposed under section 134 or 134AA, the person has not surrendered or repaid the units to which the penalty relates.
 
 - **(2)** If this section applies, the person is liable to pay interest on the full amount of the penalty—
 
   - **(a)** at the rate prescribed by the Governor-General by Order in Council; and
 
-  - **(b)** for the period from the date by which the penalty was due to be paid until the penalty and any interest due have been paid in full and, in the case of a penalty imposed under section 134, the person has surrendered or repaid the units to which the penalty relates.
+  - **(b)** for the period from the date by which the penalty was due to be paid until the penalty and any interest due have been paid in full and, in the case of a penalty imposed under section 134 or 134AA, the person has surrendered or repaid the units to which the penalty relates.
 
 - **(3)**
 
@@ -49,8 +49,10 @@
 - Section 137: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 137(1): replaced, on 1 January 2021, by section 221(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 137(1)﻿(a): amended, on 1 January 2023, by section 260 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 137(1)﻿(c): amended, on 25 August 2023, by section 8(1) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
 - Section 137(2): amended, on 1 January 2021, by section 221(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 137(2)﻿(b): replaced, on 1 January 2021, by section 221(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 137(2)﻿(b): amended, on 25 August 2023, by section 8(2) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
 - Section 137(3): repealed, on 1 January 2021, by section 221(4) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 137(4): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 137(4)﻿(a): substituted, on 8 December 2009, by section 46(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

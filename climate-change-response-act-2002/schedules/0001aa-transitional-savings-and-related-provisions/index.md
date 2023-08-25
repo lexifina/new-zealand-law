@@ -111,6 +111,31 @@
 - [Clause 35: Calculations for CAA1s changing to averaging](0035-calculations-for-caa1s-changing-to-averaging.md)
 - [Clause 36: Effect of changing to carbon accounting areas (averaging)](0036-effect-of-changing-to-carbon-accounting-areas-averaging.md)
 
+### Part 3: Provisions relating to Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023
+
+> Schedule 1AA Part 3: inserted, on 25 August 2023, by section 22(3)﻿(a) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+
+> Heading: inserted, on 25 August 2023, by section 22(3)﻿(a) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+
+> Heading: inserted, on 25 August 2023, by section 22(3)﻿(a) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+
+> Heading: inserted, on 25 August 2023, by section 22(3)﻿(a) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+
+
+*Provisions relating to penalty for failing to surrender or repay additional units by due date*
+
+- [Clause 37: Determining penalty for failing to surrender or repay additional units by due date: provision to apply instead of section 134AB if liability resulted from pre-2025 forestry activity](0037-determining-penalty-for-failing-to-surrender-or-repay-additional-units.md)
+- [Clause 38: Penalty for failing to surrender or repay units by due date (where emissions return covers activities both before and during 2025)](0038-penalty-for-failing-to-surrender-or-repay-units-by-due-date-where-emis.md)
+
+*Provisions relating to review of existing eligible industrial activities*
+
+- [Clause 39: Review of existing eligible industrial activities: call for data](0039-review-of-existing-eligible-industrial-activities-call-for-data.md)
+- [Clause 40: Restriction on regulations relating to data collected as result of call for data under clause 39](0040-restriction-on-regulations-relating-to-data-collected-as-result-of-cal.md)
+- [Clause 41: Restriction on application of section 161A(3A)](0041-restriction-on-application-of-section-161a-3a.md)
+
+*Provision relating to electricity allocation factor for 2024 and 2025*
+
+
 ## History
 
 - Schedule 1AA: inserted, on 14 November 2019, by section 9 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).

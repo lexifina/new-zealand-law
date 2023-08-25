@@ -21,7 +21,7 @@
 
     - **(ii)** the number of units by which the amended total units exceed the original total units (the **additional units**):
 
-  - **(c)** if any of the base units were not surrendered or repaid by a due date before the initial notice date (the **unpaid base units**), the penalty under section 134 for the unpaid base units (the **amended penalty**):
+  - **(c)** if any of the base units were not surrendered or repaid by a due date before the initial notice date (the **unpaid base units**), the penalty under section 134 or (if applicable) section 134AA for the unpaid base units (the **amended penalty**):
 
   - **(d)** if the EPA had already given a penalty notice specifying a penalty (the **original penalty**) in relation to the original emissions return,—
 
@@ -41,11 +41,11 @@
 
 - **(5)** If there are unpaid base units, and the EPA has already given a penalty notice in relation to the original emissions return, the EPA must include with the amendment notice a penalty notice for the unpaid base units that—
 
-  - **(a)** complies with section 134, including by—
+  - **(a)** complies with section 134 or (if applicable) section 134AA, including by—
 
-    - **(i)** specifying the amended penalty as required by section 134(3)﻿(d); and
+    - **(i)** specifying the amended penalty as required by section 134(3)﻿(d) or (if applicable) section 134AA(7)﻿(f)﻿(i); and
 
-    - **(ii)** specifying the new due date as required by section 134(3)﻿(f); but
+    - **(ii)** specifying the new due date as required by section 134(3)﻿(f) or (if applicable) section 134AA(7)﻿(f)﻿(iii); but
 
   - **(b)** also—
 
@@ -63,7 +63,7 @@
 
   - **(a)** does not prevent the EPA, when requiring the surrender or repayment of units, or the payment of a penalty or interest, under this section, from taking into account any earlier surrender, repayment, or payment by the person; and
 
-  - **(b)** does not prevent section 134 from separately applying to any additional units (that are not surrendered or repaid by their due date).
+  - **(b)** does not prevent section 134 or (if applicable) section 134AA from separately applying to any additional units (that are not surrendered or repaid by their due date).
 
 - **(8)** In this section,—
 
@@ -75,8 +75,18 @@
 
   **original emissions return** means the person’s emissions return that the EPA proposes to amend
 
-  **penalty notice** means a notice given to a person under section 134(3) (because of the person’s failure to surrender or repay units by the due date).
+  **penalty notice**—
+
+  - **(a)** means a notice given to a person under section 134(3) or (if applicable) section 134AA(7) (because of the person’s failure to surrender or repay units by the due date); but
+
+  - **(b)** does not include a notice given to a person under section 134AA(7) if the penalty imposed by the notice has been set aside (for example, as a result of a review carried out under section 144).
 
 ## History
 
 - Section 120A: inserted, on 1 January 2021, by section 215 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 120A(3)﻿(c): amended, on 25 August 2023, by section 5(1) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+- Section 120A(5)﻿(a): amended, on 25 August 2023, by section 5(2) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+- Section 120A(5)﻿(a)﻿(i): amended, on 25 August 2023, by section 5(3) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+- Section 120A(5)﻿(a)﻿(ii): amended, on 25 August 2023, by section 5(4) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+- Section 120A(7)﻿(b): amended, on 25 August 2023, by section 5(5) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+- Section 120A(8) *penalty notice*: replaced, on 25 August 2023, by section 5(6) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).

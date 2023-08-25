@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023
+
 Natural and Built Environment Act 2023 (2023 No 46): section 805(1)
 
 Climate Change Response (Extension of Penalty Transition for Forestry Activities with Low Volume Emissions Liabilities) Amendment Act 2022

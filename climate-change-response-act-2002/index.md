@@ -386,6 +386,7 @@
 - [Section 82: Entitlement to allocation for eligible industrial activities where provisional allocation not received](sections/0082-entitlement-to-allocation-for-eligible-industrial-activities-where-pro.md)
 - [Section 83: Annual allocation adjustment](sections/0083-annual-allocation-adjustment.md)
 - [Section 84: Closing allocation adjustment](sections/0084-closing-allocation-adjustment.md)
+- [Section 84AA: Validated allocation adjustment for projected data](sections/0084aa-validated-allocation-adjustment-for-projected-data.md)
 - [Section 84A: Regulations setting decreased phase-out rates](sections/0084a-regulations-setting-decreased-phase-out-rates.md)
 - [Section 84A: Temporary suspension of allocation entitlement for eligible industrial activities](sections/0084a-temporary-suspension-of-allocation-entitlement-for-eligible-industrial.md) *(repealed)*
 - [Section 84B: Regulations setting increased phase-out rates](sections/0084b-regulations-setting-increased-phase-out-rates.md)
@@ -491,7 +492,9 @@
 - [Section 131: Offence for failure to provide information or documents](sections/0131-offence-for-failure-to-provide-information-or-documents.md)
 - [Section 132: Other offences](sections/0132-other-offences.md)
 - [Section 133: Evasion or similar offences](sections/0133-evasion-or-similar-offences.md)
-- [Section 134: Penalty for failing to surrender or repay units by due date](sections/0134-penalty-for-failing-to-surrender-or-repay-units-by-due-date.md)
+- [Section 134: Penalty for failing to surrender or repay units by due date (general rule)](sections/0134-penalty-for-failing-to-surrender-or-repay-units-by-due-date-general-ru.md)
+- [Section 134AA: Penalty for failing to surrender or repay units by due date (where liability is for lower amount)](sections/0134aa-penalty-for-failing-to-surrender-or-repay-units-by-due-date-where-liab.md)
+- [Section 134AB: Determining penalty for failing to surrender or repay additional units by due date](sections/0134ab-determining-penalty-for-failing-to-surrender-or-repay-additional-units.md)
 - [Section 134A: Penalty for failing to submit emissions return by due date](sections/0134a-penalty-for-failing-to-submit-emissions-return-by-due-date.md)
 - [Section 134B: Penalty for failing to submit annual or closing allocation adjustment by due date](sections/0134b-penalty-for-failing-to-submit-annual-or-closing-allocation-adjustment.md)
 - [Section 134C: Penalty for submitting incorrect emissions return](sections/0134c-penalty-for-submitting-incorrect-emissions-return.md)
@@ -543,6 +546,7 @@
 - [Section 161C: Eligible industrial activities](sections/0161c-eligible-industrial-activities.md)
 - [Section 161D: Power to require information for purposes of allocation to industry](sections/0161d-power-to-require-information-for-purposes-of-allocation-to-industry.md)
 - [Section 161E: Requirements in respect of notice given under section 161D](sections/0161e-requirements-in-respect-of-notice-given-under-section-161d.md)
+- [Section 161F: When projected data may be provided](sections/0161f-when-projected-data-may-be-provided.md)
 - [Section 161F: Consultation on activities that may be prescribed as eligible industrial activities](sections/0161f-consultation-on-activities-that-may-be-prescribed-as-eligible-industri.md) *(repealed)*
 - [Section 161G: Regulations in relation to eligible agricultural activities](sections/0161g-regulations-in-relation-to-eligible-agricultural-activities.md)
 - [Section 161H: Power to request information showing output from eligible agricultural activities](sections/0161h-power-to-request-information-showing-output-from-eligible-agricultural.md)

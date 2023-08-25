@@ -36,19 +36,23 @@
 
       - **(E)** fugitive coal seam gas from coal that is used as part of, or to generate steam that is used as part of, the activity; and
 
+      - **(F)** the combustion of used tyres for the purpose of generating electricity or industrial heat; and
+
+      - **(G)** the consumption of carbon dioxide as a feedstock if that carbon dioxide is derived from an activity in Schedule 3 or 4 and a participant is required to surrender units under this Act for that activity; and
+
     - **(ii)** a number of whole tonnes of emissions, which must be treated for the purpose of this section and sections 161C and 161D as emissions from the activity, calculated in accordance with the following formula:
 
 > E = MWh × pEAF
 
       where—
 
-      - **(E)** is the number of whole tonnes of emissions from the activity that may be included in any information submitted under section 161D(1)﻿(e)﻿(ii) and (iii)
+      - **(E)** is the number of whole tonnes of emissions from the activity that may be included in any information submitted under section 161D(1)﻿(e)﻿(i)﻿(B) and (C)
 
       - **(MWh)** is the number of megawatt hours of electricity used when the activity is carried out
 
       - **(pEAF)** is a prescribed electricity allocation factor; and
 
-  - **(b)** the emissions that may not be included in any information provided under section 161D(1)﻿(e)﻿(ii) and (iii) must include (but are not limited to) emissions resulting from—
+  - **(b)** the emissions that may not be included in any information provided under section 161D(1)﻿(e)﻿(i)﻿(B) and (C) must include (but are not limited to) emissions resulting from—
 
     - **(i)** the use of machinery and equipment, and other processes, that are not integral to, nor essential to, the physical, chemical, biological, or other transformation taking place when the activity is carried out; and
 
@@ -70,9 +74,9 @@
 
     - **(ii)** the desirability of all notices given under section 161D being consistent with respect to the classes of included and excluded emissions that are specified in the notices.
 
-- **(3)** If an activity specified in a notice under section 161D was carried out by any person in each of the financial years 2006/07, 2007/08, and 2008/09, then the notice must specify those financial years as the financial years for which information must be provided in accordance with the notice.
+- **(3)**
 
-- **(4)** However, subsection (3) does not apply if the purpose of the notice under section 161D is to provide the Minister with the information necessary to determine whether any matter should be considered by a review under section 160.
+- **(4)**
 
 - **(5)** *See* section 3B for consultation requirements that apply to the giving of a notice specifying a description of an activity under section 161D(1)﻿(a).
 
@@ -83,5 +87,10 @@
 - Section 161E(2)﻿(a): amended, on 1 January 2013, by section 65(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 161E(2)﻿(a)﻿(i)﻿(D): inserted, on 1 January 2013, by section 65(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 161E(2)﻿(a)﻿(i)﻿(E): inserted, on 1 January 2013, by section 65(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 161E(4): inserted, on 23 June 2020, by section 139(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 161E(2)﻿(a)﻿(i)﻿(F): inserted, on 25 August 2023, by section 17(1) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+- Section 161E(2)﻿(a)﻿(i)﻿(G): inserted, on 25 August 2023, by section 17(1) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+- Section 161E(2)﻿(a)﻿(ii) formula item E: amended, on 25 August 2023, by section 17(2) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+- Section 161E(2)﻿(b): amended, on 25 August 2023, by section 17(3) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+- Section 161E(3): repealed, on 25 August 2023, by section 17(4) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+- Section 161E(4): repealed, on 25 August 2023, by section 17(4) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
 - Section 161E(5): inserted, on 23 June 2020, by section 139(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
