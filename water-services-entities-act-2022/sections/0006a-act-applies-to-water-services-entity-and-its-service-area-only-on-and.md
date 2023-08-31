@@ -58,7 +58,7 @@
 
   - **(b)** setting establishment dates for all the water services entities whose establishment dates are to be set by Order in Council.
 
-- **(8)** Before recommending an Order in Council setting a water services entity’s establishment date, the Minister must engage in accordance with section 206 with territorial authority owners and mana whenua in the entity’s service area.
+- **(8)** Before recommending an Order in Council setting a water services entity’s establishment date, the Minister must engage in accordance with section 472 with territorial authority owners and mana whenua in the entity’s service area.
 
 - **(9)** An Order in Council made under this section may contain, or be amended so that it contains, establishment dates for all or any of the water services entities whose establishment dates are set by Order in Council.
 
@@ -81,3 +81,4 @@
 ## History
 
 - Section 6A: inserted, on 23 August 2023, by section 7 of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section 6A(8): amended, on 31 August 2023, by section 7 of the Water Services Legislation Act 2023 (2023 No 52).

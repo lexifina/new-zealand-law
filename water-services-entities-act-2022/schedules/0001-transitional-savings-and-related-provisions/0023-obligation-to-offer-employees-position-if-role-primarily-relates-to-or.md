@@ -6,6 +6,12 @@
 
   - **(b)** the employee does not have a senior management role.
 
+- **(1A)** However, the chief executive of the department may authorise 1 or more of the following to offer an employment position under subclause (1):
+
+  - **(a)** the chief executive of a subsidiary:
+
+  - **(b)** the chief executive of an entity (other than an entity described in subclause (1)).
+
 - **(1B)** The chief executive of a water services entity may, with the prior written approval of the chief executive of the department, offer an employment position under subclause (1) to an employee of another water services entity if the employee works at all or any times in the service area of the entity with which the position will be offered.
 
 - **(1C)** This clause, and clauses 24 to 30, apply to an employee of another water services entity offered under subclause (1B) an employment position under subclause (1) as if—
@@ -64,6 +70,7 @@
 
 ## History
 
+- Schedule 1 clause 23(1A): inserted, on 31 August 2023, by section 35(18) of the Water Services Legislation Act 2023 (2023 No 52).
 - Schedule 1 clause 23(1B): inserted, on 23 August 2023, by section 27(17) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 - Schedule 1 clause 23(1C): inserted, on 23 August 2023, by section 27(17) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 - Schedule 1 clause 23(1D): inserted, on 23 August 2023, by section 27(17) of the Water Services Entities Amendment Act 2023 (2023 No 44).

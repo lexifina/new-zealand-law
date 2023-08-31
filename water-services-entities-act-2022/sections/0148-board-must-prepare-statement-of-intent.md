@@ -20,6 +20,12 @@
 
   - **(d)** whether required disclosures have been made.
 
+- **(4A)** However, subsection (4) does not apply to a statement of intent modified in accordance with clause 6 of Schedule 3 if the modification—
+
+  - **(a)** has no more than a minor effect; or
+
+  - **(b)** corrects errors or makes similar technical alterations.
+
 - **(5)** A statement of intent must also describe the significant longer-term issues, risks, and challenges that the entity may face over a 30-year period, consistent with the entity’s infrastructure strategy adopted under section 157.
 
 - **(6)** A statement of intent must include the information in section 149(2)﻿(f) and (3)﻿(a) and (c)—
@@ -32,4 +38,5 @@
 
 ## History
 
+- Section 148(4A): inserted, on 31 August 2023, by section 23 of the Water Services Legislation Act 2023 (2023 No 52).
 - Section 148(7): inserted, on 24 August 2023, by section 75 of the Spatial Planning Act 2023 (2023 No 47).

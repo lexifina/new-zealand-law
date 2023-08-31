@@ -2,7 +2,7 @@
 
 ### Planning, performance, and reporting continuous, and integrated with engagement
 
-- **(1)** Subparts 2 to 5 provide for a cycle of planning, performance, and reporting that is continuous, and that is integrated with engagement requirements (*see* sections 206 to 209).
+- **(1)** Subparts 2 to 5 provide for a cycle of planning, performance, and reporting that is continuous, and that is integrated with engagement requirements (*see* sections 472 to 475).
 
 ### Government policy statement on water services
 
@@ -27,7 +27,7 @@
 ### Te Mana o te Wai statement for water services
 
 - **(4)** Subpart 4 is about a Te Mana o te Wai statement for water services provided to a water services entity by mana whenua.
-  The entity must prepare, in accordance with engagement requirements (*see* sections 206 to 209), a response to the statement.
+  The entity must prepare, in accordance with engagement requirements (*see* sections 472 to 475), a response to the statement.
   That response must include a plan that sets out how the entity intends to give effect to Te Mana o te Wai, to the extent that it applies to the entity’s duties, functions, and powers.
 
 ### Community priority statements for water services
@@ -46,7 +46,7 @@
 
 ### Reporting obligations
 
-- **(5)** Subpart 5 provides for reporting obligations of a water services entity, through the following documents which, except for an annual report, are also prepared in accordance with engagement requirements (*see* sections 206 to 209):
+- **(5)** Subpart 5 provides for reporting obligations of a water services entity, through the following documents which, except for an annual report, are also prepared in accordance with engagement requirements (*see* sections 472 to 475):
 
   - **(a)** a statement of intent:
 
@@ -78,10 +78,13 @@
 
 ## History
 
+- Section 131(1): amended, on 31 August 2023, by section 16 of the Water Services Legislation Act 2023 (2023 No 52).
 - Section 131(2A) heading: inserted, on 23 August 2023, by section 15(1) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 - Section 131(2A): inserted, on 23 August 2023, by section 15(1) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section 131(4): amended, on 31 August 2023, by section 16 of the Water Services Legislation Act 2023 (2023 No 52).
 - Section 131(4A) heading: inserted, on 23 August 2023, by section 15(2) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 - Section 131(4A): inserted, on 23 August 2023, by section 15(2) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section 131(5): amended, on 31 August 2023, by section 16 of the Water Services Legislation Act 2023 (2023 No 52).
 - Section 131(9) heading: replaced, on 23 August 2023, by section 15(3) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 - Section 131(9): replaced, on 23 August 2023, by section 15(3) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 - Section 131(10): inserted, on 23 August 2023, by section 15(3) of the Water Services Entities Amendment Act 2023 (2023 No 44).

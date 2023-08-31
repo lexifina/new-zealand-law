@@ -1,6 +1,6 @@
-# Clause 22: Review of employment positions by chief executive of department during establishment period
+# Clause 22: Review of employment positions by chief executive of department during specified period
 
-- **(1)** The chief executive of the department must, during the establishment period,—
+- **(1)** The chief executive of the department must, during the period specified in clause 16B(2),—
 
   - **(a)** review, in consultation with the persons affected, the positions of persons employed by existing employers; and
 
@@ -23,3 +23,8 @@
   - **(a)** provides water services in the service area of the water services entity before the establishment date; and
 
   - **(b)** employs employees.
+
+## History
+
+- Schedule 1 clause 22 heading: amended, on 31 August 2023, by section 35(16)﻿(a) of the Water Services Legislation Act 2023 (2023 No 52).
+- Schedule 1 clause 22(1): amended, on 31 August 2023, by section 35(16)﻿(b) of the Water Services Legislation Act 2023 (2023 No 52).

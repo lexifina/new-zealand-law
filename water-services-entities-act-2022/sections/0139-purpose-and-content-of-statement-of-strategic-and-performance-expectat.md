@@ -26,6 +26,10 @@
 
   - **(b)** require the entity to give effect to the objective under section 12(a) of delivering water services and related infrastructure in an efficient and financially sustainable manner; and
 
-  - **(c)** consider the needs and concerns of consumers and communities, as articulated in the latest consumer engagement stocktake under section 208.
+  - **(c)** consider the needs and concerns of consumers and communities, as articulated in the latest consumer engagement stocktake under section 475.
 
 - **(3)** A matter under subsection (2)﻿(a) must not be inconsistent with the direction and priorities for water services in the Government policy statement (if any) issued under section 132.
+
+## History
+
+- Section 139(2)﻿(c): amended, on 31 August 2023, by section 20 of the Water Services Legislation Act 2023 (2023 No 52).

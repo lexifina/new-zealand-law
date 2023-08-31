@@ -40,7 +40,7 @@
 
   - **(a)** the forecast financial statements for each financial year in the period to which the statement of intent relates; and
 
-  - **(b)** the financial statements for the financial year immediately preceding the period to which the statement of intent relates; and
+  - **(b)** the forecast financial statements for the financial year immediately preceding the period to which the statement of intent relates; and
 
   - **(c)** a forecast of expenditure to be applied to—
 
@@ -51,3 +51,7 @@
     - **(iii)** replace existing assets.
 
 - **(4)** For the purposes of this section, budgeted expenditure applied for 2 or all of the purposes in subsection (3) may be treated as if it were applied solely in relation to the primary purpose of the expenditure.
+
+## History
+
+- Section 149(3)﻿(b): amended, on 31 August 2023, by section 24 of the Water Services Legislation Act 2023 (2023 No 52).

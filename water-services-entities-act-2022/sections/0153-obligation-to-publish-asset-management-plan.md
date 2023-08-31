@@ -1,7 +1,7 @@
 # Section 153: Obligation to publish asset management plan
 
-As soon as practicable after an asset management plan is provided to the regional representative group, the chief executive of a water services entity must—
+As soon as practicable after an asset management plan is provided to the regional representative group, the chief executive of a water services entity must publish the asset management plan on an Internet site maintained by, or on behalf of, the water services entity in a format that is readily accessible.
 
-- **(a)** make the plan publicly available by publishing a copy on an Internet site maintained by, or on behalf of, the entity in a format that is readily accessible; and
+## History
 
-- **(b)** prepare and publish a report on how the entity considered consumer and community, and territorial authority owner, input into, and feedback on, the plan and incorporated it into the plan.
+- Section 153: replaced, on 31 August 2023, by section 25 of the Water Services Legislation Act 2023 (2023 No 52).

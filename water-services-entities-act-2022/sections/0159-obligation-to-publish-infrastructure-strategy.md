@@ -1,7 +1,7 @@
 # Section 159: Obligation to publish infrastructure strategy
 
-The chief executive of a water services entity must, as soon as practicable after an infrastructure strategy is provided to the entity’s regional representative group,—
+As soon as practicable after an infrastructure strategy is provided to the regional representative group, the chief executive of a water services entity must publish the infrastructure strategy on an Internet site maintained by, or on behalf of, the water services entity in a format that is readily accessible.
 
-- **(a)** make the strategy publicly available by publishing a copy on an Internet site maintained by, or on behalf of, the entity in a format that is readily accessible; and
+## History
 
-- **(b)** prepare and publish a report on how consumer and community, and territorial authority owner, input into, and feedback on, the strategy was considered and incorporated into the strategy.
+- Section 159: replaced, on 31 August 2023, by section 29 of the Water Services Legislation Act 2023 (2023 No 52).

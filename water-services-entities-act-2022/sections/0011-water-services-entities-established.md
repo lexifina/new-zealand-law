@@ -16,7 +16,7 @@
 
 - **(4)** This section does not limit—
 
-  - **(a)** section 210(1)﻿(d) of this Act; or
+  - **(a)** section 484(1)﻿(g) of this Act; or
 
   - **(b)** clause 24(1) of Schedule 2A of this Act; or
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 11: replaced, on 23 August 2023, by section 8 of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section 11(4)﻿(a): amended, on 31 August 2023, by section 8 of the Water Services Legislation Act 2023 (2023 No 52).

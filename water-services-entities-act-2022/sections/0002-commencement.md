@@ -34,7 +34,7 @@
 
   - **(a)** section 27 (establishment and membership of regional representative group):
 
-  - **(b)** section 93 (what constitution must contain) so far as it relates to regulations made under section 210(1)﻿(a)﻿:
+  - **(b)** section 93 (what constitution must contain) so far as it relates to regulations made under section 484(1)﻿(a)﻿:
 
   - **(c)** section 97 (process for amending or replacing constitution) so far as it relates to regulations made under section 210(1)﻿(a):
 
@@ -50,6 +50,24 @@
 
   - **(i)** section 206 (engagement requirements).
 
+### Commencement of Water Services Legislation Act 2023
+
+- **(1B)** The following provisions come into force on the day after the date of Royal assent of the Water Services Legislation Act 2023:
+
+  - **(a)** sections 472 and 476 so far as they relate to—
+
+    - **(i)** an Order in Council made under section 6A setting establishment dates for 1 or more water services entities:
+
+    - **(ii)** regulations made under section 484(1)﻿(a):
+
+    - **(iii)** a Government policy statement issued under clause 8 of Schedule 1:
+
+    - **(iv)** a direction for shared services given under clause 8A of Schedule 1:
+
+  - **(b)** section 484(1)﻿(a), (2), (3), (4), (5), and (8) (which contain regulation-making powers):
+
+  - **(c)** section 486 (which relates to delegations by the chief executive of a water services entity).
+
 ### 1 July 2024
 
 - **(2)** The rest of this Act comes into force on 1 July 2024.
@@ -61,6 +79,9 @@
 - Section 2(1) heading: inserted, on 23 August 2023, by section 4(1) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 - Section 2(1A) heading: inserted, on 23 August 2023, by section 4(2) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 - Section 2(1A): inserted, on 23 August 2023, by section 4(2) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section 2(1A)﻿(b): amended, on 31 August 2023, by section 4(1) of the Water Services Legislation Act 2023 (2023 No 52).
+- Section 2(1B) heading: inserted, on 31 August 2023, by section 4(2) of the Water Services Legislation Act 2023 (2023 No 52).
+- Section 2(1B): inserted, on 31 August 2023, by section 4(2) of the Water Services Legislation Act 2023 (2023 No 52).
 - Section 2(2) heading: inserted, on 23 August 2023, by section 4(2) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 - Section 2(2): replaced, on 23 August 2023, by section 4(2) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 - Section 2(3): repealed, on 23 August 2023, by section 4(2) of the Water Services Entities Amendment Act 2023 (2023 No 44).

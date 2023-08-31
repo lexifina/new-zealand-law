@@ -58,6 +58,12 @@
 
   - **(b)** the quality of the information and assumptions underlying the forecast information provided in the strategy.
 
+- **(7A)** However, subsection (7) does not apply to an infrastructure strategy modified in accordance with clause 24 of Schedule 3 if the modification—
+
+  - **(a)** has no more than a minor effect; or
+
+  - **(b)** corrects errors or makes similar technical alterations.
+
 - **(8)** An infrastructure strategy for a water services entity must also identify and explain any significant connections with, or interdependencies between, the matters included in—
 
   - **(a)** that infrastructure strategy; and
@@ -68,4 +74,5 @@
 
 ## History
 
+- Section 158(7A): inserted, on 31 August 2023, by section 28 of the Water Services Legislation Act 2023 (2023 No 52).
 - Section 158(9): inserted, on 24 August 2023, by section 75 of the Spatial Planning Act 2023 (2023 No 47).

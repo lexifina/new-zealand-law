@@ -500,92 +500,776 @@
 - [Section 198: Disclosure of information held by water services entity](sections/0198-disclosure-of-information-held-by-water-services-entity.md)
 - [Section 199: Decisions and directions of Crown manager remain in force](sections/0199-decisions-and-directions-of-crown-manager-remain-in-force.md)
 
-### Part 6: Miscellaneous provisions
+### Part 5A: Relationship agreements
+
+> Part 5A: inserted, on 31 August 2023, by section 33 of the Water Services Legislation Act 2023 (2023 No 52).
+
+- [Section 199A: Requirement to enter into relationship agreement](sections/0199a-requirement-to-enter-into-relationship-agreement.md)
+- [Section 199B: Contents of relationship agreement](sections/0199b-contents-of-relationship-agreement.md)
+- [Section 199C: Further requirements relating to relationship agreements between water services entities and local authorities](sections/0199c-further-requirements-relating-to-relationship-agreements-between-water.md)
+- [Section 199D: Disputes between parties to relationship agreement](sections/0199d-disputes-between-parties-to-relationship-agreement.md)
+- [Section 199E: Review of relationship agreement](sections/0199e-review-of-relationship-agreement.md)
+- [Section 199F: Parties to relationship agreement may enter into service-level agreement](sections/0199f-parties-to-relationship-agreement-may-enter-into-service-level-agreeme.md)
+
+### Part 6: Provisions relating to water services infrastructure
+
+> Part 6: replaced, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
 
 
-#### Subpart 1: Reviews
+#### Subpart 1: Water services infrastructure on, over, or under land
 
-- [Section 200: Interim review of governance and accountability arrangements under Act](sections/0200-interim-review-of-governance-and-accountability-arrangements-under-act.md)
-- [Section 201: Comprehensive review of water services legislation](sections/0201-comprehensive-review-of-water-services-legislation.md)
-- [Section 202: Reviewer](sections/0202-reviewer.md)
-- [Section 203: Reviewer’s power to request information](sections/0203-reviewers-power-to-request-information.md)
-- [Section 204: Report](sections/0204-report.md)
-- [Section 205: Repeal of this subpart](sections/0205-repeal-of-this-subpart.md)
+> Subpart 1: replaced, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
 
-#### Subpart 2: Engagement
+> Heading: replaced, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
 
-- [Section 206: Engagement requirements](sections/0206-engagement-requirements.md)
-- [Section 206A: Report on engagement](sections/0206a-report-on-engagement.md)
+- [Section 200: Power to carry out work in relation to water services infrastructure on, over, or under land](sections/0200-power-to-carry-out-work-in-relation-to-water-services-infrastructure-o.md)
+- [Section 201: Notice required before carrying out work on, over, or under land](sections/0201-notice-required-before-carrying-out-work-on-over-or-under-land.md)
+- [Section 202: Water services entity to be notified of conditions of work](sections/0202-water-services-entity-to-be-notified-of-conditions-of-work.md)
+- [Section 203: Process if consent to carry out work under section 200(1)﻿(a) refused or granted subject to unreasonable conditions](sections/0203-process-if-consent-to-carry-out-work-under-section-200-1-a-refused-or.md)
+- [Section 204: Application to District Court if consent to carry out work under section 200(1)﻿(b) to (d) refused or granted subject to unreasonable conditions](sections/0204-application-to-district-court-if-consent-to-carry-out-work-under-secti.md)
+- [Section 205: Service of order](sections/0205-service-of-order.md)
+- [Section 206: Requirement to produce evidence of authority and identity](sections/0206-requirement-to-produce-evidence-of-authority-and-identity.md)
+- [Section 206A: Report on engagement](sections/0206a-report-on-engagement.md) *(repealed)*
 
-*Consumer engagement*
+*Specific requirements for carrying out work in relation to water services infrastructure on or under Maori land*
 
-- [Section 207: Consumer forum](sections/0207-consumer-forum.md)
-- [Section 208: Consumer engagement stocktake](sections/0208-consumer-engagement-stocktake.md)
-- [Section 209: Principles of engagement](sections/0209-principles-of-engagement.md)
+- [Section 207: Specific requirements for carrying out work under section 200(1) in relation to land on which marae or urupā is situated or that is Maori reservation](sections/0207-specific-requirements-for-carrying-out-work-under-section-200-1-in-rel.md)
+- [Section 208: Specific requirements for carrying out work under section 200(1)﻿(a) in relation to Maori land with more than 10 owners](sections/0208-specific-requirements-for-carrying-out-work-under-section-200-1-a-in-r.md)
+- [Section 209: Specific requirements for carrying out work under section 200(1)﻿(b) to (d) in relation to Maori land with more than 10 owners](sections/0209-specific-requirements-for-carrying-out-work-under-section-200-1-b-to-d.md)
+- [Section 210: Notice required before carrying out work on or under reserve vested in post-settlement governance entity](sections/0210-notice-required-before-carrying-out-work-on-or-under-reserve-vested-in.md)
 
-#### Subpart 3: Regulations
+#### Subpart 2: Water services infrastructure on or under roads
 
-- [Section 210: Regulations](sections/0210-regulations.md)
+> Subpart 2: replaced, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
 
-#### Subpart 4: Amendments to other Acts
+> Heading: repealed, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
 
 
 *Amendments to Crown Organisations (Criminal Liability) Act 2002*
 
-- [Section 211: Principal Act](sections/0211-principal-act.md)
-- [Section 212: Section 4 amended (Interpretation)](sections/0212-section-4-amended-interpretation.md)
-- [Section 213: Section 6 amended (Prosecutions against Crown organisations)](sections/0213-section-6-amended-prosecutions-against-crown-organisations.md)
-- [Section 214: Section 7 amended (Legal status of certain Crown organisations)](sections/0214-section-7-amended-legal-status-of-certain-crown-organisations.md)
+- [Section 211: Power to carry out work in relation to water services infrastructure on or under roads](sections/0211-power-to-carry-out-work-in-relation-to-water-services-infrastructure-o.md)
+- [Section 212: Notice required before carrying out work on or under road](sections/0212-notice-required-before-carrying-out-work-on-or-under-road.md)
+- [Section 213: Water services entity to be notified of conditions](sections/0213-water-services-entity-to-be-notified-of-conditions.md)
+
+#### Subpart 3: Level crossings
+
+> Subpart 3: replaced, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: repealed, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+- [Section 214: Rights of entry in respect of level crossings](sections/0214-rights-of-entry-in-respect-of-level-crossings.md)
 
 *Amendments to Goods and Services Tax Act 1985*
 
-- [Section 215: Principal Act](sections/0215-principal-act.md)
-- [Section 216: Section 2 amended (Interpretation)](sections/0216-section-2-amended-interpretation.md)
-- [Section 217: Section 6 amended (Meaning of term taxable activity)](sections/0217-section-6-amended-meaning-of-term-taxable-activity.md)
-- [Section 218: New section 78I inserted (Support package payment made by water services entity to be zero-rated)](sections/0218-new-section-78i-inserted-support-package-payment-made-by-water-service.md)
+- [Section 215: Service of order](sections/0215-service-of-order.md)
+- [Section 216: Requirement to produce evidence of authority and identity](sections/0216-requirement-to-produce-evidence-of-authority-and-identity.md)
 
-*Amendments to Income Tax Act 2007*
+#### Subpart 4: Further provisions relating to water services infrastructure
 
-- [Section 219: Principal Act](sections/0219-principal-act.md)
-- [Section 220: New section CW 38C inserted (Water services entities)](sections/0220-new-section-cw-38c-inserted-water-services-entities.md)
-- [Section 221: Section YA 1 amended (Definitions)](sections/0221-section-ya-1-amended-definitions.md)
+> Subpart 4: replaced, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
 
-*Amendments to Local Government Act 2002*
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
 
-- [Section 222: Principal Act](sections/0222-principal-act.md)
-- [Section 223: Amendments set out in Schedule 5](sections/0223-amendments-set-out-in-schedule-5.md)
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
 
-*Amendments to Local Government Official Information and Meetings Act 1987*
+> Heading: replaced, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
 
-- [Section 224: Principal Act](sections/0224-principal-act.md)
-- [Section 225: Schedule 1 amended](sections/0225-schedule-1-amended.md)
-- [Section 226: Schedule 2 amended](sections/0226-schedule-2-amended.md)
+> Heading: replaced, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: replaced, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: repealed, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+
+*Immediate action in emergency*
+
+- [Section 217: Power to take immediate action in case of emergency or specified serious risk](sections/0217-power-to-take-immediate-action-in-case-of-emergency-or-specified-serio.md)
+
+*Compensation*
+
+- [Section 218: Compensation](sections/0218-compensation.md)
+
+*Protection and maintenance of water services infrastructure*
+
+- [Section 219: Protection of water services infrastructure on, over, or under land, road, or level crossing not owned by water services entity](sections/0219-protection-of-water-services-infrastructure-on-over-or-under-land-road.md)
+- [Section 220: Management and maintenance of water services infrastructure](sections/0220-management-and-maintenance-of-water-services-infrastructure.md)
+- [Section 221: Remedial work must meet certain requirements](sections/0221-remedial-work-must-meet-certain-requirements.md)
+
+*Moving water services infrastructure*
+
+- [Section 222: Owner or occupier of land may require water services infrastructure to be moved](sections/0222-owner-or-occupier-of-land-may-require-water-services-infrastructure-to.md)
+- [Section 223: Road owner may require water services infrastructure to be moved](sections/0223-road-owner-may-require-water-services-infrastructure-to-be-moved.md)
+
+*Information and approval*
+
+- [Section 224: Requirement to provide information about location of water services infrastructure](sections/0224-requirement-to-provide-information-about-location-of-water-services-in.md)
+- [Section 225: Requirement to obtain approval before carrying out building work over or near water services infrastructure](sections/0225-requirement-to-obtain-approval-before-carrying-out-building-work-over.md)
+
+*Miscellaneous*
+
+- [Section 226: Prohibition on charging for access to certain water services infrastructure](sections/0226-prohibition-on-charging-for-access-to-certain-water-services-infrastru.md)
 
 *Amendment to Ombudsmen Act 1975*
 
-- [Section 227: Principal Act](sections/0227-principal-act.md)
-- [Section 228: Schedule 1 amended](sections/0228-schedule-1-amended.md)
+- [Section 227: Requirements for easements over certain land](sections/0227-requirements-for-easements-over-certain-land.md)
+- [Section 228: Land that may be needed for settlement of Treaty of Waitangi claims](sections/0228-land-that-may-be-needed-for-settlement-of-treaty-of-waitangi-claims.md)
+
+#### Subpart 5: Appeals
+
+> Subpart 5: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: repealed, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: repealed, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: repealed, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
 
 *Amendment to Public Audit Act 2001*
 
-- [Section 229: Principal Act](sections/0229-principal-act.md)
-- [Section 230: Schedule 1 amended](sections/0230-schedule-1-amended.md)
+- [Section 229: Appeal to District Court](sections/0229-appeal-to-district-court.md)
+- [Section 230: Appeals to High Court](sections/0230-appeals-to-high-court.md)
 
 *Amendment to Public Records Act 2005*
 
-- [Section 231: Principal Act](sections/0231-principal-act.md)
-- [Section 232: Section 4 amended (Interpretation)](sections/0232-section-4-amended-interpretation.md)
+- [Section 231: Appeals to Court of Appeal or Supreme Court](sections/0231-appeals-to-court-of-appeal-or-supreme-court.md)
+- [Section 232: Appeal to Maori Land Court](sections/0232-appeal-to-maori-land-court.md)
 
 *Amendments to Taumata Arowai–the Water Services Regulator Act 2020*
 
-- [Section 233: Principal Act](sections/0233-principal-act.md)
-- [Section 234: Section 4 amended (Interpretation)](sections/0234-section-4-amended-interpretation.md)
+- [Section 233: Appeal to Maori Appellate Court](sections/0233-appeal-to-maori-appellate-court.md)
+
+### Part 7: Controlled drinking water catchments
+
+> Part 7: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: repealed, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+- [Section 234: Board may designate controlled drinking water catchment areas](sections/0234-board-may-designate-controlled-drinking-water-catchment-areas.md)
 
 *Amendments to Water Services Act 2021*
 
-- [Section 235: Principal Act](sections/0235-principal-act.md)
-- [Section 236: Section 14 replaced (Effect and interpretation of Te Mana o te Wai)](sections/0236-section-14-replaced-effect-and-interpretation-of-te-mana-o-te-wai.md)
-- [Section 237: Section 201 amended (Levy)](sections/0237-section-201-amended-levy.md)
+- [Section 235: Board may issue controlled drinking water catchment management plan](sections/0235-board-may-issue-controlled-drinking-water-catchment-management-plan.md)
+- [Section 236: Chief executive of water services entity may issue permit relating to activities in controlled drinking water catchment area](sections/0236-chief-executive-of-water-services-entity-may-issue-permit-relating-to.md)
+- [Section 237: Engagement on controlled drinking water catchment management plan](sections/0237-engagement-on-controlled-drinking-water-catchment-management-plan.md)
+
+### Part 8: Small mixed-use rural water supplies
+
+> Part 8: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+- [Section 238: Requirement to prepare rural supply plan for small mixed-use rural water supplies](sections/0238-requirement-to-prepare-rural-supply-plan-for-small-mixed-use-rural-wat.md)
+- [Section 239: Purpose of rural supply plan](sections/0239-purpose-of-rural-supply-plan.md)
+- [Section 240: Contents of rural supply plan](sections/0240-contents-of-rural-supply-plan.md)
+- [Section 241: Engagement on rural supply plans](sections/0241-engagement-on-rural-supply-plans.md)
+- [Section 242: Duties of chief executive of water services entity relating to rural supply plan](sections/0242-duties-of-chief-executive-of-water-services-entity-relating-to-rural-s.md)
+- [Section 243: Review of rural supply plan](sections/0243-review-of-rural-supply-plan.md)
+
+### Part 9: Service provider and water services assessment obligations
+
+> Part 9: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+
+#### Subpart 1: Water services assessments
+
+> Subpart 1: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+- [Section 244: Access to water services must be assessed](sections/0244-access-to-water-services-must-be-assessed.md)
+- [Section 245: When water services assessments must be conducted](sections/0245-when-water-services-assessments-must-be-conducted.md)
+- [Section 246: Additional considerations for water services assessments](sections/0246-additional-considerations-for-water-services-assessments.md)
+- [Section 247: Regional representative group review of proposed water services assessments](sections/0247-regional-representative-group-review-of-proposed-water-services-assess.md)
+- [Section 248: Requirements following water services assessments](sections/0248-requirements-following-water-services-assessments.md)
+- [Section 249: Duty to ensure communities have access to drinking water if existing supplier faces significant problems](sections/0249-duty-to-ensure-communities-have-access-to-drinking-water-if-existing-s.md)
+
+*Fire hydrant provisions*
+
+- [Section 250: Fire hydrants](sections/0250-fire-hydrants.md)
+- [Section 251: Pipes to be kept charged with water](sections/0251-pipes-to-be-kept-charged-with-water.md)
+
+#### Subpart 2: Stormwater provisions
+
+> Subpart 2: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+- [Section 252: Purpose of subpart](sections/0252-purpose-of-subpart.md)
+- [Section 253: Interpretation](sections/0253-interpretation.md)
+
+*Stormwater management strategies*
+
+- [Section 254: Stormwater management strategies](sections/0254-stormwater-management-strategies.md)
+- [Section 255: Engagement on stormwater management strategy](sections/0255-engagement-on-stormwater-management-strategy.md)
+
+*Stormwater management plans*
+
+- [Section 256: Stormwater management plans](sections/0256-stormwater-management-plans.md)
+- [Section 257: Purpose of stormwater management plans](sections/0257-purpose-of-stormwater-management-plans.md)
+- [Section 258: Contents of stormwater management plans](sections/0258-contents-of-stormwater-management-plans.md)
+
+*Stormwater network risk management plans*
+
+- [Section 259: Stormwater network risk management plans](sections/0259-stormwater-network-risk-management-plans.md)
+- [Section 260: Contents of stormwater network risk management plan](sections/0260-contents-of-stormwater-network-risk-management-plan.md)
+
+*Stormwater network rules*
+
+- [Section 261: Board may make stormwater network rules](sections/0261-board-may-make-stormwater-network-rules.md)
+- [Section 262: Stormwater network rules may apply to various networks](sections/0262-stormwater-network-rules-may-apply-to-various-networks.md)
+- [Section 263: Stormwater management of overland flow paths and watercourses](sections/0263-stormwater-management-of-overland-flow-paths-and-watercourses.md)
+
+*Stormwater environmental performance standards*
+
+- [Section 264: Requirement to give effect to stormwater environmental performance standards](sections/0264-requirement-to-give-effect-to-stormwater-environmental-performance-sta.md)
+
+#### Subpart 3: Trade waste provisions
+
+> Subpart 3: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+
+*Trade waste permits*
+
+- [Section 265: Certain persons may apply for trade waste permits](sections/0265-certain-persons-may-apply-for-trade-waste-permits.md)
+- [Section 266: Chief executive of water services entity may issue trade waste permit](sections/0266-chief-executive-of-water-services-entity-may-issue-trade-waste-permit.md)
+- [Section 267: Persons may discharge trade waste into wastewater networks only if complying with trade waste permits](sections/0267-persons-may-discharge-trade-waste-into-wastewater-networks-only-if-com.md)
+
+*Trade waste plans*
+
+- [Section 268: Board must have trade waste plan](sections/0268-board-must-have-trade-waste-plan.md)
+- [Section 269: Contents of trade waste plans](sections/0269-contents-of-trade-waste-plans.md)
+- [Section 270: Engagement on trade waste plans](sections/0270-engagement-on-trade-waste-plans.md)
+- [Section 271: Chief executive of water services entity must give effect to trade waste plans](sections/0271-chief-executive-of-water-services-entity-must-give-effect-to-trade-was.md)
+- [Section 272: Review of trade waste plan](sections/0272-review-of-trade-waste-plan.md)
+
+#### Subpart 4: Water supply and wastewater services rules
+
+> Subpart 4: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+- [Section 273: Board may make water supply and wastewater services rules](sections/0273-board-may-make-water-supply-and-wastewater-services-rules.md)
+- [Section 274: Requirements for water supply and wastewater services rules](sections/0274-requirements-for-water-supply-and-wastewater-services-rules.md)
+- [Section 275: Engagement on water supply and wastewater services rules](sections/0275-engagement-on-water-supply-and-wastewater-services-rules.md)
+- [Section 276: Review of rules made under section 273](sections/0276-review-of-rules-made-under-section-273.md)
+
+#### Subpart 5: Service agreements
+
+> Subpart 5: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+- [Section 277: Water services entity must have service agreement with person liable to pay charges](sections/0277-water-services-entity-must-have-service-agreement-with-person-liable-t.md)
+- [Section 278: Matters that must be specified in service agreements](sections/0278-matters-that-must-be-specified-in-service-agreements.md)
+- [Section 279: Engagement on service agreements](sections/0279-engagement-on-service-agreements.md)
+- [Section 280: Publication requirements](sections/0280-publication-requirements.md)
+- [Section 281: Other requirements](sections/0281-other-requirements.md)
+- [Section 282: Application of certain legislation](sections/0282-application-of-certain-legislation.md)
+
+#### Subpart 6: Rules regulating specified classes of work
+
+> Subpart 6: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+- [Section 283: Board may regulate specified classes of work in certain places](sections/0283-board-may-regulate-specified-classes-of-work-in-certain-places.md)
+- [Section 284: Engagement on rules that regulate specified classes of work](sections/0284-engagement-on-rules-that-regulate-specified-classes-of-work.md)
+- [Section 285: Review of rules that regulate specified classes of work](sections/0285-review-of-rules-that-regulate-specified-classes-of-work.md)
+
+### Part 10: Water services infrastructure connections and development code
+
+> Part 10: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+- [Section 286: Overview of Part](sections/0286-overview-of-part.md)
+- [Section 287: Application of 3-stage approval process](sections/0287-application-of-3-stage-approval-process.md)
+- [Section 288: Applications may be concurrent](sections/0288-applications-may-be-concurrent.md)
+- [Section 289: Applications may be amended](sections/0289-applications-may-be-amended.md)
+- [Section 290: Obligation to publish water services infrastructure plan](sections/0290-obligation-to-publish-water-services-infrastructure-plan.md)
+- [Section 291: Form of approvals](sections/0291-form-of-approvals.md)
+
+*Development code*
+
+- [Section 292: Development code](sections/0292-development-code.md)
+- [Section 293: Contents of development code](sections/0293-contents-of-development-code.md)
+- [Section 294: Process for preparing Part 1 of draft development code](sections/0294-process-for-preparing-part-1-of-draft-development-code.md)
+- [Section 295: Approval of Part 1 of draft development code](sections/0295-approval-of-part-1-of-draft-development-code.md)
+- [Section 296: Preparing and approving Part 2 of development code](sections/0296-preparing-and-approving-part-2-of-development-code.md)
+- [Section 297: Compliance with development code](sections/0297-compliance-with-development-code.md)
+- [Section 298: Amendment of development codes](sections/0298-amendment-of-development-codes.md)
+- [Section 299: Engagement on development code](sections/0299-engagement-on-development-code.md)
+- [Section 300: Review of development code](sections/0300-review-of-development-code.md)
+
+*Process for stage 1 approval of concept plans*
+
+- [Section 301: Stage 1 approval of concept plans: application of sections 302 to 307](sections/0301-stage-1-approval-of-concept-plans-application-of-sections-302-to-307.md)
+- [Section 302: Stage 1 approval of concept plans: information required for applications](sections/0302-stage-1-approval-of-concept-plans-information-required-for-application.md)
+- [Section 303: Stage 1 approval of concept plans: timing of approval of applications](sections/0303-stage-1-approval-of-concept-plans-timing-of-approval-of-applications.md)
+- [Section 304: Stage 1 approval of concept plans: approvals may be subject to conditions](sections/0304-stage-1-approval-of-concept-plans-approvals-may-be-subject-to-conditio.md)
+- [Section 305: Stage 1 approval of concept plans: grounds for declining applications](sections/0305-stage-1-approval-of-concept-plans-grounds-for-declining-applications.md)
+- [Section 306: Stage 1 approval of concept plans: period of validity for approval](sections/0306-stage-1-approval-of-concept-plans-period-of-validity-for-approval.md)
+
+*Process for stage 2 approval of engineering plans*
+
+- [Section 307: Stage 2 approval of engineering plans: application of sections 308 to 312](sections/0307-stage-2-approval-of-engineering-plans-application-of-sections-308-to-3.md)
+- [Section 308: Stage 2 approval of engineering plans: information required for applications](sections/0308-stage-2-approval-of-engineering-plans-information-required-for-applica.md)
+- [Section 309: Stage 2 approval of engineering plans: timing of approval of applications](sections/0309-stage-2-approval-of-engineering-plans-timing-of-approval-of-applicatio.md)
+- [Section 310: Stage 2 approval of engineering plans: approvals may be subject to conditions](sections/0310-stage-2-approval-of-engineering-plans-approvals-may-be-subject-to-cond.md)
+- [Section 311: Stage 2 approval of engineering plans: grounds for declining applications](sections/0311-stage-2-approval-of-engineering-plans-grounds-for-declining-applicatio.md)
+- [Section 312: Stage 2 approval of engineering plans: period of validity for approval](sections/0312-stage-2-approval-of-engineering-plans-period-of-validity-for-approval.md)
+
+*Process for stage 3 approval sign-off*
+
+- [Section 313: Stage 3 approval sign-off: application of sections 314 to 320](sections/0313-stage-3-approval-sign-off-application-of-sections-314-to-320.md)
+- [Section 314: Stage 3 approval sign-off: information required for applications](sections/0314-stage-3-approval-sign-off-information-required-for-applications.md)
+- [Section 315: Stage 3 approval sign-off: timing of approval of applications](sections/0315-stage-3-approval-sign-off-timing-of-approval-of-applications.md)
+- [Section 316: Stage 3 approval sign-off may be subject to conditions](sections/0316-stage-3-approval-sign-off-may-be-subject-to-conditions.md)
+- [Section 317: Stage 3 approval sign-off: approval to connect or disconnect](sections/0317-stage-3-approval-sign-off-approval-to-connect-or-disconnect.md)
+- [Section 318: Stage 3 approval sign-off: certificates of connection or disconnection](sections/0318-stage-3-approval-sign-off-certificates-of-connection-or-disconnection.md)
+- [Section 319: Stage 3 approval sign-off: grounds for declining applications](sections/0319-stage-3-approval-sign-off-grounds-for-declining-applications.md)
+- [Section 320: Stage 3 approval sign-off: period of validity for approval](sections/0320-stage-3-approval-sign-off-period-of-validity-for-approval.md)
+
+*Continuing conditions*
+
+- [Section 321: Registration of continuing conditions approval notices](sections/0321-registration-of-continuing-conditions-approval-notices.md)
+
+*Vesting*
+
+- [Section 322: Vesting water services infrastructure in water services entity](sections/0322-vesting-water-services-infrastructure-in-water-services-entity.md)
+
+### Part 11: Charging
+
+> Part 11: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+
+*Rates rebate scheme*
+
+- [Section 323: Charging information needed by territorial authorities](sections/0323-charging-information-needed-by-territorial-authorities.md)
+
+*Sharing rating information*
+
+- [Section 324: Rating information needed by water services entity](sections/0324-rating-information-needed-by-water-services-entity.md)
+- [Section 325: Rating information that may not be withheld](sections/0325-rating-information-that-may-not-be-withheld.md)
+
+*Liability for water services charges*
+
+- [Section 326: Liability for water services charges in respect of property](sections/0326-liability-for-water-services-charges-in-respect-of-property.md)
+- [Section 327: Liability for water services charges in respect of Maori land](sections/0327-liability-for-water-services-charges-in-respect-of-maori-land.md)
+- [Section 328: Limitation on trustee liability](sections/0328-limitation-on-trustee-liability.md)
+- [Section 329: Water services charges and fees to constitute debt](sections/0329-water-services-charges-and-fees-to-constitute-debt.md)
+- [Section 330: Penalty for failure to pay water services charges and fees](sections/0330-penalty-for-failure-to-pay-water-services-charges-and-fees.md)
+- [Section 331: Waiver or refund of debt](sections/0331-waiver-or-refund-of-debt.md)
+- [Section 332: Waiver of penalty](sections/0332-waiver-of-penalty.md)
+- [Section 333: Disputes do not suspend obligations to pay charges, fees, or penalties](sections/0333-disputes-do-not-suspend-obligations-to-pay-charges-fees-or-penalties.md)
+- [Section 334: Charging for volumetric use of water supply or wastewater services](sections/0334-charging-for-volumetric-use-of-water-supply-or-wastewater-services.md)
+
+*Framework for setting water services charges*
+
+- [Section 335: Board may set certain charges](sections/0335-board-may-set-certain-charges.md)
+- [Section 336: Charging principles](sections/0336-charging-principles.md)
+- [Section 337: Obligation to publish tariff lists](sections/0337-obligation-to-publish-tariff-lists.md)
+- [Section 338: Boards must adopt discount policies](sections/0338-boards-must-adopt-discount-policies.md)
+- [Section 339: Chief executive of water services entity may discount charges](sections/0339-chief-executive-of-water-services-entity-may-discount-charges.md)
+
+*Geographical averaging*
+
+- [Section 340: Charges for water services may be averaged geographically](sections/0340-charges-for-water-services-may-be-averaged-geographically.md)
+
+*Changing contracted prices*
+
+- [Section 341: Chief executive of water services entity may enter into negotiations to change certain provisions in certain contracts](sections/0341-chief-executive-of-water-services-entity-may-enter-into-negotiations-t.md)
+
+*Charging unconnected properties*
+
+- [Section 342: Liability for certain charges in respect of properties not connected to water supply or wastewater networks](sections/0342-liability-for-certain-charges-in-respect-of-properties-not-connected-t.md)
+
+*Stormwater charging*
+
+- [Section 343: Requirements for charges for stormwater services](sections/0343-requirements-for-charges-for-stormwater-services.md)
+- [Section 344: Liability for stormwater services charges](sections/0344-liability-for-stormwater-services-charges.md)
+- [Section 345: Water services entity not liable for rates in certain cases](sections/0345-water-services-entity-not-liable-for-rates-in-certain-cases.md)
+
+*Water infrastructure contributions*
+
+- [Section 346: Basis on which water infrastructure contributions may be required](sections/0346-basis-on-which-water-infrastructure-contributions-may-be-required.md)
+- [Section 347: Principles for setting water infrastructure contributions or policies](sections/0347-principles-for-setting-water-infrastructure-contributions-or-policies.md)
+- [Section 348: Board may discount water infrastructure contributions in certain circumstances](sections/0348-board-may-discount-water-infrastructure-contributions-in-certain-circu.md)
+- [Section 349: Board must adopt water infrastructure contributions policy](sections/0349-board-must-adopt-water-infrastructure-contributions-policy.md)
+- [Section 350: Review of water infrastructure contributions policy](sections/0350-review-of-water-infrastructure-contributions-policy.md)
+- [Section 351: Crown exempt from water infrastructure contributions](sections/0351-crown-exempt-from-water-infrastructure-contributions.md)
+- [Section 352: When water services entity may charge for water infrastructure contributions](sections/0352-when-water-services-entity-may-charge-for-water-infrastructure-contrib.md)
+- [Section 353: Review of decisions to charge water infrastructure contributions](sections/0353-review-of-decisions-to-charge-water-infrastructure-contributions.md)
+- [Section 354: Refund of water infrastructure contributions](sections/0354-refund-of-water-infrastructure-contributions.md)
+
+*Objections to water infrastructure contributions*
+
+- [Section 355: Right to object to assessed amount of water infrastructure contribution](sections/0355-right-to-object-to-assessed-amount-of-water-infrastructure-contributio.md)
+- [Section 356: Scope of water infrastructure contribution objections](sections/0356-scope-of-water-infrastructure-contribution-objections.md)
+- [Section 357: Procedure for water infrastructure contribution objections](sections/0357-procedure-for-water-infrastructure-contribution-objections.md)
+- [Section 358: Consideration of water infrastructure contribution objection](sections/0358-consideration-of-water-infrastructure-contribution-objection.md)
+- [Section 359: Interim effect of water infrastructure contribution objection](sections/0359-interim-effect-of-water-infrastructure-contribution-objection.md)
+- [Section 360: Costs of water infrastructure contribution objections](sections/0360-costs-of-water-infrastructure-contribution-objections.md)
+
+*Territorial authorities*
+
+- [Section 361: Territorial authorities may no longer use certain contributions](sections/0361-territorial-authorities-may-no-longer-use-certain-contributions.md)
+
+### Part 12: Compliance and enforcement
+
+> Part 12: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+
+#### Subpart 1: Director of Compliance and Enforcement
+
+> Subpart 1: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+- [Section 362: Director of Compliance and Enforcement](sections/0362-director-of-compliance-and-enforcement.md)
+- [Section 363: Director’s functions, duties, and powers](sections/0363-directors-functions-duties-and-powers.md)
+- [Section 364: Director’s duty to act independently](sections/0364-directors-duty-to-act-independently.md)
+
+#### Subpart 2: Compliance and enforcement strategy
+
+> Subpart 2: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+- [Section 365: Water services entity must issue compliance and enforcement strategy](sections/0365-water-services-entity-must-issue-compliance-and-enforcement-strategy.md)
+- [Section 366: Engagement on compliance and enforcement strategy](sections/0366-engagement-on-compliance-and-enforcement-strategy.md)
+
+#### Subpart 3: Compliance and enforcement provisions
+
+> Subpart 3: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+
+*Compliance officers*
+
+- [Section 367: Appointment of compliance officers](sections/0367-appointment-of-compliance-officers.md)
+- [Section 368: Identity cards](sections/0368-identity-cards.md)
+- [Section 369: Suspension and ending of appointment of compliance officers](sections/0369-suspension-and-ending-of-appointment-of-compliance-officers.md)
+- [Section 370: Compliance officer subject to Director of Compliance and Enforcement’s directions](sections/0370-compliance-officer-subject-to-director-of-compliance-and-enforcements.md)
+- [Section 371: Director of Compliance and Enforcement has powers of compliance officer](sections/0371-director-of-compliance-and-enforcement-has-powers-of-compliance-office.md)
+
+*Compliance powers*
+
+- [Section 372: Purpose of compliance powers](sections/0372-purpose-of-compliance-powers.md)
+- [Section 373: Power to restrict water supply](sections/0373-power-to-restrict-water-supply.md)
+- [Section 374: Directions](sections/0374-directions.md)
+- [Section 375: Compliance officer’s powers in respect of specified serious risk](sections/0375-compliance-officers-powers-in-respect-of-specified-serious-risk.md)
+- [Section 376: Requirements for directions](sections/0376-requirements-for-directions.md)
+
+*Power to take and test samples*
+
+- [Section 377: Power to take and test samples](sections/0377-power-to-take-and-test-samples.md)
+
+*Power to obtain information*
+
+- [Section 378: Power to obtain information](sections/0378-power-to-obtain-information.md)
+- [Section 379: Power to require name and address](sections/0379-power-to-require-name-and-address.md)
+- [Section 380: Power to question](sections/0380-power-to-question.md)
+- [Section 381: Powers of entry and inspection](sections/0381-powers-of-entry-and-inspection.md)
+- [Section 382: Power to enter place without search warrant](sections/0382-power-to-enter-place-without-search-warrant.md)
+- [Section 383: Notice of entry](sections/0383-notice-of-entry.md)
+- [Section 384: Power of Director of Compliance and Enforcement to authorise making of applications for search warrants](sections/0384-power-of-director-of-compliance-and-enforcement-to-authorise-making-of.md)
+- [Section 385: Continuation of powers of entry and inspection without search warrants](sections/0385-continuation-of-powers-of-entry-and-inspection-without-search-warrants.md)
+- [Section 386: Conditions of entry, search, and seizure](sections/0386-conditions-of-entry-search-and-seizure.md)
+- [Section 387: Compliance with Building Act 2004](sections/0387-compliance-with-building-act-2004.md)
+- [Section 388: Power to ask for assistance](sections/0388-power-to-ask-for-assistance.md)
+- [Section 389: Protection of persons acting under authority of Act](sections/0389-protection-of-persons-acting-under-authority-of-act.md)
+
+*Compliance orders*
+
+- [Section 390: Power to issue compliance order](sections/0390-power-to-issue-compliance-order.md)
+- [Section 391: Compliance with compliance order](sections/0391-compliance-with-compliance-order.md)
+- [Section 392: Form and content of compliance order](sections/0392-form-and-content-of-compliance-order.md)
+- [Section 393: Director may vary or cancel order](sections/0393-director-may-vary-or-cancel-order.md)
+- [Section 394: Formal irregularities or defects in order](sections/0394-formal-irregularities-or-defects-in-order.md)
+- [Section 395: When Director of Compliance and Enforcement may take remedial action](sections/0395-when-director-of-compliance-and-enforcement-may-take-remedial-action.md)
+- [Section 396: Power of Director of Compliance and Enforcement to take other remedial action](sections/0396-power-of-director-of-compliance-and-enforcement-to-take-other-remedial.md)
+- [Section 397: Costs of remedial or other action](sections/0397-costs-of-remedial-or-other-action.md)
+- [Section 398: Protection of Maori land against execution for debt](sections/0398-protection-of-maori-land-against-execution-for-debt.md)
+
+*Water meters*
+
+- [Section 399: Chief executive of water services entity may authorise persons to read water meters](sections/0399-chief-executive-of-water-services-entity-may-authorise-persons-to-read.md)
+- [Section 400: Authorised persons may access properties under certain conditions](sections/0400-authorised-persons-may-access-properties-under-certain-conditions.md)
+
+#### Subpart 4: Offences
+
+> Subpart 4: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+
+*Offence relating to water services infrastructure*
+
+- [Section 401: Carrying out building work over or near water services infrastructure without approval](sections/0401-carrying-out-building-work-over-or-near-water-services-infrastructure.md)
+
+*Offences relating to water supply network*
+
+- [Section 402: Intentionally or recklessly engaging in conduct relating to water supply network that causes specified serious risk](sections/0402-intentionally-or-recklessly-engaging-in-conduct-relating-to-water-supp.md)
+- [Section 403: Negligently engaging in conduct relating to water supply network that causes specified serious risk](sections/0403-negligently-engaging-in-conduct-relating-to-water-supply-network-that.md)
+
+*Offences relating to wastewater network*
+
+- [Section 404: Intentionally or recklessly disposing of materials or substances into wastewater network](sections/0404-intentionally-or-recklessly-disposing-of-materials-or-substances-into.md)
+- [Section 405: Negligently disposing of materials or substances into wastewater network](sections/0405-negligently-disposing-of-materials-or-substances-into-wastewater-netwo.md)
+- [Section 406: Connecting to, disconnecting from, or discharging into wastewater network without authorisation](sections/0406-connecting-to-disconnecting-from-or-discharging-into-wastewater-networ.md)
+- [Section 407: Intentionally or recklessly engaging in conduct relating to wastewater network that causes specified serious risk](sections/0407-intentionally-or-recklessly-engaging-in-conduct-relating-to-wastewater.md)
+- [Section 408: Negligently engaging in conduct relating to wastewater network that causes specified serious risk](sections/0408-negligently-engaging-in-conduct-relating-to-wastewater-network-that-ca.md)
+- [Section 409: Discharging trade waste without trade waste permit](sections/0409-discharging-trade-waste-without-trade-waste-permit.md)
+- [Section 410: Breach of trade waste permit](sections/0410-breach-of-trade-waste-permit.md)
+
+*Offences relating to stormwater network*
+
+- [Section 411: Intentionally or recklessly disposing of or discharging materials or substances into stormwater network causing specified serious risk](sections/0411-intentionally-or-recklessly-disposing-of-or-discharging-materials-or-s.md)
+- [Section 412: Negligently disposing of or discharging substances or materials into stormwater network](sections/0412-negligently-disposing-of-or-discharging-substances-or-materials-into-s.md)
+- [Section 413: Intentionally or recklessly engaging in conduct relating to stormwater network that causes specified serious risk](sections/0413-intentionally-or-recklessly-engaging-in-conduct-relating-to-stormwater.md)
+- [Section 414: Connecting to or disconnecting from, or discharging materials or substances into, stormwater network without authorisation](sections/0414-connecting-to-or-disconnecting-from-or-discharging-materials-or-substa.md)
+- [Section 415: Negligently engaging in conduct relating to stormwater network that causes specified serious risk](sections/0415-negligently-engaging-in-conduct-relating-to-stormwater-network-that-ca.md)
+
+*Other offences relating to water supply network, wastewater network, and stormwater network*
+
+- [Section 416: Discharging into water supply network without authorisation](sections/0416-discharging-into-water-supply-network-without-authorisation.md)
+- [Section 417: Connecting to or disconnecting from water supply network or supplying water to another person without authorisation](sections/0417-connecting-to-or-disconnecting-from-water-supply-network-or-supplying.md)
+- [Section 418: Carrying out work on or in relation to water supply network, wastewater network, or stormwater network without authorisation](sections/0418-carrying-out-work-on-or-in-relation-to-water-supply-network-wastewater.md)
+
+*Offence relating to plans, rules, directions, and compliance orders*
+
+- [Section 419: Breach of controlled drinking water catchment management plan or permit](sections/0419-breach-of-controlled-drinking-water-catchment-management-plan-or-permi.md)
+- [Section 420: Breach of requirement, condition, authorisation, or prohibition in stormwater network rule](sections/0420-breach-of-requirement-condition-authorisation-or-prohibition-in-stormw.md)
+- [Section 421: Failure to comply with rule relating to equipment or device](sections/0421-failure-to-comply-with-rule-relating-to-equipment-or-device.md)
+- [Section 422: Failure to notify water services entity of notifiable risk or hazard](sections/0422-failure-to-notify-water-services-entity-of-notifiable-risk-or-hazard.md)
+- [Section 423: Failure to comply with water use restriction or limit](sections/0423-failure-to-comply-with-water-use-restriction-or-limit.md)
+- [Section 424: Breach of rule relating to undertaking specified classes of work near, under, or above water supply system, wastewater network, or stormwater network](sections/0424-breach-of-rule-relating-to-undertaking-specified-classes-of-work-near.md)
+- [Section 425: Failure to comply with direction issued by compliance officer](sections/0425-failure-to-comply-with-direction-issued-by-compliance-officer.md)
+- [Section 426: Failure to comply with compliance order or court order](sections/0426-failure-to-comply-with-compliance-order-or-court-order.md)
+
+*Offences relating to tampering with water meters*
+
+- [Section 427: Tampering with water meter](sections/0427-tampering-with-water-meter.md)
+
+*Offences relating to duties associated with administration of Act*
+
+- [Section 428: Hindering or obstructing employee or agent of water services entity](sections/0428-hindering-or-obstructing-employee-or-agent-of-water-services-entity.md)
+- [Section 429: Threatening or assaulting employee or agent of water services entity](sections/0429-threatening-or-assaulting-employee-or-agent-of-water-services-entity.md)
+- [Section 430: Pretending to be compliance officer, employee, or agent of water services entity](sections/0430-pretending-to-be-compliance-officer-employee-or-agent-of-water-service.md)
+
+#### Subpart 5: Infringement offences
+
+> Subpart 5: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+- [Section 431: Interpretation](sections/0431-interpretation.md)
+- [Section 432: Infringement offences](sections/0432-infringement-offences.md)
+- [Section 433: When infringement notice may be issued](sections/0433-when-infringement-notice-may-be-issued.md)
+- [Section 434: How infringement notice may be served](sections/0434-how-infringement-notice-may-be-served.md)
+- [Section 435: What infringement notice must contain](sections/0435-what-infringement-notice-must-contain.md)
+- [Section 436: Revocation of infringement notice before payment is made](sections/0436-revocation-of-infringement-notice-before-payment-is-made.md)
+- [Section 437: Payment of infringement fees](sections/0437-payment-of-infringement-fees.md)
+- [Section 438: Reminder notices](sections/0438-reminder-notices.md)
+
+#### Subpart 6: Criminal proceedings
+
+> Subpart 6: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+- [Section 439: Meaning of enforcement action](sections/0439-meaning-of-enforcement-action.md)
+- [Section 440: Person may notify Director of Compliance and Enforcement of interest in knowing of enforcement action](sections/0440-person-may-notify-director-of-compliance-and-enforcement-of-interest-i.md)
+- [Section 441: Prosecutions by Director of Compliance and Enforcement](sections/0441-prosecutions-by-director-of-compliance-and-enforcement.md)
+- [Section 442: Private prosecutions](sections/0442-private-prosecutions.md)
+- [Section 443: Continuing or repeated matters](sections/0443-continuing-or-repeated-matters.md)
+
+#### Subpart 7: Limitation periods
+
+> Subpart 7: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+- [Section 444: Limitation period for prosecutions brought by Director of Compliance and Enforcement](sections/0444-limitation-period-for-prosecutions-brought-by-director-of-compliance-a.md)
+- [Section 445: Extension of time if Director of Compliance and Enforcement needs longer to decide whether to bring prosecution](sections/0445-extension-of-time-if-director-of-compliance-and-enforcement-needs-long.md)
+- [Section 446: Certain proceedings may be brought after end of limitation period if fresh evidence discovered](sections/0446-certain-proceedings-may-be-brought-after-end-of-limitation-period-if-f.md)
+
+#### Subpart 8: Defences for strict liability offences
+
+> Subpart 8: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+- [Section 447: Defences in prosecution for strict liability offence](sections/0447-defences-in-prosecution-for-strict-liability-offence.md)
+
+#### Subpart 9: Liability of certain persons
+
+> Subpart 9: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+- [Section 448: Liability of body corporate or unincorporated body](sections/0448-liability-of-body-corporate-or-unincorporated-body.md)
+- [Section 449: Liability of body corporate, unincorporated body, principal, or individual](sections/0449-liability-of-body-corporate-unincorporated-body-principal-or-individua.md)
+- [Section 450: Defence in prosecution of body corporate, principal, or individual](sections/0450-defence-in-prosecution-of-body-corporate-principal-or-individual.md)
+
+#### Subpart 10: Sentencing for offences
+
+> Subpart 10: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+- [Section 451: Application of this subpart](sections/0451-application-of-this-subpart.md)
+- [Section 452: Sentencing criteria](sections/0452-sentencing-criteria.md)
+- [Section 453: Order for payment of costs in bringing prosecution](sections/0453-order-for-payment-of-costs-in-bringing-prosecution.md)
+- [Section 454: Injunctions](sections/0454-injunctions.md)
+- [Section 455: Supervision and training orders](sections/0455-supervision-and-training-orders.md)
+- [Section 456: Restriction or prohibition order](sections/0456-restriction-or-prohibition-order.md)
+
+#### Subpart 11: Review and appeals
+
+> Subpart 11: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+
+*Internal review*
+
+- [Section 457: Application for internal review](sections/0457-application-for-internal-review.md)
+- [Section 458: Decision of water services entity](sections/0458-decision-of-water-services-entity.md)
+- [Section 459: Notice of decision on internal review](sections/0459-notice-of-decision-on-internal-review.md)
+- [Section 460: Stay of reviewable decision on internal review](sections/0460-stay-of-reviewable-decision-on-internal-review.md)
+
+*Appeals*
+
+- [Section 461: Appeal](sections/0461-appeal.md)
+- [Section 462: Interim order by District Court](sections/0462-interim-order-by-district-court.md)
+- [Section 463: Appeal to High Court](sections/0463-appeal-to-high-court.md)
+- [Section 464: Appeals to Court of Appeal or Supreme Court](sections/0464-appeals-to-court-of-appeal-or-supreme-court.md)
+- [Section 465: Effect of appeal against compliance order](sections/0465-effect-of-appeal-against-compliance-order.md)
+
+### Part 13: Miscellaneous provisions
+
+> Part 13: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+
+#### Subpart 1: Reviews
+
+> Subpart 1: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+- [Section 466: Interim review of governance and accountability arrangements under Act](sections/0466-interim-review-of-governance-and-accountability-arrangements-under-act.md)
+- [Section 467: Comprehensive review of water services legislation](sections/0467-comprehensive-review-of-water-services-legislation.md)
+- [Section 468: Reviewer](sections/0468-reviewer.md)
+- [Section 469: Reviewer’s power to request information](sections/0469-reviewers-power-to-request-information.md)
+- [Section 470: Report](sections/0470-report.md)
+- [Section 471: Repeal of this subpart](sections/0471-repeal-of-this-subpart.md)
+
+#### Subpart 2: Engagement, publication, and review requirements
+
+> Subpart 2: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+> Heading: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+- [Section 472: Engagement requirements](sections/0472-engagement-requirements.md)
+- [Section 473: Principles of engagement with consumers and communities](sections/0473-principles-of-engagement-with-consumers-and-communities.md)
+
+*Consumer engagement*
+
+- [Section 474: Consumer forum](sections/0474-consumer-forum.md)
+- [Section 475: Consumer engagement stocktake](sections/0475-consumer-engagement-stocktake.md)
+
+*Report on engagement*
+
+- [Section 476: Report on engagement](sections/0476-report-on-engagement.md)
+
+*Review requirements*
+
+- [Section 477: Review requirements](sections/0477-review-requirements.md)
+
+#### Subpart 3: Financial arrangements
+
+> Subpart 3: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+- [Section 478: Charges as security](sections/0478-charges-as-security.md)
+- [Section 479: Crown may lend money to water services entity](sections/0479-crown-may-lend-money-to-water-services-entity.md)
+
+#### Subpart 4: Information provisions
+
+> Subpart 4: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+- [Section 480: Requirement to provide information to territorial authority for purposes of land information memorandum](sections/0480-requirement-to-provide-information-to-territorial-authority-for-purpos.md)
+- [Section 481: Requirement to provide information to territorial authority for purposes of project information memorandum](sections/0481-requirement-to-provide-information-to-territorial-authority-for-purpos.md)
+- [Section 482: Reporting and record-keeping rules](sections/0482-reporting-and-record-keeping-rules.md)
+- [Section 483: Engagement on reporting and record-keeping rules](sections/0483-engagement-on-reporting-and-record-keeping-rules.md)
+
+#### Subpart 5: Regulations
+
+> Subpart 5: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+- [Section 484: Regulations: general](sections/0484-regulations-general.md)
+- [Section 485: Regulations: volumetric charging](sections/0485-regulations-volumetric-charging.md)
+
+#### Subpart 6: Other matters
+
+> Subpart 6: inserted, on 31 August 2023, by section 34 of the Water Services Legislation Act 2023 (2023 No 52).
+
+- [Section 486: Delegation by chief executive of water services entity](sections/0486-delegation-by-chief-executive-of-water-services-entity.md)
+- [Section 487: Application of Schedule 6](sections/0487-application-of-schedule-6.md)
+- [Section 488: Relationship with local Acts](sections/0488-relationship-with-local-acts.md)
 
 ### Schedules
 
@@ -594,4 +1278,5 @@
 - [Schedule 2A: Merger of water services entities](schedules/0002a-merger-of-water-services-entities/index.md)
 - [Schedule 3: Preparation of planning documents](schedules/0003-preparation-of-planning-documents/index.md)
 - [Schedule 4: Divestment proposals](schedules/0004-divestment-proposals/index.md)
-- [Schedule 5: Amendments to Local Government Act 2002](schedules/0005-amendments-to-local-government-act-2002.md)
+- [Schedule 5: Subsidiaries](schedules/0005-subsidiaries/index.md)
+- [Schedule 6: Transfer of small mixed-use rural water supplies to alternative operators](schedules/0006-transfer-of-small-mixed-use-rural-water-supplies-to-alternative-operat/index.md)

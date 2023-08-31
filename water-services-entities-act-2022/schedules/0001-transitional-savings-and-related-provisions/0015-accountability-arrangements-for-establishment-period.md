@@ -40,7 +40,7 @@
 
 - **(6)** The audit report must indicate whether those statements and that information—
 
-  - **(a)** comply with this Act; and
+  - **(a)**
 
   - **(b)** comply with generally accepted accounting practice; and
 
@@ -49,3 +49,4 @@
 ## History
 
 - Schedule 1 clause 15(2A): inserted, on 23 August 2023, by section 27(14) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Schedule 1 clause 15(6)﻿(a): repealed, on 31 August 2023, by section 35(11) of the Water Services Legislation Act 2023 (2023 No 52).

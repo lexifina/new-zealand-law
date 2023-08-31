@@ -32,4 +32,8 @@
 
 - **(9)** For that Act, the regional representative group is, despite the Minister’s approval, taken to be the maker of the constitution.
 
-- **(10)** This section applies, without limitation, to an amendment or new constitution increasing the number of regional representatives (*see* section 210(4)), but does not apply to an amendment of a type described in section 98(1).
+- **(10)** This section applies, without limitation, to an amendment or new constitution increasing the number of regional representatives (*see* section 484(5)), but does not apply to an amendment of a type described in section 98(1).
+
+## History
+
+- Section 97(10): amended, on 31 August 2023, by section 12 of the Water Services Legislation Act 2023 (2023 No 52).

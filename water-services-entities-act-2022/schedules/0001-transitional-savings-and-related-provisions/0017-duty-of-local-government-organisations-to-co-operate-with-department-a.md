@@ -1,6 +1,6 @@
 # Clause 17: Duty of local government organisations to co-operate with department and water services entities
 
-- **(1)** During the establishment period, a local government organisation must co-operate with the department and any relevant water services entity to facilitate the water services reform.
+- **(1)** During the period specified in clause 16B(2), a local government organisation must co-operate with the department and any relevant water services entity to facilitate the water services reform.
 
 - **(2)** Without limiting subclause (1), a local government organisation must—
 
@@ -26,10 +26,15 @@
 
   - **(b)** persons actually using land or persons actually using a rating unit, or liability for rates, under the Local Government (Rating) Act 2002.
 
-- **(5)** However, the obligation to comply with a request under subclause (2)﻿(c) in respect of preparation under clause 10, and during the establishment period, of an initial asset management plan or an initial funding and pricing plan, does not include a requirement that a local government organisation do any of the following:
+- **(5)** However, the obligation to comply with a request under subclause (2)﻿(c) in respect of preparation under clause 10, and during the period specified in clause 16B(2), of an initial asset management plan or an initial funding and pricing plan, does not include a requirement that a local government organisation do any of the following:
 
   - **(a)** carry out, or have carried out for it, a revaluation of its assets:
 
   - **(b)** undertake any public consultation or engagement.
 
 - **(6)** In this clause, **relevant water services entity** means the water services entity whose service area includes the district or region that the local government organisation services.
+
+## History
+
+- Schedule 1 clause 17(1): amended, on 31 August 2023, by section 35(14) of the Water Services Legislation Act 2023 (2023 No 52).
+- Schedule 1 clause 17(5): amended, on 31 August 2023, by section 35(14) of the Water Services Legislation Act 2023 (2023 No 52).

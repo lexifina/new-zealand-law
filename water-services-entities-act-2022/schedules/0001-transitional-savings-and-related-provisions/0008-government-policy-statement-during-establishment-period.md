@@ -20,11 +20,19 @@
 
   - **(c)** if the Minister has complied with section 134(a).
 
-- **(3)** When preparing or reviewing a Government policy statement during the establishment period, the Minister is not required to comply with section 134(b) but must instead engage in accordance with section 206 in relation to the statement with—
+- **(3)** When preparing or reviewing a Government policy statement during the establishment period, the Minister is not required to comply with section 134(b) but must instead engage in relation to the statement with—
 
   - **(a)** establishment boards of water services entities; and
 
   - **(b)** Taumata Arowai–the Water Services Regulator.
+
+- **(3A)** In conducting the engagement, the Minister must—
+
+  - **(a)** comply with section 472; and
+
+  - **(b)** be guided and informed by the principles set out in section 473; and
+
+  - **(c)** prepare and publish a report on the engagement in accordance with section 476.
 
 - **(4)** Section 135, without limiting the generality of that section,—
 
@@ -41,3 +49,8 @@
   - **(c)** is not required to be reviewed under section 132(2); and
 
   - **(d)** that is in force immediately before the end of that period, is revoked at the end of that period.
+
+## History
+
+- Schedule 1 clause 8(3): amended, on 31 August 2023, by section 35(7) of the Water Services Legislation Act 2023 (2023 No 52).
+- Schedule 1 clause 8(3A): inserted, on 31 August 2023, by section 35(8) of the Water Services Legislation Act 2023 (2023 No 52).

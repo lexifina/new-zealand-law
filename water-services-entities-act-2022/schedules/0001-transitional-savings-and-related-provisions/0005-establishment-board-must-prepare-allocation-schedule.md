@@ -10,15 +10,15 @@
 
 - **(3)** The allocation schedule for a water services entity must—
 
-  - **(a)** specify assets, liabilities, and other matters that relate wholly to the provision of water services by relevant local government organisations:
+  - **(a)** specify assets, liabilities, and other matters (or categories of assets, liabilities, and other matters) that relate wholly to the provision of water services by relevant local government organisations:
 
-  - **(b)** specify assets, liabilities, and other matters that relate—
+  - **(b)** specify assets, liabilities, and other matters (or categories of assets, liabilities, and other matters) that relate—
 
     - **(i)** partly to the provision of water services by relevant local government organisations; and
 
     - **(ii)** partly to the provision of other services by relevant local government organisations.
 
-- **(4)** The allocation schedule for a water services entity may also specify assets, liabilities, and other matters (whether specified in subclause (3)﻿(a) and (b) or otherwise) that—
+- **(4)** The allocation schedule for a water services entity may also specify assets, liabilities, and other matters (or categories of assets, liabilities, and other matters), whether specified in subclause (3)﻿(a) and (b) or otherwise, that—
 
   - **(a)** relate wholly to 1 or more relevant local government organisations; and
 
@@ -34,8 +34,14 @@
 
 - **(7)** Subclause (6) overrides subclauses (1) to (5) and clause 6.
 
+- **(8)** However, the establishment board may redact any information from the allocation schedule that it considers is commercially sensitive.
+
 ## History
 
 - Schedule 1 clause 5 heading: amended, on 23 August 2023, by section 27(6) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 - Schedule 1 clause 5(1): amended, on 23 August 2023, by section 27(7) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Schedule 1 clause 5(3)﻿(a): amended, on 31 August 2023, by section 35(3) of the Water Services Legislation Act 2023 (2023 No 52).
+- Schedule 1 clause 5(3)﻿(b): amended, on 31 August 2023, by section 35(3) of the Water Services Legislation Act 2023 (2023 No 52).
+- Schedule 1 clause 5(4): amended, on 31 August 2023, by section 35(4) of the Water Services Legislation Act 2023 (2023 No 52).
 - Schedule 1 clause 5(4)﻿(b): amended, on 23 August 2023, by section 27(7) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Schedule 1 clause 5(8): inserted, on 31 August 2023, by section 35(5) of the Water Services Legislation Act 2023 (2023 No 52).

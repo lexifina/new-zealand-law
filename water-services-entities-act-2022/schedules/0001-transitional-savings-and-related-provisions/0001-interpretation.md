@@ -32,13 +32,9 @@ In this Part, unless the context otherwise requires,—
 
 - **(b)** appointed under clause 4
 
-**establishment date**, for a water services entity, means the entity’s establishment date under section 6A(4) or (5)
+**establishment date**, for a water services entity, has the meaning set out in section 6(1)
 
-**establishment period**, for a water services entity, means the period—
-
-- **(a)** starting on the date on which the entity is established under section 11 (as inserted by the Water Services Entities Amendment Act 2023); and
-
-- **(b)** ending on the entity’s establishment date (as defined in this clause)
+**establishment period**, for a water services entity, has the meaning set out in section 6(1)
 
 **existing employer** has the meaning set out in clause 22
 
@@ -72,5 +68,5 @@ In this Part, unless the context otherwise requires,—
 
 ## History
 
-- Schedule 1 clause 1 *establishment date*: replaced, on 23 August 2023, by section 27(1) of the Water Services Entities Amendment Act 2023 (2023 No 44).
-- Schedule 1 clause 1 *establishment period*: replaced, on 23 August 2023, by section 27(1) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Schedule 1 clause 1 *establishment date*: replaced, on 31 August 2023, by section 35(1) of the Water Services Legislation Act 2023 (2023 No 52).
+- Schedule 1 clause 1 *establishment period*: replaced, on 31 August 2023, by section 35(1) of the Water Services Legislation Act 2023 (2023 No 52).

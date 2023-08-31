@@ -1,14 +1,22 @@
 # Section 120: Joint arrangements for purpose of providing water services
 
-- **(1)** Section 118 does not prevent a water services entity from entering into, for the purpose of providing water services, a joint arrangement or joint water services entity arrangement for a term not longer than 15 years (except a concession or other franchise agreement relating to the provision of the water services or any aspect of the water services).
+- **(1)** Nothing in section 118 or the Infrastructure Funding and Financing Act 2020 prevents a water services entity from entering into, for the purpose of providing water services, a joint arrangement or joint water services entity arrangement for a term not longer than 15 years (except a concession or other franchise agreement relating to the provision of the water services or any aspect of the water services).
 
-- **(2)** Before a water services entity enters into a joint arrangement or joint water services entity arrangement, it must have engaged in accordance with section 206 in relation to the arrangement with the following:
+- **(2)** Before a water services entity enters into a joint arrangement or joint water services entity arrangement, it must have engaged in relation to the arrangement with the following:
 
   - **(a)** the territorial authority owners in whose district services will be delivered, or other arrangements made, as part of the arrangement; and
 
   - **(b)** the consumers and communities, and mana whenua, in the entity’s service area; and
 
   - **(c)** any other interested persons that the board considers appropriate.
+
+- **(2A)** In conducting the engagement, the board of the water services entity must—
+
+  - **(a)** comply with the requirements set out in section 472; and
+
+  - **(b)** be guided and informed by the principles set out in section 473; and
+
+  - **(c)** prepare and publish a report on the engagement in accordance with section 476.
 
 - **(3)** If a water services entity enters into a joint arrangement under subsection (1), it must—
 
@@ -39,3 +47,9 @@
   **joint arrangement** means an arrangement entered into by 1 or more water services entities with 1 or more bodies that are not water services entities for the purpose of providing water services or any aspect of a water service
 
   **joint water services entity arrangement** means an arrangement entered into by 2 or more water services entities for the purpose of providing water services or any aspect of a water service.
+
+## History
+
+- Section 120(1): amended, on 31 August 2023, by section 15(1) of the Water Services Legislation Act 2023 (2023 No 52).
+- Section 120(2): amended, on 31 August 2023, by section 15(2) of the Water Services Legislation Act 2023 (2023 No 52).
+- Section 120(2A): inserted, on 31 August 2023, by section 15(3) of the Water Services Legislation Act 2023 (2023 No 52).

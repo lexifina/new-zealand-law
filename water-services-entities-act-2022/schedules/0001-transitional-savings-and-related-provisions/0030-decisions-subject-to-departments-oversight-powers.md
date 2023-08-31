@@ -24,7 +24,7 @@
 
   - **(f)** by any local government organisation to enter into a contract.
 
-- **(3)** In subclause (2), **annual plan** and **long-term plan**, of a local authority, have the meanings given to those terms in section 5(1) of the Local Government Act 2002.
+- **(3)** In subclause (2), **annual plan**, of a local authority, has the same meaning as in section 5(1) of the Local Government Act 2002.
 
 ### Exclusion of certain decisions by local government organisations
 
@@ -37,3 +37,7 @@
   - **(b)** that is not an employment agreement, and that imposes an obligation on a local government organisation only before a date determined by the chief executive of the department for the purposes of this paragraph; or
 
   - **(c)** that is not an employment agreement, and that is a contract for which the consideration is less than an amount set by the chief executive of the department for the purposes of this paragraph.
+
+## History
+
+- Schedule 1 clause 30(3): replaced, on 31 August 2023, by section 35(19) of the Water Services Legislation Act 2023 (2023 No 52).

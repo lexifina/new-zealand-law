@@ -4,9 +4,15 @@
 
   - **(a)** the sources of, and the entity’s intended approach to, funding, revenue, and pricing; and
 
-  - **(b)** the entity’s intended approach to pricing its services and charging consumers; and
+  - **(b)** the water services entity’s intended approach to—
 
-  - **(c)** a financial strategy for all of the consecutive financial years covered by the funding and pricing plan.
+    - **(i)** pricing its services and charging consumers; and
+
+    - **(ii)** complying with the charging principles specified in section 336; and
+
+  - **(c)** a financial strategy for all of the consecutive financial years covered by the funding and pricing plan; and
+
+  - **(d)** the water infrastructure contribution policy of the water services entity.
 
 - **(2)** A financial strategy must—
 
@@ -23,3 +29,8 @@
   - **(b)** specify the entity’s policy on the giving of security for its borrowing; and
 
   - **(c)** specify the entity’s objectives for holding and managing financial investments and equity securities and its quantified targets for returns on those investments and equity securities.
+
+## History
+
+- Section 155(1)﻿(b): replaced, on 31 August 2023, by section 26(1) of the Water Services Legislation Act 2023 (2023 No 52).
+- Section 155(1)﻿(d): inserted, on 31 August 2023, by section 26(2) of the Water Services Legislation Act 2023 (2023 No 52).

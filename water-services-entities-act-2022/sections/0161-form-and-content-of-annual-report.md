@@ -20,9 +20,13 @@
 
   - **(i)** information on any action that the entity has taken (consistent with its plan under section 144(2)) as part of its response to a Te Mana o te Wai statement for water services (*see* section 144):
 
+  - **(ia)** information on actions a water services entity has taken to give effect to te Tiriti o Waitangi/the Treaty of Waitangi with reference to each of the matters listed in section 5 (apart from section 5(h)):
+
   - **(j)** information required by section 21(3) (which relates to the enforcement of certain natural person transactions):
 
   - **(k)** information required by section 110 (which relates to permission to act despite being interested in a matter):
+
+  - **(ka)** information on how the Director of Compliance and Enforcement of the water services entity has exercised their compliance and enforcement powers under this Act in the previous financial year:
 
   - **(l)** any matters that relate to or affect the entity’s operations that the entity is otherwise required, or has undertaken, or wishes to report on in its annual report.
 
@@ -41,3 +45,8 @@
 - **(3)** The annual report must also set out any actions the entity has taken in a particular geographic area (consistent with its statement of intent) in response to advice provided (to the entity’s regional representative group) by a regional advisory panel.
 
 - **(4)** The annual report must present information about entity progress and performance in a clear manner that is accessible to, and easy to comprehend by, consumers and communities.
+
+## History
+
+- Section 161(1)﻿(ia): inserted, on 31 August 2023, by section 30(1) of the Water Services Legislation Act 2023 (2023 No 52).
+- Section 161(1)﻿(ka): inserted, on 31 August 2023, by section 30(2) of the Water Services Legislation Act 2023 (2023 No 52).

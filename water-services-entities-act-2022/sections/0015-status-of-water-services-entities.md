@@ -26,8 +26,12 @@
 
 - **(5)** Despite subsections (1) to (4), a water services entity is not—
 
-  - **(a)** a company as defined in section 2(1) of the Companies Act 1993; or
+  - **(a)** a company; or
 
   - **(b)** a council organisation or a council-controlled organisation as those terms are defined in section 6 of the Local Government Act 2002; or
 
   - **(c)** a local government organisation as defined in section 124 of the Local Government Act 2002.
+
+## History
+
+- Section 15(5)﻿(a): amended, on 31 August 2023, by section 10 of the Water Services Legislation Act 2023 (2023 No 52).

@@ -4,7 +4,7 @@ During the establishment period, subparts 6 and 8 of Part 2 of this Act apply wi
 
 - **(a)** section 59(1) must be read as if it required the board to consist of no fewer than 3, and no more than 6, members; and
 
-- **(b)** all references to the constitution (for example, in section 60) do not apply (because only after that period will a model constitution for the purposes of section 96 be provided for by regulations made under section 210(1)﻿(a)); and
+- **(b)** all references to the constitution (for example, in section 60) do not apply; and
 
 - **(c)** section 62 (board must hold 2 public meetings each financial year) does not apply; and
 
@@ -30,6 +30,7 @@ During the establishment period, subparts 6 and 8 of Part 2 of this Act apply wi
 
 ## History
 
+- Schedule 1 clause 3(b): amended, on 31 August 2023, by section 35(2) of the Water Services Legislation Act 2023 (2023 No 52).
 - Schedule 1 clause 3(da): inserted, on 23 August 2023, by section 27(3) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 - Schedule 1 clause 3(db): inserted, on 23 August 2023, by section 27(3) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 - Schedule 1 clause 3(dc): inserted, on 23 August 2023, by section 27(3) of the Water Services Entities Amendment Act 2023 (2023 No 44).
