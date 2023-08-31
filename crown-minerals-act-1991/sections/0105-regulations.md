@@ -10,7 +10,13 @@
 
   - **(ca)** specifying for the purposes of section 33C the kind or class of permits for which an annual report of the permit holder's engagement with iwi affected by the permit must be provided to the Minister:
 
-  - **(cb)** prescribing, in relation to iwi engagement reports required under section 33C, the manner in which the reports are to be provided, the periods to which the reports must apply, and the time by which the reports must be provided:
+  - **(cb)** prescribing, in relation to iwi engagement reports to which sections 33C and 33CA apply, the minimum required content, the manner in which the reports are to be provided, the periods to which the reports must apply, and the respective times by which—
+
+    - **(i)** draft reports must be provided to iwi and hapū for feedback:
+
+    - **(ii)** feedback on the draft reports must be given by iwi or hapū to the permit holder or holder of an existing privilege, as the case requires:
+
+    - **(iii)** reports must be provided to the chief executive.
 
   - **(d)** prescribing the manner in which permits may be surrendered:
 
@@ -132,7 +138,7 @@
 - Section 105(1)﻿(a): replaced, on 24 May 2013, by section 57(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 105(1)﻿(a): amended, on 2 December 2021, by section 27(1) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 105(1)﻿(ca): inserted, on 24 May 2013, by section 57(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 105(1)﻿(cb): inserted, on 24 May 2013, by section 57(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 105(1)﻿(cb): replaced, on 31 August 2023, by section 19 of the Crown Minerals Amendment Act 2023 (2023 No 53).
 - Section 105(1)﻿(f): amended, on 24 May 2013, by section 57(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 105(1)﻿(g): amended, on 24 May 2013, by section 57(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 105(1)﻿(gaa): inserted, on 2 December 2021, by section 27(2) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).

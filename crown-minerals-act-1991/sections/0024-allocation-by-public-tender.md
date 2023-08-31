@@ -32,7 +32,7 @@
 
   - **(c)** a person may submit a tender for a permit for petroleum only in accordance with an offer (if any) made in accordance with this section:
 
-  - **(d)** this subsection applies despite anything to the contrary in this Act (including section 1A).
+  - **(d)** this subsection applies despite anything to the contrary in this Act.
 
 - **(6)** A permit granted pursuant to a tender shall be subject to the relevant conditions specified in the notice, unless otherwise agreed with the applicant.
 
@@ -43,3 +43,4 @@
 - Section 24(2)﻿(cb): inserted, on 24 May 2013, by section 20A(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 24(4A): inserted, on 24 May 2013, by section 20A(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 24(5A): inserted, on 13 November 2018, by section 6 of the Crown Minerals (Petroleum) Amendment Act 2018 (2018 No 49).
+- Section 24(5A)﻿(d): amended, on 31 August 2023, by section 8 of the Crown Minerals Amendment Act 2023 (2023 No 53).

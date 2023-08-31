@@ -78,6 +78,15 @@
 - [Clause 36: Power of Minister to extend licence](0036-power-of-minister-to-extend-licence.md)
 - [Clause 37: Section 34 of Petroleum Act 1937](0037-section-34-of-petroleum-act-1937.md)
 
+### Part 5: Provisions relating to Crown Minerals Amendment Act 2023
+
+> Schedule 1 Part 5: inserted, on 31 August 2023, by section 20(a) of the Crown Minerals Amendment Act 2023 (2023 No 53).
+
+- [Clause 38: Interpretation](0038-interpretation.md)
+- [Clause 39: Amended section 33C to apply to existing privileges](0039-amended-section-33c-to-apply-to-existing-privileges.md)
+- [Clause 40: New section 33CA applies to existing privileges](0040-new-section-33ca-applies-to-existing-privileges.md)
+- [Clause 41: Existing applications determined in accordance with this Act as amended](0041-existing-applications-determined-in-accordance-with-this-act-as-amende.md)
+
 ## History
 
 - Schedule 1: replaced, on 24 May 2013, by section 60 of the Crown Minerals Amendment Act 2013 (2013 No 14).

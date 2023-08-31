@@ -108,6 +108,7 @@
 - [Section 33A: Exercise of permit conditional on authorisation](sections/0033a-exercise-of-permit-conditional-on-authorisation.md)
 - [Section 33B: Health and Safety regulator to notify chief executive of breaches of legislation](sections/0033b-health-and-safety-regulator-to-notify-chief-executive-of-breaches-of-l.md)
 - [Section 33C: Iwi engagement reports](sections/0033c-iwi-engagement-reports.md)
+- [Section 33CA: Annual review meeting about iwi engagement reports](sections/0033ca-annual-review-meeting-about-iwi-engagement-reports.md)
 - [Section 33D: Annual review meeting for holders of Tier 1 permits](sections/0033d-annual-review-meeting-for-holders-of-tier-1-permits.md)
 - [Section 34: Financial return to the Crown](sections/0034-financial-return-to-the-crown.md)
 - [Section 35: Duration of permit](sections/0035-duration-of-permit.md)

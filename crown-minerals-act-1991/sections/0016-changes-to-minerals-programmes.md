@@ -4,7 +4,11 @@
 
 - **(2)** In sections 17 and 18, a reference to a draft minerals programme includes a reference to a draft change to a minerals programme.
 
-- **(3)** Nothing in section 17 or 18 applies to any change to a minerals programme if the purpose of the change is to correct any error and the effect of the change is minor.
+- **(3)** Nothing in section 17 or 18 applies to any change to a minerals programme if the purpose of the change is to—
+
+  - **(a)** correct any error and the effect of the change is minor; or
+
+  - **(b)** reflect and give effect to the amendments made by the Crown Minerals Amendment Act 2023.
 
 - **(4)** Subsection (5) applies if the Minister decides not to proceed with a proposed change to a minerals programme and no recommendation is made to the Governor-General under section 19(1).
 
@@ -17,3 +21,4 @@
 ## History
 
 - Section 16: replaced, on 24 May 2013, by section 18 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 16(3): replaced, on 31 August 2023, by section 6 of the Crown Minerals Amendment Act 2023 (2023 No 53).

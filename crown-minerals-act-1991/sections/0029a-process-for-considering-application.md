@@ -30,7 +30,9 @@
 
   - **(c)** that the applicant is highly likely to comply with the relevant obligations under the Act or the regulations in respect of reporting and the payment of fees and royalties; and
 
-  - **(d)** in the case of a Tier 1 permit for exploration or mining, that the proposed permit operator has, or is highly likely to have, by the time the relevant work in any granted permit is undertaken, the capability and systems that are likely to be required to meet the health and safety and environmental requirements of all specified Acts for the types of activities proposed under the permit.
+  - **(d)** in the case of a Tier 1 permit for exploration or mining, that the proposed permit operator has, or is highly likely to have, by the time the relevant work in any granted permit is undertaken, the capability and systems that are likely to be required to meet the health and safety and environmental requirements of all specified Acts for the types of activities proposed under the permit; and
+
+  - **(e)** in the case of an application for a permit as defined in section 89D, that the applicant is highly likely to comply with the relevant obligations in subparts 2 and 3 of Part 1B.
 
 - **(3)** For the purposes of the Minister satisfying himself or herself of the matter in subsection (2)﻿(d), the Minister—
 
@@ -48,7 +50,7 @@
 
   - **(b)** the granting to the permit holder or permit operator of any permit, consent, or other permission necessary under any health and safety or environmental legislation by any government agency, consent authority, or Minister responsible for the administration of that legislation.
 
-- **(5)** This section is subject to section 29B.
+- **(5)** This section is subject to sections 29B and 29C.
 
 ## History
 
@@ -56,4 +58,6 @@
 - Section 29A(2)﻿(b): amended, on 2 December 2021, by section 8(1) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 29A(2)﻿(c): amended, on 2 December 2021, by section 8(1) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 29A(2)﻿(d): amended, on 2 December 2021, by section 8(2) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 29A(2)﻿(e): inserted, on 31 August 2023, by section 10(1) of the Crown Minerals Amendment Act 2023 (2023 No 53).
 - Section 29A(3)﻿(b): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 29A(5): amended, on 31 August 2023, by section 10(2) of the Crown Minerals Amendment Act 2023 (2023 No 53).

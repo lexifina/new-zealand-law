@@ -20,7 +20,7 @@
 
 - **(2)** However, the Minister is not obliged to grant a permit to any person or persons unless expressly required to do so under section 32.
 
-- **(2A)** The Minister must not grant a permit for petroleum in respect of any land outside the onshore Taranaki region (despite anything to the contrary in this Act (including section 1A)).
+- **(2A)** The Minister must not grant a permit for petroleum in respect of any land outside the onshore Taranaki region (despite anything to the contrary in this Act).
 
 - **(3)** Each permit granted by the Minister must specify—
 
@@ -48,3 +48,4 @@
 
 - Section 25: replaced, on 24 May 2013, by section 21 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 25(2A): inserted, on 13 November 2018, by section 7 of the Crown Minerals (Petroleum) Amendment Act 2018 (2018 No 49).
+- Section 25(2A): amended, on 31 August 2023, by section 9 of the Crown Minerals Amendment Act 2023 (2023 No 53).
