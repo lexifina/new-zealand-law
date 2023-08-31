@@ -16,4 +16,10 @@
 
   - **(a)** the requirements of the temporary drinking water safety plan; and
 
-  - **(b)** any conditions imposed by Taumata Arowai.
+  - **(b)** any conditions imposed by Taumata Arowai; and
+
+  - **(c)** any directions issued by a compliance officer under section 104.
+
+## History
+
+- Section 33(5)﻿(c): inserted, on 31 August 2023, by section 239 of the Water Services Legislation Act 2023 (2023 No 52).

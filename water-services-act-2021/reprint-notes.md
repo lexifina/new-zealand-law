@@ -21,6 +21,11 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54): sections 164–172
+
+Water Services Legislation Act 2023 (2023 No 52):
+Part 2 subpart 36
+
 Natural and Built Environment Act 2023 (2023 No 46): section 805(1)
 
 Water Services Entities Amendment Act 2023 (2023 No 44):

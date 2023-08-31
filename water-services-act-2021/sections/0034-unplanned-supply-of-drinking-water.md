@@ -12,6 +12,10 @@
 
   - **(a)** comply with sections 21 and 22, as far as is reasonably practicable; and
 
-  - **(b)** notify Taumata Arowai immediately of the temporary drinking water supply arrangement and comply with any directions issued by Taumata Arowai under section 104.
+  - **(b)** notify Taumata Arowai immediately of the temporary drinking water supply arrangement and comply with any directions issued by a compliance officer under section 104.
 
 - **(4)** If a person supplies drinking water from an unregistered drinking water supply on an unplanned basis for more than 60 days in any 12-month period, they must register the supply and comply with legislative requirements (except if a state of emergency declaration or transition period under the Civil Defence Emergency Management Act 2002 is in effect).
+
+## History
+
+- Section 34(3)﻿(b): amended, on 31 August 2023, by section 240 of the Water Services Legislation Act 2023 (2023 No 52).

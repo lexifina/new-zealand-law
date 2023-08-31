@@ -18,8 +18,11 @@
 
   - **(b)** to provide mechanisms that build and maintain capability among drinking water suppliers and across the wider water services sector; and
 
+  - **(ba)** to ensure that a quantity of drinking water sufficient to support the ordinary drinking water and sanitary needs of consumers is provided to each point of supply; and
+
   - **(c)** to establish a framework for the continuous and progressive improvement of the quality of water services in New Zealand.
 
 ## History
 
 - Section 3(1)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 3(2)﻿(ba): inserted, on 31 August 2023, by section 233 of the Water Services Legislation Act 2023 (2023 No 52).

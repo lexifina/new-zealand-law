@@ -4,7 +4,7 @@
 
 - **(2)** In this Act, **sufficient quantity**, in relation to the drinking water supplied to a point of supply, means—
 
-  - **(a)** the quantity of drinking water that is sufficient to support the ordinary drinking water needs of consumers at the point of supply; or
+  - **(a)** the quantity of drinking water that is sufficient to support the ordinary drinking water and sanitary needs of consumers at the point of supply; or
 
   - **(b)** if compliance rules have been made prescribing the quantity of drinking water or a formula for determining the quantity of drinking water that is sufficient to support the ordinary drinking water needs of consumers at a point of supply, the amount specified in, or calculated according to the formula set out in, those rules.
 
@@ -57,3 +57,10 @@
   - **(b)** must, despite any non-payment or failure referred to in paragraph (a), continue to provide a sufficient quantity of drinking water in accordance with subsection (1).
 
 - **(8)** This section is subject to section 26 and to any contrary provisions in the Civil Defence Emergency Management Act 2002.
+
+- **(9)** Nothing in this section limits or affects the power of a compliance officer appointed under the Water Services Entities Act 2022 to restrict the water supply to land or a building under section 373 of that Act.
+
+## History
+
+- Section 25(2)﻿(a): amended, on 31 August 2023, by section 236(1) of the Water Services Legislation Act 2023 (2023 No 52).
+- Section 25(9): inserted, on 31 August 2023, by section 236(2) of the Water Services Legislation Act 2023 (2023 No 52).

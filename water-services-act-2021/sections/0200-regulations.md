@@ -8,25 +8,13 @@
 
     - **(ii)** whether drinking water that is supplied by a supplier meets those legislative requirements; and
 
-    - **(iii)** how a consumer may make a complaint to a drinking water supplier; and
+    - **(iii)**
 
     - **(iv)** the form in which information must be provided to consumers, and its frequency:
 
-  - **(b)** prescribing requirements relating to consumer complaints that drinking water suppliers, or classes of drinking water supplier, must meet, including requirements for—
+  - **(b)**
 
-    - **(i)** the investigation of consumer complaints; and
-
-    - **(ii)** the time frame for decisions on consumer complaints; and
-
-    - **(iii)** notification of decisions on complaints, including any action that was taken to resolve the matters that gave rise to the complaint; and
-
-    - **(iv)** records that must be kept by drinking water suppliers about consumer complaints:
-
-  - **(c)** prescribing requirements for annual reporting about consumer complaints to Taumata Arowai by drinking water suppliers, or classes of drinking water supplier, including—
-
-    - **(i)** the number of complaints that have been received; and
-
-    - **(ii)** the outcome of complaints, including any action taken:
+  - **(c)**
 
   - **(d)** prescribing matters relating to identity cards:
 
@@ -53,3 +41,9 @@
   - **(d)** prescribe the circumstances and way in which fees or charges can be refunded, waived, or reduced.
 
 - **(3)** Regulations made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 200(1)﻿(a)﻿(iii): repealed, on 31 August 2023, by section 172 of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+- Section 200(1)﻿(b): repealed, on 31 August 2023, by section 172 of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+- Section 200(1)﻿(c): repealed, on 31 August 2023, by section 172 of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).

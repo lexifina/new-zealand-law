@@ -72,14 +72,17 @@
 #### Subpart 3: Requirements relating to notifications and record keeping
 
 - [Section 35: Duty to notify Taumata Arowai of notifiable risk or hazard](sections/0035-duty-to-notify-taumata-arowai-of-notifiable-risk-or-hazard.md)
+- [Section 35A: Water services entity or regional council may be required to warn users of domestic self-supply about contamination](sections/0035a-water-services-entity-or-regional-council-may-be-required-to-warn-user.md)
 - [Section 36: Notification duties of drinking water supplier](sections/0036-notification-duties-of-drinking-water-supplier.md)
 - [Section 37: Drinking water suppliers to keep records](sections/0037-drinking-water-suppliers-to-keep-records.md)
 
-#### Subpart 4: Consumer complaints
+#### Subpart 4: Consumer information
 
-- [Section 38: Requirement for supplier to provide information to consumers and have complaints process](sections/0038-requirement-for-supplier-to-provide-information-to-consumers-and-have.md)
-- [Section 39: Review by Taumata Arowai](sections/0039-review-by-taumata-arowai.md)
-- [Section 40: Taumata Arowai to monitor compliance with complaints process](sections/0040-taumata-arowai-to-monitor-compliance-with-complaints-process.md)
+> Subpart 4 heading: amended, on 31 August 2023, by section 164 of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+
+- [Section 38: Requirement for supplier to provide information to consumers](sections/0038-requirement-for-supplier-to-provide-information-to-consumers.md)
+- [Section 39: Review by Taumata Arowai](sections/0039-review-by-taumata-arowai.md) *(repealed)*
+- [Section 40: Taumata Arowai to monitor compliance with complaints process](sections/0040-taumata-arowai-to-monitor-compliance-with-complaints-process.md) *(repealed)*
 
 #### Subpart 5: Source water
 
@@ -303,6 +306,8 @@
 
 #### Subpart 11: Offences
 
+> Heading: amended, on 31 August 2023, by section 170 of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+
 
 *Offences relating to supply of unsafe drinking water*
 
@@ -354,9 +359,9 @@
 
 - [Section 187: Offence relating to planned events or unplanned supply of drinking water](sections/0187-offence-relating-to-planned-events-or-unplanned-supply-of-drinking-wat.md)
 
-*Offence relating to consumer complaints*
+*Offence relating to consumer information*
 
-- [Section 188: Offence involving failure to advise consumers about, provide, and report on complaint process](sections/0188-offence-involving-failure-to-advise-consumers-about-provide-and-report.md)
+- [Section 188: Offence involving failure to provide consumers with prescribed information](sections/0188-offence-involving-failure-to-provide-consumers-with-prescribed-informa.md)
 
 *Offences relating to duties associated with administration of Act*
 

@@ -18,7 +18,7 @@
 
   - **(h)** to keep records (*see* section 37):
 
-  - **(i)** to provide information to consumers and have a consumer complaints process (*see* section 38).
+  - **(i)** to provide information to consumers (*see* section 38).
 
 > Example
 >
@@ -53,3 +53,7 @@
 - **(8)** An exemption granted under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 - **(9)** The chief executive’s reasons for granting the exemption must be published with the exemption.
+
+## History
+
+- Section 57(1)﻿(i): amended, on 31 August 2023, by section 167 of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).

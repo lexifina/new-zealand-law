@@ -19,7 +19,7 @@
 | 185 |  | Failure to comply with emergency directions |
 | 186 |  | Breach of requirements relating to authorisations |
 | 187 |  | Offences relating to planned events or unplanned supply of drinking water |
-| 188 |  | Failure to advise consumers about, provide, and report on complaint process |
+| 188 |  | Failure to provide consumers with prescribed information |
 | 192 |  | Failure to comply with duty of due diligence |
 
 - **(2)** The defendant has a defence if the defendant proves that—
@@ -47,3 +47,7 @@
     - **(ii)** ways of eliminating or minimising the risk; and
 
   - **(d)** the availability and suitability of ways to eliminate or minimise the risk.
+
+## History
+
+- Section 165(1): amended, on 31 August 2023, by section 168 of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).

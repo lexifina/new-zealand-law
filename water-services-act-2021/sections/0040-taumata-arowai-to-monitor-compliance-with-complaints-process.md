@@ -1,7 +1,7 @@
 # Section 40: Taumata Arowai to monitor compliance with complaints process
 
-Taumata Arowai must—
+*[repealed]*
 
-- **(a)** monitor compliance with this subpart; and
+## History
 
-- **(b)** have regard to the scale, complexity, and risk profile of a drinking water supplier when performing the functions in this subpart.
+- Section 40: repealed, on 31 August 2023, by section 166 of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
