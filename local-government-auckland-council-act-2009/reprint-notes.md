@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Local Government Electoral Legislation Act 2023 (2023 No 57):
+Part 3
+
 Spatial Planning Act 2023 (2023 No 47): section 75
 
 Natural and Built Environment Act 2023 (2023 No 46): section 805(1)
