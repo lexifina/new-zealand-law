@@ -18,7 +18,7 @@
 
     - **(i)** require that the offender be, or result in the offender being, supervised, monitored, or subject to other restrictions, for longer each day than is necessary to ensure the offender's attendance at classes or participation in other activities associated with the programme; or
 
-    - **(ii)** require the offender to reside with, or result in the offender residing with, any person, persons, or agency in whose care the offender is placed; and
+    - **(ii)**
 
   - **(c)** if the Board considers that any special conditions imposed on the offender are incompatible with all or any of the standard extended supervision conditions, the Board may (despite section 107J(1)﻿(a)) suspend those incompatible standard extended supervision conditions during the period in which those special conditions are in force, and time runs on the suspended conditions during that period.
 
@@ -75,6 +75,7 @@
 - Section 107K(3)﻿(b): amended, on 4 April 2009, by section 4(3) of the Parole (Extended Supervision Orders) Amendment Act 2009 (2009 No 6).
 - Section 107K(3)﻿(ba): inserted, on 12 December 2014, by section 18(3) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 107K(3)﻿(bb): inserted, on 12 December 2014, by section 18(3) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 107K(3)﻿(bb)﻿(ii): repealed, on 31 August 2023, by section 4 of the Parole Amendment Act 2023 (2023 No 63).
 - Section 107K(3A): inserted, on 12 December 2014, by section 18(4) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 107K(3B): inserted, on 12 December 2014, by section 18(4) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 107K(3C): inserted, on 12 December 2014, by section 18(4) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).

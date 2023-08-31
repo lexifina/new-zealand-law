@@ -307,6 +307,7 @@
 - [Section 107R: Appeals against decisions of sentencing court](sections/0107r-appeals-against-decisions-of-sentencing-court.md)
 - [Section 107RA: Review by court](sections/0107ra-review-by-court.md)
 - [Section 107RB: Biennial review of high-impact conditions](sections/0107rb-biennial-review-of-high-impact-conditions.md)
+- [Section 107RC: Periodic reviews of certain special conditions imposed concurrently on offender](sections/0107rc-periodic-reviews-of-certain-special-conditions-imposed-concurrently-on.md)
 - [Section 107S: Review of Board decisions](sections/0107s-review-of-board-decisions.md)
 
 *Miscellaneous provisions*
