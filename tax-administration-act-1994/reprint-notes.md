@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Taxation Principles Reporting Act 2023 (2023 No 55): section 9
+
 Education and Training Amendment Act 2023 (2023 No 45): section 51
 
 Business Payment Practices Act 2023 (2023 No 40): section 57

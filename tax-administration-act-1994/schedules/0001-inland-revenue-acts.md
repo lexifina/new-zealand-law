@@ -34,9 +34,13 @@ Student Loan Scheme Act 2011
 
 Tax Administration Act 1994
 
+Taxation Principles Reporting Act 2023
+
 Taxation Review Authorities Act 1994
 
 Unclaimed Money Act 1971
+
+> Schedule 1: amended, on 31 August 2023, by section 9 of the Taxation Principles Reporting Act 2023 (2023 No 55).
 
 > Schedule 1: amended (with effect on 1 March 2021), on 30 March 2021, by section 178 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
