@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Land Transport Management (Regulation of Public Transport) Amendment Act 2023
+
 Spatial Planning Act 2023 (2023 No 47): section 75
 
 Natural and Built Environment Act 2023 (2023 No 46): section 805(1)

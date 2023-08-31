@@ -1,6 +1,6 @@
 # Section 131: Register of exempt services
 
-- **(1)** A regional council must keep a current register of all public transport services that are exempt services.
+- **(1)** A regional council must keep a current register of all exempt services that must be registered under section 130.
 
 - **(2)** A regional council must record in the register—
 
@@ -10,7 +10,7 @@
 
   - **(c)** the contact details of the operator of the exempt service, including the operator’s business address, telephone number, email address (if any), and Internet site (if any); and
 
-  - **(d)** the routes of the exempt service; and
+  - **(d)** the route or routes, or geographic area of operation, of the exempt service; and
 
   - **(e)** the date the exempt service is intended to begin.
 
@@ -19,3 +19,5 @@
 ## History
 
 - Section 131: inserted, on 13 June 2013, by section 70 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 131(1): amended, on 31 August 2023, by section 23(1) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 131(2)﻿(d): amended, on 31 August 2023, by section 23(2) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).

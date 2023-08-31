@@ -1,8 +1,8 @@
-# Section 133: Notification of proposal to operate or vary exempt services
+# Section 133: Notification of proposal to operate or vary exempt services that must be registered
 
 - **(1)** In accordance with the applicable period referred to in subsection (4), a person who proposes to—
 
-  - **(a)** operate an exempt service must notify every regional council in whose region the proposed service is to operate of—
+  - **(a)** operate an exempt service that must be registered under section 130 must notify every regional council in whose region the proposed service is to operate of—
 
     - **(i)** the name of the operator; and
 
@@ -10,7 +10,7 @@
 
     - **(iii)** the contact details of the operator (including the operator’s business address, telephone number, email address, and Internet site address (if any)); and
 
-    - **(iv)** the proposed route or routes of the service; and
+    - **(iv)** the proposed route or routes, or geographic area of operation, of the service; and
 
     - **(v)** the date the service is intended to commence; and
 
@@ -45,3 +45,6 @@
 ## History
 
 - Section 133: inserted, on 13 June 2013, by section 70 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 133 heading: amended, on 31 August 2023, by section 24(1) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 133(1)﻿(a): amended, on 31 August 2023, by section 24(2) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 133(1)﻿(a)﻿(iv): amended, on 31 August 2023, by section 24(3) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).

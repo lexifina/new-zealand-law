@@ -1,10 +1,12 @@
 # Section 119: Adoption of regional public transport plans
 
-- **(1)** A regional council must, by resolution on or before 1 July 2015, adopt a regional public transport plan unless it does not intend to—
+- **(1)** A regional council must adopt a regional public transport plan if it intends to—
 
-  - **(a)** enter into any contract for the supply of any public transport service:
+  - **(a)** enter into a contract for the supply of a public transport service; or
 
-  - **(b)** provide any financial assistance to any operator or user of any other passenger service in a small passenger service vehicle.
+  - **(b)** operate a public transport service itself; or
+
+  - **(c)** provide financial assistance to an operator or user of any other passenger service in a small passenger service vehicle.
 
 - **(2)** A regional council may, by resolution at any time, vary or renew a regional public transport plan previously adopted by it.
 
@@ -17,4 +19,4 @@
 ## History
 
 - Section 119: inserted, on 13 June 2013, by section 70 of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 119(1)﻿(b): replaced, on 1 October 2017, by section 110(3) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 119(1): replaced, on 31 August 2023, by section 12 of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).

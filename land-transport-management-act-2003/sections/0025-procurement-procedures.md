@@ -16,6 +16,8 @@
 
 - **(6)** Nothing in this section compels an organisation or person to accept the lowest tender received by it for the provision of any outputs.
 
+- **(7)** Subsections (2), (4), and (5) do not apply to any procurement procedure (or its approval) that relates to procurement of a public transport service.
+
 ## History
 
 - Section 25(1): amended, on 1 August 2008, by section 23(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -27,3 +29,4 @@
 - Section 25(4): substituted, on 1 August 2008, by section 23(5) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 25(5): amended, on 1 August 2008, by section 23(6) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 25(5): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 25(7): inserted, on 31 August 2023, by section 6 of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).

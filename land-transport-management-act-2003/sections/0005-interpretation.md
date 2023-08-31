@@ -126,9 +126,9 @@
 
   - **(c)** is not available to the public generally, and is operated for the sole or primary purpose of tourism; or
 
-  - **(d)** does not fall within any of paragraphs (a) to (c), and is not operated to a schedule
+  - **(d)**
 
-  **exempt service** means a public transport service that is exempt under section 130(2) or treated as exempt under section 153(2)
+  **exempt service** is defined in section 114A
 
   **financial year** means a period of 12 months beginning on 1 July and ending on 30 June
 
@@ -268,7 +268,7 @@
 
     - **(i)** an excluded passenger service; or
 
-    - **(ii)** a shuttle service
+    - **(ii)**
 
   **rail activity** has the meaning set out in section 5A
 
@@ -362,6 +362,20 @@
 
   - **(d)** land that becomes a State highway under section 88(2) of the Government Roading Powers Act 1989
 
+  **subsidy**, in Part 5,—
+
+  - **(a)** means any funding from—
+
+    - **(i)** the national land transport fund; or
+
+    - **(ii)** a local authority; but
+
+  - **(b)** does not include—
+
+    - **(i)** anything done under an agreement between the relevant regional council and an operator to reduce passenger fares; or
+
+    - **(ii)** financial assistance provided by the relevant regional council for a passenger service identified in the council’s regional public transport plan under section 120(1)﻿(a)﻿(vii)
+
   **territorial authority** has the same meaning as in section 5(1) of the Local Government Act 2002
 
   **toll** means a toll that is payable under Part 2, and includes different levels of tolls if more than 1 level is set in respect of the same road
@@ -380,13 +394,7 @@
 
   **transport-disadvantaged** means people who the regional council has reasonable grounds to believe are the least able to travel to basic community activities and services (for example, work, education, health care, welfare, and shopping)
 
-  **unit** means a public transport service, or group of public transport services,—
-
-  - **(a)** that a regional council identifies as integral to the region's public transport network; and
-
-  - **(b)** that operates, or will operate, on the entire length of 1 or more routes specified in the regional council's regional public transport plan; and
-
-  - **(c)** that includes all of the public transport services operating to a timetable that applies to the entire route or routes specified for the unit
+  **unit** is defined in section 114B
 
   **unitary authority** has the same meaning as in section 5(1) of the Local Government Act 2002
 
@@ -438,7 +446,8 @@
 - Section 5(1) *excise duty*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 5(1) *excise-equivalent duty*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 5(1) *excluded passenger service*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 5(1) *exempt service*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *excluded passenger service* paragraph (d): repealed, on 31 August 2023, by section 4(1) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 5(1) *exempt service*: replaced, on 31 August 2023, by section 4(2) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 - Section 5(1) *fees and charges*: repealed, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 5(1) *financial year*: substituted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *GPS*: repealed, on 13 June 2013, by section 6(11) of the Land Transport Management Amendment Act 2013 (2013 No 35).
@@ -477,6 +486,7 @@
 - Section 5(1) *public organisation* paragraph (g): inserted, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 5(1) *public road controlling authority*: substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) *public transport service*: replaced, on 13 June 2013, by section 6(5) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *public transport service* paragraph (b)﻿(ii): repealed, on 31 August 2023, by section 4(3) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 - Section 5(1) *rail activity*: inserted, on 1 July 2020, by section 4(1) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 5(1) *rail network investment programme*: inserted, on 1 July 2020, by section 4(1) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 5(1) *rail vehicle*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
@@ -508,13 +518,14 @@
 - Section 5(1) *State highway* paragraph (c): amended, on 13 June 2013, by section 6(13) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *State highway* paragraph (d): inserted, on 13 June 2013, by section 6(14) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *statutorily independent function*: repealed, on 1 April 2021, by section 4(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 5(1) *subsidy*: inserted, on 31 August 2023, by section 4(4) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 - Section 5(1) *taxi service*: repealed, on 1 October 2017, by section 110(3) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 5(1) *toll payment point*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *traffic management*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *Transfund*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) *Transit*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *transport-disadvantaged*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 5(1) *unit*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *unit*: replaced, on 31 August 2023, by section 4(5) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 - Section 5(1) *unitary authority*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *working day*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(2): added, on 1 August 2008, by section 6(10) of the Land Transport Management Amendment Act 2008 (2008 No 47).

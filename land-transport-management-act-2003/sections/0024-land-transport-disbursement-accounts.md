@@ -14,7 +14,11 @@
 
   - **(a)** within the limits and terms and conditions of the approval granted under sections 20 and 20B; and
 
-  - **(b)** in accordance with a procurement procedure unless exempt by or under section 26.
+  - **(b)** in accordance with a procurement procedure, unless the payment is—
+
+    - **(i)** of a type specified in section 26 (and so is not required to be made in accordance with a procurement procedure); or
+
+    - **(ii)** for a public transport service operated by a regional council.
 
 - **(5)** An approved organisation may—
 
@@ -25,3 +29,4 @@
 ## History
 
 - Section 24: substituted, on 1 August 2008, by section 22 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 24(4)﻿(b): replaced, on 31 August 2023, by section 5 of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).

@@ -4,15 +4,19 @@
 
   - **(a)** must—
 
-    - **(i)** identify the public transport services that are integral to the public transport network that the regional council proposes to provide; and
+    - **(i)** identify the public transport services that are integral to the public transport network; and
 
-    - **(ii)** provide an outline of the routes, frequency, and hours of operation of the services identified under subparagraph (i); and
+    - **(ia)** identify the infrastructure necessary to support the services identified under subparagraph (i); and
+
+    - **(ii)** for scheduled services identified under subparagraph (i), provide an outline of their routes, frequency, and hours of operation; and
+
+    - **(iia)** for unscheduled services identified under subparagraph (i), provide an outline of their geographic area, and hours, of operation; and
 
     - **(iii)** arrange all of the public transport services identified under subparagraph (i) into units; and
 
-    - **(iv)** indicate the date by which a unit is expected to start operating; and
+    - **(iv)** indicate the date by which any service in a unit or part of a unit is expected to start operating; and
 
-    - **(v)** indicate the date by which any exempt service that is to be replaced by a unit is to be deregistered; and
+    - **(v)** indicate the date by which any exempt service that is to be replaced by a service or services in a unit is to be deregistered; and
 
     - **(vi)** identify any units for which the regional council intends to provide financial assistance; and
 
@@ -38,11 +42,11 @@
 
   - **(c)** the process for establishing units; and
 
-  - **(d)** the approach that will be taken to procuring the delivery of the service or services in a unit; and
+  - **(d)** the approach that will be taken to provide the service or services in a unit or part of a unit, including, if relevant, whether the service or services will be operated by the council itself or another person; and
 
-  - **(e)** how the procurement of units will be phased in over time; and
+  - **(e)** how the procurement of services in units will be phased in over time; and
 
-  - **(f)** managing, monitoring, and evaluating the performance of units.
+  - **(f)** managing, monitoring, and evaluating the performance of services in units.
 
 - **(3)** The approach to procurement specified in subsection (2)﻿(d) must, in relation to a public transport service for which the regional council does not intend to provide financial assistance, be approved by the Agency.
 
@@ -59,4 +63,13 @@
 ## History
 
 - Section 120: inserted, on 13 June 2013, by section 70 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 120(1)﻿(a)﻿(i): amended, on 31 August 2023, by section 13(1) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 120(1)﻿(a)﻿(ia): inserted, on 31 August 2023, by section 13(2) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 120(1)﻿(a)﻿(ii): replaced, on 31 August 2023, by section 13(3) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 120(1)﻿(a)﻿(iia): inserted, on 31 August 2023, by section 13(3) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 120(1)﻿(a)﻿(iv): amended, on 31 August 2023, by section 13(4) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 120(1)﻿(a)﻿(v): amended, on 31 August 2023, by section 13(5) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 - Section 120(1)﻿(a)﻿(vii): amended, on 1 October 2017, by section 110(3) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 120(2)﻿(d): replaced, on 31 August 2023, by section 13(6) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 120(2)﻿(e): amended, on 31 August 2023, by section 13(7) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 120(2)﻿(f): amended, on 31 August 2023, by section 13(8) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).

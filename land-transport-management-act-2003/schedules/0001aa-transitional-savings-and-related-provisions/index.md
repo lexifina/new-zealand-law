@@ -21,6 +21,16 @@
 - [Clause 7: Personal information](0007-personal-information.md)
 - [Clause 8: References to Agency in documents](0008-references-to-agency-in-documents.md)
 
+### Part 3: Provisions relating to Land Transport Management (Regulation of Public Transport) Amendment Act 2023
+
+> Schedule 1AA Part 3: inserted, on 31 August 2023, by section 33(a) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+
+- [Clause 9: Definition](0009-definition.md)
+- [Clause 10: Regional public transport plan treated as complying with certain requirements](0010-regional-public-transport-plan-treated-as-complying-with-certain-requi.md)
+- [Clause 11: Regional public transport plan treated as exempt from complying with certain requirements](0011-regional-public-transport-plan-treated-as-exempt-from-complying-with-c.md)
+- [Clause 12: Exempt inter-regional public transport services continue to be exempt](0012-exempt-inter-regional-public-transport-services-continue-to-be-exempt.md)
+- [Clause 13: Regulation-making processes already begun under section 150](0013-regulation-making-processes-already-begun-under-section-150.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 27 June 2018, by section 6 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).

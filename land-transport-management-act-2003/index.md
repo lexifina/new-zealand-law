@@ -132,7 +132,7 @@
 
 *Local authority interests in public transport services*
 
-- [Section 27: Manner in which certain local authority interests in public transport service must be held](sections/0027-manner-in-which-certain-local-authority-interests-in-public-transport.md)
+- [Section 27: Local authority may hold interest in public transport services and infrastructure](sections/0027-local-authority-may-hold-interest-in-public-transport-services-and-inf.md)
 
 *Safety administration programme*
 
@@ -558,8 +558,12 @@
 > Part 5: inserted, on 13 June 2013, by section 70 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 - [Section 114: Application of certain provisions of Local Government Act 2002 to Auckland Transport](sections/0114-application-of-certain-provisions-of-local-government-act-2002-to-auck.md)
+- [Section 114A: Meaning of exempt service](sections/0114a-meaning-of-exempt-service.md)
+- [Section 114B: Meaning of unit](sections/0114b-meaning-of-unit.md)
 - [Section 115: Principles](sections/0115-principles.md)
-- [Section 116: Public transport services must be provided under contract](sections/0116-public-transport-services-must-be-provided-under-contract.md)
+- [Section 116: Planning, procuring, and operating public transport services](sections/0116-planning-procuring-and-operating-public-transport-services.md)
+- [Section 116A: Limitations on operating integral public transport services](sections/0116a-limitations-on-operating-integral-public-transport-services.md)
+- [Section 116B: Limitations on payment of subsidies](sections/0116b-limitations-on-payment-of-subsidies.md)
 
 #### Subpart 1: Regional public transport plan
 
@@ -578,10 +582,10 @@
 - [Section 122: When regional public transport plans take effect](sections/0122-when-regional-public-transport-plans-take-effect.md)
 - [Section 123: Good-faith exclusion of regional councils from liability to pay compensation](sections/0123-good-faith-exclusion-of-regional-councils-from-liability-to-pay-compen.md)
 - [Section 124: Matters to take into account when adopting regional public transport plans](sections/0124-matters-to-take-into-account-when-adopting-regional-public-transport-p.md)
-- [Section 125: Consultation requirements for regional public transport plans](sections/0125-consultation-requirements-for-regional-public-transport-plans.md)
+- [Section 125: Preparation of regional public transport plans](sections/0125-preparation-of-regional-public-transport-plans.md)
 - [Section 126: Currency and variation of regional public transport plans](sections/0126-currency-and-variation-of-regional-public-transport-plans.md)
 - [Section 127: Power to require information from operators of public transport services](sections/0127-power-to-require-information-from-operators-of-public-transport-servic.md)
-- [Section 128: Power to require information from regional councils and Auckland Transport](sections/0128-power-to-require-information-from-regional-councils-and-auckland-trans.md)
+- [Section 128: Power to require information from regional councils](sections/0128-power-to-require-information-from-regional-councils.md)
 - [Section 129: Disclosure of information received under sections 127 and 128](sections/0129-disclosure-of-information-received-under-sections-127-and-128.md)
 
 #### Subpart 2: Registration of exempt services
@@ -593,10 +597,10 @@
 
 *Register of exempt services*
 
-- [Section 130: All exempt services to be registered](sections/0130-all-exempt-services-to-be-registered.md)
+- [Section 130: Exempt services must be registered to operate](sections/0130-exempt-services-must-be-registered-to-operate.md)
 - [Section 131: Register of exempt services](sections/0131-register-of-exempt-services.md)
 - [Section 132: Contents of register to be made available to public](sections/0132-contents-of-register-to-be-made-available-to-public.md)
-- [Section 133: Notification of proposal to operate or vary exempt services](sections/0133-notification-of-proposal-to-operate-or-vary-exempt-services.md)
+- [Section 133: Notification of proposal to operate or vary exempt services that must be registered](sections/0133-notification-of-proposal-to-operate-or-vary-exempt-services-that-must.md)
 - [Section 134: Grounds for declining registration or variation of exempt services](sections/0134-grounds-for-declining-registration-or-variation-of-exempt-services.md)
 - [Section 135: Process for declining registrations or variations of exempt services](sections/0135-process-for-declining-registrations-or-variations-of-exempt-services.md)
 - [Section 136: Registration of and variation to exempt services](sections/0136-registration-of-and-variation-to-exempt-services.md)
@@ -627,13 +631,13 @@
 *Offences*
 
 - [Section 146: Operating unregistered exempt services](sections/0146-operating-unregistered-exempt-services.md)
-- [Section 147: Operating public transport services that are not exempt or contracted](sections/0147-operating-public-transport-services-that-are-not-exempt-or-contracted.md)
+- [Section 147: Operating public transport services that are not exempt or in a unit](sections/0147-operating-public-transport-services-that-are-not-exempt-or-in-a-unit.md)
 - [Section 148: Varying registered exempt services without giving notice required by section 133](sections/0148-varying-registered-exempt-services-without-giving-notice-required-by-s.md)
 - [Section 149: Power to inspect records](sections/0149-power-to-inspect-records.md)
 
 *Regulations*
 
-- [Section 150: Regulations](sections/0150-regulations.md)
+- [Section 150: Regulations relating to exempt services](sections/0150-regulations-relating-to-exempt-services.md)
 
 ### Part 6: Transitional and savings provisions
 

@@ -18,11 +18,21 @@ A regional council must, before adopting a regional public transport plan,—
 
   - **(ii)** any relevant plans in force under the Natural and Built Environment Act 2023; and
 
+  - **(iia)** the transport component of any plan or strategy that has been developed and publicly consulted on by—
+
+    - **(A)** a territorial authority within the region; or
+
+    - **(B)** the regional council if it has transferred its public transport responsibilities to a territorial authority under section 17 of the Local Government Act 2002; and
+
   - **(iii)** the public transport funding likely to be available within the region; and
 
-  - **(iv)** the need to obtain the best value for money, having regard to the desirability of encouraging a competitive and efficient market for public transport services; and
+  - **(iv)** the need to obtain the best value for money; and
+
+  - **(iva)** the views of the territorial authorities in the region; and
 
   - **(v)** the views of public transport operators in the region; and
+
+  - **(vi)** the views of the public transport workforce and its representative unions registered under Part 4 of the Employment Relations Act 2000; and
 
 - **(d)** consider the needs of persons who are transport-disadvantaged.
 
@@ -30,3 +40,7 @@ A regional council must, before adopting a regional public transport plan,—
 
 - Section 124: inserted, on 13 June 2013, by section 70 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 124(c)﻿(ii): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 124(c)﻿(iia): inserted, on 31 August 2023, by section 14(1) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 124(c)﻿(iv): amended, on 31 August 2023, by section 14(2) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 124(c)﻿(iva): inserted, on 31 August 2023, by section 14(3) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 124(c)﻿(vi): inserted, on 31 August 2023, by section 14(4) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
