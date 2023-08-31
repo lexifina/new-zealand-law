@@ -172,8 +172,6 @@
 
   **Tribunal** means the Legal Aid Tribunal established under section 62
 
-  **user charge** means the amount that aided persons are required to pay by section 18A
-
   **victim**—
 
   - **(a)** means—
@@ -220,4 +218,4 @@
 - Section 4(1) *specified application* paragraph (cb): inserted, on 20 December 2019, by section 37(2) of the Terrorism Suppression (Control Orders) Act 2019 (2019 No 79).
 - Section 4(1) *specified application* paragraph (f)﻿(i): amended, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).
 - Section 4(1) *specified application* paragraph (g): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Section 4(1) *user charge*: inserted, on 2 September 2013, by section 4(2) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 4(1) *user charge*: repealed, on 31 August 2023, by section 4 of the Legal Services Amendment Act 2023 (2023 No 61).

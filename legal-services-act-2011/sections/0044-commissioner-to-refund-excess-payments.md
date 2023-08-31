@@ -6,8 +6,8 @@
 
   - **(b)** more than the cost of services.
 
-- **(2)** In assessing the cost of services for the purposes of subsection (1)﻿(b), any interest paid under section 40 must be disregarded.
+- **(2)**
 
 ## History
 
-- Section 44(2): inserted, on 2 September 2013, by section 15 of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 44(2): repealed, on 31 August 2023, by section 12 of the Legal Services Amendment Act 2023 (2023 No 61).

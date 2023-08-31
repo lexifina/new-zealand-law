@@ -26,11 +26,12 @@
 
   - **(d)** any claim or any part of a claim that has been determined to be excessive or inaccurate by an examination under subsection (2); and
 
-  - **(e)** if the user charge has not been paid by the aided person, an amount of the claim that is the equivalent of that charge.
+  - **(e)**
 
 - **(5)** The Commissioner may decline any claim that was not made in accordance with the time frame referred to in section 98.
 
 ## History
 
 - Section 99(4): replaced, on 2 September 2013, by section 22 of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 99(4)﻿(e): repealed, on 31 August 2023, by section 7 of the Legal Services Amendment Act 2023 (2023 No 61).
 - Section 99(5): inserted, on 2 September 2013, by section 22 of the Legal Services Amendment Act 2013 (2013 No 43).

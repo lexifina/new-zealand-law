@@ -34,7 +34,7 @@
 
   - **(e)** prescribing allowances for use in calculating a person's disposable capital:
 
-  - **(ea)** prescribing the amount of the user charge, including different amounts for user charges relating to different classes of proceeding:
+  - **(ea)**
 
   - **(f)** prescribing deductions that may be made from the cost of services for the purpose of determining the repayment payable by an aided person under a grant of legal aid:
 
@@ -58,7 +58,7 @@
 
   - **(j)** prescribing amounts or methods for calculating the cost of services:
 
-  - **(k)** prescribing the way or ways in which the interest under section 40 is to be calculated and, in particular and without limitation, the rate or rates of interest, the periods during which interest accrues, and the circumstances in which, and the intervals at which, interest is compounded:
+  - **(k)**
 
   - **(l)** increasing, or prescribing a method for increasing, the maximum amount of income or disposable capital for the purposes of determining a person's eligibility for legal aid:
 
@@ -70,7 +70,7 @@
 
     - **(i)** section 10(2) and (4)﻿(a) and (b):
 
-    - **(ii)** section 18 or 18A:
+    - **(ii)** section 18:
 
   - **(p)** in relation to an approval to provide legal aid services or specified legal services,—
 
@@ -102,7 +102,7 @@
 
 ### Regulations prescribing amounts
 
-- **(2)** When prescribing amounts, or methods of calculating amounts, including the calculation of interest, regulations made under this section may—
+- **(2)** When prescribing amounts, or methods of calculating amounts, regulations made under this section may—
 
   - **(a)** distinguish between applicants for legal aid on any grounds, for example, the type of proceedings to which the application relates, or the level of income or disposable capital of the applicant; or
 
@@ -150,15 +150,15 @@
 - Section 114(1)﻿(cb): inserted, on 2 September 2013, by section 24(1) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 114(1)﻿(cc): inserted, on 2 September 2013, by section 24(1) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 114(1)﻿(cd): inserted, on 2 September 2013, by section 24(1) of the Legal Services Amendment Act 2013 (2013 No 43).
-- Section 114(1)﻿(ea): inserted, on 2 September 2013, by section 24(2) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(1)﻿(ea): repealed, on 31 August 2023, by section 8 of the Legal Services Amendment Act 2023 (2023 No 61).
 - Section 114(1)﻿(ia): inserted, on 2 September 2013, by section 24(3) of the Legal Services Amendment Act 2013 (2013 No 43).
-- Section 114(1)﻿(k): replaced, on 2 September 2013, by section 24(4) of the Legal Services Amendment Act 2013 (2013 No 43).
-- Section 114(1)﻿(o)﻿(ii): amended, on 2 September 2013, by section 24(5) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(1)﻿(k): repealed, on 31 August 2023, by section 13(1) of the Legal Services Amendment Act 2023 (2023 No 61).
+- Section 114(1)﻿(o)﻿(ii): amended, on 31 August 2023, by section 13(2) of the Legal Services Amendment Act 2023 (2023 No 61).
 - Section 114(1)﻿(s): repealed, on 24 October 2019, by section 79 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 114(1)﻿(t): repealed, on 24 October 2019, by section 79 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 114(1)﻿(u): repealed, on 24 October 2019, by section 79 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 114(1)﻿(w): replaced, on 2 September 2013, by section 24(6) of the Legal Services Amendment Act 2013 (2013 No 43).
-- Section 114(2): amended, on 2 September 2013, by section 24(7) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(2): amended, on 31 August 2023, by section 13(3) of the Legal Services Amendment Act 2023 (2023 No 61).
 - Section 114(5): repealed, on 2 September 2013, by section 24(8) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 114(6): repealed, on 2 September 2013, by section 24(8) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 114(7): repealed, on 2 September 2013, by section 24(8) of the Legal Services Amendment Act 2013 (2013 No 43).

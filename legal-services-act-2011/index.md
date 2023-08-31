@@ -36,7 +36,7 @@
 - [Section 16A: Use of automated electronic systems for certain grants of legal aid](sections/0016a-use-of-automated-electronic-systems-for-certain-grants-of-legal-aid.md)
 - [Section 17: Commissioner must notify applicant when legal aid declined](sections/0017-commissioner-must-notify-applicant-when-legal-aid-declined.md)
 - [Section 18: Conditions on grant of legal aid](sections/0018-conditions-on-grant-of-legal-aid.md)
-- [Section 18A: User charge payable by aided person](sections/0018a-user-charge-payable-by-aided-person.md)
+- [Section 18A: User charge payable by aided person](sections/0018a-user-charge-payable-by-aided-person.md) *(repealed)*
 - [Section 19: Special provisions about conditions on grants to persons involved in proceedings under Family Violence Act 2018](sections/0019-special-provisions-about-conditions-on-grants-to-persons-involved-in-p.md)
 - [Section 20: Interim repayments payable](sections/0020-interim-repayments-payable.md)
 - [Section 21: Amount of repayment payable](sections/0021-amount-of-repayment-payable.md)
@@ -68,7 +68,7 @@
 - [Section 37: Commissioner may exempt property from charge](sections/0037-commissioner-may-exempt-property-from-charge.md)
 - [Section 38: Transfer of charge](sections/0038-transfer-of-charge.md)
 - [Section 39: Enforcement of charge](sections/0039-enforcement-of-charge.md)
-- [Section 40: Interest on unpaid legal aid debt](sections/0040-interest-on-unpaid-legal-aid-debt.md)
+- [Section 40: Interest on unpaid legal aid debt](sections/0040-interest-on-unpaid-legal-aid-debt.md) *(repealed)*
 - [Section 41: Aided person to enforce judgment or out-of-court settlement](sections/0041-aided-person-to-enforce-judgment-or-out-of-court-settlement.md)
 
 *Deduction notices*
