@@ -1,6 +1,6 @@
 # Section 89: Disallowance of local alcohol policy
 
-- **(1)** Once a provisional local alcohol policy has been adopted and ceased to be provisional,—
+- **(1)** If a local alcohol policy has been adopted,—
 
   - **(a)** any elements of it relating to maximum trading hours or a one-way-door policy must be treated as secondary legislation under section 161A(2) of the Local Government Act 2002; and subpart 2 of Part 5 of the Legislation Act 2019 (which relates to disallowance) applies accordingly; but
 
@@ -12,6 +12,7 @@
 
 ## History
 
+- Section 89(1): amended, on 31 August 2023, by section 8 of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
 - Section 89(1)﻿(a): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 89(1)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 89(2): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

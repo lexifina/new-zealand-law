@@ -1,8 +1,18 @@
 # Section 102: Objections to applications
 
-- **(1)** A person may object to the grant of a licence only if he or she has a greater interest in the application for the licence than the public generally.
+- **(1)** Any person may object to an application for the grant of a licence, whether as an individual or as a representative of a group or an organisation.
 
-- **(2)** An objection must be in writing and filed with the licensing committee within 15 working days after the first publication of the public notice of the making of the application.
+- **(1A)** However,—
+
+  - **(a)** a trade competitor may object to an application only if the trade competitor is directly affected by the application in a way that does not relate to—
+
+    - **(i)** trade competition; or
+
+    - **(ii)** the effects of trade competition; and
+
+  - **(b)** a person may not object to an application if the person receives, or is likely to receive, direct or indirect help from a trade competitor to object to the application.
+
+- **(2)** An objection must be in writing and filed with the licensing committee within 25 working days after the first publication of the public notice of the making of the application.
 
 - **(3)** No objection may be made in relation to a matter other than a matter specified in section 105.
 
@@ -18,6 +28,8 @@
 
 ## History
 
-- Section 102(1): amended, on 17 December 2016, by section 88 of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 102(1): replaced, on 31 August 2023, by section 10(1) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+- Section 102(1A): inserted, on 31 August 2023, by section 10(1) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+- Section 102(2): amended, on 31 August 2023, by section 10(2) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
 - Section 102(4): replaced, on 26 March 2015, by section 6 of the Sale and Supply of Alcohol Amendment Act 2015 (2015 No 33).
 - Section 102(4A): inserted, on 26 March 2015, by section 6 of the Sale and Supply of Alcohol Amendment Act 2015 (2015 No 33).

@@ -1,13 +1,11 @@
 # Section 133: Renewal of licences where relevant local alcohol policy exists
 
-- **(1)** In considering whether to renew a licence, the licensing authority or licensing committee concerned must not take into account any inconsistency between a relevant local alcohol policy and—
+A licensing committee or the licensing authority may—
 
-  - **(a)** the renewal of the licence; or
+- **(a)** decline to renew a licence if it considers that renewing the licence would be inconsistent with any policy set out in the relevant local alcohol policy relating to a matter specified in section 77(1)﻿(a) to (d):
 
-  - **(b)** the consequences of its renewal.
+- **(b)** impose conditions on any licence it renews if it considers that the renewal of the licence, or the consequences of the renewal of the licence, without those conditions would be inconsistent with the relevant local alcohol policy.
 
-- **(2)** The licensing authority or licensing committee concerned may impose particular conditions on any licence it renews if—
+## History
 
-  - **(a)** there is any relevant local alcohol policy; and
-
-  - **(b)** it considers that the renewal of the licence, or the consequences of the renewal of the licence, without those conditions imposed on it would be inconsistent with the policy.
+- Section 133: replaced, on 31 August 2023, by section 13 of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).

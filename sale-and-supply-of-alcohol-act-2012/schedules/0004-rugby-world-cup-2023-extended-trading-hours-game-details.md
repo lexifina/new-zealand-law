@@ -27,7 +27,7 @@
 | Sun 17 Sep, 3.45 NZST |  | Sat 16 Sep, 17.45 CEST |  | Wales v Portugal |
 | Sun 17 Sep, 7.00 NZST |  | Sat 16 Sep, 21.00 CEST |  | Ireland v Tonga |
 |  |  |  |  |  |
-| Mon 18, 1.00 NZST |  | Sun 17 Sep, 15.00 CEST |  | South Africa v Romania |
+| Mon 18 Sep, 1.00 NZST |  | Sun 17 Sep, 15.00 CEST |  | South Africa v Romania |
 | Mon 18 Sep, 3.45 NZST |  | Sun 17 Sep, 17.45 CEST |  | Australia v Fiji |
 | Mon 18 Sep, 7.00 NZST |  | Sun 17 Sep, 21.00 CEST |  | England v Japan |
 |  |  |  |  |  |

@@ -1,7 +1,7 @@
 # Section 86: Effect of resubmission of provisional policy to licensing authority
 
-- **(1)** The licensing authority must deal with the resubmission of a provisional local alcohol policy under section 84(1)﻿(b) or 85(2)﻿(b) as if it were an appeal against every new or amended element that has replaced an earlier element appealed against; and sections 81 to 85 apply accordingly.
+*[repealed]*
 
-- **(2)** The licensing authority may deal with all or any part of the resubmission in private.
+## History
 
-- **(3)** Subsection (2) overrides subsection (1) and section 82.
+- Section 86: repealed, on 31 August 2023, by section 7 of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).

@@ -358,6 +358,12 @@
 
   - **(b)** in relation to any premises, means the territorial authority within whose district the premises are situated
 
+  **trade competitor** means a person who holds a licence of any type to sell alcohol regardless of—
+
+  - **(a)** whether the person actually sells alcohol; or
+
+  - **(b)** where the person sells alcohol
+
   **verified the customer's age** means, in a manner of a kind described by regulations made under this Act for the purposes of this definition, ascertained that the customer appears to be of or over the purchase age
 
   **wine**, except in section 58(3), means a product that is grape wine or fruit or vegetable wine within the meaning of section 58(3)
@@ -381,5 +387,6 @@
 - Section 5(1) *permitted trading hours* paragraph (c): inserted, on 14 April 2016, by section 4(2) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
 - Section 5(1) *RNZRSA*: inserted, on 14 April 2016, by section 4(1) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
 - Section 5(1) *RNZRSA club*: inserted, on 14 April 2016, by section 4(1) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
+- Section 5(1) *trade competitor*: inserted, on 31 August 2023, by section 4 of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
 - Section 5(1) *working day*: replaced, on 13 December 2016, by section 4 of the Sale and Supply of Alcohol (Display of Low-alcohol Beverages and Other Remedial Matters) Amendment Act 2016 (2016 No 101).
 - Section 5(1) *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).

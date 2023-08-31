@@ -1,5 +1,7 @@
 # Section 88: Territorial authority may discontinue development of local alcohol policy
 
-- **(1)** A territorial authority may at any time before the adoption of a local alcohol policy discontinue its development.
+*[repealed]*
 
-- **(2)** Subsection (1) overrides section 87(1) to (4).
+## History
+
+- Section 88: repealed, on 31 August 2023, by section 7 of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).

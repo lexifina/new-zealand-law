@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60):
+Part 1
+
 Natural and Built Environment Act 2023 (2023 No 46): section 805(1)
 
 Sale and Supply of Alcohol (Rugby World Cup 2023 Extended Trading Hours) Amendment Act 2023

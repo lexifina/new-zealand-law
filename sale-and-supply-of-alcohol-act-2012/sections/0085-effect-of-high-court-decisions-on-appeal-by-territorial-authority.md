@@ -1,11 +1,7 @@
 # Section 85: Effect of High Court decisions on appeal by territorial authority
 
-- **(1)** If the High Court overturns the licensing authority's finding that an element of a provisional local alcohol policy is unreasonable in the light of the object of this Act, the element stands as part of the policy.
+*[repealed]*
 
-- **(2)** If the High Court upholds the licensing authority's finding that an element of a provisional local alcohol policy is unreasonable in the light of the object of this Act, the territorial authority must—
+## History
 
-  - **(a)** resubmit the policy to the licensing authority with the element deleted; or
-
-  - **(b)** resubmit the policy to the licensing authority with the element replaced with a new or amended element; or
-
-  - **(c)** abandon the provisional policy.
+- Section 85: repealed, on 31 August 2023, by section 7 of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).

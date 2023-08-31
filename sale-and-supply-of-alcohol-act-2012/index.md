@@ -14,6 +14,7 @@
 - [Section 5: Interpretation](sections/0005-interpretation.md)
 - [Section 5A: Status of examples](sections/0005a-status-of-examples.md)
 - [Section 6: Use of electronic records](sections/0006-use-of-electronic-records.md)
+- [Section 6A: Transitional, savings, and related provisions](sections/0006a-transitional-savings-and-related-provisions.md)
 - [Section 7: Act binds the Crown](sections/0007-act-binds-the-crown.md)
 
 ### Part 2: Sale and supply of alcohol generally
@@ -172,16 +173,16 @@
 - [Section 76: Territorial authorities may adopt joint local alcohol policy](sections/0076-territorial-authorities-may-adopt-joint-local-alcohol-policy.md)
 - [Section 77: Contents of policies](sections/0077-contents-of-policies.md)
 - [Section 78: Territorial authorities must produce draft policy](sections/0078-territorial-authorities-must-produce-draft-policy.md)
-- [Section 79: Territorial authority must produce provisional policy by consulting on draft policy using special consultative procedure](sections/0079-territorial-authority-must-produce-provisional-policy-by-consulting-on.md)
-- [Section 80: Territorial authority wishing to adopt provisional policy must give public notice](sections/0080-territorial-authority-wishing-to-adopt-provisional-policy-must-give-pu.md)
-- [Section 81: Right of appeal to licensing authority](sections/0081-right-of-appeal-to-licensing-authority.md)
-- [Section 82: Appeals to be dealt with in public](sections/0082-appeals-to-be-dealt-with-in-public.md)
-- [Section 83: Consideration of appeals by licensing authority](sections/0083-consideration-of-appeals-by-licensing-authority.md)
-- [Section 84: Actions territorial authority may take if asked to reconsider element of provisional policy](sections/0084-actions-territorial-authority-may-take-if-asked-to-reconsider-element.md)
-- [Section 85: Effect of High Court decisions on appeal by territorial authority](sections/0085-effect-of-high-court-decisions-on-appeal-by-territorial-authority.md)
-- [Section 86: Effect of resubmission of provisional policy to licensing authority](sections/0086-effect-of-resubmission-of-provisional-policy-to-licensing-authority.md)
-- [Section 87: When local alcohol policy adopted](sections/0087-when-local-alcohol-policy-adopted.md)
-- [Section 88: Territorial authority may discontinue development of local alcohol policy](sections/0088-territorial-authority-may-discontinue-development-of-local-alcohol-pol.md)
+- [Section 79: Territorial authority must consult on draft policy using special consultative procedure](sections/0079-territorial-authority-must-consult-on-draft-policy-using-special-consu.md)
+- [Section 80: Territorial authority must give public notice of finalised policy](sections/0080-territorial-authority-must-give-public-notice-of-finalised-policy.md)
+- [Section 81: When local alcohol policy adopted](sections/0081-when-local-alcohol-policy-adopted.md)
+- [Section 82: Territorial authority may discontinue development of local alcohol policy](sections/0082-territorial-authority-may-discontinue-development-of-local-alcohol-pol.md)
+- [Section 83: Territorial authority may recommence development of local alcohol policy](sections/0083-territorial-authority-may-recommence-development-of-local-alcohol-poli.md)
+- [Section 84: Actions territorial authority may take if asked to reconsider element of provisional policy](sections/0084-actions-territorial-authority-may-take-if-asked-to-reconsider-element.md) *(repealed)*
+- [Section 85: Effect of High Court decisions on appeal by territorial authority](sections/0085-effect-of-high-court-decisions-on-appeal-by-territorial-authority.md) *(repealed)*
+- [Section 86: Effect of resubmission of provisional policy to licensing authority](sections/0086-effect-of-resubmission-of-provisional-policy-to-licensing-authority.md) *(repealed)*
+- [Section 87: When local alcohol policy adopted](sections/0087-when-local-alcohol-policy-adopted.md) *(repealed)*
+- [Section 88: Territorial authority may discontinue development of local alcohol policy](sections/0088-territorial-authority-may-discontinue-development-of-local-alcohol-pol.md) *(repealed)*
 - [Section 89: Disallowance of local alcohol policy](sections/0089-disallowance-of-local-alcohol-policy.md)
 - [Section 90: When local alcohol policy is in force](sections/0090-when-local-alcohol-policy-is-in-force.md)
 - [Section 91: Licensing authority to be given copy of local alcohol policy](sections/0091-licensing-authority-to-be-given-copy-of-local-alcohol-policy.md)
@@ -721,6 +722,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Existing licensing and community trusts](schedules/0001-existing-licensing-and-community-trusts.md)
 - [Schedule 2: Consequential amendments to other enactments](schedules/0002-consequential-amendments-to-other-enactments.md)
 - [Schedule 3: Consequential amendments to regulations](schedules/0003-consequential-amendments-to-regulations.md)
