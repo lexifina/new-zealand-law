@@ -1,12 +1,20 @@
 # Clause 7: Population figures
 
-- **(1)** The Government Statistician must, at the request of a territorial authority or regional council or, if appropriate, the Commission, supply the territorial authority or regional council or the Commission with a certificate—
+- **(1)** The Government Statistician must, at the request of a territorial authority or regional council or, if appropriate, the Commission, supply the territorial authority or regional council or the Commission with—
 
-  - **(a)** specifying the Māori electoral population for the district or region; and
+  - **(a)** a certificate specifying—
 
-  - **(b)** the general electoral population of the district or region.
+    - **(i)** the Māori electoral population of the district or region; and
 
-- **(2)** The numbers included in the certificate must be derived from information contained in—
+    - **(ii)** the general electoral population of the district or region; or
+
+  - **(b)** a certificate specifying—
+
+    - **(i)** the estimated Māori electoral population of the district or region; and
+
+    - **(ii)** the estimated general electoral population of the district or region.
+
+- **(2)** The numbers included in the certificate described in subclause (1)﻿(a) must be derived from information contained in—
 
   - **(a)** the most recent report of the Government Statistician to the Surveyor-General and the other members of the Representation Commission made under section 35(6) of the Electoral Act 1993; or
 
@@ -22,5 +30,7 @@
 
 ## History
 
+- Schedule 1A clause 7(1): replaced, on 31 August 2023, by section 37(11) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Schedule 1A clause 7(2): replaced, on 31 March 2023, by section 15 of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
+- Schedule 1A clause 7(2): amended, on 31 August 2023, by section 37(12) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Schedule 1A clause 7(2A): inserted, on 31 March 2023, by section 15 of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).

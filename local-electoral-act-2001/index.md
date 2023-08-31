@@ -67,6 +67,7 @@
 - [Section 19H: Review of representation arrangements for elections of territorial authorities](sections/0019h-review-of-representation-arrangements-for-elections-of-territorial-aut.md)
 - [Section 19I: Review of representation arrangements for elections of regional councils](sections/0019i-review-of-representation-arrangements-for-elections-of-regional-counci.md)
 - [Section 19J: Review of community boards](sections/0019j-review-of-community-boards.md)
+- [Section 19JAA: Review of local board area boundaries by unitary authority](sections/0019jaa-review-of-local-board-area-boundaries-by-unitary-authority.md)
 - [Section 19JA: Minor alterations to boundaries by territorial authority](sections/0019ja-minor-alterations-to-boundaries-by-territorial-authority.md)
 - [Section 19JB: Minor alterations to boundaries by regional council](sections/0019jb-minor-alterations-to-boundaries-by-regional-council.md)
 - [Section 19K: Requirements for resolution](sections/0019k-requirements-for-resolution.md)
@@ -242,7 +243,9 @@
 - [Section 88F: What happens if member of local board or community board becomes member of territorial authority](sections/0088f-what-happens-if-member-of-local-board-or-community-board-becomes-membe.md)
 - [Section 89: Electoral records](sections/0089-electoral-records.md)
 
-### Part 4: Disputed elections and polls
+### Part 4: Recounts and inquiries
+
+> Part 4 heading: replaced, on 31 August 2023, by section 30 of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 
 > Heading: amended, on 9 April 2019, by section 9 of the Local Electoral Matters Act 2019 (2019 No 7).
 
@@ -253,9 +256,12 @@
 
 *Recount of votes cast at election*
 
-- [Section 90: Application for recount](sections/0090-application-for-recount.md)
+- [Section 90: Application by candidate for recount](sections/0090-application-by-candidate-for-recount.md)
+- [Section 90A: Application by electoral officer for recount](sections/0090a-application-by-electoral-officer-for-recount.md)
 - [Section 91: Scrutineers at recount](sections/0091-scrutineers-at-recount.md)
 - [Section 92: Conduct of recount](sections/0092-conduct-of-recount.md)
+- [Section 92A: Costs of recount](sections/0092a-costs-of-recount.md)
+- [Section 92B: Affected candidate may withdraw if votes tied after recount](sections/0092b-affected-candidate-may-withdraw-if-votes-tied-after-recount.md)
 
 *Petition for inquiry into election or poll*
 

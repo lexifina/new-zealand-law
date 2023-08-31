@@ -28,7 +28,7 @@
 
     - **(iii)** the deposit required by paragraph (e).
 
-- **(3)** The consent and certification required by subsection (2)﻿(a) may be given in a manner other than in writing that is approved by the electoral officer, if the person nominated is outside New Zealand.
+- **(3)** The consent and certification required by subsection (2)﻿(a) may be given in a manner other than in writing that is approved by the electoral officer.
 
 - **(4)** A nomination under subsection (1) must state—
 
@@ -46,3 +46,4 @@
 - Section 55(2)﻿(e): replaced, on 29 June 2013, by section 16(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 55(2)﻿(f): inserted, on 29 June 2013, by section 16(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 55(3): replaced, on 29 June 2013, by section 16(2) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 55(3): amended, on 31 August 2023, by section 29 of the Local Government Electoral Legislation Act 2023 (2023 No 57).

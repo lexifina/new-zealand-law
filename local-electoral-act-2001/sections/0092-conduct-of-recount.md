@@ -10,4 +10,8 @@
 
 - **(3)** If, on the recount, the District Court Judge finds that the public declaration was incorrect, the Judge must order the electoral officer to give an amended declaration under section 86 of the result of the election.
 
-- **(4)** The District Court Judge may make any order as to the costs of, and incidental to, the recount that the Judge considers just and, subject to any order, must direct the deposit made under section 90 to be returned to the person who made it.
+- **(4)**
+
+## History
+
+- Section 92(4): repealed, on 31 August 2023, by section 33 of the Local Government Electoral Legislation Act 2023 (2023 No 57).

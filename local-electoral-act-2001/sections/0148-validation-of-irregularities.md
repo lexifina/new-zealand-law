@@ -21,3 +21,7 @@
   - **(c)** to validate anything irregularly done in matter of form; or
 
   - **(d)** to make such other provision for the case as he or she thinks fit.
+
+## History
+
+- Section 148 compare note: replaced, on 31 August 2023, by section 35 of the Local Government Electoral Legislation Act 2023 (2023 No 57).

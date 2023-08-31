@@ -17,6 +17,13 @@
 - [Clause 6: Resolution of territorial authority or regional council made under section 19ZD before commencement date ceases to have effect on commencement date](0006-resolution-of-territorial-authority-or-regional-council-made-under-sec.md)
 - [Clause 7: Electoral officer must give public notice that any poll announced before commencement date will not be held](0007-electoral-officer-must-give-public-notice-that-any-poll-announced-befo.md)
 
+### Part 2: Provisions relating to Local Government Electoral Legislation Act 2023
+
+> Schedule 1 Part 2: inserted, on 31 August 2023, by section 36(3)﻿(a) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+
+- [Clause 8: Interpretation](0008-interpretation.md)
+- [Clause 9: Transitional provision relating to certain recounts](0009-transitional-provision-relating-to-certain-recounts.md)
+
 ## History
 
 - Schedule 1: inserted, on 2 March 2021, by section 9 of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).

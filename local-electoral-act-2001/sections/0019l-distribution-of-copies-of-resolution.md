@@ -1,6 +1,6 @@
 # Section 19L: Distribution of copies of resolution
 
-If a territorial authority or regional council makes a resolution under section 19H or section 19I or section 19J, that territorial authority or regional council must, as soon as practicable after making that resolution,—
+If a territorial authority or regional council makes a resolution under section 19H, 19I, 19J, or 19JAA, that territorial authority or regional council must, as soon as practicable after making that resolution,—
 
 - **(a)** send a copy of that resolution to—
 
@@ -19,4 +19,5 @@ If a territorial authority or regional council makes a resolution under section 
 ## History
 
 - Section 19L: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19L: amended, on 31 August 2023, by section 13(1) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Section 19L(a)﻿(iv): replaced, on 29 June 2013, by section 10 of the Local Electoral Amendment Act 2013 (2013 No 40).

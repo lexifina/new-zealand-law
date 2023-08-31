@@ -1,8 +1,8 @@
 # Section 19N: Response to submissions
 
-- **(1)** The territorial authority or regional council must, within 6 weeks after the end of the period allowed for the making of submissions and specified in the notice given under section 19M,—
+- **(1)** The territorial authority or regional council must, within 8 weeks after the end of the period allowed for the making of submissions and specified in the notice given under section 19M,—
 
-  - **(a)** consider all submissions received and may, by resolution, make such amendments to the resolution made under section 19H or section 19I or section 19J, as the case may be, as it thinks fit; and
+  - **(a)** consider all submissions received and may, by resolution, make such amendments to the resolution made under section 19H, 19I, 19J, or 19JAA, as the case may be, as it thinks fit; and
 
   - **(b)** give public notice of its proposals.
 
@@ -39,6 +39,8 @@
 ## History
 
 - Section 19N: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19N(1): amended, on 31 August 2023, by section 15(1) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Section 19N(1)﻿(a): amended, on 31 August 2023, by section 15(2) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Section 19N(2)﻿(ba): inserted, on 29 June 2013, by section 11(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 19N(2)﻿(bb): inserted, on 29 June 2013, by section 11(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 19N(3)﻿(a)﻿(iv): replaced, on 29 June 2013, by section 11(2) of the Local Electoral Amendment Act 2013 (2013 No 40).

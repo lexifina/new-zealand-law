@@ -1,0 +1,25 @@
+# Section 92B: Affected candidate may withdraw if votes tied after recount
+
+- **(1)** This section applies if—
+
+  - **(a)** a recount determines that an equal number of votes has been received by 2 or more candidates (the **affected candidates**); and
+
+  - **(b)** the addition of 1 vote would entitle any of those affected candidates to be declared elected.
+
+- **(2)** An affected candidate may withdraw as a candidate for election by giving notice in writing (a **notice of withdrawal**) to the electoral officer within 3 working days after the recount.
+
+- **(3)** A notice of withdrawal may be submitted by hand, post, fax, or electronic transmission.
+
+- **(4)** If the electoral officer receives a notice of withdrawal from an affected candidate in accordance with subsections (2) and (3), that candidate ceases to be available for election.
+
+- **(5)** However, a notice of withdrawal is ineffective and the affected candidate who gave it (the **relevant affected candidate**) does not cease to be available for election if—
+
+  - **(a)** the electoral officer has received notices of withdrawal from all the affected candidates in accordance with subsections (2) and (3); and
+
+  - **(b)** the notice of withdrawal given by the relevant affected candidate was the notice received last by the electoral officer.
+
+- **(6)** If only 1 candidate remains available for election at the close of the third working day after the recount, the electoral officer must give an amended declaration under section 86 of the result of the election.
+
+## History
+
+- Section 92B: inserted, on 31 August 2023, by section 34 of the Local Government Electoral Legislation Act 2023 (2023 No 57).

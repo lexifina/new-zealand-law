@@ -8,7 +8,7 @@
 
   - **(b)** a statement that a poll is required to countermand that resolution.
 
-- **(2A)** Despite subsections (1) and (2), if, on or before the date referred to in subsection (1), the local authority has passed a resolution under section 31 and has specified a date for the holding of the poll that is on or before 21 May in the year before the next triennial general election, subsection (1) does not apply.
+- **(2A)** Despite subsections (1) and (2), if, on or before the date referred to in subsection (1), the local authority has passed a resolution under section 31 and has specified a date for the holding of the poll that is on or before 14 March in the year before the next triennial general election, subsection (1) does not apply.
 
 - **(3)** This section is subject to section 32.
 
@@ -18,3 +18,4 @@
 - Section 28(1): amended, on 25 December 2002, by section 10(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 28(2): amended, on 25 December 2002, by section 10(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 28(2A): inserted, on 25 December 2002, by section 10(3) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 28(2A): amended, on 31 August 2023, by section 24 of the Local Government Electoral Legislation Act 2023 (2023 No 57).

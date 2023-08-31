@@ -8,9 +8,9 @@
 
   - **(nmm)** is the number of Māori ward members
 
-  - **(mepd)** is the Māori electoral population of the district
+  - **(mepd)** is the Māori electoral population or estimated Māori electoral population of the district
 
-  - **(gepd)** is the general electoral population of the district
+  - **(gepd)** is the general electoral population or estimated general electoral population of the district
 
   - **(nm)** is the proposed number of members of the territorial authority (other than the mayor).
 
@@ -29,4 +29,6 @@
 
 ## History
 
+- Schedule 1A clause 2(1) formula: amended, on 31 August 2023, by section 37(4)﻿(a) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Schedule 1A clause 2(1) formula: amended, on 31 August 2023, by section 37(4)﻿(b) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Schedule 1A clause 2(5): amended, on 28 June 2006, by section 5(1) of the Local Electoral Amendment Act 2006 (2006 No 25).
