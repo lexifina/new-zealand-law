@@ -114,8 +114,9 @@ The Treasury
 |  |  | National Emergency Management Agency |  |  |
 |  |  | The Treasury |  |  |
 | Digital Executive Board |  | Department of Internal Affairs |  | Department of Internal Affairs |
-|  |  | Department of the Prime Minister and Cabinet |  |  |
-|  |  | Ministry of Business, Innovation, and Employment |  |  |
+|  |  | Government Communications Security Bureau |  |  |
+|  |  | Inland Revenue Department |  |  |
+|  |  | Public Service Commission |  |  |
 |  |  | Statistics New Zealand |  |  |
 | Executive Board for the Elimination of Family Violence and Sexual Violence |  | Department of Corrections |  | Ministry of Justice |
 |  | Ministry of Education |  |  |  |
@@ -139,6 +140,12 @@ The Treasury
 |  |  | Ministry of Transport |  |  |
 |  |  | Office for Māori Crown Relations—Te Arawhiti |  |  |
 |  |  | The Treasury |  |  |
+
+> Schedule 2 Part 3: amended, on 28 September 2023, by clause 4(1)﻿(a) of the Public Service (Digital Executive Board) Order 2023 (SL 2023/211).
+
+> Schedule 2 Part 3: amended, on 28 September 2023, by clause 4(1)﻿(b) of the Public Service (Digital Executive Board) Order 2023 (SL 2023/211).
+
+> Schedule 2 Part 3: amended, on 28 September 2023, by clause 4(2) of the Public Service (Digital Executive Board) Order 2023 (SL 2023/211).
 
 > Schedule 2 Part 3: amended, on 1 July 2023, by clause 4 of the Public Service (Spatial Planning Board) Order 2023 (SL 2023/72).
 

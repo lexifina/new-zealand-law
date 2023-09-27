@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Public Service (Digital Executive Board) Order 2023
+
 Public Service (Spatial Planning Board) Order 2023
 
 Public Service (Climate Change Chief Executives Board) Order 2023
