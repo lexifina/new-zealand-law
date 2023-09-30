@@ -234,7 +234,7 @@
 
   **fishing year** means,—
 
-  - **(a)** in relation to rock lobster, southern scallops, Northland scallops, southern blue whiting, or any other stock declared under a notice made under section 18 to have a fishing year commencing on 1 April in any year, a period of 12 months commencing on each 1 April:
+  - **(a)** in relation to green-lipped mussel in quota management area 9, rock lobster, southern scallops, Northland scallops, southern blue whiting, or any stock declared under a notice made under section 18 to have a fishing year commencing on 1 April in any year, a period of 12 months commencing on each 1 April:
 
   - **(aa)** in relation to freshwater eel subject to an Order in Council under section 369L(1), a period of 12 months commencing on each 1 February:
 
@@ -667,7 +667,7 @@
 - Section 2(1) *fisheries services* paragraph (d): amended, on 8 August 2014, by section 10 of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 2(1) *fisheries services* paragraph (e): inserted, on 1 November 2022, by section 4(1) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 2(1) *fisheries services* paragraph (f): inserted, on 1 November 2022, by section 4(1) of the Fisheries Amendment Act 2022 (2022 No 56).
-- Section 2(1) *fishing year* paragraph (a): amended, on 23 June 1998, by section 2(1) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 2(1) *fishing year* paragraph (a): replaced, on the close of 30 September 2023, by section 4(2) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 2(1) *fishing year* paragraph (aa): inserted, on 1 July 2000, by section 5 of the Fisheries Amendment Act 2000 (2000 No 20).
 - Section 2(1) *foreign-owned New Zealand fishing vessel*: amended, on 1 May 2016, by section 7 of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 2(1) *Foveaux Strait dredge oyster*: inserted, on 1 April 1998, by section 3(1) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).

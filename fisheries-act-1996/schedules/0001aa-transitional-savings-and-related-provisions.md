@@ -46,9 +46,9 @@ In this Part,—
 
 ## 4: 2023–24 fishing year for green-lipped mussel in quota management area 9
 
-[*Not in force*]
+Despite the definition of fishing year in section 2(1), and section 369S(2), the fishing year for green-lipped mussel in quota management area 9 for 2023–24 is the 6-month period commencing on 1 October 2023 and ending at the close of 31 March 2024.
 
-> Schedule 1AA clause 4: to be inserted on the close of 30 September 2023. See section 2(4)﻿(c) of the Fisheries Amendment Act 2022 (2022 No 56).
+> Schedule 1AA clause 4: inserted, on the close of 30 September 2023, by section 20(a) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 ### Subpart 3: Fisheries (Amateur Fishing) Regulations 2013
 
