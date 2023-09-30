@@ -74,11 +74,15 @@ Substances containing any proportion of a substance mentioned in clause 2, 3, 4,
 
 **Propoxyphene** (α-4 (N, N-dimethylamino)-1, 2-diphenyl-3-methyl-2-propionoxybutane); its isomers, esters, and ethers, if any; its salts and the salts of its isomers, esters, or ethers, if any; except in preparations of propoxyphene described in clause 5A of Part 5.
 
+**Tramadol**
+
 > Schedule 3 Part 2 *Dihydrocodeine*: inserted, on 2 September 1996, by section 8(1) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
 > Schedule 3 Part 2 *Dihydrocodeine* amended, on 15 November 2000, by section 10 of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
 
 > Schedule 3 Part 2 *Propoxyphene*: replaced, on 20 December 1984, by clause 2(1) of the Misuse of Drugs Order (No 2) 1984 (SR 1984/315).
+
+> Schedule 3 Part 2 *Tramadol*: inserted, on 1 October 2023, by clause 6(2) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 
 ### Part 3
 
