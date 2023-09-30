@@ -28,8 +28,6 @@ Spatial Planning Act 2023 (2023 No 47): section 75
 
 Natural and Built Environment Act 2023 (2023 No 46): section 805(1)
 
-Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17): section 29
-
 Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): section 175(1)
 
 Infrastructure Funding and Financing Act 2020 (2020 No 47): section 161
@@ -59,3 +57,5 @@ Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13):
 Local Government (Auckland Council) Amendment Act 2010
 
 Local Government Act 2002 Amendment Act 2010 (2010 No 24): section 50
+
+Local Government (Auckland Council) Act 2009 (2009 No 32): section 96A(2)
