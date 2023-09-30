@@ -49,23 +49,31 @@
 
 #### Subpart 1: Amendments to Local Government Act 2002
 
-- [Section 22: Principal Act](sections/0022-principal-act.md)
+> Subpart 1: repealed, on the close of 30 September 2023, by section 34(1).
+
+> Heading: repealed, on the close of 30 September 2023, by section 34(1).
+
+> Heading: repealed, on the close of 30 September 2023, by section 34(1).
+
+- [Section 22: Principal Act](sections/0022-principal-act.md) *(repealed)*
 
 *Special consultative procedure*
 
-- [Section 23: New sections 83B and 83C inserted](sections/0023-new-sections-83b-and-83c-inserted.md)
+- [Section 23: New sections 83B and 83C inserted](sections/0023-new-sections-83b-and-83c-inserted.md) *(repealed)*
 
 *Amendment of long-term plans*
 
-- [Section 24: New section 93DA inserted (Amendments to long-term plan after severe weather events)](sections/0024-new-section-93da-inserted-amendments-to-long-term-plan-after-severe-we.md)
-- [Section 25: New section 94A inserted (Long-term plan amended during recovery from severe weather events)](sections/0025-new-section-94a-inserted-long-term-plan-amended-during-recovery-from-s.md)
-- [Section 26: New section 95AAA inserted (2023/2024 annual plan due date)](sections/0026-new-section-95aaa-inserted-2023-2024-annual-plan-due-date.md)
-- [Section 27: Schedule 8 amended](sections/0027-schedule-8-amended.md)
+- [Section 24: New section 93DA inserted (Amendments to long-term plan after severe weather events)](sections/0024-new-section-93da-inserted-amendments-to-long-term-plan-after-severe-we.md) *(repealed)*
+- [Section 25: New section 94A inserted (Long-term plan amended during recovery from severe weather events)](sections/0025-new-section-94a-inserted-long-term-plan-amended-during-recovery-from-s.md) *(repealed)*
+- [Section 26: New section 95AAA inserted (2023/2024 annual plan due date)](sections/0026-new-section-95aaa-inserted-2023-2024-annual-plan-due-date.md) *(repealed)*
+- [Section 27: Schedule 8 amended](sections/0027-schedule-8-amended.md) *(repealed)*
 
 #### Subpart 2: Amendment to Local Government (Auckland Council) Act 2009
 
-- [Section 28: Principal Act](sections/0028-principal-act.md)
-- [Section 29: New section 96A inserted (Timing of public meeting for shareholder feedback on 2023/2024 statement of intent)](sections/0029-new-section-96a-inserted-timing-of-public-meeting-for-shareholder-feed.md)
+> Subpart 2: repealed, on the close of 30 September 2023, by section 34(1).
+
+- [Section 28: Principal Act](sections/0028-principal-act.md) *(repealed)*
+- [Section 29: New section 96A inserted (Timing of public meeting for shareholder feedback on 2023/2024 statement of intent)](sections/0029-new-section-96a-inserted-timing-of-public-meeting-for-shareholder-feed.md) *(repealed)*
 
 #### Subpart 3: Amendments to Resource Management Act 1991
 

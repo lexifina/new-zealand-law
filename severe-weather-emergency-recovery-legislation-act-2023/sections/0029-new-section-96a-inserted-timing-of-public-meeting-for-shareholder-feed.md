@@ -1,9 +1,7 @@
 # Section 29: New section 96A inserted (Timing of public meeting for shareholder feedback on 2023/2024 statement of intent)
 
-After section 96, insert:
+*[repealed]*
 
-## 96A: Timing of public meeting for shareholder feedback on 2023/2024 statement of intent
+## History
 
-- **(1)** The meeting otherwise required to be held under section 96(2)﻿(a) before 30 June 2023 to consider the 2023/2024 draft statement of intent may instead be held on any date before 30 September 2023.
-
-- **(2)** This section is repealed on the close of 30 September 2023.
+- Section 29: repealed, on the close of 30 September 2023, by section 34(1).

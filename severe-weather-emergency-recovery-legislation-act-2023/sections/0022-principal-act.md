@@ -1,3 +1,7 @@
 # Section 22: Principal Act
 
-This subpart amends the Local Government Act 2002.
+*[repealed]*
+
+## History
+
+- Section 22: repealed, on the close of 30 September 2023, by section 34(1).

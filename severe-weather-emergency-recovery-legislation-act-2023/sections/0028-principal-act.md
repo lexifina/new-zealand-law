@@ -1,3 +1,7 @@
 # Section 28: Principal Act
 
-This subpart amends the Local Government (Auckland Council) Act 2009.
+*[repealed]*
+
+## History
+
+- Section 28: repealed, on the close of 30 September 2023, by section 34(1).
