@@ -255,6 +255,12 @@
 - [Section 138: Wastewater environmental performance standards](sections/0138-wastewater-environmental-performance-standards.md)
 - [Section 139: Wastewater network risk management plans](sections/0139-wastewater-network-risk-management-plans.md)
 
+#### Subpart 7A: Provisions relating to stormwater networks
+
+> Subpart 7A: inserted, on 4 October 2023, by section 245 of the Water Services Legislation Act 2023 (2023 No 52).
+
+- [Section 139A: Stormwater environmental performance standards](sections/0139a-stormwater-environmental-performance-standards.md)
+
 #### Subpart 8: Monitoring and reporting on environmental performance of networks
 
 - [Section 140: Interpretation](sections/0140-interpretation.md)
