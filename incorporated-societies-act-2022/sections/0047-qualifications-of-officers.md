@@ -16,7 +16,7 @@
 
   - **(c)** a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the Companies Act 1993, the Financial Markets Conduct Act 2013, or the Takeovers Act 1993:
 
-  - **(d)** a person who is disqualified from being an officer of a charitable entity under section 31(4)﻿(b) of the Charities Act 2005:
+  - **(d)** a person who is disqualified from being an officer of a charitable entity under section 36C of the Charities Act 2005:
 
   - **(e)** a person who has been convicted of any of the following, and has been sentenced for the offence, within the last 7 years:
 
@@ -47,3 +47,7 @@
   - **(h)** in relation to any particular society, a person who does not comply with any qualifications for officers contained in the society’s constitution.
 
 - **(4)** A natural person who is disqualified from being an officer but who acts as an officer is an officer for the purposes of a provision of this Act that imposes a duty or an obligation on an officer.
+
+## History
+
+- Section 47(3)﻿(d): amended, on 5 October 2023, by section 38 of the Charities Amendment Act 2023 (2023 No 34).
