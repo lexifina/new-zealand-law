@@ -18,7 +18,7 @@
 
 - [Section 6: Interpretation](sections/0006-interpretation.md)
 - [Section 7: Trustees may apply for incorporation](sections/0007-trustees-may-apply-for-incorporation.md)
-- [Section 8: Society may apply for incorporation](sections/0008-society-may-apply-for-incorporation.md)
+- [Section 8: Applications for incorporation may no longer be made by societies](sections/0008-applications-for-incorporation-may-no-longer-be-made-by-societies.md)
 - [Section 9: Manner in which society may authorise application](sections/0009-manner-in-which-society-may-authorise-application.md)
 - [Section 10: Applications for incorporation](sections/0010-applications-for-incorporation.md)
 - [Section 11: Registration of boards](sections/0011-registration-of-boards.md)
@@ -43,6 +43,7 @@
 - [Section 28: Register of boards and seal of Registrar](sections/0028-register-of-boards-and-seal-of-registrar.md)
 - [Section 29: Inspection, production, and evidence of documents kept by Registrar](sections/0029-inspection-production-and-evidence-of-documents-kept-by-registrar.md)
 - [Section 30: Exemption from fees](sections/0030-exemption-from-fees.md)
+- [Section 30A: Society may reregister under Incorporated Societies Act 2022](sections/0030a-society-may-reregister-under-incorporated-societies-act-2022.md)
 
 ### Part 3: Schemes in respect of certain charitable trusts
 

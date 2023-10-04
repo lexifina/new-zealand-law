@@ -25,18 +25,4 @@ Dated:
 
 *Made under s 8(3)*
 
-Charitable Trusts Act 1957
-
-- **(1)** We hereby apply for the incorporation of [*specify*] (being a society for charitable purposes which is not yet incorporated and which does not have any incorporated trustees for its general purposes) under the provisions of the Charitable Trusts Act 1957.
-
-- **(2)** We make this application as [*insert*the trustees (or the majority of the trustees) for the society *or* members of the society, *as the case may be*].
-
-- **(3)** It is desired that upon incorporation the name of the society should be [*insert* as shown above, *or as the case may be*].
-
-- **(4)** The registered office of the society is to be at [*state an address with sufficient particularity for service by hand and service by post of documents thereat*].
-
-- **(5)** This application is made with the consent of the society given as follows: [*state method of authorisation*].
-
-- **(6)** The following documents are attached to this application: [*here insert a list sufficiently describing and identifying each document*].
-
-Dated:
+> Schedule 2 form 2: repealed, on 5 October 2023, by section 267 of the Incorporated Societies Act 2022 (2022 No 12).
