@@ -25,6 +25,8 @@ Natural and Built Environment Act 2023 (2023 No 46): section 805(1)
 
 Organic Products and Production Act 2023 (2023 No 14): section 165
 
+Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12): section 17
+
 Criminal Activity Intervention Legislation Act 2023 (2023 No 7):
 Part 1 subpart 4, Part 3, Part 5
 
