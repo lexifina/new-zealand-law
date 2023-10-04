@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2023
+
 Natural and Built Environment Act 2023 (2023 No 46): section 805(1)
 
 Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022

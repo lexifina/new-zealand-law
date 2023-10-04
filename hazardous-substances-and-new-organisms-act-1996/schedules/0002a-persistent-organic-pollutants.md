@@ -24,6 +24,7 @@
 | MirexCAS No: 2385-85-5 |  |  |  |  |  |  |
 | PentachlorobenzeneCAS No: 608-93-5 |  |  |  |  |  |  |
 | Pentachlorophenol and its salts and esters |  |  |  |  |  |  |
+| Perfluorohexane sulfonic acid (PFHxS), its salts and PFHxS-related compoundsPerfluorohexane sulfonic acid (PFHxS), its salts and PFHxS-related compounds means the following: aperfluorohexane sulfonic acid (PFHxS; CAS No. 355-46-4), including any of its branched isomers:bits salts:cany substance that contains the chemical moiety C6F13SO2- as one of its structural elements and that potentially degrades to PFHxS |  |  |  |  |  |  |
 | Perfluorooctane sulfonic acid (CAS No: 1763-23-1), its salts, and any derivatives of the formula C8F17SO2X, where X = halide, amide, esters, and other derivatives including polymers |  |  |  |  |  |  |
 | Perfluorooctanoic acid (PFOA), its salts and PFOA-related compoundsPerfluorooctanoic acid (PFOA), its salts and PFOA-related compounds means the following: aperfluorooctanoic acid (PFOA; CAS No. 335-67-1), including any of its branched isomers:bits salts:cPFOA-related compounds which, for the purposes of the Stockholm Convention, are any substances that degrade to PFOA, including any substances (including salts and polymers) having a linear or branched perfluoroheptyl group with the moiety (C7F15)C as one of the structural elements |  | aphotographic coatings applied to films:bfire-fighting foam for liquid fuel vapour suppression and liquid fuel fires (Class B fires) in installed systems, including both mobile and fixed systems, in accordance with paragraph 2 of Part X of Annex A of the Stockholm Convention:carticles where PFOA, its salts and PFOA-related compounds have been in use, such as in coated textiles, papers, fluoropolymer membranes, or medical devices, in New Zealand on or before 3 December 2020 |  |  |  | a3 December 2025b3 December 2025cno expiry date |
 | The following compounds are not included as PFOA-related compounds:aC8F17-X, where X= F, Cl, Br:bfluoropolymers that are covered by CF3[CF2]n-R’, where R’=any group, n>16:cperfluoroalkyl carboxylic and phosphonic acids (including their salts, esters, halides and anhydrides) with ≥8 perfluorinated carbons:dperfluoroalkane sulfonic acids (including their salts, esters, halides and anhydrides) with ≥9 perfluorinated carbons:eperfluorooctane sulfonic acid (PFOS), its salts and perfluorooctane sulfonyl fluoride (PFOSF), as listed in Annex B to the Stockholm Convention |  |  |  |  |  |  |
@@ -34,6 +35,8 @@
 | Technical endosulfan (CAS No: 115-29-7) and its related isomers (CAS No: 959-98-8 and CAS No: 33213-65-9) |  |  |  |  |  |  |
 | Tetrabromodiphenyl ether and pentabromodiphenyl ether |  |  |  |  |  |  |
 | ToxapheneCAS No: 8001-35-2 |  |  |  |  |  |  |
+
+> Schedule 2A: amended, on 5 October 2023, by clause 5 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2023 (SL 2023/233).
 
 > Schedule 2A: amended, on 3 December 2020, by clause 5 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2020 (SR 2020/286).
 
