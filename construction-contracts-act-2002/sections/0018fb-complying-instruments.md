@@ -12,7 +12,13 @@
 
 - **(3)** The instrument must—
 
-  - **(a)** be issued in favour of party B or endorsed with party B’s interest; and
+  - **(a)** be issued in favour of, or endorsed with the interests of,—
+
+    - **(i)** party B; or
+
+    - **(ii)** party B and 1 or more other persons (each being a party B under a construction contract); or
+
+    - **(iii)** a class of persons (all being party Bs under construction contracts) of which party B is a member; and
 
   - **(b)** require the issuer to pay the retention money to party B if party A fails to pay that money on the date on which it is payable under the construction contract; and
 
@@ -36,11 +42,10 @@
 
 - **(8)** In this section,—
 
-  **licensed insurer** has the same meaning as in section 6(1) of the Insurance (Prudential Supervision) Act 2010
-
-  **registered bank** has the same meaning as in section 2(1) of the Banking (Prudential Supervision) Act 1989.
+  **licensed insurer** has the same meaning as in section 6(1) of the Insurance (Prudential Supervision) Act 2010.
 
 ## History
 
 - Section 18FB: inserted, on 31 March 2017, by section 152 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
-- Section 18FB(8) *registered bank*: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 18FB(3)﻿(a): replaced, on 5 October 2023, by section 7(1) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
+- Section 18FB(8) *registered bank*: repealed, on 5 October 2023, by section 7(2) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).

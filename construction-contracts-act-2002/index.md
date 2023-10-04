@@ -9,6 +9,8 @@
 
 ### Part 1: Preliminary provisions
 
+> Heading: inserted, on 5 October 2023, by section 13 of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
+
 
 *Purpose*
 
@@ -30,7 +32,11 @@
 - [Section 9: When Act applies: general](sections/0009-when-act-applies-general.md)
 - [Section 10: When Act applies: residential construction contracts](sections/0010-when-act-applies-residential-construction-contracts.md) *(repealed)*
 - [Section 11: When Act does not apply](sections/0011-when-act-does-not-apply.md)
+
+*Transitional, savings, and related provisions*
+
 - [Section 11A: Application of this Act: savings provisions relating to Construction Contracts Amendment Act 2015](sections/0011a-application-of-this-act-savings-provisions-relating-to-construction-co.md)
+- [Section 11B: Transitional, savings, and related provisions](sections/0011b-transitional-savings-and-related-provisions.md)
 
 *No contracting out*
 
@@ -67,21 +73,25 @@
 
 > Subpart 2A: inserted, on 31 March 2017, by section 18 of the Construction Contracts Amendment Act 2015 (2015 No 92).
 
-> Heading: inserted, on 31 March 2017, by section 149 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+> Heading: repealed, on 5 October 2023, by section 4 of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
 
-> Heading: inserted, on 31 March 2017, by section 152 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+> Heading: repealed, on 5 October 2023, by section 6 of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
 
-> Heading: inserted, on 31 March 2017, by section 152 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+> Heading: repealed, on 5 October 2023, by section 8 of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
+
+> Heading: inserted, on 5 October 2023, by section 12 of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
 
 - [Section 18A: Interpretation](sections/0018a-interpretation.md)
-- [Section 18B: Application of this subpart](sections/0018b-application-of-this-subpart.md)
-- [Section 18C: Default arrangement: trust over retention money](sections/0018c-default-arrangement-trust-over-retention-money.md)
-- [Section 18D: Alternative arrangement: complying instrument protects payment of retention money](sections/0018d-alternative-arrangement-complying-instrument-protects-payment-of-reten.md)
+- [Section 18B: Application of subpart and meaning of retention money](sections/0018b-application-of-subpart-and-meaning-of-retention-money.md)
+- [Section 18C: Retention money is held on trust](sections/0018c-retention-money-is-held-on-trust.md)
+- [Section 18D: How retention money must be kept and used](sections/0018d-how-retention-money-must-be-kept-and-used.md)
+- [Section 18DA: Failure to keep retention money as required](sections/0018da-failure-to-keep-retention-money-as-required.md)
 
 *Retention money: held on trust*
 
-- [Section 18E: Use of retention money](sections/0018e-use-of-retention-money.md)
-- [Section 18F: Investment of retention money](sections/0018f-investment-of-retention-money.md)
+- [Section 18E: Bank account](sections/0018e-bank-account.md)
+- [Section 18EA: Treatment of unallocated withdrawals or deposits](sections/0018ea-treatment-of-unallocated-withdrawals-or-deposits.md)
+- [Section 18F: Public Finance Act 1989 applies if party A is the Crown](sections/0018f-public-finance-act-1989-applies-if-party-a-is-the-crown.md)
 - [Section 18FA: Protection of retention money](sections/0018fa-protection-of-retention-money.md)
 
 *Retention money: payment protected by complying instrument*
@@ -90,10 +100,22 @@
 
 *Further provisions*
 
-- [Section 18FC: Accounting and records](sections/0018fc-accounting-and-records.md)
+- [Section 18FC: Accounts and records](sections/0018fc-accounts-and-records.md)
+- [Section 18FD: Party A must report on retention money](sections/0018fd-party-a-must-report-on-retention-money.md)
 - [Section 18G: Interest on late payment](sections/0018g-interest-on-late-payment.md)
 - [Section 18H: Protection of retention money](sections/0018h-protection-of-retention-money.md) *(repealed)*
 - [Section 18I: Prohibited provisions](sections/0018i-prohibited-provisions.md)
+- [Section 18J: Effect of receivership or liquidation of party A](sections/0018j-effect-of-receivership-or-liquidation-of-party-a.md)
+- [Section 18K: Receiver or liquidator as trustee](sections/0018k-receiver-or-liquidator-as-trustee.md)
+- [Section 18L: Change of trustee](sections/0018l-change-of-trustee.md)
+
+*Enforcement of retention money provisions*
+
+- [Section 18M: Functions of chief executive](sections/0018m-functions-of-chief-executive.md)
+- [Section 18N: Power to require information](sections/0018n-power-to-require-information.md)
+- [Section 18O: Offences relating to information and documents](sections/0018o-offences-relating-to-information-and-documents.md)
+- [Section 18P: Power of entry](sections/0018p-power-of-entry.md)
+- [Section 18Q: Hindering chief executive](sections/0018q-hindering-chief-executive.md)
 
 #### Subpart 3: Procedure for making and responding to payment claims
 
@@ -245,3 +267,7 @@
 - [Section 81: Rules of court](sections/0081-rules-of-court.md)
 - [Section 82: Regulations](sections/0082-regulations.md)
 - [Section 83: Chief executive may require adjudication information](sections/0083-chief-executive-may-require-adjudication-information.md)
+
+### Schedules
+
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
