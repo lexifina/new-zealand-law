@@ -18,14 +18,16 @@
 
 - **(3)** Where subsection (1)﻿(a) applies, an applicant for a grant of letters of administration in respect of the estate of any deceased person or any part thereof shall file an affidavit saying that he has made reasonable inquiries for the purposes of the Status of Children Act 1969 as to the existence of any such claimant to an interest in the estate or part (with a brief indication of the nature of those inquiries) and (if such is the case) that he does not know of the existence of any such claimant to an interest in the estate or part.
 
-- **(4)** Where, pursuant to this section, an applicant for letters of administration with or without the will annexed in respect of the estate of any deceased person or any part thereof complies with subsection (1), nothing in the Administration Act 1969 or the Code of Civil Procedure or the practice of the High Court relating to a grant of letters of administration shall be construed as requiring him to do anything further in connection with the application for the purposes of this Act.
+- **(4)** Where, pursuant to this section, an applicant for letters of administration with or without the will annexed in respect of the estate of any deceased person or any part thereof complies with subsection (1), nothing in the Administration Act 1969 or the High Court Rules 2016 or the practice of the High Court relating to a grant of letters of administration shall be construed as requiring him to do anything further in connection with the application for the purposes of this Act.
 
-- **(5)** This section shall have no application in relation to any grant of administration to a trustee corporation within the meaning of section 2 of the Administration Act 1969, either alone or jointly with another person; and nothing in the Administration Act 1969, the Code of Civil Procedure, or the practice of the High Court shall require the trustee corporation or any other joint applicant for the grant to make inquiries, before the grant is made, as to the existence of any such claimant.
+- **(5)** This section shall have no application in relation to any grant of administration to a trustee corporation within the meaning of section 2 of the Administration Act 1969, either alone or jointly with another person; and nothing in the Administration Act 1969, the High Court Rules 2016, or the practice of the High Court shall require the trustee corporation or any other joint applicant for the grant to make inquiries, before the grant is made, as to the existence of any such claimant.
 
 - **(6)** In this section **applicant** includes a person acting on behalf of the applicant, with the applicant's express or implied authority, for the purposes of obtaining the grant.
 
 ## History
 
 - Section 5A: inserted, on 1 October 1978, by section 2 of the Status of Children Amendment Act 1978 (1978 No 8).
+- Section 5A(4): editorial change made by the PCO, on 29 April 2026, under sections 86(1) and 87(o) of the Legislation Act 2019 (2019 No 58).
 - Section 5A(4): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 5A(5): editorial change made by the PCO, on 29 April 2026, under sections 86(1) and 87(o) of the Legislation Act 2019 (2019 No 58).
 - Section 5A(5): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).

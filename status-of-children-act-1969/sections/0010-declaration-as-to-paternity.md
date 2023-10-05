@@ -26,8 +26,11 @@
 
 - **(6)** Every question of fact that arises in applying any of subsections (2) to (4) must be decided on a balance of probabilities.
 
+- **(7)** If an application made under subsection (2) or (3) is undefended, a Family Court Associate may exercise the jurisdiction of the Family Court in respect of that application and make a declaration.
+
 ## History
 
 - Section 10: replaced, on 1 July 2005, by section 12 of the Status of Children Amendment Act 2004 (2004 No 91).
 - Section 10(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 10(5)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 10(7): inserted, on 6 October 2023, by section 96 of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
