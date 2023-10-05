@@ -16,7 +16,7 @@
 
 - **(5)** In any case where a mentally disordered person is a parent or guardian of a child in respect of whom an application for an adoption order has been made, service of notice of the application on the manager or administrator of the estate of the parent or guardian, or on the person with whom the parent or guardian resides or under whose care he is, shall (unless the court otherwise orders) be sufficient service thereof for the purposes of this section.
 
-- **(5A)** In any case where the District Court has refused to make an order dispensing with the consent of any parent or guardian or spouse, the person or persons who sought the dispensation may, within 1 month after the date of the refusal, appeal to the High Court against the refusal; and the High Court may dispense with the consent if it thinks fit.
+- **(5A)** In any case where the District Court or Family Court has refused to make an order dispensing with the consent of any parent or guardian or spouse, the person or persons who sought the dispensation may, within 1 month after the date of the refusal, appeal to the High Court against the refusal; and the High Court may dispense with the consent if it thinks fit.
 
 - **(6)** Any person whose consent is dispensed with under this section may, on notice to every applicant for an adoption order in respect of the child and within 1 month after the making of the order dispensing with consent, make application for the revocation of that order and of any consequential interim order to the High Court; and the court to which the application is so made may in its discretion revoke any such order.
 
@@ -26,12 +26,15 @@
 - **(8)** In any case where the High Court revokes any interim order or discharges any adoption order in accordance with this section, that court may include in its order an order for the refund by some person specified in the order of money spent by any adopter or proposed adopter for the child's benefit.
   Any such order for the refund of money shall be enforceable as a judgment of the court which made the order in favour of the person to whom the money has to be repaid.
 
+- **(9)** In subsections (1) to (5), the jurisdiction of the Family Court may be exercised by a Family Court Judge or Family Court Associate.
+
 ## History
 
 - Section 8(2): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 8(5): amended, on 1 April 1970, pursuant to section 129(4) of the Mental Health Act 1969 (1969 No 16).
 - Section 8(5): amended, on 1 April 1970, pursuant to section 129(7) of the Mental Health Act 1969 (1969 No 16).
 - Section 8(5A): inserted, on 24 September 1965, by section 3 of the Adoption Amendment Act 1965 (1965 No 32).
+- Section 8(5A): amended, on 6 October 2023, by section 10(1) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 8(5A): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 8(5A): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 8(6): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
@@ -40,3 +43,4 @@
 - Section 8(7): amended, on 1 April 1963, by section 4(2) of the Adoption Amendment Act 1962 (1962 No 134).
 - Section 8(8): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 8(8): amended, on 1 April 1963, by section 4(3) of the Adoption Amendment Act 1962 (1962 No 134).
+- Section 8(9): inserted, on 6 October 2023, by section 10(2) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).

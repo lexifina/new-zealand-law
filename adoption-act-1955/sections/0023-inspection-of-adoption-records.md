@@ -14,7 +14,7 @@
 
   - **(a)** to the extent authorised by subsections (1), (2), or (2A) of this section or by section 11(4)﻿(b) of the Adult Adoption Information Act 1985; or
 
-  - **(b)** on the order of the Family Court, the District Court, or the High Court, made—
+  - **(b)** on the order of a Family Court Associate, a Family Court Judge, the District Court, or the High Court, made—
 
     - **(i)** for the purposes of a prosecution for making a false statement; or
 
@@ -29,4 +29,5 @@
 - Section 23(2)﻿(a): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 23(2A): inserted, on 15 November 2000, by section 3(1) of the Adoption Amendment Act 2000 (2000 No 49).
 - Section 23(3)﻿(a): amended, on 15 November 2000, by section 3(2) of the Adoption Amendment Act 2000 (2000 No 49).
+- Section 23(3)﻿(b): amended, on 6 October 2023, by section 11 of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 23(3)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

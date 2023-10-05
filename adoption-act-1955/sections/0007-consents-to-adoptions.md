@@ -32,7 +32,7 @@
 
 - **(8)** Except where it is given by the chief executive, a document signifying consent to an adoption shall not be admissible unless,—
 
-  - **(a)** if given in New Zealand, it is witnessed by a District Court Judge, a Registrar of the High Court or of the District Court, or a solicitor, or a Judge or Commissioner or Registrar of the Maori Land Court:
+  - **(a)** if given in New Zealand, it is witnessed by a District Court Judge, a Family Court Judge, a Family Court Associate, a Registrar of the High Court or of the District Court, or a solicitor, or a Judge or Commissioner or Registrar of the Maori Land Court:
 
   - **(aa)** if given in the Cook Islands or Niue, it is witnessed by—
 
@@ -59,6 +59,7 @@
 - Section 7(4): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 7(5): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 7(8): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 7(8)﻿(a): amended, on 6 October 2023, by section 9 of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 7(8)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 7(8)﻿(a): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 7(8)﻿(a): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
