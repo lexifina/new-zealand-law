@@ -14,11 +14,15 @@
 - [Section 7: Acting Family Court Judges](sections/0007-acting-family-court-judges.md)
 - [Section 7A: Appointment of Family Court Associates](sections/0007a-appointment-of-family-court-associates.md)
 - [Section 7B: Term of appointment of Family Court Associates](sections/0007b-term-of-appointment-of-family-court-associates.md)
+- [Section 7C: Jurisdiction and powers of Family Court Associates](sections/0007c-jurisdiction-and-powers-of-family-court-associates.md)
+- [Section 7D: Transfer of proceeding to Family Court Judge](sections/0007d-transfer-of-proceeding-to-family-court-judge.md)
 - [Section 7E: Remuneration of Family Court Associates](sections/0007e-remuneration-of-family-court-associates.md)
 - [Section 7F: Remuneration of Family Court Associates must not be reduced](sections/0007f-remuneration-of-family-court-associates-must-not-be-reduced.md)
 - [Section 7G: Restrictions on Family Court Associates](sections/0007g-restrictions-on-family-court-associates.md)
+- [Section 7H: Immunity for Family Court Associates](sections/0007h-immunity-for-family-court-associates.md)
 - [Section 7I: Resignation of Family Court Associates](sections/0007i-resignation-of-family-court-associates.md)
 - [Section 7J: Removal of Family Court Associates](sections/0007j-removal-of-family-court-associates.md)
+- [Section 7K: Report relating to Family Court Associates](sections/0007k-report-relating-to-family-court-associates.md)
 - [Section 8: Counselling supervisors, counsellors, and other officers](sections/0008-counselling-supervisors-counsellors-and-other-officers.md)
 - [Section 9: Stationing of Judges and sittings of courts](sections/0009-stationing-of-judges-and-sittings-of-courts.md)
 - [Section 9A: Duty of lawyers to promote conciliation](sections/0009a-duty-of-lawyers-to-promote-conciliation.md)
@@ -47,4 +51,5 @@
 
 ### Schedules
 
-- [Schedule: Enactments amended](schedules/schedule-enactments-amended.md)
+- [Schedule 1: Enactments amended](schedules/0001-enactments-amended.md)
+- [Schedule 2: Jurisdiction and powers of Family Court Associates](schedules/0002-jurisdiction-and-powers-of-family-court-associates/index.md)

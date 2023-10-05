@@ -1,4 +1,4 @@
-# Schedule: Enactments amended
+# Schedule 1: Enactments amended
 
 *Made under s 17*
 
