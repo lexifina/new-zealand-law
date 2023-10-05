@@ -99,7 +99,7 @@
 - [Section 67: Objectives of pre-hearing conference](sections/0067-objectives-of-pre-hearing-conference.md)
 - [Section 68: Procedure at pre-hearing conference](sections/0068-procedure-at-pre-hearing-conference.md)
 - [Section 69: Identification of issues](sections/0069-identification-of-issues.md)
-- [Section 70: Power of presiding Judge to make consent orders](sections/0070-power-of-presiding-judge-to-make-consent-orders.md)
+- [Section 70: Power of presiding officer to make consent orders](sections/0070-power-of-presiding-officer-to-make-consent-orders.md)
 - [Section 71: Power to require attendance at pre-hearing conference](sections/0071-power-to-require-attendance-at-pre-hearing-conference.md)
 - [Section 72: Privilege](sections/0072-privilege.md)
 - [Section 73: Presiding Judge may hear subsequent proceedings](sections/0073-presiding-judge-may-hear-subsequent-proceedings.md)
