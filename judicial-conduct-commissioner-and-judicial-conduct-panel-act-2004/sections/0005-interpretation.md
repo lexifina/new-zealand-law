@@ -46,7 +46,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(h)** in relation to the Maori Land Court, the Chief Judge of the Maori Land Court:
 
-- **(i)** in relation to a coroner or an associate coroner, the chief coroner
+- **(i)** in relation to a coroner or an associate coroner, the chief coroner:
+
+- **(j)** in relation to a Family Court Associate, the Principal Family Court Judge
 
 **Judge**—
 
@@ -70,7 +72,9 @@ In this Act, unless the context otherwise requires,—
 
   - **(viii)** a Judge of the Maori Land Court; or
 
-  - **(ix)** a coroner or an associate coroner; and
+  - **(ix)** a coroner or an associate coroner; or
+
+  - **(x)** a Family Court Associate; and
 
 - **(b)** includes a person who holds office as an acting Judge, or an acting Associate Judge; but
 
@@ -99,9 +103,11 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *Head of Bench* paragraph (g): amended, on 1 July 2020, by section 109 of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 5 *Head of Bench* paragraph (h): substituted, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
 - Section 5 *Head of Bench* paragraph (i): replaced, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 5 *Head of Bench* paragraph (j): inserted, on 6 October 2023, by section 71(1) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 5 *Judge* paragraph (a)﻿(iva): inserted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 - Section 5 *Judge* paragraph (a)﻿(v): amended, on 1 July 2009, by section 35 of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 5 *Judge* paragraph (a)﻿(viii): substituted, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
 - Section 5 *Judge* paragraph (a)﻿(ix): replaced, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 5 *Judge* paragraph (a)﻿(x): inserted, on 6 October 2023, by section 71(2) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 5 *Judge* paragraph (b): replaced, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
 - Section 5 *Judicial Conduct Commissioner* or *Commissioner*: substituted, on 23 March 2010, by section 4(2) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
