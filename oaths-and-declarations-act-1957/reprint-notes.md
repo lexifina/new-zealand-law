@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25):
+Part 2 subpart 8
+
 Coroners Amendment Act 2023 (2023 No 8): section 36
 
 Statutes Amendment Act 2022 (2022 No 75):
@@ -79,11 +82,7 @@ District Courts Amendment Act 1979 (1979 No 125): section 18(2)
 
 Judicature Amendment Act 1979 (1979 No 124): section 12
 
-Industrial Relations Amendment Act 1977 (1977 No 108): section 6(2)
-
 Citizenship Act 1977 (1977 No 61): section 30(1)
-
-Industrial Relations Act 1973 (1973 No 19): section 234(1)
 
 Defence Act 1971 (1971 No 52): section 89(1)
 

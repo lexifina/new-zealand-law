@@ -24,6 +24,8 @@ Justices of the Peace
 
 Community Magistrates
 
+Family Court Associates
+
 Coroners
 
 Associate coroners
@@ -31,6 +33,8 @@ Associate coroners
 Sheriffs
 
 Referees of the Disputes Tribunal established under the Disputes Tribunal Act 1988
+
+> Schedule 2: amended, on 6 October 2023, by section 75 of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 > Schedule 2: amended, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
 
@@ -55,9 +59,5 @@ Referees of the Disputes Tribunal established under the Disputes Tribunal Act 19
 > Schedule 2: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 
 > Schedule 2: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-
-> Schedule 2: amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
-
-> Schedule 2: amended, on 8 March 1974, by section 234(1) of the Industrial Relations Act 1973 (1973 No 19).
 
 > Schedule 2: amended, on 1 April 1969, by section 15 of the Land Valuation Proceedings Amendment Act 1968 (1968 No 42).
