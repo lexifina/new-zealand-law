@@ -100,6 +100,8 @@
 
 - **(6)** The court may have regard to other matters beyond those specified in subsections (4) and (5).
 
+- **(7)** The jurisdiction of the Family Court under this section may be exercised by a Family Court Judge or Family Court Associate, and for the purposes of this section a Family Court Associate has the same powers as a Family Court Judge.
+
 ## History
 
 - Section 105(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
@@ -124,3 +126,4 @@
 - Section 105(4): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 105(4)﻿(f): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 105(4)﻿(g)﻿(i): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 105(7): inserted, on 6 October 2023, by section 39 of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).

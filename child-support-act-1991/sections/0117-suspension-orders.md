@@ -14,6 +14,13 @@
 
 - **(5)** An application under this section may be made and dealt with *ex parte* if the court is satisfied that the delay that would result if service on the payee or on the Commissioner were required would cause hardship to the party instituting the proceeding.
 
+- **(6)** The jurisdiction of the Family Court under this section may be exercised by—
+
+  - **(a)** a Family Court Judge; or
+
+  - **(b)** a Family Court Associate having the same powers as a Family Court Judge.
+
 ## History
 
 - Section 117(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 117(6): inserted, on 6 October 2023, by section 42 of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).

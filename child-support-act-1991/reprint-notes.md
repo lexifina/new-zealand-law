@@ -24,6 +24,9 @@ See also PCO editorial conventions for consolidations.
 Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27):
 Part 1 subpart 1
 
+Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25):
+Part 2 subpart 3
+
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
 Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10): sections 234–244

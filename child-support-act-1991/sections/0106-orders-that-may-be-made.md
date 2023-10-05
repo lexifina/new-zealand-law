@@ -1,6 +1,6 @@
 # Section 106: Orders that may be made
 
-- **(1)** In determining an application made under section 104, a court may make any of the following orders:
+- **(1)** In determining an application made under section 104, a Family Court Judge or Family Court Associate exercising the jurisdiction of the Family Court may make any of the following orders:
 
   - **(a)** an order departing from some or all of the provisions of this Act by substituting a different amount for any of the following amounts as they relate to a formula assessment, or prescribing an amount or a percentage by which any of those amounts must be varied:
 
@@ -31,4 +31,5 @@
 ## History
 
 - Section 106(1): replaced, on 1 April 2015, by section 26 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 106(1): amended, on 6 October 2023, by section 40 of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 106(1)﻿(a)﻿(i): amended, on 1 April 2022, by section 9(2) of the Child Support Amendment Act 2021 (2021 No 6).

@@ -26,6 +26,8 @@
 
 - **(5)** For the purposes of subsection (4)﻿(a), a person shall not be taken to have assumed responsibility for the maintenance of a child by reason only of meeting the child maintenance liabilities of another person who is wholly or partially maintained by him or her.
 
+- **(5A)** If an application made under subsection (1) or (2) is undefended, a Family Court Associate may exercise the jurisdiction of the Family Court under this section and grant a declaration.
+
 - **(6)** When the Family Court makes a declaration under this section, the Commissioner shall, as soon as is practicable, take such action (if any) as is necessary to give effect to the decision.
 
 ## History
@@ -36,4 +38,5 @@
 - Section 99(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 99(3): replaced, on 25 February 2016, by section 37(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 99(4)﻿(d): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 99(5A): inserted, on 6 October 2023, by section 34 of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 99(6): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

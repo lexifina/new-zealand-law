@@ -1,6 +1,6 @@
 # Section 107: Implementation of orders
 
-- **(1)** When a decision of a court making an order in determination of an application under section 104 becomes final, the Commissioner shall, as soon as practicable, take such action as is necessary to give effect to the decision in relation to any formula assessment that has been made in relation to the child, the receiving carer, and the liable parent concerned (whether by amending the assessment or otherwise).
+- **(1)** When an order determining an application under section 104 becomes final, the Commissioner shall, as soon as practicable, take such action as is necessary to give effect to the decision in relation to any formula assessment that has been made in relation to the child, the receiving carer, and the liable parent concerned (whether by amending the assessment or otherwise).
 
 - **(2)** Subject to subsection (3), in subsequently making a formula assessment in relation to the child, the receiving carer, and the liable parent concerned while the order is in force, the Commissioner shall act on the basis of the provisions of this Act as modified by the order.
 
@@ -14,6 +14,7 @@
 
 ## History
 
+- Section 107(1): amended, on 6 October 2023, by section 41 of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 107(1): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 107(2): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 107(3)﻿(a): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).

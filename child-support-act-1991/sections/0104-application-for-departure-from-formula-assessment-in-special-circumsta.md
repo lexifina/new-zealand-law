@@ -14,7 +14,7 @@
 
     - **(iia)** the Commissioner has refused to make a determination under Part 6B in relation to the matter after having commenced proceedings under that Part; or
 
-    - **(iii)** the receiving carer or the liable parent are parties to another application pending in the Family Court and the court is satisfied that it would be appropriate for the court to consider an application made under this section at the same time as it hears the other application; or
+    - **(iii)** the receiving carer or the liable parent are parties to another application pending in the Family Court and a Family Court Judge or Family Court Associate is satisfied that it would be appropriate for the court to consider an application made under this section at the same time as it hears the other application; or
 
     - **(iv)** the application relates, wholly or in part, to child support payable in the child support year ending on 31 March 1994 or any earlier child support year.
 
@@ -37,6 +37,7 @@
 - Section 104(2)﻿(b)﻿(i): amended, on 26 September 2006, by section 26(1) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 104(2)﻿(b)﻿(ii): amended, on 26 September 2006, by section 26(2) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 104(2)﻿(b)﻿(iia): inserted, on 26 September 2006, by section 26(3) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 104(2)﻿(b)﻿(iii): amended, on 6 October 2023, by section 38 of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 104(2)﻿(b)﻿(iii): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 104(2)﻿(b)﻿(iii): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 104(3): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
