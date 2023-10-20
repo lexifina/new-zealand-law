@@ -4,6 +4,8 @@
 
 - **(1)** The Governor-General may from time to time, by Order in Council, make regulations for the purposes of section 17(11).
 
+- **(1AA)** The Governor-General may from time to time, by Order in Council, make regulations for the purposes of section 17AA(2) and (3).
+
 - **(1A)** The Governor-General may from time to time, by Order in Council, make regulations for the purposes of section 17A(2), (3), (7), and (9).
 
 - **(2)** The Governor-General may from time to time, by Order in Council, make regulations on any or all of the following matters relating to the giving of notice of goods' intended arrival in New Zealand:
@@ -269,6 +271,7 @@
 ## History
 
 - Section 165: replaced, on 18 September 2012, by section 78 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 165(1AA): inserted, on 21 October 2023, by section 7 of the Biosecurity (Information for Incoming Passengers) Amendment Act 2022 (2022 No 55).
 - Section 165(1A): inserted, on 24 June 2014, by section 14 of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 - Section 165(12A): inserted, on 15 February 2014, by section 21(1) of the Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3).
 - Section 165(25) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

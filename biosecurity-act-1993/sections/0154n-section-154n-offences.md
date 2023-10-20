@@ -128,6 +128,14 @@
 
     - **(ii)** to answer the question completely within a reasonable time of its being asked.
 
+### Penalty: section 157(6A)
+
+- **(20A)** A person commits an offence against this Act who fails to comply with—
+
+  - **(a)** section 17AA; or
+
+  - **(b)** regulations made under section 165(1AA).
+
 ### Penalty: section 157(7)
 
 - **(21)** A person commits an offence against this Act who erroneously declares that he or she is not in possession of any or all of the goods specified in a declaration that the person is required to make about the goods.
@@ -138,3 +146,5 @@
 - Section 154N(12)﻿(a): amended, on 24 June 2014, by section 11 of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 - Section 154N(15): amended, on 28 May 2015, by section 10 of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).
 - Section 154N(16): amended, on 28 May 2015, by section 10 of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).
+- Section 154N(20A) heading: inserted, on 21 October 2023, by section 5 of the Biosecurity (Information for Incoming Passengers) Amendment Act 2022 (2022 No 55).
+- Section 154N(20A): inserted, on 21 October 2023, by section 5 of the Biosecurity (Information for Incoming Passengers) Amendment Act 2022 (2022 No 55).

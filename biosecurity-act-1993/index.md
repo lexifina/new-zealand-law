@@ -69,6 +69,7 @@
 *Arrival of craft*
 
 - [Section 17: Notice of craft's intended arrival in New Zealand](sections/0017-notice-of-craft-s-intended-arrival-in-new-zealand.md)
+- [Section 17AA: Information about biosecurity law for passengers on certain incoming craft](sections/0017aa-information-about-biosecurity-law-for-passengers-on-certain-incoming-c.md)
 - [Section 17A: Inward cargo report](sections/0017a-inward-cargo-report.md)
 - [Section 18: Arrival of craft in New Zealand](sections/0018-arrival-of-craft-in-new-zealand.md)
 - [Section 19: Persons in charge of certain craft to obey directions of inspector or authorised person](sections/0019-persons-in-charge-of-certain-craft-to-obey-directions-of-inspector-or.md)

@@ -26,6 +26,8 @@ Natural and Built Environment Act 2023 (2023 No 46): section 805(1)
 Statutes Amendment Act 2022 (2022 No 75):
 Part 5
 
+Biosecurity (Information for Incoming Passengers) Amendment Act 2022
+
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104

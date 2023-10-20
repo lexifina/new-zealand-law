@@ -36,6 +36,12 @@
 
   - **(b)** in the case of a corporation, to a fine not exceeding $15,000.
 
+- **(6A)** Every person who commits an offence against section 154N(20A) is liable on conviction,—
+
+  - **(a)** in the case of an individual person, to a fine not exceeding $1,000:
+
+  - **(b)** in the case of a corporation, to a fine not exceeding $5,000.
+
 - **(7)** Every person who commits an offence against section 154N(21) is liable on conviction to a fine not exceeding $1,000.
 
 - **(8)** Every person who commits an offence against section 154NA(2), and in doing so under section 154NA(2)﻿(a) ought reasonably to have known that the information had become erroneous or misleading in a material particular, is liable on conviction,—
@@ -63,6 +69,7 @@
 - Section 157(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 157(5): amended, on 18 September 2012, by section 67(5) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 157(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 157(6A): inserted, on 21 October 2023, by section 6 of the Biosecurity (Information for Incoming Passengers) Amendment Act 2022 (2022 No 55).
 - Section 157(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 157(7): amended, on 18 September 2012, by section 67(6) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 157(7): amended, on 22 April 2010, by section 5 of the Biosecurity Amendment Act 2009 (2009 No 66).
