@@ -58,6 +58,10 @@
 - [Section 32: Absence without leave](sections/0032-absence-without-leave.md)
 - [Section 33: Compulsory treatment order to expire after 6 months](sections/0033-compulsory-treatment-order-to-expire-after-6-months.md)
 - [Section 34: Court may extend order](sections/0034-court-may-extend-order.md)
+- [Section 34A: Court may further extend order for 12-month period](sections/0034a-court-may-further-extend-order-for-12-month-period.md)
+- [Section 34B: Determination of application under section 34A](sections/0034b-determination-of-application-under-section-34a.md)
+- [Section 34C: Examination and hearing of application for extension of community treatment order by audiovisual link](sections/0034c-examination-and-hearing-of-application-for-extension-of-community-trea.md)
+- [Section 34D: Court may dispense with examination and hearing](sections/0034d-court-may-dispense-with-examination-and-hearing.md)
 - [Section 35: Release from compulsory status](sections/0035-release-from-compulsory-status.md)
 - [Section 36: Compulsory treatment order to cease to have effect in certain cases](sections/0036-compulsory-treatment-order-to-cease-to-have-effect-in-certain-cases.md)
 

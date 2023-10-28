@@ -6,7 +6,7 @@
 
     - **(i)** that person shall be deemed for the purposes of this Act to be a patient who is subject to assessment and treatment in that hospital pursuant to a notice given under section 11; and
 
-    - **(ii)** unless the patient is sooner discharged from compulsory status, the certificate of further assessment shall be given no later than 5 days after the date on which the patient was received into the hospital:
+    - **(ii)** unless the patient is sooner discharged from compulsory status, the certificate of further assessment shall be given no later than 5 days after the date on which the patient was received into the hospital:
 
   - **(b)** if the person was received into the hospital more than 5 days before the date of the commencement of this Act,—
 

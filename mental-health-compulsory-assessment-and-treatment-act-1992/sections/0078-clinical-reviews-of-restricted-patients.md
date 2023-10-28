@@ -4,7 +4,7 @@
 
   - **(a)** not later than 3 months after the date of the order declaring the patient to be a restricted patient; and
 
-  - **(b)** thereafter at intervals of not longer than 6 months.
+  - **(b)** thereafter at intervals of not longer than 6 months.
 
 - **(2)** The provisions of subsections (2), (4), and (8) to (12) of section 76 shall apply in respect of every review under this section as if it were a review under that section.
 

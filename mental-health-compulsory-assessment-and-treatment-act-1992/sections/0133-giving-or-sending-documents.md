@@ -21,7 +21,7 @@
 
   - **(b)** the document is presumed, in the absence of proof to the contrary, to have been posted on the day on which it was dated.
 
-- **(5)** The receipt of an electronic message from the person posting the document stating that the message was dispatched at the same time as or after the posting of the document confers on the person to whom the message is addressed, on the date he or she receives it and within the next 7 days, the same authority as the receipt of the document.
+- **(5)** The receipt of an electronic message from the person posting the document stating that the message was dispatched at the same time as or after the posting of the document confers on the person to whom the message is addressed, on the date he or she receives it and within the next 7 days, the same authority as the receipt of the document.
 
 - **(6)** A document sent under subsection (3)﻿(c) is deemed, in the absence of proof to the contrary, to have been delivered on the day after the day on which it was sent, and it is sufficient proof of sending that a correct machine-generated acknowledgement of receipt exists.
 

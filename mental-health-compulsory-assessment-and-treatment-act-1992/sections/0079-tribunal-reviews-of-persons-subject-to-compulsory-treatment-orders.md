@@ -20,7 +20,7 @@
 
 - **(6)** The Review Tribunal may—
 
-  - **(a)** extend the period specified in subsection (5)﻿(b) by a further period not exceeding 7 days:
+  - **(a)** extend the period specified in subsection (5)﻿(b) by a further period not exceeding 7 days:
 
   - **(b)** refuse to consider an application, if—
 

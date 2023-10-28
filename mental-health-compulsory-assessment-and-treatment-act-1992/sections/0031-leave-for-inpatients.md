@@ -2,7 +2,7 @@
 
 - **(1)** This section shall apply to every patient, other than a special patient, who is in a hospital in accordance with an inpatient order.
 
-- **(2)** The responsible clinician may from time to time grant to any patient to whom this section applies leave of absence from the hospital for such period not exceeding 3 months, and on such terms and conditions, as that clinician thinks fit.
+- **(2)** The responsible clinician may from time to time grant to any patient to whom this section applies leave of absence from the hospital for such period not exceeding 3 months, and on such terms and conditions, as that clinician thinks fit.
 
 - **(3)** The responsible clinician may from time to time extend any such period of leave for a further period not exceeding 3 months at any one time; but no patient shall be on leave under this section for a continuous period of more than 6 months.
 

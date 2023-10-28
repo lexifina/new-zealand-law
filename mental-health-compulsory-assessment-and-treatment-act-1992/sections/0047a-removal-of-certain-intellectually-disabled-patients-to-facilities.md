@@ -16,7 +16,7 @@
 
 - **(2)** The Director of Area Mental Health Services may, with the consent of the Director, direct that a patient to whom this section applies be taken to an appropriate facility under the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003.
 
-- **(3)** When a direction is given under subsection (2), the Director must notify the responsible co-ordinator under the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003, who must arrange for the patient to be removed to a facility within 7 days after the date of the direction unless an application is sooner made under section 8A for assessment of the patient.
+- **(3)** When a direction is given under subsection (2), the Director must notify the responsible co-ordinator under the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003, who must arrange for the patient to be removed to a facility within 7 days after the date of the direction unless an application is sooner made under section 8A for assessment of the patient.
 
 - **(4)** Any direction given under this section in respect of a patient is sufficient authority for the removal of the patient to the facility specified in the direction and for the reception of the patient there.
 

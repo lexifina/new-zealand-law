@@ -26,7 +26,7 @@
 
   - **(b)** a person employed or engaged by the government agency may restrain a special patient and use force in respect of the patient in accordance with the approved transport management plan.
 
-- **(5)** The Director-General of Health must issue guidelines under section 130(a) for the purposes of this section within 12 months of the date on which this section comes into force.
+- **(5)** The Director-General of Health must issue guidelines under section 130(a) for the purposes of this section within 12 months of the date on which this section comes into force.
 
 - **(6)** In this section,—
 

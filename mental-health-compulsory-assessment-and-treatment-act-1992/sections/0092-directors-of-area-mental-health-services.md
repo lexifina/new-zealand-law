@@ -26,10 +26,15 @@
 
 - **(4)** Every Director of Area Mental Health Services must, every 3 months,—
 
-  - **(a)** prepare a written report on the exercise of his or her powers, duties, and functions under this Act for the previous 3 months; and
+  - **(a)** prepare a written report for the previous 3 months on—
+
+    - **(i)** the exercise or performance of their powers, duties, and functions under this Act; and
+
+    - **(ii)** the number of consents provided under section 34D(2)﻿(b); and
 
   - **(b)** give the report to the Director.
 
 ## History
 
 - Section 92: replaced, on 1 April 2000, by section 46 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 92(4)﻿(a): replaced, on 29 October 2023, by section 10 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).

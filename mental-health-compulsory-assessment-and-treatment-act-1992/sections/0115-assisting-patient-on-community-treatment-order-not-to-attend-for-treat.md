@@ -2,7 +2,7 @@
 
 - **(1)** Subsection (2) applies to a person who is employed in or about a place at which a patient who is subject to a community treatment order is required to attend for treatment.
 
-- **(2)** Every such person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000, if he or she—
+- **(2)** Every such person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000, if he or she—
 
   - **(a)** intentionally permits any such patient not to attend, or to attempt not to attend, at the place; or
 

@@ -1,6 +1,6 @@
 # Section 52: Director may grant short-term leave to special patients
 
-- **(1)** The Director may grant a special patient leave of absence from the hospital for a period of up to 7 days, excluding the days of the patient’s departure and return.
+- **(1)** The Director may grant a special patient leave of absence from the hospital for a period of up to 7 days, excluding the days of the patient’s departure and return.
 
 - **(2)** The Director may grant the leave of absence subject to any conditions the Director considers appropriate.
 
