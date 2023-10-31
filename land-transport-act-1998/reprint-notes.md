@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Land Transport (Road Safety) Amendment Act 2023 (2023 No 62): section 29
+
 Criminal Activity Intervention Legislation Act 2023 (2023 No 7):
 Part 2
 
@@ -114,9 +116,9 @@ Road User Charges Act 2012 (2012 No 1): section 94
 
 Criminal Procedure Act 2011 (2011 No 81): sections 393, 413
 
-Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227): clause 8(2)
-
 Land Transport Amendment Act 2011
+
+Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227): clause 8(2)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011
 
@@ -148,9 +150,9 @@ Land Transport Amendment Act 2005
 
 Railways Act 2005 (2005 No 37): section 103(3)
 
-Land Transport (Commencement of Repeals) Order 2004
-
 Crown Entities Act 2004 (2004 No 115): section 200
+
+Land Transport (Commencement of Repeals) Order 2004
 
 Land Transport Amendment Act 2004
 
