@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Climate Change (Animals–Farmer Activities) Order 2023 (SL 2023/282): clause 4
+
 Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023
 
 Natural and Built Environment Act 2023 (2023 No 46): section 805(1)

@@ -169,6 +169,8 @@ Farming, raising, growing, or keeping ruminant animals, pigs, horses, or poultry
 
 - **(b)** the purpose of trade in those animals, or in animal material or animal products taken or derived from those animals.
 
+> Schedule 3 Part 5 subpart 4: 1 January 2026 appointed as later date for the purposes of this subpart, on 2 November 2023, by clause 4 of the Climate Change (Animals–Farmer Activities) Order 2023 (SL 2023/282).
+
 > Schedule 3 Part 5 subpart 4: amended, on 23 June 2020, by section 200(9) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 ### Part 6: Waste
