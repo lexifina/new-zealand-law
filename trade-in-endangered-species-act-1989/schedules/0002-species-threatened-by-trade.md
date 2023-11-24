@@ -195,7 +195,6 @@ The footnotes are at the end of this schedule.
 |  |  | Paradisaeidae—Birds of paradise |  | Paradisaeidae spp |  | Birds of Paradise |  |  |
 |  |  | Pittidae—Pittas |  | *Pitta guajana* |  | Blue-tailed Pitta |  |  |
 |  |  |  |  | *Pitta nympha* |  | Fairy Pitta |  |  |
-|  |  | Pycnonotidae—Bulbuls |  | *Pycnonotus zeylanicus* |  | Straw-headed Bulbul |  |  |
 |  |  | Sturnidae—Mynas, starlings |  | *Gracula religiosa* |  | Hill Myna |  |  |
 | Piciformes |  | Ramphastidae—Toucans |  | *Pteroglossus aracari* |  | Black-necked Aracari |  |  |
 |  |  | *Pteroglossus viridis* |  | Green Aracari |  |  |  |  |
@@ -432,8 +431,7 @@ The footnotes are at the end of this schedule.
 
 | *Order* |  | *Family* |  | *Genus, species, or subspecies* |  | *Common name* |  | *Exceptions/limitations* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Carcharhiniformes |  | Carcharhinidae—Requiem sharks |  | *Carcharhinus falciformis* |  | Silky Shark |  |  |
-|  |  |  |  | *Carcharhinus longimanus* |  | Oceanic Whitetip Shark |  |  |
+| Carcharhiniformes |  | Carcharhinidae—Requiem sharks |  | *Carcharhinidae* spp |  | Requiem Sharks |  |  |
 |  |  | Sphyrnidae—Hammerhead sharks |  | *Sphyrnidae* spp |  | Hammerhead Sharks |  |  |
 | Lamniformes |  | Alopiidae—Thresher sharks |  | *Alopias* spp |  | Thresher Sharks |  |  |
 |  |  | Cetorhinidae—Basking sharks |  | *Cetorhinus maximus* |  | Basking Shark |  |  |
@@ -567,6 +565,10 @@ The footnotes are at the end of this schedule.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Milleporina |  | Milleporidae—Fire corals |  | Milleporidae spp |  | Fire Corals, Yellow Fire Corals, Stinging Corals |  | Excluding fossils |
 | Stylasterina |  | Stylasteridae—Lace corals |  | Stylasteridae spp |  | Lace Corals |  | Excluding fossils |
+
+> Schedule 2 Part 1: amended, on 25 November 2023, by clause 5(2) of the Trade in Endangered Species Order 2023 (SL 2023/139).
+
+> Schedule 2 Part 1: amended, on 25 November 2023, by clause 5(3) of the Trade in Endangered Species Order 2023 (SL 2023/139).
 
 ### Part 2: Flora (plants)
 

@@ -345,6 +345,7 @@ The entries in the column headed *Exceptions/limitations* have the effect of—
 |  |  |  | *Picathartes oreas* |  | Grey-necked Rockfowl |  |  |  |
 |  |  | Pittidae—Pittas |  | *Pitta gurneyi* |  | Guerney's Pitta |  |  |
 |  |  |  |  | *Pitta kochi* |  | Koch's Pitta |  |  |
+|  |  | Pycnonotidae—Bulbuls |  | *Pycnonotus zeylanicus* |  | Straw-headed Bulbul |  |  |
 |  |  | Sturnidae—Mynas, starlings |  | *Leucopsar rothschildi* |  | Bali Starling, Rothschild's Myna |  |  |
 |  |  | Zosteropidae—White-eyes |  | *Zosterops albogularis* |  | Norfolk White-throated White-eye |  |  |
 | Pelecaniformes |  | Fregatidae—Frigatebirds |  | *Fregata andrewsi* |  | Christmas Island Frigatebird |  |  |
@@ -601,6 +602,8 @@ The entries in the column headed *Exceptions/limitations* have the effect of—
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Stylommatophora |  | Achatinellidae—Agate snails, Oahu tree snails |  | *Achatinella* spp |  | Agate Shells, Tree Snails |  |  |
 |  | Cepolidae—Helicoid terrestrial snails |  | *Polymita* spp |  | Cuban Land Snails |  |  |  |
+
+> Schedule 1 Part 1: amended, on 25 November 2023, by clause 5(1) of the Trade in Endangered Species Order 2023 (SL 2023/139).
 
 ### Part 2: Flora (plants)
 
