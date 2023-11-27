@@ -11,6 +11,7 @@
 
 - [Section 3: Purpose and overview](sections/0003-purpose-and-overview.md)
 - [Section 4: Application of Act](sections/0004-application-of-act.md)
+- [Section 4A: Transitional, savings, and related provisions](sections/0004a-transitional-savings-and-related-provisions.md)
 - [Section 5: Act binds the Crown](sections/0005-act-binds-the-crown.md)
 
 *Interpretation provisions*
@@ -49,13 +50,15 @@
 - [Section 24: Application for non-party disclosure hearing](sections/0024-application-for-non-party-disclosure-hearing.md)
 - [Section 25: Determination of application for non-party disclosure hearing](sections/0025-determination-of-application-for-non-party-disclosure-hearing.md)
 - [Section 26: Service of application and summons if application for hearing granted](sections/0026-service-of-application-and-summons-if-application-for-hearing-granted.md)
+- [Section 26A: Procedure if Judge subsequently satisfied that another person holds information sought](sections/0026a-procedure-if-judge-subsequently-satisfied-that-another-person-holds-in.md)
+- [Section 26B: National security interests: notification and hearing when non-party is Crown](sections/0026b-national-security-interests-notification-and-hearing-when-non-party-is.md)
 - [Section 27: Non-party disclosure hearing](sections/0027-non-party-disclosure-hearing.md)
-- [Section 28: Procedure if Judge subsequently satisfied that another person holds information sought](sections/0028-procedure-if-judge-subsequently-satisfied-that-another-person-holds-in.md)
 - [Section 29: Determination of court following non-party disclosure hearing](sections/0029-determination-of-court-following-non-party-disclosure-hearing.md)
 
 *General powers of courts in relation to disclosure*
 
 - [Section 30: Court order for disclosure of information](sections/0030-court-order-for-disclosure-of-information.md)
+- [Section 30A: National security interests: application for order under section 30](sections/0030a-national-security-interests-application-for-order-under-section-30.md)
 - [Section 31: Court order setting conditions for inspection of exhibit](sections/0031-court-order-setting-conditions-for-inspection-of-exhibit.md)
 
 *General provisions*
@@ -84,5 +87,6 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Enactments amended](schedules/0001-enactments-amended.md)
 - [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)

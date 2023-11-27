@@ -40,6 +40,13 @@
 
 - **(6)** If any person fails to comply with subsection (5) without reasonable excuse the court may, on its own motion or on the application of the prosecutor, deal with the failure under subpart 4 of Part 2 of the Contempt of Court Act 2019 as a breach of a court order.
 
+- **(6A)** *See* the following sections of the Criminal Procedure Act 2011, which may be relevant if a disclosure would be likely to prejudice national security interests:
+
+  - **(a)** section 147A, which enables a charge to be dismissed if the court concerned refuses to order disclosure of information because it would be likely to prejudice national security interests and withholding the information creates a real risk of prejudice to a fair trial:
+
+  - **(b)** section 146A, which enables a charge to be withdrawn before the trial, without leave of the court concerned, if the disclosure of information is ordered under this section or section 30 and the prosecutor is satisfied the disclosure would be likely to prejudice national security interests.
+
 ## History
 
 - Section 29(6): amended, on 26 August 2020, by section 29 of the Contempt of Court Act 2019 (2019 No 44).
+- Section 29(6A): inserted, on 28 November 2023, by section 9 of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).

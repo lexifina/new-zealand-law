@@ -8,8 +8,9 @@
 
   - **(c)** regulates the manner in which any information may be obtained or made available.
 
-- **(2)** Without limiting subsection (1), nothing in this Act applies in respect of any video record made under the Evidence Regulations 2007 or any copy or transcript of such a video record.
+- **(2)** Without limiting subsection (1), nothing in this Act applies in respect of any video record made under the Evidence (Video Records and Very Young Children’s Evidence) Regulations 2023 or any copy or transcript of such a video record.
 
 ## History
 
 - Section 42(2): replaced, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 42(2): editorial change made by the PCO, on 8 May 2025, under sections 86(1) and 87(o) of the Legislation Act 2019 (2019 No 58).

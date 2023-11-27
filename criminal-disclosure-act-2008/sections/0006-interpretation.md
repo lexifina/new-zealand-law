@@ -26,7 +26,7 @@
 
   - **(c)** does not include—
 
-    - **(i)** any matter ancillary to proceedings (for example, an application for bail or an application for name suppression or an application under section 79 or 101 of the Criminal Procedure Act 2011); or
+    - **(i)** any matter ancillary to proceedings (for example, an application for bail or an application for name suppression or an application under section 78, 101, or 113A of the Criminal Procedure Act 2011); or
 
     - **(ii)** any proceedings under the Armed Forces Discipline Act 1971 or any other enactment for any other offence under military law
 
@@ -41,6 +41,8 @@
   **international organisation** means any organisation of States or Governments of States or any organisation or agency of any such organisation, and includes the Commonwealth Secretariat
 
   **Judge** has the meaning given to it in section 7
+
+  **national security interests** has the meaning given by section 4 of the Security Information in Proceedings Act 2022
 
   **prosecutor** means the person who is for the time being in charge of the file or files relating to a criminal proceeding; and includes—
 
@@ -78,8 +80,10 @@
 
 - Section 6(1) *child*: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 6(1) *criminal proceedings* paragraph (a)﻿(ii): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 6(1) *criminal proceedings* paragraph (c)﻿(i): amended, on 28 November 2023, by section 5(1) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 6(1) *criminal proceedings* paragraph (c)﻿(i): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
 - Section 6(1) *defendant*: repealed, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 6(1) *national security interests*: inserted, on 28 November 2023, by section 5(2) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 6(1) *prosecutor* paragraph (b): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
 - Section 6(1) *prosecutor* paragraph (c): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
 - Section 6(1) *publicly available publication*: replaced, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
