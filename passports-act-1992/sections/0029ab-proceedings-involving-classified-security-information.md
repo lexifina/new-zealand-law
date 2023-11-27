@@ -1,45 +1,21 @@
 # Section 29AB: Proceedings involving classified security information
 
-- **(1)** If information presented or proposed to be presented by the Crown in any proceedings to which section 29AA applies includes classified security information, the court must, on a request for the purpose by the Attorney-General and if satisfied that it is desirable to do so for the protection of (either all or part of) the classified security information, receive or hear (the part or all of) the classified security information in the absence of—
+- **(1)** If the Crown proposes to present classified security information in section 29AA proceedings, the Attorney-General must—
 
-  - **(a)** the person in respect of whom the decision concerned was made; and
+  - **(a)** make an application to an authorised court under section 32 of the 2022 Act for a security information order to protect the confidentiality of the information to be given as evidence in proceedings; and
 
-  - **(b)** all barristers or solicitors (if any) representing that person; and
+  - **(b)** submit to the court the certification described in section 2AA(1)﻿(c).
 
-  - **(c)** members of the public.
+- **(2)** If the classified security information is also national security information, the Crown may submit with the application and certification referred to in subsection (1) an NSI certificate under section 41 of the 2022 Act and seek a security information order as set out in section 36(3) of that Act (under which the types of orders available to the court are limited).
 
-- **(2)** Without limiting subsection (1),—
+- **(3)** In this section,—
 
-  - **(a)** the court must approve a summary of the information of the kind referred to in section 29AA(5) that is presented by the Attorney-General except to the extent that a summary of any particular part of the information would itself involve disclosure that would be likely to prejudice the interests referred to in section 29AA(6) or (7); and
+  **2022 Act** means the Security Information in Proceedings Act 2022
 
-  - **(b)** on being approved by the court (with or without amendments directed by the court in accordance with paragraph (a)), a copy of the statement must be given to the person concerned.
+  **authorised court**, **national security information**, **NSI certificate**, and **security information order** have the meanings given to them by section 4 of the 2022 Act
 
-- **(3)** The court—
-
-  - **(a)** may give any directions and make any orders that the court thinks appropriate in the circumstances of the case:
-
-  - **(b)** must determine the application or appeal on the basis of information available to the court, whether or not that information has been disclosed to or responded to by all parties to the proceedings.
-
-- **(4)** Nothing in this section limits section 27 of the Crown Proceedings Act 1950 or any rule of law that authorises or requires the withholding of a document or the refusal to answer a question on the ground that the disclosure of the document or the answering of the question would be injurious to the public interest.
-
-- **(4A)** If at any time a decision is made to withdraw any classified security information,—
-
-  - **(a)** the classified security information—
-
-    - **(i)** must be kept confidential and must not be disclosed by the court; and
-
-    - **(ii)** must be returned to the relevant agency; and
-
-  - **(b)** the court must continue to make the decision or determine the proceedings—
-
-    - **(i)** without regard to that classified security information; and
-
-    - **(ii)** in the case of an appeal or a review of proceedings, as if that information had not been available in making the decision subject to the appeal or review.
-
-- **(5)** This section applies despite any enactment or rule of law to the contrary.
+  **section 29AA proceedings** means proceedings to which section 29AA applies.
 
 ## History
 
-- Section 29AB: inserted, on 21 April 2005, by section 24 of the Passports Amendment Act 2005 (2005 No 44).
-- Section 29AB(4A): inserted, on 1 April 2017, by section 309 of the Intelligence and Security Act 2017 (2017 No 10).
-- Section 29AB compare note: inserted, on 1 April 2017, by section 309 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 29AB: replaced, on 28 November 2023, by section 44 of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).

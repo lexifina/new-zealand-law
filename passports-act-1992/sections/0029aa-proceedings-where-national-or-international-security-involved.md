@@ -24,49 +24,19 @@
 
     - **(i)** the person concerned is a danger to the security of New Zealand or another country because the person intends to carry out, engage in, or facilitate, an activity of a kind described in section 27GA(1)﻿(a) or (2)﻿(a); and
 
-    - **(ii)** the refusal to issue the New Zealand travel document concerned, or to cancel or retain the New Zealand travel document, will prevent or effectively impede the ability of the person to carry out that intended activity; and
+    - **(ii)** the refusal to issue the New Zealand travel document concerned, or the cancellation or retention of the New Zealand travel document, will prevent or effectively impede the ability of the person to carry out that intended activity; and
 
     - **(iii)** the danger to the security of New Zealand or the other country cannot be effectively averted by other means.
 
 - **(3)** Where the appeal relates to a matter within the discretion of the Minister, the court may substitute its own discretion for that of the Minister.
 
-- **(4)** If information presented or proposed to be presented in proceedings to which this section applies includes classified security information, then section 29AB applies.
+- **(4)**
 
-- **(5)** In this section and sections 29AB and 29AC, **classified security information** means information—
+- **(5)**
 
-  - **(a)** relevant to whether there are or may be grounds for believing that—
+- **(6)**
 
-    - **(i)** the person concerned is a danger to the security of New Zealand or another country because the person intends to carry out, engage in, or facilitate, an activity of a kind described in section 27GA(1)﻿(a) or (2)﻿(a); and
-
-    - **(ii)** the refusal to issue the New Zealand travel document concerned, or to cancel or retain the New Zealand travel document, will prevent or effectively impede the ability of the person to carry out the intended activity; or
-
-    - **(iii)** the danger to the security of New Zealand or the other country cannot be effectively averted by other means; and
-
-  - **(b)** held by an intelligence and security agency (as defined in section 4(1) of the Terrorism Suppression Act 2002) or by the New Zealand Police; and
-
-  - **(c)** that the head of the specified agency, or the New Zealand Police, certifies in writing cannot be disclosed except to the extent provided in section 29AB because, in the opinion of the head of the specified agency,—
-
-    - **(i)** the information is information of a kind specified in subsection (6); and
-
-    - **(ii)** disclosure of the information would be disclosure of a kind specified in subsection (7).
-
-- **(6)** Information falls within subsection (5)﻿(c)﻿(i) if it—
-
-  - **(a)** might lead to the identification of, or provide details of, the source of the information, the nature, content, or scope of the information, or the nature or type of the assistance or operational methods available to the agency or the Police; or
-
-  - **(b)** is about particular operations that have been undertaken, or are being or are proposed to be undertaken, in pursuance of any of the functions of the agency or the Police; or
-
-  - **(c)** has been provided to the agency or the Police by the Government of another country or by an agency of a Government of another country or by an international organisation, and is information that cannot be disclosed by the agency or the Police because the Government or agency or organisation by which the information has been provided will not consent to the disclosure.
-
-- **(7)** Disclosure of information falls within subsection (5)﻿(c)﻿(ii) if the disclosure would be likely—
-
-  - **(a)** to prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand; or
-
-  - **(b)** to prejudice the entrusting of information to the Government of New Zealand on a basis of confidence by the Government of another country or any agency of such a Government, or by any international organisation; or
-
-  - **(c)** to prejudice the maintenance of the law, including the prevention, investigation, and detection of offences, and the right to a fair trial; or
-
-  - **(d)** to endanger the safety of any person.
+- **(7)**
 
 ## History
 
@@ -76,5 +46,8 @@
 - Section 29AA(1)﻿(c)﻿(i): replaced, on 5 October 2021, by section 57 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 29AA(2): replaced, on 1 April 2017, by section 308(2) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 29AA(2)﻿(b)﻿(i): replaced, on 5 October 2021, by section 57 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
-- Section 29AA(5)﻿(a): replaced, on 1 April 2017, by section 308(3) of the Intelligence and Security Act 2017 (2017 No 10).
-- Section 29AA(5)﻿(a)﻿(i): replaced, on 5 October 2021, by section 57 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 29AA(2)﻿(b)﻿(ii): amended, on 28 November 2023, by section 43(1) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 29AA(4): repealed, on 28 November 2023, by section 43(2) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 29AA(5): repealed, on 28 November 2023, by section 43(2) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 29AA(6): repealed, on 28 November 2023, by section 43(2) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 29AA(7): repealed, on 28 November 2023, by section 43(2) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).

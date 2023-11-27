@@ -6,6 +6,7 @@
 
 - [Section 1: Short Title](sections/0001-short-title.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2AA: Meaning of classified security information](sections/0002aa-meaning-of-classified-security-information.md)
 - [Section 2A: Transitional, savings, and related provisions](sections/0002a-transitional-savings-and-related-provisions.md)
 
 ### Part 1: Issue and cancellation of New Zealand travel documents
@@ -96,9 +97,11 @@
 - [Section 27GA: Refusal to issue, or cancellation or retention of, New Zealand travel document on grounds of national or international security](sections/0027ga-refusal-to-issue-or-cancellation-or-retention-of-new-zealand-travel-do.md)
 - [Section 27GB: Chief Commissioner of Intelligence Warrants to be notified of action taken under section 27GA](sections/0027gb-chief-commissioner-of-intelligence-warrants-to-be-notified-of-action-t.md)
 - [Section 27GC: Person to be notified of action taken under section 27GA](sections/0027gc-person-to-be-notified-of-action-taken-under-section-27ga.md)
+- [Section 27GCA: CSI summary](sections/0027gca-csi-summary.md)
 - [Section 27GD: Person not entitled to obtain New Zealand travel document if action taken under section 27GA](sections/0027gd-person-not-entitled-to-obtain-new-zealand-travel-document-if-action-ta.md)
 - [Section 27GE: Temporary suspension of New Zealand travel documents pending decision under section 27GA](sections/0027ge-temporary-suspension-of-new-zealand-travel-documents-pending-decision.md)
 - [Section 27GF: Review of Minister’s decision under section 27GA](sections/0027gf-review-of-ministers-decision-under-section-27ga.md)
+- [Section 27GFA: Notification to Inspector-General of Intelligence and Security of provision of classified security information](sections/0027gfa-notification-to-inspector-general-of-intelligence-and-security-of-prov.md)
 
 *Cancellation of New Zealand travel document on death of holder*
 
@@ -132,7 +135,7 @@
 
 - [Section 29AA: Proceedings where national or international security involved](sections/0029aa-proceedings-where-national-or-international-security-involved.md)
 - [Section 29AB: Proceedings involving classified security information](sections/0029ab-proceedings-involving-classified-security-information.md)
-- [Section 29AC: Ancillary general practices and procedures to protect classified security information](sections/0029ac-ancillary-general-practices-and-procedures-to-protect-classified-secur.md)
+- [Section 29AC: Ancillary general practices and procedures to protect classified security information](sections/0029ac-ancillary-general-practices-and-procedures-to-protect-classified-secur.md) *(repealed)*
 
 *Offences*
 

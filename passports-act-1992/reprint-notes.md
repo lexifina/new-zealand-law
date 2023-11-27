@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72): sections 38–45
+
 Counter-Terrorism Legislation Act 2021 (2021 No 37): section 57
 
 Secondary Legislation Act 2021 (2021 No 7): section 3

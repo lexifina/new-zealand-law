@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 27GE: inserted, on 1 April 2017, by section 303 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 27GF: inserted, on 1 April 2017, by section 303 of the Intelligence and Security Act 2017 (2017 No 10).
