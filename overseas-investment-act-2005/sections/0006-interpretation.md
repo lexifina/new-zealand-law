@@ -30,6 +30,8 @@
 
   - **(c)** an overseas investment in fishing quota
 
+  **classified security information** has the meaning set out in section 114
+
   **Commission** means the Overseas Investment Commission
 
   **commitment to reside in New Zealand test** means the test set out in Part 2 of Schedule 2
@@ -576,6 +578,7 @@
 - Section 6(1) *25% or more subsidiary*: repealed, on 16 June 2020, by section 6(1) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *benefit to New Zealand test*: inserted, on 22 October 2018, by section 8(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *call-in transaction*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 6(1) *classified security information*: inserted, on 28 November 2023, by section 34 of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 6(1) *commitment to reside in New Zealand test*: inserted, on 22 October 2018, by section 8(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *control rights*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *conveyancing services*: inserted, on 22 October 2018, by section 8(2) of the Overseas Investment Amendment Act 2018 (2018 No 25).

@@ -92,6 +92,13 @@
 - [Clause 53: Existing transactions and applications, etc](0053-existing-transactions-and-applications-etc.md)
 - [Clause 54: Standing consents granted in respect of forestry activities](0054-standing-consents-granted-in-respect-of-forestry-activities.md)
 
+### Part 8: Provisions relating to Security Information in Proceedings (Repeals and Amendments) Act 2022
+
+> Schedule 1AA Part 8: inserted, on 28 November 2023, by section 36 of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+- [Clause 55: Interpretation](0055-interpretation.md)
+- [Clause 56: Proceedings involving classified security information](0056-proceedings-involving-classified-security-information.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 22 October 2018, by section 49 of the Overseas Investment Amendment Act 2018 (2018 No 25).

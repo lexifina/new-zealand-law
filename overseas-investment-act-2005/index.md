@@ -336,23 +336,23 @@
 
 - [Section 112: When risk management actions may be taken in connection with consented transactions of national interest](sections/0112-when-risk-management-actions-may-be-taken-in-connection-with-consented.md)
 
-#### Subpart 3: Protection of classified information
+#### Subpart 3: Protection of classified security information
 
-> Subpart 3: inserted, on 16 June 2020, by section 52 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+> Subpart 3: replaced, on 28 November 2023, by section 35 of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
-- [Section 113: Application of subpart](sections/0113-application-of-subpart.md)
-- [Section 114: Classified security information and other terms defined](sections/0114-classified-security-information-and-other-terms-defined.md)
-- [Section 115: Obligation to provide court with access to classified security information](sections/0115-obligation-to-provide-court-with-access-to-classified-security-informa.md)
-- [Section 116: Court orders](sections/0116-court-orders.md)
-- [Section 117: Appointment of special advocate](sections/0117-appointment-of-special-advocate.md)
-- [Section 118: Nomination of person for appointment](sections/0118-nomination-of-person-for-appointment.md)
-- [Section 119: Role of special advocates](sections/0119-role-of-special-advocates.md)
-- [Section 120: Court may provide access to classified security information to special advocate](sections/0120-court-may-provide-access-to-classified-security-information-to-special.md)
-- [Section 121: Communication between special advocate and other persons](sections/0121-communication-between-special-advocate-and-other-persons.md)
-- [Section 122: Protection of special advocates from liability](sections/0122-protection-of-special-advocates-from-liability.md)
-- [Section 123: Other matters relating to procedure in proceedings involving classified security information](sections/0123-other-matters-relating-to-procedure-in-proceedings-involving-classifie.md)
-- [Section 124: Nothing in this subpart limits other rules of law that authorise or require withholding of document, etc](sections/0124-nothing-in-this-subpart-limits-other-rules-of-law-that-authorise-or-re.md)
-- [Section 125: Ancillary general practices and procedures to protect classified security information](sections/0125-ancillary-general-practices-and-procedures-to-protect-classified-secur.md)
+- [Section 113: Proceedings involving classified security information](sections/0113-proceedings-involving-classified-security-information.md)
+- [Section 114: Meaning of classified security information](sections/0114-meaning-of-classified-security-information.md)
+- [Section 115: Obligation to provide court with access to classified security information](sections/0115-obligation-to-provide-court-with-access-to-classified-security-informa.md) *(repealed)*
+- [Section 116: Court orders](sections/0116-court-orders.md) *(repealed)*
+- [Section 117: Appointment of special advocate](sections/0117-appointment-of-special-advocate.md) *(repealed)*
+- [Section 118: Nomination of person for appointment](sections/0118-nomination-of-person-for-appointment.md) *(repealed)*
+- [Section 119: Role of special advocates](sections/0119-role-of-special-advocates.md) *(repealed)*
+- [Section 120: Court may provide access to classified security information to special advocate](sections/0120-court-may-provide-access-to-classified-security-information-to-special.md) *(repealed)*
+- [Section 121: Communication between special advocate and other persons](sections/0121-communication-between-special-advocate-and-other-persons.md) *(repealed)*
+- [Section 122: Protection of special advocates from liability](sections/0122-protection-of-special-advocates-from-liability.md) *(repealed)*
+- [Section 123: Other matters relating to procedure in proceedings involving classified security information](sections/0123-other-matters-relating-to-procedure-in-proceedings-involving-classifie.md) *(repealed)*
+- [Section 124: Nothing in this subpart limits other rules of law that authorise or require withholding of document, etc](sections/0124-nothing-in-this-subpart-limits-other-rules-of-law-that-authorise-or-re.md) *(repealed)*
+- [Section 125: Ancillary general practices and procedures to protect classified security information](sections/0125-ancillary-general-practices-and-procedures-to-protect-classified-secur.md) *(repealed)*
 
 #### Subpart 4: Miscellaneous provisions
 

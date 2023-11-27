@@ -26,7 +26,7 @@
 
     - **(ii)** subpart 2 sets out the details of the risk management actions that may be taken to manage certain risks: direction orders, prohibition orders, disposal orders, and statutory management:
 
-    - **(iii)** subpart 3 deals with the protection of classified information:
+    - **(iii)** subpart 3 deals with the protection of classified security information:
 
     - **(iv)** subpart 4 relates to regulations and other miscellaneous matters.
 
@@ -39,3 +39,4 @@
 - Section 4(1)﻿(b)﻿(iv): amended, on 22 October 2018, by section 7(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 4(1)﻿(b)﻿(vii): amended, on 22 October 2018, by section 7(2) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 4(1)﻿(c): inserted, on 16 June 2020, by section 5 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 4(1)﻿(c)﻿(iii): amended, on 28 November 2023, by section 33 of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
