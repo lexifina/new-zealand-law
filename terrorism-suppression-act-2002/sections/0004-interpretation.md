@@ -40,7 +40,7 @@
 
   - **(b)** in section 6A(1), has, despite section 5A(1), only the narrower meaning given to it in section 6A(2)
 
-  **classified security information** has the meaning given to it in section 32(1)
+  **classified security information** has the meaning given to it in section 4A
 
   **country** includes any State, territory, province, or other part of a country
 
@@ -315,6 +315,7 @@
 - Section 4(1) *Al-Qaida entity*: replaced, on 5 October 2021, by section 5(1) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) *basic needs*: inserted, on 5 October 2021, by section 5(2) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) *carried out*: replaced, on 5 October 2021, by section 5(3) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) *classified security information*: amended, on 28 November 2023, by section 63 of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 4(1) *critical infrastructure*: inserted, on 5 October 2021, by section 5(4) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) *deal with*: substituted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) *designated terrorist entity*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

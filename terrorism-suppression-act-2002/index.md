@@ -11,6 +11,7 @@
 - [Section 2: Commencement](sections/0002-commencement.md)
 - [Section 3: Purpose of this Act](sections/0003-purpose-of-this-act.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
+- [Section 4A: Classified security information defined](sections/0004a-classified-security-information-defined.md)
 - [Section 5: Terrorist act defined](sections/0005-terrorist-act-defined.md)
 - [Section 5A: Carrying out and facilitating terrorist acts](sections/0005a-carrying-out-and-facilitating-terrorist-acts.md)
 - [Section 5B: Transitional, savings, and related provisions](sections/0005b-transitional-savings-and-related-provisions.md)
@@ -36,9 +37,17 @@
 
 > Heading: inserted, on 5 October 2021, by section 16 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
-> Heading: inserted, on 10 May 2023, by section 8 of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+> Heading: inserted, on 28 November 2023, by section 70 of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+> Heading: replaced, on 28 November 2023, by section 72 of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+> Heading: inserted, on 28 November 2023, by section 74 of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+> Heading: replaced, on 28 November 2023, by section 76 of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 > Heading: inserted, on 10 May 2023, by section 8 of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+> Heading: repealed, on 28 November 2023, by section 78E of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 > Heading: inserted, on 12 December 2003, by section 9(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
@@ -130,17 +139,28 @@
 - [Section 29: Designations not invalid for certain reasons](sections/0029-designations-not-invalid-for-certain-reasons.md)
 - [Section 29A: Changes of description of designated entities](sections/0029a-changes-of-description-of-designated-entities.md)
 
-*Material on which designations may be based*
+*Expiry, renewal, and revocation of designations*
+
+- [Section 29B: Designations under section 22 to expire after 3 years unless renewed by Prime Minister](sections/0029b-designations-under-section-22-to-expire-after-3-years-unless-renewed-b.md)
+- [Section 29C: Revocation of designations](sections/0029c-revocation-of-designations.md)
+- [Section 29D: Notification of decisions about expiry or revocation of designations](sections/0029d-notification-of-decisions-about-expiry-or-revocation-of-designations.md)
+
+*Material on which designations, renewals, or revocations may be based*
 
 - [Section 30: Information available to Prime Minister](sections/0030-information-available-to-prime-minister.md)
-- [Section 31: United Nations Security Council information](sections/0031-united-nations-security-council-information.md) *(repealed)*
-- [Section 32: Classified security information defined](sections/0032-classified-security-information-defined.md)
 
-*Review, revocation, and expiry of designations*
+*Additional requirements where classified security information used in certain decisions*
+
+- [Section 31: Provision of summary of classified security information](sections/0031-provision-of-summary-of-classified-security-information.md)
+- [Section 31A: Notification to Inspector-General of Intelligence and Security of provision of classified security information](sections/0031a-notification-to-inspector-general-of-intelligence-and-security-of-prov.md)
+- [Section 31: United Nations Security Council information](sections/0031-united-nations-security-council-information.md) *(repealed)*
+- [Section 32: Classified security information defined](sections/0032-classified-security-information-defined.md) *(repealed)*
+
+*Proceedings arising out of designations, renewals, and revocations*
 
 - [Section 33: Judicial review of designations](sections/0033-judicial-review-of-designations.md)
-- [Section 34: Revocation of designations](sections/0034-revocation-of-designations.md)
-- [Section 35: Designations under section 22 to expire after 3 years unless renewed by Prime Minister](sections/0035-designations-under-section-22-to-expire-after-3-years-unless-renewed-b.md)
+- [Section 34: Proceedings involving classified security information](sections/0034-proceedings-involving-classified-security-information.md)
+- [Section 35: Notification of invalidity of designations](sections/0035-notification-of-invalidity-of-designations.md)
 
 *Effect on final designation if entity imprisoned*
 
@@ -156,11 +176,10 @@
 
 - [Section 36: Applications under section 35 and related proceedings](sections/0036-applications-under-section-35-and-related-proceedings.md) *(repealed)*
 - [Section 37: Grounds for orders under section 35(2)](sections/0037-grounds-for-orders-under-section-35-2.md) *(repealed)*
-- [Section 38: Procedure in proceedings involving classified security information](sections/0038-procedure-in-proceedings-involving-classified-security-information.md)
+- [Section 38: Procedure in proceedings involving classified security information](sections/0038-procedure-in-proceedings-involving-classified-security-information.md) *(repealed)*
 - [Section 39: Procedure in other cases involving classified security information](sections/0039-procedure-in-other-cases-involving-classified-security-information.md) *(repealed)*
-- [Section 40: Ancillary general practices and procedures to protect classified security information](sections/0040-ancillary-general-practices-and-procedures-to-protect-classified-secur.md)
+- [Section 40: Ancillary general practices and procedures to protect classified security information](sections/0040-ancillary-general-practices-and-procedures-to-protect-classified-secur.md) *(repealed)*
 - [Section 41: Appeal against decision on application under section 35](sections/0041-appeal-against-decision-on-application-under-section-35.md) *(repealed)*
-- [Section 42: Notification of revocation, expiry, or invalidity of designations](sections/0042-notification-of-revocation-expiry-or-invalidity-of-designations.md)
 
 *Duty to report suspicions relating to property*
 

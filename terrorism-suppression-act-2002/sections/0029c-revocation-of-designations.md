@@ -1,4 +1,4 @@
-# Section 34: Revocation of designations
+# Section 29C: Revocation of designations
 
 - **(1)** The Prime Minister may at any time revoke a designation made under section 20 or section 22, either on the Prime Minister's own initiative or on an application in writing for the purpose—
 
@@ -26,4 +26,5 @@
 
 ## History
 
-- Section 34(2)﻿(b): amended, on 5 October 2021, by section 23 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 29C (former section 34): renumbered, on 28 November 2023, by section 77 of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 29C(2)﻿(b): amended, on 5 October 2021, by section 23 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).

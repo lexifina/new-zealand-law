@@ -21,6 +21,14 @@
 - [Clause 5: New sections also apply to revocation applications made, but not withdrawn or determined, before commencement](0005-new-sections-also-apply-to-revocation-applications-made-but-not-withdr.md)
 - [Clause 6: Validation of pre-commencement refusals of revocation applications](0006-validation-of-pre-commencement-refusals-of-revocation-applications.md)
 
+### Part 3: Provisions relating to Security Information in Proceedings (Repeals and Amendments) Act 2022
+
+> Schedule 1AA Part 3: inserted, on 28 November 2023, by section 84 of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+- [Clause 7: Interpretation](0007-interpretation.md)
+- [Clause 8: Administrative decisions](0008-administrative-decisions.md)
+- [Clause 9: Proceedings involving classified security information](0009-proceedings-involving-classified-security-information.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 5 October 2021, by section 35 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).

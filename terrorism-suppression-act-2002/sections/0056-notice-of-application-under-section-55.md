@@ -10,4 +10,8 @@
 
 - **(3)** Any person who claims an interest in the property is entitled to appear and to adduce evidence at the hearing of the application.
 
-- **(4)** Subsection (3) is subject to section 38.
+- **(4)** Subsection (3) is subject to section 34.
+
+## History
+
+- Section 56(4): amended, on 28 November 2023, by section 81A of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).

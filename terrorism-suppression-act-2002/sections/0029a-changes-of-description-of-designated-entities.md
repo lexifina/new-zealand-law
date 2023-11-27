@@ -10,8 +10,9 @@
 
 - **(3)** Sections 23(e) and 23(f) apply to the notice as if it were a designation under section 22; and section 28(2) applies accordingly.
 
-- **(4)** The stating of the new description does not affect the designation of the entity and (in particular) does not affect the application of section 35(1) to it.
+- **(4)** The stating of the new description does not affect the designation of the entity and (in particular) does not affect the application of section 29B(1) to it.
 
 ## History
 
 - Section 29A: inserted, on 17 November 2003, by section 8 of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 29A(4): amended, on 28 November 2023, by section 69 of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).

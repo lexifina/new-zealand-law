@@ -6,7 +6,7 @@ For a review under section 35D, the Prime Minister—
 
   - **(i)** the entity; and
 
-  - **(ii)** a third party with an interest in the designation that, in the Prime Minister’s opinion after having regard to section 34(2), is an interest apart from any interest in common with the public; and
+  - **(ii)** a third party with an interest in the designation that, in the Prime Minister’s opinion after having regard to section 29C(2), is an interest apart from any interest in common with the public; and
 
 - **(b)** must take into account any relevant information made available in response to those steps; and
 
@@ -15,3 +15,4 @@ For a review under section 35D, the Prime Minister—
 ## History
 
 - Section 35F: inserted, on 10 May 2023, by section 8 of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 35F(a)﻿(ii): amended, on 28 November 2023, by section 78D of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
