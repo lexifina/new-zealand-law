@@ -48,7 +48,7 @@
 
 *Miscellaneous*
 
-- [Section 27: Discovery](sections/0027-discovery.md)
+- [Section 27: Interrogatories and discovery](sections/0027-interrogatories-and-discovery.md)
 - [Section 28: Exclusion of proceedings *in rem* against the Crown](sections/0028-exclusion-of-proceedings-in-rem-against-the-crown.md)
 - [Section 29: Application to the Crown of certain statutory provisions](sections/0029-application-to-the-crown-of-certain-statutory-provisions.md)
 

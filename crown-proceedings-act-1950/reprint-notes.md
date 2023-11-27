@@ -1,23 +1,27 @@
 # Crown Proceedings Act 1950: reprint notes
 
-### Reprints notes
+### Notes
 
 ### 1: General
 
-This is a reprint of the Crown Proceedings Act 1950 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Crown Proceedings Act 1950 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2: Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment.
-Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under section 17 of that Act.
-A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments.
+This presumption applies unless the contrary is shown.
+
+Section 78 of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version.
+A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3: Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under sections 24 to 26 of the Legislation Act 2012.
-See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under subpart 2 of Part 3 of the Legislation Act 2019.
+See also PCO editorial conventions for consolidations.
 
-### 4: Amendments incorporated in this reprint
+### 4: Amendments incorporated in this consolidation
+
+Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72): section 86
 
 Public Service Act 2020 (2020 No 40): section 135
 
@@ -75,8 +79,6 @@ Public Finance Act 1989 (1989 No 44): section 83(7)
 Crown Proceedings Amendment Act 1988 (1988 No 115)
 
 Insurance Law Reform Act 1985 (1985 No 117): section 4(1)﻿(c)
-
-Crown Proceedings Amendment Act 1982 (1982 No 165)
 
 Friendly Societies and Credit Unions Act 1982 (1982 No 118): section 161(2)
 
