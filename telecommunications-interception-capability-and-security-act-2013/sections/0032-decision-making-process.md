@@ -16,12 +16,19 @@
 
 - **(3)** The designated officer must consult each of the surveillance agencies, as well as the applicant (if any), on the proposed decision.
 
-- **(4)** The reasons for the decision must be set out in the decision, except those parts of the reasons that would reveal classified information.
+- **(4)**
 
 - **(5)** The designated officer must issue a written notice of the decision to the applicant or, in the case of a class exemption, to the class of network operators who are affected by the decision.
 
 - **(6)**
 
+- **(6)** The reasons for the decision must be set out in the written notice, except those parts of the reasons that would reveal classified security information.
+
+- **(7)** *See* subpart 7, which applies when a designated officer uses classified security information in making a decision to grant, vary, or revoke an exemption under section 29.
+
 ## History
 
+- Section 32(4): repealed, on 28 November 2023, by section 50(1) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 32(6): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 32(6): inserted, on 28 November 2023, by section 50(2) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 32(7): inserted, on 28 November 2023, by section 50(2) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).

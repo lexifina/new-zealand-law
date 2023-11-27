@@ -13,6 +13,8 @@
 *General*
 
 - [Section 3: Interpretation](sections/0003-interpretation.md)
+- [Section 3A: Meaning of classified security information](sections/0003a-meaning-of-classified-security-information.md)
+- [Section 3B: Transitional, savings, and related provisions](sections/0003b-transitional-savings-and-related-provisions.md)
 - [Section 4: Act binds the Crown](sections/0004-act-binds-the-crown.md)
 
 *Purposes and principles*
@@ -94,6 +96,13 @@
 - [Section 43: Effect of changes to material incorporated by reference](sections/0043-effect-of-changes-to-material-incorporated-by-reference.md)
 - [Section 44: Formatting before commencement of this Act](sections/0044-formatting-before-commencement-of-this-act.md)
 
+#### Subpart 7: Provisions that apply when classified security information used in decisions
+
+> Subpart 7: inserted, on 28 November 2023, by section 54 of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+- [Section 44A: Application and interpretation](sections/0044a-application-and-interpretation.md)
+- [Section 44B: Written notice and summary of classified security information](sections/0044b-written-notice-and-summary-of-classified-security-information.md)
+
 ### Part 3: Network security
 
 - [Section 45: Application of this Part](sections/0045-application-of-this-part.md)
@@ -115,6 +124,7 @@
 - [Section 55: Failure to comply](sections/0055-failure-to-comply.md)
 - [Section 56: Review by Commissioner of Intelligence Warrants](sections/0056-review-by-commissioner-of-intelligence-warrants.md)
 - [Section 57: Minister may make direction](sections/0057-minister-may-make-direction.md)
+- [Section 57A: Provisions that apply when classified security information used or provided for decisions](sections/0057a-provisions-that-apply-when-classified-security-information-used-or-pro.md)
 - [Section 58: Guidelines](sections/0058-guidelines.md)
 - [Section 59: Director must comply with regulations made under section 126 relating to time frames](sections/0059-director-must-comply-with-regulations-made-under-section-126-relating.md)
 
@@ -204,21 +214,23 @@
 
 - [Section 100: Rules of civil procedure and civil standard of proof apply](sections/0100-rules-of-civil-procedure-and-civil-standard-of-proof-apply.md)
 
-#### Subpart 8: Protecting classified information
+#### Subpart 8: Classified security information in proceedings
 
-- [Section 101: Application of subpart](sections/0101-application-of-subpart.md)
-- [Section 102: Classified security information and other terms defined](sections/0102-classified-security-information-and-other-terms-defined.md)
-- [Section 103: Obligation to provide court with access to classified security information](sections/0103-obligation-to-provide-court-with-access-to-classified-security-informa.md)
-- [Section 104: Court orders](sections/0104-court-orders.md)
-- [Section 105: Appointment of special advocate](sections/0105-appointment-of-special-advocate.md)
-- [Section 106: Nomination of person for appointment](sections/0106-nomination-of-person-for-appointment.md)
-- [Section 107: Role of special advocates](sections/0107-role-of-special-advocates.md)
-- [Section 108: Court may provide access to classified security information to special advocate](sections/0108-court-may-provide-access-to-classified-security-information-to-special.md)
-- [Section 109: Communication between special advocate and other persons](sections/0109-communication-between-special-advocate-and-other-persons.md)
-- [Section 110: Protection of special advocates from liability](sections/0110-protection-of-special-advocates-from-liability.md)
-- [Section 111: Other matters relating to procedure in proceedings involving classified security information](sections/0111-other-matters-relating-to-procedure-in-proceedings-involving-classifie.md)
-- [Section 112: Nothing in this subpart limits other rules of law that authorise or require withholding of document, etc](sections/0112-nothing-in-this-subpart-limits-other-rules-of-law-that-authorise-or-re.md)
-- [Section 113: Ancillary general practices and procedures to protect classified security information](sections/0113-ancillary-general-practices-and-procedures-to-protect-classified-secur.md)
+> Subpart 8: replaced, on 28 November 2023, by section 58 of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+- [Section 101: Proceedings involving classified security information](sections/0101-proceedings-involving-classified-security-information.md)
+- [Section 102: Classified security information and other terms defined](sections/0102-classified-security-information-and-other-terms-defined.md) *(repealed)*
+- [Section 103: Obligation to provide court with access to classified security information](sections/0103-obligation-to-provide-court-with-access-to-classified-security-informa.md) *(repealed)*
+- [Section 104: Court orders](sections/0104-court-orders.md) *(repealed)*
+- [Section 105: Appointment of special advocate](sections/0105-appointment-of-special-advocate.md) *(repealed)*
+- [Section 106: Nomination of person for appointment](sections/0106-nomination-of-person-for-appointment.md) *(repealed)*
+- [Section 107: Role of special advocates](sections/0107-role-of-special-advocates.md) *(repealed)*
+- [Section 108: Court may provide access to classified security information to special advocate](sections/0108-court-may-provide-access-to-classified-security-information-to-special.md) *(repealed)*
+- [Section 109: Communication between special advocate and other persons](sections/0109-communication-between-special-advocate-and-other-persons.md) *(repealed)*
+- [Section 110: Protection of special advocates from liability](sections/0110-protection-of-special-advocates-from-liability.md) *(repealed)*
+- [Section 111: Other matters relating to procedure in proceedings involving classified security information](sections/0111-other-matters-relating-to-procedure-in-proceedings-involving-classifie.md) *(repealed)*
+- [Section 112: Nothing in this subpart limits other rules of law that authorise or require withholding of document, etc](sections/0112-nothing-in-this-subpart-limits-other-rules-of-law-that-authorise-or-re.md) *(repealed)*
+- [Section 113: Ancillary general practices and procedures to protect classified security information](sections/0113-ancillary-general-practices-and-procedures-to-protect-classified-secur.md) *(repealed)*
 
 #### Subpart 9: Miscellaneous provisions
 
@@ -248,4 +260,5 @@
 
 ### Schedules
 
-- [Schedule : Consequential amendments](schedules/9999-consequential-amendments.md)
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
+- [Schedule 1: Consequential amendments](schedules/0001-consequential-amendments.md)

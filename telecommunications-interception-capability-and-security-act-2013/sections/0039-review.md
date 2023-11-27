@@ -28,4 +28,11 @@
 
 - **(5)** The Minister must, after considering the recommendations of the review panel, vary, confirm, or revoke the direction.
 
-- **(6)** A summary of the review panel’s recommendations and reasons must be provided to the affected service provider, except those parts of the reasons that would reveal classified information.
+- **(6)** A summary of the review panel’s recommendations and reasons must be provided to the affected service provider, except those parts of the reasons that would reveal classified security information.
+
+- **(7)** *See* subpart 7, which applies when a review panel uses classified security information in making recommendations under this section and the Minister decides to confirm or vary the direction.
+
+## History
+
+- Section 39(6): amended, on 28 November 2023, by section 52(1) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 39(7): inserted, on 28 November 2023, by section 52(2) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).

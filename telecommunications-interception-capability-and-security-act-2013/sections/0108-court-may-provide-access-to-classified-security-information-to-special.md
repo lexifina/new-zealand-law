@@ -1,5 +1,7 @@
 # Section 108: Court may provide access to classified security information to special advocate
 
-- **(1)** A special advocate may, before or after the commencement of proceedings, apply to the court for access to the classified security information.
+*[repealed]*
 
-- **(2)** The court may provide access to the classified security information to the special advocate on the terms that the court may direct.
+## History
+
+- Section 108: repealed, on 28 November 2023, by section 58 of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).

@@ -6,7 +6,7 @@
 
   - **(b)** on receipt of the notice, the Chief Commissioner of Intelligence Warrants must arrange for a review to be conducted in accordance with this section by a Commissioner as soon as practicable.
 
-- **(2)** The Director must make available to the Commissioner all of the material (including any classified information) that informed the Director's opinion.
+- **(2)** The Director must make available to the Commissioner all of the material (including any classified security information) that informed the Director's opinion.
 
 - **(3)** The Commissioner must consider whether the significant network security risk identified by the Director exists or may arise by—
 
@@ -20,7 +20,7 @@
 
   - **(a)** give a copy of the report to the Director; and
 
-  - **(b)** give a copy of the report to the affected network operator, except those parts of the report that would reveal any classified information.
+  - **(b)** give a copy of the report to the affected network operator, except those parts of the report that would reveal any classified security information.
 
 - **(5)** The Commissioner must not, when conducting the review, seek or accept any further communications from the affected network operator or the Director (except as provided in subsection (2)).
 
@@ -39,4 +39,6 @@
 - Section 56 heading: amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 56(1)﻿(a): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 56(1)﻿(b): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 56(2): amended, on 28 November 2023, by section 55 of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 56(4)﻿(b): amended, on 28 November 2023, by section 55 of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 56(8): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).

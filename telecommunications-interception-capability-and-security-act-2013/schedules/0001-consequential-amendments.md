@@ -1,4 +1,4 @@
-# Schedule : Consequential amendments
+# Schedule 1: Consequential amendments
 
 *Made under s 123*
 
@@ -35,3 +35,7 @@ In section 70, definitions of **call associated data** and **network operator**,
 ### Telecommunications Act 2001 (2001 No 103)
 
 In section 69C, definition of **sharing arrangement**, paragraph (c)﻿(vii)﻿(A), replace Telecommunications (Interception Capability) Act 2004 with Telecommunications (Interception Capability and Security) Act 2013.
+
+## History
+
+- Schedule 1 schedule number: replaced, on 28 November 2023, by section 61 of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).

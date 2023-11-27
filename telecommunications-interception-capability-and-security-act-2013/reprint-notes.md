@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72): sections 47–61
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48): section 40

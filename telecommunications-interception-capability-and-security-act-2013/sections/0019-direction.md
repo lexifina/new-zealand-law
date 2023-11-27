@@ -26,10 +26,17 @@
 
     - **(ii)** comply with sections 9 and 10.
 
-- **(3)** The Minister must issue the direction in writing to the affected network operator.
+- **(3)** The Minister must issue the direction by written notice to the affected network operator.
 
 - **(4)** The Minister must specify in the direction a time, which must be reasonable in the circumstances, by which the network operator must comply with the direction.
 
 - **(5)** The reasons for the decision must be set out in the direction, except those parts of the reasons that would reveal classified information.
 
+- **(5A)** *See* subpart 7, which applies when the Minister uses classified security information in making a decision to make a direction under this section.
+
 - **(6)** The Minister must not delegate to any person, other than another Minister, the power to make a direction under this section.
+
+## History
+
+- Section 19(3): amended, on 28 November 2023, by section 49(1) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 19(5A): inserted, on 28 November 2023, by section 49(2) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).

@@ -34,11 +34,7 @@
 
   **chief executive** means a person occupying the position of chief executive, by whatever name called, or the person who performs substantially the same function
 
-  **classified information** means information that—
-
-  - **(a)** is of a kind specified in any of paragraphs (a) to (c) of section 102(2); and
-
-  - **(b)** the disclosure of which would be likely to do any of the things specified in paragraphs (a) to (d) of section 102(3)
+  **classified security information** has the meaning given by section 3A
 
   **compliance order** means an order made by the High Court under section 92
 
@@ -224,6 +220,8 @@
 
 ## History
 
+- Section 3(1) *classified information*: repealed, on 28 November 2023, by section 47 of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 3(1) *classified security information*: inserted, on 28 November 2023, by section 47 of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 3(1) *Director*: replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 3(1) *interception warrant*: replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 3(1) *Minister responsible for the Government Communications Security Bureau*: amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).

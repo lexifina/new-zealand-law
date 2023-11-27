@@ -44,6 +44,10 @@
 
 - **(4)** The Minister must ensure that any time by which a network operator must comply with a requirement of the direction is specified in the direction and is reasonable in the circumstances.
 
-- **(5)** The Minister must issue the direction in writing to the affected network operator together with reasons, except those parts of the reasons that would reveal classified information.
+- **(5)** The Minister must issue the direction in writing to the affected network operator together with reasons, except those parts of the reasons that would reveal classified security information.
 
 - **(6)** The Minister must not delegate to any person, other than another Minister, the power to make a direction under this section.
+
+## History
+
+- Section 57(5): amended, on 28 November 2023, by section 56 of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
