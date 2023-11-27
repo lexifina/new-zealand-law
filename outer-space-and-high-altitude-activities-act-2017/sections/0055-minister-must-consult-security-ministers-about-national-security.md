@@ -16,7 +16,7 @@
 
   - **(b)** the review procedure available in relation to the certificate under section 56.
 
-- **(5)** A certificate issued under subsection (3) is (subject only to section 56) conclusive evidence of the matters stated in it, and the advice given by an intelligence and security agency to the Minister, a security Minister, or the Prime Minister must not be challenged, reviewed, or called into question in any court.
+- **(5)**
 
 - **(6)** For the purposes of this section, the **responsible Ministers** are—
 
@@ -29,3 +29,7 @@
   - **(d)** the Minister of Foreign Affairs; and
 
   - **(e)** any other Minister that the Prime Minister thinks fit.
+
+## History
+
+- Section 55(5): repealed, on 28 November 2023, by section 102 of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
