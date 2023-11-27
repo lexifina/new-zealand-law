@@ -1,4 +1,4 @@
-# Terrorism Suppression (Control Orders) Act 2019: reprint notes
+# Terrorism Suppression (Control Orders) Act 2019: reprint notes
 
 ### Notes
 
@@ -23,6 +23,8 @@ See also PCO editorial conventions for consolidations.
 
 Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18):
 Part 2
+
+Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72): section 104
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37):
 Part 2 subpart 2

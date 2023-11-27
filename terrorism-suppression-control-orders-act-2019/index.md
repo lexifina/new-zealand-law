@@ -1,4 +1,4 @@
-# Terrorism Suppression (Control Orders) Act 2019
+# Terrorism Suppression (Control Orders) Act 2019
 
 - Act 2019 No 79
 
@@ -87,7 +87,7 @@
 - [Section 33: Automatic suppression of identity of relevant person](sections/0033-automatic-suppression-of-identity-of-relevant-person.md)
 - [Section 34: Offence to breach automatic suppression of identity](sections/0034-offence-to-breach-automatic-suppression-of-identity.md)
 - [Section 35: Returning Offenders (Management and Information) Act 2015](sections/0035-returning-offenders-management-and-information-act-2015.md)
-- [Section 36: Additional requirements for decisions that supporting information is not disclosable](sections/0036-additional-requirements-for-decisions-that-supporting-information-is-n.md)
+- [Section 36: Additional requirements for decisions that supporting information is not disclosable](sections/0036-additional-requirements-for-decisions-that-supporting-information-is-n.md) *(repealed)*
 - [Section 37: Amendment to Legal Services Act 2011](sections/0037-amendment-to-legal-services-act-2011.md)
 - [Section 38: Review of Act](sections/0038-review-of-act.md)
 
