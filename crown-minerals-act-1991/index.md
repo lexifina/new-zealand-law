@@ -304,6 +304,26 @@
 - [Section 89ZQ: Permit holder or licence holder may object to kind of security or amount set or required change to those matters](sections/0089zq-permit-holder-or-licence-holder-may-object-to-kind-of-security-or-amou.md)
 - [Section 89ZR: What happens if permit holder or licence holder makes objection](sections/0089zr-what-happens-if-permit-holder-or-licence-holder-makes-objection.md)
 
+#### Subpart 3: Post-decommissioning obligations
+
+> Subpart 3: inserted, on 1 December 2023, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+
+> Heading: inserted, on 1 December 2023, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+
+- [Section 89ZS: Application of this subpart](sections/0089zs-application-of-this-subpart.md)
+- [Section 89ZT: Relationship between this subpart and other enactments and permit or licence conditions](sections/0089zt-relationship-between-this-subpart-and-other-enactments-and-permit-or-l.md)
+- [Section 89ZU: Interpretation](sections/0089zu-interpretation.md)
+- [Section 89ZV: Post-decommissioning obligations](sections/0089zv-post-decommissioning-obligations.md)
+- [Section 89ZW: Matters for Minister to consider](sections/0089zw-matters-for-minister-to-consider.md)
+- [Section 89ZX: Details of payment or financial security](sections/0089zx-details-of-payment-or-financial-security.md)
+- [Section 89ZY: Other duties of chief executive](sections/0089zy-other-duties-of-chief-executive.md)
+- [Section 89ZZ: Other duties of Minister](sections/0089zz-other-duties-of-minister.md)
+
+*Exemptions*
+
+- [Section 89ZZA: Exemption powers of Minister](sections/0089zza-exemption-powers-of-minister.md)
+- [Section 89ZZB: Criteria for granting exemption](sections/0089zzb-criteria-for-granting-exemption.md)
+
 #### Subpart 4: Enforcement, remedies, and appeals
 
 > Subpart 4: inserted, on 2 December 2021, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
