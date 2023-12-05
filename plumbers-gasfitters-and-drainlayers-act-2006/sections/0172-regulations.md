@@ -44,7 +44,7 @@
 
   - **(m)** providing for anything incidental that is necessary for carrying out, or giving full effect to, this Act.
 
-- **(1A)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations providing for anything that Part 2A of this Act says may or must be provided for by regulations.
+- **(1A)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations providing for anything that Part 2A of this Act says may or must be provided for by regulations.
 
 - **(2)** Any regulation made under subsection (1) or (1A) may make different provisions in respect of different classes of persons.
 

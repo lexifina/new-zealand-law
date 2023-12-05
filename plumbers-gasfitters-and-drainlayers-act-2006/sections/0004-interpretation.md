@@ -78,9 +78,33 @@ In this Act, unless the context otherwise requires,—
 
 **local authority** has the same meaning as in the Local Government Act 2002
 
-**Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
+**Minister** means,—
+
+- **(a)** for the purposes of sections 87H, 172(1A), and 172A to 172C,—
+
+  - **(i)** the Minister of Tourism; or
+
+  - **(ii)** the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of those sections:
+
+- **(b)** for the purposes of any other section,—
+
+  - **(i)** the Minister for Building and Construction; or
+
+  - **(ii)** the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of this Act other than the sections specified in paragraph (a)
 
 **Ministry** means the department of State that, with the authority of the Prime Minister, is responsible for the administration of this Act
+
+**motor vehicle** means each of the following:
+
+- **(a)** a motor vehicle within the meaning of section 2(1) of the Land Transport Act 1998:
+
+- **(b)** a unit used for camping that is not itself a vehicle but is capable of being—
+
+  - **(i)** transported by means of being loaded onto a vehicle; and
+
+  - **(ii)** used for camping whether or not it is loaded onto a vehicle
+
+**owner**, in relation to a motor vehicle, has the same meaning as in section 2(1) of the Land Transport Act 1998
 
 **pipe** includes tubes, hoses, and associated fittings
 
@@ -88,7 +112,7 @@ In this Act, unless the context otherwise requires,—
 
 **provisional licence** means a provisional licence issued under section 38
 
-**register** means the register kept under subpart 3 of Part 2
+**register** means the register kept under subpart 3 of Part 2 or, as the context requires, the register kept under subpart 3 of Part 2A
 
 **registered person** means a person who, for the time being,—
 
@@ -114,6 +138,8 @@ In this Act, unless the context otherwise requires,—
 
 **sanitary plumbing** has the meaning set out in section 6
 
+**self-containment certification authority** means a person appointed as a self-containment certification authority under section 87C
+
 **serious harm** means—
 
 - **(a)** death; or
@@ -136,8 +162,16 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** in the case of sanitary plumbing or drainlaying, regulations under the Building Act 2004; and
 
-  - **(iii)** in the case of gasfitting, regulations under the Gas Act 1992.
+  - **(iii)** in the case of gasfitting, regulations under the Gas Act 1992
+
+**vehicle** has the same meaning as in section 2(1) of the Land Transport Act 1998.
 
 ## History
 
+- Section 4 *Minister*: replaced, on 6 December 2023, by section 45(2) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 4 *motor vehicle*: inserted, on 6 December 2023, by section 45(1) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 4 *owner*: inserted, on 6 December 2023, by section 45(1) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 4 *register*: replaced, on 6 December 2023, by section 45(3) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 4 *self-containment certification authority*: inserted, on 6 December 2023, by section 45(1) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 4 *serious harm* paragraph (d): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 4 *vehicle*: inserted, on 6 December 2023, by section 45(1) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).

@@ -22,7 +22,11 @@ The functions of the Board are—
 
 - **(j)** to renew licences for subsequent terms in proper cases:
 
-- **(k)** to promote, monitor, and review the ongoing competency and safe work practices of registered persons, provisional licence holders, and employer licence holders:
+- **(k)** to promote, monitor, and review—
+
+  - **(i)** the ongoing competency and safe work practices of registered persons, provisional licence holders, and employer licence holders; and
+
+  - **(ii)** the ongoing competency and performance of certification authorities:
 
 - **(l)** to make arrangements for the examination of persons practising or intending to practise the sanitary plumbing or gasfitting or drainlaying trades:
 
@@ -30,9 +34,17 @@ The functions of the Board are—
 
 - **(n)** to make recommendations to any person or body concerned with the education or training of any person wishing to enter the sanitary plumbing, gasfitting, or drainlaying trades, or with regard to any other matter affecting those trades:
 
-- **(o)** to hear complaints about, and discipline, persons to whom subpart 1 of Part 3 applies:
+- **(na)** to consider applications for appointment as a self-containment certification authority under section 87C, and to appoint persons in proper cases:
 
-- **(p)** to institute prosecutions against persons for the breach of any legislation relating to sanitary plumbing, gasfitting, or drainlaying:
+- **(o)** to hear complaints about, and discipline, persons to whom subpart 1 of Part 3 applies:
+
+- **(oa)** to hear complaints about or investigate on its own initiative, and discipline, persons appointed as certification authorities in accordance with section 87C:
+
+- **(p)** to institute prosecutions against persons for—
+
+  - **(i)** the breach of any legislation relating to sanitary plumbing, gasfitting, or drainlaying:
+
+  - **(ii)** the breach of any provisions in this Act relating to self-contained motor vehicles:
 
 - **(q)** to make recommendations to the Minister with respect to the making of regulations, or the making of regulations controlling sanitary plumbing or drainlaying under the Health Act 1956:
 
@@ -44,4 +56,8 @@ The functions of the Board are—
 
 ## History
 
-- Section 137(p): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 137(k): replaced, on 6 December 2023, by section 51(1) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 137(na): inserted, on 6 December 2023, by section 51(2) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 137(o): replaced, on 6 December 2023, by section 51(2) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 137(oa): inserted, on 6 December 2023, by section 51(2) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 137(p): replaced, on 6 December 2023, by section 51(2) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).

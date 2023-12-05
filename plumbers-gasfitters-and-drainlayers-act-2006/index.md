@@ -16,6 +16,7 @@
 - [Section 4: Interpretation](sections/0004-interpretation.md)
 - [Section 5: Meaning of gasfitting](sections/0005-meaning-of-gasfitting.md)
 - [Section 6: Meaning of sanitary plumbing](sections/0006-meaning-of-sanitary-plumbing.md)
+- [Section 6A: Transitional, savings, and related provisions](sections/0006a-transitional-savings-and-related-provisions.md)
 - [Section 7: Act binds the Crown](sections/0007-act-binds-the-crown.md)
 
 #### Subpart 2: Key provisions
@@ -155,6 +156,110 @@
 - [Section 86: Search purposes](sections/0086-search-purposes.md)
 - [Section 87: When search constitutes interference with privacy of individual](sections/0087-when-search-constitutes-interference-with-privacy-of-individual.md)
 
+### Part 2A: Self-contained motor vehicles
+
+> Part 2A: inserted, on 6 December 2023, by section 48 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+
+- [Section 87A: Purpose of this Part](sections/0087a-purpose-of-this-part.md)
+- [Section 87B: Interpretation of this Part](sections/0087b-interpretation-of-this-part.md)
+
+#### Subpart 1: Board appoints and regulates certification authorities
+
+> Subpart 1: inserted, on 6 December 2023, by section 48 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+
+> Heading: inserted, on 6 December 2023, by section 48 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+
+> Heading: inserted, on 6 December 2023, by section 48 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+
+> Heading: inserted, on 6 December 2023, by section 48 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+
+> Heading: inserted, on 6 December 2023, by section 48 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+
+
+*Board may appoint self-containment certification authority*
+
+- [Section 87C: Board may appoint self-containment certification authority](sections/0087c-board-may-appoint-self-containment-certification-authority.md)
+- [Section 87D: Duration of appointment as self-containment certification authority](sections/0087d-duration-of-appointment-as-self-containment-certification-authority.md)
+- [Section 87E: Board may reappoint self-containment certification authority](sections/0087e-board-may-reappoint-self-containment-certification-authority.md)
+
+*Board may prescribe requirements for motor vehicle inspections*
+
+- [Section 87F: Board may prescribe requirements for motor vehicle inspections](sections/0087f-board-may-prescribe-requirements-for-motor-vehicle-inspections.md)
+- [Section 87G: Board must consult before making notices](sections/0087g-board-must-consult-before-making-notices.md)
+- [Section 87H: Notices under section 87F must be approved by Minister](sections/0087h-notices-under-section-87f-must-be-approved-by-minister.md)
+
+*Board may consider complaints and conduct investigations*
+
+- [Section 87I: Complaining about self-containment certification authority](sections/0087i-complaining-about-self-containment-certification-authority.md)
+- [Section 87J: Procedure if Board deciding whether to accept or decline complaint](sections/0087j-procedure-if-board-deciding-whether-to-accept-or-decline-complaint.md)
+- [Section 87K: Board may conduct investigation on own initiative](sections/0087k-board-may-conduct-investigation-on-own-initiative.md)
+- [Section 87L: Procedure if Board investigates complaint or matter](sections/0087l-procedure-if-board-investigates-complaint-or-matter.md)
+- [Section 87M: Powers of inspection to investigate complaint](sections/0087m-powers-of-inspection-to-investigate-complaint.md)
+- [Section 87N: Conditions on use of powers of inspection](sections/0087n-conditions-on-use-of-powers-of-inspection.md)
+- [Section 87O: Information received from Registrar of Motor Vehicles](sections/0087o-information-received-from-registrar-of-motor-vehicles.md)
+
+*Board’s enforcement powers*
+
+- [Section 87P: When Board may take disciplinary action under section 87Q](sections/0087p-when-board-may-take-disciplinary-action-under-section-87q.md)
+- [Section 87Q: Disciplinary action Board may take in relation to self-containment certification authority](sections/0087q-disciplinary-action-board-may-take-in-relation-to-self-containment-cer.md)
+- [Section 87R: Board must give self-containment certification authority reasonable opportunity to be heard](sections/0087r-board-must-give-self-containment-certification-authority-reasonable-op.md)
+- [Section 87S: Miscellaneous provisions concerning actions under section 87Q(1)](sections/0087s-miscellaneous-provisions-concerning-actions-under-section-87q-1.md)
+
+#### Subpart 2: Certification authorities
+
+> Subpart 2: inserted, on 6 December 2023, by section 48 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+
+> Heading: inserted, on 6 December 2023, by section 48 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+
+> Heading: inserted, on 6 December 2023, by section 48 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+
+> Heading: inserted, on 6 December 2023, by section 48 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+
+
+*Self-containment certification authority may appoint motor vehicle inspector*
+
+- [Section 87T: Appointing motor vehicle inspectors](sections/0087t-appointing-motor-vehicle-inspectors.md)
+
+*Self-containment certification authority may issue, renew, or revoke certificate of self-containment*
+
+- [Section 87U: Self-containment certification authority may issue certificate of self-containment](sections/0087u-self-containment-certification-authority-may-issue-certificate-of-self.md)
+- [Section 87V: Self-containment certification authority may renew certificate of self-containment](sections/0087v-self-containment-certification-authority-may-renew-certificate-of-self.md)
+- [Section 87W: Self-containment certification authority may revoke certificate of self-containment](sections/0087w-self-containment-certification-authority-may-revoke-certificate-of-sel.md)
+
+*Certificates of self-containment*
+
+- [Section 87X: Form of certificate of self-containment](sections/0087x-form-of-certificate-of-self-containment.md)
+- [Section 87Y: What to do with certificate of self-containment and warrant card](sections/0087y-what-to-do-with-certificate-of-self-containment-and-warrant-card.md)
+
+#### Subpart 3: Register of self-contained motor vehicles
+
+> Subpart 3: inserted, on 6 December 2023, by section 48 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+
+> Heading: inserted, on 6 December 2023, by section 48 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+
+> Heading: inserted, on 6 December 2023, by section 48 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+
+> Heading: inserted, on 6 December 2023, by section 48 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+
+
+*Purpose, contents, and form of register*
+
+- [Section 87Z: Register of self-contained motor vehicles](sections/0087z-register-of-self-contained-motor-vehicles.md)
+- [Section 87ZA: Purpose of register](sections/0087za-purpose-of-register.md)
+- [Section 87ZB: Matters to be contained in register](sections/0087zb-matters-to-be-contained-in-register.md)
+- [Section 87ZC: Application of certain sections about register of plumbers, gasfitters, and drainlayers](sections/0087zc-application-of-certain-sections-about-register-of-plumbers-gasfitters.md)
+
+*Who may enter information in register*
+
+- [Section 87ZD: Self-containment certification authority must enter matters in register](sections/0087zd-self-containment-certification-authority-must-enter-matters-in-registe.md)
+- [Section 87ZE: Enforcement officer may enter matters in register](sections/0087ze-enforcement-officer-may-enter-matters-in-register.md)
+
+*Who may access register*
+
+- [Section 87ZF: Access to information on register](sections/0087zf-access-to-information-on-register.md)
+- [Section 87ZG: Searching the register](sections/0087zg-searching-the-register.md)
+- [Section 87ZH: When search constitutes interference with privacy of individual](sections/0087zh-when-search-constitutes-interference-with-privacy-of-individual.md)
+
 ### Part 3: Discipline and offences
 
 
@@ -221,7 +326,8 @@
 - [Section 122: Unlicensed or unregistered person must not claim to be licensed or registered](sections/0122-unlicensed-or-unregistered-person-must-not-claim-to-be-licensed-or-reg.md)
 - [Section 123: Offences to engage in work in breach of sections 8 to 10 and to employ person to do work in breach of those sections](sections/0123-offences-to-engage-in-work-in-breach-of-sections-8-to-10-and-to-employ.md)
 - [Section 124: Offence to fail to comply with condition of employer licence](sections/0124-offence-to-fail-to-comply-with-condition-of-employer-licence.md)
-- [Section 125: Other offences](sections/0125-other-offences.md)
+- [Section 125: Other offences related to sanitary plumbing, drainlaying, or gasfitting](sections/0125-other-offences-related-to-sanitary-plumbing-drainlaying-or-gasfitting.md)
+- [Section 125A: Offences relating to regulating self-contained motor vehicles](sections/0125a-offences-relating-to-regulating-self-contained-motor-vehicles.md)
 - [Section 126: Certificate by Registrar to be evidence of various matters](sections/0126-certificate-by-registrar-to-be-evidence-of-various-matters.md)
 - [Section 127: Time for filing charging document](sections/0127-time-for-filing-charging-document.md)
 - [Section 128: Infringement offences](sections/0128-infringement-offences.md)
@@ -316,5 +422,6 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Provisions applying to Plumbers, Gasfitters, and Drainlayers Board and its members](schedules/0001-provisions-applying-to-plumbers-gasfitters-and-drainlayers-board-and-i/index.md)
 - [Schedule 2: Consequential amendments](schedules/0002-consequential-amendments.md)

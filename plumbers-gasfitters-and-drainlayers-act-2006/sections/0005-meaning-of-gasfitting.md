@@ -16,7 +16,7 @@
 
     - **(vi)** the work of recommissioning any gas installation if alteration or repair work has been done on the gas installation or its associated fittings to ensure its safe operation (including, for example, the testing, setting, checking, and adjusting of safety devices, combustion conditions, and controls associated with the gas installation):
 
-  - **(b)** the work of fixing or unfixing any gas installation that is attached to, and forms part of, any ship, boat, caravan, vehicle, or train.
+  - **(b)** the work of fixing or unfixing any gas installation that is attached to, and forms part of, any ship, boat, vehicle, or train.
 
 - **(2)** Despite subsection (1), **gasfitting** does not include—
 
@@ -45,3 +45,7 @@
   - **(c)** in relation to any other gas supplied from any gas storage container in the possession or control of a consumer or gas refueller, the outlet valve of the container.
 
 - **(5)** For the purposes of this section, any term or expression that is defined in the Gas Act 1992 or in regulations made under that Act and used in this section, but not defined in this Act, has the same meaning as in the Gas Act 1992 or those regulations.
+
+## History
+
+- Section 5(1)﻿(b): amended, on 6 December 2023, by section 46 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).

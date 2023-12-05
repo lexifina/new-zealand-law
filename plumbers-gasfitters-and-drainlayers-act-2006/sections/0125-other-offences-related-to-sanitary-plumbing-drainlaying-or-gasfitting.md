@@ -1,4 +1,4 @@
-# Section 125: Other offences
+# Section 125: Other offences related to sanitary plumbing, drainlaying, or gasfitting
 
 - **(1)** Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who—
 
@@ -26,6 +26,7 @@
 
 ## History
 
+- Section 125 heading: replaced, on 6 December 2023, by section 49 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 125(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 125(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 125(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
