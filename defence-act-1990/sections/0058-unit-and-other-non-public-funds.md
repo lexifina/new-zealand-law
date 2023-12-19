@@ -35,7 +35,7 @@
   - **(b)** any other object of any kind that the Chief of Air Force considers will be beneficial to the Air Force or to members of the Air Force.
 
 - **(6)** Without limiting the provisions of subsections (2) to (5), money forming part of any fund established under this section may from time to time, with the prior consent of the appropriate service authority, be spent on the acquisition of any land (whether Crown land or otherwise) to be held for any of the objects of the fund.
-  Notwithstanding anything in any enactment or rule of law, any land so acquired may be vested in and held in the name of Her Majesty the Queen for the purposes of this section.
+  Notwithstanding anything in any enactment or rule of law, any land so acquired may be vested in and held in the name of the Sovereign for the purposes of this section.
 
 - **(7)** Any land so acquired may, with the prior consent of the appropriate service authority, be disposed of for valuable consideration, and on any such disposal, the land shall cease to be subject to this section.
   The proceeds of any such disposition shall be held for the purposes of the fund from which the money for the acquisition of the land was expended.
@@ -69,5 +69,6 @@
 - Section 58(5): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
 - Section 58(5): amended, on 17 May 2005, by section 7(4) of the Defence Amendment Act 2005 (2005 No 49).
 - Section 58(5)﻿(b): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
+- Section 58(6): editorial change made by the PCO, on 4 November 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 58(11): amended, on 7 July 2010, by section 4 of the Defence Amendment Act 2010 (2010 No 61).
 - Section 58(11): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).

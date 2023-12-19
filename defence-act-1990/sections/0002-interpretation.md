@@ -84,7 +84,7 @@
 
   **naval establishment** means any area of land or water (either in New Zealand or elsewhere) used or set aside for the purposes of the Navy; and includes any building or other premises, tents, structures, or works on any such land, and any structures or works in any such water
 
-  **naval ship** means any of Her Majesty’s New Zealand ships; and includes any ship used or set aside for the purposes of the Navy
+  **naval ship** means any of His Majesty’s New Zealand ships; and includes any ship used or set aside for the purposes of the Navy
 
   **Navy** means the New Zealand Naval Forces constituted under section 11(3)
 
@@ -204,6 +204,7 @@
 - Section 2(1) *defence area*: amended, on 28 July 1997, by section 2(1) of the Defence Amendment Act 1997 (1997 No 41).
 - Section 2(1) *defence area* paragraph (c): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *intellectual property*: inserted, on 28 July 1997, by section 2(2) of the Defence Amendment Act 1997 (1997 No 41).
+- Section 2(1) *naval ship*: editorial change made by the PCO, on 4 November 2024, under sections 86(1) and 87(d) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) *New Zealand force*: inserted, on 1 July 2004, by section 26 of the Visiting Forces Act 2004 (2004 No 59).
 - Section 2(1) *relative rank*: inserted, on 1 July 2004, by section 26 of the Visiting Forces Act 2004 (2004 No 59).
 - Section 2(1) *ship*: amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
