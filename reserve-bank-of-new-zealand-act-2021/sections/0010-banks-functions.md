@@ -4,7 +4,7 @@
 
   - **(a)** to act as the central bank for New Zealand, including by—
 
-    - **(i)** formulating (through the MPC) and implementing a monetary policy directed to the economic objectives, while recognising the Crown’s right to determine economic policy (*see* subpart 2 of Part 3); and
+    - **(i)** formulating (through the MPC) and implementing a monetary policy directed to the economic objective, while recognising the Crown’s right to determine economic policy (*see* subpart 2 of Part 3); and
 
     - **(ii)** doing the other things set out in section 116:
 
@@ -51,3 +51,7 @@
 - **(3)** The function in subsection (1)﻿(e) includes acting as a member of the Council of Financial Regulators and as a chairperson of the council (jointly with the Financial Markets Authority or in accordance with section 287(2)).
 
 - **(4)** Subsection (1)﻿(f) is subject to any provision of the legislation referred to in that paragraph that restricts the publication or disclosure of information by the Bank (for example, section 105 of the Banking (Prudential Supervision) Act 1989).
+
+## History
+
+- Section 10(1)﻿(a)﻿(i): amended, on 20 December 2023, by section 6 of the Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023 (2023 No 64).

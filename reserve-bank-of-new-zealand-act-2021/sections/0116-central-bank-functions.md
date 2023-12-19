@@ -2,7 +2,7 @@
 
 The central bank functions include—
 
-- **(a)** formulating (through the MPC) and implementing a monetary policy directed to the economic objectives, while recognising the Crown’s right to determine economic policy (*see* subpart 2); and
+- **(a)** formulating (through the MPC) and implementing a monetary policy directed to the economic objective, while recognising the Crown’s right to determine economic policy (*see* subpart 2); and
 
 - **(b)** managing foreign reserves and otherwise dealing in foreign exchange for the purposes of the Bank’s objectives (*see* subpart 3); and
 
@@ -29,3 +29,7 @@ The central bank functions include—
 - **(g)** liaising and co-operating with other central banks and relevant international institutions; and
 
 - **(h)** carrying out any other central banking activities that are consistent with the Bank’s objectives and the purposes of this Act.
+
+## History
+
+- Section 116(a): amended, on 20 December 2023, by section 7 of the Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023 (2023 No 64).

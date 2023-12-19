@@ -7,7 +7,7 @@
 - **(3)** Part 2 provides for the continuation of the Reserve Bank of New Zealand (the **Bank**).
   The Part provides for—
 
-  - **(a)** the Bank’s objectives, including the economic objectives and the financial stability objective; and
+  - **(a)** the Bank’s objectives, including the economic objective and the financial stability objective; and
 
   - **(b)** the Bank’s functions, including acting as New Zealand’s central bank, acting as a prudential regulator and supervisor of banks, insurers, and other financial institutions, and monitoring the financial system; and
 
@@ -24,7 +24,7 @@
 - **(4)** Part 3 relates to the Bank’s function to act as New Zealand’s central bank.
   This function includes—
 
-  - **(a)** formulating (through the MPC) and implementing a monetary policy directed to the economic objectives; and
+  - **(a)** formulating (through the MPC) and implementing a monetary policy directed to the economic objective; and
 
   - **(b)** managing foreign reserves and otherwise dealing in foreign exchange; and
 
@@ -73,3 +73,8 @@
   - **(c)** providing for the Council of Financial Regulators to facilitate co-operation and co-ordination between financial regulators; and
 
   - **(d)** setting out regulation-making powers (including powers to prescribe fees and levies).
+
+## History
+
+- Section 4(3)﻿(a): amended, on 20 December 2023, by section 5 of the Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023 (2023 No 64).
+- Section 4(4)﻿(a): amended, on 20 December 2023, by section 5 of the Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023 (2023 No 64).

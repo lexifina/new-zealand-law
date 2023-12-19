@@ -205,7 +205,7 @@
 *Formulating monetary policy*
 
 - [Section 117: Function to formulate monetary policy through MPC](sections/0117-function-to-formulate-monetary-policy-through-mpc.md)
-- [Section 118: MPC must formulate monetary policy in manner consistent with economic objectives and MPC remit](sections/0118-mpc-must-formulate-monetary-policy-in-manner-consistent-with-economic.md)
+- [Section 118: MPC must formulate monetary policy in manner consistent with economic objective and MPC remit](sections/0118-mpc-must-formulate-monetary-policy-in-manner-consistent-with-economic.md)
 - [Section 119: What MPC must have regard to in formulating monetary policy](sections/0119-what-mpc-must-have-regard-to-in-formulating-monetary-policy.md)
 
 *Implementing monetary policy*
