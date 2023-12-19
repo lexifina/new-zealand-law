@@ -21,4 +21,6 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Fair Pay Agreements Act Repeal Act 2023 (2023 No 65): section 5
+
 Fair Pay Agreements Act 2022 (2022 No 58): section 34(2)
