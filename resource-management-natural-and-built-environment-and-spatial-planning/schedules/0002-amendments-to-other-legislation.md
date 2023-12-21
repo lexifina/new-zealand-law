@@ -4,7 +4,7 @@
 
 ### Part 1: Amendments to Acts
 
-### Airport Authorities Act 1966 (1966 No 51)
+### Airport Authorities Act 1966 (1966 No 51)
 
 In section 6(8), replace section 22 and Part 10 of the Natural and Built Environment Act 2023 with section 11 and Part 10 of the Resource Management Act 1991.
 
@@ -16,11 +16,11 @@ Replace section 34 with:
 
 In sections 35 to 54, the Resource Management Act 1991 is called “the principal Act”.
 
-### Auckland City Council (St Heliers Bay Reserve) Act 1995 (1995 No 4 (L))
+### Auckland City Council (St Heliers Bay Reserve) Act 1995 (1995 No 4 (L))
 
 In section 6(1)﻿(e), replace section 655 of the Natural and Built Environment Act 2023 with section 326 of the Resource Management Act 1991.
 
-### Auckland Improvement Trust Act 1971 (1971 No 9 (L))
+### Auckland Improvement Trust Act 1971 (1971 No 9 (L))
 
 In section 4(1D),—
 
@@ -34,7 +34,7 @@ In section 5(1D),—
 
 - **(b)** replace Part 10 of the Natural and Built Environment Act 2023 with Part 10 of the Resource Management Act 1991.
 
-### Biosecurity Act 1993 (1993 No 95)
+### Biosecurity Act 1993 (1993 No 95)
 
 In section 7(2), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
@@ -76,7 +76,7 @@ Replace section 100F(3) with:
 
 - **(3)** The application is made under section 291 of the Resource Management Act 1991 and regulations made under that Act.
 
-### Building Act 2004 (2004 No 72)
+### Building Act 2004 (2004 No 72)
 
 In section 7(1), definition of **heritage building**, paragraph (a)﻿(iv), replace heritage protection order within the meaning of section 11 of the Natural and Built Environment Act 2023 with heritage order within the meaning of section 187 of the Resource Management Act 1991.
 
@@ -106,17 +106,17 @@ In Schedule 1, clause 1AA, definition of **rural zone**, replace plan under the 
 
 In Schedule 1, clause 41(2), replace plan under the Natural and Built Environment Act 2023 with district plan.
 
-### Burial and Cremation Act 1964 (1964 No 75)
+### Burial and Cremation Act 1964 (1964 No 75)
 
 In section 45A(1)﻿(c), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
 In section 45D(1), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Canterbury Property Boundaries and Related Matters Act 2016 (2016 No 40)
+### Canterbury Property Boundaries and Related Matters Act 2016 (2016 No 40)
 
 In section 10, replace section 22 or Part 10 of the Natural and Built Environment Act 2023 with section 11 or Part 10 of the Resource Management Act 1991.
 
-### Chatham Islands Council Act 1995 (1995 No 41)
+### Chatham Islands Council Act 1995 (1995 No 41)
 
 In section 7(1)﻿(a)﻿(iv) and (b), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
@@ -150,7 +150,7 @@ In section 27, replace Natural and Built Environment Act 2023 with Resource Mana
 
 In section 28, replace section 725 of the Natural and Built Environment Act 2023 with section 38 of the Resource Management Act 1991.
 
-### Christ Church Cathedral Reinstatement Act 2017 (2017 No 52)
+### Christ Church Cathedral Reinstatement Act 2017 (2017 No 52)
 
 In Schedule 2, replace paragraph (h) with:
 
@@ -160,15 +160,15 @@ In Schedule 2, replace paragraph (h) with:
 
 In section 9, replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Christchurch District Drainage Act 1951 (1951 No 21 (L))
+### Christchurch District Drainage Act 1951 (1951 No 21 (L))
 
 In section 43(1), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Christchurch District Drainage Amendment Act 1969 (1969 No 1 (L))
+### Christchurch District Drainage Amendment Act 1969 (1969 No 1 (L))
 
 In section 4(1), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Civil Defence Emergency Management Act 2002 (2002 No 33)
+### Civil Defence Emergency Management Act 2002 (2002 No 33)
 
 Replace section 17(3)﻿(j) with:
 
@@ -186,7 +186,7 @@ In section 111,—
 
 In section 4(3), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Climate Change Response Act 2002 (2002 No 40)
+### Climate Change Response Act 2002 (2002 No 40)
 
 In section 5ZO(1), delete and regional planning committees.
 
@@ -198,7 +198,7 @@ In section 182A(4)﻿(a), replace Natural and Built Environment Act 2023 with Re
 
 In section 182C(1)﻿(c)﻿(i), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Conservation Act 1987 (1987 No 65)
+### Conservation Act 1987 (1987 No 65)
 
 In section 2(1), definition of **contaminant**, replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
@@ -232,11 +232,11 @@ In section 39(6), after continuing one, insert ; but it is a defence to the char
 
 Repeal section 39(6A).
 
-### Contract and Commercial Law Act 2017 (2017 No 5)
+### Contract and Commercial Law Act 2017 (2017 No 5)
 
 In Schedule 5, Part 4, paragraph (s), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Corrections Act 2004 (2004 No 50)
+### Corrections Act 2004 (2004 No 50)
 
 In section 32(2A), replace section 21 of the Natural and Built Environment Act 2023 with section 9 of the Resource Management Act 1991.
 
@@ -246,7 +246,7 @@ Replace section 178 with:
 
 For the purposes of Part 8 of the Resource Management Act 1991, the construction, management, operation, and maintenance of a prison (other than a Police jail) or community work centre is to be treated as a public work for which the Minister has financial responsibility, whether or not the prison or community work centre, or proposed prison or community work centre, is, or is to be, constructed, managed, operated, or maintained by the Crown.
 
-### Costs in Criminal Cases Act 1967 (1967 No 129)
+### Costs in Criminal Cases Act 1967 (1967 No 129)
 
 In section 4(5), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
@@ -254,11 +254,11 @@ In section 7(3), replace Natural and Built Environment Act 2023 with Resource Ma
 
 In section 10(2), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Crown Forest Assets Act 1989 (1989 No 99)
+### Crown Forest Assets Act 1989 (1989 No 99)
 
 In section 33(1) and (2), replace Part 10 of the Natural and Built Environment Act 2023 with Part 10 of the Resource Management Act 1991.
 
-### Crown Minerals Act 1991 (1991 No 70)
+### Crown Minerals Act 1991 (1991 No 70)
 
 In section 2(1), definition of **coastal marine area**, replace section 11 of the Natural and Built Environment Act 2023 with section 2(1) of the Resource Management Act 1991.
 
@@ -300,7 +300,7 @@ In Schedule 1, clause 15(8)﻿(b), replace section 49 or 51 of the Natural and B
 
 In Schedule 1, clause 16(5), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Crown Organisations (Criminal Liability) Act 2002 (2002 No 37)
+### Crown Organisations (Criminal Liability) Act 2002 (2002 No 37)
 
 In section 3(b), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
@@ -314,23 +314,23 @@ Replace section 10(1)﻿(b)﻿(vii) with:
 
 - **(vii)** section 22 of the Resource Management Act 1991; or
 
-### Crown Pastoral Land Act 1998 (1998 No 65)
+### Crown Pastoral Land Act 1998 (1998 No 65)
 
 In section 96(1), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
 In Schedule 1AC, clause 44(a), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Crown Research Institutes Act 1992 (1992 No 47)
+### Crown Research Institutes Act 1992 (1992 No 47)
 
 In section 32, replace section 22 or Part 10 of the Natural and Built Environment Act 2023 with section 11 or Part 10 of the Resource Management Act 1991.
 
-### Earthquake Commission Act 1993 (1993 No 84)
+### Earthquake Commission Act 1993 (1993 No 84)
 
 In section 19(a)﻿(i), replace a plan under the Natural and Built Environment Act 2023 with a district plan.
 
 In section 19(a)﻿(i), replace that plan with the district plan.
 
-### Education and Training Act 2020 (2020 No 38)
+### Education and Training Act 2020 (2020 No 38)
 
 In section 563(1)﻿(b), replace plans under the Natural and Built Environment Act 2023 with district plans under the Resource Management Act 1991.
 
@@ -346,7 +346,7 @@ Replace section 564(4)﻿(c) with:
 
 In section 571(5), replace section 574 of the Natural and Built Environment Act 2023 with section 218 of the Resource Management Act 1991.
 
-### Electricity Act 1992 (1992 No 122)
+### Electricity Act 1992 (1992 No 122)
 
 In section 23F(6), replace sections 637 to 640 of the Natural and Built Environment Act 2023 with sections 310 to 313 of the Resource Management Act 1991.
 
@@ -354,7 +354,7 @@ In section 23F(9), replace clauses 79 to 88 of Schedule 13 of the Natural and Bu
 
 In section 24A(3) and (5), replace plan under the Natural and Built Environment Act 2023 with district plan.
 
-### Electricity Industry Act 2010 (2010 No 116)
+### Electricity Industry Act 2010 (2010 No 116)
 
 In section 116, definition of **consent authority**, replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
@@ -366,7 +366,7 @@ In the heading to section 126, replace *Natural and Built Environment Act 2023* 
 
 In section 126(1), replace Sections 239 to 325 and 334 of the Natural and Built Environment Act 2023 with Sections 88 to 121 and 127 of the Resource Management Act 1991.
 
-### Energy Efficiency and Conservation Act 2000 (2000 No 14)
+### Energy Efficiency and Conservation Act 2000 (2000 No 14)
 
 In section 3, definition of **environment**, replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
@@ -376,7 +376,7 @@ Replace section 11 with:
 
 A strategy must be consistent with any national policy statement for the time being in force under the Resource Management Act 1991.
 
-### Environment Act 1986 (1986 No 127)
+### Environment Act 1986 (1986 No 127)
 
 In section 2, definition of **consent**, replace paragraph (c) with:
 
@@ -388,7 +388,7 @@ Replace section 31(c)﻿(i) with:
 
 In the Schedule, repeal the item relating to the Natural and Built Environment Act 2023.
 
-### Environmental Protection Authority Act 2011 (2011 No 14)
+### Environmental Protection Authority Act 2011 (2011 No 14)
 
 In section 5, definition of **environment**, replace section 11 of the Natural and Built Environment Act 2023 with section 2(1) of the Resource Management Act 1991.
 
@@ -402,11 +402,11 @@ In section 13(c)﻿(iia), replace Natural and Built Environment Act 2023 with Re
 
 In section 24(1)﻿(e), replace section 46(1) of the Natural and Built Environment Act 2023 with section 29(4) of the Resource Management Act 1991.
 
-### Environmental Reporting Act 2015 (2015 No 87)
+### Environmental Reporting Act 2015 (2015 No 87)
 
 In section 4, definition of **structure**, replace section 11 of the Natural and Built Environment Act 2023 with section 2(1) of the Resource Management Act 1991.
 
-### Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72)
+### Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72)
 
 In section 4(1), definition of **existing interest**, paragraph (c), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
@@ -500,15 +500,15 @@ In section 158(7), replace clause 17(1)﻿(b) of Schedule 13 of the Natural and 
 
 In section 158B(4), definition of **regulatory agency**, paragraph (a), replace section 11 of the Natural and Built Environment Act 2023 with section 2(1) of the Resource Management Act 1991.
 
-### Farm Debt Mediation Act 2019 (2019 No 73)
+### Farm Debt Mediation Act 2019 (2019 No 73)
 
 In section 6(1), definition of **property**, paragraph (b), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Fencing Act 1978 (1978 No 50)
+### Fencing Act 1978 (1978 No 50)
 
 In section 3(1)﻿(e), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Fiordland (Te Moana o Atawhenua) Marine Management Act 2005 (2005 No 36)
+### Fiordland (Te Moana o Atawhenua) Marine Management Act 2005 (2005 No 36)
 
 In section 4(1), definition of **management agency**, replace paragraph (e) with:
 
@@ -526,23 +526,23 @@ In Schedule 13, replace the item relating to the Natural and Built Environment A
 
 Resource Management Act 1991
 
-### Fire and Emergency New Zealand Act 2017 (2017 No 17)
+### Fire and Emergency New Zealand Act 2017 (2017 No 17)
 
 In section 6, definition of **fire in open air**, paragraph (a), replace plan under the Natural and Built Environment Act 2023 with district plan.
 
 In section 61(5)﻿(a), replace plan under the Natural and Built Environment Act 2023 with district plan.
 
-### Food Act 2014 (2014 No 32)
+### Food Act 2014 (2014 No 32)
 
 Replace section 368(3)﻿(i) with:
 
 - **(i)** the Resource Management Act 1991; or
 
-### Forestry Rights Registration Act 1983 (1983 No 42)
+### Forestry Rights Registration Act 1983 (1983 No 42)
 
 In section 6, replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Forests Act 1949 (1949 No 19)
+### Forests Act 1949 (1949 No 19)
 
 In section 67L, replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
@@ -568,7 +568,7 @@ In Schedule 2, replace clause 4 with:
 
 The plan must specify the relevant details of all applicable district plans and regional plans under the Resource Management Act 1991.
 
-### Gas Act 1992 (1992 No 124)
+### Gas Act 1992 (1992 No 124)
 
 In section 25A(3), replace a plan under the Natural and Built Environment Act 2023 with a district plan.
 
@@ -576,19 +576,19 @@ In section 25A(3), replace the plan under that Act with the district plan.
 
 In section 25A(5), replace plan under the Natural and Built Environment Act 2023 with district plan.
 
-### Goods and Services Tax Act 1985 (1985 No 141)
+### Goods and Services Tax Act 1985 (1985 No 141)
 
 In section 5(7B)﻿(a), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
 In section 5(7C)﻿(a), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Gore District Council (Otama Rural Water Supply) Act 2019 (2019 No 1 (L))
+### Gore District Council (Otama Rural Water Supply) Act 2019 (2019 No 1 (L))
 
 In section 9(d), replace plan under the Natural and Built Environment Act 2023 with district plan.
 
 In section 9(e), replace plan under the Natural and Built Environment Act 2023 with regional plan.
 
-### Government Roading Powers Act 1989 (1989 No 75)
+### Government Roading Powers Act 1989 (1989 No 75)
 
 In section 43(1), replace the definition of **Environment Court** with:
 
@@ -602,7 +602,7 @@ In section 73(e) and (f), replace Natural and Built Environment Act 2023 with Re
 
 In section 88(6), replace section 592(2)﻿(c) of the Natural and Built Environment Act 2023 with section 238(1)﻿(c) of the Resource Management Act 1991.
 
-### Hauraki Gulf Marine Park Act 2000 (2000 No 1)
+### Hauraki Gulf Marine Park Act 2000 (2000 No 1)
 
 Replace sections 9 and 10 with:
 
@@ -632,11 +632,11 @@ Resource Management Act 1991
 
 In Schedule 1, repeal the items relating to the Natural and Built Environment Act 2023 and the Spatial Planning Act 2023.
 
-### Hawke’s Bay Endowment Land Empowering Act 2002 (2002 No 1 (L))
+### Hawke’s Bay Endowment Land Empowering Act 2002 (2002 No 1 (L))
 
 In section 5(3)﻿(b), replace section 11 of the Natural and Built Environment Act 2023 with section 2(1) of the Resource Management Act 1991.
 
-### Hazardous Substances and New Organisms Act 1996 (1996 No 30)
+### Hazardous Substances and New Organisms Act 1996 (1996 No 30)
 
 In section 2(1), definition of **natural and physical resources**, replace section 11 of the Natural and Built Environment Act 2023 with section 2(1) of the Resource Management Act 1991.
 
@@ -648,11 +648,11 @@ In section 142(4), replace section 337 of the Natural and Built Environment Act 
 
 In section 142(5), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Health Act 1956 (1956 No 65)
+### Health Act 1956 (1956 No 65)
 
 In section 54(7), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Health and Safety at Work Act 2015 (2015 No 70)
+### Health and Safety at Work Act 2015 (2015 No 70)
 
 In the heading to section 230, replace *Natural and Built Environment Act 2023* with *Resource Management Act 1991*.
 
@@ -662,7 +662,7 @@ In section 230(4), replace section 337 of the Natural and Built Environment Act 
 
 In section 230(5), replace section 11 of the Natural and Built Environment Act 2023 with section 2(1) of the Resource Management Act 1991.
 
-### Health Sector (Transfers) Act 1993 (1993 No 23)
+### Health Sector (Transfers) Act 1993 (1993 No 23)
 
 In Schedule 1, clause 5, replace section 22 or Part 10 of the Natural and Built Environment Act 2023 with section 11 or Part 10 of the Resource Management Act 1991.
 
@@ -672,7 +672,7 @@ In Schedule 1, replace clause 8 with:
 
 If any land is transferred to a transferee under this Act, the use of that land which is established at the date of the transfer is deemed to be a permitted activity under the Resource Management Act 1991 until the next completion of the review of the district plan or appropriate part of the district plan, and after that review the status of that use is to be as provided from time to time in or under the district plan.
 
-### Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26)
+### Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26)
 
 In section 6, replace the definition of **Environment Court** with:
 
@@ -724,7 +724,7 @@ In section 92(6)﻿(c), replace section 648 of the Natural and Built Environment
 
 In section 92(7), replace Schedule 13 of the Natural and Built Environment Act 2023 with Part 11 of the Resource Management Act 1991.
 
-### Housing Act 1955 (1955 No 51)
+### Housing Act 1955 (1955 No 51)
 
 Replace section 3A with:
 
@@ -734,11 +734,11 @@ Nothing in this Part derogates from any of the provisions of the Resource Manage
 
 In section 11(2), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Housing Assets Transfer Act 1993 (1993 No 50)
+### Housing Assets Transfer Act 1993 (1993 No 50)
 
 In section 7(4), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Income Tax Act 2007 (2007 No 97)
+### Income Tax Act 2007 (2007 No 97)
 
 In section CB 14(2)﻿(a), (e), and (g), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
@@ -764,7 +764,7 @@ In Schedule 14, replace item 10 with:
 
   - **(b)** the 2014–15 income year, if the consent relates to sections 15A and 15B of that Act
 
-### Infrastructure Funding and Financing Act 2020 (2020 No 47)
+### Infrastructure Funding and Financing Act 2020 (2020 No 47)
 
 In section 7(1), repeal the definition of **environmental contribution**.
 
@@ -786,14 +786,14 @@ In the cross-heading above section 94, replace *environmental contributions* wit
 
 In section 94(2)﻿(b), replace an environmental contribution that was a condition under section 295 of the Natural and Built Environment Act 2023 with a financial contribution that was a condition under section 108(2)﻿(a) of the Resource Management Act 1991.
 
-### Inquiries Act 2013 (2013 No 60)
+### Inquiries Act 2013 (2013 No 60)
 
 In Schedule 1, insert in its appropriate alphabetical order:
 
 | Resource Management Act 1991 |  | s 41 |
 | --- | --- | --- |
 
-### Irrigation Schemes Act 1990 (1990 No 52)
+### Irrigation Schemes Act 1990 (1990 No 52)
 
 Replace sections 12 and 13 with:
 
@@ -807,11 +807,11 @@ For the purposes of section 375(1)﻿(a)﻿(iii) of the Resource Management Act 
 
 In section 15(1), replace the Natural and Built Environment Act 2023 with section 386 of the Resource Management Act 1991.
 
-### Joint Family Homes Act 1964 (1964 No 45)
+### Joint Family Homes Act 1964 (1964 No 45)
 
 In section 3(3), replace Part 10 of the Natural and Built Environment Act 2023 with Part 10 of the Resource Management Act 1991.
 
-### Lake Wanaka Preservation Act 1973 (1973 No 107)
+### Lake Wanaka Preservation Act 1973 (1973 No 107)
 
 Repeal section 5(2)﻿(b)﻿(iv).
 
@@ -819,7 +819,7 @@ In section 6(1), replace Natural and Built Environment Act 2023 with Resource Ma
 
 In section 8(1), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Land Act 1948 (1948 No 64)
+### Land Act 1948 (1948 No 64)
 
 In section 2, definition of **Crown land**, paragraph (f), replace Part 10 of the Natural and Built Environment Act 2023 with Part 10 of the Resource Management Act 1991.
 
@@ -835,7 +835,7 @@ In section 93(3), replace section 592 of the Natural and Built Environment Act 2
 
 In section 165(6A), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Land Drainage Act 1908 (1908 No 96)
+### Land Drainage Act 1908 (1908 No 96)
 
 Replace section 2A with:
 
@@ -843,7 +843,7 @@ Replace section 2A with:
 
 Nothing in this Act derogates from the Resource Management Act 1991.
 
-### Land Transport Management Act 2003 (2003 No 118)
+### Land Transport Management Act 2003 (2003 No 118)
 
 Repeal section 14(a)﻿(iii).
 
@@ -883,19 +883,19 @@ In section 140(8),—
 
 - **(b)** replace section 313 with section 120.
 
-### Lawyers and Conveyancers Act 2006 (2006 No 1)
+### Lawyers and Conveyancers Act 2006 (2006 No 1)
 
 In section 322(6), definition of **conveyance**, paragraph (a)﻿(i), replace section 11 of the Natural and Built Environment Act 2023 with section 2(1) of the Resource Management Act 1991.
 
-### Legal Services Act 2011 (2011 No 4)
+### Legal Services Act 2011 (2011 No 4)
 
 In section 7(1)﻿(o), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Legislation Act 2019 (2019 No 58)
+### Legislation Act 2019 (2019 No 58)
 
 In Schedule 3, repeal the item relating to the Natural and Built Environment Act 2023.
 
-### Local Authorities (Members’ Interests) Act 1968 (1968 No 147)
+### Local Authorities (Members’ Interests) Act 1968 (1968 No 147)
 
 Replace section 6(3)﻿(e) with:
 
@@ -903,11 +903,11 @@ Replace section 6(3)﻿(e) with:
 
 In Schedule 1, Part 1, repeal the item relating to regional planning committees.
 
-### Local Electoral Act 2001 (2001 No 35)
+### Local Electoral Act 2001 (2001 No 35)
 
 In section 5(1), definition of **allotment**, replace section 575 of the Natural and Built Environment Act 2023 with section 218(2) of the Resource Management Act 1991.
 
-### Local Government Act 1974 (1974 No 66)
+### Local Government Act 1974 (1974 No 66)
 
 In section 2(1), insert in its appropriate alphabetical order:
 
@@ -977,7 +977,7 @@ Section 11 and Part 10 of the Resource Management Act 1991 and Part 21 of this A
 
 In Schedule 10, clause 6, replace NBEA plan with district plan.
 
-### Local Government Act 2002 (2002 No 84)
+### Local Government Act 2002 (2002 No 84)
 
 In section 5(1), definition of **natural hazard**, replace section 11 of the Natural and Built Environment Act 2023 with section 2(1) of the Resource Management Act 1991.
 
@@ -1091,7 +1091,7 @@ A removal order may be made under section 216 even if the fence, structure, or v
 
 - **(b)** a building consent granted under the Building Act 2004.
 
-### Local Government (Auckland Council) Act 2009 (2009 No 32)
+### Local Government (Auckland Council) Act 2009 (2009 No 32)
 
 After section 3(d), insert:
 
@@ -1195,7 +1195,7 @@ After section 78, insert:
 
 In Schedule 1AA, repeal Part 2.
 
-### Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37)
+### Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37)
 
 In section 58(1), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
@@ -1209,7 +1209,7 @@ In section 71(2), replace section 62 with section 34A(1)﻿(b).
 
 In section 77(1), replace Section 210 of the Natural and Built Environment Act 2023 with Section 81 of the Resource Management Act 1991.
 
-### Local Government Official Information and Meetings Act 1987 (1987 No 174)
+### Local Government Official Information and Meetings Act 1987 (1987 No 174)
 
 In section 7(2)﻿(ba), replace heritage protection order, under the Natural and Built Environment Act 2023 with heritage order, under the Resource Management Act 1991.
 
@@ -1239,7 +1239,7 @@ In Schedule 6, replace clause 2 with:
 
 The amendments made by the amendment Act apply to a board of inquiry appointed under section 149J of the Resource Management Act 1991, or to a special tribunal appointed under section 202 of that Act, whether appointed before or after the commencement of the amendments.
 
-### Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41)
+### Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41)
 
 In section 4, insert in its appropriate alphabetical order:
 
@@ -1289,7 +1289,7 @@ In section 8, replace new sections 44B and 44C with:
 
 - **(2)** The information must be summarised and presented in the form required by the regulations (if any).
 
-### Local Government (Rating) Act 2002 (2002 No 6)
+### Local Government (Rating) Act 2002 (2002 No 6)
 
 In Schedule 2, replace items 2 and 3 with:
 
@@ -1301,7 +1301,7 @@ In Schedule 2, replace items 2 and 3 with:
 
   - **(b)** all submissions in opposition, and any appeals, have been determined, withdrawn, or dismissed.
 
-### Maori Commercial Aquaculture Claims Settlement Act 2004 (2004 No 107)
+### Maori Commercial Aquaculture Claims Settlement Act 2004 (2004 No 107)
 
 In section 4, definition of **aquaculture activities**, replace section 11 of the Natural and Built Environment Act 2023 with section 2(1) of the Resource Management Act 1991.
 
@@ -1341,7 +1341,7 @@ Replace section 50(6) with:
 
 - **(6)** This section applies subject to sections 135 and 165S of the Resource Management Act 1991.
 
-### Maritime Transport Act 1994 (1994 No 104)
+### Maritime Transport Act 1994 (1994 No 104)
 
 In section 4(2), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
@@ -1387,15 +1387,15 @@ In the heading to section 467, replace *Natural and Built Environment Act 2023* 
 
 In section 467, replace sections 21 and 23 to 29 of the Natural and Built Environment Act 2023 with sections 9, 12, 13, 14, 15, 15A, 15B, and 15C of the Resource Management Act 1991.
 
-### Mauao Historic Reserve Vesting Act 2008 (2008 No 31)
+### Mauao Historic Reserve Vesting Act 2008 (2008 No 31)
 
 In section 11(1), replace section 22 or Part 10 of the Natural and Built Environment Act 2023 with section 11 or Part 10 of the Resource Management Act 1991.
 
-### National Parks Act 1980 (1980 No 66)
+### National Parks Act 1980 (1980 No 66)
 
 In section 7(6), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### National War Memorial Park (Pukeahu) Empowering Act 2012 (2012 No 76)
+### National War Memorial Park (Pukeahu) Empowering Act 2012 (2012 No 76)
 
 In section 4, definition of **consent authority**, replace section 11 of the Natural and Built Environment Act 2023 with section 2(1) of the Resource Management Act 1991.
 
@@ -1431,7 +1431,7 @@ Replace section 9(4) with:
 
 - **(4)** The provisions of the Resource Management Act 1991 apply to the designation provided for by this section (other than as excluded by subsection (5)).
 
-### Natural Hazards Insurance Act 2023 (2023 No 1)
+### Natural Hazards Insurance Act 2023 (2023 No 1)
 
 Replace section 44(6) with:
 
@@ -1451,13 +1451,13 @@ Replace section 44(6) with:
 
   **district plan minimum area** means the minimum area (in square metres) allowable under the district plan for land that is used for the purpose for which the damaged residential land was being used at the time the natural hazard damage occurred.
 
-### New Plymouth District Council (Waitara Lands) Act 2018 (2018 No 2 (L))
+### New Plymouth District Council (Waitara Lands) Act 2018 (2018 No 2 (L))
 
 In the heading to section 53, replace *Natural and Built Environment Act 2023* with *Resource Management Act 1991*.
 
 In section 53, replace Section 22 and Part 10 of the Natural and Built Environment Act 2023 with Section 11 and Part 10 of the Resource Management Act 1991.
 
-### New Zealand Railways Corporation Act 1981 (1981 No 119)
+### New Zealand Railways Corporation Act 1981 (1981 No 119)
 
 Replace section 3A with:
 
@@ -1467,7 +1467,7 @@ The Corporation is not an instrument of the Executive Government of New Zealand 
 
 In section 31(9), replace Part 2 of the Natural and Built Environment Act 2023 with Part 3 of the Resource Management Act 1991.
 
-### New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105)
+### New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105)
 
 In section 12(3), replace Section 22 of the Natural and Built Environment Act 2023 with Section 11(1) of the Resource Management Act 1991.
 
@@ -1477,7 +1477,7 @@ In section 25A(2)﻿(b) and (6)﻿(a), replace Natural and Built Environment Act
 
 In section 25A(12), definition of **allotment**, replace section 575 of the Natural and Built Environment Act 2023 with section 218 of the Resource Management Act 1991.
 
-### Northland Regional Council and Far North District Council Vesting and Empowering Act 1992 (1992 No 2 (L))
+### Northland Regional Council and Far North District Council Vesting and Empowering Act 1992 (1992 No 2 (L))
 
 In the Preamble, paragraph (c), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
@@ -1493,11 +1493,11 @@ In section 7(2), replace Part 6 of the Natural and Built Environment Act 2023 wi
 
 In section 8(1), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Ombudsmen Act 1975 (1975 No 9)
+### Ombudsmen Act 1975 (1975 No 9)
 
 In Schedule 1, Part 2, repeal the items relating to National Māori Entity and Regional planning committees established under the Natural and Built Environment Act 2023.
 
-### Overseas Investment Act 2005 (2005 No 82)
+### Overseas Investment Act 2005 (2005 No 82)
 
 In section 6(1), repeal the definition of **cultural heritage**.
 
@@ -1525,7 +1525,7 @@ In Schedule 1, Part 1, table 1, item 9, replace heritage protection order, or a 
 
 In Schedule 5, clause 21, replace section 22 and Part 10 of the Natural and Built Environment Act 2023 with section 11 and Part 10 of the Resource Management Act 1991.
 
-### Property Law Act 2007 (2007 No 91)
+### Property Law Act 2007 (2007 No 91)
 
 In section 325(4), replace Part 10 of the Natural and Built Environment Act 2023 with Part 10 of the Resource Management Act 1991.
 
@@ -1545,7 +1545,7 @@ In Schedule 2, clause 4(b)﻿(i), replace Natural and Built Environment Act 2023
 
 In Schedule 2, clause 14(2)﻿(a), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Prostitution Reform Act 2003 (2003 No 28)
+### Prostitution Reform Act 2003 (2003 No 28)
 
 In section 15(1) and (2), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
@@ -1557,15 +1557,15 @@ In section 15(3), replace of the Natural and Built Environment Act 2023 with of 
 
 In section 15(3), replace plan or proposed plan under the Natural and Built Environment Act 2023 with district plan or proposed district plan.
 
-### Public Audit Act 2001 (2001 No 10)
+### Public Audit Act 2001 (2001 No 10)
 
 In Schedule 2, repeal the item relating to the National Māori Entity.
 
-### Public Safety (Public Protection Orders) Act 2014 (2014 No 68)
+### Public Safety (Public Protection Orders) Act 2014 (2014 No 68)
 
 In section 114(4), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Public Works Act 1981 (1981 No 35)
+### Public Works Act 1981 (1981 No 35)
 
 In section 2, replace the definition of **Environment Court** with:
 
@@ -1607,7 +1607,7 @@ In section 218(1), replace Natural and Built Environment Act 2023 with Resource 
 
 In section 224(20), replace Natural and Built Environment Act 2023, in their or its own name or on behalf of all parties, may make any requirement under subpart 1 of Part 9 of that Act with Resource Management Act 1991, in their or its own name or on behalf of all parties, may make any requirement under Part 8 of the Resource Management Act 1991.
 
-### Racing Industry Act 2020 (2020 No 28)
+### Racing Industry Act 2020 (2020 No 28)
 
 Replace section 32(12) and the heading above section 32(12) with:
 
@@ -1619,21 +1619,21 @@ Replace section 32(12) and the heading above section 32(12) with:
 
   - **(b)** any matter incidental to, or required for the purpose of, the vesting.
 
-### Railways Act 2005 (2005 No 37)
+### Railways Act 2005 (2005 No 37)
 
 In section 77(1), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Rating Valuations Act 1998 (1998 No 69)
+### Rating Valuations Act 1998 (1998 No 69)
 
 In section 2, replace the definition of **district plan** with:
 
 **district plan** has the meaning given in section 2(1) of the Resource Management Act 1991
 
-### Remuneration Authority Act 1977 (1977 No 110)
+### Remuneration Authority Act 1977 (1977 No 110)
 
 In Schedule 4, repeal the item relating to the members of regional planning committees appointed under the Natural and Built Environment Act 2023 by the Minister responsible for the Spatial Planning Act 2023.
 
-### Reserves Act 1977 (1977 No 66)
+### Reserves Act 1977 (1977 No 66)
 
 In section 14(2), replace a plan under the Natural and Built Environment Act 2023 provides for the use of the land as a reserve or the land is designated as a proposed reserve under an operative plan under that Act with a district plan makes provision for the use of the land as a reserve or the land is designated as a proposed reserve under an operative district plan under the Resource Management Act 1991.
 
@@ -1693,17 +1693,17 @@ In section 56(3)﻿(b), replace Part 6 of the Natural and Built Environment Act 
 
 In section 58A(3)﻿(b), replace Part 6 of the Natural and Built Environment Act 2023 with Part 6 of the Resource Management Act 1991.
 
-### Riccarton Racecourse Development Enabling Act 2016 (2016 No 30)
+### Riccarton Racecourse Development Enabling Act 2016 (2016 No 30)
 
 In section 9(c), replace planning requirements under the Natural and Built Environment Act 2023 with regional and district planning requirements.
 
-### River Boards Act 1908 (1908 No 165)
+### River Boards Act 1908 (1908 No 165)
 
 In section 76(d) and (f), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
 In section 86(1), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Sale and Supply of Alcohol Act 2012 (2012 No 120)
+### Sale and Supply of Alcohol Act 2012 (2012 No 120)
 
 In section 47A(4), replace section 21 of the Natural and Built Environment Act 2023 with section 9 of the Resource Management Act 1991 in each place.
 
@@ -1717,7 +1717,7 @@ In section 100(f), replace Natural and Built Environment Act 2023 with Resource 
 
 In section 143(1)﻿(b), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Search and Surveillance Act 2012 (2012 No 24)
+### Search and Surveillance Act 2012 (2012 No 24)
 
 In the Schedule, repeal the item relating to the Natural and Built Environment Act 2023.
 
@@ -1726,19 +1726,19 @@ In the Schedule, insert in its appropriate alphabetical order:
 | Resource Management Act 1991 |  | 334(1) |  | Constable or enforcement officer may obtain and execute search warrant if issuing officer is satisfied that there are reasonable grounds for believing that at, in, on, over, or under any place or vehicle there is any thing in respect of which an imprisonable offence under Resource Management Act 1991 or any regulations made under that Act has been committed or any thing that is evidence of such offence or that is intended to be used to commit such offence |  | All (except that sections 118 and 119 apply to constables only) |
 | --- | --- | --- | --- | --- | --- | --- |
 
-### Selwyn Plantation Board Empowering Act 1992 (1992 No 4 (L))
+### Selwyn Plantation Board Empowering Act 1992 (1992 No 4 (L))
 
 In section 3(8), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Sentencing Act 2002 (2002 No 9)
+### Sentencing Act 2002 (2002 No 9)
 
 In section 4(4), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Sharemilking Agreements Act 1937 (1937 No 37)
+### Sharemilking Agreements Act 1937 (1937 No 37)
 
 In the Schedule, note above clause 67, replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Soil Conservation and Rivers Control Act 1941 (1941 No 12)
+### Soil Conservation and Rivers Control Act 1941 (1941 No 12)
 
 Replace section 10A with:
 
@@ -1746,7 +1746,7 @@ Replace section 10A with:
 
 Despite section 10, nothing in this Act derogates from the provisions of sections 176 to 182 of the Harbours Act 1950 or the Resource Management Act 1991.
 
-### State-Owned Enterprises Act 1986 (1986 No 124)
+### State-Owned Enterprises Act 1986 (1986 No 124)
 
 In section 23(1)﻿(ba), replace plans under the Natural and Built Environment Act 2023 with district plans under the Resource Management Act 1991.
 
@@ -1754,11 +1754,11 @@ In section 27D(5), replace Natural and Built Environment Act 2023 with Resource 
 
 In section 29(1), definition of **assets**, paragraph (e), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Summary Proceedings Act 1957 (1957 No 87)
+### Summary Proceedings Act 1957 (1957 No 87)
 
 In section 2(1), definition of **infringement notice**, repeal paragraph (jk).
 
-### Summit Road (Canterbury) Protection Act 2001 (2001 No 3 (L))
+### Summit Road (Canterbury) Protection Act 2001 (2001 No 3 (L))
 
 In section 4(1), replace the definition of **Environment Court** with:
 
@@ -1800,7 +1800,7 @@ In section 29(2), replace section 642 of the Natural and Built Environment Act 2
 
 In section 29(3), replace section 641 of the Natural and Built Environment Act 2023, as if that continuing breach or continuing offence contravenes, or is likely to contravene, the Natural and Built Environment Act 2023 with section 314 of the Resource Management Act 1991, as if that continuing breach or continuing offence contravenes, or is likely to contravene, the Resource Management Act 1991.
 
-### Taumata Arowai–the Water Services Regulator Act 2020 (2020 No 52)
+### Taumata Arowai–the Water Services Regulator Act 2020 (2020 No 52)
 
 In section 4, replace the definition of **Te Mana o te Wai** with:
 
@@ -1810,7 +1810,7 @@ In section 4, replace the definition of **Te Mana o te Wai** with:
 
 - **(b)** applies, for the purposes of this Act, to water (as that term is defined in this section)
 
-### Telecommunications Act 2001 (2001 No 103)
+### Telecommunications Act 2001 (2001 No 103)
 
 In section 3(2), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
@@ -1844,7 +1844,7 @@ In section 119(5), replace plan under the Natural and Built Environment Act 2023
 
 In Schedule 1, Part 3, item relating to co-location on cellular mobile transmission sites, item relating to limits on access principles, paragraph (c), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
-### Te Ture Whenua Maori Act 1993 (1993 No 4)
+### Te Ture Whenua Maori Act 1993 (1993 No 4)
 
 In section 4, definition of **subdivision consent**, replace section 11 of the Natural and Built Environment Act 2023 with section 2(1) of the Resource Management Act 1991.
 
@@ -1880,7 +1880,7 @@ In section 304(4), replace Natural and Built Environment Act 2023 with Resource 
 
 In section 326D(5), replace Part 10 of the Natural and Built Environment Act 2023 with Part 10 of the Resource Management Act 1991.
 
-### Unit Titles Act 2010 (2010 No 22)
+### Unit Titles Act 2010 (2010 No 22)
 
 Replace section 13 with:
 
@@ -1916,7 +1916,7 @@ In section 35(b) and (c), replace plan under the Natural and Built Environment A
 
 In section 36(3), replace plan under the Natural and Built Environment Act 2023 or the requirements of that Act with district plan or the requirements of the Resource Management Act 1991.
 
-### Urban Development Act 2020 (2020 No 42)
+### Urban Development Act 2020 (2020 No 42)
 
 Replace section 4 with:
 
@@ -2500,7 +2500,7 @@ In Schedule 3, replace clause 6(1)﻿(b) with:
 
 In Schedule 3, clause 8(2), replace clause 75 of Schedule 10 of the Natural and Built Environment Act 2023 with section 149J of the Resource Management Act 1991.
 
-### Waitakere Ranges Heritage Area Act 2008 (2008 No 1 (L))
+### Waitakere Ranges Heritage Area Act 2008 (2008 No 1 (L))
 
 In section 4(2), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
@@ -2598,11 +2598,11 @@ Repeal the heading above section 36(1).
 
 Repeal section 36(3) and the heading above section 36(3).
 
-### Waste Minimisation Act 2008 (2008 No 89)
+### Waste Minimisation Act 2008 (2008 No 89)
 
 In section 5(1), definition of **environment**, replace section 11 of the Natural and Built Environment Act 2023 with section 2(1) of the Resource Management Act 1991.
 
-### Water Services Act 2021 (2021 No 36)
+### Water Services Act 2021 (2021 No 36)
 
 In section 3(1)﻿(b), replace Natural and Built Environment Act 2023, regulations made under that Act, and the relevant part of the national planning framework under that Act with Resource Management Act 1991, regulations made under that Act, and the National Policy Statement for Freshwater Management.
 
@@ -2634,7 +2634,7 @@ In section 67, replace Part 2 of the Natural and Built Environment Act 2023 with
 
 In section 106(1), replace sections 21, 23, 24, 25, and 26 of the Natural and Built Environment Act 2023 with sections 9, 12, 13, 14, and 15 of the Resource Management Act 1991.
 
-### Water Services Entities Act 2022 (2022 No 77)
+### Water Services Entities Act 2022 (2022 No 77)
 
 In section 6, repeal the definitions of **regional spatial strategy**.
 
@@ -2658,11 +2658,11 @@ Repeal section 158(9).
 
 In section 3, definition of **renewable energy**, replace section 11 of the Natural and Built Environment Act 2023 with section 2(1) of the Resource Management Act 1991.
 
-### Wellington Town Belt Act 2016 (2016 No 1 (L))
+### Wellington Town Belt Act 2016 (2016 No 1 (L))
 
 In section 28(7), replace Section 22 and Part 10 of the Natural and Built Environment Act 2023 with Section 11 and Part 10 of the Resource Management Act 1991.
 
-### Whakarewarewa and Roto-a-Tamaheke Vesting Act 2009 (2009 No 50)
+### Whakarewarewa and Roto-a-Tamaheke Vesting Act 2009 (2009 No 50)
 
 In section 9, insert before subsection (2):
 
@@ -2676,7 +2676,7 @@ In section 9(2)﻿(c), replace section 11 of the Natural and Built Environment A
 
 In section 25(3), replace section 22 and Part 10 of the Natural and Built Environment Act 2023 with section 11 and Part 10 of the Resource Management Act 1991.
 
-### Whakatane Paper Mills, Limited, Water-supply Empowering Act 1936 (1936 No 7 (P))
+### Whakatane Paper Mills, Limited, Water-supply Empowering Act 1936 (1936 No 7 (P))
 
 In section 24A(b), replace Natural and Built Environment Act 2023 with Resource Management Act 1991.
 
@@ -3358,7 +3358,7 @@ In section 80A(4)﻿(b), replace 31 December 2024 with 31 December 2027.
 
 ### New section 87AAE
 
-After section 88AAD, insert:
+After section 87AAD, insert:
 
 ## 87AAE: Other fast-track consenting process
 
