@@ -158,7 +158,7 @@
 *Delegations*
 
 - [Section 70: Delegations (other than in relation to Resource Management Act 1991)](sections/0070-delegations-other-than-in-relation-to-resource-management-act-1991.md)
-- [Section 71: Delegations under Natural and Built Environment Act 2023](sections/0071-delegations-under-natural-and-built-environment-act-2023.md)
+- [Section 71: Delegations under Resource Management Act 1991](sections/0071-delegations-under-resource-management-act-1991.md)
 - [Section 72: Delegations by New Zealand Transport Agency to existing local authority](sections/0072-delegations-by-new-zealand-transport-agency-to-existing-local-authorit.md)
 
 *Building*
