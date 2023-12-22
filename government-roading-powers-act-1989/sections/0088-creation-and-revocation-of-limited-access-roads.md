@@ -17,7 +17,7 @@
 
   - **(c)** whose administration has passed to the Agency under section 96(2).
 
-- **(6)** Where any land becomes State highway by virtue of section 592(2)﻿(c) of the Natural and Built Environment Act 2023 and section 60, and such State highway is a limited access road, such land shall thereupon become part of the limited access road.
+- **(6)** Where any land becomes State highway by virtue of section 238(1)﻿(c) of the Resource Management Act 1991 and section 60, and such State highway is a limited access road, such land shall thereupon become part of the limited access road.
 
 ## History
 
@@ -25,4 +25,4 @@
 - Section 88(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 88(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 88(5)﻿(c): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 88(6): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 88(6): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

@@ -21,7 +21,7 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): section 805(1)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 Statutes Amendment Act 2022 (2022 No 75):
 Part 19

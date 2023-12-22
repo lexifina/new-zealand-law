@@ -6,7 +6,7 @@
 
   **drain** means a passage, channel, or pipe on, over, or under the ground for the reception and discharge of stormwater or pollutants, whether continuously or intermittently
 
-  **Environment Court** means the Environment Court continued by clause 3 of Schedule 13 of the Natural and Built Environment Act 2023
+  **Environment Court** means the Environment Court constituted under the Resource Management Act 1991
 
   **Government work** means a work or an intended work that is to be constructed, undertaken, established, managed, operated, or maintained by or under the control of the Crown or any Minister of the Crown for any public purpose
 
@@ -50,7 +50,7 @@
 
 - Section 43(1) *Chief Surveyor*: repealed, on 30 November 2022, by section 60(1) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 43(1) *District Land Registrar*: repealed, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
-- Section 43(1) *Environment Court*: replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 43(1) *Environment Court*: replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 43(1) *Planning Tribunal*: repealed, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 43(1) *road* paragraph (c): amended, on 31 August 1990, by section 4 of the Transit New Zealand Amendment Act 1990 (1990 No 122).
 - Section 43(1) *road* paragraph (d): amended, on 30 November 2022, by section 60(2) of the Statutes Amendment Act 2022 (2022 No 75).

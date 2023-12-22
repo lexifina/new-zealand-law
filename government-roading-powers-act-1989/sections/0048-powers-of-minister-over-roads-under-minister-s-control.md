@@ -78,7 +78,7 @@
 
 - **(7C)** Any appeal from an order or a direction made under subsection (7) must be made to the High Court (even for an order or a direction of the Maori Land Court).
 
-- **(8)** Nothing in this section (other than any provision of this section that is relied on in an emergency) shall derogate from the provisions of the Natural and Built Environment Act 2023.
+- **(8)** Nothing in this section (other than any provision of this section that is relied on in an emergency) shall derogate from the provisions of the Resource Management Act 1991.
 
 ## History
 
@@ -92,4 +92,4 @@
 - Section 48(7A): inserted, on 6 February 2021, by section 88(3) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 48(7B): inserted, on 6 February 2021, by section 88(3) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 48(7C): inserted, on 6 February 2021, by section 88(3) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
-- Section 48(8): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 48(8): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
