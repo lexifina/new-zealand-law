@@ -12,7 +12,7 @@ The functions of the EPA are—
 
   - **(ii)** to provide administrative assistance (including secretarial services) to a person or group of people appointed by the Minister to provide advice or report on any matter related to its functions under an environmental Act:
 
-  - **(iia)** to provide secretarial and support services to a person appointed under an Act to make a decision requiring the application of provisions of the Natural and Built Environment Act 2023 as applied or modified by the Act under which the person is appointed:
+  - **(iia)** to provide secretarial and support services to a person appointed under an Act to make a decision requiring the application of provisions of the Resource Management Act 1991 or the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 as applied or modified by the Act under which the person is appointed:
 
   - **(iib)** to provide support services to an IHP established under Schedule 3 of the Urban Development Act 2020:
 
@@ -21,5 +21,5 @@ The functions of the EPA are—
 ## History
 
 - Section 13(c)﻿(iia): inserted, on 19 April 2017, by section 123 of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 13(c)﻿(iia): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 13(c)﻿(iia): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 13(c)﻿(iib): inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).

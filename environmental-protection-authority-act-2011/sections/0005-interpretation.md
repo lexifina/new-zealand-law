@@ -10,7 +10,7 @@ In this Act, unless the context otherwise requires,—
 
 **employment agreement** has the meaning given to it by section 22
 
-**environment** has the same meaning as in section 11 of the Natural and Built Environment Act 2023
+**environment** has the same meaning as in section 2(1) of the Resource Management Act 1991
 
 **environmental Act** means—
 
@@ -22,13 +22,13 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** the Imports and Exports (Restrictions) Act 1988:
 
-- **(ca)** the Natural and Built Environment Act 2023:
+- **(ca)** the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023:
 
 - **(d)** the Ozone Layer Protection Act 1996:
 
 - **(e)** the Resource Management Act 1991:
 
-- **(f)** the Spatial Planning Act 2023
+- **(f)**
 
 **Environmental Protection Authority**, **Authority**, or **EPA** means the Environmental Protection Authority established by section 7
 
@@ -50,7 +50,7 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
-- Section 5 *environment*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 5 *environment*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 5 *environmental Act* paragraph (ab): inserted, on 28 June 2013, by section 174 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
-- Section 5 *environmental Act* paragraph (ca): inserted, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 5 *environmental Act* paragraph (f): inserted, on 24 August 2023, by section 75 of the Spatial Planning Act 2023 (2023 No 47).
+- Section 5 *environmental Act* paragraph (ca): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 5 *environmental Act* paragraph (f): repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
