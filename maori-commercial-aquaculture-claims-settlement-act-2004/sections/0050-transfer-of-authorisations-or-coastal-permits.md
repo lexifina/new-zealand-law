@@ -36,11 +36,7 @@
 
   - **(b)** expires 12 months after that date.
 
-- **(6)** This section applies in a region—
-
-  - **(a)** subject to sections 135 and 165S of the Resource Management Act 1991; or
-
-  - **(b)** subject to sections 345 and 459 of the Natural and Built Environment Act 2023, if the region’s NBEA date (within the meaning of clause 1 of Schedule 1 of that Act) has occurred.
+- **(6)** This section applies subject to sections 135 and 165S of the Resource Management Act 1991.
 
 - **(7)** In this section,—
 
@@ -57,4 +53,4 @@
 ## History
 
 - Section 50(2): substituted, on 1 October 2011, by section 17 of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
-- Section 50(6): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 50(6): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

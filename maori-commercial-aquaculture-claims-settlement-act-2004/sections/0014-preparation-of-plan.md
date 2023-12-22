@@ -38,11 +38,11 @@
 
     - **(iv)** the difference in value between—
 
-      - **(A)** the costs of obtaining, pursuant to an authorisation granted under this Act, a resource consent under the Natural and Built Environment Act 2023 that could commence under section 324 of that Act; and
+      - **(A)** the costs of obtaining, pursuant to an authorisation granted under this Act, a resource consent under the Resource Management Act 1991 that could commence under section 116A of that Act; and
 
       - **(B)** the costs of obtaining the resource consent pursuant to an authorisation had the authorisation been granted in relation to an aquaculture management area as at 1 January 2005.
 
 ## History
 
 - Section 14: substituted, on 1 October 2011, by section 7(1) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
-- Section 14(4)﻿(d)﻿(iv)﻿(A): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 14(4)﻿(d)﻿(iv)﻿(A): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
