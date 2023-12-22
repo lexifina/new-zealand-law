@@ -188,7 +188,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** the Māori Trustee
 
-**subdivision consent** has the same meaning as in section 11 of the Natural and Built Environment Act 2023 and includes a certificate of compliance as defined in that Act
+**subdivision consent** has the same meaning as in section 2(1) of the Resource Management Act 1991 and includes a certificate of compliance as defined in that Act
 
 **Surveyor-General** has the meaning given by section 4 of the Cadastral Survey Act 2002
 
@@ -246,7 +246,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *State Loan Department* paragraph (a): substituted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 4 *State Loan Department* paragraph (b): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 4 *State Loan Department* paragraph (c): amended, on 1 July 2009, pursuant to section 30(2)﻿(b) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 4 *subdivision consent*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4 *subdivision consent*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 4 *Surveyor-General*: replaced, on 6 February 2021, by section 4(3) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 4 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 4 *tikanga Maori*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).

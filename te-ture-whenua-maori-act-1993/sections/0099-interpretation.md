@@ -12,7 +12,7 @@
 
 - **(2)** For the purposes of this Part, a beneficial interest in Maori freehold land shall be deemed to include the interest of the freehold owner in all buildings and other fixtures attached to the land, and all things growing on the land.
 
-- **(3)** For the purposes of this Part, a beneficial interest in Maori freehold land shall be deemed to include a leasehold interest in Maori freehold land arising from the registration of a cross lease as defined in section 11 of the Natural and Built Environment Act 2023.
+- **(3)** For the purposes of this Part, a beneficial interest in Maori freehold land shall be deemed to include a leasehold interest in Maori freehold land arising from the registration of a cross lease as defined in section 2(1) of the Resource Management Act 1991.
 
 ## History
 
@@ -22,4 +22,4 @@
 - Section 99(1) *administrator*: amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 99(1) *Maori freehold land*: amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 99(3): added, on 1 July 1994, by section 2 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
-- Section 99(3): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 99(3): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
