@@ -8,7 +8,7 @@
 
 - **(2)** The Minister may, in the same way, declare any land or building or any part of any land or building to be added to, or excluded from, any prison.
 
-- **(2A)** Nothing in section 21 of the Natural and Built Environment Act 2023 applies to the detention of prisoners in a court cell block that is declared by notice in the *Gazette* to be a part of a corrections prison.
+- **(2A)** Nothing in section 9 of the Resource Management Act 1991 applies to the detention of prisoners in a court cell block that is declared by notice in the *Gazette* to be a part of a corrections prison.
 
 - **(3)** Every notice under this section takes effect from the date specified in the notice.
 
@@ -29,4 +29,4 @@
 ## History
 
 - Section 32(2A): inserted, on 8 December 2009, by section 4 of the Corrections (Use of Court Cells) Amendment Act 2009 (2009 No 60).
-- Section 32(2A): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 32(2A): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

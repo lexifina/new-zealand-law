@@ -383,7 +383,7 @@
 - [Section 175: Application of Ombudsmen Act 1975 and Official Information Act 1982 to contract prisons, security contractors, and security officers](sections/0175-application-of-ombudsmen-act-1975-and-official-information-act-1982-to.md)
 - [Section 176: Application of New Zealand Bill of Rights Act 1990 to contract prisons, security contractors, and security officers](sections/0176-application-of-new-zealand-bill-of-rights-act-1990-to-contract-prisons.md)
 - [Section 177: Application of Public Works Act 1981](sections/0177-application-of-public-works-act-1981.md)
-- [Section 178: Application of Natural and Built Environment Act 2023](sections/0178-application-of-natural-and-built-environment-act-2023.md)
+- [Section 178: Application of Resource Management Act 1991](sections/0178-application-of-resource-management-act-1991.md)
 - [Section 179: Application of certain Acts to various office holders](sections/0179-application-of-certain-acts-to-various-office-holders.md)
 
 *Status of certain rules and regulations relating to smoking in prisons*
