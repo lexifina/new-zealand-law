@@ -7,7 +7,7 @@
 - **(2)** No such resolution shall be passed before the expiration of 1 month after notice of intention to pass the resolution and calling for objections thereto in writing has been published in 1 or more newspapers circulating in the district of the administering body or, as the case may be, in the district or locality the inhabitants of which benefit from or enjoy the reserve, and until the administering body has considered all such objections received within that period.
   A copy of the resolution shall be forwarded to the Commissioner for transmission to the Minister, and shall be accompanied by all objections received as aforesaid and the comments of the local authority thereon:
 
-  provided that such a notice of intention shall not be necessary where, in order to enable the exchange to be made, a change has been made in an operative plan under the Natural and Built Environment Act 2023.
+  provided that such a notice of intention shall not be necessary where, in order to enable the exchange to be made, a change has been made in an operative district plan under the Resource Management Act 1991.
 
 - **(3)** The Minister in the name and on behalf of the Sovereign or the administering body, as the case may require, may do all things necessary to effect any exchange authorised as aforesaid, including the payment of or receipt of any money by way of equality of exchange.
 
@@ -24,6 +24,6 @@
 ## History
 
 - Section 15 heading: amended, on 19 April 2017, by section 186(1) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 15(2): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 15(2) proviso: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 15(7): repealed, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 15(8): inserted, on 25 November 1994, by section 2 of the Reserves Amendment Act 1994 (1994 No 110).

@@ -16,7 +16,7 @@
 
 - **(3)** Nothing in subsection (2) shall apply in any case where the reason for the proposed change of purpose is to bring the specific purpose for which the reserve is classified into conformity with—
 
-  - **(a)** the operative plan in force under the Natural and Built Environment Act 2023 for the region in which the reserve is situated:
+  - **(a)** the operative district plan in force under the Resource Management Act 1991 for the district in which the reserve is situated:
 
   - **(b)** any resource consent applying to the reserve granted by the territorial authority or regional council in accordance with Part 6 of that Act.
 
@@ -28,7 +28,6 @@
 - Section 24A(2)﻿(a): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 24A(2)﻿(b): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 24A(2)﻿(c): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 24A(3)﻿(a): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 24A(3)﻿(a): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 24A(3)﻿(b): replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 24A(3)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 24A(3)﻿(b): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

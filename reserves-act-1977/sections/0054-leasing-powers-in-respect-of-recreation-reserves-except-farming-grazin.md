@@ -40,7 +40,7 @@
 
   - **(a)** is in conformity with and contemplated by the approved management plan for the reserve; or
 
-  - **(b)** is made following the granting of a resource consent under the Natural and Built Environment Act 2023 where the application for the resource consent was notified in accordance with sections 266 and 205(2) of that Act.
+  - **(b)** is made following the granting of a resource consent under the Resource Management Act 1991 where the application for the resource consent was notified in accordance with section 93(2) of that Act.
 
 - **(3)**
 
@@ -56,5 +56,5 @@
 - Section 54(2A): inserted, on 1 January 1980, by section 18(1) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 54(2A)﻿(a): amended, on 1 July 1996, by section 8(1)﻿(d) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 54(2A)﻿(b): replaced, on 23 July 1993, by section 2 of the Reserves Amendment Act (No 3) 1993 (1993 No 75).
-- Section 54(2A)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 54(2A)﻿(b): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 54(3): repealed, on 1 January 1980, by section 20(2) of the Reserves Amendment Act 1979 (1979 No 63).

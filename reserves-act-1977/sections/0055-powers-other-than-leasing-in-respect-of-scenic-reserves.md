@@ -12,7 +12,7 @@
 
   - **(d)** make, stop, divert, widen, or alter any bridges, ways, or watercourses in, upon, through, across, or over any part of the reserve, subject to the payment of compensation for damage thereby to adjacent lands:
 
-    provided that any such power in relation to watercourses shall be exercised subject to the Natural and Built Environment Act 2023:
+    provided that any such power in relation to watercourses shall be exercised subject to the Resource Management Act 1991:
 
     provided also that the exercise of any such power shall not alter or impair the natural water table or any stands of indigenous swamp vegetation or other indigenous vegetation:
 
@@ -32,7 +32,7 @@
 
   - **(e)** with the prior consent of the Minister, erect buildings and other structures on such terms as to plans, size, structure, situation, and otherwise in all respects as the administering body determines:
 
-  - **(f)** with the prior consent of the Minister, and subject to the Natural and Built Environment Act 2023, and having regard to the need to conserve the natural beauty of any sea, lake, river, or stream bounding the reserve, or of any lake, river, or stream within the reserve, do all such things as it considers necessary, including the erection of buildings and structures for public use, to enable the public to obtain the benefit and enjoyment of that sea, lake, river, or stream:
+  - **(f)** with the prior consent of the Minister, and subject to the Resource Management Act 1991, and having regard to the need to conserve the natural beauty of any sea, lake, river, or stream bounding the reserve, or of any lake, river, or stream within the reserve, do all such things as it considers necessary, including the erection of buildings and structures for public use, to enable the public to obtain the benefit and enjoyment of that sea, lake, river, or stream:
 
   - **(g)** with the prior consent of the Minister, set apart and use any part of the reserve as sites for residences for officers or servants of the administering body or for rangers, and for other buildings and structures necessary for the proper and beneficial management, administration, and control of the reserve, and for the protection, maintenance, and well-being of the reserve.
 
@@ -41,6 +41,6 @@
 ## History
 
 - Section 55(1)﻿(d) first proviso: replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 55(1)﻿(d): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 55(2)﻿(f): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 55(1)﻿(d) first proviso: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 55(2)﻿(f): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 55(2)﻿(f): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

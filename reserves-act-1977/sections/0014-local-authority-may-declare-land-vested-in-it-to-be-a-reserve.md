@@ -4,7 +4,7 @@
 
 - **(2)** No such resolution shall be passed before the expiration of 1 month after notice of intention to pass the same and calling for objections thereto in writing has been published in 1 or more newspapers circulating in its district, and until it has considered all such objections received within that period:
 
-  provided that such a notice of intention shall not be necessary where a plan under the Natural and Built Environment Act 2023 provides for the use of the land as a reserve or the land is designated as a proposed reserve under an operative plan under that Act.
+  provided that such a notice of intention shall not be necessary where a district plan makes provision for the use of the land as a reserve or the land is designated as a proposed reserve under an operative district plan under the Resource Management Act 1991.
 
 - **(3)** A copy of the resolution shall be forwarded to the Commissioner for transmission to the Minister, together with all objections (if any) received as aforesaid and the comments of the local authority thereon.
 
@@ -15,4 +15,4 @@
 ## History
 
 - Section 14(2) proviso: replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 14(2): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 14(2) proviso: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
