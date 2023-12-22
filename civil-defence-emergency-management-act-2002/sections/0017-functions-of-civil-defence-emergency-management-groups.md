@@ -54,7 +54,7 @@
 
   - **(i)** Maritime Transport Act 1994:
 
-  - **(j)** Natural and Built Environment Act 2023:
+  - **(j)** Resource Management Act 1991:
 
   - **(k)** any enactment passed in substitution for any of the Acts in paragraphs (a) to (j).
 
@@ -66,4 +66,4 @@
 - Section 17(3)﻿(d): repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 17(3)﻿(g): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 17(3)﻿(ha): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 17(3)﻿(j): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 17(3)﻿(j): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

@@ -240,7 +240,7 @@
 - [Section 108: Compensation for loss or damage to personal property](sections/0108-compensation-for-loss-or-damage-to-personal-property.md)
 - [Section 109: Compensation for other matters](sections/0109-compensation-for-other-matters.md)
 - [Section 110: Protection from liability](sections/0110-protection-from-liability.md)
-- [Section 111: Restricted application of Natural and Built Environment Act 2023](sections/0111-restricted-application-of-natural-and-built-environment-act-2023.md)
+- [Section 111: Restricted application of Resource Management Act 1991](sections/0111-restricted-application-of-resource-management-act-1991.md)
 - [Section 112: Absence on duty not to affect employment rights](sections/0112-absence-on-duty-not-to-affect-employment-rights.md)
 - [Section 113: Recovery of costs by Civil Defence Emergency Management Groups](sections/0113-recovery-of-costs-by-civil-defence-emergency-management-groups.md)
 - [Section 114: Service of documents](sections/0114-service-of-documents.md)
