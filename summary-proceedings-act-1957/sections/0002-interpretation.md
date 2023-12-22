@@ -144,7 +144,7 @@
 
   - **(jj)** section 27 of the Freedom Camping Act 2011; or
 
-  - **(jk)** section 711 of the Natural and Built Environment Act 2023; or
+  - **(jk)**
 
   - **(k)** any provision of any other Act providing for the use of the infringement notice procedure under section 21
 
@@ -213,7 +213,7 @@
 - Section 2(1) *infringement notice* paragraph (jh): inserted, on 20 November 2021, by section 30 of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 2(1) *infringement notice* paragraph (ji): inserted, on 1 September 2022, by section 106 of the Data and Statistics Act 2022 (2022 No 39).
 - Section 2(1) *infringement notice* paragraph (jj): inserted, on 7 June 2023, by section 58 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
-- Section 2(1) *infringement notice* paragraph (jk): inserted, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 2(1) *infringement notice* paragraph (jk): repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2(1) *infringement notice* paragraph (k): inserted, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) *infringement offence*: inserted, on 1 November 1987, by section 2(3) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 2(1) *medical practitioner*: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
