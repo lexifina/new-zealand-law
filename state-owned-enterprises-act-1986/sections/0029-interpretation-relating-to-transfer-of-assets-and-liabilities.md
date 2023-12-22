@@ -14,7 +14,7 @@
 
   - **(d)** all financial products within the meaning of the Financial Markets Conduct Act 2013:
 
-  - **(e)** all rights of any kind, including rights under Acts, deeds, agreements, or licences, and any kind of consent granted under the Natural and Built Environment Act 2023, and all applications for and objections against applications for such rights:
+  - **(e)** all rights of any kind, including rights under Acts, deeds, agreements, or licences, and any kind of consent granted under the Resource Management Act 1991, and all applications for and objections against applications for such rights:
 
   - **(f)** all patents, trade marks, designs, copyright, and other intellectual property rights whether enforceable by Act or rule of law:
 
@@ -56,7 +56,7 @@
 
 - Section 29(1): amended, on 10 April 1992, by section 10(1) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
 - Section 29(1) *assets* paragraph (d): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 29(1) *assets* paragraph (e): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 29(1) *assets* paragraph (e): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 29(1) *assets* paragraph (e): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 29(1) *liabilities* paragraph (b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 29(1) *transfer* paragraph (b): amended, on 10 April 1992, by section 10(2) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).

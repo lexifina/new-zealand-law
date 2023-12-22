@@ -10,7 +10,7 @@ In this Act, unless the context otherwise requires,—
 
 **company** has the same meaning as in section 2(1) of the Companies Act 1993
 
-**Crown** means Her Majesty the Queen in right of New Zealand
+**Crown** means the Sovereign in right of New Zealand
 
 **equity bond** means a State enterprise equity bond issued pursuant to section 12
 
@@ -59,6 +59,7 @@ and **shareholder** has a corresponding meaning
 ## History
 
 - Section 2 *company*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2 *crown*: editorial change made by the PCO, on 7 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 2 *equity bond*: inserted (with effect on 1 April 1987), on 1 July 1987, by section 2(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
 - Section 2 ***financial statements***: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 ***generally accepted accounting practice***: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
