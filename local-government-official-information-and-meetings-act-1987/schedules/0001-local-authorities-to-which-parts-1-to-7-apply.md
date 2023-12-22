@@ -10,7 +10,7 @@ Airport authorities (other than airport companies (as defined in section 2 of th
 
 Community boards
 
-Community boards, boards of inquiry, freshwater hearings panels, public bodies, special tribunals, or any person given authority to conduct hearings under section 367, 650, 653, or 655 or clause 75 of Schedule 10 of the Natural and Built Environment Act 2023
+Community boards, boards of inquiry, freshwater hearings panels, public bodies, special tribunals, or any person given authority to conduct hearings under section 33, 34, 34A, 117, 149J, or 202 or clause 58 of Schedule 1 of the Resource Management Act 1991
 
 Irrigation boards
 
@@ -22,11 +22,9 @@ Public reserves special boards, trusts, or trust boards
 
 Regional councils
 
-Regional planning committees established under the Natural and Built Environment Act 2023 with functions set out in section 48 of that Act
-
 Territorial authorities within the meaning of the Local Government Act 2002
 
-> Schedule 1 Part 1: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+> Schedule 1 Part 1: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 > Schedule 1 Part 1: amended, on 1 July 2020, by section 109 of the Resource Management Amendment Act 2020 (2020 No 30).
 

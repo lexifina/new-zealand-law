@@ -20,7 +20,11 @@
 
   **minutes**, in relation to any meeting of any local authority, means any minutes or other record of the proceedings of any such meeting.
 
-- **(1A)** Despite subsection (1), *meeting*, in relation to a local authority that is a board of inquiry or special tribunal given authority to conduct hearings under section 367 and clause 75 of Schedule 10 of the Natural and Built Environment Act 2023, is limited to any hearing that the board or tribunal holds under either of those provisions of that Act.
+- **(1A)** Despite subsection (1), **meeting**, in relation to a local authority that is a board of inquiry, special tribunal, or freshwater hearings panel given authority to conduct hearings under section 149J or 202 or clause 58 of Schedule 1 of the Resource Management Act 1991, is limited to any hearing that—
+
+  - **(a)** the board or tribunal holds under section 149L or 206 of the Resource Management Act 1991; and
+
+  - **(b)** the freshwater hearings panel holds under clause 39 of Schedule 1 of that Act.
 
 - **(2)** For the avoidance of doubt, it is hereby declared that any meeting of a local authority or of any committee or subcommittee of a local authority, at which no resolutions or decisions are made is not a meeting for the purposes of this Part.
 
@@ -28,5 +32,5 @@
 
 - Section 45(1) *meeting*: amended, on 1 October 1991, by section 3(1) of the Local Government Official Information and Meetings Amendment Act 1991 (1991 No 54).
 - Section 45(1) *meeting* paragraph (a): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 45(1A): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 45(1A): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 45(2): added, on 1 October 1991, by section 3(2) of the Local Government Official Information and Meetings Amendment Act 1991 (1991 No 54).
