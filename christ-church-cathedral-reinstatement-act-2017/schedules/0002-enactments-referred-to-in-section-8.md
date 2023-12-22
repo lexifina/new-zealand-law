@@ -18,7 +18,7 @@ The enactments referred to in section 8 are—
 
 - **(g)** the Reserves Act 1977:
 
-- **(h)** the Natural and Built Environment Act 2023:
+- **(h)** the Resource Management Act 1991:
 
 - **(i)** an Act that replaces (in whole or in part) an Act referred to in any of paragraphs (a) to (h):
 
@@ -28,4 +28,4 @@ The enactments referred to in section 8 are—
 
 - **(l)** any plan, programme, bylaw, or rule made under an enactment referred to in any of paragraphs (a) to (k).
 
-> Schedule 2 paragraph (h): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+> Schedule 2 paragraph (h): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
