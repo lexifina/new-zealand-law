@@ -12,7 +12,7 @@ In this schedule,—
 
 - **(b)** for a distance of 20 metres perpendicular to that road frontage
 
-**grantee** means Her Majesty the Queen and includes, where the context permits, the grantee's officers, employees, contractors, licensees, agents, invitees, and the general public
+**grantee** means the Sovereign and includes, where the context permits, the grantee's officers, employees, contractors, licensees, agents, invitees, and the general public
 
 **grantor** means the registered proprietor of the land for the time being and includes, where the context permits, the grantor's officers, employees, contractors, lessees, licensees, agents, and invitees
 
@@ -47,6 +47,8 @@ In this schedule,—
 - **(c)** 55-65 Martin Square and 175 Taranaki Street, Wellington, being Lot 32 DP 69, Part Section 227 Town of Wellington and Part Lot 33 DP 69 *Gazette* 1971, page 1971, Part Lot 33 DP 69 and Lot 16 DP 69 *Gazette* 1971, page 2062, Parts Lot 15 DP 69, Lot 8 DP 69, Part Lot 6 DP 69 and Lot 7 DP 69, *Gazette* 1967, page 85
 
 **project** means the construction, operation, and maintenance of the Park.
+
+> Schedule 8 *grantee*: editorial change made by the PCO, on 16 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 
 ### Part 1: Power of entry
 

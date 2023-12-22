@@ -19,6 +19,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Natural and Built Environment Act 2023 (2023 No 46): section 805(1)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 National War Memorial Park (Pukeahu) Empowering Act 2012 (2012 No 76): sections 26, 37(5)
