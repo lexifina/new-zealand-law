@@ -2,7 +2,7 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **allotment** has the meaning given by section 575 of the Natural and Built Environment Act 2023
+  **allotment** has the meaning given by section 218(2) of the Resource Management Act 1991
 
   **assessment date** means a date after the last periodic census on which the Government Statistician assessed the number of persons
 
@@ -201,7 +201,7 @@
 ## History
 
 - Section 5(1) *allotment*: inserted, on 29 June 2013, by section 4(2) of the Local Electoral Amendment Act 2013 (2013 No 40).
-- Section 5(1) *allotment*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 5(1) *allotment*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 5(1) *anonymous*: repealed, on 29 June 2013, by section 4(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 5(1) *assessment date*: inserted, on 31 August 2023, by section 4(1) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Section 5(1) *candidate*: inserted, on 29 June 2013, by section 4(2) of the Local Electoral Amendment Act 2013 (2013 No 40).
