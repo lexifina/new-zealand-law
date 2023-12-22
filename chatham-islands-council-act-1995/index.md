@@ -59,7 +59,8 @@
 
 *Resource management*
 
-- [Section 26: Resource management planning](sections/0026-resource-management-planning.md) *(repealed)*
+- [Section 26: Resource management planning](sections/0026-resource-management-planning.md)
+- [Section 26: Resource management planning](sections/0026-resource-management-planning-repealed.md) *(repealed)*
 - [Section 27: Time periods for consent hearings](sections/0027-time-periods-for-consent-hearings.md)
 - [Section 28: Enforcement officers](sections/0028-enforcement-officers.md)
 
