@@ -2,7 +2,7 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **Crown** means Her Majesty the Queen in right of New Zealand
+  **Crown** means the Sovereign in right of New Zealand
 
   **Crown forest land** means all land that immediately before the commencement of section 32(1) of the State-Owned Enterprises Act 1986, was State forest land under the Forests Act 1949, Crown land, and other lands of the Crown, being land or lands shown as being allocated to New Zealand Forestry Corporation Limited on record plans—
 
@@ -66,5 +66,6 @@
 
 ## History
 
+- Section 2(1) *Crown*: editorial change made by the PCO, on 15 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) *drainage works*: inserted (with effect on 25 October 1989), on 19 December 1995, by section 2 of the Crown Forest Assets Amendment Act 1995 (1995 No 94).
 - Section 2(1) *erosion works*: inserted (with effect on 25 October 1989), on 19 December 1995, by section 2 of the Crown Forest Assets Amendment Act 1995 (1995 No 94).
