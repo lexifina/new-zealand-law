@@ -34,11 +34,11 @@ If objections are received as aforesaid, the council shall, after the expiration
 
 ## 6
 
-The Environment Court shall consider the NBEA plan, the plan of the road proposed to be stopped, the council's explanation under clause 1, and any objection made thereto by any person, and confirm, modify, or reverse the decision of the council which shall be final and conclusive on all questions.
+The Environment Court shall consider the district plan, the plan of the road proposed to be stopped, the council's explanation under clause 1, and any objection made thereto by any person, and confirm, modify, or reverse the decision of the council which shall be final and conclusive on all questions.
 
 > Schedule 10 clause 6: replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 
-> Schedule 10 clause 6: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+> Schedule 10 clause 6: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 > Schedule 10 clause 6: amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 

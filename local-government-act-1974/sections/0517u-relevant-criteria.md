@@ -10,9 +10,9 @@ Where the Commission considers any transfer proposal under section 517T, the rel
 
 - **(d)** the extent to which the transfer of the scheme would be oppressive, unfairly discriminatory, or unfairly prejudicial to any scheme user or particular scheme users; and
 
-- **(e)** the extent to which the transfer of the scheme would impact upon the functions, powers, and duties of any local authority under the Local Government Act 1974, the Natural and Built Environment Act 2023, the Soil Conservation and Rivers Control Act 1941, or any other Act.
+- **(e)** the extent to which the transfer of the scheme would impact upon the functions, powers, and duties of any local authority under the Local Government Act 1974, the Resource Management Act 1991, the Soil Conservation and Rivers Control Act 1941, or any other Act.
 
 ## History
 
 - Section 517U: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
-- Section 517U(e): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 517U(e): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

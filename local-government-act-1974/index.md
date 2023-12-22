@@ -1702,7 +1702,7 @@
 > Heading: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).
 
 - [Section 501F: Application of Part 29](sections/0501f-application-of-part-29.md)
-- [Section 502: This Part to be subject to Natural and Built Environment Act 2023](sections/0502-this-part-to-be-subject-to-natural-and-built-environment-act-2023.md)
+- [Section 502: This Part to be subject to Resource Management Act 1991](sections/0502-this-part-to-be-subject-to-resource-management-act-1991.md)
 - [Section 503: Interpretation](sections/0503-interpretation.md)
 
 *Land drainage areas*
@@ -1747,7 +1747,7 @@
 
 > Heading: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
 
-- [Section 517A: This Part subject to Natural and Built Environment Act 2023 and Soil Conservation and Rivers Control Act 1941](sections/0517a-this-part-subject-to-natural-and-built-environment-act-2023-and-soil-c.md)
+- [Section 517A: This Part subject to Resource Management Act 1991 and Soil Conservation and Rivers Control Act 1941](sections/0517a-this-part-subject-to-resource-management-act-1991-and-soil-conservatio.md)
 - [Section 517B: Interpretation](sections/0517b-interpretation.md)
 - [Section 517C: Purposes of this Part](sections/0517c-purposes-of-this-part.md)
 - [Section 517D: Obligation of local authority to facilitate purposes](sections/0517d-obligation-of-local-authority-to-facilitate-purposes.md)
@@ -1789,7 +1789,7 @@
 - [Section 517ZE: Transfer of existing easements, etc](sections/0517ze-transfer-of-existing-easements-etc.md)
 - [Section 517ZF: Transfer of water permits](sections/0517zf-transfer-of-water-permits.md)
 - [Section 517ZG: Transfer of land](sections/0517zg-transfer-of-land.md)
-- [Section 517ZH: Section 22 and Part 10 of Natural and Built Environment Act 2023 and Part 21 of this Act not to apply](sections/0517zh-section-22-and-part-10-of-natural-and-built-environment-act-2023-and-p.md)
+- [Section 517ZH: Section 11 and Part 10 of Resource Management Act 1991 and Part 21 of this Act not to apply](sections/0517zh-section-11-and-part-10-of-resource-management-act-1991-and-part-21-of.md)
 - [Section 517ZI: Activity permitted as of right](sections/0517zi-activity-permitted-as-of-right.md)
 - [Section 517ZJ: Revocation of resolutions constituting drainage areas and water race areas](sections/0517zj-revocation-of-resolutions-constituting-drainage-areas-and-water-race-a.md)
 - [Section 517ZK: Power of local authority to enter into contracts with scheme owners](sections/0517zk-power-of-local-authority-to-enter-into-contracts-with-scheme-owners.md)

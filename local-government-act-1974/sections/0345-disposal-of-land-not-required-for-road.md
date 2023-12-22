@@ -29,7 +29,7 @@
 
 - **(2B)** On the issue of a record of title to the land referred to in subsection (2A), the Registrar-General of Land shall enter on the record of title a memorandum that the land to which it relates is subject to paragraph (a) of that subsection, and, if the circumstances so require, that it is subject to paragraph (b) of that subsection.
 
-- **(3)** Where any road or any part of a road along the mark of mean high water springs of the sea, or along the bank of any river with an average width of 3 metres or more, or the margin of any lake with an area of 8 hectares or more is stopped, there shall become vested in the council as an esplanade reserve (as defined in section 11 of the Natural and Built Environment Act 2023) for the purposes specified in section 609 of that Act—
+- **(3)** Where any road or any part of a road along the mark of mean high water springs of the sea, or along the bank of any river with an average width of 3 metres or more, or the margin of any lake with an area of 8 hectares or more is stopped, there shall become vested in the council as an esplanade reserve (as defined in section 2(1) of the Resource Management Act 1991) for the purposes specified in section 229 of that Act—
 
   - **(a)** a strip of land forming part of the land that ceases to be road not less than 20 metres wide along the mark of mean high water springs of the sea, or along the bank of any river or the margin of any lake (as the case may be); or
 
@@ -37,7 +37,7 @@
 
   whichever is the lesser.
 
-- **(4)** The obligation under subsection (3) to set aside a strip of land not less than 20 metres in width as an esplanade reserve is subject to any rule included in an NBEA plan.
+- **(4)** The obligation under subsection (3) to set aside a strip of land not less than 20 metres in width as an esplanade reserve is subject to any rule included in a district plan under section 77 of the Resource Management Act 1991.
 
 - **(5)** On the issue of any record of title for land which has become vested in the council as an esplanade reserve under subsection (3), the Registrar-General of Land shall enter thereon a memorandum that the land is subject to that subsection.
 
@@ -55,9 +55,9 @@
 - Section 345(2B): inserted, on 14 January 1983, by section 22 of the Local Government Amendment Act (No 2) 1982 (1982 No 166).
 - Section 345(2B): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 345(3): replaced, on 7 July 1993, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 345(3): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 345(3): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 345(4): replaced, on 7 July 1993, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 345(4): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 345(4): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 345(5): replaced, on 7 July 1993, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 345(5): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 345(6): repealed, on 7 July 1993, by section 362 of the Resource Management Act 1991 (1991 No 69).

@@ -10,7 +10,7 @@
 
   - **(d)** to divert or alter the course of any road:
 
-  - **(e)** to increase or diminish the width of any road subject to and in accordance with the provisions of the NBEA plan, if any, and to this Act and any other Act:
+  - **(e)** to increase or diminish the width of any road subject to and in accordance with the provisions of the district plan, if any, and to this Act and any other Act:
 
   - **(f)** to determine what part of a road shall be a carriageway, and what part a footpath or cycle track only:
 
@@ -33,6 +33,6 @@
 - Section 319: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
 - Section 319(1)﻿(a): amended, on 30 March 1985, by section 39(1) of the Local Government Amendment Act 1985 (1985 No 60).
 - Section 319(1)﻿(b): repealed, on 30 March 1985, by section 39(1) of the Local Government Amendment Act 1985 (1985 No 60).
-- Section 319(1)﻿(e): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 319(1)﻿(e): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 319(1)﻿(e): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 319(2): inserted, on 6 August 2010, by section 27 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).

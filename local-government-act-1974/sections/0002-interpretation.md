@@ -46,11 +46,13 @@
 
   **district council** means a district council constituted under Part 1A
 
+  **district plan**, **operative** (in relation to a district plan), and **proposed plan** have the same meanings as in section 2(1) of the Resource Management Act 1991
+
   **elector** means a person qualified to be an elector by virtue of section 23 or section 24 of the Local Electoral Act 2001
 
   **engineer**, in relation to any council, means the engineer appointed by the council; and includes any person for the time being appointed by the council to perform the duties of engineer thereto
 
-  **Environment Court** means the Environment Court continued by clause 3 of Schedule 13 of the Natural and Built Environment Act 2023
+  **Environment Court** means the Environment Court as defined in section 2(1) of the Resource Management Act 1991
 
   **equity security** has the same meaning as in the Securities Act 1978
 
@@ -104,13 +106,9 @@
 
   **navigational aid** has the same meaning as it has in section 2(1) of the Maritime Transport Act 1994
 
-  **NBEA plan** means a plan under the Natural and Built Environment Act 2023
-
   **net capital value**, in relation to any district, means the total of the capital value of all the rateable property in the district and the value of all property in the district in respect of which the local authority receives grants in lieu of rates
 
   **occupier**, in relation to any property, means the inhabitant occupier of that property
-
-  **operative**, in relation to an NBEA plan, has the meaning given in section 11 of the Natural and Built Environment Act 2023
 
   **owner**, in relation to any property, means the person entitled to receive the rack rent thereof, or who would be so entitled if the property were let to a tenant at a rack rent
 
@@ -165,7 +163,7 @@
 
   **road** has the meaning defined in section 315
 
-  **rural area** means an area zoned rural in a proposed or an operative NBEA plan
+  **rural area** means an area zoned rural in a proposed or an operative district plan
 
   **Secretary** means the Secretary for Local Government
 
@@ -242,13 +240,14 @@
 - Section 2(1) *district community council*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) *district council*: amended, on 1 November 1989, by section 2(15)﻿(a) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) *district health board*: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2(1) *district plan, operative* (in relation to a district plan), and *proposed plan*: inserted, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2(1) *district plan, operative* and *proposed plan*: repealed, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 2(1) *district scheme, operative*: repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 2(1) *divided district*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) *elector*: replaced, on 17 June 1986, by section 2(1) of the Local Government Amendment Act 1986 (1986 No 21).
 - Section 2(1) *elector*: amended, on 1 July 2001, by section 151 of the Local Electoral Act 2001 (2001 No 35).
 - Section 2(1) *engineer*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 2(1) *Environment Court*: replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 2(1) *Environment Court*: replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2(1) *equity security*: inserted, on 1 November 1989, by section 2(5) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) *farm land*: inserted, on 1 April 1979, by section 3(2) of the Local Government Amendment Act 1978 (1978 No 43).
 - Section 2(1) *final scheme*: replaced, on 6 June 1989, by section 2(6) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
@@ -270,10 +269,10 @@
 - Section 2(1) *member*: replaced, on 1 November 1989, by section 2(9) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) *navigation bylaws*: inserted, on 29 April 1999, by section 2(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
 - Section 2(1) *navigational aid*: inserted, on 29 April 1999, by section 2(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
-- Section 2(1) *NBEA plan*: inserted, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 2(1) *NBEA plan*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2(1) *net capital value*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
 - Section 2(1) *occupier*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 2(1) *operative*: inserted, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 2(1) *operative*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2(1) *out-district*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) *owner*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
 - Section 2(1) *parliamentary elector*: inserted, on 17 June 1986, by section 2(2) of the Local Government Amendment Act 1986 (1986 No 21).
@@ -308,7 +307,7 @@
 - Section 2(1) *road* first definition: repealed, on 20 November 1981, by section 2 of the Local Government Amendment Act (No 2) 1981 (1981 No 111).
 - Section 2(1) *road*: inserted, on 1 April 1980, by section 8(1) of the Local Government Amendment Act 1979 (1979 No 59).
 - Section 2(1) *rural area*: inserted, on 1 April 1979, by section 3(2) of the Local Government Amendment Act 1978 (1978 No 43).
-- Section 2(1) *rural area*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 2(1) *rural area*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2(1) *scheme*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) *ship*: inserted, on 29 April 1999, by section 2(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
 - Section 2(1) *special consultative procedure*: replaced, on 7 July 2004, by section 3(3) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).

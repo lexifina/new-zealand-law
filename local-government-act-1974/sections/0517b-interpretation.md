@@ -22,7 +22,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(d)** all securities within the meaning of the Securities Act 1978:
 
-- **(e)** all rights of any kind, including rights under Acts, deeds, agreements, or licences, and any kind of consent granted under the Natural and Built Environment Act 2023, and all applications for and objections against applications for such rights:
+- **(e)** all rights of any kind, including rights under Acts, deeds, agreements, or licences, and any kind of consent granted under the Resource Management Act 1991, and all applications for and objections against applications for such rights:
 
 - **(f)** annual revenue (or any proportion thereof) received by a local authority from land vested in the local authority in trust or as an endowment for the purpose of or in relation to the land drainage scheme or water race scheme; but does not include any interest in any such land
 
@@ -47,4 +47,4 @@ In this Part, unless the context otherwise requires,—
 ## History
 
 - Section 517B: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
-- Section 517B *scheme asset* paragraph (e): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 517B *scheme asset* paragraph (e): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
