@@ -8,10 +8,10 @@
 
 - **(4)** Despite subsection (3), a court may not sentence a Crown organisation to pay a fine in respect of an offence referred to in section 6(1)﻿(a), (c), or (d).
 
-- **(5)** This section is subject to sections 176 and 246 of the Criminal Procedure Act 2011 and section 16(9) of the Natural and Built Environment Act 2023.
+- **(5)** This section is subject to sections 176 and 246 of the Criminal Procedure Act 2011 and section 4(9) of the Resource Management Act 1991.
 
 ## History
 
 - Section 8(4): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 8(5): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
-- Section 8(5): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 8(5): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

@@ -18,7 +18,7 @@
 
     - **(vi)** clauses 3 and 4 of Schedule 3 of the Public Service Act 2020; or
 
-    - **(vii)** section 726 of the Natural and Built Environment Act 2023; or
+    - **(vii)** section 22 of the Resource Management Act 1991; or
 
   - **(c)** a request for official information made in accordance with section 12 of the Official Information Act 1982; or
 
@@ -36,4 +36,4 @@
 - Section 10(1)﻿(b)﻿(iii): replaced, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 10(1)﻿(b)﻿(v): substituted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 10(1)﻿(b)﻿(vi): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
-- Section 10(1)﻿(b)﻿(vii): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 10(1)﻿(b)﻿(vii): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
