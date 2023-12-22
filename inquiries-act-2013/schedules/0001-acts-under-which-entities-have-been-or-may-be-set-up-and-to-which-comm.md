@@ -25,7 +25,6 @@
 | Land Valuation Proceedings Act 1948 |  | s 19 |
 | Lawyers and Conveyancers Act 2006 |  | s 47(d) |
 | Legal Services Act 2011 |  | s 7 |
-| Local Government Act 2002 |  | s 34, and cl 1 of Schedule 5 |
 | Maori Reserved Land Act 1955 |  | s 74 |
 | Maritime Transport Act 1994 |  | ss 58, 235, 246E, 246F, and cl 10 of Schedule 2 |
 | Mental Health (Compulsory Assessment and Treatment) Act 1992 |  | ss 95, 104 |
@@ -37,6 +36,7 @@
 | Reserves and Other Lands Disposal and Public Bodies Empowering Act 1915 |  | s 38 |
 | Reserves and Other Lands Disposal and Public Bodies Empowering Act 1917 |  | ss 110, 129 |
 | Reserves and Other Lands Disposal and Public Bodies Empowering Act 1920 |  | ss 91, 108 |
+| Resource Management Act 1991 |  | s 41 |
 | River Boards Amendment Act 1913 |  | s 4 |
 | Rotorua Borough Act 1922 |  | s 10 |
 | Sale and Supply of Alcohol Act 2012 |  | s 201 |
@@ -54,7 +54,9 @@
 | Veterinarians Act 2005 |  | s 48 |
 | War Pensions Act 1954 |  | s 13 |
 
-> Schedule 1: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+> Schedule 1: editorial change made by the PCO, on 30 July 2025, under sections 86(1) and 87(o) of the Legislation Act 2019 (2019 No 58).
+
+> Schedule 1: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 > Schedule 1: amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
