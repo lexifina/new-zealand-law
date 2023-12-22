@@ -18,9 +18,9 @@
 
   - **(b)** considers may assist—
 
-    - **(i)** the Environmental Protection Authority in the performance or exercise of its functions, duties, or powers under the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 or the Natural and Built Environment Act 2023; or
+    - **(i)** the Environmental Protection Authority in the performance or exercise of its functions, duties, or powers under the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 or the Resource Management Act 1991; or
 
-    - **(ii)** a consent authority in the performance or exercise of its functions, duties, or powers under the Natural and Built Environment Act 2023.
+    - **(ii)** a consent authority in the performance or exercise of its functions, duties, or powers under the Resource Management Act 1991.
 
 - **(4)** However, subsections (1) to (3) do not apply to any information obtained under section 90 relating to the calculation and payment of royalties by permit holders.
 
@@ -42,5 +42,5 @@
 
 - Section 90E: inserted, on 24 May 2013, by section 43 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 90E(1): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
-- Section 90E(3)﻿(b)﻿(i): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 90E(3)﻿(b)﻿(ii): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 90E(3)﻿(b)﻿(i): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 90E(3)﻿(b)﻿(ii): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

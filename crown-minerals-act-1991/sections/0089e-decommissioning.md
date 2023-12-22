@@ -2,7 +2,7 @@
 
 - **(1)** In this Act, unless the context otherwise requires, **decommissioning**, in relation to any petroleum infrastructure or a well,—
 
-  - **(a)** means an activity undertaken under any enactment (for example, the Natural and Built Environment Act 2023, the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012, or the Health and Safety at Work Act 2015), and in accordance with any requirements or standards set by or under that enactment or imposed by a regulatory agency, to take out of service permanently petroleum infrastructure or a well used for prospecting or exploring for, or mining of, petroleum; and
+  - **(a)** means an activity undertaken under any enactment (for example, the Resource Management Act 1991, the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012, or the Health and Safety at Work Act 2015), and in accordance with any requirements or standards set by or under that enactment or imposed by a regulatory agency, to take out of service permanently petroleum infrastructure or a well used for prospecting or exploring for, or mining of, petroleum; and
 
   - **(b)** includes (without limitation) and to the extent required by this Act or another enactment or by standards or by a regulatory agency,—
 
@@ -21,4 +21,4 @@
 ## History
 
 - Section 89E: inserted, on 2 December 2021, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
-- Section 89E(1)﻿(a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 89E(1)﻿(a): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

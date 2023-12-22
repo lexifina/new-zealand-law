@@ -4,7 +4,7 @@
 
   - **(a)** the Act that applied to the privilege before the commencement of the principal Act continues in force; and
 
-  - **(b)** the holder of the privilege continues to have the same statutory rights as the holder would have had if the principal Act and the Natural and Built Environment Act 2023 had not been enacted (except that if any consent in respect of the privilege would, but for this subclause, be required and need to be sought under the Natural and Built Environment Act 2023, then the Natural and Built Environment Act 2023 does apply); and
+  - **(b)** the holder of the privilege continues to have the same statutory rights as the holder would have had if the principal Act and the Resource Management Act 1991 had not been enacted (except that if any consent in respect of the privilege would, but for this subclause, be required and need to be sought under the Resource Management Act 1991, then the Resource Management Act 1991 does apply); and
 
   - **(c)** subject to clause 15, the holder of the privilege continues to have the same statutory obligations as the holder would have had if the principal Act had not been enacted; and
 
@@ -30,5 +30,5 @@
 
 ## History
 
-- Schedule 1 clause 12(1)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 1 clause 12(1)﻿(b): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule 1 clause 12(2A): inserted, on 19 February 2019, by section 20(2) of the Crown Minerals Amendment Act 2019 (2019 No 2).

@@ -16,9 +16,9 @@
 
   - **(f)** such other matters as the appropriate Minister considers relevant.
 
-- **(3)** Where the owner of the mineral or any person to whom the owner of the mineral has granted any rights in relation to the mineral, as the case may be, has secured the right, under the Natural and Built Environment Act 2023, to exclusive occupation of Crown land in the coastal marine area (as defined in section 11 of that Act), it is not necessary for the owner of the mineral or that person to enter into an access arrangement in respect of that land.
+- **(3)** Where the owner of the mineral or any person to whom the owner of the mineral has granted any rights in relation to the mineral, as the case may be, has secured the right, under the Resource Management Act 1991, to exclusive occupation of Crown land in the coastal marine area (as defined in section 2(1) of that Act), it is not necessary for the owner of the mineral or that person to enter into an access arrangement in respect of that land.
 
 ## History
 
 - Section 61B: inserted, on 29 October 1997, by section 3 of the Crown Minerals Amendment Act 1997 (1997 No 82).
-- Section 61B(3): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 61B(3): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

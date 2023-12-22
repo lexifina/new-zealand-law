@@ -14,7 +14,7 @@
 
 - **(4)** A copy of the notice of appeal must be served on the regional council and on the chief executive either before or immediately after it is lodged with the Environment Court.
 
-- **(5)** Subject to subclauses (6) and (7), for the purposes of an appeal under this clause, the Environment Court has all the powers, duties, functions, immunities, and discretions conferred on it under the Natural and Built Environment Act 2023.
+- **(5)** Subject to subclauses (6) and (7), for the purposes of an appeal under this clause, the Environment Court has all the powers, duties, functions, immunities, and discretions conferred on it under the Resource Management Act 1991.
 
 - **(6)** In hearing an appeal under this clause, the Environment Court must have regard to—
 
@@ -34,4 +34,4 @@
 
 ## History
 
-- Schedule 1 clause 16(5): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 1 clause 16(5): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
