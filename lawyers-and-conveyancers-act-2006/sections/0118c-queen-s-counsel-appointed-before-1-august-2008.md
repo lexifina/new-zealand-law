@@ -1,4 +1,4 @@
-# Section 118C: Queen's Counsel appointed before 1 August 2008
+# Section 118C: Queen's Counsel appointed before 1 August 2008
 
 - **(1)** This section applies to a person who at the close of 31 July 2008 held, and at the close of 2 December 2012 continued to hold, the rank of Queen's Counsel for New Zealand.
 
@@ -16,7 +16,7 @@
 
   - **(b)** any regulations made under section 119(1)﻿(c) and (e) to (g) (as so substituted).
 
-- **(5)** Despite subsection (4)﻿(a), section 118B (as so substituted) does not apply, but section 118D(4) (as so substituted) does apply, to the person if after his or her appointment as a Queen's Counsel and before or on 1 April 2010 and under section 118(2)﻿(b) of this Act (as repealed by section 6 of the Lawyers and Conveyancers Amendment Act 2012) or not inconsistently with an enactment in or under an earlier Act that corresponds to this Act he or she—
+- **(5)** Despite subsection (4)﻿(a), section 118B (as so substituted) does not apply, but section 118D(4) (as so substituted) does apply, to the person if after his or her appointment as a Queen's Counsel and before or on 1 April 2010 and under section 118(2)﻿(b) of this Act (as repealed by section 6 of the Lawyers and Conveyancers Amendment Act 2012) or not inconsistently with an enactment in or under an earlier Act that corresponds to this Act he or she—
 
   - **(a)** practised, or in the course of his or her practice provided regulated services, as a barrister and solicitor, or in partnership with any other lawyer; or
 

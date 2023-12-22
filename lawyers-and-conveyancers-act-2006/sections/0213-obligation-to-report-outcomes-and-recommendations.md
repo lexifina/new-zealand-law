@@ -14,7 +14,7 @@
 
 - **(2)** The report of the outcome of a review must state the reasons for any decision made, as a result of that review, under section 205 or section 211.
 
-- **(2A)** A duty under subsection (1)﻿(a)﻿(iii) (read with sections 6 and 193 to 197) to report the outcome of a review to each member of a class (of related persons) in column 1 of a row of the following table is performed sufficiently by reporting that outcome only to the individual or smaller class (of related persons) in column 2 of that row:
+- **(2A)** A duty under subsection (1)﻿(a)﻿(iii) (read with sections 6 and 193 to 197) to report the outcome of a review to each member of a class (of related persons) in column 1 of a row of the following table is performed sufficiently by reporting that outcome only to the individual or smaller class (of related persons) in column 2 of that row:
 
 |  | *Column 1**Class* |  | *Column 2**Individual or smaller class* |
 | --- | --- | --- | --- |

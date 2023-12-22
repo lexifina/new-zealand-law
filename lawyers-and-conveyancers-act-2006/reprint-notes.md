@@ -21,7 +21,7 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): section 805(1)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 
@@ -72,7 +72,7 @@ Lawyers and Conveyancers Amendment Act 2008
 
 Lawyers and Conveyancers Act Commencement Order 2008
 
-Court Martial Act 2007 (2007 No 101): section 87
+Court Martial Act 2007 (2007 No 101): section 87
 
 Property Law Act 2007 (2007 No 91): section 364(1)
 
@@ -82,4 +82,4 @@ Evidence Act 2006 (2006 No 69): section 216
 
 Insolvency Act 2006 (2006 No 55): section 445
 
-Public Finance Act 1989 (1989 No 44): section 65R(3)
+Public Finance Act 1989 (1989 No 44): section 65R(3)

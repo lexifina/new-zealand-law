@@ -28,7 +28,7 @@ This Part does not limit or affect—
 
 ## History
 
-- Section 47(b): substituted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
+- Section 47(b): substituted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 - Section 47(c): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 47(g): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 47(j): replaced, on 24 February 2017, by section 8 of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).

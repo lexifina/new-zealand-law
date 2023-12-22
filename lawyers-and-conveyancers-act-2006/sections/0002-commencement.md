@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 2(1): Lawyers and Conveyancers Act 2006 brought into force, on 1 August 2008, by clause 2 of the Lawyers and Conveyancers Act Commencement Order 2008 (SR 2008/182).
+- Section 2(1): Lawyers and Conveyancers Act 2006 brought into force, on 1 August 2008, by clause 2 of the Lawyers and Conveyancers Act Commencement Order 2008 (SR 2008/182).
 - Section 2(2): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

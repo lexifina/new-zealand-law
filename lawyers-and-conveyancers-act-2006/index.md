@@ -195,7 +195,7 @@
 - [Section 118: Office or rank of Queen's Counsel](sections/0118-office-or-rank-of-queen-s-counsel.md)
 - [Section 118A: Eligibility for appointment](sections/0118a-eligibility-for-appointment.md)
 - [Section 118B: Restrictions on practice of specified category of lawyers who hold rank](sections/0118b-restrictions-on-practice-of-specified-category-of-lawyers-who-hold-ran.md)
-- [Section 118C: Queen's Counsel appointed before 1 August 2008](sections/0118c-queen-s-counsel-appointed-before-1-august-2008.md)
+- [Section 118C: Queen's Counsel appointed before 1 August 2008](sections/0118c-queen-s-counsel-appointed-before-1-august-2008.md)
 - [Section 118D: Senior Counsel appointed after 31 July 2008 and before 3 December 2012](sections/0118d-senior-counsel-appointed-after-31-july-2008-and-before-3-december-2012.md)
 - [Section 119: Regulations relating to King’s Counsel](sections/0119-regulations-relating-to-kings-counsel.md)
 - [Section 119A: Other ways of ceasing to hold rank](sections/0119a-other-ways-of-ceasing-to-hold-rank.md)

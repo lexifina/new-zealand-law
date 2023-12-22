@@ -12,7 +12,7 @@
 
   - **(d)** state the period within which an application for a review of the determination or of any such order or both may be lodged (which period is prescribed by section 198(b)).
 
-- **(2A)** A duty under subsection (1) (read with sections 6 and 193 to 197) to forthwith give written notice to each member of a class (of related persons) in column 1 of a row of the following table is performed sufficiently by forthwith giving written notice only to the individual or smaller class (of related persons) in column 2 of that row:
+- **(2A)** A duty under subsection (1) (read with sections 6 and 193 to 197) to forthwith give written notice to each member of a class (of related persons) in column 1 of a row of the following table is performed sufficiently by forthwith giving written notice only to the individual or smaller class (of related persons) in column 2 of that row:
 
 |  | *Column 1**Class* |  | *Column 2**Individual or smaller class* |
 | --- | --- | --- | --- |

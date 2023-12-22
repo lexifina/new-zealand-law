@@ -66,7 +66,7 @@
 
   - **(a)** a deed or agreement in writing—
 
-    - **(i)** for the sale and purchase of, or relating to, any interest in land or buildings, including a company lease within the meaning of section 11 of the Natural and Built Environment Act 2023:
+    - **(i)** for the sale and purchase of, or relating to, any interest in land or buildings, including a company lease within the meaning of section 2(1) of the Resource Management Act 1991:
 
     - **(ii)** for the granting, in relation to any land or buildings, of a lease, tenancy, or licence to occupy, or for the sale and purchase or transfer or assignment of any such lease, tenancy, or licence:
 
@@ -86,5 +86,5 @@
 - Section 322(5)﻿(d)﻿(i): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 322(6) *company* paragraph (a): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 322(6) *company* paragraph (c): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 322(6) *conveyance* paragraph (a)﻿(i): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 322(6) *conveyance* paragraph (a)﻿(i): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 322(6) *listed issuer*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
