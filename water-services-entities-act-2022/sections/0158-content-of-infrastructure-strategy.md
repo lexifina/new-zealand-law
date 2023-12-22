@@ -70,9 +70,9 @@
 
   - **(b)** the infrastructure strategies prepared and adopted (under section 101B of the Local Government Act 2002) by local authorities in the entity’s service area.
 
-- **(9)** An infrastructure strategy must not be inconsistent with any of the regional spatial strategies that apply within the entity’s service area.
+- **(9)**
 
 ## History
 
 - Section 158(7A): inserted, on 31 August 2023, by section 28 of the Water Services Legislation Act 2023 (2023 No 52).
-- Section 158(9): inserted, on 24 August 2023, by section 75 of the Spatial Planning Act 2023 (2023 No 47).
+- Section 158(9): repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

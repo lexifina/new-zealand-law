@@ -16,8 +16,8 @@
 
   - **(e)** how the plan relates to any actions the entity intends to take (consistent with its plan under section 144(2)) as part of its response to a Te Mana o te Wai statement for water services.
 
-- **(2)** An asset management plan must not be inconsistent with any of the regional spatial strategies that apply within the entity’s service area.
+- **(2)**
 
 ## History
 
-- Section 152(2): inserted, on 24 August 2023, by section 75 of the Spatial Planning Act 2023 (2023 No 47).
+- Section 152(2): repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

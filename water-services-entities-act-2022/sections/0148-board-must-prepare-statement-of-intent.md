@@ -34,9 +34,9 @@
 
   - **(b)** in outline for each of the later financial years covered by the statement.
 
-- **(7)** In preparing a statement of intent, the board must take into account each regional spatial strategy and implementation plan (as defined in section 8 of the Spatial Planning Act 2023) that applies within the entity’s service area.
+- **(7)**
 
 ## History
 
 - Section 148(4A): inserted, on 31 August 2023, by section 23 of the Water Services Legislation Act 2023 (2023 No 52).
-- Section 148(7): inserted, on 24 August 2023, by section 75 of the Spatial Planning Act 2023 (2023 No 47).
+- Section 148(7): repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

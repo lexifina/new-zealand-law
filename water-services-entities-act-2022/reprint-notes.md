@@ -21,10 +21,10 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
+
 Water Services Legislation Act 2023 (2023 No 52):
 Part 1
-
-Spatial Planning Act 2023 (2023 No 47): section 75
 
 Water Services Entities Amendment Act 2023 (2023 No 44):
 Part 1

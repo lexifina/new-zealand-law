@@ -216,10 +216,6 @@
 
   **regional representative group** means, in relation to a water services entity, the regional representative group established for the entity under section 27
 
-  **regional spatial strategy** has the meaning set out in section 8 of the Spatial Planning Act 2023
-
-  **regional spatial strategy** has the same meaning as in section 8(1) of the Spatial Planning Act 2023
-
   **regulations** means regulations made under section 484 or section 485 (as the case may be)
 
   **reserve** has the same meaning as in section 2(1) of the Reserves Act 1977
@@ -304,7 +300,7 @@
 
   **Te Mana o te Wai**—
 
-  - **(a)** has the meaning set out in the national planning framework made by Order in Council under section 103 of the Natural and Built Environment Act 2023; and
+  - **(a)** has the meaning set out in the National Policy Statement for Freshwater Management issued in 2020 under section 52 of the Resource Management Act 1991 and any statement issued under that section that amends or replaces the 2020 statement (*see also* sections 4, 5, and 14 of this Act); and
 
   - **(b)** applies, for the purposes of this Act, to water (as that term is defined in this section)
 
@@ -484,8 +480,8 @@
 - Section 6(1) *rating information database*: inserted, on 31 August 2023, by section 6(10) of the Water Services Legislation Act 2023 (2023 No 52).
 - Section 6(1) *regional council*: inserted, on 31 August 2023, by section 6(10) of the Water Services Legislation Act 2023 (2023 No 52).
 - Section 6(1) *regional planning committee*: inserted, on 31 August 2023, by section 6(10) of the Water Services Legislation Act 2023 (2023 No 52).
-- Section 6(1) *regional spatial strategy*: inserted, on 24 August 2023, by section 75 of the Spatial Planning Act 2023 (2023 No 47).
-- Section 6(1) *regional spatial strategy*: inserted, on 31 August 2023, by section 6(10) of the Water Services Legislation Act 2023 (2023 No 52).
+- Section 6(1) *regional spatial strategy*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 6(1) *regional spatial strategy*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6(1) *regulations*: amended, on 31 August 2023, by section 6(2) of the Water Services Legislation Act 2023 (2023 No 52).
 - Section 6(1) *reserve*: inserted, on 31 August 2023, by section 6(10) of the Water Services Legislation Act 2023 (2023 No 52).
 - Section 6(1) *resource consent*: inserted, on 31 August 2023, by section 6(10) of the Water Services Legislation Act 2023 (2023 No 52).
@@ -496,7 +492,7 @@
 - Section 6(1) *stormwater network* paragraph (b)﻿(iii): inserted, on 31 August 2023, by section 6(3) of the Water Services Legislation Act 2023 (2023 No 52).
 - Section 6(1) *stormwater network* paragraph (c): inserted, on 31 August 2023, by section 6(4) of the Water Services Legislation Act 2023 (2023 No 52).
 - Section 6(1) *subsidiary*: inserted, on 31 August 2023, by section 6(10) of the Water Services Legislation Act 2023 (2023 No 52).
-- Section 6(1) *Te Mana o te Wai*: replaced, on 31 August 2023, by section 6(5) of the Water Services Legislation Act 2023 (2023 No 52).
+- Section 6(1) *Te Mana o te Wai*: replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6(1) *trade waste*: inserted, on 31 August 2023, by section 6(10) of the Water Services Legislation Act 2023 (2023 No 52).
 - Section 6(1) *trade waste carrier*: inserted, on 31 August 2023, by section 6(10) of the Water Services Legislation Act 2023 (2023 No 52).
 - Section 6(1) *trade waste permit*: inserted, on 31 August 2023, by section 6(10) of the Water Services Legislation Act 2023 (2023 No 52).
