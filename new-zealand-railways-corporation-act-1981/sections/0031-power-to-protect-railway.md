@@ -22,7 +22,7 @@
 
 - **(8)** All claims for compensation in respect of the exercise of any of the powers conferred by this section shall, unless settled by agreement, be determined in the manner provided by the Public Works Act 1981, and the provisions of that Act relating to compensation shall, so far as they are applicable and with any necessary modifications, apply accordingly.
 
-- **(9)** Nothing in this section shall derogate from the provisions of Part 2 of the Natural and Built Environment Act 2023.
+- **(9)** Nothing in this section shall derogate from the provisions of Part 3 of the Resource Management Act 1991.
 
 ## History
 
@@ -31,4 +31,4 @@
 - Section 31(5A): inserted, on 16 December 1983, by section 2 of the New Zealand Railways Corporation Amendment Act (No 2) 1983 (1983 No 127).
 - Section 31(7): amended, on 1 April 1988, by section 3 of the New Zealand Railways Corporation Amendment Act 1988 (1988 No 76).
 - Section 31(9): added, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 31(9): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 31(9): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
