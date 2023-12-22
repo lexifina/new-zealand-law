@@ -4,17 +4,21 @@ After section 44A, insert:
 
 ## 44B: Natural hazard information to be included in land information memoranda
 
-- **(1)** The purpose of this section is to ensure that land information memoranda contain understandable information about natural hazards in relation to land.
+- **(1)** The purpose of this section is to ensure that land information memoranda contain understandable information about the following in relation to land:
+
+  - **(a)** natural hazards:
+
+  - **(b)** impacts of climate change that exacerbate natural hazards.
 
 - **(2)** A land information memorandum must include—
 
   - **(a)** information that identifies the following, to the extent that the information is known to the territorial authority:
 
-    - **(i)** each natural hazard that affects the land concerned:
+    - **(i)** each natural hazard, and each impact of climate change that exacerbates natural hazards, that affects the land concerned:
 
-    - **(ii)** each potential natural hazard to the extent that the territorial authority is satisfied that there is a reasonable possibility that the hazard may affect the land concerned (whether now or in the future):
+    - **(ii)** each potential natural hazard, and each potential impact of climate change that exacerbates natural hazards, to the extent that the territorial authority is satisfied that there is a reasonable possibility that the hazard or impact may affect the land concerned (whether now or in the future):
 
-    - **(iii)** the cumulative or combined effects of the hazards referred to in subparagraphs (i) and (ii) on the land concerned; and
+    - **(iii)** the cumulative or combined effects of the hazards and impacts referred to in subparagraphs (i) and (ii) on the land concerned; and
 
   - **(b)** any further information required by the regulations to make the information provided under paragraph (a) more understandable.
 
@@ -26,11 +30,11 @@ After section 44A, insert:
 
   - **(a)** information that identifies the following, to the extent that the information is known to the regional council:
 
-    - **(i)** each natural hazard that affects land in the territorial authority’s district:
+    - **(i)** each natural hazard, and each impact of climate change that exacerbates natural hazards, that affects land in the territorial authority’s district:
 
-    - **(ii)** each potential natural hazard to the extent that the regional council is satisfied that there is a reasonable possibility that the hazard may affect land in the territorial authority’s district (whether now or in the future):
+    - **(ii)** each potential natural hazard, and each potential impact of climate change that exacerbates natural hazards, to the extent that the regional council is satisfied that there is a reasonable possibility that the hazard or impact may affect land in the territorial authority’s district (whether now or in the future):
 
-    - **(iii)** the cumulative or combined effects of the hazards referred to in subparagraphs (i) and (ii) on land in the territorial authority’s district; and
+    - **(iii)** the cumulative or combined effects of the hazards and impacts referred to in subparagraphs (i) and (ii) on land in the territorial authority’s district; and
 
   - **(b)** any further information required by the regulations to make the information provided under paragraph (a) more understandable.
 
@@ -46,4 +50,4 @@ A territorial authority or regional council is not liable in civil or criminal p
 
 ## History
 
-- Section 8: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 8: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

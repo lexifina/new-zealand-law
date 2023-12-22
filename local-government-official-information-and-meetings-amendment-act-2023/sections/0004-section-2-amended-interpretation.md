@@ -2,7 +2,9 @@
 
 In section 2(1), insert in their appropriate alphabetical order:
 
-**natural hazard** has the meaning given in paragraphs (a) and (b) of the definition of that term in section 11(1) of the Natural and Built Environment Act 2023
+**climate change** has the meaning given in section 2(1) of the Resource Management Act 1991
+
+**natural hazard** has the meaning given in section 2(1) of the Resource Management Act 1991
 
 **regional council** has the meaning given in section 5(1) of the Local Government Act 2002
 
@@ -12,4 +14,4 @@ In section 2(1), insert in their appropriate alphabetical order:
 
 ## History
 
-- Section 4: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

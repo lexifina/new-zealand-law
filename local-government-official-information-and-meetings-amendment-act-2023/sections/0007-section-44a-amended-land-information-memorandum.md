@@ -8,8 +8,8 @@ Replace section 44A(2)﻿(a) with:
 
   - **(i)** is known to the territorial authority; but
 
-  - **(ii)** is not apparent from a plan under the Natural and Built Environment Act 2023:
+  - **(ii)** is not apparent from a district plan under the Resource Management Act 1991:
 
 ## History
 
-- Section 7: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 7: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
