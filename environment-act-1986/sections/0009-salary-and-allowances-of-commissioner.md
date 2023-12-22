@@ -12,7 +12,7 @@
 
 - **(4)** The Commissioner shall be entitled to such annual leave, sick leave, and other leave as may be determined by the Speaker of the House of Representatives.
 
-- **(5)** The Commissioner shall not be regarded as being employed in the service of Her Majesty for the purposes of the Public Service Act 2020 by reason of appointment as the Commissioner.
+- **(5)** The Commissioner shall not be regarded as being employed in the service of the Sovereign for the purposes of the Public Service Act 2020 by reason of appointment as the Commissioner.
 
 ## History
 
@@ -20,4 +20,5 @@
 - Section 9(1)﻿(a): amended, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 9(1)﻿(b): amended, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 9(4): substituted, on 1 April 1988, by section 87 of the State Sector Act 1988 (1988 No 20).
+- Section 9(5): editorial change made by the PCO, on 8 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 9(5): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

@@ -14,11 +14,7 @@ The Ministry shall have the following functions:
 
 - **(c)** to provide the Government, its agencies, and other public authorities with advice on—
 
-  - **(i)** the application, operation, and effectiveness of the following Acts in relation to the achievement of the objectives of this Act:
-
-    - **(A)** the Acts specified in the Schedule:
-
-    - **(B)** the Spatial Planning Act 2023:
+  - **(i)** the application, operation, and effectiveness of the Acts specified in the Schedule in relation to the achievement of the objectives of this Act:
 
   - **(ii)** procedures for the assessment and monitoring of environmental impacts:
 
@@ -38,5 +34,5 @@ The Ministry shall have the following functions:
 
 ## History
 
-- Section 31(c)﻿(i): replaced, on 24 August 2023, by section 75 of the Spatial Planning Act 2023 (2023 No 47).
+- Section 31(c)﻿(i): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 31(g): added, on 1 August 2003, by section 53 of the Climate Change Response Act 2002 (2002 No 40).
