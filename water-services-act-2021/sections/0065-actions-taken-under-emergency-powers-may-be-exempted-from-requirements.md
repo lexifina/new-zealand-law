@@ -1,6 +1,6 @@
-# Section 65: Actions taken under emergency powers may be exempted from requirements of Part 2 of Natural and Built Environment Act 2023
+# Section 65: Actions taken under emergency powers may be exempted from requirements of Part 3 of Resource Management Act 1991
 
-- **(1)** If any action under section 62 is an activity that breaches the provisions of Part 2 of the Natural and Built Environment Act 2023, Taumata Arowai may exempt the action taken from those provisions during the period specified under section 59(4)﻿(d).
+- **(1)** If any action under section 62 is an activity that breaches the provisions of Part 3 of the Resource Management Act 1991, Taumata Arowai may exempt the action taken from those provisions during the period specified under section 59(4)﻿(d).
 
 - **(2)** Before granting an exemption, Taumata Arowai—
 
@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 65 heading: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 65(1): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 65 heading: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 65(1): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

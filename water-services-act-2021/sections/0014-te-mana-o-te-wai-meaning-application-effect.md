@@ -4,9 +4,9 @@
 
 - **(1)** In this Act, **Te Mana o te Wai**—
 
-  - **(a)** has the meaning set out in the national planning framework made by Order in Council under section 103 of the Natural and Built Environment Act 2023 (and *see also* sections 5, 10, 17, and 18 of this Act):
+  - **(a)** has the meaning set out in the National Policy Statement for Freshwater Management (as that term is defined in section 5 of this Act); and
 
-  - **(b)** applies, for the purposes of this Act, to water (as that term is defined in section 11(1) of the Natural and Built Environment Act 2023.
+  - **(b)** applies, for the purposes of this Act, to water (as that term is defined in section 5 of this Act).
 
 ### Effect
 
@@ -15,4 +15,4 @@
 ## History
 
 - Section 14: replaced, on 15 December 2022, by section 236 of the Water Services Entities Act 2022 (2022 No 77).
-- Section 14(1): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 14(1): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

@@ -1,6 +1,6 @@
 # Section 106: Requirements relating to exercise of section 105 powers
 
-- **(1)** The exercise of any power referred to in section 105(3) that would otherwise involve the contravention of any of sections 21, 23, 24, 25, and 26 of the Natural and Built Environment Act 2023 is not a contravention of any of those sections if, before the exercise of the power, the compliance officer—
+- **(1)** The exercise of any power referred to in section 105(3) that would otherwise involve the contravention of any of sections 9, 12, 13, 14, and 15 of the Resource Management Act 1991 is not a contravention of any of those sections if, before the exercise of the power, the compliance officer—
 
   - **(a)** consults the relevant consent authority and takes account of any views expressed by the authority about the way in which the power is to be exercised; and
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 106(1): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 106(1): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

@@ -78,9 +78,9 @@ In this Act, unless the context otherwise requires,—
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
-**New Zealand Defence Force**has the same meaning as the term Defence Force in section 2(1) of the Defence Act 1990
+**National Policy Statement for Freshwater Management** means the National Policy Statement for Freshwater Management issued in 2020 under section 52 of the Resource Management Act 1991 and any statement issued under that section that amends or replaces the 2020 statement
 
-**NPF freshwater provisions** means a framework rule under the Natural and Built Environment Act 2023 that relates to freshwater management
+**New Zealand Defence Force**has the same meaning as the term Defence Force in section 2(1) of the Defence Act 1990
 
 **officer**, in relation to a drinking water supply,—
 
@@ -198,6 +198,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 5 *associate coroner*: inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 5 *coroner*: inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 5 *National Policy Statement for Freshwater Management*: inserted, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 5 *National Policy Statement for Freshwater Management*: repealed, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 5 *NPF freshwater provisions*: inserted, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 5 *NPF freshwater provisions*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 5 *water*: inserted, on 23 August 2023, by section 48 of the Water Services Entities Amendment Act 2023 (2023 No 44).

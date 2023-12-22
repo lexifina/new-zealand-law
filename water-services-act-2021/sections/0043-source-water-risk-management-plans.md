@@ -10,7 +10,7 @@
 
   - **(c)** identify how those risks will be managed, controlled, monitored, or eliminated as part of a drinking water safety plan; and
 
-  - **(d)** have regard to any values identified by local authorities under the NPF freshwater provisions that relate to a freshwater body that the supplier uses as a source of a drinking water supply.
+  - **(d)** have regard to any values identified by local authorities under the National Policy Statement for Freshwater Management that relate to a freshwater body that the supplier uses as a source of a drinking water supply.
 
 - **(3)** A source water risk management plan is part of the supplier’s drinking water safety plan and, unless the context otherwise requires, references in this Act to a drinking water safety plan must be read as including a reference to a source water risk management plan.
 
@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 43(2)﻿(d): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 43(2)﻿(d): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

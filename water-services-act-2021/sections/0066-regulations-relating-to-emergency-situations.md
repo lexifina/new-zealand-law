@@ -1,6 +1,6 @@
 # Section 66: Regulations relating to emergency situations
 
-- **(1)** If any action has been exempted from Part 2 of the Natural and Built Environment Act 2023 under section 65 and Taumata Arowai considers that it is necessary, on the grounds prescribed in section 59(1), to continue the action beyond the period specified under section 59(4)﻿(d),—
+- **(1)** If any action has been exempted from Part 3 of the Resource Management Act 1991 under section 65 and Taumata Arowai considers that it is necessary, on the grounds prescribed in section 59(1), to continue the action beyond the period specified under section 59(4)﻿(d),—
 
   - **(a)** Taumata Arowai may request the Minister to recommend the making of regulations that extend the exemption; and
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 66(1): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 66(1): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
