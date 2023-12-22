@@ -67,7 +67,7 @@
 
 *Transitional provisions relating to end of moratorium under Resource Management Act 1991*
 
-- [Section 34: References to principal Act in sections 35 to 54](sections/0034-references-to-principal-act-in-sections-35-to-54.md)
+- [Section 34: Resource Management Act 1991 called principal Act in sections 35 to 54](sections/0034-resource-management-act-1991-called-principal-act-in-sections-35-to-54.md)
 
 *Interim aquaculture management areas*
 
