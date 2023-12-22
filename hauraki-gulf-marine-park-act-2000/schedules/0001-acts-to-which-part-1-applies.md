@@ -30,15 +30,13 @@ National Parks Act 1980
 
 Native Plants Protection Act 1934
 
-Natural and Built Environment Act 2023
-
 Queen Elizabeth the Second National Trust Act 1977
 
 Reserves Act 1977
 
-Soil Conservation and Rivers Control Act 1941
+Resource Management Act 1991
 
-Spatial Planning Act 2023
+Soil Conservation and Rivers Control Act 1941
 
 Trade in Endangered Species Act 1989
 
@@ -47,6 +45,8 @@ Walking Access Act 2008
 Wild Animal Control Act 1977
 
 Wildlife Act 1953
+
+> Schedule 1: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 > Schedule 1: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 

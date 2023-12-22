@@ -15,8 +15,8 @@
 
 - [Section 7: Recognition of national significance of Hauraki Gulf](sections/0007-recognition-of-national-significance-of-hauraki-gulf.md)
 - [Section 8: Management of Hauraki Gulf](sections/0008-management-of-hauraki-gulf.md)
-- [Section 9: Relationship with Natural and Built Environment Act 2023](sections/0009-relationship-with-natural-and-built-environment-act-2023.md)
-- [Section 10: Sections 7 and 8 treated as part of national planning framework](sections/0010-sections-7-and-8-treated-as-part-of-national-planning-framework.md)
+- [Section 9: Relationship of Act with Resource Management Act 1991](sections/0009-relationship-of-act-with-resource-management-act-1991.md)
+- [Section 10: Creation of New Zealand coastal policy statement by this Act](sections/0010-creation-of-new-zealand-coastal-policy-statement-by-this-act.md)
 - [Section 11: Statements of general policy under Conservation Act 1987 and Acts in Schedule 1 of that Act](sections/0011-statements-of-general-policy-under-conservation-act-1987-and-acts-in-s.md)
 - [Section 12: Amendment to Fisheries Act 1996](sections/0012-amendment-to-fisheries-act-1996.md)
 - [Section 13: Obligation to have particular regard to sections 7 and 8](sections/0013-obligation-to-have-particular-regard-to-sections-7-and-8.md)
