@@ -12,7 +12,7 @@
 
     - **(i)** the Building Act 2004 (including the building code); or
 
-    - **(ii)** the Natural and Built Environment Act 2023; or
+    - **(ii)** the Resource Management Act 1991; or
 
   - **(b)** is carried out in accordance with a valid building, plumbing, or drainage consent.
 
@@ -28,4 +28,4 @@
 
 - Section 75: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 75(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 75(2)﻿(a)﻿(ii): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 75(2)﻿(a)﻿(ii): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

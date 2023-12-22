@@ -213,10 +213,17 @@
 
 ### Part 6: Spatial planning for Auckland
 
+> Part 6: inserted, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+
+- [Section 79: Spatial plan for Auckland](sections/0079-spatial-plan-for-auckland.md)
+- [Section 80: Development, adoption, and implementation of spatial plan](sections/0080-development-adoption-and-implementation-of-spatial-plan.md)
+
+### Part 6: Spatial planning for Auckland
+
 > Part 6: repealed, on 24 August 2023, by section 75 of the Spatial Planning Act 2023 (2023 No 47).
 
-- [Section 79: Spatial plan for Auckland](sections/0079-spatial-plan-for-auckland.md) *(repealed)*
-- [Section 80: Development, adoption, and implementation of spatial plan](sections/0080-development-adoption-and-implementation-of-spatial-plan.md) *(repealed)*
+- [Section 79: Spatial plan for Auckland](sections/0079-spatial-plan-for-auckland-part-0006.md) *(repealed)*
+- [Section 80: Development, adoption, and implementation of spatial plan](sections/0080-development-adoption-and-implementation-of-spatial-plan-part-0006.md) *(repealed)*
 
 ### Part 7: Board promoting issues of significance for mana whenua groups and mataawaka of Tamaki Makaurau
 

@@ -13,9 +13,9 @@
 
 ### Part 2: Provision relating to Spatial Planning Act 2023
 
-> Schedule 1AA Part 2: inserted, on 24 August 2023, by section 75 of the Spatial Planning Act 2023 (2023 No 47).
+> Schedule 1AA Part 2: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
-- [Clause 2: Application of provisions relating to spatial plan for Auckland](0002-application-of-provisions-relating-to-spatial-plan-for-auckland.md)
+- [Clause 2: Application of provisions relating to spatial plan for Auckland](0002-application-of-provisions-relating-to-spatial-plan-for-auckland.md) *(repealed)*
 
 ## History
 

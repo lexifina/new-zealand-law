@@ -8,11 +8,11 @@
 
 - **(4)** Subsection (3) applies unless Auckland Transport transfers the designation concerned to the Council under section 47(3).
 
-- **(5)** Nothing in this section prevents the Auckland Council from performing the functions or exercising the powers of a local authority described in section 46(1)﻿(h), or performing the functions or exercising the powers of a requiring authority under the Natural and Built Environment Act 2023, in respect of an area that forms part of the Auckland transport system for a purpose that is not transport-related (for example, to regulate the use of a footpath, public space, or road reserve for liquor control purposes, or to designate a corridor that passes through a road).
+- **(5)** Nothing in this section prevents the Auckland Council from performing the functions or exercising the powers of a local authority described in section 46(1)﻿(h), or performing the functions or exercising the powers of a requiring authority under the Resource Management Act 1991, in respect of an area that forms part of the Auckland transport system for a purpose that is not transport-related (for example, to regulate the use of a footpath, public space, or road reserve for liquor control purposes, or to designate a corridor that passes through a road).
 
 - **(6)** Subsection (5) applies whether the Council is performing the function or exercising the power as the owner of a road or other land, or otherwise.
 
 ## History
 
 - Section 50: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 50(5): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 50(5): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
