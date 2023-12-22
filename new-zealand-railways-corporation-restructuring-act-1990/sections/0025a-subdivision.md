@@ -1,12 +1,12 @@
 # Section 25A: Subdivision
 
-- **(1)** Subject to the provisions of this section, section 22 and Part 10 of the Natural and Built Environment Act 2023 shall not apply to any subdivision undertaken by the Corporation, transferee company, or a railway operator to give effect to a transfer or disposal of land pursuant to section 23 or section 24 or section 26, if that transfer or disposal (of all or part of an allotment) is to an owner of adjoining land.
+- **(1)** Subject to the provisions of this section, section 11 and Part 10 of the Resource Management Act 1991 shall not apply to any subdivision undertaken by the Corporation, transferee company, or a railway operator to give effect to a transfer or disposal of land pursuant to section 23 or section 24 or section 26, if that transfer or disposal (of all or part of an allotment) is to an owner of adjoining land.
 
 - **(2)** Every transfer or other disposition to which subsection (1) applies, shall be deemed to be subject to a condition that—
 
   - **(a)** the land being transferred or disposed of shall be held in one certificate of title with the owner's adjoining land; or
 
-  - **(b)** where subsection (4) applies, a covenant shall be entered into between the owner of the adjoining land and the territorial authority that the land being transferred or disposed of shall not, otherwise than in accordance with a subdivision consent under the Natural and Built Environment Act 2023, be transferred, leased, or otherwise disposed of except in conjunction with the owner's adjoining land.
+  - **(b)** where subsection (4) applies, a covenant shall be entered into between the owner of the adjoining land and the territorial authority that the land being transferred or disposed of shall not, otherwise than in accordance with a subdivision consent under the Resource Management Act 1991, be transferred, leased, or otherwise disposed of except in conjunction with the owner's adjoining land.
 
 - **(3)** The Corporation, transferee company, or the railway operator (as the case may be) shall consult with the District Land Registrar as to the practicality of a condition of a kind referred to in subsection (2)﻿(a).
 
@@ -20,7 +20,7 @@
 
 - **(6)** Where a condition of a kind referred to in subsection (2)﻿(a) has been complied with—
 
-  - **(a)** the separate parcels of land included in the certificate of title in accordance with the condition shall not be capable of being disposed of individually or being held under separate certificates of title, otherwise than in accordance with a subdivision consent under the Natural and Built Environment Act 2023; and
+  - **(a)** the separate parcels of land included in the certificate of title in accordance with the condition shall not be capable of being disposed of individually or being held under separate certificates of title, otherwise than in accordance with a subdivision consent under the Resource Management Act 1991; and
 
   - **(b)** on the issue of a certificate of title, the District Land Registrar shall enter on the certificate of title a memorandum that the land is subject to this subsection.
 
@@ -56,7 +56,7 @@
 
 - **(12)** For the purposes of this section—
 
-  **allotment** has the same meaning as in section 575 of the Natural and Built Environment Act 2023
+  **allotment** has the same meaning as in section 218 of the Resource Management Act 1991
 
   **amalgamated** means amalgamated pursuant to a condition under subsection (3)
 
@@ -65,8 +65,8 @@
 ## History
 
 - Section 25A: inserted, on 23 July 1993, by section 3 of the New Zealand Railways Corporation Restructuring Amendment Act 1993 (1993 No 79).
-- Section 25A(1): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 25A(2)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 25A(6)﻿(a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 25A(12) *allotment*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 25A(1): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 25A(2)﻿(b): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 25A(6)﻿(a): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 25A(12) *allotment*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 25A(12) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
