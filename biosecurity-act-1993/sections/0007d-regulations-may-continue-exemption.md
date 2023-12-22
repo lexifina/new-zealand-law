@@ -2,7 +2,7 @@
 
 - **(1)** The Governor-General may, by Order in Council made on the recommendation of the responsible Minister, make regulations—
 
-  - **(a)** continuing the exemption under section 7A of an action from Part 2 of the Natural and Built Environment Act 2023:
+  - **(a)** continuing the exemption under section 7A of an action from Part 3 of the Resource Management Act 1991:
 
   - **(b)** continuing the exemption under section 7B of an action from Part 2 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012.
 
@@ -17,6 +17,6 @@
 ## History
 
 - Section 7D: inserted, on 28 June 2013, by section 170 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
-- Section 7D(1)﻿(a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 7D(1)﻿(a): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 7D(3): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 7D(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

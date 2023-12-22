@@ -22,7 +22,7 @@
 
 - **(5)** The application must be made within 15 working days after the date of the public notice.
 
-- **(6)** The application is made under clause 51 of Schedule 13 of the Natural and Built Environment Act 2023 and regulations made under that Act.
+- **(6)** The application is made under section 291 of the Resource Management Act 1991 and regulations made under that Act.
 
 - **(7)** The court must hold a public hearing on the application.
 
@@ -35,4 +35,4 @@
 ## History
 
 - Section 76: replaced, on 18 September 2012, by section 39 of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 76(6): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 76(6): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

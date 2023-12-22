@@ -4,7 +4,7 @@
 
 - **(2)** A person may apply to the Environment Court on the basis that there is an inconsistency between the national policy direction and the regional pest management plan or the regional pathway management plan.
 
-- **(3)** The application is made under clause 51 of Schedule 13 of the Natural and Built Environment Act 2023 and regulations made under that Act.
+- **(3)** The application is made under section 291 of the Resource Management Act 1991 and regulations made under that Act.
 
 - **(4)** The court must hold a public hearing on the application.
 
@@ -19,4 +19,4 @@
 ## History
 
 - Section 100F: inserted, on 18 September 2012, by section 39 of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 100F(3): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 100F(3): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
