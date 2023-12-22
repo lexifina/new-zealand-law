@@ -28,7 +28,7 @@
 
   - **(d)** any formal resolution to seal or otherwise complete any contract or document in accordance with a resolution already adopted; or
 
-  - **(e)** the preparation, recommendation, approval, or review of a plan under the Natural and Built Environment Act 2023 or the Spatial Planning Act 2023; or
+  - **(e)** the preparation, recommendation, approval, or review of a district plan under the Resource Management Act 1991 or any section of a district plan, unless the matter relates to any variation or change of or departure from a district plan or section of it or to the conditional use of land as defined in that Act; or
 
   - **(ea)** the preparation, recommendation, approval, or review of general schemes under the Soil Conservation and Rivers Control Act 1941 for the preventing or minimising of damage by floods and by erosion; or
 
@@ -84,7 +84,7 @@
 - Section 6(2B): inserted, on 26 October 1971, by section 5 of the Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
 - Section 6(2B): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 6(3)﻿(a): substituted, on 13 December 1979, by section 3 of the Local Authorities (Members' Interests) Amendment Act 1979 (1979 No 97).
-- Section 6(3)﻿(e): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 6(3)﻿(e): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6(3)﻿(ea): inserted, on 8 November 1974, by section 3(2) of the Local Authorities (Members' Interests) Amendment Act 1974 (1974 No 97).
 - Section 6(3)﻿(eb): inserted, on 8 November 1974, by section 3(2) of the Local Authorities (Members' Interests) Amendment Act 1974 (1974 No 97).
 - Section 6(3)﻿(eb): amended, on 1 February 1982, by section 248(1) of the Public Works Act 1981 (1981 No 35).
