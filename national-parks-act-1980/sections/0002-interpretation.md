@@ -148,7 +148,7 @@ and **permit holder** has a corresponding meaning
 
 **plant** means any angiosperm, gymnosperm, fern or fern ally; and includes any moss, liverwort, alga, fungus, or related organism
 
-**private land** means any land that is for the time being held in fee simple by any person other than Her Majesty; and includes any Maori land within the meaning of the Maori Affairs Act 1953
+**private land** means any land that is for the time being held in fee simple by any person other than the Sovereign; and includes any Maori land within the meaning of the Maori Affairs Act 1953
 
 **protected wildlife** means—
 
@@ -221,6 +221,7 @@ and **permit holder** has a corresponding meaning
 - Section 2 *owner*: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
 - Section 2 *owner*: amended, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
 - Section 2 *permit*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 2 *private land*: editorial change made by the PCO, on 6 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 2 *protected wildlife*: replaced, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
 - Section 2 *protected wildlife vulnerable to dogs*: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
 - Section 2 *ranger*: replaced, on 2 May 1996, by section 2(2) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).

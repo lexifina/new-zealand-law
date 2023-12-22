@@ -10,7 +10,7 @@
 
     - **(iii)** any land subject to the Tourist and Health Resorts Control Act 1908 or the Tourist Hotel Corporation Act 1974; or
 
-    - **(iv)** any reserve vested in Her Majesty subject to the Reserves Act 1977; or
+    - **(iv)** any reserve vested in the Sovereign subject to the Reserves Act 1977; or
 
     - **(v)** any land acquired by the Crown for national park purposes,—
 
@@ -32,14 +32,15 @@
 
 - **(5)**
 
-- **(6)** No foreshore shall be declared to be a park or to be added to any park, except on the joint recommendation of the Minister and the Minister of Transport, and, where the foreshore is under the control of a regional council under the Natural and Built Environment Act 2023, except with the consent of that body.
+- **(6)** No foreshore shall be declared to be a park or to be added to any park, except on the joint recommendation of the Minister and the Minister of Transport, and, where the foreshore is under the control of a regional council under the Resource Management Act 1991, except with the consent of that body.
 
 ## History
 
 - Section 7(1)﻿(a)﻿(i): replaced, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 7(1)﻿(a)﻿(ii): repealed, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 7(1)﻿(a)﻿(iv): editorial change made by the PCO, on 6 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 7(2A): inserted, on 1 November 2008, by section 38 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
 - Section 7(3): repealed, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 7(5): repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 7(6): replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 7(6): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 7(6): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
