@@ -88,7 +88,7 @@
 
   - **(b)** any activity that may be undertaken under the authority of an existing marine consent granted under section 62:
 
-  - **(c)** any activity that may be undertaken under the authority of an existing resource consent granted under the Natural and Built Environment Act 2023:
+  - **(c)** any activity that may be undertaken under the authority of an existing resource consent granted under the Resource Management Act 1991:
 
   - **(d)** the settlement of a historical claim under the Treaty of Waitangi Act 1975:
 
@@ -272,9 +272,9 @@
 
   - **(c)** a day in the period commencing on 20 December in any year and ending with 10 January in the following year.
 
-- **(2)** The following terms have the same meanings as in section 11 of the Natural and Built Environment Act 2023:
+- **(2)** The following terms have the same meanings as in section 2(1) of the Resource Management Act 1991:
 
-  - **(a)** **indigenous biodiversity**:
+  - **(a)** **biological diversity**:
 
   - **(b)** **iwi authority**:
 
@@ -293,7 +293,7 @@
 - Section 4(1) *EEZ policy statement*: inserted, on 1 June 2017, by section 210(11) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 4(1) *emergency dumping consent*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *existing interest* paragraph (a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 4(1) *existing interest* paragraph (c): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4(1) *existing interest* paragraph (c): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 4(1) *harmful substance*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *incinerate at sea*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *London Convention*: inserted, on 1 June 2017, by section 210(11) of the Resource Legislation Amendment Act 2017 (2017 No 15).
@@ -331,5 +331,5 @@
 - Section 4(1) *waste or other matter*: replaced, on 31 October 2015, by section 5(6) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *working day*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
-- Section 4(2): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 4(2)﻿(a): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4(2): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 4(2)﻿(a): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

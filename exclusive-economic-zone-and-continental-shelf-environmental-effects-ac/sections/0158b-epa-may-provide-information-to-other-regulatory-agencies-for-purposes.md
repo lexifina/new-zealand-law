@@ -22,7 +22,7 @@
 
   **regulatory agency** means—
 
-  - **(a)** a consent authority as that term is defined in section 11 of the Natural and Built Environment Act 2023:
+  - **(a)** a consent authority as that term is defined in section 2(1) of the Resource Management Act 1991:
 
   - **(b)** a department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of any specified Act
 
@@ -31,4 +31,4 @@
 ## History
 
 - Section 158B: inserted, on 28 February 2014, by section 43 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 158B(4) *regulatory agency* paragraph (a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 158B(4) *regulatory agency* paragraph (a): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

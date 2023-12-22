@@ -1,6 +1,6 @@
 # Section 99: Application for consent for nationally significant cross-boundary activity referred to board of inquiry
 
-- **(1)** This section applies if the application for a resource consent for the part of the cross-boundary activity that is to be carried out in the coastal marine area is or is part of a proposal of national significance referred to a board of inquiry under clause 55(2)﻿(a) or 63(1)﻿(a) of Schedule 10 of the Natural and Built Environment Act 2023.
+- **(1)** This section applies if the application for a resource consent for the part of the cross-boundary activity that is to be carried out in the coastal marine area is or is part of a proposal of national significance referred to a board of inquiry under section 142(2)﻿(a) or 147(1)﻿(a) of the Resource Management Act 1991.
 
 - **(2)** The Environmental Protection Authority may delegate to the board of inquiry the EPA's functions in relation to an application for a marine consent that relates to the part of the activity that is to be carried out in the exclusive economic zone or in or on the continental shelf.
 
@@ -8,7 +8,7 @@
 
   - **(a)** the EPA must process the application for a marine consent together with the associated application for a resource consent; and
 
-  - **(b)** the provisions of the Natural and Built Environment Act 2023 specified in subsection (5) apply to the processing of the application for a marine consent as if the application were part of the associated application for a resource consent.
+  - **(b)** the provisions of the Resource Management Act 1991 specified in subsection (5) apply to the processing of the application for a marine consent as if the application were part of the associated application for a resource consent.
 
 - **(4)** If subsection (3) applies,—
 
@@ -38,10 +38,10 @@
 
 ## History
 
-- Section 99(1): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 99(1): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 99(3): replaced, on 28 February 2014, by section 37(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 99(3): amended, on 1 June 2017, by section 258(1) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 99(3)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 99(3)﻿(b): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 99(4): replaced, on 28 February 2014, by section 37(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 99(4)﻿(a): amended, on 1 June 2017, by section 258(2) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 99(4)﻿(a)﻿(ii): amended, on 1 June 2017, by section 258(3) of the Resource Legislation Amendment Act 2017 (2017 No 15).

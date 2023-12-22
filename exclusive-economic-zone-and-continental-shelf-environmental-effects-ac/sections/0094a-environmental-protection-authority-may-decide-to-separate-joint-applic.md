@@ -16,11 +16,11 @@
 
 - **(4)** In any case described in subsection (1),—
 
-  - **(a)** the relevant resource consent authority must resume processing the application for resource consent under the Natural and Built Environment Act 2023; and
+  - **(a)** the relevant resource consent authority must resume processing the application for resource consent under the Resource Management Act 1991; and
 
   - **(b)** the EPA must resume processing the application for a marine consent under subpart 2A.
 
 ## History
 
 - Section 94A: inserted, on 1 June 2017, by section 255 of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 94A(4)﻿(a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 94A(4)﻿(a): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

@@ -18,7 +18,7 @@
 
   - **(c)** the effects on human health that may arise from effects on the environment; and
 
-  - **(d)** the importance of protecting the indigenous biodiversity and integrity of marine species, ecosystems, and processes; and
+  - **(d)** the importance of protecting the biological diversity and integrity of marine species, ecosystems, and processes; and
 
   - **(e)** the importance of protecting rare and vulnerable ecosystems and the habitats of threatened species; and
 
@@ -85,7 +85,7 @@
 - Section 59 heading: amended, on 1 June 2017, by section 229(1) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 59(1): amended, on 1 June 2017, by section 229(2) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 59(2): amended, on 1 June 2017, by section 229(3) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 59(2)﻿(d): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 59(2)﻿(d): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 59(2)﻿(k): amended, on 1 June 2017, by section 229(4) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 59(2)﻿(l): amended, on 1 June 2017, by section 229(5) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 59(2)﻿(m): amended, on 1 June 2017, by section 229(6) of the Resource Legislation Amendment Act 2017 (2017 No 15).
