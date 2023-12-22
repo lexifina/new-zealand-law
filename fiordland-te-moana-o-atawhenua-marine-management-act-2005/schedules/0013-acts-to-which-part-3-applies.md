@@ -10,6 +10,6 @@ Fisheries Act 1996
 
 Marine Reserves Act 1971
 
-Natural and Built Environment Act 2023
+Resource Management Act 1991
 
-> Schedule 13: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+> Schedule 13: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

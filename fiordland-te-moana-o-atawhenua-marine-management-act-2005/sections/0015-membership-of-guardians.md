@@ -4,7 +4,7 @@
 
 - **(2)** In appointing members to the Guardians, the Minister must—
 
-  - **(a)** consult the Minister for Biosecurity, the Minister of Conservation, the Minister of Fisheries, and the joint planning committee for the region; and
+  - **(a)** consult the Minister for Biosecurity, the Minister of Conservation, the Minister of Fisheries, and the Southland Regional Council; and
 
   - **(b)** ensure that the membership reflects a balanced mix of knowledge and experience in relation to the Fiordland (Te Moana o Atawhenua) Marine Area; and
 
@@ -34,4 +34,4 @@
 
 ## History
 
-- Section 15(2)﻿(a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 15(2)﻿(a): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
