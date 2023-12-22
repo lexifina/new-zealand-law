@@ -8,7 +8,7 @@
 
   - **(c)** the Ashburton Lyndhurst Irrigation Scheme—
 
-  such taking of water shall be deemed to be authorised as if section 21(2) of the Water and Soil Conservation Act 1967 applied thereto and the Natural and Built Environment Act 2023 shall apply accordingly.
+  such taking of water shall be deemed to be authorised as if section 21(2) of the Water and Soil Conservation Act 1967 applied thereto and section 386 of the Resource Management Act 1991 shall apply accordingly.
 
 - **(2)** The maximum amounts and rates of flow of water that, under the authority of subsection (1), may be taken from the Rangitata Diversion Race during any season beginning on 10 September in any year and ending with 9 May in the following year, for the purposes of each scheme referred to in that subsection, shall be as follows:
 
@@ -23,4 +23,4 @@
 ## History
 
 - Section 15(1): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 15(1)﻿(c): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 15(1)﻿(c): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
