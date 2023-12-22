@@ -155,13 +155,13 @@
 | *Access provider:* |  | Every person who operates a cellular mobile telephone network |
 | *Access seeker:* |  | Any person who—aoperates, or is likely to operate, a cellular mobile telephone network; andbseeks access to the service |
 | *Access principles:* |  | The standard access principles set out in clause 5 |
-| *Limits on access principles:* |  | The limits set out in clause 6 and additional limits, which must be set by taking the following matters into account:athe access provider's current and reasonable forecast requirements for capacity on the relevant facilities:bthe management of existing or potential radio spectrum interference arising from use of the relevant facilities:call relevant requirements under the Natural and Built Environment Act 2023:dall relevant health and safety requirements under any enactment:eall existing contractual obligations to third parties, including lessors of land on which relevant facilities are located:fthe interests of third parties who use the relevant facilities |
+| *Limits on access principles:* |  | The limits set out in clause 6 and additional limits, which must be set by taking the following matters into account:athe access provider's current and reasonable forecast requirements for capacity on the relevant facilities:bthe management of existing or potential radio spectrum interference arising from use of the relevant facilities:call relevant requirements under the Resource Management Act 1991:dall relevant health and safety requirements under any enactment:eall existing contractual obligations to third parties, including lessors of land on which relevant facilities are located:fthe interests of third parties who use the relevant facilities |
 | *Additional matters that must be considered regarding application of section 18:* |  | Nil |
 | *Co-location of equipment for fixed telecommunications services at sites used by Broadcast Communications Limited**[Expired]* |  |  |
 
 > Schedule 1 Part 3 *Co-location of equipment for fixed telecommunications services at sites used by Broadcast Communications Limited*: expired, on 21 December 2006, by section 65(1)﻿(a).
 
-> Schedule 1 Part 3 *Co-location on cellular mobile transmission sites*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+> Schedule 1 Part 3 *Co-location on cellular mobile transmission sites*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 > Schedule 1 Part 3 *National Roaming*: substituted, on 11 September 2008, by clause 3 of the Telecommunications (National Roaming) Order 2008 (SR 2008/251).
 
