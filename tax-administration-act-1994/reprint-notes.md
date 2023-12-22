@@ -21,7 +21,7 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Taxation Principles Reporting Act 2023 (2023 No 55): section 9
+Taxation Principles Reporting Act Repeal Act 2023 (2023 No 70): section 5
 
 Education and Training Amendment Act 2023 (2023 No 45): section 51
 
