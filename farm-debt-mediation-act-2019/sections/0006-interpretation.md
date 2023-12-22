@@ -131,7 +131,7 @@
 
   - **(a)** means any real or personal property in New Zealand; and
 
-  - **(b)** includes any consent or permit granted under the Natural and Built Environment Act 2023
+  - **(b)** includes any consent or permit granted under the Resource Management Act 1991
 
   **related activities** means business activities that involve primary production and are carried out in connection with a primary production business
 
@@ -183,4 +183,4 @@
 
 ## History
 
-- Section 6(1) *property* paragraph (b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 6(1) *property* paragraph (b): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
