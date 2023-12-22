@@ -14,4 +14,4 @@ The Minister may not give a notice under section 296H unless the Minister—
 
 ## History
 
-- Section 296I: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 296I: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 31: repealed, on 1 October 2004, by section 9 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 31: repealed, on 1 October 2004, by section 9 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

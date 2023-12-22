@@ -72,4 +72,4 @@
 
 ## History
 
-- Schedule 14: added, on 13 August 2004, by section 6 of the Fisheries Amendment Act (No 2) 2004 (2004 No 71).
+- Schedule 14: added, on 13 August 2004, by section 6 of the Fisheries Amendment Act (No 2) 2004 (2004 No 71).

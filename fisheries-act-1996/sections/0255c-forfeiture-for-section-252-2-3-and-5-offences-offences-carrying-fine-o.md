@@ -42,16 +42,16 @@
 
 ## History
 
-- Section 255C: inserted, on 1 October 2001, by section 59 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 255C: inserted, on 1 October 2001, by section 59 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 255C(1)﻿(a): amended, on 1 November 2022, by section 13(1) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 255C(1)﻿(aa): inserted, on 1 November 2022, by section 13(2) of the Fisheries Amendment Act 2022 (2022 No 56).
-- Section 255C(1)﻿(b): amended, on 1 October 2004, by section 49(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 255C(1)﻿(b): amended, on 1 October 2004, by section 49(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 255C(1)﻿(b): amended, on 1 November 2022, by section 13(3) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 255C(1)﻿(d): amended, on 1 November 2022, by section 13(4) of the Fisheries Amendment Act 2022 (2022 No 56).
-- Section 255C(2)﻿(c): amended, on 1 January 2005, by section 12 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 255C(2)﻿(d): added, on 1 January 2005, by section 12 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 255C(2)﻿(c): amended, on 1 January 2005, by section 12 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 255C(2)﻿(d): added, on 1 January 2005, by section 12 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 255C(2A): inserted, on 1 November 2022, by section 13(5) of the Fisheries Amendment Act 2022 (2022 No 56).
-- Section 255C(3): substituted, on 1 October 2001, by section 25 of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 255C(3): substituted, on 1 October 2001, by section 25 of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 255C(3): amended, on 1 November 2022, by section 13(6) of the Fisheries Amendment Act 2022 (2022 No 56).
-- Section 255C(4): added, on 1 October 2004, by section 49(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 255C(4): added, on 1 October 2004, by section 49(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 255C(4): amended, on 1 November 2022, by section 13(7) of the Fisheries Amendment Act 2022 (2022 No 56).

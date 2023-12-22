@@ -16,6 +16,6 @@
 
 ## History
 
-- Section 159(1): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 159(1)﻿(b): amended, on 1 October 2001, by section 45 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 159(2): added, on 1 October 2001, by section 18 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 159(1): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 159(1)﻿(b): amended, on 1 October 2001, by section 45 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 159(2): added, on 1 October 2001, by section 18 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).

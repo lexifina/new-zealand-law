@@ -8,4 +8,4 @@ If a commercial fisher has quota allocated to the fisher under section 369C, any
 
 ## History
 
-- Section 369E: inserted, on 9 September 1999, by section 83 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 369E: inserted, on 9 September 1999, by section 83 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

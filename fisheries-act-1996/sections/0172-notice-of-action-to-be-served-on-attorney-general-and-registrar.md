@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 172(1)﻿(a): amended, on 1 October 2001, by section 49 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 172(1)﻿(a): amended, on 1 October 2001, by section 49 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

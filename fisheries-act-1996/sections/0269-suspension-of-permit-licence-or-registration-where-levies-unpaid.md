@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 269: substituted, on 1 January 2005, by section 13 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 269: substituted, on 1 January 2005, by section 13 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 269(1)﻿(a): substituted, on 20 April 2010, by section 6(6) of the Ministry of Agriculture and Fisheries (Restructuring) Amendment Act 2010 (2010 No 19).
 - Section 269(1)﻿(b): amended, on 20 April 2010, by section 6(7) of the Ministry of Agriculture and Fisheries (Restructuring) Amendment Act 2010 (2010 No 19).
 - Section 269(1)﻿(c): substituted, on 20 April 2010, by section 6(8) of the Ministry of Agriculture and Fisheries (Restructuring) Amendment Act 2010 (2010 No 19).

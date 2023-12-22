@@ -90,19 +90,19 @@
 
 ## History
 
-- Section 59(6): repealed (without coming into force), on 1 October 2001, by section 9(1) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 59(6): repealed (without coming into force), on 1 October 2001, by section 9(1) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 59(7): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 59(6A): inserted, on 1 April 1998, by section 4 of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
-- Section 59(8): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 59(8A): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 59(9): repealed (without coming into force), on 1 October 2001, by section 9(1) of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 59(10): added, on 1 October 2001, by section 9(2) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 59(6A): inserted, on 1 April 1998, by section 4 of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 59(8): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 59(8A): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 59(9): repealed (without coming into force), on 1 October 2001, by section 9(1) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 59(10): added, on 1 October 2001, by section 9(2) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 59(10)﻿(c): amended, on 1 April 2010, by section 861 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 59(10)﻿(c): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 59(10)﻿(c): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 59(10)﻿(d): substituted, on 1 April 2010, by section 861 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 59(10A): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 59(11): added, on 1 October 2001, by section 9(2) of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 59(11)﻿(a): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 59(11)﻿(b): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 59(10A): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 59(11): added, on 1 October 2001, by section 9(2) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 59(11)﻿(a): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 59(11)﻿(b): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 59(11)﻿(c): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 59(12): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

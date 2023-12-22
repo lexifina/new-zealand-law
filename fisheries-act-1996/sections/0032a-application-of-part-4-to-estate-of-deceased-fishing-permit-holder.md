@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 32A: inserted, on 9 September 1999, by section 12 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 32A(4): added, on 1 October 2004, by section 11 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 32A: inserted, on 9 September 1999, by section 12 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 32A(4): added, on 1 October 2004, by section 11 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

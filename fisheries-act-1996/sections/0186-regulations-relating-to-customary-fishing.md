@@ -38,7 +38,7 @@
 
 ## History
 
-- Section 186(2)﻿(a): substituted, on 23 June 1998, by section 16 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 186(2)﻿(a): substituted, on 23 June 1998, by section 16 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 186(3)﻿(b): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 186(3)﻿(c): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 186(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

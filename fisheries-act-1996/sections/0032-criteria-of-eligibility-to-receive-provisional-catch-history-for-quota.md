@@ -36,8 +36,8 @@
 
 ## History
 
-- Section 32(1): amended, on 1 October 2004, by section 10(1)﻿(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 32(1)﻿(a)﻿(i): repealed, on 1 October 2004, by section 10(1)﻿(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 32(1)﻿(a)﻿(iii): substituted, on 1 October 2004, by section 10(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 32(1)﻿(b): substituted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
-- Section 32(2): substituted, on 1 October 2004, by section 10(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 32(1): amended, on 1 October 2004, by section 10(1)﻿(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 32(1)﻿(a)﻿(i): repealed, on 1 October 2004, by section 10(1)﻿(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 32(1)﻿(a)﻿(iii): substituted, on 1 October 2004, by section 10(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 32(1)﻿(b): substituted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 32(2): substituted, on 1 October 2004, by section 10(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

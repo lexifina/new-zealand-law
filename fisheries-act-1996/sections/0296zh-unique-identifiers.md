@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 296ZH: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 296ZH: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 296ZH(2): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

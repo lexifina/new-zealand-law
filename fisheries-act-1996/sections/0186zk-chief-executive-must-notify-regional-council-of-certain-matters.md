@@ -1,6 +1,6 @@
 # Section 186ZK: Chief executive must notify regional council of certain matters
 
-- **(1)** The chief executive must, in the case of an aquaculture decision or an aquaculture area decision, notify the regional council concerned of a matter specified in subsection (2) as soon as practicable after the matter has occurred.
+- **(1)** The chief executive must notify the regional council concerned of a matter specified in subsection (2) as soon as practicable after the matter has occurred.
 
 - **(2)** The matters are—
 
@@ -20,8 +20,8 @@
 
 ## History
 
-- Section 186ZK: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 186ZK(1): amended, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186ZK: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186ZK(1): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 186ZK(2)﻿(c): amended, on 1 October 2011, by section 22(1) of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 186ZK(2)﻿(d): amended, on 1 October 2011, by section 22(2) of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 186ZK(2)﻿(d): amended, on 1 October 2011, by section 22(3) of the Fisheries Amendment Act 2011 (2011 No 68).

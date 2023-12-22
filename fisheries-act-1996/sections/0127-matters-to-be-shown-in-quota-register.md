@@ -86,8 +86,8 @@
 
 ## History
 
-- Section 127(1)﻿(ja): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 127(1)﻿(k)﻿(v): substituted, on 1 October 2001, by section 13 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 127(1)﻿(k)﻿(vi): added, on 1 October 2001, by section 13 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 127(1)﻿(m)﻿(ii): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 127(1)﻿(m)﻿(iii): added, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 127(1)﻿(ja): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 127(1)﻿(k)﻿(v): substituted, on 1 October 2001, by section 13 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 127(1)﻿(k)﻿(vi): added, on 1 October 2001, by section 13 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 127(1)﻿(m)﻿(ii): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 127(1)﻿(m)﻿(iii): added, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).

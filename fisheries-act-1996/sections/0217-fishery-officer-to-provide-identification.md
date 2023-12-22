@@ -4,4 +4,4 @@ A fishery officer or high seas fishery inspector exercising any power conferred 
 
 ## History
 
-- Section 217: amended, on 1 October 2001, by section 20 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 217: amended, on 1 October 2001, by section 20 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).

@@ -52,10 +52,10 @@
 
 ## History
 
-- Section 345(4): substituted, on 1 October 2001, by section 33(1) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 345(5): substituted, on 1 October 2001, by section 33(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 345(6): substituted, on 1 October 2001, by section 33(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 345(7A): inserted, on 1 October 2001, by section 33(3) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 345(7B): inserted, on 1 October 2001, by section 33(3) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 345(8A): inserted, on 1 October 2001, by section 33(4) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 345(8B): inserted, on 1 October 2001, by section 33(4) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 345(4): substituted, on 1 October 2001, by section 33(1) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 345(5): substituted, on 1 October 2001, by section 33(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 345(6): substituted, on 1 October 2001, by section 33(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 345(7A): inserted, on 1 October 2001, by section 33(3) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 345(7B): inserted, on 1 October 2001, by section 33(3) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 345(8A): inserted, on 1 October 2001, by section 33(4) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 345(8B): inserted, on 1 October 2001, by section 33(4) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).

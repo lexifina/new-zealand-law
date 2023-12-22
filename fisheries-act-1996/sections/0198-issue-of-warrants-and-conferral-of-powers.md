@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 198(1)b)﻿(iii): amended, on 1 October 2004, by section 45(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 198(1A): inserted, on 1 October 2004, by section 45(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 198(1)b)﻿(iii): amended, on 1 October 2004, by section 45(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 198(1A): inserted, on 1 October 2004, by section 45(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

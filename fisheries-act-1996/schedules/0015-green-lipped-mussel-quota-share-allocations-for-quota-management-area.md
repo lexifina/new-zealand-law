@@ -19,4 +19,4 @@
 
 ## History
 
-- Schedule 15: added, on 1 October 2004, by section 63 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Schedule 15: added, on 1 October 2004, by section 63 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

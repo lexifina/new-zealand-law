@@ -6,6 +6,6 @@
 
 ## History
 
-- Section 18: substituted, on 1 October 2004, by section 5 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 18: substituted, on 1 October 2004, by section 5 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 18(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 18(2): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

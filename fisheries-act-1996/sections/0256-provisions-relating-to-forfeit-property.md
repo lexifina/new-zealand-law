@@ -126,19 +126,19 @@
 
 ## History
 
-- Section 256(1) *forfeit property*: amended, on 1 October 2001, by section 60(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 256(1) *forfeit property* paragraph (b): substituted, on 1 October 2001, by section 60(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 256(1) *interest*: substituted, on 18 September 2002, by section 3(1) of the Fisheries (Foreign Fishing Crew) Amendment Act 2002 (2002 No 27).
-- Section 256(2): substituted, on 1 October 2004, by section 50 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 256(3): amended, on 1 October 2001, by section 60(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 256(4): amended, on 1 October 2001, by section 60(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 256(4)﻿(c): repealed, on 1 October 2001, by section 28(a) of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 256(6)﻿(c): repealed, on 1 October 2001, by section 28(a) of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 256(7): amended, on 1 October 2001, by section 60(7) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 256(8)﻿(a): amended, on 18 September 2002, by section 3(2) of the Fisheries (Foreign Fishing Crew) Amendment Act 2002 (2002 No 27).
-- Section 256(8)﻿(a): amended, on 1 October 2001, by section 28(b) of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 256(8)﻿(b): repealed, on 1 October 2001, by section 28(c) of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 256(9): repealed, on 1 October 2001, by section 60(8) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 256(10): repealed, on 1 October 2001, by section 60(8) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 256(11A): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 256(14): amended, on 1 October 2001, by section 60(9) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 256(1) *forfeit property*: amended, on 1 October 2001, by section 60(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 256(1) *forfeit property* paragraph (b): substituted, on 1 October 2001, by section 60(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 256(1) *interest*: substituted, on 18 September 2002, by section 3(1) of the Fisheries (Foreign Fishing Crew) Amendment Act 2002 (2002 No 27).
+- Section 256(2): substituted, on 1 October 2004, by section 50 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 256(3): amended, on 1 October 2001, by section 60(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 256(4): amended, on 1 October 2001, by section 60(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 256(4)﻿(c): repealed, on 1 October 2001, by section 28(a) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 256(6)﻿(c): repealed, on 1 October 2001, by section 28(a) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 256(7): amended, on 1 October 2001, by section 60(7) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 256(8)﻿(a): amended, on 18 September 2002, by section 3(2) of the Fisheries (Foreign Fishing Crew) Amendment Act 2002 (2002 No 27).
+- Section 256(8)﻿(a): amended, on 1 October 2001, by section 28(b) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 256(8)﻿(b): repealed, on 1 October 2001, by section 28(c) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 256(9): repealed, on 1 October 2001, by section 60(8) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 256(10): repealed, on 1 October 2001, by section 60(8) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 256(11A): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 256(14): amended, on 1 October 2001, by section 60(9) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

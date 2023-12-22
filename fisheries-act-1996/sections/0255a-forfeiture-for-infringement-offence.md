@@ -18,6 +18,6 @@
 
 ## History
 
-- Section 255A: inserted, on 1 October 2001, by section 59 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 255A: inserted, on 1 October 2001, by section 59 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 255A(1): amended, on 1 November 2022, by section 12 of the Fisheries Amendment Act 2022 (2022 No 56).
-- Section 255A(1)﻿(b): substituted, on 1 March 2007, by section 33 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 255A(1)﻿(b): substituted, on 1 March 2007, by section 33 of the Summary Proceedings Amendment Act 2006 (2006 No 13).

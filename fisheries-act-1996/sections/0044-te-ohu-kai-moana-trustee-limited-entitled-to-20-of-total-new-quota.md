@@ -8,8 +8,8 @@
 
 ## History
 
-- Section 44 heading: amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 44(1): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 44(2): amended, on 1 October 2004, by section 16(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 44(2): amended, on 1 October 2004, by section 16(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 44(3): repealed, on 1 October 2004, by section 16(c) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 44 heading: amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 44(1): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 44(2): amended, on 1 October 2004, by section 16(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 44(2): amended, on 1 October 2004, by section 16(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 44(3): repealed, on 1 October 2004, by section 16(c) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

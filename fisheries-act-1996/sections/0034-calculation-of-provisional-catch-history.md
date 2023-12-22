@@ -32,7 +32,7 @@
 
 ## History
 
-- Section 34(1)﻿(a): amended, on 1 October 2004, by section 13(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 34(1)﻿(b): amended, on 1 October 2004, by section 13(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 34(1A): inserted, on 1 October 2004, by section 13(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 34(2)﻿(b): amended, on 1 October 2004, by section 13(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 34(1)﻿(a): amended, on 1 October 2004, by section 13(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 34(1)﻿(b): amended, on 1 October 2004, by section 13(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 34(1A): inserted, on 1 October 2004, by section 13(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 34(2)﻿(b): amended, on 1 October 2004, by section 13(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

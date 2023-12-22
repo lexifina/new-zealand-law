@@ -99,4 +99,4 @@ White warehou (*Seriolella caerulea*)
 
 > Schedule 5: amended, on 1 October 2009, by clause 3 of the Fisheries (Schedule 5) Order 2009 (SR 2009/248).
 
-> Schedule 5: amended, on 1 April 2007, by clause 4 of the Fisheries (Schedules 2, 5, 6, and 8) Order 2007 (SR 2007/31).
+> Schedule 5: amended, on 1 April 2007, by clause 4 of the Fisheries (Schedules 2, 5, 6, and 8) Order 2007 (SR 2007/31).

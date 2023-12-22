@@ -68,21 +68,21 @@
 
 ## History
 
-- Section 74(1): substituted, on 1 October 2001, by section 25(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 74(2): amended, on 1 October 2001, by section 13(2) of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 74(2)﻿(b): amended, on 1 October 2001, by section 13(1) of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 74(2A): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 74(2B): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 74(3): amended, on 1 October 2001, by section 25(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 74(5): amended, on 1 October 2001, by section 9 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 74(6): repealed (without coming into force), on 1 October 2001, by section 25(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 74(7): substituted, on 1 October 2001, by section 25(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 74(1): substituted, on 1 October 2001, by section 25(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 74(2): amended, on 1 October 2001, by section 13(2) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 74(2)﻿(b): amended, on 1 October 2001, by section 13(1) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 74(2A): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 74(2B): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 74(3): amended, on 1 October 2001, by section 25(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 74(5): amended, on 1 October 2001, by section 9 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 74(6): repealed (without coming into force), on 1 October 2001, by section 25(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 74(7): substituted, on 1 October 2001, by section 25(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 74(7): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 74(8): substituted, on 1 October 2001, by section 25(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 74(9): substituted, on 1 October 2001, by section 25(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 74(9A): inserted, on 1 October 2001, by section 25(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 74(9B): inserted, on 1 October 2001, by section 25(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 74(8): substituted, on 1 October 2001, by section 25(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 74(9): substituted, on 1 October 2001, by section 25(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 74(9A): inserted, on 1 October 2001, by section 25(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 74(9B): inserted, on 1 October 2001, by section 25(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 74(10): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
-- Section 74(11): repealed (without coming into force), on 1 October 2001, by section 25(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 74(12): substituted, on 1 October 2001, by section 25(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 74(11): repealed (without coming into force), on 1 October 2001, by section 25(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 74(12): substituted, on 1 October 2001, by section 25(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 74(13): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

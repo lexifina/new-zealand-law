@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 228(1): substituted, on 1 October 2000, by section 51 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 228(1): substituted, on 1 October 2000, by section 51 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

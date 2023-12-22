@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 188A: inserted, on 1 October 2004, by section 44 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 188A: inserted, on 1 October 2004, by section 44 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

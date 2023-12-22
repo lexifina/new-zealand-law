@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 369T: inserted, on 6 September 2004, by section 59(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 369T: inserted, on 6 September 2004, by section 59(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

@@ -6,6 +6,6 @@
 
 ## History
 
-- Section 186ZJ: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186ZJ: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 186ZJ(1): amended, on 1 October 2011, by section 21 of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 186ZJ(2): amended, on 1 March 2017, by section 24 of the Judicial Review Procedure Act 2016 (2016 No 50).

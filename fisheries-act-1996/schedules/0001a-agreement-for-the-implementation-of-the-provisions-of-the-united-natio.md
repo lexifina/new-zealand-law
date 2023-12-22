@@ -855,4 +855,4 @@ States or, as appropriate, subregional or regional fisheries management organiza
 
 ## History
 
-- Schedule 1A: inserted, on 1 May 2001, by section 34 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Schedule 1A: inserted, on 1 May 2001, by section 34 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).

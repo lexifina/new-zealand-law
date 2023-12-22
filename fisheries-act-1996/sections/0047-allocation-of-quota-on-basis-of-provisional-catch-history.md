@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 47(1): amended, on 1 October 2004, by section 19(1)﻿(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 47(1): amended, on 1 October 2004, by section 19(1)﻿(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 47(1): amended, on 1 July 2000, by section 9 of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 47(1A): inserted, on 1 October 2004, by section 19(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 47(1): amended, on 1 October 2004, by section 19(1)﻿(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 47(1): amended, on 1 October 2004, by section 19(1)﻿(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 47(1): amended, on 1 July 2000, by section 9 of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 47(1A): inserted, on 1 October 2004, by section 19(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

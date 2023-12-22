@@ -38,7 +38,7 @@
 
   - **(a)** in the case of a commercial fisher, to the penalty specified in section 252(5):
 
-  - **(b)** Iin any other case, to the penalty specified in section 252(6).
+  - **(b)** In any other case, to the penalty specified in section 252(6).
 
 - **(9)** In this section, the term **South Island fisheries waters** has the same meaning as in the Ngāi Tahu Claims Settlement Act 1998.
 
@@ -46,7 +46,7 @@
 
 ## History
 
-- Section 186B: inserted, on 1 October 1998, by section 311 of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 186B: inserted, on 1 October 1998, by section 311 of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 - Section 186B(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 186B(3): repealed, on 28 October 2021, by regulation 24 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 - Section 186B(4)﻿(a): replaced, on 17 December 2016, by section 48 of the Statutes Amendment Act 2016 (2016 No 104).

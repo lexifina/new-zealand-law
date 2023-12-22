@@ -13,7 +13,7 @@
 - [Section 3A: Meaning of associated person in relation to issue of fishing permits](sections/0003a-meaning-of-associated-person-in-relation-to-issue-of-fishing-permits.md) *(repealed)*
 - [Section 4: Meaning of terms overseas person, ordinarily resident in New Zealand, and nominee](sections/0004-meaning-of-terms-overseas-person-ordinarily-resident-in-new-zealand-an.md) *(repealed)*
 - [Section 5: Application of international obligations and Treaty of Waitangi (Fisheries Claims) Settlement Act 1992](sections/0005-application-of-international-obligations-and-treaty-of-waitangi-fisher.md)
-- [Section 6: Application of Natural and Built Environment Act 2023](sections/0006-application-of-natural-and-built-environment-act-2023.md)
+- [Section 6: Application of Resource Management Act 1991](sections/0006-application-of-resource-management-act-1991.md)
 - [Section 6A: Transitional, savings, and related provisions](sections/0006a-transitional-savings-and-related-provisions.md)
 - [Section 7: Act to bind the Crown](sections/0007-act-to-bind-the-crown.md)
 
@@ -38,23 +38,23 @@
 
 ### Part 4: Quota management system
 
-> Heading: substituted, on 1 October 2004, by section 5 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+> Heading: substituted, on 1 October 2004, by section 5 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 
-> Heading: inserted, on 1 October 2004, by section 5 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+> Heading: inserted, on 1 October 2004, by section 5 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 
-> Heading: repealed, on 9 September 1999, by section 85(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Heading: repealed, on 9 September 1999, by section 85(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
-> Heading: inserted, on 1 October 2004, by section 7 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+> Heading: inserted, on 1 October 2004, by section 7 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 
-> Heading: repealed, on 1 October 2004, by section 15 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+> Heading: repealed, on 1 October 2004, by section 15 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 
-> Heading: repealed, on 1 October 2004, by section 23(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+> Heading: repealed, on 1 October 2004, by section 23(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 
-> Heading: substituted, on 25 August 2005, by section 73 of the Overseas Investment Act 2005 (2005 No 82).
+> Heading: substituted, on 25 August 2005, by section 73 of the Overseas Investment Act 2005 (2005 No 82).
 
-> Heading: substituted, on 1 October 2001, by section 22 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Heading: substituted, on 1 October 2001, by section 22 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
-> Heading: substituted, on 1 October 2001, by section 30(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Heading: substituted, on 1 October 2001, by section 30(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 
 *Application of this Part*
@@ -163,7 +163,7 @@
 - [Section 57K: No person in breach becomes entitled to provisional catch history](sections/0057k-no-person-in-breach-becomes-entitled-to-provisional-catch-history.md)
 - [Section 58: Interest in fishing quota that is overseas investment in fishing quota to be forfeit](sections/0058-interest-in-fishing-quota-that-is-overseas-investment-in-fishing-quota.md)
 - [Section 58A: Powers of court on application for declaration under section 58](sections/0058a-powers-of-court-on-application-for-declaration-under-section-58.md)
-- [Section 58B: Interest in fishing quota forfeited under section 58 or section 58A must be dealt with in accordance with section 62](sections/0058b-interest-in-fishing-quota-forfeited-under-section-58-or-section-58a-mu.md)
+- [Section 58B: Interest in fishing quota forfeited under section 58 or section 58A must be dealt with in accordance with section 62](sections/0058b-interest-in-fishing-quota-forfeited-under-section-58-or-section-58a-mu.md)
 - [Section 59: Aggregation limits](sections/0059-aggregation-limits.md)
 - [Section 60: Minister may consent to persons holding quota in excess of aggregation limits](sections/0060-minister-may-consent-to-persons-holding-quota-in-excess-of-aggregation.md)
 - [Section 61: Quota held in excess of aggregation limits to be forfeit](sections/0061-quota-held-in-excess-of-aggregation-limits-to-be-forfeit.md)
@@ -277,21 +277,21 @@
 
 ### Part 6A: High seas fishing
 
-> Part 6A: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+> Part 6A: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 
-> Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+> Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 
-> Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+> Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 
-> Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+> Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 
-> Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+> Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 
-> Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+> Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 
-> Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+> Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 
-> Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+> Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 
 - [Section 113B: Interpretation](sections/0113b-interpretation.md)
 - [Section 113C: Notification and certification by Secretary of Foreign Affairs and Trade](sections/0113c-notification-and-certification-by-secretary-of-foreign-affairs-and-tra.md)
@@ -367,7 +367,7 @@
 
 ### Part 8: Registration of transfers, mortgages, caveats, etc
 
-> Heading: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+> Heading: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 
 
 *Administration*
@@ -483,13 +483,13 @@
 
 ### Part 9A: Aquaculture
 
-> Part 9A: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+> Part 9A: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 
 - [Section 186C: Interpretation](sections/0186c-interpretation.md)
 
 #### Subpart 1: Aquaculture decisions in relation to coastal permits
 
-> Subpart 1: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+> Subpart 1: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 
 > Subpart 1 heading: amended, on 1 October 2011, by section 6 of the Fisheries Amendment Act 2011 (2011 No 68).
 
@@ -498,7 +498,7 @@
 - [Section 186F: Order in which requests for aquaculture decisions to be processed](sections/0186f-order-in-which-requests-for-aquaculture-decisions-to-be-processed.md)
 - [Section 186G: Provision of fisheries information relating to stock](sections/0186g-provision-of-fisheries-information-relating-to-stock.md)
 - [Section 186GA: Aquaculture decisions must not be made in relation to certain areas](sections/0186ga-aquaculture-decisions-must-not-be-made-in-relation-to-certain-areas.md)
-- [Section 186GAA: Aquaculture decisions must not be made in relation to certain areas](sections/0186gaa-aquaculture-decisions-must-not-be-made-in-relation-to-certain-areas.md)
+- [Section 186GAA: Aquaculture decisions must not be made in relation to certain areas](sections/0186gaa-aquaculture-decisions-must-not-be-made-in-relation-to-certain-areas.md) *(repealed)*
 - [Section 186GB: Matters to be considered before aquaculture decision made](sections/0186gb-matters-to-be-considered-before-aquaculture-decision-made.md)
 - [Section 186H: Requirements for aquaculture decision](sections/0186h-requirements-for-aquaculture-decision.md)
 - [Section 186I: Appeal against aquaculture decision](sections/0186i-appeal-against-aquaculture-decision.md) *(repealed)*
@@ -506,21 +506,21 @@
 
 #### Subpart 1A: Aquaculture area decisions
 
-> Subpart 1A: inserted, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).
+> Subpart 1A: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
-- [Section 186JA: Chief executive may seek information or consult certain persons for purposes of making aquaculture area decision](sections/0186ja-chief-executive-may-seek-information-or-consult-certain-persons-for-pu.md)
-- [Section 186JB: Chief executive to make aquaculture area decision](sections/0186jb-chief-executive-to-make-aquaculture-area-decision.md)
-- [Section 186JC: Order in which requests for aquaculture area decisions to be processed](sections/0186jc-order-in-which-requests-for-aquaculture-area-decisions-to-be-processed.md)
-- [Section 186JD: Provision of fisheries information relating to stock](sections/0186jd-provision-of-fisheries-information-relating-to-stock.md)
-- [Section 186JE: Matters to be considered before aquaculture area decision made](sections/0186je-matters-to-be-considered-before-aquaculture-area-decision-made.md)
-- [Section 186JF: Requirements for aquaculture area decision](sections/0186jf-requirements-for-aquaculture-area-decision.md)
-- [Section 186JG: Judicial review of aquaculture area decision](sections/0186jg-judicial-review-of-aquaculture-area-decision.md)
-- [Section 186JH: Expiry of aquaculture area decision](sections/0186jh-expiry-of-aquaculture-area-decision.md)
-- [Section 186JI: Extension of duration of aquaculture area decision](sections/0186ji-extension-of-duration-of-aquaculture-area-decision.md)
+- [Section 186JA: Chief executive may seek information or consult certain persons for purposes of making aquaculture area decision](sections/0186ja-chief-executive-may-seek-information-or-consult-certain-persons-for-pu.md) *(repealed)*
+- [Section 186JB: Chief executive to make aquaculture area decision](sections/0186jb-chief-executive-to-make-aquaculture-area-decision.md) *(repealed)*
+- [Section 186JC: Order in which requests for aquaculture area decisions to be processed](sections/0186jc-order-in-which-requests-for-aquaculture-area-decisions-to-be-processed.md) *(repealed)*
+- [Section 186JD: Provision of fisheries information relating to stock](sections/0186jd-provision-of-fisheries-information-relating-to-stock.md) *(repealed)*
+- [Section 186JE: Matters to be considered before aquaculture area decision made](sections/0186je-matters-to-be-considered-before-aquaculture-area-decision-made.md) *(repealed)*
+- [Section 186JF: Requirements for aquaculture area decision](sections/0186jf-requirements-for-aquaculture-area-decision.md) *(repealed)*
+- [Section 186JG: Judicial review of aquaculture area decision](sections/0186jg-judicial-review-of-aquaculture-area-decision.md) *(repealed)*
+- [Section 186JH: Expiry of aquaculture area decision](sections/0186jh-expiry-of-aquaculture-area-decision.md) *(repealed)*
+- [Section 186JI: Extension of duration of aquaculture area decision](sections/0186ji-extension-of-duration-of-aquaculture-area-decision.md) *(repealed)*
 
 #### Subpart 2: Fish farmers
 
-> Subpart 2: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+> Subpart 2: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 
 - [Section 186K: Fish Farmer Register](sections/0186k-fish-farmer-register.md)
 - [Section 186L: Information to be shown in Fish Farmer Register](sections/0186l-information-to-be-shown-in-fish-farmer-register.md)
@@ -543,9 +543,9 @@
 
 #### Subpart 3: Spat catching
 
-> Subpart 3: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+> Subpart 3: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 
-> Heading: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+> Heading: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 
 
 *Harvestable spat*
@@ -554,7 +554,7 @@
 
 #### Subpart 4: Aquaculture agreements and compensation declarations
 
-> Subpart 4: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+> Subpart 4: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 
 > Subpart 4 heading: amended, on 1 October 2011, by section 12 of the Fisheries Amendment Act 2011 (2011 No 68).
 
@@ -564,7 +564,7 @@
 
 - [Section 186ZD: Interpretation](sections/0186zd-interpretation.md)
 - [Section 186ZE: Registers of aquaculture agreements, pre-request aquaculture agreements, and compensation declarations](sections/0186ze-registers-of-aquaculture-agreements-pre-request-aquaculture-agreements.md)
-- [Section 186ZEA: Negotiator in respect of aquaculture area decisions](sections/0186zea-negotiator-in-respect-of-aquaculture-area-decisions.md)
+- [Section 186ZEA: Negotiator in respect of aquaculture area decisions](sections/0186zea-negotiator-in-respect-of-aquaculture-area-decisions.md) *(repealed)*
 - [Section 186ZF: Quota owners whose consent is necessary for aquaculture agreement](sections/0186zf-quota-owners-whose-consent-is-necessary-for-aquaculture-agreement.md)
 - [Section 186ZG: High Court may consent to aquaculture agreement on behalf of non-consenting persons](sections/0186zg-high-court-may-consent-to-aquaculture-agreement-on-behalf-of-non-conse.md)
 - [Section 186ZH: Lodging aquaculture agreements with chief executive for registration](sections/0186zh-lodging-aquaculture-agreements-with-chief-executive-for-registration.md)
@@ -582,7 +582,7 @@
 *Compensation*
 
 - [Section 186ZN: Compensation to be provided by coastal permit holder to affected quota owners if aquaculture agreement not lodged](sections/0186zn-compensation-to-be-provided-by-coastal-permit-holder-to-affected-quota.md)
-- [Section 186ZNA: Compensation to be provided by negotiator if aquaculture agreement not lodged in respect of aquaculture area](sections/0186zna-compensation-to-be-provided-by-negotiator-if-aquaculture-agreement-not.md)
+- [Section 186ZNA: Compensation to be provided by negotiator if aquaculture agreement not lodged in respect of aquaculture area](sections/0186zna-compensation-to-be-provided-by-negotiator-if-aquaculture-agreement-not.md) *(repealed)*
 - [Section 186ZO: Submission to arbitration](sections/0186zo-submission-to-arbitration.md)
 - [Section 186ZP: Arbitrator to determine preliminary question about economic value of proposed aquaculture activities](sections/0186zp-arbitrator-to-determine-preliminary-question-about-economic-value-of-p.md)
 - [Section 186ZQ: Determination of compensation](sections/0186zq-determination-of-compensation.md)
@@ -690,7 +690,7 @@
 
 > Heading: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 
-> Heading: inserted, on 1 October 2001, by section 62 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Heading: inserted, on 1 October 2001, by section 62 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 - [Section 228: Breach of conditions or requirements](sections/0228-breach-of-conditions-or-requirements.md)
 - [Section 229: Obstructing fishery officers](sections/0229-obstructing-fishery-officers.md)
@@ -751,14 +751,14 @@
 
 ### Part 14: Cost recovery
 
-> Part 14: substituted, on 1 February 2001, by section 63 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Part 14: substituted, on 1 February 2001, by section 63 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 - [Section 261: Purpose of Part](sections/0261-purpose-of-part.md)
 - [Section 262: Cost recovery principles](sections/0262-cost-recovery-principles.md)
 - [Section 263: Cost recovery rules](sections/0263-cost-recovery-rules.md)
 - [Section 264: Levies](sections/0264-levies.md)
 - [Section 265: Under-recovery and over-recovery of costs](sections/0265-under-recovery-and-over-recovery-of-costs.md)
-- [Section 265A: Recommendation for levies payable in year commencing 1 October 2003 and subsequent years](sections/0265a-recommendation-for-levies-payable-in-year-commencing-1-october-2003-an.md)
+- [Section 265A: Recommendation for levies payable in year commencing 1 October 2003 and subsequent years](sections/0265a-recommendation-for-levies-payable-in-year-commencing-1-october-2003-an.md)
 - [Section 266: Other fees, charges, or levies](sections/0266-other-fees-charges-or-levies.md)
 - [Section 267: Payment of levies](sections/0267-payment-of-levies.md)
 - [Section 268: Caveats on quota](sections/0268-caveats-on-quota.md)
@@ -805,19 +805,19 @@
 
 ### Part 15A: Performance of services by approved organisations
 
-> Part 15A: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Part 15A: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
-> Heading: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Heading: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
-> Heading: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Heading: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
-> Heading: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Heading: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
-> Heading: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Heading: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
-> Heading: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Heading: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
-> Heading: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Heading: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 - [Section 296A: Interpretation](sections/0296a-interpretation.md)
 - [Section 296B: Transfer of specified functions, duties, or powers to approved service delivery organisations](sections/0296b-transfer-of-specified-functions-duties-or-powers-to-approved-service-d.md)
@@ -876,7 +876,7 @@
 
 ### Part 16: Miscellaneous provisions
 
-> Heading: inserted, on 9 September 1999, by section 70 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Heading: inserted, on 9 September 1999, by section 70 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 - [Section 297: General regulations](sections/0297-general-regulations.md)
 - [Section 298: Regulations relating to sustainability measures](sections/0298-regulations-relating-to-sustainability-measures.md)
@@ -910,11 +910,11 @@
 
 ### Part 17: Repeals, amendments, validations, savings, and transitional provisions
 
-> Heading: inserted, on 13 August 2004, by section 5 of the Fisheries Amendment Act (No 2) 2004 (2004 No 71).
+> Heading: inserted, on 13 August 2004, by section 5 of the Fisheries Amendment Act (No 2) 2004 (2004 No 71).
 
-> Heading: inserted, on 6 September 2004, by section 59(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+> Heading: inserted, on 6 September 2004, by section 59(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 
-> Heading: inserted, on 6 September 2004, by section 59(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+> Heading: inserted, on 6 September 2004, by section 59(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 
 
 *Repeals and amendments*
@@ -925,7 +925,7 @@
 - [Section 317: Amendments to Fisheries (Catch Against Quota) Regulations 1993](sections/0317-amendments-to-fisheries-catch-against-quota-regulations-1993.md) *(repealed)*
 - [Section 318: Amendments to Fisheries (Cost Recovery Levies) Order 1995](sections/0318-amendments-to-fisheries-cost-recovery-levies-order-1995.md)
 - [Section 319: Amendments to Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986](sections/0319-amendments-to-fisheries-quota-management-areas-total-allowable-catches.md)
-- [Section 320: Amendment to Fisheries (Jack Mackerel Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice (No 2) 1987](sections/0320-amendment-to-fisheries-jack-mackerel-quota-management-areas-total-allo.md)
+- [Section 320: Amendment to Fisheries (Jack Mackerel Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice (No 2) 1987](sections/0320-amendment-to-fisheries-jack-mackerel-quota-management-areas-total-allo.md)
 - [Section 321: Amendment to Fisheries (Squid Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1987](sections/0321-amendment-to-fisheries-squid-quota-management-areas-total-allowable-ca.md)
 
 *Savings and transitional provisions*
@@ -963,7 +963,7 @@
 - [Section 348: Provisions relating to the registration of forward transfers of quota](sections/0348-provisions-relating-to-the-registration-of-forward-transfers-of-quota.md)
 - [Section 349: Provisions relating to caveats, etc, over converted quota](sections/0349-provisions-relating-to-caveats-etc-over-converted-quota.md) *(repealed)*
 - [Section 350: Transitional period for registration of mortgages](sections/0350-transitional-period-for-registration-of-mortgages.md) *(repealed)*
-- [Section 351: Special provisions relating to stocks with a fishing year beginning on 1 April](sections/0351-special-provisions-relating-to-stocks-with-a-fishing-year-beginning-on.md) *(repealed)*
+- [Section 351: Special provisions relating to stocks with a fishing year beginning on 1 April](sections/0351-special-provisions-relating-to-stocks-with-a-fishing-year-beginning-on.md) *(repealed)*
 - [Section 352: Existing agreements to fish against another person's quota](sections/0352-existing-agreements-to-fish-against-another-person-s-quota.md) *(repealed)*
 - [Section 353: Statutory debts under Fisheries Act 1983](sections/0353-statutory-debts-under-fisheries-act-1983.md)
 - [Section 354: Regulations in respect of transitional provisions](sections/0354-regulations-in-respect-of-transitional-provisions.md) *(repealed)*

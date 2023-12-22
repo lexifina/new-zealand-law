@@ -8,4 +8,4 @@ An auditor must, before disclosing information to the Minister under section 296
 
 ## History
 
-- Section 296ZF: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 296ZF: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 369S: inserted, on 6 September 2004, by section 59(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 369S: inserted, on 6 September 2004, by section 59(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 369S(2): amended, on the close of 30 September 2023, by section 19 of the Fisheries Amendment Act 2022 (2022 No 56).

@@ -42,9 +42,9 @@
 
 ## History
 
-- Section 255E: inserted, on 1 October 2001, by section 59 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 255E(1A): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 255E(3)﻿(e): added, on 1 October 2001, by section 27(1) of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 255E(3A): inserted, on 1 October 2001, by section 27(2) of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 255E(3B): inserted, on 1 October 2001, by section 27(2) of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 255E(4): substituted, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 255E: inserted, on 1 October 2001, by section 59 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 255E(1A): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 255E(3)﻿(e): added, on 1 October 2001, by section 27(1) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 255E(3A): inserted, on 1 October 2001, by section 27(2) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 255E(3B): inserted, on 1 October 2001, by section 27(2) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 255E(4): substituted, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).

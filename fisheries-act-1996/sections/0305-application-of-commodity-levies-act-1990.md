@@ -32,6 +32,6 @@ Notwithstanding anything in the Commodity Levies Act 1990, that Act shall apply 
 
 ## History
 
-- Section 305(a): amended, on 9 September 1999, by section 69 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 305(aa): inserted, on 26 May 2001, by section 26 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 305(b): substituted, on 26 May 2001, by section 26 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 305(a): amended, on 9 September 1999, by section 69 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 305(aa): inserted, on 26 May 2001, by section 26 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 305(b): substituted, on 26 May 2001, by section 26 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).

@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 113Y: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113Y: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).

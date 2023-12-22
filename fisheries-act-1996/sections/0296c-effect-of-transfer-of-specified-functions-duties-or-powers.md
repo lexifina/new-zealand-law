@@ -24,6 +24,6 @@
 
 ## History
 
-- Section 296C: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 296C: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 296C(1)﻿(a): amended, on 1 November 2022, by section 23 of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 296C(1)﻿(b): amended, on 1 November 2022, by section 23 of the Fisheries Amendment Act 2022 (2022 No 56).

@@ -16,7 +16,7 @@
 
 ## History
 
-- Section 133(1)﻿(b): amended, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
-- Section 133(1)﻿(c): added, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
-- Section 133(2): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 133(4): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 133(1)﻿(b): amended, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 133(1)﻿(c): added, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 133(2): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 133(4): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

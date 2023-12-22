@@ -12,4 +12,4 @@ a fishery officer may, with the leave of the court, exercise all or any of the f
 
 ## History
 
-- Section 202(aa): inserted, on 1 October 2001, by section 20 of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 202(aa): inserted, on 1 October 2001, by section 20 of the Fisheries Amendment Act 2001 (2001 No 65).

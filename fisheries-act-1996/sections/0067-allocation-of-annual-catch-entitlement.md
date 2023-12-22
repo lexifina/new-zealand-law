@@ -36,10 +36,10 @@
 
 ## History
 
-- Section 67(1): substituted, on 1 October 2001, by section 23(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 67(2): repealed, on 1 October 2001, by section 23(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 67(2A): repealed, on 1 October 2001, by section 23(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 67(2B): substituted, on 1 October 2001, by section 23(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 67(3): repealed, on 1 October 2001, by section 23(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 67(4): repealed, on 1 October 2001, by section 23(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 67(6): amended, on 1 October 2001, by section 23(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 67(1): substituted, on 1 October 2001, by section 23(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 67(2): repealed, on 1 October 2001, by section 23(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 67(2A): repealed, on 1 October 2001, by section 23(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 67(2B): substituted, on 1 October 2001, by section 23(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 67(3): repealed, on 1 October 2001, by section 23(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 67(4): repealed, on 1 October 2001, by section 23(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 67(6): amended, on 1 October 2001, by section 23(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

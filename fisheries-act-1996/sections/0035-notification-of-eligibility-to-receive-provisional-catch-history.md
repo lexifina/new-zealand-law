@@ -72,13 +72,13 @@
 
 ## History
 
-- Section 35(1)﻿(b)﻿(ii)﻿(B): substituted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
-- Section 35(1)﻿(c): amended, on 1 October 2004, by section 14(1)﻿(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 35(1)﻿(d): amended, on 1 October 2004, by section 14(1)﻿(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 35(2)﻿(e): substituted, on 23 June 1998, by section 10(1) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
-- Section 35(2)﻿(ea): inserted, on 23 June 1998, by section 10(1) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
-- Section 35(3): substituted, on 1 October 2004, by section 14(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 35(3)﻿(a): substituted, on 27 March 2008, by section 6 of the Fisheries Amendment Act 2008 (2008 No 11).
-- Section 35(4)﻿(b): amended, on 1 October 2004, by section 14(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 35(6): repealed, on 1 October 2004, by section 14(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 35(7): repealed, on 1 July 2000, by section 6 of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 35(1)﻿(b)﻿(ii)﻿(B): substituted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 35(1)﻿(c): amended, on 1 October 2004, by section 14(1)﻿(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 35(1)﻿(d): amended, on 1 October 2004, by section 14(1)﻿(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 35(2)﻿(e): substituted, on 23 June 1998, by section 10(1) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 35(2)﻿(ea): inserted, on 23 June 1998, by section 10(1) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 35(3): substituted, on 1 October 2004, by section 14(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 35(3)﻿(a): substituted, on 27 March 2008, by section 6 of the Fisheries Amendment Act 2008 (2008 No 11).
+- Section 35(4)﻿(b): amended, on 1 October 2004, by section 14(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 35(6): repealed, on 1 October 2004, by section 14(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 35(7): repealed, on 1 July 2000, by section 6 of the Fisheries Amendment Act 2000 (2000 No 20).

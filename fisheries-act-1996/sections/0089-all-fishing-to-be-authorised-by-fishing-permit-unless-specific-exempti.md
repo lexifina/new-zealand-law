@@ -79,10 +79,10 @@
 ## History
 
 - Section 89(2)﻿(g): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
-- Section 89(2)﻿(ha): inserted, on 1 November 1999, by section 8(1) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
-- Section 89(2A): substituted, on 1 October 2004, by section 35 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 89(2B): repealed, on 1 October 2004, by section 35 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 89(6)﻿(c): amended, on 1 October 2001, by section 31(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 89(8): substituted, on 1 October 2001, by section 31(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 89(8A): inserted, on 1 October 2001, by section 7(1) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 89(11): repealed (without coming into force), on 1 October 2001, by section 7(2) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 89(2)﻿(ha): inserted, on 1 November 1999, by section 8(1) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
+- Section 89(2A): substituted, on 1 October 2004, by section 35 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 89(2B): repealed, on 1 October 2004, by section 35 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 89(6)﻿(c): amended, on 1 October 2001, by section 31(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 89(8): substituted, on 1 October 2001, by section 31(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 89(8A): inserted, on 1 October 2001, by section 7(1) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 89(11): repealed (without coming into force), on 1 October 2001, by section 7(2) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).

@@ -44,7 +44,7 @@
 
 ## History
 
-- Section 68(2): amended, on 1 October 2004, by section 28(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 68(2A): inserted, on 1 October 2004, by section 28(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 68(2B): inserted, on 1 October 2004, by section 28(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 68(3): amended, on 1 October 2004, by section 28(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 68(2): amended, on 1 October 2004, by section 28(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 68(2A): inserted, on 1 October 2004, by section 28(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 68(2B): inserted, on 1 October 2004, by section 28(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 68(3): amended, on 1 October 2004, by section 28(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

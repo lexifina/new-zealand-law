@@ -8,8 +8,8 @@
 
 ## History
 
-- Section 161(1): amended, on 1 October 2001, by section 46(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 161(1): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 161(2): amended, on 1 October 2001, by section 46(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 161(2): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 161(3): added, on 1 October 2001, by section 46(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 161(1): amended, on 1 October 2001, by section 46(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 161(1): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 161(2): amended, on 1 October 2001, by section 46(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 161(2): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 161(3): added, on 1 October 2001, by section 46(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

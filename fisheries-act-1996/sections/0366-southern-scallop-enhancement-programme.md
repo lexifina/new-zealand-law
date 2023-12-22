@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 366(1): amended, on 23 June 1998, by section 31 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 366(1): amended, on 23 June 1998, by section 31 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).

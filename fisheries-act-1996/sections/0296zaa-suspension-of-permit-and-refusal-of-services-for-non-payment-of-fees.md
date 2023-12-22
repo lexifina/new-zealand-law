@@ -24,9 +24,9 @@
 
 ## History
 
-- Section 296ZAA: inserted, on 1 October 2004, by section 54 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 296ZAA(1): amended, on 1 January 2005, by section 16(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 296ZAA(2): amended, on 1 January 2005, by section 16(2)﻿(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 296ZAA(2): amended, on 1 January 2005, by section 16(2)﻿(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 296ZAA(4): amended, on 1 January 2005, by section 16(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 296ZAA(7): amended, on 1 January 2005, by section 16(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 296ZAA: inserted, on 1 October 2004, by section 54 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 296ZAA(1): amended, on 1 January 2005, by section 16(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 296ZAA(2): amended, on 1 January 2005, by section 16(2)﻿(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 296ZAA(2): amended, on 1 January 2005, by section 16(2)﻿(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 296ZAA(4): amended, on 1 January 2005, by section 16(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 296ZAA(7): amended, on 1 January 2005, by section 16(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).

@@ -40,4 +40,4 @@
 
 ## History
 
-- Section 67A: inserted, on 1 October 2001, by section 24 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 67A: inserted, on 1 October 2001, by section 24 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

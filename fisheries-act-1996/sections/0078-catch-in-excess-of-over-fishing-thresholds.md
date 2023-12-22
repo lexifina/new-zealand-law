@@ -74,10 +74,10 @@
 
 ## History
 
-- Section 78: substituted, on 1 October 2001, by section 14(1) of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 78(2): amended, on 1 October 2004, by section 31 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 78: substituted, on 1 October 2001, by section 14(1) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 78(2): amended, on 1 October 2004, by section 31 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 78(5): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
-- Section 78(12)﻿(a): substituted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 78(12)﻿(ab): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 78(12)﻿(b): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 78(12)﻿(a): substituted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 78(12)﻿(ab): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 78(12)﻿(b): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 78(12)﻿(c): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

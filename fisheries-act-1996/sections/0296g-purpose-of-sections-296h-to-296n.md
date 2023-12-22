@@ -4,4 +4,4 @@ The purpose of sections 296H to 296N is to ensure that the chief executive is ab
 
 ## History
 
-- Section 296G: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 296G: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

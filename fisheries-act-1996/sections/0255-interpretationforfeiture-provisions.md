@@ -62,8 +62,8 @@
 
 ## History
 
-- Section 255: substituted, on 1 October 2001, by section 24 of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 255(4): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 255(5): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 255: substituted, on 1 October 2001, by section 24 of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 255(4): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 255(5): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 255(6): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 255(7): inserted, on 8 September 2018, by section 55 of the Statutes Amendment Act 2018 (2018 No 27).

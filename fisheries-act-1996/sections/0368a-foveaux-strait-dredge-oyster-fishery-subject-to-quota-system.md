@@ -50,12 +50,12 @@
 
 ## History
 
-- Section 368A: inserted, on 1 April 1998, by section 10 of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 368A: inserted, on 1 April 1998, by section 10 of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 368A(5): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 368A(6)﻿(a): amended, on 26 May 2001, by section 40(1) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 368A(6)﻿(b): amended, on 26 May 2001, by section 40(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 368A(6)﻿(a): amended, on 26 May 2001, by section 40(1) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 368A(6)﻿(b): amended, on 26 May 2001, by section 40(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
 - Section 368A(8): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 368A(10): substituted, on 9 September 1999, by section 82 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 368A(10): substituted, on 9 September 1999, by section 82 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 368A(11): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 368A(13): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 368A(14): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

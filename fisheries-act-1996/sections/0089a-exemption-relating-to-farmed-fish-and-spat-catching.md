@@ -8,4 +8,4 @@ Section 89(1) does not apply to the taking of farmed fish if taken in accordance
 
 ## History
 
-- Section 89A: inserted, on 1 January 2005, by section 6 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 89A: inserted, on 1 January 2005, by section 6 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).

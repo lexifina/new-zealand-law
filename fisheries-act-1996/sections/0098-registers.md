@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 98(1)﻿(c): added, on 1 October 2001, by section 9(1) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 98(4): amended, on 1 October 2001, by section 9(2) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 98(1)﻿(c): added, on 1 October 2001, by section 9(1) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 98(4): amended, on 1 October 2001, by section 9(2) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).

@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 61(5): substituted, on 1 October 2001, by section 11 of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 61(5): substituted, on 1 October 2001, by section 11 of the Fisheries Amendment Act 2001 (2001 No 65).

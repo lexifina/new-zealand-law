@@ -50,12 +50,12 @@
 
 ## History
 
-- Section 191(1A): inserted, on 1 October 2001, by section 18(1) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 191(1A): inserted, on 1 October 2001, by section 18(1) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 191(1): replaced, on 1 November 2022, by section 8 of the Fisheries Amendment Act 2022 (2022 No 56).
-- Section 191(2)﻿(b): substituted, on 1 April 1998, by section 8 of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
-- Section 191(2)﻿(ba): inserted, on 1 April 1998, by section 8 of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
-- Section 191(5)﻿(c): amended, on 1 October 2001, by section 18(2) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 191(5)﻿(d): added, on 1 October 2001, by section 18(3) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 191(5)﻿(d): amended, on 1 October 2001, by section 22 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 191(5)﻿(e): added, on 1 October 2001, by section 18(3) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 191(2)﻿(b): substituted, on 1 April 1998, by section 8 of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 191(2)﻿(ba): inserted, on 1 April 1998, by section 8 of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 191(5)﻿(c): amended, on 1 October 2001, by section 18(2) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 191(5)﻿(d): added, on 1 October 2001, by section 18(3) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 191(5)﻿(d): amended, on 1 October 2001, by section 22 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 191(5)﻿(e): added, on 1 October 2001, by section 18(3) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 191(7): inserted, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

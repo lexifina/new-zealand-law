@@ -23,5 +23,5 @@
 ## History
 
 - Section 369(6): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 369(7): added, on 23 June 1998, by section 32 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 369(7): added, on 23 June 1998, by section 32 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 369(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

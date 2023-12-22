@@ -1,6 +1,6 @@
 # Section 186ZM: Pre-request aquaculture agreements
 
-- **(1)** A person who has applied for a coastal permit to undertake aquaculture activities in the coastal marine area may, before a regional council makes a request under section 303 of the Natural and Built Environment Act 2023 for an aquaculture decision in relation to the coastal permit, lodge a pre-request aquaculture agreement in relation to the area covered by the application with the chief executive for registration.
+- **(1)** A person who has applied for a coastal permit to undertake aquaculture activities in the coastal marine area may, before a regional council makes a request under section 114 of the Resource Management Act 1991 for an aquaculture decision in relation to the coastal permit, lodge a pre-request aquaculture agreement in relation to the area covered by the application with the chief executive for registration.
 
 - **(2)** The pre-request aquaculture agreement must be in the approved form, be accompanied by the prescribed fee, and—
 
@@ -22,7 +22,7 @@
 
   - **(a)** if the application for the coastal permit they relate to is declined or withdrawn; or
 
-  - **(b)** if the application is granted, when the coastal permit to which they relate comes to an end, unless the coastal permit is replaced by a new permit in accordance with section 487 of the Natural and Built Environment Act 2023.
+  - **(b)** if the application is granted, when the coastal permit to which they relate comes to an end, unless the coastal permit is replaced by a new permit in accordance with section 165ZH of the Resource Management Act 1991.
 
 - **(6)** Sections 186ZH and 186ZK apply with any necessary modifications as if references to an aquaculture agreement were references to a pre-request aquaculture agreement and references to section 186ZF were references to section 186ZM.
 
@@ -35,5 +35,5 @@
 ## History
 
 - Section 186ZM: inserted, on 1 October 2011, by section 24 of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186ZM(1): amended, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 186ZM(5)﻿(b): amended, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186ZM(1): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 186ZM(5)﻿(b): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

@@ -12,5 +12,5 @@
 
 - Section 129(1): replaced, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 129(1A): inserted, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
-- Section 129(2): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 129(3): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 129(2): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 129(3): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

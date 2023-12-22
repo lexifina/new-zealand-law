@@ -44,4 +44,4 @@ All that area of New Zealand fisheries waters within fishery management area 6�
 
 ## History
 
-- Schedule 13: added, on 13 August 2004, by section 6 of the Fisheries Amendment Act (No 2) 2004 (2004 No 71).
+- Schedule 13: added, on 13 August 2004, by section 6 of the Fisheries Amendment Act (No 2) 2004 (2004 No 71).

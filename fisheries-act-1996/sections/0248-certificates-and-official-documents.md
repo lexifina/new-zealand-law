@@ -44,4 +44,4 @@
 
 ## History
 
-- Section 248(1)﻿(a): amended, on 1 October 2001, by section 24 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 248(1)﻿(a): amended, on 1 October 2001, by section 24 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).

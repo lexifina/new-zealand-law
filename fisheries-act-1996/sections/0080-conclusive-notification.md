@@ -46,10 +46,10 @@
 
 ## History
 
-- Section 80 heading: amended, on 1 October 2001, by section 30 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 80(1): substituted, on 1 October 2001, by section 30(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 80(1A): inserted, on 1 October 2001, by section 30(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 80(4): repealed (without coming into force), on 9 September 1999, by section 86 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 80 heading: amended, on 1 October 2001, by section 30 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 80(1): substituted, on 1 October 2001, by section 30(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 80(1A): inserted, on 1 October 2001, by section 30(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 80(4): repealed (without coming into force), on 9 September 1999, by section 86 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 80(6): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
-- Section 80(6)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
-- Section 80(8): substituted, on 1 October 2001, by section 30(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 80(6)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 80(8): substituted, on 1 October 2001, by section 30(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

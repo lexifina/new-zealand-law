@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 60(4): amended, on 1 October 2001, by section 10 of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 60(4): amended, on 1 October 2001, by section 10 of the Fisheries Amendment Act 2001 (2001 No 65).

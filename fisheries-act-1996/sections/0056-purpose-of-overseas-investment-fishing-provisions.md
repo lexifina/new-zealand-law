@@ -8,4 +8,4 @@ The purpose of the overseas investment fishing provisions is to acknowledge that
 
 ## History
 
-- Section 56: substituted, on 25 August 2005, by section 73 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 56: substituted, on 25 August 2005, by section 73 of the Overseas Investment Act 2005 (2005 No 82).

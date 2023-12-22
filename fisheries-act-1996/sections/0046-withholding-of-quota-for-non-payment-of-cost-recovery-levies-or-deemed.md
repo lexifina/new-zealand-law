@@ -4,4 +4,4 @@ If a fishing permit or high seas fishing permit has been suspended under this Ac
 
 ## History
 
-- Section 46: amended, on 1 October 2004, by section 18 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 46: amended, on 1 October 2004, by section 18 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

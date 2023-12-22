@@ -48,4 +48,4 @@
 
 ## History
 
-- Section 341(5A): inserted, on 26 May 2001, by section 31 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 341(5A): inserted, on 26 May 2001, by section 31 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).

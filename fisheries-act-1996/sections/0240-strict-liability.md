@@ -4,4 +4,4 @@ In any proceedings for an offence against this Act it is not necessary for the p
 
 ## History
 
-- Section 240: substituted, on 1 October 2001, by section 22 of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 240: substituted, on 1 October 2001, by section 22 of the Fisheries Amendment Act 2001 (2001 No 65).

@@ -8,4 +8,4 @@ If an order made under section 296B expires or is revoked by the Governor-Genera
 
 ## History
 
-- Section 296F: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 296F: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

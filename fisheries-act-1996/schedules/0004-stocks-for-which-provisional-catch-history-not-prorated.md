@@ -6,4 +6,4 @@
 
 ## History
 
-- Schedule 4: repealed, on 1 October 2004, by section 61 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Schedule 4: repealed, on 1 October 2004, by section 61 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

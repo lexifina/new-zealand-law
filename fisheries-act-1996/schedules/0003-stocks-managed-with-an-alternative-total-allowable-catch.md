@@ -29,6 +29,6 @@
 
 > Schedule 3: amended, on 1 October 2016 (applies on and from 1 October 2016), by clause 7(4) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
 
-> Schedule 3: amended, on 1 October 2004, by clause 3 of the Fisheries (Schedules 3 and 6) Order 2004 (SR 2004/337).
+> Schedule 3: amended, on 1 October 2004, by clause 3 of the Fisheries (Schedules 3 and 6) Order 2004 (SR 2004/337).
 
-> Schedule 3: amended, on 1 October 2004, by clause 3 of the Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
+> Schedule 3: amended, on 1 October 2004, by clause 3 of the Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).

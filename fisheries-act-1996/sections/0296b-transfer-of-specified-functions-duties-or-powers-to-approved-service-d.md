@@ -42,6 +42,6 @@
 
 ## History
 
-- Section 296B: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 296B(3)﻿(ab): inserted, on 1 January 2005, by section 15 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 296B: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 296B(3)﻿(ab): inserted, on 1 January 2005, by section 15 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 296B(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

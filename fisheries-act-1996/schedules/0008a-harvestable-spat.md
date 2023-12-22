@@ -40,4 +40,4 @@ Sea moss (*Gracilaria* spp.)
 
 ## History
 
-- Schedule 8A: inserted, on 1 January 2005, by section 20 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Schedule 8A: inserted, on 1 January 2005, by section 20 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).

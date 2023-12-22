@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 26: substituted, on 1 October 2001, by section 10 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 26(6): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 26: substituted, on 1 October 2001, by section 10 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 26(6): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).

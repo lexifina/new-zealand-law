@@ -16,7 +16,7 @@ A person is eligible to receive quota for any stock declared by notice in the *G
 
 ## History
 
-- Section 45(a)﻿(i): substituted, on 1 October 2004, by section 17 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 45(a)﻿(ii): amended, on 9 September 1999, by section 16(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 45(a)﻿(iii): added, on 9 September 1999, by section 16(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 45(b): substituted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 45(a)﻿(i): substituted, on 1 October 2004, by section 17 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 45(a)﻿(ii): amended, on 9 September 1999, by section 16(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 45(a)﻿(iii): added, on 9 September 1999, by section 16(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 45(b): substituted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).

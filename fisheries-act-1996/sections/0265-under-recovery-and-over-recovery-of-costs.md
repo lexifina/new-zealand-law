@@ -12,6 +12,6 @@ Without limiting anything in section 264, but subject to section 265A, the Minis
 
 ## History
 
-- Section 265: substituted, on 19 March 2004, by section 9 of the Fisheries Amendment Act 2004 (2004 No 6).
+- Section 265: substituted, on 19 March 2004, by section 9 of the Fisheries Amendment Act 2004 (2004 No 6).
 - Section 265(a)﻿(i): amended, on 1 November 2022, by section 23 of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 265(a)﻿(ii): amended, on 1 November 2022, by section 23 of the Fisheries Amendment Act 2022 (2022 No 56).

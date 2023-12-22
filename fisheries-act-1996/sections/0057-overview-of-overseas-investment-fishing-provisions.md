@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 57: substituted, on 25 August 2005, by section 73 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 57: substituted, on 25 August 2005, by section 73 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 57(1)﻿(e): amended, on 22 October 2018, by section 50(2) of the Overseas Investment Amendment Act 2018 (2018 No 25).

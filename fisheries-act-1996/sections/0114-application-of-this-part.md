@@ -8,4 +8,4 @@ This Part—
 
 ## History
 
-- Section 114(a): amended, on 1 January 2005, by section 7 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 114(a): amended, on 1 January 2005, by section 7 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).

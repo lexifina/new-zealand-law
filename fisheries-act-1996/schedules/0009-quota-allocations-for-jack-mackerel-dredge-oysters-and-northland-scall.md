@@ -182,7 +182,7 @@
 | Vela Fishing Limited | 8640050 | 700.00 |
 |  | *Total* | 18 000.00 |
 
-> Schedule 9 Part 2: amended, on 23 June 1998, by section 34 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+> Schedule 9 Part 2: amended, on 23 June 1998, by section 34 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 
 ### Part 3: Nelson/Marlborough dredge oyster quota allocations
 
@@ -283,7 +283,7 @@
 
 ### Part 5: Foveaux Strait dredge oyster quota allocations
 
-> Schedule 9 Part 5: added, on 1 April 1998, by section 14(2) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+> Schedule 9 Part 5: added, on 1 April 1998, by section 14(2) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 
 | *Legal name* | *Client number* | *Quota allocation (oyster numbers)* |
 | --- | --- | --- |
@@ -306,7 +306,7 @@
 
 ### Part 6: Pale ghost shark quota allocations
 
-> Schedule 9 Part 6: added, on 9 September 1999, by section 88(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Schedule 9 Part 6: added, on 9 September 1999, by section 88(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 ### Quota management area GSP1
 
@@ -419,7 +419,7 @@
 
 ### Part 7: Pale ghost shark quota allocations
 
-> Schedule 9 Part 7: added, on 9 September 1999, by section 88(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Schedule 9 Part 7: added, on 9 September 1999, by section 88(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 ### Quota management area GSP5
 
@@ -456,7 +456,7 @@
 
 ### Part 8: Pale ghost shark quota allocations
 
-> Schedule 9 Part 8: added, on 9 September 1999, by section 88(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Schedule 9 Part 8: added, on 9 September 1999, by section 88(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 ### Quota management area GSP7
 
@@ -540,7 +540,7 @@
 
 ### Part 9: Southern blue whiting quota allocations
 
-> Schedule 9 Part 9: added, on 9 September 1999, by section 88(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Schedule 9 Part 9: added, on 9 September 1999, by section 88(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 ### Quota management area SBW6A
 
@@ -559,7 +559,7 @@
 
 ### Part 10: Southern blue whiting quota allocations
 
-> Schedule 9 Part 10: added, on 9 September 1999, by section 88(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Schedule 9 Part 10: added, on 9 September 1999, by section 88(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 ### Quota management area SBW6B
 
@@ -578,7 +578,7 @@
 
 ### Part 11: Southern blue whiting quota allocations
 
-> Schedule 9 Part 11: added, on 9 September 1999, by section 88(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Schedule 9 Part 11: added, on 9 September 1999, by section 88(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 ### Quota management area SBW6I
 
@@ -597,7 +597,7 @@
 
 ### Part 12: Southern blue whiting quota allocations
 
-> Schedule 9 Part 12: added, on 9 September 1999, by section 88(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Schedule 9 Part 12: added, on 9 September 1999, by section 88(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 ### Quota management area SBW6R
 
@@ -616,4 +616,4 @@
 
 ## History
 
-- Schedule 9 heading: amended, on 1 April 1998, by section 14(1) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Schedule 9 heading: amended, on 1 April 1998, by section 14(1) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).

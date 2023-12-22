@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 369R: inserted, on 13 August 2004, by section 5 of the Fisheries Amendment Act (No 2) 2004 (2004 No 71).
+- Section 369R: inserted, on 13 August 2004, by section 5 of the Fisheries Amendment Act (No 2) 2004 (2004 No 71).

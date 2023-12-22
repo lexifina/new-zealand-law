@@ -40,5 +40,5 @@
 
 ## History
 
-- Section 92(1): substituted, on 1 October 2004, by section 37(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 92(1A): inserted, on 1 October 2004, by section 37(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 92(1): substituted, on 1 October 2004, by section 37(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 92(1A): inserted, on 1 October 2004, by section 37(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

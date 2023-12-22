@@ -12,7 +12,7 @@ shall affect any quota allocated to Te Ohu Kai Moana Trustee Limited under secti
 
 ## History
 
-- Section 55 heading: amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 55: amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 55: amended, on 1 October 2000, by section 5 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 55(b): amended, on 1 October 2004, by section 27 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 55 heading: amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 55: amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 55: amended, on 1 October 2000, by section 5 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 55(b): amended, on 1 October 2004, by section 27 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

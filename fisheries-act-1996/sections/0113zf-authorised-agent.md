@@ -10,4 +10,4 @@ A document required to be served on the holder of a high seas fishing permit is 
 
 ## History
 
-- Section 113ZF: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113ZF: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).

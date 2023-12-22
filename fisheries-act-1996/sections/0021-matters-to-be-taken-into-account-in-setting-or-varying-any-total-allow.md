@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 21(4): substituted, on 1 October 2001, by section 6 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 21(4): substituted, on 1 October 2001, by section 6 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).

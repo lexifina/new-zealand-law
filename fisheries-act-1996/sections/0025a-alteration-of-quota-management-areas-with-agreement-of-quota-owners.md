@@ -42,6 +42,6 @@
 
 ## History
 
-- Section 25A: inserted, on 1 October 2001, by section 10 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 25A(1)﻿(e): substituted, on 1 October 2001, by section 6(1) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 25A(2)﻿(d): substituted, on 1 October 2001, by section 6(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 25A: inserted, on 1 October 2001, by section 10 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 25A(1)﻿(e): substituted, on 1 October 2001, by section 6(1) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 25A(2)﻿(d): substituted, on 1 October 2001, by section 6(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).

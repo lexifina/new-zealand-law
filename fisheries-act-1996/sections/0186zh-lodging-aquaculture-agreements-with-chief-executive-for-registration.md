@@ -10,9 +10,9 @@
 
   - **(a)** register the agreement in the register of aquaculture agreements kept by the chief executive; and
 
-  - **(b)** notify the person who lodged it, or another person whom the chief executive considers is entitled to receive notification, that the agreement has been registered; and
+  - **(b)** notify the person who lodged it, or another person who the chief executive considers is entitled to receive notification, that the agreement has been registered.
 
-  - **(c)** notify the relevant consent authority that the agreement has been registered.
+  - **(c)**
 
 - **(3)** In deciding whether to register an aquaculture agreement, the chief executive—
 
@@ -22,8 +22,8 @@
 
 ## History
 
-- Section 186ZH: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 186ZH(2)﻿(b): amended, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 186ZH(2)﻿(c): inserted, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186ZH: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186ZH(2)﻿(b): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 186ZH(2)﻿(c): repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 186ZH(3)﻿(a): amended, on 1 October 2011, by section 17 of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 186ZH(3)﻿(b): amended, on 1 October 2011, by section 17 of the Fisheries Amendment Act 2011 (2011 No 68).

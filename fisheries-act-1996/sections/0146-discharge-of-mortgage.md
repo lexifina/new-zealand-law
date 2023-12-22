@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 146(1): amended, on 1 October 2001, by section 16 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 146(1): amended, on 1 October 2001, by section 16 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).

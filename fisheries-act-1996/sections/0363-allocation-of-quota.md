@@ -58,18 +58,18 @@
 
 ## History
 
-- Section 363(1): amended, on 1 October 2004, by section 58 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 363(1): amended, on 1 July 2000, by section 14(1) of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 363(2)﻿(b): repealed, on 1 October 1999, by section 31(3) of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 363(2)﻿(fa): inserted, on 1 July 2000, by section 14(2) of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 363(2)﻿(j): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 363(2)﻿(k): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 363(2)﻿(l): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 363(2)﻿(m): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 363(2)﻿(n): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 363(2)﻿(o): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 363(2)﻿(p): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 363(2)﻿(q): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 363(2)﻿(r): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 363(2)﻿(s): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 363(4): added, on 29 September 2000, by section 32 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 363(1): amended, on 1 October 2004, by section 58 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 363(1): amended, on 1 July 2000, by section 14(1) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)﻿(b): repealed, on 1 October 1999, by section 31(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)﻿(fa): inserted, on 1 July 2000, by section 14(2) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)﻿(j): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)﻿(k): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)﻿(l): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)﻿(m): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)﻿(n): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)﻿(o): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)﻿(p): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)﻿(q): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)﻿(r): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)﻿(s): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(4): added, on 29 September 2000, by section 32 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).

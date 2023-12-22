@@ -16,7 +16,7 @@
 
   **approved service delivery organisation** means a person declared to be an approved service delivery organisation, and to whom any specified functions, duties, or powers of the chief executive have been transferred, under section 296B
 
-  **aquaculture activities** has the same meaning as in the Natural and Built Environment Act 2023
+  **aquaculture activities** has the same meaning as in the Resource Management Act 1991
 
   **aquaculture decision** has the meaning given to it by section 186C
 
@@ -50,7 +50,7 @@
 
   **chief executive** means, subject to section 296C and any other enactment, the chief executive for the time being of the Ministry, which chief executive has, with the authority of the Prime Minister, assumed responsibility for this Act
 
-  **coastal marine area** and **coastal permit** have the meanings given to those terms by section 11 of the Natural and Built Environment Act 2023
+  **coastal marine area** and **coastal permit** have the meanings given to those terms by section 2(1) of the Resource Management Act 1991
 
   **commercial fisher**—
 
@@ -140,7 +140,7 @@
 
   - **(b)** that was not acquired in breach of section 192A
 
-  **financial year** means a period of 12 months commencing on 1 July and ending with 30 June
+  **financial year** means a period of 12 months commencing on 1 July and ending with 30 June
 
   **finfish** includes all species of finfish of the classes Agnatha, Chondrichthyes, and Osteichthyes, at any stage of their life history, whether living or dead
 
@@ -342,8 +342,6 @@
 
   **multi-species stock** means a quota management stock that consists of 2 or more species
 
-  **NBEA plan** means a plan for a region under the Natural and Built Environment Act 2023
-
   **Nelson-Marlborough dredge oyster** means any mollusc of the species *Tiostrea chilensis lutaria* found in the Nelson-Marlborough dredge oyster fishery
 
   **Nelson-Marlborough dredge oyster fishery** means those New Zealand fisheries waters defined as OYS7 in Schedule 1
@@ -460,7 +458,7 @@
 
   - **(b)** includes a unitary authority within the meaning of that Act
 
-  **regional planning committee** has the meaning set out in section 11 of the Natural and Built Environment Act 2023
+  **regional plan** has the meaning given to it by section 2(1) of the Resource Management Act 1991
 
   **registered fish carrier** means any fish carrier registered under section 105
 
@@ -630,106 +628,107 @@
 
 ## History
 
-- Section 2(1) *annual catch entitlement*: amended, on 9 September 1999, by section 2(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) *Aotearoa Fisheries Limited*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 2(1) *appointed day*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 2(1) *approved service delivery organisation*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) *aquaculture activities*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 2(1) *aquaculture activities*: amended, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 2(1) *aquaculture decision*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 2(1) *annual catch entitlement*: amended, on 9 September 1999, by section 2(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *Aotearoa Fisheries Limited*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 2(1) *appointed day*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 2(1) *approved service delivery organisation*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *aquaculture activities*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 2(1) *aquaculture activities*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 2(1) *aquaculture decision*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 2(1) *aquaculture management area*: repealed, on 1 October 2011, by section 4(1) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 2(1) *asset-holding company*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 2(1) *authorised stock*: repealed, on 1 October 2004, by section 3(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 2(1) *beach cast seaweed*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) *chief executive*: amended, on 9 September 1999, by section 2(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) *coastal marine area* and *coastal permit*: amended, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 2(1) *commercial fisher*: substituted, on 1 October 2004, by section 3(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 2(1) *conservation services*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *asset-holding company*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 2(1) *authorised stock*: repealed, on 1 October 2004, by section 3(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 2(1) *beach cast seaweed*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *chief executive*: amended, on 9 September 1999, by section 2(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *coastal marine area* and *coastal permit*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 2(1) *commercial fisher*: substituted, on 1 October 2004, by section 3(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 2(1) *conservation services*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *court*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2(1) *customary marine title group*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 2(1) *deemed value*: inserted, on 9 September 1999, by section 2(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) *deemed value amount*: substituted, on 9 September 1999, by section 2(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) *deemed value rate*: substituted, on 9 September 1999, by section 2(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) *determination*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 2(1) *dredge oyster*: inserted, on 1 April 1998, by section 3(1) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 2(1) *deemed value*: inserted, on 9 September 1999, by section 2(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *deemed value amount*: substituted, on 9 September 1999, by section 2(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *deemed value rate*: substituted, on 9 September 1999, by section 2(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *determination*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 2(1) *dredge oyster*: inserted, on 1 April 1998, by section 3(1) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1) *exclusive economic zone of New Zealand* or *exclusive economic zone*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
-- Section 2(1) *farmed fish*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 2(1) *financial year*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) *fish farm*: substituted, on 1 January 2005, by section 4(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 2(1) *fish farmer*: substituted, on 1 January 2005, by section 4(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 2(1) *Fish Farmer Register*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 2(1) *fish farming*: substituted, on 1 January 2005, by section 4(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 2(1) *Fish Stocks Agreement*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 2(1) *fisheries services*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) *fisheries services*: amended, on 1 January 2005, by section 4(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 2(1) *farmed fish*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 2(1) *financial year*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *fish farm*: substituted, on 1 January 2005, by section 4(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 2(1) *fish farmer*: substituted, on 1 January 2005, by section 4(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 2(1) *Fish Farmer Register*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 2(1) *fish farming*: substituted, on 1 January 2005, by section 4(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 2(1) *Fish Stocks Agreement*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 2(1) *fisheries services*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *fisheries services*: amended, on 1 January 2005, by section 4(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 2(1) *fisheries services*: amended, on 1 November 2022, by section 23 of the Fisheries Amendment Act 2022 (2022 No 56).
-- Section 2(1) *fisheries services* paragraph (c): amended, on 1 January 2005, by section 4(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 2(1) *fisheries services* paragraph (c): amended, on 1 January 2005, by section 4(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 2(1) *fisheries services* paragraph (d): amended, on 8 August 2014, by section 10 of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 2(1) *fisheries services* paragraph (e): inserted, on 1 November 2022, by section 4(1) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 2(1) *fisheries services* paragraph (f): inserted, on 1 November 2022, by section 4(1) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 2(1) *fishing year* paragraph (a): replaced, on the close of 30 September 2023, by section 4(2) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 2(1) *fishing year* paragraph (aa): inserted, on 1 July 2000, by section 5 of the Fisheries Amendment Act 2000 (2000 No 20).
 - Section 2(1) *foreign-owned New Zealand fishing vessel*: amended, on 1 May 2016, by section 7 of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
-- Section 2(1) *Foveaux Strait dredge oyster*: inserted, on 1 April 1998, by section 3(1) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
-- Section 2(1) *Foveaux Strait dredge oyster fishery*: inserted, on 1 April 1998, by section 3(1) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
-- Section 2(1) *fresh water eel*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 2(1) *green-lipped mussel*: inserted, on 1 October 2004, by section 3(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 2(1) *harvestable spat*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 2(1) *high seas*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 2(1) *high seas fishery inspector*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 2(1) *high seas fishing permit*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 2(1) *High Seas Permit Register*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 2(1) *highly migratory species*: inserted, on 1 October 2004, by section 3(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 2(1) *individual catch entitlement*: repealed, on 1 October 2004, by section 3(5) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 2(1) *individual transferable quota* paragraph (b): substituted, on 9 September 1999, by section 2(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) *individual transferable quota* paragraph (ba): inserted, on 9 September 1999, by section 2(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) *infringement fee*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) *infringement offence*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) *interest in fishing quota*: inserted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 2(1) *Foveaux Strait dredge oyster*: inserted, on 1 April 1998, by section 3(1) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 2(1) *Foveaux Strait dredge oyster fishery*: inserted, on 1 April 1998, by section 3(1) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 2(1) *fresh water eel*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 2(1) *green-lipped mussel*: inserted, on 1 October 2004, by section 3(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 2(1) *harvestable spat*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 2(1) *high seas*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 2(1) *high seas fishery inspector*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 2(1) *high seas fishing permit*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 2(1) *High Seas Permit Register*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 2(1) *highly migratory species*: inserted, on 1 October 2004, by section 3(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 2(1) *individual catch entitlement*: repealed, on 1 October 2004, by section 3(5) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 2(1) *individual transferable quota* paragraph (b): substituted, on 9 September 1999, by section 2(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *individual transferable quota* paragraph (ba): inserted, on 9 September 1999, by section 2(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *infringement fee*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *infringement offence*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *interest in fishing quota*: inserted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(1) *internal waters of New Zealand*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
-- Section 2(1) *international fisheries organisation*: inserted, on 1 October 2004, by section 3(6) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 2(1) *international fisheries organisation management measure*: inserted, on 1 October 2004, by section 3(6) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 2(1) *long-term viability*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) *mandated iwi organisation*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 2(1) *multi-species stock*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) *NBEA plan*: inserted, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 2(1) *New Zealand national*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 2(1) *ordinarily resident in New Zealand*: substituted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
-- Section 2(1) *outputs*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) *overseas investment fishing provisions*: inserted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
-- Section 2(1) *overseas investment in fishing quota*: inserted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
-- Section 2(1) *overseas person*: substituted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 2(1) *international fisheries organisation*: inserted, on 1 October 2004, by section 3(6) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 2(1) *international fisheries organisation management measure*: inserted, on 1 October 2004, by section 3(6) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 2(1) *long-term viability*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *mandated iwi organisation*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 2(1) *multi-species stock*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *NBEA plan*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 2(1) *New Zealand national*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 2(1) *ordinarily resident in New Zealand*: substituted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 2(1) *outputs*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *overseas investment fishing provisions*: inserted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 2(1) *overseas investment in fishing quota*: inserted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 2(1) *overseas person*: substituted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(1) *planning document*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 2(1) *port*: inserted, on 1 October 2004, by section 3(7) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 2(1) *port*: inserted, on 1 October 2004, by section 3(7) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) *protected customary right*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) *protected customary rights order* and *agreement*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 2(1) *publicly notify*: amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) *quota weight equivalent*: amended, on 1 April 1998, by section 3(2) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 2(1) *publicly notify*: amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *quota weight equivalent*: amended, on 1 April 1998, by section 3(2) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1) *regional council*: inserted, on 1 October 2011, by section 4(2) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 2(1) *regional plan*: inserted, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2(1) *regional plan*: repealed, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 2(1) *regional planning committee*: inserted, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 2(1) *Registrar*: repealed, on 9 September 1999, by section 2(6) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) *relevant Ministers*: inserted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
-- Section 2(1) *reservation*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 2(1) *sale* paragraph (a)﻿(iv): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
-- Section 2(1) *scampi*: inserted, on 13 August 2004, by section 3 of the Fisheries Amendment Act (No 2) 2004 (2004 No 71).
-- Section 2(1) *settlement quota*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 2(1) *settlement quota interest*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 2(1) *specified functions, duties, or powers*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) *standards and specifications*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) *subcompany*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 2(1) *Te Ohu Kai Moana*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 2(1) *Te Ohu Kai Moana Trustee Limited*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 2(1) *Te Putea Whakatupu Trust*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 2(1) *Te Putea Whakatupu Trustee Limited*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 2(1) *Te Wai Maori Trust*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 2(1) *Te Wai Maori Trustee Limited*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 2(1) *tender*: substituted, on 1 October 2004, by section 3(8) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 2(1) *regional planning committee*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 2(1) *Registrar*: repealed, on 9 September 1999, by section 2(6) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *relevant Ministers*: inserted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 2(1) *reservation*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 2(1) *sale* paragraph (a)﻿(iv): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 2(1) *scampi*: inserted, on 13 August 2004, by section 3 of the Fisheries Amendment Act (No 2) 2004 (2004 No 71).
+- Section 2(1) *settlement quota*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 2(1) *settlement quota interest*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 2(1) *specified functions, duties, or powers*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *standards and specifications*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *subcompany*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 2(1) *Te Ohu Kai Moana*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 2(1) *Te Ohu Kai Moana Trustee Limited*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 2(1) *Te Putea Whakatupu Trust*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 2(1) *Te Putea Whakatupu Trustee Limited*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 2(1) *Te Wai Maori Trust*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 2(1) *Te Wai Maori Trustee Limited*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 2(1) *tender*: substituted, on 1 October 2004, by section 3(8) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) *territorial sea of New Zealand*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
-- Section 2(1) *total allowable commercial catch*: amended, on 23 June 1998, by section 2(2) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
-- Section 2(1) *transaction* paragraph (b): substituted, on 26 May 2001, by section 3(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 2(1) *total allowable commercial catch*: amended, on 23 June 1998, by section 2(2) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 2(1) *transaction* paragraph (b): substituted, on 26 May 2001, by section 3(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
 - Section 2(1) *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
-- Section 2(1A): inserted, on 19 March 2004, by section 5 of the Fisheries Amendment Act 2004 (2004 No 6).
-- Section 2(4): added, on 1 October 2004, by section 3(9) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 2(1A): inserted, on 19 March 2004, by section 5 of the Fisheries Amendment Act 2004 (2004 No 6).
+- Section 2(4): added, on 1 October 2004, by section 3(9) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

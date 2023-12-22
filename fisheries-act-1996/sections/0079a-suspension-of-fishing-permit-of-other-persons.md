@@ -54,6 +54,6 @@
 
 ## History
 
-- Section 79A: inserted, on 1 October 2001, by section 14(1) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 79A: inserted, on 1 October 2001, by section 14(1) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 79A(7A): repealed, on 1 October 2021, by section 79A(10).
 - Section 79A(10): repealed, on 1 October 2021, by section 79A(10).

@@ -4,4 +4,4 @@ A transaction requires consent under the overseas investment fishing provisions 
 
 ## History
 
-- Section 57B: inserted, on 25 August 2005, by section 73 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 57B: inserted, on 25 August 2005, by section 73 of the Overseas Investment Act 2005 (2005 No 82).

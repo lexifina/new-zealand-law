@@ -32,7 +32,7 @@
 
 ## History
 
-- Section 347(3): substituted, on 1 October 2001, by section 35(1) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 347(4): amended, on 1 October 2001, by section 35(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 347(5): substituted, on 1 October 2001, by section 35(3) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 347(6): repealed, on 1 October 2001, by section 35(3) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 347(3): substituted, on 1 October 2001, by section 35(1) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 347(4): amended, on 1 October 2001, by section 35(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 347(5): substituted, on 1 October 2001, by section 35(3) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 347(6): repealed, on 1 October 2001, by section 35(3) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).

@@ -42,7 +42,7 @@
 
 ## History
 
-- Section 81(1)﻿(a): amended, on 1 October 2004, by section 32(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 81(1)﻿(c): amended, on 1 October 2004, by section 32(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 81(3): substituted, on 1 October 2004, by section 32(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 81(7): added, on 1 October 2004, by section 32(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 81(1)﻿(a): amended, on 1 October 2004, by section 32(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 81(1)﻿(c): amended, on 1 October 2004, by section 32(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 81(3): substituted, on 1 October 2004, by section 32(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 81(7): added, on 1 October 2004, by section 32(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

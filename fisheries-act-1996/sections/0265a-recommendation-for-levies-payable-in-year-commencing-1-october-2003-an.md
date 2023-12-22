@@ -1,4 +1,4 @@
-# Section 265A: Recommendation for levies payable in year commencing 1 October 2003 and subsequent years
+# Section 265A: Recommendation for levies payable in year commencing 1 October 2003 and subsequent years
 
 - **(1)** In making a recommendation under section 264 in respect of levies payable in the year commencing on 1 October 2003, the Minister must—
 
@@ -10,7 +10,7 @@
 
     - **(ii)** in the case of a stock listed in Part 2 of Schedule 9A, increase that amount by the relevant settlement sum allocated to that stock in that schedule.
 
-- **(2)** In making a recommendation under section 264 in respect of levies payable in the year commencing on 1 October 2004 or in any subsequent year, the Minister must, after calculating the amount that it would be appropriate to recover by way of levy under this Part for any stock or other grouping listed in Part 1 of Schedule 9A, reduce that amount by the remaining balance (if any) of the relevant settlement sum allocated to that stock or other grouping in that schedule (or by so much of the remaining balance as would reduce the amount to zero).
+- **(2)** In making a recommendation under section 264 in respect of levies payable in the year commencing on 1 October 2004 or in any subsequent year, the Minister must, after calculating the amount that it would be appropriate to recover by way of levy under this Part for any stock or other grouping listed in Part 1 of Schedule 9A, reduce that amount by the remaining balance (if any) of the relevant settlement sum allocated to that stock or other grouping in that schedule (or by so much of the remaining balance as would reduce the amount to zero).
 
 - **(3)** Where the Minister makes a recommendation under section 264 that results in an order amending a levy already fixed for any stock or other grouping for the relevant year, the Minister must, where appropriate,—
 
@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 265A: substituted, on 19 March 2004, by section 10(1) of the Fisheries Amendment Act 2004 (2004 No 6).
+- Section 265A: substituted, on 19 March 2004, by section 10(1) of the Fisheries Amendment Act 2004 (2004 No 6).

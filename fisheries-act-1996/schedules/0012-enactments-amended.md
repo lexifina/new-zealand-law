@@ -2,21 +2,21 @@
 
 *Made under s 316*
 
-### Part 1: Amendments deemed to have come into force on 1 July 1995
+### Part 1: Amendments deemed to have come into force on 1 July 1995
 
-### Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31)
+### Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Part 2: Amendments to Fisheries Act 1983 deemed to have come into force on 1 October 1995
+### Part 2: Amendments to Fisheries Act 1983 deemed to have come into force on 1 October 1995
 
-### Fisheries Act 1983 (1983 No 14) (RS Vol 27, p 137)
+### Fisheries Act 1983 (1983 No 14) (RS Vol 27, p 137)
 
 *Amendment(s) incorporated in the Act(s).*
 
 ### Part 3: Amendments coming into force on appointed date
 
-### Marine Mammals Protection Act 1978 (1978 No 80) (RS Vol 34, p 709)
+### Marine Mammals Protection Act 1978 (1978 No 80) (RS Vol 34, p 709)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -28,7 +28,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Resource Management Act 1991 (1991 No 69) (RS Vol 32, p 131)
+### Resource Management Act 1991 (1991 No 69) (RS Vol 32, p 131)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -60,7 +60,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Fisheries Amendment Act 1995 (1995 No 51)
+### Fisheries Amendment Act 1995 (1995 No 51)
 
 *Amendment(s) incorporated in the Act(s).*
 

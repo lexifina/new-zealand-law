@@ -1,6 +1,6 @@
 # Section 186E: Chief executive to make aquaculture decision
 
-- **(1)** Within 20 working days after receiving a request for an aquaculture decision from a regional council under section 303 of the Natural and Built Environment Act 2023, the chief executive must—
+- **(1)** Within 20 working days after receiving a request for an aquaculture decision from a regional council under section 114 of the Resource Management Act 1991, the chief executive must—
 
   - **(a)** make a determination; or
 
@@ -31,4 +31,4 @@
 ## History
 
 - Section 186E: substituted, on 1 October 2011, by section 8 of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186E(1): amended, on 24 August 2023, by section 805(2) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186E(1): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

@@ -14,7 +14,7 @@
 
 ## History
 
-- Section 163(1): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 163(1)﻿(b): amended, on 1 October 2004, by section 43 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 163(2): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 163(2): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 163(1): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 163(1)﻿(b): amended, on 1 October 2004, by section 43 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 163(2): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 163(2): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

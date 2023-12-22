@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 233: substituted, on 19 March 2004, by section 6 of the Fisheries Amendment Act 2004 (2004 No 6).
+- Section 233: substituted, on 19 March 2004, by section 6 of the Fisheries Amendment Act 2004 (2004 No 6).

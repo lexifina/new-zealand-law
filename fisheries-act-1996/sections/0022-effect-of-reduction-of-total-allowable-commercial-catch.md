@@ -34,4 +34,4 @@
 
 ## History
 
-- Section 22(1) formula item c paragraph (b): amended, on 1 October 2001, by section 4 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 22(1) formula item c paragraph (b): amended, on 1 October 2001, by section 4 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).

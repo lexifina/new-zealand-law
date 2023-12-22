@@ -8,4 +8,4 @@ A person on whom a notice under section 113Z is served who does not require that
 
 ## History
 
-- Section 113ZB: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113ZB: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).

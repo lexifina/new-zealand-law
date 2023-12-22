@@ -16,6 +16,6 @@
 
 ## History
 
-- Section 357(2): added, on 1 October 2001, by section 31 of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 357(3): added, on 1 October 2001, by section 31 of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 357(4): added, on 1 October 2001, by section 31 of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 357(2): added, on 1 October 2001, by section 31 of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 357(3): added, on 1 October 2001, by section 31 of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 357(4): added, on 1 October 2001, by section 31 of the Fisheries Amendment Act 2001 (2001 No 65).

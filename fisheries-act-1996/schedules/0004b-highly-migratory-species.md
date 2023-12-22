@@ -46,4 +46,4 @@
 
 ## History
 
-- Schedule 4B: inserted, on 1 October 2004, by section 61 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Schedule 4B: inserted, on 1 October 2004, by section 61 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

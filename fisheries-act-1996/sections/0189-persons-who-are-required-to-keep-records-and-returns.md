@@ -24,6 +24,6 @@ The following persons shall keep such accounts and records, and provide to the c
 
 ## History
 
-- Section 189(b): substituted, on 26 May 2001, by section 21 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 189(i): added, on 1 May 2001, by section 17 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 189(j): added, on 1 May 2001, by section 17 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 189(b): substituted, on 26 May 2001, by section 21 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 189(i): added, on 1 May 2001, by section 17 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 189(j): added, on 1 May 2001, by section 17 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).

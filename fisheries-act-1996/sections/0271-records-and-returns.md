@@ -12,6 +12,6 @@
 
 ## History
 
-- Section 271: substituted, on 1 February 2001, by section 63 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 271: substituted, on 1 February 2001, by section 63 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 271(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 271(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -21,7 +21,7 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Spatial Planning Act 2023 (2023 No 47): section 75
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 Natural and Built Environment Act 2023 (2023 No 46): section 805(2)
 
@@ -142,7 +142,7 @@ Summary Proceedings Amendment Act 2006 (2006 No 13): section 33
 
 Fisheries (Stocks Determined Not to be Subject to Quota Management System) Notice 2005 (SR 2005/349): clause 5
 
-Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2005 (SR 2005/347): clause 7(1)
+Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2005 (SR 2005/347): clause 7(1)
 
 Fisheries (Schedules 2 and 6) Order 2005
 

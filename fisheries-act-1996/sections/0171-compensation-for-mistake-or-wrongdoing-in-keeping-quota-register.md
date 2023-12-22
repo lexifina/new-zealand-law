@@ -26,9 +26,9 @@
 
 ## History
 
-- Section 171 heading: amended, on 1 October 2001, by section 20(1) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 171(1): substituted, on 1 October 2001, by section 48 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 171(1)﻿(a): amended, on 1 October 2001, by section 20(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 171(1A): inserted, on 1 October 2001, by section 48 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 171(1A)﻿(a): substituted, on 1 October 2001, by section 20(3) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 171(1A)﻿(b): substituted, on 1 October 2001, by section 20(3) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 171 heading: amended, on 1 October 2001, by section 20(1) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 171(1): substituted, on 1 October 2001, by section 48 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 171(1)﻿(a): amended, on 1 October 2001, by section 20(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 171(1A): inserted, on 1 October 2001, by section 48 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 171(1A)﻿(a): substituted, on 1 October 2001, by section 20(3) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 171(1A)﻿(b): substituted, on 1 October 2001, by section 20(3) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).

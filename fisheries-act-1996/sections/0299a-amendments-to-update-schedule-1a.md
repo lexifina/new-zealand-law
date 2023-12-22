@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 299A: inserted, on 1 May 2001, by section 27 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 299A: inserted, on 1 May 2001, by section 27 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 299A(2): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

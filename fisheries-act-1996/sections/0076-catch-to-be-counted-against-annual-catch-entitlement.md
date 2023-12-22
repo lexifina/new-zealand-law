@@ -62,17 +62,17 @@
 
 ## History
 
-- Section 76(1): substituted, on 1 October 2004, by section 30 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 76(1): substituted, on 1 October 2004, by section 30 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 76(1): amended, on 20 April 2010, by section 4(1) of the Fisheries Amendment Act 2010 (2010 No 16).
-- Section 76(1A): inserted, on 1 October 2001, by section 27(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 76(1B): inserted, on 1 October 2001, by section 27(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 76(2): amended, on 1 October 2001, by section 27(2)﻿(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 76(2): amended, on 1 October 2001, by section 27(2)﻿(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 76(2A): inserted, on 1 October 2001, by section 27(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 76(2B): inserted, on 1 October 2001, by section 27(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 76(2C): inserted, on 1 October 2001, by section 27(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 76(3): amended, on 1 October 2001, by section 27(4)﻿(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 76(3)﻿(b): amended, on 1 October 2001, by section 27(4)﻿(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 76(3)﻿(c): repealed (without coming into force), on 1 October 2001, by section 27(4)﻿(c) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 76(3A): inserted, on 1 October 2001, by section 27(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(1A): inserted, on 1 October 2001, by section 27(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(1B): inserted, on 1 October 2001, by section 27(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(2): amended, on 1 October 2001, by section 27(2)﻿(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(2): amended, on 1 October 2001, by section 27(2)﻿(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(2A): inserted, on 1 October 2001, by section 27(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(2B): inserted, on 1 October 2001, by section 27(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(2C): inserted, on 1 October 2001, by section 27(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(3): amended, on 1 October 2001, by section 27(4)﻿(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(3)﻿(b): amended, on 1 October 2001, by section 27(4)﻿(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(3)﻿(c): repealed (without coming into force), on 1 October 2001, by section 27(4)﻿(c) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(3A): inserted, on 1 October 2001, by section 27(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 76(6)﻿(ab): inserted, on 20 April 2010, by section 4(2) of the Fisheries Amendment Act 2010 (2010 No 16).

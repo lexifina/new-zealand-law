@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 140A: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 140A: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).

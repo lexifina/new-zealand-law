@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 108(2): added, on 1 October 2001, by section 11 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 108(2): added, on 1 October 2001, by section 11 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).

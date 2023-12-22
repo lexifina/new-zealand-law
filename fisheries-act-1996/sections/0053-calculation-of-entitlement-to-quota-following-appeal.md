@@ -18,6 +18,6 @@
 
 ## History
 
-- Section 53(1): substituted, on 29 September 2000, by section 4 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 53(2): amended, on 1 July 2000, by section 12(1) of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 53(3): repealed, on 1 October 2004, by section 26 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 53(1): substituted, on 29 September 2000, by section 4 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 53(2): amended, on 1 July 2000, by section 12(1) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 53(3): repealed, on 1 October 2004, by section 26 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

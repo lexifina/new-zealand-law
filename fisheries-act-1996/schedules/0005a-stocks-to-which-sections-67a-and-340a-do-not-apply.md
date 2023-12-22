@@ -88,18 +88,18 @@ SFE17
 
 > Schedule 5A: amended, on 1 October 2011, by clause 3 of the Fisheries (Schedule 5A) Order 2011 (SR 2011/293).
 
-> Schedule 5A: amended, on 1 October 2004, by clause 4 of the Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
+> Schedule 5A: amended, on 1 October 2004, by clause 4 of the Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
 
-> Schedule 5A: amended, on 1 October 2003, by clause 3(a) of the Fisheries (Schedules 5A and 6) Order 2003 (SR 2003/231).
+> Schedule 5A: amended, on 1 October 2003, by clause 3(a) of the Fisheries (Schedules 5A and 6) Order 2003 (SR 2003/231).
 
-> Schedule 5A: amended, on 1 October 2003, by clause 3(b) of the Fisheries (Schedules 5A and 6) Order 2003 (SR 2003/231).
+> Schedule 5A: amended, on 1 October 2003, by clause 3(b) of the Fisheries (Schedules 5A and 6) Order 2003 (SR 2003/231).
 
-> Schedule 5A: amended, on 1 April 2003, by clause 4 of the Fisheries (Schedules 2, 5A, and 6) Order 2003 (SR 2003/48).
+> Schedule 5A: amended, on 1 April 2003, by clause 4 of the Fisheries (Schedules 2, 5A, and 6) Order 2003 (SR 2003/48).
 
-> Schedule 5A: amended, on 1 April 2003, by clause 4 of the Fisheries (Schedules 2, 5A, and 6) Order 2002 (SR 2002/154).
+> Schedule 5A: amended, on 1 April 2003, by clause 4 of the Fisheries (Schedules 2, 5A, and 6) Order 2002 (SR 2002/154).
 
-> Schedule 5A: amended, on 1 October 2002, by clause 3 of the Fisheries (Schedules 5A and 6) Order 2002 (SR 2002/279).
+> Schedule 5A: amended, on 1 October 2002, by clause 3 of the Fisheries (Schedules 5A and 6) Order 2002 (SR 2002/279).
 
 ## History
 
-- Schedule 5A: inserted, on 9 September 1999, by section 88(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Schedule 5A: inserted, on 9 September 1999, by section 88(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

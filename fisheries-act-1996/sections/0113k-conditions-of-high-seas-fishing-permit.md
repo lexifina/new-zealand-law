@@ -50,5 +50,5 @@
 
 ## History
 
-- Section 113K: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113K: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 113K(1)﻿(n): replaced, on 1 November 2022, by section 7 of the Fisheries Amendment Act 2022 (2022 No 56).

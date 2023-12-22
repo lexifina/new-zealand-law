@@ -15,8 +15,8 @@
 | P Hape Ltd | 9310028 | 11 953 923 |
 | Te Ohu Kai Moana Trustee Limited |  | 20 000 000 |
 
-> Schedule 16: amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+> Schedule 16: amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 
 ## History
 
-- Schedule 16: added, on 1 October 2004, by section 63 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Schedule 16: added, on 1 October 2004, by section 63 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

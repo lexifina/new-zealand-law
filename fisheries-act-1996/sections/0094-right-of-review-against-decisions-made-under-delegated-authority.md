@@ -4,6 +4,6 @@ If any decision in respect of a fishing permit or high seas fishing permit is ma
 
 ## History
 
-- Section 94: amended, on 1 October 2001, by section 8(a) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 94: amended, on 1 October 2001, by section 8(b) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 94: amended, on 1 October 2001, by section 8(c) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 94: amended, on 1 October 2001, by section 8(a) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 94: amended, on 1 October 2001, by section 8(b) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 94: amended, on 1 October 2001, by section 8(c) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).

@@ -20,8 +20,8 @@
 
 ## History
 
-- Section 241(1): amended, on 1 October 2001, by section 55(1)﻿(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 241(1)﻿(b): amended, on 1 October 2001, by section 55(1)﻿(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 241(1)﻿(b)﻿(ii): amended, on 1 October 2001, by section 55(1)﻿(c) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 241(2): repealed, on 1 October 2001, by section 55(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 241(1): amended, on 1 October 2001, by section 55(1)﻿(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 241(1)﻿(b): amended, on 1 October 2001, by section 55(1)﻿(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 241(1)﻿(b)﻿(ii): amended, on 1 October 2001, by section 55(1)﻿(c) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 241(2): repealed, on 1 October 2001, by section 55(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 241(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

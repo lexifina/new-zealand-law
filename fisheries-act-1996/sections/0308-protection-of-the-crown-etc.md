@@ -24,13 +24,13 @@
 
 ## History
 
-- Section 308(1): amended, on 9 September 1999, by section 71(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 308(2)﻿(ba): inserted, on 1 October 2004, by section 57(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 308(2)﻿(c): amended, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
-- Section 308(2)﻿(c): amended, on 1 October 2004, by section 57(2)﻿(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 308(2)﻿(c): amended, on 1 October 2004, by section 57(2)﻿(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 308(2)﻿(c): amended, on 1 October 2004, by section 57(2)﻿(c) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 308(2)﻿(c): amended, on 9 September 1999, by section 71(2)﻿(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 308(2)﻿(c): amended, on 9 September 1999, by section 71(2)﻿(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 308(2)﻿(c): amended, on 9 September 1999, by section 71(2)﻿(c) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 308(2)﻿(c): amended, on 9 September 1999, by section 71(2)﻿(d) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 308(1): amended, on 9 September 1999, by section 71(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 308(2)﻿(ba): inserted, on 1 October 2004, by section 57(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 308(2)﻿(c): amended, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 308(2)﻿(c): amended, on 1 October 2004, by section 57(2)﻿(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 308(2)﻿(c): amended, on 1 October 2004, by section 57(2)﻿(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 308(2)﻿(c): amended, on 1 October 2004, by section 57(2)﻿(c) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 308(2)﻿(c): amended, on 9 September 1999, by section 71(2)﻿(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 308(2)﻿(c): amended, on 9 September 1999, by section 71(2)﻿(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 308(2)﻿(c): amended, on 9 September 1999, by section 71(2)﻿(c) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 308(2)﻿(c): amended, on 9 September 1999, by section 71(2)﻿(d) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

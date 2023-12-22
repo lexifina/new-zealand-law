@@ -80,7 +80,7 @@
 
 ## History
 
-- Section 23(3)﻿(a): amended, on 1 October 2001, by section 5(1) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 23(4): substituted, on 1 October 2001, by section 5(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 23(4A): inserted, on 1 October 2001, by section 5(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 23(4B): inserted, on 1 October 2001, by section 5(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 23(3)﻿(a): amended, on 1 October 2001, by section 5(1) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 23(4): substituted, on 1 October 2001, by section 5(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 23(4A): inserted, on 1 October 2001, by section 5(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 23(4B): inserted, on 1 October 2001, by section 5(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).

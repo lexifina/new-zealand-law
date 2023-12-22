@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 126: substituted, on 1 October 2001, by section 41 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 126: substituted, on 1 October 2001, by section 41 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

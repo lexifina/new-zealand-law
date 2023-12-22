@@ -54,21 +54,21 @@
 
 ## History
 
-- Section 52(1): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 52(1)﻿(b): amended, on 1 October 2004, by section 25(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 52(1)﻿(c): repealed, on 1 October 2004, by section 25(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 52(2): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 52(3)﻿(c)﻿(ii): amended, on 29 September 2000, by section 3(1) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 52(3)﻿(d): substituted, on 29 September 2000, by section 3(2) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 52(3)﻿(d)﻿(i): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 52(3)﻿(d)﻿(ii): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 52(3)﻿(d)﻿(ii): amended, on 26 May 2001, by section 8(1) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 52(3)﻿(d)﻿(iii): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 52(3)﻿(d)﻿(iii): amended, on 26 May 2001, by section 8(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 52(4): amended, on 1 October 2004, by section 25(2)﻿(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 52(4)﻿(b): amended, on 1 October 2004, by section 25(2)﻿(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 52(4)﻿(b)﻿(ii): amended, on 29 September 2000, by section 3(3)﻿(a) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 52(4)﻿(c): repealed, on 1 October 2004, by section 25(2)﻿(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 52(4A): inserted, on 29 September 2000, by section 3(4) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 52(4A): amended, on 1 October 2004, by section 25(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 52(7): added, on 26 May 2001, by section 8(4) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 52(1): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 52(1)﻿(b): amended, on 1 October 2004, by section 25(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 52(1)﻿(c): repealed, on 1 October 2004, by section 25(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 52(2): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 52(3)﻿(c)﻿(ii): amended, on 29 September 2000, by section 3(1) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 52(3)﻿(d): substituted, on 29 September 2000, by section 3(2) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 52(3)﻿(d)﻿(i): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 52(3)﻿(d)﻿(ii): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 52(3)﻿(d)﻿(ii): amended, on 26 May 2001, by section 8(1) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 52(3)﻿(d)﻿(iii): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 52(3)﻿(d)﻿(iii): amended, on 26 May 2001, by section 8(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 52(4): amended, on 1 October 2004, by section 25(2)﻿(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 52(4)﻿(b): amended, on 1 October 2004, by section 25(2)﻿(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 52(4)﻿(b)﻿(ii): amended, on 29 September 2000, by section 3(3)﻿(a) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 52(4)﻿(c): repealed, on 1 October 2004, by section 25(2)﻿(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 52(4A): inserted, on 29 September 2000, by section 3(4) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 52(4A): amended, on 1 October 2004, by section 25(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 52(7): added, on 26 May 2001, by section 8(4) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).

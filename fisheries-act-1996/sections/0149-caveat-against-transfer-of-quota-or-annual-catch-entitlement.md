@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 149(1): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 149(1)﻿(a): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 149(1)﻿(c): amended, on 1 October 2001, by section 44 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 149(2): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 149(1): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 149(1)﻿(a): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 149(1)﻿(c): amended, on 1 October 2001, by section 44 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 149(2): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

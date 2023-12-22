@@ -20,7 +20,7 @@
 
 ## History
 
-- Section 260A: inserted, on 1 October 2001, by section 62 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 260A: inserted, on 1 October 2001, by section 62 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 260A(1)﻿(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 260A(2): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 260A(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

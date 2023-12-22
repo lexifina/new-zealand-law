@@ -1,6 +1,6 @@
 # Section 369I: South Island freshwater eel subject to quota management system
 
-- **(1)** On 1 October 2000, freshwater eel in quota management areas ANG11 to ANG16 becomes subject to the quota management system under Part 2A of the Fisheries Act 1983.
+- **(1)** On 1 October 2000, freshwater eel in quota management areas ANG11 to ANG16 becomes subject to the quota management system under Part 2A of the Fisheries Act 1983.
 
 - **(2)** Quota for freshwater eel in those quota management areas must be allocated in accordance with Part 2 of the Fisheries Amendment Act 2000.
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 369I: inserted, on 1 July 2000, by section 16 of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 369I: inserted, on 1 July 2000, by section 16 of the Fisheries Amendment Act 2000 (2000 No 20).

@@ -2,7 +2,7 @@
 
 - **(1)** This Part applies to every stock made subject to the quota management system by—
 
-  - **(a)** a declaration by the Minister by notice under section 18 (whether made before or after the commencement of section 5 of the Fisheries Amendment Act (No 3) 2004); or
+  - **(a)** a declaration by the Minister by notice under section 18 (whether made before or after the commencement of section 5 of the Fisheries Amendment Act (No 3) 2004); or
 
   - **(b)** any provision of this Act or any other Act.
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 17: substituted, on 1 October 2004, by section 5 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 17: substituted, on 1 October 2004, by section 5 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

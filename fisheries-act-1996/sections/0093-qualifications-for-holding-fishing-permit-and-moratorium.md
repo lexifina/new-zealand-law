@@ -32,6 +32,6 @@
 
 ## History
 
-- Section 93(1): amended, on 1 October 2004, by section 38(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 93(1): amended, on 1 October 2001, by section 34 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 93(2): amended, on 1 October 2004, by section 38(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 93(1): amended, on 1 October 2004, by section 38(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 93(1): amended, on 1 October 2001, by section 34 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 93(2): amended, on 1 October 2004, by section 38(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

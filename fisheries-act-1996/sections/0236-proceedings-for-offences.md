@@ -21,4 +21,4 @@
 ## History
 
 - Section 236(2): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 236(3): added, on 1 October 2001, by section 53 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 236(3): added, on 1 October 2001, by section 53 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

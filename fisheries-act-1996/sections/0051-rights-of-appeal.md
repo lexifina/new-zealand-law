@@ -34,10 +34,10 @@
 
 ## History
 
-- Section 51(1): amended, on 1 October 2004, by section 24(1)﻿(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 51(1)﻿(a): repealed, on 1 October 2004, by section 24(1)﻿(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 51(1)﻿(b): amended, on 1 October 2004, by section 24(1)﻿(c) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 51(1)﻿(b)﻿(i): amended, on 1 October 2004, by section 24(1)﻿(d) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 51(1)﻿(b)﻿(iv): amended, on 1 October 2004, by section 24(1)﻿(d) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 51(2): amended, on 1 October 2004, by section 24(2)﻿(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 51(2): amended, on 1 October 2004, by section 24(2)﻿(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 51(1): amended, on 1 October 2004, by section 24(1)﻿(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 51(1)﻿(a): repealed, on 1 October 2004, by section 24(1)﻿(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 51(1)﻿(b): amended, on 1 October 2004, by section 24(1)﻿(c) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 51(1)﻿(b)﻿(i): amended, on 1 October 2004, by section 24(1)﻿(d) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 51(1)﻿(b)﻿(iv): amended, on 1 October 2004, by section 24(1)﻿(d) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 51(2): amended, on 1 October 2004, by section 24(2)﻿(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 51(2): amended, on 1 October 2004, by section 24(2)﻿(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

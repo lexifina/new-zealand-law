@@ -16,5 +16,5 @@ The cost recovery principles under this Part are as follows:
 
 ## History
 
-- Section 262: substituted, on 1 February 2001, by section 63 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 262: substituted, on 1 February 2001, by section 63 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 262(ca): inserted, on 8 August 2014, by section 14 of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).

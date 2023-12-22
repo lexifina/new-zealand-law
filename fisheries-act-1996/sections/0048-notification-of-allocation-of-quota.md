@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 48(1): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 48(2): repealed, on 1 October 2004, by section 20 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 48(1): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 48(2): repealed, on 1 October 2004, by section 20 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

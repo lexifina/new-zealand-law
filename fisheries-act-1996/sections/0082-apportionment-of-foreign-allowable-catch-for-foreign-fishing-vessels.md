@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 82(1): amended, on 1 October 2004, by section 33 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 82(1): amended, on 1 October 2004, by section 33 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

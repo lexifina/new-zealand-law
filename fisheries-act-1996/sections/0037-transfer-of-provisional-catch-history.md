@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 37(1)﻿(b): substituted, on 1 October 2001, by section 7(1) of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 37(1)﻿(d): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 37(3): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 37(1)﻿(b): substituted, on 1 October 2001, by section 7(1) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 37(1)﻿(d): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 37(3): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

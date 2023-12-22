@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 3A: repealed, on 1 October 2001, by section 4 of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 3A: repealed, on 1 October 2001, by section 4 of the Fisheries Amendment Act 2001 (2001 No 65).

@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 369J: expired, on 1 October 2001, by section 369K.
+- Section 369J: expired, on 1 October 2001, by section 369K.

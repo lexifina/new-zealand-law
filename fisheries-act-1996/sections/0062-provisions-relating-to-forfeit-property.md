@@ -98,13 +98,13 @@
 
 ## History
 
-- Section 62(1) *forfeit property*: amended, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
-- Section 62(2): amended, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
-- Section 62(3): amended, on 1 October 1999, by section 21(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 62(4)﻿(c): amended, on 1 October 2001, by section 12(1) of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 62(7): amended, on 1 October 1999, by section 21(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 62(7)﻿(a): amended, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
-- Section 62(9): repealed (without coming into force), on 1 October 1999, by section 21(c) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 62(10): repealed (without coming into force), on 1 October 1999, by section 21(c) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 62(14): amended, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
-- Section 62(15): added, on 1 October 2001, by section 12(2) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 62(1) *forfeit property*: amended, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 62(2): amended, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 62(3): amended, on 1 October 1999, by section 21(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 62(4)﻿(c): amended, on 1 October 2001, by section 12(1) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 62(7): amended, on 1 October 1999, by section 21(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 62(7)﻿(a): amended, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 62(9): repealed (without coming into force), on 1 October 1999, by section 21(c) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 62(10): repealed (without coming into force), on 1 October 1999, by section 21(c) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 62(14): amended, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 62(15): added, on 1 October 2001, by section 12(2) of the Fisheries Amendment Act 2001 (2001 No 65).

@@ -38,5 +38,5 @@
 
 ## History
 
-- Section 14A: inserted, on 9 September 1999, by section 8 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 14A: inserted, on 9 September 1999, by section 8 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 14A(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

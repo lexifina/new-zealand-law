@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 20(1): amended, on 1 October 2001, by section 5 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 20(1): amended, on 1 October 2001, by section 5 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).

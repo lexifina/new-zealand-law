@@ -4,4 +4,4 @@ If any regulations made under section 297(1)﻿(sa) provide that any transaction
 
 ## History
 
-- Section 63: substituted, on 1 October 2001, by section 22 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 63: substituted, on 1 October 2001, by section 22 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

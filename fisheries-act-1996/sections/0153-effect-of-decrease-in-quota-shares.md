@@ -38,4 +38,4 @@
 
 ## History
 
-- Section 153: substituted, on 1 October 2004, by section 42 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 153: substituted, on 1 October 2004, by section 42 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

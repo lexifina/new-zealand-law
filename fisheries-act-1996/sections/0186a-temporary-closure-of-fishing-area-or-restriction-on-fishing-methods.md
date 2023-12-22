@@ -50,10 +50,10 @@
 
 ## History
 
-- Section 186A: inserted, on 23 June 1998, by section 17 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 186A: inserted, on 23 June 1998, by section 17 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 186A(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 186A(1)﻿(a): amended, on 1 October 1998, by section 310 of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
-- Section 186A(1)﻿(b): amended, on 1 October 1998, by section 310 of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 186A(1)﻿(a): amended, on 1 October 1998, by section 310 of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 186A(1)﻿(b): amended, on 1 October 1998, by section 310 of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 - Section 186A(4): repealed, on 28 October 2021, by regulation 23 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 - Section 186A(5)﻿(a): replaced, on 17 December 2016, by section 47 of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 186A(10): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

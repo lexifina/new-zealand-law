@@ -20,13 +20,13 @@
 
   - **(a)** the vessel is forfeit to the Crown; or
 
-  - **(b)** the chief executive has decided, on reasonable grounds and after receipt of advice from the Secretary of Labour, that a breach of any statutory provision referred to in section 103(5) has occurred.
+  - **(b)** the chief executive has decided, on reasonable grounds and after receipt of advice from the Secretary of Labour, that a breach of any statutory provision referred to in section 103A(7) has occurred.
 
 - **(7)** For the purposes of subsection (6), reasonable grounds for a belief that a breach has occurred includes—
 
   - **(a)** advice from the Secretary of Labour that a decision or order of the Employment Relations Authority or Employment Court has been made to that effect:
 
-  - **(b)** advice from the Secretary of Labour to the effect that any information or records requested, whether from an authorised agent in accordance with section 103(5)﻿(d) or from the employer, have not been provided.
+  - **(b)** advice from the Secretary of Labour to the effect that any information or records requested, whether from an authorised agent in accordance with section 103A(7)﻿(d) or from the employer, have not been provided.
 
 - **(8)** If the ownership of any vessel registered under this Act changes to such an extent that the consent of the chief executive under section 103 or section 105 would be required to register that vessel, the operator shall immediately notify the chief executive of that occurrence and the chief executive shall immediately cancel the registration of the vessel.
 
@@ -34,12 +34,14 @@
 
 ## History
 
-- Section 107(1): repealed (without coming into force), on 1 October 2001, by section 39(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 107(2): repealed (without coming into force), on 1 October 2001, by section 39(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 107(3): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 107(4): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 107(5): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 106(6): substituted, on 1 October 2001, by section 39(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 107(7)﻿(a): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 107(8): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 107(9): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 107(1): repealed (without coming into force), on 1 October 2001, by section 39(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 107(2): repealed (without coming into force), on 1 October 2001, by section 39(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 107(3): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 107(4): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 107(5): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 106(6): substituted, on 1 October 2001, by section 39(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 107(6)﻿(b): editorial change made by the PCO, on 6 November 2024, under sections 86(1) and 87(l)﻿(iii) and (iv) of the Legislation Act 2019 (2019 No 58).
+- Section 107(7)﻿(a): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 107(7)﻿(b): editorial change made by the PCO, on 6 November 2024, under sections 86(1) and 87(l)﻿(iii) and (iv) of the Legislation Act 2019 (2019 No 58).
+- Section 107(8): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 107(9): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

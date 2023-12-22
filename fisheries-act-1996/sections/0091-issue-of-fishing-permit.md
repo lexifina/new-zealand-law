@@ -26,8 +26,8 @@
 
 ## History
 
-- Section 91(1): substituted, on 1 October 2001, by section 32(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 91(3): substituted, on 1 October 2004, by section 36 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 91(4): substituted, on 1 October 2001, by section 32(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 91(5): substituted, on 1 October 2001, by section 32(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 91(6): substituted, on 1 October 2001, by section 17 of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 91(1): substituted, on 1 October 2001, by section 32(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 91(3): substituted, on 1 October 2004, by section 36 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 91(4): substituted, on 1 October 2001, by section 32(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 91(5): substituted, on 1 October 2001, by section 32(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 91(6): substituted, on 1 October 2001, by section 17 of the Fisheries Amendment Act 2001 (2001 No 65).

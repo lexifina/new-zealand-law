@@ -70,6 +70,6 @@
 
 ## History
 
-- Section 83(1)﻿(a): amended, on 1 October 2001, by section 15 of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 83(2A): inserted, on 1 October 2004, by section 34 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 83(3)﻿(a): substituted, on 1 October 2001, by section 6 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 83(1)﻿(a): amended, on 1 October 2001, by section 15 of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 83(2A): inserted, on 1 October 2004, by section 34 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 83(3)﻿(a): substituted, on 1 October 2001, by section 6 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).

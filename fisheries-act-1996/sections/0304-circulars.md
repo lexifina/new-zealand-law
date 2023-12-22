@@ -14,8 +14,8 @@
 
 ## History
 
-- Section 304(2): amended, on 9 September 1999, by section 68(1)﻿(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 304(2)﻿(a): amended, on 9 September 1999, by section 68(1)﻿(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 304(2)﻿(b): amended, on 9 September 1999, by section 68(1)﻿(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 304(2)﻿(c): amended, on 9 September 1999, by section 68(1)﻿(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 304(3): amended, on 9 September 1999, by section 68(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 304(2): amended, on 9 September 1999, by section 68(1)﻿(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 304(2)﻿(a): amended, on 9 September 1999, by section 68(1)﻿(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 304(2)﻿(b): amended, on 9 September 1999, by section 68(1)﻿(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 304(2)﻿(c): amended, on 9 September 1999, by section 68(1)﻿(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 304(3): amended, on 9 September 1999, by section 68(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

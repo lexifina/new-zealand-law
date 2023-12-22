@@ -24,9 +24,9 @@
 
 ## History
 
-- Section 255B: inserted, on 1 October 2001, by section 59 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 255B heading: amended, on 1 October 2004, by section 48(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 255B heading: amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 255B(1)﻿(a): repealed, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 255B: inserted, on 1 October 2001, by section 59 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 255B heading: amended, on 1 October 2004, by section 48(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 255B heading: amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 255B(1)﻿(a): repealed, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
 - Section 255B(1)﻿(b): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 255B(1)﻿(d): amended, on 1 October 2004, by section 48(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 255B(1)﻿(d): amended, on 1 October 2004, by section 48(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

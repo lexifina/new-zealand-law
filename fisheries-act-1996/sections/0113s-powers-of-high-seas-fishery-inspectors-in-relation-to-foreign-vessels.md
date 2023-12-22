@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 113S: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 113S(1)﻿(b)﻿(ii): substituted, on 1 October 2004, by section 39 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 113S: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113S(1)﻿(b)﻿(ii): substituted, on 1 October 2004, by section 39 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

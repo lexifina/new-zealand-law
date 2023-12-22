@@ -54,6 +54,6 @@
 
 - Section 257(1)﻿(b): amended, on 1 November 2022, by section 14(1) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 257(1A): inserted, on 1 November 2022, by section 14(2) of the Fisheries Amendment Act 2022 (2022 No 56).
-- Section 257(2): amended, on 1 October 2001, by section 61 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 257(2): amended, on 1 October 2001, by section 61 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 257(2): amended, on 1 November 2022, by section 14(3) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 257(3): amended, on 1 November 2022, by section 14(4) of the Fisheries Amendment Act 2022 (2022 No 56).

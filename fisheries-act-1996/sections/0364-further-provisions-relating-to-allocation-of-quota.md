@@ -24,8 +24,8 @@
 
 ## History
 
-- Section 364(2A): inserted, on 29 September 2000, by section 33 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 364(3A): inserted, on 9 September 1999, by section 80 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 364(5): added, on 1 July 2000, by section 15 of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 364(6): added, on 1 July 2000, by section 15 of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 364(7): added, on 1 July 2000, by section 15 of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 364(2A): inserted, on 29 September 2000, by section 33 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 364(3A): inserted, on 9 September 1999, by section 80 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 364(5): added, on 1 July 2000, by section 15 of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 364(6): added, on 1 July 2000, by section 15 of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 364(7): added, on 1 July 2000, by section 15 of the Fisheries Amendment Act 2000 (2000 No 20).

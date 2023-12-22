@@ -42,9 +42,9 @@
 
 > Schedule 8 Part 1: amended, on 1 October 2016 (applies on and from 1 October 2016), by clause 4(2) of the Fisheries (Schedule 8) Order 2016 (LI 2016/145).
 
-> Schedule 8 Part 1: amended, on 1 October 2007, by clause 6 of the Fisheries (Schedules 2, 5, 6, and 8) Order 2007 (SR 2007/31).
+> Schedule 8 Part 1: amended, on 1 October 2007, by clause 6 of the Fisheries (Schedules 2, 5, 6, and 8) Order 2007 (SR 2007/31).
 
-> Schedule 8 Part 1: amended, on 31 March 2003, by clause 3 of the Fisheries (Removal of Packhorse Rock Lobster from Eighth Schedule) Order 2003 (SR 2003/28).
+> Schedule 8 Part 1: amended, on 31 March 2003, by clause 3 of the Fisheries (Removal of Packhorse Rock Lobster from Eighth Schedule) Order 2003 (SR 2003/28).
 
 ### Part 2
 
@@ -54,4 +54,4 @@
 
 ## History
 
-- Schedule 8: substituted, on 9 September 1999, by section 88(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Schedule 8: substituted, on 9 September 1999, by section 88(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

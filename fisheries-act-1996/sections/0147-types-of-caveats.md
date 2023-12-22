@@ -10,4 +10,4 @@ A caveat may, subject to section 149(2), be registered over any quota shares or 
 
 ## History
 
-- Section 147(b): amended, on 1 October 2001, by section 43 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 147(b): amended, on 1 October 2001, by section 43 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

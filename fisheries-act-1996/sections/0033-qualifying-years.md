@@ -16,6 +16,6 @@
 
 ## History
 
-- Section 33(1)﻿(a): substituted, on 13 August 2004, by section 4 of the Fisheries Amendment Act (No 2) 2004 (2004 No 71).
+- Section 33(1)﻿(a): substituted, on 13 August 2004, by section 4 of the Fisheries Amendment Act (No 2) 2004 (2004 No 71).
 - Section 33(1)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 33(2): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

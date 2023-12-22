@@ -22,6 +22,6 @@
 
 ## History
 
-- Section 186ZG: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186ZG: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 186ZG(1): amended, on 1 October 2011, by section 16(1) of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 186ZG(2) paragraph (b): repealed, on 1 October 2011, by section 16(2) of the Fisheries Amendment Act 2011 (2011 No 68).

@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 58A: inserted, on 25 August 2005, by section 73 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 58A: inserted, on 25 August 2005, by section 73 of the Overseas Investment Act 2005 (2005 No 82).

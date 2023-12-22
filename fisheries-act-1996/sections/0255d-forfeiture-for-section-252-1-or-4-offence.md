@@ -16,6 +16,6 @@
 
 ## History
 
-- Section 255D: inserted, on 1 October 2001, by section 59 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 255D(2)﻿(d): substituted, on 1 October 2001, by section 26 of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 255D(2)﻿(e): added, on 1 October 2001, by section 26 of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 255D: inserted, on 1 October 2001, by section 59 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 255D(2)﻿(d): substituted, on 1 October 2001, by section 26 of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 255D(2)﻿(e): added, on 1 October 2001, by section 26 of the Fisheries Amendment Act 2001 (2001 No 65).

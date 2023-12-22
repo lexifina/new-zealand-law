@@ -30,5 +30,5 @@
 
 ## History
 
-- Section 77: substituted, on 1 August 2001, by section 28(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 77: substituted, on 1 August 2001, by section 28(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 77(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

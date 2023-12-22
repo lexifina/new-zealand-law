@@ -10,6 +10,6 @@
 
 ## History
 
-- Section 29B: inserted, on 1 October 2004, by section 7 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 29B heading: amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 29B(1)﻿(b): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 29B: inserted, on 1 October 2004, by section 7 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 29B heading: amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 29B(1)﻿(b): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).

@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 190(2): added, on 23 June 1998, by section 19 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 190(2): added, on 23 June 1998, by section 19 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).

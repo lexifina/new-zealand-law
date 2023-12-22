@@ -4,4 +4,4 @@ Before setting any interim deemed value rate or annual deemed value rate under s
 
 ## History
 
-- Section 75A: inserted, on 1 May 2001, by section 26 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 75A: inserted, on 1 May 2001, by section 26 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

@@ -40,5 +40,5 @@
 
 ## History
 
-- Section 36(1): amended, on 1 October 2001, by section 6 of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 36(1)﻿(a): amended, on 23 June 1998, by section 11 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 36(1): amended, on 1 October 2001, by section 6 of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 36(1)﻿(a): amended, on 23 June 1998, by section 11 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).

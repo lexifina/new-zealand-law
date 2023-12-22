@@ -14,6 +14,6 @@
 
 ## History
 
-- Section 49 heading: amended, on 23 June 1998, by section 13 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
-- Section 49(1)﻿(b): substituted, on 1 October 2004, by section 21 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 49(3): amended, on 23 June 1998, by section 13 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 49 heading: amended, on 23 June 1998, by section 13 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 49(1)﻿(b): substituted, on 1 October 2004, by section 21 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 49(3): amended, on 23 June 1998, by section 13 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).

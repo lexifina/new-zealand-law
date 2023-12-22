@@ -1,6 +1,6 @@
 # Section 369P: Notification of fishers allocated provisional catch history
 
-- **(1)** As soon as practicable after the date on which the Fisheries Amendment Act (No 2) 2004 comes into force, the chief executive must notify every person named in Schedule 14 of—
+- **(1)** As soon as practicable after the date on which the Fisheries Amendment Act (No 2) 2004 comes into force, the chief executive must notify every person named in Schedule 14 of—
 
   - **(a)** the amount of provisional catch history allocated to the person under section 369O for each of the quota management areas SCI1, SCI2, SCI3, SCI4A, SCI5, SCI6A, and SCI9; and
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 369P: inserted, on 13 August 2004, by section 5 of the Fisheries Amendment Act (No 2) 2004 (2004 No 71).
+- Section 369P: inserted, on 13 August 2004, by section 5 of the Fisheries Amendment Act (No 2) 2004 (2004 No 71).

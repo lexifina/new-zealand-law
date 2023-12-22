@@ -47,14 +47,14 @@
 
 ## History
 
-- Section 13(1): amended, on 23 June 1998, by section 4(1) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
-- Section 13(2)﻿(b): substituted, on 23 June 1998, by section 4(2) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
-- Section 13(2A): inserted, on 28 September 2008, by section 4(1) of the Fisheries Act 1996 Amendment Act 2008 (2008 No 96).
-- Section 13(3): amended, on 28 September 2008, by section 4(2) of the Fisheries Act 1996 Amendment Act 2008 (2008 No 96).
-- Section 13(4): amended, on 28 September 2008, by section 4(3) of the Fisheries Act 1996 Amendment Act 2008 (2008 No 96).
-- Section 13(4): amended, on 23 June 1998, by section 4(3) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
-- Section 13(7): amended, on 28 September 2008, by section 4(3) of the Fisheries Act 1996 Amendment Act 2008 (2008 No 96).
-- Section 13(7): amended, on 23 June 1998, by section 4(4) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
-- Section 13(8): amended, on 23 June 1998, by section 4(5) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
-- Section 13(10): added, on 23 June 1998, by section 4(6) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 13(1): amended, on 23 June 1998, by section 4(1) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 13(2)﻿(b): substituted, on 23 June 1998, by section 4(2) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 13(2A): inserted, on 28 September 2008, by section 4(1) of the Fisheries Act 1996 Amendment Act 2008 (2008 No 96).
+- Section 13(3): amended, on 28 September 2008, by section 4(2) of the Fisheries Act 1996 Amendment Act 2008 (2008 No 96).
+- Section 13(4): amended, on 28 September 2008, by section 4(3) of the Fisheries Act 1996 Amendment Act 2008 (2008 No 96).
+- Section 13(4): amended, on 23 June 1998, by section 4(3) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 13(7): amended, on 28 September 2008, by section 4(3) of the Fisheries Act 1996 Amendment Act 2008 (2008 No 96).
+- Section 13(7): amended, on 23 June 1998, by section 4(4) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 13(8): amended, on 23 June 1998, by section 4(5) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 13(10): added, on 23 June 1998, by section 4(6) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 13(11): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

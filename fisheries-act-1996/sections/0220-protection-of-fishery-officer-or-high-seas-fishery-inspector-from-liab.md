@@ -12,9 +12,9 @@
 
 ## History
 
-- Section 220 heading: amended, on 1 October 2001, pursuant to section 23 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 220(1): amended, on 1 October 2001, by section 23(1) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 220(2): amended, on 1 October 2001, by section 23(2) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 220(3): amended, on 1 October 2001, by section 23(3) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 220(4): substituted, on 1 October 2001, by section 23(4) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 220 heading: amended, on 1 October 2001, pursuant to section 23 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 220(1): amended, on 1 October 2001, by section 23(1) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 220(2): amended, on 1 October 2001, by section 23(2) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 220(3): amended, on 1 October 2001, by section 23(3) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 220(4): substituted, on 1 October 2001, by section 23(4) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 220(5): inserted, on 1 October 2012, by section 251(4) of the Search and Surveillance Act 2012 (2012 No 24).

@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 295(2): amended, on 1 October 2004, by section 53 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 295(3): amended, on 1 October 2004, by section 53 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 295(2): amended, on 1 October 2004, by section 53 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 295(3): amended, on 1 October 2004, by section 53 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

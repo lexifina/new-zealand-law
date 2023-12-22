@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 268: substituted, on 1 February 2001, by section 63 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 268: substituted, on 1 February 2001, by section 63 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 268(1)﻿(a): substituted, on 20 April 2010, by section 6(2) of the Ministry of Agriculture and Fisheries (Restructuring) Amendment Act 2010 (2010 No 19).
 - Section 268(1)﻿(b): amended, on 20 April 2010, by section 6(3) of the Ministry of Agriculture and Fisheries (Restructuring) Amendment Act 2010 (2010 No 19).
 - Section 268(1)﻿(c): substituted, on 20 April 2010, by section 6(4) of the Ministry of Agriculture and Fisheries (Restructuring) Amendment Act 2010 (2010 No 19).

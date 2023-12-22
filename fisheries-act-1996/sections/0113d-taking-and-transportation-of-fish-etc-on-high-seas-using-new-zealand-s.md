@@ -52,6 +52,6 @@
 
 ## History
 
-- Section 113D: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 113D(2)﻿(b)﻿(i): amended, on 1 October 2001, by section 19(1) of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 113D(3): substituted, on 1 October 2001, by section 19(2) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 113D: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113D(2)﻿(b)﻿(i): amended, on 1 October 2001, by section 19(1) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 113D(3): substituted, on 1 October 2001, by section 19(2) of the Fisheries Amendment Act 2001 (2001 No 65).
