@@ -14,9 +14,9 @@
 
     - **(ii)** to consult the Otago Regional Council from time to time on those functions of the Otago Regional Council which may affect the lake, and to advise the Minister of Conservation of any such consultation and its outcome:
 
-    - **(iii)** to give advice to the Minister of Conservation on any matter referred to the Minister under subsection (1) of section 11:
+    - **(iii)** to give advice to the Minister of Conservation on any matter referred to the Minister under subsection (1) of section 11.
 
-    - **(iv)** to participate in the process under the Spatial Planning Act 2023 for preparing the regional spatial strategy that relates to Lake Wanaka in a manner that is consistent with the other functions of the Guardians.
+    - **(iv)**
 
 ## History
 
@@ -28,4 +28,4 @@
 - Section 5(2)﻿(b)﻿(ii): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 5(2)﻿(b)﻿(iii): amended, on 16 December 1988, by section 2(b) of the Lake Wanaka Preservation Amendment Act (No 2) 1988 (1988 No 195).
 - Section 5(2)﻿(b)﻿(iii): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 5(2)﻿(b)﻿(iv): inserted, on 24 August 2023, by section 75 of the Spatial Planning Act 2023 (2023 No 47).
+- Section 5(2)﻿(b)﻿(iv): repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

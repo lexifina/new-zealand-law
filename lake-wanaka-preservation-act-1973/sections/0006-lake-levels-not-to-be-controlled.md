@@ -1,6 +1,6 @@
 # Section 6: Lake levels not to be controlled
 
-- **(1)** Notwithstanding anything to the contrary in the Public Works Act 1981, the Natural and Built Environment Act 2023, the Electricity Act 1992, or any other Act, or section 7 of this Act,—
+- **(1)** Notwithstanding anything to the contrary in the Public Works Act 1981, the Resource Management Act 1991, the Electricity Act 1992, or any other Act, or section 7 of this Act,—
 
   - **(a)** no person shall, except for the duration of an emergency, impound or control the water in the body of the lake by any works:
 
@@ -12,7 +12,7 @@
 
 ## History
 
-- Section 6(1): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 6(1): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6(1): amended, on 1 April 1992, pursuant to section 173(1) of the Electricity Act 1992 (1992 No 122).
 - Section 6(1): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 6(1): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
