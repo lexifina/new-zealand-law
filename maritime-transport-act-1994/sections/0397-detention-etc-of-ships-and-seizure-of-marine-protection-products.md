@@ -14,11 +14,11 @@
 
 - **(2)** The powers under subsection (1) may be exercised where the Director believes on clear grounds that—
 
-  - **(a)** there is an existing discharge from the ship of a harmful substance in breach of this Act, the Natural and Built Environment Act 2023, or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
+  - **(a)** there is an existing discharge from the ship of a harmful substance in breach of this Act, the Resource Management Act 1991, or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
 
-  - **(b)** there is likely to be a discharge from the ship of a harmful substance in breach of this Act, the Natural and Built Environment Act 2023, or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
+  - **(b)** there is likely to be a discharge from the ship of a harmful substance in breach of this Act, the Resource Management Act 1991, or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
 
-  - **(c)** ships of a particular class are likely to give rise to a discharge of a harmful substance in breach of this Act, the Natural and Built Environment Act 2023, or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
+  - **(c)** ships of a particular class are likely to give rise to a discharge of a harmful substance in breach of this Act, the Resource Management Act 1991, or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
 
   - **(ca)** in relation to ballast water, and ships as defined in section 246A(3)﻿(a),—
 
@@ -50,7 +50,7 @@
 
 - **(6)** Subject to subsections (7) and (8), any detention or seizure under subsection (1) shall be maintained for only such time as the grounds under subsection (2) which gave rise to the detention or seizure continue.
 
-- **(7)** If ships, marine protection products, or parts thereof are required for the purpose of evidence in any prosecution under a provision in this Act, the Natural and Built Environment Act 2023, or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012, those ships, products, or parts thereof may be retained by the Director for such period as the Director considers necessary for that purpose.
+- **(7)** If ships, marine protection products, or parts thereof are required for the purpose of evidence in any prosecution under a provision in this Act, the Resource Management Act 1991, or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012, those ships, products, or parts thereof may be retained by the Director for such period as the Director considers necessary for that purpose.
 
 - **(8)** Any detention under subsection (4) shall be maintained until the Director is satisfied that either—
 
@@ -66,17 +66,17 @@
 
 ## History
 
-- Section 397(2)﻿(a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 397(2)﻿(a): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 397(2)﻿(a): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 397(2)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 397(2)﻿(b): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 397(2)﻿(b): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 397(2)﻿(c): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 397(2)﻿(c): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 397(2)﻿(c): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 397(2)﻿(ca): inserted, on 8 September 2017, by section 86(15) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 397(2)﻿(g): amended, on 16 November 2021, by section 15(1) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 397(2)﻿(ga): inserted, on 16 November 2021, by section 15(2) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 397(3): amended, on 8 September 2017, by section 86(16) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 397(3A): inserted, on 16 November 2021, by section 15(3) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
-- Section 397(7): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 397(7): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 397(7): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 397(11): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

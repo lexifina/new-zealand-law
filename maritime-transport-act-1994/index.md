@@ -1117,7 +1117,7 @@
 - [Section 464: Agents' contracts of indemnity](sections/0464-agents-contracts-of-indemnity.md)
 - [Section 465: Designation of parties to conventions](sections/0465-designation-of-parties-to-conventions.md)
 - [Section 466: Other enactments not affected](sections/0466-other-enactments-not-affected.md)
-- [Section 467: Provisions of Natural and Built Environment Act 2023 not to apply](sections/0467-provisions-of-natural-and-built-environment-act-2023-not-to-apply.md)
+- [Section 467: Provisions of Resource Management Act 1991 not to apply](sections/0467-provisions-of-resource-management-act-1991-not-to-apply.md)
 - [Section 467A: Provisions of Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 not to apply](sections/0467a-provisions-of-exclusive-economic-zone-and-continental-shelf-environmen.md)
 
 ### Part 31: Consequential amendments, transitional provisions, and repeals

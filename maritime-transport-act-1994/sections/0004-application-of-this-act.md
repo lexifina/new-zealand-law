@@ -16,7 +16,7 @@
 
   - **(g)** defence areas as defined in section 2 of the Defence Act 1990.
 
-- **(2)** The provisions of sections 344 to 352, 361, and 368 shall apply to warships of the New Zealand Defence Force and, for the purposes of determining any liability under any of those provisions in respect of any act or omission involving such a warship, any provision of this Act, the Natural and Built Environment Act 2023, or any other enactment referred to in those provisions shall be deemed to apply to such warships.
+- **(2)** The provisions of sections 344 to 352, 361, and 368 shall apply to warships of the New Zealand Defence Force and, for the purposes of determining any liability under any of those provisions in respect of any act or omission involving such a warship, any provision of this Act, the Resource Management Act 1991, or any other enactment referred to in those provisions shall be deemed to apply to such warships.
 
 - **(3)** Where it is alleged that the Crown has contravened a provision of this Act, or any rules or regulations made under this Act, and such contravention constitutes an offence,—
 
@@ -28,5 +28,5 @@
 
 ## History
 
-- Section 4(2): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4(2): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 4(4): inserted, on 23 October 2013, by section 6 of the Maritime Transport Amendment Act 2013 (2013 No 84).

@@ -1,6 +1,6 @@
-# Section 467: Provisions of Natural and Built Environment Act 2023 not to apply
+# Section 467: Provisions of Resource Management Act 1991 not to apply
 
-The provisions of sections 21 and 23 to 29 of the Natural and Built Environment Act 2023 shall not apply to—
+The provisions of sections 9, 12, 13, 14, 15, 15A, 15B, and 15C of the Resource Management Act 1991 shall not apply to—
 
 - **(a)** anything done by or on behalf of the Director under section 248 or section 249 or by or on behalf of any person in accordance with any instructions under either of those sections; or
 
@@ -22,5 +22,5 @@ The provisions of sections 21 and 23 to 29 of the Natural and Built Environment 
 
 ## History
 
-- Section 467 heading: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 467: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 467 heading: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 467: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

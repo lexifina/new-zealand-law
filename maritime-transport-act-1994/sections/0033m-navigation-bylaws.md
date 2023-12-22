@@ -46,7 +46,7 @@
 
     - **(i)** regulations or rules made under this Act; or
 
-    - **(ii)** the Natural and Built Environment Act 2023; or
+    - **(ii)** the Resource Management Act 1991; or
 
     - **(iii)** the Lakes District Waterways Authority (Shotover River) Empowering Act 1985; or
 
@@ -60,4 +60,4 @@
 - Section 33M(1A): inserted, on 16 December 2017, by section 30(1) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 33M(1B): inserted, on 16 December 2017, by section 30(1) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 33M(2): amended, on 16 December 2017, by section 30(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
-- Section 33M(2)﻿(d)﻿(ii): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 33M(2)﻿(d)﻿(ii): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

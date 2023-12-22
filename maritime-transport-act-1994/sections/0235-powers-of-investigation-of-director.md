@@ -1,6 +1,6 @@
 # Section 235: Powers of investigation of Director
 
-- **(1)** The Director may investigate any discharge or escape of a harmful substance in breach of this Act, the Natural and Built Environment Act 2023, or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012, or any pollution incident.
+- **(1)** The Director may investigate any discharge or escape of a harmful substance in breach of this Act, the Resource Management Act 1991, or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012, or any pollution incident.
 
 - **(2)** For the purposes of carrying out an investigation under this section, the Director (or a person authorised for the purpose by the Director) may—
 
@@ -31,6 +31,6 @@
 ## History
 
 - Section 235: substituted, on 9 June 1999, by section 25 of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 235(1): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 235(1): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 235(1): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 235(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

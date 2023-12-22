@@ -16,7 +16,7 @@
 
   - **(a)** the discharge of a harmful substance from a ship in breach of this Act:
 
-  - **(b)** contravening or permitting a contravention of section 28 of the Natural and Built Environment Act 2023:
+  - **(b)** contravening or permitting a contravention of section 15B of the Resource Management Act 1991:
 
   - **(c)** a breach of section 20C of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012.
 
@@ -33,5 +33,5 @@
 - Section 463(2): replaced, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 463(2A): inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 463(2B): inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 463(2B)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 463(2B)﻿(b): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 463(3): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

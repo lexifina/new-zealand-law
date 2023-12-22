@@ -4,7 +4,7 @@
 
   - **(a)** section 226 or 226A; or
 
-  - **(b)** section 28 of the Natural and Built Environment Act 2023; or
+  - **(b)** section 15B of the Resource Management Act 1991; or
 
   - **(c)** section 20B or 20C of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012.
 
@@ -30,10 +30,10 @@
 
 - **(5)** If the discharge or escape of a harmful substance breaches section 226A, the master of the ship must, as soon as practicable, report the discharge or escape to the appropriate authority of the nearest State.
 
-- **(6)** This section applies whether or not a defence may be available under this Act, the Natural and Built Environment Act 2023, or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012.
+- **(6)** This section applies whether or not a defence may be available under this Act, the Resource Management Act 1991, or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012.
 
 ## History
 
 - Section 227: replaced, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 227(1)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 227(6): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 227(1)﻿(b): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 227(6): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

@@ -8,7 +8,7 @@
 
   - **(c)** the Director considers the hazard is a hazard to navigation; and
 
-  - **(d)** the action taken to remove the hazard is not inconsistent with the Natural and Built Environment Act 2023.
+  - **(d)** the action taken to remove the hazard is not inconsistent with the Resource Management Act 1991.
 
 - **(2)** The Director may, by notice in writing given to the owner or master or person in command of the hazard, or to any agent of the owner, require that person to remove the whole or any part of that hazard in a manner satisfactory to, and within a time to be specified by, the Director.
 
@@ -29,4 +29,4 @@
 ## History
 
 - Section 110: substituted, on 9 June 1999, by section 18 of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 110(1)﻿(d): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 110(1)﻿(d): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
