@@ -731,10 +731,10 @@ In all other cases, including (without limitation) somatic cell count grades, if
 
 ### Effluent disposal
 
-*Note:* The parties to this Agreement must be aware of their responsibilities under the Natural and Built Environment Act 2023.
+*Note:* The parties to this Agreement must be aware of their responsibilities under the Resource Management Act 1991.
 The farm owner must obtain and supply to the sharemilker any resource consents that are required.
 
-> Schedule note: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+> Schedule note: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 ## 67
 
