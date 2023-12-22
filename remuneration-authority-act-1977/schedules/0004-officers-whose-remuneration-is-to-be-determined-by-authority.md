@@ -60,8 +60,6 @@ The members and associate members of the Financial Markets Authority
 
 The members of Drug Free Sport New Zealand
 
-The members of regional planning committees appointed under the Natural and Built Environment Act 2023 by the Minister responsible for the Spatial Planning Act 2023
-
 The members of the board of the Reserve Bank of New Zealand
 
 The members of the Climate Change Commission
@@ -104,7 +102,7 @@ The Retirement Commissioner
 
 The Solicitor-General
 
-> Schedule 4: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+> Schedule 4: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 > Schedule 4: amended, on 1 July 2023, by section 41 of the Children and Young People's Commission Act 2022 (2022 No 44).
 
