@@ -22,7 +22,7 @@
 
 - **(5)** In this section, **in open air** means other than in—
 
-  - **(a)** a fireplace that is located in a building or structure and that complies with any relevant requirement of the Building Act 2004 and the relevant plan under the Natural and Built Environment Act 2023; or
+  - **(a)** a fireplace that is located in a building or structure and that complies with any relevant requirement of the Building Act 2004 and the relevant district plan; or
 
   - **(b)** a place or thing, or a type of place or thing, that is—
 
@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 61(5)﻿(a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 61(5)﻿(a): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
