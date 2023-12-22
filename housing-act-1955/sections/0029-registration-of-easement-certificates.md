@@ -3,7 +3,7 @@
 - **(1)** Any easement certificate issued by Kāinga Ora–Homes and Communities as aforesaid shall upon presentation for registration be registered by the Registrar-General of Land or Registrar of Deeds against the title to all land indicated in the certificate as affected thereby.
   An easement certificate shall not be registered as aforesaid unless there is a registered title to all land indicated in the certificate as affected thereby.
 
-- **(2)** Any easement certificate may be registered as aforesaid notwithstanding that Her Majesty the Queen is the sole registered owner of all land indicated in the certificate as affected thereby.
+- **(2)** Any easement certificate may be registered as aforesaid notwithstanding that the Sovereign is the sole registered owner of all land indicated in the certificate as affected thereby.
 
 - **(3)** Any easement certificate may be varied, or may be cancelled in respect of all or any of the land indicated in the certificate as affected thereby,—
 
@@ -31,6 +31,7 @@
 
 - Section 29(1): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 29(1): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 29(2): editorial change made by the PCO, on 8 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 29(2): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 29(3)﻿(a): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 29(3)﻿(c): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).

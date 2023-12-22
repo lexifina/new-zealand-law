@@ -11,7 +11,7 @@
 ### Part 1: State houses
 
 - [Section 3: Powers of Minister in relation to State housing](sections/0003-powers-of-minister-in-relation-to-state-housing.md)
-- [Section 3A: Relationship to Natural and Built Environment Act 2023](sections/0003a-relationship-to-natural-and-built-environment-act-2023.md)
+- [Section 3A: Relationship to Resource Management Act 1991](sections/0003a-relationship-to-resource-management-act-1991.md)
 - [Section 4: Crown land may be set apart for State housing purposes](sections/0004-crown-land-may-be-set-apart-for-state-housing-purposes.md)
 - [Section 5: Power to take land for State housing purposes](sections/0005-power-to-take-land-for-state-housing-purposes.md)
 - [Section 6: Power to purchase land, dwellings, etc, for State housing purposes](sections/0006-power-to-purchase-land-dwellings-etc-for-state-housing-purposes.md)
