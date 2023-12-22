@@ -50,9 +50,9 @@ In this Act, unless the context otherwise requires,—
 
 **Te Mana o te Wai**—
 
-- **(a)** has the meaning set out in the national planning framework made by Order in Council under section 103 of the Natural and Built Environment Act 2023 (and see also sections 5, 10, 17, and 18 of this Act):
+- **(a)** has the meaning set out in the National Policy Statement for Freshwater Management issued in 2020 under section 52 of the Resource Management Act 1991 and any statement issued under that section that amends or replaces the 2020 statement (and *see also* sections 5, 10, 17, and 18 of this Act); and
 
-- **(b)** applies, for the purposes of this Act, to water (as that term is defined in section 11(1) of the Natural and Built Environment Act 2023)
+- **(b)** applies, for the purposes of this Act, to water (as that term is defined in this section)
 
 **urban area**—
 
@@ -101,7 +101,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *drinking water supplier*: replaced, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 - Section 4 *stormwater network*: replaced, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 - Section 4 *stormwater network operator*: replaced, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
-- Section 4 *Te Mana o te Wai*: replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4 *Te Mana o te Wai*: replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 4 *wastewater network*: replaced, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 - Section 4 *wastewater network operator*: replaced, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 - Section 4 *water*: inserted, on 23 August 2023, by section 46(2) of the Water Services Entities Amendment Act 2023 (2023 No 44).
