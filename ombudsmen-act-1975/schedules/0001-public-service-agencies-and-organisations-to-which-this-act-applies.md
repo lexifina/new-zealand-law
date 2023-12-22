@@ -482,8 +482,6 @@ National Animal Identification and Tracing Organisation
 
 National Animal Welfare Advisory Committee
 
-National Māori Entity
-
 National Pacific Radio Trust
 
 The Network for Learning Limited
@@ -561,8 +559,6 @@ Public Trust
 Quotable Value Limited
 
 Radio New Zealand Limited
-
-Regional planning committees established under the Natural and Built Environment Act 2023
 
 Related companies of Crown Research Institutes (within the meaning of section 2(2)﻿(a))
 
@@ -974,7 +970,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 National Hydatids Council: repealed, on 1 October 1993, by section 168(1) of the Biosecurity Act 1993 (1993 No 95).
 
-> Schedule 1 Part 2 National Māori Entity: inserted, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+> Schedule 1 Part 2 National Māori Entity: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 > Schedule 1 Part 2 National Pacific Radio Trust: inserted, on 1 December 2006, by clause 3(2) of the Ombudsmen Act (Schedule 1) Order (No 3) 2006 (SR 2006/322).
 
@@ -1140,7 +1136,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Regional health authorities: repealed, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
 
-> Schedule 1 Part 2 Regional planning committees established under the Natural and Built Environment Act 2023: inserted, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+> Schedule 1 Part 2 Regional planning committees established under the Natural and Built Environment Act 2023: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 > Schedule 1 Part 2 Rehabilitation Board: repealed, on 1 January 2003, by clause 4(1) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 
