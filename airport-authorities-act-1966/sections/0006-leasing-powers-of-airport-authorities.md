@@ -16,7 +16,7 @@
 
 - **(7)** In the exercise of any of the powers conferred by this section, any airport authority shall ensure that the granting of any lease, or the erection, alteration, or removal of any building, equipment, or appurtenances under any lease, or the construction of any road or access-way, or the subdivision of any land for the purposes of this section, shall not affect the safe operation of aircraft on or over the airport and, in this respect, shall consult with and have regard to the directions of the Civil Aviation Authority of New Zealand.
 
-- **(8)** The provisions of Parts 8 to 12 of the Public Works Act 1981, Part 21 of the Local Government Act 1974, and section 22 and Part 10 of the Natural and Built Environment Act 2023 shall not apply to the subdivision of any airport under the provisions of this section or to the laying out of any access roads to the land so subdivided.
+- **(8)** The provisions of Parts 8 to 12 of the Public Works Act 1981, Part 21 of the Local Government Act 1974, and section 11 and Part 10 of the Resource Management Act 1991 shall not apply to the subdivision of any airport under the provisions of this section or to the laying out of any access roads to the land so subdivided.
 
 - **(9)**
 
@@ -25,6 +25,6 @@
 - Section 6(6): amended, on 1 July 1997, pursuant to section 18 of the Arbitration Act 1996 (1996 No 99).
 - Section 6(7): amended, on 1 February 1998, by section 7 of the Airport Authorities Amendment Act 1996 (1996 No 93).
 - Section 6(8): replaced, on 23 July 1993, by section 2(1) of the Airport Authorities Amendment Act 1993 (1993 No 72).
-- Section 6(8): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 6(8): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6(8): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 6(9): repealed, on 26 November 1998, by section 5 of the Airport Authorities Amendment Act 1997 (1997 No 90).

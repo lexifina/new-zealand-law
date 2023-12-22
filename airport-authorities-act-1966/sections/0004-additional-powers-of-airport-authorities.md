@@ -4,7 +4,7 @@
 
   - **(a)** improve, maintain, operate, or manage an airport, whether or not the airport was established under this Act:
 
-  - **(b)** improve, maintain, operate, or manage an airport which has been added to, improved, or reconstructed by Her Majesty, or by some other authority, body, or person since the establishment of the airport:
+  - **(b)** improve, maintain, operate, or manage an airport which has been added to, improved, or reconstructed by the Sovereign, or by some other authority, body, or person since the establishment of the airport:
 
   - **(c)** establish, improve, maintain, operate, or manage an airport on any land, whether or not the land is wholly or partly owned by the airport authority:
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 4: replaced, on 26 November 1998, by section 4(1) of the Airport Authorities Amendment Act 1997 (1997 No 90).
+- Section 4(1)﻿(b): editorial change made by the PCO, on 7 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
