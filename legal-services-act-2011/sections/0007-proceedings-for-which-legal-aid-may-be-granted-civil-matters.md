@@ -46,7 +46,7 @@
 
   - **(n)** any proceedings or application under or in relation to the Immigration Act 1987 for which legal aid could have been granted under any of paragraphs (j), (k), (l), and (m) of section 7(1) of the Legal Services Act 2000 as in force before their repeal by the Immigration Act 2009:
 
-  - **(o)** all applications, submissions, and appeals under the Natural and Built Environment Act 2023 or to the Environment Court under any other Act:
+  - **(o)** all applications, submissions, and appeals under the Resource Management Act 1991 or to the Environment Court under any other Act:
 
   - **(p)** all applications, submissions, and appeals to any Council or body in any case where an appeal in relation to its decision lies to the Environment Court:
 
@@ -102,7 +102,7 @@
 - Section 7(1)﻿(i): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 7(1)﻿(ia): inserted, on 14 April 2014, by section 25 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 7(1)﻿(ia): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
-- Section 7(1)﻿(o): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 7(1)﻿(o): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 7(1)﻿(pa): inserted, on 10 June 2019, by section 69 of the Canterbury Earthquakes Insurance Tribunal Act 2019 (2019 No 21).
 - Section 7(3A): repealed, on 1 July 2020, by section 9 of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
 - Section 7(3B): repealed, on 1 July 2020, by section 9 of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
