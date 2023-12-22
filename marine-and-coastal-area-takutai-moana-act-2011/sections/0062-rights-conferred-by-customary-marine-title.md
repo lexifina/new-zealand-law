@@ -2,7 +2,7 @@
 
 - **(1)** The following rights are conferred by, and may be exercised under, a customary marine title order or an agreement on and from the effective date:
 
-  - **(a)** an NBEA permission right (*see* sections 66 to 70); and
+  - **(a)** a Resource Management Act 1991 (**RMA**) permission right (*see* sections 66 to 70); and
 
   - **(b)** a conservation permission right (*see* sections 71 to 75); and
 
@@ -42,4 +42,4 @@
 
 ## History
 
-- Section 62(1)﻿(a): replaced, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 62(1)﻿(a): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

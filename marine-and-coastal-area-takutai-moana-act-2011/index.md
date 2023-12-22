@@ -22,7 +22,7 @@
 - [Section 7: Treaty of Waitangi (te Tiriti o Waitangi)](sections/0007-treaty-of-waitangi-te-tiriti-o-waitangi.md)
 - [Section 8: Rights and obligations under international law not affected](sections/0008-rights-and-obligations-under-international-law-not-affected.md)
 - [Section 9: Interpretation](sections/0009-interpretation.md)
-- [Section 9A: Transitional, savings, and related provisions](sections/0009a-transitional-savings-and-related-provisions.md)
+- [Section 9A: Transitional, savings, and related provisions](sections/0009a-transitional-savings-and-related-provisions.md) *(repealed)*
 - [Section 10: Act binds the Crown](sections/0010-act-binds-the-crown.md)
 
 ### Part 2: Common marine and coastal area
@@ -110,9 +110,9 @@
 
 #### Subpart 3: Customary marine title
 
-> Heading: amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
+> Heading: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
-> Heading: replaced, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
+> Heading: replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 
 *Determination of whether customary marine title exists*
@@ -133,11 +133,11 @@
 - [Section 64: Accommodated activities](sections/0064-accommodated-activities.md)
 - [Section 65: Deemed accommodated activities](sections/0065-deemed-accommodated-activities.md)
 
-*NBEA permission right*
+*RMA permission right*
 
-- [Section 66: Scope of Natural and Built Environment Act 2023 permission right](sections/0066-scope-of-natural-and-built-environment-act-2023-permission-right.md)
-- [Section 67: Procedural matters relevant to exercise of NBEA permission right](sections/0067-procedural-matters-relevant-to-exercise-of-nbea-permission-right.md)
-- [Section 68: Effect of NBEA permission right](sections/0068-effect-of-nbea-permission-right.md)
+- [Section 66: Scope of Resource Management Act 1991 permission right](sections/0066-scope-of-resource-management-act-1991-permission-right.md)
+- [Section 67: Procedural matters relevant to exercise of RMA permission right](sections/0067-procedural-matters-relevant-to-exercise-of-rma-permission-right.md)
+- [Section 68: Effect of RMA permission right](sections/0068-effect-of-rma-permission-right.md)
 - [Section 69: Offence and penalty provision](sections/0069-offence-and-penalty-provision.md)
 - [Section 70: Environment Court may make enforcement orders](sections/0070-environment-court-may-make-enforcement-orders.md)
 
@@ -156,7 +156,7 @@
 
 - [Section 76: Decisions on grant of marine mammal permits](sections/0076-decisions-on-grant-of-marine-mammal-permits.md)
 
-*National planning framework*
+*New Zealand coastal policy statement*
 
 - [Section 77: Consultation](sections/0077-consultation.md)
 
@@ -188,7 +188,7 @@
 - [Section 89: Obligation on Heritage New Zealand Pouhere Taonga](sections/0089-obligation-on-heritage-new-zealand-pouhere-taonga.md)
 - [Section 90: Obligation on Director-General](sections/0090-obligation-on-director-general.md)
 - [Section 91: Obligation on Minister of Fisheries](sections/0091-obligation-on-minister-of-fisheries.md)
-- [Section 91A: Obligations on Minister responsible for aquaculture](sections/0091a-obligations-on-minister-responsible-for-aquaculture.md)
+- [Section 91A: Obligations on Minister of Aquaculture](sections/0091a-obligations-on-minister-of-aquaculture.md)
 - [Section 92: Interpretation](sections/0092-interpretation.md)
 - [Section 93: Obligations on regional councils in relation to planning documents](sections/0093-obligations-on-regional-councils-in-relation-to-planning-documents.md)
 
@@ -277,7 +277,7 @@
 
 ### Schedules
 
-- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md) *(repealed)*
 - [Schedule 1: Resource consents and controls in protected customary rights area](schedules/0001-resource-consents-and-controls-in-protected-customary-rights-area/index.md)
 - [Schedule 2: Process by which certain new activities in customary marine title area become deemed accommodated activities](schedules/0002-process-by-which-certain-new-activities-in-customary-marine-title-area/index.md)
 - [Schedule 3: Enactments consequentially amended](schedules/0003-enactments-consequentially-amended.md)

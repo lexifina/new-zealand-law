@@ -26,11 +26,11 @@
 
   - **(b)** includes a legal entity (whether corporate or unincorporate) or natural person appointed by 1 or more iwi, hapū, or whānau groups to be the representative of that applicant group and to apply for, and hold, an order or enter into an agreement on behalf of the applicant group
 
-  **aquaculture activities** has the meaning given in section 11 of the Natural and Built Environment Act 2023
+  **aquaculture activities** has the meaning given in section 2(1) of the Resource Management Act 1991
 
   **chief executive** means the chief executive of Land Information New Zealand
 
-  **coastal permit** has the meaning given in section 87(c) of the Resource Management Act 1991
+  **coastal permit** has the meaning given in section 2(1) of the Resource Management Act 1991
 
   **common marine and coastal area** means the marine and coastal area other than—
 
@@ -48,7 +48,7 @@
 
   **concession** means a concession granted following the process required by Part 3B of the Conservation Act 1987
 
-  **consent authority** has the meaning given in section 11 of the Natural and Built Environment Act 2023
+  **consent authority** has the meaning given in section 2(1) of the Resource Management Act 1991
 
   **conservation area** has the meaning given in section 2(1) of the Conservation Act 1987
 
@@ -120,41 +120,11 @@
 
   - **(b)** in the case of an agreement entered into under section 95, the date on which the agreement is brought into effect under section 96(1)
 
-  **environment** has the meaning given in section 11 of the Natural and Built Environment Act 2023
+  **environment** has the meaning given in section 2(1) of the Resource Management Act 1991
 
-  **environmental limit** has the meaning given in section 11 of the Natural and Built Environment Act 2023
+  **infrastructure** has the meaning given in section 2(1) of the Resource Management Act 1991
 
-  **infrastructure** means—
-
-  - **(a)** pipelines that distribute or transmit natural or manufactured gas, petroleum, biofuel, or geothermal energy:
-
-  - **(b)** a network for the purpose of telecommunication as defined in section 5 of the Telecommunications Act 2001:
-
-  - **(c)** a network for the purpose of radiocommunications as defined in section 2(1) of the Radiocommunications Act 1989:
-
-  - **(d)** facilities for the generation of electricity, lines used or intended to be used to convey electricity, and support structures for lines used or intended to be used to convey electricity, excluding facilities, lines, and support structures if a person—
-
-    - **(i)** uses them in connection with the generation of electricity for the person's use; and
-
-    - **(ii)** does not use them to generate any electricity for supply to any other person:
-
-  - **(e)** a water supply distribution system, including a system for irrigation:
-
-  - **(f)** a drainage or sewerage system:
-
-  - **(g)** structures for transport on land by cycleways, rail, roads, walkways, or any other means:
-
-  - **(h)** facilities for the loading or unloading of cargo or passengers transported on land by any means:
-
-  - **(i)** an airport as defined in section 2 of the Airport Authorities Act 1966:
-
-  - **(j)** a navigation installation as defined in section 2 of the Civil Aviation Act 1990:
-
-  - **(k)** facilities for the loading or unloading of cargo or passengers carried by sea, including a port-related commercial undertaking as defined in section 2(1) of the Port Companies Act 1988:
-
-  - **(l)** anything described as a network utility operation in regulations made under the Resource Management Act 1991 for the purposes of the definition of network utility operator in that Act
-
-  **kaitiakitanga** has the meaning given in section 11 of the Natural and Built Environment Act 2023
+  **kaitiakitanga** has the meaning given in section 2(1) of the Resource Management Act 1991
 
   **local authority** has the meaning given in section 5(1) of the Local Government Act 2002
 
@@ -172,7 +142,7 @@
 
     - **(ii)** on the seaward side, by the outer limits of the territorial sea; and
 
-  - **(b)** includes the beds of rivers that are part of the coastal marine area (within the meaning of the Natural and Built Environment Act 2023); and
+  - **(b)** includes the beds of rivers that are part of the coastal marine area (within the meaning of the Resource Management Act 1991); and
 
   - **(c)** includes the airspace above, and the water space (but not the water) above, the areas described in paragraphs (a) and (b); and
 
@@ -180,45 +150,7 @@
 
   **mineral** has the meaning given in section 2(1) of the Crown Minerals Act 1991
 
-  **Minister responsible for aquaculture** means the Minister who, under the authority of a warrant or with the authority of the Prime Minister, has overall responsibility for aquaculture activities
-
-  **national planning framework** means the framework provided for in Part 4 of the Natural and Built Environment Act 2023
-
-  **NBEA permission right** means the right held by a customary marine title group under a customary marine title order or agreement as provided for in sections 66 to 68
-
-  **network utility operator** means a person who—
-
-  - **(a)** undertakes or proposes to undertake the distribution or transmission by pipeline of natural or manufactured gas, petroleum, biofuel, or geothermal energy; or
-
-  - **(b)** operates or proposes to operate a network for the purpose of—
-
-    - **(i)** telecommunication as defined in section 5 of the Telecommunications Act 2001; or
-
-    - **(ii)** radiocommunications as defined in section 2(1) of the Radiocommunications Act 1989; or
-
-  - **(c)** is an electricity operator or electricity distributor as defined in section 2 of the Electricity Act 1992 for the purpose of line function services as defined in that section; or
-
-  - **(d)** undertakes or proposes to undertake the distribution of water for supply (including irrigation); or
-
-  - **(e)** undertakes or proposes to undertake a drainage or sewerage system; or
-
-  - **(f)** constructs, operates, or proposes to construct or operate, a road or railway line; or
-
-  - **(g)** is an airport authority as defined by the Airport Authorities Act 1966 for the purposes of operating an airport as defined by that Act; or
-
-  - **(h)** is a provider of any approach control service within the meaning of the Civil Aviation Act 1990; or
-
-  - **(i)** is a responsible special purpose vehicle that is constructing or proposing to construct eligible infrastructure; or
-
-  - **(j)** undertakes or proposes to undertake a project or work prescribed by regulations made under the Resource Management Act 1991 as a network utility operation for the purposes of the definition of network utility operator in that Act—
-
-  and *network facility operation* has a corresponding meaning
-
-  **permitted activity** has the meaning given in section 11 of the Natural and Built Environment Act 2023
-
-  **permitted activity notice** has the meaning given in section 11 of the Natural and Built Environment Act 2023
-
-  **plan** has the meaning given in section 11 of the Natural and Built Environment Act 2023, and also includes any proposed plan
+  **plan** has the meaning given in section 43AA of the Resource Management Act 1991, and also includes any proposed plan
 
   **planning document** means the document that may be prepared by a customary marine title group under section 85
 
@@ -228,7 +160,7 @@
 
   - **(b)** also means prospecting, exploration, and mining permits granted under that Act, and their associated mining operations (within the meaning of section 2(1) of that Act)
 
-  **proposed plan** has the meaning given in section 11 of the Natural and Built Environment Act 2023
+  **proposed plan** has the meaning given in section 43AAC of the Resource Management Act 1991
 
   **protected customary right** means an activity, use, or practice—
 
@@ -250,27 +182,25 @@
 
   **protected customary rights order** means an order of the Court granted in recognition of the protected customary rights of a protected customary rights group in respect of a protected customary rights area and sealed under section 113
 
-  **public notice** has the meaning given in section 11 of the Natural and Built Environment Act 2023
+  **public notice** has the meaning given in section 2(1) of the Resource Management Act 1991
 
   **quota management system** has the meaning given in section 2(1) of the Fisheries Act 1996
 
   **recognition order** means a protected customary rights order or a customary marine title order, as the case requires, made under section 98(1)
 
-  **regional council** has the meaning given in section 11 of the Natural and Built Environment Act 2023
+  **regional council** has the meaning given in section 2(1) of the Resource Management Act 1991
 
   **regional document** has the meaning given in section 92
-
-  **regional planning committee** has the meaning given in section 11 of the Natural and Built Environment Act 2023
-
-  **regional spatial strategy** has the meaning given in section 8 of the Spatial Planning Act 2023, and includes any draft regional spatial strategy
 
   **register** means the marine and coastal area register that must be kept by the chief executive in accordance with subpart 3 of Part 4
 
   **Registrar** means the Registrar-General of Land appointed in accordance with section 231 of the Land Transfer Act 2017
 
-  **resource consent** has the meaning given in section 11 of the Natural and Built Environment Act 2023
+  **resource consent** has the meaning given in section 2(1) of the Resource Management Act 1991
 
   **responsible Minister** means the Minister of the Crown who, with the authority of the Prime Minister, is for the time being responsible for the administration of any provision in this Act
+
+  **RMA permission right** means the right held by a customary marine title group under a customary marine title order or agreement as provided for in sections 66 to 68
 
   **road** means—
 
@@ -296,15 +226,11 @@
 
   **structure**—
 
-  - **(a)** has the meaning given in section 11 of the Natural and Built Environment Act 2023; and
+  - **(a)** has the meaning given in section 2(1) of the Resource Management Act 1991; and
 
   - **(b)** includes any breakwater, groyne, mole, or other such structure that is made by people and fixed to land
 
   **taonga tūturu** has the meaning given in section 2(1) of the Protected Objects Act 1975
-
-  **target** has the meaning given in section 11 of the Natural and Built Environment Act 2023
-
-  **te Oranga o te Taiao** has the meaning given in section 3(3) of the Natural and Built Environment Act 2023
 
   **territorial authority** has the meaning given in section 5(1) of the Local Government Act 2002
 
@@ -316,37 +242,39 @@
 
   **warden** means a person appointed under section 80.
 
-- **(2)** In Schedule 1 and elsewhere as the context requires, **effect** has the meaning given in section 11 of the Natural and Built Environment Act 2023.
+- **(2)** In Schedule 1 and elsewhere as the context requires, **effect** has the meaning given in section 3 of the Resource Management Act 1991.
 
 ## History
 
-- Section 9(1) *aquaculture activities*: amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 9(1) *consent authority*: amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 9(1) *environment*: amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 9(1) *environmental limit*: inserted, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(1) *aquaculture activities*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) *coastal permit*: replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) *consent authority*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) *environment*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) *environmental limit*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) *High Court Rules*: repealed, on 18 October 2016, by section 183(c) of the Senior Courts Act 2016 (2016 No 48).
-- Section 9(1) *infrastructure*: replaced, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 9(1) *kaitiakitanga*: amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 9(1) *marine and coastal area*: amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 9(1) *Minister responsible for aquaculture*: inserted, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 9(1) *national planning framework*: inserted, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 9(1) *NBEA permission right*: inserted, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 9(1) *network utility operator*: inserted, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 9(1) *permitted activity*: inserted, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 9(1) *permitted activity notice*: inserted, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 9(1) *plan*: amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(1) *infrastructure*: replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) *kaitiakitanga*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) *marine and coastal area* paragraph (b): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) *Minister responsible for aquaculture*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) *national planning framework*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) *NBEA permission right*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) *network utility operator*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) *permitted activity*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) *permitted activity notice*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) *plan*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) *privilege* paragraph (a): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 9(1) *proposed plan*: amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 9(1) *public notice*: amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 9(1) *regional council*: amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 9(1) *regional planning committee*: inserted, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 9(1) *regional spatial strategy*: inserted, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(1) *proposed plan*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) *public notice*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) *regional council*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) *regional planning committee*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) *regional spatial strategy*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) *Registrar*: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
-- Section 9(1) *resource consent*: amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(1) *resource consent*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) *RMA permission right*: inserted, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) *RMA permission right*: repealed, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 9(1) *specified freehold land* paragraph (c): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
-- Section 9(1) *structure* paragraph (a): amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 9(1) *target*: inserted, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 9(1) *te Oranga o te Taiao*: inserted, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(1) *structure* paragraph (a): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) *target*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) *te Oranga o te Taiao*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) *wāhi tapu* and *wāhi tapu area*: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
-- Section 9(2) *effect*: amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(2): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

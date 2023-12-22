@@ -16,7 +16,7 @@
 
     - **(ii)** any local authorities with statutory functions in an area adjacent to the area of the common marine and coastal area to which the order applies; and
 
-    - **(iia)** the relevant regional planning committee; and
+    - **(iia)**
 
     - **(iii)** the Minister of Conservation; and
 
@@ -38,5 +38,5 @@
 
 ## History
 
-- Section 110(2)﻿(b)﻿(iia): inserted, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 110(2)﻿(b)﻿(iia): repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 110(3)﻿(b)﻿(ii): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

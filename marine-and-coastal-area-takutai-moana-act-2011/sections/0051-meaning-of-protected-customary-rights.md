@@ -26,10 +26,10 @@
 
     - **(ii)** marine mammals within the meaning of the Marine Mammals Protection Act 1978; or
 
-  - **(e)** that is based on a spiritual or cultural association, unless that association is manifested by the relevant group in a physical activity or use related to a natural or physical resource (within the meaning of section 11 of the Natural and Built Environment Act 2023).
+  - **(e)** that is based on a spiritual or cultural association, unless that association is manifested by the relevant group in a physical activity or use related to a natural or physical resource (within the meaning of section 2(1) of the Resource Management Act 1991).
 
 - **(3)** An applicant group does not need to have an interest in land in or abutting the specified part of the common marine and coastal area in order to establish protected customary rights.
 
 ## History
 
-- Section 51(2)﻿(e): amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 51(2)﻿(e): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

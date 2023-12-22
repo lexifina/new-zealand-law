@@ -20,7 +20,7 @@
 
 - **(4)** Before the Minister makes a determination under subsection (3)﻿(c), the Minister must give the customary marine title group a reasonable opportunity to comment on the proposed determination.
 
-- **(5)** If satisfied that a certificate under section 605(2) of the Natural and Built Environment Act 2023 has been issued in respect of the reclaimed land and that any conditions determined under subsection (3)﻿(c) have been fulfilled, the Minister may, by notice in the *Gazette*, vest in the customary marine title group an interest in the reclaimed land.
+- **(5)** If satisfied that a certificate under section 245(5)﻿(b) of the Resource Management Act 1991 has been issued in respect of the reclaimed land and that any conditions determined under subsection (3)﻿(c) have been fulfilled, the Minister may, by notice in the *Gazette*, vest in the customary marine title group an interest in the reclaimed land.
 
 - **(6)** Every *Gazette* notice published under subsection (5) must—
 
@@ -38,6 +38,6 @@
 
 ## History
 
-- Section 43(5): amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 43(5): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 43(6)﻿(d): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 43(7): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

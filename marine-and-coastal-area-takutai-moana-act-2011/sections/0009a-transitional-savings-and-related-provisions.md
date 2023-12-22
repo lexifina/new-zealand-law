@@ -1,7 +1,7 @@
 # Section 9A: Transitional, savings, and related provisions
 
-The transitional, savings, and related provisions set out in Schedule 1AA have effect according to their terms.
+*[repealed]*
 
 ## History
 
-- Section 9A: inserted, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9A: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

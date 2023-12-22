@@ -1,12 +1,12 @@
 # Section 52: Scope and effect of protected customary rights
 
-- **(1)** A protected customary right may be exercised under a protected customary rights order or an agreement without any further approval, including a resource consent, despite any prohibition, restriction, or imposition that would otherwise apply under sections 18, 19, and 23 to 29 of the Natural and Built Environment Act 2023.
+- **(1)** A protected customary right may be exercised under a protected customary rights order or an agreement without a resource consent, despite any prohibition, restriction, or imposition that would otherwise apply in or under sections 12 to 17 of the Resource Management Act 1991.
 
 - **(2)** In exercising a protected customary right, a protected customary rights group is not liable for—
 
-  - **(a)** the payment of coastal occupation charges imposed under section 182 of the Natural and Built Environment Act 2023; or
+  - **(a)** the payment of coastal occupation charges imposed under section 64A of the Resource Management Act 1991; or
 
-  - **(b)** the payment of royalties for sand and shingle imposed by regulations made under the Natural and Built Environment Act 2023.
+  - **(b)** the payment of royalties for sand and shingle imposed by regulations made under the Resource Management Act 1991.
 
 - **(3)** However, subsections (1) and (2) apply only if a protected customary right is exercised in accordance with—
 
@@ -34,6 +34,6 @@
 
 ## History
 
-- Section 52(1): replaced, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 52(2)﻿(a): amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 52(2)﻿(b): amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 52(1): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 52(2)﻿(a): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 52(2)﻿(b): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

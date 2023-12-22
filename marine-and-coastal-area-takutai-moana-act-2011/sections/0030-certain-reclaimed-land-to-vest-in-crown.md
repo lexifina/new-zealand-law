@@ -2,7 +2,7 @@
 
 - **(1)** Subsection (2) applies to any reclaimed land that is formed from the common marine and coastal area as a result of a lawful reclamation.
 
-- **(2)** The full legal and beneficial ownership in any reclaimed land to which this subsection applies vests in the Crown absolutely if, after the commencement of this Act, a regional council approves a plan of survey, under section 605 of the Natural and Built Environment Act 2023, in respect of that land.
+- **(2)** The full legal and beneficial ownership in any reclaimed land to which this subsection applies vests in the Crown absolutely if, after the commencement of this Act, a regional council approves a plan of survey, under section 245(5) of the Resource Management Act 1991, in respect of that land.
 
 - **(3)** Subsection (4) applies to reclaimed land that is formed from the common marine and coastal area as a result of an unlawful reclamation.
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 30(2): amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 30(2): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

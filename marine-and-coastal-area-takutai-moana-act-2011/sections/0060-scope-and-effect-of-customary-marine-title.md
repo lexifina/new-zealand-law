@@ -14,9 +14,9 @@
 
   - **(b)** is not liable for payment, in relation to the customary marine title area, of—
 
-    - **(i)** coastal occupation charges imposed under section 182 of the Natural and Built Environment Act 2023; or
+    - **(i)** coastal occupation charges imposed under section 64A of the Resource Management Act 1991; or
 
-    - **(ii)** royalties for sand and shingle imposed by regulations made under the Natural and Built Environment Act 2023.
+    - **(ii)** royalties for sand and shingle imposed by regulations made under the Resource Management Act 1991.
 
 - **(3)** A customary marine title group may—
 
@@ -26,5 +26,5 @@
 
 ## History
 
-- Section 60(2)﻿(b)﻿(i): amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 60(2)﻿(b)﻿(ii): amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 60(2)﻿(b)﻿(i): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 60(2)﻿(b)﻿(ii): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

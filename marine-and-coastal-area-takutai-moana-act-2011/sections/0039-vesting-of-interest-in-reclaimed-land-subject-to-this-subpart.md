@@ -6,7 +6,7 @@
 
   - **(b)** any conditions imposed under section 36(1)﻿(c) have been complied with or that adequate provision has been made to ensure that those conditions will be complied with; and
 
-  - **(c)** a certificate under section 605(2) of the Natural and Built Environment Act 2023 has been issued in respect of the reclaimed land.
+  - **(c)** a certificate under section 245(5)﻿(b) of the Resource Management Act 1991 has been issued in respect of the reclaimed land.
 
 - **(2)** Every *Gazette* notice published under subsection (1) must—
 
@@ -32,7 +32,7 @@
 
 ## History
 
-- Section 39(1)﻿(c): amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 39(1)﻿(c): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 39(2)﻿(d): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 39(3)﻿(a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 39(3)﻿(b): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

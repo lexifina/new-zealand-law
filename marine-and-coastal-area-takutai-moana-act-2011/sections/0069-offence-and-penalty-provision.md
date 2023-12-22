@@ -1,6 +1,6 @@
 # Section 69: Offence and penalty provision
 
-- **(1)** In relation to an activity to which an NBEA permission right applies, it is an offence to commence the activity in the relevant customary title area unless the relevant customary marine title group has given permission under section 66(2) or is to be treated as having given permission under section 67(4).
+- **(1)** In relation to an activity to which an RMA permission right applies, it is an offence to commence the activity in the relevant customary title area unless the relevant customary marine title group has given permission under section 66(2) or is to be treated as having given permission under section 67(4).
 
 - **(2)** Every person who commits an offence against subsection (1) is liable, on conviction,—
 
@@ -34,5 +34,5 @@
 
 ## History
 
-- Section 69(1): amended, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 69(1): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 69(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
