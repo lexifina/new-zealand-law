@@ -34,4 +34,8 @@
 
   - **(b)** the lawyer or agent signs a statement that he or she accepts the notice on the person’s behalf.
 
-- **(7)** In this section, **official** means any person in the service of Her Majesty in right of New Zealand (whether that service is honorary or not, and whether it is within or outside New Zealand), or any member or employee of any local authority or public body.
+- **(7)** In this section, **official** means any person in the service of the Sovereign in right of New Zealand (whether that service is honorary or not, and whether it is within or outside New Zealand), or any member or employee of any local authority or public body.
+
+## History
+
+- Section 378(7): editorial change made by the PCO, on 6 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).

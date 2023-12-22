@@ -36,7 +36,7 @@
 
   - **(h)** the Commodity Levies Act 1990; or
 
-  - **(i)** the Natural and Built Environment Act 2023; or
+  - **(i)** the Resource Management Act 1991; or
 
   - **(j)** the Biosecurity Act 1993; or
 
@@ -102,6 +102,6 @@
 
 - Section 368(2)﻿(a): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 368(3)﻿(g): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
-- Section 368(3)﻿(i): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 368(3)﻿(i): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 368(3)﻿(l): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 368(3)﻿(xa): inserted, on 6 April 2023, by section 162(2) of the Organic Products and Production Act 2023 (2023 No 14).
