@@ -26,7 +26,7 @@
 
     - **(i)** any national energy efficiency and conservation strategy; and
 
-    - **(ii)** relevant national planning framework or plans in force under the Natural and Built Environment Act 2023; and
+    - **(ii)** any relevant national policy statements and relevant regional policy statements that are for the time being in force under the Resource Management Act 1991; and
 
   - **(b)** act in accordance with its operating principles.
 
@@ -54,6 +54,6 @@
 - Section 20(2)﻿(c): replaced, on 13 June 2013, by section 33(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 20(2)﻿(d): replaced, on 13 June 2013, by section 33(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 20(3): replaced, on 13 June 2013, by section 33(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 20(3)﻿(a)﻿(ii): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 20(3)﻿(a)﻿(ii): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 20(5)﻿(a): amended, on 13 June 2013, by section 33(4) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 20(5)﻿(b)﻿(iii): amended, on 13 June 2013, by section 33(5) of the Land Transport Management Amendment Act 2013 (2013 No 35).

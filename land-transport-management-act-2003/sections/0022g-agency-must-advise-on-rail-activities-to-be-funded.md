@@ -10,7 +10,7 @@
 
     - **(ii)** any national energy efficiency and conservation strategy; and
 
-    - **(iii)** any relevant national planning framework or plans in force under the Natural and Built Environment Act 2023; and
+    - **(iii)** any relevant national policy statements or regional policy statements for the time being in force under the Resource Management Act 1991:
 
   - **(c)** whether the activity or combinations of activities will contribute to the purpose of this Act and are consistent with the GPS on land transport:
 
@@ -31,4 +31,4 @@
 ## History
 
 - Section 22G: inserted, on 1 July 2020, by section 11 of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
-- Section 22G(1)﻿(b)﻿(iii): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 22G(1)﻿(b)﻿(iii): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

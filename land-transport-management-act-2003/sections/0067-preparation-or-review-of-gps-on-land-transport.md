@@ -8,9 +8,9 @@
 
     - **(i)** any national energy efficiency and conservation strategy; and
 
-    - **(ii)** any relevant national planning framework or plans in force under the Natural and Built Environment Act 2023; and
+    - **(ii)** any relevant national policy statement that is in force under the Resource Management Act 1991; and
 
-    - **(iii)** any relevant regional spatial strategy that is in force under the Spatial Planning Act 2023; and
+    - **(iii)**
 
   - **(c)** have regard to the views of Local Government New Zealand and representative groups of land transport users and providers.
 
@@ -23,5 +23,5 @@
 ## History
 
 - Section 67: replaced, on 13 June 2013, by section 55(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 67(1)﻿(b)﻿(ii): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 67(1)﻿(b)﻿(iii): inserted, on 24 August 2023, by section 75 of the Spatial Planning Act 2023 (2023 No 47).
+- Section 67(1)﻿(b)﻿(ii): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 67(1)﻿(b)﻿(iii): repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
