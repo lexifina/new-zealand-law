@@ -4,7 +4,7 @@ In this subpart, unless the context otherwise requires,—
 
 **board** means the board of directors of a State generator
 
-**consent authority** means a consent authority under the Natural and Built Environment Act 2023
+**consent authority** means a consent authority under the Resource Management Act 1991
 
 **Genesis** means Genesis Energy Limited, and includes any subsidiary of that company
 
@@ -12,7 +12,7 @@ In this subpart, unless the context otherwise requires,—
 
 **Mighty River** means Mighty River Power Limited, and includes any subsidiary of that company
 
-**permit** means a water permit or a discharge permit granted, or deemed to be granted, under the Natural and Built Environment Act 2023
+**permit** means a water permit or a discharge permit granted, or deemed to be granted, under the Resource Management Act 1991
 
 **shareholding Ministers** means the Minister of Finance and the Minister for State Owned Enterprises
 
@@ -22,6 +22,6 @@ In this subpart, unless the context otherwise requires,—
 
 ## History
 
-- Section 116 *consent authority*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 116 *consent authority*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 116 *Genesis*: amended, on 21 November 2013, by clause 4 of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
-- Section 116 *permit*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 116 *permit*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

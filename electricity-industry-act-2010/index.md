@@ -294,7 +294,7 @@
 - [Section 123: Existing agreements with other parties in respect of Waitaki Power Scheme](sections/0123-existing-agreements-with-other-parties-in-respect-of-waitaki-power-sch.md)
 - [Section 124: Reconfiguration of existing agreements](sections/0124-reconfiguration-of-existing-agreements.md)
 - [Section 125: Other provisions about directions](sections/0125-other-provisions-about-directions.md)
-- [Section 126: Interface with Natural and Built Environment Act 2023](sections/0126-interface-with-natural-and-built-environment-act-2023.md)
+- [Section 126: Interface with Resource Management Act 1991](sections/0126-interface-with-resource-management-act-1991.md)
 
 *Asset reconfiguration provision in respect of Whirinaki*
 
