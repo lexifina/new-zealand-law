@@ -8,7 +8,7 @@
 
   - **(ii)** the requirements of an access arrangement issued under the Crown Minerals Act 1991 or regulations made under that Act:
 
-  - **(iii)** an obligation of the mineral miner under the Natural and Built Environment Act 2023 or regulations made under that Act:
+  - **(iii)** an obligation of the mineral miner under the Resource Management Act 1991 or regulations made under that Act:
 
   - **(iv)** a concession under the Conservation Act 1987:
 
@@ -29,4 +29,4 @@
 ## History
 
 - Section DU 12: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by section 41(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section DU 12(a)﻿(iii): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section DU 12(a)﻿(iii): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

@@ -22,7 +22,7 @@
 
 - **(2)** The factors referred to in subsection (1)﻿(d) are—
 
-  - **(a)** the rules of an operative district plan under the Natural and Built Environment Act 2023:
+  - **(a)** the rules of an operative district plan under the Resource Management Act 1991:
 
   - **(b)** the likelihood of the imposition of rules:
 
@@ -30,15 +30,15 @@
 
   - **(d)** the likelihood of a change to the rules:
 
-  - **(e)** a consent granted under the Natural and Built Environment Act 2023:
+  - **(e)** a consent granted under the Resource Management Act 1991:
 
   - **(f)** the likelihood of a consent being granted:
 
-  - **(g)** a decision of the Environment Court made under the Natural and Built Environment Act 2023:
+  - **(g)** a decision of the Environment Court made under the Resource Management Act 1991:
 
   - **(h)** the likelihood of a decision being made:
 
-  - **(i)** the removal of a condition, covenant, designation, heritage protection order, obligation, prohibition, or restriction under the Natural and Built Environment Act 2023:
+  - **(i)** the removal of a condition, covenant, designation, heritage order, obligation, prohibition, or restriction under the Resource Management Act 1991:
 
   - **(j)** the likelihood of the removal of a condition, covenant, designation, heritage order, obligation, prohibition, or restriction:
 
@@ -56,7 +56,7 @@
 
 - Section CB 14(1)﻿(a): amended (with effect on 27 March 2021), on 30 March 2021, by section 8 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section CB 14(1)﻿(a): amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by section 6(1) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
-- Section CB 14(2)﻿(a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section CB 14(2)﻿(e): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section CB 14(2)﻿(g): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section CB 14(2)﻿(i): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section CB 14(2)﻿(a): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section CB 14(2)﻿(e): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section CB 14(2)﻿(g): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section CB 14(2)﻿(i): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
