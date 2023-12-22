@@ -8,11 +8,11 @@
 
   - **(b)** the decision is the granting of an exemption under section 67J(2) in respect of beech coupe size provisions in a sustainable forest management plan.
 
-- **(3)** For the purposes of this section, Schedule 13 of the Natural and Built Environment Act 2023 shall apply, with the necessary modifications, as if the decision appealed against were a resource consent under that Act.
+- **(3)** For the purposes of this section, Part 11 of the Resource Management Act 1991 shall apply, with the necessary modifications, as if the decision appealed against were a resource consent under that Act.
 
 ## History
 
 - Section 67P: inserted, on 1 July 1993, by section 3 of the Forests Amendment Act 1993 (1993 No 7).
 - Section 67P(1): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 67P(2): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 67P(3): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 67P(3): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

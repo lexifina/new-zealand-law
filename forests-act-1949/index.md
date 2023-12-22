@@ -332,7 +332,7 @@
 - [Section 67S: Forfeiture of seized indigenous timber](sections/0067s-forfeiture-of-seized-indigenous-timber.md)
 - [Section 67T: Offences](sections/0067t-offences.md)
 - [Section 67U: Penalties](sections/0067u-penalties.md)
-- [Section 67V: Relationship with Natural and Built Environment Act 2023](sections/0067v-relationship-with-natural-and-built-environment-act-2023.md)
+- [Section 67V: Relationship of Part with Resource Management Act 1991](sections/0067v-relationship-of-part-with-resource-management-act-1991.md)
 
 ### Part 3B: Mechanism allowing landowners to access value created by Kyoto Protocol of carbon sequestration on land through establishment of forest sink covenants
 
@@ -372,7 +372,7 @@
 - [Section 67ZR: Penalties for failure to pay fee, levy, or charge](sections/0067zr-penalties-for-failure-to-pay-fee-levy-or-charge.md)
 - [Section 67ZS: Obligation to pay fee, levy, charge, or penalty not suspended by dispute](sections/0067zs-obligation-to-pay-fee-levy-charge-or-penalty-not-suspended-by-dispute.md)
 - [Section 67ZT: Levy orders are confirmable instruments](sections/0067zt-levy-orders-are-confirmable-instruments.md) *(repealed)*
-- [Section 67ZU: Relationship with Natural and Built Environment Act 2023](sections/0067zu-relationship-with-natural-and-built-environment-act-2023.md)
+- [Section 67ZU: Relationship of Part with Resource Management Act 1991](sections/0067zu-relationship-of-part-with-resource-management-act-1991.md)
 
 ### Part 4: Miscellaneous provisions
 
