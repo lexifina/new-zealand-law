@@ -8,9 +8,9 @@
 
   - **(b)** result in benefits to the natural environment (for example, protection of indigenous flora and fauna or erosion control):
 
-  - **(c)** result in continued or enhanced access by the public, or any section of the public, within or over the sensitive land or the features giving rise to the sensitivity (for example, access for recreational purposes or for the purposes of undertaking stewardship of, or exercising kaitiakitanga in relation to, cultural heritage or the natural environment):
+  - **(c)** result in continued or enhanced access by the public, or any section of the public, within or over the sensitive land or the features giving rise to the sensitivity (for example, access for recreational purposes or for the purposes of undertaking stewardship of, or exercising kaitiakitanga in relation to, historic heritage or the natural environment):
 
-  - **(d)** result in continued or enhanced protection of cultural heritage in or on the relevant land (for example, agreement to execute a heritage covenant (or comply with existing covenants), agreement to support entry to wāhi tūpuna, wāhi tapu, or wāhi tapu areas on the New Zealand Heritage List/ Rārangi Kōrero, taking other actions under the Heritage New Zealand Pouhere Taonga Act 2014 to recognise or protect heritage values, or agreement to land being set apart as a Māori reservation):
+  - **(d)** result in continued or enhanced protection of historic heritage in or on the relevant land (for example, agreement to execute a heritage covenant (or comply with existing covenants), agreement to support entry to wāhi tūpuna, wāhi tapu, or wāhi tapu areas on the New Zealand Heritage List/ Rārangi Kōrero, taking other actions under the Heritage New Zealand Pouhere Taonga Act 2014 to recognise or protect heritage values, or agreement to land being set apart as a Māori reservation):
 
   - **(e)** give effect to or advance a significant Government policy:
 
@@ -53,7 +53,7 @@
 ## History
 
 - Section 17: replaced, on 24 November 2021, by section 10 of the Overseas Investment Amendment Act 2021 (2021 No 17).
-- Section 17(1)﻿(c): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 17(1)﻿(d): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 17(1)﻿(c): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 17(1)﻿(d): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 17(2): amended, on 16 August 2022, by section 7 of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
 - Section 17(2)﻿(b): amended, on 16 August 2022, by section 7 of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).

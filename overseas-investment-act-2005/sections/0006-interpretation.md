@@ -52,8 +52,6 @@
 
   **critical direct supplier** means a person who has been notified by the Minister of their status as a critical direct supplier under section 20D
 
-  **cultural heritage** has the same meaning as in section 11 of the Natural and Built Environment Act 2023
-
   **direction order** means an order made under section 88
 
   **director**, in the case of a limited partnership, includes any general partner
@@ -142,6 +140,8 @@
 
   **guidelines** means guidelines issued by the regulator under section 36
 
+  **historic heritage** has the meaning set out in section 2(1) of the Resource Management Act 1991
+
   **incidental residential use test** means the test set out in clause 14 of Schedule 2
 
   **increased housing test** means the test set out in clause 11 of Schedule 2
@@ -166,9 +166,9 @@
 
   **involved**, in relation to a contravention, an offence, or a failure to comply, has the meaning set out in subsection (7)
 
-  **kaitiakitanga** has the meaning set out in section 11 of the Natural and Built Environment Act 2023
+  **kaitiakitanga** has the meaning set out in section 2(1) of the Resource Management Act 1991
 
-  **lake** means a lake (as defined in section 11 of the Natural and Built Environment Act 2023) that has a bed that exceeds 8 hectares in area
+  **lake** means a lake (as defined in section 2(1) of the Resource Management Act 1991) that has a bed that exceeds 8 hectares in area
 
   **land decision** means a decision under this Act on whether or not to consent to an overseas investment in sensitive land
 
@@ -214,7 +214,7 @@
 
   **more than 25% subsidiary** has the meaning set out in subsection (5)
 
-  **natural and physical resources** has the meaning set out in section 11 of the Natural and Built Environment Act 2023
+  **natural and physical resources** has the meaning set out in section 2(1) of the Resource Management Act 1991
 
   **natural environment** includes land, water, air, soil, all forms of plants and animals (whether native to New Zealand or introduced), and ecosystems and their constituent parts
 
@@ -382,7 +382,7 @@
 
   **risk management action** means the making of a direction order, prohibition order, disposal order, or recommendation under section 96 that a person be put into statutory management
 
-  **river** means a river (as defined in section 11 of the Natural and Built Environment Act 2023) that has a bed of an average width, for its length on or adjoining the relevant land, of 3 metres or more
+  **river** means a river (as defined in section 2(1) of the Resource Management Act 1991) that has a bed of an average width, for its length on or adjoining the relevant land, of 3 metres or more
 
   **section 12 interest** has the meaning set out in section 12
 
@@ -583,7 +583,7 @@
 - Section 6(1) *control rights*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *conveyancing services*: inserted, on 22 October 2018, by section 8(2) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *critical direct supplier*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
-- Section 6(1) *cultural heritage*: inserted, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 6(1) *cultural heritage*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6(1) *direction order*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *director*: inserted, on 5 July 2021, by section 4(1) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) *disposal order*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
@@ -604,7 +604,7 @@
 - Section 6(1) *give effect to a call-in transaction*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *governing body* paragraph (ca): inserted, on 5 July 2021, by section 4(4) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) *governing body* paragraph (d): amended, on 5 July 2021, by section 4(5) of the Overseas Investment Amendment Act 2021 (2021 No 17).
-- Section 6(1) *historic heritage*: repealed, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 6(1) *historic heritage*: inserted, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6(1) *incidental residential use test*: inserted, on 22 October 2018, by section 8(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *increased housing test*: inserted, on 22 October 2018, by section 8(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *intelligence or security agency*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
@@ -613,8 +613,8 @@
 - Section 6(1) *investor test factors*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *involved*: replaced, on 16 June 2020, by section 6(5) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *kaitiakitanga*: inserted, on 5 July 2021, by section 4(1) of the Overseas Investment Amendment Act 2021 (2021 No 17).
-- Section 6(1) *kaitiakitanga*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 6(1) *lake*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 6(1) *kaitiakitanga*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 6(1) *lake*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6(1) *listed issuer*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *long-term accommodation facility*: inserted, on 22 October 2018, by section 8(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *long-term accommodation facility* paragraph (a)﻿(ii): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
@@ -624,7 +624,7 @@
 - Section 6(1) *military or dual-use technology*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *more than 25% ownership or control interest*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *more than 25% subsidiary*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
-- Section 6(1) *natural and physical resources*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 6(1) *natural and physical resources*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6(1) *natural environment*: inserted, on 5 July 2021, by section 4(1) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) *New Zealand listed issuer*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *New Zealand listed issuer*: amended, on 5 July 2021, by section 4(7) of the Overseas Investment Amendment Act 2021 (2021 No 17).
@@ -644,7 +644,7 @@
 - Section 6(1) *residential dwelling*: inserted, on 22 October 2018, by section 8(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *residential land*: inserted, on 22 October 2018, by section 4 of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *risk management action*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
-- Section 6(1) *river*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 6(1) *river*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6(1) *securities of the same class*: inserted, on 5 July 2021, by section 4(1) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) *section 12 interest*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *security arrangement*: inserted, on 22 October 2018, by section 8(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).

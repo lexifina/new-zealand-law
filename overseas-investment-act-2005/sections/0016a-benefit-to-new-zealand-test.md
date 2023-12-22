@@ -92,7 +92,7 @@
 
   - **(a)** activities that must, or must not, be carried out on the relevant land:
 
-  - **(b)** the maintenance or protection of things that exist when or before the overseas investment transaction is entered into (including (without limitation) the maintenance of existing arrangements relating to cultural heritage, biodiversity, environmental matters, public access, or the supply of logs):
+  - **(b)** the maintenance or protection of things that exist when or before the overseas investment transaction is entered into (including (without limitation) the maintenance of existing arrangements relating to historic heritage, biodiversity, environmental matters, public access, or the supply of logs):
 
   - **(c)** outcomes that must result from the overseas investment.
 
@@ -145,7 +145,7 @@
 - Section 16A(4)﻿(c): replaced, on 16 August 2022, by section 4(5) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
 - Section 16A(4)﻿(f): repealed, on 24 November 2021, by section 9(3) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 16A(4A): inserted, on 16 August 2022, by section 4(6) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
-- Section 16A(6)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 16A(6)﻿(b): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 16A(7)﻿(a): amended, on 16 August 2022, by section 4(7) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
 - Section 16A(7)﻿(b): amended, on 16 August 2022, by section 4(7) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
 - Section 16A(9) *forestry activities*: replaced, on 16 August 2022, by section 4(8) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
