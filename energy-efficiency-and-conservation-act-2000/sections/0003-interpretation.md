@@ -8,7 +8,7 @@ In this Act, unless the context otherwise requires,—
 
 **energy efficiency** means a change to energy use that results in an increase in net benefits per unit of energy
 
-**environment** has the meaning given to it by the Natural and Built Environment Act 2023
+**environment** has the meaning given to it by the Resource Management Act 1991
 
 **Minister** means the Minister who, under the authority of a warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -28,4 +28,4 @@ and **public notification** has a corresponding meaning
 
 ## History
 
-- Section 3 *environment*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 3 *environment*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
