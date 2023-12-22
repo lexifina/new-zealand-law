@@ -10,7 +10,7 @@ A scheme submitted to the Minister must—
 
 ### Other requirements
 
-- **(c)** be capable of satisfying the relevant planning requirements under the Natural and Built Environment Act 2023, including in relation to providing any infrastructure to service the development in the manner proposed by the scheme; and
+- **(c)** be capable of satisfying the relevant regional and district planning requirements, including in relation to providing any infrastructure to service the development in the manner proposed by the scheme; and
 
 - **(d)** provide for the transfer of the Paparua Stream land to the Christchurch City Council to be held as reserve or reserves no later than 5 years after the approval date; and
 
@@ -22,4 +22,4 @@ A scheme submitted to the Minister must—
 
 ## History
 
-- Section 9(c): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(c): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
