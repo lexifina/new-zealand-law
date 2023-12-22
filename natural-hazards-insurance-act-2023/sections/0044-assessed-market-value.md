@@ -20,18 +20,18 @@
 
   **area cap** means,—
 
-  - **(a)** if there is an NBE plan minimum area, the lesser of—
+  - **(a)** if there is a district plan minimum area, the lesser of—
 
-    - **(i)** the NBE plan minimum area; and
+    - **(i)** the district plan minimum area; and
 
     - **(ii)** 4,000 square metres; or
 
-  - **(b)** if there is no NBE plan minimum area, 4,000 square metres
+  - **(b)** if there is no district plan minimum area, 4,000 square metres
 
-  **NBE plan** means the operative plan under the Natural and Built Environment Act 2023 for the region where the damaged residential land is situated
+  **district plan** means the operative district plan (within the meaning of Part 5 of the Resource Management Act 1991) for the district where the damaged residential land is situated
 
-  **NBE plan minimum area** means the minimum area (in square metres) allowable under the NBE plan for land that is used for the purpose for which the damaged residential land was being used at the time the natural hazard damage occurred.
+  **district plan minimum area** means the minimum area (in square metres) allowable under the district plan for land that is used for the purpose for which the damaged residential land was being used at the time the natural hazard damage occurred.
 
 ## History
 
-- Section 44(6): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 44(6): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
