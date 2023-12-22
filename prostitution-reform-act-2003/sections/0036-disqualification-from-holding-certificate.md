@@ -16,7 +16,7 @@
 
     - **(iv)** sections 234 to 244 (robbery, extortion, and burglary):
 
-    - **(v)** section 257A (money laundering):
+    - **(v)** section 243 (money laundering):
 
   - **(c)** an offence under the Arms Act 1983 that is punishable by imprisonment:
 
@@ -30,4 +30,5 @@
 
 ## History
 
+- Section 36(2)﻿(b)﻿(v): editorial change made by the PCO, on 27 May 2025, under sections 86(1) and 87(l)﻿(iii) of the Legislation Act 2019 (2019 No 58).
 - Section 36(2)﻿(d)﻿(ii): amended, on 22 June 2005, by section 23 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
