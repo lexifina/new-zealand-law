@@ -28,7 +28,7 @@
 
   - **(b)** environmental restoration generally
 
-  **natural hazard** has the same meaning as in section 11 of the Natural and Built Environment Act 2023
+  **natural hazard** has the same meaning as in section 2(1) of the Resource Management Act 1991
 
   **transport infrastructure** means—
 
@@ -40,4 +40,4 @@
 
 ## History
 
-- Section 8(3) *natural hazard*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 8(3) *natural hazard*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

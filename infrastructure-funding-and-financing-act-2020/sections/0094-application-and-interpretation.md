@@ -6,8 +6,8 @@
 
   - **(a)** a development contribution under subpart 5 of Part 8 of the Local Government Act 2002 in relation to any eligible infrastructure (or any infrastructure that includes eligible infrastructure):
 
-  - **(b)** an environmental contribution that was a condition under section 295 of the Natural and Built Environment Act 2023 on the grant of resource consent in relation to any eligible infrastructure (or any infrastructure that includes eligible infrastructure).
+  - **(b)** a financial contribution that was a condition under section 108(2)﻿(a) of the Resource Management Act 1991 on the grant of resource consent in relation to any eligible infrastructure (or any infrastructure that includes eligible infrastructure).
 
 ## History
 
-- Section 94(2)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 94(2)﻿(b): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

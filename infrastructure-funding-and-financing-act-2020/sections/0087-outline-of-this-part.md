@@ -4,7 +4,7 @@
 
 - **(2)** Subpart 1 imposes ongoing duties on the responsible SPV.
 
-- **(3)** Subpart 2 provides for the disposal of excess levy at the end of a levy period and the use of previous development contributions and environmental contributions.
+- **(3)** Subpart 2 provides for the disposal of excess levy at the end of a levy period and the use of previous development contributions and financial contributions.
 
 - **(4)** Subpart 3 gives statutory powers to an SPV that is responsible for the construction of eligible infrastructure.
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 87(3): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 87(3): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

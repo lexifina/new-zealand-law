@@ -32,13 +32,13 @@
 
   **eligible infrastructure** has the meaning set out in section 8
 
-  **environmental contribution** has the same meaning as in section 11 of the Natural and Built Environment Act 2023
-
   **excess levy** means levy revenue that—
 
   - **(a)** is recognised by the responsible SPV as income in relation to the levy period; and
 
   - **(b)** has not, at the end of the period, been applied to eligible costs
+
+  **financial contribution** has the same meaning as in section 108(9) of the Resource Management Act 1991
 
   **government agency** means—
 
@@ -144,7 +144,7 @@
 
 ## History
 
-- Section 7(1) *environmental contribution*: inserted, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 7(1) *financial contribution*: repealed, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 7(1) *environmental contribution*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 7(1) *financial contribution*: inserted, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 7(1) *levypayer*: amended, on 1 July 2021, by section 54(1) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 7(1) *separate rating area*: inserted, on 1 July 2021, by section 54(2) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).

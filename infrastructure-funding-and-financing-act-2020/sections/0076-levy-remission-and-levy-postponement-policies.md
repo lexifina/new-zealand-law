@@ -4,7 +4,7 @@
 
 - **(2)** A levy remission policy may provide that there is to be no remission of levy, and a levy postponement policy may provide that there is to be no postponement of the requirement to pay a levy.
 
-- **(3)** A levy remission policy must not contain any provision in relation to development contributions or environmental contributions previously received by the responsible levy authority (*see* sections 94 to 98).
+- **(3)** A levy remission policy must not contain any provision in relation to development contributions or financial contributions previously received by the responsible levy authority (*see* sections 94 to 98).
 
 - **(4)** The responsible SPV must give a copy of its levy remission policy and levy postponement policy to—
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 76(3): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 76(3): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
