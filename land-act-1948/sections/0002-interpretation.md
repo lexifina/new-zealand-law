@@ -8,7 +8,7 @@ In this Act, unless the context otherwise requires,—
 
 **Commissioner** means the Commissioner of Crown Lands appointed under section 24AA
 
-**Crown land** means land vested in Her Majesty which is not for the time being set aside for any public purpose or held by any person in fee simple; and includes,—
+**Crown land** means land vested in the Sovereign which is not for the time being set aside for any public purpose or held by any person in fee simple; and includes,—
 
 - **(a)** land of the Crown which immediately before the commencement of this Act was subject to any of the enactments repealed by this Act;
 
@@ -22,9 +22,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(e)** land purchased for general settlement by the Maori Land Board under the Maori Affairs Act 1953; and
 
-- **(f)** land (other than a road) which has become the property of the Crown under Part 10 of the Natural and Built Environment Act 2023,—
+- **(f)** land (other than a road) which has become the property of the Crown under Part 10 of the Resource Management Act 1991,—
 
-but does not include any Maori land or any land held by Her Majesty in trust under any other Act or any land held, taken, purchased, acquired, or set apart by Her Majesty under any other Act, unless that Act declares that the land so held, taken, purchased, acquired, or set apart is Crown land subject to this Act or to any former Land Act
+but does not include any Maori land or any land held by the Sovereign in trust under any other Act or any land held, taken, purchased, acquired, or set apart by the Sovereign under any other Act, unless that Act declares that the land so held, taken, purchased, acquired, or set apart is Crown land subject to this Act or to any former Land Act
 
 **cultivation** includes drainage, the felling of bush, or the clearing of land for cropping, or the clearing and ploughing of land for, and the laying down of the same for or with, grasses
 
@@ -42,7 +42,7 @@ but does not include any Maori land or any land held by Her Majesty in trust und
 
 **district** means a land district as constituted under this Act
 
-**forfeiture** or **forfeited** means forfeiture or forfeited to Her Majesty
+**forfeiture** or **forfeited** means forfeiture or forfeited to the Sovereign
 
 **former Land Act** means any enactment repealed by this Act, and any other Act repealed before this Act and relating to the disposal of Crown land
 
@@ -68,7 +68,7 @@ but does not include any Maori land or any land held by Her Majesty in trust und
 
 **principal land office** means the office appointed as such by the Governor-General in respect of any land district
 
-**private land** means any land which is for the time being held in fee simple by any person other than Her Majesty
+**private land** means any land which is for the time being held in fee simple by any person other than the Sovereign
 
 **renewable lease** means a renewable lease as defined in section 63 or in the corresponding provisions of any former Land Act
 
@@ -89,6 +89,7 @@ but does not include any Maori land or any land held by Her Majesty in trust und
 - Section 2 *Chief Surveyor*: replaced, on 1 April 1987, by section 81(1) of the Survey Act 1986 (1986 No 123).
 - Section 2 *Commissioner*: replaced, on 1 February 1990, by section 6 of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 - Section 2 *Commissioner*: amended, on 1 June 2002, by section 68(1) of the Cadastral Survey Act 2002 (2002 No 12).
+- Section 2 *Crown land*: editorial change made by the PCO, on 7 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 2 *Crown land* paragraph (bb): inserted (with effect on 1 April 1949), on 1 December 1950, by section 2(1) of the Land Amendment Act 1950 (1950 No 96).
 - Section 2 *Crown land* paragraph (bb): amended, on 1 January 1956, pursuant to section 93(1) of the Maori Reserved Land Act 1955 (1955 No 38).
 - Section 2 *Crown land* paragraph (c): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
@@ -96,11 +97,12 @@ but does not include any Maori land or any land held by Her Majesty in trust und
 - Section 2 *Crown land* paragraph (d): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2 *Crown land* paragraph (e): amended, on 1 April 1975, pursuant to section 11(2) of the Maori Affairs Amendment Act 1974 (1974 No 73).
 - Section 2 *Crown land* paragraph (e): amended, on 1 April 1954, pursuant to section 473(1) of the Maori Affairs Act 1953 (1953 No 94).
-- Section 2 *Crown land* paragraph (f): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 2 *Crown land* paragraph (f): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2 *department*: replaced, on 1 June 2002, by section 68(1) of the Cadastral Survey Act 2002 (2002 No 12).
 - Section 2 *deputy*: inserted, on 14 October 1981, by section 2(2) of the Land Amendment Act 1981 (1981 No 44).
 - Section 2 *Deputy Director-General*: repealed, on 1 February 1990, by section 6 of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 - Section 2 *Director-General*: replaced, on 1 February 1990, by section 6 of the Survey Amendment Act (No 3) 1989 (1989 No 139).
+- Section 2 *forfeiture or forfeited*: editorial change made by the PCO, on 7 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 2 *Land Settlement Board* or *Board*: replaced, on 1 February 1990, by section 6 of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 - Section 2 *Land Valuation Court*: repealed, on 1 April 1969, by section 15 of the Land Valuation Proceedings Amendment Act 1968 (1968 No 42).
 - Section 2 *Land Valuation Tribunal* or *Tribunal*: inserted, on 1 September 1977, by section 6(3) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
@@ -110,6 +112,7 @@ but does not include any Maori land or any land held by Her Majesty in trust und
 - Section 2 *pastoral land*: inserted, on 30 November 1979, by section 5(1) of the Land Amendment Act 1979 (1979 No 57).
 - Section 2 *pastoral lease*: inserted, on 30 November 1979, by section 5(1) of the Land Amendment Act 1979 (1979 No 57).
 - Section 2 *pastoral occupation licence*: repealed, on 23 June 1998, by section 102 of the Crown Pastoral Land Act 1998 (1998 No 65).
+- Section 2 *private land*: editorial change made by the PCO, on 7 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 2 *surveyor*: replaced, on 2 September 1966, by section 42(3) of the Surveyors Act 1966 (1966 No 15).
 - Section 2 *surveyor*: amended, on 1 June 2002, by section 68(1) of the Cadastral Survey Act 2002 (2002 No 12).
 - Section 2 *Surveyor-General*: replaced, on 1 April 1987, by section 81(1) of the Survey Act 1986 (1986 No 123).

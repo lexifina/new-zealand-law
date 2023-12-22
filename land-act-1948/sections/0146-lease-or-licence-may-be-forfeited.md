@@ -12,4 +12,8 @@
 
   - **(d)** that the lessee or licensee has left New Zealand or cannot be found, or has abandoned the land comprised in his lease or licence, or is deceased and no claimant for the lease or licence can be found.
 
-- **(3)** Subject to the right of appeal under section 18, the right, title, and interest of a lessee or licensee under any lease or licence declared to be forfeited under this section shall absolutely cease and determine as at the date of that declaration, and the land comprised in the lease or licence, with all improvements thereon, shall revert to Her Majesty, and, save as provided in section 150 or section 151, the lessee or licensee shall not be entitled to any compensation.
+- **(3)** Subject to the right of appeal under section 18, the right, title, and interest of a lessee or licensee under any lease or licence declared to be forfeited under this section shall absolutely cease and determine as at the date of that declaration, and the land comprised in the lease or licence, with all improvements thereon, shall revert to the Sovereign, and, save as provided in section 150 or section 151, the lessee or licensee shall not be entitled to any compensation.
+
+## History
+
+- Section 146(3): editorial change made by the PCO, on 7 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).

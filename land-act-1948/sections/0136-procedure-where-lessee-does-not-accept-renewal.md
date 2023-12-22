@@ -11,4 +11,8 @@
 
 - **(4)** The value of the improvements when so paid as aforesaid shall, without further appropriation than this section, be paid by the department out of the said deposit account to the former lessee or other person entitled to receive payment, less any moneys due to the Crown in respect of the land and improvements and less also the amount of any expenses incurred in recovering possession of the land.
 
-- **(5)** Save as provided in this section, no outgoing lessee or other person shall have any right or claim against Her Majesty, or the Board, or any Land Settlement Committee, or the Commissioner in respect of the value of any improvements to which he may be entitled.
+- **(5)** Save as provided in this section, no outgoing lessee or other person shall have any right or claim against the Sovereign, or the Board, or any Land Settlement Committee, or the Commissioner in respect of the value of any improvements to which he may be entitled.
+
+## History
+
+- Section 136(5): editorial change made by the PCO, on 7 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).

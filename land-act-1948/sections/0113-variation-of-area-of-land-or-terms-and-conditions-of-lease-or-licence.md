@@ -15,9 +15,9 @@
 
 - **(3)** Any land so incorporated in a lease or licence shall be subject to the same reservations, trusts, rights, titles, interests, and encumbrances as those to which the land with which it is incorporated is subject.
 
-- **(4)** In this section, **lease or licence** includes a lease, current at the date when the land first became Crown land subject to this Act, of land of which Her Majesty the Queen is the registered owner under a record of title under the Land Transfer Act 2017.
+- **(4)** In this section, **lease or licence** includes a lease, current at the date when the land first became Crown land subject to this Act, of land of which the Sovereign is the registered owner under a record of title under the Land Transfer Act 2017.
 
-- **(5)** Where land is incorporated in any lease of the type described in subsection (4), the Registrar-General of Land, on production of the certificate by the Commissioner referred to in subsection (1), must issue a record of title in the name of Her Majesty the Queen for the land incorporated in the lease.
+- **(5)** Where land is incorporated in any lease of the type described in subsection (4), the Registrar-General of Land, on production of the certificate by the Commissioner referred to in subsection (1), must issue a record of title in the name of the Sovereign for the land incorporated in the lease.
 
 - **(6)** Every record of title issued under subsection (5) continues in force until the expiration or sooner determination of the lease, and must then be cancelled by the Registrar-General of Land.
 
@@ -28,5 +28,7 @@
 - Section 113(1): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 113(2): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 113(4): replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 113(4): editorial change made by the PCO, on 7 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 113(5): inserted, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 113(5): editorial change made by the PCO, on 7 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 113(6): inserted, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

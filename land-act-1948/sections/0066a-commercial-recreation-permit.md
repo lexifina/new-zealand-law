@@ -16,7 +16,7 @@
 
 - **(4)** As a condition of granting a commercial recreation permit to the holder of any pastoral lease or pastoral occupation licence, the Commissioner may require the holder to surrender to the Commissioner any part of the land comprised in the lease or licence in order to facilitate erosion prevention measures.
 
-- **(5)** Every commercial recreation permit shall be deemed to be issued subject to the condition that the holder will comply with all local authority bylaws, rules, regulations, and requisitions, and with the provisions of the Natural and Built Environment Act 2023.
+- **(5)** Every commercial recreation permit shall be deemed to be issued subject to the condition that the holder will comply with all local authority bylaws, rules, regulations, and requisitions, and with the provisions of the Resource Management Act 1991.
 
 - **(6)** Every commercial recreation permit shall be issued on such other terms and subject to such other conditions (whether as to the payment of fees or otherwise) as the Commissioner may determine, whether generally or in a particular case.
 
@@ -56,7 +56,7 @@
 - Section 66A(4): amended, on 17 November 2022, by section 23(2) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 66A(4): amended, on 17 November 2022, by section 23(3) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 66A(5): replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 66A(5): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 66A(5): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 66A(5): amended, on 17 November 2022, by section 23(3) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 66A(6): amended, on 17 November 2022, by section 23(2) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 66A(6): amended, on 17 November 2022, by section 23(3) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).

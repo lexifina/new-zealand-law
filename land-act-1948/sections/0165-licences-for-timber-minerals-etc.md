@@ -22,7 +22,7 @@
 
 - **(6)**
 
-- **(6A)** Nothing in this section shall derogate from the provisions of the Natural and Built Environment Act 2023 or the Crown Minerals Act 1991.
+- **(6A)** Nothing in this section shall derogate from the provisions of the Resource Management Act 1991 or the Crown Minerals Act 1991.
 
 ## History
 
@@ -31,4 +31,4 @@
 - Section 165(2): repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 165(6): repealed, on 1 April 1973, by section 245 of the Mining Act 1971 (1971 No 25).
 - Section 165(6A): inserted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 165(6A): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 165(6A): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

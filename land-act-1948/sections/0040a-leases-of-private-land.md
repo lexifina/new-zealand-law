@@ -1,6 +1,6 @@
 # Section 40A: Leases of private land
 
-- **(1)** The Board, on behalf of Her Majesty, may, with the approval of the Minister, lease from any person any private land for use in conjunction with Crown land.
+- **(1)** The Board, on behalf of the Sovereign, may, with the approval of the Minister, lease from any person any private land for use in conjunction with Crown land.
 
 - **(2)** Any such lease may be entered into on such terms and conditions as the Board thinks fit:
 
@@ -13,3 +13,4 @@
 ## History
 
 - Section 40A: inserted, on 21 November 1977, by section 4(1) of the Land Amendment Act 1977 (1977 No 51).
+- Section 40A(1): editorial change made by the PCO, on 7 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).

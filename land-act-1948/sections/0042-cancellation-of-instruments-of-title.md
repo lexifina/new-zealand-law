@@ -21,7 +21,7 @@
 - **(3)** Where any such land comprises part of the land for which any instrument of title has been issued, the instrument of title shall be cancelled so far as it relates to that part of the land.
   The Registrar-General of Land shall retain the partially cancelled instrument, and when required by the person entitled thereto shall issue to that person, without payment of any fee, a record of title for the balance of the land included in the partially cancelled instrument.
 
-- **(4)** Notwithstanding anything in the foregoing provisions of this section, where the land is subject to a lease current at the date of the purchase or acquisition or declaration as Crown land or setting apart as a reserve, as the case may be, or at the commencement of this section, whichever is the later, the record of title shall enure in the name of Her Majesty the Queen until the expiry or sooner determination of the lease, and shall then be cancelled or partially cancelled, as the case may be.
+- **(4)** Notwithstanding anything in the foregoing provisions of this section, where the land is subject to a lease current at the date of the purchase or acquisition or declaration as Crown land or setting apart as a reserve, as the case may be, or at the commencement of this section, whichever is the later, the record of title shall enure in the name of the Sovereign until the expiry or sooner determination of the lease, and shall then be cancelled or partially cancelled, as the case may be.
 
 - **(5)** No such cancellation shall in any way affect the rights of any person entitled to any registered easement not acquired by the Crown.
 
@@ -35,5 +35,6 @@
 - Section 42(2): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 42(2)﻿(a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 42(3): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 42(4): editorial change made by the PCO, on 7 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 42(4): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 42(6): inserted, on 21 November 1977, by section 4(3) of the Land Amendment Act 1977 (1977 No 51).

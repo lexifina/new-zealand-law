@@ -22,10 +22,11 @@
 
 - **(6)** The court may make such order as to payment of costs to either party as it thinks fit.
 
-- **(7)** For following such decision no action or other proceeding by any process of any court shall lie against Her Majesty, or the Board, or any Land Settlement Committee, or the Commissioner.
+- **(7)** For following such decision no action or other proceeding by any process of any court shall lie against the Sovereign, or the Board, or any Land Settlement Committee, or the Commissioner.
 
 ## History
 
 - Section 18(1): replaced, on 19 October 1965, by section 5 of the Land Amendment Act 1965 (1965 No 48).
 - Section 18(1): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 18(1) proviso paragraph (b): repealed, on 15 August 1991, by section 3(4) of the Judicature Amendment Act 1991 (1991 No 60).
+- Section 18(7): editorial change made by the PCO, on 7 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).

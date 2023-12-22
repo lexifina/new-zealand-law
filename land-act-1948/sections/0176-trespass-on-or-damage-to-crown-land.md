@@ -33,11 +33,11 @@
 - **(7)** Any person convicted of an offence under this section shall, in addition to any penalty for which he may be liable under this Act, pay the value of the substance removed from, or the damage done to the lands of the Crown, or to any forest, wood, timber, flax, or scrub growing or being thereon.
   That value or damage shall be assessed by a District Court Judge and shall be recoverable in like manner as a fine.
 
-- **(8)** All unbranded cattle, sheep, horses, or other animals trespassing on lands of the Crown may be seized by the Commissioner or by any person authorised by him in writing, either generally or in any particular case, and shall thereupon be deemed to be forfeited to Her Majesty.
+- **(8)** All unbranded cattle, sheep, horses, or other animals trespassing on lands of the Crown may be seized by the Commissioner or by any person authorised by him in writing, either generally or in any particular case, and shall thereupon be deemed to be forfeited to the Sovereign.
 
-- **(9)** All branded cattle, sheep, horses, or other animals trespassing on lands of the Crown may be seized by the Commissioner or by any person authorised by him in writing, either generally or in any particular case, and, on the conviction of any person for causing or allowing the said cattle, sheep, horses, or other animals so to trespass on lands of the Crown, may be adjudged by the court to be forfeited to Her Majesty.
+- **(9)** All branded cattle, sheep, horses, or other animals trespassing on lands of the Crown may be seized by the Commissioner or by any person authorised by him in writing, either generally or in any particular case, and, on the conviction of any person for causing or allowing the said cattle, sheep, horses, or other animals so to trespass on lands of the Crown, may be adjudged by the court to be forfeited to the Sovereign.
 
-- **(10)** All buildings erected on lands of the Crown without the authority in writing of the Commissioner shall, whether affixed to the soil or not, be deemed to be forfeited to Her Majesty.
+- **(10)** All buildings erected on lands of the Crown without the authority in writing of the Commissioner shall, whether affixed to the soil or not, be deemed to be forfeited to the Sovereign.
 
 ## History
 
@@ -45,3 +45,6 @@
 - Section 176(2)﻿(e): repealed, on 20 October 1955, by section 62(1) of the Forest and Rural Fires Act 1955 (1955 No 44).
 - Section 176(3): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 176(7): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 176(8): editorial change made by the PCO, on 7 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
+- Section 176(9): editorial change made by the PCO, on 7 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
+- Section 176(10): editorial change made by the PCO, on 7 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
