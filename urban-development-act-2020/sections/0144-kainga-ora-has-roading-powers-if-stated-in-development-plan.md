@@ -14,7 +14,7 @@
 
   - **(b)** as if references in those enactments to a district included references to the project area; and
 
-  - **(c)** as if references in those enactments to a natural and built environment plan included references to the development plan; and
+  - **(c)** as if references in those enactments to a district plan included references to the development plan; and
 
   - **(d)** with all other necessary modifications.
 
@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 144(3)﻿(c): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 144(3)﻿(c): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

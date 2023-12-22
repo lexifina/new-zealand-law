@@ -10,9 +10,9 @@
 
   - **(a)** to maintain consistency with—
 
-    - **(i)** the natural and built environment plans applying in the project area before any change was made, if a natural and built environment plan is changed; or
+    - **(i)** the planning instruments applying in the project area before any change was made, if an instrument is changed; or
 
-    - **(ii)** any amendments to the national planning framework applying to the specified development project or in the project area; or
+    - **(ii)** any relevant new or amended national direction applying to the specified development project or in the project area; or
 
   - **(b)** to make technical or incidental minor changes, and the responsible Minister has approved the changes.
 
@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 91(2)﻿(a)﻿(i): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 91(2)﻿(a)﻿(ii): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 91(2)﻿(a)﻿(i): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 91(2)﻿(a)﻿(ii): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

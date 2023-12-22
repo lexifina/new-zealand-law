@@ -88,7 +88,7 @@
 
   **land held by a post-settlement governance entity** includes land that is, in accordance with a Treaty settlement Act, held in the name of a person such as a tipuna of the claimant group (rather than the entity itself)
 
-  **mana whenua** has the same meaning as in section 11 of the Natural and Built Environment Act 2023
+  **mana whenua** has the same meaning as in section 2(1) of the Resource Management Act 1991
 
   **Māori customary land** has the same meaning as in section 4 of Te Ture Whenua Maori Act 1993
 
@@ -98,4 +98,4 @@
 
 ## History
 
-- Section 17(5) *mana whenua*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 17(5) *mana whenua*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

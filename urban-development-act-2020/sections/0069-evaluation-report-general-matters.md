@@ -1,6 +1,6 @@
 # Section 69: Evaluation report: general matters
 
-- **(1)** Kāinga Ora must prepare an evaluation report on the provisions of the draft development plan, with particular attention to any proposal that would override, add to, or suspend the natural and built environment plan otherwise applying in the project area.
+- **(1)** Kāinga Ora must prepare an evaluation report on the provisions of the draft development plan, with particular attention to any proposal that would change the planning instruments otherwise applying in the project area.
 
 - **(2)** An evaluation report prepared under this section must be notified under section 73 at the same time, and in the same manner, as the draft development plan is notified.
 
@@ -46,7 +46,7 @@
 
 ## History
 
-- Section 69(1): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 69(1): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 69(4)﻿(a): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 69(4)﻿(b): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 69(4)﻿(c): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).

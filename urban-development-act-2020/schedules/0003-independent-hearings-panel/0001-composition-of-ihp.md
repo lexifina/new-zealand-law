@@ -2,7 +2,7 @@
 
 - **(1)** An IHP must comprise not fewer than 3 members, 1 of whom must be an Environment Judge or alternate Environment Judge, or a former Environment Judge or former alternate Environment Judge, to act as the chairperson of the IHP.
 
-- **(2)** At least 1 member of an IHP who is an accredited person in accordance with clause 82 of Schedule 6 of the Natural and Built Environment Act 2023 must be given hearing authority under clause 83 of Schedule 6 of that Act, but more than 1 member who is accredited may be given hearing authority.
+- **(2)** At least 1 member of an IHP who is an accredited person in accordance with section 39A of the Resource Management Act 1991 must be given hearing authority under section 39B of that Act, but more than 1 member who is accredited may be given hearing authority.
 
 - **(3)** Before making appointments to an IHP, the responsible Minister must—
 
@@ -18,11 +18,11 @@
 
   - **(b)** economic matters that affect property development; and
 
-  - **(c)** te Tiriti o Waitangi and its principles; and
+  - **(c)** the Treaty of Waitangi and its principles; and
 
   - **(d)** tikanga Māori as it applies in the project area; and
 
-  - **(e)** any iwi and hapū participation legislation that applies in the project area; and
+  - **(e)** any iwi participation legislation that applies in the project area; and
 
   - **(f)** the Māori land tenure system under Te Ture Whenua Maori Act 1993, if there is Māori land within the project area.
 
@@ -38,6 +38,6 @@
 
 ## History
 
-- Schedule 3 clause 1(2): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Schedule 3 clause 1(4)﻿(c): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Schedule 3 clause 1(4)﻿(e): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 3 clause 1(2): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Schedule 3 clause 1(4)﻿(c): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Schedule 3 clause 1(4)﻿(e): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

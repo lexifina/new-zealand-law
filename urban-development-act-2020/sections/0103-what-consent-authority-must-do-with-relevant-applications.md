@@ -1,6 +1,6 @@
 # Section 103: What consent authority must do with relevant applications
 
-- **(1)** This section applies, despite anything to the contrary in the Natural and Built Environment Act 2023, to a relevant application (as defined in section 102).
+- **(1)** This section applies, despite anything to the contrary in the Resource Management Act 1991, to a relevant application (as defined in section 102).
 
 - **(2)** Before the consent authority may grant the resource consent or change or cancel the condition, it must give to Kāinga Ora a copy of the relevant application, along with a copy of the following, in order that Kāinga Ora may make a decision under section 104(1):
 
@@ -20,9 +20,9 @@
 
     - **(ii)** the date on which the consent authority receives written notice of a decision of Kāinga Ora under section 104.
 
-- **(5)** That time period is excluded from any time limits under the Natural and Built Environment Act 2023 relating to the relevant application.
+- **(5)** That time period is excluded from any time limits under the Resource Management Act 1991 relating to the relevant application.
 
 ## History
 
-- Section 103(1): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 103(5): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 103(1): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 103(5): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

@@ -1,4 +1,4 @@
-# Section 38: Contents of report: project should be established
+# Section 38: Contents of report: recommendation to establish specified development project
 
 - **(1)** This section applies if a project assessment report prepared by Kāinga Ora recommends that the project be established as a specified development project.
 
@@ -20,9 +20,9 @@
 
     - **(vii)** if any Māori or key stakeholders have not engaged with Kāinga Ora, a summary of the attempts that Kāinga Ora made to engage with them; and
 
-    - **(viii)** any recommendations made by Heritage New Zealand Pouhere Taonga on the protection or enhancement of cultural heritage values, and how these have been considered; and
+    - **(viii)** any recommendations made by Heritage New Zealand Pouhere Taonga on the protection or enhancement of historic heritage values, and how these have been considered; and
 
-    - **(ix)** constraints and opportunities identified in accordance with section 31(a); and
+    - **(ix)** constraints and opportunities identified in accordance with section 31(1)﻿(a); and
 
   - **(b)** the recommendation of Kāinga Ora that the project be established as a specified development project, along with the recommended key features; and
 
@@ -42,5 +42,6 @@
 
 ## History
 
-- Section 38 heading: replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 38(2)﻿(a)﻿(viii): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 38 heading: replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 38(2)﻿(a)﻿(viii): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 38(2)﻿(a)﻿(ix): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

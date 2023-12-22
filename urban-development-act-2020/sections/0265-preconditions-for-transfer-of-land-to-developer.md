@@ -30,7 +30,7 @@
 
   - **(c)** issue a code of compliance under the Building Act 2004; or
 
-  - **(d)** grant a certificate under section 587 of the Natural and Built Environment Act 2023; or
+  - **(d)** grant a certificate under section 224(c) of the Resource Management Act 1991; or
 
   - **(e)** issue an authorisation for a service connection.
 
@@ -56,4 +56,4 @@
 
 ## History
 
-- Section 265(4)﻿(d): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 265(4)﻿(d): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

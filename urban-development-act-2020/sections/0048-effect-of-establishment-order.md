@@ -14,7 +14,7 @@
 
     - **(iii)** changes or cancellations of conditions of resource consents in the project area:
 
-  - **(c)** a consent authority may transfer its consenting functions in the project area to Kāinga Ora as if Kāinga Ora were a public authority under section 57 of the Natural and Built Environment Act 2023:
+  - **(c)** a consent authority may transfer its consenting functions in the project area to Kāinga Ora as if Kāinga Ora were a public authority under section 33 of the Resource Management Act 1991:
 
   - **(d)** various other powers, rights, and duties under this Act apply to Kāinga Ora, for example,—
 
@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 48(1)﻿(c): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 48(1)﻿(c): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

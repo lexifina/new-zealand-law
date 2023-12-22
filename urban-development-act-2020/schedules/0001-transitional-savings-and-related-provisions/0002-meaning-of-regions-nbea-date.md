@@ -1,7 +1,7 @@
 # Clause 2: Meaning of region’s NBEA date
 
-In this Part, **region’s NBEA date** has the meaning given in clause 1 of Schedule 1 of the Natural and Built Environment Act 2023.
+*[repealed]*
 
 ## History
 
-- Schedule 1 clause 2: inserted, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 1 clause 2: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

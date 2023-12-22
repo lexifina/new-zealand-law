@@ -6,7 +6,7 @@
 
     - **(i)** integrated and effective use of land and buildings; and
 
-    - **(ii)** quality infrastructure and facilities that support community needs; and
+    - **(ii)** quality infrastructure and amenities that support community needs; and
 
     - **(iii)** efficient, effective, and safe transport systems; and
 
@@ -14,16 +14,18 @@
 
     - **(v)** low-emission urban environments; and
 
-  - **(b)** promote te Oranga o te Taiao through—
+  - **(b)** promote the sustainable management of natural and physical resources and, in doing so,—
 
-    - **(i)** complying with the national environmental limits set under the Natural and Built Environment Act 2023; and
+    - **(i)** recognise and provide for the matters in section 6 of the Resource Management Act 1991; and
 
-    - **(ii)** promoting the system outcomes set out in section 6 of the Natural and Built Environment Act 2023.
+    - **(ii)** have particular regard to the matters in section 7 of that Act; but
 
-- **(2)** In this section, **te Oranga o te Taiao** has the meaning given in section 3(3) of the Natural and Built Environment Act 2023.
+    - **(iii)** recognise that amenity values may change.
+
+- **(2)** In this section, **sustainable management** has the same meaning as in section 5(2) of the Resource Management Act 1991.
 
 ## History
 
-- Section 5(1)﻿(a)﻿(ii): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 5(1)﻿(b): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 5(2): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 5(1)﻿(a)﻿(ii): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 5(1)﻿(b): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 5(2): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

@@ -4,9 +4,9 @@
 
   - **(a)** in the case of a development contribution required when a resource consent is granted,—
 
-    - **(i)** withhold a certificate under section 587 of the Natural and Built Environment Act 2023; or
+    - **(i)** withhold a certificate under section 224(c) of the Resource Management Act 1991; or
 
-    - **(ii)** prevent the commencement of a resource consent under the Natural and Built Environment Act 2023; or
+    - **(ii)** prevent the commencement of a resource consent under the Resource Management Act 1991; or
 
   - **(b)** in the case of a development contribution required when a building consent is granted, require that a code compliance certificate under section 95 of the Building Act 2004 be withheld; or
 
@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 232(1)﻿(a)﻿(i): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 232(1)﻿(a)﻿(ii): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 232(1)﻿(a)﻿(i): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 232(1)﻿(a)﻿(ii): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

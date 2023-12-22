@@ -1,6 +1,6 @@
 # Section 92: Requests for private changes to development plans
 
-- **(1)** Any person may request a change to the way in which a natural and built environment plan is overridden by, added to, or suspended by a development plan, as long as—
+- **(1)** Any person may request a change to the way in which a planning instrument is modified by a development plan, as long as—
 
   - **(a)** the change is not requested within 2 years of the development plan becoming operative; and
 
@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 92(1): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 92(1): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

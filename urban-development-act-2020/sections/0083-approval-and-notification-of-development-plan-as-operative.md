@@ -6,7 +6,7 @@
 
 - **(3)** If the responsible Minister approves a recommendation of the IHP to decline the draft development plan, notice of that must be given under subsection (5).
 
-- **(4)** A decision of the responsible Minister under subsection (1) or (2) includes the approval of any provisions in the plan that override, add to, or suspend provisions in a natural and built environment plan.
+- **(4)** A decision of the responsible Minister under subsection (1) or (2) includes the approval of any provisions in the plan that override, add to, or suspend provisions in a regional coastal plan.
 
 - **(5)** After the responsible Minister has given approval under this section, Kāinga Ora must notify the draft development plan in the *Gazette*, stating—
 
@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 83(4): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 83(4): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

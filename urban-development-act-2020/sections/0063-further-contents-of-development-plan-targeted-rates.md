@@ -50,10 +50,10 @@
 
 - **(5)** For the purposes of subsections (2) and (4), the Local Government (Rating) Act 2002 applies, with all necessary modifications, as if—
 
-  - **(a)** a reference to an operative natural and built environment plan included a development plan:
+  - **(a)** a reference to an operative district plan included a development plan:
 
   - **(b)** a reference to a local authority were a reference to Kāinga Ora.
 
 ## History
 
-- Section 63(5)﻿(a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 63(5)﻿(a): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

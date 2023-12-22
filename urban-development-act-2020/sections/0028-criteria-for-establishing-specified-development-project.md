@@ -12,7 +12,7 @@ The criteria for accepting a recommendation of Kāinga Ora, in accordance with t
 
   - **(i)** subpart 1 of Part 1; and
 
-  - **(ii)** the national planning framework; and
+  - **(ii)** existing national directions under the Resource Management Act 1991; and
 
 ### Project area
 
@@ -50,4 +50,4 @@ The criteria for accepting a recommendation of Kāinga Ora, in accordance with t
 
 ## History
 
-- Section 28(b)﻿(ii): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 28(b)﻿(ii): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

@@ -2,7 +2,7 @@
 
 Kāinga Ora has the following functions for the purpose of preparing, amending, or reviewing a development plan for a specified development project:
 
-- **(a)** establishing, implementing, and reviewing the plan outcomes of any natural and built environment plan, and the policies, rules, and methods relevant to resource management, to achieve the project objectives:
+- **(a)** establishing, implementing, and reviewing the objectives of any planning instrument, and the policies, rules, and methods relevant to resource management, to achieve the project objectives:
 
 - **(b)** controlling the actual or potential effects of the use, development, and protection of land—
 
@@ -24,4 +24,4 @@ Kāinga Ora has the following functions for the purpose of preparing, amending, 
 
 ## History
 
-- Section 57(a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 57(a): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

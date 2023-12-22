@@ -8,11 +8,11 @@
 
 - **(4)** Even if no request is made for a hearing, the consent authority may hold a hearing if it considers that a hearing is necessary.
 
-- **(5)** Despite subsections (2) to (4), there is no right to a hearing in respect of applications for resource consents for land use or subdivision activities that are anticipated activities under the natural and built environment plan as that plan is overridden by, added to, or suspended by the development plan.
+- **(5)** Despite subsections (2) to (4), there is no right to a hearing in respect of applications for resource consents for land use or subdivision activities that are controlled or restricted discretionary activities under the district plan as that plan is modified by the development plan.
 
-- **(6)** However, this section applies subject to clause 90 of Schedule 6 of the Natural and Built Environment Act 2023.
+- **(6)** However, this section applies subject to section 41D of the Resource Management Act 1991.
 
 ## History
 
-- Section 122(5): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 122(6): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 122(5): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 122(6): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

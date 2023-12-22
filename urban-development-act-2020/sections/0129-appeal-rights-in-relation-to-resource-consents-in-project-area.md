@@ -10,9 +10,9 @@
 
 - **(2)** Kāinga Ora may be a party to any appeal on a resource consent decision that relates to a project area.
 
-- **(3)** An appeal under subsection (1) is to be treated as if it were an appeal under section 313 of the Natural and Built Environment Act 2023.
+- **(3)** An appeal under subsection (1) is to be treated as if it were an appeal under section 120 of the Resource Management Act 1991.
 
-- **(4)** Section 314 of the Natural and Built Environment Act 2023 applies to an appeal under this section, except that the reference in section 314(1)﻿(c) to the consent authority must be read as including Kāinga Ora if Kāinga Ora is not the consent authority.
+- **(4)** Section 121 of the Resource Management Act 1991 applies to an appeal under this section, except that the reference in section 121(1)﻿(c) to the consent authority must be read as including Kāinga Ora if Kāinga Ora is not the consent authority.
 
 - **(5)** An appeal may be made to the High Court against a decision of the Environment Court, but the appeal may be made only on points of law.
 
@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 129(3): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 129(4): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 129(3): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 129(4): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
