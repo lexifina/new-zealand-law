@@ -21,7 +21,7 @@
 - [Section 12: Sections may be marked off and consecrated](sections/0012-sections-may-be-marked-off-and-consecrated.md)
 - [Section 13: Rights of minister of religion, etc](sections/0013-rights-of-minister-of-religion-etc.md)
 - [Section 14: Guardians](sections/0014-guardians.md)
-- [Section 15: Burial of members of Her Majesty's Forces, etc](sections/0015-burial-of-members-of-her-majesty-s-forces-etc.md)
+- [Section 15: Burial of members of His Majesty's Forces, etc](sections/0015-burial-of-members-of-his-majesty-s-forces-etc.md)
 - [Section 16: Bylaws](sections/0016-bylaws.md)
 - [Section 17: Copies of bylaws](sections/0017-copies-of-bylaws.md)
 

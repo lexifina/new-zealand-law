@@ -1,12 +1,12 @@
-# Section 15: Burial of members of Her Majesty's Forces, etc
+# Section 15: Burial of members of His Majesty's Forces, etc
 
 - **(1)** Notwithstanding anything in this Act, a local authority may—
 
   - **(a)** set aside permanently a part of any cemetery under its control and management to be used for the burial of the bodies of—
 
-    - **(i)** persons who have been on operational service in Her Majesty's Forces; and
+    - **(i)** persons who have been on operational service in His Majesty's Forces; and
 
-    - **(ii)** the husband, wife, civil union partner, or de facto partner of a person who has been on operational service in Her Majesty's Forces:
+    - **(ii)** the husband, wife, civil union partner, or de facto partner of a person who has been on operational service in His Majesty's Forces:
 
   - **(b)** without fee,—
 
@@ -23,7 +23,10 @@
 ## History
 
 - Section 15: substituted, on 1 November 1997, by section 3 of the Burial and Cremation Amendment Act 1997 (1997 No 36).
+- Section 15 heading: editorial change made by the PCO, on 8 August 2024, under sections 86(1) and 87(d) of the Legislation Act 2019 (2019 No 58).
+- Section 15(1)﻿(a)﻿(i): editorial change made by the PCO, on 8 August 2024, under sections 86(1) and 87(d) of the Legislation Act 2019 (2019 No 58).
 - Section 15(1)﻿(a)﻿(ii): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 15(1)﻿(a)﻿(ii): editorial change made by the PCO, on 8 August 2024, under sections 86(1) and 87(d) of the Legislation Act 2019 (2019 No 58).
 - Section 15(2): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 15(2): amended, on 22 October 2003, by section 3 of the Burial and Cremation Amendment Act 2003 (2003 No 63).
 - Section 15(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
