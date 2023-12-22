@@ -22,7 +22,7 @@
 
     - **(i)** shall ensure that the provisions of this Act are enforced in or on any premises situated in the district of the territorial authority other than those premises specified in paragraphs (a) to (g):
 
-    - **(ii)** may enforce the provisions of this Act in or on those premises specified in paragraphs (a) to (g) where the territorial authority is in or on those premises for the purposes of enforcing the provisions of the Natural and Built Environment Act 2023:
+    - **(ii)** may enforce the provisions of this Act in or on those premises specified in paragraphs (a) to (g) where the territorial authority is in or on those premises for the purposes of enforcing the provisions of the Resource Management Act 1991:
 
     - **(iii)** shall ensure that the provisions of this Act are enforced in or on those premises specified in paragraphs (a) to (g), where the function, power, or duty is transferred to the territorial authority in accordance with section 98.
 
@@ -30,7 +30,7 @@
 
 - **(2)** The chief executive of a regional council may—
 
-  - **(a)** enforce the provisions of this Act in or on those premises specified in subsection (1)﻿(a) to (g) if the regional council is in or on those premises for the purposes of enforcing the provisions of the Natural and Built Environment Act 2023:
+  - **(a)** enforce the provisions of this Act in or on those premises specified in subsection (1)﻿(a) to (g) if the regional council is in or on those premises for the purposes of enforcing the provisions of the Resource Management Act 1991:
 
   - **(b)** enforce the provisions of this Act in or on those premises specified in subsection (1)﻿(a) to (g) if the function, power, or duty is transferred to the regional council in accordance with section 98.
 
@@ -61,10 +61,10 @@
 - Section 97(1)﻿(e): amended, on 1 December 2017, by section 37(3) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 97(1)﻿(e): amended, on 20 April 2010, by section 24 of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 97(1)﻿(f): amended, on 1 July 2011, by section 12 of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
-- Section 97(1)﻿(h)﻿(ii): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 97(1)﻿(h)﻿(ii): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 97(1)﻿(h)﻿(iii): amended, on 22 December 2005, by section 27(1) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 97(1)﻿(h)﻿(iv): repealed, on 1 July 2011, by section 12 of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 97(2): added, on 22 December 2005, by section 27(2) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
-- Section 97(2)﻿(a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 97(2)﻿(a): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 97(3): inserted, on 1 December 2017, by section 37(4) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 97(4): inserted, on 1 December 2017, by section 37(4) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).

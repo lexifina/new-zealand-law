@@ -300,7 +300,7 @@
 
   **motor vehicle** has the same meaning as in section 2(1) of the Land Transport Act 1998
 
-  **natural and physical resources** has the same meaning as in section 11 of the Natural and Built Environment Act 2023
+  **natural and physical resources** has the same meaning as in section 2(1) of the Resource Management Act 1991
 
   **new organism** has the meaning given to it by section 2A
 
@@ -475,7 +475,7 @@
 - Section 2(1) *light rail vehicle*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *local authority*: inserted, on 22 December 2005, by section 3(1) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 2(1) *motor vehicle*: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
-- Section 2(1) *natural and physical resources*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 2(1) *natural and physical resources*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2(1) *new organism*: substituted, on 7 May 1999, by section 2(1) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
 - Section 2(1) *organism* paragraph (a): substituted, on 30 October 2003, by section 4(5) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 2(1) *organism* paragraph (ab): inserted, on 30 October 2003, by section 4(5) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
