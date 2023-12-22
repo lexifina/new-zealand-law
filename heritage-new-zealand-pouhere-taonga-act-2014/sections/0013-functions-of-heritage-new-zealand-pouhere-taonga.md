@@ -18,7 +18,7 @@
 
   - **(h)** to establish and maintain a list of places of outstanding national heritage value, to be called the National Historic Landmarks/Ngā Manawhenua o Aotearoa me ōna Kōrero Tūturu:
 
-  - **(i)** to act as a heritage protection authority under Part 9 of the Natural and Built Environment Act 2023 for the purposes of protecting—
+  - **(i)** to act as a heritage protection authority under Part 8 of the Resource Management Act 1991 for the purposes of protecting—
 
     - **(i)** the whole or part of a historic place, historic area, wāhi tūpuna, wāhi tapu, or wāhi tapu area; and
 
@@ -33,4 +33,4 @@
 ## History
 
 - Section 13(1)﻿(g): amended, at 9.59 pm on 29 November 2016, by section 42 of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
-- Section 13(1)﻿(i): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 13(1)﻿(i): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

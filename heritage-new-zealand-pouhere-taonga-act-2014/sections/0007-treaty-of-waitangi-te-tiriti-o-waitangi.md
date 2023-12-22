@@ -8,7 +8,7 @@ In order to recognise and respect the Crown's responsibility to give effect to t
 
   - **(i)** has functions that relate to wāhi tūpuna, wāhi tapu, and wāhi tapu areas; and
 
-  - **(ii)** has the powers to carry out those functions, including the power to be a heritage protection authority under Part 9 of the Natural and Built Environment Act 2023; and
+  - **(ii)** has the powers to carry out those functions, including the power to be a heritage protection authority under Part 8 of the Resource Management Act 1991; and
 
 - **(c)** in section 22, that Heritage New Zealand Pouhere Taonga has the power to delegate functions and powers to the Māori Heritage Council continued by section 26; and
 
@@ -26,4 +26,4 @@ In order to recognise and respect the Crown's responsibility to give effect to t
 
 ## History
 
-- Section 7(b)﻿(ii): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 7(b)﻿(ii): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

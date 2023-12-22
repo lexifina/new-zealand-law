@@ -10,7 +10,7 @@
 
     - **(ii)** Heritage New Zealand Pouhere Taonga has reasonable cause to believe that such an offence or breach is likely to occur.
 
-- **(2)** An application under subsection (1) is to be treated as if it were an application for an enforcement order under section 641 of the Natural and Built Environment Act 2023, and sections 642(1) to (3), 644, 645, 647, and 648 of that Act apply to an application, except as those provisions are modified by this section or section 93.
+- **(2)** An application under subsection (1) is to be treated as if it were an application for an enforcement order under section 314 of the Resource Management Act 1991, and sections 315(1) to (3), 317, 318, 320, and 321 of that Act apply to an application, except as those provisions are modified by this section or section 93.
 
 - **(3)** After considering an application made under subsection (1), the Environment Court may—
 
@@ -22,7 +22,7 @@
 
   - **(a)** on the terms and conditions that the Environment Court thinks fit; and
 
-  - **(b)** despite anything in any enactment other than Part 11 of the Natural and Built Environment Act 2023; and
+  - **(b)** despite anything in any enactment other than Part 12 of the Resource Management Act 1991; and
 
   - **(c)** whether or not proceedings in relation to the breach or offence have been commenced; and
 
@@ -32,23 +32,23 @@
 
     - **(ii)** in subsequent proceedings.
 
-- **(5)** An interim order may be made by an Environment Judge under this section as if the order were made under section 647 of the Natural and Built Environment Act 2023.
+- **(5)** An interim order may be made by an Environment Judge under this section as if the order were made under section 320 of the Resource Management Act 1991.
 
 - **(6)** An interim order made under subsection (5) remains in force until—
 
   - **(a)** an application for an order made under subsection (1) is determined under this section; or
 
-  - **(b)** the interim order is changed, cancelled, or confirmed by an Environment Judge as if section 647(5) of the Natural and Built Environment Act 2023 applied; or
+  - **(b)** the interim order is changed, cancelled, or confirmed by an Environment Judge as if section 320(5) of the Resource Management Act 1991 applied; or
 
-  - **(c)** the interim order is cancelled by the Environment Court as if section 648 of the Natural and Built Environment Act 2023 applied.
+  - **(c)** the interim order is cancelled by the Environment Court as if section 321 of the Resource Management Act 1991 applied.
 
-- **(7)** Despite anything in Schedule 13 of the Natural and Built Environment Act 2023, the Environment Court does not have the jurisdiction to make orders for costs under this section.
+- **(7)** Despite anything in Part 11 of the Resource Management Act 1991, the Environment Court does not have the jurisdiction to make orders for costs under this section.
 
 ## History
 
-- Section 92(2): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 92(4)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 92(5): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 92(6)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 92(6)﻿(c): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 92(7): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 92(2): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 92(4)﻿(b): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 92(5): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 92(6)﻿(b): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 92(6)﻿(c): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 92(7): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

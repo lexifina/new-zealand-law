@@ -20,7 +20,7 @@ Despite section 73 of the Crown Entities Act 2004, the Board must not delegate t
 
 - **(i)** adopt a conservation plan under section 19:
 
-- **(j)** give notice to a territorial authority of a requirement for a heritage protection order under Part 9 of the Natural and Built Environment Act 2023, unless the delegation is one that must be jointly exercised by any 2 of the following persons:
+- **(j)** give notice to a territorial authority of a requirement for a heritage order under Part 8 of the Resource Management Act 1991, unless the delegation is one that must be jointly exercised by any 2 of the following persons:
 
   - **(i)** the chairperson:
 
@@ -30,4 +30,4 @@ Despite section 73 of the Crown Entities Act 2004, the Board must not delegate t
 
 ## History
 
-- Section 21(j): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 21(j): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

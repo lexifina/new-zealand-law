@@ -24,7 +24,7 @@
 
   - **(a)** state the reasons for the appeal and the relief sought; and
 
-  - **(b)** state any matters that are prescribed in regulations made under the Natural and Built Environment Act 2023 for appeals under section 313 of that Act; and
+  - **(b)** state any matters that are prescribed in regulations made under the Resource Management Act 1991 for appeals under section 120 of that Act; and
 
   - **(c)** not later than 15 working days after notice is given of the decision being appealed against,—
 
@@ -34,9 +34,9 @@
 
   - **(d)** not later than 5 working days after the notice of appeal is lodged with the Environment Court, be served, as relevant, on the applicant and owner (if different from the applicant) to whom the appeal relates.
 
-- **(4)** Subject to this section and section 59, an appeal must be heard and determined by the Environment Court in the manner provided for by or under the Natural and Built Environment Act 2023.
+- **(4)** Subject to this section and section 59, an appeal must be heard and determined by the Environment Court in the manner provided for by or under the Resource Management Act 1991.
 
 ## History
 
-- Section 58(3)﻿(b): replaced, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 58(4): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 58(3)﻿(b): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 58(4): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
