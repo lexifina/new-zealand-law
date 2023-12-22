@@ -187,7 +187,7 @@
 - [Section 90: When local alcohol policy is in force](sections/0090-when-local-alcohol-policy-is-in-force.md)
 - [Section 91: Licensing authority to be given copy of local alcohol policy](sections/0091-licensing-authority-to-be-given-copy-of-local-alcohol-policy.md)
 - [Section 92: Licensing authority to keep register of local alcohol policies](sections/0092-licensing-authority-to-keep-register-of-local-alcohol-policies.md)
-- [Section 93: Relationship of local alcohol policies and plans under Natural and Built Environment Act 2023](sections/0093-relationship-of-local-alcohol-policies-and-plans-under-natural-and-bui.md)
+- [Section 93: Relationship of local alcohol policies and district plans](sections/0093-relationship-of-local-alcohol-policies-and-district-plans.md)
 - [Section 94: Local alcohol policies to be consistent with general law](sections/0094-local-alcohol-policies-to-be-consistent-with-general-law.md)
 - [Section 95: Amendment of local alcohol policies](sections/0095-amendment-of-local-alcohol-policies.md)
 - [Section 96: Revocation of local alcohol policies](sections/0096-revocation-of-local-alcohol-policies.md)

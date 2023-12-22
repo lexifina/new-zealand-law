@@ -4,7 +4,7 @@
 
 - **(2)** When producing a draft policy, a territorial authority must have regard to—
 
-  - **(a)** the objectives and policies of the relevant plan under the Natural and Built Environment Act 2023; and
+  - **(a)** the objectives and policies of its district plan; and
 
   - **(b)** the number of licences of each kind held for premises in its district, and the location and opening hours of each of the premises; and
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 78(2)﻿(a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 78(2)﻿(a): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

@@ -4,7 +4,7 @@
 
   - **(a)** require the applicant to provide the committee with a management plan describing how the applicant proposes to deal with matters such as security, monitoring, interaction with local residents, and public health concerns:
 
-  - **(b)** require the applicant to provide the committee with a certificate by the territorial authority that the proposed use of the premises meets the requirements of the Natural and Built Environment Act 2023 and of the building code:
+  - **(b)** require the applicant to provide the committee with a certificate by the territorial authority that the proposed use of the premises meets the requirements of the Resource Management Act 1991 and of the building code:
 
   - **(c)** require the applicant to liaise with the Police and the territorial authority on planning for the event.
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 143(1)﻿(b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 143(1)﻿(b): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
