@@ -14,7 +14,7 @@
 
   - **(d)** land that is a marginal strip within the meaning of the Conservation Act 1987:
 
-  - **(e)** land that is an esplanade reserve within the meaning of the Natural and Built Environment Act 2023 or an esplanade strip within the meaning of that Act.
+  - **(e)** land that is an esplanade reserve within the meaning of the Resource Management Act 1991 or an esplanade strip within the meaning of that Act.
 
 - **(2)** Subject to subsection (1), this Act binds the Crown.
 
@@ -26,4 +26,4 @@
 - Section 3(1)﻿(ca): inserted, on 28 August 1990, by section 35 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
 - Section 3(1)﻿(d): substituted, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 3(1)﻿(e): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 3(1)﻿(e): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46)
+- Section 3(1)﻿(e): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
