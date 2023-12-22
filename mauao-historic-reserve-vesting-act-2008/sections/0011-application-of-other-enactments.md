@@ -1,6 +1,6 @@
 # Section 11: Application of other enactments
 
-- **(1)** Nothing in section 22 or Part 10 of the Natural and Built Environment Act 2023 applies to the vesting of Mauao historic reserve under section 5(1).
+- **(1)** Nothing in section 11 or Part 10 of the Resource Management Act 1991 applies to the vesting of Mauao historic reserve under section 5(1).
 
 - **(2)** The vesting of Mauao historic reserve under section 5(1) does not limit section 10 or 11 of the Crown Minerals Act 1991.
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 11(1): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 11(1): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
