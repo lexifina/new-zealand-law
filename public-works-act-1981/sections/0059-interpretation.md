@@ -10,9 +10,9 @@ In this Part and in Part 6, unless the context otherwise requires,—
 
 **notified**, in relation to any land, means—
 
-- **(a)** made the subject of a requirement by a Minister of the Crown, a local authority, or a network utility operator under section 517 of the Natural and Built Environment Act 2023, or by a heritage protection authority under section 562 of that Act, or by any such body or person under clause 30 of Schedule 6 of that Act or under the corresponding provisions of any former enactment; or
+- **(a)** made the subject of a requirement by a Minister of the Crown, a local authority, or a network utility operator under section 168 of the Resource Management Act 1991, or by a heritage protection authority under section 189 of that Act, or by any such body or person under clause 4 of Part 1 of Schedule 1 of that Act or under the corresponding provisions of any former enactment; or
 
-- **(b)** designated for a public work or a project or work, or made the subject of a heritage protection order, included in an operative or a proposed plan under the Natural and Built Environment Act 2023; or
+- **(b)** designated for a public work or a project or work, or made the subject of a heritage order, included in an operative or proposed district plan under the Resource Management Act 1991; or
 
 - **(c)** made subject to a notice of intention to take, or to the powers conferred by a middle line notice, issued under this Act; or
 
@@ -48,8 +48,8 @@ In this Part and in Part 6, unless the context otherwise requires,—
 
 - Section 59 *Minister*: inserted, on 1 April 1988, by section 17(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 59 *notified* paragraph (a): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 59 *notified* paragraph (a): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 59 *notified* paragraph (a): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 59 *notified* paragraph (b): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 59 *notified* paragraph (b): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 59 *notified* paragraph (b): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 59 *notified* paragraph (d): repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 59 *owner*: replaced, on 19 April 2017, by section 193 of the Resource Legislation Amendment Act 2017 (2017 No 15).

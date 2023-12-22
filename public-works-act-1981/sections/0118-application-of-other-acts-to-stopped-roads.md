@@ -6,9 +6,9 @@
 
   - **(b)** Part 4A of the Conservation Act 1987 (relating to marginal strips) shall apply to the land comprising the road or portion of the road so stopped if that land was formerly a Government road or a State highway or other road vested in the Crown.
 
-- **(2)** For the purpose of subsection (1), **lake** and **river** have the same meaning as in section 11 of the Natural and Built Environment Act 2023.
+- **(2)** For the purpose of subsection (1), **lake** and **river** have the same meaning as in section 2(1) of the Resource Management Act 1991.
 
 ## History
 
 - Section 118: substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 118(2): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 118(2): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

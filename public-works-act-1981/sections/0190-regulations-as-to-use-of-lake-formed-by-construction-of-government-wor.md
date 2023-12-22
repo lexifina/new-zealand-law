@@ -8,7 +8,7 @@
 
 - **(2)** Where a natural lake exists before the construction of a Government work, or a work acquired by the Crown, which increases the area of that lake, the whole of the lake as so increased in area shall be deemed to be a natural lake for the purposes of this section.
 
-- **(3)** In addition to all powers of making regulations in respect of lakes conferred on him by the Harbours Act 1950 or by any other Act, but subject to the Natural and Built Environment Act 2023 and subsection (4), the Governor-General may from time to time, by Order in Council, in respect of any artificial lake, make regulations—
+- **(3)** In addition to all powers of making regulations in respect of lakes conferred on him by the Harbours Act 1950 or by any other Act, but subject to the Resource Management Act 1991 and subsection (4), the Governor-General may from time to time, by Order in Council, in respect of any artificial lake, make regulations—
 
   - **(a)** prohibiting, or permitting, regulating, and prescribing terms and conditions for, the use of the lake or its waters or any part of it or its waters:
 
@@ -36,7 +36,7 @@
 
 ## History
 
-- Section 190(3): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 190(3): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 190(3): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 190(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 190(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
