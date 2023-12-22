@@ -70,7 +70,7 @@
 
   **conservation management strategy** means a conservation management strategy approved under section 17F
 
-  **contaminant** has the same meaning as it has in the Natural and Built Environment Act 2023
+  **contaminant** has the same meaning as it has in the Resource Management Act 1991
 
   **controlled dog area** means any area declared, by notice published under section 26ZS, to be a controlled dog area
 
@@ -90,7 +90,7 @@
 
   **Director-General** means the Director-General of Conservation
 
-  **effect** has the same meaning as it has in the Natural and Built Environment Act 2023
+  **effect** has the same meaning as it has in section 3 of the Resource Management Act 1991
 
   **Fish and Game Council** means a Fish and Game Council established under section 26P
 
@@ -405,7 +405,7 @@
 - Section 2(1) *conservation management plan*: amended, on 27 September 2001, by section 3(a) of the Conservation Amendment Act 2001 (2001 No 59).
 - Section 2(1) *conservation management strategy*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *contaminant*: inserted, on 13 March 1996, by section 2(3) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 2(1) *contaminant*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 2(1) *contaminant*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2(1) *controlled dog area*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) *controlled dog area*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *customary marine title area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -414,7 +414,7 @@
 - Section 2(1) *Director*: inserted, on 25 November 1994, by section 2(1) of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 2(1) *District Anglers Notice*: repealed, on 13 March 1996, by section 2(1) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) *effect*: inserted, on 13 March 1996, by section 2(4) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 2(1) *effect*: amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 2(1) *effect*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2(1) *Fish and Game Council*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *fish and game ranger*: inserted, on 25 November 1994, by section 2(2) of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 2(1) *fishery*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).

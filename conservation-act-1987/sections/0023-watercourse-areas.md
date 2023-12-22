@@ -10,7 +10,7 @@
 
   - **(d)** subject to an agreement under section 76 or section 77 of the Reserves Act 1977, section 22 of the Queen Elizabeth the Second National Trust Act 1977, or section 39 of the Heritage New Zealand Pouhere Taonga Act 2014,—
 
-  adjoins any river, lake, or stream, for which a water conservation order has been made under the Natural and Built Environment Act 2023, or that is otherwise protected, and has, when considered with the river, lake, or stream, outstanding wild, scenic, or other natural or recreational characteristics, the Minister may, by notice in the *Gazette*, declare it to be held for the purpose of a watercourse area; and, subject to this Act, it shall thereafter be so held.
+  adjoins any river, lake, or stream, for which a water conservation order has been made under the Resource Management Act 1991, or that is otherwise protected, and has, when considered with the river, lake, or stream, outstanding wild, scenic, or other natural or recreational characteristics, the Minister may, by notice in the *Gazette*, declare it to be held for the purpose of a watercourse area; and, subject to this Act, it shall thereafter be so held.
 
 - **(2)** No land to which paragraph (c) of subsection (1) applies shall be declared to be held for the purpose of a watercourse area under that subsection without the consent of the Queen Elizabeth the Second National Trust.
 
@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 23(1): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 23(1): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 23(1): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 23(1)﻿(d): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
