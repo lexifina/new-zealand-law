@@ -78,8 +78,6 @@
 
   **class exemption** means an exemption granted under section 168D(1)﻿(b)
 
-  **clean vehicle discount scheme** has the same meaning as in section 5(1) of the Land Transport Management Act 2003
-
   **Commissioner** means the Commissioner of Police
 
   **compulsory impairment test** means a test, carried out in a manner prescribed by the Minister of Police by notice (*see* subsection (6)), to indicate whether a person’s capacity to drive is impaired
@@ -940,7 +938,7 @@
 - Section 2(1) *breath screening test*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *certificate of compliance*: inserted, on 29 December 2001, by section 4(1) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 2(1) *class exemption*: inserted, on 1 April 2021, by section 4 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
-- Section 2(1) *clean vehicle discount scheme*: inserted, on 23 February 2022, by section 4(1) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 2(1) *clean vehicle discount scheme*: repealed, on 1 January 2024, by section 4 of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
 - Section 2(1) *commercial public transport service*: repealed, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 2(1) *compulsory impairment test*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *compulsory impairment test*: amended, on 11 March 2023, by section 4(2) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).

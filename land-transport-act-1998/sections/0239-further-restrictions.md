@@ -24,9 +24,9 @@
 
     - **(i)** required by another enactment; or
 
-    - **(ii)** to the Police at the request of the Commissioner of Police; or
+    - **(ii)** to the Police at the request of the Commissioner of Police.
 
-    - **(iii)** to the Agency, if necessary for the administration of the clean vehicle discount scheme.
+    - **(iii)**
 
 - **(5)** In considering under subsection (4)﻿(a) whether to approve a supply of information, the Registrar must—
 
@@ -37,4 +37,4 @@
 ## History
 
 - Section 239: inserted, on 1 May 2011, by section 32(3) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 239(4)﻿(b)﻿(iii): inserted, on 23 February 2022, by section 13 of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 239(4)﻿(b)﻿(iii): repealed, on 1 January 2024, by section 7 of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).

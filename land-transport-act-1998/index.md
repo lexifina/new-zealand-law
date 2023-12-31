@@ -652,7 +652,7 @@
 - [Section 167: Regulations](sections/0167-regulations.md)
 - [Section 167AAA: Setting or amending high-risk and tolerance blood concentration levels for drug-driving offences](sections/0167aaa-setting-or-amending-high-risk-and-tolerance-blood-concentration-levels.md)
 - [Section 167AAB: Ministers may appoint independent experts for purposes of section 167AAA](sections/0167aab-ministers-may-appoint-independent-experts-for-purposes-of-section-167a.md)
-- [Section 167A: Regulations imposing fees and charges for purposes of clean vehicle discount scheme](sections/0167a-regulations-imposing-fees-and-charges-for-purposes-of-clean-vehicle-di.md)
+- [Section 167A: Regulations imposing fees and charges for purposes of clean vehicle discount scheme](sections/0167a-regulations-imposing-fees-and-charges-for-purposes-of-clean-vehicle-di.md) *(repealed)*
 - [Section 167B: Regulations setting fees and charges for purpose of Part 13 (clean vehicle standard) requirements to import vehicles with zero carbon dioxide emissions](sections/0167b-regulations-setting-fees-and-charges-for-purpose-of-part-13-clean-vehi.md)
 - [Section 167C: Regulations for purposes of Part 13 (clean vehicle standard)](sections/0167c-regulations-for-purposes-of-part-13-clean-vehicle-standard.md)
 - [Section 168: Regulations relating to fees and charges for land transport](sections/0168-regulations-relating-to-fees-and-charges-for-land-transport.md)

@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66):
+Part 1
+
 Land Transport (Road Safety) Amendment Act 2023 (2023 No 62): section 29
 
 Criminal Activity Intervention Legislation Act 2023 (2023 No 7):

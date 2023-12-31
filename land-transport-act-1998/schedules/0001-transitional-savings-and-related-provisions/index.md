@@ -79,6 +79,13 @@
 - [Clause 24: Review of amendments made by Land Transport (Drug Driving) Amendment Act 2022](0024-review-of-amendments-made-by-land-transport-drug-driving-amendment-act.md)
 - [Clause 25: Order for review to not consider matters](0025-order-for-review-to-not-consider-matters.md)
 
+### Part 7: Provisions relating to Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023
+
+> Schedule 1 Part 7: inserted, on 1 January 2024, by section 9(a) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
+
+- [Clause 26: Interpretation](0026-interpretation.md)
+- [Clause 27: Transitional provision for rebate applications received before close of 31 December 2023](0027-transitional-provision-for-rebate-applications-received-before-close-o.md)
+
 ## History
 
 - Schedule 1: inserted, on 11 August 2017, by section 109(1) of the Land Transport Amendment Act 2017 (2017 No 34).
