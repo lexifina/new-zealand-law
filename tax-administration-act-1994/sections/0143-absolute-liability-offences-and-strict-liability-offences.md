@@ -38,6 +38,12 @@
 
   - **(b)** corrected, under section 113A of the Tax Administration Act 1994, the amount claimed for input tax.
 
+- **(2E)** No person may be convicted of an offence against subsection (1) if the requirement with which the person does not comply is a requirement under—
+
+  - **(a)** the model reporting standard for digital platforms:
+
+  - **(b)** the extended model reporting standard for digital platforms.
+
 - **(3)** A person who is convicted of an offence against subsection (1) is liable—
 
   - **(a)** the first time the person is convicted in relation to a particular type of offence, to a fine not exceeding $4,000:
@@ -69,5 +75,6 @@
 - Section 143(2B): inserted, on 1 July 2014, by section 174(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 143(2C): inserted, on 1 July 2017, by section 18 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 143(2D): inserted, on 30 March 2022, by section 219(5) (and see section 219(6) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 143(2E): inserted, on 1 January 2024, by section 202(3) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 143(4): inserted, on 7 October 1998 (applying on and after 1 April 1999), by section 36(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 143(4): amended, on 1 April 2019, by section 99(1) (and see section 99(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

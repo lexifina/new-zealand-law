@@ -398,6 +398,13 @@
 
   **exploratory well expenditure**, in section 91(1), has the same meaning as in section YA 1 of the Income Tax Act 2007
 
+  **extended model reporting standard for digital platforms** means—
+
+  - **(a)** the model reporting standard for digital platforms; and
+
+  - **(b)** Part II of the *Model Reporting Rules for Digital Platforms:
+    International Exchange Framework and Optional Module for Sale of Goods*
+
   **family notice of entitlement**, in relation to any person, means a notice issued by the Commissioner under section 80KD for the estimated entitlement of the person to a tax credit under the family scheme
 
   **family scheme** has the same meaning as in section YA 1 of the Income Tax Act 2007
@@ -565,6 +572,12 @@
   **Minister** means the Minister of Finance
 
   **Ministry** is defined in schedule 7, part C, subpart 2, clause 44(6) for the purposes of that clause
+
+  **model reporting standard for digital platforms** means the *Model Rules for Reporting by Platform Operators with respect to Sellers in the Sharing and Gig Economy* that is a standard—
+
+  - **(a)** developed by the Organisation for Economic Co-operation and Development and the Group of Twenty countries; and
+
+  - **(b)** agreed by the Council for the Organisation for Economic Co-operation and Development
 
   **natural person**—
 
@@ -805,6 +818,8 @@
   **reportable income** is defined in section 22D(3) for the purposes of this Act and the Income Tax Act 2007
 
   **reportable unpaid tax** is defined in schedule 7, part C, subpart 1, clause 33(12) for the purposes of that clause
+
+  **reporting platform operator**, in sections 22(2)﻿(fe) and (lf), 94D, 142J, 143(2E), 185S, 185T, and 226F, has the meaning set out in the model reporting standard for digital platforms or the extended model reporting standard for digital platforms, as applicable
 
   **representative** means a person who—
 
@@ -1338,6 +1353,7 @@
 - Section 3(1) *exempt person*: repealed, on 1 April 2020, by section 261(8) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) *exploratory well*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *exploratory well expenditure*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *extended model reporting standard for digital platforms*: inserted, on 1 January 2024, by section 162(4) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 3(1) *family certificate of entitlement*: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *family notice of entitlement*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *family notice of entitlement*: amended, on 1 July 2018, by section 25(a) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
@@ -1426,6 +1442,7 @@
 - Section 3(1) *Maori*: repealed, on 26 March 2003 (applying for 2004–05 and subsequent income years), by section 82(8) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) *Maori authority distribution penalty tax*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *Ministry*: inserted, on 18 March 2019, by section 5(34) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *model reporting standard for digital platforms*: inserted, on 1 January 2024, by section 162(7) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 3(1) *natural person*: inserted, on 29 March 2018, by section 261(11) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) *new provisional taxpayer*: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *new return date*: repealed (with effect on 1 April 2005), on 18 December 2006, by section 169(3)﻿(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -1526,6 +1543,7 @@
 - Section 3(1) *relinquishment*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *reportable income*: inserted, on 1 April 2019, by section 5(51) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *reportable unpaid tax*: replaced, on 18 March 2019, by section 5(52) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *reporting platform operator*: inserted, on 1 January 2024, by section 162(9) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 3(1) *representative*: inserted, on 18 March 2019, by section 5(53) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *request*: inserted, on 2 June 2016, by section 76(8) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) *research and development certificate*: inserted, on 1 April 2020, by section 43(2) (and see section 38 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).

@@ -40,6 +40,8 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 
 - **(lba)** the assessment is of a penalty under section 142H or 142I; or
 
+- **(lbab)** the assessment is of a penalty under section 142J or 142K; or
+
 - **(lb)** the assessment extinguishes all or part of a taxpayer's tax loss in accordance with section 177C(5); or
 
 - **(lbb)** the assessment extinguishes all or part of a taxpayer’s excess amount under section EL 4 of the Income Tax Act 2007 in accordance with section 177C(5BA); or
@@ -63,6 +65,7 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 - Section 89C(l): replaced, on 1 April 2019, by section 51 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 89C(lbaa): inserted (with effect on 1 April 2019), on 23 March 2020, by section 211 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 89C(lba): inserted, on 1 July 2017, by section 13 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 89C(lbab): inserted, on 1 January 2024, by section 188(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 89C(lb): inserted, on 29 August 2011, by section 166 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 89C(lbb): inserted, on 1 April 2023, by section 188(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 89C(m): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 202(4) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

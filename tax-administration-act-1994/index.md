@@ -703,6 +703,7 @@
 - [Section 91: Determinations in relation to petroleum mining operations](sections/0091-determinations-in-relation-to-petroleum-mining-operations.md)
 - [Section 91AA: Determinations in relation to standard-cost household service](sections/0091aa-determinations-in-relation-to-standard-cost-household-service.md)
 - [Section 91AAB: Determinations relating to types and diminishing values of listed horticultural plants](sections/0091aab-determinations-relating-to-types-and-diminishing-values-of-listed-hort.md)
+- [Section 91AABB: Determinations relating to monetary threshold in extended model reporting standard for digital platforms](sections/0091aabb-determinations-relating-to-monetary-threshold-in-extended-model-report.md)
 
 *Determinations relating to prepayments*
 
@@ -863,6 +864,7 @@
 - [Section 94A: Assessment of shortfall penalties](sections/0094a-assessment-of-shortfall-penalties.md)
 - [Section 94B: Liability of wholly-owned group and other bodies to pay shortfall penalties](sections/0094b-liability-of-wholly-owned-group-and-other-bodies-to-pay-shortfall-pena.md)
 - [Section 94C: Assessment of penalties under sections 142H and 142I](sections/0094c-assessment-of-penalties-under-sections-142h-and-142i.md)
+- [Section 94D: Assessment of penalties related to requirements under model rules](sections/0094d-assessment-of-penalties-related-to-requirements-under-model-rules.md)
 - [Section 95: Assessment of withdrawal tax](sections/0095-assessment-of-withdrawal-tax.md) *(repealed)*
 - [Section 96: Assessment of New Zealand superannuitant surcharge](sections/0096-assessment-of-new-zealand-superannuitant-surcharge.md) *(repealed)*
 - [Section 97: Assessment of imputation penalty tax](sections/0097-assessment-of-imputation-penalty-tax.md)
@@ -1170,6 +1172,8 @@
 - [Section 142GB: Due date for payment of penalty by member of large multinational group](sections/0142gb-due-date-for-payment-of-penalty-by-member-of-large-multinational-group.md)
 - [Section 142H: Failures of financial institutions to meet requirements under Part 11B and CRS applied standard](sections/0142h-failures-of-financial-institutions-to-meet-requirements-under-part-11b.md)
 - [Section 142I: Failures to meet requirements under Part 11B to provide information, including self-certifications](sections/0142i-failures-to-meet-requirements-under-part-11b-to-provide-information-in.md)
+- [Section 142J: When reporting requirements for operators under model rules for digital platforms not met](sections/0142j-when-reporting-requirements-for-operators-under-model-rules-for-digita.md)
+- [Section 142K: When reporting requirements for sellers operating on digital platforms not met](sections/0142k-when-reporting-requirements-for-sellers-operating-on-digital-platforms.md)
 
 *Criminal penalties*
 
@@ -1350,6 +1354,8 @@
 
 > Heading: inserted, on 1 July 2017 (applying for arrangements affecting the requirements of a person under this Part for a reporting period ending after 31 March 2017), by section 28(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
+> Heading: inserted, on 1 January 2024, by section 211 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+
 - [Section 185E: Purpose](sections/0185e-purpose.md)
 
 *FATCA agreement*
@@ -1373,6 +1379,11 @@
 - [Section 185P: Requirements for persons to provide information to financial institution](sections/0185p-requirements-for-persons-to-provide-information-to-financial-instituti.md)
 - [Section 185Q: Requirements and penalties for entities that are not persons](sections/0185q-requirements-and-penalties-for-entities-that-are-not-persons.md)
 - [Section 185R: Foreign account information-sharing agreements: anti-avoidance](sections/0185r-foreign-account-information-sharing-agreements-anti-avoidance.md)
+
+*Model reporting standards for digital platforms*
+
+- [Section 185S: Requirements for reporting platform operators and sellers: model reporting standard](sections/0185s-requirements-for-reporting-platform-operators-and-sellers-model-report.md)
+- [Section 185T: Implementation of and requirements for extended model reporting standard for digital platforms](sections/0185t-implementation-of-and-requirements-for-extended-model-reporting-standa.md)
 
 ### Part 12: Offences and penalties
 
@@ -1459,6 +1470,7 @@
 - [Section 226C: Secure credit or debit card payments and fees](sections/0226c-secure-credit-or-debit-card-payments-and-fees.md)
 - [Section 226D: Reportable jurisdictions for CRS standard and Part 11B](sections/0226d-reportable-jurisdictions-for-crs-standard-and-part-11b.md)
 - [Section 226E: Application of changes to CRS standard](sections/0226e-application-of-changes-to-crs-standard.md)
+- [Section 226F: Application of changes to model reporting standards for digital platforms](sections/0226f-application-of-changes-to-model-reporting-standards-for-digital-platfo.md)
 
 ### Part 14: Transitional provisions and savings
 

@@ -46,7 +46,7 @@
 
   - **(f)** is a company that is an ICA company, a BETA person, a PCA company, or a PCA person:
 
-  - **(fb)** is a resident foreign trustee of a foreign trust in any income year:
+  - **(fb)** is a resident trustee of a foreign trust in any income year:
 
   - **(fc)** is a borrower under section 4(1) of the Student Loan Scheme Act 2011 who has adjusted net income as defined in section 73 of that Act:
 
@@ -54,7 +54,9 @@
 
     - **(i)** a financial institution, as defined in the FATCA agreement:
 
-    - **(ii)** a financial institution, as defined in the CRS applied standard,—
+    - **(ii)** a financial institution, as defined in the CRS applied standard:
+
+  - **(fe)** is a reporting platform operator to whom sections 185S and 185T apply—
 
   shall keep sufficient records to enable the ascertainment readily by the Commissioner, or any officer authorised by the Commissioner in that behalf, of—
 
@@ -90,6 +92,8 @@
 
   - **(le)** steps taken by the person and evidence relied upon by the person in performing obligations under Part 11B relating to the CRS applied standard; and
 
+  - **(lf)** for a reporting platform operator, evidence of steps undertaken in the operation of the digital platform, and information relied on for the performance of due diligence procedures and reporting requirements set out in the model reporting standard for digital platforms and the extended model reporting standard for digital platforms, as applicable; and
+
   - **(m)** the financial position of the foreign trust; and
 
   - **(n)** adjusted net income under the Student Loan Scheme Act 2011,—
@@ -108,7 +112,7 @@
 
 - **(2B)** A taxpayer referred to in subsection (2)﻿(e) who is required by subsection (2) to retain records is not required to retain those records for a period of more than 7 years after the end of the income year to which the records relate.
 
-- **(2C)** If there are more than 1 resident foreign trustee of a foreign trust, the resident foreign trustees may appoint one of themselves as an agent for the purposes of keeping the records required by subsection (2).
+- **(2C)** If there are more than 1 resident trustee of a foreign trust, the resident trustees may appoint one of themselves as an agent for the purposes of keeping the records required by subsection (2).
 
 - **(3)** A qualifying individual who is required by subsection (2) to retain records of their assessable income, must retain those records for a period of 12 months after the end of the income year in which the individual derived the income.
 
@@ -222,11 +226,14 @@
 - Section 22(2)﻿(f): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)﻿(f): amended, on 1 April 2017, by section 302(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 22(2)﻿(f): amended, on 1 July 2012 (applying for records relating to income years beginning on or after that date), by section 140(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section 22(2)﻿(fb): amended, on 1 January 2024, by section 165(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 22(2)﻿(fb): inserted (with effect on 1 April 2005), on 1 October 2006, by section 211(2)﻿(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2)﻿(fb): amended, on 14 May 2016, by section 77(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 22(2)﻿(fc): inserted, on 14 May 2016, by section 77(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 22(2)﻿(fc): amended, on 1 July 2017, by section 10(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 22(2)﻿(fd): amended, on 1 January 2024, by section 165(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 22(2)﻿(fd): inserted, on 1 July 2017, by section 10(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 22(2)﻿(fe): inserted, on 1 January 2024, by section 165(3) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 22(2)﻿(g): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 22(2)﻿(g): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 22(2)﻿(h): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
@@ -247,6 +254,7 @@
 - Section 22(2)﻿(lc): inserted, on 1 July 2014, by section 152 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 22(2)﻿(ld): inserted, on 1 July 2017, by section 10(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 22(2)﻿(le): inserted, on 1 July 2017, by section 10(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 22(2)﻿(lf): inserted, on 1 January 2024, by section 165(4) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 22(2)﻿(m): inserted (with effect on 1 April 2005), on 1 October 2006, by section 211(2)﻿(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2)﻿(m): amended, on 14 May 2016, by section 77(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 22(2)﻿(n): inserted, on 14 May 2016, by section 77(4) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -255,6 +263,7 @@
 - Section 22(2BA)﻿(a): amended, on 26 June 2019, by section 92(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 22(2B): inserted (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 211(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2C): inserted, on 1 October 2006, by section 211(5) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(2C): amended, on 1 January 2024, by section 165(5) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 22(3): replaced, on 1 April 2019, by section 15(2) (and see section 15(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 22(4)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 22(4)﻿(b): amended, on 1 April 2008 (for a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, applying for income years starting on and after 1 April 2008), by section 28(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
