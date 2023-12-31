@@ -23,6 +23,8 @@ See also PCO editorial conventions for consolidations.
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
+Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66): sections 11–17
+
 Land Transport Management (Regulation of Public Transport) Amendment Act 2023
 
 Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2): sections 17–22

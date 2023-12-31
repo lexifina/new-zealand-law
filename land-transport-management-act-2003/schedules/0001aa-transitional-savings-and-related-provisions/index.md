@@ -31,6 +31,13 @@
 - [Clause 12: Exempt inter-regional public transport services continue to be exempt](0012-exempt-inter-regional-public-transport-services-continue-to-be-exempt.md)
 - [Clause 13: Regulation-making processes already begun under section 150](0013-regulation-making-processes-already-begun-under-section-150.md)
 
+### Part 4: Provisions relating to Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023
+
+> Schedule 1AA Part 4: inserted, on 1 January 2024, by section 17(a) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
+
+- [Clause 14: Interpretation](0014-interpretation.md)
+- [Clause 15: Transitional provision for obligations concerning winding up of clean vehicle discount scheme](0015-transitional-provision-for-obligations-concerning-winding-up-of-clean.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 27 June 2018, by section 6 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).

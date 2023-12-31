@@ -50,7 +50,7 @@
 
 - [Section 8: National land transport fund](sections/0008-national-land-transport-fund.md) *(repealed)*
 - [Section 9: The Crown’s authority to incur certain land transport expenses and capital expenditure](sections/0009-the-crowns-authority-to-incur-certain-land-transport-expenses-and-capi.md)
-- [Section 9A: Accounting for clean vehicle discount scheme](sections/0009a-accounting-for-clean-vehicle-discount-scheme.md)
+- [Section 9A: Accounting for clean vehicle discount scheme](sections/0009a-accounting-for-clean-vehicle-discount-scheme.md) *(repealed)*
 
 *National land transport account*
 
@@ -519,7 +519,7 @@
 - [Section 99: Use of certain words](sections/0099-use-of-certain-words.md)
 - [Section 100: Statement of intent](sections/0100-statement-of-intent.md)
 - [Section 101: Secretary may monitor and review specified activities and procedures](sections/0101-secretary-may-monitor-and-review-specified-activities-and-procedures.md)
-- [Section 101A: Monitoring matters relating to clean vehicle discount scheme](sections/0101a-monitoring-matters-relating-to-clean-vehicle-discount-scheme.md)
+- [Section 101A: Monitoring matters relating to clean vehicle discount scheme](sections/0101a-monitoring-matters-relating-to-clean-vehicle-discount-scheme.md) *(repealed)*
 - [Section 102: Monitoring and reporting on delivery of approved Police activities or combinations of Police activities](sections/0102-monitoring-and-reporting-on-delivery-of-approved-police-activities-or.md)
 - [Section 102A: Monitoring and reporting on matters relating to rail network investment programme](sections/0102a-monitoring-and-reporting-on-matters-relating-to-rail-network-investmen.md)
 - [Section 103: Agency may declare State highways](sections/0103-agency-may-declare-state-highways.md)
