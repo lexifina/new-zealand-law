@@ -10,11 +10,15 @@
 
 Any of the following activities in respect of post-1989 forest land, where the person carrying out the activity has chosen this Part (instead of Part 1A) to apply to the land:
 
-- **(a)** owning the land, other than post-1989 forest land that is subject to a forest sink covenant:
+- **(a)** owning the land:
 
-- **(b)** holding a registered forestry right for the land or being the leaseholder under a registered lease of the land, other than post-1989 forest land that is subject to a forest sink covenant:
+- **(b)** holding a registered forestry right for the land or being the leaseholder under a registered lease of the land:
 
 - **(c)** being a party to a Crown conservation contract in respect of the land.
+
+> Schedule 4 Part 1 paragraph (a): amended, on 1 January 2024, by section 277 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+> Schedule 4 Part 1 paragraph (b): amended, on 1 January 2024, by section 277 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 ### Part 1A: Permanent forestry removal activities
 

@@ -135,6 +135,7 @@
 
 *Provision relating to electricity allocation factor for 2024 and 2025*
 
+- [Clause 42: Calculating electricity allocation factors for 2024 and 2025](0042-calculating-electricity-allocation-factors-for-2024-and-2025.md)
 
 ## History
 

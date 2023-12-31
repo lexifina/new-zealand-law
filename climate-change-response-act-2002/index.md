@@ -548,6 +548,7 @@
 - [Section 161E: Requirements in respect of notice given under section 161D](sections/0161e-requirements-in-respect-of-notice-given-under-section-161d.md)
 - [Section 161F: When projected data may be provided](sections/0161f-when-projected-data-may-be-provided.md)
 - [Section 161F: Consultation on activities that may be prescribed as eligible industrial activities](sections/0161f-consultation-on-activities-that-may-be-prescribed-as-eligible-industri.md) *(repealed)*
+- [Section 161FA: Determining electricity allocation factors](sections/0161fa-determining-electricity-allocation-factors.md)
 - [Section 161G: Regulations in relation to eligible agricultural activities](sections/0161g-regulations-in-relation-to-eligible-agricultural-activities.md)
 - [Section 161H: Power to request information showing output from eligible agricultural activities](sections/0161h-power-to-request-information-showing-output-from-eligible-agricultural.md)
 - [Section 162: Order in Council adding further activity to Part 2 of Schedule 4](sections/0162-order-in-council-adding-further-activity-to-part-2-of-schedule-4.md)
