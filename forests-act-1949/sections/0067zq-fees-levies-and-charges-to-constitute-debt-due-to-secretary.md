@@ -1,8 +1,7 @@
 # Section 67ZQ: Fees, levies, and charges to constitute debt due to Secretary
 
-Any fee, levy, or charge that has become payable is a debt due to the Secretary, and is recoverable by the Secretary as a debt in any court of competent jurisdiction.
-Until paid in full, it remains a debt due to the Crown.
+*[repealed]*
 
 ## History
 
-- Section 67ZQ: inserted, on 14 November 2006, by section 31(4) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 67ZQ: repealed, on 1 January 2024, by section 283 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

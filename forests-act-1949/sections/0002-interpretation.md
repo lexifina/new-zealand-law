@@ -54,15 +54,9 @@
 
   **landholding**,—
 
-  - **(a)** in the case of land subject to a forest sink covenant as defined in section 67X, means a registered—
+  - **(a)** means an estate, right, title, or interest of any kind in or over an area of land by or under which indigenous timber may be harvested; but
 
-    - **(i)** freehold estate in that land; or
-
-    - **(ii)** leasehold estate in that land; or
-
-    - **(iii)** interest in that land that entitles a person to receive units or the value of units based on carbon sequestration by that forest sink; but does not include a registered interest by way of charge or security:
-
-  - **(b)** in any other case, means an estate, right, title, or interest of any kind in or over an area of land by or under which indigenous timber may be harvested; but does not include an interest by way of charge or security
+  - **(b)** does not include an interest by way of charge or security
 
   **log trader** has the meaning given in section 63I
 
@@ -199,7 +193,7 @@
 - Section 2(1) *indigenous*: inserted, on 1 July 1993, by section 2(1) of the Forests Amendment Act 1993 (1993 No 7).
 - Section 2(1) *indigenous forest land*: inserted, on 1 July 1993, by section 2(1) of the Forests Amendment Act 1993 (1993 No 7).
 - Section 2(1) *indigenous State forest land*: repealed, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
-- Section 2(1) *landholding*: replaced, on 14 November 2006, by section 31(1) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 2(1) *landholding*: replaced, on 1 January 2024, by section 283 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 2(1) *log trader*: inserted, on 6 August 2022, by section 4(1) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
 - Section 2(1) *management plan*: repealed, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
 - Section 2(1) *mineral*: inserted, on 30 March 1995, by section 2(2) of the Forests Amendment Act 1995 (1995 No 10).

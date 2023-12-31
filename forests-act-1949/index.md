@@ -336,43 +336,43 @@
 
 ### Part 3B: Mechanism allowing landowners to access value created by Kyoto Protocol of carbon sequestration on land through establishment of forest sink covenants
 
-> Part 3B: inserted, on 14 November 2006, by section 31(4) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+> Part 3B: repealed, on 1 January 2024, by section 283 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
-- [Section 67W: Purpose of Part](sections/0067w-purpose-of-part.md)
-- [Section 67X: Interpretation of Part](sections/0067x-interpretation-of-part.md)
+- [Section 67W: Purpose of Part](sections/0067w-purpose-of-part.md) *(repealed)*
+- [Section 67X: Interpretation of Part](sections/0067x-interpretation-of-part.md) *(repealed)*
 
 #### Subpart 1: Forest sink covenants
 
-> Subpart 1: inserted, on 14 November 2006, by section 31(4) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+> Subpart 1: repealed, on 1 January 2024, by section 283 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
-- [Section 67Y: Regulation-making powers for forest sink covenants](sections/0067y-regulation-making-powers-for-forest-sink-covenants.md)
-- [Section 67Z: Content of forest sink covenants](sections/0067z-content-of-forest-sink-covenants.md)
-- [Section 67ZA: Landowner must obtain written consent of interested persons to enter into, vary, or cancel forest sink covenants](sections/0067za-landowner-must-obtain-written-consent-of-interested-persons-to-enter-i.md)
-- [Section 67ZB: Nothing in Part makes Crown liable](sections/0067zb-nothing-in-part-makes-crown-liable.md)
-- [Section 67ZC: Sections 316 to 318 of Property Law Act 2007 do not apply to forest sink covenants](sections/0067zc-sections-316-to-318-of-property-law-act-2007-do-not-apply-to-forest-si.md)
-- [Section 67ZD: Registrar-General of Land to register forest sink covenants](sections/0067zd-registrar-general-of-land-to-register-forest-sink-covenants.md)
-- [Section 67ZE: The Crown may register charges with respect to land subject to forest sink covenants in certain circumstances](sections/0067ze-the-crown-may-register-charges-with-respect-to-land-subject-to-forest.md)
-- [Section 67ZF: Liability to the Crown of persons who have or had landholding subject to registered forest sink covenants](sections/0067zf-liability-to-the-crown-of-persons-who-have-or-had-landholding-subject.md)
-- [Section 67ZG: Minister must give notice to Registrar-General of Land if forest sink covenants are varied, cancelled, or terminated](sections/0067zg-minister-must-give-notice-to-registrar-general-of-land-if-forest-sink.md)
+- [Section 67Y: Regulation-making powers for forest sink covenants](sections/0067y-regulation-making-powers-for-forest-sink-covenants.md) *(repealed)*
+- [Section 67Z: Content of forest sink covenants](sections/0067z-content-of-forest-sink-covenants.md) *(repealed)*
+- [Section 67ZA: Landowner must obtain written consent of interested persons to enter into, vary, or cancel forest sink covenants](sections/0067za-landowner-must-obtain-written-consent-of-interested-persons-to-enter-i.md) *(repealed)*
+- [Section 67ZB: Nothing in Part makes Crown liable](sections/0067zb-nothing-in-part-makes-crown-liable.md) *(repealed)*
+- [Section 67ZC: Sections 316 to 318 of Property Law Act 2007 do not apply to forest sink covenants](sections/0067zc-sections-316-to-318-of-property-law-act-2007-do-not-apply-to-forest-si.md) *(repealed)*
+- [Section 67ZD: Registrar-General of Land to register forest sink covenants](sections/0067zd-registrar-general-of-land-to-register-forest-sink-covenants.md) *(repealed)*
+- [Section 67ZE: The Crown may register charges with respect to land subject to forest sink covenants in certain circumstances](sections/0067ze-the-crown-may-register-charges-with-respect-to-land-subject-to-forest.md) *(repealed)*
+- [Section 67ZF: Liability to the Crown of persons who have or had landholding subject to registered forest sink covenants](sections/0067zf-liability-to-the-crown-of-persons-who-have-or-had-landholding-subject.md) *(repealed)*
+- [Section 67ZG: Minister must give notice to Registrar-General of Land if forest sink covenants are varied, cancelled, or terminated](sections/0067zg-minister-must-give-notice-to-registrar-general-of-land-if-forest-sink.md) *(repealed)*
 
 #### Subpart 2: Cost recovery
 
-> Subpart 2: inserted, on 14 November 2006, by section 31(4) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+> Subpart 2: repealed, on 1 January 2024, by section 283 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
-- [Section 67ZH: Principles of cost recovery](sections/0067zh-principles-of-cost-recovery.md)
-- [Section 67ZI: Methods of cost recovery](sections/0067zi-methods-of-cost-recovery.md)
-- [Section 67ZJ: Cost recovery to relate generally to financial year](sections/0067zj-cost-recovery-to-relate-generally-to-financial-year.md)
-- [Section 67ZK: Minister may review levels and methods of cost recovery](sections/0067zk-minister-may-review-levels-and-methods-of-cost-recovery.md)
-- [Section 67ZL: Fees and charges to be prescribed by regulations](sections/0067zl-fees-and-charges-to-be-prescribed-by-regulations.md)
-- [Section 67ZM: Levies](sections/0067zm-levies.md)
-- [Section 67ZN: Contents of levy order](sections/0067zn-contents-of-levy-order.md)
-- [Section 67ZO: Trust accounts required to be kept by persons collecting levies](sections/0067zo-trust-accounts-required-to-be-kept-by-persons-collecting-levies.md)
-- [Section 67ZP: Exemptions, waivers, and refunds](sections/0067zp-exemptions-waivers-and-refunds.md)
-- [Section 67ZQ: Fees, levies, and charges to constitute debt due to Secretary](sections/0067zq-fees-levies-and-charges-to-constitute-debt-due-to-secretary.md)
-- [Section 67ZR: Penalties for failure to pay fee, levy, or charge](sections/0067zr-penalties-for-failure-to-pay-fee-levy-or-charge.md)
-- [Section 67ZS: Obligation to pay fee, levy, charge, or penalty not suspended by dispute](sections/0067zs-obligation-to-pay-fee-levy-charge-or-penalty-not-suspended-by-dispute.md)
+- [Section 67ZH: Principles of cost recovery](sections/0067zh-principles-of-cost-recovery.md) *(repealed)*
+- [Section 67ZI: Methods of cost recovery](sections/0067zi-methods-of-cost-recovery.md) *(repealed)*
+- [Section 67ZJ: Cost recovery to relate generally to financial year](sections/0067zj-cost-recovery-to-relate-generally-to-financial-year.md) *(repealed)*
+- [Section 67ZK: Minister may review levels and methods of cost recovery](sections/0067zk-minister-may-review-levels-and-methods-of-cost-recovery.md) *(repealed)*
+- [Section 67ZL: Fees and charges to be prescribed by regulations](sections/0067zl-fees-and-charges-to-be-prescribed-by-regulations.md) *(repealed)*
+- [Section 67ZM: Levies](sections/0067zm-levies.md) *(repealed)*
+- [Section 67ZN: Contents of levy order](sections/0067zn-contents-of-levy-order.md) *(repealed)*
+- [Section 67ZO: Trust accounts required to be kept by persons collecting levies](sections/0067zo-trust-accounts-required-to-be-kept-by-persons-collecting-levies.md) *(repealed)*
+- [Section 67ZP: Exemptions, waivers, and refunds](sections/0067zp-exemptions-waivers-and-refunds.md) *(repealed)*
+- [Section 67ZQ: Fees, levies, and charges to constitute debt due to Secretary](sections/0067zq-fees-levies-and-charges-to-constitute-debt-due-to-secretary.md) *(repealed)*
+- [Section 67ZR: Penalties for failure to pay fee, levy, or charge](sections/0067zr-penalties-for-failure-to-pay-fee-levy-or-charge.md) *(repealed)*
+- [Section 67ZS: Obligation to pay fee, levy, charge, or penalty not suspended by dispute](sections/0067zs-obligation-to-pay-fee-levy-charge-or-penalty-not-suspended-by-dispute.md) *(repealed)*
 - [Section 67ZT: Levy orders are confirmable instruments](sections/0067zt-levy-orders-are-confirmable-instruments.md) *(repealed)*
-- [Section 67ZU: Relationship of Part with Resource Management Act 1991](sections/0067zu-relationship-of-part-with-resource-management-act-1991.md)
+- [Section 67ZU: Relationship of Part with Resource Management Act 1991](sections/0067zu-relationship-of-part-with-resource-management-act-1991.md) *(repealed)*
 
 ### Part 4: Miscellaneous provisions
 

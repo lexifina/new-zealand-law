@@ -14,7 +14,7 @@
 
       - **(C)** a planted indigenous forest; or
 
-      - **(D)** a forest subject to a forest sink covenant established in accordance with Part 3B; or
+      - **(D)**
 
       - **(E)** a forest on land in respect of which a person is registered as a participant in permanent forestry under the Climate Change Response Act 2002; or
 
@@ -50,7 +50,7 @@
 
 - Section 67D: inserted, on 1 July 1993, by section 3 of the Forests Amendment Act 1993 (1993 No 7).
 - Section 67D(1): replaced, on 20 May 2004, by section 6(1) of the Forests Amendment Act 2004 (2004 No 49).
-- Section 67D(1)﻿(b)﻿(i)﻿(D): inserted, on 14 November 2006, by section 31(3) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 67D(1)﻿(b)﻿(i)﻿(D): repealed, on 1 January 2024, by section 283 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 67D(1)﻿(b)﻿(i)﻿(E): inserted, on 1 January 2023, by section 281 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 67D(1)﻿(e): amended, on 1 October 2012, by section 317(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 67D(2): replaced, on 20 May 2004, by section 6(1) of the Forests Amendment Act 2004 (2004 No 49).

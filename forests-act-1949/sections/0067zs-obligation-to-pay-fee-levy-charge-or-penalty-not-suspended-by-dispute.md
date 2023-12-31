@@ -1,7 +1,7 @@
 # Section 67ZS: Obligation to pay fee, levy, charge, or penalty not suspended by dispute
 
-The obligation of a person to pay any fee, levy, charge, or penalty under this subpart, and the right of the Secretary to receive and recover the fee, levy, charge, or penalty, are not suspended by any dispute between the person and the Secretary regarding the person's liability to pay the fee, levy, charge, or penalty, or the amount of the fee, levy, charge, or penalty.
+*[repealed]*
 
 ## History
 
-- Section 67ZS: inserted, on 14 November 2006, by section 31(4) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 67ZS: repealed, on 1 January 2024, by section 283 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

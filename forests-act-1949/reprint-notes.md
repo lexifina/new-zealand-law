@@ -37,7 +37,7 @@ Secondary Legislation Act 2021
 
 Public Service Act 2020 (2020 No 40): section 135
 
-Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): section 281
+Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): sections 281, 283
 
 Land Transfer Act 2017 (2017 No 30): section 250
 
@@ -54,8 +54,6 @@ Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 N
 Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): section 54
 
 Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
-
-Property Law Act 2007 (2007 No 91): section 364(1)
 
 Climate Change Response Amendment Act 2006 (2006 No 59): section 31
 

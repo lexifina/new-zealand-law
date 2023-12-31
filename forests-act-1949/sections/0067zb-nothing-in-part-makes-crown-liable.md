@@ -1,9 +1,7 @@
 # Section 67ZB: Nothing in Part makes Crown liable
 
-- **(1)** Provided the Crown has acted in good faith and with reasonable care, nothing in this Part makes the Crown liable to any person for compensation or damages in respect of any matter arising from a forest sink covenant.
-
-- **(2)** However, the Crown and the other party (or parties) to a forest sink covenant may agree to a different liability regime in that forest sink covenant.
+*[repealed]*
 
 ## History
 
-- Section 67ZB: inserted, on 14 November 2006, by section 31(4) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 67ZB: repealed, on 1 January 2024, by section 283 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
