@@ -19,6 +19,12 @@
 
 - [Clause 4: Remuneration of deputy chair and other members of Tribunal](0004-remuneration-of-deputy-chair-and-other-members-of-tribunal.md)
 
+### Part 3: Provision relating to Worker Protection (Migrant and Other Employees) Act 2023
+
+> Schedule 1AA Part 3: inserted, on 6 January 2024, by section 12 of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+
+- [Clause 5: Power to access employment documents](0005-power-to-access-employment-documents.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 16 May 2020, by section 17 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).

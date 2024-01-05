@@ -94,6 +94,8 @@ In this Act, unless the context otherwise requires,—
 
 **commercial craft** means a craft that travels for a commercial purpose or as part of a commercial operation
 
+**commercial craft infringement offence** has the meaning given to it by section 359
+
 **compulsion order** means an order made by a District Court Judge under section 290(1) requiring a person to allow the collection of specified biometric information from him or her
 
 **compulsory education** means education that is—
@@ -170,6 +172,8 @@ In this Act, unless the context otherwise requires,—
 
 **employer** means a person who employs or engages a person to do work, whether under a contract of service or a contract for services
 
+**employment infringement offence** has the meaning given to it by section 359
+
 **entry permission** is the permission that the following persons are required to obtain before being allowed to enter New Zealand:
 
 - **(a)** a person who is not a New Zealand citizen:
@@ -226,7 +230,7 @@ In this Act, unless the context otherwise requires,—
 
 **imprisonment** means any form of detention or custody whereby a person is deprived of liberty for a continuous period, including home detention, detention or custody in a psychiatric institution or hospital, and military custody; but does not include detention or custody under this Act
 
-**infringement fee**, in relation to an infringement offence, means the fee set in respect of that offence by regulations made under section 400
+**infringement fee** has the meaning given to it by section 359
 
 **infringement offence** has the meaning given to it by section 359
 
@@ -463,6 +467,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *arrival hall*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4 *biometric information*: replaced, on 22 August 2017, by section 30 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 4 *chief executive* paragraph (b): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 4 *commercial craft infringement offence*: inserted, on 6 January 2024, by section 13 of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 - Section 4 *compulsory education* paragraph (a): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 4 *conservation*: inserted, on 1 July 2019, by section 5(1) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 *contact address*: inserted, on 7 May 2015, by section 4(8) of the Immigration Amendment Act 2015 (2015 No 48).
@@ -473,8 +478,10 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *deportation order*: replaced, on 24 October 2019, by section 65 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 4 *education provider* paragraph (a): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 4 *education provider* paragraph (b): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 4 *employment infringement offence*: inserted, on 6 January 2024, by section 13 of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 - Section 4 *government agency* paragraph (a)﻿(i): replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 4 *government agency* paragraph (b): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 4 *infringement fee*: replaced, on 6 January 2024, by section 13 of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 - Section 4 *international visitor conservation and tourism levy*: inserted, on 1 July 2019, by section 5(1) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 *mass arrival group*: inserted, on 19 June 2013, by section 4(1) of the Immigration Amendment Act 2013 (2013 No 39).
 - Section 4 *Minister*: amended, on 1 July 2019, by section 5(2)﻿(a) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).

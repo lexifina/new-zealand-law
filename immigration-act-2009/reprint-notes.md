@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36):
+Part 1
+
 Remuneration Authority Legislation Act 2022 (2022 No 74): subpart 4
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104

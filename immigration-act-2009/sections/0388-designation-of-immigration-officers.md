@@ -18,7 +18,7 @@
 
   - **(b)** the power of entry and inspection under sections 276, 277, 277A, and 278:
 
-  - **(c)** the powers under sections 279, 280, 281, 281A, and 281B to require information or documents for the purpose of ensuring compliance with this Act:
+  - **(c)** the powers under sections 275A, 279, 280, 281, 281A, and 281B to require information or documents for the purpose of ensuring compliance with this Act:
 
   - **(d)** the powers under sections 282, 283, 284, 285, and 285A at a border:
 
@@ -47,6 +47,7 @@
 ## History
 
 - Section 388(3)﻿(b): amended, on 7 May 2015, by section 98(1) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 388(3)﻿(c): amended, on 6 January 2024, by section 11 of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 - Section 388(3)﻿(c): amended, on 7 May 2015, by section 98(2) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 388(3)﻿(d): amended, on 7 May 2015, by section 98(3) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 388(3)﻿(f): replaced, on 7 May 2015, by section 98(4) of the Immigration Amendment Act 2015 (2015 No 48).

@@ -16,7 +16,9 @@
 
   - **(f)** prescribing fees and charges in respect of any matters under this Act, and providing for exemptions from or refunds of any fees and charges, including matters provided for in sections 393 and 395:
 
-  - **(g)** prescribing infringement offences against this Act in the case of carriers, or persons in charge, of craft:
+  - **(g)** specifying the offences in this Act that are commercial craft infringement offences:
+
+  - **(ga)** specifying the offences in this Act that are employment infringement offences:
 
   - **(h)** setting the infringement fees payable in respect of infringement offences, which fees—
 
@@ -24,9 +26,9 @@
 
     - **(ii)** may differ for different classes of person; and
 
-    - **(iii)** in the case of a person in charge of a craft, may not exceed $2,500; and
+    - **(iii)**
 
-    - **(iv)** in the case of a carrier of a craft, may not exceed $5,000:
+    - **(iv)**
 
   - **(i)** prescribing forms for the purposes of this Act, including the form of infringement notices and infringement offence reminder notices:
 
@@ -45,6 +47,10 @@
 ## History
 
 - Section 400(1)﻿(ab): inserted, on 7 May 2015, by section 103(1) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 400(1)﻿(g): replaced, on 6 January 2024, by section 13 of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+- Section 400(1)﻿(ga): inserted, on 6 January 2024, by section 13 of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+- Section 400(1)﻿(h)﻿(iii): repealed, on 6 January 2024, by section 13 of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+- Section 400(1)﻿(h)﻿(iv): repealed, on 6 January 2024, by section 13 of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 - Section 400(1)﻿(j): amended, on 7 May 2015, by section 103(2) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 400(1)﻿(ka): inserted, on 7 May 2015, by section 103(3) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 400(1)﻿(l): amended, on 7 May 2015, by section 103(4) of the Immigration Amendment Act 2015 (2015 No 48).

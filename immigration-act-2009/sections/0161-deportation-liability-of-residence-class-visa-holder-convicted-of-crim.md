@@ -14,7 +14,7 @@
 
   - **(c)** of an offence and sentenced to imprisonment for a term of 5 years or more (or for an indeterminate period capable of running for 5 years or more), if the offence was committed not later than 10 years after the person first held a residence class visa; or
 
-  - **(d)** of an offence against section 350(1)﻿(a) or 351, if the offence was committed not later than 10 years after the person first held a residence class visa, and whether that visa was granted before or after this paragraph comes into force.
+  - **(d)** of an offence against section 350(1)﻿ or 351, if the offence was committed not later than 10 years after the person first held a residence class visa, and whether that visa was granted before or after this paragraph comes into force.
 
 - **(2)** A person liable for deportation under this section may, not later than 28 days after being served with a deportation liability notice, appeal to the Tribunal—
 
@@ -58,4 +58,5 @@
 
 - Section 161(1)﻿(c): amended, on 7 May 2015, by section 43(1) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 161(1)﻿(d): inserted, on 7 May 2015, by section 43(2) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 161(1)﻿(d): amended, on 6 January 2024, by section 13 of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 - Section 161(3): amended, on 7 May 2015, by section 43(3) of the Immigration Amendment Act 2015 (2015 No 48).

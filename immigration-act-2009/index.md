@@ -463,6 +463,8 @@
 
 ### Part 8: Compliance and information
 
+> Heading: inserted, on 6 January 2024, by section 4 of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+
 - [Section 272: Purpose of Part](sections/0272-purpose-of-part.md)
 - [Section 273: Meaning of information, document, register, list, etc, in sections 274, 276, 277, and 278](sections/0273-meaning-of-information-document-register-list-etc-in-sections-274-276.md)
 
@@ -470,6 +472,10 @@
 
 - [Section 274: Certificate requiring production of address information](sections/0274-certificate-requiring-production-of-address-information.md)
 - [Section 275: Persons required to provide access to address information](sections/0275-persons-required-to-provide-access-to-address-information.md)
+
+*Power to access employment documents*
+
+- [Section 275A: Power to access employment documents](sections/0275a-power-to-access-employment-documents.md)
 
 *Powers of entry, inspection, etc*
 
@@ -515,6 +521,8 @@
 
 *Disclosure of information to or by other agencies, bodies, or persons*
 
+- [Section 294AAA: Obligation of immigration officer and Department not to disclose information](sections/0294aaa-obligation-of-immigration-officer-and-department-not-to-disclose-infor.md)
+- [Section 294AAB: Information sharing](sections/0294aab-information-sharing.md)
 - [Section 294: Information matching to identify immigration status of person sentenced to imprisonment or community-based sentence](sections/0294-information-matching-to-identify-immigration-status-of-person-sentence.md)
 - [Section 295: Information matching to locate person in serious default of payment of fine](sections/0295-information-matching-to-locate-person-in-serious-default-of-payment-of.md)
 - [Section 296: No Crown liability to third parties for fines enforcement action](sections/0296-no-crown-liability-to-third-parties-for-fines-enforcement-action.md)
@@ -599,6 +607,8 @@
 
 ### Part 10: Offences, penalties, and proceedings
 
+> Heading: replaced, on 6 January 2024, by section 7 of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+
 
 *Offences*
 
@@ -623,16 +633,21 @@
 - [Section 357: Penalties: employers](sections/0357-penalties-employers.md)
 - [Section 358: Penalties: education providers](sections/0358-penalties-education-providers.md)
 
-*Infringement offences for carriers, or persons in charge, of craft*
+*Infringement offences*
 
-- [Section 359: Infringement offences](sections/0359-infringement-offences.md)
-- [Section 360: Proceedings for infringement offences](sections/0360-proceedings-for-infringement-offences.md)
+- [Section 359: Interpretation](sections/0359-interpretation.md)
+- [Section 359A: Employment infringement offence](sections/0359a-employment-infringement-offence.md)
+- [Section 360: Infringement offences](sections/0360-infringement-offences.md)
 - [Section 361: Immigration officer may require information](sections/0361-immigration-officer-may-require-information.md)
-- [Section 362: Infringement notices](sections/0362-infringement-notices.md)
+- [Section 362: When infringement notice may be issued](sections/0362-when-infringement-notice-may-be-issued.md)
+- [Section 362A: What infringement notice must contain](sections/0362a-what-infringement-notice-must-contain.md)
 - [Section 363: Reminder notices](sections/0363-reminder-notices.md)
-- [Section 364: Infringement fees](sections/0364-infringement-fees.md)
-- [Section 365: Revocation of infringement notices](sections/0365-revocation-of-infringement-notices.md)
-- [Section 365A: Service of notices](sections/0365a-service-of-notices.md)
+- [Section 364: Payment of infringement fees](sections/0364-payment-of-infringement-fees.md)
+- [Section 364A: Maximum fees for infringement offences](sections/0364a-maximum-fees-for-infringement-offences.md)
+- [Section 364B: Infringement fine for prescribed employment infringement offences](sections/0364b-infringement-fine-for-prescribed-employment-infringement-offences.md)
+- [Section 365: Revocation of infringement notice before payment made](sections/0365-revocation-of-infringement-notice-before-payment-made.md)
+- [Section 365A: How infringement notice may be served: carriers, and persons in charge, of craft](sections/0365a-how-infringement-notice-may-be-served-carriers-and-persons-in-charge-o.md)
+- [Section 365B: How infringement notice may be served: employers](sections/0365b-how-infringement-notice-may-be-served-employers.md)
 
 *Evidence in proceedings*
 
@@ -677,6 +692,7 @@
 - [Section 381: Chief executive may approve forms](sections/0381-chief-executive-may-approve-forms.md)
 - [Section 382: Chief executive to designate immigration control areas](sections/0382-chief-executive-to-designate-immigration-control-areas.md)
 - [Section 383: Chief executive may designate places outside New Zealand where entry permission may be granted](sections/0383-chief-executive-may-designate-places-outside-new-zealand-where-entry-p.md)
+- [Section 383A: Publication of names and information in respect of immigration offences](sections/0383a-publication-of-names-and-information-in-respect-of-immigration-offence.md)
 
 *Endorsement of New Zealand citizenship in foreign passports*
 
