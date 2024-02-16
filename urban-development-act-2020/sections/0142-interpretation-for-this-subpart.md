@@ -12,13 +12,11 @@
 
   **water-related infrastructure** means infrastructure associated with, or necessary for, any of the following:
 
-  - **(a)** the supply of reticulated drinking water:
+  - **(a)** three waters services:
 
-  - **(b)** wastewater services:
+  - **(b)** the supply of water through water races:
 
-  - **(c)** the supply of water through water races:
-
-  - **(d)** land drainage and rivers clearance.
+  - **(c)** drainage and rivers clearance.
 
 - **(2)** A reference to alter or construct includes a reference to—
 
@@ -27,3 +25,7 @@
   - **(b)** carrying out work subsequent to those works for the purpose of ensuring operability of those works (for example, testing).
 
 - **(3)** A reference to something being done on, under, or over any land (including any road) includes a reference to something being done on, under, or over a building on that land.
+
+## History
+
+- Section 142(1) *water-related infrastructure*: replaced, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).

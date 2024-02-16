@@ -414,6 +414,8 @@ In this Act, unless the context otherwise requires,—
 
 **statutory acknowledgment** means redress of that name included in certain Treaty settlement Acts
 
+**stormwater network** has the same meaning as in section 5 of the Water Services Act 2021
+
 **supporting documents** means the documents required by sections 69 to 71
 
 **targeted rate** has the meaning set out in section 182(1)
@@ -457,6 +459,8 @@ In this Act, unless the context otherwise requires,—
 **Utilities Access Code** means the Code approved under the Utilities Access Act 2010
 
 **utility operator** has the same meaning as in section 4 of the Utilities Access Act 2010
+
+**wastewater network** has the same meaning as in section 5 of the Water Services Act 2021
 
 **wastewater services** has the same meaning as in section 124 of the Local Government Act 2002
 
@@ -510,5 +514,7 @@ In this Act, unless the context otherwise requires,—
 - Section 9 *regional spatial strategy*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9 *requiring authority*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9 *resource consent*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9 *stormwater network*: inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 9 *te Tiriti o Waitangi*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9 *wastewater network*: inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 9 *working day*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
