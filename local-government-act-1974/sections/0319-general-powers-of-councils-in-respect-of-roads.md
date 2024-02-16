@@ -26,7 +26,7 @@
 
   - **(l)** for the purpose of providing access from one road to another, or from one part of a road to another part of the same road, to construct on any road, or on land adjacent to any road, elevators, moving platforms, machinery, and overhead bridges for passengers or other traffic, and such subways, tunnels, shafts, and approaches as are required in connection therewith.
 
-- **(2)** Before exercising a power under this section to do anything that will or is likely to interfere with any pipe, line, or other work associated with wastewater or the supply of water, electricity, gas, or telecommunications, the council must give not less than 10 working days' notice in writing of the proposed interference to the owner of the pipe, line, or other work, except in the case of any emergency or danger.
+- **(2)** Before exercising a power under this section to do anything that will or is likely to interfere with any pipe, line, or other work associated with wastewater, stormwater, or the supply of water, electricity, gas, or telecommunications, the council must give not less than 10 working days' notice in writing of the proposed interference to the owner of the pipe, line, or other work, except in the case of any emergency or danger.
 
 ## History
 
@@ -36,3 +36,4 @@
 - Section 319(1)﻿(e): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 319(1)﻿(e): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 319(2): inserted, on 6 August 2010, by section 27 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
+- Section 319(2): amended, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).

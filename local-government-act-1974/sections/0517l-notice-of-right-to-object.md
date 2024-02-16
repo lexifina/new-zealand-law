@@ -1,15 +1,13 @@
 # Section 517L: Notice of right to object
 
-Subject to section 517F(3), every local authority that receives a transfer petition and transfer proposal under section 517E must, as soon as practicable after such receipt, forward—
+Subject to section 517F(3), a local authority that receives a transfer petition and transfer proposal under section 517E must, as soon as practicable after receiving it, forward a notice that complies with section 517M to—
 
-- **(a)** to every scheme user who is the operator of a drainage system or water supply system that utilises the scheme to which the transfer proposal relates; and
+- **(a)** every scheme user who is the operator of a drainage system or water supply system that utilises the scheme to which the transfer proposal relates; and
 
-- **(b)** to every other scheme user in relation to the scheme to which the transfer proposal relates; and
+- **(b)** every other scheme user in relation to the scheme to which the transfer proposal relates; and
 
-- **(c)** to every local authority entitled under section 517K(c) to object to the transfer proposal,—
-
-a notice complying with section 517M.
+- **(c)** every local authority entitled under section 517K(c) to object to the transfer proposal.
 
 ## History
 
-- Section 517L: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517L: replaced, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
