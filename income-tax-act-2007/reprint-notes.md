@@ -21,11 +21,11 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Water Services Acts Repeal Act 2024 (2024 No 2): section 12(1)
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 Education and Training Amendment Act 2023 (2023 No 45): section 43
-
-Water Services Entities Amendment Act 2023 (2023 No 44): section 35
 
 Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2022–23 Income Year) Order 2023
 

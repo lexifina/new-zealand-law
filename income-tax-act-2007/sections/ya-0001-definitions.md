@@ -3934,7 +3934,7 @@ Canterbury earthquake relief) for the purposes of that section
 
   - **(ix)** the New Zealand Local Government Funding Agency Limited while it is a council-controlled organisation within the meaning of section 6(1) of the Local Government Act 2002:
 
-  - **(ixa)** the Funding Agency as defined in section 173B of the Water Services Entities Act 2022 while it is a subsidiary of 1 or more water services entities (as defined in section 6 of that Act):
+  - **(ixa)**
 
   - **(x)** the Auckland Council Independent Maori Statutory Board established by section 81 of the Local Government (Auckland Council) Act 2009
 
@@ -8385,7 +8385,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *loan* paragraph (c): repealed, on 1 April 2014, by section 127(18) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 *local authority* paragraph (b)﻿(vii): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section YA 1 *local authority* paragraph (b)﻿(ix): added, on 2 December 2011, by section 14(2) of the Local Government Borrowing Act 2011 (2011 No 77).
-- Section YA 1 *local authority* paragraph (b)﻿(ixa): inserted, on 23 August 2023, by section 35 of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section YA 1 *local authority* paragraph (b)﻿(ixa): repealed, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section YA 1 *local authority* paragraph (b)﻿(x): inserted (with effect on 1 November 2010), on 2 November 2012, by section 154(22) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *look-through company*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(24) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *look-through company* paragraph (eb): replaced, on 29 March 2018 (with effect on 1 April 2017), by section 243(45) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
