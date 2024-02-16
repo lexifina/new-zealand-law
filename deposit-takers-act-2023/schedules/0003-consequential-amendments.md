@@ -1149,15 +1149,13 @@ In section 2, replace the definition of **financial institution** with:
 
 - **(b)** includes the Reserve Bank of New Zealand
 
-### Water Services Entities Act 2022 (2022 No 77)
-
-In section 170(1)﻿(a) and (b), replace registered bank with licensed deposit taker.
-
 ### Westpac New Zealand Act 2011 (2011 No 1 (P))
 
 In section 4(1), replace the definition of **Minister** with:
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of the Deposit Takers Act 2023
+
+> Schedule 3 Part 1: amended, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 ### Part 2: Amendments to secondary legislation
 
