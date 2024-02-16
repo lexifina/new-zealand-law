@@ -7,7 +7,7 @@
 | 172 |  | Negligence in supply of unsafe drinking water |
 | 175 |  | Negligence in failure to take immediate action when drinking water unsafe |
 | 177 |  | Failure to provide sufficient quantity of drinking water |
-| 188 |  | Failure to provide consumers with prescribed information |
+| 188 |  | Failure to advise consumers about, provide, and report on complaint process |
 | 192 |  | Failure to comply with duty of due diligence |
 
 - **(2)** A volunteer acting in that capacity may not be charged with an offence to which this subsection applies.
@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 169(1): amended, on 31 August 2023, by section 169 of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+- Section 169(1): amended, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).

@@ -52,6 +52,12 @@ In this Act, unless the context otherwise requires,—
 
 **end-point treatment device** means a device used for end-point treatment as part of an acceptable solution or verification method
 
+**green water services infrastructure**—
+
+- **(a)** means a natural or semi-natural area, feature, or process that mimics natural areas, features, or processes that are planned or managed to provide water services; and
+
+- **(b)** includes an engineered system that is an area, feature, or process that complies with paragraph (a)
+
 **illness** means any acute or chronic illness
 
 **legislative requirement**—
@@ -73,6 +79,8 @@ In this Act, unless the context otherwise requires,—
   - **(ii)** an environmental performance measure or target for networks made under section 145
 
 **local authority** has the same meaning as in section 5(1) of the Local Government Act 2002
+
+**marae** includes the area of land on which all buildings such as wharenui, wharekai, wharepaku, papakāinga, and any other associated buildings are situated
 
 **medical officer of health** means a medical officer of health appointed under the Health Act 1956
 
@@ -106,6 +114,8 @@ In this Act, unless the context otherwise requires,—
 
 **operator** has the meaning set out in section 11
 
+**overland flow path** means any flow path taken by stormwater on the surface of land
+
 **owner** has the meaning set out in section 12
 
 **point of supply** has the meaning set out in section 13
@@ -124,21 +134,31 @@ In this Act, unless the context otherwise requires,—
 
 **source water risk management plan** means a plan required by section 43
 
-**stormwater network** means the infrastructure and processes that—
+**stormwater network**—
 
-- **(a)** are used to collect, treat, drain, store, reuse, or discharge stormwater in an urban area; and
+- **(a)** means the infrastructure and processes that—
 
-- **(b)** are operated by, for, or on behalf of one of the following:
+  - **(i)** are used to collect, treat, drain, store, reuse, or discharge stormwater in an urban area; and
 
-  - **(i)** a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
+  - **(ii)** are owned or operated by, for, or on behalf of one of the following:
 
-  - **(ii)** a department:
+    - **(A)** a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
 
-  - **(iii)** the New Zealand Defence Force
+    - **(B)** a department:
+
+    - **(C)** the New Zealand Defence Force; and
+
+- **(b)** includes—
+
+  - **(i)** an overland flow path:
+
+  - **(ii)** green water services infrastructure that delivers stormwater services:
+
+  - **(iii)** watercourses that are part of, or related to, the infrastructure described in paragraph (a)
 
 **stormwater network operator** means—
 
-- **(a)** each of the following, to the extent that they operate a stormwater network or supervise its operation or aspects of its operation:
+- **(a)** each of the following entities (to the extent that a stormwater network is operated, or its operation or aspects of its operation are supervised, by, for, or on behalf of the entity):
 
   - **(i)** a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
 
@@ -151,6 +171,12 @@ In this Act, unless the context otherwise requires,—
 **sufficient quantity**, in relation to the drinking water supplied to a point of supply, has the meaning set out in section 25(2)
 
 **Taumata Arowai** means Taumata Arowai–the Water Services Regulator established by section 8 of the Taumata Arowai–the Water Services Regulator Act 2020
+
+**trade waste** means any waste that is—
+
+- **(a)** produced for an industrial or a trade purpose, or a related purpose; and
+
+- **(b)** discharged into a wastewater network
 
 **unplanned**, in relation to the supply of drinking water, has the meaning set out in section 34(2)
 
@@ -174,7 +200,7 @@ In this Act, unless the context otherwise requires,—
 
 **wastewater network operator** means—
 
-- **(a)** each of the following, to the extent that they operate a wastewater network or supervise its operation or aspects of its operation:
+- **(a)** each of the following entities (to the extent that a wastewater network is operated, or its operation or aspects of its operation are supervised, by, for, or on behalf of the entity):
 
   - **(i)** a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
 
@@ -194,11 +220,24 @@ In this Act, unless the context otherwise requires,—
 
 **water carrier** means a drinking water supplier that transports drinking water (other than by reticulation) for the purpose of supplying it to consumers or another drinking water supplier.
 
+**water services** means services relating to water supply, wastewater, and stormwater
+
+**watercourse** means a watercourse that is part of, or related to, the drainage or discharge of stormwater in an urban area
+
 ## History
 
 - Section 5 *associate coroner*: inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 5 *coroner*: inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 5 *green water services infrastructure*: inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 5 *marae*: inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 5 *National Policy Statement for Freshwater Management*: inserted, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 5 *National Policy Statement for Freshwater Management*: repealed, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 5 *NPF freshwater provisions*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 5 *overland flow path*: inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 5 *stormwater network*: replaced, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 5 *stormwater network operator* paragraph (a): amended, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 5 *trade waste*: inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 5 *wastewater network operator* paragraph (a): amended, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 5 *water*: inserted, on 23 August 2023, by section 48 of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section 5 *water services*: inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 5 *watercourse*: inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).

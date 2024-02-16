@@ -1,7 +1,7 @@
 # Section 211: Section 146 amended (Specific bylaw-making powers of territorial authorities)
 
-In section 146, insert as subsections (2) and (3):
+*[repealed]*
 
-- **(2)** If a territorial authority makes bylaws under section 145 or subsection (1) regulating a wastewater network, as defined in section 5 of the Water Services Act 2021, the bylaws must give effect to any wastewater environmental performance standards made under section 138 of that Act.
+## History
 
-- **(3)** Subsection (2) applies to bylaws made on and after the commencement of section 211 of the Water Services Act 2021.
+- Section 211: repealed, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).

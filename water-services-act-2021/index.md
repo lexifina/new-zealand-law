@@ -72,17 +72,19 @@
 #### Subpart 3: Requirements relating to notifications and record keeping
 
 - [Section 35: Duty to notify Taumata Arowai of notifiable risk or hazard](sections/0035-duty-to-notify-taumata-arowai-of-notifiable-risk-or-hazard.md)
-- [Section 35A: Water services entity or regional council may be required to warn users of domestic self-supply about contamination](sections/0035a-water-services-entity-or-regional-council-may-be-required-to-warn-user.md)
+- [Section 35A: Notice to warn users of domestic self-supply about contamination](sections/0035a-notice-to-warn-users-of-domestic-self-supply-about-contamination.md)
 - [Section 36: Notification duties of drinking water supplier](sections/0036-notification-duties-of-drinking-water-supplier.md)
 - [Section 37: Drinking water suppliers to keep records](sections/0037-drinking-water-suppliers-to-keep-records.md)
 
-#### Subpart 4: Consumer information
+#### Subpart 4: Consumer complaints
 
-> Subpart 4 heading: amended, on 31 August 2023, by section 164 of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+> Subpart 4 heading: amended, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
-- [Section 38: Requirement for supplier to provide information to consumers](sections/0038-requirement-for-supplier-to-provide-information-to-consumers.md)
-- [Section 39: Review by Taumata Arowai](sections/0039-review-by-taumata-arowai.md) *(repealed)*
-- [Section 40: Taumata Arowai to monitor compliance with complaints process](sections/0040-taumata-arowai-to-monitor-compliance-with-complaints-process.md) *(repealed)*
+- [Section 38: Requirement for supplier to provide information to consumers and have complaints process](sections/0038-requirement-for-supplier-to-provide-information-to-consumers-and-have.md)
+- [Section 39: Review by Taumata Arowai](sections/0039-review-by-taumata-arowai.md)
+- [Section 40: Taumata Arowai to monitor compliance with complaints process](sections/0040-taumata-arowai-to-monitor-compliance-with-complaints-process.md)
+- [Section 39: Review by Taumata Arowai](sections/0039-review-by-taumata-arowai-part-0002.md) *(repealed)*
+- [Section 40: Taumata Arowai to monitor compliance with complaints process](sections/0040-taumata-arowai-to-monitor-compliance-with-complaints-process-part-0002.md) *(repealed)*
 
 #### Subpart 5: Source water
 
@@ -312,7 +314,7 @@
 
 #### Subpart 11: Offences
 
-> Heading: amended, on 31 August 2023, by section 170 of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+> Heading: amended, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 
 *Offences relating to supply of unsafe drinking water*
@@ -365,9 +367,9 @@
 
 - [Section 187: Offence relating to planned events or unplanned supply of drinking water](sections/0187-offence-relating-to-planned-events-or-unplanned-supply-of-drinking-wat.md)
 
-*Offence relating to consumer information*
+*Offence relating to consumer complaints*
 
-- [Section 188: Offence involving failure to provide consumers with prescribed information](sections/0188-offence-involving-failure-to-provide-consumers-with-prescribed-informa.md)
+- [Section 188: Offence involving failure to advise consumers about, provide, and report on complaint process](sections/0188-offence-involving-failure-to-advise-consumers-about-provide-and-report.md)
 
 *Offences relating to duties associated with administration of Act*
 
@@ -398,13 +400,15 @@
 
 ### Part 5: Amendments to Local Government Act 2002
 
-- [Section 207: Amendments to Local Government Act 2002](sections/0207-amendments-to-local-government-act-2002.md)
-- [Section 208: Subpart 1 of Part 7 replaced](sections/0208-subpart-1-of-part-7-replaced.md)
-- [Section 209: Section 130 amended (Obligation to maintain water services)](sections/0209-section-130-amended-obligation-to-maintain-water-services.md)
-- [Section 210: Section 131 amended (Power to close down or transfer small water services)](sections/0210-section-131-amended-power-to-close-down-or-transfer-small-water-servic.md)
-- [Section 211: Section 146 amended (Specific bylaw-making powers of territorial authorities)](sections/0211-section-146-amended-specific-bylaw-making-powers-of-territorial-author.md)
-- [Section 212: Schedule 1AA amended](sections/0212-schedule-1aa-amended.md)
-- [Section 213: Schedule 10 amended](sections/0213-schedule-10-amended.md)
+> Part 5: repealed, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+
+- [Section 207: Amendments to Local Government Act 2002](sections/0207-amendments-to-local-government-act-2002.md) *(repealed)*
+- [Section 208: Subpart 1 of Part 7 replaced](sections/0208-subpart-1-of-part-7-replaced.md) *(repealed)*
+- [Section 209: Section 130 amended (Obligation to maintain water services)](sections/0209-section-130-amended-obligation-to-maintain-water-services.md) *(repealed)*
+- [Section 210: Section 131 amended (Power to close down or transfer small water services)](sections/0210-section-131-amended-power-to-close-down-or-transfer-small-water-servic.md) *(repealed)*
+- [Section 211: Section 146 amended (Specific bylaw-making powers of territorial authorities)](sections/0211-section-146-amended-specific-bylaw-making-powers-of-territorial-author.md) *(repealed)*
+- [Section 212: Schedule 1AA amended](sections/0212-schedule-1aa-amended.md) *(repealed)*
+- [Section 213: Schedule 10 amended](sections/0213-schedule-10-amended.md) *(repealed)*
 
 ### Schedules
 

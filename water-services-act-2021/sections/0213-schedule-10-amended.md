@@ -1,5 +1,7 @@
 # Section 213: Schedule 10 amended
 
-In Schedule 10, replace clause 6(a) with:
+*[repealed]*
 
-- **(a)** assessment of drinking water, wastewater, and other sanitary services under sections 125 and 128:
+## History
+
+- Section 213: repealed, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).

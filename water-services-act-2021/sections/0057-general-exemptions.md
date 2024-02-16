@@ -18,7 +18,7 @@
 
   - **(h)** to keep records (*see* section 37):
 
-  - **(i)** to provide information to consumers (*see* section 38).
+  - **(i)** to provide information to consumers and have a consumer complaints process (*see* section 38).
 
 > Example
 >
@@ -56,4 +56,4 @@
 
 ## History
 
-- Section 57(1)﻿(i): amended, on 31 August 2023, by section 167 of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+- Section 57(1)﻿(i): amended, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).

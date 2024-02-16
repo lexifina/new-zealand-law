@@ -58,9 +58,9 @@
 
 - **(8)** This section is subject to section 26 and to any contrary provisions in the Civil Defence Emergency Management Act 2002.
 
-- **(9)** Nothing in this section limits or affects the power of a compliance officer appointed under the Water Services Entities Act 2022 to restrict the water supply to land or a building under section 373 of that Act.
+- **(9)**
 
 ## History
 
 - Section 25(2)﻿(a): amended, on 31 August 2023, by section 236(1) of the Water Services Legislation Act 2023 (2023 No 52).
-- Section 25(9): inserted, on 31 August 2023, by section 236(2) of the Water Services Legislation Act 2023 (2023 No 52).
+- Section 25(9): repealed, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).

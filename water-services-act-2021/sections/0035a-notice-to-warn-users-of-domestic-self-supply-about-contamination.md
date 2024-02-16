@@ -1,10 +1,10 @@
-# Section 35A: Water services entity or regional council may be required to warn users of domestic self-supply about contamination
+# Section 35A: Notice to warn users of domestic self-supply about contamination
 
 - **(1)** This section applies if a medical officer of health or Taumata Arowai believes that a source of water for domestic self-supply is contaminated in a way that affects, or is likely to affect, that domestic self-supply.
 
-- **(2)** The medical officer of health or Taumata Arowai may issue a notice to the water services entity responsible for the service area or to the regional council responsible for the area to which water is supplied from that source, or to both.
+- **(2)** The medical officer of health or Taumata Arowai may issue a notice to any local authority, council-controlled organisation, or subsidiary of a council-controlled organisation that is responsible for the area to which water is supplied from that source.
 
-- **(3)** A water services entity or regional council that receives a notice under subsection (2) must—
+- **(3)** A local authority, council-controlled organisation, or subsidiary of a council-controlled organisation that receives a notice under subsection (2) must—
 
   - **(a)** ensure that an assessment is made as to whether any domestic self-supply is abstracting or otherwise receiving unsafe water from the source specified in the notice; and
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 35A: inserted, on 31 August 2023, by section 241 of the Water Services Legislation Act 2023 (2023 No 52).
+- Section 35A: replaced, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).

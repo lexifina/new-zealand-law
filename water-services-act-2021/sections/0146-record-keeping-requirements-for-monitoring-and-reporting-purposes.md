@@ -6,7 +6,9 @@
 
   - **(b)** environmental performance targets; and
 
-  - **(c)** for wastewater network operators, wastewater environmental performance standards and the requirements of wastewater network risk management plans.
+  - **(c)** for wastewater network operators, wastewater environmental performance standards and the requirements of wastewater network risk management plans; and
+
+  - **(d)** for stormwater network operators, stormwater environmental performance standards.
 
 - **(2)** Network operators must—
 
@@ -15,3 +17,7 @@
   - **(b)** make the records available to Taumata Arowai in any format specified in the notice.
 
 - **(3)** A notice made under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 146(1)﻿(d): inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
