@@ -220,7 +220,10 @@
 | Water Services Act 2021 |  | 108 |  | Compliance officer may inspect and copy documents and direct person to produce documents, and may take photographs and make recordings and electronic records |  | Subpart 5 |
 |  |  | 109 |  | Compliance officer may require person to provide person’s name and residential address |  | Subpart 5 |
 |  |  | 110 |  | Compliance officer may direct drinking water supplier to answer questions |  | Subpart 5 |
+|  |  | 111 |  | Compliance officer may enter and inspect place and may exercise powers under section 107 of the Water Services Act 2021 for purposes of section 103(a) to (e) of that Act |  | All (other than subparts 2, 3, 6, and 8 and sections 118 and 119) |
 |  |  | 112 |  | Compliance officer may, without warrant, enter and search place and may exercise powers under sections 104 to 110 of that Act if officer believes, on reasonable grounds, that is required in relation to serious risk to public health |  | All (except subparts 2, 3, 6, and 8 and sections 118 and 119) |
+|  |  | 114 |  | Specified person may enter and search place, vehicle, or other thing to ascertain whether person has engaged in or is engaging in conduct that contravenes legislative requirement or drinking water safety plan |  | All (except sections 118 and 119) |
+|  |  | 116 |  | Conditions of entry, search, and seizure |  | Section 110(e) |
 | Weights and Measures Act 1987 |  | 28(3) |  | Inspector of Weights and Measures may obtain and execute search warrant if issuing officer is satisfied that it is necessary for inspector to enter dwellinghouse to exercise certain entry, examination, and related powers conferred by section 28(1) of Weights and Measures Act 1987 |  | Subparts 1, 3, 7, 9, and 10 |
 | Wild Animal Control Act 1977 |  | 12(10) |  | Warranted officer may enter land or premises of licence or permit holder under Wild Animal Control Act 1977, or any other land or premises on which he or she suspects animal is being kept in breach of section 12 of that Act, in order to ascertain whether conditions of licence or permit are being complied with, or whether animal is being kept in contravention of section 12 (note: a dwellinghouse may not be entered without obtaining a warrant) |  | All (except sections 118 and 119) |
 |  |  | 12(11) |  | Warranted officer may obtain and execute warrant to enter dwellinghouse for purpose of detecting offence if issuing officer is satisfied that there is probable cause to suspect that breach of section 12 of Wild Animal Control Act 1977 has been, or is being, committed |  | All (except sections 118 and 119) |
@@ -232,6 +235,8 @@
 |  |  | 63(1)﻿(a) and (b) |  | Wine officer may exercise range of examination and inquiry powers at any place he or she may enter under section 62 of Wine Act 2003 |  | All (except subparts 2, 3, and 8 and sections 118 and 119) |
 |  |  | 65(1) |  | Wine officer or constable may obtain and execute search warrant at any place if issuing officer is satisfied that there are reasonable grounds for believing that there is at place a thing in respect of which offence under Wine Act 2003 has been, or is being, committed or thing that is being used, or is intended for use, in commission of such offence, or that is evidence of such offence |  | All (except sections 118 and 119) |
 |  |  | 68 |  | Property seized under search warrant issued under section 65 of Wine Act 2003 may be disposed of |  | Subparts 1, 5, 6, 7, 9, and 10 |
+
+> Schedule: amended, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 > Schedule: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
