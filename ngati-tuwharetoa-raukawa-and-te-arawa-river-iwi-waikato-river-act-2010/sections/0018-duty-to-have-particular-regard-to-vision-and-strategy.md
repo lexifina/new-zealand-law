@@ -66,6 +66,23 @@
 
   - **(n)** Walking Access Act 2008.
 
+- **(8)** Subsection (9) applies to a person carrying out functions or exercising powers under an enactment specified in subsection (10) if the functions or powers relate to—
+
+  - **(a)** the Waikato River; or
+
+  - **(b)** activities in the catchment that affect the Waikato River.
+
+- **(9)** Except as otherwise expressly provided in this Act, the person must have particular regard to the vision and strategy in addition to any requirement specified in the enactment for carrying out the functions or exercising the powers.
+
+- **(10)** The enactments are—
+
+  - **(a)** the Taumata Arowai–the Water Services Regulator Act 2020; and
+
+  - **(b)** the Water Services Act 2021.
+
 ## History
 
 - Section 18(7)﻿(e): replaced, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 18(8): inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 18(9): inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 18(10): inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
