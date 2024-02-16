@@ -2,9 +2,11 @@
 
 - **(1)** For the purposes of this section, the term **sanitary works** means—
 
-  - **(a)** drainage works, sewerage works, and works for the disposal of sewage;
+  - **(a)** water supply reticulation and treatment;
 
-  - **(b)** waterworks;
+  - **(b)** wastewater reticulation, treatment, and disposal;
+
+  - **(ba)** stormwater reticulation, treatment, and disposal;
 
   - **(c)** works for the collection and disposal of refuse, nightsoil, and other offensive matter;
 
@@ -44,6 +46,8 @@
 - **(6)** Any local authority to which a requisition is issued shall within the time specified in the requisition submit to the Director-General proposals for the provision, alteration, or extension of sanitary works in accordance with the requisition.
   The proposals shall include plans and specifications of the works and all other particulars of the work to be carried out, and an estimate of its cost.
 
+- **(6A)** Before approving a proposal under subsection (6), the Director-General must consult Taumata Arowai.
+
 - **(7)** The Director-General may approve the proposals with or without modifications, which may include conditions subject to which the work is to be carried out, and the local authority shall carry out the work in accordance with the proposals as approved.
 
 - **(8)** If the local authority fails to submit proposals within the time specified in the requisition, or if the Director-General does not approve the proposals, the Director-General may himself or herself make proposals, and any proposals so made by the Director-General shall have effect as if made and submitted by the local authority.
@@ -64,6 +68,9 @@
 
 ## History
 
+- Section 25(1)﻿(a): replaced, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 25(1)﻿(b): replaced, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 25(1)﻿(ba): inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 25(1)﻿(g): repealed, on 23 November 1973, by section 3(1) of the Health Amendment Act 1973 (1973 No 111).
 - Section 25(1)﻿(k): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 25(2): amended, on 23 March 1987, by section 7(1) of the Health Amendment Act 1987 (1987 No 10).
@@ -73,6 +80,7 @@
 - Section 25(5)﻿(a): amended, on 23 March 1987, by section 7(2) of the Health Amendment Act 1987 (1987 No 10).
 - Section 25(5)﻿(b): amended, on 7 July 2004, by section 21 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
 - Section 25(6): amended, on 23 March 1987, by section 7(2) of the Health Amendment Act 1987 (1987 No 10).
+- Section 25(6A): inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 25(7): amended, on 23 March 1987, by section 7(2) of the Health Amendment Act 1987 (1987 No 10).
 - Section 25(8): amended, on 23 March 1987, by section 7(2) of the Health Amendment Act 1987 (1987 No 10).
 - Section 25(9): amended, on 23 March 1987, by section 7(2) of the Health Amendment Act 1987 (1987 No 10).
