@@ -438,7 +438,7 @@
 
   **listing rules** means the rules for a financial product market that deal with the matters set out in section 328(3)﻿(a) to (e)
 
-  **local authority** has the meaning set out in section 5(1) of the Local Government Act 2002 (and *see also* section 8 of the Local Government Borrowing Act 2011 and section 173E of the Water Services Entities Act 2022)
+  **local authority** has the meaning set out in section 5(1) of the Local Government Act 2002 (and *see also* section 8 of the Local Government Borrowing Act 2011)
 
   **managed investment product** has the meaning set out in section 8(3)
 
@@ -904,7 +904,7 @@
 - Section 6(1) *licensed insurer* paragraph (b): amended, on 27 October 2022, by section 5(3) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) *licensed insurer* paragraph (c): inserted, on 27 October 2022, by section 5(4) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) *limited disclosure document*: inserted, on 9 August 2017, by section 47(2) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
-- Section 6(1) *local authority*: amended, on 23 August 2023, by section 31 of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section 6(1) *local authority*: amended, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 6(1) *market service* paragraph (ea): inserted, on 15 March 2021, by section 5(9) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *market service* paragraph (eb): inserted, on 15 March 2021, by section 5(9) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *market service* paragraph (g): inserted, on 14 March 2021, by section 33(1) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
