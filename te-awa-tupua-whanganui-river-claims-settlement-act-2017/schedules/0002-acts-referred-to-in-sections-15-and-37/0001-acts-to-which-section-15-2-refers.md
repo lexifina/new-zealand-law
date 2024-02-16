@@ -44,10 +44,19 @@ Section 15(2) applies to the following Acts:
 
 - **(u)** Soil Conservation and Rivers Control Act 1941:
 
+- **(ua)** Taumata Arowai–the Water Services Regulator Act 2020:
+
 - **(v)** Trade in Endangered Species Act 1989:
 
 - **(w)** Walking Access Act 2008:
 
+- **(wa)** Water Services Act 2021:
+
 - **(x)** Wild Animal Control Act 1977:
 
 - **(y)** Wildlife Act 1953.
+
+## History
+
+- Schedule 2 clause 1(ua): inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Schedule 2 clause 1(wa): inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).

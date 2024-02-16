@@ -62,7 +62,7 @@ In this Act, unless the context otherwise requires,—
 
 **marine and coastal area** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
-**Ngā Tāngata Tiaki o Whanganui** means the trust of that name established by trust deed dated 4 August 2014
+**Ngā Tāngata Tiaki o Whanganui** means the trust of that name established by trust deed dated 4 August 2014
 
 **pakohe** means metamorphosed indurated mudstone (otherwise known as argillite)
 
@@ -140,7 +140,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday:
 
-- **(c)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
+- **(c)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
 
 - **(d)** the day observed as anniversary day in Wellington and Whanganui.
 

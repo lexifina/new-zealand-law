@@ -2,7 +2,7 @@
 
 - **(1)** In this Act, **Whanganui Iwi**—
 
-  - **(a)** means the collective group comprising every individual who is descended from a person who, at any time after 6 February 1840, exercised customary rights and responsibilities in respect of the Whanganui River by virtue of being descended from—
+  - **(a)** means the collective group comprising every individual who is descended from a person who, at any time after 6 February 1840, exercised customary rights and responsibilities in respect of the Whanganui River by virtue of being descended from—
 
     - **(i)** Ruatipua:
 
