@@ -70,8 +70,6 @@ In this Act, unless the context otherwise requires,—
 
 **automated electronic system** is defined in section 304A for the purposes of that section
 
-**average ordinary time weekly earnings** is defined in section 452A(6) for the purposes of section 452A
-
 **bank account** is defined in section 111(2) for the purposes of section 111(1)
 
 **base rate**, of accommodation supplement, has the meaning given to it by regulations made under section 423(1)﻿(d)
@@ -336,8 +334,6 @@ In this Act, unless the context otherwise requires,—
 
 **drug-testing obligation**, in sections 250, 261, 263, and 418(1)﻿(j), means an obligation under section 146(1)﻿(e) (*see also* sections 265 and 411)
 
-**earner levies** is defined in section 452A(6) for the purposes of section 452A
-
 **employee** is defined in clause 20(5) of Schedule 6 for the purposes of clause 20 of Schedule 6
 
 **employment**,—
@@ -540,7 +536,7 @@ In this Act, unless the context otherwise requires,—
 
 **in-hand allowance** means, for the purposes of sections 270, 280, and 341, the component of a youth support payment set out in clause 7 of Part 6 of Schedule 4
 
-**incentive payment**, for the purposes of sections 55, 62, 166, 167, 270, 271, 276, 280 to 282, 288, 289, 418(1)﻿(c) and (d), 452(2)﻿(i), and 452A(2)﻿(d), means a payment referred to in any of clauses 8 to 10 of Part 6 of Schedule 4
+**incentive payment**, for the purposes of sections 55, 62, 166, 167, 270, 271, 276, 280 to 282, 288, 289, 418(1)﻿(c) and (d), 452(2)﻿(i), and 453(2)﻿(f), means a payment referred to in any of clauses 8 to 10 of Part 6 of Schedule 4
 
 **income** has the meaning given to it by Part 2 of Schedule 3, unless that meaning is modified by other enactments in or made under this Act (for example, the following enactments:
 
@@ -1038,8 +1034,6 @@ In this Act, unless the context otherwise requires,—
 
 **standard costs** is defined in sections 98 and 428(2)﻿(b) for the purposes of subpart 16 of Part 2 and section 428
 
-**standard tax** is defined in section 452A(6) for the purposes of section 452A
-
 **start date** is defined in section 264(4) for the purposes of section 264
 
 **strike** has the same meaning as in section 81 of the Employment Relations Act 2000
@@ -1226,7 +1220,7 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *automated electronic system*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
-> Schedule 2 *average ordinary time weekly earnings*: inserted, on 6 June 2019, by section 11(1) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+> Schedule 2 *average ordinary time weekly earnings*: repealed, on 22 February 2024, by section 7(1) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 
 > Schedule 2 *child support*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
@@ -1252,7 +1246,7 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *disruption*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
-> Schedule 2 *earner levies*: inserted, on 6 June 2019, by section 11(1) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+> Schedule 2 *earner levies*: repealed, on 22 February 2024, by section 7(1) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 
 > Schedule 2 *financially independent* paragraph (b)﻿(ii): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
@@ -1264,7 +1258,7 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *hospital* paragraph (b): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
-> Schedule 2 *incentive payment*: amended, on 6 June 2019, by section 11(2) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+> Schedule 2 *incentive payment*: amended, on 22 February 2024, by section 7(2) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 
 > Schedule 2 *Income Test 1* paragraph (a): amended, on 1 April 2021, by clause 3(1)﻿(a) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021 (LI 2021/16).
 
@@ -1324,7 +1318,7 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *specified provision* paragraph (c): inserted, on 1 July 2023, by section 37(2) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
-> Schedule 2 *standard tax*: inserted, on 6 June 2019, by section 11(1) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+> Schedule 2 *standard tax*: repealed, on 22 February 2024, by section 7(1) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 
 > Schedule 2 *student allowance*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 

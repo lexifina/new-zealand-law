@@ -64,7 +64,7 @@
 
 > Schedule 4 Part 6 clause 13: replaced, on 1 July 2023, by section 49(3) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
-*Made under ss 17, 21, 38, 55, 62, 89, 165–168, 206, 282, 341, 370, 423, 442, 452, 452A, 453, Schedules 1, 2*
+*Made under ss 17, 21, 38, 55, 62, 89, 165–168, 206, 282, 341, 370, 423, 442, 452, 453, Schedules 1, 2*
 
 ## Contents
 
@@ -131,4 +131,4 @@
 
 ## History
 
-- Schedule 4 heading: amended, on 6 June 2019, by section 12 of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Schedule 4 heading: amended, on 22 February 2024, by section 8 of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).

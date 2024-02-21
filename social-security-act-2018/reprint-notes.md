@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3):
+Part 1
+
 Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27):
 Part 2
 
@@ -70,7 +73,7 @@ COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (202
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
 
-Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23):
+Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23):
 Part 1
 
 Social Security (Winter Energy Payment) Amendment Act 2019

@@ -900,8 +900,8 @@
 *Orders adjusting rates of benefits, etc*
 
 - [Section 452: Orders in Council: discretionary increases in rates of benefits, etc](sections/0452-orders-in-council-discretionary-increases-in-rates-of-benefits-etc.md)
-- [Section 452A: Orders in Council: mandatory annual average weekly earnings adjustment of rates of main benefits](sections/0452a-orders-in-council-mandatory-annual-average-weekly-earnings-adjustment.md)
-- [Section 453: Orders in Council: mandatory annual CPI adjustment of rates of certain benefits that are not main benefits](sections/0453-orders-in-council-mandatory-annual-cpi-adjustment-of-rates-of-certain.md)
+- [Section 452A: Orders in Council: mandatory annual average weekly earnings adjustment of rates of main benefits](sections/0452a-orders-in-council-mandatory-annual-average-weekly-earnings-adjustment.md) *(repealed)*
+- [Section 453: Orders in Council: mandatory annual CPI adjustment of rates of certain benefits](sections/0453-orders-in-council-mandatory-annual-cpi-adjustment-of-rates-of-certain.md)
 
 *Confirmable instruments*
 
