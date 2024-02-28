@@ -164,7 +164,6 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Independent Police Conduct Authority |  |  |  |  |  |  |  |
 | Law Commission |  |  |  |  |  |  |  |
 | Mental Health and Wellbeing Commission |  |  |  |  |  |  |  |
-| New Zealand Productivity Commission |  |  |  |  |  |  |  |
 | Office of Film and Literature Classification |  |  |  |  |  |  |  |
 | Privacy Commissioner |  |  |  |  |  |  |  |
 | Takeovers Panel |  |  |  |  |  |  |  |
@@ -198,7 +197,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 > Schedule 1 Part 3 Mental Health and Wellbeing Commission: inserted, on 9 February 2021, by section 18 of the Mental Health and Wellbeing Commission Act 2020 (2020 No 32).
 
-> Schedule 1 Part 3 New Zealand Productivity Commission: inserted, on 21 December 2010, by section 16 of the New Zealand Productivity Commission Act 2010 (2010 No 136).
+> Schedule 1 Part 3 New Zealand Productivity Commission: repealed, on 29 February 2024, by section 12 of the New Zealand Productivity Commission Act Repeal Act 2024 (2024 No 1).
 
 > Schedule 1 Part 3 New Zealand Sports Drug Agency: repealed, on 1 July 2007, by section 61 of the Sports Anti-Doping Act 2006 (2006 No 58).
 

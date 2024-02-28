@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+New Zealand Productivity Commission Act Repeal Act 2024 (2024 No 1): section 12
+
 Education and Training Amendment Act 2023 (2023 No 45): section 41
 
 Statutes Amendment Act 2022 (2022 No 75):
@@ -114,8 +116,6 @@ Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
 Financial Markets Authority Act 2011 (2011 No 5): section 82
 
 Legal Services Act 2011 (2011 No 4): section 144
-
-New Zealand Productivity Commission Act 2010 (2010 No 136): section 16
 
 Research, Science, and Technology Act 2010 (2010 No 131): section 18
 
