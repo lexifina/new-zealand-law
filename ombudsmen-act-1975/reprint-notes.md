@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+New Zealand Productivity Commission Act Repeal Act 2024 (2024 No 1): section 12
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 Education and Training Amendment Act 2023 (2023 No 45): section 47
@@ -191,8 +193,6 @@ Ombudsmen Act (Schedule 1—Ministry of Fisheries) Order 2011
 Financial Markets Authority Act 2011 (2011 No 5): section 82
 
 Legal Services Act 2011 (2011 No 4): section 144
-
-New Zealand Productivity Commission Act 2010 (2010 No 136): section 16
 
 Public Records Amendment Act (No 2) 2010 (2010 No 133): section 19
 

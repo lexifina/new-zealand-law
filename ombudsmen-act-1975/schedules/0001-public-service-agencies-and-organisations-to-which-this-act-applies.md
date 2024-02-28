@@ -514,8 +514,6 @@ New Zealand Lotteries Commission
 
 New Zealand Post Limited
 
-New Zealand Productivity Commission
-
 New Zealand Qualifications Authority
 
 New Zealand Railways Corporation
@@ -1050,7 +1048,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 New Zealand Post Limited: inserted, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
 
-> Schedule 1 Part 2 New Zealand Productivity Commission: inserted, on 21 December 2010, by section 16 of the New Zealand Productivity Commission Act 2010 (2010 No 136).
+> Schedule 1 Part 2 New Zealand Productivity Commission: repealed, on 29 February 2024, by section 12 of the New Zealand Productivity Commission Act Repeal Act 2024 (2024 No 1).
 
 > Schedule 1 Part 2 New Zealand Qualifications Authority: inserted, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
 
