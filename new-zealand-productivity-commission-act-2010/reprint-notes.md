@@ -21,4 +21,6 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+New Zealand Productivity Commission Act Repeal Act 2024
+
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
