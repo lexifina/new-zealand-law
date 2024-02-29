@@ -54,6 +54,8 @@ Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 
 Overseas Investment Amendment Act 2021 (2021 No 17): section 40
 
+Financial Market Infrastructures Act 2021 (2021 No 13): section 163(1)
+
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): sections 142, 144–180
 
 Secondary Legislation Act 2021 (2021 No 7): section 3

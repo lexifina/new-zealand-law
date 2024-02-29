@@ -8,10 +8,22 @@
 
   - **(b)** the institution pays on or transfers the amount received to an end investor.
 
-### Specified operators of designated settlement systems
+### Specified operators of designated FMIs
 
-- **(2)** Despite subsection (1) and section 25E(1), the rules in this subpart do not apply to a custodial institution that is the specified operator of a designated settlement system under the Banking (Prudential Supervision) Act 1989.
+- **(2)** Despite subsection (1) and section 25E(1), the rules in this subpart do not apply to a custodial institution that is the specified operator of a designated FMI to the extent that the FMI is a settlement system.
   The exclusion extends to a nominee or agent of the specified operator.
+
+### Meaning of settlement system and other terms
+
+- **(2B)** For the purposes of subsection (2) and this subsection,—
+
+  - **(a)** **settlement system**—
+
+    - **(i)** means a system or arrangement for effecting settlements or processing settlement instructions in accordance with rules; and
+
+    - **(ii)** includes a payment system:
+
+  - **(b)** **designated FMI**, **FMI**, **rules**, **settlement**, **settlement instruction**, and **specified operator** have the same meanings as in section 5 of the Financial Market Infrastructures Act 2021.
 
 ### Providing investment income information
 
@@ -41,7 +53,7 @@
 
   - **(a)** that holds financial assets or financial instruments as a bare trustee on account for another person; and
 
-  - **(b)** whose activities are supervised or regulated under the Financial Markets Conduct Act 2013, the Financial Markets Authority Act 2011, the Financial Advisers Act 2008, or the Banking (Prudential Supervision) Act 1989, or are supervised or regulated under corresponding legislation in another jurisdiction.
+  - **(b)** whose activities are supervised or regulated under the Financial Markets Conduct Act 2013, the Financial Market Infrastructures Act 2021, the Financial Markets Authority Act 2011, the Financial Advisers Act 2008, or the Banking (Prudential Supervision) Act 1989, or are supervised or regulated under corresponding legislation in another jurisdiction.
 
 ### Meaning of end investor
 
@@ -62,8 +74,12 @@
 ## History
 
 - Section 25MB: inserted, on 1 April 2020, by section 201 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section 25MB(2): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 25MB(2) heading: replaced, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 25MB(2): replaced, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 25MB(2B) heading: inserted, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 25MB(2B): inserted, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 25MB(7)﻿(b): replaced (with effect on 1 April 2020), on 30 March 2021, by section 157 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 25MB(7)﻿(b): amended, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 25MB(7)﻿(b): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 25MB(8)﻿(a)﻿(ii): replaced (with effect on 1 April 2020), on 30 March 2022, by section 189(1) (and see section 189(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 25MB(9) heading: inserted (with effect on 1 April 2020), on 30 March 2022, by section 188(2) (and see section 189(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
