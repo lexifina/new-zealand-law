@@ -1,11 +1,7 @@
 # Section 156L: Limit on FMA's powers in relation to Bank
 
-For the purposes of this Part, the FMA may exercise its powers under subpart 1 of Part 3 of the Financial Markets Authority Act 2011 in relation to the Bank only if, and to the extent that, the Bank is—
-
-- **(a)** a participant in a settlement system; or
-
-- **(b)** an operator of a settlement system.
+*[repealed]*
 
 ## History
 
-- Section 156L: replaced, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 156L: repealed, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).

@@ -8,7 +8,7 @@ The matters referred to in section 122C(3)﻿(b) are that—
 
   - **(ii)** A’s liabilities in respect of security interests over collateral to the extent that the security interests secure payment or performance of obligations under or in relation to qualifying derivatives:
 
-  - **(iii)** A’s liabilities that are subject to netting under the rules of a designated settlement system; and
+  - **(iii)** A’s liabilities that are subject to netting under the rules of a designated FMI to which subpart 5 of Part 3 of the Financial Market Infrastructures Act 2021 applies; and
 
 - **(b)** A is able to pay its debts as they become due in the normal course of business; and
 
@@ -21,3 +21,4 @@ The matters referred to in section 122C(3)﻿(b) are that—
 ## History
 
 - Section 122D: inserted, on 31 August 2019, by section 5 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 122D(a)﻿(iii): replaced, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).

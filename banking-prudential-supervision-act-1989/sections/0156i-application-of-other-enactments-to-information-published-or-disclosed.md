@@ -1,7 +1,7 @@
 # Section 156I: Application of other enactments to information published or disclosed under section 156G
 
-Nothing in any Act, other than this Act or the Official Information Act 1982, requires the Bank or any person to whom information or data has been published or disclosed under section 156G to make that information or data available to any other person.
+*[repealed]*
 
 ## History
 
-- Section 156I: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 156I: repealed, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).

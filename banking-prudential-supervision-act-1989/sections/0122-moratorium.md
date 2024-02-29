@@ -40,17 +40,23 @@
 
   - **(c)** nothing in subsection (1) limits or prevents the exercise of any right referred to in paragraphs (d) to (f) of that subsection in respect of any property of that registered bank to the extent that the right is exercised to enforce, or to assist in enforcing, the due performance, by that registered bank, of obligations entered into by that registered bank under a recognised multilateral netting agreement (within the meaning of section 310A of the Companies Act 1993).
 
-- **(8)** In the case of netting under the rules of a designated settlement system,—
+- **(8)** In the case of netting under the rules of a designated FMI to which subpart 5 of Part 3 of the Financial Market Infrastructures Act 2021 applies,—
 
   - **(a)** nothing in subsection (1) limits or prevents the exercise of any rights relating to the calculation of a netted balance under those rules; and
 
   - **(b)** nothing in subsection (1) limits or prevents the exercise of any right referred to in paragraphs (d) to (f) of that subsection in respect of any property of that registered bank if the right that is exercised—
 
-    - **(i)** is provided under the rules of the designated settlement system; and
+    - **(i)** is provided under the rules of the designated FMI; and
 
     - **(ii)** has been granted to secure, or to assist in securing, the due performance, by that registered bank, of obligations entered into by that registered bank under those rules.
 
-- **(9)** For the purpose of subsection (8), **netted balance** and **netting** have the meanings set out in section 156L.
+- **(9)** In subsection (8) and this subsection,—
+
+  - **(a)** **designated FMI**, **netting**, and **participant** have the meanings given in section 5 of the Financial Market Infrastructures Act 2021; and
+
+  - **(b)** **netted balance** means any amount calculated in accordance with the rules of a designated FMI as the net debit payable by, or on behalf of, a participant of the designated FMI to, or on behalf of, another participant of that designated FMI for all or any claims or obligations to which those rules apply; and
+
+  - **(c)** **rules** is to be read in accordance with section 35 of the Financial Market Infrastructures Act 2021.
 
 - **(9A)** Nothing in subsection (1) limits or prevents the exercise of any rights to enforce a security interest over collateral to the extent that the security interest secures payment or performance of an obligation under or in relation to a qualifying derivative if—
 
@@ -84,9 +90,10 @@
 - Section 122(7): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Section 122(7)﻿(c): replaced, on 21 August 2003, by section 35(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 122(8): inserted, on 21 August 2003, by section 35(3) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 122(8): amended, on 24 November 2009, by section 5 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 122(8): amended, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 122(8)﻿(b)﻿(i): amended, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 122(8)﻿(b)﻿(i): amended, on 24 November 2009, by section 5 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
-- Section 122(9): inserted, on 21 August 2003, by section 35(3) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 122(9): replaced, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 122(9A): inserted, on 31 August 2019, by section 4 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 122(9B): inserted, on 31 August 2019, by section 4 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 122(10): inserted, on 10 December 2013, by section 5 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).

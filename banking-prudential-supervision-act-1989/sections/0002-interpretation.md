@@ -6,8 +6,6 @@
 
   **debt security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
-  **designated settlement system** has the meaning set out in section 156M
-
   **director**, except in relation to the Bank, means—
 
   - **(a)** a person occupying the position of director by whatever name called:
@@ -70,8 +68,6 @@
 
   **non-voting security**, in relation to any body, means a specified security that does not confer a voting right
 
-  **operator**, in relation to either a settlement system or a payment system, means any person that provides clearing, settlement, or processing services in respect of that system
-
   **overseas bank** means any person that is formed, licensed, or registered as a bank in any country other than New Zealand
 
   **overseas person** means—
@@ -81,22 +77,6 @@
   - **(b)** an unincorporated body that has its head office or principal place of business outside New Zealand
 
   **parent bank** means an overseas bank that is a holding company of a registered bank
-
-  **participant**, in relation to either a settlement system or a payment system,—
-
-  - **(a)** means a person who has agreed to participate in either a settlement system or a payment system in accordance with the rules of that system; and
-
-  - **(b)** in the case of a designated settlement system, includes an operator of the settlement system if the designation under section 156N(3)﻿(b) so provides
-
-  **payment system**—
-
-  - **(a)** means a system or arrangement for—
-
-    - **(i)** the clearing or settlement of payment obligations; or
-
-    - **(ii)** the processing of payment instructions; and
-
-  - **(b)** includes any instruments, rules, and procedures that relate to the matters referred to in paragraph (a)
 
   **qualifying interest**, in relation to a specified security, means—
 
@@ -124,15 +104,11 @@
 
     - **(ii)** a translation of those words into another language (whether or not the translation of those words is part of any other word)
 
-  **settlement system** has the meaning set out in section 156M
-
   **significant influence**, in relation to a registered bank, means—
 
   - **(a)** the ability to directly or indirectly appoint 25% or more of the board of directors (or other persons exercising powers of management, however described) of the registered bank; or
 
   - **(b)** a direct or indirect qualifying interest in 10% or more of the voting securities issued or allotted by the registered bank
-
-  **specified operator** has the meaning set out in section 156M
 
   **specified security** has the meaning given to security in section 6(1) of the Overseas Investment Act 2005
 
@@ -199,7 +175,7 @@
 - Section 2(1) *Deputy Chief Executive*: repealed, on 1 April 2019, by section 5(3) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 2(1) *Deputy Governor*: repealed, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 2(1) *designated payment system*: repealed, on 24 November 2009, by section 4(2) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
-- Section 2(1) *designated settlement system*: inserted, on 24 November 2009, by section 4(2) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 2(1) *designated settlement system*: repealed, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 2(1) *director*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *disclosure statement*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *economic objective*: repealed, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
@@ -223,12 +199,12 @@
 - Section 2(1) *New Zealand chief executive officer*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *non-voting security*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *operating expenses*: repealed, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
-- Section 2(1) *operator*: replaced, on 24 November 2009, by section 4(3) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 2(1) *operator*: repealed, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 2(1) *overseas bank*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *overseas person*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *parent bank*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 2(1) *participant*: replaced, on 24 November 2009, by section 4(4) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
-- Section 2(1) *payment system*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) *participant*: repealed, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 2(1) *payment system*: repealed, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 2(1) *qualifying interest*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *remit*: repealed, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 2(1) *remit advice*: repealed, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
@@ -236,9 +212,9 @@
 - Section 2(1) *Reserve Bank* or *the Bank*: repealed, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 2(1) *restricted word*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *security*: repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 2(1) *settlement system*: inserted, on 24 November 2009, by section 4(5) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 2(1) *settlement system*: repealed, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 2(1) *significant influence*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 2(1) *specified operator*: inserted, on 24 November 2009, by section 4(5) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 2(1) *specified operator*: repealed, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 2(1) *specified security*: replaced, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(1) *subsidiary*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) *trade mark*: inserted, 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

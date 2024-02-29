@@ -1,29 +1,7 @@
 # Section 156G: Disclosure of information
 
-- **(1)** The Bank may publish or disclose any information or data supplied in accordance with section 156C only if—
-
-  - **(a)** the information or data is available to the public under any Act or is otherwise publicly available information; or
-
-  - **(b)** the information or data is in a statistical or summary form; or
-
-  - **(c)** the publication or disclosure of the information or data is for the purposes of, or in connection with, the performance or exercise of any function, power, or duty conferred or imposed on the Bank by this Act or any other legislation; or
-
-  - **(d)** the publication or disclosure of the information or data is under subpart 3 of Part 6 of the Reserve Bank of New Zealand Act 2021 (which relates to information sharing); or
-
-  - **(e)** the publication or disclosure of the information or data is to any person who the Bank is satisfied has a proper interest in receiving the information; or
-
-  - **(f)** the publication or disclosure of the information or data is with the consent of the person to whom the information relates or of the person to whom the information is confidential.
-
-- **(2)** The Bank must not publish or disclose information or data under subsection (1)﻿(d) or (e) unless the Bank is satisfied that satisfactory provision exists to protect the confidentiality of that information or data.
-
-- **(3)** An officer or employee of the Bank must not publish or disclose any information or data supplied in accordance with section 156C except for the purposes of, or in connection with, the exercise of powers conferred by this Act.
-
-- **(4)** An officer or employee of the Bank commits an offence if the officer or employee contravenes this section.
-
-- **(5)** The penalty for an offence against this section is set out in section 156J.
+*[repealed]*
 
 ## History
 
-- Section 156G: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 156G(1)﻿(c): replaced, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
-- Section 156G(1)﻿(d): replaced, on 1 July 2022, by section 299(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 156G: repealed, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).

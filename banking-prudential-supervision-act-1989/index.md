@@ -413,135 +413,135 @@
 
 ### Part 5B: Oversight of payment systems
 
-> Part 5B: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Part 5B: repealed, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
-> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: repealed, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
-> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: repealed, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
-> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: repealed, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
-> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: repealed, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
 
 *General*
 
-- [Section 156B: Exercise of powers under this Part](sections/0156b-exercise-of-powers-under-this-part.md)
+- [Section 156B: Exercise of powers under this Part](sections/0156b-exercise-of-powers-under-this-part.md) *(repealed)*
 
 *Supply of information relating to payment systems*
 
-- [Section 156C: Requirement to supply information relating to payment system](sections/0156c-requirement-to-supply-information-relating-to-payment-system.md)
-- [Section 156D: Offence to fail to supply information](sections/0156d-offence-to-fail-to-supply-information.md)
-- [Section 156E: Requirement that information be audited](sections/0156e-requirement-that-information-be-audited.md)
-- [Section 156F: Offence not to comply with requirement for audit](sections/0156f-offence-not-to-comply-with-requirement-for-audit.md)
+- [Section 156C: Requirement to supply information relating to payment system](sections/0156c-requirement-to-supply-information-relating-to-payment-system.md) *(repealed)*
+- [Section 156D: Offence to fail to supply information](sections/0156d-offence-to-fail-to-supply-information.md) *(repealed)*
+- [Section 156E: Requirement that information be audited](sections/0156e-requirement-that-information-be-audited.md) *(repealed)*
+- [Section 156F: Offence not to comply with requirement for audit](sections/0156f-offence-not-to-comply-with-requirement-for-audit.md) *(repealed)*
 
 *Disclosure of information relating to payment systems*
 
-- [Section 156G: Disclosure of information](sections/0156g-disclosure-of-information.md)
-- [Section 156H: Limits on further disclosure of information](sections/0156h-limits-on-further-disclosure-of-information.md)
-- [Section 156I: Application of other enactments to information published or disclosed under section 156G](sections/0156i-application-of-other-enactments-to-information-published-or-disclosed.md)
+- [Section 156G: Disclosure of information](sections/0156g-disclosure-of-information.md) *(repealed)*
+- [Section 156H: Limits on further disclosure of information](sections/0156h-limits-on-further-disclosure-of-information.md) *(repealed)*
+- [Section 156I: Application of other enactments to information published or disclosed under section 156G](sections/0156i-application-of-other-enactments-to-information-published-or-disclosed.md) *(repealed)*
 
 *Penalties for offences against this Part*
 
-- [Section 156J: Penalties for offences](sections/0156j-penalties-for-offences.md)
+- [Section 156J: Penalties for offences](sections/0156j-penalties-for-offences.md) *(repealed)*
 
 ### Part 5C: Designated settlement systems
 
-> Part 5C: replaced, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+> Part 5C: repealed, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
-> Heading: replaced, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
-
-> Heading: repealed, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
-
-> Heading: inserted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+> Heading: repealed, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
 > Heading: repealed, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
-> Heading: inserted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+> Heading: repealed, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
 > Heading: repealed, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
-> Heading: replaced, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+> Heading: repealed, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
-> Heading: inserted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+> Heading: repealed, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
-> Heading: replaced, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+> Heading: repealed, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
-> Heading: inserted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+> Heading: repealed, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
-> Heading: inserted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+> Heading: repealed, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
-> Heading: inserted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+> Heading: repealed, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+
+> Heading: repealed, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+
+> Heading: repealed, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
 
 *General*
 
-- [Section 156K: Exercise of powers under this Part](sections/0156k-exercise-of-powers-under-this-part.md)
-- [Section 156L: Limit on FMA's powers in relation to Bank](sections/0156l-limit-on-fma-s-powers-in-relation-to-bank.md)
+- [Section 156K: Exercise of powers under this Part](sections/0156k-exercise-of-powers-under-this-part.md) *(repealed)*
+- [Section 156L: Limit on FMA's powers in relation to Bank](sections/0156l-limit-on-fma-s-powers-in-relation-to-bank.md) *(repealed)*
 
 *Designation*
 
-- [Section 156M: Definitions for this Part](sections/0156m-definitions-for-this-part.md)
+- [Section 156M: Definitions for this Part](sections/0156m-definitions-for-this-part.md) *(repealed)*
 
 *Designation*
 
-- [Section 156N: Designation of settlement system](sections/0156n-designation-of-settlement-system.md)
+- [Section 156N: Designation of settlement system](sections/0156n-designation-of-settlement-system.md) *(repealed)*
 
 *Effect of designation*
 
-- [Section 156O: Joint regulators' recommendations subject to procedure in sections 156Y to 156ZA](sections/0156o-joint-regulators-recommendations-subject-to-procedure-in-sections-156y.md)
+- [Section 156O: Joint regulators' recommendations subject to procedure in sections 156Y to 156ZA](sections/0156o-joint-regulators-recommendations-subject-to-procedure-in-sections-156y.md) *(repealed)*
 
 *Effect of designation*
 
-- [Section 156P: Application of this Part to pure payment systems](sections/0156p-application-of-this-part-to-pure-payment-systems.md)
-- [Section 156Q: Rules of designated settlement system are valid and enforceable](sections/0156q-rules-of-designated-settlement-system-are-valid-and-enforceable.md)
-- [Section 156R: Settlements must not be reversed, etc](sections/0156r-settlements-must-not-be-reversed-etc.md)
-- [Section 156S: Limits on application of section 156R(1)](sections/0156s-limits-on-application-of-section-156r-1.md)
-- [Section 156T: Netting is valid and enforceable](sections/0156t-netting-is-valid-and-enforceable.md)
-- [Section 156U: Interrelationship between netting and Companies Act 1993 and Insolvency Act 2006](sections/0156u-interrelationship-between-netting-and-companies-act-1993-and-insolvenc.md)
+- [Section 156P: Application of this Part to pure payment systems](sections/0156p-application-of-this-part-to-pure-payment-systems.md) *(repealed)*
+- [Section 156Q: Rules of designated settlement system are valid and enforceable](sections/0156q-rules-of-designated-settlement-system-are-valid-and-enforceable.md) *(repealed)*
+- [Section 156R: Settlements must not be reversed, etc](sections/0156r-settlements-must-not-be-reversed-etc.md) *(repealed)*
+- [Section 156S: Limits on application of section 156R(1)](sections/0156s-limits-on-application-of-section-156r-1.md) *(repealed)*
+- [Section 156T: Netting is valid and enforceable](sections/0156t-netting-is-valid-and-enforceable.md) *(repealed)*
+- [Section 156U: Interrelationship between netting and Companies Act 1993 and Insolvency Act 2006](sections/0156u-interrelationship-between-netting-and-companies-act-1993-and-insolvenc.md) *(repealed)*
 
 *Procedure for making designation*
 
-- [Section 156V: Underlying transactions, settlements, and limits on effect of sections 156Q, 156R, and 156T](sections/0156v-underlying-transactions-settlements-and-limits-on-effect-of-sections-1.md)
-- [Section 156W: Interrelationship with other enactments](sections/0156w-interrelationship-with-other-enactments.md)
-- [Section 156X: Transfer of property in accordance with rules is effective](sections/0156x-transfer-of-property-in-accordance-with-rules-is-effective.md)
+- [Section 156V: Underlying transactions, settlements, and limits on effect of sections 156Q, 156R, and 156T](sections/0156v-underlying-transactions-settlements-and-limits-on-effect-of-sections-1.md) *(repealed)*
+- [Section 156W: Interrelationship with other enactments](sections/0156w-interrelationship-with-other-enactments.md) *(repealed)*
+- [Section 156X: Transfer of property in accordance with rules is effective](sections/0156x-transfer-of-property-in-accordance-with-rules-is-effective.md) *(repealed)*
 
 *Procedure for making designation*
 
-- [Section 156Y: Application for designation](sections/0156y-application-for-designation.md)
-- [Section 156Z: Consideration of application](sections/0156z-consideration-of-application.md)
-- [Section 156ZA: Decision on application](sections/0156za-decision-on-application.md)
+- [Section 156Y: Application for designation](sections/0156y-application-for-designation.md) *(repealed)*
+- [Section 156Z: Consideration of application](sections/0156z-consideration-of-application.md) *(repealed)*
+- [Section 156ZA: Decision on application](sections/0156za-decision-on-application.md) *(repealed)*
 
 *Amendments to rules*
 
-- [Section 156ZB: Joint regulators must be notified of proposed amendments to rules](sections/0156zb-joint-regulators-must-be-notified-of-proposed-amendments-to-rules.md)
-- [Section 156ZC: Proposed amendments to rules may be disallowed](sections/0156zc-proposed-amendments-to-rules-may-be-disallowed.md)
+- [Section 156ZB: Joint regulators must be notified of proposed amendments to rules](sections/0156zb-joint-regulators-must-be-notified-of-proposed-amendments-to-rules.md) *(repealed)*
+- [Section 156ZC: Proposed amendments to rules may be disallowed](sections/0156zc-proposed-amendments-to-rules-may-be-disallowed.md) *(repealed)*
 
 *Variation and revocation of designation*
 
-- [Section 156ZD: Variation of designation](sections/0156zd-variation-of-designation.md)
-- [Section 156ZE: Revocation of designation](sections/0156ze-revocation-of-designation.md)
-- [Section 156ZF: Settlement and netting not affected by variation or revocation of designation](sections/0156zf-settlement-and-netting-not-affected-by-variation-or-revocation-of-desi.md)
-- [Section 156ZG: Application for variation or revocation of designation](sections/0156zg-application-for-variation-or-revocation-of-designation.md)
-- [Section 156ZH: Either joint regulator may independently begin review of designation](sections/0156zh-either-joint-regulator-may-independently-begin-review-of-designation.md)
-- [Section 156ZI: Matters joint regulators may have regard to in recommending variation or revocation of designation](sections/0156zi-matters-joint-regulators-may-have-regard-to-in-recommending-variation.md)
-- [Section 156ZJ: Procedure for variation or revocation of designation](sections/0156zj-procedure-for-variation-or-revocation-of-designation.md)
+- [Section 156ZD: Variation of designation](sections/0156zd-variation-of-designation.md) *(repealed)*
+- [Section 156ZE: Revocation of designation](sections/0156ze-revocation-of-designation.md) *(repealed)*
+- [Section 156ZF: Settlement and netting not affected by variation or revocation of designation](sections/0156zf-settlement-and-netting-not-affected-by-variation-or-revocation-of-desi.md) *(repealed)*
+- [Section 156ZG: Application for variation or revocation of designation](sections/0156zg-application-for-variation-or-revocation-of-designation.md) *(repealed)*
+- [Section 156ZH: Either joint regulator may independently begin review of designation](sections/0156zh-either-joint-regulator-may-independently-begin-review-of-designation.md) *(repealed)*
+- [Section 156ZI: Matters joint regulators may have regard to in recommending variation or revocation of designation](sections/0156zi-matters-joint-regulators-may-have-regard-to-in-recommending-variation.md) *(repealed)*
+- [Section 156ZJ: Procedure for variation or revocation of designation](sections/0156zj-procedure-for-variation-or-revocation-of-designation.md) *(repealed)*
 
 *Obligations to give notice and supply information*
 
-- [Section 156ZK: Contact person must be notified of insolvency event](sections/0156zk-contact-person-must-be-notified-of-insolvency-event.md)
-- [Section 156ZL: Supply of information relating to designated settlement system](sections/0156zl-supply-of-information-relating-to-designated-settlement-system.md)
+- [Section 156ZK: Contact person must be notified of insolvency event](sections/0156zk-contact-person-must-be-notified-of-insolvency-event.md) *(repealed)*
+- [Section 156ZL: Supply of information relating to designated settlement system](sections/0156zl-supply-of-information-relating-to-designated-settlement-system.md) *(repealed)*
 
 *Disclosure of information*
 
-- [Section 156ZM: Disclosure of information between joint regulators](sections/0156zm-disclosure-of-information-between-joint-regulators.md)
-- [Section 156ZN: Disclosure of information to third parties](sections/0156zn-disclosure-of-information-to-third-parties.md)
-- [Section 156ZO: Limits on further disclosure of information](sections/0156zo-limits-on-further-disclosure-of-information.md)
-- [Section 156ZP: Application of other enactments to information published or disclosed under section 156ZN](sections/0156zp-application-of-other-enactments-to-information-published-or-disclosed.md)
+- [Section 156ZM: Disclosure of information between joint regulators](sections/0156zm-disclosure-of-information-between-joint-regulators.md) *(repealed)*
+- [Section 156ZN: Disclosure of information to third parties](sections/0156zn-disclosure-of-information-to-third-parties.md) *(repealed)*
+- [Section 156ZO: Limits on further disclosure of information](sections/0156zo-limits-on-further-disclosure-of-information.md) *(repealed)*
+- [Section 156ZP: Application of other enactments to information published or disclosed under section 156ZN](sections/0156zp-application-of-other-enactments-to-information-published-or-disclosed.md) *(repealed)*
 
 *Penalties for offences against this Part*
 
-- [Section 156ZQ: Penalties for offences](sections/0156zq-penalties-for-offences.md)
+- [Section 156ZQ: Penalties for offences](sections/0156zq-penalties-for-offences.md) *(repealed)*
 
 ### Part 5D: Deposit takers
 

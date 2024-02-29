@@ -38,7 +38,7 @@
 
   - **(c)** the Guardians of New Zealand Superannuation established under section 48 of the New Zealand Superannuation and Retirement Income Act 2001; or
 
-  - **(d)** a specified operator; or
+  - **(d)** a specified operator within the meaning of section 5 of the Financial Market Infrastructures Act 2021; or
 
   - **(e)** any prescribed entity; or
 
@@ -50,7 +50,7 @@
 
     - **(i)** a netting agreement to which sections 310A to 310O of the Companies Act 1993 or sections 255 to 263 of the Insolvency Act 2006 apply; or
 
-    - **(ii)** netting under the rules of a designated settlement system; and
+    - **(ii)** netting under the rules of a designated FMI to which subpart 5 of Part 3 of the Financial Market Infrastructures Act 2021 applies; and
 
   - **(b)** the enforcing counterparty’s interest in the collateral is evidenced in writing
 
@@ -71,3 +71,5 @@
 ## History
 
 - Section 122A: inserted, on 31 August 2019, by section 5 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 122A(1) *qualifying counterparty* paragraph (d): replaced, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 122A(1) *qualifying derivative* paragraph (a)﻿(ii): replaced, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).

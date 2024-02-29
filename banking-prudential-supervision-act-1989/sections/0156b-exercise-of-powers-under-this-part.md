@@ -1,7 +1,7 @@
 # Section 156B: Exercise of powers under this Part
 
-The powers conferred on the Bank by this Part must be exercised for the purpose of promoting the maintenance of a sound and efficient financial system.
+*[repealed]*
 
 ## History
 
-- Section 156B: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 156B: repealed, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).

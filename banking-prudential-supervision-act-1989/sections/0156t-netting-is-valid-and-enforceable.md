@@ -1,7 +1,7 @@
 # Section 156T: Netting is valid and enforceable
 
-If the rules of a designated settlement system provide for netting, any netting in accordance with those rules is valid and enforceable despite any enactment or rule of law to the contrary.
+*[repealed]*
 
 ## History
 
-- Section 156T: replaced, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156T: repealed, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).

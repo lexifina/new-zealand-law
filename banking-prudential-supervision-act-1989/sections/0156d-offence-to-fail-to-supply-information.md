@@ -1,13 +1,7 @@
 # Section 156D: Offence to fail to supply information
 
-- **(1)** A person commits an offence if the person, without lawful justification or excuse,—
-
-  - **(a)** fails to supply information or data in accordance with section 156C or fails to comply with any requirement of the Bank under that section; or
-
-  - **(b)** supplies information or data in accordance with section 156C that is false or misleading in a material particular.
-
-- **(2)** The penalty for an offence against this section is set out in section 156J.
+*[repealed]*
 
 ## History
 
-- Section 156D: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 156D: repealed, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
