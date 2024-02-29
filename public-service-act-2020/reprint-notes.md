@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Public Service (Ministry for Regulation) Order 2024
+
 Public Service (Digital Executive Board) Order 2023
 
 Public Service (Spatial Planning Board) Order 2023

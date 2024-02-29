@@ -28,6 +28,8 @@ Ministry for Pacific Peoples
 
 Ministry for Primary Industries
 
+Ministry for Regulation
+
 Ministry for the Environment
 
 Ministry for Women
@@ -65,6 +67,8 @@ Serious Fraud Office
 Statistics New Zealand
 
 The Treasury
+
+> Schedule 2 Part 1 Ministry for Regulation: inserted, on 1 March 2024, by clause 4 of the Public Service (Ministry for Regulation) Order 2024 (SL 2024/5).
 
 > Schedule 2 Part 1 Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency: repealed, on 1 July 2022, by clause 4 of the Public Service (Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency Disestablishment) Order 2022 (SL 2022/147).
 
