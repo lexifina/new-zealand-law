@@ -186,6 +186,8 @@
 
 > Heading: added, on 24 November 2009, by section 22 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
+> Heading: amended, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+
 > Heading: inserted, on 31 August 2019, by section 21 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 
 
@@ -212,9 +214,9 @@
 - [Section 102: Priority of interests on assignment of account receivable or chattel paper](sections/0102-priority-of-interests-on-assignment-of-account-receivable-or-chattel-p.md)
 - [Section 103: Execution creditor has priority over unperfected security interest](sections/0103-execution-creditor-has-priority-over-unperfected-security-interest.md)
 
-*Priority of interests of certain operators of designated settlement system*
+*Priority of interests of certain operators of designated FMI*
 
-- [Section 103A: Priority of interests of certain operators of designated settlement system](sections/0103a-priority-of-interests-of-certain-operators-of-designated-settlement-sy.md)
+- [Section 103A: Priority of interests of certain operators of designated FMI](sections/0103a-priority-of-interests-of-certain-operators-of-designated-fmi.md)
 
 *Priority of interests under qualifying derivatives*
 
