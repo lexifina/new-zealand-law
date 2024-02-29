@@ -83,6 +83,7 @@
 |  |  | 47L |  | Authorised employee may obtain and execute search warrant to monitor and enforce compliance with certain standards and notices |  | All (except sections 118 and 119) |
 | Films, Videos, and Publications Classification Act 1993 |  | 109 |  | Constable or inspector may obtain and execute search warrant to search for evidence of offences against Films, Videos, and Publications Classification Act 1993 (other than against sections 126 and 131A) |  | All (except sections 118 and 119) |
 |  |  | 109A(1) and 109B |  | Constable or inspector may obtain and execute search warrant to search for evidence of offences against section 126 or 131A of Films, Videos, and Publications Classification Act 1993 |  | All (except sections 118 and 119) |
+| Financial Market Infrastructures Act 2021 |  | 63(3) and 64 |  | Investigator of designated FMI may exercise search powers |  | All |
 | Financial Markets Authority Act 2011 |  | 29(1) and (3) |  | Specified person may enter and search place, vehicle, or other thing by consent or with warrant to ascertain if person is contravening financial markets legislation |  | All (except sections 118 and 119) |
 | Financial Transactions Reporting Act 1996 |  | 44 |  | Constable may obtain and execute search warrant to search for evidence of offence against Financial Transactions Reporting Act 1996 or any regulations made under that Act |  | All |
 | Fire and Emergency New Zealand Act 2017 |  | 170(1) |  | FENZ inspector may enter and inspect land and buildings for the purposes specified in section 170(2) of the Fire and Emergency New Zealand Act 2017 |  | All (except subpart 3 and sections 118 and 119) |
@@ -235,6 +236,8 @@
 |  |  | 63(1)﻿(a) and (b) |  | Wine officer may exercise range of examination and inquiry powers at any place he or she may enter under section 62 of Wine Act 2003 |  | All (except subparts 2, 3, and 8 and sections 118 and 119) |
 |  |  | 65(1) |  | Wine officer or constable may obtain and execute search warrant at any place if issuing officer is satisfied that there are reasonable grounds for believing that there is at place a thing in respect of which offence under Wine Act 2003 has been, or is being, committed or thing that is being used, or is intended for use, in commission of such offence, or that is evidence of such offence |  | All (except sections 118 and 119) |
 |  |  | 68 |  | Property seized under search warrant issued under section 65 of Wine Act 2003 may be disposed of |  | Subparts 1, 5, 6, 7, 9, and 10 |
+
+> Schedule: amended, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
 > Schedule: amended, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 

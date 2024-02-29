@@ -50,6 +50,8 @@ Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21):
 Part 2 subpart 1
 
+Financial Market Infrastructures Act 2021 (2021 No 13): section 163(1)
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): section 30
