@@ -27,7 +27,7 @@ Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regu
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 
-Financial Market Infrastructures Act 2021 (2021 No 13): section 162
+Financial Market Infrastructures Act 2021 (2021 No 13): sections 162, 163(1)
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
