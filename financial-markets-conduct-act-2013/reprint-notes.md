@@ -32,6 +32,8 @@ Part 1
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 
+Financial Market Infrastructures Act 2021 (2021 No 13): section 163(1) (as amended by Reserve Bank of New Zealand Act 2021 (2021 No 31))
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Public Service Act 2020 (2020 No 40): section 135

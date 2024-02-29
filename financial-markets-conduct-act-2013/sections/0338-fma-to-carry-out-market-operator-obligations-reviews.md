@@ -10,8 +10,8 @@
 
   - **(b)** must, after carrying out the review, provide a draft written report on its review to the licensed market operator and take into account any submissions made by the licensed market operator within the reasonable period for submissions specified by the FMA.
 
-- **(4)** The FMA must not carry out a review of a designated settlement system (within the meaning of section 156M(1) of the Banking (Prudential Supervision) Act 1989) of a licensed market operator under this section (but nothing in this subsection prevents a review under that Act being carried out in conjunction with a review under this section).
+- **(4)** The FMA must not carry out a review of a designated FMI (as defined in section 5 of the Financial Market Infrastructures Act 2021) of a licensed market operator under this section (but nothing in this subsection prevents a review under that Act being carried out in conjunction with a review under this section).
 
 ## History
 
-- Section 338(4): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 338(4): amended, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).

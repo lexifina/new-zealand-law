@@ -6,9 +6,11 @@
 
   - **(a)** carries out activities that are covered by a financial product market licence:
 
-  - **(b)** acts as the operator of a designated settlement system (within the meaning of Part 5C of the Banking (Prudential Supervision) Act 1989):
+  - **(b)** acts as an operator of a designated FMI:
 
   - **(c)** carries out activities as a participant in a licensed market, or in another prescribed overseas market, in the prescribed circumstances.
+
+- **(1A)** In subsection (1)﻿(b), **designated FMI** and **operator** have the meanings given in section 5 of the Financial Market Infrastructures Act 2021.
 
 ### Exemptions for financial advice service
 
@@ -39,7 +41,8 @@
 ## History
 
 - Section 389(1) heading: inserted, on 15 March 2021, by section 17(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
-- Section 389(1)﻿(b): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 389(1)﻿(b): replaced, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 389(1A): inserted, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 389(2) heading: inserted, on 15 March 2021, by section 17(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 389(2): replaced, on 15 March 2021, by section 17(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 389(3) heading: inserted, on 15 March 2021, by section 17(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
