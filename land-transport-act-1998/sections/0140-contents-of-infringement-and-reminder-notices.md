@@ -26,6 +26,16 @@
 
   - **(k)** any other particulars as are prescribed.
 
+- **(1A)** For the purposes of subsection (1)﻿(a) and (b), in the case of a speeding offence where the person issuing the infringement notice relies on section 146A,—
+
+  - **(a)** the place of the offence is the length of road between the 2 detection points in relation to which the point-to-point average speed system operated; and
+
+  - **(b)** the time of the offence is the whole time during which the vehicle was travelling between the 2 detection points; and
+
+  - **(c)** the speed at which it is alleged the driver was travelling is the average speed calculated under section 146A; and
+
+  - **(d)** if more than 1 speed limit applies between the 2 detection points, the applicable speed limit is the average weighted speed limit calculated under section 146B.
+
 - **(2)** A reminder notice must—
 
   - **(a)** be in the form prescribed by regulations made under this Act; and
@@ -42,5 +52,6 @@
 
 - Section 140: replaced, on 1 August 2012, by section 16 of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 140(1)﻿(ha): inserted, on 11 August 2017, by section 97 of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 140(1A): inserted, on 1 March 2024, by section 27 of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 140(2)﻿(c): amended, on 26 March 2015, by section 7(1) of the Land Transport Amendment Act 2015 (2015 No 17).
 - Section 140(2)﻿(d): inserted, on 26 March 2015, by section 7(2) of the Land Transport Amendment Act 2015 (2015 No 17).

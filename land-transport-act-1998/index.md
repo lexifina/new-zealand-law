@@ -232,7 +232,7 @@
 - [Section 52A: Contravention of section 114](sections/0052a-contravention-of-section-114.md)
 - [Section 53: Obstruction of enforcement officer or dangerous goods enforcement officer](sections/0053-obstruction-of-enforcement-officer-or-dangerous-goods-enforcement-offi.md)
 - [Section 54: Personation of enforcement officer](sections/0054-personation-of-enforcement-officer.md)
-- [Section 55: Tampering with vehicle surveillance equipment](sections/0055-tampering-with-vehicle-surveillance-equipment.md)
+- [Section 55: Tampering with vehicle surveillance equipment or point-to-point average speed system](sections/0055-tampering-with-vehicle-surveillance-equipment-or-point-to-point-averag.md)
 - [Section 55A: Offences concerning alcohol interlock devices](sections/0055a-offences-concerning-alcohol-interlock-devices.md)
 
 ### Part 6: Driving offences involving drink or drugs, and penalties and procedures
@@ -466,9 +466,11 @@
 *Impoundment of vehicles*
 
 - [Section 96: Vehicle seized and impounded for 28 days in certain circumstances](sections/0096-vehicle-seized-and-impounded-for-28-days-in-certain-circumstances.md)
+- [Section 96AAA: Impoundment of motor vehicle used in offence of failing to stop, etc](sections/0096aaa-impoundment-of-motor-vehicle-used-in-offence-of-failing-to-stop-etc.md)
+- [Section 96AAB: Impoundment of motor vehicle for failure to give information about offence of failing to stop, etc](sections/0096aab-impoundment-of-motor-vehicle-for-failure-to-give-information-about-off.md)
 - [Section 96A: Impoundment of vehicle used in transport service](sections/0096a-impoundment-of-vehicle-used-in-transport-service.md)
-- [Section 97: Storage of impounded vehicles](sections/0097-storage-of-impounded-vehicles.md)
-- [Section 98: Release of vehicle after 28 days](sections/0098-release-of-vehicle-after-28-days.md)
+- [Section 97: Storage of impounded vehicles: generally](sections/0097-storage-of-impounded-vehicles-generally.md)
+- [Section 98: Release of impounded vehicle](sections/0098-release-of-impounded-vehicle.md)
 
 *Prohibiting sale or disposal of motor vehicles*
 
@@ -595,18 +597,27 @@
 
 - [Section 138: Infringement offences](sections/0138-infringement-offences.md)
 - [Section 139: Issue of infringement notice](sections/0139-issue-of-infringement-notice.md)
+- [Section 139AAA: Infringement offence verified by automated infringement system](sections/0139aaa-infringement-offence-verified-by-automated-infringement-system.md)
+- [Section 139AAB: Approval of automated infringement system](sections/0139aab-approval-of-automated-infringement-system.md)
+- [Section 139AAC: Annual quality assurance of automated infringement system](sections/0139aac-annual-quality-assurance-of-automated-infringement-system.md)
 - [Section 139A: Towage fees if parking offences prosecuted](sections/0139a-towage-fees-if-parking-offences-prosecuted.md)
 - [Section 140: Contents of infringement and reminder notices](sections/0140-contents-of-infringement-and-reminder-notices.md)
 - [Section 141: Provisions relating to infringement fees](sections/0141-provisions-relating-to-infringement-fees.md)
 
 *Evidence*
 
+- [Section 141A: Evidence of ongoing capability of automated infringement system](sections/0141a-evidence-of-ongoing-capability-of-automated-infringement-system.md)
 - [Section 142: Evidence of driver history relating to infringement fees](sections/0142-evidence-of-driver-history-relating-to-infringement-fees.md)
 - [Section 143: Evidence of driver licence](sections/0143-evidence-of-driver-licence.md)
 - [Section 144: Evidence in certain proceedings](sections/0144-evidence-in-certain-proceedings.md)
 - [Section 145: Evidence of approved vehicle surveillance equipment](sections/0145-evidence-of-approved-vehicle-surveillance-equipment.md)
 - [Section 145A: Evidence and proof](sections/0145a-evidence-and-proof.md)
 - [Section 146: Evidence of testing and accuracy of speed-measuring devices, etc](sections/0146-evidence-of-testing-and-accuracy-of-speed-measuring-devices-etc.md)
+- [Section 146A: Average speed treated as actual speed](sections/0146a-average-speed-treated-as-actual-speed.md)
+- [Section 146B: Weighted average speed limit between 2 detection points](sections/0146b-weighted-average-speed-limit-between-2-detection-points.md)
+- [Section 146C: Evidence relating to average speed](sections/0146c-evidence-relating-to-average-speed.md)
+- [Section 146D: Publication of matters relating to point-to-point average speed system](sections/0146d-publication-of-matters-relating-to-point-to-point-average-speed-system.md)
+- [Section 146E: Traffic control devices informing drivers of system](sections/0146e-traffic-control-devices-informing-drivers-of-system.md)
 - [Section 147: Evidence of accuracy of weighing devices and sites](sections/0147-evidence-of-accuracy-of-weighing-devices-and-sites.md)
 - [Section 147A: Certification of accuracy of alternative weighing technology](sections/0147a-certification-of-accuracy-of-alternative-weighing-technology.md)
 - [Section 148: Presumptions relating to axle weights and dangerous goods](sections/0148-presumptions-relating-to-axle-weights-and-dangerous-goods.md)
@@ -865,7 +876,7 @@
 - [Section 209: Taking of blood specimens for statistical or research purposes](sections/0209-taking-of-blood-specimens-for-statistical-or-research-purposes.md)
 - [Section 209AA: Expiry and repeal of section 209(2A) to (2C)](sections/0209aa-expiry-and-repeal-of-section-209-2a-to-2c.md)
 - [Section 209A: Analysing oral fluid or blood specimens for statistical or research purposes related to use of drugs or alcohol](sections/0209a-analysing-oral-fluid-or-blood-specimens-for-statistical-or-research-pu.md)
-- [Section 210: Service of notices](sections/0210-service-of-notices.md)
+- [Section 210: How notices and requests are given, served, or made](sections/0210-how-notices-and-requests-are-given-served-or-made.md)
 - [Section 210A: Transfer of responsibilities between regional councils and territorial authorities](sections/0210a-transfer-of-responsibilities-between-regional-councils-and-territorial.md)
 - [Section 211: Commissioner to provide traffic accident reports](sections/0211-commissioner-to-provide-traffic-accident-reports.md)
 - [Section 211A: Payment of fees](sections/0211a-payment-of-fees.md)

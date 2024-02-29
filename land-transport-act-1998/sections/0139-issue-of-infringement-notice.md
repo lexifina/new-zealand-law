@@ -10,15 +10,25 @@
 
   - **(ba)** by delivering it, or a copy of it, personally to the person who appears to be in charge of the vehicle to which the notice relates; or
 
-  - **(c)** by sending it, or a copy of it, by post addressed to the person who appears to have committed the infringement offence at the person’s last known place of residence or business or postal address; or
+  - **(c)** by sending it, or a copy of it, to the person who appears to have committed the infringement offence—
 
-  - **(d)** if the person is a holder of a land transport document, by serving it, or a copy of it, by post on that person at his or her last address for service provided for the purposes of that document.
+    - **(i)** by post addressed to the person at their last known place of residence or business or last known postal address; or
+
+    - **(ii)** by electronic means addressed to the person at their electronic address; or
+
+  - **(d)** if the person is the holder of a land transport document, by serving it, or a copy of it, on that person—
+
+    - **(i)** by post at the last address the person provided for service for the purposes of that land transport document; or
+
+    - **(ii)** by electronic means at their electronic address.
 
 - **(3)** An infringement notice that—
 
-  - **(a)** is attached to a vehicle under subsection (2)﻿(a) or personally delivered under subsection (2)﻿(ba) must be treated as having been served on every person liable in respect of the alleged offence when it is attached to the vehicle or personally delivered:
+  - **(a)** is attached to a vehicle under subsection (2)﻿(a) or personally delivered under subsection (2)﻿(b) or (ba) must be treated as having been served on every person liable in respect of the alleged offence when it is attached to the vehicle or personally delivered:
 
-  - **(b)** is sent to a person by post under subsection (2)﻿(c) or (d) must be treated as having been served on the person when it would have been delivered in the ordinary course of post.
+  - **(b)** is sent to a person by post under subsection (2)﻿(c)﻿(i) or (d)﻿(i) must be treated as having been served on the person when it would have been delivered in the ordinary course of post:
+
+  - **(c)** is sent electronically to a person under subsection (2)﻿(c)﻿(ii) or (d)﻿(ii) must, unless the contrary is shown, be treated as having been sent to, or served on, the person at the time the electronic communication containing the notice first enters an information system that is outside the control of the enforcement officer.
 
 - **(4)**
 
@@ -30,7 +40,17 @@
 
   - **(b)** the parking warden may issue an infringement notice in respect of the alleged offence.
 
+### Service of reminder notice
+
+- **(6A)** Despite section 24(1)﻿(e) of the Summary Proceedings Act 1957, a reminder notice may be served on a person for the purposes of section 21(2) of that Act by serving the notice in accordance with subsection (2)﻿(c)﻿(ii) or (d)﻿(ii) in addition to the other modes of service set out in section 24(1) of that Act and without otherwise limiting or affecting the operation of section 24 of that Act.
+
 - **(7)** For the purposes of any proceedings in respect of an infringement offence that is an offence against a bylaw made under section 9(1)﻿(e) or (g) of the Airport Authorities Act 1966, **enforcement officer** includes officers appointed by an airport authority.
+
+- **(8)** In this section, unless the context otherwise requires, **electronic address**, in relation to a person, means—
+
+  - **(a)** an electronic address that the person has given to an enforcement authority; or
+
+  - **(b)** otherwise, the person’s last known electronic address.
 
 - **(8)**
 
@@ -47,14 +67,21 @@
 ## History
 
 - Section 139(2)﻿(ba): inserted, on 11 August 2017, by section 96(1) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 139(2)﻿(c): amended, on 11 August 2017, by section 96(2) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 139(2)﻿(c): replaced, on 1 March 2024, by section 25(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 139(2)﻿(d): replaced, on 1 March 2024, by section 25(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 139(3): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 139(3)﻿(a): replaced, on 11 August 2017, by section 96(3) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 139(3)﻿(a): amended, on 1 March 2024, by section 25(2) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 139(3)﻿(b): amended, on 1 March 2024, by section 25(3) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 139(3)﻿(c): inserted, on 1 March 2024, by section 25(4) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 139(4): repealed, on 1 August 2012, by section 15 of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 139(5): repealed, on 1 August 2012, by section 15 of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 139(6): added, on 10 May 2011, by section 75 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 139(6)﻿(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 139(6A) heading: inserted, on 1 March 2024, by section 25(5) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 139(6A): inserted, on 1 March 2024, by section 25(5) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 139(7): added, on 10 May 2011, by section 75 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 139(8): inserted, on 1 March 2024, by section 25(6) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 139(8) heading: repealed, on 20 October 2022, by section 139(13).
 - Section 139(8): repealed, on 20 October 2022, by section 139(13).
 - Section 139(9): repealed, on 20 October 2022, by section 139(13).

@@ -4,7 +4,7 @@
 
 - **(2)** The national register must show for each driver licence the following information:
 
-  - **(a)** the holder's full name, address, gender, date of birth, place of birth (if known to the Agency), and signature:
+  - **(a)** the holder's full name, address, electronic address (if they have an electronic address that is known to the Agency), gender, date of birth, place of birth (if known to the Agency), and signature:
 
   - **(b)** the number of the licence:
 
@@ -68,6 +68,7 @@
 
 - Section 199 heading: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 199(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 199(2)﻿(a): amended, on 1 March 2024, by section 31 of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 199(2)﻿(a): amended, on 10 May 2011, by section 90(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 199(2)﻿(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 199(2)﻿(c): substituted, on 16 January 2006, by section 82(1) of the Land Transport Amendment Act 2005 (2005 No 77).

@@ -4,7 +4,7 @@
 
   - **(a)** by an employee or agent of the Ministry of Justice or an enforcement officer delivering it to the defendant personally or bringing it to the defendant's notice if the defendant refuses to accept it:
 
-  - **(b)** by an employee or agent of the Ministry of Justice or an enforcement officer leaving it for the defendant, at his or her place of residence, with another person who appears to be of or over the age of 14 years:
+  - **(b)** by an employee or agent of the Ministry of Justice or an enforcement officer leaving it for the defendant, at the defendant’s place of residence, with another person who appears to be of or over the age of 14 years:
 
   - **(c)** by an employee or agent of the Ministry of Justice or an enforcement officer leaving it for the defendant, at the defendant’s place of business or place of work, with another person:
 
@@ -22,14 +22,15 @@
 
   - **(b)** in proving service, it is sufficient to prove that the electronic communication was properly addressed and sent.
 
-- **(5)** In this section, **information system** means a system for producing, sending, receiving, storing, displaying, or otherwise processing electronic communications.
+- **(5)**
 
 ## History
 
 - Section 91B: inserted, on 1 November 2013, by section 7 of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 91B heading: amended, on 14 November 2018, by section 149(1) of the Courts Matters Act 2018 (2018 No 50).
 - Section 91B(1): amended, on 14 November 2018, by section 149(2) of the Courts Matters Act 2018 (2018 No 50).
+- Section 91B(1)﻿(b): amended, on 1 March 2024, by section 10(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 91B(2): amended, on 14 November 2018, by section 149(3) of the Courts Matters Act 2018 (2018 No 50).
 - Section 91B(3): amended, on 14 November 2018, by section 149(4) of the Courts Matters Act 2018 (2018 No 50).
 - Section 91B(4): inserted, on 14 November 2018, by section 149(5) of the Courts Matters Act 2018 (2018 No 50).
-- Section 91B(5): inserted, on 14 November 2018, by section 149(5) of the Courts Matters Act 2018 (2018 No 50).
+- Section 91B(5): repealed, on 1 March 2024, by section 10(2) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).

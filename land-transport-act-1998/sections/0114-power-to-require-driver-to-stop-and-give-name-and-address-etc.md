@@ -12,11 +12,11 @@
 
   - **(b)** on demand by an enforcement officer,—
 
-    - **(i)** give his or her full name, full address, date of birth, occupation, and telephone number, or such of those particulars as the enforcement officer may specify; and
+    - **(i)** give their full name, full address, electronic address (if they have an electronic address), date of birth, occupation, and telephone number, or such of those particulars as the enforcement officer may specify; and
 
-    - **(ii)** state whether or not he or she is the owner of the vehicle; and
+    - **(ii)** state whether or not he or she is the registered person for the vehicle; and
 
-    - **(iii)** if the driver is not the owner of the vehicle, give the name and address of the owner or such particulars within the driver's knowledge as may lead to the identification of the owner.
+    - **(iii)** if the driver is not the registered person for the vehicle, give the name and address of the registered person or such particulars within the driver’s knowledge as may lead to the identification of the registered person.
 
 - **(4)** The driver of a vehicle that is stopped under subsection (2) is not obliged to remain stopped if the vehicle with flashing lights and siren does not itself stop in the near vicinity of the place where the driver has stopped.
 
@@ -31,4 +31,7 @@
 ## History
 
 - Section 114(2A): inserted, on 22 June 2005, by section 64 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 114(3)﻿(b)﻿(i): amended, on 1 March 2024, by section 20(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 114(3)﻿(b)﻿(i): amended, on 1 December 2009, by section 30 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 114(3)﻿(b)﻿(ii): amended, on 1 March 2024, by section 20(2) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 114(3)﻿(b)﻿(iii): replaced, on 1 March 2024, by section 20(3) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).

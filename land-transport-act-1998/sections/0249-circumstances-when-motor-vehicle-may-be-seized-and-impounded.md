@@ -10,6 +10,8 @@
 
     - **(i)** the name and address of the driver; and
 
+    - **(ia)** the electronic address of the driver (if the driver has an electronic address); and
+
     - **(ii)** the year and make of the motor vehicle, and the details of its registration plates or vehicle identification number; and
 
     - **(iii)** the date and time of the seizure; and
@@ -21,3 +23,4 @@
 ## History
 
 - Section 249: inserted, on 1 May 2011, by section 32(7) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 249(2)﻿(b)﻿(ia): inserted, on 1 March 2024, by section 37 of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).

@@ -1,6 +1,6 @@
 # Section 88: Demerit points to be recorded by Director
 
-- **(1)** If a person is convicted of an offence (other than an offence detected by approved vehicle surveillance equipment) concerning the driving of a motor vehicle, the Director must record in respect of that person such number of points (**demerit points**) as may be prescribed for that offence.
+- **(1)** If a person is convicted of an offence (other than an offence detected by approved vehicle surveillance equipment or a point-to-point average speed system) concerning the driving of a motor vehicle, the Director must record in respect of that person such number of points (**demerit points**) as may be prescribed for that offence.
 
 - **(2)** The Registrar of the court must send to the Director particulars of convictions to which subsection (1) applies.
 
@@ -27,6 +27,7 @@
 ## History
 
 - Section 88 heading: amended, on 1 April 2021, by section 79(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 88(1): amended, on 1 March 2024, by section 9 of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 88(1): amended, on 1 April 2021, by section 79(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 88(2): amended, on 1 April 2021, by section 79(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 88(5): substituted, on 23 July 2011, by section 6 of the Land Transport Amendment Act 2011 (2011 No 31).

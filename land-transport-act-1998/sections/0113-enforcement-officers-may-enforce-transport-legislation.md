@@ -1,6 +1,6 @@
 # Section 113: Enforcement officers may enforce transport legislation
 
-- **(1)** An enforcement officer in uniform or in possession of a warrant or other evidence of his or her authority as an enforcement officer may enforce the provisions of—
+- **(1)** An enforcement officer in uniform or in possession of a warrant or other evidence of their authority as an enforcement officer may enforce the provisions of—
 
   - **(a)** the Local Government Act 1974, the Local Government Act 2002, the Road User Charges Act 2012, the Government Roading Powers Act 1989, the Railways Act 2005, the Land Transport Management Act 2003, and this Act:
 
@@ -8,7 +8,7 @@
 
 - **(2)** Without limiting any other powers conferred on an enforcement officer, an enforcement officer, in enforcing any provisions referred to in subsection (1), may at any time—
 
-  - **(a)** direct a person on a road (whether or not in charge of a vehicle) to give the person's full name, full address, date of birth, occupation, and telephone number, or such of those particulars as the enforcement officer may specify, and give any other particulars required as to the person's identity, and (unless the person is for the time being detained or under arrest under any enactment) give such information as is within the person's knowledge and as may lead to the identification of the driver or person in charge of a vehicle:
+  - **(a)** direct a person on a road (whether or not in charge of a vehicle) to give the person's full name, full address, electronic address (if the person has an electronic address), date of birth, occupation, and telephone number, or such of those particulars as the enforcement officer may specify, and give any other particulars required as to the person's identity, and (unless the person is for the time being detained or under arrest under any enactment) give such information as is within the person's knowledge and as may lead to the identification of the driver or person in charge of a vehicle:
 
   - **(b)** inspect, test, and examine—
 
@@ -38,6 +38,7 @@
 
 ## History
 
+- Section 113(1): amended, on 1 March 2024, by section 19(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 113(1)﻿(a): amended, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 113(1)﻿(a): amended, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
 - Section 113(1)﻿(a): amended, on 10 May 2011, by section 67 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -47,5 +48,6 @@
 - Section 113(1)﻿(a): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 113(1)﻿(a): amended, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 113(1)﻿(a): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 113(2)﻿(a): amended, on 1 March 2024, by section 19(2) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 113(2)﻿(a): amended, on 1 December 2009, by section 29 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 113(2)﻿(f): added, on 1 October 2007, by section 62 of the Land Transport Amendment Act 2005 (2005 No 77).

@@ -26,7 +26,7 @@
 
     - **(ii)** another person was driving the vehicle; and
 
-  - **(b)** immediately after becoming aware of the alleged offence, the person advised the enforcement authority in writing that, at the time the offence was committed, he or she was not lawfully entitled to possession of the vehicle or another person was driving the vehicle (as the case may be); and
+  - **(b)** immediately after becoming aware of the alleged offence, the person advised the enforcement authority in writing that, at the time the offence was committed, they were not lawfully entitled to possession of the vehicle or another person was driving the vehicle (as the case may be); and
 
   - **(c)** the person has given the enforcement authority a statutory declaration—
 
@@ -34,7 +34,7 @@
 
       - **(A)** the full name and full address of the driver; and
 
-      - **(B)** any other identifying particulars, so far as they are within the person’s knowledge, such as the driver’s date of birth, occupation, telephone number; or
+      - **(B)** any other identifying particulars, so far as they are within the person’s knowledge, such as the driver’s date of birth, occupation, telephone number, or electronic address; or
 
     - **(ii)** establishing that the person could not identify the driver, after taking all reasonable steps to do so.
 
@@ -49,5 +49,7 @@
 - Section 133(2)﻿(a): amended, on 10 May 2011, by section 72(4) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 133(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 133(3): amended, on 10 May 2011, by section 72(5) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 133(4)﻿(b): amended, on 1 March 2024, by section 23(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 133(4)﻿(c)﻿(i): replaced, on 1 August 2012, by section 13 of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 133(4)﻿(c)﻿(i)﻿(B): amended, on 1 March 2024, by section 23(2) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 133(5): amended, on 10 May 2011, by section 72(6) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

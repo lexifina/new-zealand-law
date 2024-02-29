@@ -18,7 +18,11 @@
 
     - **(i)** the full name and full address of the driver; and
 
+    - **(ia)** the driver’s electronic address (if the driver has an electronic address); and
+
     - **(ii)** the full name and full address of the transport service operator, if different from the driver; and
+
+    - **(iia)** the transport service operator’s electronic address (if the transport service operator is different from the driver and has an electronic address); and
 
     - **(iii)** the year of manufacture and make of the vehicle, and its registration plate details or vehicle identification number; and
 
@@ -30,11 +34,23 @@
 
   - **(b)** give the driver a copy of the notice, unless the driver has left the scene; and
 
-  - **(c)** give the person registered under Part 17 in respect of the vehicle a copy of the notice, if that person is present at the time of the seizure, or as soon as practicable send a copy to that person by ordinary post to that person's last known place of residence or business or postal address, or address as recorded on the register of motor vehicles; and
+  - **(c)** if the driver has left the scene, give a copy of the notice to the registered person, if that person is present at the time of the seizure, or send a copy of the notice to that person in accordance with subsection (2AAA); and
 
-  - **(d)** cause a copy of the notice to be given to the storage provider who stores the motor vehicle; and
+  - **(d)** give or send a copy of the notice to the vehicle recovery service operator who tows or carries the impounded motor vehicle to the place where it is to be stored; and
+
+  - **(da)** give or send a copy of the notice to the storage provider who stores the motor vehicle; and
 
   - **(e)** retain a copy of the notice for 12 months.
+
+- **(2AAA)** For the purposes of subsection (2)﻿(c), if the registered person is not present at the time of the seizure, the enforcement officer must, as soon as practicable, send a copy of the notice to the registered person—
+
+  - **(a)** by post addressed to that person at their last known place of residence or business, their last known postal address, or their address as recorded on the register of motor vehicles or any other register administered by the Agency; or
+
+  - **(b)** by electronic means addressed to that person at—
+
+    - **(i)** an electronic address that the person has given to an enforcement authority; or
+
+    - **(ii)** otherwise, the person’s last known electronic address.
 
 - **(2A)** The driver of a motor vehicle seized or impounded under this section must, if requested to do so by an enforcement officer,—
 
@@ -43,6 +59,8 @@
     - **(i)** full name; and
 
     - **(ii)** full address; and
+
+    - **(iia)** electronic address (if the driver has an electronic address); and
 
     - **(iii)** date of birth; and
 
@@ -58,13 +76,15 @@
 
     - **(ii)** full address; and
 
+    - **(iia)** electronic address (if the transport service operator has an electronic address); and
+
     - **(iii)** date of birth (if an individual); and
 
     - **(iv)** telephone number.
 
-- **(3)** The owner of an impounded vehicle has the rights of appeal provided in sections 102 and 110.
+- **(3)** The relevant person specified in subsection (7) has the rights of appeal provided in sections 102 and 110.
 
-- **(4)** Personal property (other than property attached to or used in connection with the operation of the vehicle) present in a motor vehicle at the time of the seizure and impoundment must be released on request to a person who produces satisfactory evidence to the effect that he or she was lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved.
+- **(4)** Personal property (other than property attached to or used in connection with the operation of the vehicle) present in a motor vehicle at the time of the seizure and impoundment must be released on request to a person who produces satisfactory evidence to the effect that they were lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved.
 
 - **(4A)** Personal property present in a motor vehicle at the time of the seizure and impoundment must be released subsequently to—
 
@@ -74,7 +94,7 @@
 
 - **(5)** An enforcement officer does not have to seize or impound a motor vehicle if the officer has good cause to suspect that the vehicle is a stolen vehicle or had been converted, is a write-off, or has suffered severe damage.
 
-- **(6)** A vehicle to which a notice under this section relates must be released to the owner if—
+- **(6)** A vehicle to which a notice under this section relates must be released to the relevant person specified in subsection (7) if—
 
   - **(a)** the Director or the Police have decided finally that proceedings will not be taken against the transport service operator or the person who drove the vehicle in circumstances referred to in subsection (1) or such proceedings have been taken and the person is acquitted; and
 
@@ -86,6 +106,12 @@
 
     - **(iii)** confiscated under the Sentencing Act 2002.
 
+- **(6A)** For the purposes of subsections (3) and (6), the relevant person is,—
+
+  - **(a)** if the vehicle is registered, the registered person for the vehicle; or
+
+  - **(b)** if the vehicle is not registered, a person who the enforcement officer is satisfied is the owner of the vehicle.
+
 - **(7)** Nothing in subsection (1) authorises the seizure or impoundment of a trailer or any other vehicle without motive power that is being towed by or is attached to a motor vehicle.
 
 - **(8)** Sections 97 and 98 apply, with any necessary modifications, to a motor vehicle used in a transport service that is impounded under this section.
@@ -94,11 +120,22 @@
 
 - Section 96A: inserted, on 1 October 2007, by section 51 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96A(2)﻿(a)﻿(i): amended, on 1 December 2009, by section 23(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96A(2)﻿(a)﻿(ia): inserted, on 1 March 2024, by section 14(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96A(2)﻿(a)﻿(ii): amended, on 1 December 2009, by section 23(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 96A(2)﻿(c): substituted, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 96A(2)﻿(a)﻿(iia): inserted, on 1 March 2024, by section 14(2) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96A(2)﻿(c): replaced, on 1 March 2024, by section 14(3) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96A(2)﻿(d): replaced, on 1 March 2024, by section 14(3) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96A(2)﻿(da): inserted, on 1 March 2024, by section 14(3) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96A(2AAA): inserted, on 1 March 2024, by section 14(4) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96A(2A): inserted, on 1 December 2009, by section 23(3) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96A(2A)﻿(a)﻿(iia): inserted, on 1 March 2024, by section 14(5) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96A(2A)﻿(b)﻿(iia): inserted, on 1 March 2024, by section 14(6) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96A(3): amended, on 1 March 2024, by section 14(7) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96A(4): substituted, on 1 December 2009, by section 23(4) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96A(4): amended, on 1 March 2024, by section 14(8) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96A(4A): inserted, as section 96A(5), on 1 December 2009, by section 23(4) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96A(4A) subsection number: substituted, on 10 May 2011, by section 60 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 96A(6): amended, on 1 March 2024, by section 14(9) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96A(6)﻿(a): amended, on 1 April 2021, by section 91 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 96A(6)﻿(b): substituted, on 23 July 2011, by section 9 of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 96A(6A): inserted, on 1 March 2024, by section 14(10) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).

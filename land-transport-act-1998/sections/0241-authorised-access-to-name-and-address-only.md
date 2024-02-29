@@ -1,6 +1,6 @@
 # Section 241: Authorised access to name and address only
 
-- **(1)** After consulting with the Privacy Commissioner, the Chief Ombudsman, and the Commissioner of Police, the Secretary may, by notice in the *Gazette*, authorise specified persons or classes of persons to have access to the names and addresses of persons registered in respect of motor vehicles and information on those vehicles—
+- **(1)** After consulting with the Privacy Commissioner, the Chief Ombudsman, and the Commissioner of Police, the Secretary may, by notice in the *Gazette*, authorise specified persons or classes of persons to have access to the names, addresses, and electronic addresses (if any) of persons registered in respect of motor vehicles and information on those vehicles—
 
   - **(a)** for specified purposes (in addition to the purposes recognised by section 235); and
 
@@ -8,7 +8,7 @@
 
   - **(c)** for a specified event or specified period of time not exceeding 5 years.
 
-- **(2)** The Secretary may, as he or she thinks fit, cancel or amend by notice in the *Gazette* a notice published under subsection (1).
+- **(2)** The Secretary may, as the Secretary thinks fit, cancel or amend by notice in the *Gazette* a notice published under subsection (1).
 
 - **(3)** An application for authorisation under subsection (1) must be—
 
@@ -16,7 +16,7 @@
 
   - **(b)** accompanied by the prescribed fee.
 
-- **(4)** The Secretary must decide whether to approve the application, and must inform the applicant of his or her decision, within a reasonable time after receiving the information reasonably required by him or her to make the decision.
+- **(4)** The Secretary must decide whether to approve the application, and must inform the applicant of the Secretary’s decision, within a reasonable time after receiving the information reasonably required to make the decision.
 
 - **(5)** The Secretary may refuse to consider the application if the Secretary believes that it is vexatious or frivolous.
 
@@ -24,7 +24,7 @@
 
   - **(a)** the names and addresses will be—
 
-    - **(i)** kept secure by that person and his or her agents, if any; and
+    - **(i)** kept secure by that person and the person’s agents, if any; and
 
     - **(ii)** used only for the purpose specified in the notice published under subsection (1); and
 
@@ -41,3 +41,8 @@
 ## History
 
 - Section 241: added, on 29 June 2009, by section 32(4) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 241(1): amended, on 1 March 2024, by section 36(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 241(2): amended, on 1 March 2024, by section 36(2) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 241(4): amended, on 1 March 2024, by section 36(3)﻿(a) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 241(4): amended, on 1 March 2024, by section 36(3)﻿(b) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 241(6)﻿(a)﻿(i): amended, on 1 March 2024, by section 36(4) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).

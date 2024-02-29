@@ -24,9 +24,9 @@
 
   - **(c)** driven a motor vehicle on a road at a speed exceeding—
 
-    - **(i)** the permanent speed limit by more than 40 km an hour (which speed was detected by a means other than approved vehicle surveillance equipment); or
+    - **(i)** the permanent speed limit by more than 40 km an hour (which speed was detected by a means other than approved vehicle surveillance equipment or a point-to-point average speed system); or
 
-    - **(ii)** any other speed limit by more than 50 km an hour (which speed was detected by a means other than approved vehicle surveillance equipment).
+    - **(ii)** any other speed limit by more than 50 km an hour (which speed was detected by a means other than approved vehicle surveillance equipment or a point-to-point average speed system).
 
 - **(1A)** If an enforcement officer believes on reasonable grounds that a person has undergone an evidential breath test and has been found to have a breath alcohol concentration exceeding 650 micrograms of alcohol per litre of breath,—
 
@@ -80,7 +80,9 @@
 - Section 95(1)﻿(a)﻿(i)﻿(D): inserted, on 11 March 2023, by section 28(2) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 95(1)﻿(a)﻿(ii)﻿(B): amended, on 10 May 2011, by section 57(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 95(1)﻿(c): substituted, on 16 January 2006, by section 49(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 95(1)﻿(c)﻿(i): amended, on 1 March 2024, by section 11 of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 95(1)﻿(c)﻿(i): amended, on 1 April 2021, by section 89 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 95(1)﻿(c)﻿(ii): amended, on 1 March 2024, by section 11 of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 95(1A): inserted, on 29 December 2001, by section 10(1) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 95(1A): amended, on 16 January 2006, by section 49(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 95(1A)﻿(b): amended, on 16 January 2006, by section 49(4) of the Land Transport Amendment Act 2005 (2005 No 77).

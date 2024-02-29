@@ -40,6 +40,8 @@
 
   **assessment centre** means an establishment or individual for the time being approved as an assessment centre for the purposes of this Act by the chief executive of the Ministry of Health
 
+  **automated infringement system** means a device or a system of devices that has been approved by the Minister of Transport under section 139AAB
+
   **axle** means 1 or more shafts, spindles, or bearings in the same vertical transverse plane by means of which, in conjunction with wheels mounted on those shafts, spindles, or bearings, a portion of the weight of the vehicle is transmitted to the roadway; and, except as the provisions of this Act or of the rules otherwise provide, the following provisions apply for the purposes of this Act and the regulations and rules:
 
   - **(a)** if 2 or more wheels of a motor vehicle are substantially in the same line transversely and some or all of them have separate axles, the axles of all those wheels are to be treated as 1 axle:
@@ -92,6 +94,8 @@
 
   **control**, in relation to a transport service, means direct or indirect control of the management of the whole or part of the transport service by a shareholding or the holding of any position (however described) in the management of the whole or part of the transport service that gives the person a significant influence on the operation of the whole or part of the service (whether or not other persons are also involved)
 
+  **convert**, in relation to a motor vehicle, means to dishonestly and without claim of right, but not so as to be guilty of theft, take or use the vehicle for one’s own purposes or another person’s purposes (*see* Crimes Act 1961, section 226), and **converted** has a corresponding meaning
+
   **court** means the District Court
 
   **cruising** means driving repeatedly in the same direction over the same section of a road in a motor vehicle in a manner that—
@@ -122,6 +126,8 @@
 
   **design**, in relation to a motor vehicle, refers to the construction of the motor vehicle, and not its use or intended use; and **designed** has a corresponding meaning
 
+  **detection point**, in relation to a point-to-point average speed system, means a point on a road at which an item of approved vehicle surveillance equipment that is part of the system detects the presence of a motor vehicle
+
   **Director** or **Director of Land Transport** means the Director of Land Transport appointed under section 104A of the Land Transport Management Act 2003
 
   **drink** means alcoholic drink
@@ -131,6 +137,8 @@
   **driver licence** means a licence to drive that is issued or has effect under this Act; and includes an endorsement on a driver licence
 
   **driver licence stop order** means an order imposed under section 91E
+
+  **electronic address** includes an email address
 
   **enforcement authority**, in relation to an infringement offence, means (except in relation to Part 17)—
 
@@ -259,6 +267,8 @@
   **hospital** means a hospital care institution within the meaning of section 58(4) of the Health and Disability Services (Safety) Act 2001
 
   **image**, in relation to approved vehicle surveillance equipment, includes a photograph, an electronic form of information storage, and the display and transmission of any pictorial or digital information
+
+  **information system**, in relation to electronic communications, means a system for producing, sending, receiving, storing, displaying, or otherwise processing electronic communications
 
   **infringement offence** means—
 
@@ -414,15 +424,19 @@
 
   - **(c)** does not include a moped
 
-  **moving vehicle offence** means an offence detected by approved vehicle surveillance equipment that is—
+  **moving vehicle offence** means—
 
-  - **(a)** a speeding offence; or
+  - **(a)** an offence detected by approved vehicle surveillance equipment that is—
 
-  - **(b)** an offence in respect of the failure to comply with the directions given by a traffic signal or a traffic sign that is a variable traffic or lane control sign; or
+    - **(i)** a speeding offence; or
 
-  - **(c)** any offence against regulations made under this Act or the Transport (Vehicle and Driver Registration and Licensing) Act 1986 that is declared by regulations under this Act to be a moving vehicle offence for the purposes of this definition; or
+    - **(ii)** an offence in respect of the failure to comply with the directions given by a traffic signal or a traffic sign that is a variable traffic or lane control sign; or
 
-  - **(d)** a toll offence
+    - **(iii)** any offence against regulations made under this Act or the Transport (Vehicle and Driver Registration and Licensing) Act 1986 that is declared by regulations under this Act to be a moving vehicle offence for the purposes of this paragraph; or
+
+    - **(iv)** a toll offence; or
+
+  - **(b)** a speeding offence detected by a point-to-point average speed system
 
   **non-serviced area** means an area that is identified on an Internet site maintained by or on behalf of the Agency and—
 
@@ -519,6 +533,18 @@
   **passive breath-testing device** means a passive breath-testing device of a kind approved by the Minister of Police, by notice (*see* subsection (6))
 
   **permanent speed limit** means a speed limit that is in force except when a seasonal, variable, minimum, emergency, or temporary speed limit is in force
+
+  **point-to-point average speed system** means a system that—
+
+  - **(a)** consists of 2 items of approved vehicle surveillance equipment that operate in combination and with the support of associated software; and
+
+  - **(b)** has the ability to—
+
+    - **(i)** detect a speeding offence; and
+
+    - **(ii)** calculate the average speed of a motor vehicle between 2 detection points; and
+
+  - **(c)** has been approved by the Minister by notice (*see* subsection (6))
 
   **positive**,—
 
@@ -924,6 +950,7 @@
 - Section 2(1) *approved vehicle surveillance equipment*: amended, on 1 September 2020, by section 24(4) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *assessment centre*: amended, on 11 August 2017, by section 89(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *Authority*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *automated infringement system*: inserted, on 1 March 2024, by section 4(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 2(1) *blood concentration level*: inserted, on 11 March 2023, by section 4(1) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 2(1) *blood specimen collecting instrument*: inserted, on 5 November 2011, by section 4(18) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *blood specimen collecting instrument* paragraph (b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
@@ -951,13 +978,16 @@
 - Section 2(1) *control*: amended, on 1 October 2017, by section 61(2)﻿(c) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *controlled drug*: repealed (without coming into force), on 1 November 2009, by section 4(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 2(1) *court*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 2(1) *convert*: inserted, on 1 March 2024, by section 4(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 2(1) *cruising*: inserted, on 1 December 2009, by section 4(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 2(1) *cumulative work day*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *cumulative work period*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *detection point*: inserted, on 1 March 2024, by section 4(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 2(1) *Director* or *Director of Land Transport*: inserted, on 1 April 2021, by section 24(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *Director*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *doctor’s surgery*: repealed, on 7 November 2018, by section 4(1) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 2(1) *driver licence stop order*: inserted, on 1 November 2013, by section 4 of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 2(1) *electronic address*: inserted, on 1 March 2024, by section 4(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 2(1) *enforcement authority*: substituted, on 28 June 2006, by section 4(1) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
 - Section 2(1) *enforcement authority*: amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *enforcement authority* paragraph (b): replaced, on 1 September 2020, by section 24(5) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
@@ -994,6 +1024,7 @@
 - Section 2(1) *heavy traffic* paragraph (b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *high-risk level*: inserted, on 11 March 2023, by section 4(1) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 2(1) *hospital*: substituted, on 10 May 2011, by section 4(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *information system*: inserted, on 1 March 2024, by section 4(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 2(1) *infringement offence* paragraph (ab): inserted, on 10 May 2011, by section 4(4) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *infringement offence* paragraph (b): amended, on 11 August 2017, by section 46(5) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *infringement offence* paragraph (ba): inserted, on 1 October 2007, by section 4(6) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -1038,10 +1069,7 @@
 - Section 2(1) *motor vehicle* paragraph (c)﻿(viii): added, on 22 June 2005, by section 4(10) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *motorcycle*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *motorcycle* paragraph (b): amended, on 1 April 2021, by section 24(10) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 2(1) *moving vehicle offence* paragraph (b): amended, on 11 August 2017, by section 89(3) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 2(1) *moving vehicle offence* paragraph (c): amended, on 10 May 2011, by section 4(6) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 2(1) *moving vehicle offence* paragraph (c): amended, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
-- Section 2(1) *moving vehicle offence* paragraph (d): added, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+- Section 2(1) *moving vehicle offence*: replaced, on 1 March 2024, by section 4(2) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 2(1) *national land transport strategy* or *strategy*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *non-serviced area*: inserted, on 1 July 2018, by section 5(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *nurse*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -1064,6 +1092,7 @@
 - Section 2(1) *passive breath-testing device*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *performance agreement*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) *permanent speed limit*: replaced, on 1 September 2020, by section 24(12) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 2(1) *point-to-point average speed system*: inserted, on 1 March 2024, by section 4(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 2(1) *positive*: replaced, on 11 March 2023, by section 4(3) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 2(1) *positive evidential breath test*: repealed, on 7 August 2011, by section 4(9) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *premises*: amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).

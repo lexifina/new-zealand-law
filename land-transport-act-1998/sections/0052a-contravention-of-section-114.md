@@ -16,7 +16,7 @@
 
 - **(3)** If a person is convicted of a first offence against subsection (1)﻿(a) or (b) and committed the offence while exceeding the applicable speed limit or operating a motor vehicle in an otherwise dangerous manner, a court must order the person to be disqualified from holding or obtaining a driver licence for 6 months.
 
-- **(4)** If a person is convicted of a second offence against subsection (1), a court must order the person to be disqualified from holding or obtaining a driver licence for 1 year.
+- **(4)** If a person is convicted of a second offence against subsection (1), a court must order the person to be disqualified from holding or obtaining a driver licence for a period of not less than 1 year and not more than 2 years.
 
 - **(5)** If a person is convicted for a third or subsequent offence against subsection (1),—
 
@@ -37,3 +37,4 @@
 ## History
 
 - Section 52A: inserted, on 11 August 2017, by section 41 of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 52A(4): amended, on 1 March 2024, by section 7 of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).

@@ -86,6 +86,12 @@
 - [Clause 26: Interpretation](0026-interpretation.md)
 - [Clause 27: Transitional provision for rebate applications received before close of 31 December 2023](0027-transitional-provision-for-rebate-applications-received-before-close-o.md)
 
+### Part 8: Provision relating to Land Transport (Road Safety) Amendment Act 2023
+
+> Schedule 1 Part 8: inserted, on 1 March 2024, by section 38(a) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+
+- [Clause 28: Increased penalty for second offence under section 52A](0028-increased-penalty-for-second-offence-under-section-52a.md)
+
 ## History
 
 - Schedule 1: inserted, on 11 August 2017, by section 109(1) of the Land Transport Amendment Act 2017 (2017 No 34).

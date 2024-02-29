@@ -10,15 +10,21 @@
 
   - **(a)** the driver's or rider's name and address; and
 
+  - **(aa)** the driver’s or rider’s electronic address (if the driver or rider has an electronic address); and
+
   - **(b)** the name and address of the owner of the vehicle; and
+
+  - **(ba)** the owner’s electronic address (if the owner has an electronic address); and
 
   - **(c)** if the vehicle concerned is a motor vehicle, the number or letters or other expression on the registration plates assigned to the vehicle.
 
-- **(3)** If the accident involves an injury to or the death of a person, the driver or rider must report the accident to an enforcement officer as soon as reasonably practicable, and in any case not later than 24 hours after the time of the accident, unless the driver or rider is incapable of doing so by reason of injuries sustained by him or her in the accident.
+- **(3)** If the accident involves an injury to or the death of a person, the driver or rider must report the accident to an enforcement officer as soon as reasonably practicable, and in any case not later than 24 hours after the time of the accident, unless the driver or rider is incapable of doing so by reason of injuries sustained in the accident.
 
-- **(4)** If the accident involves damage to an unoccupied motor vehicle or to other property belonging to a person other than the driver or rider, the driver or rider must (unless he or she is incapable of doing so by reason of injuries sustained by him or her in the accident), not later than 48 hours after the time of the accident, report to the owner—
+- **(4)** If the accident involves damage to an unoccupied motor vehicle or to other property belonging to a person other than the driver or rider, the driver or rider must (unless is incapable of doing so by reason of injuries sustained in the accident), not later than 48 hours after the time of the accident, report to the owner—
 
   - **(a)** the driver's or rider's name and address; and
+
+  - **(aa)** the driver’s or rider’s electronic address (if the driver or rider has an electronic address); and
 
   - **(b)** the number on the registration plates assigned to the motor vehicle; and
 
@@ -34,6 +40,12 @@
 
 ## History
 
+- Section 22(2)﻿(aa): inserted, on 1 March 2024, by section 5(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 22(2)﻿(ba): inserted, on 1 March 2024, by section 5(2) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 22(3): amended, on 1 March 2024, by section 5(3) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 22(3): amended, on 1 October 2008, by section 124(2) of the Policing Act 2008 (2008 No 72).
+- Section 22(4): amended, on 1 March 2024, by section 5(4)﻿(a) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 22(4): amended, on 1 March 2024, by section 5(4)﻿(b) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 22(4)﻿(aa): inserted, on 1 March 2024, by section 5(5) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 22(5): amended, on 1 October 2008, by section 124(3) of the Policing Act 2008 (2008 No 72).
 - Section 22(8): added, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).

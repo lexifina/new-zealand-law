@@ -18,7 +18,17 @@
 
   **ordinary plate** means a registration plate that must be displayed on a motor vehicle unless a personalised plate or a trade plate is issued for display on the motor vehicle
 
-  **personal information** means the name and address (and, in the case of an individual, the date of birth and driver licence number) and any other information about a person registered or previously registered in respect of a motor vehicle
+  **personal information** means the following information about a person registered or previously registered in respect of a motor vehicle:
+
+  - **(a)** their name:
+
+  - **(b)** their physical address:
+
+  - **(c)** an electronic address that the person has given to an enforcement authority (or, otherwise, the person’s last known electronic address):
+
+  - **(d)** if the person is an individual, their date of birth and driver licence number:
+
+  - **(e)** any other information about the person that is on the register
 
   **personalised plate** means a registration plate with a single letter or number or combination of letters, numbers, or letters and numbers allocated under section 259
 
@@ -68,4 +78,5 @@
 - Section 233(1) *moped*: repealed, on 10 May 2011, by section 96(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 233(1) *motor vehicle (synthetic greenhouse gas) levy*: inserted, on 1 January 2013, by section 103 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 233(1) *motorcycle*: repealed, on 10 May 2011, by section 96(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 233(1) *personal information*: replaced, on 1 March 2024, by section 35 of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 233(1) *trade plate*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
