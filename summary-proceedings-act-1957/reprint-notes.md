@@ -23,6 +23,9 @@ See also PCO editorial conventions for consolidations.
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
+Land Transport (Road Safety) Amendment Act 2023 (2023 No 62):
+Part 2 subpart 2
+
 Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36): section 15
 
 Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24): section 58

@@ -20,11 +20,11 @@
 
 - **(4)** A person who claims to have acquired property from the defendant after the commission of any offence or after the taking of any enforcement action against the defendant must satisfy the Judge that the transaction on which the acquisition was based was genuine.
 
-- **(5)** In any case where the motor vehicle has been seized while impounded under section 96 or 96A of the Land Transport Act 1998, the motor vehicle—
+- **(5)** In any case where the motor vehicle has been seized while impounded under section 96, 96AAA, 96AAB, or 96A of the Land Transport Act 1998, the motor vehicle—
 
   - **(a)** may not be released under this section unless—
 
-    - **(i)** the 28-day period for which the vehicle would otherwise be required to be impounded under that Act has expired; and
+    - **(i)** the impoundment period has expired; and
 
     - **(ii)** any impoundment costs have been paid into court within 7 days after the close of that period or within any longer period specified by the Registrar in writing; and
 
@@ -41,3 +41,5 @@
 ## History
 
 - Section 100G: replaced, on 13 February 2012, by section 32 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 100G(5): amended, on 1 March 2024, by section 48(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 100G(5)﻿(a)﻿(i): amended, on 1 March 2024, by section 48(2) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).

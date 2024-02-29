@@ -2,7 +2,7 @@
 
 - **(1)** An order for the release of property under section 100H(3) or 100L(1)﻿(a) does not take effect unless the following costs have been paid into court:
 
-  - **(a)** if the property is a motor vehicle that has been impounded under section 96 or 96A of the Land Transport Act 1998, any impoundment costs:
+  - **(a)** if the property is a motor vehicle that has been impounded under section 96, 96AAA, 96AAB, or 96A of the Land Transport Act 1998, any impoundment costs:
 
   - **(b)** any costs incurred in seizing, transporting, and storing the property and in complying with the provisions of this Part:
 
@@ -15,3 +15,4 @@
 ## History
 
 - Section 100M: replaced, on 13 February 2012, by section 32 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 100M(1)﻿(a): amended, on 1 March 2024, by section 51 of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).

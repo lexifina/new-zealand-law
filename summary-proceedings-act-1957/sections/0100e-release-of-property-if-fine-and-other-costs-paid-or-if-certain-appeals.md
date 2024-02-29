@@ -4,7 +4,7 @@
 
   - **(a)** the fine:
 
-  - **(b)** if the property is a motor vehicle that has been impounded under section 96 or 96A of the Land Transport Act 1998, any impoundment costs:
+  - **(b)** if the property is a motor vehicle that has been impounded under section 96, 96AAA, 96AAB, or 96A of the Land Transport Act 1998, any impoundment costs:
 
   - **(c)** all costs incurred in seizing, transporting, and storing the property.
 
@@ -12,11 +12,11 @@
 
 - **(3)** If the property is a motor vehicle that has been seized from a substitute for the defendant, the only type of fines required to be paid under subsection (1)﻿(a) are ones imposed in respect of traffic offences committed by the defendant in a motor vehicle that, at the time of the commission of the offence, was owned by the substitute or in which the substitute had an interest.
 
-- **(4)** If the property is a motor vehicle that has been seized while impounded under section 96 or 96A of the Land Transport Act 1998, the motor vehicle may not be released under subsection (1) before the day after the close of the 28-day period for which the vehicle would otherwise be required to be impounded under that Act.
+- **(4)** If the property is a motor vehicle that has been seized while impounded under section 96, 96AAA, 96AAB, or 96A of the Land Transport Act 1998, the motor vehicle may not be released under subsection (1) before the day after the close of the impoundment period.
 
 - **(5)** Subsection (4) is subject to section 100L(1)﻿(a) and (3).
 
-- **(6)** If an appeal under section 102 or 110 of the Land Transport Act 1998 against the impoundment of the motor vehicle is allowed before the expiry of the 28-day period for which the motor vehicle would otherwise be required to be impounded under section 96 or 96A of that Act,—
+- **(6)** If an appeal under section 102 or 110 of the Land Transport Act 1998 against the impoundment of the motor vehicle is allowed before the expiry of the impoundment period,—
 
   - **(a)** the Registrar must release the motor vehicle to the person who is registered in respect of that vehicle; and
 
@@ -32,3 +32,7 @@
 
 - Section 100E: replaced, on 13 February 2012, by section 32 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 100E(1): amended, on 29 October 2019, by section 73 of the Courts Matters Act 2018 (2018 No 50).
+- Section 100E(1)﻿(b): amended, on 1 March 2024, by section 46(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 100E(4): amended, on 1 March 2024, by section 46(2)﻿(a) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 100E(4): amended, on 1 March 2024, by section 46(2)﻿(b) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 100E(6): amended, on 1 March 2024, by section 46(3) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).

@@ -2,7 +2,7 @@
 
 - **(1)** When personal property is sold under section 100P, the proceeds of the sale must be applied in the following manner and order of priority:
 
-  - **(a)** if the property is a motor vehicle that has been impounded under section 96 or 96A of the Land Transport Act 1998, in payment of any impoundment costs:
+  - **(a)** if the property is a motor vehicle that has been impounded under section 96, 96AAA, 96AAB, or 96A of the Land Transport Act 1998, in payment of any impoundment costs:
 
   - **(b)** in payment of the costs of the sale (including all costs incurred in seizing, transporting, and storing the property and in complying with the provisions of this Part preliminary to sale):
 
@@ -35,3 +35,4 @@
 - Section 100R: replaced, on 13 February 2012, by section 32 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 100R heading: amended, on 29 October 2019, by section 82(1) of the Courts Matters Act 2018 (2018 No 50).
 - Section 100R(1): amended, on 29 October 2019, by section 82(2) of the Courts Matters Act 2018 (2018 No 50).
+- Section 100R(1)﻿(a): amended, on 1 March 2024, by section 53 of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).

@@ -50,6 +50,12 @@
 
   - **(b)** a Crown organisation, if proceedings are brought against that organisation for an offence referred to in section 6 of the Crown Organisations (Criminal Liability) Act 2002
 
+  **impoundment period**, in relation to a motor vehicle that is impounded under the Land Transport Act 1998, means,—
+
+  - **(a)** for a vehicle impounded under section 96, 96AAB, or 96A of that Act, the 28-day period for which the vehicle would otherwise be required to be impounded:
+
+  - **(b)** for a vehicle impounded under section 96AAA of that Act, the 6-month period for which the vehicle would otherwise be required to be impounded
+
   **informant**, in relation to an infringement offence for which an infringement notice has been issued, includes the department, local body, or other authority in or by which the officer or employee who issued the notice was employed
 
   **infringement fee**, in relation to an infringement offence, means the amount fixed as the infringement fee for the offence by or under the Act under which the offence is created
@@ -169,6 +175,7 @@
 - Section 2(1) *court nearest to the committing court*: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 2(1) *Crown organisation*: inserted, on 18 October 2002, by section 29(1) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 2(1) *defendant*: replaced, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 2(1) *impoundment period*: inserted, on 1 March 2024, by section 44 of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 2(1) *indictable offence*: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 2(1) *informant*: replaced, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 2(1) *infringement fee*: inserted, on 1 November 1987, by section 2(3) of the Summary Proceedings Amendment Act 1987 (1987 No 165).

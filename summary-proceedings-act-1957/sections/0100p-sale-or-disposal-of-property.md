@@ -8,9 +8,9 @@
 
   - **(c)** in the case of money, that the Registrar apply the money in accordance with section 100R.
 
-- **(2)** The relevant period referred to in subsection (1) is 7 days after the day on which the property was seized or a sale order was issued or, if the property is a motor vehicle that was seized while impounded under section 96 or 96A of the Land Transport Act 1998, the later of—
+- **(2)** The relevant period referred to in subsection (1) is 7 days after the day on which the property was seized or a sale order was issued or, if the property is a motor vehicle that was seized while impounded under section 96, 96AAA, 96AAB, or 96A of the Land Transport Act 1998, the later of—
 
-  - **(a)** the day after the close of the 28-day period for which the motor vehicle would otherwise be required to be impounded under that Act; or
+  - **(a)** the day after the close of the impoundment period; or
 
   - **(b)** the expiry of 8 days after the day on which the motor vehicle was seized.
 
@@ -26,11 +26,11 @@
 
 - **(5)** If the Registrar considers that a motor vehicle is not roadworthy and that it would be uneconomic to render it roadworthy, the Registrar must, before the motor vehicle is sold or disposed of under this section, apply, under the Land Transport Act 1998, to have the registration of the motor vehicle cancelled as if the Registrar were the person who, under that Act, is entitled to apply for that cancellation.
 
-- **(6)** The sale of a motor vehicle that has been seized while impounded under section 96 or 96A of the Land Transport Act 1998 is not affected by any appeal that is pending after the 28-day period for which the motor vehicle would otherwise be required to be impounded under that Act, or by any appeal that is determined after that period.
+- **(6)** The sale of a motor vehicle that has been seized while impounded under section 96, 96AAA, 96AAB, or 96A of the Land Transport Act 1998 is not affected by any appeal that is pending after the impoundment period, or by any appeal that is determined after that period.
 
-- **(7)** In any case where a motor vehicle has been seized while impounded under section 96 or 96A of the Land Transport Act 1998, the vehicle may be sold under this section (even if the fine and all costs incurred in seizing, towing, and storing the vehicle have been paid) if any impoundment costs are not paid within—
+- **(7)** In any case where a motor vehicle has been seized while impounded under section 96, 96AAA, 96AAB, or 96A of the Land Transport Act 1998, the vehicle may be sold under this section (even if the fine and all costs incurred in seizing, towing, and storing the vehicle have been paid) if any impoundment costs are not paid within—
 
-  - **(a)** 7 days after the close of the 28-day period for which the vehicle would otherwise be required to be impounded under that Act; or
+  - **(a)** 7 days after the close of the impoundment period; or
 
   - **(b)** any longer period specified by the Registrar in writing.
 
@@ -55,6 +55,12 @@
 - Section 100P: replaced, on 13 February 2012, by section 32 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 100P heading: amended, on 29 October 2019, by section 81(1) of the Courts Matters Act 2018 (2018 No 50).
 - Section 100P(1): amended, on 29 October 2019, by section 81(2) of the Courts Matters Act 2018 (2018 No 50).
+- Section 100P(2): amended, on 1 March 2024, by section 52(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 100P(2): amended, on 29 October 2019, by section 81(3) of the Courts Matters Act 2018 (2018 No 50).
+- Section 100P(2)﻿(a): amended, on 1 March 2024, by section 52(2) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 100P(6): amended, on 1 March 2024, by section 52(3)﻿(a) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 100P(6): amended, on 1 March 2024, by section 52(3)﻿(b) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 100P(7): amended, on 1 March 2024, by section 52(4) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 100P(7)﻿(a): amended, on 1 March 2024, by section 52(5) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 100P(7A): inserted, on 29 October 2019, by section 81(4) of the Courts Matters Act 2018 (2018 No 50).
 - Section 100P(10): replaced, on 29 October 2019, by section 81(5) of the Courts Matters Act 2018 (2018 No 50).
