@@ -10,7 +10,7 @@
 
   - **(d)** a non-bank deposit taker (within the meaning of NBDT in section 5 of the Non-bank Deposit Takers Act 2013):
 
-  - **(e)** an operator of a designated settlement system (within the meaning of section 156N of the Banking (Prudential Supervision) Act 1989).
+  - **(e)** an operator of a designated FMI (within the meaning of section 5 of the Financial Market Infrastructures Act 2021).
 
 - **(2)** The Minister must consult the Reserve Bank before making a recommendation under section 96.
 
@@ -45,4 +45,4 @@
 - Section 111: inserted, on 16 June 2020, by section 52 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 111(1)﻿(a): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 111(1)﻿(b): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
-- Section 111(1)﻿(e): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 111(1)﻿(e): replaced, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).

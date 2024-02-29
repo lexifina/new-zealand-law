@@ -38,6 +38,8 @@ Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 
 Overseas Investment Amendment Act 2021
 
+Financial Market Infrastructures Act 2021 (2021 No 13): section 163(1)
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Education and Training Act 2020 (2020 No 38): section 668
