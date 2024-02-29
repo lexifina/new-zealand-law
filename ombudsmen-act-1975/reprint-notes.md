@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Ombudsmen (Ministry for Regulation) Order 2024
+
 New Zealand Productivity Commission Act Repeal Act 2024 (2024 No 1): section 12
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
