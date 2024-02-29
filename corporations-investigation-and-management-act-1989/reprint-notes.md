@@ -25,6 +25,8 @@ Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 
+Financial Market Infrastructures Act 2021 (2021 No 13): section 163(1)
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46):

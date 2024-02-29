@@ -40,19 +40,25 @@
 
   - **(c)** nothing in subsection (1) limits or prevents the exercise by a recognised clearing house (within the meaning of section 310A of the Companies Act 1993), of any right referred to in subsection (1)﻿(d) to (f) in respect of any property of that corporation if the right that is exercised has been granted to secure, or to assist in securing, the due performance, by that corporation, of obligations entered into by that corporation under a recognised multilateral netting agreement (within the meaning of that section).
 
-- **(8)** In the case of netting under the rules of a settlement system that is declared to be a designated settlement system under Part 5C of the Banking (Prudential Supervision) Act 1989,—
+- **(8)** In the case of netting under the rules of a designated FMI to which subpart 5 of Part 3 of the Financial Market Infrastructures Act 2021 applies,—
 
   - **(a)** nothing in subsection (1) limits or prevents the exercise of any rights relating to the calculation of a netted balance under those rules; and
 
   - **(b)** nothing in subsection (1) limits or prevents the exercise of any right referred to in paragraphs (d) to (f) of that subsection in respect of any property of that corporation if the right that is exercised—
 
-    - **(i)** is provided under the rules of the designated settlement system; and
+    - **(i)** is provided under the rules of the designated FMI; and
 
     - **(ii)** has been granted to secure, or to assist in securing, the due performance, by that corporation, of obligations entered into by that corporation under those rules.
 
 - **(8A)** Subsection (1) is subject to section 139J(1) to (3) of the Banking (Prudential Supervision) Act 1989.
 
-- **(9)** For the purpose of subsection (8), **netted balance**, **netting**, and **rules** have the meanings set out in section 156M of the Banking (Prudential Supervision) Act 1989.
+- **(9)** In subsection (8) and this subsection,—
+
+  - **(a)** **designated FMI**, **netting**, and **participant** have the meanings given in section 5 of the Financial Market Infrastructures Act 2021; and
+
+  - **(b)** **netted balance** means any amount calculated in accordance with the rules of a designated FMI as the net debit payable by, or on behalf of, a participant of the designated FMI to, or on behalf of, another participant of that designated FMI for all or any claims or obligations to which those rules apply; and
+
+  - **(c)** **rules** is to be read in accordance with section 35 of the Financial Market Infrastructures Act 2021.
 
 - **(10)** Nothing in subsection (1) limits or prevents the exercise of any rights to enforce a security interest over collateral to the extent that the security interest secures payment or performance of an obligation under or in relation to a qualifying derivative if—
 
@@ -83,14 +89,12 @@
 - Section 42(7): added, on 26 April 1999, by section 3(2) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
 - Section 42(7): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Section 42(8): added, on 21 August 2003, by section 48(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 42(8): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
-- Section 42(8): amended, on 24 November 2009, by section 13(1) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 42(8): amended, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 42(8)﻿(b)﻿(i): amended, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 42(8)﻿(b)﻿(i): amended, on 24 November 2009, by section 13(1) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 42(8A): inserted, on 10 December 2013, by section 12 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
 - Section 42(8A): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
-- Section 42(9): added, on 21 August 2003, by section 48(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 42(9): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
-- Section 42(9): amended, on 24 November 2009, by section 13(2) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 42(9): replaced, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 42(10): inserted, on 31 August 2019, by section 16 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 42(11): inserted, on 31 August 2019, by section 16 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 42(11): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
