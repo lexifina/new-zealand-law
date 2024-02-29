@@ -12,8 +12,22 @@
 
 ### When this section does not apply
 
-- **(2)** This section does not apply to a custodial institution that is the specified operator of a designated settlement system under the Banking (Prudential Supervision) Act 1989.
+- **(2)** This section does not apply to a custodial institution that is the specified operator of a designated FMI to the extent that the designated FMI is a settlement system.
   The exclusion extends to a nominee or agent of the specified operator.
+
+### Meaning of settlement system and other terms
+
+- **(2B)** For the purposes of subsection (2) and this subsection,—
+
+  - **(a)** **FMI settlement** means a settlement within the meaning of section 5 of the Financial Market Infrastructures Act 2021:
+
+  - **(b)** **settlement system**—
+
+    - **(i)** means a system or arrangement for effecting FMI settlements or processing settlement instructions in accordance with rules; and
+
+    - **(ii)** includes a payment system:
+
+  - **(c)** **designated FMI**, **rules**, **settlement instruction**, and **specified operator** have the same meanings as in section 5 of the Financial Market Infrastructures Act 2021.
 
 ### Obligation to withhold
 
@@ -35,7 +49,7 @@
 
   - **(a)** that holds financial assets or financial instruments as a bare trustee on account for another person; and
 
-  - **(b)** whose activities are supervised or regulated under the Financial Markets Conduct Act 2013, the Financial Markets Authority Act 2011, the Financial Advisers Act 2008, or the Banking (Prudential Supervision) Act 1989, or are supervised or regulated under corresponding legislation in another jurisdiction.
+  - **(b)** whose activities are supervised or regulated under the Financial Markets Conduct Act 2013, the Financial Market Infrastructures Act 2021, the Financial Markets Authority Act 2011, the Financial Advisers Act 2008, or the Banking (Prudential Supervision) Act 1989, or are supervised or regulated under corresponding legislation in another jurisdiction.
 
 ### Meaning of end investor
 
@@ -67,15 +81,24 @@
 
 - **(9)** This section overrides sections RE 7 and RE 8 (which relate to amounts paid to trustees and nominees).
 
-*Defined in this Act: amount, amount of tax, attributed PIE income, business, Commissioner, custodial institution, end investor, fixed establishment, investment income, New Zealand, non-resident, non-resident passive income, pay, portfolio investment entity, resident, resident passive income, RWT, RWT-exempt status*
+*Defined in this Act: amount, amount of tax, attributed PIE income, business, Commissioner, custodial institution, designated FMI, end investor, fixed establishment, FMI settlement, investment income, New Zealand, non-resident, non-resident passive income, pay, portfolio investment entity, resident, resident passive income, rules, RWT, RWT-exempt status, settlement instruction, settlement system, specified operator*
 
 ## History
 
 - Section RE 10C: inserted, on 1 April 2020, by section 181 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section RE 10C(2): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section RE 10C(2): replaced, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section RE 10C(2B) heading: inserted, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section RE 10C(2B): inserted, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section RE 10C(3): amended (with effect on 1 April 2020), on 30 March 2021, by section 132(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RE 10C(6)﻿(b): replaced (with effect on 1 April 2020), on 30 March 2021, by section 132(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section RE 10C(6)﻿(b): amended, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section RE 10C(6)﻿(b): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section RE 10C(7)﻿(a)﻿(ii): replaced (with effect on 1 April 2020), on 30 March 2022, by section 161(1) (and see section 161(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RE 10C(7B) heading: inserted (with effect on 1 April 2020), on 30 March 2022, by section 161(2) (and see section 161(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RE 10C(7B): inserted (with effect on 1 April 2020), on 30 March 2022, by section 161(2) (and see section 161(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section RE 10C list of defined terms *designated FMI*: inserted, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section RE 10C list of defined terms *FMI settlement*: inserted, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section RE 10C list of defined terms *rules*: inserted, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section RE 10C list of defined terms *settlement instruction*: inserted, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section RE 10C list of defined terms *settlement system*: inserted, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section RE 10C list of defined terms *specified operator*: inserted, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).

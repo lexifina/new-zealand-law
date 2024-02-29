@@ -1589,6 +1589,8 @@ GST) the sum of the following amounts, as applicable:
 
 **design registration application** means an application for a design registration
 
+**designated FMI** is defined in section RE 10C(2B) (Obligations of custodial institutions in relation to certain payments of investment income) for the purposes of that section
+
 **designated group investment fund** is defined in section HR 3(6) (Definitions for section HR 2: group investment funds) for the purposes of section HR 2 (Group investment funds)
 
 **designated source investments** is defined in section HR 3(7) (Definitions for section HR 2: group investment funds) for the purposes of section HR 2 (Group investment funds)
@@ -2624,6 +2626,8 @@ GST) the sum of the following amounts, as applicable:
 **flat-owning company** is defined in section CD 31(2) (Flat-owning companies) for the purposes of that section, section HA 6 (Corporate requirements), and the definition of **look-through company**
 
 **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
+
+**FMI settlement** is defined in section RE 10C(2B) (Obligations of custodial institutions in relation to certain payments of investment income) for the purposes of that section
 
 **foreign account information-sharing agreement** means a double tax agreement that facilitates the automatic exchange by the parties of information relating to financial accounts, including—
 
@@ -6331,6 +6335,8 @@ PIE investments and retirement scheme contributions)
 
 **RSCT rules** is defined in section RH 1 (RSCT rules and their application)
 
+**rules** is defined in section RE 10C(2B) (Obligations of custodial institutions in relation to certain payments of investment income) for the purposes of that section
+
 **RWT** means resident withholding tax and refers to an amount payable as income tax under the RWT rules
 
 **RWT-exempt status** means the status of an eligible person under section RE 27 (RWT-exempt status) relating to the treatment of resident passive income derived by the person
@@ -6489,11 +6495,15 @@ PIE investments and retirement scheme contributions)
 
   - **(v)** a decision-maker under the trust
 
+**settlement instruction** is defined in section RE 10C(2B) (Obligations of custodial institutions in relation to certain payments of investment income) for the purposes of that section
+
 **settlement of relationship property** is defined in section FB 1B(a) (Meaning of settlement of relationship property and property) for the purposes of subpart FB (Transfers of relationship property)
 
 **settlement of relationship property**
 
 **settlement of relationship property**
+
+**settlement system** is defined in section RE 10C(2B) (Obligations of custodial institutions in relation to certain payments of investment income) for the purposes of that section
 
 **settlor**,—
 
@@ -6812,6 +6822,8 @@ PIE investments and retirement scheme contributions)
 **specified living allowance**
 
 **specified mineral**
+
+**specified operator** is defined in section RE 10C(2B) (Obligations of custodial institutions in relation to certain payments of investment income) for the purposes of that section
 
 **specified option**,—
 
@@ -7938,6 +7950,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *descended associate*: inserted (with effect on 28 March 2012), on 17 July 2013, by section 98(14) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 *design registration*: inserted (with effect on 1 April 2015), on 24 February 2016, by section 235(8) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *design registration application*: inserted (with effect on 1 April 2015), on 24 February 2016, by section 235(9) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section YA 1 *designated FMI*: inserted, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section YA 1 *detached tax credit*: inserted, on 29 March 2018 (with effect on 1 April 2008), by section 243(13) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *development*: amended (with effect on 1 April 2015), on 24 February 2016, by section 235(10) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *development*: amended, on 1 April 2008, by section 550(10) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -8144,6 +8157,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *fixed-rate share* paragraph (i): added (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by section 130(6) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *flat-owning company*: amended (with effect on 1 April 2011), on 2 November 2012, by section 154(14) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section YA 1 *FMI settlement*: inserted, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section YA 1 *foreign account information-sharing agreement*: replaced, on 1 July 2017, by section 7 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 *foreign ASAP*: inserted (with effect on 1 April 2008), on 30 June 2014, by section 144(16) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 *foreign attributed income* paragraph (b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 132(19) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -8891,6 +8905,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *routine government action*: repealed, on 7 November 2015, by section 5(1) of the Income Tax Amendment Act 2015 (2015 No 104).
 - Section YA 1 *RSCT*: inserted, on 1 April 2008, by section 550(58) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *RSCT rules*: inserted, on 1 April 2008, by section 550(58) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *rules*: inserted, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section YA 1 *RWT-exempt status*: inserted, on 1 April 2020, by section 243(65) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *RWT exemption certificate*: repealed, on 1 April 2020, by section 243(66) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *RWT proxy*: amended, on 23 March 2020, by section 185(20) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -8930,9 +8945,11 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *settlement* paragraph (b): amended (with effect on 1 October 2015), on 16 November 2015, by section 19(12)﻿(a) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 *settlement* paragraph (c): inserted (with effect on 1 October 2015), on 16 November 2015, by section 19(12)﻿(b) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 *settlement* paragraph (c): amended (with effect on 27 March 2021), on 31 March 2023, by section 114(29) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section YA 1 *settlement instruction*: inserted, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section YA 1 *settlement of relationship property* first definition: inserted (with effect on 1 April 2011 and applying for income years beginning on or after that date), on 24 February 2016, by section 235(59) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *settlement of relationship property* second definition: repealed, on 29 March 2018 (with effect on 1 April 2011), by section 243(72) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *settlement of relationship property* third definition: repealed, on 29 March 2018 (with effect on 1 April 2011), by section 243(72) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 *settlement system*: inserted, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section YA 1 *settlor*: amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(41) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *settlor* paragraph (a): replaced (with effect on 4 September 2010), on 27 February 2014, by section 127(51) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 *settlor* paragraph (c): added, on 1 April 2010, by section 557(196) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -8971,6 +8988,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *specified activity net loss*: repealed, on 1 April 2018, by section 243(80) (and see section 243(90) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *specified living allowance*: repealed, on 30 March 2021, by section 135(40) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 *specified mineral*: repealed, on 1 April 2014, by section 127(52) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 *specified operator*: inserted, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section YA 1 *specified period* paragraph (b): repealed, on 18 March 2019, by section 278(36) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 *spouse*: amended, on 1 July 2018, by section 23(25) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 *spouse*: amended, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by section 7(14) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
