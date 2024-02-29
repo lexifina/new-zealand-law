@@ -21,4 +21,6 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Financial Market Infrastructures Act 2021 Commencement Order 2023
+
 Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)

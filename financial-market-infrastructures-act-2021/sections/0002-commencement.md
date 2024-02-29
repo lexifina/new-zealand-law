@@ -23,3 +23,7 @@
 - **(3)** To the extent that this Act is not previously brought into force under subsection (2), this Act comes into force on the third anniversary of the date of Royal assent.
 
 - **(4)** An Order in Council made under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 2(2): the rest of this Act brought into force, on 1 March 2024, by clause 2 of the Financial Market Infrastructures Act 2021 Commencement Order 2023 (SL 2023/90).
