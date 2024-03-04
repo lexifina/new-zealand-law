@@ -4,6 +4,8 @@
 
 ### Part 1: Amendments to Acts
 
+> Schedule 2 Part 1: editorial change made by the PCO, on 19 July 2024, under sections 86(1) and 87(l)﻿(iii) of the Legislation Act 2019 (2019 No 58).
+
 ### Accident Compensation Act 2001 (2001 No 49)
 
 In section 6(1), definition of **government agency**, replace , a Crown entity, and the Māori Health Authority with and a Crown entity.
@@ -138,7 +140,7 @@ In section 4, repeal the definition of **Māori Health Authority**.
 
 ### Income Tax Act 2007 (2007 No 97)
 
-In section CW 52B(1), delete or the Māori Health Authority.
+In section CW 52B(1), delete the Māori Health Authority,.
 
 ### Mental Health and Wellbeing Commission Act 2020 (2020 No 32)
 
