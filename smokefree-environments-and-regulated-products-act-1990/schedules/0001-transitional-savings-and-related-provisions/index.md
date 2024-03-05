@@ -35,7 +35,7 @@
 - [Clause 14: Interpretation](0014-interpretation.md)
 - [Clause 15: Obligation of person selling notifiable products](0015-obligation-of-person-selling-notifiable-products.md)
 - [Clause 16: Obligation of distributor in respect of smoked tobacco products](0016-obligation-of-distributor-in-respect-of-smoked-tobacco-products.md)
-- [Clause 17: Sale of smoked tobacco products other than by approved smoked tobacco retailer](0017-sale-of-smoked-tobacco-products-other-than-by-approved-smoked-tobacco.md)
+- [Clause 17: Sale of smoked tobacco products other than by approved smoked tobacco retailer](0017-sale-of-smoked-tobacco-products-other-than-by-approved-smoked-tobacco.md) *(repealed)*
 - [Clause 18: Smoked tobacco product approval and constituent requirements](0018-smoked-tobacco-product-approval-and-constituent-requirements.md)
 - [Clause 19: Notifier must not sell product unless it has been notified](0019-notifier-must-not-sell-product-unless-it-has-been-notified.md)
 

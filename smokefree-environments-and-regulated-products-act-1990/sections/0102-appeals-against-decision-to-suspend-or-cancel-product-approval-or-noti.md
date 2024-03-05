@@ -1,12 +1,8 @@
 # Section 102: Appeals against decision to suspend or cancel product approval or notification
 
-- **(1)** If the Director-General decides to suspend or cancel the approval of a smoked tobacco product or a notification of a notifiable product, the following persons may appeal to the appeals committee against the decision:
+- **(1)** If the Director-General decides to suspend or cancel a notification of a notifiable product, the notifier may appeal to the appeals committee against the decision.
 
-  - **(a)** in the case of an approval of a smoked tobacco product, the holder of the approval:
-
-  - **(b)** in the case of a notification of a notifiable product, the notifier.
-
-- **(2)** The holder of the approval or the notifier may lodge the appeal within 60 days after the Director-General’s decision or within any further period that the appeals committee may allow.
+- **(2)** The notifier may lodge the appeal within 60 days after the Director-General’s decision or within any further period that the appeals committee may allow.
 
 - **(3)** The decision being appealed against continues in force unless the appeals committee orders otherwise.
 
@@ -29,3 +25,5 @@
 ## History
 
 - Section 102: inserted, on 1 January 2023, by section 55 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 102(1): replaced, on 6 March 2024, by section 21(1) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 102(2): amended, on 6 March 2024, by section 21(2) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).

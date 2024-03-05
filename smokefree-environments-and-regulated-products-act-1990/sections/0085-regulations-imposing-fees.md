@@ -14,9 +14,9 @@
 
     - **(v)** by a distributor in respect of the notification of, or the renewal of a notification of, smoked tobacco products under section 20S; and
 
-    - **(vi)** by an applicant in relation to an application for approval as an approved smoked tobacco retailer under Part 1B; and
+    - **(vi)**
 
-    - **(vii)** by an applicant in relation to an application for approval or temporary approval of a smoked tobacco product under Part 3A; and
+    - **(vii)**
 
   - **(b)** prescribing the amounts of those fees and charges or the manner in which those fees are to be calculated.
 
@@ -38,7 +38,7 @@
 - Section 85(1)﻿(a)﻿(iii): replaced, on 1 January 2023, by section 45 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 85(1)﻿(a)﻿(iv): inserted, on 1 January 2023, by section 45 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 85(1)﻿(a)﻿(v): inserted, on 1 January 2023, by section 45 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
-- Section 85(1)﻿(a)﻿(vi): inserted, on 1 January 2023, by section 45 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
-- Section 85(1)﻿(a)﻿(vii): inserted, on 1 January 2023, by section 45 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 85(1)﻿(a)﻿(vi): repealed, on 6 March 2024, by section 16 of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 85(1)﻿(a)﻿(vii): repealed, on 6 March 2024, by section 16 of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 - Section 85(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 85(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

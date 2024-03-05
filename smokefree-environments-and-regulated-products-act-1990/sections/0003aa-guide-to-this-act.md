@@ -4,17 +4,13 @@
 
 - **(2)** Part 1A prohibits smoking and vaping in vehicles carrying children.
 
-- **(3)** Part 1B regulates entry into the smoked tobacco and vaping products markets.
+- **(3)** Part 1B regulates entry into the vaping products market.
 
 - **(4)** Part 2 regulates and controls the advertising, promotion, sale, and distribution of regulated products.
 
 - **(5)** Part 3 regulates the packaging and labelling of regulated products.
 
-- **(6)** Part 3A provides for—
-
-  - **(a)** the approval of smoked tobacco products; and
-
-  - **(b)** the regulation of constituents of smoked tobacco products.
+- **(6)** Part 3A provides for the regulation of constituents of smoked tobacco products.
 
 - **(7)** Part 4 regulates the safety of notifiable products.
 
@@ -28,10 +24,13 @@
 
     - **(ii)** reporting requirements relating to regulated products; and
 
-    - **(iii)** appeals against product approval and notification decisions.
+    - **(iii)** appeals against notifiable product decisions.
 
 - **(9)** This section is intended as a guide only.
 
 ## History
 
 - Section 3AA: inserted, on 1 January 2023, by section 6 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 3AA(3): replaced, on 6 March 2024, by section 6(1) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 3AA(6): replaced, on 6 March 2024, by section 6(2) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 3AA(8)﻿(b)﻿(iii): amended, on 6 March 2024, by section 6(3) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).

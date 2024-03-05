@@ -4,7 +4,7 @@
 
   - **(a)** prescribing safety standards for smoked tobacco products:
 
-  - **(b)** specifying changes to a smoked tobacco product for the purposes of the definition of significant change in section 57C(6):
+  - **(b)**
 
   - **(c)** for the purposes of section 57F(1),—
 
@@ -12,11 +12,11 @@
 
     - **(ii)** prescribing limits for the quantities of constituents in smoked tobacco products or their emissions and a method of determining whether those limits have been exceeded:
 
-  - **(d)** prescribing standards and requirements for testing for the purposes of section 57G(3) or 57H(3):
+  - **(d)** prescribing standards and requirements for testing for the purposes of section 57G(3) or 57H(3).
 
-  - **(e)** prescribing requirements for the method used to determine whether the limit and the prohibition specified in section 57I for the nicotine content in an individual smoked tobacco product has been complied with.
+  - **(e)**
 
-- **(2)** Before preparing regulations under subsection (1)﻿(a), (c), or (e), the Minister must consider—
+- **(2)** Before preparing regulations under subsection (1)﻿(a) or (c), the Minister must consider—
 
   - **(a)** the risks and benefits to the population (including both users and non-users of smoked tobacco products) of regulating the constituent; and
 
@@ -33,3 +33,6 @@
 ## History
 
 - Section 82B: inserted, on 1 January 2023, by section 42 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 82B(1)﻿(b): repealed, on 6 March 2024, by section 15(1) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 82B(1)﻿(e): repealed, on 6 March 2024, by section 15(1) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 82B(2): amended, on 6 March 2024, by section 15(2) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).

@@ -24,10 +24,6 @@
 
   **approved Internet site** means an Internet site to which a person’s approval as a specialist vape retailer applies
 
-  **approved smoked tobacco retail premises** means premises from which an approved smoked tobacco retailer is approved to sell smoked tobacco products
-
-  **approved smoked tobacco retailer** means a person who is approved by the Director-General as an approved smoked tobacco retailer under section 20H
-
   **approved vaping premises** means premises to which a person’s approval as a specialist vape retailer applies
 
   **automatic vending machine** means any machine that,—
@@ -79,20 +75,6 @@
   - **(b)** includes a person who arranges for volunteers to undertake work
 
   **enforcement officer** means a person appointed under section 91
-
-  **entity** includes—
-
-  - **(a)** a body corporate:
-
-  - **(b)** a corporation sole:
-
-  - **(c)** in the case of a trust that has—
-
-    - **(i)** only 1 trustee, the trustee acting in that capacity as trustee:
-
-    - **(ii)** more than 1 trustee, the trustees acting jointly in their capacity as trustees:
-
-  - **(d)** an unincorporated body (including a partnership)
 
   **flavour**, in relation to a notifiable product, means a clearly noticeable smell or taste—
 
@@ -148,8 +130,6 @@
 
   - **(b)** contains a term providing for the product to be delivered by or on behalf of the seller to, or to a place or person chosen by, the purchaser
 
-  **iwi-Māori partnership board** has the same meaning as in section 4 of the Pae Ora (Healthy Futures) Act 2022
-
   **large retailer**, in relation to a person that is alleged to have committed an offence in a certain accounting period, means a retailer whose total turnover in the prior accounting period exceeded $50 million (as accounting period and turnover are defined by section 2(1) of the Commerce Act 1986, except that in those definitions body corporate is to be read as any retailer)
 
   **licensed premises** means any premises, or any part of any premises, on which alcohol is sold pursuant to a licence under the Sale and Supply of Alcohol Act 2012
@@ -157,8 +137,6 @@
   **managers**, in relation to a school, or premises to which section 7A(4) applies, means all the people who control and manage the school or premises, whether or not they have a proprietary interest in the school or premises
 
   **manufacturer** includes any company with which a manufacturer is associated within the meaning of subpart YB of the Income Tax Act 2007
-
-  **Māori Health Authority** means the health entity established under section 17 of the Pae Ora (Healthy Futures) Act 2022
 
   **Minister** means the Minister of Health
 
@@ -275,12 +253,6 @@
   **regulations** means regulations made under this Act
 
   **residential disability care institution** has the meaning given to that term by section 58(4) of the Health and Disability Services (Safety) Act 2001
-
-  **responsible person**, in relation to an entity, means—
-
-  - **(a)** a director, partner, or trustee of the entity; or
-
-  - **(b)** if the entity does not have directors, partners, or trustees, a person who acts in relation to the entity in the same or a similar way as a director, partner, or trustee would were the entity a company, partnership, or trust
 
   **rest home** has the meaning given to it by section 58(4) of the Health and Disability Services (Safety) Act 2001
 
@@ -497,8 +469,8 @@
 - Section 2(1) *aircraft*: amended, on 1 September 1990, pursuant to section 101(1) of the Civil Aviation Act 1990 (1990 No 98).
 - Section 2(1) *approved evidence of age document*: inserted, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 2(1) *approved Internet site*: inserted, on 11 November 2020, by section 5(2) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
-- Section 2(1) *approved smoked tobacco retail premises*: inserted, on 1 January 2023, by section 4(1) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
-- Section 2(1) *approved smoked tobacco retailer*: inserted, on 1 January 2023, by section 4(1) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 2(1) *approved smoked tobacco retail premises*: repealed, on 6 March 2024, by section 4 of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 2(1) *approved smoked tobacco retailer*: repealed, on 6 March 2024, by section 4 of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 - Section 2(1) *approved vaping premises*: inserted, on 11 November 2020, by section 5(2) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) *area health board*: repealed, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) *automatic vending machine*: inserted, on 29 July 1997, by section 2(1) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
@@ -526,7 +498,7 @@
 - Section 2(1) *emissions*: inserted, on 11 November 2020, by section 5(2) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) *employer*: substituted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *enforcement officer*: replaced, on 11 November 2020, by section 5(2) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
-- Section 2(1) *entity*: inserted, on 1 January 2023, by section 4(1) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 2(1) *entity*: repealed, on 6 March 2024, by section 4 of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 - Section 2(1) *face*: repealed, on 23 July 2012, by section 7(1) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 2(1) *flavour*: inserted, on 1 January 2023, by section 4(1) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 2(1) *foreign ship*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
@@ -544,13 +516,13 @@
 - Section 2(1) *internal area* paragraph (a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *Internet sale*: inserted, on 23 July 2012, by section 7(2) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 2(1) *Internet sale*: amended, on 11 November 2020, by section 5(5) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
-- Section 2(1) *iwi-Māori partnership board*: inserted, on 1 January 2023, by section 4(1) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 2(1) *iwi-Māori partnership board*: repealed, on 6 March 2024, by section 4 of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 - Section 2(1) *large retailer*: inserted, on 14 March 2018, by section 4 of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
 - Section 2(1) *licensed premises*: replaced, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 2(1) *managers*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *manufacturer*: amended, on 1 April 2010, by section 861 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) *manufacturer*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1) *Māori Health Authority*: inserted, on 1 January 2023, by section 4(1) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 2(1) *Māori Health Authority*: repealed, on 6 March 2024, by section 4 of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 - Section 2(1) *Ministry*: inserted, on 1 January 2023, by section 4(1) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 2(1) *New Zealand continental waters*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *New Zealand resident* paragraph (b): amended, on 1 July 1994, pursuant to section 284 of the Electoral Act 1993 (1993 No 87).
@@ -580,7 +552,7 @@
 - Section 2(1) *regulated product advertisement*: inserted, on 11 November 2020, by section 5(2) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) *regulations*: inserted, on 11 November 2020, by section 5(2) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) *residential disability care institution*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 2(1) *responsible person*: inserted, on 1 January 2023, by section 4(1) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 2(1) *responsible person*: repealed, on 6 March 2024, by section 4 of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 - Section 2(1) *rest home*: substituted, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2(1) *retailer*: replaced, on 11 November 2020, by section 5(2) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) *school premises*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

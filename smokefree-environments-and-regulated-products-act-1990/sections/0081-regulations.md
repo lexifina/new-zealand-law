@@ -86,31 +86,27 @@
 
   - **(19)** prescribing for the purposes of section 89 (and for the purposes of the procedure in section 21 of the Summary Proceedings Act 1957 as modified and applied by section 89) the form of infringement notices and reminder notices for infringement offences, and any other particulars to be contained in infringement notices and reminder notices:
 
-### Approval of smoked tobacco products
+  - **(20)**
 
-  - **(20)** prescribing requirements for the purposes of section 57C(1):
+  - **(20A)**
 
-  - **(20A)** prescribing criteria that the Director-General must have regard to for the purpose of section 57C(2)﻿(d) or (4):
+  - **(20B)**
 
-  - **(20B)** prescribing criteria that a smoked tobacco product or class of smoked tobacco product must meet for temporary approval by the Director-General under section 57C(3):
+  - **(20C)**
 
-  - **(20C)** prescribing the circumstances in which a temporary approval granted under section 57C(3) may be reviewed or revoked:
+  - **(20D)**
 
-  - **(20D)** providing conditions that may be imposed by the Director-General when granting an approval or a temporary approval under section 57C or criteria that apply when imposing a condition:
+  - **(21)**
 
-  - **(21)** specifying the class or classes of regulated products to which section 56 is to apply:
-
-### Testing requirements
-
-  - **(21A)** prescribing standards and requirements for testing for the purpose of section 57C(2)﻿(b):
+  - **(21A)**
 
 ### Annual returns, reports, and records
 
   - **(22)** prescribing for the purposes of section 100—
 
-    - **(i)** sales-related information that manufacturers, importers, approved smoked tobacco retailers, and specialist vape retailers must provide in the annual return required under that section:
+    - **(i)** sales-related information that manufacturers, importers, and retailers of regulated products must provide in the annual return required under that section:
 
-    - **(ia)** reporting requirements for distributors of smoked tobacco products and general vape retailers:
+    - **(ia)**
 
     - **(ii)** the form and manner in which returns and reports required under that section must be prepared and filed:
 
@@ -147,17 +143,18 @@
 ## History
 
 - Section 81: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
-- Section 81(1)﻿(20) heading: replaced, on 1 January 2023, by section 41(3) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
-- Section 81(1)﻿(20): replaced, on 1 January 2023, by section 41(3) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
-- Section 81(1)﻿(20A): inserted, on 1 January 2023, by section 41(3) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
-- Section 81(1)﻿(20B): inserted, on 1 January 2023, by section 41(3) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
-- Section 81(1)﻿(20C): inserted, on 1 January 2023, by section 41(3) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
-- Section 81(1)﻿(20D): inserted, on 1 January 2023, by section 41(3) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
-- Section 81(1)﻿(21A) heading: inserted, on 1 January 2023, by section 41(4) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
-- Section 81(1)﻿(21A): inserted, on 1 January 2023, by section 41(4) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 81(1)﻿(20) heading: repealed, on 6 March 2024, by section 13(1) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 81(1)﻿(20): repealed, on 6 March 2024, by section 13(1) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 81(1)﻿(20A): repealed, on 6 March 2024, by section 13(1) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 81(1)﻿(20B): repealed, on 6 March 2024, by section 13(1) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 81(1)﻿(20C): repealed, on 6 March 2024, by section 13(1) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 81(1)﻿(20D): repealed, on 6 March 2024, by section 13(1) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 81(1)﻿(21A) heading: repealed, on 6 March 2024, by section 13(1) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 81(1)﻿(21A): repealed, on 6 March 2024, by section 13(1) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 - Section 81(1)﻿(22) heading: amended, on 1 January 2023, by section 41(5) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 81(1)﻿(22)﻿(i): replaced, on 1 January 2023, by section 41(6) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
-- Section 81(1)﻿(22)﻿(ia): inserted, on 1 January 2023, by section 41(6) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 81(1)﻿(22)﻿(i): amended, on 6 March 2024, by section 13(2) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 81(1)﻿(22)﻿(ia): repealed, on 6 March 2024, by section 13(3) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 - Section 81(1)﻿(22A): inserted, on 1 January 2023, by section 41(7) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 81(1)﻿(25): amended, on 1 January 2023, by section 41(8) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 81(1)﻿(26): amended, on 1 January 2023, by section 41(9) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).

@@ -2,18 +2,17 @@
 
 - **(1)** The following provisions do not apply until the date that is 27 months after the commencement date:
 
-  - **(a)** section 57B (which prohibits the sale, manufacture, import, or supply of a smoked tobacco product, unless it is approved):
+  - **(a)**
 
-  - **(b)** section 57F (which prohibits the sale, manufacture, import, or supply of a smoked tobacco product that contains a prohibited constituent or a constituent in excess of prescribed limits):
+  - **(b)** section 57F (which prohibits the sale, manufacture, import, or supply of a smoked tobacco product that contains a prohibited constituent or a constituent in excess of prescribed limits).
 
-  - **(c)** section 57I (which sets a limit and a prohibition in respect of the nicotine content in an individual smoked tobacco product).
+  - **(c)**
 
-- **(2)** Section 57C (which provides for applications for approval for sale or import of smoked tobacco products) does not apply until the earlier of the following:
-
-  - **(a)** the date on which regulations made under section 81(1)﻿(20) (relating to approval of smoked tobacco products) commence:
-
-  - **(b)** the date that is 27 months after the commencement date.
+- **(2)**
 
 ## History
 
 - Schedule 1 clause 18: inserted, on 1 January 2023, by section 56 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Schedule 1 clause 18(1)﻿(a): repealed, on 6 March 2024, by section 24(2) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Schedule 1 clause 18(1)﻿(c): repealed, on 6 March 2024, by section 24(2) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Schedule 1 clause 18(2): repealed, on 6 March 2024, by section 24(2) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).

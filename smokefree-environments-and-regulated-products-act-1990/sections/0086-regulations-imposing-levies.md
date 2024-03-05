@@ -1,16 +1,12 @@
 # Section 86: Regulations imposing levies
 
-- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations providing for the levies that must be paid by a retailer, distributor, importer, or manufacturer of—
-
-  - **(a)** a notifiable product under Part 4; or
-
-  - **(b)** a smoked tobacco product.
+- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations providing for the levies that must be paid by a retailer, distributor, importer, or manufacturer of a notifiable product under Part 4.
 
 - **(2)** Levies may be prescribed on the basis of—
 
   - **(a)** the costs of the Director-General in performing or exercising the Director-General’s functions, powers, and duties under Part 4, where the size of the portion to be met by levies under that Part is determined by the Minister; and
 
-  - **(b)** the costs of the Director-General in performing or exercising the Director-General’s functions, powers, and duties under Parts 1B and 3A, to the extent that the costs are not met by fees imposed by regulations made under section 85; and
+  - **(b)** the costs of the Director-General in performing or exercising the Director-General’s functions, powers, and duties under Part 1B, to the extent that the costs are not met by fees imposed by regulations made under section 85; and
 
   - **(c)** the costs of collecting the levy money.
 
@@ -47,8 +43,9 @@
 ## History
 
 - Section 86: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
-- Section 86(1): replaced, on 1 January 2023, by section 46(1) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 86(1): replaced, on 6 March 2024, by section 17(1) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 - Section 86(2): replaced, on 1 January 2023, by section 46(1) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 86(2)﻿(b): amended, on 6 March 2024, by section 17(2) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 - Section 86(4)﻿(a): replaced, on 1 January 2023, by section 46(2) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 86(4)﻿(f): replaced, on 1 January 2023, by section 46(3) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 86(5): replaced, on 1 January 2023, by section 46(4) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).

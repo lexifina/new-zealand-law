@@ -1,28 +1,33 @@
 # Section 3A: Purposes of this Act
 
-- **(1)** The purposes of this Act are—
+The purposes of this Act are, in general, as follows:
 
-  - **(a)** to provide for the regulation of smoked tobacco products—
+- **(a)** to reduce the exposure of people who do not themselves smoke to any detrimental effect on their health caused by smoking by others; and
 
-    - **(i)** to reduce disparities in smoking rates and smoking-related illnesses between New Zealand population groups and, in particular, between Māori and other groups; and
+- **(b)** to prevent the normalisation of vaping; and
 
-    - **(ii)** to prevent the harmful effect of other people’s smoking on the health of others, and especially on young people and children; and
+- **(c)** to reduce the appeal of regulated products to children and young people; and
 
-    - **(iii)** to significantly reduce the retail availability of smoked tobacco products; and
+- **(d)** to minimise harm from regulated products, in particular to children and young people; and
 
-    - **(iv)** to prevent young people, and successive generations, from ever taking up smoking; and
+- **(e)** to regulate and control the marketing, advertising, and promotion of regulated products (whether directly, including through the appearance of regulated products and packages, or through the sponsoring of other products, services, or events) in order to improve public health by—
 
-    - **(v)** to reduce the appeal and addictiveness of smoked tobacco products; and
+  - **(i)** discouraging people, especially children and young people, from taking up smoking; and
 
-    - **(vi)** to restrict all forms of advertising and promotion; and
+  - **(ii)** discouraging non-smokers, especially children and young people, from taking up vaping or using smokeless tobacco products; and
 
-  - **(b)** to provide for the regulation of notifiable products in a way that seeks to minimise harm, especially harm to young people and children; and
+  - **(iii)** encouraging people to stop smoking, vaping, or otherwise using regulated products; and
 
-  - **(c)** to give effect to certain obligations and commitments that New Zealand has as a party to the WHO Framework Convention on Tobacco Control, done at Geneva on 21 May 2003.
+  - **(iv)** discouraging people who have stopped smoking, vaping, or otherwise using regulated products from resuming smoking, vaping, or using regulated products; and
 
-- **(2)**
+- **(f)** to support smokers to switch to regulated products that are significantly less harmful than smoking; and
+
+- **(g)** to regulate the safety of regulated products; and
+
+- **(h)** to monitor and regulate the presence of the constituents of regulated products and their emissions; and
+
+- **(i)** to give effect to certain obligations and commitments that New Zealand has as a party to the WHO Framework Convention on Tobacco Control, done at Geneva on 21 May 2003.
 
 ## History
 
-- Section 3A(1): replaced, on 1 January 2023, by section 5 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
-- Section 3A(2): repealed, on 1 January 2023, by section 5 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 3A: replaced, on 6 March 2024, by section 5 of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).

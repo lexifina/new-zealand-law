@@ -1,7 +1,7 @@
 # Section 20O: Director-General to ensure maximum numbers of approved smoked tobacco retail premises not exceeded
 
-The Director-General must ensure, when granting a person approval to be an approved smoked tobacco retailer, that any maximum number of approved smoked tobacco retail premises determined for the relevant area under section 20M is not exceeded.
+*[repealed]*
 
 ## History
 
-- Section 20O: inserted, on 1 January 2023, by section 14 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 20O: repealed, on 6 March 2024, by section 9 of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).

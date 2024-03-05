@@ -16,7 +16,7 @@
 
   - **(b)** file the return with the Director-General no later than 31 January.
 
-- **(2A)** A distributor of smoked tobacco products must report to the Director-General on their distribution activities in accordance with regulations.
+- **(2A)**
 
 - **(3)** The Director-General—
 
@@ -36,5 +36,5 @@
 - Section 100 heading: amended, on 1 January 2023, by section 53(1) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 100(1)﻿(a)﻿(ii): amended, on 1 January 2023, by section 53(2) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 100(2): amended, on 1 January 2023, by section 53(3) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
-- Section 100(2A): inserted, on 1 January 2023, by section 53(4) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 100(2A): repealed, on 6 March 2024, by section 20 of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 - Section 100(4): amended, on 1 January 2023, by section 53(5) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).

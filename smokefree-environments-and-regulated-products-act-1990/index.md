@@ -57,24 +57,26 @@
 
 - [Section 20F: Offences in respect of constables](sections/0020f-offences-in-respect-of-constables.md)
 
-### Part 1B: Regulation of entry into smoked tobacco and vaping products markets
+### Part 1B: Regulation of entry into vaping products market
 
 > Part 1B: inserted, on 1 January 2023, by section 14 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+
+> Part 1B heading: amended, on 6 March 2024, by section 8 of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 
 #### Subpart 1: Approval as smoked tobacco retailer
 
-> Subpart 1: inserted, on 1 January 2023, by section 14 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+> Subpart 1: repealed, on 6 March 2024, by section 9 of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
-- [Section 20G: Sale of smoked tobacco products other than by approved smoked tobacco retailer prohibited](sections/0020g-sale-of-smoked-tobacco-products-other-than-by-approved-smoked-tobacco.md)
-- [Section 20H: Application for approval as smoked tobacco retailer](sections/0020h-application-for-approval-as-smoked-tobacco-retailer.md)
-- [Section 20I: Grant of approval as smoked tobacco retailer](sections/0020i-grant-of-approval-as-smoked-tobacco-retailer.md)
-- [Section 20J: Director-General may suspend approval](sections/0020j-director-general-may-suspend-approval.md)
-- [Section 20K: Director-General may cancel approval](sections/0020k-director-general-may-cancel-approval.md)
-- [Section 20L: Director-General to determine and publish application process](sections/0020l-director-general-to-determine-and-publish-application-process.md)
-- [Section 20M: Director-General must set maximum numbers of approved smoked tobacco retail premises](sections/0020m-director-general-must-set-maximum-numbers-of-approved-smoked-tobacco-r.md)
-- [Section 20N: Consultation with Māori](sections/0020n-consultation-with-maori.md)
-- [Section 20O: Director-General to ensure maximum numbers of approved smoked tobacco retail premises not exceeded](sections/0020o-director-general-to-ensure-maximum-numbers-of-approved-smoked-tobacco.md)
+- [Section 20G: Sale of smoked tobacco products other than by approved smoked tobacco retailer prohibited](sections/0020g-sale-of-smoked-tobacco-products-other-than-by-approved-smoked-tobacco.md) *(repealed)*
+- [Section 20H: Application for approval as smoked tobacco retailer](sections/0020h-application-for-approval-as-smoked-tobacco-retailer.md) *(repealed)*
+- [Section 20I: Grant of approval as smoked tobacco retailer](sections/0020i-grant-of-approval-as-smoked-tobacco-retailer.md) *(repealed)*
+- [Section 20J: Director-General may suspend approval](sections/0020j-director-general-may-suspend-approval.md) *(repealed)*
+- [Section 20K: Director-General may cancel approval](sections/0020k-director-general-may-cancel-approval.md) *(repealed)*
+- [Section 20L: Director-General to determine and publish application process](sections/0020l-director-general-to-determine-and-publish-application-process.md) *(repealed)*
+- [Section 20M: Director-General must set maximum numbers of approved smoked tobacco retail premises](sections/0020m-director-general-must-set-maximum-numbers-of-approved-smoked-tobacco-r.md) *(repealed)*
+- [Section 20N: Consultation with Māori](sections/0020n-consultation-with-maori.md) *(repealed)*
+- [Section 20O: Director-General to ensure maximum numbers of approved smoked tobacco retail premises not exceeded](sections/0020o-director-general-to-ensure-maximum-numbers-of-approved-smoked-tobacco.md) *(repealed)*
 
 #### Subpart 2: Approval as specialist vape retailer
 
@@ -316,7 +318,7 @@
 
 > Part 3A: inserted, on 1 January 2023, by section 33 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 
-> Heading: inserted, on 1 January 2023, by section 33 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+> Heading: repealed, on 6 March 2024, by section 10 of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 > Heading: inserted, on 1 January 2023, by section 33 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 
@@ -324,17 +326,17 @@
 *Smoked tobacco products must be approved*
 
 - [Section 57A: Interpretation](sections/0057a-interpretation.md)
-- [Section 57B: Smoked tobacco products must be approved](sections/0057b-smoked-tobacco-products-must-be-approved.md)
-- [Section 57C: Application for approval for sale or import of smoked tobacco products](sections/0057c-application-for-approval-for-sale-or-import-of-smoked-tobacco-products.md)
-- [Section 57D: Director-General may suspend approval or temporary approval](sections/0057d-director-general-may-suspend-approval-or-temporary-approval.md)
-- [Section 57E: Director-General may cancel approval or temporary approval](sections/0057e-director-general-may-cancel-approval-or-temporary-approval.md)
+- [Section 57B: Smoked tobacco products must be approved](sections/0057b-smoked-tobacco-products-must-be-approved.md) *(repealed)*
+- [Section 57C: Application for approval for sale or import of smoked tobacco products](sections/0057c-application-for-approval-for-sale-or-import-of-smoked-tobacco-products.md) *(repealed)*
+- [Section 57D: Director-General may suspend approval or temporary approval](sections/0057d-director-general-may-suspend-approval-or-temporary-approval.md) *(repealed)*
+- [Section 57E: Director-General may cancel approval or temporary approval](sections/0057e-director-general-may-cancel-approval-or-temporary-approval.md) *(repealed)*
 
 *Constituents of smoked tobacco products*
 
 - [Section 57F: Limits on constituents of smoked tobacco products](sections/0057f-limits-on-constituents-of-smoked-tobacco-products.md)
 - [Section 57G: Annual testing for constituents of smoked tobacco products](sections/0057g-annual-testing-for-constituents-of-smoked-tobacco-products.md)
 - [Section 57H: Director-General may require testing or further testing](sections/0057h-director-general-may-require-testing-or-further-testing.md)
-- [Section 57I: Limits on nicotine for smoked tobacco products](sections/0057i-limits-on-nicotine-for-smoked-tobacco-products.md)
+- [Section 57I: Limits on nicotine for smoked tobacco products](sections/0057i-limits-on-nicotine-for-smoked-tobacco-products.md) *(repealed)*
 
 ### Part 4: Regulated products that must be notified
 
@@ -379,7 +381,7 @@
 
 - [Section 81: Regulations](sections/0081-regulations.md)
 - [Section 82: Regulations under section 81](sections/0082-regulations-under-section-81.md)
-- [Section 82A: Regulations for sale and distribution of smoked tobacco products](sections/0082a-regulations-for-sale-and-distribution-of-smoked-tobacco-products.md)
+- [Section 82A: Regulations for sale and distribution of smoked tobacco products](sections/0082a-regulations-for-sale-and-distribution-of-smoked-tobacco-products.md) *(repealed)*
 - [Section 82B: Regulations relating to requirements for smoked tobacco products](sections/0082b-regulations-relating-to-requirements-for-smoked-tobacco-products.md)
 - [Section 83: Regulations for standardised packaging (including messages and information)](sections/0083-regulations-for-standardised-packaging-including-messages-and-informat.md)
 
@@ -450,7 +452,7 @@
 
 > Subpart 7: inserted, on 1 January 2023, by section 55 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 
-- [Section 105: Ministry must review certain provisions of Act](sections/0105-ministry-must-review-certain-provisions-of-act.md)
+- [Section 105: Ministry must review certain provisions of Act](sections/0105-ministry-must-review-certain-provisions-of-act.md) *(repealed)*
 
 ### Schedules
 
