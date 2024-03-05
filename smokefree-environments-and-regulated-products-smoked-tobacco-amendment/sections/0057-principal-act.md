@@ -1,3 +1,7 @@
 # Section 57: Principal Act
 
-Sections 58 and 59 amend the Customs and Excise Act 2018.
+*[repealed]*
+
+## History
+
+- Section 57: repealed, on 6 March 2024, by section 32 of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).

@@ -1,14 +1,8 @@
 # Section 41: Section 81 amended (Regulations)
 
-- **(1)** Replace section 81(1)﻿(17) with:
+- **(1)**
 
-  - **(17)** prescribing, for the purposes of section 43(2)﻿(b) and (3)﻿(b), requirements with which the following notices for the public must comply:
-
-    - **(i)** a notice to the effect that the sale of notifiable products to people who are younger than 18 years is prohibited:
-
-    - **(ii)** a notice to the effect that the sale of smoked tobacco products to a person born on or after 1 January 2009 is prohibited:
-
-- **(2)** In section 81(1)﻿(18), replace purchase age information with purchase prohibition information.
+- **(2)**
 
 - **(3)** Replace section 81(1)﻿(20) and the heading above section 81(1)﻿(20) with:
 
@@ -45,3 +39,8 @@
 - **(8)** In section 81(1)﻿(25), replace section 14A(4) with section 20P(4).
 
 - **(9)** In section 81(1)﻿(26), replace section 14A(4) with section 20P(4).
+
+## History
+
+- Section 41(1): repealed, on 6 March 2024, by section 30 of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 41(2): repealed, on 6 March 2024, by section 30 of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).

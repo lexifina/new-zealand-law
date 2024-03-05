@@ -1,17 +1,20 @@
 # Section 2: Commencement
 
-- **(1)** Sections 20, 21(1) and (2), 22 to 26, 41(1) and (2), 52(3), and 61 to 63 come into force on 1 January 2027.
+- **(1)**
 
-- **(2)** Section 52(1) comes into force 18 months after the commencement of the rest of this Act under subsection (4).
+- **(2)**
 
-- **(3)** The following provisions come into force 27 months after the commencement of the rest of this Act under subsection (4):
+- **(3)**
 
-  - **(a)** section 52(2):
-
-  - **(b)** subpart 1 of Part 2.
-
-- **(4)** The rest of this Act comes into force on the later of the following:
+- **(4)** This Act comes into force on the later of the following:
 
   - **(a)** 1 January 2023:
 
   - **(b)** the day after the date on which it receives the Royal assent.
+
+## History
+
+- Section 2(1): repealed, on 6 March 2024, by section 26(1) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 2(2): repealed, on 6 March 2024, by section 26(1) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 2(3): repealed, on 6 March 2024, by section 26(1) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 2(4): amended, on 6 March 2024, by section 26(2) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).

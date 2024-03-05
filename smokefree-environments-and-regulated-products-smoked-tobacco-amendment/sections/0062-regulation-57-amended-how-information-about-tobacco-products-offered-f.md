@@ -1,3 +1,7 @@
 # Section 62: Regulation 57 amended (How information about tobacco products offered for Internet sale must be provided)
 
-In regulation 57(6), replace persons under the age of 18 with persons born on or after 1 January 2009.
+*[repealed]*
+
+## History
+
+- Section 62: repealed, on 6 March 2024, by section 33 of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).

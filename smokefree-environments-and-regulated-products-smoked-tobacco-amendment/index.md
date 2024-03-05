@@ -26,13 +26,13 @@
 - [Section 17: Section 24 amended (Specified publications exempt from advertising prohibition)](sections/0017-section-24-amended-specified-publications-exempt-from-advertising-proh.md)
 - [Section 18: Section 25 amended (Retailers, vending machines, and Internet sellers exempt from advertising prohibition in certain circumstances)](sections/0018-section-25-amended-retailers-vending-machines-and-internet-sellers-exe.md)
 - [Section 19: Section 33 amended (Free distribution of regulated product prohibited)](sections/0019-section-33-amended-free-distribution-of-regulated-product-prohibited.md)
-- [Section 20: Subpart 7 heading in Part 2 amended](sections/0020-subpart-7-heading-in-part-2-amended.md)
+- [Section 20: Subpart 7 heading in Part 2 amended](sections/0020-subpart-7-heading-in-part-2-amended.md) *(repealed)*
 - [Section 21: Section 40 amended (Sale and delivery of regulated product to people younger than 18 years prohibited)](sections/0021-section-40-amended-sale-and-delivery-of-regulated-product-to-people-yo.md)
-- [Section 22: New sections 40A and 40B inserted](sections/0022-new-sections-40a-and-40b-inserted.md)
-- [Section 23: Section 41 amended (Supplying regulated product to people younger than 18 years prohibited)](sections/0023-section-41-amended-supplying-regulated-product-to-people-younger-than.md)
-- [Section 24: Section 43 replaced (Point-of-sale purchase age information)](sections/0024-section-43-replaced-point-of-sale-purchase-age-information.md)
-- [Section 25: Section 44 replaced (Internet-sales purchase age information or warnings)](sections/0025-section-44-replaced-internet-sales-purchase-age-information-or-warning.md)
-- [Section 26: Section 45 amended (Court may order certain repeat offenders not to sell regulated product)](sections/0026-section-45-amended-court-may-order-certain-repeat-offenders-not-to-sel.md)
+- [Section 22: New sections 40A and 40B inserted](sections/0022-new-sections-40a-and-40b-inserted.md) *(repealed)*
+- [Section 23: Section 41 amended (Supplying regulated product to people younger than 18 years prohibited)](sections/0023-section-41-amended-supplying-regulated-product-to-people-younger-than.md) *(repealed)*
+- [Section 24: Section 43 replaced (Point-of-sale purchase age information)](sections/0024-section-43-replaced-point-of-sale-purchase-age-information.md) *(repealed)*
+- [Section 25: Section 44 replaced (Internet-sales purchase age information or warnings)](sections/0025-section-44-replaced-internet-sales-purchase-age-information-or-warning.md) *(repealed)*
+- [Section 26: Section 45 amended (Court may order certain repeat offenders not to sell regulated product)](sections/0026-section-45-amended-court-may-order-certain-repeat-offenders-not-to-sel.md) *(repealed)*
 - [Section 27: Section 47 replaced (Automatic vending machines must not be located where public have access)](sections/0027-section-47-replaced-automatic-vending-machines-must-not-be-located-whe.md)
 - [Section 28: Part 3 heading replaced](sections/0028-part-3-heading-replaced.md)
 - [Section 29: Section 49 repealed (Purposes of this Part)](sections/0029-section-49-repealed-purposes-of-this-part.md)
@@ -58,7 +58,7 @@
 - [Section 49: Section 87 amended (Infringement offences)](sections/0049-section-87-amended-infringement-offences.md)
 - [Section 50: New sections 90A, 90B, and cross-heading inserted](sections/0050-new-sections-90a-90b-and-cross-heading-inserted.md)
 - [Section 51: Section 91 amended (Appointment of enforcement officers)](sections/0051-section-91-amended-appointment-of-enforcement-officers.md)
-- [Section 52: Section 94 amended (Enforcement officer may require identifying information)](sections/0052-section-94-amended-enforcement-officer-may-require-identifying-informa.md)
+- [Section 52: Section 94 amended (Enforcement officer may require identifying information)](sections/0052-section-94-amended-enforcement-officer-may-require-identifying-informa.md) *(repealed)*
 - [Section 53: Section 100 amended (Annual reporting requirements for manufacturers, importers, and specialist vape retailers)](sections/0053-section-100-amended-annual-reporting-requirements-for-manufacturers-im.md)
 - [Section 54: New section 101 inserted (Record-keeping requirements for regulated products)](sections/0054-new-section-101-inserted-record-keeping-requirements-for-regulated-pro.md)
 - [Section 55: New subparts 5 to 7 of Part 5 inserted](sections/0055-new-subparts-5-to-7-of-part-5-inserted.md)
@@ -69,16 +69,18 @@
 
 #### Subpart 1: Amendments to Customs and Excise Act 2018
 
-- [Section 57: Principal Act](sections/0057-principal-act.md)
-- [Section 58: Section 95A amended (Prohibition on importation of tobacco and certain tobacco products)](sections/0058-section-95a-amended-prohibition-on-importation-of-tobacco-and-certain.md)
-- [Section 59: Schedule 3A amended](sections/0059-schedule-3a-amended.md)
+> Part 2 subpart 1: repealed, on 6 March 2024, by section 32 of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+
+- [Section 57: Principal Act](sections/0057-principal-act.md) *(repealed)*
+- [Section 58: Section 95A amended (Prohibition on importation of tobacco and certain tobacco products)](sections/0058-section-95a-amended-prohibition-on-importation-of-tobacco-and-certain.md) *(repealed)*
+- [Section 59: Schedule 3A amended](sections/0059-schedule-3a-amended.md) *(repealed)*
 
 #### Subpart 2: Amendments to Smokefree Environments and Regulated Products Regulations 2021
 
 - [Section 60: Principal regulations](sections/0060-principal-regulations.md)
-- [Section 61: Regulation 56 amended (Notice indicating availability of tobacco products)](sections/0061-regulation-56-amended-notice-indicating-availability-of-tobacco-produc.md)
-- [Section 62: Regulation 57 amended (How information about tobacco products offered for Internet sale must be provided)](sections/0062-regulation-57-amended-how-information-about-tobacco-products-offered-f.md)
-- [Section 63: Regulation 58 amended (Information that must be provided inside retailer’s place of business in response to request)](sections/0063-regulation-58-amended-information-that-must-be-provided-inside-retaile.md)
+- [Section 61: Regulation 56 amended (Notice indicating availability of tobacco products)](sections/0061-regulation-56-amended-notice-indicating-availability-of-tobacco-produc.md) *(repealed)*
+- [Section 62: Regulation 57 amended (How information about tobacco products offered for Internet sale must be provided)](sections/0062-regulation-57-amended-how-information-about-tobacco-products-offered-f.md) *(repealed)*
+- [Section 63: Regulation 58 amended (Information that must be provided inside retailer’s place of business in response to request)](sections/0063-regulation-58-amended-information-that-must-be-provided-inside-retaile.md) *(repealed)*
 - [Section 64: Regulation 62 replaced (Manufactured cigarettes to be tested)](sections/0064-regulation-62-replaced-manufactured-cigarettes-to-be-tested.md)
 - [Section 65: Regulation 63 amended (Conduct of tests of manufactured cigarettes)](sections/0065-regulation-63-amended-conduct-of-tests-of-manufactured-cigarettes.md)
 - [Section 66: Regulation 66 amended (Prohibited features of smokeless tobacco package)](sections/0066-regulation-66-amended-prohibited-features-of-smokeless-tobacco-package.md)
