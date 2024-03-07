@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Business Payment Practices Act Repeal Act 2024 (2024 No 8): section 6
+
 Taxation Principles Reporting Act Repeal Act 2023 (2023 No 70): section 5
 
 Education and Training Amendment Act 2023 (2023 No 45): section 51
