@@ -200,7 +200,7 @@
 
 > Schedule 4 Part 6 subpart 5: inserted, on 9 April 2019, by section 59(5) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
-- [Clause 90: Transitional and savings regulations](0090-transitional-and-savings-regulations.md)
+- [Clause 90: Transitional and savings regulations](0090-transitional-and-savings-regulations.md) *(repealed)*
 
 ### Part 7: Provisions relating to Part 1 of Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021
 
