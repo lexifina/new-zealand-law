@@ -20,6 +20,13 @@
 - [Clause 4: User charge](0004-user-charge.md)
 - [Clause 5: Interest on unpaid legal aid debt](0005-interest-on-unpaid-legal-aid-debt.md)
 
+### Part 3: Provisions relating to Legal Services Amendment Act 2024
+
+> Schedule 1AA Part 3: inserted, on 21 March 2024, by section 5(a) of the Legal Services Amendment Act 2024 (2024 No 7).
+
+- [Clause 6: Interpretation](0006-interpretation.md)
+- [Clause 7: Grant for disbursement approved but claim not determined before commencement of amendment Act](0007-grant-for-disbursement-approved-but-claim-not-determined-before-commen.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 1 July 2020, by section 10 of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
