@@ -98,7 +98,7 @@
 
   - **(n)** adjusted net income under the Student Loan Scheme Act 2011,—
 
-  and shall retain all such records for a period of at least 7 years after the end of the income year, or (for paragraph (k)) the tax or income year (as applicable), to which they relate.
+  and shall retain all such records for a period of at least 7 years after the end of the income year, or (for paragraph (k)) the tax or income year (as applicable), or (for paragraph (lf)) the calendar year, to which they relate.
 
 - **(2BA)** A taxpayer required by subsection (2) to keep and retain a record must keep and retain the record—
 
@@ -258,6 +258,7 @@
 - Section 22(2)﻿(m): inserted (with effect on 1 April 2005), on 1 October 2006, by section 211(2)﻿(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2)﻿(m): amended, on 14 May 2016, by section 77(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 22(2)﻿(n): inserted, on 14 May 2016, by section 77(4) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 22(2)﻿(n): amended (with effect on 1 January 2024), on 28 March 2024, by section 130 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 22(2) proviso: repealed, on 2 November 2012, by section 171(1)﻿(e) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2BA): inserted, on 2 November 2012, by section 171(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2BA)﻿(a): amended, on 26 June 2019, by section 92(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

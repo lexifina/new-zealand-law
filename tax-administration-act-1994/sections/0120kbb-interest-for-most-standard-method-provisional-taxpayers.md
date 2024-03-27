@@ -2,7 +2,7 @@
 
 - **(1)** This section applies if, for a tax year and a provisional taxpayer (the *person*),—
 
-  - **(a)** section 120KE does not apply for the person for the tax year (*for example*: a person does not make a required payment, so section 120KE does not apply); and
+  - **(a)** section 120KE does not apply for the person for the tax year; and
 
   - **(b)** the person is an interest concession provisional taxpayer; and
 
@@ -60,6 +60,7 @@
 
 - Section 120KBB: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 115(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 120KBB heading: amended, on 30 March 2021, by section 170 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 120KBB(1)﻿(a): amended (with effect on 30 March 2022), on 28 March 2024, by section 150(1) (and see section 150(2) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 120KBB(1)﻿(c): replaced (with effect on 15 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section 120KBB(2): amended (with effect on 1 April 2017), on 18 March 2019, by section 80(1) (and see section 80(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 120KBB(3): amended (with effect on 1 April 2017), on 18 March 2019, by section 80(2), of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

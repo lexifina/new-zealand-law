@@ -1,6 +1,6 @@
 # Section 32E: Applications for RWT-exempt status
 
-- **(1A)** A person who is registered as a charitable trust under the Charities Act 2005 is treated as having RWT-exempt status for the duration of the registration.
+- **(1A)** A person who is registered as a charitable entity under the Charities Act 2005 is treated as having RWT-exempt status for the duration of the registration.
 
 - **(1)** A person listed in subsection (2) may apply to the Commissioner for RWT-exempt status.
 
@@ -67,6 +67,7 @@
 - Section 32E: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 32E heading: amended, on 1 April 2020, by section 293(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 32E(1A): inserted, on 1 April 2020, by section 98 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 32E(1A): amended (with effect on 1 April 2020), on 28 March 2024, by section 134 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 32E(1A): amended, on 1 April 2020, by section 202 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 32E(1): amended, on 1 April 2020, by section 293(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 32E(2)﻿(d): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).

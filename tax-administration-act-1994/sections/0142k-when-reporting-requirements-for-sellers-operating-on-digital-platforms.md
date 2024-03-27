@@ -12,7 +12,7 @@
 
   - **(b)** do not provide information to the reporting platform operator about either themselves or another person or entity within a reasonable time after having received a request for the information:
 
-  - **(c)** do not provide information that they are required to provide to the reporting platform operator as a seller operating on the digital platform under—
+  - **(c)** do not provide information that the reporting platform operator requires them to provide to enable the reporting platform operator to meet its obligations as an operator on the digital platform under—
 
     - **(i)** the model reporting standard for digital platforms:
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 142K: inserted, on 1 January 2024, by section 201 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 142K(2)﻿(c): amended (with effect on 1 January 2024), on 28 March 2024, by section 156 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

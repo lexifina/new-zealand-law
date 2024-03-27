@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11):
+Part 3
+
 Business Payment Practices Act Repeal Act 2024 (2024 No 8): section 6
 
 Taxation Principles Reporting Act Repeal Act 2023 (2023 No 70): section 5

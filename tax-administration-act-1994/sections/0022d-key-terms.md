@@ -2,7 +2,7 @@
 
 ### Meaning of individual
 
-- **(1)** For the purposes of this subpart and sections 22, 33, 37, 38, 42C, 89D, 92, 106, 110, 142AC, 143, and 227G, and schedule 8, **individual**—
+- **(1)** For the purposes of this subpart and sections 4A, 22, 33, 37, 42C, 89D, 92, 106, 110, 142AC, 143, and 227G, and schedule 8, **individual**—
 
   - **(a)** means a natural person; and
 
@@ -12,7 +12,7 @@
 
 ### Meaning of qualifying individual
 
-- **(2)** For the purposes of this subpart and sections 4A, 22, and 120C, definition of *date interest starts*, paragraph (a), and schedule 8, **qualifying individual** means—
+- **(2)** For the purposes of this subpart and sections 22, 38, 89C, and 120C, definition of *date interest starts*, paragraph (a), and schedule 8, **qualifying individual** means—
 
   - **(a)** an individual who derives only reportable income for an income year; and
 
@@ -71,7 +71,9 @@
 ## History
 
 - Section 22D: inserted, on 1 April 2019, by section 16(1) (and see section 16(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 22D(1): amended (with effect on 1 April 2019), on 28 March 2024, by section 131(1) (and see section 131(3) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 22D(1): amended, on 1 April 2020, by section 197(1) (and see section 197(7) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 22D(2): amended (with effect on 1 April 2019), on 28 March 2024, by section 131(2) (and see section 131(3) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 22D(3)﻿(a)﻿(iiib): inserted (with effect on 1 April 2021), on 30 March 2022, by section 188(1) (and see section 188(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 22D(3)﻿(a)﻿(iiic): inserted (with effect on 1 April 2021), on 30 March 2022, by section 188(1) (and see section 188(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 22D(3)﻿(a)﻿(iiid): inserted (with effect on 1 April 2021), on 30 March 2022, by section 188(1) (and see section 188(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

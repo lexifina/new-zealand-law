@@ -483,7 +483,7 @@
 
   **incremental late payment penalty** means a late payment penalty imposed under section 139B(2)﻿(b)
 
-  **individual**, for a person, is defined in section 22D(1) of the Tax Administration Act 1994 for the purposes of Part 3, subpart 3B, sections 22, 33, 37, 38, 42C, 89D, 92, 106, 110, 143, and 227G, and schedule 8, and the definitions of *final account*, *pre-populated account*, *tax return*, and *taxpayer’s tax position*
+  **individual**, for a person, is defined in section 22D(1) of the Tax Administration Act 1994 for the purposes of Part 3, subpart 3B, sections 4A, 22, 33, 37, 42C, 89D, 92, 106, 110, 143, and 227G, and schedule 8, and the definitions of *final account*, *pre-populated account*, *tax return*, and *taxpayer’s tax position*
 
   **inflation-indexed instrument** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -785,7 +785,7 @@
 
   **public services** is defined in section 18E(5) for the purposes of that section and sections 16B and 18F
 
-  **qualifying individual** is defined in section 22D(2) for the purposes of Part 3, subpart 3B, sections 4A, 22, and 120C, in the definition of *date interest starts*, paragraph (a), and schedule 8
+  **qualifying individual** is defined in section 22D(2) for the purposes of Part 3, subpart 3B, sections 22, 38, 89C, and 120C, in the definition of *date interest starts*, paragraph (a), and schedule 8
 
   **ratio instalment date** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -1255,7 +1255,8 @@
 - Section 3(1) *civil penalty* paragraph (c): amended, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 3(1)﻿(b) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) *civil penalty* paragraph (cb): inserted, on 26 March 2003, by section 82(6) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) *civil penalty* paragraph (cc): inserted, on 1 July 2017, by section 9(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-- Section 3(1) *civil penalty* paragraph (cc): amended, on 1 April 2023, by section 162(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 3(1) *civil penalty* paragraph (cc): amended (with effect on 1 January 2024), on 28 March 2024, by section 129(5) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 3(1) *civil penalty* paragraph (cc): amended (with effect on 1 April 2023), on 28 March 2024, by section 129(4) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 3(1) *civil penalty* paragraph (cd): inserted, on 30 March 2022, by section 180(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 3(1) *civil penalty* paragraph (d): replaced, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
 - Section 3(1) *civil penalty* paragraph (e): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
@@ -1399,6 +1400,7 @@
 - Section 3(1) *incremental late payment penalty*: amended, on 19 December 2007, by section 188(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 3(1) *incremental tax*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(27) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *individual*: inserted, on 1 April 2019, by section 5(27) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *individual*: amended (with effect on 1 April 2019), on 28 March 2024, by section 129(6) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 3(1) *inflation-indexed instrument*: inserted, on 30 June 2014, by section 151(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) *inform*: inserted, on 2 June 2016, by section 76(6) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) *information*: inserted, on 1 July 2017, by section 9(5) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
@@ -1524,6 +1526,7 @@
 - Section 3(1) *provisional taxpayer*: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *public services*: inserted, on 18 March 2019, by section 5(49) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *qualifying individual*: inserted, on 1 April 2019, by section 5(50) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *qualifying individual*: amended (with effect on 1 April 2019), on 28 March 2024, by section 129(8) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 3(1) *qualifying person*: repealed, on 31 August 2017, by section 299(13) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) *qualifying resident foreign trustee*: repealed, on 21 February 2017, by section 9(8) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *qualifying tax in dispute*: repealed, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(48) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).

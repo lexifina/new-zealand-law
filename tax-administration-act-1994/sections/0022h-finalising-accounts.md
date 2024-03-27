@@ -26,7 +26,7 @@
 
 - **(4)** The adjustment, correction, or confirmation is due to be made by—
 
-  - **(a)** 7 July in the following tax year, as set out in section 37(1):
+  - **(a)** the date set out in section 37(1):
 
   - **(b)** for an individual who has, under section 37(3) to (5), an extension of time to file a return of income, by the later date in the next tax year.
 
@@ -35,3 +35,4 @@
 - Section 22H: inserted, on 1 April 2019, by section 16(1) (and see section 16(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 22H(2): amended (with effect on 1 April 2019), on 23 March 2020, by section 198(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 22H(4): amended (with effect on 1 April 2019), on 23 March 2020, by section 198(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 22H(4)﻿(a): replaced (with effect on 1 April 2019), on 28 March 2024, by section 132(1) (and see section 132(2) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
