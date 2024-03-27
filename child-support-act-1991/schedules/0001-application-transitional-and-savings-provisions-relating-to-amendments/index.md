@@ -82,7 +82,7 @@
 - [Clause 27: Amendments to section 87A (Four-year time bar for amendment of certain assessments)](0027-amendments-to-section-87a-four-year-time-bar-for-amendment-of-certain.md)
 - [Clause 28: Amendment to section 152B (Offsetting child support payments)](0028-amendment-to-section-152b-offsetting-child-support-payments.md)
 
-### Part 7: Provisions relating to Child Support (Pass On) Acts Amendment Act 2023
+### Part 7: Provisions relating to Child Support (Pass On) Acts Amendment Act 2023
 
 > Schedule 1 Part 7: inserted, on 1 July 2023, by section 19(a) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 

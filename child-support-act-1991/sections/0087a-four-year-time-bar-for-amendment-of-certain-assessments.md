@@ -14,7 +14,7 @@
 
   - **(b)** the Commissioner is of the opinion that information provided by a person does not mention income that is of a particular nature, or that was derived from a particular source, and in respect of which information is required to be provided; or
 
-  - **(c)** an assessment is made under subpart 4 of Part 5A (which relates to victims of sex offences).
+  - **(c)** an amended assessment is required to give effect to a decision, determination, or exemption made under Part 5A (which relates to exemptions for hospital patients, persons suffering from long-term periods of illness, prisoners, persons under 16 years, and victims of sex offences).
 
 - **(3)** An exception also applies if—
 
@@ -38,6 +38,7 @@
 
 - Section 87A: inserted, on 26 October 2021, by section 20 of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 87A(1)﻿(a): amended (with effect on 26 October 2021), on 30 March 2022, by section 238(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 87A(2)﻿(c): replaced (with effect on 26 October 2021), on 28 March 2024, by section 173 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 87A(3)﻿(c): amended (with effect on 26 October 2021), on 30 March 2022, by section 238(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 87A(3)﻿(f): amended (with effect on 26 October 2021), on 30 March 2022, by section 238(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 87A(3)﻿(g): inserted (with effect on 26 October 2021), on 30 March 2022, by section 238(4) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

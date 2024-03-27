@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): section 173
+
 Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27):
 Part 1 subpart 1
 
