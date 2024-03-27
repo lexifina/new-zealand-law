@@ -36,7 +36,7 @@
 
 - **(7)** Supply correction information for a supply may not be issued under subsection (2) after whichever of the following is the date that is, or is the earlier of the dates that are, applicable to the supply:
 
-  - **(a)** if the supply is not described in paragraph (b), the date that is 4 years from the end of the taxable period in which the registered person provides the return for the taxable period in which the supply was made:
+  - **(a)** if the supply is not described in paragraph (b) or (c), the date that is 4 years from the end of the taxable period in which the registered person provides the return for the taxable period in which the supply was made:
 
   - **(b)** if the supply gives rise to an overpayment of tax that is described in section 45(1), (2), or (3) and the Commissioner is satisfied that the registered person took due care to avoid errors in the taxable supply information, the date that is 4 years from the end of the 4-year period referred to in the subsection that describes the overpayment:
 
@@ -53,3 +53,4 @@
 ## History
 
 - Section 19N: inserted, on 1 April 2023, by section 19(1) (and see section 19(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 19N(7)﻿(a): amended (with effect on 1 April 2023), on 28 March 2024, by section 165 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

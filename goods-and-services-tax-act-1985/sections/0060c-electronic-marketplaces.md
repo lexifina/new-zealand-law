@@ -47,6 +47,18 @@
 - **(3)** If, in relation to a single supply of goods or supply of remote services, more than 1 operator of an electronic marketplace is liable for tax on the supply, the first operator that authorises a charge or receives consideration for the supply is treated as making the supply.
   If no operator exists that meets this requirement, the first operator that authorises delivery of the supply is treated as making the supply.
 
+- **(3B)** Subsection (3C) applies when—
+
+  - **(a)** an operator of an electronic marketplace is treated for the purposes of this Act as the supplier of remote services or distantly taxable goods; and
+
+  - **(b)** the operator collects an amount from the underlying supplier or deducts an amount from the payment made by the recipient of the goods or services; and
+
+  - **(c)** the amount is used to meet the operator’s output tax liability for the supply.
+
+- **(3C)** To the extent of the operator’s output tax liability for the supply, the collection of the amount does not give rise to consideration for a supply for the purposes of this Act.
+
+- **(3D)** For the purposes of the electronic marketplace rules set out in section 152 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023, the Commissioner may determine the circumstances and the criteria required for a person to enter into an opt-out agreement under those rules.
+
 - **(4)** This section overrides section 60(1).
 
 ## History
@@ -61,3 +73,8 @@
 - Section 60C(2B): inserted, on 1 December 2019, by section 37(4) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 60C(2C): inserted, on 1 December 2019, by section 37(4) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 60C(3): amended, on 1 December 2019, by section 37(5) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 60C(3B): inserted (with effect on 1 October 2016), on 28 March 2024, by section 168(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 60C(3B)﻿(a): amended (with effect on 1 December 2019), on 28 March 2024, by section 168(2)﻿(a) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 60C(3B)﻿(b): amended (with effect on 1 December 2019), on 28 March 2024, by section 168(2)﻿(b) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 60C(3C): inserted (with effect on 1 October 2016), on 28 March 2024, by section 168(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 60C(3D): inserted (with effect on 1 April 2023), on 28 March 2024, by section 168(3) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

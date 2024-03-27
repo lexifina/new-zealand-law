@@ -36,7 +36,7 @@
 
 - **(3C)**
 
-- **(4)** If a registered person makes a deduction in a taxable period of input tax relating to a supply for which the person has taxable supply information and is then issued with supply correction information showing, or otherwise knows, that the supply correction information includes an amount of output tax on the supply exceeding the correct amount, the amount of the excess tax is—
+- **(4)** If a registered person makes a deduction in a taxable period of input tax relating to a supply for which the person has taxable supply information and is then issued with supply correction information showing, or otherwise knows, that the taxable supply information includes an amount of output tax on the supply exceeding the correct amount, the amount of the excess tax is—
 
   - **(a)** treated as being output tax charged on a taxable supply made by the registered person, to the extent that the input tax deducted relating to the supply exceeds the output tax properly charged on the supply; and
 
@@ -61,9 +61,10 @@
 - Section 25(3B): repealed, on 1 April 2023, by section 31(6) (and see section 31(12) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 25(3C): repealed, on 1 April 2023, by section 31(6) (and see section 31(12) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 25(4): replaced, on 30 March 2022, by section 31(7) (and see section 31(11) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 25(4): amended (with effect on 1 April 2023), on 28 March 2024, by section 167(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 25(4): amended, on 1 April 2023, by section 31(8)﻿(a)﻿(i) (and see section 31(12) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 25(4): amended, on 1 April 2023, by section 31(8)﻿(a)﻿(ii) (and see section 31(12) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section 25(4): amended, on 1 April 2023, by section 31(8)﻿(a)﻿(iii) (and see section 31(12) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 25(4): amended (with effect on 30 March 2022), on 28 March 2024, by section 167(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 25(4)﻿(b): amended, on 1 April 2023, by section 31(8)﻿(b) (and see section 31(12) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 25(5): replaced, on 30 March 2022, by section 31(7) (and see section 31(11) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 25(5): amended, on 1 April 2023, by section 31(9)﻿(a) (and see section 31(12) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
