@@ -16,7 +16,7 @@
 ### Exclusion: actual disposal to third party
 
 - **(4)** This section does not apply to the extent to which a partner of the partnership disposes of their partner's interests in the partnership to persons who are not associated with them.
-  For the purposes of testing association, the partners' partnership capacity is ignored.
+  For the purposes of testing association, the partner's partnership capacity is ignored.
 
 ### Exclusion: partnerships of persons in marriage, civil union, or de facto relationships
 
@@ -43,6 +43,7 @@
 ## History
 
 - Section HG 4: substituted (with effect on 1 April 2008), on 6 October 2009, by section 270(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HG 4(4): amended (with effect on 1 April 2008), on 28 March 2024, by section 100(1) (and see section 100(2) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section HG 4(7) heading: inserted, on 29 March 2018 (with effect on 1 April 2011 and applying for income years beginning on or after that date), by section 122(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HG 4(7): inserted, on 29 March 2018 (with effect on 1 April 2011 and applying for income years beginning on or after that date), by section 122(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HG 4 list of defined terms *financial arrangement*: inserted, on 29 March 2018 (with effect on 1 April 2011), by section 122(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

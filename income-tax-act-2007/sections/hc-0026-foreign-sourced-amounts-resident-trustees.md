@@ -2,7 +2,7 @@
 
 ### Exempt income
 
-- **(1)** A foreign-sourced amount that a resident trustee of a foreign trust derives in an income year, and is included in trustee income for the income year, is exempt income under section CW 54 (Foreign-sourced amounts derived by trustees) if—
+- **(1)** A foreign-sourced amount that a New Zealand resident trustee derives in an income year, and is included in trustee income for the income year, is exempt income under section CW 54 (Foreign-sourced amounts derived by trustees) if—
 
   - **(a)** no settlor of the trust is at any time in the income year a New Zealand resident who is not a transitional resident or, if no settlor exists in the income year, the last surviving settlor was a non-resident when that settlor ceased to exist; and
 
@@ -62,7 +62,7 @@
 
 ## History
 
-- Section HC 26(1): amended, on 1 April 2023, by section 78(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section HC 26(1): amended (with effect on 1 April 2023), on 28 March 2024, by section 93 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section HC 26(1): amended, on 23 March 2020, by section 140(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 26(1)﻿(a): amended, on 23 March 2020, by section 140(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 26(1)﻿(ab): inserted, on 23 March 2020, by section 140(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

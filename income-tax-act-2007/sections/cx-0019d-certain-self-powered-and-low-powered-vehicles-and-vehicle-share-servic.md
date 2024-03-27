@@ -48,8 +48,14 @@
 
 - **(4)** In this section, **vehicle-share service** means a transport service that allows users to hire a vehicle for a point-to-point trip through a mobile communication device.
 
+### Secondary legislation
+
+- **(5)** Regulations made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 *Defined in this Act: employee, employer, fringe benefit*
 
 ## History
 
 - Section CX 19D: inserted, on 1 April 2023, by section 27(1) (and see section 27(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CX 19D(5) heading: inserted (with effect on 1 April 2023), on 28 March 2024, by section 26 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section CX 19D(5): inserted (with effect on 1 April 2023), on 28 March 2024, by section 26 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

@@ -28,6 +28,8 @@ Bangladesh Flood Appeal Trust
 
 Books for Africa
 
+Butterfly Trust
+
 Byond Disaster Relief New Zealand
 
 Cambodia Trust (Aotearoa-New Zealand)
@@ -62,11 +64,17 @@ Cure Kids
 
 Deepavali Charitable Trust
 
+Develop Together
+
 DIPS’N Charitable Trust (International)
 
 Effective Altruism NZ Charitable Trust
 
 Educational Aid for International Development Trust Board
+
+Ekal Vidyalaya Foundation of New Zealand
+
+Emergency Alliance
 
 Engineers Without Borders New Zealand Incorporated
 
@@ -216,6 +224,8 @@ Pacific Island Food Revolution Limited
 
 Partners Relief & Development - New Zealand
 
+Pasifika Safe Shelter Trust
+
 Plan New Zealand
 
 Prabh Aasra Trust
@@ -292,6 +302,10 @@ The Hunger Project New Zealand
 
 The Leprosy Mission New Zealand Incorporated
 
+The Limapela Foundation
+
+The Make My Name Count NZ Charitable Trust
+
 The Mutima Charitable Trust
 
 The New Zealand Council of the Ramabai Mukti Mission Trust Board
@@ -360,6 +374,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Bright Hope International Trust*: repealed, on 6 October 2009, by section 589(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+> Schedule 32 *Butterfly Trust*: inserted (with effect on 1 April 2023), on 28 March 2024, by section 124(2)﻿(a) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
 > Schedule 32 *Byond Disaster Relief New Zealand*: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by section 256(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 > Schedule 32 *Cambodia Trust (Aotearoa-New Zealand)*: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by section 297(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -394,9 +410,15 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Destiny Rescue Charitable Aid Trust*: repealed, on 29 March 2018 (with effect on 11 August 2017), by section 256(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
+> Schedule 32 *Develop Together*: inserted (with effect on 1 April 2023), on 28 March 2024, by section 124(2)﻿(b) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
 > Schedule 32 *Education Aid for International Development Trust Board*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Schedule 32 *Effective Altruism NZ Charitable Trust*: inserted (with effect on 1 April 2018), on 18 March 2019, by section 291(1) (and see section 291(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Schedule 32 *Ekal Vidyalaya Foundation of New Zealand*: inserted (with effect on 1 April 2023), on 28 March 2024, by section 124(2)﻿(c) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+> Schedule 32 *Emergency Alliance*: inserted (with effect on 26 October 2023), on 28 March 2024, by section 124(3) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 > Schedule 32 *Engineers Without Borders New Zealand Incorporated*: inserted (with effect on 1 April 2022), on 31 March 2023, by section 119(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
@@ -528,6 +550,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Partners Relief and Development NZ*: repealed (with effect on 10 April 2016), on 18 March 2019, by section 291(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
+> Schedule 32 *Pasifika Safe Shelter Trust*: inserted (with effect on 1 April 2023), on 28 March 2024, by section 124(2)﻿(d) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
 > Schedule 32 *Prabh Aasra Trust*: inserted (with effect on 1 April 2021), on 30 March 2022, by section 178(4)﻿(h) (and see section 178(6) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 > Schedule 32 *Project Moroto*: inserted (with effect on 1 April 2019), on 23 March 2020, by section 189(2) (and see section 189(5) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -583,6 +607,10 @@ Zonta International District 16 (New Zealand) Charitable Trust
 > Schedule 32 *The Destitute Children’s Home, Pokhara, Charitable Trust*: repealed (with effect on 1 April 2013), on 30 March 2017, by section 297(2)﻿(a) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 > Schedule 32 *The Hunger Project New Zealand*: inserted, (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 105(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+> Schedule 32 *The Limapela Foundation*: inserted (with effect on 1 April 2023), on 28 March 2024, by section 124(2)﻿(e) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+> Schedule 32 *The Make My Name Count NZ Charitable Trust*: inserted (with effect on 1 April 2023), on 28 March 2024, by section 124(2)﻿(f) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 > Schedule 32 *The Mutima Charitable Trust*: inserted, on 1 April 2011 (applying for the 2011–12 to 2016–17 tax years), by section 139(1)﻿(d) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 

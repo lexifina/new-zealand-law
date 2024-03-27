@@ -22,7 +22,7 @@
 
 - **(2)** For the purposes of subsection (1)﻿(d)﻿(i) and (ii), the person must give the fund provider written evidence that they meet the requirements, and of the period in which they meet the requirements.
 
-*Defined in this Act: amount, complying superannuation fund, creditable membership, employee, KiwiSaver scheme, New Zealand, resident in New Zealand, tax credit*
+*Defined in this Act: amount, complying superannuation fund, creditable membership, employee, KiwiSaver scheme, New Zealand, tax credit*
 
 ## History
 
@@ -35,3 +35,4 @@
 - Section MK 2(1)﻿(d)﻿(i): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section MK 2(1)﻿(d)﻿(ii): replaced, on 14 May 2016, by section 45 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section MK 2 list of defined terms *creditable membership*: inserted, on 1 April 2008, by section 127(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 2 list of defined terms *resident in New Zealand*: repealed (with effect on 1 April 2008), on 28 March 2024, by section 107 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

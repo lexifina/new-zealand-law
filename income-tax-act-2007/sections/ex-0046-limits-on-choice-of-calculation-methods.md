@@ -16,11 +16,11 @@
 
 - **(3)** A person may use the attributable FIF income method to calculate FIF income or loss from an attributing interest in a FIF for an accounting period only if the person can provide to the Commissioner, if requested, sufficient information to enable the Commissioner to check the calculations required by section EX 50 and,—
 
-  - **(a)** at all times in the accounting period,—
+  - **(a)** at all times in the accounting period during which the person has rights in the FIF,—
 
     - **(i)** the FIF is a company; and
 
-    - **(ii)** the item income interest given by section EX 50(4) for the person and the FIF is 10% or more; and
+    - **(ii)** the item income interest given by section EX 50(4) for the person and the FIF is 10% or more, treating the period that the person has rights in the FIF as the accounting period for the purposes of section EX 50(4) when the person does not have rights in the FIF for the entire accounting period; and
 
     - **(iii)** the person is not a portfolio investment entity:
 
@@ -151,6 +151,8 @@
 - Section EX 46(2): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46(3) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46(3): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 46(3)﻿(a): amended (with effect on 1 July 2011), on 28 March 2024, by section 68(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section EX 46(3)﻿(a)﻿(ii): amended (with effect on 1 July 2011), on 28 March 2024, by section 68(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EX 46(4) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to section 32(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46(4): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46(5) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

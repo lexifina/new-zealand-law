@@ -4,8 +4,6 @@
 
 City Rail Link Limited
 
-Crown Asset Management Limited
-
 Crown Infrastructure Partners Limited
 
 Crown Regional Holdings Limited
@@ -16,7 +14,7 @@ New Zealand Green Investment Finance Limited
 
 Ngāpuhi Investment Fund Limited
 
-Ōtākaro Limited
+Rau Paenga Limited
 
 Research and Education Advanced Network New Zealand Limited
 
@@ -28,13 +26,19 @@ Tāmaki Regeneration Limited
 
 The Network for Learning Limited
 
+> Schedule 35 Crown Asset Management Limited: repealed (with effect on 20 October 2022), on 28 March 2024, by section 125(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
 > Schedule 35 Crown Regional Holdings Limited: inserted, on 5 August 2021, by clause 3(2) of the Income Tax (Crown Regional Holdings Limited) Order 2021 (LI 2021/178).
 
 > Schedule 35 New Zealand Green Investment Finance Limited: inserted, on 31 May 2019, by clause 3 of the Income Tax (New Zealand Green Investment Finance Limited) Order 2019 (LI 2019/119).
 
 > Schedule 35 Ngāpuhi Investment Fund Limited: inserted, on 18 December 2020, by clause 3 of the Income Tax (Ngāpuhi Investment Fund Limited) Order 2020 (LI 2020/308).
 
+> Schedule 35 Ōtākaro Limited: repealed (with effect on 9 March 2023), on 28 March 2024, by section 125(3) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
 > Schedule 35 Provincial Growth Fund Limited: repealed, on 5 August 2021, by clause 3(1) of the Income Tax (Crown Regional Holdings Limited) Order 2021 (LI 2021/178).
+
+> Schedule 35 Rau Paenga Limited: inserted (with effect on 9 March 2023), on 28 March 2024, by section 125(4) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 ## History
 

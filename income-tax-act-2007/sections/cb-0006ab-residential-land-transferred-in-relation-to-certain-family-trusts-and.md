@@ -18,23 +18,15 @@
 
 ### Family trusts: transfers from trusts
 
-- **(2)** When persons (the *transferees*) dispose of land that was transferred to them from a trustee of a trust (*trust A*), the bright-line acquisition date for the land is the bright-line acquisition date that the trustee of trust A had for the land, if the trustee transfers the land to the transferees on or after 1 April 2022 and—
+- **(2)** When persons (the *transferees*) dispose of land that was transferred to them from a trustee of a trust that is a rollover trust (*trust A*), the bright-line acquisition date for the land is the bright-line acquisition date that the trustee of trust A had for the land if the trustee transfers the land to the transferees on or after 1 April 2022 and either,—
 
-  - **(a)** the transferees are settlors of trust A and had transferred the land to the trustee; and
-
-  - **(b)** the transferees acquire proportionally the same amount of land they had transferred to the trustee and, at the time that the trustee transfers the land to the transferees,—
+  - **(a)** if the transferees had previously transferred the land to the trustee, the transferees acquire proportionally the same amount of land back from the trustee and, at the time the trustee transfers the land to the transferees,—
 
     - **(i)** the transferees are beneficiaries of trust A; and
 
-    - **(ii)** at least 1 transferee is a principal settlor of trust A; and
+    - **(ii)** at least 1 transferee is a principal settlor of trust A; or
 
-    - **(iii)** trust A is a rollover trust; and
-
-  - **(c)** trust A is a rollover trust and—
-
-    - **(i)** the transferees had not transferred the land to the trustee; and
-
-    - **(ii)** all transferees are principal settlors at the time that the trustee transfers the land to the transferees and also at the time that the trustee acquired the land.
+  - **(b)** if the transferees had not previously transferred the land to the trustee, all transferees were principal settlors at the time the trustee acquired the land and at the time the trustee transferred the land to the transferees.
 
 ### Other capacities
 
@@ -97,13 +89,12 @@
 - Section CB 6AB(1) heading: replaced (with effect on 27 March 2021), on 31 March 2023, by section 7(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6AB(1): replaced (with effect on 27 March 2021), on 31 March 2023, by section 7(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6AB(2) heading: replaced (with effect on 27 March 2021), on 31 March 2023, by section 7(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
-- Section CB 6AB(2): replaced (with effect on 27 March 2021), on 31 March 2023, by section 7(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
-- Section CB 6AB(2)﻿(c): inserted, on 1 April 2023, by section 7(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6AB(2): replaced (with effect on 1 April 2023), on 28 March 2024, by section 9(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CB 6AB(3) heading: replaced (with effect on 27 March 2021), on 31 March 2023, by section 7(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6AB(3): replaced (with effect on 27 March 2021), on 31 March 2023, by section 7(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6AB(4): amended (with effect on 27 March 2021), on 31 March 2023, by section 7(3) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6AB(4): amended (with effect on 27 March 2021), on 31 March 2023, by section 7(4) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
-- Section CB 6AB(5)﻿(a): repealed, on 1 April 2023, by section 7(5) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6AB(5)﻿(a): repealed (with effect on 27 March 2021), on 28 March 2024, by section 9(3) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CB 6AB(5)﻿(d): replaced (with effect on 27 March 2021), on 31 March 2023, by section 7(6) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6AB(6)﻿(ab): inserted (with effect on 27 March 2021), on 31 March 2023, by section 7(7) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6AB(6)﻿(ac): inserted (with effect on 27 March 2021), on 31 March 2023, by section 7(7) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

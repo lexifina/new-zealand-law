@@ -26,7 +26,7 @@
 
 ### Later increased assessment
 
-- **(5)** If the Commissioner’s assessment of a person’s income tax liability occurs after the payment date for an instalment of provisional tax and would result in an increase in the person’s residual income tax for the preceding tax year, the residual income tax is treated for the purposes of the provisional tax rules as if it had not been increased.
+- **(5)** If the Commissioner’s assessment of a person’s income tax liability occurs after the payment date for an instalment of provisional tax and would result in an increase in the person’s residual income tax for the relevant tax year, the residual income tax is treated for the purposes of the provisional tax rules as if it had not been increased.
 
 ### Transitional years and consolidated groups
 
@@ -38,3 +38,4 @@
 ## History
 
 - Section RC 6(4)﻿(b): amended, on 1 April 2020, by section 23(1) (and see section 23(2) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section RC 6(5): amended (with effect on 1 April 2008), on 28 March 2024, by section 112 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

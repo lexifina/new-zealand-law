@@ -26,7 +26,7 @@
 
   - **(a)** must be received by the Commissioner before the start of the income year specified in the election; or
 
-  - **(b)** in the case of a company that has not previously been required to file a return of income for a year before the income year specified in the election, must be received by the Commissioner before the last day for filing the return of income required by section 42B of the Tax Administration Act 1994 for the year specified in the election; or
+  - **(b)** in the case of a company that has not previously been required to file a return of income for a year before the income year specified in the election, must be received by the Commissioner on or before the last day for filing the return of income required by section 42B of the Tax Administration Act 1994 for the year specified in the election; or
 
   - **(c)** in the case of a company that was a qualifying company that first becomes a look-through company for the first or second income year that starts on or after 1 April 2011, must be received by the Commissioner within 6 months of the start of the relevant transitional income year described in section HZ 4C(1) (Qualifying companies: transition into look-through companies).
 
@@ -54,6 +54,7 @@
 
 - Section HB 13: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011, and for the purposes of the Commissioner receiving LTC elections, on and after 21 December 2010), by section 78(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HB 13(2): amended, on 2 June 2016, by section 48 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section HB 13(3)﻿(b): amended (with effect on 1 April 2011), on 28 March 2024, by section 86(1) (and see section 86(2) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section HB 13(5): amended (with effect on 1 April 2011), on 2 November 2012, by section 81 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HB 13(6) heading: inserted (with effect on 1 April 2011), on 30 March 2017, by section 132 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HB 13(6): inserted (with effect on 1 April 2011), on 30 March 2017, by section 132 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

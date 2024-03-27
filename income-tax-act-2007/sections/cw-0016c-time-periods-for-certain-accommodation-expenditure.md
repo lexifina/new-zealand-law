@@ -49,11 +49,13 @@
 
 ### Avoidance provision
 
-- **(6)** For the purposes of determining whether a time limit under this section applies, a break in a period of continuous work at a distant workplace is ignored if a reason, that is more than incidental, for the cessation of the employment or service is to allow a further period of exemption under section CW 16B or CZ 29 (Accommodation expenditure:
-  Canterbury earthquake relief).
+- **(6)** For the purposes of determining whether a time limit under this section applies, a break in a period of continuous work at a distant workplace is ignored if a reason, that is more than incidental, for the cessation of the employment or service is to allow a further period of exemption under section CW 16B, CZ 29 (Accommodation expenditure:
+  Canterbury earthquake relief), or CZ 29B (Accommodation expenditure:
+  North Island flooding events).
 
 *Defined in this Act: accommodation, amount, distant workplace, employee, employer, employment, out-of-town secondment, pay, period of continuous work, project of limited duration, workplace*
 
 ## History
 
 - Section CW 16C: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 24(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 16C(6): amended (with effect on 8 January 2023), on 28 March 2024, by section 21 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

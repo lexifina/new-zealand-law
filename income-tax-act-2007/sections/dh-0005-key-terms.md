@@ -22,6 +22,18 @@
 
 - **(3)** **Excepted residential land** means land to the extent to which it is described in schedule 15.
 
+### Exempt housing provider
+
+- **(3B)** **Exempt housing provider** means—
+
+  - **(a)** a registered community housing provider under the Public and Community Housing Management Act 1992:
+
+  - **(b)** a department listed in schedule 2, part 1 of the Public Service Act 2020:
+
+  - **(c)** Kāinga Ora–Homes and Communities and its wholly-owned subsidiaries:
+
+  - **(d)** a person contracted, directly or indirectly, by a department listed in schedule 2, part 1 of the Public Service Act 2020to provide land for 1 or more of the uses listed in section DH 4(4).
+
 ### Exempt Māori company
 
 - **(4)** **Exempt Māori company** means—
@@ -137,3 +149,5 @@
 ## History
 
 - Section DH 5: inserted (with effect on 27 March 2021), on 30 March 2022, by section 75 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section DH 5(3B) heading: inserted (with effect on 27 March 2021), on 28 March 2024, by section 46 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section DH 5(3B): inserted (with effect on 27 March 2021), on 28 March 2024, by section 46 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

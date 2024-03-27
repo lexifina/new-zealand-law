@@ -16,7 +16,7 @@
 
 - **(3)** For income years following the income year in which the person makes the improvement,—
 
-  - **(a)** a person who uses the diminishing value method or the straight-line method for the item that was improved may choose to apply subsection (4) or (5):
+  - **(a)** a person who uses the diminishing value method or the straight-line method for the item that was improved may choose to apply subsection (4) or (5) unless the item is a grandparented structure, in which case the person must continue to treat the improvement as a separate item of depreciable property:
 
   - **(ab)**
 
@@ -56,15 +56,17 @@
 
   - **(b)** the improvement’s adjusted tax value at the end of the previous income year is included in **starting adjusted tax value** in section EE 21(5).
 
-*Defined in this Act: adjusted tax value, building, depreciable property, diminishing value method, improvement, income year, maximum pooling value, pool, pool method, straight-line method*
+*Defined in this Act: adjusted tax value, building, depreciable property, diminishing value method, grandparented structure, improvement, income year, maximum pooling value, pool, pool method, straight-line method*
 
 ## History
 
 - Section EE 37(3)﻿(a): replaced, on 1 April 2020, by section 7(1) (and see section 7(4) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 37(3)﻿(a): amended (with effect on 1 April 2020), on 28 March 2024, by section 57(1) (and see section 57(3) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EE 37(3)﻿(ab): repealed, on 1 April 2020, by section 7(1) (and see section 7(4) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section EE 37(3B) heading: repealed, on 1 April 2020, pursuant to section 7(2) (and see section 7(4) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section EE 37(3B): repealed, on 1 April 2020, by section 7(2) (and see section 7(4) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section EE 37 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37 list of defined terms *grandparented structure*: inserted (with effect on 1 April 2020), on 28 March 2024, by section 57(2) (and see section 57(3) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EE 37 list of defined terms *grandparented structure*: repealed, on 1 April 2020, by section 7(3) (and see section 7(4) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section EE 37 list of defined terms *international aircraft*: repealed, on 1 April 2020, by section 7(3) (and see section 7(4) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section EE 37 list of defined terms *New Zealand*: repealed, on 1 April 2020, by section 7(3) (and see section 7(4) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).

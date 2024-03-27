@@ -8,6 +8,10 @@
 
   - **(b)** the election has not been revoked.
 
+### Exclusion
+
+- **(1B)** Despite subsection (1), this section does not apply to a distribution to which section CZ 41 (Distributions to supplying shareholders of Fonterra: 2022–23 to 2024–25 income years) applies.
+
 ### General rule: co-operative company distributions not dividends
 
 - **(2)** If the requirements in subsection (4) are met, a distribution by a co-operative company, or by a subsidiary, to a member of the co-operative company is not a dividend, to the extent to which the distribution is for their—
@@ -88,5 +92,7 @@
 
 - Section CD 34B: inserted (with effect on 1 April 2010), on 7 September 2010, by section 9 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CD 34B(1)﻿(a): replaced, on 2 June 2016, by section 7(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section CD 34B(1B) heading: inserted (with effect on 1 July 2022), on 28 March 2024, by section 14 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section CD 34B(1B): inserted (with effect on 1 July 2022), on 28 March 2024, by section 14 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CD 34B(8)﻿(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CD 34B list of defined terms *notify*: inserted, on 2 June 2016, by section 7(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

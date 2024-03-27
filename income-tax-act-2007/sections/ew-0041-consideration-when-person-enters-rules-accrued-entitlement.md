@@ -6,6 +6,14 @@
 
   - **(a)** the person is a non-resident who becomes a party to the arrangement for the purpose of a business carried on by the person through a fixed establishment in New Zealand:
 
+  - **(ab)** the person is a non-resident who—
+
+    - **(i)** becomes a party to the arrangement after 1 April 2008; and
+
+    - **(ii)** becomes a transitional resident after becoming a party to the arrangement; and
+
+    - **(iii)** must calculate and allocate income or expenditure under the arrangement for an income year under the financial arrangements rules:
+
   - **(b)** the person is a non-resident who—
 
     - **(i)** becomes a New Zealand resident who is not a transitional resident; and
@@ -22,4 +30,9 @@
 
 - **(2)** The person is treated as having acquired the accrued entitlement immediately after the situation arose and as having paid the market value that the accrued entitlement had at that time.
 
-*Defined in this Act: accrued entitlement, business, consideration, excepted financial arrangement, financial arrangement, fixed establishment, New Zealand, New Zealand resident, non-resident, pay, transitional resident*
+*Defined in this Act: accrued entitlement, business, consideration, excepted financial arrangement, financial arrangement, financial arrangements rules, fixed establishment, New Zealand, New Zealand resident, non-resident, pay, transitional resident*
+
+## History
+
+- Section EW 41(1)﻿(ab): inserted (with effect on 1 April 2008), on 28 March 2024, by section 64(1) (and see section 64(3) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section EW 41 list of defined terms *financial arrangements rules*: inserted (with effect on 1 April 2008), on 28 March 2024, by section 64(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

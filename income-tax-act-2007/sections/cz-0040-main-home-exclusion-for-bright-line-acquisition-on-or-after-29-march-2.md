@@ -21,6 +21,14 @@
 
     - **(ii)** if a principal settlor of the trust does have a main home, it is that main home which person A is disposing of.
 
+### Modified rule for constructing main home
+
+- **(2B)** For the purposes of determining under subsection (2) whether residential land has been used for most of the bright-line period as a bright-line grandparented home, the period in which the dwelling is constructed is ignored.
+
+### Modified rule for transfers where rollover relief applies
+
+- **(2C)** For the purposes of determining whether the land has been used predominantly for a dwelling that was the bright-line grandparented home as described in subsection (2), if person A was the transferee in a transaction to which section CB 6AB applied, the transferor’s use of the property is attributed to person A (for example, if the transferor used the property as a main home for 1 year, this is attributed to person A).
+
 ### When this section does not apply
 
 - **(3)** The exclusion in subsection (2) does not apply to person A if—
@@ -47,6 +55,10 @@
 ## History
 
 - Section CZ 40: inserted (with effect on 27 March 2021), on 30 March 2021, by section 26 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CZ 40(2B) heading: inserted (with effect on 27 March 2021), on 28 March 2024, by section 33 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section CZ 40(2B): inserted (with effect on 27 March 2021), on 28 March 2024, by section 33 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section CZ 40(2C) heading: inserted (with effect on 27 March 2021), on 28 March 2024, by section 33 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section CZ 40(2C): inserted (with effect on 27 March 2021), on 28 March 2024, by section 33 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CZ 40(5): amended (with effect on 27 March 2021), on 30 March 2022, by section 62(1) (and see section 62(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CZ 40 list of defined terms *group of persons*: inserted (with effect on 27 March 2021), on 30 March 2022, by section 62(2)﻿(a) (and see section 62(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CZ 40 list of defined terms *settlement*: repealed (with effect on 27 March 2021), on 30 March 2022, by section 62(2)﻿(b) (and see section 62(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

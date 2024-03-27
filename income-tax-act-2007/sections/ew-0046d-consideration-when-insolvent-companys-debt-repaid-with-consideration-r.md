@@ -10,6 +10,12 @@
 
   - **(c)** under the arrangement, the debtor or person A issues shares to person B for consideration; and
 
+  - **(cb)** the shares are not issued on conversion of a debt instrument that—
+
+    - **(i)** was issued when the debtor satisfied the solvency test set out in section 4 of the Companies Act 1993; and
+
+    - **(ii)** at the time of its issue, was convertible into shares at a future time; and
+
   - **(d)** the debtor does not satisfy the solvency test set out in section 4 of the Companies Act 1993 at either or both of the following times:
 
     - **(i)** immediately before the arrangement is entered into:
@@ -46,8 +52,10 @@
 
   - **(c)** *total consideration* is the total amount of consideration paid by person B for the issue of the shares.
 
-*Defined in this Act: amount, arrangement, associated person, company, consideration, market value, pay, share*
+*Defined in this Act: amount, arrangement, associated person, company, consideration, issue, market value, pay, share*
 
 ## History
 
 - Section EW 46D: inserted, on 1 April 2023, by section 57 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section EW 46D(1)﻿(cb): inserted (with effect on 1 April 2023), on 28 March 2024, by section 66(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section EW 46D list of defined terms *issue*: inserted (with effect on 1 April 2023), on 28 March 2024, by section 66(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

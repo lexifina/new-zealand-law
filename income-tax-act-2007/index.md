@@ -77,6 +77,8 @@
 
 > Heading: amended (with effect on 1 October 2019), on 23 March 2020, by section 190 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
+> Heading: inserted (with effect on 27 March 2021), on 28 March 2024, by section 11 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
 > Heading: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 26(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 > Heading: added, on 1 April 2008, by section 5(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -123,6 +125,10 @@
 *Exclusions for Kāinga Ora–Homes and Communities and wholly-owned group*
 
 - [Section CB 15D: Kāinga Ora–Homes and Communities and wholly-owned group](sections/cb-0015d-kainga-orahomes-and-communities-and-wholly-owned-group.md)
+
+*Exclusion for land acquired from a co-owner on a partition or subdivision*
+
+- [Section CB 15E: Disposals of land subject to section CW 3C](sections/cb-0015e-disposals-of-land-subject-to-section-cw-3c.md)
 
 *Exclusions for residential land*
 
@@ -633,7 +639,7 @@
 - [Section CW 2: Forestry encouragement agreements](sections/cw-0002-forestry-encouragement-agreements.md)
 - [Section CW 3: Forestry companies and Maori investment companies](sections/cw-0003-forestry-companies-and-maori-investment-companies.md)
 - [Section CW 3B: Pre-1990 forest land units: emissions trading scheme](sections/cw-0003b-pre-1990-forest-land-units-emissions-trading-scheme.md) *(repealed)*
-- [Section CW 3C: Certain subdivisions of land](sections/cw-0003c-certain-subdivisions-of-land.md)
+- [Section CW 3C: Certain partitions or subdivisions of land](sections/cw-0003c-certain-partitions-or-subdivisions-of-land.md)
 
 *Income from holding property (excluding equity)*
 
@@ -969,7 +975,10 @@
 - [Section CZ 24B: Employee benefits for North Island flooding events relief: not fringe benefits](sections/cz-0024b-employee-benefits-for-north-island-flooding-events-relief-not-fringe-b.md)
 - [Section CZ 25: Land and buildings as revenue account property affected by Canterbury earthquakes and replaced—insurance or compensation, Government purchase](sections/cz-0025-land-and-buildings-as-revenue-account-property-affected-by-canterbury.md)
 - [Section CZ 25B: Land and buildings as revenue account property affected by Hurunui/Kaikōura earthquakes and replaced—insurance or compensation](sections/cz-0025b-land-and-buildings-as-revenue-account-property-affected-by-hurunui-kai.md)
+- [Section CZ 25C: Land or buildings as revenue account property affected by North Island flooding events and replaced—insurance or compensation](sections/cz-0025c-land-or-buildings-as-revenue-account-property-affected-by-north-island.md)
+- [Section CZ 25D: Improvements to farmland and horticultural plants affected by North Island flooding events and replaced—insurance or compensation](sections/cz-0025d-improvements-to-farmland-and-horticultural-plants-affected-by-north-is.md)
 - [Section CZ 26: Land and buildings affected by Canterbury earthquakes—sections CB 9 to CB 11 and CB 14 overridden for Crown purchases](sections/cz-0026-land-and-buildings-affected-by-canterbury-earthquakessections-cb-9-to.md)
+- [Section CZ 26B: Land and buildings affected by North Island adverse weather event—sections CB 6A, CB 9 to CB 11, and CZ 39 overridden for local authority and Crown purchases](sections/cz-0026b-land-and-buildings-affected-by-north-island-adverse-weather-eventsecti.md)
 - [Section CZ 27: Prior bad debt deductions clawback](sections/cz-0027-prior-bad-debt-deductions-clawback.md)
 - [Section CZ 28: Transitional provision for mineral mining: previously appropriated mining expenditure](sections/cz-0028-transitional-provision-for-mineral-mining-previously-appropriated-mini.md)
 - [Section CZ 29: Accommodation expenditure: Canterbury earthquake relief](sections/cz-0029-accommodation-expenditure-canterbury-earthquake-relief.md)
@@ -986,6 +995,7 @@
 - [Section CZ 38: Disposals of trading stock to non-associates without business purpose](sections/cz-0038-disposals-of-trading-stock-to-non-associates-without-business-purpose.md)
 - [Section CZ 39: Disposal within 5 years: bright-line test for residential land: acquisition on or after 29 March 2018](sections/cz-0039-disposal-within-5-years-bright-line-test-for-residential-land-acquisit.md)
 - [Section CZ 40: Main home exclusion for bright-line: acquisition on or after 29 March 2018](sections/cz-0040-main-home-exclusion-for-bright-line-acquisition-on-or-after-29-march-2.md)
+- [Section CZ 41: Distributions to supplying shareholders of Fonterra: 2022–23 to 2024–25 income years](sections/cz-0041-distributions-to-supplying-shareholders-of-fonterra-202223-to-202425-i.md)
 
 ### Part D: Deductions
 
@@ -1380,6 +1390,7 @@
 - [Section DO 7: Accounting for expenditure on listed horticultural plants under sections DO 5 and DO 6](sections/do-0007-accounting-for-expenditure-on-listed-horticultural-plants-under-sectio.md)
 - [Section DO 8: Meaning of planting and plot](sections/do-0008-meaning-of-planting-and-plot.md)
 - [Section DO 9: Meaning of replaced area fraction](sections/do-0009-meaning-of-replaced-area-fraction.md)
+- [Section DO 9B: Meaning of diminished value](sections/do-0009b-meaning-of-diminished-value.md)
 - [Section DO 10: Farming or horticulture expenditure of lessor or sublessor](sections/do-0010-farming-or-horticulture-expenditure-of-lessor-or-sublessor.md)
 - [Section DO 11: Improvement destroyed or made useless](sections/do-0011-improvement-destroyed-or-made-useless.md)
 - [Section DO 11B: Entering partners’ livestock deduction](sections/do-0011b-entering-partners-livestock-deduction.md) *(repealed)*
@@ -1528,6 +1539,7 @@
 *Partners and partnerships*
 
 - [Section DV 20: Partners](sections/dv-0020-partners.md)
+- [Section DZ 20B: Expenditure incurred while income-earning activity interrupted by North Island flooding event](sections/dz-0020b-expenditure-incurred-while-income-earning-activity-interrupted-by-nort.md)
 - [Section DV 21: Losses for QCs entering partnership regime](sections/dv-0021-losses-for-qcs-entering-partnership-regime.md)
 
 *Look-through companies*
@@ -2705,6 +2717,8 @@
 
 > Heading: repealed (with effect on 18 March 2019), on 30 March 2021, by section 58 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
+> Heading: inserted (with effect on 1 April 2022), on 28 March 2024, by section 73(1) (and see section 73(2) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
 
 *Life insurance*
 
@@ -2752,7 +2766,8 @@
 - [Section EZ 23B: Property acquired after depreciable property affected by Canterbury earthquakes](sections/ez-0023b-property-acquired-after-depreciable-property-affected-by-canterbury-ea.md)
 - [Section EZ 23BB: Interest in property acquired after depreciable property affected by Canterbury earthquakes](sections/ez-0023bb-interest-in-property-acquired-after-depreciable-property-affected-by-c.md)
 - [Section EZ 23BC: Property acquired after depreciable property affected by Hurunui/Kaikōura earthquakes](sections/ez-0023bc-property-acquired-after-depreciable-property-affected-by-hurunui-kaiko.md)
-- [Section EZ 23BD: Loss on disposal of grandparented structure](sections/ez-0023bd-loss-on-disposal-of-grandparented-structure.md)
+- [Section EZ 23BD: Loss on disposal of grandparented structure](sections/ez-0023bd-loss-on-disposal-of-grandparented-structure.md) *(repealed)*
+- [Section EZ 23BE: Property acquired after depreciable property affected by North Island flooding events](sections/ez-0023be-property-acquired-after-depreciable-property-affected-by-north-island.md)
 - [Section EZ 23C: Insurance for Canterbury earthquake damage of property: treatment as disposal and reacquisition](sections/ez-0023c-insurance-for-canterbury-earthquake-damage-of-property-treatment-as-di.md) *(repealed)*
 - [Section EZ 23D: Insurance for Canterbury earthquake damage of property: limit on depreciation recovery income](sections/ez-0023d-insurance-for-canterbury-earthquake-damage-of-property-limit-on-deprec.md) *(repealed)*
 - [Section EZ 23E: Item treated as available for use if access restricted due to Canterbury earthquake](sections/ez-0023e-item-treated-as-available-for-use-if-access-restricted-due-to-canterbu.md) *(repealed)*
@@ -2869,6 +2884,14 @@
 *Adverse event income equalisation accounts*
 
 - [Section EZ 82: Transfers of deposits when adverse event income equalisation accounts abolished](sections/ez-0082-transfers-of-deposits-when-adverse-event-income-equalisation-accounts.md)
+
+*Damage from North Island flooding events*
+
+- [Section EZ 83: Insurance for damage of property caused by North Island flooding events: treatment as disposal and reacquisition](sections/ez-0083-insurance-for-damage-of-property-caused-by-north-island-flooding-event.md)
+- [Section EZ 84: Insurance for damage of property caused by North Island flooding events: limit on depreciation recovery income](sections/ez-0084-insurance-for-damage-of-property-caused-by-north-island-flooding-event.md)
+- [Section EZ 85: Item treated as available for use if access restricted due to North Island flooding events](sections/ez-0085-item-treated-as-available-for-use-if-access-restricted-due-to-north-is.md)
+- [Section EZ 86: Insurance for North Island flooding event damage causing disposal: optional timing rule for income, deductions](sections/ez-0086-insurance-for-north-island-flooding-event-damage-causing-disposal-opti.md)
+- [Section EZ 87: Insurance for repairs of North Island flooding event damage: optional timing rule for income, deductions](sections/ez-0087-insurance-for-repairs-of-north-island-flooding-event-damage-optional-t.md)
 
 ### Part F: Recharacterisation of certain transactions
 
@@ -3257,6 +3280,8 @@
 
 > Heading: inserted (with effect on 4 September 2010), on 2 November 2012 (applying for income years ending after 4 September 2010 and before the 2016–17 income year), by section 73(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
+> Heading: inserted (with effect on 1 April 2022), on 28 March 2024, by section 78(1) (and see section 78(2) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
 > Heading: inserted, on 1 July 2018, by section 36 of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
 > Heading: inserted (with effect on 17 March 2020), on 30 March 2021, by section 74 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
@@ -3283,6 +3308,10 @@
 *Earthquake-affected group property*
 
 - [Section FZ 7: Valuation of group assets: insurance proceeds from Canterbury earthquake](sections/fz-0007-valuation-of-group-assets-insurance-proceeds-from-canterbury-earthquak.md)
+
+*Group property affected by North Island flooding events*
+
+- [Section FZ 7B: Valuation of group assets: insurance proceeds from North Island flooding events](sections/fz-0007b-valuation-of-group-assets-insurance-proceeds-from-north-island-floodin.md)
 
 *Interest apportionment rules*
 

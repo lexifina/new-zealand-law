@@ -53,5 +53,5 @@
 - Section CB 6AC(2): replaced (with effect on 27 March 2021), on 31 March 2023, by section 8(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6AC(3) heading: replaced (with effect on 27 March 2021), on 31 March 2023, by section 8(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6AC(3): replaced (with effect on 27 March 2021), on 31 March 2023, by section 8(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
-- Section CB 6AC(4)﻿(a): repealed, on 1 April 2023, by section 8(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6AC(4)﻿(a): repealed (with effect on 27 March 2021), on 28 March 2024, by section 10(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CB 6AC(5): amended (with effect on 27 March 2021), on 31 March 2023, by section 8(3) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

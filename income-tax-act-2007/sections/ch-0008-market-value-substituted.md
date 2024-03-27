@@ -2,7 +2,7 @@
 
 ### Transfer pricing arrangements
 
-- **(1)** An amount treated as income of a person under section GB 7 (Arrangements involving CFC control interests) is income of the person.
+- **(1)** An amount treated as income of a person under section GC 8 (Insufficient amount receivable by person) is income of the person.
 
 ### Disposal at below market value
 
@@ -13,3 +13,7 @@
   - **(b)** on the lease of a property under section GC 5 (Leases for inadequate rent).
 
 *Defined in this Act: amount, income, lease, trading stock*
+
+## History
+
+- Section CH 8(1): amended (with effect on 1 April 2008), on 28 March 2024, by section 17(1) (and see section 17(3) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

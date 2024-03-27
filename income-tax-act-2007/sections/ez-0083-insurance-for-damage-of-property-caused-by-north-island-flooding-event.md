@@ -1,0 +1,31 @@
+# Section EZ 83: Insurance for damage of property caused by North Island flooding events: treatment as disposal and reacquisition
+
+### When this section applies
+
+- **(1)** This section applies for a person and an item of depreciable property when—
+
+  - **(a)** the item is damaged by a North Island flooding event; and
+
+  - **(b)** the person is entitled to an amount of insurance or compensation for the damage to the item; and
+
+  - **(c)** the person reasonably assesses that the item is uneconomic to repair; and
+
+  - **(d)** the damage does not meet the requirements of section EE 47(4) (Events for purposes of section EE 44).
+
+### Treatment as disposal and reacquisition of item
+
+- **(2)** The person is treated as, on the date of the relevant North Island flooding event,—
+
+  - **(a)** disposing of the item for the amount of insurance or compensation; and
+
+  - **(b)** reacquiring the item for zero consideration.
+
+### Relationship with section EE 52
+
+- **(3)** This section overrides section EE 52 (Amount of depreciation recovery income when compensation received).
+
+*Defined in this Act: amount, depreciable property, dispose, North Island flooding events*
+
+## History
+
+- Section EZ 83: inserted (with effect on 1 April 2022), on 28 March 2024, by section 73(1) (and see section 73(2) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

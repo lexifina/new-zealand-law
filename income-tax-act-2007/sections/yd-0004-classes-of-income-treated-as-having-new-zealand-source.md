@@ -119,7 +119,13 @@
 
 ### Income taxable under double tax agreement
 
-- **(17D)** Income of a non-resident that may be taxed in New Zealand under a double tax agreement and does not have a source under subsections (15) to (17) has a source in New Zealand, except if the income is a dividend from a share in a foreign company that is not revenue account property.
+- **(17D)** Income of a non-resident that may be taxed in New Zealand under a double tax agreement and does not have a source under subsections (15) to (17) has a source in New Zealand unless the income is—
+
+  - **(a)** a dividend from a share in a foreign company that is not revenue account property:
+
+  - **(b)** fees for technical, management, or similar services that are treated as royalties under a double tax agreement:
+
+  - **(c)** a royalty or interest payment attributable, under a double tax agreement, to a permanent establishment outside New Zealand.
 
 ### Any other source in New Zealand
 
@@ -135,8 +141,7 @@
 - Section YD 4(17C) heading: inserted, on 1 July 2018, by section 50(1) (and see section 50(3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YD 4(17C): inserted, on 1 July 2018, by section 50(1) (and see section 50(3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YD 4(17D) heading: inserted, on 1 July 2018, by section 50(1) (and see section 50(3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
-- Section YD 4(17D): inserted, on 1 July 2018, by section 50(1) (and see section 50(3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
-- Section YD 4(17D): amended (with effect on 1 July 2018), on 18 March 2019, by section 285(1) (and see section 285(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section YD 4(17D): replaced (with effect on 1 July 2018), on 28 March 2024, by section 120 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - List of defined terms *dividend*: inserted, on 1 July 2018, by section 50(2) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - List of defined terms *double tax agreement*: inserted, on 1 July 2018, by section 50(2) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - List of defined terms *foreign company*: inserted, on 1 July 2018, by section 50(2) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).

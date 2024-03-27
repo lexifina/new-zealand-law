@@ -78,7 +78,7 @@ In this Act, unless the context requires otherwise,—
 
 - **(a)** in section CX 28 (Accommodation), includes the use of a house or living premises, or the use of part of a house or living premises, whether permanent or temporary:
 
-- **(b)** is defined in section CE 1(2) for the purposes of sections CE 1B to CE 1E, CW 16B to CW 16F, CW 17CB, CZ 23, CZ 29, and CZ 30 (which relate to accommodation provided in connection with employment)
+- **(b)** is defined in section CE 1(2) for the purposes of sections CE 1B to CE 1E, CW 16B to CW 16F, CW 17CB, CZ 23, CZ 23B, and CZ 29 to CZ 30 (which relate to accommodation provided in connection with employment)
 
 **account advantage**—
 
@@ -152,6 +152,8 @@ In this Act, unless the context requires otherwise,—
 
 - **(c)** is defined in paragraphs (a) and (b) and sections EE 21 to EE 24 (which relate to depreciation) for the purposes of section FO 16 (Amortising property)
 
+**adjusted value** is defined in section DB 46 (Avoiding, remedying, or mitigating effects of discharge of contaminant or making of noise) for the purposes of that section
+
 **adverse event deposit**
 
 **adverse event income equalisation account**
@@ -159,6 +161,12 @@ In this Act, unless the context requires otherwise,—
 **adverse event income equalisation scheme**
 
 **adverse event maximum deposit**
+
+**affected area** means any of the following regions or districts:
+
+- **(a)** the regions of Northland, Auckland, Waikato, Bay of Plenty, Gisborne, and Hawke’s Bay:
+
+- **(b)** the districts of Tararua, Masterton, Carterton, South Wairarapa, Manawatū, and Rangitikei
 
 **affected associate** is defined in section GB 48(1) (Defined terms for sections GB 45 and GB 46) for the purposes of sections GB 45 and GB 46 (which relate to arrangements involving money not at risk)
 
@@ -658,6 +666,8 @@ Australian wine producer rebate) for the purposes of that section
   - **(iv)** the tenancy agreement provides that a tenant may terminate the tenancy with 56 days’ notice, as provided by section 58A of the Residential Tenancies Act 1986:
 
 - **(b)** does not include land that at any time after it first meets the requirements of paragraph (a) fails to meet those requirements
+
+**building**, in subpart EE, includes part of a building, to the extent to which it is a unit in a unit title development under the Unit Titles Act 2010, but, in subparts EE and EZ, does not include a grandparented structure
 
 **building**
 
@@ -1238,6 +1248,8 @@ Canterbury earthquake relief) for the purposes of that section
 
 **co-operative company** does not include a statutory producer board
 
+**co-owner** is defined in section CW 3C (Certain partitions or subdivisions of land) for the purposes of that section and section CB 15E (Disposals of land subject to section CW 3C)
+
 **copyright in a sound recording** means the copyright in the version of the recording of which copies have been sold or offered for sale to the public
 
 **core acquisition price** is defined in section EZ 48 (Definitions) for the purposes of the old financial arrangements rules
@@ -1603,17 +1615,11 @@ GST) the sum of the following amounts, as applicable:
 
 **development investments**
 
-**diminished value**, for an income year, means the value established by subtracting from the amount of expenditure described in sections DO 4 and DO 5, DO 12, or DP 3 (which relate to certain businesses on land) the following amounts:
-
-- **(a)** the total income derived under section CB 28(8) (Environmental restoration accounts) in relation to the expenditure; and
-
-- **(b)** the total amount allowed as a deduction for the expenditure to any person—
-
-  - **(i)** in an earlier income year under this Act or an earlier Act:
-
-  - **(ii)** in the income year under this Act, except an amount allowed in the income year under section DB 46, DO 5, DO 6, DO 12, or DP 3
+**diminished value** is defined in section DO 9B (Meaning of diminished value) for the purposes of section DB 46 (Avoiding, remedying, or mitigating effects of discharge of contaminant or making of noise) and sections DO 4, DO 5, DO 11, DO 12, DO 13, DP 3, DP 4, DZ 17, DZ 18, and schedule 20 (which relate to improvements to land and aquacultural business)
 
 **diminishing value equivalent** is defined in section EC 34(4) (General rule) for the purposes of that section
+
+**diminishing value equivalent method** is defined in section DB 46 (Avoiding, remedying, or mitigating effects of discharge of contaminant or making of noise) for the purposes of that section
 
 **diminishing value method**, for depreciation, is defined in section EE 67 (Other definitions)
 
@@ -2161,6 +2167,8 @@ GST) the sum of the following amounts, as applicable:
 
 **exempt ESS** is defined in section CW 26C (Meaning of exempt ESS)
 
+**exempt housing provider** is defined in section DH 5 (Key terms)
+
 **exempt income** is defined in section BD 1(2) (Income, exempt income, excluded income, non-residents’ foreign-sourced income, and assessable income)
 
 **exempt income limitation** is defined in section DA 2(3) (General limitations)
@@ -2629,6 +2637,8 @@ GST) the sum of the following amounts, as applicable:
 
 **FMI settlement** is defined in section RE 10C(2B) (Obligations of custodial institutions in relation to certain payments of investment income) for the purposes of that section
 
+**Fonterra** is defined in section CZ 41(4) (Distributions to supplying shareholders of Fonterra: 2022–23 to 2024–25 income years) for the purposes of that section
+
 **foreign account information-sharing agreement** means a double tax agreement that facilitates the automatic exchange by the parties of information relating to financial accounts, including—
 
 - **(a)** the *Agreement between the Government of New Zealand and the Government of the United States of America to Improve International Tax Compliance and to Implement FATCA* brought into force for New Zealand by the Double Tax Agreements (United States of America—FATCA) Order 2014 (LI 2014/209), as amended from time to time:
@@ -2883,6 +2893,17 @@ GST) the sum of the following amounts, as applicable:
 
 **gifting settlor** is defined in section EX 46(12) (Limits on choice of calculation methods)
 
+**global anti-base erosion model rules** means the model rules—
+
+- **(a)** set out in *Tax Challenges Arising from the Digitalisation of the Economy – Global Anti-Base Erosion Model Rules (Pillar Two):
+  Inclusive Framework on BEPS*, which is a document—
+
+  - **(i)** approved by the OECD/G20 Inclusive Framework on BEPS on 14 December 2021; and
+
+  - **(ii)** published by the OECD; and
+
+- **(b)** as amended from time to time, except any amendments to the definition of **minimum rate** in Article 10.1.1 of the model rules referred to in paragraph (a)
+
 **goods**, in subparts LY (Research and development tax credits) and MX (Tax credits for R&D tax losses), in sections CX 1 (Goods and services tax), DB 2 (Goods and services tax), EA 3 (Prepayments), GB 56 (Arrangements involving research and development tax credits), GB 54 (Arrangements involving establishments), and YD 4B (Meaning of permanent establishment), and in the definitions of **R&D expenditure**, **R&D material**, and **services**, is defined in section 2 of the Goods and Services Tax Act 1985
 
 **government screen production payment**
@@ -2917,7 +2938,19 @@ GST) the sum of the following amounts, as applicable:
 
 **grandparented residential interest** is defined in section DH 7 (Grandparented residential interest)
 
-**grandparented structure** is defined in section EZ 23BD(2) (Meaning of grandparented structure) for the purposes of that section
+**grandparented structure** means, for a person, any item on the following list if the person acquired the item, or entered into a binding contract for the purchase or construction of the item, on or before 30 July 2009:
+
+- **(a)** barns, including barns (drying):
+
+- **(b)** carparks (buildings):
+
+- **(c)** chemical works:
+
+- **(d)** fertiliser works:
+
+- **(e)** powder drying buildings:
+
+- **(f)** site huts
 
 **grandparented structure**
 
@@ -4794,45 +4827,25 @@ Canterbury earthquake relief) for the purposes of that section
 
 **normal retiring age** is defined in section CW 26E (Meaning of normal retiring age) for the purposes of section CW 26C (Meaning of exempt ESS)
 
-**North Island flooding events** means flooding and other damage that occurred as a result of 1 or more of the following:
+**North Island adverse weather event** means any of the following weather events:
 
-- **(a)** Cyclone Hale, which crossed the North Island of New Zealand during the period starting on 8 January 2023 and ending on 12 January 2023, in 1 or more of the following districts:
+- **(a)** heavy rainfall commencing on 26 January 2023 and ending on 3 February 2023 in the Northland, Auckland, Waikato, and Bay of Plenty regions:
 
-  - **(i)** Coromandel:
+- **(b)** Cyclone Gabrielle, which crossed the North Island of New Zealand during the period commencing on 12 February 2023 and ending on 16 February 2023:
 
-  - **(ii)** Gisborne:
+- **(c)** severe weather in the Nelson-Tasman region that resulted in a state of emergency being declared under the Civil Defence Emergency Management Act 2002, beginning on 17 August 2022 and ending on 31 August 2022
 
-  - **(iii)** Northland:
+**North Island flooding events**—
 
-  - **(iv)** Wairarapa:
+- **(a)** means flooding and other damage that occurred in an affected area caused by any of the following weather events:
 
-  - **(v)** Wairoa:
+  - **(i)** Cyclone Hale, which crossed the North Island of New Zealand during the period commencing on 8 January 2023 and ending on 12 January 2023:
 
-- **(b)** heavy rainfall starting on 26 January 2023 and ending on 3 February 2023, in 1 or more of the following regions:
+  - **(ii)** heavy rainfall commencing on 26 January 2023 and ending on 3 February 2023 in the Northland, Auckland, Waikato, and Bay of Plenty regions:
 
-  - **(i)** Auckland:
+  - **(iii)** Cyclone Gabrielle, which crossed the North Island of New Zealand during the period commencing on 12 February 2023 and ending on 16 February 2023; and
 
-  - **(ii)** Bay of Plenty:
-
-  - **(iii)** Northland:
-
-  - **(iv)** Waikato:
-
-- **(c)** Cyclone Gabrielle, which crossed the North Island of New Zealand during the period starting on 12 February 2023 and ending on 16 February 2023, in 1 or more of the following regions or districts:
-
-  - **(i)** Auckland:
-
-  - **(ii)** Bay of Plenty:
-
-  - **(iii)** Gisborne:
-
-  - **(iv)** Hawke’s Bay:
-
-  - **(v)** Northland:
-
-  - **(vi)** Tararua:
-
-  - **(vii)** Waikato
+- **(b)** includes circumstances where damage caused by any of the events listed in paragraph (a) is exacerbated by a subsequent weather event
 
 **notice** is defined in section 3(1) of the Tax Administration Act 1994
 
@@ -5699,7 +5712,13 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 **project of limited duration** is defined in section CW 16B(5) (Accommodation expenditure: out-of-town secondments and projects)
 
-**projected transactions shareholding** is defined in section CD 34B (Distributions to members of co-operative companies)
+**projected qualifying non-transaction shareholding** is defined in section CZ 41(4) (Distributions to supplying shareholders of Fonterra: 2022–23 to 2024–25 income years) for the purposes of that section
+
+**projected transactions shareholding**—
+
+- **(a)** is defined in section CD 34B(7) (Distributions to members of co-operative companies) for the purposes of that section:
+
+- **(b)** is defined in section CZ 41(4) (Distributions to supplying shareholders of Fonterra: 2022–23 to 2024–25 income years) for the purposes of that section
 
 **property**,—
 
@@ -5868,6 +5887,8 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 **qualifying foreign equity investor** is defined in section CW 12(4) (Proceeds of share disposal by qualifying foreign equity investor) for the purposes of that section
 
 **qualifying improvement** is defined in section EZ 27 (Meaning of qualifying improvement)
+
+**qualifying non-transaction shares** is defined in section CZ 41(4) (Distributions to supplying shareholders of Fonterra: 2022–23 to 2024–25 income years) for the purposes of that section
 
 **qualifying resident foreign trustee** is defined in section 3(1) of the Tax Administration Act 1994
 
@@ -6098,6 +6119,8 @@ PAYE, RWT, and certain other items)
 
 **replacement plant**, in sections DO 6, DO 7, and DO 9 (which relate to horticultural plants) means a listed horticultural plant that replaces a listed horticultural plant, whether or not it is of the same type of listed horticultural plant
 
+**reportable income** is defined in section 22D(3) of the Tax Administration Act 1994
+
 **reporting bank** is defined in section FE 4 (Some definitions) for the purposes of subpart FE (Interest apportionment on thin capitalisation)
 
 **reporting standard**
@@ -6156,7 +6179,7 @@ PAYE, RWT, and certain other items)
 
 - **(a)** means—
 
-  - **(i)** land that has a dwelling on it, unless the land is farmland, or is used predominantly as business premises:
+  - **(i)** land that has a dwelling on it, unless the land is farmland or is used predominantly as business premises:
 
   - **(ii)** land for which the owner has an arrangement that relates to erecting a dwelling, unless the land is farmland or is used predominantly as business premises:
 
@@ -6889,6 +6912,8 @@ PIE investments and retirement scheme contributions)
 
 **statutory trustee company** means a trustee company defined in section 2 of the Trustee Companies Act 1967
 
+**straight-line equivalent method** is defined in section DB 46 (Avoiding, remedying, or mitigating effects of discharge of contaminant or making of noise) for the purposes of that section
+
 **straight-line method**, for depreciation, is defined in section EE 67 (Other definitions)
 
 **straight-line rate** is defined in section EE 67 (Other definitions)
@@ -6972,6 +6997,8 @@ PIE investments and retirement scheme contributions)
 **supplementary dividend holding company**
 
 **supply** is defined in section GC 14 (Definitions for sections GC 6 to GC 13) for the purposes of sections GC 6, GC 9 and GC 10 (which relate to transfer pricing arrangements)
+
+**supplying shareholder** is defined in section CZ 41(4) (Distributions to supplying shareholders of Fonterra: 2022–23 to 2024–25 income years) for the purposes of that section
 
 **supporting asset base** is defined in section EY 17 (Policyholder base income: profit participation policies)
 
@@ -7326,9 +7353,17 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 - **(d)** in the old financial arrangements rules, is defined in section EZ 48 (Definitions)
 
-**trading transactions** is defined in section CD 34B (Distributions to members of co-operative companies)
+**trading transactions**—
 
-**transaction shares** is defined in section CD 34B (Distributions to members of co-operative companies)
+- **(a)** is defined in section CD 34B(8) (Distributions to members of co-operative companies) for the purposes of that section:
+
+- **(b)** is defined in section CZ 41(4) (Distributions to supplying shareholders of Fonterra: 2022–23 to 2024–25 income years) for the purposes of that section
+
+**transaction shares**—
+
+- **(a)** is defined in section CD 34B(5) (Distributions to members of co-operative companies) for the purposes of that section:
+
+- **(b)** is defined in section CZ 41(4) (Distributions to supplying shareholders of Fonterra: 2022–23 to 2024–25 income years) for the purposes of that section
 
 **transfer** means, for the purposes of sections HZ 4B and HZ 4D (which relate to the transition of a qualifying company into a partnership or sole tradership), a sale, purchase, disposal, acquisition, cessation, assumption, discharge, assignment, vesting, divesting, gift, supply, or other transfer in relation to liabilities and assets, and associated legal rights and obligations
 
@@ -7685,6 +7720,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *accident compensation earnings-related payment* paragraph (d): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *accident compensation payment for attendant care*: repealed, on 17 July 2013, by section 98(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 *accommodation*: replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 144(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section YA 1 *accommodation* paragraph (b): amended (with effect on 8 January 2023), on 28 March 2024, by section 118(3) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *accounting profits method*: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 132(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 *acquire* paragraph (b): replaced (with effect on 1 April 2015), on 24 February 2016, by section 235(2)﻿(a) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *acquire* paragraph (bb): inserted (with effect on 1 April 2015), on 24 February 2016, by section 235(2)﻿(a) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -7692,10 +7728,12 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *act together*: inserted, on 1 July 2018, by section 49(2) (and see section 49(31) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 *actuarial reserves*: amended, on 1 July 2010, by section 557(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *actuarially determined*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *adjusted value*: inserted (with effect on 1 April 2008), on 28 March 2024, by section 118(4) (and see section 118(54) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *adverse event deposit*: repealed, on 18 March 2019, by section 278(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 *adverse event income equalisation account*: repealed, on 18 March 2019, by section 278(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 *adverse event income equalisation scheme*: repealed, on 18 March 2019, by section 278(4) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 *adverse event maximum deposit*: repealed, on 18 March 2019, by section 278(5) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section YA 1 *affected area*: inserted (with effect on 8 January 2023), on 28 March 2024, by section 118(5) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *after-income tax earnings*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *after-income tax loss*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *agricultural, horticultural, or viticultural company*: amended, on 1 April 2017, by section 98(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
@@ -7781,6 +7819,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *bright-line period*: inserted (with effect on 27 March 2021), on 30 March 2021, by section 135(7) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 *bright-line period* paragraph (a): amended (with effect on 27 March 2021), on 30 March 2022, by section 171(7) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 *build-to-rent land*: inserted (with effect on 1 October 2021), on 31 March 2023, by section 114(3) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section YA 1 *building*: inserted (with effect on 1 April 2020), on 28 March 2024, by section 118(12) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *building*: repealed, on 1 April 2020, by section 29(2) (and see section 29(10) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section YA 1 *bus service*: inserted, on 1 April 2023, by section 114(4) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section YA 1 *business premises*: replaced (with effect on 27 March 2021), on 31 March 2023, by section 114(5) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
@@ -7876,6 +7915,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *convert*: amended, on 23 June 2020, by section 279 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section YA 1 *convertible credit*: repealed, on 1 April 2017, by section 288(17) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *conveyancer*: inserted, on 1 July 2016, by section 50(5) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section YA 1 *co-owner*: inserted (with effect on 27 March 2021), on 28 March 2024, by section 118(16) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *core research and development activity*: inserted, on 1 April 2019, by section 21(6) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 *core technology*: inserted (with effect on 1 April 2015), on 24 February 2016, by section 235(7) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *corpus*: replaced (with effect on 4 September 2010), on 27 February 2014, by section 127(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -7955,6 +7995,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *development*: amended (with effect on 1 April 2015), on 24 February 2016, by section 235(10) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *development*: amended, on 1 April 2008, by section 550(10) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *development investments*: repealed (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 98(15) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 *diminished value*: replaced (with effect on 1 April 2008), on 28 March 2024, by section 118(19) (and see section 118(54) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section YA 1 *diminishing value equivalent method*: inserted (with effect on 1 April 2008), on 28 March 2024, by section 118(20) (and see section 118(54) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *direct income interest*: substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(42) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *disallowed residential property*: inserted (with effect on 27 March 2021), on 30 March 2022, by section 171(14) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 *dispose* paragraph (a): amended (with effect on 27 March 2021), on 31 March 2023, by section 114(11) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
@@ -8080,6 +8122,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *excluded fixed rate security*: amended (with effect on 1 April 2008), on 6 October 2009, by section 557(63) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *excluded preference share*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(64) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *exempt ESS*: inserted, on 29 March 2018, by section 243(28) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 *exempt housing provider*: inserted (with effect on 27 March 2021), on 28 March 2024, by section 118(24) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *exempt interest* paragraph (c): amended, on 1 April 2020, by section 243(29) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *exempt interest* paragraph (db): inserted (with effect on 30 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section YA 1 *exempt interest* paragraph (dc): inserted, on 18 February 2021, by section 11 of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
@@ -8158,6 +8201,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *flat-owning company*: amended (with effect on 1 April 2011), on 2 November 2012, by section 154(14) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section YA 1 *FMI settlement*: inserted, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section YA 1 *Fonterra*: inserted (with effect on 1 July 2022), on 28 March 2024, by section 118(25) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *foreign account information-sharing agreement*: replaced, on 1 July 2017, by section 7 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 *foreign ASAP*: inserted (with effect on 1 April 2008), on 30 June 2014, by section 144(16) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 *foreign attributed income* paragraph (b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 132(19) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -8211,6 +8255,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *generally accepted accounting practice*: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 *generally accepted accounting practice with IFRS*: inserted, on 1 April 2014, by section 97 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 *gifting settlor*: inserted, on 1 April 2008, by section 550(21) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *global anti-base erosion model rules*: inserted (with effect on 1 January 2024), on 28 March 2024, by section 118(26) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *goods*: amended, on 1 April 2019, by section 21(8)﻿(a) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 *goods*: amended, on 1 April 2019, by section 21(8)﻿(b) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 *goods*: amended, on 1 July 2018, by section 49(12) (and see section 49(31) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
@@ -8222,7 +8267,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *grandparented charity*: amended, on 29 March 2018 (with effect on 1 April 2017), by section 243(36) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *grandparented Maori authority*: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 288(50) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *grandparented residential interest*: inserted (with effect on 27 March 2021), on 30 March 2022, by section 171(26) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section YA 1 *grandparented structure*: inserted (with effect on 1 April 2020), on 30 March 2022, by section 171(27) (and see section 171(50) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section YA 1 *grandparented structure*: replaced (with effect on 1 April 2020), on 28 March 2024, by section 118(27) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *grandparented structure*: repealed, on 1 April 2020, by section 29(4) (and see section 29(10) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section YA 1 *grandparented transitional loan*: inserted (with effect on 27 March 2021), on 30 March 2022, by section 171(28) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 *grandparenting income year*: inserted, on 1 April 2011, by section 132(19) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -8558,7 +8603,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *non-resident seasonal worker*: replaced, on 1 October 2014, by section 144(32) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 *non-residential building*: inserted, on 1 April 2020, by section 29(6) (and see section 29(10) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section YA 1 *normal retiring age*: replaced, on 29 March 2018, by section 243(49) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section YA 1 *North Island flooding events*: inserted (with effect on 8 January 2023), on 31 March 2023, by section 114(19) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section YA 1 *North Island adverse weather event*: inserted (with effect on 1 April 2022), on 28 March 2024, by section 118(34) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section YA 1 *North Island flooding events*: replaced (with effect on 8 January 2023), on 28 March 2024, by section 118(35) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *notified foreign investor*: inserted, on 29 August 2011, by section 130(11) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *notified investor rate*: inserted, on 1 April 2010, by section 557(136) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *notified investor rate*: amended, on 1 October 2010, by section 30(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
@@ -8765,7 +8811,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *project of limited duration*: amended (with effect on 1 April 2015), on 30 March 2017, by section 288(89) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *project of limited duration*: inserted (with effect on 4 September 2010), on 30 March 2017, by section 288(87) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *project of limited duration*: repealed (with effect on 1 April 2015), on 30 March 2017, by section 288(88) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section YA 1 *projected transactions shareholding*: inserted (with effect on 1 April 2010), on 7 September 2010, by section 117(21) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 *projected qualifying non-transaction shareholding*: inserted (with effect on 1 July 2022), on 28 March 2024, by section 118(36) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section YA 1 *projected transactions shareholding*: replaced (with effect on 1 July 2022), on 28 March 2024, by section 118(37) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *property* paragraph (a): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section YA 1 *property* paragraph (ab): replaced (with effect on 1 April 2011 and applying for income years beginning on or after that date), on 24 February 2016, by section 235(48) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *property* paragraph (ac): replaced (with effect on 1 April 2011 and applying for income years beginning on or after that date), on 24 February 2016, by section 235(48) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -8800,6 +8847,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *QCST transitional process*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(38) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *qualifying debenture* paragraph (a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *qualifying electoral candidate*: inserted, on 16 December 2013, by section 66 of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section YA 1 *qualifying non-transaction shares*: inserted (with effect on 1 July 2022), on 28 March 2024, by section 118(38) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *qualifying event*: repealed, on 6 October 2009, by section 557(173) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *quarterly FDR hedging ratio*: inserted, on 17 July 2013, by section 98(34) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 *R&D expenditure*: inserted (with effect on 1 April 2015), on 24 February 2016, by section 235(51) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -8846,6 +8894,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *replacement forest land emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 557(181) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *replacement forest land emissions unit* paragraph (a): substituted (with effect on 1 January 2009), on 7 September 2010, by section 117(22)﻿(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *replacement forest land emissions unit* paragraph (b): amended (with effect on 1 January 2009), on 7 September 2010, by section 117(22)﻿(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 *reportable income*: inserted (with effect on 1 April 2022), on 28 March 2024, by section 118(40) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *reporting standard*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 118(24) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *representative*: inserted, on 18 March 2019, by section 278(33) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 *request*: inserted, on 2 June 2016, by section 71(10) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -8867,6 +8916,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *residential building*: inserted, on 1 April 2020, by section 29(7) (and see section 29(10) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section YA 1 *residential income*: inserted (with effect on 1 April 2019), on 26 June 2019, by section 79(6) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section YA 1 *residential land*: replaced (with effect on 27 March 2021), on 30 March 2021, by section 135(37) (and see section 135(47) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section YA 1 *residential land* paragraph (a)﻿(i): amended (with effect on 27 March 2021), on 28 March 2024, by section 118(42) (and see section 118(56) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *residential land* paragraph (a)﻿(iii): amended (with effect on 27 March 2021), on 30 March 2022, by section 171(43) (and see section 171(51) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 *residential land company*: inserted (with effect on 27 March 2021), on 30 March 2022, by section 171(44) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 *residential land purchase amount*: inserted, on 1 July 2016, by section 50(9) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -8997,6 +9047,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *starting date*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(203) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *State enterprise*: amended, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section YA 1 *statutory trustee company*: amended, on 29 March 2018, by section 243(81) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 *straight-line equivalent method*: inserted (with effect on 1 April 2008), on 28 March 2024, by section 118(47) (and see section 118(54) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *structured arrangement*: inserted, on 1 July 2018, by section 49(26) (and see section 49(31) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 *student accommodation*: inserted (with effect on 27 March 2021), on 30 March 2022, by section 171(47) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 *stud-founding bloodstock*: inserted (with effect on 1 January 2019), on 18 March 2019, by section 278(37) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -9007,6 +9058,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *superannuation scheme* paragraph (a)﻿(iv): amended, on 2 November 2012, by section 154(38) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *superannuation scheme* paragraph (a)﻿(v): amended, on 1 April 2014, by section 127(53) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 *supplementary dividend holding company*: repealed, on 1 April 2013 (applying for the 2013–14 and later income years), by section 118(30) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 *supplying shareholder*: inserted (with effect on 1 July 2022), on 28 March 2024, by section 118(48) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *supporting asset base*: inserted, on 1 July 2010, by section 557(205) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *supporting research and development activity*: inserted, on 1 April 2019, by section 21(20) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 *surplus assessable income*: inserted, on 1 July 2018, by section 49(27) (and see section 49(31) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
@@ -9067,8 +9119,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *trading stock* paragraph (bc): inserted (with effect on 17 March 2020), on 30 March 2021, by section 135(43) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 *trading stock* paragraph (c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(214)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *trading stock* paragraph (c): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 117(28)﻿(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section YA 1 *trading transaction*: inserted (with effect on 1 April 2010), on 7 September 2010, by section 117(29) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section YA 1 *transaction shares*: inserted (with effect on 1 April 2010), on 7 September 2010, by section 117(29) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 *trading transactions*: replaced (with effect on 1 July 2022), on 28 March 2024, by section 118(51) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section YA 1 *transaction shares*: replaced (with effect on 1 July 2022), on 28 March 2024, by section 118(52) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *transfer*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(45) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *transfer of company value*: inserted, on 23 March 2020, by section 185(26) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 *transfer of value* paragraph (a): repealed, on 23 March 2020, by section 185(27) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

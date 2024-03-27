@@ -100,7 +100,7 @@
 
 ### Residential land transferred for certain family trusts
 
-- **(7)** For residential land transferred to trustees or original settlors of certain family trusts, the bright-line acquisition date for the purposes of the definitions of *10-year test land* and *5-year test land* is given by section CB 6AB.
+- **(7)** For residential land transferred to trustees or settlors of certain family trusts, the bright-line acquisition date for the purposes of the definitions of *10-year test land* and *5-year test land* is given by section CB 6AB.
 
 ### Residential land transferred to Maori authorities, or similar eligible persons, for certain family trusts
 
@@ -158,7 +158,7 @@
 
 - **(15)** For the purposes of calculating a person’s net income in relation to the disposal of residential land for which they derive an amount of income under this section, sections FC 9B, FC 9C, and FC 9D (which relate to residential land) provide disposal and acquisition amounts for transactions that subsections (7) to (7C) of this section apply to.
 
-*Defined in this Act: bright-line acquisition date, bright-line date, bright-line period, dispose, estate, exempt main home period limit, exempted predominant main home day, interest, land, main home, mortgage, new build land, person, residential land, trustee, year*
+*Defined in this Act: bright-line acquisition date, bright-line date, bright-line period, dispose, estate, exempt main home period limit, exempted predominant main home day, interest, land, main home, mortgage, new build land, person, residential land, settlor, trustee, year*
 
 ## History
 
@@ -172,3 +172,5 @@
 - Section CB 6A(5C): amended (with effect on 27 March 2021), on 31 March 2023, by section 6(6) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6A(5D) heading: replaced, on 1 April 2023, by section 6(7) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CB 6A(5D): replaced, on 1 April 2023, by section 6(7) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CB 6A(7): amended (with effect on 27 March 2021), on 28 March 2024, by section 8(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section CB 6A list of defined terms *settlor*: inserted (with effect on 27 March 2021), on 28 March 2024, by section 8(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

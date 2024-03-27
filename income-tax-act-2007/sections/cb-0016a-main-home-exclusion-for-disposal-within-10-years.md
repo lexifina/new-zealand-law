@@ -18,7 +18,15 @@
 
 ### Key term: exempt main home period limit
 
-- **(1C)** **Exempt main home period limit** means 365 days or, in the case of a period during which person A constructs a dwelling used as a main home for 1 or more main home persons, the length of that period, if it is reasonable.
+- **(1C)** **Exempt main home period limit** means—
+
+  - **(a)** 365 days:
+
+  - **(b)** a reasonable period in the case of a period during which person A—
+
+    - **(i)** constructs a dwelling used as a main home for 1 or more main home persons:
+
+    - **(ii)** remediates a dwelling affected by a North Island flooding event and that dwelling is used as a main home for 1 or more main home persons.
 
 ### Key term: main home person
 
@@ -35,6 +43,10 @@
 ### Criteria
 
 - **(2)**
+
+### Modified rule for transfers where rollover relief applies
+
+- **(2B)** For the purposes of determining whether subsection (1) applies, if person A was the transferee in a transaction to which section CB 6AB applied, the transferor’s use of the property is attributed to person A (for example, if the transferor used the property as a main home for 1 year, this is attributed to person A).
 
 ### When this section does not apply
 
@@ -65,21 +77,25 @@
 
 - **(7)**
 
-*Defined in this Act: beneficiary, bright-line date, bright-line period, dispose, dwelling, exempt main home, exempt main home period limit, exempted predominant main home day, land, main home, main home person, person, principal settlor, residential land, settlement, settlor, trustee, year*
+*Defined in this Act: beneficiary, bright-line date, bright-line period, dispose, dwelling, exempt main home, exempt main home period limit, exempted predominant main home day, land, main home, main home person, North Island flooding events, person, principal settlor, residential land, settlement, settlor, trustee, year*
 
 ## History
 
 - Section CB 16A: replaced (with effect on 27 March 2021), on 30 March 2021, by section 10(1) (and see section 10(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section CB 16A(1) heading: replaced (with effect on 27 March 2021), on 30 March 2022, by section 49(1) (and see section 49(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CB 16A(1): replaced (with effect on 27 March 2021), on 30 March 2022, by section 49(1) (and see section 49(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section CB 16A(1B) heading: inserted (with effect on 29 March 2018, until the replacement of section CB 16A with effect on 27 March 2021), on 28 March 2024, by section 12(1) (and see section 12(7) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CB 16A(1B) heading: inserted (with effect on 27 March 2021), on 30 March 2022, by section 49(1) (and see section 49(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section CB 16A(1B): inserted (with effect on 29 March 2018, until the replacement of section CB 16A with effect on 27 March 2021), on 28 March 2024, by section 12(1) (and see section 12(7) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CB 16A(1B): inserted (with effect on 27 March 2021), on 30 March 2022, by section 49(1) (and see section 49(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CB 16A(1C) heading: inserted (with effect on 27 March 2021), on 30 March 2022, by section 49(1) (and see section 49(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section CB 16A(1C): inserted (with effect on 27 March 2021), on 30 March 2022, by section 49(1) (and see section 49(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section CB 16A(1C): replaced (with effect on 8 January 2023), on 28 March 2024, by section 12(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CB 16A(1D) heading: inserted (with effect on 27 March 2021), on 30 March 2022, by section 49(1) (and see section 49(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CB 16A(1D): inserted (with effect on 27 March 2021), on 30 March 2022, by section 49(1) (and see section 49(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CB 16A(2) heading: repealed (with effect on 27 March 2021), on 30 March 2022, pursuant to section 49(1) (and see section 49(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CB 16A(2): repealed (with effect on 27 March 2021), on 30 March 2022, by section 49(1) (and see section 49(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section CB 16A(2B) heading: inserted (with effect on 27 March 2021), on 28 March 2024, by section 12(3) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section CB 16A(2B): inserted (with effect on 27 March 2021), on 28 March 2024, by section 12(3) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CB 16A(3)﻿(b): amended (with effect on 27 March 2021), on 30 March 2022, by section 49(2) (and see section 49(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CB 16A(4): amended (with effect on 27 March 2021), on 30 March 2022, by section 49(3) (and see section 49(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CB 16A(5)﻿(a): amended (with effect on 27 March 2021), on 30 March 2022, by section 49(4) (and see section 49(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
@@ -91,3 +107,4 @@
 - Section CB 16A list of defined terms *exempt main home period limit*: inserted (with effect on 27 March 2021), on 30 March 2022, by section 49(6) (and see section 49(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CB 16A list of defined terms *exempted predominant main home day*: inserted (with effect on 27 March 2021), on 30 March 2022, by section 49(6) (and see section 49(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CB 16A list of defined terms *main home person*: inserted (with effect on 27 March 2021), on 30 March 2022, by section 49(6) (and see section 49(7) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section CB 16A list of defined terms *North Island flooding events*: inserted (with effect on 8 January 2023), on 28 March 2024, by section 12(4) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

@@ -38,7 +38,7 @@
 
 ### Definitions for this section
 
-- **(5)** In this section and sections CW 16C to CW 16F, CW 17CB, CZ 29, and CZ 30 (which relate to accommodation expenditure), as applicable,—
+- **(5)** In this section and sections CW 16C to CW 16F, CW 17CB, and CZ 29 to CZ 30 (which relate to accommodation expenditure), as applicable,—
 
   **distant workplace**, for an employee, means a workplace that—
 
@@ -83,5 +83,6 @@
 ## History
 
 - Section CW 16B: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 24(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 16B(5): amended (with effect on 8 January 2023), on 28 March 2024, by section 20 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CW 16B(5) *project of limited duration* paragraph (b): replaced (with effect on 1 April 2015), on 24 February 2016, by section 83 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CW 16B(5) *project of limited duration* paragraph (c): replaced (with effect on 1 April 2015), on 24 February 2016, by section 83 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

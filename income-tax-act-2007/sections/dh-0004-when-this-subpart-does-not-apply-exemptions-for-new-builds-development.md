@@ -25,7 +25,7 @@
 
 ### Exemption: social, emergency, transitional, and support housing
 
-- **(4)** This subpart does not apply to interest incurred by a person for land, to the extent to which the land is used by a registered community housing provider under the Public and Community Housing Management Act 1992, by a department listed in schedule 2, part 1 of the Public Service Act 2020, or by Kāinga Ora–Homes and Communities and its wholly-owned subsidiaries, solely for 1 or more of the following:
+- **(4)** This subpart does not apply to interest incurred by a person for land to the extent to which the land is used by an exempt housing provider solely for 1 or more of the following:
 
   - **(a)** social housing, as defined in section 2 of the Public and Community Housing Management Act 1992:
 
@@ -52,3 +52,4 @@
 ## History
 
 - Section DH 4: inserted (with effect on 27 March 2021), on 30 March 2022, by section 75 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section DH 4(4): replaced (with effect on 27 March 2021), on 28 March 2024, by section 45 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
