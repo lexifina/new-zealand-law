@@ -12,6 +12,8 @@ This consolidation is not an official version of the legislation under section 7
 
 ### 3: Amendments incorporated in this consolidation
 
+Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): sections 176, 177
+
 Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5): section 221
 
 Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): sections 256–259

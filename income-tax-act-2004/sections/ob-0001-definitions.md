@@ -130,6 +130,8 @@ For the purposes of this Act, unless the context otherwise requires,—
 
 - **(c)** in section FE 6 (Acquisition of property by amalgamated company on qualifying amalgamation), is defined in paragraphs (a) and (b) and sections EE 21 to EE 24 (which relate to depreciation)
 
+**adjusted value** is defined in section DB 37 (Avoiding, remedying, or mitigating effects of discharge of contaminant) for the purposes of that section
+
 **adverse event deposit** is defined in section EH 64 (Other definitions)
 
 **adverse event income equalisation account** is defined in section EH 64 (Other definitions)
@@ -1357,6 +1359,8 @@ where—
 > diminished value: item c paragraph (b) of this definition was substituted, as from 18 December 2006, by section 155(8)﻿(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 **diminishing value equivalent** is defined in section EC 34(4) (General rule) for the purposes of that section
+
+**diminishing value equivalent method** is defined in section DB 37 (Avoiding, remedying, or mitigating effects of discharge of contaminant) for the purposes of that section
 
 **diminishing value method**, for depreciation, is defined in section EE 58 (Other definitions)
 
@@ -6543,6 +6547,8 @@ short-term agreement for the sale and purchase of property or services means an 
 
 - **(b)** in sections HF 1 (Profits of mutual associations in respect of transactions with members) and OC 3 (Statutory producer boards), and in the definition of *special corporate entity*, does not include a body that derives only exempt income
 
+**straight-line equivalent method** is defined in section DB 37 (Avoiding, remedying, or mitigating effects of discharge of contaminant) for the purposes of that section
+
 **straight-line method**, for depreciation, is defined in section EE 58 (Other definitions)
 
 **straight-line rate** is defined in section EE 58 (Other definitions)
@@ -7284,6 +7290,7 @@ Australian wine producer rebate) for the purposes of that section
 
 - Section OB 1 *accommodation*: inserted (with effect on 1 April 2005), on 6 October 2009, by section 844(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *actuarially determined*: inserted (with effect on 1 April 2006), on 6 October 2009, by section 844(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 1 *adjusted value*: inserted (with effect on 1 October 2005), on 28 March 2024, by section 177(2) (and see section 177(5) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section OB 1 *air transport to New Zealand*: inserted (with effect on 1 April 2005), on 23 March 2020, by section 259 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section OB 1 *allowable rebates* paragraph (a): substituted (with effect from 1 October 2007), on 19 December 2007, by section 182(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - allowable rebates: paragraph (a) of this definition was amended, as from 1 July 2007, by section 49(2) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by substituting of money) and excluding tax credits allowed under subpart KJ (KiwiSaver scheme and complying superannuation fund tax credits) for of money).
@@ -7322,6 +7329,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *debt security*: inserted (with effect on 25 February 2008), on 6 October 2009, by section 844(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *dependent child* paragraph (da): inserted, on 24 August 2010 (applying for the 2005–06 and later income years and only for the purpose of validating payments of credits of tax made under subpart KD of the Income Tax Act 2004 made in relation to any of those income years), by section 6(1) of the Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104).
 - Section OB 1 *derivative instrument*: inserted (with effect on 1 April 2007), on 6 October 2009, by section 844(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 1 *diminishing value equivalent method*: inserted (with effect on 1 October 2005), on 28 March 2024, by section 177(3) (and see section 177(5) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section OB 1 *elected period*: amended (with effect from 1 April 2007), on 19 December 2007, by section 182(8) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - eligible period: paragraph (b) of this definition was substituted, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11).
 - eligible period: paragraph (d) of this definition was amended, as from 1 April 2005, by section 11(3) Taxation (Working for Families) Act 2004 (2004 No 52) by substituting day; and for day.
@@ -7548,6 +7556,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *spouse*: amended (with effect from 1 April 2007), on 19 December 2007, by section 182(54) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *stapled*: inserted (with effect on 25 February 2008), on 6 October 2009, by section 844(30) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *stapled debt security*: inserted (with effect on 25 February 2008), on 6 October 2009, by section 844(30) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 1 *straight-line equivalent method*: inserted (with effect on 1 October 2005), on 28 March 2024, by section 177(4) (and see section 177(5) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section OB 1 *superannuation scheme* paragraph (a)﻿(ib): repealed, on 19 December 2007, by section 12(10) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - superannuation scheme: paragraph (a)﻿(ib) of this definition was inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
 - Section OB 1 *superannuation scheme* paragraph (a)﻿(iv): amended (with effect on 1 April 2005), on 27 February 2014, by section 142 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
