@@ -22,4 +22,8 @@
 
   - **(b)** replace 2020–21 tax year with affected tax year.
 
-- **(8)** Subsections (1)﻿(b), (2), (3), (5), (6), and (7) apply for the 2020–21 and 2021–22 tax years.
+- **(8)** Subsections (1)﻿(b), (2), (3), (5), (6), and (7)﻿(b) apply for the 2020–21 and 2021–22 tax years.
+
+## History
+
+- Section 227(8): amended (with effect on 30 March 2022), on 28 March 2024, by section 183 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

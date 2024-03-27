@@ -268,10 +268,14 @@
 
 - **(2)** For the purposes of sections CB 6A and CZ 39 (Disposal within 5 years: bright-line test for residential land: acquisition on or after 29 March 2018), the recipient (person A) of the transfer of the residential land has the bright-line acquisition date that the transferor had, if the transfer is made on or after 1 April 2022.
 
-- **(2)** Subsection (1) applies to a person’s disposal of residential land, if the person acquires an estate or interest in the land on or after 27 March 2021.
-  However, subsection (1) does not apply if the person makes an offer for the acquisition of the land, on or before 23 March 2021, that is irrevocable before 27 March 2021 and the person acquires an estate or interest in the land on or after 27 March 2021 as a result of that offer.
-  Further, subsection (1) does not apply to—
+- **(2)** Section CB 6A, as inserted by subsection (1), applies to a person’s disposal of residential land, if the person acquires an estate or interest in the land on or after 27 March 2021.
+  However, section CB 6A, as inserted by subsection (1), does not apply if the person makes an offer for the acquisition of the land, on or before 23 March 2021, that is irrevocable before 27 March 2021 and the person acquires an estate or interest in the land on or after 27 March 2021 as a result of that offer.
+  Further, section CB 6A, as inserted by subsection (1), does not apply to—
 
   - **(a)** a person’s disposal of a freehold estate in residential land that the person acquired as the owner of a leasehold estate with a perpetual right of renewal, if the person was granted the leasehold estate before 27 March 2021:
 
   - **(b)** a person’s disposal of an estate or interest in residential land that the person acquired as the result of the completion of a land development or subdivision, if before 27 March 2021 the person entered into the agreement under which they acquired the estate or interest upon the completion of the land development or subdivision.
+
+## History
+
+- Section 48(2): amended (with effect on 1 April 2022), on 28 March 2024, by section 182 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
