@@ -21,7 +21,7 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): section 173
+Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): sections 173, 174
 
 Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27):
 Part 1 subpart 1
@@ -126,7 +126,7 @@ Public Trust Act 2001 (2001 No 100): section 170(1)
 
 Child Support Amendment Act 2001
 
-Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85): sections 258(1), 260(1), 261(1)–(3), 262(1), 263(1)
+Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85): sections 258(1), 260(1), 261(1)–(3), 262(1)
 
 New Zealand Superannuation Act 2001 (2001 No 84): section 77
 

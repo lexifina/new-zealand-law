@@ -91,6 +91,12 @@
 - [Clause 31: Social security beneficiary to be compellable witness against liable parent](0031-social-security-beneficiary-to-be-compellable-witness-against-liable-p.md)
 - [Clause 32: Regulations for transitional and savings purposes](0032-regulations-for-transitional-and-savings-purposes.md)
 
+### Part 8: Provisions relating to Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024
+
+> Schedule 1 Part 8: inserted, on 29 March 2024, by section 174 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+- [Clause 33: Amendment to section 87A (Four-year time bar for amendment of certain assessments)](0033-amendment-to-section-87a-four-year-time-bar-for-amendment-of-certain-a.md)
+
 ## History
 
 - Schedule 1: inserted, on 17 April 2013, by section 32 of the Child Support Amendment Act 2013 (2013 No 12).
