@@ -22,9 +22,9 @@
 
 ### Special rule for natural person investors in multi-rate PIEs
 
-- **(5)** The schedular income tax liability of a natural person investor in a multi-rate PIE, when the rate of tax applied for the year is not equal to the investor’s prescribed investor rate for the year, is calculated under section HM 36B (Calculating PIE schedular income adjustments for natural person investors) to provide an adjustment to the amount of the person’s income tax liability referred to in subsection (1)﻿(b).
+- **(5)** The schedular income tax liability of a natural person who is resident in New Zealand and is an investor in a multi-rate PIE, when the rate of tax applied for the year is not equal to the investor’s prescribed investor rate for the year, is calculated under section HM 36B (Calculating PIE schedular income adjustments for natural person investors) to provide an adjustment to the amount of the person’s income tax liability referred to in subsection (1)﻿(b).
 
-*Defined in this Act: amount, income, income tax liability, multi-rate PIE, prescribed investor rate, schedular income, schedular income tax liability, tax year*
+*Defined in this Act: amount, income, income tax liability, multi-rate PIE, natural person, prescribed investor rate, resident in New Zealand, schedular income, schedular income tax liability, tax year*
 
 ## History
 
@@ -32,7 +32,10 @@
 - Section BC 7(4): added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 4(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section BC 7(5) heading: inserted, on 1 April 2020, by section 83(1) (and see section 83(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section BC 7(5): inserted, on 1 April 2020, by section 83(1) (and see section 83(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section BC 7(5): amended, on 29 March 2024, by section 5(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section BC 7(5): amended (with effect on 1 April 2020), on 30 March 2021, by section 5(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section BC 7 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 4(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section BC 7 list of defined terms *natural person*: inserted, on 29 March 2024, by section 5(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section BC 7 list of defined terms *prescribed investor rate*: inserted (with effect on 1 April 2020), on 30 March 2021, by section 5(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section BC 7 list of defined terms *resident in New Zealand*: inserted, on 29 March 2024, by section 5(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Flowchart B4: amended, on 1 April 2019, by section 5 (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).

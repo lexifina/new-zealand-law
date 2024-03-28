@@ -3693,7 +3693,7 @@
 - [Section HC 10: Complying trusts](sections/hc-0010-complying-trusts.md)
 - [Section HC 11: Foreign trusts](sections/hc-0011-foreign-trusts.md)
 - [Section HC 12: Non-complying trusts](sections/hc-0012-non-complying-trusts.md)
-- [Section HC 13: Charitable trusts](sections/hc-0013-charitable-trusts.md)
+- [Section HC 13: Charitable trusts](sections/hc-0013-charitable-trusts.md) *(repealed)*
 
 *Distributions from trusts*
 

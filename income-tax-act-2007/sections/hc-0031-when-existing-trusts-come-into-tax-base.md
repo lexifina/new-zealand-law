@@ -11,7 +11,7 @@
 
 ### When this section does not apply
 
-- **(1B)** This section does not apply if the relevant change in circumstances is a charitable trust failing to meet the requirements to derive exempt income under section CW 41 or CW 42 (which relate to charities).
+- **(1B)** This section does not apply if the relevant change in circumstances is a trust that is a tax charity failing to meet the requirements to derive exempt income under section CW 41 or CW 42 (which relate to charities).
   Instead, *see* sections HR 11 and HR 12 (which relate to non-exempt charities).
 
 ### Person able to make choice
@@ -52,7 +52,7 @@
 
 - **(6)** For the purposes of subsections (1) and (3)﻿(b), assessable income does not include an amount derived only as non-resident passive income.
 
-*Defined in this Act: amount, assessable income, business, charitable trust, consideration, depreciation loss, financial arrangement, financial arrangements rules, income, income tax, income tax liability, income year, non-resident, non-resident passive income, pay, resident in New Zealand, settlor, trading stock, trustee, trustee income*
+*Defined in this Act: amount, assessable income, business, consideration, depreciation loss, financial arrangement, financial arrangements rules, income, income tax, income tax liability, income year, non-resident, non-resident passive income, pay, resident in New Zealand, settlor, tax charity, trading stock, trustee, trustee income*
 
 ## History
 
@@ -60,3 +60,6 @@
 - Section HC 31(1)﻿(b): repealed (with effect on 14 April 2014), on 30 June 2014, by section 124(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section HC 31(1B) heading: inserted (with effect on 14 April 2014), on 30 June 2014, by section 124(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section HC 31(1B): inserted (with effect on 14 April 2014), on 30 June 2014, by section 124(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section HC 31(1B): amended, on 29 March 2024, by section 95(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section HC 31 list of defined terms *charitable trust*: repealed, on 29 March 2024, by section 95(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section HC 31 list of defined terms *tax charity*: inserted, on 29 March 2024, by section 95(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

@@ -812,7 +812,7 @@ Canterbury earthquake relief) for the purposes of that section
 
   - **(ii)** the funds of the marae are not used for a purpose other than the administration and maintenance of the land and of the physical structure of the marae, or are used for a purpose that is a charitable purpose
 
-**charitable trust** is defined in section HC 13 (Charitable trusts) for the purposes of the trust rules
+**charitable trust**
 
 **chief executive** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MG and MZ (which relate to tax credits for families)
 
@@ -1326,9 +1326,9 @@ Canterbury earthquake relief) for the purposes of that section
 
   - **(vi)** a company or organisation, as defined in section 6(2) of the Local Government Act 2002, that is subject to the control, directly or indirectly, of the New Zealand Local Government Association Incorporated:
 
-  - **(vii)** New Zealand Local Government Insurance Corporation and any subsidiaries it has:
+  - **(vii)** New Zealand Local Government Insurance Corporation and any subsidiaries it has; but
 
-  - **(viii)** Watercare Services Limited and any subsidiaries it has: but
+  - **(viii)**
 
 - **(b)** does not include Auckland Transport (as established by section 38 of the Local Government (Auckland Council) Act 2009) or Auckland Regional Holdings (as established by section 18 of the Local Government (Auckland) Amendment Act 2004 or the New Zealand Local Government Funding Agency Limited
 
@@ -7843,6 +7843,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *charitable organisation* paragraph (ab): inserted (with effect on 14 April 2014 and applying for a person for the 2014–15 and subsequent income years, and for an income year before the 2014–15 income year, but only for the first income year and subsequent income years for which the person files a return of income on the basis that section 144(6) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 applies for the relevant income year), on 30 June 2014, by section 144(6) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 *charitable purpose* paragraph (b)﻿(i): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *charitable purpose* paragraph (b)﻿(ii): amended, on 29 March 2018 (with effect on 1 April 2008), by section 243(5) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 *charitable trust*: repealed, on 29 March 2024, by section 118(15) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *chief executive*: amended, on 1 July 2018, by section 23(5) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 *chief executive of the administering department* paragraph (a): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section YA 1 *chief executive of the administering department* paragraph (a): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
@@ -7925,6 +7926,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *cost price* paragraph (a): amended (with effect on 1 April 2008), on 30 March 2021, by section 135(15) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 *cost price* paragraph (a): amended (with effect on 1 April 2011), on 30 March 2021, by section 135(16) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 *cost price* paragraph (a): amended (with effect on 1 April 2017), on 30 March 2021, by section 135(17) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section YA 1 *council-controlled organisation* paragraph (a)﻿(vii): replaced, on 29 March 2024, by section 118(17) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section YA 1 *council-controlled organisation* paragraph (a)﻿(viii): repealed, on 29 March 2024, by section 118(17) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *council-controlled organisation* paragraph (b): amended, on 2 December 2011, by section 14(1) of the Local Government Borrowing Act 2011 (2011 No 77).
 - Section YA 1 *council-controlled organisation* paragraph (b): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section YA 1 *country-by-country report*: inserted, on 1 July 2018, by section 49(6) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).

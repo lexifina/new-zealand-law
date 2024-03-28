@@ -20,7 +20,7 @@
 
 - **(4)** This section does not apply to the settlor of—
 
-  - **(a)** a charitable trust; or
+  - **(a)** a trust that is a tax charity; or
 
   - **(b)** a superannuation fund; or
 
@@ -42,8 +42,11 @@
 
 - **(7)** Subsection (6) does not apply to determine whether the tax obligations in relation to the trustee’s income tax liability are met for the purposes of section HC 10(1)﻿(a) and (ab) and meeting the requirements for a complying trust.
 
-*Defined in this Act: agent, amount, charitable trust, Commissioner, complying trust, financial arrangement, income tax, income tax liability, income year, pay, resident in New Zealand, settlement, settlor, superannuation fund, trustee, trustee income*
+*Defined in this Act: agent, amount, Commissioner, complying trust, financial arrangement, income tax, income tax liability, income year, pay, resident in New Zealand, settlement, settlor, superannuation fund, tax charity, trustee, trustee income*
 
 ## History
 
+- Section HC 29(4)﻿(a): amended, on 29 March 2024, by section 94(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section HC 29(7): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 187(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HC 29 list of defined terms *charitable trust*: repealed, on 29 March 2024, by section 94(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section HC 29 list of defined terms *tax charity*: inserted, on 29 March 2024, by section 94(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

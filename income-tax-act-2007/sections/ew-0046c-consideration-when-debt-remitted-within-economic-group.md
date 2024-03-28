@@ -63,11 +63,27 @@
 
 ### Consideration: creditor
 
-- **(5)** The creditor is treated as having been paid the amount of debt on the date on which it is remitted,—
+- **(5)** Unless subsection (5C) applies, the creditor is treated as having been paid the amount of debt on the date on which it is remitted,—
 
   - **(a)** if the relevant debt, creditor, and debtor are described in subsection (1)﻿(a) or (b):
 
   - **(b)** to the extent to which the proportional debt ratio for the amount equals the proportional ownership ratio.
+
+### When subsection (5C) applies
+
+- **(5B)** Subsection (5C) applies when—
+
+  - **(a)** the relevant debt, creditor, and debtor are described in subsection (1)﻿(a) or (b); and
+
+  - **(b)** the creditor is a person to which section EW 41 applies in relation to the relevant debt.
+
+### Consideration: special case
+
+- **(5C)** The creditor is treated as having been paid, on the date on which the amount of debt is remitted, the lesser of the following 2 amounts, or the first amount if they are the same:
+
+  - **(a)** the amount of debt:
+
+  - **(b)** the amount calculated by subtracting, from the amount of debt, any impairment of the relevant debt under generally accepted accounting practice at the time the creditor is treated under section EW 41(2) as having acquired their accrued entitlement to receive consideration in relation to the relevant debt.
 
 ### Some definitions
 
@@ -79,7 +95,7 @@
 
   **proportional ownership ratio** means the creditor’s percentage of the ownership interests or, as applicable, market value interests, total partner’s interests, or total effective look-through interests for the debtor, ignoring nominal shares.
 
-*Defined in this Act: amount, consideration, employee, exempt ESS, group of persons, income, look-through company, look-through interest, market value interest, New Zealand resident, nominal share, non-resident, partnership, partner’s interests, pay, proportional debt ratio, proportional ownership ratio, share, trustee, voting interest, wholly-owned group of companies*
+*Defined in this Act: amount, consideration, employee, exempt ESS, generally accepted accounting practice, group of persons, income, look-through company, look-through interest, market value interest, New Zealand resident, nominal share, non-resident, partnership, partner’s interests, pay, proportional debt ratio, proportional ownership ratio, share, trustee, voting interest, wholly-owned group of companies*
 
 ## History
 
@@ -97,10 +113,16 @@
 - Section EW 46C(4): amended (with effect on 1 April 2008), on 18 March 2019, by section 181(1)﻿(a) (and see section 181(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section EW 46C(4)﻿(a): amended (with effect on 1 April 2008), on 18 March 2019, by section 181(1)﻿(b) (and see section 181(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section EW 46C(4)﻿(b): amended (with effect on 1 April 2008), on 18 March 2019, by section 181(1)﻿(c) (and see section 181(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EW 46C(5): amended, on 29 March 2024, by section 65(1) (and see section 65(4) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EW 46C(5): amended (with effect on 1 April 2008), on 30 March 2022, by section 97(10) (and see section 97(12) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section EW 46C(5): amended (with effect on 1 April 2008), on 18 March 2019, by section 181(2)﻿(a) (and see section 181(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section EW 46C(5)﻿(a): amended (with effect on 1 April 2008), on 18 March 2019, by section 181(2)﻿(b) (and see section 181(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section EW 46C(5)﻿(b): amended (with effect on 1 April 2008), on 18 March 2019, by section 181(2)﻿(c) (and see section 181(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EW 46C(5B) heading: inserted, on 29 March 2024, by section 65(2) (and see section 65(4) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section EW 46C(5B): inserted, on 29 March 2024, by section 65(2) (and see section 65(4) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section EW 46C(5C) heading: inserted, on 29 March 2024, by section 65(2) (and see section 65(4) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section EW 46C(5C): inserted, on 29 March 2024, by section 65(2) (and see section 65(4) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EW 46C(6) *nominal shares*: amended (with effect on 29 March 2018), on 31 March 2023, by section 56(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section EW 46C(6) *proportional debt ratio*: amended (with effect on 1 April 2008), on 30 March 2022, by section 97(11) (and see section 97(12) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section EW 46C list of defined terms *exempt ESS*: inserted (with effect on 29 March 2018), on 31 March 2023, by section 56(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section EW 46C list of defined terms *generally accepted accounting practice*: inserted, on 29 March 2024, by section 65(3) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

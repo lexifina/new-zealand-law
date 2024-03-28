@@ -14,17 +14,11 @@ African Enterprise (New Zealand) Aid and Development Fund
 
 Against Malaria Foundation (New Zealand)
 
-Akha Rescue Ministry Charitable Trust
-
 Alhay Buhay Foundation Trust
 
 Amnesty International
 
 Anglican World Aid (Aotearoa) Limited
-
-Astha Childrens Home (Nepal/New Zealand)
-
-Bangladesh Flood Appeal Trust
 
 Books for Africa
 
@@ -186,8 +180,6 @@ Mobility Equipment for the Needs of Disabled Trust
 
 Namibian Educational Trust
 
-Nelson Mandela Trust (New Zealand)
-
 New Zealand Disaster Assistance Response Team Trust
 
 New Zealand for UNHCR (United Nations High Commissioner for Refugees)
@@ -209,8 +201,6 @@ NPH New Zealand Charitable Trust
 Nyingje Trust
 
 Open Home Foundation International Trust
-
-Operation Hope (Aid Ship to Africa)
 
 Operation Restore Hope Charitable Trust
 
@@ -282,8 +272,6 @@ Volunteer Service Abroad Incorporated
 
 Tender Trust
 
-The Bouganville Library Trust
-
 The Branch Foundation
 
 The Cambodia Charitable Trust
@@ -305,8 +293,6 @@ The Leprosy Mission New Zealand Incorporated
 The Limapela Foundation
 
 The Make My Name Count NZ Charitable Trust
-
-The Mutima Charitable Trust
 
 The New Zealand Council of the Ramabai Mukti Mission Trust Board
 
@@ -362,11 +348,15 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Against Malaria Foundation (New Zealand)*: inserted, on 29 March 2018 (with effect on 3 July 2008), by section 256(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
+> Schedule 32 *Akha Rescue Ministry Charitable Trust*: repealed, on 29 March 2024, by section 124(4)﻿(a) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
 > Schedule 32 *Anglican World Aid (Aotearoa) Limited*: inserted (with effect on 11 April 2022), on 31 March 2023, by section 119(8) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 > Schedule 32 *Aotearoa Development Cooperative*: repealed (with effect on 1 April 2015), on 24 February 2016, by section 240(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
-> Schedule 32 *Astha Childrens Home (Nepal/New Zealand)*: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by section 297(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+> Schedule 32 *Astha Childrens Home (Nepal/New Zealand)*: repealed, on 29 March 2024, by section 124(4)﻿(b) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+> Schedule 32 *Bangladesh Flood Appeal Trust*: repealed, on 29 March 2024, by section 124(4)﻿(c) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 > Schedule 32 *Bicycles for Humanity, Auckland*: repealed (with effect on 3 December 2015), on 30 March 2017, by section 297(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
@@ -520,6 +510,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Namibian Educational Trust*: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 149(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
+> Schedule 32 *Nelson Mandela Trust (New Zealand)*: repealed, on 29 March 2024, by section 124(4)﻿(d) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
 > Schedule 32 *New Zealand Disaster Assistance Response Team Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Schedule 32 *New Zealand for UNHCR (United Nations High Commissioner for Refugees)*: inserted (with effect on 15 February 2022), on 31 March 2023, by section 119(4) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
@@ -535,6 +527,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 > Schedule 32 *NZ-Iraqi Relief Charitable Trust*: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by section 138(1)﻿(c) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 > Schedule 32 *OneSight New Zealand*: repealed (with effect on 30 May 2019), on 23 March 2020, by section 189(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+> Schedule 32 *Operation Hope (Aid Ship to Africa)*: repealed, on 29 March 2024, by section 124(4)﻿(e) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 > Schedule 32 *Operation Restore Hope Charitable Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
@@ -598,7 +592,7 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *The Band Aid Box*: repealed, on 30 March 2022, by section 178(5)﻿(g) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
-> Schedule 32 *The Bouganville Library Trust*: inserted, on 1 April 2011 (applying for the 2011–12 to 2018–19 tax years), by section 139(1)﻿(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+> Schedule 32 *The Bouganville Library Trust*: repealed, on 29 March 2024, by section 124(4)﻿(f) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 > Schedule 32 *The Branch Foundation*: inserted, on 1 April 2011, by section 139(1)﻿(c) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
@@ -612,7 +606,7 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *The Make My Name Count NZ Charitable Trust*: inserted (with effect on 1 April 2023), on 28 March 2024, by section 124(2)﻿(f) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
-> Schedule 32 *The Mutima Charitable Trust*: inserted, on 1 April 2011 (applying for the 2011–12 to 2016–17 tax years), by section 139(1)﻿(d) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+> Schedule 32 *The Mutima Charitable Trust*: repealed, on 29 March 2024, by section 124(4)﻿(g) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 > Schedule 32 *The Palestine Children's Relief Fund Charitable Trust*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
