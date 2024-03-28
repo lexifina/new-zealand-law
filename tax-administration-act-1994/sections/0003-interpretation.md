@@ -146,6 +146,8 @@
 
   - **(cb)** a promoter penalty; or
 
+  - **(cbb)** a penalty under section 139AAB, 139AB, or 139AC; or
+
   - **(cc)** a penalty under section 142H, 142I, 142J, or 142K; or
 
   - **(cd)** a penalty under section 141EE; or
@@ -1254,6 +1256,7 @@
 - Section 3(1) *civil penalty*: replaced (with effect on 1 April 1997), on 23 September 1997, by section 68(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 3(1) *civil penalty* paragraph (c): amended, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 3(1)﻿(b) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) *civil penalty* paragraph (cb): inserted, on 26 March 2003, by section 82(6) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 3(1) *civil penalty* paragraph (cbb): inserted, on 29 March 2024, by section 129(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 3(1) *civil penalty* paragraph (cc): inserted, on 1 July 2017, by section 9(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *civil penalty* paragraph (cc): amended (with effect on 1 January 2024), on 28 March 2024, by section 129(5) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 3(1) *civil penalty* paragraph (cc): amended (with effect on 1 April 2023), on 28 March 2024, by section 129(4) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

@@ -863,6 +863,9 @@
 - [Section 94: Assessment of qualifying company election tax and additional tax](sections/0094-assessment-of-qualifying-company-election-tax-and-additional-tax.md)
 - [Section 94A: Assessment of shortfall penalties](sections/0094a-assessment-of-shortfall-penalties.md)
 - [Section 94B: Liability of wholly-owned group and other bodies to pay shortfall penalties](sections/0094b-liability-of-wholly-owned-group-and-other-bodies-to-pay-shortfall-pena.md)
+- [Section 94BB: Assessment of penalty for large multinational group failing to meet country-by-country reporting requirements](sections/0094bb-assessment-of-penalty-for-large-multinational-group-failing-to-meet-co.md)
+- [Section 94BC: Assessment of penalty for member of large multinational group failing to provide information](sections/0094bc-assessment-of-penalty-for-member-of-large-multinational-group-failing.md)
+- [Section 94BD: Assessment of penalty for trustee failing to register, or provide information for, foreign exemption trust](sections/0094bd-assessment-of-penalty-for-trustee-failing-to-register-or-provide-infor.md)
 - [Section 94C: Assessment of penalties under sections 142H and 142I](sections/0094c-assessment-of-penalties-under-sections-142h-and-142i.md)
 - [Section 94D: Assessment of penalties related to requirements under model rules](sections/0094d-assessment-of-penalties-related-to-requirements-under-model-rules.md)
 - [Section 95: Assessment of withdrawal tax](sections/0095-assessment-of-withdrawal-tax.md) *(repealed)*
@@ -1118,6 +1121,7 @@
 - [Section 139A: Late filing penalty for certain returns](sections/0139a-late-filing-penalty-for-certain-returns.md)
 - [Section 139AAA: Late filing penalty for GST returns](sections/0139aaa-late-filing-penalty-for-gst-returns.md)
 - [Section 139AA: Non-electronic filing penalty](sections/0139aa-non-electronic-filing-penalty.md)
+- [Section 139AAB: Penalty for large multinational group failing to meet country-by-country reporting requirements](sections/0139aab-penalty-for-large-multinational-group-failing-to-meet-country-by-count.md)
 - [Section 139AB: Penalty for member of large multinational group failing to provide information](sections/0139ab-penalty-for-member-of-large-multinational-group-failing-to-provide-inf.md)
 - [Section 139AC: Penalty for trustee’s failure to register, provide information for, foreign exemption trust](sections/0139ac-penalty-for-trustees-failure-to-register-provide-information-for-forei.md)
 - [Section 139B: Late payment penalty](sections/0139b-late-payment-penalty.md)
