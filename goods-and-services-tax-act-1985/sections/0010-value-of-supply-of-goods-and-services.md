@@ -191,19 +191,19 @@
 
 - **(15B)** For the purposes of subsection (15A), the terms **casino venue**, **chip**, and **gambling** have the meanings set out in section 4(1) of the Gambling Act 2003.
 
-- **(15C)** If a non-resident makes a supply of services to a resident who is a member of the same group of companies under section IA 6 of the Income Tax Act 2007 as the supplier, or who is treated by section 56B as being a separate person from the supplier, and the supply is treated by sections 5B and 8(4B) as being made in New Zealand by the recipient of the supply, or section 20(3JC) applies, the value of the supply is determined as if the consideration for the supply did not include—
+- **(15C)** If a non-resident makes a supply of services to a resident who is a member of the same group of companies under the Income Tax Act 2007 as the supplier, or who is treated by section 56B as being a separate person from the supplier, and the supply is treated by sections 5B and 8(4B) as being made in New Zealand by the recipient of the supply, or section 20(3JC) applies, the value of the supply is determined as if the consideration for the supply did not include—
 
   - **(a)** the amount of the consideration for the supply that represents salary or wages paid to an employee of—
 
     - **(i)** the non-resident:
 
-    - **(ii)** a company that is in a wholly-owned group with the non-resident under section IA 6 of the Income Tax Act 2007; and
+    - **(ii)** a company that is in a wholly-owned group with the non-resident under the Income Tax Act 2007; and
 
   - **(b)** the amount of the consideration for the supply that represents interest incurred by—
 
     - **(i)** the non-resident:
 
-    - **(ii)** a company that is in a wholly-owned group with the non-resident under section IA 6 of the Income Tax Act 2007.
+    - **(ii)** a company that is in a wholly-owned group with the non-resident under the Income Tax Act 2007.
 
 - **(16)**
 
@@ -290,9 +290,12 @@
 - Section 10(15A): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 10(15B): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 10(15C): inserted, on 1 January 2005, by section 148(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 10(15C): amended, on 29 March 2024, by section 163 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 10(15C): amended, on 1 October 2016, by section 57(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 10(15C): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(15C)﻿(a)﻿(ii): amended, on 29 March 2024, by section 163 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 10(15C)﻿(a)﻿(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(15C)﻿(b)﻿(ii): amended, on 29 March 2024, by section 163 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 10(15C)﻿(b)﻿(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(16): repealed, on 10 October 2000 (applying on 10 October 2000), by section 89(9) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 10(16A): repealed, on 10 October 2000 (applying on 10 October 2000), by section 89(9) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

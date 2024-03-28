@@ -102,7 +102,7 @@
 
     - **(ii)** a period acceptable to the Commissioner; or
 
-  - **(r)** the services are financial services that are supplied in respect of a taxable period, by a registered person who has made an election under section 20F, to a person who is a member of a group of companies for the purposes of section IA 6 of the Income Tax Act 2007 and—
+  - **(r)** the services are financial services that are supplied in respect of a taxable period, by a registered person who has made an election under section 20F, to a person who is a member of a group of companies under the Income Tax Act 2007 and—
 
     - **(i)** the members of the group make supplies of goods and services to persons who are not members of the group in respect of—
 
@@ -199,6 +199,7 @@
 - Section 11A(1)﻿(p): amended, on 1 January 2005, by section 149(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)﻿(q): added, on 1 January 2005, by section 149(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)﻿(r): added, on 1 January 2005, by section 149(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11A(1)﻿(r): amended, on 29 March 2024, by section 164 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 11A(1)﻿(r): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 11A(1)﻿(r)﻿(ii): amended, on 1 January 2009 (applying to supplies made on or after 1 January 2009), by section 80(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 11A(1)﻿(s): substituted (with effect on 1 July 2010), on 7 September 2010, by section 191(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
