@@ -120,6 +120,7 @@
 - **(23)** After section 20(3M), insert:
 
   - **(3N)** For the purposes of subsection (3)﻿(de), the amount of input tax to be deducted by the operator of the electronic marketplace corresponding to the flat-rate credit passed on under section 8C(3)﻿(b)﻿(ii) to the underlying supplier is equal to 8.5% of the value of the supply of the listed services.
+    For the purposes of calculation of the amount under this subsection, the special valuation rule in section 10(7D) is ignored.
 
 - **(24)** In section 20(4)﻿(c), replace 21FB(4) with 21FB(4)﻿(b).
 
@@ -129,7 +130,7 @@
 
 - **(26)** In section 20(4B), replace section 5(23) with section 5(23B) in each place.
 
-- **(27)** In section 20(4C), replace section 8(3)﻿(ab) applies or a supply of remote services to which section 8(3)﻿(c) applies, with section 8(3)﻿(ab) applies, or a supply of remote services to which section 8(3)﻿(c) applies, or a supply of listed services referred to in section 8C,.
+- **(27)**
 
 - **(28)** After section 20(4D), insert:
 
@@ -140,3 +141,8 @@
 - **(30)** Subsections (7), (10), (13), (18), and (22) apply to goods and services acquired on or after 1 April 2023.
 
 - **(31)** Subsection (24) applies from a registered person’s adjustment period starting on or after 1 April 2023.
+
+## History
+
+- Section 137(23): amended, on 31 March 2024, by section 195(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 137(27): repealed, on 31 March 2024, by section 195(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

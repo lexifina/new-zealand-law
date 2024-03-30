@@ -10,6 +10,8 @@
 
   - **(b)** their GST registration status.
 
+- **(1B)** If a listing intermediary is treated as if they were the operator of the electronic marketplace under section 60CB(5) or (7), the underlying supplier must also treat the listing intermediary as if they were the operator for the purposes of subsections (1), (2), and (4).
+
 - **(2)** For the purposes of subsection (1)﻿(b), if the GST registration status of an underlying supplier changes, the underlying supplier must notify the operator of the electronic marketplace as soon as practicable.
 
 - **(3)** For the purposes of section 60C(2BF), an underlying supplier who chooses to be liable for the payment of tax on a supply of listed services must notify the operator of the electronic marketplace of the election.
@@ -18,4 +20,8 @@
 
 - **(5)** In addition to the information required to be provided under subsections (1), (2), and (3), an underlying supplier must also comply with the obligations imposed on them under sections 185S(3) and 185T(2) of the Tax Administration Act 1994 in relation to their obligation to provide information to a reporting platform operator under Part 11B of that Act.
 
-- **(2)** Subsection (1) applies for taxable periods starting on or after 1 April 2024.
+- **(2)** Subsection (1) applies for taxable periods starting on or after 1 April 2024.
+
+## History
+
+- Section 153(1): amended, on 31 March 2024, by section 200 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

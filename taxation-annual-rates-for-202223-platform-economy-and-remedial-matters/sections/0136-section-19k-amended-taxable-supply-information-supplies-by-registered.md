@@ -1,6 +1,7 @@
 # Section 136: Section 19K amended (Taxable supply information: supplies by registered person)
 
-- **(1)** In section 19K(3), replace request for the taxable supply information. with request for the taxable supply information.
-  However, in relation to a supply of listed services, the taxable supply information must be provided to the recipient without the need for a request.
+*[repealed]*
 
-- **(2)** Subsection (1) applies for taxable periods starting on or after 1 April 2024.
+## History
+
+- Section 136: repealed, on 31 March 2024, by section 193 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

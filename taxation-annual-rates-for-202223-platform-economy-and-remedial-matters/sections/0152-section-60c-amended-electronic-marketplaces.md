@@ -40,11 +40,11 @@
 
   - **(2BD)** In making the determination under subsection (2BC), the Commissioner must have regard to—
 
-    - **(a)** the compliance costs that would arise for underlying suppliers in making changes to their accounting systems and practices:
+    - **(a)** the compliance costs that would arise for underlying suppliers in making changes to their accounting systems and practices; and
 
     - **(b)** the size, scale, and nature of the services and activities undertaken by underlying suppliers.
 
-  - **(2BE)** Despite a determination made under subsection (2BC), a person who is an underlying supplier may enter into an agreement with the operator of the electronic marketplace if they have, or they are part of a group of companies as defined in section IA 6 of the Income Tax Act 2007 that has,—
+  - **(2BE)** Despite a determination made under subsection (2BC), a person who is an underlying supplier may enter into an agreement with the operator of the electronic marketplace if they have, or they are part of a group of companies under the Income Tax Act 2007 that has,—
 
     - **(a)** 2,000 nights’ accommodation listed as available on 1 electronic marketplace in a 12-month period:
 
@@ -52,7 +52,7 @@
 
   - **(2BF)** Subsection (2) does not apply to a supply of listed services provided through an electronic marketplace if—
 
-    - **(a)** the underlying supplier is a person that is required to maintain a 2-month or a 1-month taxable period under section 15; and
+    - **(a)** the underlying supplier is a person, other than a natural person, that does not meet the requirement in section 15(2)﻿(a) for a 6-month taxable period; and
 
     - **(b)** they choose to be liable for the payment of tax in relation to the supply and will continue to remain responsible for their tax obligations under the Act; and
 
@@ -60,4 +60,14 @@
 
 - **(5)** In section 60C(3), replace goods or supply of remote services, with goods, remote services, or listed services,.
 
-- **(6)** Subsections (1), (3), (4), and (5) apply for taxable periods starting on or after 1 April 2024.
+- **(5B)** In section 60C(3B)﻿(a), replace remote services or distantly taxable goods with remote services, distantly taxable goods, or listed services.
+
+- **(6)** Subsections (1), (3), (4), (5), and (5B) apply for taxable periods starting on or after 1 April 2024.
+
+## History
+
+- Section 152(4): amended, on 31 March 2024, by section 198(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 152(4): amended, on 31 March 2024, by section 198(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 152(4): amended, on 31 March 2024, by section 198(3) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 152(5B): inserted, on 31 March 2024, by section 198(4) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 152(6): amended, on 31 March 2024, by section 198(5) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

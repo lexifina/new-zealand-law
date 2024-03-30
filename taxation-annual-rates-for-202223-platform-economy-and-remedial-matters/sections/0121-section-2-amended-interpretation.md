@@ -4,11 +4,11 @@
 
 - **(2)** In the definition of *electronic marketplace*, replace paragraph (a) with:
 
-  - **(a)** means a marketplace that is operated by electronic means by which a person (the underlying supplier) makes 1 or more of the following supplies by electronic means through another person (the operator of the marketplace) to a third person (the recipient):
+  - **(a)** means a marketplace that is operated by electronic means by which a person (the underlying supplier) makes 1 or more of the following supplies through another person (the operator of the marketplace) to a third person (the recipient):
 
     - **(i)** a supply of goods:
 
-    - **(ii)** a supply of remote services:
+    - **(ii)** a supply of remote services by electronic means:
 
     - **(iii)** a supply of listed services; and
 
@@ -31,3 +31,8 @@
   **tax law** has the meaning set out in section 3(1) of the Tax Administration Act 1994
 
 - **(9)** Subsections (2), (3), and (4) apply for taxable periods starting on or after 1 April 2024.
+
+## History
+
+- Section 121(2): amended, on 31 March 2024, by section 188(a) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 121(2): amended, on 31 March 2024, by section 188(b) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

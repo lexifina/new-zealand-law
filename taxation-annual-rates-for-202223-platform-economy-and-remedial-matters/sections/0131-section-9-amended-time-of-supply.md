@@ -1,5 +1,7 @@
 # Section 131: Section 9 amended (Time of supply)
 
-- **(1)** In section 9(9), replace a supply of services with a supply of services including listed services.
+*[repealed]*
 
-- **(2)** Subsection (1) applies for taxable periods starting on or after 1 April 2024.
+## History
+
+- Section 131: repealed, on 31 March 2024, by section 191 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
