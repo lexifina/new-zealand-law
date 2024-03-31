@@ -98,6 +98,7 @@
 
 - [Section 29A: Process for considering application](sections/0029a-process-for-considering-application.md)
 - [Section 29B: Process for considering application under public tender for conditional exploration permit](sections/0029b-process-for-considering-application-under-public-tender-for-conditiona.md)
+- [Section 29C: Minister’s functions in relation to feedback from iwi or hapū when considering application](sections/0029c-ministers-functions-in-relation-to-feedback-from-iwi-or-hapu-when-cons.md)
 
 *Conditions of permits*
 
