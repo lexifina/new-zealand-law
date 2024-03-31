@@ -28,7 +28,7 @@ Water Services Acts Repeal Act 2024 (2024 No 2): section 12(1)
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5):
-Part 3
+Part 3 (as amended by Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11))
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 

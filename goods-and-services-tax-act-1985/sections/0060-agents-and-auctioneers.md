@@ -8,7 +8,13 @@
 
   - **(a)** is resident in New Zealand; and
 
-  - **(b)** makes supplies of distantly taxable goods or remote services to a person resident in New Zealand for and on behalf of a non-resident principal.
+  - **(b)** makes supplies for and on behalf of a non-resident principal of—
+
+    - **(i)** remote services to a person resident in New Zealand:
+
+    - **(ii)** distantly taxable goods:
+
+    - **(iii)** listed services.
 
 - **(1AB)** The principal and the agent may agree that the agent, and not the principal, is treated as making the supply in the course and furtherance of a taxable activity carried on by them.
 
@@ -23,6 +29,14 @@
   - **(a)** a supply of goods and services from the underlying supplier to the operator of the marketplace; and
 
   - **(b)** a supply of those goods and services from the operator of the marketplace to the recipient, treating the operator as if they were the underlying supplier of the goods and services.
+
+- **(1D)** For the purposes of sections 60C and 60CB, when a listing intermediary is interposed between an operator of an electronic marketplace and an underlying supplier, the operator, supplier, and listing intermediary must treat the supply as 3 separate supplies, being—
+
+  - **(a)** a supply from the underlying supplier to the listing intermediary:
+
+  - **(b)** a supply from the listing intermediary to the operator:
+
+  - **(c)** a supply from the operator to the recipient of the supply.
 
 - **(2)** Subject to this section, for the purposes of this Act, where any registered person makes a taxable supply of goods and services to an agent who is acting on behalf of another person who is the principal for the purposes of that supply, that supply shall be deemed to be made to that principal and not to that agent:
 
@@ -72,7 +86,7 @@
 - Section 60(1) proviso: amended, on 1 April 2023, by section 39(1)﻿(a) (and see section 39(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 60(1) proviso: amended, on 1 April 2023, by section 39(1)﻿(b) (and see section 39(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 60(1A): inserted, on 1 October 2016, by section 71(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
-- Section 60(1A)﻿(b): amended, on 1 December 2019, by section 36(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 60(1A)﻿(b): replaced, on 1 April 2024, by section 151(1) (and see section 151(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 60(1AB): inserted, on 1 October 2016, by section 71(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 60(1B): inserted, on 17 July 2013, by section 143 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 60(1B): amended, on 2 June 2016, by section 199 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -80,6 +94,7 @@
 - Section 60(1C): amended, on 1 December 2019, by section 36(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 60(1C)﻿(a): amended, on 1 December 2019, by section 36(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 60(1C)﻿(b): amended, on 1 December 2019, by section 36(4) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 60(1D): inserted, on 1 April 2024, by section 151(1B) (and see section 151(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 60(2) proviso: amended, on 1 April 2023, by section 39(2)﻿(a) (and see section 39(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 60(2) proviso: amended, on 1 April 2023, by section 39(2)﻿(b) (and see section 39(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 60(2B): inserted, on 30 March 2017, by section 370 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

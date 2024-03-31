@@ -197,7 +197,7 @@
 
 - **(11G)** Despite subsection (11F), the supplier of a token, stamp or voucher, with a face value may treat the supply of goods and services on the redemption of the token, stamp or voucher instead of the issue or sale, as a supply of goods and services by the redeemer of the token, stamp, or voucher—
 
-  - **(a)** if the supply is a supply of remote services or of distantly taxable goods; or
+  - **(a)** if the supply is a supply of remote service, listed services, or of distantly taxable goods; or
 
   - **(b)** when a supply does not meet the requirements of paragraph (a)—
 
@@ -447,6 +447,7 @@
 - Section 5(11G): amended, on 1 December 2019, by section 8(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 5(11G): amended, on 24 October 2001 (applying on and after 10 October 2000), by section 238(1)﻿(a) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 5(11G)﻿(a): replaced, on 1 December 2019, by section 8(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 5(11G)﻿(a): amended, on 1 April 2024, by section 124(5) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(11G)﻿(b): replaced (with effect on 1 December 2019), on 31 March 2023, by section 124(6) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(11GA): inserted, on 27 March 2001 (applying on and after 10 October 2000), by section 62(5) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 5(11GA): amended (with effect on 10 October 2000), on 24 February 2016, by section 274(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

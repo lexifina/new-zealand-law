@@ -108,7 +108,13 @@
 
   **electronic marketplace**—
 
-  - **(a)** means a marketplace that is operated by electronic means through which a person (the underlying supplier) makes a supply of goods, or of remote services by electronic means, through another person (the operator of the marketplace) to a third person (the recipient); and
+  - **(a)** means a marketplace that is operated by electronic means by which a person (the underlying supplier) makes 1 or more of the following supplies through another person (the operator of the marketplace) to a third person (the recipient):
+
+    - **(i)** a supply of goods:
+
+    - **(ii)** a supply of remote services by electronic means:
+
+    - **(iii)** a supply of listed services; and
 
   - **(b)** includes a website, internet portal, gateway, store, distribution platform, or other similar marketplace; and
 
@@ -131,6 +137,8 @@
   - **(c)** platinum, in any form, being platinum of a fineness of not less than 99.0%:
 
   - **(d)** any other substance that the Governor-General may, from time to time, by Order in Council, declare to be fine metal for the purposes of this definition (*see* subsection (3))
+
+  **flat-rate credit** means an amount equal to the amount of input tax that an operator of an electronic marketplace passes on to an underlying supplier for a supply of listed services made through the electronic marketplace as a credit that is intended for an underlying supplier who is not a registered person
 
   **going concern**, in relation to a supplier and a recipient, means the situation where—
 
@@ -193,6 +201,8 @@
   **late payment penalty** has the meaning given to it in section 3(1) of the Tax Administration Act 1994
 
   **licence to occupy** means the right to exclusive personal occupancy
+
+  **listed services** means a service described in section 8C(2)
 
   **local authority**—
 
@@ -298,11 +308,11 @@
 
   **partnership** and **partner** have the meanings set out in the Partnership Law Act 2019
 
-  **percentage actual use** is defined in section 21G(1)﻿(a) for the purposes of sections 8(4B)﻿(b), 9(2)﻿(h), 20(3JC), 20G, and 21 to 21H
+  **percentage actual use** is defined in section 21G(1)﻿(a) for the purposes of sections 8(4B)﻿(b), 9(2)﻿(h), 20(3JC), and 21 to 21H
 
-  **percentage difference** is defined in section 21G(1)﻿(c) for the purposes of sections 20G and 21 to 21H
+  **percentage difference** is defined in section 21G(1)﻿(c) for the purposes of sections 21 to 21H
 
-  **percentage intended use** is defined in section 21G(1)﻿(b) for the purposes of sections 8(4B)﻿(b), 20(3H), 20(3JC), 20G, and 21 to 21H
+  **percentage intended use** is defined in section 21G(1)﻿(b) for the purposes of sections 8(4B)﻿(b), 20(3H), 20(3JC), and 21 to 21H
 
   **person** includes a company, an unincorporated body of persons, a public authority, and a local authority
 
@@ -548,12 +558,13 @@
 - Section 2(1) *dwelling* paragraph (b)﻿(ii): amended (with effect on 1 April 2011), on 30 June 2014, by section 185(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 2(1) *dwelling* paragraph (b)﻿(iii): inserted (with effect on 1 April 2011 and applying for the 2011–12 and later income years, but not applying to a person in relation to a tax position taken by them in the period from 1 April 2011 to 31 March 2015 and relating to tax treatment of a residential unit in a rest home or retirement village and relying on the definitions of commercial dwelling and dwelling as they were before the amendments made by section 185(1) and (2)), on 30 June 2014, by section 185(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 2(1) *electronic marketplace*: inserted, on 1 October 2016, by section 52(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
-- Section 2(1) *electronic marketplace* paragraph (a): amended, on 1 December 2019, by section 5(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 2(1) *electronic marketplace* paragraph (a): replaced, on 1 April 2024, by section 121(2) (and see section 121(9) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 2(1) *emissions unit*: substituted (with effect on 1 January 2009), on 6 October 2009, by section 704(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) *entry value threshold*: inserted, on 1 December 2019, by section 5(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 2(1) *estimated customs value*: inserted, on 1 December 2019, by section 5(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 2(1) *fine metal*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *fine metal* paragraph (d): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(1) *flat-rate credit*: inserted, on 1 April 2024, by section 121(3) (and see section 121(9) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 2(1) *going concern*: inserted, on 10 April 1995 (applying with respect to supplies made pursuant to a contract or agreement entered into on or after 10 April 1995), by section 2(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Section 2(1) *goods*: amended (with effect on 1 January 2009), on 30 March 2022, by section 5(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) *goods*: amended, on 1 October 2016, by section 52(4) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -574,6 +585,7 @@
 - Section 2(1) *land* paragraph (b)﻿(iii): repealed (with effect on 1 April 2011), on 2 November 2012, by section 207(2)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 2(1) *late payment penalty*: inserted, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by section 2(3) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) *licence to occupy*: inserted, on 1 August 1990 (applying to supplies made on or after 1 August 1990), by section 2(2) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
+- Section 2(1) *listed services*: inserted, on 1 April 2024, by section 121(4) (and see section 121(9) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *local authority* paragraph (b)﻿(vii): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 2(1) *local authority* paragraph (b)﻿(viii): added, on 1 July 2004, by section 47 of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
@@ -602,10 +614,13 @@
 - Section 2(1) *partnership* and *partner*: amended, on 21 April 2020, by section 86 of the Partnership Law Act 2019 (2019 No 53).
 - Section 2(1) *penal tax*: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by section 2(4) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) *percentage actual use*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) *percentage actual use*: amended, on 1 April 2024, by section 121(5) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 2(1) *percentage actual use*: amended, on 1 October 2016, by section 52(6) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) *percentage difference*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) *percentage difference*: amended, on 1 April 2024, by section 121(6) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 2(1) *percentage difference*: amended, on 1 October 2016, by section 52(7) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) *percentage intended use*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) *percentage intended use*: amended, on 1 April 2024, by section 121(7) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 2(1) *percentage intended use*: amended, on 1 October 2016, by section 52(8) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) *Pharmac*: replaced, on 30 March 2022, by section 5(1)﻿(d) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) *Pharmac agreement*: replaced, on 30 March 2022, by section 5(1)﻿(e) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

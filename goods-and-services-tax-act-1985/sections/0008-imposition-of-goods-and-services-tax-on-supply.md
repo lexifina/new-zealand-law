@@ -34,9 +34,11 @@
 
   - **(ab)** the goods are distantly taxable goods to which subsection (4E) does not apply; or
 
-  - **(b)** the services are physically performed in New Zealand by a person who is in New Zealand at the time the services are performed; or
+  - **(b)** the services, other than listed services, are physically performed in New Zealand by a person who is in New Zealand at the time the services are performed; or
 
-  - **(c)** the services are remote services supplied to a person resident in New Zealand, other than services that are physically performed in New Zealand by a person who is in New Zealand at the time the services are performed.
+  - **(c)** the services are remote services supplied to a person resident in New Zealand, other than services that are physically performed in New Zealand by a person who is in New Zealand at the time the services are performed; or
+
+  - **(d)** the services are listed services referred to in section 8C.
 
 - **(4)** Despite subsection (3), if a supplier who is a non-resident supplies goods and services, to which subsection (3)﻿(a) or (b) would apply but for this subsection, to a registered person for the purposes of carrying on the registered person's taxable activity, the goods and services are treated as being supplied outside New Zealand unless the supplier chooses to treat the supply as made in New Zealand.
 
@@ -119,8 +121,11 @@
 - Section 8(3): amended, on 25 November 2003, by section 146(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 8(3)﻿(a): replaced, on 1 December 2019, by section 10(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 8(3)﻿(ab): inserted, on 1 December 2019, by section 10(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 8(3)﻿(b): amended, on 1 April 2024, by section 126(1)﻿(a) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 8(3)﻿(b): amended, on 1 October 2016, by section 54(1)﻿(b) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 8(3)﻿(c): inserted, on 1 October 2016, by section 54(1)﻿(c) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 8(3)﻿(c): amended, on 1 April 2024, by section 126(1)﻿(b) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 8(3)﻿(d): inserted, on 1 April 2024, by section 126(1)﻿(b) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 8(4): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 8(4): amended, on 1 April 2023, by section 126(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 8(4): amended, on 1 October 2016, by section 54(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).

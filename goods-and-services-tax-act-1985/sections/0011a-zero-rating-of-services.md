@@ -56,6 +56,8 @@
 
   - **(jc)** the services are a supply of services to which section 60(1C)﻿(a) applies, being a supply from an underlying supplier to an operator of a marketplace; or
 
+  - **(jd)** the services are a supply of services to which section 60(1D)﻿(a) and (b) applies, being supplies made by an underlying supplier to a listing intermediary and by a listing intermediary to an operator of an electronic marketplace, including a supply referred to in section 60CB(3)﻿(a); or
+
   - **(k)** subject to subsection (2), the services are supplied to a person who is a non-resident and who is outside New Zealand at the time the services are performed, not being services which are—
 
     - **(i)** supplied directly in connection with land situated in New Zealand, or with an improvement to such land, or are supplied in connection with such land or improvement and are intended to enable or assist a change in the physical condition, or ownership or other legal status, of the land or improvement; or
@@ -186,6 +188,7 @@
 - Section 11A(1)﻿(jb): inserted (with effect on 1 October 2016), on 30 March 2017, by section 353(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)﻿(jbb): inserted (with effect on 1 October 2016), on 26 June 2019, by section 16(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 11A(1)﻿(jc): inserted (with effect on 1 October 2016), on 30 March 2017, by section 353(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 11A(1)﻿(jd): inserted, on 1 April 2024, by section 134 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 11A(1)﻿(k): amended, on 25 November 2003, by section 149(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)﻿(k)﻿(i): replaced, on 1 April 2017, by section 353(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)﻿(k)﻿(ii): replaced, on 1 April 2017, by section 353(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

@@ -18,7 +18,7 @@
 
   - **(b)** at the time of registration or at a later time, the person or a partnership of which the person is a member (the *registered user*) uses the goods for making taxable supplies.
 
-- **(2)** The registered person may make an adjustment under section 20G, 21, or 21A if the registered user meets the requirements of subsection (3) for the supply, treating, as the first adjustment period, the period (the *initial period*) that—
+- **(2)** The registered person may make an adjustment under section 21, or 21A if the registered user meets the requirements of subsection (3) for the supply, treating, as the first adjustment period, the period (the *initial period*) that—
 
   - **(a)** starts on the date of the acquisition of the goods or services; and
 
@@ -46,6 +46,7 @@
 - Section 21B(1)﻿(a): amended (with effect on 26 February 2015), on 24 February 2016, by section 277 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 21B(1)﻿(a)﻿(ii): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 21B(1)﻿(b): replaced, on 1 April 2023, by section 24(1) (and see section 24(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 21B(2): amended, on 1 April 2024, by section 140 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 21B(2): amended, on 1 April 2023, by section 24(2) (and see section 24(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 21B(3): replaced, on 1 April 2023, by section 24(3) (and see section 24(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 21B(4): repealed (with effect on 1 April 2011), on 2 November 2012, by section 218(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

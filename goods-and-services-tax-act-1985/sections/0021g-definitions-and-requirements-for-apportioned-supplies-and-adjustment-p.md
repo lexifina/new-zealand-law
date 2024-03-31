@@ -1,6 +1,6 @@
 # Section 21G: Definitions and requirements for apportioned supplies and adjustment periods
 
-- **(1)** For the purposes of this section and sections 8(4B)﻿(b), 9(2)﻿(h), 20(3H) and (3JC), 20G, 21 to 21F, and 21H,—
+- **(1)** For the purposes of this section and sections 8(4B)﻿(b), 9(2)﻿(h), 20(3H) and (3JC), 21 to 21F, and 21H,—
 
   - **(a)** **percentage actual use**, for a registered person and an adjustment period,—
 
@@ -18,7 +18,7 @@
 
     - **(ii)** for a subsequent adjustment period following a period in which a person has made an adjustment, the previous actual use of the goods or services in the earlier period.
 
-- **(2)** For the purposes of this section and sections 20G, 21 to 21F, 21FB, and 21H,—
+- **(2)** For the purposes of this section and sections 21 to 21F, 21FB, and 21H,—
 
   - **(a)** the first adjustment period is a period that—
 
@@ -35,7 +35,7 @@
 - **(3)** For the purposes of subsection (2)﻿(b), a registered person who chooses under section 38(1) of the Tax Administration Act 1994 to change their balance date at some time in an income year may realign their subsequent adjustment periods with the new balance date.
   However, an affected adjustment period must be of at least 12 months duration and, if the new balance date causes an adjustment period to be shorter than 12 months, the relevant period is extended to the balance date of the following income year.
 
-- **(4)** The number of adjustment periods in which a registered person must determine whether an adjustment is required under sections 20G and 21A, as applicable, may, as the person chooses, be limited to—
+- **(4)** The number of adjustment periods in which a registered person must determine whether an adjustment is required under section 21A may, as the person chooses, be limited to—
 
   - **(a)** 1 of the following based on the value of the goods or services, excluding GST:
 
@@ -64,12 +64,14 @@
 ## History
 
 - Section 21G: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 15(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 21G(1): amended, on 1 April 2024, by section 144(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 21G(1): amended, on 1 October 2016, by section 61 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 21G(1): amended (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by section 134(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 21G(1)﻿(a)﻿(ii): amended (with effect on 30 June 2014), on 31 March 2023, by section 144(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 21G(2): amended, on 1 April 2024, by section 144(3) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 21G(2): amended (with effect on 30 June 2014), on 31 March 2023, by section 144(4) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 21G(2): amended (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by section 134(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section 21G(4): amended (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by section 134(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 21G(4): amended, on 1 April 2024, by section 144(5) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 21G(4)﻿(a): replaced, on 1 April 2023, by section 144(6) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 21G(5): amended, on 1 April 2023, by section 144(7) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 21G(7B): inserted, on 2 November 2012, by section 220 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

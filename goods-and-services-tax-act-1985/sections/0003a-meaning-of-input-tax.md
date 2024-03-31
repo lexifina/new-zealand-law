@@ -6,7 +6,9 @@
 
   - **(b)** tax levied under section 12(1) on goods entered for home consumption under the Customs and Excise Act 2018 by the person:
 
-  - **(c)** an amount determined under subsection (3) after applying subsection (2).
+  - **(c)** an amount determined under subsection (3) after applying subsection (2):
+
+  - **(d)** an amount equal to the flat-rate credit that an operator of an electronic marketplace or listing intermediary passes on under section 8C(3)﻿(b)﻿(ii) to an underlying supplier.
 
 - **(2)** In the case of a supply by way of sale to a registered person of secondhand goods situated in New Zealand, the amount of input tax is determined under subsection (3) if—
 
@@ -82,6 +84,7 @@
 - Section 3A(1)﻿(a): substituted, on 1 April 2011, by section 5(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3A(1)﻿(b): substituted, on 1 April 2011, by section 5(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3A(1)﻿(b): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 3A(1)﻿(d): inserted, on 1 April 2024, by section 123(1A) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 3A(2)﻿(ab): inserted, on 30 March 2022, by section 7(1) (and see section 7(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 3A(2)﻿(b): replaced (with effect on 14 September 2011), on 2 November 2012, by section 208(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 3A(2)﻿(b)﻿(i): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

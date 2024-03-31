@@ -1,6 +1,6 @@
 # Section 26AA: Marketplace operators: bad debts for amounts of tax
 
-- **(1)** This section applies to a marketplace operator who is the supplier under section 60C or 60D of distantly taxable goods or remote services provided by a person who is not an associated person and—
+- **(1)** This section applies to a marketplace operator who is the supplier under section 60C or 60D of distantly taxable goods, remote services, or listed services provided by a person who is not an associated person and—
 
   - **(a)** charges the underlying supplier a fee for making the taxable supply; and
 
@@ -19,3 +19,4 @@
 ## History
 
 - Section 26AA: inserted, on 1 December 2019, by section 32 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 26AA(1): amended, on 1 April 2024, by section 146(1) (and see section 146(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

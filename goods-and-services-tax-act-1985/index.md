@@ -25,6 +25,7 @@
 - [Section 8A: Certain supplies of telecommunications services](sections/0008a-certain-supplies-of-telecommunications-services.md)
 - [Section 8B: Remote services: determining residence of recipients](sections/0008b-remote-services-determining-residence-of-recipients.md)
 - [Section 8BB: Certain supplies by non-residents: determining whether recipient is registered person](sections/0008bb-certain-supplies-by-non-residents-determining-whether-recipient-is-reg.md)
+- [Section 8C: Supplies of listed services](sections/0008c-supplies-of-listed-services.md)
 - [Section 8BC: Optional use of place of supply rules for certain suppliers required to determine residence or registration status](sections/0008bc-optional-use-of-place-of-supply-rules-for-certain-suppliers-required-t.md)
 - [Section 9: Time of supply](sections/0009-time-of-supply.md)
 - [Section 10: Value of supply of goods and services](sections/0010-value-of-supply-of-goods-and-services.md)
@@ -82,6 +83,7 @@
 - [Section 19L: Taxable supply information: supplies by member of GST group or supplier group](sections/0019l-taxable-supply-information-supplies-by-member-of-gst-group-or-supplier.md)
 - [Section 19M: Taxable supply information: goods included in supplies of distantly taxable goods](sections/0019m-taxable-supply-information-goods-included-in-supplies-of-distantly-tax.md)
 - [Section 19N: Supply correction information](sections/0019n-supply-correction-information.md)
+- [Section 19NB: Taxable supply information and supply correction information for listed services](sections/0019nb-taxable-supply-information-and-supply-correction-information-for-liste.md)
 - [Section 19O: Treatment of fractional amounts of cent in information](sections/0019o-treatment-of-fractional-amounts-of-cent-in-information.md)
 - [Section 19P: Commissioner may approve use of symbols, etc, on electronically transmitted information](sections/0019p-commissioner-may-approve-use-of-symbols-etc-on-electronically-transmit.md)
 - [Section 19Q: References to tax invoice, credit note, and debit note](sections/0019q-references-to-tax-invoice-credit-note-and-debit-note.md)
@@ -95,7 +97,7 @@
 - [Section 20D: Determining availability of deduction under section 20C from supplies by another person](sections/0020d-determining-availability-of-deduction-under-section-20c-from-supplies.md)
 - [Section 20E: Determining supplies charged at 0% under section 11A(1)﻿(q) and (r) from supplies by another person](sections/0020e-determining-supplies-charged-at-0-under-section-11a-1-q-and-r-from-sup.md)
 - [Section 20F: Election that sections 11A(1)﻿(q) and (r) and 20C apply](sections/0020f-election-that-sections-11a-1-q-and-r-and-20c-apply.md)
-- [Section 20G: Treatment of supplies of certain assets](sections/0020g-treatment-of-supplies-of-certain-assets.md)
+- [Section 20G: Treatment of supplies of certain assets](sections/0020g-treatment-of-supplies-of-certain-assets.md) *(repealed)*
 - [Section 20H: Goods and services tax incurred in making financial services for raising funds](sections/0020h-goods-and-services-tax-incurred-in-making-financial-services-for-raisi.md)
 - [Section 21: Adjustments for apportioned supplies](sections/0021-adjustments-for-apportioned-supplies.md)
 - [Section 21A: When adjustments required](sections/0021a-when-adjustments-required.md)
@@ -120,6 +122,7 @@
 - [Section 24BAC: Information for importation of goods including distantly taxable goods](sections/0024bac-information-for-importation-of-goods-including-distantly-taxable-goods.md) *(repealed)*
 - [Section 24B: Records to be kept by recipient of imported goods and services](sections/0024b-records-to-be-kept-by-recipient-of-imported-goods-and-services.md) *(repealed)*
 - [Section 25: Adjustments for inaccuracies](sections/0025-adjustments-for-inaccuracies.md)
+- [Section 25AAA: Corrections of inaccuracies by marketplace operators](sections/0025aaa-corrections-of-inaccuracies-by-marketplace-operators.md)
 - [Section 25AA: Consequences of change in contract for imported goods and services](sections/0025aa-consequences-of-change-in-contract-for-imported-goods-and-services.md)
 - [Section 25AB: Consequences of change in contract for secondhand goods](sections/0025ab-consequences-of-change-in-contract-for-secondhand-goods.md)
 - [Section 25A: Commissioner may approve use of symbols, etc, on electronically transmitted invoices, receipts, and credit and debit notes](sections/0025a-commissioner-may-approve-use-of-symbols-etc-on-electronically-transmit.md) *(repealed)*
@@ -191,10 +194,12 @@
 - [Section 60: Agents and auctioneers](sections/0060-agents-and-auctioneers.md)
 - [Section 60B: Nominated recipients of supplies](sections/0060b-nominated-recipients-of-supplies.md)
 - [Section 60C: Electronic marketplaces](sections/0060c-electronic-marketplaces.md)
+- [Section 60CB: Listing intermediaries and supply of listed services](sections/0060cb-listing-intermediaries-and-supply-of-listed-services.md)
 - [Section 60D: Approved marketplaces](sections/0060d-approved-marketplaces.md)
 - [Section 60E: When redeliverer is supplier of distantly taxable goods](sections/0060e-when-redeliverer-is-supplier-of-distantly-taxable-goods.md)
 - [Section 60F: Operator of marketplace or redeliverer making return based on faulty information](sections/0060f-operator-of-marketplace-or-redeliverer-making-return-based-on-faulty-i.md)
 - [Section 60G: Requirements for treatment of information by operator of marketplace or redeliverer](sections/0060g-requirements-for-treatment-of-information-by-operator-of-marketplace-o.md)
+- [Section 60H: Information requirements for underlying suppliers operating through electronic marketplaces](sections/0060h-information-requirements-for-underlying-suppliers-operating-through-el.md)
 - [Section 61: Liability for tax payable by company left with insufficient assets](sections/0061-liability-for-tax-payable-by-company-left-with-insufficient-assets.md)
 - [Section 61A: Company amalgamations](sections/0061a-company-amalgamations.md)
 - [Section 61B: Application of Part 9 of Tax Administration Act 1994](sections/0061b-application-of-part-9-of-tax-administration-act-1994.md) *(repealed)*
@@ -250,6 +255,7 @@
 - [Section 85B: Certain contracts entered into before 1 October 2016](sections/0085b-certain-contracts-entered-into-before-1-october-2016.md)
 - [Section 85C: Certain contracts entered into before 1 December 2019](sections/0085c-certain-contracts-entered-into-before-1-december-2019.md)
 - [Section 85D: Transitional provision for certain supplies of listed services](sections/0085d-transitional-provision-for-certain-supplies-of-listed-services.md)
+- [Section 85E: Certain contracts entered into before 1 April 2024](sections/0085e-certain-contracts-entered-into-before-1-april-2024.md)
 - [Section 86: Alternative method of accounting for transitional supplies](sections/0086-alternative-method-of-accounting-for-transitional-supplies.md)
 - [Section 87: Change of accounting basis: transitional provision for certain local authorities](sections/0087-change-of-accounting-basis-transitional-provision-for-certain-local-au.md)
 - [Section 88: Valuation: non-profit body making certain supplies, deregistering, or acquiring certain assets of non-profit body](sections/0088-valuation-non-profit-body-making-certain-supplies-deregistering-or-acq.md)

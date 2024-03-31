@@ -102,6 +102,8 @@
 
   provided that to the extent that any supply is a supply of domestic goods and services, and where that commercial dwelling is a residential establishment, and where the supplier and the recipient have agreed that that supply shall be for a period of or in excess of 4 weeks, or for a number of periods which in the aggregate will exceed 4 weeks, the value attributable to that supply of domestic goods and services shall, from the commencement of that supply, be deemed to be reduced to an amount equal to 60% of the amount that would, if that supply were chargeable with tax at the rate of 9%, be the value of that supply of domestic goods and services.
 
+- **(6B)** Subsection (6) does not apply to the extent to which the supply is a supply of listed services made through an electronic marketplace.
+
 - **(7)** If goods and services are treated by section 21I(1) as being supplied by a person, the consideration in money for the supply is—
 
   - **(a)** an amount equal to the taxable value of the fringe benefit as determined by sections CX 20, and RD 54 to RD 57 of the Income Tax Act 2007, if paragraph (b) does not apply; or
@@ -115,7 +117,7 @@
 
 - **(7C)** Where a redeliverer makes a supply of distantly taxable goods to a recipient under section 60E, the value of the supply is an amount equal to the consideration paid for the goods by the recipient.
 
-- **(7D)** Where an operator of a marketplace makes a supply of remote services or distantly taxable goods under section 60C or 60D to a recipient who accepts an offer by the operator of a reduction in the price of the supply to the recipient, the supply is made for the reduced price.
+- **(7D)** Where an operator of a marketplace makes a supply of remote services, or a supply of listed services, or a supply of distantly taxable goods under section 60C or 60D to a recipient who accepts an offer by the operator of a reduction in the price of the supply to the recipient, the supply is made for the reduced price.
 
 - **(7E)** Where a person makes a supply of services to the recipient of a supply of goods that include distantly taxable goods, and the supply of services includes services (the *related services*) that relate to the distantly taxable goods, the consideration for the related services is part of the consideration for the supply of the distantly taxable goods if—
 
@@ -256,6 +258,7 @@
 - Section 10(6): amended, on 1 July 1989 (applying to supplies made on and after 1 July 1989), by section 16(1) of the Finance Act 1989 (1989 No 13).
 - Section 10(6) proviso: amended, on 20 May 2010 (applying to supplies made on or after 1 October 2010), by section 46(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 10(6) proviso: amended, on 1 July 1989 (applying to supplies made on and after 1 July 1989), by section 16(1) of the Finance Act 1989 (1989 No 13).
+- Section 10(6B): inserted, on 1 April 2024, by section 132(1) (and see section 132(5) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 10(7): substituted, on 18 December 2006 (applying for fringe benefits provided or granted on or after 18 December 2006), by section 213(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 10(7)﻿(a): amended, on 1 April 2008, by section 272(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 10(7)﻿(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -268,6 +271,7 @@
 - Section 10(7B): amended, on 1 April 2023, by section 132(3) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 10(7C): inserted, on 1 December 2019, by section 13(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 10(7D): inserted, on 1 December 2019, by section 13(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 10(7D): amended, on 1 April 2024, by section 132(4) (and see section 132(5) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 10(7E): inserted, on 1 December 2019, by section 13(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 10(8): amended, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 9(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 10(8): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 89(7) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

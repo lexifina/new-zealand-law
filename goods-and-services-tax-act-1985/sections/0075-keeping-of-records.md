@@ -38,7 +38,7 @@
 
 - **(3E)** The agent must maintain sufficient records in relation to the undisclosed principal to enable the name, address, and, if the principal is a registered person or expects to be a registered person, the registration number of the principal to be ascertained.
 
-- **(3F)** Subsection (3BA) does not apply to require a non-resident supplier whose only supplies are supplies of distantly taxable goods to which section 8(3)﻿(ab) applies or of remote services to which section 8(3)﻿(c) applies, to keep and retain records—
+- **(3F)** Subsection (3BA) does not apply to require a non-resident supplier whose only supplies are supplies of distantly taxable goods to which section 8(3)﻿(ab) applies, or of remote services to which section 8(3)﻿(c) applies, or of listed services referred to in section 8C, to keep and retain records—
 
   - **(a)** in English or te reo Maori or in a language authorised by the Commissioner; or
 
@@ -103,6 +103,7 @@
 - Section 75(3E): inserted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 243(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 75(3E): amended (with effect on 1 April 2011), on 2 November 2012, by section 225(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 75(3F): inserted, on 1 October 2016, by section 73 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 75(3F): amended, on 1 April 2024, by section 154(1) (and see section 154(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 75(3F): amended, on 1 December 2019, by section 40(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 75(3F)﻿(a): amended, on 26 June 2019, by section 40(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 75(4)﻿(a): amended, on 2 June 2016, by section 201(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
