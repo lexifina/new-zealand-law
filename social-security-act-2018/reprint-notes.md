@@ -21,13 +21,13 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Social Security (Rates of Benefits and Allowances) Order 2024
+
 Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3):
 Part 1
 
 Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27):
 Part 2
-
-Social Security (Rates of Benefits and Allowances) Order 2023
 
 Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65):
 Part 1
