@@ -100,7 +100,7 @@
 
   **light electric RUC vehicle** means a RUC vehicle with—
 
-  - **(a)** a gross vehicle mass of 3 500 kilograms or less; and
+  - **(a)** a gross vehicle mass of more than 1 000 kilograms but not more than 3 500 kilograms; and
 
   - **(b)** motive power wholly or partly derived from an external source of electricity
 
@@ -108,7 +108,9 @@
 
   - **(a)** means a motor vehicle with a gross vehicle mass of 3 500 kilograms or less and with motive power that is not wholly derived from petrol; and
 
-  - **(b)** includes a light electric RUC vehicle
+  - **(b)** includes a light electric RUC vehicle; and
+
+  - **(c)** does not include a very light electric RUC vehicle
 
   **mass** has the same meaning as in section 2(1) of the Land Transport Act 1998
 
@@ -135,6 +137,8 @@
   - **(a)** means any motor spirits (including motor spirits blended with other fuels) or compressed natural gas or liquefied petroleum gas on which excise duty or excise-equivalent duty is payable under the Customs and Excise Act 2018; but
 
   - **(b)** does not include diesel or electricity
+
+  **plug-in hybrid electric RUC vehicle** means a light electric RUC vehicle with motive power partly derived from petrol and partly derived from an external source of electricity
 
   **reading**, in relation to a distance recorder, means the reading of distance recorded on the distance recorder at any particular time
 
@@ -245,6 +249,16 @@
 
   - **(d)** stores data relating to the operation of the RUC vehicle
 
+  **very light electric RUC vehicle** means a RUC vehicle with—
+
+  - **(a)** a gross vehicle mass of 1 000 kilograms or less; and
+
+  - **(b)** motive power wholly or partly derived from an external source of electricity
+
+> Examples
+>
+> An electric motorcycle or an electric moped.
+
   **working day** means a day of the week except a Saturday, Sunday, or a public holiday (as specified in the Holidays Act 2003).
 
 - **(2)** For the purposes of this Act, a trailer (whether attached to another motor vehicle or not) must be treated as a separate RUC vehicle, except for the purpose of issuing an additional licence.
@@ -254,7 +268,11 @@
 - Section 5(1) *exempt vehicle* paragraph (b)﻿(ia): inserted, on 1 July 2017, by section 21(1) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
 - Section 5(1) *gross vehicle mass*: amended, on 11 August 2017, by section 110(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 5(1) *heavy electric RUC vehicle*: inserted, on 1 July 2017, by section 21(2) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+- Section 5(1) *light electric RUC vehicle* paragraph (a): replaced, on 1 April 2024, by section 5(2) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
+- Section 5(1) *light RUC vehicle* paragraph (c): inserted, on 1 April 2024, by section 5(3) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
 - Section 5(1) *motor spirits*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 5(1) *permit*: amended, on 5 December 2013, by section 4 of the Road User Charges Amendment Act 2013 (2013 No 130).
 - Section 5(1) *petrol* paragraph (a): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 5(1) *plug-in hybrid electric RUC vehicle*: inserted, on 1 April 2024, by section 5(1) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
 - Section 5(1) *State services*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 5(1) *very light electric RUC vehicle*: inserted, on 1 April 2024, by section 5(1) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).

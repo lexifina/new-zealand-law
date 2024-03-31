@@ -8,6 +8,8 @@
 
   - **(b)** distance licences and additional licences.
 
+- **(2A)** For the purposes of subsection (2)﻿(a), regulations made under subsection (1) may specify, for plug-in hybrid electric RUC vehicles, a reduced rate that takes into account any excise duty or excise-equivalent duty payable under the Customs and Excise Act 2018 in relation to the amount of petrol likely to be used by the vehicle type.
+
 - **(3)** Regulations made under subsection (1)—
 
   - **(aa)** are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
@@ -24,6 +26,7 @@
 
 ## History
 
+- Section 85(2A): inserted, on 1 April 2024, by section 7 of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
 - Section 85(3)﻿(aa): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 85(3)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 85(3)﻿(b): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

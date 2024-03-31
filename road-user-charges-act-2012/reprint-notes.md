@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12):
+Part 1
+
 Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2023
 
 Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2022

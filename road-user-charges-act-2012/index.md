@@ -13,6 +13,7 @@
 - [Section 4: Overview](sections/0004-overview.md)
 - [Section 5: Interpretation](sections/0005-interpretation.md)
 - [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
+- [Section 6AA: Transitional, savings, and related provisions](sections/0006aa-transitional-savings-and-related-provisions.md)
 - [Section 6A: Act is land transport Act](sections/0006a-act-is-land-transport-act.md)
 
 ### Part 2: Road user charges
@@ -251,6 +252,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Duties relating to management of RUC information by electronic system providers](schedules/0001-duties-relating-to-management-of-ruc-information-by-electronic-system/index.md)
 - [Schedule 2: Notice requirements](schedules/0002-notice-requirements/index.md)
 - [Schedule 3: Consequential amendments to other enactments](schedules/0003-consequential-amendments-to-other-enactments.md)
