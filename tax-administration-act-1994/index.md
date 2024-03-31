@@ -243,6 +243,7 @@
 - [Section 23G: Exemption for certain employers in online group](sections/0023g-exemption-for-certain-employers-in-online-group.md)
 - [Section 23H: New group of employers](sections/0023h-new-group-of-employers.md)
 - [Section 23I: Employment income information requirements for employees](sections/0023i-employment-income-information-requirements-for-employees.md)
+- [Section 23IB: Employment income information requirements in relation to certain cross-border employees](sections/0023ib-employment-income-information-requirements-in-relation-to-certain-cros.md)
 - [Section 23J: Delivery of employment income information for certain special payments](sections/0023j-delivery-of-employment-income-information-for-certain-special-payments.md)
 - [Section 23K: Employment income information requirements relating to employee share schemes](sections/0023k-employment-income-information-requirements-relating-to-employee-share.md)
 - [Section 23L: Employment income information for new and departing employees](sections/0023l-employment-income-information-for-new-and-departing-employees.md)
@@ -280,6 +281,7 @@
 - [Section 24F: Rates of tax for schedular payments: standard, payee, and set rates](sections/0024f-rates-of-tax-for-schedular-payments-standard-payee-and-set-rates.md)
 - [Section 24G: Special tax rates for schedular payments](sections/0024g-special-tax-rates-for-schedular-payments.md)
 - [Section 24H: Exempt schedular payments](sections/0024h-exempt-schedular-payments.md)
+- [Section 24HB: Schedular payments: tax obligations undertaken by nominated persons](sections/0024hb-schedular-payments-tax-obligations-undertaken-by-nominated-persons.md)
 - [Section 24I: Notification requirements](sections/0024i-notification-requirements.md)
 - [Section 24IB: Variation of requirements](sections/0024ib-variation-of-requirements.md)
 
@@ -1154,6 +1156,7 @@
 - [Section 141FD: Shareholders of loss-attributing qualifying companies](sections/0141fd-shareholders-of-loss-attributing-qualifying-companies.md) *(repealed)*
 - [Section 141G: Reduction in penalty for voluntary disclosure of tax shortfall](sections/0141g-reduction-in-penalty-for-voluntary-disclosure-of-tax-shortfall.md)
 - [Section 141GB: Reduction of electronic sales suppression penalties](sections/0141gb-reduction-of-electronic-sales-suppression-penalties.md)
+- [Section 141GC: Grace periods for certain schedular payments](sections/0141gc-grace-periods-for-certain-schedular-payments.md)
 - [Section 141H: Reduction for disclosure of unacceptable tax position](sections/0141h-reduction-for-disclosure-of-unacceptable-tax-position.md)
 - [Section 141I: Reduction where temporary shortfall](sections/0141i-reduction-where-temporary-shortfall.md)
 - [Section 141J: Limitation on reduction of shortfall penalty](sections/0141j-limitation-on-reduction-of-shortfall-penalty.md)
@@ -1463,7 +1466,7 @@
 - [Section 225: Regulations](sections/0225-regulations.md)
 - [Section 225AA: Regulations: co-operative dairy and marketing companies](sections/0225aa-regulations-co-operative-dairy-and-marketing-companies.md) *(repealed)*
 - [Section 225A: Power to make interim payments of WFF tax credit](sections/0225a-power-to-make-interim-payments-of-wff-tax-credit.md)
-- [Section 225ABA: Orders in Council: periods for purposes of certain provisions of Income Tax Act 2007 relating to disposals of trading stock](sections/0225aba-orders-in-council-periods-for-purposes-of-certain-provisions-of-income.md)
+- [Section 225ABA: Orders in Council: periods for purposes of certain provisions of Income Tax Act 2007 relating to disposals of trading stock](sections/0225aba-orders-in-council-periods-for-purposes-of-certain-provisions-of-income.md) *(repealed)*
 - [Section 225AB: Order in Council amending schedule 18B of Income Tax Act 2007](sections/0225ab-order-in-council-amending-schedule-18b-of-income-tax-act-2007.md)
 - [Section 225B: Order in Council amending Schedule 27](sections/0225b-order-in-council-amending-schedule-27.md)
 - [Section 225BA: Order under section 225B is confirmable instrument](sections/0225ba-order-under-section-225b-is-confirmable-instrument.md) *(repealed)*

@@ -12,6 +12,7 @@
 
 - [Clause 2: Disclosures for purpose of carrying into effect revenue laws](0002-disclosures-for-purpose-of-carrying-into-effect-revenue-laws.md)
 - [Clause 3: Tax advisors, tax agents, and representatives](0003-tax-advisors-tax-agents-and-representatives.md)
+- [Clause 3B: GST registration status](0003b-gst-registration-status.md)
 - [Clause 4: Misappropriation of money](0004-misappropriation-of-money.md)
 - [Clause 5: Offences under Crimes Act 1961](0005-offences-under-crimes-act-1961.md)
 - [Clause 6: Civil recovery action](0006-civil-recovery-action.md)

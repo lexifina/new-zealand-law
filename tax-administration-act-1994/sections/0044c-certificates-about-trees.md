@@ -4,11 +4,9 @@
 
   - **(a)** section CB 25:
 
-  - **(c)** section EB 24:
+  - **(b)** sections FB 6 and FB 7:
 
-  - **(c)** sections FB 6 and FB 7:
-
-  - **(d)** sections GC 1 and GC 2.
+  - **(c)** sections GC 1 and GC 2.
 
 - **(2)** A certificate as to whether trees are ornamental or incidental provides conclusive evidence on the question if it is given by—
 
@@ -29,7 +27,7 @@
 ## History
 
 - Section 44C: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 44C(1): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 44C(1): replaced, on 1 April 2024, by section 136 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 44C(2)﻿(a): amended, on 1 April 2005, pursuant to section 5(1)﻿(c) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Section 44C(2)﻿(a): amended, on 1 April 2005, pursuant to section 5(1)﻿(c) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Section 44C(3): amended (with effect on 1 April 2008), on 8 December 2009 (applying for 2008–09 and later income years), by section 135(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
