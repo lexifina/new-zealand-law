@@ -69,6 +69,8 @@
 
   - **(db)** an amount is derived by the company that is attributable to the difference between the consideration for disposal or acquisition of livestock and the value of that livestock under section EC 4C (Value and timing of transfers); or
 
+  - **(dc)** an amount is derived by the company that is subject to section HC 38(3) (Beneficiary income of certain close companies); or
+
   - **(e)** the amount is described in section CZ 9(1) (Available capital distribution amount: 1965 and 1985–1992).
 
 ### Disposal of shares received in a share-for-share exchange
@@ -208,6 +210,7 @@
 
 - Section CD 44(7)﻿(b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 4(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CD 44(7)﻿(db): inserted (with effect on 28 March 2012), on 24 February 2016, by section 75(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CD 44(7)﻿(dc): inserted, on 1 April 2024, by section 15(1) (and see section 15(2) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CD 44(7B) heading: inserted, on 30 March 2022, by section 54(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CD 44(7B): inserted, on 30 March 2022, by section 54(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CD 44(8B) heading: inserted (with effect on 1 April 2008), on 30 March 2017, by section 23(1) (and see section 23(8)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

@@ -24,9 +24,14 @@ See also PCO editorial conventions for consolidations.
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11):
 Part 2
 
+Social Security (Benefits Adjustment) and Income Tax Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3):
+Part 2
+
 Water Services Acts Repeal Act 2024 (2024 No 2): section 12(1)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
+
+Income Tax (Tax Credit) Order 2023
 
 Education and Training Amendment Act 2023 (2023 No 45): section 43
 
@@ -35,11 +40,7 @@ Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment
 Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5):
 Part 2
 
-Tax Administration (Extension of Period of Relief for Certain Disposals of Trading Stock) Order 2023
-
 Plant Variety Rights Act 2022 (2022 No 61): section 159
-
-Income Tax (Tax Credit) Order 2022
 
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
@@ -52,8 +53,6 @@ Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matari
 
 Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10):
 Part 3
-
-Tax Administration (Extension of Period of Relief for Certain Disposals of Trading Stock) Order 2022
 
 Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2): sections 26, 27
 

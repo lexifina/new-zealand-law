@@ -778,6 +778,8 @@
 
 > Heading: inserted, on 29 March 2018, by section 40 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
+> Heading: inserted, on 1 April 2024, by section 27(1) (and see section 27(2) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
 > Heading: added, on 1 April 2008, by section 9(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
 > Heading: added, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 36 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -788,6 +790,7 @@
 *Goods and services tax*
 
 - [Section CX 1: Goods and services tax](sections/cx-0001-goods-and-services-tax.md)
+- [Section CX 1B: Treatment of flat-rate credits under platform economy rules](sections/cx-0001b-treatment-of-flat-rate-credits-under-platform-economy-rules.md)
 
 *Fringe benefits*
 
@@ -920,6 +923,10 @@
 *Minors’ beneficiary income*
 
 - [Section CX 58: Amounts derived by minors from trusts](sections/cx-0058-amounts-derived-by-minors-from-trusts.md)
+
+*Certain amounts from trusts*
+
+- [Section CX 58B: Amounts derived by certain close companies from trusts](sections/cx-0058b-amounts-derived-by-certain-close-companies-from-trusts.md)
 - [Section CX 59: Taxable distributions from non-complying trusts](sections/cx-0059-taxable-distributions-from-non-complying-trusts.md)
 
 *Transactions between companies in consolidated groups*
@@ -992,7 +999,7 @@
 - [Section CZ 35: Amounts derived by Te Kōwhatu Tū Moana](sections/cz-0035-amounts-derived-by-te-kowhatu-tu-moana.md)
 - [Section CZ 36: Treatment of backdated payments for social rehabilitation: 2008–09 to 2017–18 income years](sections/cz-0036-treatment-of-backdated-payments-for-social-rehabilitation-200809-to-20.md)
 - [Section CZ 37: Income equalisation schemes](sections/cz-0037-income-equalisation-schemes.md)
-- [Section CZ 38: Disposals of trading stock to non-associates without business purpose](sections/cz-0038-disposals-of-trading-stock-to-non-associates-without-business-purpose.md)
+- [Section CZ 38: Disposals of trading stock to non-associates without business purpose](sections/cz-0038-disposals-of-trading-stock-to-non-associates-without-business-purpose.md) *(repealed)*
 - [Section CZ 39: Disposal within 5 years: bright-line test for residential land: acquisition on or after 29 March 2018](sections/cz-0039-disposal-within-5-years-bright-line-test-for-residential-land-acquisit.md)
 - [Section CZ 40: Main home exclusion for bright-line: acquisition on or after 29 March 2018](sections/cz-0040-main-home-exclusion-for-bright-line-acquisition-on-or-after-29-march-2.md)
 - [Section CZ 41: Distributions to supplying shareholders of Fonterra: 2022–23 to 2024–25 income years](sections/cz-0041-distributions-to-supplying-shareholders-of-fonterra-202223-to-202425-i.md)
@@ -1206,6 +1213,7 @@
 
 - [Section DB 64: Capital contributions](sections/db-0064-capital-contributions.md)
 - [Section DB 65: Allowance for certain commercial buildings](sections/db-0065-allowance-for-certain-commercial-buildings.md) *(repealed)*
+- [Section DB 65B: Allowance for embedded fit-out of certain commercial buildings](sections/db-0065b-allowance-for-embedded-fit-out-of-certain-commercial-buildings.md)
 
 *Feasibility expenditure*
 
@@ -1615,6 +1623,8 @@
 
 #### Subpart EB: Valuation of trading stock (including dealer’s livestock)
 
+> Heading: repealed, on 1 April 2024, by section 54 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
 
 *Introductory provisions*
 
@@ -1653,7 +1663,7 @@
 
 *Disposal of business assets*
 
-- [Section EB 24: Apportionment on disposal of business assets that include trading stock](sections/eb-0024-apportionment-on-disposal-of-business-assets-that-include-trading-stoc.md)
+- [Section EB 24: Apportionment on disposal of business assets that include trading stock](sections/eb-0024-apportionment-on-disposal-of-business-assets-that-include-trading-stoc.md) *(repealed)*
 
 #### Subpart EC: Valuation of livestock
 
@@ -3284,7 +3294,7 @@
 
 > Heading: inserted, on 1 July 2018, by section 36 of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
-> Heading: inserted (with effect on 17 March 2020), on 30 March 2021, by section 74 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+> Heading: repealed, on 1 April 2024, by section 79 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 
 *Debentures*
@@ -3319,7 +3329,7 @@
 
 *Trading stock*
 
-- [Section FZ 9: Transfers of trading stock to non-associates, donee organisations, or public authorities](sections/fz-0009-transfers-of-trading-stock-to-non-associates-donee-organisations-or-pu.md)
+- [Section FZ 9: Transfers of trading stock to non-associates, donee organisations, or public authorities](sections/fz-0009-transfers-of-trading-stock-to-non-associates-donee-organisations-or-pu.md) *(repealed)*
 
 ### Part G: Avoidance and non-market transactions
 
@@ -3524,7 +3534,7 @@
 
 *Disposals of trading stock or similar property*
 
-- [Section GC 1: Disposals of trading stock at below market value](sections/gc-0001-disposals-of-trading-stock-at-below-market-value.md)
+- [Section GC 1: Certain disposals of trading stock at below market value](sections/gc-0001-certain-disposals-of-trading-stock-at-below-market-value.md)
 - [Section GC 2: Disposals of timber rights or standing timber](sections/gc-0002-disposals-of-timber-rights-or-standing-timber.md)
 - [Section GC 3: Disposals by life insurers](sections/gc-0003-disposals-by-life-insurers.md)
 - [Section GC 3B: Disposals of emissions units](sections/gc-0003b-disposals-of-emissions-units.md)
@@ -3564,9 +3574,9 @@
 
 - [Section GZ 1: Limitation on section GB 20: petroleum and mineral mining arrangements](sections/gz-0001-limitation-on-section-gb-20-petroleum-and-mineral-mining-arrangements.md)
 - [Section GZ 2: Arrangements involving cancellation of conduit tax relief credits](sections/gz-0002-arrangements-involving-cancellation-of-conduit-tax-relief-credits.md) *(repealed)*
-- [Section GZ 3: Donations of trading stock for relief of Canterbury earthquakes](sections/gz-0003-donations-of-trading-stock-for-relief-of-canterbury-earthquakes.md)
-- [Section GZ 4: Disposals of trading stock to donee organisations or public authorities](sections/gz-0004-disposals-of-trading-stock-to-donee-organisations-or-public-authoritie.md)
-- [Section GZ 5: Disposals of trading stock to non-associates](sections/gz-0005-disposals-of-trading-stock-to-non-associates.md)
+- [Section GZ 3: Donations of trading stock for relief of Canterbury earthquakes](sections/gz-0003-donations-of-trading-stock-for-relief-of-canterbury-earthquakes.md) *(repealed)*
+- [Section GZ 4: Disposals of trading stock to donee organisations or public authorities](sections/gz-0004-disposals-of-trading-stock-to-donee-organisations-or-public-authoritie.md) *(repealed)*
+- [Section GZ 5: Disposals of trading stock to non-associates](sections/gz-0005-disposals-of-trading-stock-to-non-associates.md) *(repealed)*
 
 ### Part H: Taxation of certain entities
 
@@ -3686,6 +3696,7 @@
 - [Section HC 6: Beneficiary income](sections/hc-0006-beneficiary-income.md)
 - [Section HC 7: Trustee income](sections/hc-0007-trustee-income.md)
 - [Section HC 8: Amounts received after person’s death](sections/hc-0008-amounts-received-after-persons-death.md)
+- [Section HC 8B: Trustee income in income year of person’s death and following 3 income years](sections/hc-0008b-trustee-income-in-income-year-of-persons-death-and-following-3-income.md)
 
 *Classification of trusts*
 
@@ -3740,6 +3751,9 @@
 - [Section HC 35: Beneficiary income of minors](sections/hc-0035-beneficiary-income-of-minors.md)
 - [Section HC 36: Trusts and minor beneficiary rule](sections/hc-0036-trusts-and-minor-beneficiary-rule.md)
 - [Section HC 37: Testamentary trusts and minor beneficiary rule](sections/hc-0037-testamentary-trusts-and-minor-beneficiary-rule.md)
+- [Section HC 38: Beneficiary income of certain close companies](sections/hc-0038-beneficiary-income-of-certain-close-companies.md)
+- [Section HC 39: Trustee income: disabled beneficiary trusts](sections/hc-0039-trustee-income-disabled-beneficiary-trusts.md)
+- [Section HC 40: De minimis trust](sections/hc-0040-de-minimis-trust.md)
 
 #### Subpart HD: Agents
 
@@ -4460,6 +4474,7 @@
 - [Section LE 2B: Use of remaining credits by life insurer on policyholder base](sections/le-0002b-use-of-remaining-credits-by-life-insurer-on-policyholder-base.md)
 - [Section LE 3: Use of remaining credits by others](sections/le-0003-use-of-remaining-credits-by-others.md)
 - [Section LE 4: Trustees for minor beneficiaries](sections/le-0004-trustees-for-minor-beneficiaries.md)
+- [Section LE 4B: Trustees for certain close companies](sections/le-0004b-trustees-for-certain-close-companies.md)
 - [Section LE 5: Beneficiaries of trusts](sections/le-0005-beneficiaries-of-trusts.md)
 - [Section LE 6: Partners in partnerships](sections/le-0006-partners-in-partnerships.md)
 - [Section LE 7: Credit transfer notices](sections/le-0007-credit-transfer-notices.md)
@@ -6001,12 +6016,14 @@
 - [Section RD 18: Schedular payments without notification](sections/rd-0018-schedular-payments-without-notification.md) *(repealed)*
 - [Section RD 19: Schedular payments to non-resident entertainers](sections/rd-0019-schedular-payments-to-non-resident-entertainers.md)
 - [Section RD 20: Schedular payments to subcontractors](sections/rd-0020-schedular-payments-to-subcontractors.md)
+- [Section RD 20B: Payments of accident compensation for period of more than 1 year](sections/rd-0020b-payments-of-accident-compensation-for-period-of-more-than-1-year.md)
+- [Section RD 20C: Payments of recalculated main benefit](sections/rd-0020c-payments-of-recalculated-main-benefit.md)
 
 *Paying amounts of tax*
 
 - [Section RD 21: When amounts of tax not withheld or payment insufficient](sections/rd-0021-when-amounts-of-tax-not-withheld-or-payment-insufficient.md)
 - [Section RD 22: Providing employment income information to Commissioner](sections/rd-0022-providing-employment-income-information-to-commissioner.md)
-- [Section RD 23: Bonds given by employers of certain non-resident employees](sections/rd-0023-bonds-given-by-employers-of-certain-non-resident-employees.md)
+- [Section RD 23: Bonds given by employers of certain non-resident employees](sections/rd-0023-bonds-given-by-employers-of-certain-non-resident-employees.md) *(repealed)*
 - [Section RD 24: Exemptions for non-resident contractors](sections/rd-0024-exemptions-for-non-resident-contractors.md)
 
 *Fringe benefit tax (FBT) rules and fringe benefits*
@@ -6600,7 +6617,8 @@
 - [Schedule 36: Government enterprises](schedules/0036-government-enterprises.md)
 - [Schedule 37: Statutory producer boards](schedules/0037-statutory-producer-boards.md)
 - [Schedule 38: Acts exempting income from tax: income included in family scheme income](schedules/0038-acts-exempting-income-from-tax-income-included-in-family-scheme-income.md)
-- [Schedule 39: Items for purposes of definition of special excluded depreciable property](schedules/0039-items-for-purposes-of-definition-of-special-excluded-depreciable-prope.md) *(repealed)*
+- [Schedule 39: Items for purposes of definition of special excluded depreciable property](schedules/0039-items-for-purposes-of-definition-of-special-excluded-depreciable-prope.md)
+- [Schedule 39: Items for purposes of definition of special excluded depreciable property](schedules/0039-items-for-purposes-of-definition-of-special-excluded-depreciable-prope-repealed.md) *(repealed)*
 - [Schedule 48: Enactments repealed](schedules/0048-enactments-repealed.md)
 - [Schedule 49: Enactments amended](schedules/0049-enactments-amended.md)
 - [Schedule 50: Amendments to Tax Administration Act 1994](schedules/0050-amendments-to-tax-administration-act-1994.md)

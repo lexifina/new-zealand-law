@@ -56,6 +56,8 @@ In this Act,—
 
 **provisional rate** means a provisional rate as described in section EE 35
 
+**special excluded depreciable property** means all buildings that are not items specified in schedule 39 (Items for purposes of definition of special excluded depreciable property)
+
 **special excluded depreciable property**
 
 **special rate** means a special rate as described in section EE 35
@@ -73,6 +75,7 @@ In this Act,—
 - Section EE 67 *legal life* paragraph (bb): inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 128(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EE 67 *legal life* paragraph (c)﻿(ii): amended, on 1 April 2015, by section 68(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EE 67 *legal life* paragraph (d): inserted, on 1 April 2015, by section 68(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EE 67 *special excluded depreciable property*: inserted, on 1 April 2024, by section 62(1) (and see section 62(2) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EE 67 *special excluded depreciable property*: repealed, on 1 April 2020, by section 12(1) (and see section 12(2) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section EE 67 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 67 list of defined terms *design registration*: inserted (with effect on 1 April 2015), on 24 February 2016, by section 128(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

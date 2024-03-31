@@ -58,6 +58,10 @@
 
 - **(6)** The dividend must not be derived by a trustee in trust for a sickness, accident, or death benefit fund from a company registered as an insurer under the Accident Insurance Act 1998 that is under the control of the trustee.
 
+### Relationship with other provisions
+
+- **(7)** This section overrides section HC 38 (Beneficiary income of certain close companies).
+
 *Defined in this Act: amount, company, council-controlled organisation, dividend, double tax agreement, exempt income, foreign company, friendly society, fully imputed, local authority, New Zealand, New Zealand resident, New Zealand tax, resident in New Zealand, shareholder, sickness, accident, or death benefit fund, trustee, wholly-owned group of companies*
 
 ## History
@@ -75,6 +79,8 @@
 - Section CW 10(3): repealed, on 1 April 2022, by section 55(2) (and see section 55(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CW 10(4) heading: repealed (with effect on 1 April 2015), on 30 March 2017, pursuant to section 31 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CW 10(4): repealed (with effect on 1 April 2015), on 30 March 2017, by section 31 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CW 10(7) heading: inserted, on 1 April 2024, by section 19(1) (and see section 19(2) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section CW 10(7): inserted, on 1 April 2024, by section 19(1) (and see section 19(2) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CW 10 list of defined terms *amount*: inserted (with effect on 30 August 2022), on 31 March 2023, by section 23(6) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CW 10 list of defined terms *deduction*: repealed, on 29 March 2018, by section 33 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CW 10 list of defined terms *double tax agreement*: inserted (with effect on 30 August 2022), on 31 March 2023, by section 23(6) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

@@ -97,6 +97,14 @@
 
     - **(ii)** no less than its tax book value.
 
+### Exception: trading stock disposed of at below market value to associate
+
+- **(11B)** Subsection (7) does not apply to a class of purchased property described in subsection (1)﻿(a)﻿(i) or (ii) if—
+
+  - **(a)** person A and person B are associated persons at the time of the disposal; and
+
+  - **(b)** the relevant allocated amount provided by subsections (3) to (6) for the class of purchased property is less than the total market value of the items of purchased property in the class of purchased property at the time of the disposal.
+
 ### Relationship with subject matter
 
 - **(12)** This section overrides a provision of this Act that expressly requires the use of the market value for purchased property, to the extent to which subsection (7) treats the relevant class of purchased property as disposed of and acquired for an amount that is provided by this section.
@@ -116,8 +124,11 @@
   - **(c)** **tax book value**, for a class of property, means the total amount that person A uses or would use, for purchased property in the class of property, in calculating person A’s tax position for their income year in which the change in ownership of the purchased property occurs.
     The tax book value is adjusted, part-year, for a change in ownership that occurs part-year. *Example:* the tax book value of a financial arrangement is the consideration that would give an amount of income or expenditure under section EW 31 (Base price adjustment formula) equal to the income or expenditure that person A would have for the purchased property in the year of disposal for the period before the change in ownership of the purchased property (the *part-year period*) using the relevant spreading method for the purchased property for the part-year period, pro rata.
 
-*Defined in this Act: adjusted tax value, Commissioner, deduction, diminished value, depreciable property, depreciation loss, dispose, financial arrangement, income, residential land, return of income, revenue account property, tax position, trading stock*
+*Defined in this Act: adjusted tax value, associated person, Commissioner, deduction, diminished value, depreciable property, depreciation loss, dispose, financial arrangement, income, residential land, return of income, revenue account property, tax position, trading stock*
 
 ## History
 
 - Section GC 21: inserted, on 1 July 2021, by section 83(1) (and see section 83(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 21(11B) heading: inserted, on 1 April 2024, by section 84(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section GC 21(11B): inserted, on 1 April 2024, by section 84(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section GC 21 list of defined terms *associated person*: inserted, on 1 April 2024, by section 84(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

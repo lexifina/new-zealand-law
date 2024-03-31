@@ -6,7 +6,7 @@
 
   - **(a)** a non-resident contractor derives an amount from a contract activity or service that is not assessable income, whether because of a double tax agreement or for another reason; or
 
-  - **(b)** the contractor provides a bond or other security for the payment of any income tax payable on an amount derived by them from a contract activity or service; or
+  - **(b)**
 
   - **(c)** the contractor has in the period of 24 months before the date of the application referred to in subsection (2) paid all income tax payable by them and complied with their obligations under the Inland Revenue Acts, and the Commissioner is satisfied that the contractor will continue to do this.
 
@@ -20,6 +20,7 @@
 
 - Section RD 24 heading: amended, on 1 April 2019, by section 210(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 24(1)﻿(a): amended, on 30 March 2021, by section 130(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section RD 24(1)﻿(b): repealed, on 1 April 2024, by section 104 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section RD 24(2) heading: replaced, on 1 April 2019, by section 210(2)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 24(2): amended, on 1 April 2019, by section 210(2)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 24 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

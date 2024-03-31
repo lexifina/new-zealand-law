@@ -18,7 +18,11 @@
 
 ### Settlements on other trusts
 
-- **(3)** A property settlement by a trustee of another trust is excluded from corpus to the extent to which, if the property were distributed to a beneficiary of the other trust, and the beneficiary was resident in New Zealand, the distribution would be beneficiary income or a taxable distribution to that beneficiary.
+- **(3)** A property settlement by a trustee of another trust is excluded from corpus to the extent to which the property—
+
+  - **(a)** is not first distributed to a beneficiary, resident in New Zealand, of the other trust; and
+
+  - **(b)** if it were first distributed to a beneficiary, resident in New Zealand, of the other trust, the property would be beneficiary income or a taxable distribution to that beneficiary.
 
 ### Deductions
 
@@ -42,6 +46,7 @@
 - Section HC 4(1): replaced, on 23 March 2020, by section 133 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 4(1B) heading: inserted, on 23 March 2020, by section 133 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 4(1B): inserted, on 23 March 2020, by section 133 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 4(3): replaced, on 1 April 2024, by section 87(1) (and see section 87(2) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section HC 4(5)﻿(b): repealed (with effect on 30 June 2009), on 6 October 2009, by section 260(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 4(5)﻿(c): substituted (with effect on 30 June 2009), on 6 October 2009, by section 260(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 4 list of defined terms *FDP*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 260(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

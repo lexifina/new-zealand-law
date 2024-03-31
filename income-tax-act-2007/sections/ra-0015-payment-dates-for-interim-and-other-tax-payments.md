@@ -50,6 +50,10 @@
 
 - **(4)** Despite subsection (2), for the purposes of this section and the payment of PAYE and ESCT to the Commissioner, if the month referred to in subsection (3)﻿(a)﻿(ii) is December, the payment is due by 15 January.
 
+### Treatment of certain cross-border employees
+
+- **(4B)** Despite subsections (2)﻿(a) and (b) and (3)﻿(a) and (b), and on application by an employer, the Commissioner may, in special circumstances, agree with the employer that the payment of amounts of tax for PAYE income payments made to a class of cross-border employees for a tax year is due by 31 May after the end of the tax year.
+
 ### Discrepancies
 
 - **(5)**
@@ -62,7 +66,7 @@
 
 - **(7)** The Commissioner may extend the time for payment of NRWT.
 
-*Defined in this Act: amount of tax, assessment, close company, Commissioner, end date, ESCT, FBT, first payment period, income year, non-resident passive income, NRWT, pay, PAYE, quarter, resident passive income, residential land purchase amount, retirement scheme contribution, RLWT, RSCT, RWT, second payment period, tax year, terminal tax*
+*Defined in this Act: amount of tax, assessment, close company, Commissioner, cross-border employees, end date, ESCT, FBT, first payment period, income year, non-resident passive income, NRWT, pay, PAYE, PAYE income payment, quarter, resident passive income, residential land purchase amount, retirement scheme contribution, RLWT, RSCT, RWT, second payment period, tax year, terminal tax*
 
 ## History
 
@@ -80,11 +84,15 @@
 - Section RA 15(3)﻿(b): amended, on 1 July 2016, by section 48(2)﻿(b) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section RA 15(3)﻿(c): substituted (with effect on 30 June 2009), on 6 October 2009, by section 492(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 15(4): amended, on 1 April 2020, by section 180(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RA 15(4B) heading: inserted, on 1 April 2024, by section 100(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section RA 15(4B): inserted, on 1 April 2024, by section 100(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section RA 15(5) heading: repealed, on 1 April 2020, pursuant to section 180(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RA 15(5): repealed, on 1 April 2020, by section 180(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RA 15(6) heading: repealed, on 1 April 2020, pursuant to section 180(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RA 15(6): repealed, on 1 April 2020, by section 180(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RA 15 list of defined terms *cross-border employees*: inserted, on 1 April 2024, by section 100(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section RA 15 list of defined terms *FDP*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 492(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 15 list of defined terms *PAYE income payment*: inserted, on 1 April 2024, by section 100(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section RA 15 list of defined terms *residential land purchase amount*: inserted, on 1 July 2016, by section 48(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section RA 15 list of defined terms *retirement scheme contribution*: inserted, on 1 April 2008, by section 524(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RA 15 list of defined terms *RLWT*: inserted, on 1 July 2016, by section 48(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).

@@ -32,6 +32,14 @@
 
   - **(b)** may be treated by the Commissioner as disposed of and acquired for an amount that reflects the relative market value of the class of purchased property, proportional to the other classes of purchased property, if the Commissioner considers the allocated amount does not reflect that value.
 
+### Exception: trading stock disposed of at below market value to associate
+
+- **(2B)** Subsection (2) does not apply to a class of purchased property described in subsection (1)﻿(a)﻿(i) or (ii) if—
+
+  - **(a)** person A and person B are associated persons at the time of the disposal; and
+
+  - **(b)** the allocated amount for the class of purchased property is less than the total market value of the items of purchased property in the class of purchased property at the time of the disposal.
+
 ### Exception: low value depreciable property
 
 - **(3)** Subsection (2)﻿(b) does not apply to an item of purchased property that is an item of depreciable property, if—
@@ -46,8 +54,11 @@
 
     - **(ii)** no less than its tax book value as described in section GC 21(13)﻿(c).
 
-*Defined in this Act: adjusted tax value, Commissioner, deduction, depreciable property, depreciation loss, dispose, financial arrangement, income, return of income, revenue account property, tax position, trading stock*
+*Defined in this Act: adjusted tax value, associated person, Commissioner, deduction, depreciable property, depreciation loss, dispose, financial arrangement, income, return of income, revenue account property, tax position, trading stock*
 
 ## History
 
 - Section GC 20: inserted, on 1 July 2021, by section 83(1) (and see section 83(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 20(2B) heading: inserted, on 1 April 2024, by section 83(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section GC 20(2B): inserted, on 1 April 2024, by section 83(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section GC 20 list of defined terms *associated person*: inserted, on 1 April 2024, by section 83(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

@@ -18,7 +18,11 @@
 
 - **(1C)** In the formula in subsection (1B),—
 
-  - **(a)** **item depreciation loss** is the total of the amounts of depreciation loss for which the person has been allowed deductions for the item:
+  - **(a)** **item depreciation loss** is the total of the amounts of—
+
+    - **(i)** depreciation loss for which the person has been allowed deductions for the item; and
+
+    - **(ii)** if the item is a building, the total amount of deductions allowed under sections DB 65, as in force before its repeal by section 4 of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020, and DB 65B (which deal with allowances for commercial buildings):
 
   - **(b)** **CZ 11 item amount** is the amount of any deduction allowed for the acquisition of the item, for the person, if the item is one to which section CZ 11 (Recovery of deductions for software acquired before 1 April 1993) applies:
 
@@ -56,6 +60,7 @@
 - Section EE 48(1B): inserted (with effect on 20 May 2010), on 28 May 2010, by section 80(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 48(1C) heading: inserted (with effect on 20 May 2010), on 28 May 2010, by section 80(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 48(1C): inserted (with effect on 20 May 2010), on 28 May 2010, by section 80(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 48(1C)﻿(a): replaced, on 1 April 2024, by section 58(1) (and see section 58(2) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EE 48(2): amended (with effect on 4 September 2010), on 29 August 2011, by section 27(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EE 48(2B) heading: inserted (with effect on 4 September 2010), on 29 August 2011, by section 27(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EE 48(2B): inserted (with effect on 4 September 2010), on 29 August 2011, by section 27(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

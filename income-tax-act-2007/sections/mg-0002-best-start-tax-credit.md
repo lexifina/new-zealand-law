@@ -10,7 +10,7 @@
 
 - **(2)** In the formula,—
 
-  - **(a)** *prescribed amount* is, for the dependent child, $3,632:
+  - **(a)** *prescribed amount* is, for the dependent child, $3,838:
 
   - **(b)** *days* is the number of days in the entitlement period.
 
@@ -31,4 +31,4 @@
 ## History
 
 - Section MG 2: inserted, on 1 July 2018, by section 22 of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
-- Section MG 2(2)﻿(a): amended, on 1 April 2023, by clause 6(1) (and see clause 6(2) for application) of the Income Tax (Tax Credit) Order 2022 (SL 2022/296).
+- Section MG 2(2)﻿(a): amended, on 1 April 2024, by clause 5(1) (and see clause 5(2) for application) of the Income Tax (Tax Credit) Order 2023 (SL 2023/288).

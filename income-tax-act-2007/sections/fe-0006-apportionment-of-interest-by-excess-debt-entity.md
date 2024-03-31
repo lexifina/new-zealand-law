@@ -122,7 +122,7 @@
 
   - **(b)** the total amount of the company’s interest, incurred under financial arrangements meeting the requirements of section FE 18(3B), if the excess debt entity has a worldwide group given by section FE 31D.
 
-*Defined in this Act: amount, company, deduction, dividend, excess debt entity, excess debt outbound company, financial arrangement, fixed establishment, fixed-rate foreign equity, fixed-rate share, income, income year, interest, natural person, New Zealand, New Zealand resident, pay, related-party debt, resident in New Zealand, total group debt, total worldwide debt, trustee, wholly owned group of companies*
+*Defined in this Act: amount, company, deduction, dividend, excess debt entity, excess debt outbound company, financial arrangement, fixed establishment, fixed-rate foreign equity, fixed-rate share, income, income year, interest, natural person, New Zealand, New Zealand resident, pay, related-party debt, resident in New Zealand, total group debt, trustee, wholly owned group of companies*
 
 ## History
 

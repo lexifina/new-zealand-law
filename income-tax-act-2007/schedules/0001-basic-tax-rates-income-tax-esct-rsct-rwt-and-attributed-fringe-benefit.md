@@ -4,7 +4,7 @@
 
 ## 1: Taxable income: general
 
-To the extent to which a person does not have a basic rate under clauses 2 to 10, the basic rate of income tax for the person on each dollar of the person's taxable income is calculated using the formula—
+To the extent to which a person does not have a basic rate under clauses 2 to 14, the basic rate of income tax for the person on each dollar of the person's taxable income is calculated using the formula—
 
 > tax under table 1 ÷ taxable income:
 
@@ -26,6 +26,8 @@ To the extent to which a person does not have a basic rate under clauses 2 to 10
 | *How to use this table:*Find the range in the second column for each dollar in the person's taxable income, and apply the relevant rate for the dollar in the third column. |
 | --- |
 
+> Schedule 1 part A clause 1: amended, on 1 April 2024, by section 121(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
 > Schedule 1 part A clause 1: amended (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 27 February 2014, by section 128(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 > Schedule 1 part A table 1: replaced, on 1 April 2021, by section 16 (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
@@ -40,7 +42,11 @@ To the extent to which a company does not have a basic rate under clauses 3 to 9
 
 ## 3: Taxable income: trustees
 
-To the extent to which a trustee does not have a basic rate under clause 4, 5 or 6, the basic rate of income tax for the trustee on each dollar of the trustee’s taxable income is 0.33.
+To the extent to which a trustee does not have a basic rate under clause 4, 5, 6, or 6B, the basic rate of income tax for the trustee on each dollar of the trustee’s taxable income is 0.39.
+
+> Schedule 1 part A clause 3: amended, on 1 April 2024, by section 121(2)﻿(a) (and see section 121(6) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+> Schedule 1 part A clause 3: amended, on 1 April 2024, by section 121(2)﻿(b) (and see section 121(6) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 ## 4: Taxable distribution: non-complying trust
 
@@ -60,11 +66,31 @@ To the extent to which a trustee does not have a basic rate under clause 4 or 5,
 
 - **(b)** a widely-held GIF:
 
-- **(c)** a widely-held superannuation fund.
+- **(c)** a widely-held superannuation fund:
+
+- **(d)** a legacy superannuation fund.
 
 > Schedule 1 part A clause 6 heading: inserted, on 1 April 2008, by section 554(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Schedule 1 part A clause 6: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 97(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+> Schedule 1 part A clause 6(c): replaced, on 1 April 2024, by section 121(3) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+> Schedule 1 part A clause 6(d): inserted, on 1 April 2024, by section 121(3) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+## 6B: Taxable income: trustees of certain trusts and estates
+
+To the extent to which a trustee does not have a basic rate under clause 4, the basic rate of income tax on each dollar of the trustee’s taxable income is 0.33 if the trustee is a trustee of—
+
+- **(a)** a disabled beneficiary trust:
+
+- **(b)** an estate referred to in section HC 8B (Trustee income in income year of person’s death and following 3 income years):
+
+- **(c)** a lines trust:
+
+- **(d)** a de minimis trust.
+
+> Schedule 1 part A clause 6B: inserted, on 1 April 2024, by section 121(4) (and see section 121(6) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 ## 7: Taxable income: Maori authorities
 
@@ -109,6 +135,18 @@ The basic rate of income tax for a person on each dollar of the person’s sched
 The basic rate of income tax on each dollar of taxable income derived by the Crown through the VCF is the rate applying to companies set out in clause 2.
 
 > Schedule 1 part A clause 12: inserted, on 14 December 2019, by section 17 of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+
+## 13: Schedular taxable income: accident compensation payments for period of more than 1 year
+
+The basic rate of income tax for a person on each dollar of the person’s schedular taxable income that is income from a payment to which section RD 20B (Payments of accident compensation for periods of more than 1 year) applies is the tax rate given by section RD 20B(3) for the payment and the tax year in which the person derives the payment.
+
+> Schedule 1 part A clause 13: inserted, on 1 April 2024, by section 121(5) (and see section 121(7) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+## 14: Schedular taxable income: recalculated main benefit payments
+
+The basic rate of income tax for a person on each dollar of the person’s schedular taxable income that is income from a payment to which section RD 20C (Payments of recalculated main benefit) applies is the rate of income tax given by section RD 20C(3) for the payment and the tax year in which the person derives the payment.
+
+> Schedule 1 part A clause 14: inserted, on 1 April 2024, by section 121(5) (and see section 121(7) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 ### Part B: Low income amount
 

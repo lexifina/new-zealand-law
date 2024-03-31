@@ -8,7 +8,7 @@
 
 - **(2)** A person may be treated as providing an amount—
 
-  - **(a)** for acquisition of trading stock, under section GC 1 (Disposals of trading stock at below market value):
+  - **(a)** for acquisition of trading stock, under section GC 1 (Certain disposals of trading stock at below market value):
 
   - **(b)** for lease of a property, under section GC 5 (Leases for inadequate rent).
 
@@ -18,3 +18,7 @@
   The general limitations still apply.
 
 *Defined in this Act: deduction, general limitations, general permission, lease, trading stock*
+
+## History
+
+- Section DB 59(2)﻿(a): amended, on 1 April 2024, by section 39 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

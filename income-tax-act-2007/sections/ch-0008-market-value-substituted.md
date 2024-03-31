@@ -8,7 +8,7 @@
 
 - **(2)** A person may be treated as deriving an amount—
 
-  - **(a)** on disposal of trading stock under section GC 1 (Disposals of trading stock at below market value):
+  - **(a)** on disposal of trading stock under section GC 1 (Certain disposals of trading stock at below market value):
 
   - **(b)** on the lease of a property under section GC 5 (Leases for inadequate rent).
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section CH 8(1): amended (with effect on 1 April 2008), on 28 March 2024, by section 17(1) (and see section 17(3) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section CH 8(2)﻿(a): amended, on 1 April 2024, by section 17(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

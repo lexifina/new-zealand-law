@@ -35,7 +35,7 @@
 
   - **(c)** a diminishing value rate of 15% or a straight-line rate of 10%, for an international aircraft:
 
-  - **(d)** 0% for a residential building that has an economic rate or provisional rate of more than 0% due to an estimated useful life of 50 years or more.
+  - **(d)** 0% for a building that has an economic rate or provisional rate of more than 0% due to an estimated useful life of 50 years or more.
 
 ### Requirements for subsection (3) rate
 
@@ -57,7 +57,7 @@
 
   - **(b)** a diminishing value rate of 15% or a straight-line rate of 10% for an international aircraft:
 
-  - **(c)** 0%, for a residential building that has an economic rate or provisional rate of more than 0% due to an estimated useful life of 50 years or more.
+  - **(c)** 0%, for a building that has an economic rate or provisional rate of more than 0% due to an estimated useful life of 50 years or more.
 
 ### Administrative requirements
 
@@ -67,7 +67,7 @@
 
   - **(b)** send to the Commissioner a statutory declaration that the person had, on or before 20 May 2010, decided to acquire or construct the relevant item.
 
-*Defined in this Act: acquire, annual rate, Commissioner, depreciable property, diminishing value rate, economic rate, estimated useful life, excluded depreciable property, fixed life intangible property, income year, international aircraft, New Zealand, residential building, straight-line rate*
+*Defined in this Act: acquire, annual rate, building, Commissioner, depreciable property, diminishing value rate, economic rate, estimated useful life, excluded depreciable property, fixed life intangible property, income year, international aircraft, New Zealand, straight-line rate*
 
 ## History
 
@@ -87,7 +87,7 @@
 - Section EE 31(2)﻿(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 119(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EE 31(2)﻿(c): amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 77(4)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 31(2)﻿(d): added, on 1 April 2011 (applying for the 2011–12 and later income years), by section 77(4)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 31(2)﻿(d): amended, on 1 April 2020, by section 5(1) (and see section 5(4) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 31(2)﻿(d): amended, on 1 April 2024, by section 55(1) (and see section 55(4) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EE 31(3A) heading: inserted (with effect on 20 May 2010), on 21 December 2010, by section 49(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 31(3A): inserted (with effect on 20 May 2010), on 21 December 2010, by section 49(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 31(3A)﻿(b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -99,12 +99,13 @@
 - Section EE 31(3)﻿(a): amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 77(4)﻿(c) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 31(3)﻿(b): amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 77(4)﻿(d) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 31(3)﻿(c): added, on 1 April 2011 (applying for the 2011–12 and later income years), by section 77(4)﻿(d) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 31(3)﻿(c): amended, on 1 April 2020, by section 5(2) (and see section 5(4) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 31(3)﻿(c): amended, on 1 April 2024, by section 55(2) (and see section 55(4) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EE 31(4) heading: added (with effect on 20 May 2010), on 21 December 2010, by section 49(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 31(4): added (with effect on 20 May 2010), on 21 December 2010, by section 49(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 31(4)﻿(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EE 31(4)﻿(b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 31 list of defined terms *building*: inserted, on 1 April 2024, by section 55(3) (and see section 55(4) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EE 31 list of defined terms *building*: repealed, on 1 April 2020, by section 5(3)﻿(a) (and see section 5(4) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section EE 31 list of defined terms *Commissioner*: inserted (with effect on 20 May 2010), on 21 December 2010, by section 49(7) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 31 list of defined terms *estimated useful life*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 77(5) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 31 list of defined terms *residential building*: inserted, on 1 April 2020, by section 5(3)﻿(b) (and see section 5(4) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 31 list of defined terms *residential building*: repealed, on 1 April 2024, by section 55(3) (and see section 55(4) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

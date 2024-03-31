@@ -6,13 +6,13 @@
 
 ### Recharacterisation or avoidance
 
-- **(2)** For a person acquiring timber or a right to take timber in a disposal or distribution to which section EB 24, FB 6, FB 7, GC 1, or GC 2 (which relate to the disposal of trading stock) applies, the cost of acquiring the timber or the cost of acquiring a right to take timber is the amount treated as—
+- **(2)** For a person acquiring timber or a right to take timber in a disposal or distribution to which section FB 6, FB 7, GC 1, or GC 2 (which relate to the disposal of trading stock) applies, the cost of acquiring the timber or the cost of acquiring a right to take timber is the amount treated as—
 
-  - **(a)** the price paid or realised under section EB 24 (Apportionment on disposal of business assets that include trading stock); or
+  - **(a)**
 
   - **(b)** the consideration under sections FB 6 and FB 7 (which relate to the disposal of timber under a relationship agreement); or
 
-  - **(c)** the price realised under section GC 1 (Disposals of trading stock at below market value); or
+  - **(c)** the price realised under section GC 1 (Certain disposals of trading stock at below market value); or
 
   - **(d)** the price realised under section GC 2 (Disposals of timber rights or standing timber).
 
@@ -36,8 +36,12 @@
 
   - **(b)** the amount, if any, for which the transferor is denied a deduction under subsection (4).
 
-*Defined in this Act: amount, associated person, dispose, income, pay, right to take timber, standing timber, timber*
+*Defined in this Act: amount, associated person, dispose, income, right to take timber, standing timber, timber*
 
 ## History
 
+- Section DP 10(2): amended, on 1 April 2024, by section 50(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section DP 10(2)﻿(a): repealed, on 1 April 2024, by section 50(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section DP 10(2)﻿(c): amended, on 1 April 2024, by section 50(3) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section DP 10(5): amended (with effect on 1 April 2008), on 7 December 2009, by section 14(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section DP 10 list of defined terms *pay*: repealed, on 1 April 2024, by section 50(4) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

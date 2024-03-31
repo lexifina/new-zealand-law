@@ -12,7 +12,7 @@
 
 - **(2)** An amount not treated as being derived by the person under subsection (1B) is treated under section CV 12 (Trustees: amounts received after person’s death) as income derived by the trustee in the income year.
 
-*Defined in this Act: amount, income, income year, trustee*
+*Defined in this Act: amount, income, income year, reportable income, trustee*
 
 ## History
 

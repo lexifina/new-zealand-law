@@ -2,7 +2,7 @@
 
 ### Scope of election
 
-- **(1)** A person may choose the pre-1993 depreciation rate for all items, or any item, that they acquire before the end of their 1994–95 income year excluding residential buildings that have an economic rate or provisional rate of more than 0% due to an estimated useful life of 50 years or more.
+- **(1)** A person may choose the pre-1993 depreciation rate for all items, or any item, that they acquire before the end of their 1994–95 income year excluding buildings that have an economic rate or provisional rate of more than 0% due to an estimated useful life of 50 years or more.
 
 ### How election made
 
@@ -50,14 +50,15 @@
 
 - **(9)** **Section 113A rate** is the rate of supplementary deduction under section 113A of the Income Tax Act 1976 for which the item was eligible for the 1992–93 tax year.
 
-*Defined in this Act: Commissioner, diminishing value rate, economic rate, estimated useful life, income year, provisional rate, residential building, return of income, standard balance date, straight-line rate, tax year*
+*Defined in this Act: building, Commissioner, diminishing value rate, economic rate, estimated useful life, income year, provisional rate, return of income, standard balance date, straight-line rate, tax year*
 
 ## History
 
-- Section EZ 14(1): amended, on 1 April 2020, by section 14(1) (and see section 14(3) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EZ 14(1): amended, on 1 April 2024, by section 70(1) (and see section 70(3) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EZ 14(1): amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 86(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EZ 14 list of defined terms *building*: inserted, on 1 April 2024, by section 70(2)﻿(b) (and see section 70(3) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EZ 14 list of defined terms *building*: repealed, on 1 April 2020, by section 14(2)﻿(a) (and see section 14(3) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section EZ 14 list of defined terms *economic rate*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 86(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EZ 14 list of defined terms *estimated useful life*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 86(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EZ 14 list of defined terms *provisional rate*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 86(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EZ 14 list of defined terms *residential building*: inserted, on 1 April 2020, by section 14(2)﻿(b) (and see section 14(3) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EZ 14 list of defined terms *residential building*: repealed, on 1 April 2024, by section 70(2)﻿(a) (and see section 70(3) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

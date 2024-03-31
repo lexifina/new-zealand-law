@@ -10,7 +10,7 @@
 
   - **(c)** the amount of a deduction under section EE 25; and
 
-  - **(d)** the total amount of previous deductions under section DB 65 (Allowance for certain commercial buildings).
+  - **(d)** the total amount of deductions allowed under sections DB 65, as in force before its repeal by section 4 of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020, and DB 65B (which deal with allowances for commercial buildings).
 
 ### First amount for purposes of subsection (1)
 
@@ -84,6 +84,7 @@
 ## History
 
 - Section EE 60(1)﻿(d): inserted, on 1 April 2020, by section 9 of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 60(1)﻿(d): amended, on 1 April 2024, by section 59(1) (and see section 59(2) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EE 60(2)﻿(d): amended, on 1 April 2017, by section 67(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EE 60(2)﻿(e): inserted, on 1 April 2017, by section 67(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EE 60(2)﻿(e): amended, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by section 69(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

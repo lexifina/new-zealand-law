@@ -28,11 +28,11 @@
 
 - **(3)** The person has an amount of income derived on the day that is 1 year after the end date that is equal to the current market value, on the end date, of assets that the person has on the end date less the current market value, on the end date, of liabilities that the person has on the end date, but ignoring:
 
-  - **(a)** assets that are disposed of or transferred within 1 year of the end date, together with any rights and obligations, to another person—
+  - **(a)** assets that are disposed of or transferred for charitable purposes within 1 year of the end date, together with any rights and obligations, to—
 
-    - **(i)** for charitable purposes:
+    - **(i)** a tax charity, other than a tax charity as defined in paragraph (c) of the definition of tax charity:
 
-    - **(ii)** in accordance with the person’s rules set out in the register of charitable entities immediately before the person’s removal from the register:
+    - **(ii)** a New Zealand resident person, other than a natural person, that derives exempt income under any of sections CW 38 to CW 52, CW 55BA, or CW 64 (which relate to exempt income of certain entities):
 
   - **(b)** assets received from the Crown—
 
@@ -92,7 +92,7 @@
 - Section HR 12(2) heading: replaced, on 1 April 2019, by section 226(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HR 12(2): replaced, on 1 April 2019, by section 226(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HR 12(3): amended, on 1 April 2019, by section 226(4) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section HR 12(3)﻿(a)﻿(ii): replaced, on 1 April 2019, by section 226(5) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HR 12(3)﻿(a): replaced, on 1 April 2024, by section 103(1) (and see section 103(2) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section HR 12(3)﻿(c): amended, on 1 April 2019, by section 226(6) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HR 12(3)﻿(d): inserted (with effect on 14 April 2014), on 18 March 2019, by section 226(7) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HR 12(3)﻿(d): amended, on 1 April 2023, by section 82 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

@@ -3,7 +3,7 @@
 ### PAYE income payments other than schedular payments
 
 - **(1)** The amount of tax for a PAYE income payment that a person must withhold and pay to the Commissioner under section RA 5 (Tax obligations for employment-related taxes) is the relevant amount under schedule 2 (Basic tax rates for PAYE income payments).
-  Subsections (2), (2B), (2C), (2D), and (3) and sections RD 12 to RD 20 override this subsection.
+  Subsections (2), (2B), (2C), (2D), and (3) and sections RD 12 to RD 20C override this subsection.
 
 ### Choosing rate for extra pay
 
@@ -51,6 +51,7 @@
 
 ## History
 
+- Section RD 10(1): amended, on 1 April 2024, by section 114 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section RD 10(1): amended, on 29 March 2018, by section 198(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 10(2): replaced, on 1 April 2021, by section 5(1) (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section RD 10(2B) heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
