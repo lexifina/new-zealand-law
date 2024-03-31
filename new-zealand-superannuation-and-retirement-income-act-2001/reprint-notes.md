@@ -21,7 +21,7 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Social Security (Rates of Benefits and Allowances) Order 2023 (SL 2023/38): clauses 7, 8(3)
+Social Security (Rates of Benefits and Allowances) Order 2024 (SL 2024/11): clauses 6, 7(2)
 
 Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65): section 11
 
