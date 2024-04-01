@@ -79,7 +79,7 @@
 
 - [Section 30: Principal Act](sections/0030-principal-act.md)
 - [Section 31: Section 329A amended (Interpretation)](sections/0031-section-329a-amended-interpretation.md)
-- [Section 32: Section 331B amended (Owner or occupier of rural land may take emergency preventive or remedial measures)](sections/0032-section-331b-amended-owner-or-occupier-of-rural-land-may-take-emergenc.md)
+- [Section 32: Section 331B amended (Owner or occupier of rural land may take emergency preventive or remedial measures)](sections/0032-section-331b-amended-owner-or-occupier-of-rural-land-may-take-emergenc.md) *(repealed)*
 
 ### Part 4: Reporting on and repeal of this Act
 

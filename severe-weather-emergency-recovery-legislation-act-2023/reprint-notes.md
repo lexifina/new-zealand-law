@@ -21,4 +21,4 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17): section 34(1)
+Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17): section 34
