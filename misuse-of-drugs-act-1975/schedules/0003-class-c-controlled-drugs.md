@@ -34,9 +34,9 @@ The following substances:
 
 **mCPP** (1-(meta-chlorophenyl)piperazine) or 1-(3-chlorophenyl)piperazine)
 
-**MBZP** (1-methyl-4-benzylpiperazine).
+**MBZP** (1-methyl-4-benzylpiperazine)
 
-**Flubromazolam**
+**Flubromazolam**.
 
 > Schedule 3 Part 1 clause 2: inserted, on 1 April 2008, by section 4 of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
 
@@ -72,9 +72,9 @@ Substances containing any proportion of a substance mentioned in clause 2, 3, 4,
 
 **Dihydrocodeine**; its isomers, esters, and ethers, if any; its salts, and the salts of its isomers, esters, or ethers, if any; and any substance, preparation, or mixture containing any proportion of the said substance or of any such isomer, ester, ether, or salt, other than a preparation or mixture named or described in Part 6
 
-**Propoxyphene** (α-4 (N, N-dimethylamino)-1, 2-diphenyl-3-methyl-2-propionoxybutane); its isomers, esters, and ethers, if any; its salts and the salts of its isomers, esters, or ethers, if any; except in preparations of propoxyphene described in clause 5A of Part 5.
+**Propoxyphene** (α-4 (N, N-dimethylamino)-1, 2-diphenyl-3-methyl-2-propionoxybutane); its isomers, esters, and ethers, if any; its salts and the salts of its isomers, esters, or ethers, if any; except in preparations of propoxyphene described in clause 5A of Part 5
 
-**Tramadol**
+**Tramadol**.
 
 > Schedule 3 Part 2 *Dihydrocodeine*: inserted, on 2 September 1996, by section 8(1) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
@@ -100,13 +100,19 @@ Substances containing any proportion of a substance mentioned in clause 2, 3, 4,
 
 **Pholcodine** (morpholinylethylmorphine)
 
-**Propiram** (*N*-(1-methyl-2-piperidinoethyl)-*N*-2-pyridylpropionamide).
+**Propiram** (*N*-(1-methyl-2-piperidinoethyl)-*N*-2-pyridylpropionamide)
+
+**Pseudoephedrine**.
 
 > Schedule 3 Part 3 clause 1 *Dihydrocodeine*: repealed, on 2 September 1996, by section 8(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
+> Schedule 3 Part 3 clause 1 *Pseudoephedrine*: inserted, on 12 April 2024, by section 5(1) of the Misuse of Drugs (Pseudoephedrine) Amendment Act 2024 (2024 No 13).
+
 ## *2*
 
-The isomers of the substances mentioned in this Part whenever the existence of such isomers is possible within the specific chemical designation.
+The isomers of the substances mentioned in this Part whenever the existence of such isomers is possible within the specific chemical designation, except ephedrine.
+
+> Schedule 3 Part 3 clause 2: amended, on 12 April 2024, by section 5(2) of the Misuse of Drugs (Pseudoephedrine) Amendment Act 2024 (2024 No 13).
 
 ## *3*
 
@@ -284,11 +290,11 @@ Substances containing any proportion of a substance mentioned in clause 1, claus
 
 **Tetrazepam**
 
-**Triazolam**.
+**Triazolam**
 
 **Zolpidem**
 
-**Zopiclone**
+**Zopiclone**.
 
 > Schedule 3 Part 5 clause 1 *Alprazolam*: inserted, on 1 January 1999, by clause 2 of the Misuse of Drugs Order 1998 (SR 1998/351).
 

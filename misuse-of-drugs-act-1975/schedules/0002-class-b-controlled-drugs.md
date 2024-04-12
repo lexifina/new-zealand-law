@@ -202,8 +202,6 @@ The substance gamma-hydroxybutyrate (**GHB**) (commonly known as fantasy) and—
 
 **Propylhexedrine** (1-cyclohexyl-2-methylaminopropane)
 
-**Pseudoephedrine**
-
 **Pyrovalerone** (1-(4-methylphenyl)-2-(1-pyrrolidinyl)-1-pentanone).
 
 > Schedule 2 Part 2 clause 1: replaced, on 13 January 1988, by section 9(2) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
@@ -232,11 +230,13 @@ The substance gamma-hydroxybutyrate (**GHB**) (commonly known as fantasy) and—
 
 > Schedule 2 Part 2 clause 1 *Norpseudoephedrine*: replaced, on 2 September 1996, by section 7(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
-> Schedule 2 Part 2 clause 1 *Pseudoephedrine*: inserted, on 8 September 2011, by section 8 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+> Schedule 2 Part 2 clause 1 *Pseudoephedrine*: repealed, on 12 April 2024, by section 4(1) of the Misuse of Drugs (Pseudoephedrine) Amendment Act 2024 (2024 No 13).
 
 ## *2*
 
-The isomers of the substances mentioned in this Part whenever the existence of such isomers is possible within the specific chemical designation.
+The isomers of the substances mentioned in this Part whenever the existence of such isomers is possible within the specific chemical designation, except pseudoephedrine.
+
+> Schedule 2 Part 2 clause 2: amended, on 12 April 2024, by section 4(2) of the Misuse of Drugs (Pseudoephedrine) Amendment Act 2024 (2024 No 13).
 
 ## *3*
 
@@ -296,7 +296,7 @@ Substances containing any proportion of a substance mentioned in clause 1, claus
 
 **Diampromide** (*N*-[2-(methylphenethylamino) propyl] propionanilide)
 
-**Diethylthiambutene** (3-diethylamino-1,1-di-(2′-thienyl)-1-butene).
+**Diethylthiambutene** (3-diethylamino-1,1-di-(2′-thienyl)-1-butene)
 
 **Difenoxin** (1-(3-cyano-3, 3 diphenylpropyl)-4-phenylisonipecotic acid)
 
