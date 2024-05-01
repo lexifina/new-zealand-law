@@ -36,11 +36,13 @@
 
   **Normal Tariff** means the rates of duty and the exemptions from duty specified in the column headed Normal Tariff in the Tariff; and includes any modification or amendment thereof that may hereafter be made
 
-  **PACER Plus** means the Pacific Agreement on Closer Economic Relations Plus done at Nuku’alofa, Tonga, on 14 June 2017
+  **PACER Plus** means the Pacific Agreement on Closer Economic Relations Plus done at Nuku’alofa, Tonga, on 14 June 2017
 
   **preferential abbreviation** has the meaning given to it by section 7(3)
 
   **preferential country** has the meaning given to it by section 7(3)
+
+  **preferential group of countries** has the meaning given to it by section 7(3)
 
   **Preferential Tariff** means the rates of duty and the exemptions from duty specified in the column headed Preferential Tariff in the Tariff; and includes any modification or amendment thereof that may hereafter be made
 
@@ -116,6 +118,7 @@
 - Section 2(1) *PACER Plus*: inserted, on 13 December 2020, by section 4 of the Tariff (PACER Plus) Amendment Act 2018 (2018 No 29).
 - Section 2(1) *preferential abbreviation*: inserted, on 1 January 2010, by section 5(4) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) *preferential country*: inserted, on 1 January 2010, by section 5(4) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
+- Section 2(1) *preferential group of countries*: inserted, on 1 May 2024, by section 96 of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 2(1) *Preferential Tariff*: amended, on 1 June 2000, by section 3(2)﻿(a) of the Tariff (Zero Duty Removal) Amendment Act 2000 (2000 No 15).
 - Section 2(1) *prescribed*: amended, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
 - Section 2(1) *RCEP*: inserted, on 1 January 2022, by section 6 of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40).

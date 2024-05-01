@@ -12,7 +12,7 @@
 
     - **(i)** in relation to a provisional transitional safeguard measure to be applied under the Thai FTA, highly unusual and critical circumstances; or
 
-    - **(ii)** in relation to a provisional transitional safeguard measure to be applied under the China FTA, the AANZFTA, the Malaysia FTA, the Republic of Korea FTA, the RCEP, or the UK FTA, critical circumstances; and
+    - **(ii)** in relation to a provisional transitional safeguard measure to be applied under the China FTA, the AANZFTA, the Malaysia FTA, the Republic of Korea FTA, the RCEP, the UK FTA, or the EU FTA, critical circumstances; and
 
   - **(c)** the delay in applying a transitional safeguard measure under section 15F would cause serious injury to the industry which would be difficult to repair.
 
@@ -55,6 +55,7 @@
 - Section 15H: inserted, on 1 July 2005, by section 7 of the Tariff (New Zealand–Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
 - Section 15H(1)﻿(a): amended, on 1 October 2008, by section 11(1) of the Tariff Amendment Act 2008 (2008 No 49).
 - Section 15H(1)﻿(b): substituted, on 1 October 2008, by section 11(2) of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15H(1)﻿(b)﻿(ii): amended, on 1 May 2024, by section 100 of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 15H(1)﻿(b)﻿(ii): amended, on 31 May 2023, by section 23 of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Section 15H(1)﻿(b)﻿(ii): amended, on 1 January 2022, by section 9 of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40).
 - Section 15H(1)﻿(b)﻿(ii): amended, on 20 December 2015, by section 5 of the Tariff (Free Trade Agreement between New Zealand and the Republic of Korea) Amendment Act 2015 (2015 No 88).

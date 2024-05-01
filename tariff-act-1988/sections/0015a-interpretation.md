@@ -10,6 +10,8 @@ In this section and sections 15B to 15H, unless the context otherwise requires,�
 
 **emergency action measure** means an emergency action measure applied under section 15F
 
+**EU FTA** means the Free Trade Agreement between New Zealand and the European Union, done at Brussels on 9 July 2023
+
 **free trade agreement** means—
 
 - **(a)** the Thai FTA; or
@@ -28,7 +30,9 @@ In this section and sections 15B to 15H, unless the context otherwise requires,�
 
 - **(h)** the RCEP; or
 
-- **(i)** the UK FTA
+- **(i)** the UK FTA; or
+
+- **(j)** the EU FTA
 
 **industry**, in relation to any goods, means—
 
@@ -64,6 +68,7 @@ In this section and sections 15B to 15H, unless the context otherwise requires,�
 - Section 15A *China FTA*: inserted, on 1 October 2008, by section 7(2) of the Tariff Amendment Act 2008 (2008 No 49).
 - Section 15A *emergency action investigation*: inserted, on 30 December 2018, by section 82(2) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 15A *emergency action measure*: inserted, on 30 December 2018, by section 82(2) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 15A *EU FTA*: inserted, on 1 May 2024, by section 99(1) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 15A *free trade agreement*: substituted, on 1 October 2008, by section 7(1) of the Tariff Amendment Act 2008 (2008 No 49).
 - Section 15A *free trade agreement* paragraph (b): amended, on 1 January 2010, by section 8 of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 15A *free trade agreement* paragraph (c): added, on 1 January 2010, by section 8 of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
@@ -74,6 +79,7 @@ In this section and sections 15B to 15H, unless the context otherwise requires,�
 - Section 15A *free trade agreement* paragraph (g): inserted, on 30 December 2018, by section 82(1) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 15A *free trade agreement* paragraph (h): inserted, on 1 January 2022, by section 8 of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40).
 - Section 15A *free trade agreement* paragraph (i): inserted, on 31 May 2023, by section 22(1) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Section 15A *free trade agreement* paragraph (j): inserted, on 1 May 2024, by section 99(2) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 15A *Malaysia FTA*: inserted, on 1 August 2010, by section 4(2) of the Tariff (Malaysia Free Trade Agreement) Amendment Act 2010 (2010 No 45).
 - Section 15A *Republic of Korea FTA*: inserted, on 20 December 2015, by section 4(2) of the Tariff (Free Trade Agreement between New Zealand and the Republic of Korea) Amendment Act 2015 (2015 No 88).
 - Section 15A *Thai FTA*: inserted, on 1 October 2008, by section 7(2) of the Tariff Amendment Act 2008 (2008 No 49).
