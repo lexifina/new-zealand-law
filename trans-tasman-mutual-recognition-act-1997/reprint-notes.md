@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): section 87
+
 Plant Variety Rights Act 2022 (2022 No 61): section 159
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
@@ -58,8 +60,6 @@ Public Transport Management Act 2008 (2008 No 87): section 63(2)
 Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Evidence Act 2006 (2006 No 69): section 216
-
-Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60): section 64(3)
 
 Insolvency Act 2006 (2006 No 55): section 445
 

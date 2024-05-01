@@ -50,7 +50,7 @@ Flags, Emblems, and Names Protection Act 1981
 
 Geneva Conventions Act 1958
 
-Geographical Indications (Wine and Spirits) Registration Act 2006
+Geographical Indications Registration Act 2006
 
 Layout Designs Act 1994
 
@@ -92,6 +92,8 @@ Goods and Services Tax Act 1985
 
 Stamp and Cheque Duties Act 1971
 
+> Schedule 1: amended, on 1 May 2024, by section 87 of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+
 > Schedule 1: amended, on 24 January 2023, by section 159 of the Plant Variety Rights Act 2022 (2022 No 61).
 
 > Schedule 1: amended, on 1 July 2020, by section 17(2) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
@@ -99,8 +101,6 @@ Stamp and Cheque Duties Act 1971
 > Schedule 1: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 
 > Schedule 1: amended, on 29 November 2017, by section 26(1) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
-
-> Schedule 1: amended, on 27 July 2017, by section 64(3) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
 
 > Schedule 1: amended, on 12 November 2014, by section 31 of the Trade (Safeguard Measures) Act 2014 (2014 No 66).
 
