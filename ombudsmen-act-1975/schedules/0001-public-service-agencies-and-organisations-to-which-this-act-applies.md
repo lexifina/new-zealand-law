@@ -418,8 +418,6 @@ Gambling Commission
 
 Game Animal Council
 
-Geographical indications committees established under the Geographical Indications (Wine and Spirits) Registration Act 2006
-
 Government Superannuation Appeals Board
 
 Government Superannuation Fund Authority and any subsidiary of that authority
@@ -509,6 +507,8 @@ New Zealand Forestry Council
 New Zealand Game Bird Habitat Trust Board
 
 New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa
+
+New Zealand geographical indications committees established under the Geographical Indications Registration Act 2006
 
 New Zealand Horticulture Export Authority
 
@@ -830,7 +830,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Genesis Power Limited: repealed, on 21 November 2013, by clause 4 of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
 
-> Schedule 1 Part 2 Geographical indications committees established under the Geographical Indications (Wine and Spirits) Registration Act 2006: inserted, on 27 July 2017, by section 64(2) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
+> Schedule 1 Part 2 Geographical indications committees established under the Geographical Indications (Wine and Spirits) Registration Act 2006: repealed, on 1 May 2024, by section 87 of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 
 > Schedule 1 Part 2 Government Life Insurance Corporation: repealed, on 20 August 1990, by section 31(3) of the Tower Corporation Act 1990 (1990 No 2 (P)).
 
@@ -1029,6 +1029,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 New Zealand Game Bird Habitat Trust Board: inserted, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
 
 > Schedule 1 Part 2 New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa: inserted, on 1 November 2008, by section 38 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
+
+> Schedule 1 Part 2 New Zealand geographical indications committees established under the Geographical Indications Registration Act 2006: inserted, on 1 May 2024, by section 87 of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 
 > Schedule 1 Part 2 New Zealand Historic Places Trust (Pouhere Taonga): repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 

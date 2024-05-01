@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): section 87
+
 Ombudsmen (Ministry for Regulation) Order 2024
 
 New Zealand Productivity Commission Act Repeal Act 2024 (2024 No 1): section 12
@@ -237,8 +239,6 @@ State-Owned Enterprises (Kordia Group Limited) Order 2007 (SR 2007/17): clause 4
 Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): section 185
 
 Crimes of Torture Amendment Act 2006 (2006 No 68): section 13
-
-Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60): section 64(2)
 
 Sports Anti-Doping Act 2006 (2006 No 58): section 61
 
