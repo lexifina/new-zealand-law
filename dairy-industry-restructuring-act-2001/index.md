@@ -72,7 +72,7 @@
 
 > Heading: inserted, on 15 December 2007, by section 12 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 
-> Heading: inserted, on 15 December 2007, by section 13 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+> Heading: repealed, on 1 May 2024, by section 17 of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 
 > Heading: inserted, on 15 December 2007, by section 14 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 
@@ -91,14 +91,15 @@
 
 *Export licences conferred on Board*
 
-- [Section 24: Licences during initial period](sections/0024-licences-during-initial-period.md)
-- [Section 25: Reduction of licences in respect of designated markets in European Communities during the interim period](sections/0025-reduction-of-licences-in-respect-of-designated-markets-in-european-com.md)
-- [Section 25A: Export licence conferred on Board by section 24 or 25 must be recorded in register of export licence holders](sections/0025a-export-licence-conferred-on-board-by-section-24-or-25-must-be-recorded.md)
+- [Section 24: Licences during initial period](sections/0024-licences-during-initial-period.md) *(repealed)*
+- [Section 25: Reduction of licences in respect of designated markets in European Communities during the interim period](sections/0025-reduction-of-licences-in-respect-of-designated-markets-in-european-com.md) *(repealed)*
+- [Section 25A: Export licence conferred on Board by section 24 or 25 must be recorded in register of export licence holders](sections/0025a-export-licence-conferred-on-board-by-section-24-or-25-must-be-recorded.md) *(repealed)*
 - [Section 26: Later allocation of export licences](sections/0026-later-allocation-of-export-licences.md)
 - [Section 26A: Commencement and expiry of UK quotas](sections/0026a-commencement-and-expiry-of-uk-quotas.md)
-- [Section 27: Increases in rights to export to designated markets during initial period](sections/0027-increases-in-rights-to-export-to-designated-markets-during-initial-per.md)
-- [Section 27A: Increases or reductions in rights to export to designated markets after initial period](sections/0027a-increases-or-reductions-in-rights-to-export-to-designated-markets-afte.md)
-- [Section 28: Restriction on transfer of initial licences](sections/0028-restriction-on-transfer-of-initial-licences.md)
+- [Section 26B: Commencement of EU FTA tariff quotas](sections/0026b-commencement-of-eu-fta-tariff-quotas.md)
+- [Section 27: Increases in rights to export to designated markets during initial period](sections/0027-increases-in-rights-to-export-to-designated-markets-during-initial-per.md) *(repealed)*
+- [Section 27A: Increases or reductions in rights to export to designated markets](sections/0027a-increases-or-reductions-in-rights-to-export-to-designated-markets.md)
+- [Section 28: Restriction on transfer of initial licences](sections/0028-restriction-on-transfer-of-initial-licences.md) *(repealed)*
 
 *Transferring export licences*
 
@@ -106,7 +107,7 @@
 
 *Revocation of initial licences*
 
-- [Section 29: Revocation of initial licences](sections/0029-revocation-of-initial-licences.md)
+- [Section 29: Revocation of initial licences](sections/0029-revocation-of-initial-licences.md) *(repealed)*
 
 *Quota trade completed before trade at normal tariff*
 
@@ -542,8 +543,8 @@
 - [Schedule 2: Amendments to Dairy Board Act 1961 taking effect on amalgamation date](schedules/0002-amendments-to-dairy-board-act-1961-taking-effect-on-amalgamation-date.md) *(repealed)*
 - [Schedule 3: Provisions applying in relation to conversion of Board](schedules/0003-provisions-applying-in-relation-to-conversion-of-board.md) *(repealed)*
 - [Schedule 4: Default procedure for compulsory buy-out of exiting companies before conversion of Board into company](schedules/0004-default-procedure-for-compulsory-buy-out-of-exiting-companies-before-c.md) *(repealed)*
-- [Schedule 5: Designated markets for initial and interim licences](schedules/0005-designated-markets-for-initial-and-interim-licences.md)
-- [Schedule 5A: Designated markets following expiry of initial and interim licences](schedules/0005a-designated-markets-following-expiry-of-initial-and-interim-licences.md)
+- [Schedule 5: Designated markets for initial and interim licences](schedules/0005-designated-markets-for-initial-and-interim-licences.md) *(repealed)*
+- [Schedule 5A: Designated markets](schedules/0005a-designated-markets.md)
 - [Schedule 5B: Rules for allocation of export licences to multiple participants for designated markets in Schedule 5A](schedules/0005b-rules-for-allocation-of-export-licences-to-multiple-participants-for-d.md)
 - [Schedule 5C: Form of statutory declaration](schedules/0005c-form-of-statutory-declaration.md)
 - [Schedule 5D: Search warrant](schedules/0005d-search-warrant.md) *(repealed)*

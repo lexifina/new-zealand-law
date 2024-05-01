@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10):
+Part 2
+
 Organic Products and Production Act 2023 (2023 No 14): section 161
 
 Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022
@@ -60,8 +63,6 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010
 
 Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
-
-Dairy Industry Restructuring Amendment Act 2007
 
 Dairy Industry Restructuring Amendment Act 2005
 

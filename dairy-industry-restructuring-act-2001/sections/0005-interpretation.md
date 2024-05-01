@@ -82,11 +82,7 @@
 
   **described as organic** has the meaning given in section 9 of the Organic Products and Production Act 2023
 
-  **designated market** means,—
-
-  - **(a)** for the initial and interim licences, a market listed in Schedule 5; and
-
-  - **(b)** for the licences that apply following the initial and interim licences, a market listed in Schedule 5A
+  **designated market** means a market listed in Schedule 5A
 
   **eligible participant** means a person who—
 
@@ -108,13 +104,11 @@
 
   - **(d)** an unincorporated body (including a partnership)
 
+  **EU FTA** means the Free Trade Agreement between New Zealand and the European Union, done at Brussels on 9 July 2023
+
   **export** means any shipment in any craft for transportation to a point outside New Zealand
 
-  **export licence**, in respect of a designated market, means any of the following:
-
-  - **(a)** the initial licences of the Board:
-
-  - **(b)** a licence allocated under section 25, 26, or 29
+  **export licence**, in respect of a designated market, means a licence allocated under section 26
 
   **farm gate milk price** means the total cost of milk divided by kilograms of milk solids that new co-op pays out to shareholder farmers in a season
 
@@ -144,10 +138,6 @@
 
   - **(b)** includes New Zealand Dairy Foods Limited and any associated person of that company other than new co-op
 
-  **initial licence** means each licence conferred on the Board by section 24
-
-  **initial period** has the meaning given by section 24
-
   **insolvency**, in relation to the Board, means—
 
   - **(a)** the appointment of a receiver in respect of all or substantially all of the property of the Board; or
@@ -161,22 +151,6 @@
   **intended manager**, in relation to the core database, means an entity named as the intended manager of the core database by regulations made under section 65B
 
   **interconnected body corporate** has the meaning given by section 2(7) of the Commerce Act 1986
-
-  **interim licence** means, in respect of exports to designated markets in—
-
-  - **(a)** Canada, the licence for the period beginning on the commencement of the Dairy Industry Restructuring Amendment Act 2007 and ending on 31 December 2007 for a quantity of butter not exceeding 2 000 tonnes; and
-
-  - **(b)** the Dominican Republic, a licence for the period beginning on the commencement of the Dairy Industry Restructuring Amendment Act 2007 and ending on 31 December 2007 for a quantity of milk powder not exceeding 4 800 tonnes; and
-
-  - **(c)** the European Communities—
-
-    - **(i)** as described in section 25(2)﻿(a), a licence for the period beginning on 1 January 2008 and ending on 31 December 2008 for the quantities described in that section; and
-
-    - **(ii)** as described in section 25(2)﻿(b), a licence for the period beginning on 1 January 2009 and ending on 31 December 2009 for the quantities described in that section; and
-
-    - **(iii)** as described in section 25(2)﻿(c), a licence for the period beginning on 1 January 2010 and ending on 31 December 2010 for the quantities described in that section
-
-  **interim period** means the period for which an interim licence is valid
 
   **June price** means the price of a co-operative share determined as at 1 June by new co-op’s board under its constitution
 
@@ -256,7 +230,7 @@
 
   **quota year** means, for designated markets in—
 
-  - **(a)** the European Communities, the United States of America, the Dominican Republic, and the United Kingdom, a period of 12 months beginning on 1 January and ending on 31 December; and
+  - **(a)** the European Union, the United States of America, the Dominican Republic, and the United Kingdom, a period of 12 months beginning on 1 January and ending on 31 December; and
 
   - **(b)** Japan, a period of 12 months beginning on 1 April and ending on 31 March in the following year
 
@@ -361,19 +335,21 @@
 - Section 5(1) *conversion date*: replaced, on 27 July 2012, by section 4(2) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) *core database*: replaced, on 1 June 2021, by section 5(2) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *described as organic*: inserted, on 6 April 2023, by section 161(2) of the Organic Products and Production Act 2023 (2023 No 14).
-- Section 5(1) *designated market*: substituted, on 15 December 2007, by section 4(3) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *designated market*: replaced, on 1 May 2024, by section 6(1) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 5(1) *eligible participant*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) *entity*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 5(1) *EU FTA*: inserted, on 1 May 2024, by section 6(5) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 5(1) *exiting company*: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
-- Section 5(1) *export licence* paragraph (b): substituted, on 15 December 2007, by section 4(4) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *export licence*: replaced, on 1 May 2024, by section 6(2) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 5(1) *farm gate milk price*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *general export licence*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) *holder*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) *independent*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
-- Section 5(1) *initial licence*: amended, on 15 December 2007, by section 4(5) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *initial licence*: repealed, on 1 May 2024, by section 6(3)﻿(a) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Section 5(1) *initial period*: repealed, on 1 May 2024, by section 6(3)﻿(b) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 5(1) *intended manager*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
-- Section 5(1) *interim licence*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
-- Section 5(1) *interim period*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *interim licence*: repealed, on 1 May 2024, by section 6(3)﻿(c) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Section 5(1) *interim period*: repealed, on 1 May 2024, by section 6(3)﻿(d) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 5(1) *kilograms of milk solids*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *licensed market*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) *listed*: repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -401,6 +377,7 @@
 - Section 5(1) *qualifying company*: repealed, on 1 June 2021, by section 5(4) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *qualifying products or services*: repealed, on 1 June 2021, by section 5(4) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *quota year*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *quota year* paragraph (a): amended, on 1 May 2024, by section 6(4) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 5(1) *quota year* paragraph (a): amended, on 31 May 2023, by section 6 of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Section 5(1) *quoted*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) *raw milk*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).

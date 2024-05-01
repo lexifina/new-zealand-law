@@ -1,12 +1,12 @@
-# Section 27A: Increases or reductions in rights to export to designated markets after initial period
+# Section 27A: Increases or reductions in rights to export to designated markets
 
-- **(1)** This section applies if, after the initial period, there is an increase or reduction in rights to secure economic benefits from designated markets that are not allocated in an existing export licence.
+- **(1)** This section applies if there is an increase or reduction in rights to secure economic benefits from designated markets that are not allocated in an existing export licence.
 
 - **(2)** An increase in a right to export to a designated market during the course of an allocation period accrues on a pro rata basis to the registered holders of export licences at the time the increase first becomes available for use.
 
 - **(3)** A reduction in a right to export to a designated market during the course of an allocation period applies on a pro rata basis to the registered holders of export licences for that designated market at the time the volumes reduce.
 
-- **(4)** In the case of interim licences held by the Board, the allocation period for any licence for a specified quantity is the period for which the licence is valid for that quantity.
+- **(4)**
 
 - **(5)** An accrual under subsection (2) and a reduction under subsection (3) applies only for the remainder of the allocation period.
 
@@ -15,3 +15,6 @@
 ## History
 
 - Section 27A: inserted, on 15 December 2007, by section 11 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 27A heading: amended, on 1 May 2024, by section 14(1) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Section 27A(1): amended, on 1 May 2024, by section 14(2) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Section 27A(4): repealed, on 1 May 2024, by section 14(3) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
