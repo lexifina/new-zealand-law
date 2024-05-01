@@ -1,7 +1,7 @@
 # Section 51: Determination of appeal
 
-In determining an appeal, the court may—
+*[repealed]*
 
-- **(a)** confirm, modify, or reverse the Registrar's decision or any part of it:
+## History
 
-- **(b)** exercise any of the powers that could have been exercised by the Registrar in relation to the matter to which the appeal relates.
+- Section 51: repealed, on 1 May 2024, by section 79 of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).

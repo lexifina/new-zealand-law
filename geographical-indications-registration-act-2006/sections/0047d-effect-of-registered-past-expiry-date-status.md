@@ -1,6 +1,6 @@
 # Section 47D: Effect of registered-past expiry date status
 
-- **(1)** A geographical indication has the status of **registered-past expiry date** if—
+- **(1)** A New Zealand or foreign geographical indication has the status of **registered-past expiry date** if—
 
   - **(a)** the geographical indication’s registration expiry date (referred to in section 47A) has passed; but
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 47D: replaced, on 13 January 2020, by section 47 of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 47D(1): amended, on 1 May 2024, by section 78 of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).

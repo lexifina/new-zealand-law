@@ -1,10 +1,10 @@
-# Geographical Indications (Wine and Spirits) Registration Act 2006: reprint notes
+# Geographical Indications Registration Act 2006: reprint notes
 
 ### Notes
 
 ### 1: General
 
-This is a consolidation of the Geographical Indications (Wine and Spirits) Registration Act 2006 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+This is a consolidation of the Geographical Indications Registration Act 2006 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2: Legal status
 
@@ -21,19 +21,18 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10):
+Part 3
+
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
-Public Service Act 2020 (2020 No 40): section 135
-
-Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): sections 41–47
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): sections 43–47
 
 Geographical Indications (Wine and Spirits) Registration Act Commencement Order 2017
 
 Geographical Indications (Wine and Spirits) Registration Amendment Act 2016
-
-Food Act 2014 (2014 No 32): section 447
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
 

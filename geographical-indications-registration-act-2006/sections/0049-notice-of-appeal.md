@@ -1,3 +1,7 @@
 # Section 49: Notice of appeal
 
-Notice of an appeal under section 48 must be filed in the court and served on the Registrar within 20 working days after the date on which the decision appealed against was given.
+*[repealed]*
+
+## History
+
+- Section 49: repealed, on 1 May 2024, by section 79 of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
