@@ -4,7 +4,7 @@
 
   - **(aaa)**
 
-  - **(a)** the Trans-Pacific Strategic Economic Partnership Agreement, done at Wellington on 18 July 2005:
+  - **(a)**
 
   - **(b)** the Free Trade Agreement between the Government of New Zealand and the Government of the People’s Republic of China, done at Beijing on 7 April 2008:
 
@@ -18,9 +18,13 @@
 
   - **(g)** the Trans-Pacific Partnership Agreement, done at Auckland on 4 February 2016:
 
+  - **(ga)** the Pacific Agreement on Closer Economic Relations Plus, done at Nuku’alofa on 14 June 2017:
+
   - **(h)** the Comprehensive and Progressive Agreement for Trans-Pacific Partnership, done at Santiago on 8 March 2018:
 
-  - **(i)** the Free Trade Agreement between New Zealand and the United Kingdom of Great Britain and Northern Ireland, done at London on 28 February 2022.
+  - **(i)** the Free Trade Agreement between New Zealand and the United Kingdom of Great Britain and Northern Ireland, done at London on 28 February 2022:
+
+  - **(j)** the Free Trade Agreement between New Zealand and the European Union, done at Brussels on 9 July 2023.
 
 - **(2)** Regulations made under subsection (1) may provide for alternative monetary thresholds under section 13 that apply, on terms and conditions (if any), to 1 or more classes of transactions, persons, interests, rights, and assets.
 
@@ -36,13 +40,15 @@
 
 - Section 61A: inserted, on 30 December 2018, by section 69 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 61A(1)﻿(aaa): repealed, on 31 May 2023, by section 14 of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
-- Section 61A(1)﻿(a): replaced, on 31 May 2023, by section 14 of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Section 61A(1)﻿(a): repealed, on 1 May 2024, by section 89(1) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 61A(1)﻿(b): replaced, on 31 May 2023, by section 14 of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Section 61A(1)﻿(c): replaced, on 31 May 2023, by section 14 of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Section 61A(1)﻿(d): replaced, on 31 May 2023, by section 14 of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Section 61A(1)﻿(e): replaced, on 31 May 2023, by section 14 of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Section 61A(1)﻿(f): replaced, on 31 May 2023, by section 14 of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Section 61A(1)﻿(g): replaced, on 31 May 2023, by section 14 of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Section 61A(1)﻿(ga): inserted, on 1 May 2024, by section 89(2) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 61A(1)﻿(h): inserted, on 31 May 2023, by section 14 of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Section 61A(1)﻿(i): inserted, on 31 May 2023, by section 14 of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Section 61A(1)﻿(j): inserted, on 1 May 2024, by section 89(3) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 61A(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
