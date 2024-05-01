@@ -122,6 +122,15 @@
 |  |  | 340(3) |  | Gambling inspector or constable may obtain and execute search warrant to search for evidence of offence against Gambling Act 2003 or related offence involving gambling |  | All (except that sections 118 and 119 apply to constables only) |
 | Gas Act 1992 |  | 43W(6) and (7) |  | Authorised person may enter home of industry participant under authority of warrant (which may be issued if there are reasonable grounds to believe it is necessary to issue warrant to ascertain whether industry participant has breached, or may breach, gas governance regulations or rules) |  | Subparts 1, 3, 7, 9, and 10 |
 |  |  | 50(1) |  | Any power of entry conferred by Gas Act 1992 or regulations made under that Act may be exercised in respect of dwellinghouse if warrant is issued (note: entry without warrant allowed in exigent circumstances) |  | Subparts 1, 3, 7, 9, and 10 |
+| Geographical Indications Registration Act 2006 |  | 85 |  | GI officer may require information about relevant goods |  | Subpart 5 |
+|  | 87 |  | Other powers of GI officer |  | Subpart 5 |  |
+|  |  | 89 |  | What GI officer and person assisting may do when exercising power of entry and inspection |  | Sections 131 to 135 and subparts 5 and 6 |
+|  |  | 90 |  | Application for search warrant |  | Sections 98, 99, and 100 |
+|  |  | 91 |  | Issue of search warrant |  | Sections 102 to 105 and 107 and subpart 5 |
+|  |  | 92 |  | Powers under search warrant |  | Section 110 |
+|  |  | 93 |  | Carrying out search powers |  | Sections 106, 111 to 114, 115(1)﻿(b) and (3), 116 to 117, 120 to 130, 131(1) to (6), and 132 to 135 |
+|  |  | 94 |  | Disposal of property seized under search warrant |  | Subparts 1, 5, 6, 7, 9, and 10 |
+|  |  | 95 |  | Retention of documents |  | Section 101 |
 | Hazardous Substances and New Organisms Act 1996 |  | 119(1) |  | Enforcement officer may obtain and execute search warrant to search for evidence of any substance or organism or related thing involved in offence against Hazardous Substances and New Organisms Act 1996 |  | All (except that sections 118 and 119 apply to constables only) |
 | Health and Safety at Work Act 2015 |  | 169(2) |  | Inspector may obtain and execute search warrant to enter a home (or part of a home) and exercise section 168 powers if satisfied that there are reasonable grounds for believing that the home is a workplace or has a workplace within it, or that the home is the only practicable means through which the inspector may enter the workplace |  | Subpart 3 |
 |  |  | 172(1) |  | Inspector who has entered a workplace or a former workplace under section 168 or 169 may take or remove sample of any material, substance, or thing for analysis, or seize and retain any material, substance, or thing for specified purposes |  | Sections 154, 155, and 159 |
@@ -236,6 +245,8 @@
 |  |  | 63(1)﻿(a) and (b) |  | Wine officer may exercise range of examination and inquiry powers at any place he or she may enter under section 62 of Wine Act 2003 |  | All (except subparts 2, 3, and 8 and sections 118 and 119) |
 |  |  | 65(1) |  | Wine officer or constable may obtain and execute search warrant at any place if issuing officer is satisfied that there are reasonable grounds for believing that there is at place a thing in respect of which offence under Wine Act 2003 has been, or is being, committed or thing that is being used, or is intended for use, in commission of such offence, or that is evidence of such offence |  | All (except sections 118 and 119) |
 |  |  | 68 |  | Property seized under search warrant issued under section 65 of Wine Act 2003 may be disposed of |  | Subparts 1, 5, 6, 7, 9, and 10 |
+
+> Schedule: amended, on 1 May 2024, by section 87 of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 
 > Schedule: amended, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
