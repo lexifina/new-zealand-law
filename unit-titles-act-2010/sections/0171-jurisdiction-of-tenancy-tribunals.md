@@ -44,7 +44,11 @@
 
   - **(b)** order any party to refrain from doing anything that would constitute a breach of an obligation arising under this Act, the body corporate operational rules, or any agreement that is binding on the party and relevant to the unit title dispute:
 
-  - **(c)** make any supplementary orders of a consequential or ancillary nature necessary to exercise or perfect the exercise of any of its jurisdiction.
+  - **(ba)** make orders for a person to pay a pecuniary penalty under sections 176B to 176E:
+
+  - **(c)** make any supplementary orders of a consequential or ancillary nature necessary to exercise or perfect the exercise of any of its jurisdiction:
+
+  - **(d)** determine objections to improvement notices under section 176J.
 
 - **(4)** The Tribunal does not have jurisdiction—
 
@@ -77,6 +81,8 @@
 - Section 171(2)﻿(da): inserted, on 9 May 2023, by section 35(2) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
 - Section 171(2)﻿(ha): inserted, on 9 May 2023, by section 35(3) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
 - Section 171(3A): inserted, on 5 December 2013, by section 20(2) of the Unit Titles Amendment Act 2013 (2013 No 140).
+- Section 171(3A)﻿(ba): inserted, on 9 May 2024, by section 35(4) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Section 171(3A)﻿(d): inserted, on 9 May 2024, by section 35(5) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
 - Section 171(4)﻿(a): amended, on 9 May 2023, by section 35(6) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
 - Section 171(7): amended, on 9 May 2023, by section 35(7) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
 - Section 171(8): amended, on 9 May 2023, by section 35(8) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).

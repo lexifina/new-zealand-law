@@ -12,6 +12,8 @@
 
   - **(e)** specifying the information to be included in the register of unit owners:
 
+  - **(ea)** specifying the documents or classes of documents to be retained by a body corporate or body corporate manager for the purposes of section 202A:
+
   - **(f)** prescribing matters relating to the administration of a body corporate and a body corporate committee, including in relation to meeting requirements and procedures for participation by remote access:
 
   - **(fa)** specifying matters associated with the functions and duties that a body corporate manager may perform or exercise, including any terms that must be included in a manager’s terms of employment or engagement:
@@ -50,6 +52,7 @@
 
 ## History
 
+- Section 217(1)﻿(ea): inserted, on 9 May 2024, by section 42(1) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
 - Section 217(1)﻿(f): amended, on 9 May 2023, by section 42(2) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
 - Section 217(1)﻿(fa): inserted, on 9 May 2023, by section 42(3) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
 - Section 217(1)﻿(h): amended, on 9 May 2023, by section 42(4) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).

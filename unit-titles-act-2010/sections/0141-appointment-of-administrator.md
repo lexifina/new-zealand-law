@@ -1,8 +1,8 @@
 # Section 141: Appointment of administrator
 
-- **(1)** The body corporate, a creditor of the body corporate, or any person having a registered interest in a unit, may apply to the High Court for the appointment of an administrator.
+- **(1)** The body corporate, a creditor of the body corporate, the chief executive, or any person having a registered interest in a unit, may apply to the High Court for the appointment of an administrator.
 
-- **(2)** In the case of a layered development,—
+- **(2)** In the case of a layered unit title development,—
 
   - **(a)** a head body corporate or parent body corporate may apply to the High Court for the appointment of an administrator of any 1 of its subsidiaries:
 
@@ -21,3 +21,8 @@
 - **(8)** On any application made under this section the High Court may make any order for the payment of costs as it thinks fit.
 
 - **(9)** As soon as an administrator is appointed, the administrator must lodge with the Registrar a sealed copy of the order of the High Court making the appointment.
+
+## History
+
+- Section 141(1): amended, on 9 May 2024, by section 29(1) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Section 141(2): amended, on 9 May 2024, by section 29(2) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).

@@ -198,6 +198,7 @@
 - [Section 101: How matters at general meeting of body corporate decided](sections/0101-how-matters-at-general-meeting-of-body-corporate-decided.md)
 - [Section 102: Voting: proxies](sections/0102-voting-proxies.md)
 - [Section 103: Voting: postal](sections/0103-voting-postal.md)
+- [Section 103A: Voting: electronic](sections/0103a-voting-electronic.md)
 - [Section 104: Passing of resolution without general meeting](sections/0104-passing-of-resolution-without-general-meeting.md)
 
 *Body corporate operational rules*
@@ -265,7 +266,7 @@
 *Auditing and monitoring*
 
 - [Section 132: Financial statements](sections/0132-financial-statements.md)
-- [Section 133: Special powers of chief executive for monitoring and reporting on long-term financial and maintenance planning regime](sections/0133-special-powers-of-chief-executive-for-monitoring-and-reporting-on-long.md)
+- [Section 133: Special powers of chief executive for monitoring and reporting on long-term financial and maintenance planning regime](sections/0133-special-powers-of-chief-executive-for-monitoring-and-reporting-on-long.md) *(repealed)*
 
 *Insurance*
 
@@ -323,6 +324,7 @@
 
 - [Section 157A: Application of this Part](sections/0157a-application-of-this-part.md)
 - [Section 157B: Employment or engagement of body corporate manager or managers](sections/0157b-employment-or-engagement-of-body-corporate-manager-or-managers.md)
+- [Section 157C: Additional requirements regarding long-term maintenance plans](sections/0157c-additional-requirements-regarding-long-term-maintenance-plans.md)
 
 ### Part 3: Special provisions relating to leasehold land
 
@@ -351,6 +353,21 @@
 - [Section 174: Exclusion of Tribunal’s jurisdiction prohibited](sections/0174-exclusion-of-tribunals-jurisdiction-prohibited.md)
 - [Section 175: Transfer of proceedings to District Court or High Court](sections/0175-transfer-of-proceedings-to-district-court-or-high-court.md)
 - [Section 176: Certain provisions of Residential Tenancies Act 1986 to apply](sections/0176-certain-provisions-of-residential-tenancies-act-1986-to-apply.md)
+- [Section 176A: Principles and rules for determination of reasonable legal costs](sections/0176a-principles-and-rules-for-determination-of-reasonable-legal-costs.md)
+- [Section 176B: Tribunal may make pecuniary penalty orders](sections/0176b-tribunal-may-make-pecuniary-penalty-orders.md)
+- [Section 176C: Maximum amount of pecuniary penalty](sections/0176c-maximum-amount-of-pecuniary-penalty.md)
+- [Section 176D: Considerations for Tribunal in determining pecuniary penalty](sections/0176d-considerations-for-tribunal-in-determining-pecuniary-penalty.md)
+- [Section 176E: Only 1 pecuniary penalty order may be made for same conduct](sections/0176e-only-1-pecuniary-penalty-order-may-be-made-for-same-conduct.md)
+
+#### Subpart 1A: Improvement notices
+
+> Subpart 1A heading: inserted, on 9 May 2024, by section 39 of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+- [Section 176F: Power to issue improvement notices](sections/0176f-power-to-issue-improvement-notices.md)
+- [Section 176G: Content of improvement notices](sections/0176g-content-of-improvement-notices.md)
+- [Section 176H: Extension of time for compliance with improvement notices](sections/0176h-extension-of-time-for-compliance-with-improvement-notices.md)
+- [Section 176I: Chief executive may withdraw improvement notice](sections/0176i-chief-executive-may-withdraw-improvement-notice.md)
+- [Section 176J: Objection to improvement notice](sections/0176j-objection-to-improvement-notice.md)
 
 #### Subpart 2: Cancellation of unit plans
 
@@ -395,6 +412,12 @@
 
 - [Section 201: Chief executive responsible for administration of Act](sections/0201-chief-executive-responsible-for-administration-of-act.md)
 - [Section 202: General functions and powers of chief executive](sections/0202-general-functions-and-powers-of-chief-executive.md)
+- [Section 202A: Documents to be retained by body corporate and body corporate manager and produced to chief executive if required](sections/0202a-documents-to-be-retained-by-body-corporate-and-body-corporate-manager.md)
+- [Section 202B: Power of entry to inspect unit title development](sections/0202b-power-of-entry-to-inspect-unit-title-development.md)
+- [Section 202C: Inspection by consent](sections/0202c-inspection-by-consent.md)
+- [Section 202D: Tribunal may authorise inspection](sections/0202d-tribunal-may-authorise-inspection.md)
+- [Section 202E: Chief executive may take proceedings in place of specified person](sections/0202e-chief-executive-may-take-proceedings-in-place-of-specified-person.md)
+- [Section 202F: Supplementary provision to section 202E](sections/0202f-supplementary-provision-to-section-202e.md)
 - [Section 203: Immunities](sections/0203-immunities.md)
 
 #### Subpart 2: Miscellaneous

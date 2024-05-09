@@ -36,6 +36,8 @@
 
   - **(p)** section 138 (which relates to repair and maintenance of the common property, assets designed for use in connection with the common property, infrastructure, and building elements and access for those purposes):
 
+  - **(pa)** section 202A (which requires the body corporate to retain prescribed documents and produce them to the chief executive on request):
+
   - **(q)** section 206 (which relates to the provision of records and documents on request from a unit owner):
 
   - **(r)** any other provisions of this Act, any other Act, or the regulations that confer powers or duties on the body corporate and subject to any limitations to those powers and duties in this Act, any other Act, or the regulations.
@@ -47,3 +49,4 @@
 - Section 84(1)﻿(a): replaced, on 30 May 2017, by section 31(1) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 - Section 84(1)﻿(ba): inserted, on 9 May 2023, by section 10(1) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
 - Section 84(1)﻿(g): amended, on 30 May 2017, by section 31(2) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 84(1)﻿(pa): inserted, on 9 May 2024, by section 10(2) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).

@@ -16,6 +16,8 @@
 
   - **(d)** sections 109B to 109E (which relate to pecuniary penalties).
 
+- **(1A)** For the purposes of subsection (1), reasonable costs referred to in section 102(3)﻿(b) of the Residential Tenancies Act 1986 that are legal costs must be determined in accordance with regulations made under section 176A if the regulations are in force.
+
 - **(2)** Without limiting subsection (1), every reference in Part 3 of the Residential Tenancies Act 1986 to this Act is to be read as a reference to the Unit Titles Act 2010.
 
 ## History
@@ -24,3 +26,4 @@
 - Section 176(1)﻿(ab): inserted, on 11 February 2021, by section 82 of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 176(1)﻿(ba): inserted, on 11 February 2021, by section 82 of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 176(1)﻿(d): inserted, on 11 February 2021, by section 82 of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 176(1A): inserted, on 9 May 2024, by section 37 of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
