@@ -477,6 +477,7 @@ The footnotes are at the end of this schedule.
 
 | *Order* |  | *Family* |  | *Genus, species, or subspecies* |  | *Common name* |  | *Exceptions/limitations* |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Aspidochirotida |  | Stichopodidae—Sea cucumbers |  | *Thelenota* spp |  |  |  |  |  |  |
 | Holothuriida |  | Holothuriidae—Teatfish, sea cucumbers |  | *Holothuria fuscogilva* |  | White Teatfish |  |  |  |  |
 |  |  | *Holothuria nobilis* |  | Black Teatfish |  |  |  |  |  |  |
 |  |  |  |  | *Holothuria whitmaei* |  | Black Teatfish |  |  |  |  |
@@ -565,6 +566,8 @@ The footnotes are at the end of this schedule.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Milleporina |  | Milleporidae—Fire corals |  | Milleporidae spp |  | Fire Corals, Yellow Fire Corals, Stinging Corals |  | Excluding fossils |
 | Stylasterina |  | Stylasteridae—Lace corals |  | Stylasteridae spp |  | Lace Corals |  | Excluding fossils |
+
+> Schedule 2 Part 1: amended, on 25 May 2024, by clause 6 of the Trade in Endangered Species Order 2023 (SL 2023/139).
 
 > Schedule 2 Part 1: amended, on 25 November 2023, by clause 5(2) of the Trade in Endangered Species Order 2023 (SL 2023/139).
 
