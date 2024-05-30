@@ -357,6 +357,7 @@
 - [Section 201: Licensing authority and licensing committees have powers of commissions of inquiry](sections/0201-licensing-authority-and-licensing-committees-have-powers-of-commission.md)
 - [Section 202: Procedure](sections/0202-procedure.md)
 - [Section 203: Proceedings of licensing authority and licensing committees](sections/0203-proceedings-of-licensing-authority-and-licensing-committees.md)
+- [Section 203A: Licensing committees must establish appropriate procedures](sections/0203a-licensing-committees-must-establish-appropriate-procedures.md)
 - [Section 204: Right of certain persons to appear in proceedings](sections/0204-right-of-certain-persons-to-appear-in-proceedings.md)
 - [Section 205: Right of persons to appear in relation to appeal under section 81](sections/0205-right-of-persons-to-appear-in-relation-to-appeal-under-section-81.md)
 - [Section 206: Right of persons to appear in relation to certain applications for variation, suspension, and cancellation](sections/0206-right-of-persons-to-appear-in-relation-to-certain-applications-for-var.md)

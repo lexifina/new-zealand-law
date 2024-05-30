@@ -20,8 +20,11 @@
 
   - **(c)** the constable, the inspector, and the Medical Officer of Health, to whom a copy of the application has been sent in accordance with this Act.
 
-- **(5)** The hearing of a matter or any part of it may be conducted by telephone, audiovisual link, or other remote access facility if the licensing authority or the chairperson considers it appropriate and the necessary facilities are available.
+- **(5)** The hearing of a matter or any part of it by the licensing authority or licensing committee concerned may be conducted by telephone, audiovisual link, or other remote access facility if the licensing authority or licensing committee considers it appropriate and the necessary facilities are available.
+
+- **(6)** The licensing authority or licensing committee concerned must consider any reasonable request made by a person to participate in the hearing of a matter or any part of it by telephone, audiovisual link, or other remote access facility.
 
 ## History
 
-- Section 202(5): inserted, on 14 November 2018, by section 270 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 202(5): replaced, on 30 May 2024, by section 15 of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+- Section 202(6): inserted, on 30 May 2024, by section 15 of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
