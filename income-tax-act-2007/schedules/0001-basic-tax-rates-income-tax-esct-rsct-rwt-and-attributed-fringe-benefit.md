@@ -17,11 +17,14 @@ To the extent to which a person does not have a basic rate under clauses 2 to 14
 
 | *Row* | *Range of dollar in taxable income* | *Tax rate* |
 | --- | --- | --- |
-| 1 | $0 – $14,000 | 0.105 |
-| 2 | $14,001 – $48,000 | 0.175 |
-| 3 | $48,001 – $70,000 | 0.300 |
-| 4 | $70,001 – $180,000 | 0.330 |
-| 5 | $180,001 upwards | 0.390 |
+| 1 | $0 – $14,000 | 0.1050 |
+| 2 | $14,001 – $15,600 | 0.1282 |
+| 3 | $15,601 – $48,000 | 0.1750 |
+| 4 | $48,001 – $53,500 | 0.2164 |
+| 5 | $53,501 – $70,000 | 0.3000 |
+| 6 | $70,001 – $78,100 | 0.3099 |
+| 7 | $78,101 – $180,000 | 0.3300 |
+| 8 | $180,001 upwards | 0.3900 |
 
 | *How to use this table:*Find the range in the second column for each dollar in the person's taxable income, and apply the relevant rate for the dollar in the third column. |
 | --- |
@@ -30,7 +33,7 @@ To the extent to which a person does not have a basic rate under clauses 2 to 14
 
 > Schedule 1 part A clause 1: amended (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 27 February 2014, by section 128(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-> Schedule 1 part A table 1: replaced, on 1 April 2021, by section 16 (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+> Schedule 1 part A table 1: replaced (with effect on 1 April 2024), on 4 June 2024, by section 7(1) (and see section 7(4) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 
 ## 2: Taxable income: companies
 
@@ -156,7 +159,7 @@ The basic rate of income tax for a person on each dollar of the person’s sched
 
 *Table 1*
 
-| *Row* | *Range of dollar in all-inclusive pay* | *Tax rate* |
+| *Row* | *Range of dollar in pay* | *Tax rate* |
 | --- | --- | --- |
 | 1 | $0 – $12,530 | 0.1173 |
 | 2 | $12,531 – $40,580 | 0.2121 |
@@ -164,10 +167,14 @@ The basic rate of income tax for a person on each dollar of the person’s sched
 | 4 | $55,981 – $129,680 | 0.4925 |
 | 5 | $129,681 upwards | 0.6393 |
 
-| *How to use this table:*Find the range in the second column for each dollar in the person's all-inclusive pay under section RD 51, and apply the relevant rate for the dollar in the third column. |
+| *How to use this table:*Find the range in the second column for each dollar in the person's pay, and apply the relevant rate for the dollar in the third column. |
 | --- |
 
 > Schedule 1 part C table 1: replaced, on 1 April 2021, by section 17 (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+
+> Schedule 1 part C table 1: amended (with effect on 1 April 2024), on 4 June 2024, by section 7(2) (and see section 7(5) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+
+> Schedule 1 part C table 1: amended (with effect on 1 April 2024), on 4 June 2024, by section 7(3) (and see section 7(5) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 
 ### Part D: Basic rates for withholding
 

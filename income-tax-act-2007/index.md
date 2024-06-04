@@ -4443,6 +4443,8 @@
 *Tax credits for independent earners*
 
 - [Section LC 13: Tax credits for independent earners](sections/lc-0013-tax-credits-for-independent-earners.md)
+- [Section LC 14: Amount of tax credit for independent earners for 1 April 2024 to 30 July 2024](sections/lc-0014-amount-of-tax-credit-for-independent-earners-for-1-april-2024-to-30-ju.md)
+- [Section LC 15: Amount of tax credit for independent earners for 31 July 2024 to 31 March 2025](sections/lc-0015-amount-of-tax-credit-for-independent-earners-for-31-july-2024-to-31-ma.md)
 
 #### Subpart LD: Tax credits for gifts and donations
 
@@ -4820,6 +4822,8 @@
 - [Section MF 4G: Calculation of instalments: 1 July 2018 to 31 March 2019](sections/mf-0004g-calculation-of-instalments-1-july-2018-to-31-march-2019.md) *(repealed)*
 - [Section MF 4H: Calculation of instalments: 1 April 2021 to 30 June 2021](sections/mf-0004h-calculation-of-instalments-1-april-2021-to-30-june-2021.md)
 - [Section MF 4I: Calculation of instalments: 1 July 2021 to 31 March 2022](sections/mf-0004i-calculation-of-instalments-1-july-2021-to-31-march-2022.md)
+- [Section MF 4J: Calculation of instalments: 1 April 2024 to 30 July 2024](sections/mf-0004j-calculation-of-instalments-1-april-2024-to-30-july-2024.md)
+- [Section MF 4K: Calculation of instalments: 31 July 2024 to 31 March 2025](sections/mf-0004k-calculation-of-instalments-31-july-2024-to-31-march-2025.md)
 - [Section MF 5: Recovery of overpaid tax credit](sections/mf-0005-recovery-of-overpaid-tax-credit.md)
 - [Section MF 6: Overpayment or underpayment of tax credit](sections/mf-0006-overpayment-or-underpayment-of-tax-credit.md)
 - [Section MF 7: Orders in Council](sections/mf-0007-orders-in-council.md)

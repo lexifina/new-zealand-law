@@ -8,15 +8,29 @@
 
 - **(2)** The employer’s FBT liability in relation to the employee is the amount calculated using the formula—
 
-> tax on all-inclusive pay − tax on cash pay.
+> tax on all-inclusive pay − FBT on net cash pay.
 
-### Definition of items in formula
+### Definition of items in formula in subsection (2)
 
-- **(3)** In the formula,—
+- **(3)** In the formula in subsection (2),—
 
-  - **(a)** **tax on all-inclusive pay** is the amount determined at the rate set out in schedule 1, part C, table 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) on the amount of the employee’s all-inclusive pay calculated using the formula in section RD 51(2):
+  - **(a)** *tax on all-inclusive pay* is the amount determined at the rate set out in schedule 1, part C, table 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) on the amount of the employee’s all-inclusive pay calculated using the formula in section RD 51(2):
 
-  - **(b)** **tax on cash pay** is the amount calculated under section RD 51(3)﻿(b) or (4)﻿(b).
+  - **(b)** *FBT on net cash pay* is the amount determined at the rate set out in schedule 1, part C, table 1 on the amount of the employee’s net cash pay calculated using the formula in subsection (3B).
+
+### Net cash pay
+
+- **(3B)** For the purposes of subsection (3)﻿(b), the employee’s *net cash pay* is the amount calculated using the formula—
+
+> cash pay − tax on cash pay.
+
+### Definition of items in formula in subsection (3B)
+
+- **(3C)** In the formula in subsection (3B),—
+
+  - **(a)** *cash pay* is the amount calculated under section RD 51(3)﻿(a) or (4)﻿(a):
+
+  - **(b)** *tax on cash pay* is the amount calculated under section RD 51(3)﻿(b) or (4)﻿(b).
 
 ### Exception for shareholder-employees and persons with attributed income
 
@@ -52,7 +66,14 @@
 
 ## History
 
-- Section RD 50(3)﻿(a): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RD 50(2) heading: replaced (with effect on 1 April 2024), on 4 June 2024, by section 6(1) (and see section 6(2) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section RD 50(2): replaced (with effect on 1 April 2024), on 4 June 2024, by section 6(1) (and see section 6(2) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section RD 50(3) heading: replaced (with effect on 1 April 2024), on 4 June 2024, by section 6(1) (and see section 6(2) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section RD 50(3): replaced (with effect on 1 April 2024), on 4 June 2024, by section 6(1) (and see section 6(2) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section RD 50(3B) heading: inserted (with effect on 1 April 2024), on 4 June 2024, by section 6(1) (and see section 6(2) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section RD 50(3B): inserted (with effect on 1 April 2024), on 4 June 2024, by section 6(1) (and see section 6(2) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section RD 50(3C) heading: inserted (with effect on 1 April 2024), on 4 June 2024, by section 6(1) (and see section 6(2) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section RD 50(3C): inserted (with effect on 1 April 2024), on 4 June 2024, by section 6(1) (and see section 6(2) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section RD 50(4): amended, on 1 April 2021, by section 7(1) (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section RD 50(5) heading: replaced (with effect on 1 April 2021), on 30 March 2022, by section 155(1) (and see section 155(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RD 50(5): replaced (with effect on 1 April 2021), on 30 March 2022, by section 155(1) (and see section 155(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
