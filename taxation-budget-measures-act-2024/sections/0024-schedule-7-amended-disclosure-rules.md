@@ -1,0 +1,23 @@
+# Section 24: Schedule 7 amended (Disclosure rules)
+
+In schedule 7, part C, subpart 2, after clause 46, insert:
+
+## 46B: Department of Education: FamilyBoost tax credit
+
+- **(1)** Section 18 does not prevent the Commissioner communicating information to a person who is an officer or employee of the department for the time being responsible for the administration of the Education and Training Act 2020 (the *Ministry of Education*), being information reasonably necessary for the Commissioner’s administration of the FamilyBoost tax credit, including—
+
+  - **(a)** identification of a child enrolled in an early childhood education and care service, including their national student number:
+
+  - **(b)** a child’s address:
+
+  - **(c)** a child’s enrolment status:
+
+  - **(d)** a child’s date of birth:
+
+  - **(e)** a child’s caregivers.
+
+- **(2)** Despite anything to the contrary in the Education and Training Act 2020, for the purpose of administering the FamilyBoost tax credit,—
+
+  - **(a)** the chief executive of the Ministry of Education must supply to the Commissioner information, described in subclause (1), that the Ministry of Education holds and that is requested by the Commissioner:
+
+  - **(b)** the Commissioner may gather, receive, use, store, and disclose information, described in subclause (1), subject to the Commissioner’s duties, powers, and functions under the Tax Administration Act 1994, including comparing that information with information held by the Commissioner that relates to an application for a refund of a FamilyBoost tax credit under section 41C.
