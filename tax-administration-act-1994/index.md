@@ -403,6 +403,7 @@
 - [Section 33D: Return not required for non-resident seasonal worker](sections/0033d-return-not-required-for-non-resident-seasonal-worker.md) *(repealed)*
 - [Section 33E: Research and development tax credits: supplementary return](sections/0033e-research-and-development-tax-credits-supplementary-return.md)
 - [Section 33F: Research and development tax credits: extension of time for 2019–20 income year](sections/0033f-research-and-development-tax-credits-extension-of-time-for-201920-inco.md)
+- [Section 33G: Research and development tax credits: extension of time if approval corrected](sections/0033g-research-and-development-tax-credits-extension-of-time-if-approval-cor.md)
 - [Section 34: Presumption as to authority of person making return](sections/0034-presumption-as-to-authority-of-person-making-return.md)
 - [Section 34B: Commissioner to list tax agents](sections/0034b-commissioner-to-list-tax-agents.md) *(repealed)*
 - [Section 35: Power of Commissioner to prescribe forms](sections/0035-power-of-commissioner-to-prescribe-forms.md)

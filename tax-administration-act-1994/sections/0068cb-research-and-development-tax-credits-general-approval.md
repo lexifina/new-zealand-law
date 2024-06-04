@@ -23,6 +23,12 @@
 
 - **(3B)** If a person’s research and development activities materially change during the period of an approval, and they want the change to be covered by the approval, they must apply to the Commissioner for a variation of the approval by the deadline in subsection (7) or (7B), as applicable.
 
+- **(3C)** Upon application, the Commissioner may amend an approval if—
+
+  - **(a)** the amendment is only to correct the name of the person named in the approval; and
+
+  - **(b)** both the person named in the original approval and the person applying for the amendment are members of the same wholly-owned group.
+
 - **(4)** The Commissioner may only approve a person’s activities to the extent to which, in the opinion of the Commissioner, the relevant activity is a core research and development activity or a supporting research and development activity.
 
 - **(5)** If the Commissioner approves a person’s activities for an income year, the Commissioner must notify the person what activities of the person the Commissioner approves of as core research and development activities or supporting research and development activities, for which income years, and any conditions upon which the approval is made.
@@ -49,6 +55,7 @@
 - Section 68CB(2): amended (with effect on 1 April 2020), on 30 March 2022, by section 195(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CB(2): amended (with effect on 1 April 2020), on 30 March 2022, by section 195(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CB(3B): inserted (with effect on 1 April 2020), on 31 March 2023, by section 183(3) (and see section 183(4) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 68CB(3C): inserted (with effect on 1 April 2021), on 4 June 2024, by section 42(1) (and see section 42(2) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section 68CB(7B): inserted (with effect on 1 April 2020), on 30 March 2022, by section 195(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CB(7C): inserted (with effect on 1 April 2020), on 30 March 2022, by section 195(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CB(8): inserted, on 1 April 2020, by section 206(1) (and see section 206(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
