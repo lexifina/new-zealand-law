@@ -2,7 +2,7 @@
 
 *Made under ss 127(3), 165*
 
-### Done at Geneva on 28 July 1951The Convention was adopted by the United Nations Conference of Plenipotentiaries on the Status of Refugees and Stateless Persons held at Geneva from 2 to 25 July 1951. The Conference was convened pursuant to resolution 429 (V) adopted by the General Assembly of the United Nations on 14 December 1950. For the text of this resolution, see Official Records of the General Assembly, Fifth Session, Supplement No 20 (A/1775) p 48.
+### Done at Geneva on 28 July 1951The Convention was adopted by the United Nations Conference of Plenipotentiaries on the Status of Refugees and Stateless Persons held at Geneva from 2 to 25 July 1951. The Conference was convened pursuant to resolution 429 (V) adopted by the General Assembly of the United Nations on 14 December 1950. For the text of this resolution, see Official Records of the General Assembly, Fifth Session, Supplement No 20 (A/1775) p 48.
 
 PREAMBLE*The High Contracting Parties*______*Considering* that the Charter of the United Nations and the Universal Declaration of Human Rights approved on 10 December 1948 by the General Assembly have affirmed the principle that human beings shall enjoy fundamental rights and freedoms without discrimination.______*Considering* that the United Nations has, on various occasions, manifested its profound concern for refugees and endeavoured to assure refugees the widest possible exercise of these fundamental rights and freedoms.______*Considering* that it is desirable to revise and consolidate previous international agreements relating to the status of refugees and to extend the scope of and the protection accorded by such instruments by means of a new agreement.______*Considering* that the grant of asylum may place unduly heavy burdens on certain countries, and that a satisfactory solution of a problem of which the United Nations has recognized the international scope and nature cannot therefore be achieved without international co-operation.______*Expressing* the wish that all States, recognizing the social and humanitarian nature of the problem of refugees, will do everything within their power to prevent this problem from becoming a cause of tension between States.______*Noting* that the United Nations High Commissioner for Refugees is charged with the task of supervising international conventions providing for the protection of refugees, and recognizing that the effective co-ordination of measures taken to deal with this problem will depend upon the co-operation of States with the High Commissioner.______*Have agreed as follows:*
 
@@ -383,7 +383,7 @@ IN FAITH WHEREOF the undersigned, duly authorized, have signed this Convention o
 
 DONE AT GENEVA, this twenty-eighth day of July, one thousand nine hundred and fifty-one, in a single copy, of which the English and French texts are equally authentic and which shall remain deposited in the archives of the United Nations, and certified true copies of which shall be delivered to all Members of the United Nations and to the non-member States referred to in Article 39.
 
-### III: PROTOCOL RELATING TO THE STATUS OF REFUGEES OF 31 JANUARY 1967The Protocol was signed by the President of the General Assembly and by the Secretary-General on 31 January 1967.
+### III: PROTOCOL RELATING TO THE STATUS OF REFUGEES OF 31 JANUARY 1967The Protocol was signed by the President of the General Assembly and by the Secretary-General on 31 January 1967.
 
 | Entry into force: 4 October 1967, in accordance with Article VIII |
 | --- |

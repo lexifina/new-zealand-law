@@ -10,7 +10,9 @@
 
     - **(i)** a person to whom section 150(1) and (2) do not apply; or
 
-    - **(ii)** a claimant to whom section 150(3) applies.
+    - **(ii)** a claimant to whom section 150(3) applies:
+
+  - **(d)** a person who is a member of a mass arrival group and has the responsibility of applying for a visa under section 103(1)﻿(daa).
 
 - **(2)** No person who is of a class or category that, by virtue of immigration instructions, may only apply for a temporary visa by invitation may apply for such a visa without an invitation.
 
@@ -27,3 +29,7 @@
     - **(ii)** if he or she is not unlawfully in New Zealand.
 
 - **(5)** However, the Minister, in his or her absolute discretion, may grant a temporary visa to a person prohibited from applying for a temporary visa under subsection (4).
+
+## History
+
+- Section 79(1)﻿(d): inserted, on 5 June 2024, by section 5 of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).

@@ -6,6 +6,6 @@
 
 - **(3)** The following Acts are repealed:
 
-  - **(a)** Air Facilitation Act 1993 (1993 No 6):
+  - **(a)** Air Facilitation Act 1993 (1993 No 6):
 
-  - **(b)** Air Facilitation (Domestic Passengers and Cargo) Act 1994 (1994 No 100).
+  - **(b)** Air Facilitation (Domestic Passengers and Cargo) Act 1994 (1994 No 100).

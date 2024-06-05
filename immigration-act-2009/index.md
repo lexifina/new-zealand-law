@@ -551,7 +551,7 @@
 - [Section 310: Purpose for which arrest and detention powers may be exercised](sections/0310-purpose-for-which-arrest-and-detention-powers-may-be-exercised.md)
 - [Section 311: Implications of liability to arrest and detention](sections/0311-implications-of-liability-to-arrest-and-detention.md)
 - [Section 312: Limited power of detention for up to 4 hours](sections/0312-limited-power-of-detention-for-up-to-4-hours.md)
-- [Section 313: Initial period of detention for up to 96 hours without warrant](sections/0313-initial-period-of-detention-for-up-to-96-hours-without-warrant.md)
+- [Section 313: Initial period of detention without warrant](sections/0313-initial-period-of-detention-without-warrant.md)
 - [Section 314: Persons arrested and detained pending making of deportation order](sections/0314-persons-arrested-and-detained-pending-making-of-deportation-order.md)
 - [Section 315: Person may instead agree to residence and reporting requirements](sections/0315-person-may-instead-agree-to-residence-and-reporting-requirements.md)
 
@@ -560,6 +560,7 @@
 - [Section 316: Application for warrant of commitment](sections/0316-application-for-warrant-of-commitment.md)
 - [Section 317: Decision on application for warrant of commitment](sections/0317-decision-on-application-for-warrant-of-commitment.md)
 - [Section 317A: Application for mass arrival warrant](sections/0317a-application-for-mass-arrival-warrant.md)
+- [Section 317AB: Limited period for decision on mass arrival warrant](sections/0317ab-limited-period-for-decision-on-mass-arrival-warrant.md)
 - [Section 317B: Decision on application for mass arrival warrant](sections/0317b-decision-on-application-for-mass-arrival-warrant.md)
 - [Section 317C: Variation of mass arrival warrant](sections/0317c-variation-of-mass-arrival-warrant.md)
 - [Section 317D: District Court may impose reporting requirements](sections/0317d-district-court-may-impose-reporting-requirements.md)

@@ -32,7 +32,7 @@
 
   - **(c)** the method by which information may be supplied.
 
-- **(3A)** On or after 1 December 2020, no information may be exchanged under this section except under—
+- **(3A)** On or after 1 December 2020, no information may be exchanged under this section except under—
 
   - **(a)** an information matching agreement entered into under Part 10 of the Privacy Act 1993 and continued by clause 11 of Schedule 1 of the Privacy Act 2020; or
 

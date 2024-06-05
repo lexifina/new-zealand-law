@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Immigration (Mass Arrivals) Amendment Act 2024
+
 Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36):
 Part 1
 

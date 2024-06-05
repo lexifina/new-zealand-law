@@ -2,7 +2,7 @@
 
 *Made under s 406(1)*
 
-### Aviation Crimes Act 1972 (1972 No 137)
+### Aviation Crimes Act 1972 (1972 No 137)
 
 Section 21: omit Immigration Act 1987 and substitute Immigration Act 2009.
 
@@ -20,11 +20,11 @@ Section 78D(4)﻿(b): omit Immigration Act 1987 and substitute Immigration Act 2
 
 Item relating to Department of Labour in Schedule 1A: omit from the item relating to Death information limited term permits or and substitute temporary entry class.
 
-### Care of Children Act 2004 (2004 No 90)
+### Care of Children Act 2004 (2004 No 90)
 
 Section 106(2)﻿(a): omit political refugees or political asylum and substitute refugees or protected persons.
 
-### Children, Young Persons, and Their Families Act 1989 (1989 No 24)
+### Children, Young Persons, and Their Families Act 1989 (1989 No 24)
 
 Section 244: repeal and substitute:
 
@@ -32,7 +32,7 @@ Section 244: repeal and substitute:
 
 Nothing in sections 214 to 243 limits or affects any provision of the Immigration Act 2009 other than sections 342 to 354 (offence provisions) of that Act.
 
-### Citizenship Act 1977 (1977 No 61)
+### Citizenship Act 1977 (1977 No 61)
 
 Section 3(2B)﻿(a) and (b): omit Immigration Act 1987 and substitute Immigration Act 2009 in each case.
 
@@ -52,7 +52,7 @@ Section 26B(1): omit Department of Labour and substitute department that is, wit
 
 Section 26B(1): omit Immigration Act 1987 and substitute Immigration Act 2009.
 
-### Citizenship Amendment Act 2005 (2005 No 43)
+### Citizenship Amendment Act 2005 (2005 No 43)
 
 Section 17(2)﻿(d)﻿(i): repeal and substitute:
 
@@ -62,17 +62,17 @@ Section 17(3)﻿(b): repeal and substitute:
 
 - **(b)** became so entitled on or after the date of commencement of this Act pursuant to an application made under the Immigration Act 1987 or the Immigration Act 2009.
 
-### Citizenship (Western Samoa) Act 1982 (1982 No 11)
+### Citizenship (Western Samoa) Act 1982 (1982 No 11)
 
 Section 7(1)﻿(b)﻿(ii): omit Immigration Act 1987 and substitute Immigration Act 2009.
 
 Section 8(2): omit section 7 of the Immigration Act 1987 and substitute section 15 of the Immigration Act 2009.
 
-### Civil Aviation Act 1990 (1990 No 98)
+### Civil Aviation Act 1990 (1990 No 98)
 
 Section 53A(1)﻿(b): omit a permanent resident of and substitute normally resident in.
 
-### Corrections Act 2004 (2004 No 50)
+### Corrections Act 2004 (2004 No 50)
 
 Section 3(1): omit Immigration Act 1987 from paragraph (c)﻿(ii) of the definition of **offender** and substitute Immigration Act 2009.
 
@@ -86,15 +86,15 @@ Section 181(2), (4), and (5): omit Department of Labour in each place where it a
 
 Section 203(a): omit Immigration Act 1987 and substitute Immigration Act 2009.
 
-### Crimes (Internationally Protected Persons, United Nations and Associated Personnel, and Hostages) Act 1980 (1980 No 44)
+### Crimes (Internationally Protected Persons, United Nations and Associated Personnel, and Hostages) Act 1980 (1980 No 44)
 
 Section 17: omit Immigration Act 1987 and substitute Immigration Act 2009.
 
-### Crimes of Torture Act 1989 (1989 No 106)
+### Crimes of Torture Act 1989 (1989 No 106)
 
 Section 16: omit Immigration Act 1987 from paragraph (g) of the definition of **place of detention** and substitute Immigration Act 2009.
 
-### Customs and Excise Act 1996 (1996 No 27)
+### Customs and Excise Act 1996 (1996 No 27)
 
 Section 32B: omit Immigration Act 1987 in each place where it appears and substitute in each case Immigration Act 2009.
 
@@ -110,7 +110,7 @@ Section 280(4): repeal and substitute:
 
   - **(b)** complete documentation on departure from New Zealand under section 119(1)﻿(c) of that Act.
 
-### Education Act 1964 (1964 No 135)
+### Education Act 1964 (1964 No 135)
 
 Section 2(1): repeal the definition of **domestic student** and substitute:
 
@@ -122,7 +122,7 @@ Section 2(1): repeal the definition of **domestic student** and substitute:
 
 - **(c)** a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not foreign students
 
-### Education Act 1989 (1989 No 80)
+### Education Act 1989 (1989 No 80)
 
 Section 2(1): repeal the definition of **domestic student** and substitute:
 
@@ -170,7 +170,7 @@ Section 159(4): omit residence permit under the Immigration Act 1987 and substit
 
 Section 236B(1): omit paragraph (a) of the definition of that term in section 2(1) of the Immigration Act 1987 and substitute section 4 of the Immigration Act 2009.
 
-### Electoral Act 1993 (1993 No 87)
+### Electoral Act 1993 (1993 No 87)
 
 Section 73(a) and (b): repeal and substitute:
 
@@ -242,7 +242,7 @@ Item (14) in Part 4 of the Schedule: repeal and substitute:
 
 - **(14)** the Refugee Status Appeals Authority, the Removal Review Authority, and the Residence Review Board continued by, and the Immigration and Protection Tribunal established under, the Immigration Act 2009:
 
-### Extradition Act 1999 (1999 No 55)
+### Extradition Act 1999 (1999 No 55)
 
 Section 91: omit *permit* and substitute *visa* in the section heading.
 
@@ -264,7 +264,7 @@ Section 107: omit *Immigration Act 1987* and substitute *Immigration Act 2009* i
 
 Section 107: omit Immigration Act 1987 and substitute Immigration Act 2009.
 
-### Fisheries Act 1996 (1996 No 88)
+### Fisheries Act 1996 (1996 No 88)
 
 Section 57G(1)﻿(e): repeal and substitute:
 
@@ -278,7 +278,7 @@ Section 57I(2): repeal and substitute:
 
 Section 103(5)﻿(a): omit a work permit under the Immigration Act 1987 and substitute a temporary entry class visa with conditions that allow the person to work under the Immigration Act 2009.
 
-### Government Communications Security Bureau Act 2003 (2003 No 9)
+### Government Communications Security Bureau Act 2003 (2003 No 9)
 
 Section 4: omit residence permit under the Immigration Act 1987 from the definition of **permanent resident** and substitute residence class visa under the Immigration Act 2009.
 
@@ -290,11 +290,11 @@ Section 8(c): repeal and substitute:
 
 - **(c)** the chief executive of the department of State that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Immigration Act 2009, if the detained person is alleged to be illegally detained in custody following the exercise of powers under that Act; or
 
-### Health Act 1956 (1956 No 65)
+### Health Act 1956 (1956 No 65)
 
 Section 99(1)﻿(b): omit Immigration Act 1987 and substitute Immigration Act 2009.
 
-### Immigration Advisers Licensing Act 2007 (2007 No 15)
+### Immigration Advisers Licensing Act 2007 (2007 No 15)
 
 Section 5: repeal the definitions of **immigration application or request** and **immigration matter** and substitute:
 
@@ -348,7 +348,7 @@ Section 15(2): add:
 
 Section 91: omit Immigration Act 1987 and substitute Immigration Act 2009.
 
-### Income Tax Act 2007 (2007 No 97)
+### Income Tax Act 2007 (2007 No 97)
 
 Paragraph (d) of the definition of *non-resident crew member* in section CW 21(2): omit Immigration Act 1987 and substitute Immigration Act 2009.
 
@@ -356,7 +356,7 @@ Paragraph (c) of the definition of *New Zealand resident* in section MA 8: repea
 
 - **(c)** does not include being lawfully resident in New Zealand only because of holding a temporary entry class visa
 
-### Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49)
+### Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49)
 
 Section 17(1)﻿(b): repeal and substitute:
 
@@ -376,7 +376,7 @@ Section 286(5)﻿(g): repeal and substitute:
 
 - **(g)** Immigration Act 2009:
 
-### International Crimes and International Criminal Court Act 2000 (2000 No 26)
+### International Crimes and International Criminal Court Act 2000 (2000 No 26)
 
 Section 150(3): repeal and substitute:
 
@@ -392,23 +392,23 @@ Section 155: omit *permit* and substitute *visa* in the section heading.
 
 Section 155: omit permit under the Immigration Act 1987 and substitute visa under the Immigration Act 2009.
 
-### International War Crimes Tribunals Act 1995 (1995 No 27)
+### International War Crimes Tribunals Act 1995 (1995 No 27)
 
 Section 34(4): omit temporary permit under the Immigration Act 1987 and substitute limited visa under the Immigration Act 2009.
 
-### Judicature Act 1908 (1908 No 89)
+### Judicature Act 1908 (1908 No 89)
 
 Section 56CA: repeal.
 
-### KiwiSaver Act 2006 (2006 No 40)
+### KiwiSaver Act 2006 (2006 No 40)
 
 Section 6(1)﻿(b): omit Immigration Act 1987 and substitute Immigration Act 2009.
 
-### Lawyers and Conveyancers Act 2006 (2006 No 1)
+### Lawyers and Conveyancers Act 2006 (2006 No 1)
 
 Section 335(b) and (c): omit Immigration Act 1987 and substitute Immigration Act 2009 in each case.
 
-### Legal Services Act 2000 (2000 No 42)
+### Legal Services Act 2000 (2000 No 42)
 
 Section 7(1)﻿(j), (k), (l), and (m): repeal and substitute:
 
@@ -456,7 +456,7 @@ Section 10(1) and (2): repeal and substitute:
 
   - **(b)** proceedings specified in section 7(1)﻿(j) to (ma) of this Act.
 
-### Lincoln University Act 1961 (1961 No 52)
+### Lincoln University Act 1961 (1961 No 52)
 
 Section 2(1): repeal the definition of **foreign student** and substitute:
 
@@ -468,7 +468,7 @@ Section 2(1): repeal the definition of **foreign student** and substitute:
 
 - **(c)** treated for the purposes of that Act as being unlawfully in New Zealand
 
-### Maritime Crimes Act 1999 (1999 No 56)
+### Maritime Crimes Act 1999 (1999 No 56)
 
 Section 19: repeal and substitute:
 
@@ -476,13 +476,13 @@ Section 19: repeal and substitute:
 
 This Act does not limit the Immigration Act 2009.
 
-### Maritime Security Act 2004 (2004 No 16)
+### Maritime Security Act 2004 (2004 No 16)
 
 Section 59(1)﻿(a)﻿(ii)﻿(D): repeal and substitute:
 
 - **(D)** the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of the Immigration Act 2009; and
 
-### Massey University Act 1963 (1963 No 7)
+### Massey University Act 1963 (1963 No 7)
 
 Section 2(1): repeal the definition of **foreign student** and substitute:
 
@@ -494,13 +494,13 @@ Section 2(1): repeal the definition of **foreign student** and substitute:
 
 - **(c)** treated for the purposes of that Act as being unlawfully in New Zealand
 
-### Mutual Assistance in Criminal Matters Act 1992 (1992 No 86)
+### Mutual Assistance in Criminal Matters Act 1992 (1992 No 86)
 
 Section 13(1): omit temporary permit under the Immigration Act 1987 and substitute temporary visa under the Immigration Act 2009.
 
 Section 42(5): omit temporary permit under the Immigration Act 1987 and substitute temporary visa under the Immigration Act 2009.
 
-### New Zealand Security Intelligence Service Act 1969 (1969 No 24)
+### New Zealand Security Intelligence Service Act 1969 (1969 No 24)
 
 Section 2: repeal the definition of **permanent resident** and substitute:
 
@@ -508,7 +508,7 @@ Section 2: repeal the definition of **permanent resident** and substitute:
 
 Section 4(1)﻿(bc): omit Immigration Act 1987 and substitute Immigration Act 2009.
 
-### Official Information Act 1982 (1982 No 156)
+### Official Information Act 1982 (1982 No 156)
 
 Section 2: repeal the definition of **permanent resident of New Zealand** and substitute:
 
@@ -524,7 +524,7 @@ Section 2: repeal the definition of **permanent resident of New Zealand** and su
 
   - **(iii)** treated for the purposes of that Act as being unlawfully in New Zealand
 
-### Overseas Investment Act 2005 (2005 No 82)
+### Overseas Investment Act 2005 (2005 No 82)
 
 Section 6(2)﻿(a): repeal and substitute:
 
@@ -544,7 +544,7 @@ Section 19(2): repeal and substitute:
 
 - **(2)** For the purposes of sections 16(1)﻿(d) and 18(1)﻿(d), an individual is not an individual of a kind referred to in section 15 or 16 of the Immigration Act 2009 if a special direction referred to in section 17(1)﻿(a) of that Act has been made permitting a visa or entry permission to be granted to that individual.
 
-### Parole Act 2002 (2002 No 10)
+### Parole Act 2002 (2002 No 10)
 
 Section 55: repeal and substitute:
 
@@ -617,7 +617,7 @@ The following apply to an offender released and deported under sections 55 and 5
 
 - **(b)** he or she is liable to resume serving the sentence if he or she returns to New Zealand before the sentence expiry date.
 
-### Passports Act 1992 (1992 No 92)
+### Passports Act 1992 (1992 No 92)
 
 Section 2: repeal the definition of **refugee** and substitute:
 
@@ -637,7 +637,7 @@ Section 2: repeal the definition of **refugee** and substitute:
 
 - **(b)** continues to be recognised as a refugee in New Zealand
 
-### Pitcairn Trials Act 2002 (2002 No 83)
+### Pitcairn Trials Act 2002 (2002 No 83)
 
 Section 10: repeal and substitute:
 
@@ -683,7 +683,7 @@ Section 62(5)﻿(b) and (7): omit Immigration Act 1987 and substitute in each ca
 
 Section 66(4) and (5): omit Immigration Act 1987 in each place where it appears and substitute in each case Immigration Act 2009.
 
-### Privacy Act 1993 (1993 No 28)
+### Privacy Act 1993 (1993 No 28)
 
 Section 2: repeal the definition of **permanent resident of New Zealand** and substitute:
 
@@ -708,7 +708,7 @@ Schedule 3: omit the item relating to the Immigration Act 1987 and substitute:
 | Immigration Act 2009 | Sections 294, 295, 298, 299, and 300 |
 | --- | --- |
 
-### Prostitution Reform Act 2003 (2003 No 28)
+### Prostitution Reform Act 2003 (2003 No 28)
 
 Section 19: repeal and substitute:
 
@@ -736,11 +736,11 @@ Section 19: repeal and substitute:
 
 - **(5)** This section applies to all visas and permits held and all requirements and conditions imposed under the Immigration Act 1987 or the Immigration Act 2009, whether granted or imposed before or after the commencement of this section.
 
-### Ship Registration Act 1992 (1992 No 89)
+### Ship Registration Act 1992 (1992 No 89)
 
 Section 8(2)﻿(ba) and (c): omit Immigration Act 1987 and substitute Immigration Act 2009 in each case.
 
-### Social Security Act 1964 (1964 No 136)
+### Social Security Act 1964 (1964 No 136)
 
 Section 74AA(1): repeal and substitute:
 
@@ -772,7 +772,7 @@ Section 74A(3)﻿(b)﻿(ii): omit one of the permits listed in paragraph (b) of 
 
 Section 74A(4): omit any of paragraphs (c), (d), or (e) of subsection (1) and substitute subsection (1A).
 
-### Summary Proceedings Act 1957 (1957 No 87)
+### Summary Proceedings Act 1957 (1957 No 87)
 
 Schedule 1, Part 2: omit the item relating to the Immigration Act 1987 and substitute:
 
@@ -785,15 +785,15 @@ Schedule 1, Part 2: omit the item relating to the Immigration Act 1987 and subst
 |  | 345 | Improper use of document relating to another person or forged or fraudulently obtained |
 |  | 348 | Modifying form after completion and signing |
 
-### Tax Administration Act 1994 (1994 No 166)
+### Tax Administration Act 1994 (1994 No 166)
 
 Section 24I(4): omit Immigration Act 1987 and substitute Immigration Act 2009.
 
-### Trade in Endangered Species Act 1989 (1989 No 18)
+### Trade in Endangered Species Act 1989 (1989 No 18)
 
 Section 28(1): omit or permanent resident or intending resident and substitute , person resident in New Zealand, or person intending to reside in New Zealand.
 
-### University of Auckland Act 1961 (1961 No 50)
+### University of Auckland Act 1961 (1961 No 50)
 
 Section 2(1): repeal the definition of **foreign student** and substitute:
 
@@ -805,7 +805,7 @@ Section 2(1): repeal the definition of **foreign student** and substitute:
 
 - **(c)** treated for the purposes of that Act as being unlawfully in New Zealand
 
-### University of Canterbury Act 1961 (1961 No 49)
+### University of Canterbury Act 1961 (1961 No 49)
 
 Section 2(1): repeal the definition of **foreign student** and substitute:
 
@@ -817,7 +817,7 @@ Section 2(1): repeal the definition of **foreign student** and substitute:
 
 - **(c)** treated for the purposes of that Act as being unlawfully in New Zealand
 
-### University of Otago Amendment Act 1961 (1961 No 48)
+### University of Otago Amendment Act 1961 (1961 No 48)
 
 Section 2(1): repeal the definition of **foreign student** and substitute:
 
@@ -829,7 +829,7 @@ Section 2(1): repeal the definition of **foreign student** and substitute:
 
 - **(c)** treated for the purposes of that Act as being unlawfully in New Zealand
 
-### University of Waikato Act 1963 (1963 No 8)
+### University of Waikato Act 1963 (1963 No 8)
 
 Section 2(1): repeal the definition of **foreign student** and substitute:
 
@@ -891,7 +891,7 @@ Section 48: repeal and substitute:
 
 A victim to whom this section applies may make submissions to the Minister of Immigration and to the Immigration and Protection Tribunal, in accordance with sections 173 and 208 of the Immigration Act 2009.
 
-### Victoria University of Wellington Act 1961 (1961 No 51)
+### Victoria University of Wellington Act 1961 (1961 No 51)
 
 Section 2(1): repeal the definition of **foreign student** and substitute:
 

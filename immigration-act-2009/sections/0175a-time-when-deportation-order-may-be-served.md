@@ -52,7 +52,7 @@
 
   - **(c)** where the person—
 
-    - **(i)** was unlawfully in New Zealand before 2 am on 29 November 2010; and
+    - **(i)** was unlawfully in New Zealand before 2 am on 29 November 2010; and
 
     - **(ii)** continues to be unlawfully in New Zealand under this Act; and
 

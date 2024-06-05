@@ -30,6 +30,8 @@
 
 - **(5)** The Judge must vary the existing warrant to include the persons specified in the application, but must not extend the period of the warrant.
 
+- **(5A)** When issuing the variation to the existing warrant, the Judge may also vary, on his or her motion or upon application by a party, the place or places of detention named in the warrant.
+
 - **(6)** The Judge must—
 
   - **(a)** treat the application as if it were applications made under section 316 in respect of each person the immigration officer has sought to be included in the mass arrival warrant; and
@@ -41,3 +43,4 @@
 ## History
 
 - Section 317C: inserted, on 19 June 2013, by section 12 of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 317C(5A): inserted, on 5 June 2024, by section 11 of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).

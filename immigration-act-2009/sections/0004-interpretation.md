@@ -272,7 +272,11 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** includes any person or association of persons or airport company authorised under section 3(3) of the Airport Authorities Act 1966 to exercise the powers or functions of a local authority under that section
 
-**passenger**, in relation to a craft, means a person, other than a member of the crew, who is carried in or on the craft with the consent of the carrier, or the person in charge, of the craft
+**passenger**, in relation to a craft,—
+
+- **(a)** means a person, other than a member of the crew, who is carried in or on the craft with the consent of the carrier, or the person in charge, of the craft; but
+
+- **(b)** for the purpose of any provision in this Act or secondary legislation made under this Act that deems certain passengers to hold a visa and to have been granted entry permission, does not include a person who is a member of a mass arrival group
 
 **passport** means a document that is issued by or on behalf of the government of any country and that is recognised by the Government of New Zealand as a passport, being a document that—
 
@@ -488,6 +492,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *Minister*: amended, on 1 July 2019, by section 5(2)﻿(b) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 *New Zealand* paragraph (c): amended, on 7 May 2015, by section 4(4) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *New Zealand address*: repealed, on 7 May 2015, by section 4(7) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 *passenger*: replaced, on 5 June 2024, by section 4 of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
 - Section 4 *review proceedings* paragraph (a): amended, on 1 March 2017, by section 24 of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 4 *scheduled international service*: inserted, on 28 September 2017, by section 267(2) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 *transit passenger*: inserted, on 6 November 2015, by section 4(5) of the Immigration Amendment Act 2015 (2015 No 48).

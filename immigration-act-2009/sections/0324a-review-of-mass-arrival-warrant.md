@@ -32,6 +32,8 @@
 
     - **(ii)** the circumstances described in paragraphs (a) to (d) of section 316(1) will no longer apply in respect of each person subject to the varied warrant.
 
+- **(4A)** On an application under subsection (2)﻿(a), a District Court Judge may also vary, on his or her motion or upon application by a party, the place or places of detention named in the warrant.
+
 - **(5)** On an application under subsection (2)﻿(b), a District Court Judge may vary the warrant of commitment, but only to authorise the detention of the persons in a place or places other than the place or places currently specified in the warrant for those persons.
 
 - **(6)** At any stage during the currency of a warrant of commitment, an immigration officer may, in respect of a particular individual detained under the warrant, apply to a District Court Judge for—
@@ -61,3 +63,4 @@
 ## History
 
 - Section 324A: inserted, on 19 June 2013, by section 14 of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 324A(4A): inserted, on 5 June 2024, by section 13 of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).

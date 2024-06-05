@@ -34,7 +34,17 @@
 
     - **(i)** why the warrant is necessary in terms of subsection (1)﻿(a); and
 
-    - **(ii)** how subsection (1)﻿(c) relates to each person to whom the warrant is to apply.
+    - **(ii)** how subsection (1)﻿(c) relates to each person to whom the warrant is to apply; and
+
+    - **(iii)** how the proposed terms of the warrant ensure that the detention is for the least amount of time necessary to achieve the outcomes of the detention; and
+
+    - **(iv)** how the proposed terms of the warrant ensure that the detention is the least restrictive necessary to achieve the outcomes of the detention; and
+
+    - **(v)** how the proposed location of the detention meets—
+
+      - **(i)** the Government’s obligations under the New Zealand Bill of Rights Act 1990; and
+
+      - **(ii)** New Zealand’s obligations under the 1951 Convention Relating to the Status of Refugees and any other relevant international obligations.
 
 - **(3)** An application under this section may, but is not required to, include any other supporting evidence or information relating to the members of the mass arrival group.
 
@@ -53,3 +63,6 @@
 ## History
 
 - Section 317A: inserted, on 19 June 2013, by section 12 of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 317A(2)﻿(c)﻿(iii): inserted, on 5 June 2024, by section 9 of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
+- Section 317A(2)﻿(c)﻿(iv): inserted, on 5 June 2024, by section 9 of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
+- Section 317A(2)﻿(c)﻿(v): inserted, on 5 June 2024, by section 9 of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
