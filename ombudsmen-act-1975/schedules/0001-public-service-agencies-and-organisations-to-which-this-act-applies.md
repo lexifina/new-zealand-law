@@ -422,7 +422,7 @@ Government Superannuation Appeals Board
 
 Government Superannuation Fund Authority and any subsidiary of that authority
 
-Guardians of New Zealand Superannuation and any subsidiary of the Guardians of New Zealand Superannuation
+Guardians of New Zealand Superannuation and any Crown entity subsidiary of the Guardians of New Zealand Superannuation
 
 Health and Disability Commissioner
 
@@ -846,7 +846,9 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Government Supply Brokerage Corporation (NZ) Limited: repealed, on 17 March 1992, by section 11(1) of the Finance Act 1991 (1991 No 93).
 
-> Schedule 1 Part 2 Guardians of New Zealand Superannuation and any subsidiary of the Guardians of New Zealand Superannuation: inserted, on 12 October 2001, by section 74 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+> Schedule 1 Part 2 Guardians of New Zealand Superannuation and any Crown entity subsidiary of the Guardians of New Zealand Superannuation: inserted, on 5 June 2024, by section 11 of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
+
+> Schedule 1 Part 2 Guardians of New Zealand Superannuation and any subsidiary of the Guardians of New Zealand Superannuation: repealed, on 5 June 2024, by section 11 of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
 
 > Schedule 1 Part 2 Hazards Control Commission: repealed, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 

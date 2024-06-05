@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16): section 11
+
 European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): section 87
 
 Ombudsmen (Ministry for Regulation) Order 2024
@@ -313,8 +315,6 @@ Public Trust Act 2001 (2001 No 100): section 170(1)
 Human Rights Amendment Act 2001 (2001 No 96): section 70(1)
 
 Education Standards Act 2001 (2001 No 88): sections 83, 94(b)
-
-New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84): section 74
 
 Government Superannuation Fund Amendment Act 2001 (2001 No 47): section 36
 
