@@ -26,7 +26,7 @@
 
   - **(c)** Crown Research Institutes:
 
-  - **(d)** a Fund investment vehicle as referred to in section 59A of the New Zealand Superannuation and Retirement Income Act 2001:
+  - **(d)** a Fund investment entity:
 
   - **(db)** a VCF investment vehicle as referred to in section 25 of the Venture Capital Fund Act 2019:
 
@@ -40,18 +40,19 @@
 
 - **(6)** In this section, **public authority** includes the Reserve Bank of New Zealand.
 
-*Defined in this Act: amount, Crown Research Institute, exempt income, income, mixed-ownership enterprise, public authority, State enterprise, superannuation scheme, trustee, VCF*
+*Defined in this Act: amount, Crown Research Institute, exempt income, Fund investment entity, income, mixed-ownership enterprise, public authority, State enterprise, superannuation scheme, trustee, VCF*
 
 ## History
 
 - Section CW 38(1) heading: replaced (with effect on 1 April 2008), on 23 March 2020, by section 97(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CW 38(2) heading: replaced (with effect on 1 April 2008), on 23 March 2020, by section 97(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CW 38(3): amended, on 30 June 2014, by section 28 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section CW 38(5)﻿(d): inserted, on 23 October 2015, by section 4 of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+- Section CW 38(5)﻿(d): replaced, on 5 June 2024, by section 13(1) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
 - Section CW 38(5)﻿(db): inserted, on 14 December 2019, by section 17 of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Section CW 38(5)﻿(e): inserted, on 23 October 2015, by section 4 of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 - Section CW 38(5)﻿(e): amended, on 14 December 2019, by section 17 of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Section CW 38(5B) heading: inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section CW 38(5B): inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section CW 38 list of defined terms *Fund investment entity*: inserted, on 5 June 2024, by section 13(2) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
 - Section CW 38 list of defined terms *mixed-ownership enterprise*: inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section CW 38 list of defined terms *VCF*: inserted, on 14 December 2019, by section 17 of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).

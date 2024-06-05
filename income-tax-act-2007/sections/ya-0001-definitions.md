@@ -2835,6 +2835,8 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** for the purposes of sections CW 15, HA 14, HA 16, and HA 19 (which relate to dividends paid by qualifying companies), and RE 2 (Resident passive income) means the amount calculated under section HA 15(2) (Fully imputed distributions)
 
+**Fund investment entity** means an entity that is formed or controlled by the Guardians of New Zealand Superannuation for the purpose of holding, facilitating, or managing the investments of the New Zealand Superannuation Fund
+
 **fund provider**, for a person and a KiwiSaver scheme or a complying superannuation fund of which they are a member, means the trustees of the scheme or fund
 
 **further FDP**
@@ -8308,6 +8310,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *fully imputed* paragraph (a): amended, on 30 March 2017, by section 288(46)﻿(a) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *fully imputed* paragraph (a): amended, on 1 April 2013, by section 154(18) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *fully imputed* paragraph (b): amended, on 30 March 2017, by section 288(46)﻿(b) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 *Fund investment entity*: inserted, on 5 June 2024, by section 16 of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
 - Section YA 1 *further FDP*: repealed, on 1 April 2017, by section 288(48) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *FX hedge*: inserted (with effect on 1 April 2008), on 30 June 2014, by section 144(18) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 *general insurance contract*: repealed (with effect on 1 April 2008), on 7 September 2010, by section 117(10) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

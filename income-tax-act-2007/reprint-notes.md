@@ -24,6 +24,8 @@ See also PCO editorial conventions for consolidations.
 Taxation (Budget Measures) Act 2024 (2024 No 19):
 Part 1
 
+New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16): sections 13–17
+
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11):
 Part 2
 

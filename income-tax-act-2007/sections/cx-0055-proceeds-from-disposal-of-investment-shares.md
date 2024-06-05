@@ -8,7 +8,7 @@
 
   - **(b)** the Crown as owner of the New Zealand Superannuation Fund:
 
-  - **(bb)** a Fund investment vehicle, as referred to in section 59A of the New Zealand Superannuation and Retirement Income Act 2001, that is treated as being wholly owned by the Crown under section HR 4B (Activities relating to New Zealand Superannuation Fund):
+  - **(bb)** a Fund investment entity that is treated as being wholly owned by the Crown under section HR 4B (Activities relating to New Zealand Superannuation Fund):
 
   - **(bc)** a company that is treated as being wholly owned by the Crown under section HR 4B:
 
@@ -48,13 +48,13 @@
 
   - **(b)** a share for which the amount payable on cancellation is no more than the available subscribed capital per share calculated under the slice rule.
 
-*Defined in this Act: actuarially determined, amount, arrangement, available subscribed capital, company, double tax agreement, excluded income, fixed-rate share, income, income year, life fund PIE, life insurer, pay, policyholder base income, portfolio investment entity, resident in Australia, resident in New Zealand, share, slice rule, VCF*
+*Defined in this Act: actuarially determined, amount, arrangement, available subscribed capital, company, double tax agreement, excluded income, fixed-rate share, Fund investment entity, income, income year, life fund PIE, life insurer, pay, policyholder base income, portfolio investment entity, resident in Australia, resident in New Zealand, share, slice rule, VCF*
 
 ## History
 
 - Section CX 55: substituted, on 1 April 2010, by section 63(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CX 55(1)﻿(b): replaced, on 23 October 2015, by section 5(1) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
-- Section CX 55(1)﻿(bb): inserted, on 23 October 2015, by section 5(1) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+- Section CX 55(1)﻿(bb): amended, on 5 June 2024, by section 14(1) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
 - Section CX 55(1)﻿(bc): inserted, on 23 October 2015, by section 5(1) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 - Section CX 55(1)﻿(bd): inserted, on 14 December 2019, by section 17 of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Section CX 55(1)﻿(be): inserted, on 14 December 2019, by section 17 of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
@@ -63,6 +63,7 @@
 - Section CX 55(4): replaced, on 2 November 2012, by section 17(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CX 55 list of defined terms *available subscribed capital*: inserted, on 2 November 2012, by section 17(2)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CX 55 list of defined terms *fixed-rate share*: inserted, on 2 November 2012, by section 17(2)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section CX 55 list of defined terms *Fund investment entity*: inserted, on 5 June 2024, by section 14(2) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
 - Section CX 55 list of defined terms *non-participating redeemable share*: repealed, on 2 November 2012, by section 17(2)﻿(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CX 55 list of defined terms *pay*: inserted, on 2 November 2012, by section 17(2)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CX 55 list of defined terms *slice rule*: inserted, on 2 November 2012, by section 17(2)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
