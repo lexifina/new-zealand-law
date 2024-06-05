@@ -20,6 +20,6 @@
 
 ## History
 
-- Section 26(1): replaced, on 24 June 1996, by section 3 of the Maori Trust Boards Amendment Act 1996 (1996 No 36).
+- Section 26(1): replaced, on 24 June 1996, by section 3 of the Maori Trust Boards Amendment Act 1996 (1996 No 36).
 - Section 26(4): inserted (with effect on 1 September 1961), on 1 December 1961, by section 20(1) of the Maori Purposes Act 1961 (1961 No 129).
 - Section 26(5): repealed, on 21 October 1982, by section 3(5) of the Rural Banking and Finance Corporation Amendment Act 1982 (1982 No 28).

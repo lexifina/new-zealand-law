@@ -13,11 +13,13 @@
 
 > Heading: repealed, on 17 December 2015, pursuant to section 206(2) of the Te Aupouri Claims Settlement Act 2015 (2015 No 77).
 
-> Heading: repealed, on 24 April 1996, pursuant to section 34(1) of the Te Runanga o Ngai Tahu Act 1996 (1996 No 1 (P)).
+> Heading: repealed, on 24 April 1996, pursuant to section 34(1) of the Te Runanga o Ngai Tahu Act 1996 (1996 No 1 (P)).
 
 > Heading: repealed, on 30 April 1999, pursuant to section 28(4)﻿(a) of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
 
 > Heading: amended, on 17 December 1971, pursuant to section 6(2) of the Lake Waikaremoana Act 1971 (1971 No 152).
+
+> Heading: repealed, on 5 June 2024, by section 205(2) of the Whakatōhea Claims Settlement Act 2024 (2024 No 15).
 
 
 *Aorangi Maori Trust Board*
@@ -60,7 +62,7 @@
 
 *Whakatohea Maori Trust Board*
 
-- [Section 12: Whakatohea Maori Trust Board](sections/0012-whakatohea-maori-trust-board.md)
+- [Section 12: Whakatohea Maori Trust Board](sections/0012-whakatohea-maori-trust-board.md) *(repealed)*
 
 ### Part 2: General provisions relating to Maori Trust Boards
 

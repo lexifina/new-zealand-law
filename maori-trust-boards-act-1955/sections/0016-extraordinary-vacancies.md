@@ -15,5 +15,5 @@
 ## History
 
 - Section 16(1): amended, on 29 November 2022, by section 24(1) of the Māori Purposes Act 2022 (2022 No 73).
-- Section 16(1): amended, on 1 January 2002, by section 70(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 16(1): amended, on 1 January 2002, by section 70(1) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 16(1A): inserted, on 29 November 2022, by section 24(2) of the Māori Purposes Act 2022 (2022 No 73).

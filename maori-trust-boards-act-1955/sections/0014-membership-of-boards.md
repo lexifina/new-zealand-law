@@ -20,7 +20,7 @@
 
 ## History
 
-- Section 14(3)﻿(a): replaced, on 10 September 2008, by section 8(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 14(3)﻿(a): replaced, on 10 September 2008, by section 8(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 14(4): inserted, on 1 October 1983, by section 2(1) of the Maori Trust Boards Amendment Act 1983 (1983 No 19).
 - Section 14(5): inserted, on 1 October 1983, by section 2(1) of the Maori Trust Boards Amendment Act 1983 (1983 No 19).
 - Section 14(6): inserted, on 1 October 1983, by section 2(1) of the Maori Trust Boards Amendment Act 1983 (1983 No 19).

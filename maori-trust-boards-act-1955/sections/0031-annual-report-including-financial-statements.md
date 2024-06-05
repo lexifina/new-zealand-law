@@ -16,7 +16,7 @@
 
 - **(6)** In this section,—
 
-  **financial statements** has the meaning given by section 6 of the Financial Reporting Act 2013
+  **financial statements** has the meaning given by section 6 of the Financial Reporting Act 2013
 
   **generally accepted accounting practice** has the meaning given by section 8 of the Financial Reporting Act 2013.
 

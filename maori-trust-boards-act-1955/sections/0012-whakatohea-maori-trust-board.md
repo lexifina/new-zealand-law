@@ -1,5 +1,7 @@
 # Section 12: Whakatohea Maori Trust Board
 
-- **(1)** The body corporate constituted pursuant to section 26 of the Maori Purposes Act 1949, under the name of the Whakatohea Trust Board, shall continue to exist and shall henceforth be known as the Whakatohea Maori Trust Board.
+*[repealed]*
 
-- **(2)** The beneficiaries of the Board are hereby declared to be the members of the Whakatohea tribe and their descendants.
+## History
+
+- Section 12: repealed, on 5 June 2024, by section 205(2) of the Whakatōhea Claims Settlement Act 2024 (2024 No 15).

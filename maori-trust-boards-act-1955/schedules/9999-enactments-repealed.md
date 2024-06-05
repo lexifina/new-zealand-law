@@ -48,4 +48,4 @@
 
 ### Taranaki Maori Claims Settlement Act 1944 (1944 No 32)
 
-### Waikato-Maniapoto Maori Claims Settlement Act 1946 (1946 No 19)
+### Waikato-Maniapoto Maori Claims Settlement Act 1946 (1946 No 19)

@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 47(4): repealed, on 1 October 1983, by section 2(2) of the Maori Trust Boards Amendment Act 1983 (1983 No 19).
+- Section 47(4): repealed, on 1 October 1983, by section 2(2) of the Maori Trust Boards Amendment Act 1983 (1983 No 19).
