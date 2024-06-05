@@ -20,7 +20,7 @@
 
 - **(3)** Every member of the Tribunal appointed under subsection (2)﻿(b) shall hold office for such term as the Governor-General shall specify in his or her appointment, being a term not exceeding 3 years, but may from time to time be reappointed.
 
-- **(4)** No person shall be deemed to be employed in the service of Her Majesty for the purposes of the Public Service Act 2020 or the Government Superannuation Fund Act 1956 by reason of his being a member of the Tribunal.
+- **(4)** No person shall be deemed to be employed in the service of the Sovereign for the purposes of the Public Service Act 2020 or the Government Superannuation Fund Act 1956 by reason of his being a member of the Tribunal.
 
 - **(5)** The Ministry of Justice shall furnish such secretarial, recording, and other services as may be necessary to enable the Tribunal to exercise its functions and powers.
 
@@ -35,6 +35,7 @@
 - Section 4(2B): inserted, on 11 December 1998, by section 2(2) of the Treaty of Waitangi Amendment Act 1998 (1998 No 113).
 - Section 4(2C): inserted, on 11 December 1998, by section 2(2) of the Treaty of Waitangi Amendment Act 1998 (1998 No 113).
 - Section 4(3): replaced, on 1 January 1989, by section 2(1) of the Treaty of Waitangi Amendment Act 1988 (1988 No 233).
+- Section 4(4): editorial change made by the PCO, on 15 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 4(4): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 4(4): amended, on 1 November 1976, pursuant to section 3(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 - Section 4(5): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).

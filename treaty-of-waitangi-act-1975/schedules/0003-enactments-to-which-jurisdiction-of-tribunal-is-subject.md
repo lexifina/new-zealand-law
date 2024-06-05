@@ -138,6 +138,10 @@ Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
 
 Waitaha Claims Settlement Act 2013, section 12(4) and (5)
 
+Whakatōhea Claims Settlement Act 2024, section 15(4) to (6)
+
+> Schedule 3: amended, on 5 June 2024, by section 16(2) of the Whakatōhea Claims Settlement Act 2024 (2024 No 15).
+
 > Schedule 3: amended, on 17 December 2022, by section 16(2) of the Ngāti Kahungunu ki Wairarapa Tāmaki nui-a-Rua Claims Settlement Act 2022 (2022 No 78).
 
 > Schedule 3: amended, on 28 September 2022, by section 16(2) of the Maniapoto Claims Settlement Act 2022 (2022 No 50).

@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Whakatōhea Claims Settlement Act 2024 (2024 No 15): section 16
+
 Ngāti Kahungunu ki Wairarapa Tāmaki nui-a-Rua Claims Settlement Act 2022 (2022 No 78): section 16
 
 Maniapoto Claims Settlement Act 2022 (2022 No 50): section 16
