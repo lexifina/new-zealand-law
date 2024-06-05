@@ -6,7 +6,7 @@
 
   - **(b)** a custodian:
 
-  - **(c)** a Fund investment vehicle that is formed or controlled under section 59A.
+  - **(c)** an entity that is formed or controlled by the Guardians for the purpose of holding, facilitating, or managing the investments of the Fund.
 
 - **(2)** The board may, in relation to the VCF, delegate any of the functions or powers of the board or the entity to all or any of the following, despite section 73(1)﻿(d) of the Crown Entities Act 2004:
 
@@ -19,3 +19,4 @@
 ## History
 
 - Schedule 3 clause 39: replaced, on 14 December 2019, by section 15 of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+- Schedule 3 clause 39(1)﻿(c): amended, on 5 June 2024, by section 9 of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).

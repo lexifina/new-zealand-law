@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024
+
 Social Security (Rates of Benefits and Allowances) Order 2024 (SL 2024/11): clauses 6, 7(2)
 
 Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65): section 11
@@ -38,9 +40,6 @@ New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 202
 Part 1
 
 New Zealand Superannuation and Retirement Income Amendment Act 2019
-
-Statutes Amendment Act 2019 (2019 No 56):
-Part 27
 
 Accident Compensation Amendment Act 2019 (2019 No 10):
 Part 2 subpart 1

@@ -14,7 +14,7 @@ A statement of investment policies, standards, and procedures must cover (but is
 
 - **(f)** the fund management structure; and
 
-- **(fa)** the governance framework for the implementation and operation of Fund investment vehicles referred to in section 59A; and
+- **(fa)** the governance framework for the implementation and operation of all entities that are controlled by the Guardians or that are formed by the Guardians for the purpose of holding, facilitating, or managing the investments of the Fund; and
 
 - **(g)** the use of options, futures, and other derivative financial instruments; and
 
@@ -28,4 +28,4 @@ A statement of investment policies, standards, and procedures must cover (but is
 
 ## History
 
-- Section 61(fa): inserted, on 23 October 2015, by section 8 of the New Zealand Superannuation and Retirement Income Amendment Act 2015 (2015 No 93).
+- Section 61(fa): replaced, on 5 June 2024, by section 7 of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).

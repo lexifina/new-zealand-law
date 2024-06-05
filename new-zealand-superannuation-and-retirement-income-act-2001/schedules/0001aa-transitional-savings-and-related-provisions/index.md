@@ -36,6 +36,12 @@
 - [Clause 9: When elections included in pending applications take effect](0009-when-elections-included-in-pending-applications-take-effect.md)
 - [Clause 10: When other elections not processed before commencement date take effect](0010-when-other-elections-not-processed-before-commencement-date-take-effec.md)
 
+### Part 4: Provision relating to New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024
+
+> Schedule 1AA Part 4: inserted, on 5 June 2024, by section 8(a) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
+
+- [Clause 11: Review of amendments relating to controlling interests](0011-review-of-amendments-relating-to-controlling-interests.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 21 January 2019, by section 7 of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).

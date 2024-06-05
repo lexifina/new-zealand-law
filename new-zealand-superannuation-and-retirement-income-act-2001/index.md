@@ -133,9 +133,9 @@
 *Investment of Fund*
 
 - [Section 58: Investment of Fund](sections/0058-investment-of-fund.md)
-- [Section 59: No controlling interests](sections/0059-no-controlling-interests.md)
-- [Section 59A: Fund investment vehicles](sections/0059a-fund-investment-vehicles.md)
-- [Section 59B: Fund investment vehicles not required to prepare statements or annual reports](sections/0059b-fund-investment-vehicles-not-required-to-prepare-statements-or-annual.md)
+- [Section 59: Status of certain entities](sections/0059-status-of-certain-entities.md)
+- [Section 59A: Fund investment vehicles](sections/0059a-fund-investment-vehicles.md) *(repealed)*
+- [Section 59B: Fund investment vehicles not required to prepare statements or annual reports](sections/0059b-fund-investment-vehicles-not-required-to-prepare-statements-or-annual.md) *(repealed)*
 - [Section 60: Establishment of investment policies, standards, and procedures](sections/0060-establishment-of-investment-policies-standards-and-procedures.md)
 - [Section 61: Contents of statements of investment policies, standards, and procedures](sections/0061-contents-of-statements-of-investment-policies-standards-and-procedures.md)
 - [Section 62: Investment management](sections/0062-investment-management.md)
