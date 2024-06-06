@@ -26,6 +26,8 @@ Part 1
 
 New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16): sections 13–17
 
+Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2023–24 Income Year) Order 2024
+
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11):
 Part 2
 
@@ -39,8 +41,6 @@ Resource Management (Natural and Built Environment and Spatial Planning Repeal a
 Income Tax (Tax Credit) Order 2023
 
 Education and Training Amendment Act 2023 (2023 No 45): section 43
-
-Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2022–23 Income Year) Order 2023
 
 Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5):
 Part 2
