@@ -1,5 +1,7 @@
 # Clause 5: Determination of localities and locality plans
 
-- **(1)** Section 54, which requires localities to be determined, takes effect 2 years after the commencement date.
+*[repealed]*
 
-- **(2)** Section 55, which requires a locality plan to be developed for each locality, takes effect 3 years after the commencement date.
+## History
+
+- Schedule 1 clause 5: repealed, on 30 June 2024, by section 41(1) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).

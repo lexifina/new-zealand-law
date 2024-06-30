@@ -18,7 +18,7 @@
 
     - **(vi)** Rural Health Strategy; and
 
-  - **(c)** approving the New Zealand Health Plan developed by Health New Zealand and the Māori Health Authority; and
+  - **(c)** approving the New Zealand Health Plan developed by Health New Zealand; and
 
   - **(d)** endorsing the New Zealand Health Charter; and
 
@@ -29,3 +29,7 @@
   - **(g)** exercising intervention powers under sections 61 to 64.
 
 - **(2)** This section is intended as a guide only.
+
+## History
+
+- Section 10(1)﻿(c): amended, on 30 June 2024, by section 7 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).

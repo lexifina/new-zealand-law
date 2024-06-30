@@ -4,12 +4,10 @@
 
 - **(2)** The first review must be completed no later than 5 years after the commencement of this Act.
 
-- **(3)** The Director-General must—
-
-  - **(a)** review the Act in consultation with the Māori Health Authority; and
-
-  - **(b)** have particular regard to the views of the Māori Health Authority; and
-
-  - **(c)** prepare a report of the review.
+- **(3)** The Director-General must prepare a report of the review.
 
 - **(4)** The Minister must present the report to the House of Representatives as soon as practicable after it has been completed.
+
+## History
+
+- Section 100(3): replaced, on 30 June 2024, by section 39 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).

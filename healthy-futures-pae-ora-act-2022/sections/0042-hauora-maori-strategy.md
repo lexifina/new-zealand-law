@@ -1,8 +1,8 @@
 # Section 42: Hauora Māori Strategy
 
-- **(1)** The Minister must determine a Hauora Māori Strategy.
+- **(1)** The Minister must prepare and determine a Hauora Māori Strategy.
 
-- **(2)** The Ministry and the Māori Health Authority must jointly prepare the Hauora Māori Strategy for the Minister’s determination.
+- **(2)**
 
 - **(3)** The purpose of the Hauora Māori Strategy is to provide a framework to guide health entities in improving Māori health outcomes.
 
@@ -15,3 +15,8 @@
   - **(c)** set out priorities for services and health sector improvements relating to hauora Māori, including workforce development.
 
 - **(5)** Subsection (4) does not limit what may be included in the Hauora Māori Strategy.
+
+## History
+
+- Section 42(1): amended, on 30 June 2024, by section 21(1) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 42(2): repealed, on 30 June 2024, by section 21(2) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).

@@ -30,23 +30,26 @@
 - [Section 12: Board of Health New Zealand](sections/0012-board-of-health-new-zealand.md)
 - [Section 13: Objectives of Health New Zealand](sections/0013-objectives-of-health-new-zealand.md)
 - [Section 14: Functions of Health New Zealand](sections/0014-functions-of-health-new-zealand.md)
-- [Section 15: Health New Zealand must provide information to iwi-Māori partnership boards](sections/0015-health-new-zealand-must-provide-information-to-iwi-maori-partnership-b.md)
+- [Section 15: Health New Zealand must support and engage with iwi-Māori partnership boards](sections/0015-health-new-zealand-must-support-and-engage-with-iwi-maori-partnership.md)
 - [Section 16: Additional collective duties of board of Health New Zealand](sections/0016-additional-collective-duties-of-board-of-health-new-zealand.md)
+- [Section 16A: Engaging with and reporting to Māori](sections/0016a-engaging-with-and-reporting-to-maori.md)
 
 #### Subpart 3: Māori Health Authority
 
-- [Section 17: Māori Health Authority established](sections/0017-maori-health-authority-established.md)
-- [Section 18: Objectives of Māori Health Authority](sections/0018-objectives-of-maori-health-authority.md)
-- [Section 19: Functions of Māori Health Authority](sections/0019-functions-of-maori-health-authority.md)
-- [Section 20: Engaging with and reporting to Māori](sections/0020-engaging-with-and-reporting-to-maori.md)
-- [Section 21: Māori Health Authority to support and engage with iwi-Māori partnership boards](sections/0021-maori-health-authority-to-support-and-engage-with-iwi-maori-partnershi.md)
-- [Section 22: Board of Māori Health Authority](sections/0022-board-of-maori-health-authority.md)
-- [Section 23: Removal of members](sections/0023-removal-of-members.md)
-- [Section 24: Financial operations of Māori Health Authority](sections/0024-financial-operations-of-maori-health-authority.md)
-- [Section 25: Application of Crown Entities Act 2004 to Māori Health Authority](sections/0025-application-of-crown-entities-act-2004-to-maori-health-authority.md)
-- [Section 26: Application of Anti-Money Laundering and Countering Financing of Terrorism Act 2009 to Māori Health Authority](sections/0026-application-of-anti-money-laundering-and-countering-financing-of-terro.md)
-- [Section 27: Application of Public Service Act 2020 to Māori Health Authority](sections/0027-application-of-public-service-act-2020-to-maori-health-authority.md)
-- [Section 28: Application of Public Records Act 2005](sections/0028-application-of-public-records-act-2005.md)
+> Subpart 3: repealed, on 30 June 2024, by section 14 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+- [Section 17: Māori Health Authority established](sections/0017-maori-health-authority-established.md) *(repealed)*
+- [Section 18: Objectives of Māori Health Authority](sections/0018-objectives-of-maori-health-authority.md) *(repealed)*
+- [Section 19: Functions of Māori Health Authority](sections/0019-functions-of-maori-health-authority.md) *(repealed)*
+- [Section 20: Engaging with and reporting to Māori](sections/0020-engaging-with-and-reporting-to-maori.md) *(repealed)*
+- [Section 21: Māori Health Authority to support and engage with iwi-Māori partnership boards](sections/0021-maori-health-authority-to-support-and-engage-with-iwi-maori-partnershi.md) *(repealed)*
+- [Section 22: Board of Māori Health Authority](sections/0022-board-of-maori-health-authority.md) *(repealed)*
+- [Section 23: Removal of members](sections/0023-removal-of-members.md) *(repealed)*
+- [Section 24: Financial operations of Māori Health Authority](sections/0024-financial-operations-of-maori-health-authority.md) *(repealed)*
+- [Section 25: Application of Crown Entities Act 2004 to Māori Health Authority](sections/0025-application-of-crown-entities-act-2004-to-maori-health-authority.md) *(repealed)*
+- [Section 26: Application of Anti-Money Laundering and Countering Financing of Terrorism Act 2009 to Māori Health Authority](sections/0026-application-of-anti-money-laundering-and-countering-financing-of-terro.md) *(repealed)*
+- [Section 27: Application of Public Service Act 2020 to Māori Health Authority](sections/0027-application-of-public-service-act-2020-to-maori-health-authority.md) *(repealed)*
+- [Section 28: Application of Public Records Act 2005](sections/0028-application-of-public-records-act-2005.md) *(repealed)*
 
 #### Subpart 4: Iwi-Māori partnership boards
 
@@ -56,7 +59,9 @@
 
 #### Subpart 5: Disputes
 
-- [Section 32: Disputes between Health New Zealand, Māori Health Authority, and others](sections/0032-disputes-between-health-new-zealand-maori-health-authority-and-others.md)
+> Subpart 5: repealed, on 30 June 2024, by section 17 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+- [Section 32: Disputes between Health New Zealand, Māori Health Authority, and others](sections/0032-disputes-between-health-new-zealand-maori-health-authority-and-others.md) *(repealed)*
 
 #### Subpart 6: Key health documents
 
@@ -162,8 +167,8 @@
 *Hauora Māori Advisory Committee*
 
 - [Section 89: Hauora Māori Advisory Committee](sections/0089-hauora-maori-advisory-committee.md)
-- [Section 90: Membership of Hauora Māori Advisory Committee](sections/0090-membership-of-hauora-maori-advisory-committee.md)
-- [Section 91: Listing of organisations in Schedule 2](sections/0091-listing-of-organisations-in-schedule-2.md)
+- [Section 90: Membership of Hauora Māori Advisory Committee](sections/0090-membership-of-hauora-maori-advisory-committee.md) *(repealed)*
+- [Section 91: Listing of organisations in Schedule 2](sections/0091-listing-of-organisations-in-schedule-2.md) *(repealed)*
 
 *National advisory committee on health services ethics*
 
@@ -205,7 +210,7 @@
 ### Schedules
 
 - [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
-- [Schedule 2: Organisations for purpose of section 90(1)﻿(b)﻿(i)](schedules/0002-organisations-for-purpose-of-section-90-1-b-i.md)
+- [Schedule 2: Organisations for purpose of section 90(1)﻿(b)﻿(i)](schedules/0002-organisations-for-purpose-of-section-90-1-b-i.md) *(repealed)*
 - [Schedule 3: Consequential amendments to enactments](schedules/0003-consequential-amendments-to-enactments.md)
 - [Schedule 4: Iwi-Māori partnership boards](schedules/0004-iwi-maori-partnership-boards.md)
 - [Schedule 5: Provisions applying to mortality review committees](schedules/0005-provisions-applying-to-mortality-review-committees/index.md)

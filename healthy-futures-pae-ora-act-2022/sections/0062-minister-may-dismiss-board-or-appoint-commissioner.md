@@ -1,12 +1,8 @@
 # Section 62: Minister may dismiss board or appoint commissioner
 
-- **(1)** If the Minister is seriously dissatisfied with the performance of the board of Health New Zealand or the Māori Health Authority, the Minister may, by written notice, dismiss all members of the board.
+- **(1)** If the Minister is seriously dissatisfied with the performance of the board of Health New Zealand, the Minister may, by written notice, dismiss all members of the board.
 
-- **(2)** The Minister may, by written notice, appoint a commissioner to replace the board of Health New Zealand or the Māori Health Authority if—
-
-  - **(a)** all the members of the board are removed from office under subsection (1) or the Crown Entities Act 2004; and
-
-  - **(b)** in the case of an appointment replacing the board of the Māori Health Authority, the Hauora Māori Advisory Committee is consulted.
+- **(2)** The Minister may, by written notice, appoint a commissioner to replace the board of Health New Zealand if all the members of the board are removed from office under subsection (1) or the Crown Entities Act 2004.
 
 - **(3)** A commissioner has all the functions, duties, powers, and protections of the board and of a member of the board.
 
@@ -18,4 +14,10 @@
 
 - **(7)** All the provisions of this Act and the Crown Entities Act 2004 that apply to appointed members of a board apply, with any necessary modifications, to a commissioner and a deputy commissioner.
 
-- **(8)** To avoid doubt, a member of the board of Health New Zealand referred to in section 12(4)﻿(a) is a member of that board for the purpose of subsection (1).
+- **(8)**
+
+## History
+
+- Section 62(1): amended, on 30 June 2024, by section 32(1) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 62(2): replaced, on 30 June 2024, by section 32(2) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 62(8): repealed, on 30 June 2024, by section 32(3) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).

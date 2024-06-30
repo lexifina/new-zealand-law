@@ -16,7 +16,7 @@ In this Act, unless the context otherwise requires,—
 
 **Hauora Māori Advisory Committee** means the committee established under section 89
 
-**health entity** means Health New Zealand, HQSC, the Māori Health Authority, Pharmac, or NZBOS
+**health entity** means Health New Zealand, HQSC, Pharmac, or NZBOS
 
 **Health New Zealand** means the health entity established under section 11
 
@@ -41,8 +41,6 @@ In this Act, unless the context otherwise requires,—
 **iwi-Māori partnership board** means an organisation listed in Schedule 4
 
 **locality** means a geographically defined area determined under section 54
-
-**Māori Health Authority** means the health entity established under section 17
 
 **Minister of Health** or **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
@@ -107,3 +105,8 @@ In this Act, unless the context otherwise requires,—
 - **(d)** services provided to a person who has requested assisted dying under the End of Life Choice Act 2019
 
 **statement of intent** means a statement of intent prepared in accordance with the Crown Entities Act 2004 and any regulations made under this Act.
+
+## History
+
+- Section 4 *health entity*: amended, on 30 June 2024, by section 4(1) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 4 *Māori Health Authority*: repealed, on 30 June 2024, by section 4(2) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).

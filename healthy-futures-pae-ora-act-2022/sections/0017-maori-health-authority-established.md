@@ -1,5 +1,7 @@
 # Section 17: Māori Health Authority established
 
-- **(1)** The Māori Health Authority is established.
+*[repealed]*
 
-- **(2)** The Māori Health Authority is an independent statutory entity.
+## History
+
+- Section 17: repealed, on 30 June 2024, by section 14 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).

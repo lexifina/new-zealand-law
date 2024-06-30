@@ -6,9 +6,9 @@
 
   - **(a)** specifying regional arrangements—
 
-    - **(i)** through which Health New Zealand and the Māori Health Authority must provide and arrange services; and
+    - **(i)** through which Health New Zealand must provide and arrange services; and
 
-    - **(ii)** which must be maintained by Health New Zealand and the Māori Health Authority:
+    - **(ii)** which must be maintained by Health New Zealand:
 
 ### Information to be supplied by health entities
 
@@ -36,7 +36,7 @@
 
 ### Provision of services
 
-  - **(e)** requiring Health New Zealand or the Māori Health Authority to provide or arrange for the provision of any specified services:
+  - **(e)** requiring Health New Zealand to provide or arrange for the provision of any specified services:
 
 ### Entitlement cards
 
@@ -68,7 +68,7 @@
 
 ### Dispute resolution
 
-  - **(n)** for the purpose of section 32, prescribing procedural matters and requirements:
+  - **(n)**
 
 ### Eligible people
 
@@ -82,7 +82,7 @@
 
 ### Procedural and other requirements
 
-- **(2)** The Minister must consult Health New Zealand and the Māori Health Authority before recommending the making of regulations under subsection (1)﻿(a).
+- **(2)** The Minister must consult Health New Zealand before recommending the making of regulations under subsection (1)﻿(a).
 
 - **(3)** Regulations under subsection (1)﻿(m) may be made only—
 
@@ -102,8 +102,18 @@
 
 - **(5)** Regulations under subsection (1)﻿(e) may not—
 
-  - **(a)** require the supply of services to or by any named individuals or organisations (other than Health New Zealand or the Māori Health Authority); or
+  - **(a)** require the supply of services to or by any named individuals or organisations (other than Health New Zealand); or
 
   - **(b)** specify the price for any services.
 
 - **(6)** Regulations made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 102(1)﻿(a)﻿(i): amended, on 30 June 2024, by section 40(1) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 102(1)﻿(a)﻿(ii): amended, on 30 June 2024, by section 40(1) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 102(1)﻿(e): amended, on 30 June 2024, by section 40(2) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 102(1)﻿(n) heading: repealed, on 30 June 2024, by section 40(3) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 102(1)﻿(n): repealed, on 30 June 2024, by section 40(3) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 102(2): amended, on 30 June 2024, by section 40(4) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 102(5)﻿(a): amended, on 30 June 2024, by section 40(5) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).

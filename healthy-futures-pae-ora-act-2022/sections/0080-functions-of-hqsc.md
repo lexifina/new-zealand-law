@@ -42,7 +42,7 @@
 
   - **(c)** the Health and Disability Commissioner; and
 
-  - **(d)** the Māori Health Authority; and
+  - **(d)**
 
   - **(e)** providers; and
 
@@ -53,3 +53,7 @@
   - **(h)** any other organisations, groups, or individuals that HQSC considers have an interest in, or will be affected by, its work.
 
 - **(3)** The Minister must, as soon as practicable after giving a notice to HQSC under subsection (1)﻿(j)﻿(ii), publish in the *Gazette*, and present to the House of Representatives, a copy of the notice.
+
+## History
+
+- Section 80(2)﻿(d): repealed, on 30 June 2024, by section 34 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).

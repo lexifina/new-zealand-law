@@ -20,22 +20,21 @@
 
   - **(c)** consult social sector agencies and other entities that contribute to relevant population outcomes within the locality; and
 
-  - **(d)** engage with—
-
-    - **(i)** the Māori Health Authority; and
-
-    - **(ii)** iwi-Māori partnership boards for the area covered by the plan; and
+  - **(d)**
 
   - **(e)** consult any other individual or group that Health New Zealand considers appropriate.
 
-- **(4)** A locality plan is made—
+- **(4)** A locality plan is made when Health New Zealand makes it publicly available.
 
-  - **(a)** when it is agreed to by Health New Zealand, the Māori Health Authority, and the relevant iwi-Māori partnership board or boards; or
+- **(5)** Health New Zealand must prepare an annual report assessing progress against the priority outcomes set out in the locality plan.
 
-  - **(b)** if section 32 applies, when it is made in accordance with section 32(6).
-
-- **(5)** Health New Zealand and the Māori Health Authority must prepare an annual report assessing progress against the priority outcomes set out in the locality plan.
-
-- **(6)** The report is made when it is agreed to by Health New Zealand, the Māori Health Authority, and the relevant iwi-Māori partnership board or boards.
+- **(6)**
 
 - **(7)** The report must, as soon as practicable after it is made, be made publicly available.
+
+## History
+
+- Section 53(3)﻿(d): repealed, on 30 June 2024, by section 28(1) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 55(4): replaced, on 30 June 2024, by section 28(2) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 55(5): amended, on 30 June 2024, by section 28(3) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 55(6): repealed, on 30 June 2024, by section 28(4) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).

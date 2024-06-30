@@ -1,6 +1,6 @@
 # Section 66: Restrictions on directions under section 103 of Crown Entities Act 2004
 
-- **(1)** No direction may be given to the Māori Health Authority under section 103 of the Crown Entities Act 2004 unless it relates to improving equity of access and outcomes for Māori.
+- **(1)**
 
 - **(2)** No direction may be given to Pharmac under section 103 of the Crown Entities Act 2004 that would—
 
@@ -15,3 +15,7 @@
   - **(b)** protecting the gift status, donation, collection, processing, and supply of blood or controlled human substances (as defined in section 55 of the Human Tissue Act 2008); or
 
   - **(c)** withdrawal of contaminated blood or contaminated controlled human substances from supply.
+
+## History
+
+- Section 66(1): repealed, on 30 June 2024, by section 33 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).

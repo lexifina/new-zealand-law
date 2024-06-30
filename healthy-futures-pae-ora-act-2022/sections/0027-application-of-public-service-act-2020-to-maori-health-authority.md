@@ -1,9 +1,7 @@
 # Section 27: Application of Public Service Act 2020 to Māori Health Authority
 
-The following provisions of the Public Service Act 2020 apply to the Māori Health Authority:
+*[repealed]*
 
-- **(a)** sections 12 and 13; and
+## History
 
-- **(b)** subpart 4 of Part 1; and
-
-- **(c)** Part 4.
+- Section 27: repealed, on 30 June 2024, by section 14 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).

@@ -2,7 +2,7 @@
 
 - **(1)** The functions of Health New Zealand are to—
 
-  - **(a)** jointly develop and implement a New Zealand Health Plan with the Māori Health Authority; and
+  - **(a)** develop and implement a New Zealand Health Plan; and
 
   - **(b)** own and operate services; and
 
@@ -24,7 +24,7 @@
 
   - **(k)** collaborate with other agencies, organisations, and individuals to improve health and wellbeing outcomes and to address the wider determinants of health outcomes; and
 
-  - **(l)** work with the Māori Health Authority when performing any function in paragraphs (c) to (k); and
+  - **(l)**
 
   - **(m)** contribute to key health documents in subpart 6; and
 
@@ -32,7 +32,7 @@
 
   - **(o)** evaluate the delivery and performance of services provided or funded by Health New Zealand; and
 
-  - **(p)** provide accessible and understandable information to the public about services funded by Health New Zealand; and
+  - **(p)** provide accessible and understandable information to the public about services funded by Health New Zealand and the performance of the publicly funded health sector; and
 
   - **(q)** undertake and support research relating to health; and
 
@@ -45,3 +45,9 @@
 - **(2)** Health New Zealand must give effect to the GPS and the New Zealand Health Plan when performing its functions.
 
 - **(3)** In performing any of its functions in relation to the supply of pharmaceuticals, Health New Zealand must not act inconsistently with the pharmaceutical schedule.
+
+## History
+
+- Section 14(1)﻿(a): replaced, on 30 June 2024, by section 10(1) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 14(1)﻿(l): repealed, on 30 June 2024, by section 10(2) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 14(1)﻿(p): amended, on 30 June 2024, by section 10(3) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).

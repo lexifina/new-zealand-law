@@ -30,27 +30,27 @@
 
 - **(4)** If an organisation wishes to be recognised as an iwi-Māori partnership board,—
 
-  - **(a)** it must notify the Māori Health Authority; and
+  - **(a)** it must notify the Director-General; and
 
-  - **(b)** the Māori Health Authority must, if satisfied that the criteria in subsection (1) have been met, advise the Minister accordingly; and
+  - **(b)** the Director-General must, if satisfied that the criteria in subsection (1) have been met, advise the Minister accordingly; and
 
   - **(c)** the Minister must recommend the making of an Order in Council under subsection (7)﻿(a).
 
 - **(5)** If 2 or more iwi-Māori partnership boards agree to vary or merge their boundaries,—
 
-  - **(a)** they must notify the Māori Health Authority; and
+  - **(a)** they must notify the Director-General; and
 
-  - **(b)** the Māori Health Authority must, if satisfied that the criteria in subsection (1) have been met, advise the Minister accordingly; and
+  - **(b)** the Director-General must, if satisfied that the criteria in subsection (1) have been met, advise the Minister accordingly; and
 
   - **(c)** the Minister must recommend the making of an Order in Council under subsection (7)﻿(b).
 
-- **(6)** If the Māori Health Authority is satisfied that an iwi-Māori partnership board no longer meets the criteria in subsection (1) and that it is unlikely that the iwi-Māori partnership board will be able to meet the criteria within a reasonable period of time,—
+- **(6)** If the Director-General is satisfied that an iwi-Māori partnership board no longer meets the criteria in subsection (1) and that it is unlikely that the iwi-Māori partnership board will be able to meet the criteria within a reasonable period of time,—
 
-  - **(a)** the Māori Health Authority must advise the Minister accordingly; and
+  - **(a)** the Director-General must advise the Minister accordingly; and
 
   - **(b)** the Minister must recommend the making of an Order in Council under subsection (7)﻿(c).
 
-- **(7)** The Governor-General may, by Order in Council, on the recommendation of the Minister made only on the advice of the Māori Health Authority, amend Schedule 4 for the purpose of—
+- **(7)** The Governor-General may, by Order in Council, on the recommendation of the Minister made only on the advice of the Director-General, amend Schedule 4 for the purpose of—
 
   - **(a)** recognising an organisation as an iwi-Māori partnership board; or
 
@@ -63,3 +63,13 @@
 - **(8)** An organisation listed in column 1 of Schedule 4 is recognised as the iwi-Māori partnership board for the corresponding area described in column 2 of Schedule 4.
 
 - **(9)** An Order in Council made under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 31(4)﻿(a): amended, on 30 June 2024, by section 16 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 31(4)﻿(b): amended, on 30 June 2024, by section 16 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 31(5)﻿(a): amended, on 30 June 2024, by section 16 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 31(5)﻿(b): amended, on 30 June 2024, by section 16 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 31(6): amended, on 30 June 2024, by section 16 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 31(6)﻿(a): amended, on 30 June 2024, by section 16 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 31(7): amended, on 30 June 2024, by section 16 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).

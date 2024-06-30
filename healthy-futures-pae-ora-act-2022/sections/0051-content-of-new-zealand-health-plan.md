@@ -14,7 +14,7 @@ The New Zealand Health Plan must—
 
 - **(d)** describe how health entities will deliver service and investment changes to achieve the desired improvements, including—
 
-  - **(i)** how Health New Zealand and the Māori Health Authority will provide and commission services to achieve the desired improvements; and
+  - **(i)** how Health New Zealand will provide and commission services to achieve the desired improvements; and
 
   - **(ii)** how other health entities will contribute to achieving the desired improvements; and
 
@@ -28,12 +28,18 @@ The New Zealand Health Plan must—
 
   - **(ii)** key performance measures; and
 
-- **(h)** set out how Health New Zealand and the Māori Health Authority—
+- **(h)** set out how Health New Zealand—
 
   - **(i)** will achieve the purpose of this Act; and
 
   - **(ii)** will engage with Māori, protect Māori interests and aspirations, and empower Māori to improve their health; and
 
-  - **(iii)** have been guided by the health sector principles in the development and content of the New Zealand Health Plan; and
+  - **(iii)** has been guided by the health sector principles in the development and content of the New Zealand Health Plan; and
 
 - **(i)** set out any other matters the Minister directs.
+
+## History
+
+- Section 51(d)﻿(i): amended, on 30 June 2024, by section 24(1) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 51(h): amended, on 30 June 2024, by section 24(2) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 51(h)﻿(iii): amended, on 30 June 2024, by section 24(3) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).

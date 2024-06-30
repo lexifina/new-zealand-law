@@ -1,14 +1,10 @@
 # Section 61: Minister may appoint Crown observers
 
-- **(1)** The Minister may make an appointment under this section if—
-
-  - **(a)** the Minister considers it desirable for the purpose of assisting in improving the performance of Health New Zealand or the Māori Health Authority; and
-
-  - **(b)** in the case of an appointment to the Māori Health Authority, the Hauora Māori Advisory Committee is consulted.
+- **(1)** The Minister may make an appointment under this section if the Minister considers it desirable for the purpose of assisting in improving the performance of Health New Zealand.
 
 - **(2)** The Minister may—
 
-  - **(a)** appoint 1 or more persons to be a Crown observer of Health New Zealand or the Māori Health Authority (as the case may be); and
+  - **(a)** appoint 1 or more persons to be a Crown observer of Health New Zealand; and
 
   - **(b)** require the Crown observer to attend—
 
@@ -35,3 +31,8 @@
 - **(6)** A Crown observer may provide to the Minister any information, other than personal information, that the Crown observer obtains in the course of acting as such.
 
 - **(7)** Subsection (6) is subject to the Privacy Act 2020.
+
+## History
+
+- Section 61(1): replaced, on 30 June 2024, by section 31(1) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 61(2)﻿(a): amended, on 30 June 2024, by section 31(2) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).

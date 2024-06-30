@@ -14,7 +14,7 @@
 
 - [Clause 3: New Zealand health strategy applies until health strategies take effect](0003-new-zealand-health-strategy-applies-until-health-strategies-take-effec.md)
 - [Clause 4: Interim Health Plan applies until first New Zealand Health Plan takes effect](0004-interim-health-plan-applies-until-first-new-zealand-health-plan-takes.md)
-- [Clause 5: Determination of localities and locality plans](0005-determination-of-localities-and-locality-plans.md)
+- [Clause 5: Determination of localities and locality plans](0005-determination-of-localities-and-locality-plans.md) *(repealed)*
 - [Clause 6: Initial appointment of members of Hauora Māori Advisory Committee](0006-initial-appointment-of-members-of-hauora-maori-advisory-committee.md)
 
 #### Subpart 2: New Zealand disability strategy continued
@@ -65,3 +65,20 @@
 
 - [Clause 30: Ministerial directions](0030-ministerial-directions.md)
 - [Clause 31: Notices relating to payment arrangements](0031-notices-relating-to-payment-arrangements.md)
+
+### Part 2: Provisions relating to Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024
+
+> Schedule 1 Part 2: inserted, on 30 June 2024, by section 41(2)﻿(a) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+- [Clause 32: Interpretation](0032-interpretation.md)
+- [Clause 33: Disestablishment of Māori Health Authority](0033-disestablishment-of-maori-health-authority.md)
+- [Clause 34: Determination of localities and locality plans](0034-determination-of-localities-and-locality-plans.md)
+- [Clause 35: Membership of Hauora Māori Advisory Committee continued](0035-membership-of-hauora-maori-advisory-committee-continued.md)
+- [Clause 36: Transfers from Māori Health Authority to Health New Zealand](0036-transfers-from-maori-health-authority-to-health-new-zealand.md)
+- [Clause 37: Consequences of transfer for purposes of Inland Revenue Acts](0037-consequences-of-transfer-for-purposes-of-inland-revenue-acts.md)
+- [Clause 38: References to Māori Health Authority](0038-references-to-maori-health-authority.md)
+- [Clause 39: Effect of transfer of contracts and engagements of Māori Health Authority](0039-effect-of-transfer-of-contracts-and-engagements-of-maori-health-author.md)
+- [Clause 40: Transfer of employees of Māori Health Authority to Health New Zealand](0040-transfer-of-employees-of-maori-health-authority-to-health-new-zealand.md)
+- [Clause 41: Employment continuous for purpose of certain entitlements](0041-employment-continuous-for-purpose-of-certain-entitlements.md)
+- [Clause 42: Application of sections 14 and 15 of Health Sector (Transfers) Act 1993](0042-application-of-sections-14-and-15-of-health-sector-transfers-act-1993.md)
+- [Clause 43: Employment policies](0043-employment-policies.md)

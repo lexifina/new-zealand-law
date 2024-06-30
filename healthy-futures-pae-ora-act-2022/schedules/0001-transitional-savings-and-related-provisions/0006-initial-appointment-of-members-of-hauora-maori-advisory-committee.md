@@ -1,6 +1,6 @@
 # Clause 6: Initial appointment of members of Hauora Māori Advisory Committee
 
-- **(1)** Section 90 takes effect on the date that is 2 years after the commencement date.
+- **(1)**
 
 - **(2)** On the commencement date, the Hauora Māori Advisory Committee comprises 8 members appointed—
 
@@ -13,3 +13,7 @@
 - **(4)** Section 87(4) applies to the committee and the appointment of its members.
 
 - **(5)** The Minister may, by written notice, terminate the appointment of a member.
+
+## History
+
+- Schedule 1 clause 6(1): repealed, on 30 June 2024, by section 41(1) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).

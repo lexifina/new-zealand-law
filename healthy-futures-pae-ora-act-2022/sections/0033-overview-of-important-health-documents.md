@@ -18,12 +18,18 @@
 
     - **(vi)** Rural Health Strategy:
 
-  - **(c)** Health New Zealand and the Māori Health Authority to develop, for the Minister's approval, a New Zealand Health Plan based on population health needs:
+  - **(c)** Health New Zealand to develop, for the Minister's approval, a New Zealand Health Plan based on population health needs:
 
-  - **(d)** Health New Zealand, the Māori Health Authority, and relevant iwi-Māori partnership boards to agree to locality plans for localities:
+  - **(d)** Health New Zealand to develop locality plans for localities:
 
-  - **(e)** Health New Zealand and the Māori Health Authority to facilitate the making of a New Zealand Health Charter:
+  - **(e)** Health New Zealand to facilitate the making of a New Zealand Health Charter:
 
   - **(f)** the Health Quality and Safety Commission to develop a code of expectations of consumer and whānau engagement in the health sector.
 
 - **(2)** This section is intended as a guide only.
+
+## History
+
+- Section 33(1)﻿(c): amended, on 30 June 2024, by section 18(1) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 33(1)﻿(d): replaced, on 30 June 2024, by section 18(2) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 33(1)﻿(e): amended, on 30 June 2024, by section 18(3) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
