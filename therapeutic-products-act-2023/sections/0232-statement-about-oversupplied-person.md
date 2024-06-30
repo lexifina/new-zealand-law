@@ -40,7 +40,7 @@
 
   - **(e)** the chief executive of Health New Zealand:
 
-  - **(f)** the chief executive of the Māori Health Authority:
+  - **(f)**
 
   - **(g)** a certified provider of health care services of any kind (*see* section 26 of the Health and Disability Services (Safety) Act 2001):
 
@@ -53,3 +53,7 @@
   - **(k)** a practitioner regulatory body:
 
   - **(l)** the Health and Disability Commissioner.
+
+## History
+
+- Section 232(9)﻿(f): repealed, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
