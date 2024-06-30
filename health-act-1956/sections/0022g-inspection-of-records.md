@@ -20,13 +20,13 @@
 
   - **(i)** the Department of Health:
 
-  - **(j)** Health New Zealand:
+  - **(j)** Health New Zealand.
 
-  - **(k)** Māori Health Authority.
+  - **(k)**
 
-- **(2)** Every provider must, forthwith after a request by the Director-General or the chief executive of Health New Zealand or the Māori Health Authority or of Health Benefits Limited, make available any records of the provider that relate to the services concerned for inspection—
+- **(2)** Every provider must, forthwith after a request by the Director-General or the chief executive of Health New Zealand or of Health Benefits Limited, make available any records of the provider that relate to the services concerned for inspection—
 
-  - **(a)** by a person authorised in writing by the Director-General or the chief executive of Health New Zealand or the Māori Health Authority or Health Benefits Limited (as the case may be) for this purpose, being a person who holds a professional qualification relevant to the services provided by the provider or any other person the Director-General or the chief executive considers appropriate; and
+  - **(a)** by a person authorised in writing by the Director-General or the chief executive of Health New Zealand or Health Benefits Limited (as the case may be) for this purpose, being a person who holds a professional qualification relevant to the services provided by the provider or any other person the Director-General or the chief executive considers appropriate; and
 
   - **(b)** for the purpose of verifying the claim for payment.
 
@@ -38,8 +38,10 @@
 - Section 22G(1): replaced, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 22G(1)﻿(a): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 22G(1)﻿(j): inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
-- Section 22G(1)﻿(k): inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 22G(1)﻿(k): repealed, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 22G(2): replaced, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22G(2): amended, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 22G(2): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 22G(2)﻿(a): amended, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 22G(2)﻿(a): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 22G(3): inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).

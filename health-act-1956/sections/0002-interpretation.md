@@ -54,8 +54,6 @@
 
   **local authority** means a territorial authority within the meaning of the Local Government Act 2002
 
-  **Māori Health Authority** has the meaning in section 4 of the Pae Ora (Healthy Futures) Act 2022
-
   **medical examination**, in Part 3A, means the physical examination or testing of a person for the purpose of determining whether the person has or is likely to have an infectious disease, and includes—
 
   - **(a)** the taking of a sample of tissue, blood, urine, or other bodily material for medical testing; and
@@ -155,7 +153,7 @@
 - Section 2(1) *inspector*: repealed, on 26 July 1988, by section 2(3) of the Health Amendment Act 1988 (1988 No 99).
 - Section 2(1) *inspector of health*: repealed, on 26 July 1988, by section 2(3) of the Health Amendment Act 1988 (1988 No 99).
 - Section 2(1) *local authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) *Māori Health Authority*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2(1) *Māori Health Authority*: repealed, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 2(1) *medical examination*: inserted, on 4 January 2017, by section 4(4) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) *medical examination order*: inserted, on 4 January 2017, by section 4(4) of the Health (Protection) Amendment Act 2016 (2016 No  35).
 - Section 2(1) *medical officer of health*: amended, on 1 July 1993, by section 2(6) of the Health Amendment Act 1993 (1993 No 24).
