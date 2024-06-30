@@ -30,7 +30,9 @@ The purpose of this Part is to—
 
   - **(b)** requires a person to be registered for legal harvest before—
 
-    - **(i)** acting as a log trader for certain activities; or
+    - **(i)** buying or exporting New Zealand logs (in trade); or
+
+    - **(ia)** processing New Zealand logs (in trade) that the person has grown themselves; or
 
     - **(ii)** carrying out the first processing of regulated timber (in trade); or
 
@@ -264,7 +266,13 @@ The **legal harvest information requirements** are as follows:
 
 - **(1)** A person must be registered for legal harvest before they carry out any of the following activities:
 
-  - **(a)** the activity of a log trader described in section 166(1)﻿(a):
+  - **(a)** in trade,—
+
+    - **(i)** buying New Zealand logs, whether after harvest or in the form of trees to be harvested at an agreed time, and whether or not the person intends to on-sell the logs; or
+
+    - **(ii)** exporting New Zealand logs; or
+
+    - **(iii)** processing New Zealand logs that the person has grown themselves:
 
   - **(b)** in trade, the first processing of regulated timber:
 
@@ -280,7 +288,7 @@ The **legal harvest information requirements** are as follows:
 
 - **(3)** This section is subject to section 86.
 
-- **(4)** *See* section 167, which also requires a log trader to register under Part 6.
+- **(4)**
 
 ## 85: Registration criteria for legal harvest
 
@@ -573,11 +581,7 @@ The Secretary may suspend a person’s registration for legal harvest if the Sec
 
 ## 97: Effect of suspension
 
-As long as a person’s registration for legal harvest is suspended,—
-
-- **(a)** the person must be treated as not being registered for legal harvest, subject to any conditions imposed under section 94(1); and
-
-- **(b)** if the person is registered as a log trader in relation to a regulated activity for which they are also registered for legal harvest, they must be treated as not being registered as a log trader in relation to that activity.
+As long as a person’s registration for legal harvest is suspended, the person must be treated as not being registered for legal harvest, subject to any conditions imposed under section 94(1).
 
 ## 98: Revocation of registration for legal harvest
 
@@ -1767,11 +1771,11 @@ The Secretary must—
 
   - **(b)** for regulations relating to cost recovery, that the requirements of the following sections have been met (to the extent appropriate in the circumstances):
 
-    - **(i)** section 207 (principles of cost recovery):
+    - **(i)** section 167 (principles of cost recovery):
 
-    - **(ii)** section 208 (requirement for consultation):
+    - **(ii)** section 168 (requirement for consultation):
 
-    - **(iii)** section 210 (cost recovery to relate generally to financial year); and
+    - **(iii)** section 170 (cost recovery to relate generally to financial year); and
 
   - **(c)** for other regulations, that there has been appropriate consultation with affected persons or representatives of persons substantially affected, including representatives of tangata whenua and forestry industry bodies.
 
@@ -2033,856 +2037,121 @@ Where a body corporate is convicted of an offence under this Part, every directo
 
 ## 165: Purpose of this Part
 
-- **(1)** The purpose of this Part is to—
-
-  - **(a)** support the continuous, predictable, and long-term supply of timber, and equity of access to timber, for domestic processing and export; and
-
-  - **(b)** support a more transparent and open market for log sales; and
-
-  - **(c)** improve the confidence and informed participation of businesses and investors in the forestry and wood-processing sector; and
-
-  - **(d)** contribute to the development, and improve the long-term sustainability, of the forestry and wood-processing sector; and
-
-  - **(e)** contribute to improved climate change outcomes from the forestry and wood-processing sector.
-
-- **(2)** To that end, this Part—
-
-  - **(a)** establishes a regulatory system for log traders; and
-
-  - **(b)** imposes obligations on persons registered as log traders to ensure that logs grown in New Zealand are bought and sold in a way that is transparent and professional.
-
 ## 166: Meaning of log trader
-
-- **(1)** A **log trader** is any of the following:
-
-  - **(a)** a person who, in trade,—
-
-    - **(i)** buys New Zealand logs, whether after harvest or in the form of trees to be harvested at an agreed time, and whether or not the person intends to on-sell the logs; or
-
-    - **(ii)** exports New Zealand logs; or
-
-    - **(iii)** processes New Zealand logs that the person has grown themselves:
-
-  - **(b)** a person who does any of the things specified in paragraph (a) as the agent for another person:
-
-  - **(c)** a company that, in trade, receives ownership of New Zealand logs from a related company, whether the transfer relates to logs after harvest or in the form of trees to be harvested at an agreed time.
-
-- **(2)** In this section, **related company** has the meaning given in section 2(1) of the Companies Act 1993.
 
 ### 1: Log traders must be registered
 
 ## 167: Requirement for log traders to be registered
 
-- **(1)** A log trader must be a registered log trader under this Part before carrying out any activity described in any of section 166(1)﻿(a) to (c).
-
-- **(2)** However, a log trader is not required to be registered if they are a person to whom section 169(1)﻿(a) or (b) applies.
-
-- **(3)** A person must not falsely hold out that they are, or any other person is,—
-
-  - **(a)** a registered log trader; or
-
-  - **(b)** not required to be a registered log trader.
-
-- **(4)** To avoid doubt, a new trader under section 169(2)﻿(b)﻿ must register as soon as that section ceases to apply (when, at any time in the current financial year, their activity in that financial year is either reasonably expected to, or does in fact, involve at least the threshold volume of logs).
-
-- **(5)** *See* section 84, which provides for when a log trader must also be registered for legal harvest.
-
 ## 168: Registration criteria for log traders
 
-- **(1)** The criteria that an applicant must meet (to the satisfaction of the Secretary) in order to be registered as a log trader are as follows:
-
-  - **(a)** the person must be required by this Part to be a registered log trader; and
-
-  - **(b)** the person must be a fit and proper person to be a registered log trader; and
-
-  - **(c)** any other criteria set by regulations.
-
-- **(2)** In determining whether a person is a fit and proper person, the Secretary must take into account—
-
-  - **(a)** the matters set out in regulations; and
-
-  - **(b)** any other matters that the Secretary considers relevant.
-
 ## 169: When person not required to be registered log trader
-
-- **(1)** A person does not have to be a registered log trader if—
-
-  - **(a)** they are within a class of persons who are exempted by notice under section 193(1)﻿(a) from the requirement to be a registered log trader; or
-
-  - **(b)** all their regulated activities fall within 1 or more of the activity exceptions.
-
-- **(2)** The **activity exceptions** are the following:
-
-### Low-volume activity
-
-  - **(a)** if they carried out an activity in the previous full financial year,—
-
-    - **(i)** their activity in that year involved less than the threshold volume of logs; and
-
-    - **(ii)** their activity in the current financial year does not in fact involve more than that threshold volume:
-
-  - **(b)** if they did not carry out the activity in the previous full financial year, their activity in the current financial year is reasonably expected by them not to, and does not in fact, involve more than the threshold volume of logs:
-
-### Exempt activities
-
-  - **(c)** the activity is the shipping or transporting of logs, or associated logistical activities:
-
-  - **(d)** the activity is within a class of transactions or transfers exempted under section 193(1)﻿(b).
-
-- **(3)** To avoid doubt, a new trader who relies on the exception in subsection (2)﻿(b) must register as soon as that subsection ceases to apply.
-
-- **(4)** In this section, **threshold volume** means—
-
-  - **(a)** 2,000 cubic metres per year, unless paragraph (b) applies; or
-
-  - **(b)** any volume specified by regulations.
 
 ### 2: Obligations of registered log traders
 
 ## 170: Obligations of registered log trader
 
-- **(1)** A registered log trader must—
-
-  - **(a)** adhere to the practice standards for log traders; and
-
-  - **(b)** adhere to any agreement—
-
-    - **(i)** that is entered into by the registered log trader or an organisation to which they belong; and
-
-    - **(ii)** that is identified by regulations as an applicable forestry industry agreement; and
-
-  - **(c)** keep records as required by regulations; and
-
-  - **(d)** notify the Secretary within 20 working days after the date of any significant change in circumstances; and
-
-  - **(e)** report to the Secretary as required by regulations; and
-
-  - **(f)** comply with any other obligations imposed by this Part or regulations.
-
-- **(2)** A registered log trader must continue to be a fit and proper person to be a registered log trader.
-
-- **(3)** In this section, **significant change of circumstances** includes—
-
-  - **(a)** any matter that may result in a registered log trader no longer complying with subsection (2); and
-
-  - **(b)** the death of the person in control of the registered log trader, bankruptcy, receivership, voluntary administration, or liquidation.
-
-- **(4)** If subsection (3)﻿(b) applies, the person who assumes control of the registered log trader’s business must give the notice that is required by subsection (1)﻿(d).
-
 ## 171: Registered log trader must declare continuing compliance with obligations
-
-- **(1)** A registered log trader must provide a declaration to the Secretary that they are continuing to comply with their obligations under section 170.
-
-- **(2)** The declaration must—
-
-  - **(a)** be made—
-
-    - **(i)** annually by the date specified in regulations; and
-
-    - **(ii)** at any other times as required by or under this Part; and
-
-  - **(b)** include any other information required by regulations; and
-
-  - **(c)** be made in the form approved by the Secretary; and
-
-  - **(d)** be accompanied by payment of any fee specified in regulations.
-
-- **(3)** The Secretary may grant a person an extension of up to 20 working days to make their declaration if the Secretary is satisfied that the person is, for reasons outside their control, unable to provide the declaration by the due date.
-
-- **(4)** The Secretary may require the person to provide any evidence that the Secretary requires to verify information given in a declaration.
 
 ### 3: Application process to be registered log trader
 
 ## 172: Application to be registered log trader
 
-- **(1)** An application to be a registered log trader must—
-
-  - **(a)** be made to the Secretary in the form approved by the Secretary; and
-
-  - **(b)** include the information specified by regulations; and
-
-  - **(c)** be accompanied by payment of any fee specified in regulations.
-
-- **(2)** A person must not provide false or misleading information in or with the application.
-
 ## 173: Decision on application for registration
 
-- **(1)** This section applies if the Secretary receives an application for registration made in accordance with section 172.
-
-- **(2)** If the Secretary is satisfied that the applicant meets the registration criteria in section 168, the Secretary must—
-
-  - **(a)** register the applicant; and
-
-  - **(b)** notify the applicant of the date from which the registration has effect.
-
-- **(3)** The Secretary—
-
-  - **(a)** may ask the applicant to provide any other information that the Secretary needs to decide whether the applicant meets the registration criteria; and
-
-  - **(b)** if the applicant does not provide the requested information within 6 months after being asked for it, may decline the application for that reason.
-
-- **(4)** If the Secretary declines the application, the Secretary must notify the applicant of—
-
-  - **(a)** the decision; and
-
-  - **(b)** the reasons for the decision; and
-
-  - **(c)** the right of review under section 201.
-
 ## 174: Conditions of registration
-
-- **(1)** The Secretary may, subject to subsection (2) and regulations,—
-
-  - **(a)** impose conditions on a person’s registration as a log trader; and
-
-  - **(b)** at any time, modify the conditions of registration.
-
-- **(2)** The Secretary may—
-
-  - **(a)** impose conditions if satisfied that the person has engaged in unsatisfactory conduct (*see* section 179(1)); and
-
-  - **(b)** impose conditions needed to enable the Secretary to monitor the person’s compliance with their obligations under this Part; and
-
-  - **(c)** impose only the conditions that the Secretary considers necessary or desirable for the purposes of this Part, and that are reasonable.
-
-- **(3)** If the Secretary decides to impose or modify a condition, the Secretary must give the person notice of—
-
-  - **(a)** the decision; and
-
-  - **(b)** the reasons for the decision; and
-
-  - **(c)** the right of review under section 201.
-
-- **(4)** A new or modified condition has effect on and from the date specified by the Secretary in the notice or, if no effective date is specified, the date of the notice.
-
-- **(5)** Regulations may impose restrictions on the conditions that may be imposed under this section or on how they may be imposed or modified.
 
 ### 4: Suspension and revocation of log trader registration
 
 ## 175: Suspension of log trader’s registration
 
-The Secretary may suspend a log trader’s registration if the Secretary is satisfied that—
-
-- **(a)** the person has engaged in misconduct in their capacity as a registered log trader; or
-
-- **(b)** the person is no longer carrying out the activities of a registered log trader; or
-
-- **(c)** the person has failed to meet their obligations to pay fees, charges, or levies imposed by regulations made under this Part, and the failure is more than minor or inconsequential.
-
 ## 176: Process for suspension
-
-- **(1)** Before suspending a log trader’s registration, the Secretary must—
-
-  - **(a)** give the person notice of the Secretary's intention to suspend registration, including reasons for the decision; and
-
-  - **(b)** invite the person to provide information to satisfy the Secretary that the decision is inappropriate; and
-
-  - **(c)** give the person reasonable opportunity to respond.
-
-- **(2)** After completing the steps in subsection (1), the Secretary must notify the person of the Secretary’s decision.
-  The notice must—
-
-  - **(a)** include the reasons for the decision; and
-
-  - **(b)** in the case of a suspension, specify the dates of the period of suspension; and
-
-  - **(c)** inform the person of the right of review under section 201.
-
-- **(3)** A suspension takes effect on the date on which the person is given notice under subsection (2), or a later date if specified in that notice.
-
-- **(4)** The suspension ceases on the expiry of the period specified in the notice unless—
-
-  - **(a)** the person has exhausted their right of review in respect of the decision to suspend (after which the registration is revoked under section 178); or
-
-  - **(b)** the Secretary notifies the person that the suspension is lifted on an earlier date.
-
-- **(5)** The Secretary may lift the suspension on an earlier date than that specified in the notice if the Secretary is satisfied that the reasons for the suspension no longer apply.
 
 ## 177: Effect of suspension
 
-As long as a log trader’s registration is suspended,—
-
-- **(a)** they must be treated as not being a registered log trader under this Part; and
-
-- **(b)** if they are registered for legal harvest in relation to a regulated activity for which they are also registered as a log trader, they must be treated as not being registered for legal harvest in relation to that activity.
-
 ## 178: Revocation of log trader registration
-
-- **(1)** The Secretary must revoke a log trader’s registration—
-
-  - **(a)** if registration is suspended under section 175 and the person has exhausted their right of review under section 201 in respect of the decision to suspend; or
-
-  - **(b)** at the request of the registered log trader.
-
-- **(2)** If a log trader’s registration is suspended, the Secretary may revoke their registration if the Secretary is satisfied that—
-
-  - **(a)** the person has failed within a reasonable time to take appropriate corrective action to remedy the deficiency or failure that resulted in the suspension; and
-
-  - **(b)** the person has not sought a review of the decision to suspend registration.
-
-- **(3)** The revocation has effect on the date on which it is notified to the registered log trader or on a later date specified by the Secretary and notified to the registered log trader.
 
 ### 5: Complaints and dispute resolution
 
 ## 179: Meaning of unsatisfactory conduct and misconduct
 
-- **(1)** A registered log trader engages in **unsatisfactory conduct** if their conduct—
-
-  - **(a)** falls short of the standard that a reasonable member of the public is entitled to expect from a reasonably competent registered log trader; or
-
-  - **(b)** contravenes the person’s obligations under this Part in a way that is more than minor or inconsequential; or
-
-  - **(c)** is incompetent or negligent; or
-
-  - **(d)** would reasonably be regarded by registered log traders of good standing as being unacceptable.
-
-- **(2)** A registered log trader engages in **misconduct** if—
-
-  - **(a)** they engage in conduct that would reasonably be regarded by registered log traders of good standing, or reasonable members of the public, as disgraceful; or
-
-  - **(b)** they wilfully or recklessly fail (whether by act or omission) to meet an obligation under this Part that is more than minor or inconsequential; or
-
-  - **(c)** they commit a serious offence, or are involved in a serious matter, that is specified by regulations.
-
 ## 180: Complaints about unsatisfactory conduct or misconduct by registered log trader
-
-- **(1)** Any person may complain to the Secretary, or the Secretary may initiate a complaint, that person has engaged in unsatisfactory conduct or misconduct in their capacity as a registered log trader.
-
-- **(2)** The complaint must be made and dealt with in accordance with regulations.
 
 ## 181: Disputes about commercial matters
 
-- **(1)** If there is a dispute between any of the following persons about a commercial matter, 1 or more of the parties to the dispute may refer it to dispute resolution:
-
-  - **(a)** any owner of forests or proposed forests:
-
-  - **(b)** any registered, or previously registered, log trader.
-
-- **(2)** The dispute must be referred and dealt with in accordance with regulations.
-
-- **(3)** If the parties to the dispute have not resolved the dispute by agreement after following that process, the parties may agree to refer the dispute to mediation or arbitration.
-
-- **(4)** If a dispute is referred to arbitration, the provisions of the Arbitration Act 1996 apply to the dispute.
-
-- **(5)** This section does not apply to a dispute that is subject to a dispute resolution process set out in a contract between the parties.
-
 ## 182: Measures to address unsatisfactory conduct or misconduct by registered log trader
 
-- **(1)** If the Secretary is satisfied that a person has, in their capacity as a registered log trader, engaged in unsatisfactory conduct, the Secretary may—
-
-  - **(a)** impose or modify a condition of the person’s registration under section 174(1) to enable the Secretary to monitor the person’s compliance with their obligations under this Part:
-
-  - **(b)** issue a notice to warn the person that the Secretary may consider a failure to address the unsatisfactory conduct as satisfying the test in section 179 for misconduct.
-
-- **(2)** If the Secretary is satisfied that a person has, in their capacity as a registered log trader, engaged in misconduct, the Secretary may—
-
-  - **(a)** suspend the person’s registration under section 175:
-
-  - **(b)** consider whether there are grounds to prosecute the person for an offence under section 184(1).
-
 ## 183: Notice requiring registered log trader to address unsatisfactory conduct
-
-- **(1)** This section applies if the Secretary is satisfied that—
-
-  - **(a)** a person has, in their capacity as a registered log trader, engaged in unsatisfactory conduct; and
-
-  - **(b)** the unsatisfactory conduct involves an error or omission on the part of the person.
-
-- **(2)** The Secretary may issue the person with a notice that requires the person—
-
-  - **(a)** to rectify, at their own expense, the error or omission; or
-
-  - **(b)** where it is not practicable to rectify the error or omission, to take steps to provide, at the person’s own expense, relief, in whole or in part, from the consequences of the error or omission.
-
-- **(3)** A notice under this section must include notice of the person’s right of review, under section 201, of the decision to issue the notice.
-
-- **(4)** A notice under this section may be enforced in all respects as if it were an order of the District Court on the filing of a sealed copy in that court.
 
 ### 6: Offences
 
 ## 184: Offences relating to log traders
 
-- **(1)** A person commits an offence if—
-
-  - **(a)** they fail to comply with section 167(1) (requirement for log traders to be registered); or
-
-  - **(b)** they fail to comply with section 167(3) (requirement not to falsely hold out that a person is registered or is not required to be registered); or
-
-  - **(c)** they fail to comply with section 170 (obligations of registered log trader); or
-
-  - **(d)** they fail to comply with section 172(2) (requirement not to provide false or misleading information in the application).
-
-- **(2)** It is a defence to a charge under subsection (1)﻿(a), (b), or (c) if the defendant proves that—
-
-  - **(a)** the commission of the offence was due to—
-
-    - **(i)** the act or omission of another person; or
-
-    - **(ii)** an accident; or
-
-    - **(iii)** some other cause or circumstances outside the defendant’s control; and
-
-  - **(b)** the defendant took reasonable precautions and exercised due diligence to avoid the commission of the offence or offences of the same kind.
-
-- **(3)** However, the defence in subsection (2) is available only if—
-
-  - **(a)** the defendant notifies the prosecutor in writing, at least 15 working days before the hearing date, that they intend to rely on the defence; or
-
-  - **(b)** the court gives leave for the defendant to rely on the defence.
-
-- **(4)** It is a defence to a charge under subsection (1)﻿(d) that the defendant—
-
-  - **(a)** did not know that the information they provided was false or misleading; and
-
-  - **(b)** exercised all reasonable care and due diligence to ensure that the information provided was not false or misleading.
-
-- **(5)** A person who commits an offence against subsection (1) is liable on conviction,—
-
-  - **(a)** if the person is an individual, to a fine not exceeding $40,000; and
-
-  - **(b)** in any other case, to a fine not exceeding $100,000.
-
 ### 7: Register of log traders
 
 ## 185: Log trader register
 
-- **(1)** The Secretary must ensure that a public register of log traders is kept and maintained.
-
-- **(2)** The purpose of the public register is—
-
-  - **(a)** to enable members of the public to know whether a person is a registered log trader; and
-
-  - **(b)** to enable members of the public to know how to contact a registered log trader; and
-
-  - **(c)** to assist with the enforcement of the provisions of this Part.
-
-- **(3)** The register must include, in relation to each registered log trader,—
-
-  - **(a)** the person’s trading name and contact details; and
-
-  - **(b)** the date on which the person became registered; and
-
-  - **(c)** details (including dates) of any suspension or revocation of registration; and
-
-  - **(d)** the name or designation of the person who is responsible for the day-to-day management of the business; and
-
-  - **(e)** any other information required by regulations.
-
-- **(4)** The Secretary must determine the form in which the log trader register is to be kept.
-
 ## 186: Register must be available to public
-
-The Secretary must—
-
-- **(a)** make the register of log traders available for public inspection at all reasonable times, free of charge, by publishing it on an Internet site maintained by, or on behalf of, the Secretary; and
-
-- **(b)** supply a copy of information contained in the register to anyone who requests it, at no more than a reasonable cost.
 
 ## 187: Person may apply to have certain information withheld from register
 
-- **(1)** A person whose physical address is entered on the register may apply to the Secretary to withhold that information or any information (**withheld information**) specified in regulations on the grounds that—
-
-  - **(a)** its disclosure would be prejudicial to their personal safety or their family's; or
-
-  - **(b)** they want to preserve their privacy.
-
-- **(2)** The Secretary must ensure that the withheld information is not available for inspection or disclosure, if satisfied that—
-
-  - **(a)** the grounds relating to personal safety apply; or
-
-  - **(b)** the grounds relating to privacy apply.
-
-- **(3)** Despite subsection (2), the Secretary may provide the withheld information to another person if—
-
-  - **(a)** the Secretary is satisfied that the other person needs the withheld information to exercise a legal right, or satisfy a legal obligation, in relation to the first person (for example, to serve notice on them); and
-
-  - **(b)** before providing the withheld information, the Secretary gives notice to the first person specifying—
-
-    - **(i)** the name of the person to whom it will be provided; and
-
-    - **(ii)** the date on which it will be provided.
-
 ## 188: Person must notify Secretary of changes to their information on register
-
-- **(1)** A person whose details are entered on the log trader register must notify the Secretary of any change in those details.
-
-- **(2)** The person must notify the Secretary in writing within 20 working days after the date on which the change occurs.
 
 ### 8: Powers and functions of Secretary
 
 ## 189: Secretary’s functions
 
-The functions of the Secretary under this Part are the following:
-
-- **(a)** to establish and maintain a registration system for log traders:
-
-- **(b)** to promote to persons in the forestry supply chain—
-
-  - **(i)** awareness of the registration for log traders; and
-
-  - **(ii)** the benefits of using registered log traders:
-
-- **(c)** to monitor, and take action to ensure, the compliance of registered log traders and other persons with their obligations under this Part:
-
-- **(d)** to establish and maintain a public register of persons registered as log traders:
-
-- **(e)** to develop, maintain, and promote to registered log traders the practice standards for log traders:
-
-- **(f)** to establish a process for resolving complaints and disputes relating to registered log traders.
-
 ## 190: Secretary's power to obtain information
-
-- **(1)** The Secretary may, by notice to any person or class of person who has obligations under this Part, require that person—
-
-  - **(a)** to provide the Secretary with the information or class of information specified in the notice; and
-
-  - **(b)** to provide the information within a specified time frame or at regular intervals specified in the notice.
-
-- **(2)** Before issuing a notice, the Secretary must be satisfied that the information is required to—
-
-  - **(a)** verify whether the person is complying with their obligations under this Part; or
-
-  - **(b)** gather statistical information for understanding the forestry supply chain.
-
-- **(3)** The person must provide the information—
-
-  - **(a)** in a form specified by the Secretary; and
-
-  - **(b)** within a reasonable time.
-
-- **(4)** The Secretary may use the information only for purposes related to those specified in subsection (2).
-
-- **(5)** *See* section 9 of the Official Information Act 1982 for reasons for the Secretary to withhold any official information that they hold (including where making the information available would disclose a trade secret or be likely to unreasonably prejudice a person’s commercial position).
 
 ### 9: Secondary legislation
 
 ## 191: Requirements before making regulations
 
-- **(1)** The Minister must not recommend that regulations be made under this Part unless the Minister is satisfied—
-
-  - **(a)** that the regulations are necessary or desirable for 1 or more of the purposes of this Part; and
-
-  - **(b)** for regulations relating to cost recovery, that the requirements of the following sections have been met (to the extent appropriate in the circumstances):
-
-    - **(i)** section 207 (principles of cost recovery):
-
-    - **(ii)** section 208 (requirement for consultation):
-
-    - **(iii)** section 210 (cost recovery to relate generally to financial year); and
-
-  - **(c)** for other regulations, that there has been appropriate consultation with affected persons or representatives of persons substantially affected, including representatives of tangata whenua, forestry industry bodies, and unions (as defined in section 5 of the Employment Relations Act 2000).
-
-- **(2)** Consultation need not be undertaken on matters involving minor corrections or updating, or otherwise of a minor or technical nature.
-
-- **(3)** A failure to consult does not affect the validity of any regulations made for the purposes of this Part.
-
 ## 192: Regulations: registration
-
-- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that do any of the following:
-
-  - **(a)** specify a volume of logs for the purpose of the definition of threshold volume in section 169(4):
-
-  - **(b)** specify further criteria for registration as a log trader:
-
-  - **(c)** specify matters the Secretary must take into account in determining whether a person is a fit and proper person to be a registered log trader:
-
-  - **(d)** specify offences or matters that are serious for the purposes of section 179(2)﻿(c) (relating to misconduct):
-
-  - **(e)** require log traders to keep records on specified matters and to keep those records in a specified manner for a specified period:
-
-  - **(f)** require log traders to report to the Secretary on a regular basis, to enable the Secretary to monitor log traders’ compliance with their obligations under this Part:
-
-  - **(g)** specify when reports referred to in paragraph (f) must be made and what information they must contain:
-
-  - **(h)** impose further obligations on log traders (which may relate to ongoing training to be undertaken):
-
-  - **(i)** specify the information that must be included in an application for registration as a log trader:
-
-  - **(j)** specify information that must be kept on the register of log traders.
-
-- **(2)** Regulations made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## 193: Minister may exempt from registration requirements
 
-- **(1)** The Minister may, by notice made on the recommendation of the Secretary,—
-
-  - **(a)** exempt any class of persons from the requirement to be registered as a log trader; and
-
-  - **(b)** exempt any class of transactions or transfers for the purpose of section 169(2)﻿(d)﻿(ii) (exempt activities); and
-
-  - **(c)** set terms and conditions for any exemption granted under this section.
-
-- **(2)** Before granting an exemption, the Minister must obtain and consider advice from the Secretary as to whether the exemption should—
-
-  - **(a)** be granted for a specified period of no more than 5 years; or
-
-  - **(b)** be granted for an indefinite period but kept under review.
-
-- **(3)** The breach of a term or condition of an exemption granted under this section is a breach of the provision to which the exemption relates (unless the terms of the exemption otherwise provide).
-
-- **(4)** A notice under this section must include a statement of the Minister’s reasons for granting the exemption.
-
-- **(5)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
-
 ## 194: Power to make regulations generally
-
-- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that—
-
-  - **(a)** specify any matter that this Part indicates is to be specified by regulations:
-
-  - **(b)** provide for anything this Part requires or permits to be provided for by regulations:
-
-  - **(c)** provide for anything incidental that is necessary for carrying out, or giving full effect to, this Part.
-
-- **(2)** Regulations made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## 195: Regulations may establish resolution process for complaints
 
-- **(1)** Regulations may establish a resolution process for complaints that a log trader (including one whose registration is suspended or revoked) has engaged in unsatisfactory conduct or misconduct.
-
-- **(2)** Without limiting subsection (1), regulations may do any of the following:
-
-  - **(a)** establish a complaints panel and its procedures:
-
-  - **(b)** require the Secretary to forward any complaint to the panel:
-
-  - **(c)** authorise the panel to require log traders to provide information relating to a complaint:
-
-  - **(d)** require the panel to publish its findings:
-
-  - **(e)** if the panel finds that a log trader has, or may have, engaged in unsatisfactory conduct or misconduct, require the panel to—
-
-    - **(i)** notify the Secretary of that finding; and
-
-    - **(ii)** recommend that the Secretary consider whether to take 1 or more of the actions specified in section 182.
-
-- **(3)** Regulations made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
-
 ## 196: Disputes resolution process for commercial matters
-
-- **(1)** For the purpose of section 181, regulations may—
-
-  - **(a)** establish a process to deal with disputes referred to it by parties under that section; and
-
-  - **(b)** provide for the manner in which disputes are referred.
-
-- **(2)** Regulations made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## 197: Regulations may set fees and charges
 
-- **(1)** Regulations may do any of the following:
-
-  - **(a)** set the amounts of fees and charges for the purposes of this Part:
-
-  - **(b)** set the method by which the amount of any fee or charge is to be calculated:
-
-  - **(c)** provide for exemptions from, or waivers or refunds of, a fee or charge, in whole or in part, in any class of case:
-
-  - **(d)** authorise the Secretary to grant an exemption, waiver, or refund in any particular case or class of case.
-
-- **(2)** Regulations may set fees and charges that—
-
-  - **(a)** differ, depending on whether a special or an urgent service is provided:
-
-  - **(b)** include more than 1 level of fee or charge for the same service provided in different ways or provided in, or in respect of, different places:
-
-  - **(c)** differ for otherwise similar services provided in different ways:
-
-  - **(d)** differ, depending on the amount of service required or the components of the service required for the particular person.
-
-- **(3)** If regulations prescribe a formula for determining a fee or charge, the formula may specify the value of 1 or more of its components as being an amount or amounts notified for those components by the Secretary.
-
-- **(4)** The amount or amounts referred to in subsection (3) must be notified by the Secretary on an Internet site maintained by or on behalf of the Ministry.
-
-- **(5)** Regulations made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
-
 ## 198: Regulations may impose levies
-
-- **(1)** Regulations may do any of the following:
-
-  - **(a)** impose a levy payable to the Secretary for the purpose of wholly or partially funding the services provided and functions performed by the Secretary:
-
-  - **(b)** provide for exemptions from, or waivers or refunds of, a levy, in whole or in part, in any class of case:
-
-  - **(c)** authorise the Secretary to grant an exemption, waiver, or refund in any particular case or class of case.
-
-- **(2)** Regulations made for a purpose described in subsection (1) must specify—
-
-  - **(a)** the persons primarily responsible for paying the levy; and
-
-  - **(b)** the basis on which the amount of levy is to be calculated or ascertained; and
-
-  - **(c)** the persons (if any) to be exempt from paying the levy; and
-
-  - **(d)** the persons responsible for collecting the levy from those primarily responsible for paying it; and
-
-  - **(e)** the maximum rate of levy; and
-
-  - **(f)** how the actual rate of the levy is to be set; and
-
-  - **(g)** how the rates of the levy and variation of rates are to be notified; and
-
-  - **(h)** whether the persons collecting the levy are entitled to recover the costs of levy collection and the estimated amount of those costs.
-
-- **(3)** Regulations made for a purpose described in subsection (1) may provide for any of the following:
-
-  - **(a)** the making of returns to the Secretary for the purpose of enabling or assisting the determination of amounts of levy payable:
-
-  - **(b)** the circumstances in which, and conditions subject to which, persons may be allowed extensions of time for the payment of any levy:
-
-  - **(c)** the payment of an additional or increased levy when amounts of levy otherwise payable have been paid late, paid in part, or not paid at all:
-
-  - **(d)** the holding of funds, from which payments of levy are to be made, on trust in separate accounts.
-
-- **(4)** Regulations made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
-
-- **(5)** If regulations made under subsection (1)﻿(c) authorise the Secretary to grant an exemption, waiver, or refund,—
-
-  - **(a)** an instrument granting an exemption, waiver, or refund is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only in a particular case; and
-
-  - **(b)** the regulations must contain a statement to that effect.
 
 ## 199: Requirements before making rules
 
-- **(1)** The Secretary must not recommend that rules be made under this subpart unless satisfied—
-
-  - **(a)** that the rules are necessary or desirable for the purposes of this Part; and
-
-  - **(b)** that there has been appropriate consultation with affected persons or representatives of persons substantially affected, including representatives of tangata whenua, forestry industry bodies, and unions (as defined in section 5 of the Employment Relations Act 2000).
-
-- **(2)** Consultation need not be undertaken on matters involving minor corrections or updating, or otherwise of a minor or technical nature.
-
-- **(3)** A failure to consult does not affect the validity of any rules made for the purposes of this Part.
-
 ## 200: Rules: practice standards for log traders
-
-- **(1)** The Secretary may make rules that set practice standards for log traders.
-
-- **(2)** The rules may set standards for any matter relating to forestry operations and forestry services including the following:
-
-  - **(a)** valuation; and
-
-  - **(b)** emissions trading; and
-
-  - **(c)** sale and purchase agreements for domestic transactions or exports; and
-
-  - **(d)** other sale and purchase requirements.
-
-- **(3)** However, the rules must not impose any condition or requirement that is properly a matter for commercial agreement between parties.
-
-- **(4)** Rules made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ### 10: Review and appeal
 
 ## 201: Right of review of certain decisions
 
-- **(1)** A person to whom any of the following decisions apply may seek a review of the decision:
-
-  - **(a)** a decision to decline an application to be a registered log trader (*see* section 173):
-
-  - **(b)** a decision to impose or modify a condition of registration (*see* section 174):
-
-  - **(c)** a decision to suspend a person’s registration as a log trader (*see* section 175):
-
-  - **(d)** a decision to issue a notice requiring a registered log trader to—
-
-    - **(i)** rectify an error or omission (*see* section 183(2)﻿(a)); or
-
-    - **(ii)** take steps to provide relief from the consequences of the error or omission (*see* section 183(2)﻿(b)).
-
-- **(2)** An application for review of the decision must—
-
-  - **(a)** be made to the Secretary, in writing, within 30 days after the date on which the decision was notified to the applicant; and
-
-  - **(b)** state the grounds on which it is believed that the decision was inappropriate.
-
-- **(3)** The decision sought to be reviewed remains valid unless and until altered by the Secretary.
-
 ## 202: Who reviews decision
-
-- **(1)** The reviewer of a decision referred to in section 201(1) must be,—
-
-  - **(a)** for a decision made by the Secretary, a person appointed by the Minister under subsection (2); and
-
-  - **(b)** for a decision made by a person who is acting under the delegated authority of the Secretary,—
-
-    - **(i)** a person who was not involved in making the decision and who is designated by the Secretary; or
-
-    - **(ii)** the Secretary.
-
-- **(2)** The Minister may appoint a person for the purpose of subsection (1)﻿(a) on any terms and conditions that the Minister considers appropriate (including conditions as to the payment of fees).
 
 ## 203: How review is conducted
 
-- **(1)** If the Secretary receives an application for review under section 201, the Secretary must ensure that the application is forwarded to the appropriate reviewer (*see* section 202).
-
-- **(2)** The reviewer must review the matter—
-
-  - **(a)** within 60 days after receiving the application; or
-
-  - **(b)** within an extended period not exceeding a further 30 days that the reviewer notifies to the applicant in writing before the end of the 60 days.
-
-- **(3)** For the purposes of a review,—
-
-  - **(a)** the reviewer may require the applicant to supply, within the time specified by the reviewer, information additional to that contained in the application for review; and
-
-  - **(b)** the time taken to supply the additional information (or allowed for its supply, if the information is not in fact supplied) is not to be counted for the purposes of the time limits specified in subsection (2).
-
-- **(4)** The reviewer must, as soon as practicable after completing the review, notify the applicant in writing of—
-
-  - **(a)** the decision on the review; and
-
-  - **(b)** the reasons for the decision; and
-
-  - **(c)** the right of appeal under section 204.
-
-- **(5)** A decision by the reviewer under this section is final, unless determined otherwise by a court of law of competent jurisdiction.
-
 ## 204: Appeals
 
-- **(1)** A person to whom a decision of the reviewer under section 203 applies may appeal to the High Court against the decision.
+### 6: Provisions that apply to Part 5
 
-- **(2)** At any time before the final determination of an appeal, the High Court may make an interim order that an appellant is to be treated as if they were a registered log trader until the end of the day on which the High Court finally determines the appeal.
+## 165: This Part applies to Part 5
 
-- **(3)** An interim order may be subject to any conditions that the High Court thinks fit.
-
-- **(4)** A party may appeal to the Court of Appeal against a decision of the High Court under this section on a question of law only.
-
-- **(5)** An appeal under this section must be brought—
-
-  - **(a)** in accordance with the rules of court; and
-
-  - **(b)** within 20 working days after the day on which notice of the relevant decision is given to the appellant.
-
-- **(6)** However, the relevant court may accept a late appeal no later than 60 working days after the day on which notice was given to the appellant if the court is satisfied that exceptional circumstances prevented the appeal from being made in time.
-
-- **(7)** Nothing in this section affects the right of any person to apply for judicial review.
-
-### 7: Provisions that apply to Parts 2A, 5, and 6
-
-## 205: Part applies to specified Parts
-
-- **(1)** This Part applies to the following Parts:
-
-  - **(a)** Part 2A (regulation of forestry advisers):
-
-  - **(b)** Part 5 (legal harvest assurance):
-
-  - **(c)** Part 6 (log traders).
-
-- **(2)** In this Part, **specified Part** means a Part specified in subsection (1).
+This Part applies to Part 5.
 
 ### 1: Cost recovery
 
-## 206: Obligation to recover costs
+## 166: Obligation to recover costs
 
-- **(1)** This section applies to the direct and indirect costs of administering a specified Part.
+- **(1)** This section applies to the direct and indirect costs of administering Part 5.
 
 - **(2)** The Minister must take all reasonable steps to ensure that the costs are recovered, whether by way of fees, levies, or otherwise.
 
 - **(3)** The obligation to recover costs does not apply to costs that are provided for by money appropriated by Parliament for the purpose.
 
-## 207: Principles of cost recovery
+## 167: Principles of cost recovery
 
 - **(1)** In determining the most appropriate method of cost recovery to use, the Minister must have regard, as far as is reasonably practicable, to the following criteria:
 
@@ -2904,13 +2173,13 @@ The functions of the Secretary under this Part are the following:
 
     - **(ii)** takes into account costs or potential costs of services that are not directly to be provided to the person who pays the fee or charge but that are an indirect or potential cost arising from the delivery of the service in question to a class of persons or all persons who use the service.
 
-## 208: Requirement for consultation
+## 168: Requirement for consultation
 
 - **(1)** Costs must not be recovered unless there has been consultation with affected persons or representatives of persons substantially affected, including representatives of tangata whenua and forestry industry bodies.
 
 - **(2)** Consultation is not required in relation to specific fees or charges, or the specific levels of fees or charges, so long as the fees or charges set are reasonably within the scope of any general consultation.
 
-## 209: Methods of cost recovery
+## 169: Methods of cost recovery
 
 The methods by which costs may be recovered are as follows:
 
@@ -2928,11 +2197,11 @@ The methods by which costs may be recovered are as follows:
 
 - **(g)** any combination of the above.
 
-## 210: Cost recovery to relate generally to financial year
+## 170: Cost recovery to relate generally to financial year
 
 - **(1)** This section applies to regulations—
 
-  - **(a)** that are made under a specified Part; and
+  - **(a)** that are made under Part 5; and
 
   - **(b)** that set a fee, charge, or levy that applies in any financial year.
 
@@ -2956,9 +2225,9 @@ The methods by which costs may be recovered are as follows:
 
 - **(5)** Recovery may be made in any financial year of any shortfall in cost recovery for any of the preceding 4 financial years, and allowance may be made for any over-recovery of costs in those financial years (including any estimated shortfall or over-recovery for the immediately preceding financial year).
 
-## 211: Minister may review levels and methods of cost recovery
+## 171: Minister may review levels and methods of cost recovery
 
-- **(1)** The Minister may, from time to time, review the levels and methods of cost recovery in relation to a specified Part.
+- **(1)** The Minister may, from time to time, review the levels and methods of cost recovery in relation to Part 5.
 
 - **(2)** A review may—
 
@@ -2968,11 +2237,11 @@ The methods by which costs may be recovered are as follows:
 
 - **(3)** To avoid doubt, all areas of cost recovery need not be reviewed at the same time, nor is there any time limit on the making of regulations to implement the results of a review.
 
-## 212: Trust accounts required to be kept by persons collecting levies
+## 172: Trust accounts required to be kept by persons collecting levies
 
 - **(1)** This section applies if—
 
-  - **(a)** regulations are made under a specified Part; and
+  - **(a)** regulations are made under Part 5; and
 
   - **(b)** regulations require the operation of a trust account for any levy money by the person responsible for collecting the levy.
 
@@ -2986,17 +2255,17 @@ The methods by which costs may be recovered are as follows:
 
 - **(4)** Subsection (3) does not affect any obligation or liability under this Part of any other person who has become responsible for collecting the levy.
 
-## 213: Fees, levies, and charges payable are debt due to the Crown
+## 173: Fees, levies, and charges payable are debt due to the Crown
 
-A fee, levy, or charge that has become payable under a specified Part is a debt due to the Crown that is recoverable by the Secretary in any court of competent jurisdiction.
+A fee, levy, or charge that has become payable under Part 5 is a debt due to the Crown that is recoverable by the Secretary in any court of competent jurisdiction.
 
-## 214: Services may be withdrawn until debt paid
+## 174: Services may be withdrawn until debt paid
 
-- **(1)** If a person fails to pay by the due date any fee, levy, or charge payable under a specified Part, the person to whom the fee, levy, or charge is payable (the **collector**) may—
+- **(1)** If a person fails to pay by the due date any fee, levy, or charge payable under Part 5, the person to whom the fee, levy, or charge is payable (the **collector**) may—
 
   - **(a)** withdraw, or refuse to provide the person with, a service of the kind to which the debt relates; or
 
-  - **(b)** refuse to perform a function under the specified Part in respect of the person in default.
+  - **(b)** refuse to perform a function under Part 5 in respect of the person in default.
 
 - **(2)** The collector—
 
@@ -3012,9 +2281,9 @@ A fee, levy, or charge that has become payable under a specified Part is a debt 
 
   - **(c)** some lesser amount is payable, and the amount is paid.
 
-## 215: Obligation to pay fee, charge, levy, or penalty not suspended by dispute
+## 175: Obligation to pay fee, charge, levy, or penalty not suspended by dispute
 
-- **(1)** This section applies if there is a dispute between a person and the Secretary regarding the person’s liability to pay any amount of a fee, charge, levy, or penalty under a specified Part.
+- **(1)** This section applies if there is a dispute between a person and the Secretary regarding the person’s liability to pay any amount of a fee, charge, levy, or penalty under Part 5.
 
 - **(2)** The following are not suspended by the dispute:
 
@@ -3024,7 +2293,7 @@ A fee, levy, or charge that has become payable under a specified Part is a debt 
 
 ### 2: Infringement offences
 
-## 216: Interpretation
+## 176: Interpretation
 
 In this subpart,—
 
@@ -3032,37 +2301,35 @@ In this subpart,—
 
 **infringement offence** means an offence—
 
-- **(a)** against a provision of the regulations or any of—
+- **(a)** against—
 
-  - **(i)** section 63ZK(1)﻿(a) to (h); or
+  - **(i)** a provision of the regulations; or
 
-  - **(ii)** section 147(1)﻿(a) to (l); or
-
-  - **(iii)** section 184(1)﻿(a) to (d); and
+  - **(ii)** any of section 147(1)﻿(a) to (l); and
 
 - **(b)** that regulations specify as being an infringement offence.
 
-## 217: Infringement offences
+## 177: Infringement offences
 
 - **(1)** A person who is alleged to have committed an infringement offence may—
 
   - **(a)** be proceeded against by the filing of a charging document under section 14 of the Criminal Procedure Act 2011; or
 
-  - **(b)** be issued with an infringement notice under section 219.
+  - **(b)** be issued with an infringement notice under section 179.
 
 - **(2)** Proceedings commenced in the way described in subsection (1)﻿(a) do not require the leave of a District Court Judge or Registrar under section 21(1)﻿(a) of the Summary Proceedings Act 1957.
 
 - **(3)** *See* section 21 of the Summary Proceedings Act 1957 for the procedure that applies if an infringement notice is issued.
 
-## 218: Who may issue infringement notices
+## 178: Who may issue infringement notices
 
 Any officer may issue infringement notices under this subpart.
 
-## 219: When infringement notice may be issued
+## 179: When infringement notice may be issued
 
 An officer may issue an infringement notice to a person if they believe on reasonable grounds that the person is committing, or has committed, an infringement offence.
 
-## 220: Revocation of infringement notice before payment made
+## 180: Revocation of infringement notice before payment made
 
 - **(1)** An officer may revoke an infringement notice before—
 
@@ -3072,9 +2339,9 @@ An officer may issue an infringement notice to a person if they believe on reaso
 
 - **(2)** The officer must take reasonable steps to ensure that the person to whom the notice was issued is made aware that the notice is revoked.
 
-- **(3)** The revocation of an infringement notice before the infringement fee is paid is not a bar to any further action as described in section 217(1)﻿(a) or (b) against the person to whom the notice was issued in respect of the same matter.
+- **(3)** The revocation of an infringement notice before the infringement fee is paid is not a bar to any further action as described in section 177(1)﻿(a) or (b) against the person to whom the notice was issued in respect of the same matter.
 
-## 221: What infringement notice must contain
+## 181: What infringement notice must contain
 
 An infringement notice must be in the form prescribed in regulations and must contain the following particulars:
 
@@ -3096,7 +2363,7 @@ An infringement notice must be in the form prescribed in regulations and must co
 
 - **(i)** any other matters specified in regulations.
 
-## 222: How infringement notice may be served
+## 182: How infringement notice may be served
 
 - **(1)** An infringement notice may be served on the person who the officer believes is committing or has committed the infringement offence by—
 
@@ -3116,10 +2383,29 @@ An infringement notice must be in the form prescribed in regulations and must co
 
   - **(b)** an infringement notice sent to a valid electronic address is to be treated as having been served at the time the electronic communication first entered an information system that is outside the control of the Secretary.
 
-## 223: Payment of infringement fees
+## 183: Payment of infringement fees
 
 All infringement fees paid for infringement offences must be paid into a Crown Bank Account.
 
-## 224: Reminder notices
+## 184: Reminder notices
 
 A reminder notice must be in the form specified in regulations and must include the same particulars, or substantially the same particulars, as the infringement notice.
+
+## History
+
+- Section 49: amended, on 30 June 2024, by section 15(1) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by section 15(2) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by section 15(3) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by section 15(4) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by section 15(5) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by section 15(6) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by section 15(7) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by section 15(8) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by section 15(9) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by section 15(10) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by section 15(11) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by section 15(12) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by section 15(13) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by section 15(14) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by section 15(15) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by section 15(16) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).

@@ -1,11 +1,7 @@
 # Section 39: Section 63ZQ amended (Access to forestry registers)
 
-- **(1)** In the heading to section 63ZQ, replace *forestry registers* with *forestry advisers register*.
+*[repealed]*
 
-- **(2)** In section 63ZQ(1)﻿(a),—
+## History
 
-  - **(a)** replace forestry registers with forestry advisers register; and
-
-  - **(b)** replace them with it.
-
-- **(3)** In section 63ZQ(1)﻿(b) and (2)﻿(a), replace a forestry register with the register.
+- Section 39: repealed, on 30 June 2024, by section 14 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).

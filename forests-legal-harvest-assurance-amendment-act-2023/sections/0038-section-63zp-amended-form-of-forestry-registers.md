@@ -1,7 +1,7 @@
 # Section 38: Section 63ZP amended (Form of forestry registers)
 
-- **(1)** In the heading to section 63ZP, replace *forestry registers* with *forestry advisers register*.
+*[repealed]*
 
-- **(2)** In section 63ZP(a), replace forestry registers with forestry advisers register.
+## History
 
-- **(3)** In section 63ZP(b), replace registers is as set out in sections 63ZN and 63ZO with register is as set out in section 63ZO.
+- Section 38: repealed, on 30 June 2024, by section 14 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).

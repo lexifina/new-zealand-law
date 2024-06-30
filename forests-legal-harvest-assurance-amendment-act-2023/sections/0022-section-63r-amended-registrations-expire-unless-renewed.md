@@ -1,7 +1,7 @@
 # Section 22: Section 63R amended (Registrations expire unless renewed)
 
-- **(1)** In the heading to section 63R, replace *Registrations expire* with *Registration expires*.
+*[repealed]*
 
-- **(2)** In section 63R, delete log trader or.
+## History
 
-- **(3)** In section 63R, replace section 63ZZE(n) with section 63ZZE(1)﻿(n).
+- Section 22: repealed, on 30 June 2024, by section 14 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).

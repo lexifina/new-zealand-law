@@ -1,3 +1,7 @@
 # Section 33: Section 63ZJ amended (Disputes about commercial matters)
 
-Repeal section 63ZJ(1)﻿(b).
+*[repealed]*
+
+## History
+
+- Section 33: repealed, on 30 June 2024, by section 14 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).

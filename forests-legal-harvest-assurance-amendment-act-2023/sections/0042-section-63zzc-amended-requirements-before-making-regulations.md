@@ -1,9 +1,7 @@
 # Section 42: Section 63ZZC amended (Requirements before making regulations)
 
-Replace section 63ZZC(1)﻿(b)﻿(i) to (iii) with:
+*[repealed]*
 
-- **(i)** section 207 (principles of cost recovery):
+## History
 
-- **(ii)** section 208 (requirement for consultation):
-
-- **(iii)** section 210 (cost recovery to relate generally to financial year); and
+- Section 42: repealed, on 30 June 2024, by section 14 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).

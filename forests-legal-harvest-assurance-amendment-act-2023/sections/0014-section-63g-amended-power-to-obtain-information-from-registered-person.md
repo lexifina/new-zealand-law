@@ -1,5 +1,7 @@
 # Section 14: Section 63G amended (Power to obtain information from registered persons)
 
-- **(1)** In section 63G(1), delete log trader or.
+*[repealed]*
 
-- **(2)** In section 63G(2)﻿(a), delete registered log trader or.
+## History
+
+- Section 14: repealed, on 30 June 2024, by section 14 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).

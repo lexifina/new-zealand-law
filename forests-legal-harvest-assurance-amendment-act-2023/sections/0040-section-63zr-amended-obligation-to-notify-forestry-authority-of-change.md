@@ -1,5 +1,7 @@
 # Section 40: Section 63ZR amended (Obligation to notify Forestry Authority of changes)
 
-- **(1)** In section 63ZR(1), replace a forestry register with the forestry advisers register.
+*[repealed]*
 
-- **(2)** In section 63ZR(2), replace 10 with 20.
+## History
+
+- Section 40: repealed, on 30 June 2024, by section 14 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).

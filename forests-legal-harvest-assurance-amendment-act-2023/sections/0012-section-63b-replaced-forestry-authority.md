@@ -1,7 +1,7 @@
 # Section 12: Section 63B replaced (Forestry Authority)
 
-Replace section 63B with:
+*[repealed]*
 
-## 63B: Forestry Authority
+## History
 
-The Secretary is the Forestry Authority.
+- Section 12: repealed, on 30 June 2024, by section 14 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).

@@ -1,5 +1,7 @@
 # Section 24: Section 63T amended (Decision on application for renewal of registration)
 
-- **(1)** In section 63T(1), delete log trader or.
+*[repealed]*
 
-- **(2)** In section 63T(2)﻿(b)﻿(iv), delete for a forestry adviser,.
+## History
+
+- Section 24: repealed, on 30 June 2024, by section 14 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).

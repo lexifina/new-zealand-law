@@ -1,3 +1,7 @@
 # Section 11: Section 63A amended (Purpose of this Part)
 
-In section 63A(2)﻿(a) and (b), delete log traders and.
+*[repealed]*
+
+## History
+
+- Section 11: repealed, on 30 June 2024, by section 14 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).

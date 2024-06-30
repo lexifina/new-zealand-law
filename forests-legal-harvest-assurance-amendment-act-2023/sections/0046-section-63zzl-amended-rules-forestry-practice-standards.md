@@ -1,7 +1,7 @@
 # Section 46: Section 63ZZL amended (Rules: forestry practice standards)
 
-- **(1)** In the heading to section 63ZZL, replace *forestry practice standards* with *practice standards for forestry advisers*.
+*[repealed]*
 
-- **(2)** In section 63ZZL(1), delete registered log traders and.
+## History
 
-- **(3)** Repeal section 63ZZL(2)﻿(b).
+- Section 46: repealed, on 30 June 2024, by section 14 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).

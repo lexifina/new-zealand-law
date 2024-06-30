@@ -23,4 +23,6 @@ In the Schedule, after the item relating to section 71B(1) of the Forests Act 19
 
 In section 2(1), definition of **infringement notice**, after paragraph (ga), insert:
 
-- **(gb)** section 219 of the Forests Act 1949; or
+- **(gb)** section 179 of the Forests Act 1949; or
+
+> Schedule 2: amended, on 30 June 2024, by section 17 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).

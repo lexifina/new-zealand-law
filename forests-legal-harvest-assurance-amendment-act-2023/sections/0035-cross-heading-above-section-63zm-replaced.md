@@ -1,5 +1,7 @@
 # Section 35: Cross-heading above section 63ZM replaced
 
-Replace the cross-heading above section 63ZM with:
+*[repealed]*
 
-### Register of forestry advisers
+## History
+
+- Section 35: repealed, on 30 June 2024, by section 14 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).

@@ -1,7 +1,7 @@
 # Section 47: Section 63ZZN amended (Exemptions from registration requirements)
 
-Replace section 63ZZN(1)﻿(a) and (b) with:
+*[repealed]*
 
-- **(a)** exempt any class of persons from the requirement to be a registered forestry adviser (*see* section 63L(1)﻿(a)):
+## History
 
-- **(b)** exempt any class of persons from the requirement to have authorisation, whether in relation to a particular service or class of service (*see* section 63L(1)﻿(b)):
+- Section 47: repealed, on 30 June 2024, by section 14 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).

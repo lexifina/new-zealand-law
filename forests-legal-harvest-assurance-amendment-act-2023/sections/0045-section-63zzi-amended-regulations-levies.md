@@ -1,5 +1,7 @@
 # Section 45: Section 63ZZI amended (Regulations: levies)
 
-Replace section 63ZZI(4) with:
+*[repealed]*
 
-- **(4)** Regulations made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+## History
+
+- Section 45: repealed, on 30 June 2024, by section 14 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).

@@ -1,13 +1,7 @@
 # Section 25: Section 63U amended (Conditions of registration)
 
-- **(1)** In section 63U(1), replace section 63ZZE(k) with section 63ZZE(1)﻿(k).
+*[repealed]*
 
-- **(2)** In section 63U(1)﻿(a), delete log trader or.
+## History
 
-- **(3)** Repeal section 63U(3).
-
-- **(4)** In section 63U(4), delete on the registration of a forestry adviser.
-
-- **(5)** In section 63U(7), delete on a registered forestry adviser.
-
-- **(6)** In section 63U(7), replace section 63ZZE(k) with section 63ZZE(1)﻿(k).
+- Section 25: repealed, on 30 June 2024, by section 14 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).

@@ -1,5 +1,7 @@
 # Section 20: Section 63P amended (Application for registration)
 
-- **(1)** In section 63P(1), delete log trader or.
+*[repealed]*
 
-- **(2)** In section 63P(1)﻿(b), replace section 63ZZE(m) with section 63ZZE(1)﻿(m).
+## History
+
+- Section 20: repealed, on 30 June 2024, by section 14 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
