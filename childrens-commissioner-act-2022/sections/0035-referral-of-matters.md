@@ -24,7 +24,7 @@
 
   - **(f)** the chief executive of Health New Zealand:
 
-  - **(g)** the chief executive of the Māori Health Authority:
+  - **(g)**
 
   - **(h)** the Health and Disability Commissioner:
 
@@ -39,3 +39,7 @@
   - **(m)** the Privacy Commissioner:
 
   - **(n)** any other person or body that the Commission considers appropriate.
+
+## History
+
+- Section 35(4)﻿(g): repealed, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
