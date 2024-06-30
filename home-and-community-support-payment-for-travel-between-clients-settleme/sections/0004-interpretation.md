@@ -64,7 +64,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** means—
 
-  - **(i)** services funded by the Ministry of Health, Health New Zealand, or the Māori Health Authority that are performed in a client’s home for the purpose of assisting the client to continue to live in the client’s home (such as personal care, household management, rehabilitation, or vocational services); and
+  - **(i)** services funded by the Ministry of Health or Health New Zealand that are performed in a client’s home for the purpose of assisting the client to continue to live in the client’s home (such as personal care, household management, rehabilitation, or vocational services); and
 
   - **(ii)** services funded by ACC that are performed in a client’s home for the purposes of supporting the client's rehabilitation from an injury covered by the Accident Compensation Act 2001 and to achieve and sustain the client’s maximum level of participation in everyday life; but
 
@@ -73,8 +73,6 @@ In this Act, unless the context otherwise requires,—
   - **(i)** services that are performed for the purpose of preparing an intellectually disabled client to live independently in the community; or
 
   - **(ii)** services purchased by a disabled client (or by a disabled client’s caregiver on the client’s behalf) using funding from the Ministry of Health or another agency to allow the client (or the client’s caregiver) to directly manage the resources allocated for the client’s disability support
-
-**Māori Health Authority** has the meaning in section 4 of the Pae Ora (Healthy Futures) Act 2022
 
 **maximum travel distance** has the meaning given in section 5(1)
 
@@ -100,6 +98,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 4 *DHB*: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 4 *Health New Zealand*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 4 *home and community-based support services* paragraph (a)﻿(i): amended, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 4 *home and community-based support services* paragraph (a)﻿(i): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 4 *home and community-based support services* paragraph (b)﻿(ii): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
-- Section 4 *Māori Health Authority*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 4 *Māori Health Authority*: repealed, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
