@@ -8,7 +8,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** means—
 
-  - **(i)** services that are funded by Health New Zealand, the Māori Health Authority, or ACC under a funding agreement that are performed in a person’s home (including residential care facilities, retirement villages, and rest homes) or workplace for the purpose of—
+  - **(i)** services that are funded by Health New Zealand or ACC under a funding agreement that are performed in a person’s home (including residential care facilities, retirement villages, and rest homes) or workplace for the purpose of—
 
     - **(A)** assisting the person to continue to live in the person’s home or in the community (such as personal care and household management services); or
 
@@ -74,9 +74,9 @@ In this Act, unless the context otherwise requires,—
 
   - **(iv)** Health New Zealand; but
 
-- **(b)** does not include a natural person who receives funding directly from ACC, Health New Zealand, or the Māori Health Authority towards the cost of care and support services for the person or a family member of the person
+- **(b)** does not include a natural person who receives funding directly from ACC or Health New Zealand towards the cost of care and support services for the person or a family member of the person
 
-**funder** means the Department of Corrections, the Ministry of Health, the Ministry of Social Development, Oranga Tamariki—Ministry for Children, Health New Zealand, the Māori Health Authority, or ACC
+**funder** means the Department of Corrections, the Ministry of Health, the Ministry of Social Development, Oranga Tamariki—Ministry for Children, Health New Zealand, or ACC
 
 **funding agreement** means,—
 
@@ -234,6 +234,7 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 5 *care and support services* paragraph (a)﻿(i): amended, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 5 *care and support services* paragraph (a)﻿(i): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 5 *care and support services* paragraph (a)﻿(i): amended, on 7 August 2020, by section 7(1)﻿(a) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 *care and support services* paragraph (a)﻿(i)﻿(C): replaced, on 7 August 2020, by section 7(1)﻿(b) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
@@ -246,7 +247,9 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *employer* paragraph (a)﻿(iii): amended, on 7 August 2020, by section 7(4)﻿(b) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 *employer* paragraph (a)﻿(iv): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 5 *employer* paragraph (b): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 5 *employer* paragraph (b): amended, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 5 *funder*: replaced, on 7 August 2020, by section 7(5) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
+- Section 5 *funder*: amended, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 5 *funder*: amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 5 *funding agreement* paragraph (a): amended, on 7 August 2020, by section 7(6)﻿(a) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 *funding agreement* paragraph (a): amended, on 7 August 2020, by section 7(6)﻿(b) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
