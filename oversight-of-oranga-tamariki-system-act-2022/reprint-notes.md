@@ -21,4 +21,6 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): section 43
+
 Oversight of Oranga Tamariki System Act Commencement Order 2023

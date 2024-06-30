@@ -32,7 +32,7 @@
 
   - **(g)** the chief executive of Health New Zealand:
 
-  - **(h)** the chief executive of the Māori Health Authority:
+  - **(h)**
 
   - **(i)** the Health and Disability Commissioner:
 
@@ -47,3 +47,7 @@
   - **(n)** the Privacy Commissioner:
 
   - **(o)** any other person or body that the Monitor or the Ombudsman considers appropriate.
+
+## History
+
+- Section 56(5)﻿(h): repealed, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
