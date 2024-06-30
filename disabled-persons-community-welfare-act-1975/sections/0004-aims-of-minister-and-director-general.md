@@ -10,7 +10,7 @@ Without limiting in any way the functions and powers conferred on the Minister o
 
 - **(d)** to assist voluntary or charitable organisations engaged in the provision of services and facilities for the welfare in the community of disabled persons:
 
-- **(e)** to foster close working relationships, and (as appropriate) consult, with government departments, Health New Zealand, the Māori Health Authority, and other bodies, organisations, and professions concerned with rehabilitation and training of disabled persons and their placement in employment:
+- **(e)** to foster close working relationships, and (as appropriate) consult, with government departments, Health New Zealand, and other bodies, organisations, and professions concerned with rehabilitation and training of disabled persons and their placement in employment:
 
 - **(f)** to co-operate with the Accident Compensation Corporation under the Accident Compensation Act 2001 in so far as its responsibilities relate to the promotion of the rehabilitation of persons who suffer personal injury for which they have cover under that Act:
 
@@ -20,6 +20,7 @@ Without limiting in any way the functions and powers conferred on the Minister o
 
 ## History
 
+- Section 4(e): amended, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 4(e): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 4(e): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 4(f): substituted, on 1 April 2002, by section 337(1) of the Accident Compensation Act 2001 (2001 No 49).

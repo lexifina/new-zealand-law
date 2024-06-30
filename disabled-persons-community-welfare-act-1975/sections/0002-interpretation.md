@@ -34,8 +34,6 @@ In this Act, unless the context otherwise requires,—
 
 **lease** includes a licence; and **lessee** has a corresponding meaning
 
-**Māori Health Authority** has the meaning in section 4 of the Pae Ora (Healthy Futures) Act 2022
-
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
 **Minister**, in relation to any provisions of this Act, means, subject to any enactment, the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of those provisions
@@ -81,7 +79,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *home* paragraph (b): substituted, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2 *hospital board specialist*: repealed, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2 *local authority*: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2 *Māori Health Authority*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2 *Māori Health Authority*: repealed, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 2 *medical practitioner*: substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2 *Minister*: substituted, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 *New Zealand Health Plan*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
