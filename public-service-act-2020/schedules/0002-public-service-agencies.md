@@ -131,19 +131,8 @@ The Treasury
 |  |  | New Zealand Police |  |  |
 |  |  | Oranga Tamariki—Ministry for Children |  |  |
 |  |  | Public Service Commission |  |  |
-| Spatial Planning Board |  | Department of Conservation |  | Ministry for the Environment |
-|  | Department of Internal Affairs |  |  |  |
-|  |  | Ministry for Culture and Heritage |  |  |
-|  |  | Ministry for Primary Industries |  |  |
-|  |  | Ministry for the Environment |  |  |
-|  |  | Ministry of Business, Innovation, and Employment |  |  |
-|  |  | Ministry of Education |  |  |
-|  |  | Ministry of Health |  |  |
-|  |  | Ministry of Housing and Urban Development |  |  |
-|  |  | Ministry of Māori Development—Te Puni Kōkiri |  |  |
-|  |  | Ministry of Transport |  |  |
-|  |  | Office for Māori Crown Relations—Te Arawhiti |  |  |
-|  |  | The Treasury |  |  |
+
+> Schedule 2 Part 3: amended, on 30 June 2024, by clause 4 of the Public Service (Spatial Planning Board Disestablishment) Order 2024 (SL 2024/62).
 
 > Schedule 2 Part 3: amended, on 28 September 2023, by clause 4(1)﻿(a) of the Public Service (Digital Executive Board) Order 2023 (SL 2023/211).
 
