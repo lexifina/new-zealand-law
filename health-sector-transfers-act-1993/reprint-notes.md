@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): section 43
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104

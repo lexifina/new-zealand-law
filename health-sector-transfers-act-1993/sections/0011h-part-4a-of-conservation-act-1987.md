@@ -6,7 +6,7 @@
 
   - **(a)** is land that,—
 
-    - **(i)** before being transferred to, or vested in, the transferee under this Act or the Pae Ora (Healthy Futures) Act 2022 had been given to the Crown, Health New Zealand, the Māori Health Authority, or any predecessors in title of Health New Zealand; and
+    - **(i)** before being transferred to, or vested in, the transferee under this Act or the Pae Ora (Healthy Futures) Act 2022 had been given to the Crown, Health New Zealand, or any predecessors in title of Health New Zealand; and
 
     - **(ii)** is being sold or disposed of to the donor of the land or to the successor of the donor of the land (being the person who would have been entitled to the land under the will or intestacy of the donor had the donor owned the land at the date of the donor's death); or
 
@@ -36,5 +36,6 @@
 
 - Section 11H: inserted, on 1 January 2001, by section 10 of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 11H(2)﻿(a)﻿(i): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 11H(2)﻿(a)﻿(i): amended, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 11H(3): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 11H(4)﻿(d): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

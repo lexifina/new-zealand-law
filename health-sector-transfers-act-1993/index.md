@@ -22,7 +22,7 @@
 
 - [Section 10: Assets to remain subject to trusts](sections/0010-assets-to-remain-subject-to-trusts.md)
 - [Section 11: Assets held in trust](sections/0011-assets-held-in-trust.md)
-- [Section 11A: Power of Health New Zealand and Māori Health Authority to deal with trust land](sections/0011a-power-of-health-new-zealand-and-maori-health-authority-to-deal-with-tr.md)
+- [Section 11A: Power of Health New Zealand to deal with trust land](sections/0011a-power-of-health-new-zealand-to-deal-with-trust-land.md)
 - [Section 11B: Power of Minister of Health to cancel Crown endowment](sections/0011b-power-of-minister-of-health-to-cancel-crown-endowment.md)
 - [Section 11C: Power of DHB to apply proceeds of sale of Crown endowment land](sections/0011c-power-of-dhb-to-apply-proceeds-of-sale-of-crown-endowment-land.md)
 - [Section 11D: Saving in respect of Charitable Trusts Act 1957](sections/0011d-saving-in-respect-of-charitable-trusts-act-1957.md)

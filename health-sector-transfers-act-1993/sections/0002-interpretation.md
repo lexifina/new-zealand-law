@@ -76,13 +76,11 @@
 
   - **(d)** interests of any kind in any of the foregoing
 
-  **Māori Health Authority** has the meaning in section 4 of the Pae Ora (Healthy Futures) Act 2022
-
   **predecessor in title**, in relation to Health New Zealand, means any of its predecessors in title that was a DHB, an area health board or a hospital board or a Crown health enterprise or a hospital and health service or a similar body established under an enactment relating to the management of public hospitals and charitable institutions
 
   **publicly-owned health and disability organisation**—
 
-  - **(a)** means Health New Zealand, the Māori Health Authority, NZBOS, HQSC, and Pharmac; and
+  - **(a)** means Health New Zealand, NZBOS, HQSC, and Pharmac; and
 
   - **(b)** includes any companies wholly or partially owned by those organisations
 
@@ -159,10 +157,11 @@
 - Section 2(1) *HPA*: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(1) *HQSC*: inserted, on 9 November 2010, by section 29(2) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 2(1) *liabilities* paragraph (b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 2(1) *Māori Health Authority*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2(1) *Māori Health Authority*: repealed, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 2(1) *predecessor in title*: inserted, on 1 January 2001, by section 5(2) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) *predecessor in title*: amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(1) *publicly-owned health and disability organisation*: replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2(1) *publicly-owned health and disability organisation* paragraph (a): amended, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 2(1) *RHMU*: repealed, on 17 May 2005, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 - Section 2(1) *transfer* paragraph (f): amended, on 1 January 2001, by section 5(3) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) *transferee*: substituted, on 1 January 2001, by section 5(1) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
