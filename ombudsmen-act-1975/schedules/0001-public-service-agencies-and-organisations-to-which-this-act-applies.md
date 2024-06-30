@@ -304,7 +304,6 @@ Treasury
 | Climate Change Chief Executives Board |  | Ministry for the Environment |  |
 | Digital Executive Board |  | Department of Internal Affairs |  |
 | Executive Board for the Elimination of Family Violence and Sexual Violence |  | Ministry of Justice |  |
-| Spatial Planning Board |  | Ministry for the Environment |  |
 
 > Schedule 1 Part 1B Border Executive Board: inserted, on 11 January 2021, by clause 3 of the Ombudsmen (Border Executive Board) Order 2020 (LI 2020/306).
 
@@ -314,7 +313,7 @@ Treasury
 
 > Schedule 1 Part 1B Executive Board for the Elimination of Family Violence and Sexual Violence: inserted, on 24 March 2022, by clause 4 of the Ombudsmen (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022 (SL 2022/43).
 
-> Schedule 1 Part 1B Spatial Planning Board: inserted, on 1 July 2023, by clause 4 of the Ombudsmen (Spatial Planning Board) Order 2023 (SL 2023/73).
+> Schedule 1 Part 1B Spatial Planning Board: repealed, on 30 June 2024, by clause 4 of the Ombudsmen (Spatial Planning Board Disestablishment) Order 2024 (SL 2024/63).
 
 > Schedule 1 Part 1B Strategic Planning Reform Board: repealed, on 1 July 2023, by clause 4 Ombudsmen (Spatial Planning Board) Order 2023 (SL 2023/73).
 
@@ -454,8 +453,6 @@ Local Government Commission
 
 Management agencies under the Biosecurity Act 1993, if they are corporate bodies, in their role under pest management plans or pathway management plans
 
-Māori Health Authority
-
 Māori Heritage Council
 
 Māori Purposes Fund Board
@@ -565,8 +562,6 @@ Radio New Zealand Limited
 Related companies of Crown Research Institutes (within the meaning of section 2(2)﻿(a))
 
 Related companies of Health New Zealand
-
-Related companies of the Māori Health Authority
 
 Related companies of State enterprises (within the meaning of section 2(2)﻿(c))
 
@@ -926,7 +921,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Maori Education Foundation: repealed, on 1 January 2003, by clause 4(1) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 
-> Schedule 1 Part 2 Māori Health Authority: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+> Schedule 1 Part 2 Māori Health Authority: repealed, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 
 > Schedule 1 Part 2 Māori Heritage Council: inserted, on 1 July 1993, by section 118(2) of the Historic Places Act 1993 (1993 No 38).
 
@@ -1158,7 +1153,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Related companies of hospital and health services: repealed, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
-> Schedule 1 Part 2 Related companies of the Māori Health Authority: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+> Schedule 1 Part 2 Related companies of the Māori Health Authority: repealed, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 
 > Schedule 1 Part 2 Related companies of State enterprises: inserted, on 10 April 1992, by section 3 of the Ombudsmen Amendment Act 1992 (1992 No 25).
 

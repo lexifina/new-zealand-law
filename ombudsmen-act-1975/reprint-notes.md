@@ -23,7 +23,11 @@ See also PCO editorial conventions for consolidations.
 
 New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16): section 11
 
+Ombudsmen (Spatial Planning Board Disestablishment) Order 2024 (SL 2024/63): clause 4
+
 European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): section 87
+
+Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): section 43
 
 Ombudsmen (Ministry for Regulation) Order 2024
 
@@ -100,7 +104,7 @@ Local Government Act 2002 Amendment Act 2019 (2019 No 54): section 43
 
 New Zealand Infrastructure Commission/Te Waihanga Act 2019 (2019 No 51): section 27
 
-Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
 
 Trusts Act 2019 (2019 No 38): section 161
 
