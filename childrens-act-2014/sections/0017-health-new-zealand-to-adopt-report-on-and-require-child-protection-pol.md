@@ -1,6 +1,6 @@
-# Section 17: Health New Zealand and Māori Health Authority to adopt, report on, and require child protection policies
+# Section 17: Health New Zealand to adopt, report on, and require child protection policies
 
-The board of Health New Zealand and the board of the Māori Health Authority must each—
+The board of Health New Zealand must—
 
 - **(a)** adopt, as soon as is practicable, a child protection policy; and
 
@@ -22,6 +22,8 @@ The board of Health New Zealand and the board of the Māori Health Authority mus
 
 ## History
 
+- Section 17 heading: amended, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 17 heading: amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 17: amended, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 17: amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 17(a): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
