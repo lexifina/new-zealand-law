@@ -30,8 +30,6 @@ Game Animal Council
 
 Heritage New Zealand Pouhere Taonga
 
-Māori Health Authority
-
 Maori Purposes Fund Board
 
 Maori Soldiers Trust
@@ -130,7 +128,7 @@ Workforce development councils established under section 363 of the Education an
 
 > Schedule 2 Heritage New Zealand Pouhere Taonga: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
-> Schedule 2 Māori Health Authority: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+> Schedule 2 Māori Health Authority: repealed, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 
 > Schedule 2 Māori Television Service: inserted, on 8 May 2003, by section 60 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003 (2003 No 21).
 

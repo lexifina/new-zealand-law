@@ -10,7 +10,7 @@ In this Act, unless the context otherwise requires,—
 
 **Crown**—
 
-- **(a)** means Her Majesty the Queen in right of New Zealand; and
+- **(a)** means the Sovereign in right of New Zealand; and
 
 - **(b)** includes all Ministers of the Crown and all departments; but
 
@@ -62,6 +62,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 4 *approved financial reporting standard*: repealed, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 4 ***auditing and assurance standard***: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4 *Crown*: editorial change made by the PCO, on 15 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 4 *department*: inserted, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 4 ***financial reporting standard***: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 ***FMC reporting entity***: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
