@@ -7,7 +7,7 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 2A: Transitional, savings, and related provisions](sections/0002a-transitional-savings-and-related-provisions.md)
-- [Section 2B: Parts of this Act that bind the Crown](sections/0002b-parts-of-this-act-that-bind-the-crown.md)
+- [Section 2B: Part of this Act that binds the Crown](sections/0002b-part-of-this-act-that-binds-the-crown.md)
 
 ### Part 1: Administration
 
@@ -104,158 +104,158 @@
 
 ### Part 2A: Regulation of log traders and forestry advisers
 
-> Part 2A: inserted, on 6 August 2022, by section 7 of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+> Part 2A: repealed, on 30 June 2024, by section 7 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-- [Section 63A: Purpose of this Part](sections/0063a-purpose-of-this-part.md)
+- [Section 63A: Purpose of this Part](sections/0063a-purpose-of-this-part.md) *(repealed)*
 
 #### Subpart 1: Registration and related matters
 
-> Subpart 1: inserted, on 6 August 2022, by section 7 of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+> Subpart 1: repealed, on 30 June 2024, by section 7 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-> Heading: inserted, on 6 August 2022, by section 7 of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+> Heading: repealed, on 30 June 2024, by section 7 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-> Heading: inserted, on 6 August 2022, by section 7 of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+> Heading: repealed, on 30 June 2024, by section 7 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-> Heading: inserted, on 6 August 2022, by section 7 of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+> Heading: repealed, on 30 June 2024, by section 7 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-> Heading: inserted, on 6 August 2022, by section 7 of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+> Heading: repealed, on 30 June 2024, by section 7 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-> Heading: inserted, on 6 August 2022, by section 7 of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+> Heading: repealed, on 30 June 2024, by section 7 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-> Heading: inserted, on 6 August 2022, by section 7 of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+> Heading: repealed, on 30 June 2024, by section 7 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-> Heading: inserted, on 6 August 2022, by section 7 of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+> Heading: repealed, on 30 June 2024, by section 7 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-> Heading: inserted, on 6 August 2022, by section 7 of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+> Heading: repealed, on 30 June 2024, by section 7 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-> Heading: inserted, on 6 August 2022, by section 7 of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+> Heading: repealed, on 30 June 2024, by section 7 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-> Heading: inserted, on 6 August 2022, by section 7 of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+> Heading: repealed, on 30 June 2024, by section 7 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-> Heading: inserted, on 6 August 2022, by section 7 of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+> Heading: repealed, on 30 June 2024, by section 7 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-> Heading: inserted, on 6 August 2022, by section 7 of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+> Heading: repealed, on 30 June 2024, by section 7 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-> Heading: inserted, on 6 August 2022, by section 7 of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+> Heading: repealed, on 30 June 2024, by section 7 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 
 *Forestry Authority*
 
-- [Section 63B: Forestry Authority](sections/0063b-forestry-authority.md)
-- [Section 63C: Functions](sections/0063c-functions.md)
-- [Section 63D: Functions or powers may be delegated outside Public Service](sections/0063d-functions-or-powers-may-be-delegated-outside-public-service.md)
-- [Section 63E: Oversight of functions and powers delegated outside Public Service](sections/0063e-oversight-of-functions-and-powers-delegated-outside-public-service.md)
-- [Section 63F: Decision making must comply with natural justice](sections/0063f-decision-making-must-comply-with-natural-justice.md)
-- [Section 63G: Power to obtain information from registered persons](sections/0063g-power-to-obtain-information-from-registered-persons.md)
+- [Section 63B: Forestry Authority](sections/0063b-forestry-authority.md) *(repealed)*
+- [Section 63C: Functions](sections/0063c-functions.md) *(repealed)*
+- [Section 63D: Functions or powers may be delegated outside Public Service](sections/0063d-functions-or-powers-may-be-delegated-outside-public-service.md) *(repealed)*
+- [Section 63E: Oversight of functions and powers delegated outside Public Service](sections/0063e-oversight-of-functions-and-powers-delegated-outside-public-service.md) *(repealed)*
+- [Section 63F: Decision making must comply with natural justice](sections/0063f-decision-making-must-comply-with-natural-justice.md) *(repealed)*
+- [Section 63G: Power to obtain information from registered persons](sections/0063g-power-to-obtain-information-from-registered-persons.md) *(repealed)*
 
 *Log trader registration*
 
-- [Section 63H: Log traders must be registered](sections/0063h-log-traders-must-be-registered.md)
-- [Section 63I: Meaning of log trader](sections/0063i-meaning-of-log-trader.md)
-- [Section 63J: Entitlement to be registered log trader](sections/0063j-entitlement-to-be-registered-log-trader.md)
-- [Section 63K: Obligations of registered log trader](sections/0063k-obligations-of-registered-log-trader.md)
+- [Section 63H: Log traders must be registered](sections/0063h-log-traders-must-be-registered.md) *(repealed)*
+- [Section 63I: Meaning of log trader](sections/0063i-meaning-of-log-trader.md) *(repealed)*
+- [Section 63J: Entitlement to be registered log trader](sections/0063j-entitlement-to-be-registered-log-trader.md) *(repealed)*
+- [Section 63K: Obligations of registered log trader](sections/0063k-obligations-of-registered-log-trader.md) *(repealed)*
 
 *Forestry adviser registration*
 
-- [Section 63L: Forestry advisers must be registered](sections/0063l-forestry-advisers-must-be-registered.md)
-- [Section 63M: Meaning of forestry adviser service](sections/0063m-meaning-of-forestry-adviser-service.md)
-- [Section 63N: Entitlement to be registered forestry adviser](sections/0063n-entitlement-to-be-registered-forestry-adviser.md)
-- [Section 63O: Obligations of registered forestry adviser](sections/0063o-obligations-of-registered-forestry-adviser.md)
+- [Section 63L: Forestry advisers must be registered](sections/0063l-forestry-advisers-must-be-registered.md) *(repealed)*
+- [Section 63M: Meaning of forestry adviser service](sections/0063m-meaning-of-forestry-adviser-service.md) *(repealed)*
+- [Section 63N: Entitlement to be registered forestry adviser](sections/0063n-entitlement-to-be-registered-forestry-adviser.md) *(repealed)*
+- [Section 63O: Obligations of registered forestry adviser](sections/0063o-obligations-of-registered-forestry-adviser.md) *(repealed)*
 
 *Applications for registration*
 
-- [Section 63P: Application for registration](sections/0063p-application-for-registration.md)
-- [Section 63Q: Decision on application for registration](sections/0063q-decision-on-application-for-registration.md)
+- [Section 63P: Application for registration](sections/0063p-application-for-registration.md) *(repealed)*
+- [Section 63Q: Decision on application for registration](sections/0063q-decision-on-application-for-registration.md) *(repealed)*
 
 *Renewal of registration*
 
-- [Section 63R: Registrations expire unless renewed](sections/0063r-registrations-expire-unless-renewed.md)
-- [Section 63S: Application for renewal of registration](sections/0063s-application-for-renewal-of-registration.md)
-- [Section 63T: Decision on application for renewal of registration](sections/0063t-decision-on-application-for-renewal-of-registration.md)
+- [Section 63R: Registrations expire unless renewed](sections/0063r-registrations-expire-unless-renewed.md) *(repealed)*
+- [Section 63S: Application for renewal of registration](sections/0063s-application-for-renewal-of-registration.md) *(repealed)*
+- [Section 63T: Decision on application for renewal of registration](sections/0063t-decision-on-application-for-renewal-of-registration.md) *(repealed)*
 
 *Registration conditions*
 
-- [Section 63U: Conditions of registration](sections/0063u-conditions-of-registration.md)
+- [Section 63U: Conditions of registration](sections/0063u-conditions-of-registration.md) *(repealed)*
 
 *Measures to address unsatisfactory conduct or misconduct*
 
-- [Section 63V: Measures to address unsatisfactory conduct or misconduct](sections/0063v-measures-to-address-unsatisfactory-conduct-or-misconduct.md)
-- [Section 63W: Notice requiring log trader to address unsatisfactory conduct](sections/0063w-notice-requiring-log-trader-to-address-unsatisfactory-conduct.md)
+- [Section 63V: Measures to address unsatisfactory conduct or misconduct](sections/0063v-measures-to-address-unsatisfactory-conduct-or-misconduct.md) *(repealed)*
+- [Section 63W: Notice requiring log trader to address unsatisfactory conduct](sections/0063w-notice-requiring-log-trader-to-address-unsatisfactory-conduct.md) *(repealed)*
 
 *Suspension and revocation of registration*
 
-- [Section 63X: Suspension of registration for misconduct](sections/0063x-suspension-of-registration-for-misconduct.md)
-- [Section 63Y: Revocation of registration](sections/0063y-revocation-of-registration.md)
+- [Section 63X: Suspension of registration for misconduct](sections/0063x-suspension-of-registration-for-misconduct.md) *(repealed)*
+- [Section 63Y: Revocation of registration](sections/0063y-revocation-of-registration.md) *(repealed)*
 
 *Review of decisions*
 
-- [Section 63Z: Right of review of certain decisions of Forestry Authority](sections/0063z-right-of-review-of-certain-decisions-of-forestry-authority.md)
-- [Section 63ZA: Who reviews decision](sections/0063za-who-reviews-decision.md)
-- [Section 63ZB: How review is conducted](sections/0063zb-how-review-is-conducted.md)
+- [Section 63Z: Right of review of certain decisions of Forestry Authority](sections/0063z-right-of-review-of-certain-decisions-of-forestry-authority.md) *(repealed)*
+- [Section 63ZA: Who reviews decision](sections/0063za-who-reviews-decision.md) *(repealed)*
+- [Section 63ZB: How review is conducted](sections/0063zb-how-review-is-conducted.md) *(repealed)*
 
 *Appeal to court*
 
-- [Section 63ZC: Appeal to High Court](sections/0063zc-appeal-to-high-court.md)
-- [Section 63ZD: Time for appeal to High Court](sections/0063zd-time-for-appeal-to-high-court.md)
-- [Section 63ZE: High Court may make interim order](sections/0063ze-high-court-may-make-interim-order.md)
-- [Section 63ZF: Determination of appeal](sections/0063zf-determination-of-appeal.md)
-- [Section 63ZG: Appeal to Court of Appeal on question of law](sections/0063zg-appeal-to-court-of-appeal-on-question-of-law.md)
-- [Section 63ZH: Time for appeal to Court of Appeal](sections/0063zh-time-for-appeal-to-court-of-appeal.md)
+- [Section 63ZC: Appeal to High Court](sections/0063zc-appeal-to-high-court.md) *(repealed)*
+- [Section 63ZD: Time for appeal to High Court](sections/0063zd-time-for-appeal-to-high-court.md) *(repealed)*
+- [Section 63ZE: High Court may make interim order](sections/0063ze-high-court-may-make-interim-order.md) *(repealed)*
+- [Section 63ZF: Determination of appeal](sections/0063zf-determination-of-appeal.md) *(repealed)*
+- [Section 63ZG: Appeal to Court of Appeal on question of law](sections/0063zg-appeal-to-court-of-appeal-on-question-of-law.md) *(repealed)*
+- [Section 63ZH: Time for appeal to Court of Appeal](sections/0063zh-time-for-appeal-to-court-of-appeal.md) *(repealed)*
 
 *Complaints and dispute resolution*
 
-- [Section 63ZI: Complaints about unsatisfactory conduct or misconduct](sections/0063zi-complaints-about-unsatisfactory-conduct-or-misconduct.md)
-- [Section 63ZJ: Disputes about commercial matters](sections/0063zj-disputes-about-commercial-matters.md)
+- [Section 63ZI: Complaints about unsatisfactory conduct or misconduct](sections/0063zi-complaints-about-unsatisfactory-conduct-or-misconduct.md) *(repealed)*
+- [Section 63ZJ: Disputes about commercial matters](sections/0063zj-disputes-about-commercial-matters.md) *(repealed)*
 
 *Offences and penalties*
 
-- [Section 63ZK: Offences](sections/0063zk-offences.md)
-- [Section 63ZL: Penalties](sections/0063zl-penalties.md)
+- [Section 63ZK: Offences](sections/0063zk-offences.md) *(repealed)*
+- [Section 63ZL: Penalties](sections/0063zl-penalties.md) *(repealed)*
 
 *Forestry registers*
 
-- [Section 63ZM: Meaning of forestry register](sections/0063zm-meaning-of-forestry-register.md)
-- [Section 63ZN: Register of log traders](sections/0063zn-register-of-log-traders.md)
-- [Section 63ZO: Register of forestry advisers](sections/0063zo-register-of-forestry-advisers.md)
-- [Section 63ZP: Form of forestry registers](sections/0063zp-form-of-forestry-registers.md)
-- [Section 63ZQ: Access to forestry registers](sections/0063zq-access-to-forestry-registers.md)
-- [Section 63ZR: Obligation to notify Forestry Authority of changes](sections/0063zr-obligation-to-notify-forestry-authority-of-changes.md)
+- [Section 63ZM: Meaning of forestry register](sections/0063zm-meaning-of-forestry-register.md) *(repealed)*
+- [Section 63ZN: Register of log traders](sections/0063zn-register-of-log-traders.md) *(repealed)*
+- [Section 63ZO: Register of forestry advisers](sections/0063zo-register-of-forestry-advisers.md) *(repealed)*
+- [Section 63ZP: Form of forestry registers](sections/0063zp-form-of-forestry-registers.md) *(repealed)*
+- [Section 63ZQ: Access to forestry registers](sections/0063zq-access-to-forestry-registers.md) *(repealed)*
+- [Section 63ZR: Obligation to notify Forestry Authority of changes](sections/0063zr-obligation-to-notify-forestry-authority-of-changes.md) *(repealed)*
 
 #### Subpart 2: Cost recovery
 
-> Subpart 2: inserted, on 6 August 2022, by section 7 of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+> Subpart 2: repealed, on 30 June 2024, by section 7 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-- [Section 63ZS: Obligation to recover costs](sections/0063zs-obligation-to-recover-costs.md)
-- [Section 63ZT: Principles of cost recovery](sections/0063zt-principles-of-cost-recovery.md)
-- [Section 63ZU: Requirement for consultation](sections/0063zu-requirement-for-consultation.md)
-- [Section 63ZV: Methods of cost recovery](sections/0063zv-methods-of-cost-recovery.md)
-- [Section 63ZW: Cost recovery to relate generally to financial year](sections/0063zw-cost-recovery-to-relate-generally-to-financial-year.md)
-- [Section 63ZX: Minister may review levels and methods of cost recovery](sections/0063zx-minister-may-review-levels-and-methods-of-cost-recovery.md)
-- [Section 63ZY: Trust accounts required to be kept by persons collecting levies](sections/0063zy-trust-accounts-required-to-be-kept-by-persons-collecting-levies.md)
-- [Section 63ZZ: Fees, levies, and charges payable are debt due to the Crown](sections/0063zz-fees-levies-and-charges-payable-are-debt-due-to-the-crown.md)
-- [Section 63ZZA: Services may be withdrawn until debt paid](sections/0063zza-services-may-be-withdrawn-until-debt-paid.md)
-- [Section 63ZZB: Obligation to pay fee, levy, charge, or penalty not suspended by dispute](sections/0063zzb-obligation-to-pay-fee-levy-charge-or-penalty-not-suspended-by-dispute.md)
+- [Section 63ZS: Obligation to recover costs](sections/0063zs-obligation-to-recover-costs.md) *(repealed)*
+- [Section 63ZT: Principles of cost recovery](sections/0063zt-principles-of-cost-recovery.md) *(repealed)*
+- [Section 63ZU: Requirement for consultation](sections/0063zu-requirement-for-consultation.md) *(repealed)*
+- [Section 63ZV: Methods of cost recovery](sections/0063zv-methods-of-cost-recovery.md) *(repealed)*
+- [Section 63ZW: Cost recovery to relate generally to financial year](sections/0063zw-cost-recovery-to-relate-generally-to-financial-year.md) *(repealed)*
+- [Section 63ZX: Minister may review levels and methods of cost recovery](sections/0063zx-minister-may-review-levels-and-methods-of-cost-recovery.md) *(repealed)*
+- [Section 63ZY: Trust accounts required to be kept by persons collecting levies](sections/0063zy-trust-accounts-required-to-be-kept-by-persons-collecting-levies.md) *(repealed)*
+- [Section 63ZZ: Fees, levies, and charges payable are debt due to the Crown](sections/0063zz-fees-levies-and-charges-payable-are-debt-due-to-the-crown.md) *(repealed)*
+- [Section 63ZZA: Services may be withdrawn until debt paid](sections/0063zza-services-may-be-withdrawn-until-debt-paid.md) *(repealed)*
+- [Section 63ZZB: Obligation to pay fee, levy, charge, or penalty not suspended by dispute](sections/0063zzb-obligation-to-pay-fee-levy-charge-or-penalty-not-suspended-by-dispute.md) *(repealed)*
 
 #### Subpart 3: Regulations
 
-> Subpart 3: inserted, on 6 August 2022, by section 7 of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+> Subpart 3: repealed, on 30 June 2024, by section 7 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-- [Section 63ZZC: Requirements before making regulations](sections/0063zzc-requirements-before-making-regulations.md)
-- [Section 63ZZD: Regulations may subdelegate power to make rules](sections/0063zzd-regulations-may-subdelegate-power-to-make-rules.md)
-- [Section 63ZZE: Regulations: registration](sections/0063zze-regulations-registration.md)
-- [Section 63ZZF: Regulations: complaints](sections/0063zzf-regulations-complaints.md)
-- [Section 63ZZG: Regulations: disputes](sections/0063zzg-regulations-disputes.md)
-- [Section 63ZZH: Regulations: fees and charges](sections/0063zzh-regulations-fees-and-charges.md)
-- [Section 63ZZI: Regulations: levies](sections/0063zzi-regulations-levies.md)
+- [Section 63ZZC: Requirements before making regulations](sections/0063zzc-requirements-before-making-regulations.md) *(repealed)*
+- [Section 63ZZD: Regulations may subdelegate power to make rules](sections/0063zzd-regulations-may-subdelegate-power-to-make-rules.md) *(repealed)*
+- [Section 63ZZE: Regulations: registration](sections/0063zze-regulations-registration.md) *(repealed)*
+- [Section 63ZZF: Regulations: complaints](sections/0063zzf-regulations-complaints.md) *(repealed)*
+- [Section 63ZZG: Regulations: disputes](sections/0063zzg-regulations-disputes.md) *(repealed)*
+- [Section 63ZZH: Regulations: fees and charges](sections/0063zzh-regulations-fees-and-charges.md) *(repealed)*
+- [Section 63ZZI: Regulations: levies](sections/0063zzi-regulations-levies.md) *(repealed)*
 
 #### Subpart 4: Rules and exemptions
 
-> Subpart 4: inserted, on 6 August 2022, by section 7 of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+> Subpart 4: repealed, on 30 June 2024, by section 7 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-- [Section 63ZZK: Requirements before making rules and exemptions](sections/0063zzk-requirements-before-making-rules-and-exemptions.md)
-- [Section 63ZZL: Rules: forestry practice standards](sections/0063zzl-rules-forestry-practice-standards.md)
-- [Section 63ZZM: Rules: code of ethics](sections/0063zzm-rules-code-of-ethics.md)
-- [Section 63ZZN: Exemptions from registration requirements](sections/0063zzn-exemptions-from-registration-requirements.md)
+- [Section 63ZZK: Requirements before making rules and exemptions](sections/0063zzk-requirements-before-making-rules-and-exemptions.md) *(repealed)*
+- [Section 63ZZL: Rules: forestry practice standards](sections/0063zzl-rules-forestry-practice-standards.md) *(repealed)*
+- [Section 63ZZM: Rules: code of ethics](sections/0063zzm-rules-code-of-ethics.md) *(repealed)*
+- [Section 63ZZN: Exemptions from registration requirements](sections/0063zzn-exemptions-from-registration-requirements.md) *(repealed)*
 
 ### Part 2A: Use of State forest land for public recreation
 

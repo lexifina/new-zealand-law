@@ -1,9 +1,7 @@
 # Section 63ZU: Requirement for consultation
 
-- **(1)** Costs must not be recovered under this Part unless there has been consultation with affected persons or representatives of persons substantially affected, including representatives of tangata whenua, forestry industry bodies, and unions (as defined in section 5 of the Employment Relations Act 2000).
-
-- **(2)** Consultation is not required in relation to specific fees or charges, or the specific levels of fees or charges, so long as the fees or charges set are reasonably within the scope of any general consultation.
+*[repealed]*
 
 ## History
 
-- Section 63ZU: inserted, on 6 August 2022, by section 7 of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZU: repealed, on 30 June 2024, by section 7 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).

@@ -1,13 +1,7 @@
 # Section 63Y: Revocation of registration
 
-- **(1)** The Forestry Authority must revoke the registration of a log trader or forestry adviser—
-
-  - **(a)** if the registration is suspended under section 63X and the person has exhausted their right of review under section 63Z in respect of the decision to suspend; or
-
-  - **(b)** at the request of the registered person.
-
-- **(2)** The revocation has effect on the date on which it is notified to the registered person.
+*[repealed]*
 
 ## History
 
-- Section 63Y: inserted, on 6 August 2022, by section 7 of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63Y: repealed, on 30 June 2024, by section 7 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).

@@ -1,7 +1,7 @@
 # Section 63ZF: Determination of appeal
 
-The High Court’s decision in the determination of an appeal is final, subject to section 63ZG.
+*[repealed]*
 
 ## History
 
-- Section 63ZF: inserted, on 6 August 2022, by section 7 of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZF: repealed, on 30 June 2024, by section 7 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).

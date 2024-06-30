@@ -1,11 +1,7 @@
 # Section 63ZL: Penalties
 
-A person who commits an offence under section 63ZK is liable on conviction,—
-
-- **(a)** if the person is an individual, to a fine not exceeding $40,000; and
-
-- **(b)** in any other case, to a fine not exceeding $100,000.
+*[repealed]*
 
 ## History
 
-- Section 63ZL: inserted, on 6 August 2022, by section 7 of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZL: repealed, on 30 June 2024, by section 7 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
