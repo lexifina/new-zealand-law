@@ -31,6 +31,8 @@ Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11):
 Part 2
 
+Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): section 43
+
 Social Security (Benefits Adjustment) and Income Tax Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3):
 Part 2
 
