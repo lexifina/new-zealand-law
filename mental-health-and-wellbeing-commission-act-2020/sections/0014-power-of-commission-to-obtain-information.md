@@ -28,12 +28,12 @@
 
   - **(d)** the New Zealand Defence Force:
 
-  - **(e)** the New Zealand Police:
+  - **(e)** the New Zealand Police.
 
-  - **(f)** the Māori Health Authority.
+  - **(f)**
 
 ## History
 
 - Section 14(6)﻿(a): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 14(6)﻿(b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
-- Section 14(6)﻿(f): inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 14(6)﻿(f): repealed, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
