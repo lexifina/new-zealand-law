@@ -86,6 +86,7 @@
 - [Clause 45: Social Development: social security agreements](0045-social-development-social-security-agreements.md)
 - [Clause 45B: Social Development: wage subsidy scheme information](0045b-social-development-wage-subsidy-scheme-information.md) *(repealed)*
 - [Clause 46: Business, Innovation, and Employment: parental leave payments](0046-business-innovation-and-employment-parental-leave-payments.md)
+- [Clause 46B: Department of Education: FamilyBoost tax credit](0046b-department-of-education-familyboost-tax-credit.md)
 
 ### Part D: Disclosures for purposes of international arrangements
 

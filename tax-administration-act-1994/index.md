@@ -430,6 +430,7 @@
 - [Section 41: Annual returns by persons who receive credit under family scheme](sections/0041-annual-returns-by-persons-who-receive-credit-under-family-scheme.md)
 - [Section 41A: Returns in relation to charitable or other public benefit gifts](sections/0041a-returns-in-relation-to-charitable-or-other-public-benefit-gifts.md)
 - [Section 41B: Return by person applying for tax credit on redundancy payment](sections/0041b-return-by-person-applying-for-tax-credit-on-redundancy-payment.md)
+- [Section 41C: Application for refund of FamilyBoost tax credit](sections/0041c-application-for-refund-of-familyboost-tax-credit.md)
 - [Section 42: Returns by joint venturers, partners, and partnerships](sections/0042-returns-by-joint-venturers-partners-and-partnerships.md)
 - [Section 42B: Returns by look-through companies and owners of interests](sections/0042b-returns-by-look-through-companies-and-owners-of-interests.md)
 - [Section 42C: Income tax returns by undischarged bankrupt](sections/0042c-income-tax-returns-by-undischarged-bankrupt.md)

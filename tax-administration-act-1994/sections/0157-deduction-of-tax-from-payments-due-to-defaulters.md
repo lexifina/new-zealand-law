@@ -124,7 +124,9 @@
 
   - **(kb)** an amount payable in relation to a grant made under the cost of living payments scheme:
 
-  - **(l)** KiwiSaver Act 2006 employer contributions
+  - **(l)** KiwiSaver Act 2006 employer contributions:
+
+  - **(m)** an amount of a significant overpayment of a FamilyBoost tax credit refund under section 41C(7)
 
   **taxpayer**—
 
@@ -184,6 +186,7 @@
 - Section 157(10) *income tax* paragraph (k): amended, on 25 November 2021, by section 6 of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section 157(10) *income tax* paragraph (kb): inserted, on 25 May 2022, by section 6 of the Taxation (Cost of Living Payments) Act 2022 (2022 No 25).
 - Section 157(10) *income tax* paragraph (l): inserted, on 1 April 2021, by section 173(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 157(10) *income tax* paragraph (m): inserted, on 1 July 2024, by section 19 of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section 157(10) *penalty*: repealed, on 26 July 1996, by section 45(2) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 157(10) *taxpayer*: replaced, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by section 140(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 157(11): inserted, on 21 December 2010, by section 161 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

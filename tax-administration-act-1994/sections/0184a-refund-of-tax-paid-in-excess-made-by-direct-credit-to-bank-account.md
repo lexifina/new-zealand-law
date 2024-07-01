@@ -16,6 +16,8 @@
 
   - **(b)** a refund allowed under section 41A:
 
+  - **(bb)** a refund allowed under section 41C:
+
   - **(c)**
 
   - **(d)**
@@ -44,6 +46,7 @@
 - Section 184A(2): amended, on 1 April 2019, by section 103(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 184A(5): replaced, on 10 October 2000 (applying to 1999–2000 and subsequent income years), by section 80(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 184A(5)﻿(ab): inserted, on 1 April 2019, by section 103(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 184A(5)﻿(bb): inserted, on 1 July 2024, by section 22 of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section 184A(5)﻿(c): repealed, on 27 March 2001 (applying on 27 March 2001), by section 56(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 184A(5)﻿(d): repealed, on 22 July 2014, by section 5(4) of the Cheque Duty Repeal Act 2014 (2014 No 29).
 - Section 184A(5)﻿(f): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
