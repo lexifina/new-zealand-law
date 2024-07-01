@@ -34,6 +34,8 @@ Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12): secti
 Criminal Activity Intervention Legislation Act 2023 (2023 No 7):
 Part 1 subpart 4, Part 3, Part 5
 
+Natural Hazards Insurance Act 2023 (2023 No 1): section 163
+
 Firearms Prohibition Orders Legislation Act 2022 (2022 No 41): sections 18, 19
 
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
@@ -42,7 +44,7 @@ Maritime Powers Act 2022 (2022 No 23): section 59
 
 Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53): section 29
 
-Counter-Terrorism Legislation Act 2021 (2021 No 37):
+Counter-Terrorism Legislation Act 2021 (2021 No 37):
 Part 2 subpart 1
 
 Water Services Act 2021 (2021 No 36): section 206(1)
@@ -121,13 +123,13 @@ Non-bank Deposit Takers Act 2013 (2013 No 104): section 92(2)
 
 Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): section 123
 
-Search and Surveillance Act Commencement Order 2013
-
 Psychoactive Substances Act 2013 (2013 No 53): sections 108, 110(1)
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): section 164
 
 Public Finance Amendment Act 2013 (2013 No 50): section 104
+
+Search and Surveillance Act Commencement Order 2013
 
 Crown Minerals Amendment Act 2013 (2013 No 14): section 65
 
