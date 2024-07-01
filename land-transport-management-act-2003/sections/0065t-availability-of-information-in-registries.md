@@ -1,7 +1,7 @@
 # Section 65T: Availability of information in registries
 
-The Agency must make information in the registries referred to in sections 65Q and 65R available to RF taxpayers to whom the information is relevant.
+*[repealed]*
 
 ## History
 
-- Section 65T: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65T: repealed, on 1 July 2024, by section 4 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).

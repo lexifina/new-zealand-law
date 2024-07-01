@@ -1,7 +1,7 @@
 # Section 65NA: Functions of Director under this subpart
 
-The Director’s functions under this subpart include prosecuting offences under section 65ZI.
+*[repealed]*
 
 ## History
 
-- Section 65NA: inserted, on 1 April 2021, by section 8 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 65NA: repealed, on 1 July 2024, by section 4 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).

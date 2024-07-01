@@ -38,6 +38,21 @@
 - [Clause 14: Interpretation](0014-interpretation.md)
 - [Clause 15: Transitional provision for obligations concerning winding up of clean vehicle discount scheme](0015-transitional-provision-for-obligations-concerning-winding-up-of-clean.md)
 
+### Part 5: Provisions relating to Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024
+
+> Schedule 1AA Part 5: inserted, on 1 July 2024, by section 5(a) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
+
+- [Clause 16: Interpretation](0016-interpretation.md)
+- [Clause 17: Application](0017-application.md)
+- [Clause 18: Agency advice](0018-agency-advice.md)
+- [Clause 19: Registries, record keeping, and returns](0019-registries-record-keeping-and-returns.md)
+- [Clause 20: Assessment and payment of tax](0020-assessment-and-payment-of-tax.md)
+- [Clause 21: Accounting for regional fuel tax](0021-accounting-for-regional-fuel-tax.md)
+- [Clause 22: Disbursement of proceeds](0022-disbursement-of-proceeds.md)
+- [Clause 23: Regional fuel tax reserve fund](0023-regional-fuel-tax-reserve-fund.md)
+- [Clause 24: Rebates](0024-rebates.md)
+- [Clause 25: Internal review, appeals, administration, and enforcement](0025-internal-review-appeals-administration-and-enforcement.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 27 June 2018, by section 6 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).

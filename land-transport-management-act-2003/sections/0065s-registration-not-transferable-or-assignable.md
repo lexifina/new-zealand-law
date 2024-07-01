@@ -1,7 +1,7 @@
 # Section 65S: Registration not transferable or assignable
 
-A registration under section 65Q or 65R is not transferable or assignable.
+*[repealed]*
 
 ## History
 
-- Section 65S: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65S: repealed, on 1 July 2024, by section 4 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).

@@ -206,157 +206,157 @@
 
 #### Subpart 3: Regional fuel tax
 
-> Subpart 3: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+> Subpart 3: repealed, on 1 July 2024, by section 4 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
-> Heading: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+> Heading: repealed, on 1 July 2024, by section 4 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
-> Heading: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+> Heading: repealed, on 1 July 2024, by section 4 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
-> Heading: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+> Heading: repealed, on 1 July 2024, by section 4 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
-> Heading: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+> Heading: repealed, on 1 July 2024, by section 4 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
-> Heading: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+> Heading: repealed, on 1 July 2024, by section 4 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
-> Heading: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+> Heading: repealed, on 1 July 2024, by section 4 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
-> Heading: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+> Heading: repealed, on 1 July 2024, by section 4 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
-> Heading: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+> Heading: repealed, on 1 July 2024, by section 4 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
-> Heading: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+> Heading: repealed, on 1 July 2024, by section 4 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
-> Heading: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+> Heading: repealed, on 1 July 2024, by section 4 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
-> Heading: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+> Heading: repealed, on 1 July 2024, by section 4 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
-> Heading: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+> Heading: repealed, on 1 July 2024, by section 4 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
-> Heading: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+> Heading: repealed, on 1 July 2024, by section 4 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
-> Heading: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+> Heading: repealed, on 1 July 2024, by section 4 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
-> Heading: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+> Heading: repealed, on 1 July 2024, by section 4 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
-> Heading: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+> Heading: repealed, on 1 July 2024, by section 4 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
-> Heading: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+> Heading: repealed, on 1 July 2024, by section 4 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
-> Heading: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+> Heading: repealed, on 1 July 2024, by section 4 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
-> Heading: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+> Heading: repealed, on 1 July 2024, by section 4 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
-> Heading: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+> Heading: repealed, on 1 July 2024, by section 4 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
-> Heading: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+> Heading: repealed, on 1 July 2024, by section 4 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
-> Heading: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+> Heading: repealed, on 1 July 2024, by section 4 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 
 *Preliminary provisions*
 
-- [Section 65A: Definitions](sections/0065a-definitions.md)
-- [Section 65B: Overview of subpart](sections/0065b-overview-of-subpart.md)
+- [Section 65A: Definitions](sections/0065a-definitions.md) *(repealed)*
+- [Section 65B: Overview of subpart](sections/0065b-overview-of-subpart.md) *(repealed)*
 
 *Requirements: RFT schemes*
 
-- [Section 65C: Requirements relating to RFT scheme](sections/0065c-requirements-relating-to-rft-scheme.md)
+- [Section 65C: Requirements relating to RFT scheme](sections/0065c-requirements-relating-to-rft-scheme.md) *(repealed)*
 
 *Proposals to establish or replace RFT scheme*
 
-- [Section 65D: Preparation of proposal to establish or replace RFT scheme](sections/0065d-preparation-of-proposal-to-establish-or-replace-rft-scheme.md)
-- [Section 65E: Proposal for RFT scheme: content requirements](sections/0065e-proposal-for-rft-scheme-content-requirements.md)
-- [Section 65F: Consultation on proposal](sections/0065f-consultation-on-proposal.md)
+- [Section 65D: Preparation of proposal to establish or replace RFT scheme](sections/0065d-preparation-of-proposal-to-establish-or-replace-rft-scheme.md) *(repealed)*
+- [Section 65E: Proposal for RFT scheme: content requirements](sections/0065e-proposal-for-rft-scheme-content-requirements.md) *(repealed)*
+- [Section 65F: Consultation on proposal](sections/0065f-consultation-on-proposal.md) *(repealed)*
 
 *Proposals to vary RFT scheme*
 
-- [Section 65G: Proposal to vary RFT scheme](sections/0065g-proposal-to-vary-rft-scheme.md)
-- [Section 65H: Rules applicable to proposals to vary RFT scheme](sections/0065h-rules-applicable-to-proposals-to-vary-rft-scheme.md)
+- [Section 65G: Proposal to vary RFT scheme](sections/0065g-proposal-to-vary-rft-scheme.md) *(repealed)*
+- [Section 65H: Rules applicable to proposals to vary RFT scheme](sections/0065h-rules-applicable-to-proposals-to-vary-rft-scheme.md) *(repealed)*
 
 *Submission of proposals to Minister of Finance and responsible Minister*
 
-- [Section 65I: Submission of proposal and accompanying report](sections/0065i-submission-of-proposal-and-accompanying-report.md)
+- [Section 65I: Submission of proposal and accompanying report](sections/0065i-submission-of-proposal-and-accompanying-report.md) *(repealed)*
 
 *Decisions of Ministers regarding proposals*
 
-- [Section 65J: Decisions of Minister of Finance and responsible Minister concerning proposed RFT scheme](sections/0065j-decisions-of-minister-of-finance-and-responsible-minister-concerning-p.md)
+- [Section 65J: Decisions of Minister of Finance and responsible Minister concerning proposed RFT scheme](sections/0065j-decisions-of-minister-of-finance-and-responsible-minister-concerning-p.md) *(repealed)*
 
 *Orders in Council regarding RFT schemes*
 
-- [Section 65K: Orders in Council establishing, replacing, or varying RFT scheme](sections/0065k-orders-in-council-establishing-replacing-or-varying-rft-scheme.md)
-- [Section 65L: Early termination of RFT schemes](sections/0065l-early-termination-of-rft-schemes.md)
+- [Section 65K: Orders in Council establishing, replacing, or varying RFT scheme](sections/0065k-orders-in-council-establishing-replacing-or-varying-rft-scheme.md) *(repealed)*
+- [Section 65L: Early termination of RFT schemes](sections/0065l-early-termination-of-rft-schemes.md) *(repealed)*
 
 *Review of RFT schemes*
 
-- [Section 65M: Regional council must review RFT scheme before proposing to extend or replace scheme](sections/0065m-regional-council-must-review-rft-scheme-before-proposing-to-extend-or.md)
+- [Section 65M: Regional council must review RFT scheme before proposing to extend or replace scheme](sections/0065m-regional-council-must-review-rft-scheme-before-proposing-to-extend-or.md) *(repealed)*
 
 *Functions of Agency under this subpart*
 
-- [Section 65N: Functions of Agency under this subpart](sections/0065n-functions-of-agency-under-this-subpart.md)
-- [Section 65NA: Functions of Director under this subpart](sections/0065na-functions-of-director-under-this-subpart.md)
+- [Section 65N: Functions of Agency under this subpart](sections/0065n-functions-of-agency-under-this-subpart.md) *(repealed)*
+- [Section 65NA: Functions of Director under this subpart](sections/0065na-functions-of-director-under-this-subpart.md) *(repealed)*
 
 *Liability to tax*
 
-- [Section 65O: Intended liability](sections/0065o-intended-liability.md)
-- [Section 65P: Liability to pay regional fuel tax](sections/0065p-liability-to-pay-regional-fuel-tax.md)
-- [Section 65Q: Registration as RF taxpayer](sections/0065q-registration-as-rf-taxpayer.md)
-- [Section 65R: Registration as user of fuel for exempt uses (and associated exempt-use-only locations)](sections/0065r-registration-as-user-of-fuel-for-exempt-uses-and-associated-exempt-use.md)
-- [Section 65S: Registration not transferable or assignable](sections/0065s-registration-not-transferable-or-assignable.md)
-- [Section 65T: Availability of information in registries](sections/0065t-availability-of-information-in-registries.md)
+- [Section 65O: Intended liability](sections/0065o-intended-liability.md) *(repealed)*
+- [Section 65P: Liability to pay regional fuel tax](sections/0065p-liability-to-pay-regional-fuel-tax.md) *(repealed)*
+- [Section 65Q: Registration as RF taxpayer](sections/0065q-registration-as-rf-taxpayer.md) *(repealed)*
+- [Section 65R: Registration as user of fuel for exempt uses (and associated exempt-use-only locations)](sections/0065r-registration-as-user-of-fuel-for-exempt-uses-and-associated-exempt-use.md) *(repealed)*
+- [Section 65S: Registration not transferable or assignable](sections/0065s-registration-not-transferable-or-assignable.md) *(repealed)*
+- [Section 65T: Availability of information in registries](sections/0065t-availability-of-information-in-registries.md) *(repealed)*
 
 *Record keeping and returns*
 
-- [Section 65U: Record keeping](sections/0065u-record-keeping.md)
-- [Section 65V: Returns](sections/0065v-returns.md)
+- [Section 65U: Record keeping](sections/0065u-record-keeping.md) *(repealed)*
+- [Section 65V: Returns](sections/0065v-returns.md) *(repealed)*
 
 *Assessments*
 
-- [Section 65W: Assessment of tax](sections/0065w-assessment-of-tax.md)
+- [Section 65W: Assessment of tax](sections/0065w-assessment-of-tax.md) *(repealed)*
 
 *Payment of tax*
 
-- [Section 65X: Payment of regional fuel tax](sections/0065x-payment-of-regional-fuel-tax.md)
+- [Section 65X: Payment of regional fuel tax](sections/0065x-payment-of-regional-fuel-tax.md) *(repealed)*
 
 *Dealing with proceeds of regional fuel tax*
 
-- [Section 65Y: Accounting for regional fuel tax](sections/0065y-accounting-for-regional-fuel-tax.md)
-- [Section 65Z: Disbursement of proceeds](sections/0065z-disbursement-of-proceeds.md)
-- [Section 65ZA: Regional fuel tax reserve fund](sections/0065za-regional-fuel-tax-reserve-fund.md)
+- [Section 65Y: Accounting for regional fuel tax](sections/0065y-accounting-for-regional-fuel-tax.md) *(repealed)*
+- [Section 65Z: Disbursement of proceeds](sections/0065z-disbursement-of-proceeds.md) *(repealed)*
+- [Section 65ZA: Regional fuel tax reserve fund](sections/0065za-regional-fuel-tax-reserve-fund.md) *(repealed)*
 
 *Rebates*
 
-- [Section 65ZB: Rebate related to regional fuel tax](sections/0065zb-rebate-related-to-regional-fuel-tax.md)
-- [Section 65ZC: Process relating to RFT rebates](sections/0065zc-process-relating-to-rft-rebates.md)
+- [Section 65ZB: Rebate related to regional fuel tax](sections/0065zb-rebate-related-to-regional-fuel-tax.md) *(repealed)*
+- [Section 65ZC: Process relating to RFT rebates](sections/0065zc-process-relating-to-rft-rebates.md) *(repealed)*
 
 *Internal review*
 
-- [Section 65ZD: Internal review](sections/0065zd-internal-review.md)
+- [Section 65ZD: Internal review](sections/0065zd-internal-review.md) *(repealed)*
 
 *Appeals*
 
-- [Section 65ZE: Appeals](sections/0065ze-appeals.md)
+- [Section 65ZE: Appeals](sections/0065ze-appeals.md) *(repealed)*
 
 *Administration and enforcement*
 
-- [Section 65ZF: Agency, Director, and Auditor-General may require information](sections/0065zf-agency-director-and-auditor-general-may-require-information.md)
-- [Section 65ZG: Inspection of records or other information](sections/0065zg-inspection-of-records-or-other-information.md)
-- [Section 65ZH: Power to issue search warrant in respect of alleged offence](sections/0065zh-power-to-issue-search-warrant-in-respect-of-alleged-offence.md)
+- [Section 65ZF: Agency, Director, and Auditor-General may require information](sections/0065zf-agency-director-and-auditor-general-may-require-information.md) *(repealed)*
+- [Section 65ZG: Inspection of records or other information](sections/0065zg-inspection-of-records-or-other-information.md) *(repealed)*
+- [Section 65ZH: Power to issue search warrant in respect of alleged offence](sections/0065zh-power-to-issue-search-warrant-in-respect-of-alleged-offence.md) *(repealed)*
 
 *Offences*
 
-- [Section 65ZI: Offences and penalties](sections/0065zi-offences-and-penalties.md)
+- [Section 65ZI: Offences and penalties](sections/0065zi-offences-and-penalties.md) *(repealed)*
 
 *Change to maximum rate of regional fuel tax*
 
-- [Section 65ZJ: Change to maximum rate of regional fuel tax](sections/0065zj-change-to-maximum-rate-of-regional-fuel-tax.md)
+- [Section 65ZJ: Change to maximum rate of regional fuel tax](sections/0065zj-change-to-maximum-rate-of-regional-fuel-tax.md) *(repealed)*
 
 *Regulations*
 
-- [Section 65ZK: Regulations](sections/0065zk-regulations.md)
+- [Section 65ZK: Regulations](sections/0065zk-regulations.md) *(repealed)*
 
 *No limitation*
 
-- [Section 65ZL: No limitation on claims by Agency to recover regional fuel tax](sections/0065zl-no-limitation-on-claims-by-agency-to-recover-regional-fuel-tax.md)
+- [Section 65ZL: No limitation on claims by Agency to recover regional fuel tax](sections/0065zl-no-limitation-on-claims-by-agency-to-recover-regional-fuel-tax.md) *(repealed)*
 
 #### Subpart 3: Regional fuel tax
 
