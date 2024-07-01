@@ -2,9 +2,7 @@
 
 - **(1)** Repeal section 5(6AA), (6AAB), (6A), (6AB), (6AC), (6B), and (7F).
 
-- **(2)** Replace section 5(6BB) with:
-
-  - **(6BB)** For the purposes of this Act, any amount of RFT rebate paid under section 65ZC of the Land Transport Management Act 2003 to a registered person is treated as being consideration for a supply of services in the course or furtherance of the registered person’s taxable activity to the extent to which the RFT rebate relates to fuel used by the person for, or available for use by the person in, making taxable supplies.
+- **(2)**
 
 - **(3)** In section 5(6D)﻿(a), delete (not being a public authority).
 
@@ -115,3 +113,7 @@
 - **(15)** Subsection (7) applies to supplies made on or after 1 April 2011, but not to supplies for which an assessment has been made prior to 30 August 2022.
 
 - **(16)** Subsection (9) applies to goods and services supplied on or after 1 April 2023.
+
+## History
+
+- Section 124(2): repealed, on 1 July 2024, by section 14 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
