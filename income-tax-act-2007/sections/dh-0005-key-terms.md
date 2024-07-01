@@ -66,7 +66,7 @@
 
   - **(d)** in relation to disallowed residential property for which a previous owner (the *original owner*) had loan amounts described in paragraphs (a) to (c), if—
 
-    - **(i)** every transfer of the property since the original owner acquired it meets the requirements in section FB 3A, FC 9, FC 9B(a) to (e), or FO 17 (which relate to roll-over relief for the bright-line rule), treating the relevant requirements as applying to a transfer of the disallowed residential property on or after 27 March 2021 instead of a transfer of residential land on or after 1 April 2022; and
+    - **(i)** every transfer of the property since the original owner acquired it meets the requirements in section FB 3A, FC 9, or FO 17, or subpart FD (which relate to rollover relief from the bright-line test), treating the relevant requirements as applying to a transfer of the disallowed residential property on or after 27 March 2021 instead of a transfer of residential land on or after 1 April 2022; and
 
     - **(ii)** the loan amounts are equal to or less than the amount of the original owner’s loan at the time the original owner transferred the property:
 
@@ -151,3 +151,4 @@
 - Section DH 5: inserted (with effect on 27 March 2021), on 30 March 2022, by section 75 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section DH 5(3B) heading: inserted (with effect on 27 March 2021), on 28 March 2024, by section 46 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section DH 5(3B): inserted (with effect on 27 March 2021), on 28 March 2024, by section 46 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section DH 5(5)﻿(d)﻿(i): amended, on 1 July 2024, by section 127 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

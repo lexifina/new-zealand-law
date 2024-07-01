@@ -4,7 +4,7 @@
 
 - **(1)** An amount that a person derives from disposing of land is income of the person if—
 
-  - **(a)** the amount is not income under any of sections CB 6A to CB 12 and CZ 39 (Disposal within 5 years: bright-line test for residential land: acquisition on or after 29 March 2018); and
+  - **(a)** the amount is not income under any of sections CB 6A to CB 12; and
 
   - **(b)** the person disposed of the land within 10 years of acquiring it; and
 
@@ -54,6 +54,7 @@
 
 ## History
 
+- Section CB 14(1)﻿(a): amended, on 1 July 2024, by section 127 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CB 14(1)﻿(a): amended (with effect on 27 March 2021), on 30 March 2021, by section 8 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section CB 14(1)﻿(a): amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by section 6(1) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section CB 14(2)﻿(a): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

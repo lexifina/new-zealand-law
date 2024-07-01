@@ -61,7 +61,7 @@
 ## History
 
 - Section CC 1B: replaced, on 1 April 2015 (applying to an amount derived on or after that date), by section 10(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section CC 1B(1): amended (with effect on 1 April 2013, until the replacement of section CC 1B on 1 April 2015), on 23 March 2020, by section 86(1) (and see section 86(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CC 1B(1): amended (with effect on 1 April 2013, until the replacement of section CC 1B on 1 April 2015), on 23 March 2020, by section 86(1) (and see section 86(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CC 1B(1)﻿(a): amended (with effect on 1 April 2015), on 23 March 2020, by section 87(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CC 1B(1)﻿(b)﻿(ii): replaced (with effect on 1 April 2015), on 23 March 2020, by section 87(2) (and see section 87(4) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CC 1B(6) heading: inserted (with effect on 1 April 2015), on 23 March 2020, by section 87(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

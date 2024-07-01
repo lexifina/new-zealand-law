@@ -8,7 +8,7 @@
 
   - **(b)** trust residential land makes up 50% or more, by market value, of the assets of the trust; and
 
-  - **(c)** the trust’s trust deed changes, a decision-maker under the trust deed changes, or an arrangement under the trust changes, with a purpose or effect of defeating the intent and application of section CB 6A or CZ 39 (which relate to the bright-line test for residential land).
+  - **(c)** the trust’s trust deed changes, a decision-maker under the trust deed changes, or an arrangement under the trust changes, with a purpose or effect of defeating the intent and application of section CB 6A (Disposal within 2 years: bright-line test for residential land).
 
 ### Market value disposal
 
@@ -19,4 +19,4 @@
 ## History
 
 - Section GB 53: inserted (with effect on 1 October 2015), on 16 November 2015, by section 18 of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
-- Section GB 53(1)﻿(c): amended (with effect on 27 March 2021), on 30 March 2021, by section 79 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GB 53(1)﻿(c): amended, on 1 July 2024, by section 127 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

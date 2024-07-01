@@ -11,7 +11,7 @@
 
 ### Exceptions to general rule
 
-- **(3)** Sections ED 2B (Transfers to shareholders by ASX-listed Australian company of shares in subsidiary) and FC 3 to FC 9C and FC 10 override this section.
+- **(3)** Sections ED 2B (Transfers to shareholders by ASX-listed Australian company of shares in subsidiary) and FC 3 to FC 9, FC 10, FD 1, and FD 2 override this section.
 
 ### Relationship with settlements and distributions for trusts
 
@@ -27,9 +27,8 @@
 
 - Section FC 2(1): amended, on 30 March 2017, by section 99(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FC 2(2): substituted (with effect on 1 April 2008), on 6 October 2009, by section 204 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FC 2(3): amended, on 29 March 2024, by section 75 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section FC 2(3): amended, on 1 July 2024, by section 127 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section FC 2(3): amended, on 29 March 2018 (with effect on 1 April 2016), by section 94 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section FC 2(3): amended, on 30 March 2017, by section 99(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FC 2(3): amended, on 2 November 2012, by section 67 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section FC 2(4) heading: replaced (with effect on 18 March 2019), on 23 March 2020, by section 117(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section FC 2(4): replaced (with effect on 18 March 2019), on 23 March 2020, by section 117(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

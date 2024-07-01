@@ -48,7 +48,7 @@
 
 ### Bright-line disposals of residential land
 
-- **(7)** Section EL 20 applies when a person sells residential land within the bright-line period and has expenditure that relates to the land for which they are allowed a deduction as a cost of revenue account property.
+- **(7)** Section EL 20 applies when a person derives income under section CB 6A (Disposal within 2 years: bright-line test for residential land) and has expenditure that relates to the land for which they are allowed a deduction as a cost of revenue account property.
   The section also provides for the treatment of the expenditure when the sale is made to an associated person.
 
 *Defined in this Act: amount, associated person, company, deduction, employee, income year, interest, loss, own, residential income, residential land, residential land-rich entity, residential portfolio, residential rental property, revenue account property, wholly-owned group of companies*
@@ -57,3 +57,4 @@
 
 - Section EL 2: inserted (with effect on 1 April 2019), on 26 June 2019, by section 62(1) (and see section 62(2) and (3) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EL 2(5): amended (with effect on 1 April 2019), on 30 March 2021, by section 45(1) (and see section 45(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EL 2(7): amended, on 1 July 2024, by section 127 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

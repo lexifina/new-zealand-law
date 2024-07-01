@@ -22,7 +22,7 @@ See also PCO editorial conventions for consolidations.
 ### 4: Amendments incorporated in this consolidation
 
 Taxation (Budget Measures) Act 2024 (2024 No 19):
-Part 1
+Part 1, sections 9–16
 
 New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16): sections 13–17
 
@@ -46,6 +46,8 @@ Education and Training Amendment Act 2023 (2023 No 45): section 43
 
 Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5):
 Part 2
+
+Natural Hazards Insurance Act 2023 (2023 No 1): section 163
 
 Plant Variety Rights Act 2022 (2022 No 61): section 159
 

@@ -2,7 +2,7 @@
 
 In this subpart,—
 
-**land sales provisions** means sections CB 6A to CB 15 and CZ 39 (which relate to amounts derived from disposals of land)
+**land sales provisions** means sections CB 6A to CB 15 (which relate to amounts derived from disposals of land)
 
 **residential income** means the following amounts that a person derives for an income year in relation to residential land:
 
@@ -47,6 +47,7 @@ In this subpart,—
 ## History
 
 - Section EL 3: inserted (with effect on 1 April 2019), on 26 June 2019, by section 62(1) (and see section 62(2) and (3) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EL 3 *land sales provisions*: amended, on 1 July 2024, by section 127 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EL 3 *land sales provisions*: amended (with effect on 27 March 2021), on 30 March 2021, by section 46(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EL 3 *residential income* paragraph (ab): inserted, on 1 April 2022, by section 86(1) (and see section 86(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section EL 3 *residential income* paragraph (d): amended (with effect on 1 April 2019), on 23 March 2020, by section 106(b) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

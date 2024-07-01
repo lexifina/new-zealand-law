@@ -28,7 +28,7 @@
 
   - **(b)** the date on which the loan is drawn down, if the loan is a grandparented transitional loan under paragraph (b) or (c) of the definition of that term and is drawn down on or after 27 March 2021; or
 
-  - **(c)** the date on which the loan is drawn down if the acquisition of the property is described in section FC 9B(a) to (f).
+  - **(c)** the date on which the loan is drawn down if the acquisition of the property is described in subpart FD.
 
 ### Affected loan balance
 
@@ -55,4 +55,5 @@
 ## History
 
 - Section DH 10: inserted (with effect on 27 March 2021), on 30 March 2022, by section 75 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section DH 10(4)﻿(c): amended, on 1 July 2024, by section 127 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section DH 10(6)﻿(e): amended (with effect on 27 March 2021), on 31 March 2023, by section 46 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

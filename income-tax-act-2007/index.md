@@ -102,10 +102,10 @@
 
 *Land*
 
-- [Section CB 6A: Disposal within 10 years: Bright-line test for residential land](sections/cb-0006a-disposal-within-10-years-bright-line-test-for-residential-land.md)
-- [Section CB 6AB: Residential land transferred in relation to certain family trusts and other capacities](sections/cb-0006ab-residential-land-transferred-in-relation-to-certain-family-trusts-and.md)
-- [Section CB 6AC: Residential land transferred in relation to certain Māori family trusts](sections/cb-0006ac-residential-land-transferred-in-relation-to-certain-maori-family-trust.md)
-- [Section CB 6AE: Certain transfers of residential land included in settlement of claim under the Treaty of Waitangi](sections/cb-0006ae-certain-transfers-of-residential-land-included-in-settlement-of-claim.md)
+- [Section CB 6A: Disposal within 2 years: bright-line test for residential land](sections/cb-0006a-disposal-within-2-years-bright-line-test-for-residential-land.md)
+- [Section CB 6AB: Residential land transferred in relation to certain family trusts and other capacities](sections/cb-0006ab-residential-land-transferred-in-relation-to-certain-family-trusts-and.md) *(repealed)*
+- [Section CB 6AC: Residential land transferred in relation to certain Māori family trusts](sections/cb-0006ac-residential-land-transferred-in-relation-to-certain-maori-family-trust.md) *(repealed)*
+- [Section CB 6AE: Certain transfers of residential land included in settlement of claim under the Treaty of Waitangi](sections/cb-0006ae-certain-transfers-of-residential-land-included-in-settlement-of-claim.md) *(repealed)*
 - [Section CB 6: Disposal: land acquired for purpose or with intention of disposal](sections/cb-0006-disposal-land-acquired-for-purpose-or-with-intention-of-disposal.md)
 - [Section CB 7: Disposal: land acquired for purposes of business relating to land](sections/cb-0007-disposal-land-acquired-for-purposes-of-business-relating-to-land.md)
 - [Section CB 8: Disposal: land used for landfill, if notice of election](sections/cb-0008-disposal-land-used-for-landfill-if-notice-of-election.md)
@@ -132,7 +132,7 @@
 
 *Exclusions for residential land*
 
-- [Section CB 16A: Main home exclusion for disposal within 10 years](sections/cb-0016a-main-home-exclusion-for-disposal-within-10-years.md)
+- [Section CB 16A: Main home exclusion for disposal within 2 years](sections/cb-0016a-main-home-exclusion-for-disposal-within-2-years.md)
 - [Section CB 16: Residential exclusion from sections CB 6 to CB 11](sections/cb-0016-residential-exclusion-from-sections-cb-6-to-cb-11.md)
 - [Section CB 17: Residential exclusion from sections CB 12 and CB 13](sections/cb-0017-residential-exclusion-from-sections-cb-12-and-cb-13.md)
 - [Section CB 18: Residential exclusion from section CB 14](sections/cb-0018-residential-exclusion-from-section-cb-14.md)
@@ -985,7 +985,7 @@
 - [Section CZ 25C: Land or buildings as revenue account property affected by North Island flooding events and replaced—insurance or compensation](sections/cz-0025c-land-or-buildings-as-revenue-account-property-affected-by-north-island.md)
 - [Section CZ 25D: Improvements to farmland and horticultural plants affected by North Island flooding events and replaced—insurance or compensation](sections/cz-0025d-improvements-to-farmland-and-horticultural-plants-affected-by-north-is.md)
 - [Section CZ 26: Land and buildings affected by Canterbury earthquakes—sections CB 9 to CB 11 and CB 14 overridden for Crown purchases](sections/cz-0026-land-and-buildings-affected-by-canterbury-earthquakessections-cb-9-to.md)
-- [Section CZ 26B: Land and buildings affected by North Island adverse weather event—sections CB 6A, CB 9 to CB 11, and CZ 39 overridden for local authority and Crown purchases](sections/cz-0026b-land-and-buildings-affected-by-north-island-adverse-weather-eventsecti.md)
+- [Section CZ 26B: Land and buildings affected by North Island adverse weather event—sections CB 6A and CB 9 to CB 11 overridden for local authority and Crown purchases](sections/cz-0026b-land-and-buildings-affected-by-north-island-adverse-weather-eventsecti.md)
 - [Section CZ 27: Prior bad debt deductions clawback](sections/cz-0027-prior-bad-debt-deductions-clawback.md)
 - [Section CZ 28: Transitional provision for mineral mining: previously appropriated mining expenditure](sections/cz-0028-transitional-provision-for-mineral-mining-previously-appropriated-mini.md)
 - [Section CZ 29: Accommodation expenditure: Canterbury earthquake relief](sections/cz-0029-accommodation-expenditure-canterbury-earthquake-relief.md)
@@ -1000,8 +1000,8 @@
 - [Section CZ 36: Treatment of backdated payments for social rehabilitation: 2008–09 to 2017–18 income years](sections/cz-0036-treatment-of-backdated-payments-for-social-rehabilitation-200809-to-20.md)
 - [Section CZ 37: Income equalisation schemes](sections/cz-0037-income-equalisation-schemes.md)
 - [Section CZ 38: Disposals of trading stock to non-associates without business purpose](sections/cz-0038-disposals-of-trading-stock-to-non-associates-without-business-purpose.md) *(repealed)*
-- [Section CZ 39: Disposal within 5 years: bright-line test for residential land: acquisition on or after 29 March 2018](sections/cz-0039-disposal-within-5-years-bright-line-test-for-residential-land-acquisit.md)
-- [Section CZ 40: Main home exclusion for bright-line: acquisition on or after 29 March 2018](sections/cz-0040-main-home-exclusion-for-bright-line-acquisition-on-or-after-29-march-2.md)
+- [Section CZ 39: Disposal within 5 years: bright-line test for residential land: acquisition on or after 29 March 2018](sections/cz-0039-disposal-within-5-years-bright-line-test-for-residential-land-acquisit.md) *(repealed)*
+- [Section CZ 40: Main home exclusion for bright-line: acquisition on or after 29 March 2018](sections/cz-0040-main-home-exclusion-for-bright-line-acquisition-on-or-after-29-march-2.md) *(repealed)*
 - [Section CZ 41: Distributions to supplying shareholders of Fonterra: 2022–23 to 2024–25 income years](sections/cz-0041-distributions-to-supplying-shareholders-of-fonterra-202223-to-202425-i.md)
 
 ### Part D: Deductions
@@ -1097,7 +1097,7 @@
 
 - [Section DB 23: Cost of revenue account property](sections/db-0023-cost-of-revenue-account-property.md)
 - [Section DB 23B: Revenue account property: certain intra-group transactions](sections/db-0023b-revenue-account-property-certain-intra-group-transactions.md)
-- [Section DB 23C: Revenue account property: cost of some residential land reduced](sections/db-0023c-revenue-account-property-cost-of-some-residential-land-reduced.md)
+- [Section DB 23C: Revenue account property: cost of some residential land reduced](sections/db-0023c-revenue-account-property-cost-of-some-residential-land-reduced.md) *(repealed)*
 - [Section DB 24: Share losses](sections/db-0024-share-losses.md)
 - [Section DB 25: Cancellation of shares held as revenue account property](sections/db-0025-cancellation-of-shares-held-as-revenue-account-property.md)
 - [Section DB 26: Amount from profit-making undertaking or scheme and not already in income](sections/db-0026-amount-from-profit-making-undertaking-or-scheme-and-not-already-in-inc.md)
@@ -2996,13 +2996,21 @@
 
 *Exceptions for residential land transferred to trustees of certain trusts or other entities*
 
-- [Section FC 9B: Residential land: certain transferors](sections/fc-0009b-residential-land-certain-transferors.md)
-- [Section FC 9C: Residential land: certain recipients](sections/fc-0009c-residential-land-certain-recipients.md)
-- [Section FC 9D: Residential land: certain recipients of Treaty of Waitangi land](sections/fc-0009d-residential-land-certain-recipients-of-treaty-of-waitangi-land.md)
+- [Section FC 9B: Residential land: certain transferors](sections/fc-0009b-residential-land-certain-transferors.md) *(repealed)*
+- [Section FC 9C: Residential land: certain recipients](sections/fc-0009c-residential-land-certain-recipients.md) *(repealed)*
+- [Section FC 9D: Residential land: certain recipients of Treaty of Waitangi land](sections/fc-0009d-residential-land-certain-recipients-of-treaty-of-waitangi-land.md) *(repealed)*
 
 *Bankruptcy or insolvency of person under Insolvency Act 2006*
 
 - [Section FC 10: Transfers from person to Official Assignee under Insolvency Act 2006](sections/fc-0010-transfers-from-person-to-official-assignee-under-insolvency-act-2006.md)
+
+#### Subpart FD: Rollover relief from the bright-line test
+
+> Subpart FD: inserted, on 1 July 2024, by section 77(1) (and see section 77(2) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+- [Section FD 1: Relief from bright-line test for transfers between associated persons](sections/fd-0001-relief-from-bright-line-test-for-transfers-between-associated-persons.md)
+- [Section FD 2: Relief from bright-line test for Māori rollover trusts](sections/fd-0002-relief-from-bright-line-test-for-maori-rollover-trusts.md)
+- [Section FD 3: Certain transfers of residential land included in settlement of claim under Treaty of Waitangi](sections/fd-0003-certain-transfers-of-residential-land-included-in-settlement-of-claim.md)
 
 #### Subpart FE: Interest apportionment on thin capitalisation
 
@@ -3345,6 +3353,8 @@
 
 > Heading: substituted, on 1 April 2008, by section 408(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
+> Heading: inserted, on 1 July 2024, by section 9 of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+
 > Heading: inserted, on 29 September 2018, by section 109 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 > Heading: added, on 1 April 2008, by section 17(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -3478,6 +3488,10 @@
 *Arrangements involving tax credits for families*
 
 - [Section GB 44: Arrangements involving tax credits for families](sections/gb-0044-arrangements-involving-tax-credits-for-families.md)
+
+*Arrangements involving FamilyBoost tax credits*
+
+- [Section GB 44B: Arrangements involving FamilyBoost tax credits](sections/gb-0044b-arrangements-involving-familyboost-tax-credits.md)
 
 *Arrangements involving money not at risk*
 
@@ -4386,6 +4400,7 @@
 - [Section LB 2: Tax credits for provisional tax payments](sections/lb-0002-tax-credits-for-provisional-tax-payments.md)
 - [Section LB 3: Tax credits for resident withholding tax](sections/lb-0003-tax-credits-for-resident-withholding-tax.md)
 - [Section LB 4: Tax credits for families](sections/lb-0004-tax-credits-for-families.md)
+- [Section LB 4BA: Tax credits for early childhood education](sections/lb-0004ba-tax-credits-for-early-childhood-education.md)
 - [Section LB 4B: Tax credit for R&D tax losses](sections/lb-0004b-tax-credit-for-r-d-tax-losses.md)
 - [Section LB 5: Tax credits for non-resident withholding tax](sections/lb-0005-tax-credits-for-non-resident-withholding-tax.md)
 - [Section LB 6: Tax credits for RSCT](sections/lb-0006-tax-credits-for-rsct.md)
@@ -4836,6 +4851,16 @@
 - [Section MG 2: Best Start tax credit](sections/mg-0002-best-start-tax-credit.md)
 - [Section MG 3: Best Start credit abatement](sections/mg-0003-best-start-credit-abatement.md)
 - [Section MG 4: Person receiving protected Best Start tax credit](sections/mg-0004-person-receiving-protected-best-start-tax-credit.md)
+
+#### Subpart MH: FamilyBoost tax credits
+
+> Subpart MH: inserted, on 1 July 2024, by section 14 of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+
+- [Section MH 1: FamilyBoost tax credits: purpose](sections/mh-0001-familyboost-tax-credits-purpose.md)
+- [Section MH 2: Some definitions](sections/mh-0002-some-definitions.md)
+- [Section MH 3: FamilyBoost tax credit](sections/mh-0003-familyboost-tax-credit.md)
+- [Section MH 4: Meaning of tax credit income](sections/mh-0004-meaning-of-tax-credit-income.md)
+- [Section MH 5: FamilyBoost tax credit abatement](sections/mh-0005-familyboost-tax-credit-abatement.md)
 
 #### Subpart MK: Tax credits for KiwiSaver schemes and complying superannuation funds
 

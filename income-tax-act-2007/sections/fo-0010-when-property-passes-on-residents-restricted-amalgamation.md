@@ -38,7 +38,7 @@
 ### Revenue account property
 
 - **(6)** If the property is revenue account property of the amalgamating company but not revenue account property of the amalgamated company, the consideration for the disposal and acquisition is taken as the market value of the property at the time of the amalgamation.
-  But this subsection does not apply to land that is revenue account property merely because of the 5-year bright-line test, the 10-year bright-line test, or the 10-year rule in any of sections CB 6A, CB 9 to CB 11, CB 14, and CZ 39 (which relate to the disposal of land), in which case section FO 17(3) may apply.
+  But this subsection does not apply to land that is revenue account property merely because of the 2-year bright-line test in section CB 6A or the 10-year rule in any of sections CB 9 to CB 11, and CB 14 (which relate to the disposal of land), in which case section FO 17(3) may apply.
 
 ### Depreciation loss
 
@@ -49,5 +49,5 @@
 ## History
 
 - Section FO 10(4)﻿(b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section FO 10(6): amended (with effect on 27 March 2021), on 30 March 2021, by section 71 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section FO 10(6): amended, on 1 July 2024, by section 127 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section FO 10(6): amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by section 16(1) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).

@@ -22,7 +22,7 @@
 
 - **(5)** The Accident Compensation Corporation, or a Crown entity subsidiary of the Corporation.
 
-- **(6)** The Earthquake Commission.
+- **(6)** Toka Tū Ake – Natural Hazards Commission.
 
 - **(7)** A local authority.
 
@@ -51,6 +51,8 @@
 > Schedule 29 part A item 4BB: inserted, on 14 December 2019, by section 17 of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 
 > Schedule 29 part A item 4C: inserted, on 23 October 2015, by section 7 of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+
+> Schedule 29 part A item 6: replaced, on 1 July 2024, by section 163 of the Natural Hazards Insurance Act 2023 (2023 No 1).
 
 > Schedule 29 part A item 7: replaced, on 18 March 2019, by section 290(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 

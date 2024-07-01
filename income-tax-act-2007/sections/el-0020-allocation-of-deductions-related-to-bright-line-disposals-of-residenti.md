@@ -4,7 +4,7 @@
 
 - **(1)** This section applies for an income year when a person—
 
-  - **(a)** derives income under section CB 6A or CZ 39 (which relate to the bright-line test for residential land); and
+  - **(a)** derives income under section CB 6A (Disposal within 2 years: bright-line test for residential land); and
 
   - **(b)** is allowed a deduction under section DB 23 (Cost of revenue account property) in relation to the land.
 
@@ -18,7 +18,7 @@
 
 - **(3)** In the formula,—
 
-  - **(a)** *bright-line income* is the amount of income that the person derives for the income year under section CB 6A or CZ 39:
+  - **(a)** *bright-line income* is the amount of income that the person derives for the income year under section CB 6A:
 
   - **(b)** *net income from land* is the amount of net income that the person would have for the corresponding tax year if their only income were income under sections CB 6 to CB 14 (which relate to amounts derived from the disposals of land).
 
@@ -53,5 +53,7 @@
 ## History
 
 - Section EL 20: inserted (with effect on 1 April 2019), on 26 June 2019, by section 62(1) (and see section 62(2) and (3) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EL 20(1)﻿(a): amended, on 1 July 2024, by section 127 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EL 20(1)﻿(a): amended (with effect on 27 March 2021), on 30 March 2021, by section 48(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EL 20(3)﻿(a): amended, on 1 July 2024, by section 127 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EL 20(3)﻿(a): amended (with effect on 27 March 2021), on 30 March 2021, by section 48(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
