@@ -44,7 +44,7 @@
 
     - **(ii)** by the Crown if the action or measure that caused the damage was undertaken by or on behalf of the Crown.
 
-- **(8)** Despite anything in subsection (7), if any emergency or anticipated emergency is a natural disaster within the meaning of the Earthquake Commission Act 1993 or within the meaning of any policy or contract of insurance, the loss or damage is to be treated as natural disaster damage for the purposes of that Act, policy, or contract.
+- **(8)** Despite anything in subsection (7), if any emergency or anticipated emergency is a natural hazard within the meaning of the Natural Hazards Insurance Act 2023 or within the meaning of any policy or contract of insurance, the loss or damage is to be treated as natural hazard damage for the purposes of that Act, policy, or contract.
 
 - **(9)** Nothing in this section prevents the Crown or a Civil Defence Emergency Management Group from making any *ex gratia* payments it considers justifiable on the basis of hardship or fairness.
 
@@ -65,3 +65,4 @@
 - Section 109(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 109(3A): inserted, at 9.59 pm on 29 November 2016, by section 36 of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 109(3B): inserted, at 9.59 pm on 29 November 2016, by section 36 of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 109(8): amended, on 1 July 2024, by section 163 of the Natural Hazards Insurance Act 2023 (2023 No 1).

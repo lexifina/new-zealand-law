@@ -8,9 +8,10 @@
 
 - **(4)** A delegation under section 11A, until revoked, continues in force according to its tenor even if the Director who made the delegation has ceased to hold office.
 
-- **(5)** A person is not employed in the service of Her Majesty for the purposes of the Public Service Act 2020 or the Government Superannuation Fund Act 1956 merely because functions and powers are delegated to that person under section 11A.
+- **(5)** A person is not employed in the service of the Sovereign for the purposes of the Public Service Act 2020 or the Government Superannuation Fund Act 1956 merely because functions and powers are delegated to that person under section 11A.
 
 ## History
 
 - Section 11B: inserted, at 9.59 pm on 29 November 2016, by section 8 of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 11B(5): editorial change made by the PCO, on 30 July 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 11B(5): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

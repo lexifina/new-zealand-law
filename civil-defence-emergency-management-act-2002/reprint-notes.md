@@ -26,6 +26,8 @@ Resource Management (Natural and Built Environment and Spatial Planning Repeal a
 Severe Weather Emergency Legislation Act 2023 (2023 No 4):
 Part 1
 
+Natural Hazards Insurance Act 2023 (2023 No 1): section 163
+
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
