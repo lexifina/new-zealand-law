@@ -23,6 +23,8 @@ See also PCO editorial conventions for consolidations.
 
 Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): section 43
 
+Integrity Sport and Recreation Act 2023 (2023 No 48): section 57
+
 Children and Young People's Commission Act 2022 (2022 No 44): section 41
 
 Education and Training Amendment Act 2022 (2022 No 38): section 76

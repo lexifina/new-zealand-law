@@ -30,6 +30,8 @@
 
   **prescribed State service** means each of the following:
 
+  - **(aaa)** the Integrity Sport and Recreation Commission established under section 8 of the Integrity Sport and Recreation Act 2023:
+
   - **(a)** the Ministry of Business, Innovation, and Employment:
 
   - **(b)** the Ministry of Education:
@@ -77,6 +79,7 @@
 - Section 15(1) *Health New Zealand*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 15(1) *independent person*: amended, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 15(1) *Māori Health Authority*: repealed, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 15(1) *prescribed State service* paragraph (aaa): inserted, on 1 July 2024, by section 57 of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 - Section 15(1) *school board*: replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 15(4)﻿(a): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 15(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
