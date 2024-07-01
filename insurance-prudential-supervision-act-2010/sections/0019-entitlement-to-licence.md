@@ -34,7 +34,7 @@
 
     - **(i)** is registered under the Financial Service Providers (Registration and Dispute Resolution) Act 2008; or
 
-    - **(ii)** complies with section 13(a) of that Act; and
+    - **(ii)** complies with section 13(1)﻿(a) of that Act; and
 
   - **(l)** the applicant has the ability to comply with the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (if the applicant is, or will be, a reporting entity under that Act); and
 
@@ -60,4 +60,9 @@
 
 - **(4)** The law and regulatory requirements referred to in subsection (1)﻿(j)﻿(i), and the nature and extent of the prudential supervision referred to in subsection (1)﻿(j)﻿(ii), must be treated as being appropriate for the purposes of those provisions if the applicant's home jurisdiction is a prescribed jurisdiction for the purposes of this subsection.
 
-- **(5)** If an applicant is not required under the Financial Service Providers (Registration and Dispute Resolution) Act 2008 to be registered under that Act, the applicant is still required to comply with section 13(a) of that Act for the purposes of subsection (1)﻿(k).
+- **(5)** If an applicant is not required under the Financial Service Providers (Registration and Dispute Resolution) Act 2008 to be registered under that Act, the applicant is still required to comply with section 13(1)﻿(a) of that Act for the purposes of subsection (1)﻿(k).
+
+## History
+
+- Section 19(1)﻿(k)﻿(ii): editorial change made by the PCO, on 29 October 2024, under sections 86(1) and 87(l)﻿(iii) of the Legislation Act 2019 (2019 No 58).
+- Section 19(5): editorial change made by the PCO, on 29 October 2024, under sections 86(1) and 87(l)﻿(iii) of the Legislation Act 2019 (2019 No 58).

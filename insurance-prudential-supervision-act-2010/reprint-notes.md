@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Natural Hazards Insurance Act 2023 (2023 No 1): section 163
+
 Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39): section 55(2)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)

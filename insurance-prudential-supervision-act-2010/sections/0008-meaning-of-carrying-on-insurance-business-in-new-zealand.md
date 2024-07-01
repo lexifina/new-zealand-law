@@ -18,7 +18,7 @@
 
 - **(2)** A person does not carry on insurance business in New Zealand for the purposes of this Act if the person is—
 
-  - **(a)** a Crown entity within the meaning of section 7(1) of the Crown Entities Act 2004 (for example, the Accident Compensation Corporation or the Earthquake Commission); or
+  - **(a)** a Crown entity within the meaning of section 7(1) of the Crown Entities Act 2004 (for example, the Accident Compensation Corporation or Toka Tū Ake – Natural Hazards Commission); or
 
   - **(b)** an entity named in Part 1 of Schedule 1 of the Ombudsmen Act 1975; or
 
@@ -72,4 +72,5 @@
 
 ## History
 
+- Section 8(2)﻿(a): amended, on 1 July 2024, by section 163 of the Natural Hazards Insurance Act 2023 (2023 No 1).
 - Section 8(2)﻿(a): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
