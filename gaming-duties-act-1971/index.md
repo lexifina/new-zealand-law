@@ -55,6 +55,17 @@
 - [Section 12Q: Interest on unpaid casino duty](sections/0012q-interest-on-unpaid-casino-duty.md) *(repealed)*
 - [Section 12R: Assessments, objections, and recovery of duty](sections/0012r-assessments-objections-and-recovery-of-duty.md)
 
+### Part 2C: Offshore gambling duty
+
+> Part 2C: inserted, on 1 July 2024, by section 180 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+- [Section 12S: Interpretation](sections/0012s-interpretation.md)
+- [Section 12T: Offshore gambling profits](sections/0012t-offshore-gambling-profits.md)
+- [Section 12U: Offshore gambling duty](sections/0012u-offshore-gambling-duty.md)
+- [Section 12V: Quarterly returns to be furnished to Commissioner](sections/0012v-quarterly-returns-to-be-furnished-to-commissioner.md)
+- [Section 12W: Payment of offshore gambling duty](sections/0012w-payment-of-offshore-gambling-duty.md)
+- [Section 12X: Assessments, challenges, and recovery of duty](sections/0012x-assessments-challenges-and-recovery-of-duty.md)
+
 ### Part 3: Miscellaneous provisions
 
 - [Section 13: Refund of duty or interest paid in error or in excess](sections/0013-refund-of-duty-or-interest-paid-in-error-or-in-excess.md)

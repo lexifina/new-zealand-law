@@ -16,10 +16,11 @@ In this Act, unless the context otherwise requires,—
 
 **year** means a period of 12 months ending with 31 July.
 
-Terms defined in sections 12B and 12M have the meanings so defined.
+Terms defined in sections 12B, 12M, and 12S have the meanings so defined.
 
 ## History
 
+- Section 3: amended, on 1 July 2024, by section 179 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 3: amended, on 20 December 1991, by section 2 of the Gaming Duties Amendment Act 1991 (1991 No 148).
 - Section 3 *Agency*: repealed, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 3 *betting profits*: repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
