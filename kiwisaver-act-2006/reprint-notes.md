@@ -21,7 +21,7 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): section 171
+Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): sections 170, 171
 
 Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6):
 Part 2 subpart 1
@@ -64,7 +64,7 @@ KiwiSaver Budget Measures Act 2015
 
 KiwiSaver (HomeStart) Amendment Act 2015
 
-Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40): sections 4–9
+Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40): sections 5–9
 
 KiwiSaver (Vulnerable Children) Amendment Act 2014
 

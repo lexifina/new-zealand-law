@@ -270,7 +270,7 @@
 
     - **(v)** for the purposes of subpart 3A of Part 3 of this Act,—
 
-      - **(A)** salary or wages described in section RD 5(1)﻿(b)﻿(iii), (6)﻿(bd) to (bg), and (7) of the Income Tax Act 2007; and
+      - **(A)** salary or wages described in section RD 5(1)﻿(b)﻿(iii) and (6)﻿(bd) to (bg) of the Income Tax Act 2007; and
 
       - **(B)** payments of weekly compensation, as defined in the Accident Compensation Act 2001, made by an employer, unless the employer chooses to not exclude the payments from this definition of salary or wages; and
 
@@ -385,8 +385,7 @@
 - Section 4(1) *salary or wages* paragraph (a)﻿(iaa): inserted, on 1 April 2019, by section 308(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 4(1) *salary or wages* paragraph (a)﻿(ia): inserted, on 17 July 2013, by section 147(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 4(1) *salary or wages* paragraph (a)﻿(ib): repealed (with effect on 1 April 2008), on 29 August 2011, by section 210(b) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 4(1) *salary or wages* paragraph (a)﻿(v)﻿(A): amended, on 31 March 2015, by section 4(c) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
-- Section 4(1) *salary or wages* paragraph (a)﻿(v)﻿(A): amended (with effect on 7 December 2014), on 31 March 2015, by section 4(b) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section 4(1) *salary or wages* paragraph (a)﻿(v)﻿(A): amended, on 1 July 2024, by section 170 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 4(1) *salary or wages* paragraph (a)﻿(v)﻿(B): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 4(1) *salary or wages* paragraph (a)﻿(vi): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 209(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 4(1) *salary or wages* paragraph (a)﻿(vi): amended (with effect on 29 September 2018), on 23 March 2020, by section 4(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
