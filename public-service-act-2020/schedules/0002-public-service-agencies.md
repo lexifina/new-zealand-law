@@ -64,11 +64,15 @@ Public Service Commission
 
 Serious Fraud Office
 
+Social Investment Agency
+
 Statistics New Zealand
 
 The Treasury
 
 > Schedule 2 Part 1 Ministry for Regulation: inserted, on 1 March 2024, by clause 4 of the Public Service (Ministry for Regulation) Order 2024 (SL 2024/5).
+
+> Schedule 2 Part 1 Social Investment Agency: inserted, on 1 July 2024, by clause 4(1) of the Public Service (Social Investment Agency) Order 2024 (SL 2024/73).
 
 > Schedule 2 Part 1 Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency: repealed, on 1 July 2022, by clause 4 of the Public Service (Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency Disestablishment) Order 2022 (SL 2022/147).
 
@@ -80,13 +84,15 @@ The Treasury
 | --- | --- | --- | --- | --- | --- |
 | Aroturuki Tamariki—Independent Children’s Monitor |  | Education Review Office |  | ✓ |  |
 | Cancer Control Agency |  | Ministry of Health |  |  |  |
+| Charter School Agency |  | Ministry of Education |  |  | ✓ |
 | Ministry for Disabled People |  | Ministry of Social Development |  |  |  |
 | Ministry for Ethnic Communities |  | Department of Internal Affairs |  |  |  |
 | National Emergency Management Agency |  | Department of the Prime Minister and Cabinet |  |  |  |
 | Office for Māori Crown Relations—Te Arawhiti |  | Ministry of Justice |  |  |  |
-| Social Wellbeing Agency |  | Public Service Commission |  |  |  |
 
 > Schedule 2 Part 2 Aroturuki Tamariki—Independent Children’s Monitor: inserted, on 1 May 2023, by clause 4 of the Public Service (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023 (SL 2023/32).
+
+> Schedule 2 Part 2 Charter School Agency: inserted, on 1 July 2024, by clause 4 of the Public Service (Charter School Agency) Order 2024 (SL 2024/71).
 
 > Schedule 2 Part 2 Health New Zealand: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
@@ -95,6 +101,8 @@ The Treasury
 > Schedule 2 Part 2 Ministry for Disabled People: inserted, on 1 July 2022, by clause 4 of the Public Service (Ministry for Disabled People) Order 2022 (SL 2022/139).
 
 > Schedule 2 Part 2 Ministry for Ethnic Communities: inserted, on 1 July 2021, by clause 3 of the Public Service (Ministry for Ethnic Communities) Order 2021 (LI 2021/75).
+
+> Schedule 2 Part 2 Social Wellbeing Agency: repealed, on 1 July 2024, by clause 4(2) of the Public Service (Social Investment Agency) Order 2024 (SL 2024/73).
 
 ### Part 3: Interdepartmental executive boards and servicing departments
 
