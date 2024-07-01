@@ -26,7 +26,9 @@ In this Act, unless the context otherwise requires,—
 
 **department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of subpart 1 of Part 2
 
-**EQC** means the Crown entity, called the Earthquake Commission, continued under section 4 of the Earthquake Commission Act 1993
+**Earthquake Commission Act 1993** means that Act as in force before its repeal by section 162 of the Natural Hazards Insurance Act 2023, and section 38(2) of the Legislation Act 2019 does not apply
+
+**EQC** means the Crown entity continued under section 4 of the Earthquake Commission Act 1993 with the name Earthquake Commission, and, after the commencement of the Natural Hazards Insurance Act 2023, continued under section 125 of that Act with the name Toka Tū Ake – Natural Hazards Commission
 
 **expert** includes both expert advisers appointed by the tribunal (*see* sections 24(1)﻿(f), 27(1)﻿(f), and 39(1)﻿(f)) and experts retained by parties as advisers or witnesses
 
@@ -69,3 +71,8 @@ In this Act, unless the context otherwise requires,—
 **Southern Response** means Southern Response Earthquake Services Limited
 
 **tribunal** means the Canterbury Earthquakes Insurance Tribunal established under Part 3.
+
+## History
+
+- Section 5 *Earthquake Commission Act 1993*: inserted, on 1 July 2024, by section 163 of the Natural Hazards Insurance Act 2023 (2023 No 1).
+- Section 5 *EQC*: replaced, on 1 July 2024, by section 163 of the Natural Hazards Insurance Act 2023 (2023 No 1).
