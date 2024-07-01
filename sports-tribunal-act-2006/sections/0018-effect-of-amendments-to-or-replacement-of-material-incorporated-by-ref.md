@@ -1,3 +1,7 @@
 # Section 18: Effect of amendments to, or replacement of, material incorporated by reference in rules
 
-An amendment to, or replacement of, material incorporated by reference in the rules (the *principal rules*) has effect as part of the principal rules only if rules made after the making of the principal rules state that the particular amendment or replacement has that effect.
+*[repealed]*
+
+## History
+
+- Section 18: repealed, on 1 July 2024, by section 65 of the Integrity Sport and Recreation Act 2023 (2023 No 48).

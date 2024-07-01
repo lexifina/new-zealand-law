@@ -1,3 +1,7 @@
 # Section 49: Meaning of Agency
 
-In this Part, **Agency** means the New Zealand Sports Drug Agency established under the New Zealand Sports Drug Agency Act 1994.
+*[repealed]*
+
+## History
+
+- Section 49: repealed, on 1 July 2024, by section 70 of the Integrity Sport and Recreation Act 2023 (2023 No 48).

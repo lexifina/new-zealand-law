@@ -1,7 +1,7 @@
 # Section 8: Drug Free Sport NZ must act independently
 
-Except as expressly provided otherwise in this or any other Act, Drug Free Sport NZ must act independently in performing its statutory functions and duties and in exercising its statutory powers under—
+*[repealed]*
 
-- **(a)** this Act; and
+## History
 
-- **(b)** any other Act that expressly provides for the functions, powers, or duties of Drug Free Sport NZ (other than the Crown Entities Act 2004).
+- Section 8: repealed, on 1 July 2024, by section 65 of the Integrity Sport and Recreation Act 2023 (2023 No 48).

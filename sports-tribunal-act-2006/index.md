@@ -1,4 +1,4 @@
-# Sports Anti-Doping Act 2006
+# Sports Tribunal Act 2006
 
 - Act 2006 No 58
 
@@ -9,47 +9,57 @@
 
 ### Part 1: Preliminary provisions
 
-- [Section 3: Purposes of this Act](sections/0003-purposes-of-this-act.md)
+- [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
 - [Section 5: Act binds the Crown](sections/0005-act-binds-the-crown.md)
 
 ### Part 2: Drug Free Sport New Zealand
 
+> Part 2: repealed, on 1 July 2024, by section 65 of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
 
 #### Subpart 1: Continuation and membership of Drug Free Sport NZ
 
-- [Section 6: Drug Free Sport New Zealand continued](sections/0006-drug-free-sport-new-zealand-continued.md)
-- [Section 7: Drug Free Sport NZ is Crown entity](sections/0007-drug-free-sport-nz-is-crown-entity.md)
-- [Section 8: Drug Free Sport NZ must act independently](sections/0008-drug-free-sport-nz-must-act-independently.md)
-- [Section 9: Membership of Drug Free Sport NZ](sections/0009-membership-of-drug-free-sport-nz.md)
-- [Section 10: Eligibility for appointment as member of Drug Free Sport NZ](sections/0010-eligibility-for-appointment-as-member-of-drug-free-sport-nz.md)
-- [Section 11: Superannuation fund or retiring allowances](sections/0011-superannuation-fund-or-retiring-allowances.md)
+> Subpart 1: repealed, on 1 July 2024, by section 65 of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+- [Section 6: Drug Free Sport New Zealand continued](sections/0006-drug-free-sport-new-zealand-continued.md) *(repealed)*
+- [Section 7: Drug Free Sport NZ is Crown entity](sections/0007-drug-free-sport-nz-is-crown-entity.md) *(repealed)*
+- [Section 8: Drug Free Sport NZ must act independently](sections/0008-drug-free-sport-nz-must-act-independently.md) *(repealed)*
+- [Section 9: Membership of Drug Free Sport NZ](sections/0009-membership-of-drug-free-sport-nz.md) *(repealed)*
+- [Section 10: Eligibility for appointment as member of Drug Free Sport NZ](sections/0010-eligibility-for-appointment-as-member-of-drug-free-sport-nz.md) *(repealed)*
+- [Section 11: Superannuation fund or retiring allowances](sections/0011-superannuation-fund-or-retiring-allowances.md) *(repealed)*
 
 #### Subpart 2: Functions and powers of Drug Free Sport NZ
 
-- [Section 12: Functions of Drug Free Sport NZ](sections/0012-functions-of-drug-free-sport-nz.md)
-- [Section 13: Powers of Drug Free Sport NZ](sections/0013-powers-of-drug-free-sport-nz.md)
-- [Section 14: Charges for testing](sections/0014-charges-for-testing.md)
-- [Section 15: Performing Drug Free Sport NZ’s functions and exercising Drug Free Sport NZ’s powers](sections/0015-performing-drug-free-sport-nzs-functions-and-exercising-drug-free-spor.md)
+> Subpart 2: repealed, on 1 July 2024, by section 65 of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+- [Section 12: Functions of Drug Free Sport NZ](sections/0012-functions-of-drug-free-sport-nz.md) *(repealed)*
+- [Section 13: Powers of Drug Free Sport NZ](sections/0013-powers-of-drug-free-sport-nz.md) *(repealed)*
+- [Section 14: Charges for testing](sections/0014-charges-for-testing.md) *(repealed)*
+- [Section 15: Performing Drug Free Sport NZ’s functions and exercising Drug Free Sport NZ’s powers](sections/0015-performing-drug-free-sport-nzs-functions-and-exercising-drug-free-spor.md) *(repealed)*
 
 #### Subpart 3: Rules
 
-- [Section 16: Board must make rules](sections/0016-board-must-make-rules.md)
-- [Section 17: Incorporation of material by reference in rules](sections/0017-incorporation-of-material-by-reference-in-rules.md)
-- [Section 18: Effect of amendments to, or replacement of, material incorporated by reference in rules](sections/0018-effect-of-amendments-to-or-replacement-of-material-incorporated-by-ref.md)
-- [Section 19: Proof of material incorporated by reference](sections/0019-proof-of-material-incorporated-by-reference.md)
-- [Section 20: Effect of expiry of material incorporated by reference](sections/0020-effect-of-expiry-of-material-incorporated-by-reference.md)
-- [Section 21: Application of Legislation Act 2019 to material incorporated by reference](sections/0021-application-of-legislation-act-2019-to-material-incorporated-by-refere.md)
-- [Section 22: Public access to material incorporated by reference](sections/0022-public-access-to-material-incorporated-by-reference.md)
-- [Section 23: Review of rules](sections/0023-review-of-rules.md)
+> Subpart 3: repealed, on 1 July 2024, by section 65 of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+- [Section 16: Board must make rules](sections/0016-board-must-make-rules.md) *(repealed)*
+- [Section 17: Incorporation of material by reference in rules](sections/0017-incorporation-of-material-by-reference-in-rules.md) *(repealed)*
+- [Section 18: Effect of amendments to, or replacement of, material incorporated by reference in rules](sections/0018-effect-of-amendments-to-or-replacement-of-material-incorporated-by-ref.md) *(repealed)*
+- [Section 19: Proof of material incorporated by reference](sections/0019-proof-of-material-incorporated-by-reference.md) *(repealed)*
+- [Section 20: Effect of expiry of material incorporated by reference](sections/0020-effect-of-expiry-of-material-incorporated-by-reference.md) *(repealed)*
+- [Section 21: Application of Legislation Act 2019 to material incorporated by reference](sections/0021-application-of-legislation-act-2019-to-material-incorporated-by-refere.md) *(repealed)*
+- [Section 22: Public access to material incorporated by reference](sections/0022-public-access-to-material-incorporated-by-reference.md) *(repealed)*
+- [Section 23: Review of rules](sections/0023-review-of-rules.md) *(repealed)*
 - [Section 24: Application of Legislation Act 2012 to rules](sections/0024-application-of-legislation-act-2012-to-rules.md) *(repealed)*
 - [Section 25: Application of Regulations (Disallowance) Act 1989](sections/0025-application-of-regulations-disallowance-act-1989.md) *(repealed)*
-- [Section 26: Application of Standards Act 1988 not affected](sections/0026-application-of-standards-act-1988-not-affected.md)
+- [Section 26: Application of Standards Act 1988 not affected](sections/0026-application-of-standards-act-1988-not-affected.md) *(repealed)*
 
 #### Subpart 4: Miscellaneous matters concerning Drug Free Sport NZ
 
-- [Section 27: Recognising needs and privacy of athletes](sections/0027-recognising-needs-and-privacy-of-athletes.md)
-- [Section 28: Sharing of evidence and information by Customs, police, and others](sections/0028-sharing-of-evidence-and-information-by-customs-police-and-others.md)
+> Subpart 4: repealed, on 1 July 2024, by section 65 of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+- [Section 27: Recognising needs and privacy of athletes](sections/0027-recognising-needs-and-privacy-of-athletes.md) *(repealed)*
+- [Section 28: Sharing of evidence and information by Customs, police, and others](sections/0028-sharing-of-evidence-and-information-by-customs-police-and-others.md) *(repealed)*
 
 ### Part 3: Sports Tribunal of New Zealand
 
@@ -81,6 +91,10 @@
 
 ### Part 4: Transitional provisions, repeal, revocations, and consequential amendments
 
+> Heading: repealed, on 1 July 2024, by section 70 of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+> Heading: repealed, on 1 July 2024, by section 70 of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
 
 *General transitional provision*
 
@@ -88,15 +102,15 @@
 
 *Transitional provisions for Drug Free Sport NZ*
 
-- [Section 49: Meaning of Agency](sections/0049-meaning-of-agency.md)
-- [Section 50: Tests, proceedings, matters, issues, or things before Agency](sections/0050-tests-proceedings-matters-issues-or-things-before-agency.md)
-- [Section 51: References to Agency](sections/0051-references-to-agency.md)
-- [Section 52: Preparation and making of rules before 1 July 2007](sections/0052-preparation-and-making-of-rules-before-1-july-2007.md)
+- [Section 49: Meaning of Agency](sections/0049-meaning-of-agency.md) *(repealed)*
+- [Section 50: Tests, proceedings, matters, issues, or things before Agency](sections/0050-tests-proceedings-matters-issues-or-things-before-agency.md) *(repealed)*
+- [Section 51: References to Agency](sections/0051-references-to-agency.md) *(repealed)*
+- [Section 52: Preparation and making of rules before 1 July 2007](sections/0052-preparation-and-making-of-rules-before-1-july-2007.md) *(repealed)*
 
 *Temporary additional functions of Drug Free Sport NZ*
 
-- [Section 53: Additional functions of Agency prior to 1 July 2007](sections/0053-additional-functions-of-agency-prior-to-1-july-2007.md)
-- [Section 54: Use of information and evidence gathered under section 53(1)﻿(a)](sections/0054-use-of-information-and-evidence-gathered-under-section-53-1-a.md)
+- [Section 53: Additional functions of Agency prior to 1 July 2007](sections/0053-additional-functions-of-agency-prior-to-1-july-2007.md) *(repealed)*
+- [Section 54: Use of information and evidence gathered under section 53(1)﻿(a)](sections/0054-use-of-information-and-evidence-gathered-under-section-53-1-a.md) *(repealed)*
 
 *Transitional provisions for Tribunal*
 

@@ -1,4 +1,4 @@
-# Sports Anti-Doping Act 2006: reprint notes
+# Sports Tribunal Act 2006: reprint notes
 
 ### Notes
 
@@ -21,16 +21,14 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Integrity Sport and Recreation Act 2023 (2023 No 48): sections 63–70
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Public Service Act 2020 (2020 No 40): section 135
 
 District Court Act 2016 (2016 No 49): section 261
 
-Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
-
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
-
-Policing Act 2008 (2008 No 72): section 130(1)

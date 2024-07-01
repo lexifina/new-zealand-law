@@ -1,9 +1,7 @@
 # Section 27: Recognising needs and privacy of athletes
 
-In the performance of its functions and the exercise of its powers, Drug Free Sport NZ must, to the extent that there is not an inconsistency with the rules, develop appropriate procedures to—
+*[repealed]*
 
-- **(a)** reflect the needs of athletes who are under the age of 18 years; and
+## History
 
-- **(b)** reflect the culture, language, disabilities, and other special concerns of athletes; and
-
-- **(c)** protect athletes’ right to privacy.
+- Section 27: repealed, on 1 July 2024, by section 65 of the Integrity Sport and Recreation Act 2023 (2023 No 48).
