@@ -34,6 +34,9 @@
 | Racism |  | Human Rights Commission |
 | Sector regulation |  | Commerce Commission |
 | Social support or benefits |  | Ombudsman |
+| Sport and recreation |  | Integrity Sport and Recreation Commission |
 | State services |  | Public Service CommissionThe Treasury (for State-owned enterprises, Crown companies, and organisations named or described in Schedule 4 of the Public Finance Act 1989) |
 | Transport and transport safety issues |  | Ministry of Transport |
 | Whistleblowing and protected disclosures |  | Ombudsman |
+
+> Schedule 2 Sport and recreation: inserted, on 1 July 2024, by section 59 of the Integrity Sport and Recreation Act 2023 (2023 No 48).
