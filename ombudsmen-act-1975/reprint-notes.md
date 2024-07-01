@@ -23,7 +23,11 @@ See also PCO editorial conventions for consolidations.
 
 New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16): section 11
 
-Ombudsmen (Spatial Planning Board Disestablishment) Order 2024 (SL 2024/63): clause 4
+Ombudsmen (Social Investment Agency) Order 2024
+
+Ombudsmen (Charter School Agency) Order 2024
+
+Ombudsmen (Spatial Planning Board Disestablishment) Order 2024
 
 European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): section 87
 
@@ -35,11 +39,15 @@ New Zealand Productivity Commission Act Repeal Act 2024 (2024 No 1): section 12
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
+Integrity Sport and Recreation Act 2023 (2023 No 48): section 71
+
 Education and Training Amendment Act 2023 (2023 No 45): section 47
 
 Ombudsmen (Spatial Planning Board) Order 2023
 
 Ombudsmen (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023
+
+Natural Hazards Insurance Act 2023 (2023 No 1): section 163
 
 Ombudsmen (Auckland Light Rail Limited) Order 2022
 

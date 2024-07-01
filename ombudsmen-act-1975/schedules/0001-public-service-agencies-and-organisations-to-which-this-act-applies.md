@@ -64,6 +64,8 @@ Public Service Commission
 
 Serious Fraud Office
 
+Social Investment Agency
+
 Statistics New Zealand
 
 Treasury
@@ -258,6 +260,8 @@ Treasury
 
 > Schedule 1 Part 1 Serious Fraud Office: inserted, on 21 December 1989, by clause 2(8) of the Ombudsmen Act Schedule 1 Order 1989 (SR 1989/406).
 
+> Schedule 1 Part 1 Social Investment Agency: inserted, on 1 July 2024, by clause 4(1) of the Ombudsmen (Social Investment Agency) Order 2024 (SL 2024/74).
+
 > Schedule 1 Part 1 State Insurance Office: repealed, on 28 June 1990, by section 21(2)﻿(a) of the State Insurance Act 1990 (1990 No 36).
 
 > Schedule 1 Part 1 State Services Commission: repealed, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
@@ -278,13 +282,15 @@ Treasury
 | --- | --- | --- |
 | Aroturuki Tamariki—Independent Children’s Monitor |  | Education Review Office |
 | Cancer Control Agency |  | Ministry of Health |
+| Charter School Agency |  | Ministry of Education |
 | Ministry for Disabled People |  | Ministry of Social Development |
 | Ministry for Ethnic Communities |  | Department of Internal Affairs |
 | National Emergency Management Agency |  | Department of the Prime Minister and Cabinet |
 | Office for Māori Crown Relations—Te Arawhiti |  | Ministry of Justice |
-| Social Wellbeing Agency |  | Public Service Commission |
 
 > Schedule 1 Part 1A Aroturuki Tamariki—Independent Children’s Monitor: inserted, on 1 May 2023, by clause 4 of the Ombudsmen (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023 (SL 2023/33).
+
+> Schedule 1 Part 1A Charter School Agency: inserted, on 1 July 2024, by clause 4 of the Ombudsmen (Charter School Agency) Order 2024 (SL 2024/72).
 
 > Schedule 1 Part 1A Health New Zealand: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
@@ -293,6 +299,8 @@ Treasury
 > Schedule 1 Part 1A Ministry for Disabled People: inserted, on 1 July 2022, by clause 4 of the Ombudsmen (Ministry for Disabled People) Order 2022 (SL 2022/140).
 
 > Schedule 1 Part 1A Ministry for Ethnic Communities: inserted, on 1 July 2021, by clause 3 of the Ombudsmen (Ministry for Ethnic Communities) Order 2021 (LI 2021/79).
+
+> Schedule 1 Part 1A Social Wellbeing Agency: repealed, on 1 July 2024, by clause 4(2) of the Ombudsmen (Social Investment Agency) Order 2024 (SL 2024/74).
 
 ### Part 1B: Interdepartmental executive boards and servicing departments
 
@@ -391,10 +399,6 @@ Dispute resolution panels established under subpart 9 of Part 3 of the Educatio
 
 DRS operator appointed under subpart 7 of Part 5 of the Education and Training Act 2020
 
-Drug Free Sport New Zealand
-
-Earthquake Commission
-
 Education New Zealand
 
 Electoral Commission
@@ -436,6 +440,8 @@ Heritage New Zealand Pouhere Taonga
 Human Rights Commission
 
 Institutions established under subpart 3 of Part 4 of the Education and Training Act 2020
+
+Integrity Sport and Recreation Commission
 
 Kāinga Ora–Homes and Communities
 
@@ -600,6 +606,8 @@ Teaching Council of Aotearoa New Zealand
 Television New Zealand Limited
 
 Tertiary Education Commission
+
+Toka Tū Ake – Natural Hazards Commission
 
 Transitional New Zealand Fish and Game Council
 
@@ -769,7 +777,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 DRS operator appointed under subpart 7 of Part 5 of the Education and Training Act 2020: inserted, on 1 August 2022, by section 78 of the Education and Training Amendment Act 2022 (2022 No 38).
 
-> Schedule 1 Part 2 Drug Free Sport New Zealand: inserted, on 1 July 2007, by section 61 of the Sports Anti-Doping Act 2006 (2006 No 58).
+> Schedule 1 Part 2 Drug Free Sport New Zealand: repealed, on 1 July 2024, by section 71 of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 
 > Schedule 1 Part 2 Early Childhood Development Board: repealed, on 6 April 2004, by section 7(b) of the Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14).
 
@@ -777,7 +785,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Earthquake and War Damage Commission: repealed, on 1 January 1994, by section 38 of the Earthquake Commission Act 1993 (1993 No 84).
 
-> Schedule 1 Part 2 Earthquake Commission: inserted, on 1 January 1994, by section 38 of the Earthquake Commission Act 1993 (1993 No 84).
+> Schedule 1 Part 2 Earthquake Commission: repealed, on 1 July 2024, by section 163 of the Natural Hazards Insurance Act 2023 (2023 No 1).
 
 > Schedule 1 Part 2 Education and Training Support Agency: repealed, on 1 August 2000, by clause 4(1) of the Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
 
@@ -886,6 +894,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Institutions established under Part 14 of the Education Act 1989: repealed, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 1 Part 2 Institutions established under subpart 3 of Part 4 of the Education and Training Act 2020: inserted, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+
+> Schedule 1 Part 2 Integrity Sport and Recreation Commission: inserted, on 1 July 2024, by section 71 of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 
 > Schedule 1 Part 2 Kāinga Ora–Homes and Communities: inserted, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
@@ -1250,6 +1260,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Testing Laboratory Registration Council: repealed, on 21 October 2015, by section 45(2) of the Standards and Accreditation Act 2015 (2015 No 91).
 
 > Schedule 1 Part 2 Timberlands West Coast Limited: repealed, on 1 December 2015, by section 24 of the Finance Act 1991 (1991 No 93).
+
+> Schedule 1 Part 2 Toka Tū Ake – Natural Hazards Commission: inserted, on 1 July 2024, by section 163 of the Natural Hazards Insurance Act 2023 (2023 No 1).
 
 > Schedule 1 Part 2 Trade Union Education Authority: repealed, on 4 December 1992, by section 12 of the Union Representatives Education Leave Act Repeal Act 1992 (1992 No 102).
 
