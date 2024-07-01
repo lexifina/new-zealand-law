@@ -18,7 +18,7 @@ The functions of the Agency are to—
 
 - **(h)** recognise the role of physical recreation and sport in the rehabilitation of people with disabilities:
 
-- **(i)** facilitate the resolution of disputes between persons or organisations involved in physical recreation and sport:
+- **(i)** facilitate the resolution of disputes (other than disputes to which the Integrity Sport and Recreation Act 2023 applies) between persons or organisations involved in physical recreation and sport:
 
 - **(j)** work with schools, regional, central, and local government, and physical recreation and sports organisations to ensure the maintenance and development of the physical and organisational infrastructure for physical recreation and sport:
 
@@ -29,3 +29,7 @@ The functions of the Agency are to—
 - **(m)** facilitate co-ordination between national, regional, and local physical recreation and sport organisations:
 
 - **(n)** represent the Government’s policy interests in physical recreation and sport internationally.
+
+## History
+
+- Section 8(i): amended, on 1 July 2024, by section 61 of the Integrity Sport and Recreation Act 2023 (2023 No 48).
