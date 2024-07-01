@@ -23,7 +23,11 @@ See also PCO editorial conventions for consolidations.
 
 New Zealand Productivity Commission Act Repeal Act 2024 (2024 No 1): section 12
 
+Integrity Sport and Recreation Act 2023 (2023 No 48): section 71
+
 Education and Training Amendment Act 2023 (2023 No 45): section 41
+
+Natural Hazards Insurance Act 2023 (2023 No 1): section 163
 
 Statutes Amendment Act 2022 (2022 No 75):
 Part 10

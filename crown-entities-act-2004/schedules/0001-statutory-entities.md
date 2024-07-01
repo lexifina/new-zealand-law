@@ -13,7 +13,6 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Accident Compensation Corporation |  | ✓ | ✓ | ✓ | ✓ |  | ✓ |
 | Callaghan Innovation |  | ✓ | ✓ | ✓ | ✓ |  | ✓ |
 | Civil Aviation Authority of New Zealand |  |  |  |  |  |  | ✓ |
-| Earthquake Commission |  | ✓ | ✓ | ✓ | ✓ |  | ✓ |
 | Education New Zealand |  |  |  |  |  |  |  |
 | Energy Efficiency and Conservation Authority |  |  |  |  |  |  |  |
 | Environmental Protection Authority |  |  |  |  |  |  |  |
@@ -36,6 +35,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Sport and Recreation New Zealand |  |  |  |  |  |  | ✓ |
 | Taumata Arowai–the Water Services Regulator |  |  |  |  |  |  |  |
 | Tertiary Education Commission |  |  |  |  |  |  |  |
+| Toka Tū Ake – Natural Hazards Commission |  | ✓ | ✓ | ✓ | ✓ |  | ✓ |
 | WorkSafe New Zealand |  |  |  |  |  |  | ✓ |
 
 > Schedule 1 Part 1 table heading: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -49,6 +49,8 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 > Schedule 1 Part 1 Crown Health Financing Agency: repealed, on 1 July 2012, by section 34 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
 > Schedule 1 Part 1 District Health Boards: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+> Schedule 1 Part 1 Earthquake Commission: repealed, on 1 July 2024, by section 163 of the Natural Hazards Insurance Act 2023 (2023 No 1).
 
 > Schedule 1 Part 1 Education New Zealand: inserted, on 30 August 2011, by section 47(3) of the Education Amendment Act 2011 (2011 No 66).
 
@@ -89,6 +91,8 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 > Schedule 1 Part 1 Residual Health Management Unit: repealed, on 17 May 2005, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 
 > Schedule 1 Part 1 Taumata Arowai–the Water Services Regulator: inserted, on 1 March 2021, by section 21 of the Taumata Arowai–the Water Services Regulator Act 2020 (2020 No 52).
+
+> Schedule 1 Part 1 Toka Tū Ake – Natural Hazards Commission: inserted, on 1 July 2024, by section 163 of the Natural Hazards Insurance Act 2023 (2023 No 1).
 
 > Schedule 1 Part 1 Transit New Zealand: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -154,7 +158,6 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Climate Change Commission |  |  |  |  |  |  |  |
 | Commerce Commission |  |  |  |  |  |  |  |
 | Criminal Cases Review Commission |  |  |  |  |  |  |  |
-| Drug Free Sport New Zealand |  |  |  |  |  |  |  |
 | Electoral Commission |  |  |  |  |  |  |  |
 | Electricity Authority |  |  |  |  |  |  | ✓ |
 | External Reporting Board |  |  |  |  |  |  |  |
@@ -162,6 +165,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Health and Disability Commissioner |  |  |  |  |  |  |  |
 | Human Rights Commission |  |  |  |  |  |  |  |
 | Independent Police Conduct Authority |  |  |  |  |  |  |  |
+| Integrity Sport and Recreation Commission |  |  |  |  |  |  |  |
 | Law Commission |  |  |  |  |  |  |  |
 | Mental Health and Wellbeing Commission |  |  |  |  |  |  |  |
 | Office of Film and Literature Classification |  |  |  |  |  |  |  |
@@ -181,7 +185,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 > Schedule 1 Part 3 Criminal Cases Review Commission: inserted, on 3 April 2020, by section 54 of the Criminal Cases Review Commission Act 2019 (2019 No 66).
 
-> Schedule 1 Part 3 Drug Free Sport New Zealand: inserted, on 1 July 2007, by section 61 of the Sports Anti-Doping Act 2006 (2006 No 58).
+> Schedule 1 Part 3 Drug Free Sport New Zealand: repealed, on 1 July 2024, by section 71 of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 
 > Schedule 1 Part 3 Electricity Authority: inserted, on 1 November 2010, by section 166 of the Electricity Industry Act 2010 (2010 No 116).
 
@@ -194,6 +198,8 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 > Schedule 1 Part 3 Financial Markets Authority: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 
 > Schedule 1 Part 3 Independent Police Conduct Authority: inserted, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+
+> Schedule 1 Part 3 Integrity Sport and Recreation Commission: inserted, on 1 July 2024, by section 71 of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 
 > Schedule 1 Part 3 Mental Health and Wellbeing Commission: inserted, on 9 February 2021, by section 18 of the Mental Health and Wellbeing Commission Act 2020 (2020 No 32).
 
