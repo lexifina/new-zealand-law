@@ -28,7 +28,7 @@
 
     - **(iii)** formulas for calculating targets, including vehicle weight-adjusted targets; and
 
-    - **(iv)** targets in respect of any calendar year after 2027, beginning on 1 January of the relevant calendar year:
+    - **(iv)** targets in respect of any calendar year after 2024, beginning on 1 January of the relevant calendar year:
 
   - **(k)** requiring vehicle importers to include, among the vehicles they import in any given year, a minimum proportion of vehicles with zero carbon dioxide emissions:
 
@@ -89,5 +89,6 @@
 ## History
 
 - Section 167C: inserted, on 23 February 2022, by section 8 of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 167C(1)﻿(j)﻿(iv): amended, on 1 July 2024, by section 6 of the Land Transport (Clean Vehicle Standard) Amendment Act 2024 (2024 No 26).
 - Section 167C(1)﻿(n): amended, on 26 November 2022, by section 4(1) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
 - Section 167C(1)﻿(o): amended, on 26 November 2022, by section 4(2) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).

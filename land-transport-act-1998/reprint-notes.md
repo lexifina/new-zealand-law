@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Land Transport (Clean Vehicle Standard) Amendment Act 2024
+
 Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66):
 Part 1
 

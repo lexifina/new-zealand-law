@@ -108,7 +108,7 @@
 - Section 98(1)﻿(a)﻿(i): replaced, on 1 March 2024, by section 16(3) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 98(2): amended, on 1 December 2009, by section 25(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 98(3): amended, on 1 March 2024, by section 16(4) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
-- Section 98(3)﻿(b): editorial change made by the PCO, on 21 November 2024, under sections 86(1) and 87(l)﻿(i) and (iv) of the Legislation Act 2019 (2019 No 58).
+- Section 98(3)﻿(b): editorial change made by the PCO, on 22 November 2024, under sections 86(1) and 87(l)﻿(i) and (iv) of the Legislation Act 2019 (2019 No 58).
 - Section 98(3)﻿(b): amended, on 1 March 2024, by section 16(5) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 98(3A): inserted, on 1 March 2024, by section 16(6) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 98(4): amended, on 1 December 2009, by section 25(3) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
