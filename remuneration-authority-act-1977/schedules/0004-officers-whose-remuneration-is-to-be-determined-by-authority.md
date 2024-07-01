@@ -58,7 +58,7 @@ The members and associate members of the Commerce Commission
 
 The members and associate members of the Financial Markets Authority
 
-The members of Drug Free Sport New Zealand
+The members of the board of the Integrity Sport and Recreation Commission
 
 The members of the board of the Reserve Bank of New Zealand
 
@@ -101,6 +101,8 @@ The Registrar of the Summary Appeal Court of New Zealand
 The Retirement Commissioner
 
 The Solicitor-General
+
+> Schedule 4: amended, on 1 July 2024, by section 71 of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 
 > Schedule 4: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 

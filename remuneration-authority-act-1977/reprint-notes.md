@@ -23,6 +23,8 @@ See also PCO editorial conventions for consolidations.
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
+Integrity Sport and Recreation Act 2023 (2023 No 48): section 71
+
 Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25): section 94
 
 Coroners Amendment Act 2023 (2023 No 8): section 36
