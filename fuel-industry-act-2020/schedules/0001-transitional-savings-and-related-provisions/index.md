@@ -17,3 +17,9 @@
 
 - [Clause 4: Interpretation in this Part](0004-interpretation-in-this-part.md)
 - [Clause 5: Application of new Part 2A to existing prices](0005-application-of-new-part-2a-to-existing-prices.md)
+
+### Part 3: Provision relating to Fuel Industry (Improving Fuel Resilience) Amendment Act 2023
+
+> Schedule 1 Part 3: inserted, on 1 July 2024, by section 15(a) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+- [Clause 6: Transitional provision about compliance with stockholding obligation](0006-transitional-provision-about-compliance-with-stockholding-obligation.md)

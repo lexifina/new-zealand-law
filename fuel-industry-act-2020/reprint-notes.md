@@ -21,8 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Fuel Industry Amendment Act 2023
+Fuel Industry (Improving Fuel Resilience) Amendment Act 2023
 
-Commerce Amendment Act 2022 (2022 No 11): section 47
+Fuel Industry Amendment Act 2023
 
 Secondary Legislation Act 2021 (2021 No 7): section 3

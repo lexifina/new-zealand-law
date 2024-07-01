@@ -10,6 +10,7 @@
 ### Part 1: Preliminary provisions
 
 - [Section 3: Purpose](sections/0003-purpose.md)
+- [Section 3A: Act does not apply to certain reserve fuel](sections/0003a-act-does-not-apply-to-certain-reserve-fuel.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
 - [Section 5: Transitional, savings, and related provisions](sections/0005-transitional-savings-and-related-provisions.md)
 - [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
@@ -50,7 +51,7 @@
 - [Section 26: Obligation to comply with information disclosure requirements](sections/0026-obligation-to-comply-with-information-disclosure-requirements.md)
 - [Section 27: Information disclosure requirements may be prescribed](sections/0027-information-disclosure-requirements-may-be-prescribed.md)
 - [Section 28: Publication of analysis or summary](sections/0028-publication-of-analysis-or-summary.md)
-- [Section 29: Information sharing between Commission and chief executive](sections/0029-information-sharing-between-commission-and-chief-executive.md)
+- [Section 29: Information sharing between Commission and chief executive](sections/0029-information-sharing-between-commission-and-chief-executive.md) *(repealed)*
 
 ### Part 2A: Price regulation of terminal gate prices
 
@@ -102,7 +103,9 @@
 - [Section 29N: Commerce Act 1986 not limited](sections/0029n-commerce-act-1986-not-limited.md)
 - [Section 29O: Application of Commerce Act 1986 to this Part](sections/0029o-application-of-commerce-act-1986-to-this-part.md)
 
-### Part 3: Proceedings and miscellaneous provisions
+### Part 3: Proceedings and miscellaneous provisions for purpose of Parts 1 to 3
+
+> Part 3 heading: amended, on 1 July 2024, by section 12 of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
 
 
 #### Subpart 1: Proceedings
@@ -148,6 +151,60 @@
 - [Section 47: Other regulations](sections/0047-other-regulations.md)
 - [Section 48: Differential regulations](sections/0048-differential-regulations.md)
 - [Section 49: Chief executive may approve forms](sections/0049-chief-executive-may-approve-forms.md)
+- [Section 50: This Part does not apply to Part 4 matters](sections/0050-this-part-does-not-apply-to-part-4-matters.md)
+
+### Part 4: Promotion of resilience of engine fuel supplies in New Zealand
+
+> Part 4: inserted, on 1 July 2024, by section 14 of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+
+#### Subpart 1: Preliminary provision
+
+> Subpart 1: inserted, on 1 July 2024, by section 14 of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+- [Section 51: Interpretation](sections/0051-interpretation.md)
+
+#### Subpart 3: Information disclosure requirements for purpose of this Part
+
+> Subpart 3: inserted, on 1 July 2024, by section 14 of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+- [Section 62: Obligation to comply with information disclosure requirements](sections/0062-obligation-to-comply-with-information-disclosure-requirements.md)
+- [Section 63: Information disclosure requirements may be prescribed](sections/0063-information-disclosure-requirements-may-be-prescribed.md)
+- [Section 64: Publication of analysis or summary](sections/0064-publication-of-analysis-or-summary.md)
+
+#### Subpart 4: Pecuniary penalties under this Part
+
+> Subpart 4: inserted, on 1 July 2024, by section 14 of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+- [Section 65: Pecuniary penalties under this Part](sections/0065-pecuniary-penalties-under-this-part.md)
+
+#### Subpart 5: Enforceable undertakings
+
+> Subpart 5: inserted, on 1 July 2024, by section 14 of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+- [Section 66: Chief executive may accept undertakings](sections/0066-chief-executive-may-accept-undertakings.md)
+- [Section 67: Matters included in undertakings](sections/0067-matters-included-in-undertakings.md)
+- [Section 68: Enforcement of undertakings](sections/0068-enforcement-of-undertakings.md)
+
+#### Subpart 6: Regulations and other miscellaneous provisions
+
+> Subpart 6: inserted, on 1 July 2024, by section 14 of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+- [Section 69: Regulations under this Part](sections/0069-regulations-under-this-part.md)
+- [Section 70: Chief executive may approve forms](sections/0070-chief-executive-may-approve-forms.md)
+
+### Part 5: General provisions
+
+> Part 5: inserted, on 1 July 2024, by section 14 of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+> Heading: inserted, on 1 July 2024, by section 14 of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+
+*Information sharing*
+
+- [Section 71: Information sharing between Commission and chief executive](sections/0071-information-sharing-between-commission-and-chief-executive.md)
+- [Section 72: Sharing of information and documents with other entities](sections/0072-sharing-of-information-and-documents-with-other-entities.md)
+- [Section 73: Effect of information sharing provisions](sections/0073-effect-of-information-sharing-provisions.md)
 
 ### Schedules
 
