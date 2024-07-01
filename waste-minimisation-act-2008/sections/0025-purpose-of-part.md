@@ -1,7 +1,7 @@
 # Section 25: Purpose of Part
 
-The purpose of this Part is to enable a levy to be imposed on waste disposed of to—
+*[repealed]*
 
-- **(a)** raise revenue for promoting and achieving waste minimisation; and
+## History
 
-- **(b)** increase the cost of waste disposal to recognise that disposal imposes costs on the environment, society, and the economy.
+- Section 25: repealed, on 1 July 2024, by section 7 of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).

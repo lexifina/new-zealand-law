@@ -8,17 +8,39 @@
 
   **auditor** means a person appointed under section 87(1)
 
+  **contaminant** includes any substance (including gases, odorous compounds, liquids, solids, and micro-organisms) or energy (excluding noise) or heat that either by itself or in combination with the same, similar, or other substances, energy, or heat,—
+
+  - **(a)** when discharged into water, changes or is likely to change the physical, chemical, or biological condition of the water; or
+
+  - **(b)** when discharged onto or into land or into air, changes or is likely to change the physical, chemical, or biological condition of the land or air onto or into which it is discharged
+
+  **contaminated site** means land where a contaminant is present, or is likely to be present,—
+
+  - **(a)** in any physical state in, on, or under the land; and
+
+  - **(b)** in concentrations that pose an unacceptable risk to human health or the environment
+
   **disposal** has the meaning set out in section 6
 
   **disposal facility** has the meaning set out in section 7
 
   **diverted material** means any thing that is no longer required for its original purpose and, but for commercial or other waste minimisation activities, would be disposed of or discarded
 
+  **emergency** has the same meaning as in section 4 of the Civil Defence Emergency Management Act 2002
+
+  **emergency waste** means—
+
+  - **(a)** waste that has been caused by an emergency; or
+
+  - **(b)** any thing identified as emergency waste by notice made under section 38A
+
   **enforcement officer** means a person appointed as an enforcement officer under section 76(1) or (2)
 
   **environment** has the same meaning as in section 2(1) of the Resource Management Act 1991
 
   **financial year** means a period of 12 months ending with 30 June
+
+  **hazardous substance** includes, but is not limited to, any substance defined in section 2 of the Hazardous Substances and New Organisms Act 1996 as a hazardous substance
 
   **infringement fee** means the amount prescribed as the infringement fee for the infringement offence concerned
 
@@ -35,6 +57,8 @@
   - **(b)** the appointed levy collector for the facility
 
   **levy money** means the money paid as levy
+
+  **local authority** has the same meaning as in section 5(1) of the Local Government Act 2002
 
   **Medical Officer of Health** has the same meaning as in section 2(1) of the Health Act 1956
 
@@ -80,6 +104,8 @@
 
   - **(b)** in relation to a product, lessening waste generation in relation to the product
 
+  **remediate**, in relation to a contaminated site, means to remove a contaminant from the site or to lessen the harmful effects of a contaminant
+
   **reuse** means the further use of waste or diverted material in its existing form for the original purpose of the materials or products that constitute the waste or diverted material, or for a similar purpose
 
   **sale** includes—
@@ -112,6 +138,8 @@
 
   **waste management and minimisation** means waste minimisation and treatment and disposal of waste
 
+  **waste management and minimisation infrastructure** means infrastructure and associated equipment that is used to support waste management and minimisation
+
   **waste management and minimisation plan** or **plan** means a waste management and minimisation plan adopted by a territorial authority under section 43
 
   **waste minimisation** means—
@@ -128,5 +156,13 @@
 
 ## History
 
+- Section 5(1) *contaminant*: inserted, on 1 July 2024, by section 5 of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+- Section 5(1) *contaminated site*: inserted, on 1 July 2024, by section 5 of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+- Section 5(1) *emergency*: inserted, on 1 July 2024, by section 5 of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+- Section 5(1) *emergency waste*: inserted, on 1 July 2024, by section 5 of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
 - Section 5(1) *environment*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 5(1) *hazardous substance*: inserted, on 1 July 2024, by section 5 of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
 - Section 5(1) *judicial officer*: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 5(1) *local authority*: inserted, on 1 July 2024, by section 5 of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+- Section 5(1) *remediate*: inserted, on 1 July 2024, by section 5 of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+- Section 5(1) *waste management and minimisation infrastructure*: inserted, on 1 July 2024, by section 5 of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).

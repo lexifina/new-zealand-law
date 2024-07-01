@@ -14,6 +14,7 @@
 - [Section 5: Interpretation](sections/0005-interpretation.md)
 - [Section 6: Meaning of disposal](sections/0006-meaning-of-disposal.md)
 - [Section 7: Meaning of disposal facility](sections/0007-meaning-of-disposal-facility.md)
+- [Section 7A: Transitional, savings, and related provisions](sections/0007a-transitional-savings-and-related-provisions.md)
 
 ### Part 2: Product stewardship
 
@@ -55,7 +56,7 @@
 
 ### Part 3: Waste disposal levy
 
-- [Section 25: Purpose of Part](sections/0025-purpose-of-part.md)
+- [Section 25: Purpose of Part](sections/0025-purpose-of-part.md) *(repealed)*
 
 *Levy must be paid*
 
@@ -80,7 +81,8 @@
 *Minister’s functions in relation to levy*
 
 - [Section 37: Minister may direct Secretary to retain payment to territorial authority](sections/0037-minister-may-direct-secretary-to-retain-payment-to-territorial-authori.md)
-- [Section 38: Minister may approve funding of projects to promote or achieve waste minimisation](sections/0038-minister-may-approve-funding-of-projects-to-promote-or-achieve-waste-m.md)
+- [Section 38: Minister may approve funding of projects](sections/0038-minister-may-approve-funding-of-projects.md)
+- [Section 38A: Criteria for funding management of emergency waste and repair or replacement of waste management and minimisation infrastructure](sections/0038a-criteria-for-funding-management-of-emergency-waste-and-repair-or-repla.md)
 - [Section 39: Minister must review effectiveness of levy](sections/0039-minister-must-review-effectiveness-of-levy.md)
 - [Section 40: Minister may appoint levy collector](sections/0040-minister-may-appoint-levy-collector.md)
 
@@ -212,3 +214,7 @@
 - [Section 97: Fees and expenses of members](sections/0097-fees-and-expenses-of-members.md)
 - [Section 98: Proceedings of Board](sections/0098-proceedings-of-board.md)
 - [Section 99: Nominations before commencement of this Part must be treated as complying with section 93](sections/0099-nominations-before-commencement-of-this-part-must-be-treated-as-comply.md)
+
+### Schedules
+
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
