@@ -25,6 +25,8 @@ Resource Management (Natural and Built Environment and Spatial Planning Repeal a
 
 Fire and Emergency New Zealand (Levy) Amendment Act 2023
 
+Natural Hazards Insurance Act 2023 (2023 No 1): section 163
+
 Statutes Amendment Act 2022 (2022 No 75): sections 44–51
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7

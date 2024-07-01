@@ -12,8 +12,14 @@
 
 - **(2)** However,—
 
-  - **(a)** if any fire or suspected fire is a natural disaster within the meaning of the Earthquake Commission Act 1993, the damage must be treated as damage by natural disaster fire; and
+  - **(a)** if any fire or suspected fire is a natural hazard within the meaning of the Natural Hazards Insurance Act 2023, the damage must be treated as damage by natural hazard fire; and
 
-  - **(b)** if any damage to property is natural disaster damage, the damage must be treated as damage by natural disaster.
+  - **(b)** if any damage to property is natural hazard damage, the damage must be treated as damage by natural hazard.
 
-- **(3)** In this section, **natural disaster damage** has the same meaning as in section 2(1) of the Earthquake Commission Act 1993.
+- **(3)** In this section, **natural hazard damage** has the same meaning as in section 24 of the Natural Hazards Insurance Act 2023.
+
+## History
+
+- Section 160(2)﻿(a): amended, on 1 July 2024, by section 163 of the Natural Hazards Insurance Act 2023 (2023 No 1).
+- Section 160(2)﻿(b): amended, on 1 July 2024, by section 163 of the Natural Hazards Insurance Act 2023 (2023 No 1).
+- Section 160(3): replaced, on 1 July 2024, by section 163 of the Natural Hazards Insurance Act 2023 (2023 No 1).
