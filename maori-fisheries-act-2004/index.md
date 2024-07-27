@@ -16,6 +16,7 @@
 - [Section 4: Outline of Act](sections/0004-outline-of-act.md)
 - [Section 5: Interpretation](sections/0005-interpretation.md)
 - [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
+- [Section 6A: Transitional, savings, and related provisions](sections/0006a-transitional-savings-and-related-provisions.md)
 
 #### Subpart 2: Key concepts
 
@@ -514,6 +515,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Quota shares](schedules/0001-quota-shares.md)
 - [Schedule 2: Harbours and harbour quota](schedules/0002-harbours-and-harbour-quota.md)
 - [Schedule 3: Iwi (listed by groups of iwi) and notional iwi populations](schedules/0003-iwi-listed-by-groups-of-iwi-and-notional-iwi-populations.md)

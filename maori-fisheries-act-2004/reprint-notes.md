@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Māori Fisheries Amendment Act 2024
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Education and Training Act 2020 (2020 No 38): section 668
