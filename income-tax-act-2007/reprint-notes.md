@@ -22,7 +22,7 @@ See also PCO editorial conventions for consolidations.
 ### 4: Amendments incorporated in this consolidation
 
 Taxation (Budget Measures) Act 2024 (2024 No 19):
-Part 1, sections 9–16
+Part 1, sections 9–16, 26–29
 
 New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16): sections 13–17
 
@@ -32,9 +32,6 @@ Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) A
 Part 2
 
 Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): section 43
-
-Social Security (Benefits Adjustment) and Income Tax Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3):
-Part 2
 
 Water Services Acts Repeal Act 2024 (2024 No 2): section 12(1)
 
@@ -182,8 +179,6 @@ Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8): sectio
 
 Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1):
 Part 3
-
-Taxation (Support for Children in Hardship) Act 2015 (2015 No 118): sections 4, 5
 
 Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111):
 Part 1

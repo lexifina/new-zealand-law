@@ -241,7 +241,7 @@ If clause 4 does not apply, the payment rate for a payment of resident passive i
 | 7 | The payer of the interest— |  |  |  |
 |  | (a) |  | has been supplied with the tax file number of a person, other than a trustee, who is paid the interest; and |  |
 |  | (b) |  | has received a payment rate election from the recipient of the interest choosing the 0.105 payment rate; and |  |
-|  | (c) |  | the recipient has a reasonable expectation at the time of the election that their income for the income year will be $14,000 or less. | 0.105 |
+|  | (c) |  | the recipient has a reasonable expectation at the time of the election that their income for the income year will be $15,600 or less. | 0.105 |
 | 8 | The payer of the interest— |  |  |  |
 |  | (a) |  | has been supplied with the tax file number of a person who is paid the interest as a trustee of a testamentary trust to which section HC 37 applies; and |  |
 |  | (b) |  | has received a payment rate election from the recipient of the interest choosing the 0.105 payment rate. | 0.105 |
@@ -254,6 +254,8 @@ If clause 4 does not apply, the payment rate for a payment of resident passive i
 > Schedule 1 part D clause 3: amended (with effect from 1 April 2008), on 29 May 2008, by section 50(3) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
 > Schedule 1 part D table 2: replaced, on 1 October 2021, by section 19 of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+
+> Schedule 1 part D table 2 row 7: amended, on 31 July 2024, by section 29 of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 
 ## 4: Interest: most companies
 

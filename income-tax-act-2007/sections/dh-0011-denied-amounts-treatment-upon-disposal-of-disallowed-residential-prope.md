@@ -4,7 +4,7 @@
 
 - **(1)** An amount that relates to disallowed residential property and is denied under section DH 8 as a deduction that would have otherwise been allowed for a person is treated under section DB 23 (Cost of revenue account property) as a cost for the person of the disallowed residential property in the income year of the disposal of the disallowed residential property if the amount derived from the disposal is income under section CB 6A (Disposal within 2 years: bright-line test for residential land).
 
-### Disposal not subject to section CB 6A : denied amount allocated under section EL 4 or EL 7
+### Disposal not subject to section CB 6A: denied amount allocated under section EL 4 or EL 7
 
 - **(2)** An amount that relates to disallowed residential property and is denied under section DH 8 as a deduction that would have otherwise been allowed for a person is allowed under this section as a deduction in the income year of the disposal of the disallowed residential property, and is subject to allocation under subpart EL (Allocation of deductions for excess residential land expenditure), if the disallowed residential property is or was residential rental property for purposes of subpart EL and the amount derived from the disposal of the disallowed residential property—
 

@@ -45,7 +45,7 @@
 
 ### Full year abatement
 
-- **(5)** *Full year abatement* is, if the person's net income is greater than $44,000 for the tax year, 13 cents for each complete dollar of the excess.
+- **(5)** *Full year abatement* is, if the person's net income is greater than $66,000 for the tax year, 13 cents for each complete dollar of the excess.
 
 ### Credit period months
 
@@ -57,5 +57,6 @@
 
 - Section LC 13: added, on 1 April 2009, by section 31 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section LC 13(1)﻿(a): amended, on 30 March 2021, by section 141 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section LC 13(5): amended, on 31 July 2024, by section 26 of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section LC 13 list of defined terms *income-tested benefit*: repealed, on 30 March 2021, by section 141 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section LC 13 list of defined terms *main benefit*: inserted, on 30 March 2021, by section 141 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
