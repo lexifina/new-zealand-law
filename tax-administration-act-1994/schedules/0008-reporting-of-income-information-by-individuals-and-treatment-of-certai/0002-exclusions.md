@@ -34,16 +34,22 @@
 
 - **(4)** For the purposes of subclause (3), the **correct rate** is—
 
-  - **(a)** 0.105, if the individual’s annual gross income is $14,000 or less; or
+  - **(a)** 0.105, if the individual’s annual gross income is $15,600 or less; or
 
-  - **(b)** 0.175, if the individual’s annual gross income is more than $14,000 and not more than $48,000; or
+  - **(b)** 0.175, if the individual’s annual gross income is more than $15,600 and not more than $53,500; or
 
-  - **(c)** 0.300, if the individual’s annual gross income is more than $48,000 and not more than $70,000; or
+  - **(c)** 0.300, if the individual’s annual gross income is more than $53,500 and not more than $78,100; or
 
-  - **(d)** 0.330, if the individual’s annual gross income is more than $70,000.
+  - **(d)** 0.330, if the individual’s annual gross income is more than $78,100.
 
 ## History
 
 - Schedule 8 clause 2: replaced, on 1 April 2020, by section 112 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Schedule 8 clause 2(2)﻿(a): amended (with effect on 1 April 2020), on 30 March 2022, by section 232(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Schedule 8 clause 2(3)﻿(c)﻿(i): replaced (with effect on 1 April 2020), on 30 March 2022, by section 231(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Schedule 8 clause 2(4)﻿(a): amended, on 31 July 2024, by section 32(1) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Schedule 8 clause 2(4)﻿(b): amended, on 31 July 2024, by section 32(2) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Schedule 8 clause 2(4)﻿(b): amended, on 31 July 2024, by section 32(3) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Schedule 8 clause 2(4)﻿(c): amended, on 31 July 2024, by section 32(4) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Schedule 8 clause 2(4)﻿(c): amended, on 31 July 2024, by section 32(5) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Schedule 8 clause 2(4)﻿(d): amended, on 31 July 2024, by section 32(6) of the Taxation (Budget Measures) Act 2024 (2024 No 19).

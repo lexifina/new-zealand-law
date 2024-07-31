@@ -21,7 +21,7 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Taxation (Budget Measures) Act 2024 (2024 No 19): sections 18–24, 41–43
+Taxation (Budget Measures) Act 2024 (2024 No 19): sections 18–24, 31, 32, 41–43
 
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11):
 Part 3
