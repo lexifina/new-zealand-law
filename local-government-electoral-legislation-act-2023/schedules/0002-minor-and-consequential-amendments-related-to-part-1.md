@@ -36,9 +36,7 @@ Replace section 9(1) with:
 
 In section 9(2), replace the certificate with the certificate described in subsection (1)﻿(a).
 
-### Canterbury Regional Council (Ngāi Tahu Representation) Act 2022 (2022 No 1 (L))
-
-In section 14, replace section 19Z(2) of the Local Electoral Act 2001 (which relates to a resolution to create one or more Māori constituencies) with section 19GA(2) or (4) of the Local Electoral Act 2001 (which relates to a resolution as to whether the representation arrangements for a regional council should include specific Māori representation).
+> Schedule 2 Part 1: amended, on 31 July 2024, by section 28 of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
 
 ### Part 2: Minor and consequential amendments to secondary legislation
 

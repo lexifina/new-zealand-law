@@ -11,12 +11,12 @@
 
 - [Section 3: Principal Act](sections/0003-principal-act.md)
 - [Section 4: Section 5 amended (Interpretation)](sections/0004-section-5-amended-interpretation.md)
-- [Section 5: Section 9 amended (Holding of referendum)](sections/0005-section-9-amended-holding-of-referendum.md)
-- [Section 6: Section 19C amended (Basis of election of members of territorial authority)](sections/0006-section-19c-amended-basis-of-election-of-members-of-territorial-author.md)
-- [Section 7: Section 19E amended (Basis of election of members of regional council)](sections/0007-section-19e-amended-basis-of-election-of-members-of-regional-council.md)
-- [Section 8: New sections 19GA and 19GB inserted](sections/0008-new-sections-19ga-and-19gb-inserted.md)
-- [Section 9: Section 19H amended (Review of representation arrangements for elections of territorial authorities)](sections/0009-section-19h-amended-review-of-representation-arrangements-for-election.md)
-- [Section 10: Section 19I amended (Review of representation arrangements for elections of regional councils)](sections/0010-section-19i-amended-review-of-representation-arrangements-for-election.md)
+- [Section 5: Section 9 amended (Holding of referendum)](sections/0005-section-9-amended-holding-of-referendum.md) *(repealed)*
+- [Section 6: Section 19C amended (Basis of election of members of territorial authority)](sections/0006-section-19c-amended-basis-of-election-of-members-of-territorial-author.md) *(repealed)*
+- [Section 7: Section 19E amended (Basis of election of members of regional council)](sections/0007-section-19e-amended-basis-of-election-of-members-of-regional-council.md) *(repealed)*
+- [Section 8: New sections 19GA and 19GB inserted](sections/0008-new-sections-19ga-and-19gb-inserted.md) *(repealed)*
+- [Section 9: Section 19H amended (Review of representation arrangements for elections of territorial authorities)](sections/0009-section-19h-amended-review-of-representation-arrangements-for-election.md) *(repealed)*
+- [Section 10: Section 19I amended (Review of representation arrangements for elections of regional councils)](sections/0010-section-19i-amended-review-of-representation-arrangements-for-election.md) *(repealed)*
 - [Section 11: New section 19JAA inserted (Review of local board area boundaries by unitary authority)](sections/0011-new-section-19jaa-inserted-review-of-local-board-area-boundaries-by-un.md)
 - [Section 12: Section 19K amended (Requirements for resolution)](sections/0012-section-19k-amended-requirements-for-resolution.md)
 - [Section 13: Section 19L amended (Distribution of copies of resolution)](sections/0013-section-19l-amended-distribution-of-copies-of-resolution.md)
@@ -26,10 +26,10 @@
 - [Section 17: Section 19P amended (Objections)](sections/0017-section-19p-amended-objections.md)
 - [Section 18: Section 19Q amended (Obligation to forward appeals and objections to Commission)](sections/0018-section-19q-amended-obligation-to-forward-appeals-and-objections-to-co.md)
 - [Section 19: Section 19R amended (Commission to determine appeals and objections)](sections/0019-section-19r-amended-commission-to-determine-appeals-and-objections.md)
-- [Section 20: Section 19T amended (Requirement for effective representation and other factors in determination of membership and basis of election of territorial authorities and local boards)](sections/0020-section-19t-amended-requirement-for-effective-representation-and-other.md)
-- [Section 21: Section 19U amended (Requirement for effective representation and other factors in determination of membership and basis of election of regional council)](sections/0021-section-19u-amended-requirement-for-effective-representation-and-other.md)
-- [Section 22: Section 19Z and cross-heading repealed](sections/0022-section-19z-and-cross-heading-repealed.md)
-- [Section 23: Section 19ZH repealed (Basis of election of territorial authority and regional council)](sections/0023-section-19zh-repealed-basis-of-election-of-territorial-authority-and-r.md)
+- [Section 20: Section 19T amended (Requirement for effective representation and other factors in determination of membership and basis of election of territorial authorities and local boards)](sections/0020-section-19t-amended-requirement-for-effective-representation-and-other.md) *(repealed)*
+- [Section 21: Section 19U amended (Requirement for effective representation and other factors in determination of membership and basis of election of regional council)](sections/0021-section-19u-amended-requirement-for-effective-representation-and-other.md) *(repealed)*
+- [Section 22: Section 19Z and cross-heading repealed](sections/0022-section-19z-and-cross-heading-repealed.md) *(repealed)*
+- [Section 23: Section 19ZH repealed (Basis of election of territorial authority and regional council)](sections/0023-section-19zh-repealed-basis-of-election-of-territorial-authority-and-r.md) *(repealed)*
 - [Section 24: Section 28 amended (Public notice of right to demand poll on electoral system)](sections/0024-section-28-amended-public-notice-of-right-to-demand-poll-on-electoral.md)
 - [Section 25: Section 30 amended (Requirements for valid demand)](sections/0025-section-30-amended-requirements-for-valid-demand.md)
 - [Section 26: Section 31 amended (Local authority may resolve to hold poll)](sections/0026-section-31-amended-local-authority-may-resolve-to-hold-poll.md)

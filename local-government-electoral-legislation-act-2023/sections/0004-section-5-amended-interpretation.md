@@ -26,6 +26,8 @@
 
   **unitary authority** has the meaning given in section 5(1) of the Local Government Act 2002
 
-- **(2)** In section 5(1), insert in its appropriate alphabetical order:
+- **(2)**
 
-  **specific Māori representation**, in relation to the representation arrangements for a territorial authority or regional council, means 1 or more members of the territorial authority (other than the mayor) or regional council elected only by electors who are parliamentary electors of a Māori electoral district
+## History
+
+- Section 4(2): repealed, on 31 July 2024, by section 20 of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).

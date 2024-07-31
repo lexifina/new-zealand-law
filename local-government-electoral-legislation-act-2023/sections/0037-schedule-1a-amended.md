@@ -1,10 +1,10 @@
 # Section 37: Schedule 1A amended
 
-- **(1)** In the Schedule 1A heading, replace s 19ZH with ss 19C(6), 19E(6).
+- **(1)**
 
 - **(2)** In Schedule 1A, clauses 1(1) and 3(1), replace 31 August with 31 July.
 
-- **(3)** In Schedule 1A, clause 1(2), replace must be made as if the territorial authority were required by section 19H to determine by resolution, in accordance with Part 1A, with must include.
+- **(3)**
 
 - **(4)** In Schedule 1A, clauses 2(1) and 4(1), formulas,—
 
@@ -12,17 +12,13 @@
 
   - **(b)** after general electoral population, insert or estimated general electoral population.
 
-- **(5)** In Schedule 1A, replace clause 2(5) with:
+- **(5)**
 
-  - **(5)** Subclauses (1) and (2) are subject to section 19GB(2)﻿(c).
-
-- **(6)** In Schedule 1A, clause 3(2), replace must be made as if the regional council were required by section 19I to determine by resolution, in accordance with Part 1A, with must include.
+- **(6)**
 
 - **(7)** In Schedule 1A, clause 6(a)﻿(i) and (ii), after Māori electoral population, insert or estimated Māori electoral population.
 
-- **(8)** In Schedule 1A, replace clause 4(4) with:
-
-  - **(4)** Subclause (1) is subject to section 19GB(2)﻿(c).
+- **(8)**
 
 - **(9)** In Schedule 1A, clause 6(b)﻿(ii), delete and tribal affiliations.
 
@@ -47,3 +43,11 @@
       - **(ii)** the estimated general electoral population of the district or region.
 
 - **(12)** In Schedule 1A, clause 7(2), replace the certificate with the certificate described in subclause (1)﻿(a).
+
+## History
+
+- Section 37(1): repealed, on 31 July 2024, by section 27 of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+- Section 37(3): repealed, on 31 July 2024, by section 27 of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+- Section 37(5): repealed, on 31 July 2024, by section 27 of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+- Section 37(6): repealed, on 31 July 2024, by section 27 of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+- Section 37(8): repealed, on 31 July 2024, by section 27 of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).

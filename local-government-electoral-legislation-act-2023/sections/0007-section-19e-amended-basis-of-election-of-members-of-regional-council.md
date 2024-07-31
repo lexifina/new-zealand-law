@@ -1,5 +1,7 @@
 # Section 7: Section 19E amended (Basis of election of members of regional council)
 
-After section 19E(5), insert:
+*[repealed]*
 
-- **(6)** If, for the purpose of a triennial general election, the region of a regional council is required by a resolution made under section 19I to be divided into 1 or more Māori constituencies, this Part (other than sections 19B, 19G, and 19J) is subject to Schedule 1A.
+## History
+
+- Section 7: repealed, on 31 July 2024, by section 21 of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).

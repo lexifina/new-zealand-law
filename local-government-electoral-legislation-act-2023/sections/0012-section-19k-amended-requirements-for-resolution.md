@@ -4,21 +4,7 @@
 
   - **(1AA)** A resolution under section 19H, 19I, 19J, or 19JAA that affects the next triennial general election of members of a territorial authority, regional council, local board, or community board must be passed no earlier than 20 December of the year that is 2 years before the year of the election and no later than 31 July of the year that is immediately before the year of the election.
 
-- **(2)** Replace section 19K(1AA) with:
-
-  - **(1AA)** A resolution under section 19H, 19I, 19J, or 19JAA that affects the next triennial general election of members of a territorial authority, regional council, local board, or community board must be passed—
-
-    - **(a)** no earlier than 20 December of the year that is 2 years before the year of the election and no later than 31 July of the year that is immediately before the year of the election if—
-
-      - **(i)** the district of the territorial authority or region of the regional council is already divided into 1 or more Māori wards or Māori constituencies and 1 or more general wards or general constituencies; or
-
-      - **(ii)** the territorial authority or regional council has resolved under section 19GA that representation arrangements should not include specific Māori representation; or
-
-    - **(b)** after public notice of the resolution under section 19GA has been given and no later than 31 July of the year that is immediately before the year of the election if—
-
-      - **(i)** the district of the territorial authority or region of the regional council is not already divided into 1 or more Māori wards or Māori constituencies and 1 or more general wards or general constituencies; and
-
-      - **(ii)** the territorial authority or regional council has resolved under section 19GA that representation arrangements should include specific Māori representation.
+- **(2)**
 
 - **(3)** In section 19K(2), replace If any resolution under section 19H or section 19I or section 19J proposes any change to the basis of election, membership, or ward, constituency, community, or subdivision boundaries with If any resolution under section 19H, 19I, 19J, or 19JAA proposes any change to the basis of election, membership, or boundaries of wards, constituencies, communities, local board areas, or subdivisions of local board areas.
 
@@ -34,8 +20,9 @@
 
     - **(d)** section 19JAA(1).
 
-- **(5)** After section 19K(3)﻿(d), insert:
+- **(5)**
 
-  - **(e)** clause 1(2)﻿(a) to (g) of Schedule 1A:
+## History
 
-  - **(f)** clause 3(2)﻿(a) to (f) of Schedule 1A.
+- Section 12(2): repealed, on 31 July 2024, by section 22 of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+- Section 12(5): repealed, on 31 July 2024, by section 22 of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
