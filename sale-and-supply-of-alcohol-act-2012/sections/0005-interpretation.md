@@ -368,6 +368,12 @@
 
   **wine**, except in section 58(3), means a product that is grape wine or fruit or vegetable wine within the meaning of section 58(3)
 
+  **winery cellar door** means retail premises operated by a person for the purposes of selling grape wine (as defined in section 58(3)) that is made by or on behalf of that person—
+
+  - **(a)** on those retail premises; or
+
+  - **(b)** from produce harvested from land occupied by that person
+
   **working day** means a day of the week other than—
 
   - **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
@@ -388,5 +394,6 @@
 - Section 5(1) *RNZRSA*: inserted, on 14 April 2016, by section 4(1) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
 - Section 5(1) *RNZRSA club*: inserted, on 14 April 2016, by section 4(1) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
 - Section 5(1) *trade competitor*: inserted, on 31 August 2023, by section 4 of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+- Section 5(1) *winery cellar door*: inserted, on 2 August 2024, by section 4 of the Sale and Supply of Alcohol (Winery Cellar Door Tasting) Amendment Act 2024 (2024 No 29).
 - Section 5(1) *working day*: replaced, on 13 December 2016, by section 4 of the Sale and Supply of Alcohol (Display of Low-alcohol Beverages and Other Remedial Matters) Amendment Act 2016 (2016 No 101).
 - Section 5(1) *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).

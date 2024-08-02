@@ -14,8 +14,12 @@
 
   - **(b)** if there are in force regulations under this Act empowering the authority or committee to determine for premises of different kinds different levels of licensing fee prescribed by the regulations, stating the fees payable for the licensing of the premises concerned; and
 
-  - **(c)** stating (directly or by description) a place or places on the premises at which drinking water is to be freely available to customers, while alcohol is being supplied free as a sample on the premises.
+  - **(c)** stating (directly or by description) a place or places on the premises at which drinking water is to be freely available to customers, while alcohol is being supplied free or sold, as a sample, on the premises.
 
 - **(3)** In deciding the conditions under subsection (2)﻿(a) subject to which a licence is to be issued, the licensing authority or licensing committee concerned may have regard to the site of the premises in relation to neighbouring land use.
 
 - **(4)** Subsection (1)﻿(b) is subject to the Human Rights Act 1993.
+
+## History
+
+- Section 116(2)﻿(c): amended, on 2 August 2024, by section 8 of the Sale and Supply of Alcohol (Winery Cellar Door Tasting) Amendment Act 2024 (2024 No 29).

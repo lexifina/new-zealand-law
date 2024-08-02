@@ -16,8 +16,14 @@
 
   - **(e)** for premises that (in the opinion of the licensing authority or licensing committee concerned) are a supermarket with a floor area of at least 1 000 m2 (including any separate departments set aside for such foodstuffs as fresh meat, fresh fruit and vegetables, and delicatessen items); or
 
-  - **(f)** for premises that (in the opinion of the licensing authority or licensing committee concerned) are a grocery store.
+  - **(f)** for premises that (in the opinion of the licensing authority or licensing committee concerned) are a grocery store; or
+
+  - **(g)** for premises that (in the opinion of the licensing authority or licensing committee concerned) are a winery cellar door.
 
 - **(2)** Premises for which (by virtue of section 350(b)﻿(i)) an off-licence must not be issued except to a licensing trust can still be premises for which (by virtue of subsection (1)) an off-licence may be issued.
 
 - **(3)** Section 36 overrides subsection (1).
+
+## History
+
+- Section 32(1)﻿(g): inserted, on 2 August 2024, by section 6 of the Sale and Supply of Alcohol (Winery Cellar Door Tasting) Amendment Act 2024 (2024 No 29).

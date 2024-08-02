@@ -148,6 +148,7 @@
 - [Section 60: Sale and supply in clubs to members and guests only](sections/0060-sale-and-supply-in-clubs-to-members-and-guests-only.md)
 - [Section 61: Administrative requirements for club licences](sections/0061-administrative-requirements-for-club-licences.md)
 - [Section 62: No bring-your-own alcohol in clubs](sections/0062-no-bring-your-own-alcohol-in-clubs.md)
+- [Section 62A: Snack food to be available when samples sold from winery cellar doors](sections/0062a-snack-food-to-be-available-when-samples-sold-from-winery-cellar-doors.md)
 
 *Requirements imposed as conditions*
 
