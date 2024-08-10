@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Education) Amendment Act 2024 (2024 No 30): section 7
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Racing Industry Act 2020 (2020 No 28): section 129

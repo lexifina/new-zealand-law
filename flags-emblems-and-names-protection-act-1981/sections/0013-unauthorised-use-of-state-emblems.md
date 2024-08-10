@@ -1,6 +1,6 @@
 # Section 13: Unauthorised use of State emblems
 
-- **(1)** Subject to subsection (3), every person commits an offence against this Act who displays or exhibits or otherwise uses any representation to which this subsection applies in such a manner as to be likely to cause any person to believe that he does so under the authority, sanction, approval, appointment, or patronage of Her Majesty’s Government, or of any Minister of the Crown, or of any government department.
+- **(1)** Subject to subsection (3), every person commits an offence against this Act who displays or exhibits or otherwise uses any representation to which this subsection applies in such a manner as to be likely to cause any person to believe that he does so under the authority, sanction, approval, appointment, or patronage of the Sovereign's Government, or of any Minister of the Crown, or of any government department.
 
 - **(2)** Subsection (1) applies to the following:
 
@@ -19,3 +19,7 @@
   - **(b)** with the prior written consent of the Minister; or
 
   - **(c)** by an officer of the Crown acting in the course of his official duties.
+
+## History
+
+- Section 13(1): editorial change made by the PCO, on 16 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).

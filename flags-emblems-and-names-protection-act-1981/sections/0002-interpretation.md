@@ -46,7 +46,7 @@ and also includes any other officer acting on behalf of any officer referred to 
 
 **representation**, in relation to any emblem or coat of arms, means any printed or other visual representation of the emblem or coat of arms
 
-**Royal** means relating to Her Majesty or any other member of the Royal Family
+**Royal** means relating to the Sovereign or any other member of the Royal Family
 
 **the Royal New Zealand Air Force Ensign** means the flag described in the notice published in the *Gazette* on 14 September 1939 at page 2496 under the heading Royal New Zealand Air Force Ensign.
 
@@ -59,3 +59,4 @@ and also includes any other officer acting on behalf of any officer referred to 
 - Section 2 *registering authority* paragraph (g): amended, on 20 August 2003, by section 201 of the Trade Marks Act 2002 (2002 No 49).
 - Section 2 *registering authority* paragraph (h): replaced, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2 *registering authority* paragraph (k): replaced, on 22 October 2003, by section 3(3) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
+- Section 2 *Royal*: editorial change made by the PCO, on 16 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).

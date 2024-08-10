@@ -16,7 +16,7 @@
 
   - **(c)** any other word or statement that claims or implies the patronage of—
 
-    - **(i)** Her Majesty or any other member of the Royal Family; or
+    - **(i)** the Sovereign or any other member of the Royal Family; or
 
     - **(ii)** the Governor-General; or
 
@@ -34,9 +34,9 @@
 
   - **(a)** expressly authorised by or under any other Act, or by—
 
-    - **(i)** Her Majesty or the Governor-General in any case to which paragraph (a) of subsection (3) applies; or
+    - **(i)** the Sovereign or the Governor-General in any case to which paragraph (a) of subsection (3) applies; or
 
-    - **(ii)** Her Majesty, in any case to which subparagraph (i) of paragraph (c) of that subsection applies; or
+    - **(ii)** the Sovereign, in any case to which subparagraph (i) of paragraph (c) of that subsection applies; or
 
     - **(iii)** the Governor-General, in any case to which subparagraph (ii) of that paragraph applies; or
 
@@ -52,4 +52,7 @@
 
 ## History
 
+- Section 14(3)﻿(c)﻿(i): editorial change made by the PCO, on 16 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
+- Section 14(4)﻿(a)﻿(i): editorial change made by the PCO, on 16 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
+- Section 14(4)﻿(a)﻿(ii): editorial change made by the PCO, on 16 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 14(4)﻿(a)﻿(v): replaced, on 22 October 2003, by section 7 of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).

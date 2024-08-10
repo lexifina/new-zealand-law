@@ -14,7 +14,7 @@
 - [Section 5: New Zealand Ensign declared to be New Zealand Flag](sections/0005-new-zealand-ensign-declared-to-be-new-zealand-flag.md)
 - [Section 6: Ensigns of New Zealand](sections/0006-ensigns-of-new-zealand.md)
 - [Section 7: Customs flag](sections/0007-customs-flag.md)
-- [Section 8: Saving of Her Majesty’s powers to approve alteration of New Zealand Flag](sections/0008-saving-of-her-majestys-powers-to-approve-alteration-of-new-zealand-fla.md)
+- [Section 8: Saving of the Sovereign's powers to approve alteration of New Zealand Flag](sections/0008-saving-of-the-sovereign-s-powers-to-approve-alteration-of-new-zealand.md)
 - [Section 9: Use of alternative flags](sections/0009-use-of-alternative-flags.md)
 - [Section 10: Rules relating to flying of New Zealand Flag](sections/0010-rules-relating-to-flying-of-new-zealand-flag.md)
 - [Section 11: Offences involving New Zealand Flag](sections/0011-offences-involving-new-zealand-flag.md)
@@ -54,7 +54,7 @@
 
 - [Schedule 1: The New Zealand Flag](schedules/0001-the-new-zealand-flag.md)
 - [Schedule 2: Orders and notices deemed to have been made or given under this Act](schedules/0002-orders-and-notices-deemed-to-have-been-made-or-given-under-this-act.md)
-- [Schedule 2A: Emblems of 28th Maori Battalion (NZ) Association Incorporated](schedules/0002a-emblems-of-28th-maori-battalion-nz-association-incorporated.md)
+- [Schedule 2A: Emblems of 28th Māori Battalion and 28th Maori Battalion (NZ) Association Incorporated](schedules/0002a-emblems-of-28th-maori-battalion-and-28th-maori-battalion-nz-associatio.md)
 - [Schedule 3: Enactments and orders (relating to protection of certain emblems, names, and words) preserved](schedules/0003-enactments-and-orders-relating-to-protection-of-certain-emblems-names.md)
 - [Schedule 4: Enactments consequentially amended](schedules/0004-enactments-consequentially-amended.md)
 - [Schedule 5: Enactments repealed](schedules/0005-enactments-repealed.md)
