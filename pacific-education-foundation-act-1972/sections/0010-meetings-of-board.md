@@ -1,6 +1,6 @@
 # Section 10: Meetings of Board
 
-- **(1)** Meetings of the Board shall be held at least once in every year at such times and places as the Board from time to time determines.
+- **(1)** Meetings of the Board must be held at least 3 times a year at the times and places that the Board determines.
 
 - **(2)** The chairperson may at any time call a special meeting of the Board.
 
@@ -20,6 +20,7 @@
 
 ## History
 
+- Section 10(1): replaced, on 10 August 2024, by section 14 of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
 - Section 10(2): amended, on 29 October 2016, by section 88(1)﻿(a) of the Education Legislation Act 2016 (2016 No 72).
 - Section 10(3): amended, on 29 October 2016, by section 88(1)﻿(a) of the Education Legislation Act 2016 (2016 No 72).
 - Section 10(3): amended, on 29 October 2016, by section 88(1)﻿(b) of the Education Legislation Act 2016 (2016 No 72).

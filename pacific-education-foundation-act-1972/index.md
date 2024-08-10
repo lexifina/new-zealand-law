@@ -13,7 +13,8 @@
 - [Section 6: Contributors](sections/0006-contributors.md)
 - [Section 7: Meetings of contributors](sections/0007-meetings-of-contributors.md)
 - [Section 8: Constitution of Board](sections/0008-constitution-of-board.md)
-- [Section 8A: Board to elect chairperson and deputy chairperson](sections/0008a-board-to-elect-chairperson-and-deputy-chairperson.md)
+- [Section 8A: Chairperson and deputy chairperson](sections/0008a-chairperson-and-deputy-chairperson.md)
+- [Section 8B: Letter of expectations](sections/0008b-letter-of-expectations.md)
 - [Section 9: Chairperson at meetings of the Board and contributors](sections/0009-chairperson-at-meetings-of-the-board-and-contributors.md)
 - [Section 10: Meetings of Board](sections/0010-meetings-of-board.md)
 - [Section 11: Remuneration of members of Board and Special Committees](sections/0011-remuneration-of-members-of-board-and-special-committees.md)
@@ -42,7 +43,9 @@
 - [Section 32: Office of Foundation](sections/0032-office-of-foundation.md) *(repealed)*
 - [Section 33: Members of Board and Special Committees not personally liable](sections/0033-members-of-board-and-special-committees-not-personally-liable.md)
 - [Section 34: Regulations](sections/0034-regulations.md)
+- [Section 35: Amendments to Schedule 2 by Order in Council](sections/0035-amendments-to-schedule-2-by-order-in-council.md)
 
 ### Schedules
 
 - [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
+- [Schedule 2: Places of indigenous Pacific cultural heritage](schedules/0002-places-of-indigenous-pacific-cultural-heritage.md)

@@ -1,0 +1,13 @@
+# Clause 5: Transitional provision for Board members holding office under section 8(2)﻿(d) before commencement
+
+- **(1)** This clause applies to a Board member holding office under section 8(2)﻿(d) immediately before commencement.
+
+- **(2)** Despite section 12 of the amendment Act,—
+
+  - **(a)** the Board member continues in office on and after commencement but only for the remainder of the term for which they were appointed under section 8(5)﻿(a) (as it read immediately before commencement); and
+
+  - **(b)** nothing in section 8(2A) (as inserted by the amendment Act) applies to the Board member during the remainder of that term.
+
+## History
+
+- Schedule 1 clause 5: inserted, on 10 August 2024, by section 18(2)﻿(a) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).

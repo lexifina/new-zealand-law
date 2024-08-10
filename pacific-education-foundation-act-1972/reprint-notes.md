@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Education) Amendment Act 2024 (2024 No 30):
+Part 2
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Public Service Act 2020 (2020 No 40): section 135
@@ -37,8 +40,6 @@ Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 Local Government Act 2002 (2002 No 84): section 262
 
 Public Trust Act 2001 (2001 No 100): section 170(1)
-
-Public Audit Act 2001 (2001 No 10): sections 52, 53
 
 Pacific Islands Polynesian Education Foundation Amendment Act 1975 (1975 No 96)
 

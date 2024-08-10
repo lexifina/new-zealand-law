@@ -36,11 +36,11 @@
 
   - **(q)** the payment of costs of administration of the affairs of the Foundation, including its committees and agencies and the provision of office accommodation and equipment:
 
-  - **(r)** the making for any purposes not hereinbefore mentioned or otherwise specifically mentioned in this Act of payments not exceeding in the aggregate the sum of $500 in any one financial year.
+  - **(r)** the making of a payment (or payments) not exceeding $10,000 in any one financial year for any purposes not otherwise specified in this section or another provision of this Act.
 
 - **(2)** The Board may apply such part of the capital of the Foundation as consists of money for all or any of the purposes referred to in paragraph (p) of subsection (1) and, subject to the provisions of this Act, may, in addition, convert into money any of that capital which does not consist of money and apply the money resulting from the conversion for those purposes.
 
-- **(3)** Notwithstanding anything in section 21 or in the foregoing provisions of this section, where on or after 1 January 1974 the Foundation receives any money paid by way of grants, subsidies, donations, or gifts, being money that is not contributed or paid subject to any trust or any express direction by the donor as to whether it is to be applied as capital or as income, the Foundation may in its discretion receive the contribution or payment as either capital or income, and the provisions of this Act relating to capital and income shall in either case apply accordingly.
+- **(3)** Notwithstanding anything in section 21 or in the foregoing provisions of this section, where on or after 1 January 1974 the Foundation receives any money paid by way of grants, subsidies, donations, or gifts, being money that is not contributed or paid subject to any trust or any express direction by the donor as to whether it is to be applied as capital or as income, the Foundation may in its discretion receive the contribution or payment as either capital or income, and the provisions of this Act relating to capital and income shall in either case apply accordingly.
 
 ## History
 
@@ -57,4 +57,5 @@
 - Section 24(1)﻿(k): amended, on 29 October 2016, by section 95(5) of the Education Legislation Act 2016 (2016 No 72).
 - Section 24(1)﻿(l): repealed, on 29 October 2016, by section 95(2) of the Education Legislation Act 2016 (2016 No 72).
 - Section 24(1)﻿(n): amended, on 29 October 2016, by section 95(1) of the Education Legislation Act 2016 (2016 No 72).
+- Section 24(1)﻿(r): replaced, on 10 August 2024, by section 15 of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
 - Section 24(3): inserted, on 9 October 1975, by section 2 of the Pacific Islands Polynesian Education Foundation Amendment Act 1975 (1975 No 96).

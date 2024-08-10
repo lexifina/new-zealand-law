@@ -8,19 +8,21 @@
 
   - **(b)** the chief executive of the Ministry for Pacific Peoples:
 
-  - **(c)** the manager at the Ministry of Education who has responsibility for the education of Pacific peoples:
+  - **(c)**
 
-  - **(d)** 5 other members, to be appointed jointly by the Minister and the Minister for Pacific Peoples after consultation with those Pacific communities that the Ministers consider it appropriate to consult.
+  - **(d)** 6 other members, to be appointed jointly by the Minister and the Minister for Pacific Peoples after consultation with those Pacific communities that the Ministers consider it appropriate to consult.
+
+- **(2A)** A member appointed under subsection (2)﻿(d) must be resident in New Zealand during their term of office.
 
 - **(3)** If a member who is an employee of the public service is absent from any meeting, the member may authorise another employee to attend the meeting in the member’s place (and the employee is, for the purposes of the meeting, a member of the Board).
 
-- **(4)** If a member appointed under subsection (2)﻿(d) is absent from any meeting, the member may authorise any other person to attend the meeting in the member’s place (and the person is, for the purposes of the meeting, a member of the Board).
+- **(4)**
 
 - **(5)** A member appointed under subsection (2)﻿(d)—
 
-  - **(a)** must be appointed for a 3-year term; and
+  - **(a)** holds office for a term of up to 4 years; and
 
-  - **(b)** is eligible for reappointment at the expiry of the 3-year term; and
+  - **(b)** may be reappointed; and
 
   - **(c)** may at any time be removed from the Board by the Minister for inability to perform the duties of a Board member, bankruptcy, neglect of duty, or misconduct proved to the satisfaction of the Minister; and
 
@@ -39,4 +41,10 @@
 ## History
 
 - Section 8: replaced, on 29 October 2016, by section 85 of the Education Legislation Act 2016 (2016 No 72).
+- Section 8(2)﻿(c): repealed, on 10 August 2024, by section 12(1) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
+- Section 8(2)﻿(d): amended, on 10 August 2024, by section 12(2) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
+- Section 8(2A): inserted, on 10 August 2024, by section 12(3) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
 - Section 8(3): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 8(4): repealed, on 10 August 2024, by section 12(4) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
+- Section 8(5)﻿(a): replaced, on 10 August 2024, by section 12(5) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
+- Section 8(5)﻿(b): replaced, on 10 August 2024, by section 12(5) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
