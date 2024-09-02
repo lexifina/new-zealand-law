@@ -1,0 +1,33 @@
+# Section 20: Secretary accepts water services delivery plan
+
+- **(1)** The Secretary must, as soon as reasonably practicable,—
+
+  - **(a)** consider each water services delivery plan submitted under section 18; and
+
+  - **(b)** accept a water services delivery plan only if satisfied that the plan complies with this Act.
+
+- **(2)** In deciding whether to accept a water services delivery plan, the Secretary may consult 1 or more of the following:
+
+  - **(a)** a government department:
+
+  - **(b)** the Commission:
+
+  - **(c)** Taumata Arowai:
+
+  - **(d)** Crown Infrastructure Partners Limited:
+
+  - **(e)** any other person the Secretary considers relevant.
+
+- **(3)** If the Secretary is not satisfied that a plan complies with the requirements in this Act, the Secretary must, as soon as reasonably practicable,—
+
+  - **(a)** advise the territorial authority or group of 2 or more territorial authorities why the Secretary is not satisfied with the plan and require the territorial authority or group to amend the plan (which may be by including additional information) and resubmit it to the Secretary by a specified date; or
+
+  - **(b)** decide not to accept the plan.
+
+- **(4)** A territorial authority or group of 2 or more territorial authorities must comply with a requirement to amend and resubmit a plan by the date specified.
+
+- **(5)** After deciding whether to accept a water services delivery plan, the Secretary must notify the territorial authority or group of 2 or more territorial authorities—
+
+  - **(a)** whether the Secretary has accepted the plan; and
+
+  - **(b)** if the Secretary has decided not to accept the plan, the reason for that decision.
