@@ -2,7 +2,7 @@
 
 - **(1)** Replace section 39A(1)﻿(b)﻿(ii) with:
 
-  - **(ii)** after 15 November 2022.
+  - **(ii)** after 15 November 2022.
 
 - **(2)** After section 39A(1), insert:
 
