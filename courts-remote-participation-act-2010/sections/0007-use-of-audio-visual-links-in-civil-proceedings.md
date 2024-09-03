@@ -4,7 +4,7 @@
 
 - **(2)** A judicial officer or Registrar may make a determination under subsection (1)—
 
-  - **(a)** on his or her own motion; or
+  - **(a)** on their own motion; or
 
   - **(b)** on the application of any participant in the proceeding.
 
@@ -13,3 +13,7 @@
   - **(a)** be made in accordance with the criteria in section 5; and
 
   - **(b)** take into account whether or not the parties consent to the use of AVL for the appearance of the participant.
+
+## History
+
+- Section 7(2)﻿(a): amended, on 3 September 2024, by section 8 of the Courts (Remote Participation) Amendment Act 2024 (2024 No 33).

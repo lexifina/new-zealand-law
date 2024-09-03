@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Courts (Remote Participation) Amendment Act 2024 (2024 No 33):
+Part 1
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Courts Matters Act 2018 (2018 No 50):

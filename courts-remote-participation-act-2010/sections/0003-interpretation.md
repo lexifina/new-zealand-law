@@ -2,7 +2,9 @@
 
 In this Act, unless the context otherwise requires,—
 
-**audio-visual link**, or **AVL**, in relation to a participant's appearance at any proceeding, means facilities that enable both audio and visual communication between participants, when some or all of them are not physically present at the place of hearing for all or part of the proceeding
+**audio link**, or **AL**, in relation to a proceeding, means facilities that enable audio communication to take place between participants or (as the case may be) to be received by a victim or support person under section 9A when some or all of them are not physically present at the place of hearing for all or part of the proceeding
+
+**audio-visual link**, or **AVL**, in relation to a proceeding, means facilities that enable both audio and visual communication to take place between participants or (as the case may be) to be received by a victim or support person under section 9A when some or all of them are not physically present at the place of hearing for all or part of the proceeding
 
 **civil proceedings** means any proceedings in a court, other than criminal proceedings
 
@@ -38,6 +40,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** any of the following specialist courts: the Court Martial of New Zealand established under section 8 of the Court Martial Act 2007, the Court Martial Appeal Court constituted by the Court Martial Appeals Act 1953, the Employment Court, the Environment Court, the Maori Appellate Court, and the Maori Land Court
 
+**offence** has the meaning given in section 4 of the Victims' Rights Act 2002
+
 **participant**, in relation to a proceeding, means a person who is, in that proceeding, any of the following:
 
 - **(a)** a party:
@@ -62,12 +66,18 @@ In this Act, unless the context otherwise requires,—
 
 **Supreme Court** has the same meaning as in section 65 of the Senior Courts Act 2016
 
+**victim** has the meaning given in section 4 of the Victims' Rights Act 2002 (and paragraph (b)﻿(i) and (ii) of that definition also applies for the purposes of this Act)
+
 **witness** means a person who gives evidence and is able to be cross-examined in a proceeding.
 
 ## History
 
+- Section 3 *audio link* or *AL*: inserted, on 3 September 2024, by section 4 of the Courts (Remote Participation) Amendment Act 2024 (2024 No 33).
+- Section 3 *audio-visual link* or *AVL*: replaced, on 3 September 2024, by section 8 of the Courts (Remote Participation) Amendment Act 2024 (2024 No 33).
 - Section 3 *Community Magistrate*: replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 3 *Court of Appeal*: amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
 - Section 3 *District Court*: replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 3 *New Zealand Court* paragraph (a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 3 *offence*: inserted, on 3 September 2024, by section 4 of the Courts (Remote Participation) Amendment Act 2024 (2024 No 33).
 - Section 3 *Supreme Court*: amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
+- Section 3 *victim*: inserted, on 3 September 2024, by section 4 of the Courts (Remote Participation) Amendment Act 2024 (2024 No 33).

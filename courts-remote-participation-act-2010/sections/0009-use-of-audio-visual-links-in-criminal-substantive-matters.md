@@ -6,4 +6,8 @@
 
   - **(b)** taking into account whether the parties to the proceeding consent to the use.
 
-- **(2)** Despite subsection (1), AVL must not be used for the appearance of the defendant in a trial that determines his or her guilt or innocence unless the defendant consents to that use.
+- **(2)** Despite subsection (1), AVL must not be used for the appearance of the defendant in a trial that determines the defendant’s guilt or innocence unless the defendant consents to that use.
+
+## History
+
+- Section 9(2): amended, on 3 September 2024, by section 8 of the Courts (Remote Participation) Amendment Act 2024 (2024 No 33).
