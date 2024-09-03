@@ -22,4 +22,13 @@
 
   - **(b)** must not apply to an individual wastewater network or wastewater network operator.
 
+- **(3A)** When making wastewater environmental performance standards under this section, Taumata Arowai must not have regard to the hierarchy of obligations in clause 1.3(5) of the National Policy Statement for Freshwater Management.
+
+- **(3B)** Subsection (3A) applies despite any other provision of this Act.
+
 - **(4)** Wastewater environmental performance standards made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 138(3A): inserted, on 3 September 2024, by section 115 of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+- Section 138(3B): inserted, on 3 September 2024, by section 115 of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).

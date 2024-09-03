@@ -255,6 +255,7 @@
 #### Subpart 7: Provisions relating to wastewater networks
 
 - [Section 138: Wastewater environmental performance standards](sections/0138-wastewater-environmental-performance-standards.md)
+- [Section 138A: Repeal of provisions relating to National Policy Statement for Freshwater Management](sections/0138a-repeal-of-provisions-relating-to-national-policy-statement-for-freshwa.md)
 - [Section 139: Wastewater network risk management plans](sections/0139-wastewater-network-risk-management-plans.md)
 
 #### Subpart 7A: Provisions relating to stormwater networks
