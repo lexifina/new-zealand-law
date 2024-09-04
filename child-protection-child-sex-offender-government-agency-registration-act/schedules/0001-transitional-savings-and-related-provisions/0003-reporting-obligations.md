@@ -14,4 +14,4 @@
 
 ## History
 
-- Schedule 1 Part 1 clause 3: inserted (with effect on 14 October 2016), on 8 March 2017, by section 7 of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
+- Schedule 1 clause 3: inserted (with effect on 14 October 2016), on 8 March 2017, by section 7 of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).

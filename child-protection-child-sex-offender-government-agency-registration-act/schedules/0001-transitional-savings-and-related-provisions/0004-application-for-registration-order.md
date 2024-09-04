@@ -1,6 +1,6 @@
 # Clause 4: Application for registration order
 
-- **(1)** This clause applies in respect of a person who was or is sentenced after 14 October 2016 and before 13 March 2017 to a non-custodial sentence for a qualifying offence (and regardless of the date on which the person was charged with and convicted of that offence).
+- **(1)** This clause applies in respect of a person who was or is sentenced after 14 October 2016 and before 13 March 2017 to a non-custodial sentence for a qualifying offence (and regardless of the date on which the person was charged with and convicted of that offence).
 
 - **(2)** Despite section 9(4), the Commissioner may, in respect of a person described in subclause (1), apply to the court that imposed the sentence for a registration order.
 
@@ -10,4 +10,4 @@
 
 ## History
 
-- Schedule 1 Part 1 clause 4: inserted (with effect on 14 October 2016), on 8 March 2017, by section 7 of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
+- Schedule 1 clause 4: inserted (with effect on 14 October 2016), on 8 March 2017, by section 7 of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).

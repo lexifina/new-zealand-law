@@ -14,4 +14,4 @@ This clause makes valid, from when it occurred, a registration—
 
 ## History
 
-- Schedule 1 Part 1 clause 6: inserted, on 23 March 2021, by section 5(7) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+- Schedule 1 clause 6: inserted, on 23 March 2021, by section 5(7) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).

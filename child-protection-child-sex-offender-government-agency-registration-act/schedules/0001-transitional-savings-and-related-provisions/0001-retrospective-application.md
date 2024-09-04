@@ -2,7 +2,7 @@
 
 ### Subject to sentence of imprisonment, etc, on 14 October 2016
 
-- **(1)** This clause applies to a person who, on 14 October 2016, is, in respect of a qualifying offence,—
+- **(1)** This clause applies to a person who, on 14 October 2016, is, in respect of a qualifying offence,—
 
   - **(a)** serving, in custody, the sentence of imprisonment that was imposed for that offence; or
 
@@ -18,9 +18,9 @@
 
 - **(2)** This clause applies to a person who—
 
-  - **(a)** was convicted before 14 October 2016 of a qualifying offence; and
+  - **(a)** was convicted before 14 October 2016 of a qualifying offence; and
 
-  - **(b)** on or after 14 October 2016, in respect of that conviction,—
+  - **(b)** on or after 14 October 2016, in respect of that conviction,—
 
     - **(i)** was or is sentenced to imprisonment; or
 
@@ -30,9 +30,9 @@
 
 - **(3)** This clause applies to a person who—
 
-  - **(a)** was convicted before 14 October 2016 of a corresponding offence in a foreign jurisdiction; and
+  - **(a)** was convicted before 14 October 2016 of a corresponding offence in a foreign jurisdiction; and
 
-  - **(b)** as a consequence of that conviction, on or after 14 October 2016,—
+  - **(b)** as a consequence of that conviction, on or after 14 October 2016,—
 
     - **(i)** was or is sentenced to imprisonment; or
 
@@ -52,8 +52,8 @@
 
 ## History
 
-- Schedule 1 Part 1 clause 1(1) heading: inserted, on 23 March 2021, by section 5(2) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
-- Schedule 1 Part 1 clause 1: replaced (with effect on 14 October 2016), on 8 March 2017, by section 7 of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
-- Schedule 1 Part 1 clause 1(2) heading: inserted, on 23 March 2021, by section 5(3) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
-- Schedule 1 Part 1 clause 1(3) heading: inserted, on 23 March 2021, by section 5(4) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
-- Schedule 1 Part 1 clause 1(4) heading: inserted, on 23 March 2021, by section 5(5) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+- Schedule 1 clause 1(1) heading: inserted, on 23 March 2021, by section 5(2) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+- Schedule 1 clause 1: replaced (with effect on 14 October 2016), on 8 March 2017, by section 7 of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
+- Schedule 1 clause 1(2) heading: inserted, on 23 March 2021, by section 5(3) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+- Schedule 1 clause 1(3) heading: inserted, on 23 March 2021, by section 5(4) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+- Schedule 1 clause 1(4) heading: inserted, on 23 March 2021, by section 5(5) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).

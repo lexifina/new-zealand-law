@@ -14,4 +14,4 @@ This clause makes valid, from when it was made, a registration order—
 
 ## History
 
-- Schedule 1 Part 1 clause 7: inserted, on 23 March 2021, by section 5(7) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+- Schedule 1 clause 7: inserted, on 23 March 2021, by section 5(7) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).

@@ -1,6 +1,8 @@
 # Section 43: Information sharing between government agencies in interest of public safety
 
-- **(1)** A specified agency may disclose personal information in the register to another specified agency for any of the following purposes:
+- **(1)** A specified agency may disclose personal information about a registrable offender or a corresponding registrable offender (whether or not that information is in the register) to another specified agency for 1 or more of the purposes listed in subsection (1A).
+
+- **(1A)** The purposes are the following:
 
   - **(a)** monitoring the whereabouts of the offender:
 
@@ -34,6 +36,8 @@
 
 ## History
 
+- Section 43(1): replaced, on 4 September 2024, by section 5 of the Child Protection (Child Sex Offender Government Agency Registration) (Overseas Travel Reporting) Amendment Act 2024 (2024 No 18).
+- Section 43(1A): inserted, on 4 September 2024, by section 5 of the Child Protection (Child Sex Offender Government Agency Registration) (Overseas Travel Reporting) Amendment Act 2024 (2024 No 18).
 - Section 43(2)﻿(d): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 43(2)﻿(g): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 43(3)﻿(a): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

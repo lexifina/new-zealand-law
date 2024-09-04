@@ -44,3 +44,12 @@
 *Overriding any inconsistent other law*
 
 - [Clause 12: Clauses 1 and 5 to 8 override any inconsistent other law](0012-clauses-1-and-5-to-8-override-any-inconsistent-other-law.md)
+
+### Part 2: Provisions relating to Child Protection (Child Sex Offender Government Agency Registration) (Overseas Travel Reporting) Amendment Act 2024
+
+> Schedule 1 Part 2: inserted, on 4 September 2024, by section 6(a) of the Child Protection (Child Sex Offender Government Agency Registration) (Overseas Travel Reporting) Amendment Act 2024 (2024 No 18).
+
+- [Clause 13: Interpretation](0013-interpretation.md)
+- [Clause 14: Application of amendments about overseas travel reporting requirements](0014-application-of-amendments-about-overseas-travel-reporting-requirements.md)
+- [Clause 15: Application of amendments about information sharing between government agencies in interest of public safety](0015-application-of-amendments-about-information-sharing-between-government.md)
+- [Clause 16: Clauses 14 and 15 override any inconsistent other law](0016-clauses-14-and-15-override-any-inconsistent-other-law.md)
