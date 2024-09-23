@@ -71,8 +71,6 @@
 
 ### Part 4: Miscellaneous provisions
 
-> Heading: editorial change made by the PCO, on 19 November 2024, under sections 86(1) and 87(l)﻿(iii) of the Legislation Act 2019 (2019 No 58).
-
 
 *Standard of proof*
 
@@ -96,7 +94,7 @@
 - [Section 34: Principal Act](sections/0034-principal-act.md)
 - [Section 35: Section 4 amended (Interpretation)](sections/0035-section-4-amended-interpretation.md)
 
-*Amendment to District Courts Fees Regulations 2009*
+*Amendment to District Court Fees Regulations 2009*
 
 - [Section 36: Principal regulations](sections/0036-principal-regulations.md)
 - [Section 37: Regulation 3 amended (Application)](sections/0037-regulation-3-amended-application.md)
