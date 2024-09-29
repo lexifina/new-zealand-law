@@ -32,7 +32,7 @@ Revoke regulation 6(3)﻿(aaa).
 
 Revoke regulation 22(5)﻿(e), (f), and (g).
 
-Revoke regulation 33(5), (6), and 7(c).
+Revoke regulation 33(5), (6), and (7)﻿(c).
 
 ### Education (School Boards) Regulations 2020 (LI 2020/193)
 
