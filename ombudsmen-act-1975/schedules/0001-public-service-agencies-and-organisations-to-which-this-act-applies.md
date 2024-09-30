@@ -104,7 +104,7 @@ Treasury
 
 > Schedule 1 Part 1 Department of Scientific and Industrial Research: repealed, on 10 April 1998, by section 48(2) of the Crown Research Institutes Act 1992 (1992 No 47).
 
-> Schedule 1 Part 1 Department of Social Welfare: repealed (with effect on 1 October 2001), on 2 August 2003, by section 12(1) of the State Sector Amendment Act 2003 (2003 No 41).
+> Schedule 1 Part 1 Department of Social Welfare: repealed (with effect on 1 October 2001), on 2 August 2003, by section 12(1) of the State Sector Amendment Act 2003 (2003 No 41).
 
 > Schedule 1 Part 1 Department of Statistics: repealed, on 15 December 1994, by section 2(5) of the Statistics Amendment Act 1994 (1994 No 159).
 
@@ -112,7 +112,7 @@ Treasury
 
 > Schedule 1 Part 1 Department of Trade and Industry: repealed, on 1 December 1988, by section 4(1) of the Trade and Industry Act Repeal Act 1988 (1988 No 156).
 
-> Schedule 1 Part 1 Department of Work and Income: repealed (with effect on 1 October 2001), on 2 August 2003, by section 12(1) of the State Sector Amendment Act 2003 (2003 No 41).
+> Schedule 1 Part 1 Department of Work and Income: repealed (with effect on 1 October 2001), on 2 August 2003, by section 12(1) of the State Sector Amendment Act 2003 (2003 No 41).
 
 > Schedule 1 Part 1 Education Review and Audit Agency: repealed, on 1 October 1989, by section 142(2) of the Education Act 1989 (1989 No 80).
 
@@ -142,7 +142,7 @@ Treasury
 
 > Schedule 1 Part 1 The Maori Trust Office: repealed, on 1 July 2009, pursuant to section 30(2)﻿(b) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 
-> Schedule 1 Part 1 Māori Trustee: repealed, on 24 October 2019, by section 102(1)﻿(a) of the Statutes Amendment Act 2019 (2019 No 56).
+> Schedule 1 Part 1 Māori Trustee: repealed, on 24 October 2019, by section 102(1)﻿(a) of the Statutes Amendment Act 2019 (2019 No 56).
 
 > Schedule 1 Part 1 Mines Department: repealed, on 1 April 1978, by section 26 of the Ministry of Energy Act 1977 (1977 No 33).
 
@@ -152,7 +152,7 @@ Treasury
 
 > Schedule 1 Part 1 Ministry for Pacific Peoples: inserted, on 1 December 2015, by clause 3(2) of the Ombudsmen Act (Schedule 1—Ministry for Pacific Peoples) Order 2015 (LI 2015/246).
 
-> Schedule 1 Part 1 Ministry for Primary Industries: inserted, on 30 April 2012, by clause 3(2) of the Ombudsmen Act (Schedule 1—Ministry for Primary Industries) Order 2012 (SR 2012/56).
+> Schedule 1 Part 1 Ministry for Primary Industries: inserted, on 30 April 2012, by clause 3(2) of the Ombudsmen Act (Schedule 1—Ministry for Primary Industries) Order 2012 (SR 2012/56).
 
 > Schedule 1 Part 1 Ministry for Regulation: inserted, on 1 March 2024, by clause 4 of the Ombudsmen (Ministry for Regulation) Order 2024 (SL 2024/6).
 
@@ -164,7 +164,7 @@ Treasury
 
 > Schedule 1 Part 1 Ministry of Agriculture and Fisheries: repealed, on 1 July 1995, by section 5 of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
 
-> Schedule 1 Part 1 Ministry of Agriculture and Forestry: repealed, on 30 April 2012, by clause 3(1) of the Ombudsmen Act (Schedule 1—Ministry for Primary Industries) Order 2012 (SR 2012/56).
+> Schedule 1 Part 1 Ministry of Agriculture and Forestry: repealed, on 30 April 2012, by clause 3(1) of the Ombudsmen Act (Schedule 1—Ministry for Primary Industries) Order 2012 (SR 2012/56).
 
 > Schedule 1 Part 1 Ministry of Business, Innovation, and Employment: inserted, on 1 July 2012, by clause 3(2) of the Ombudsmen Act (Schedule 1—Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/90).
 
@@ -214,7 +214,7 @@ Treasury
 
 > Schedule 1 Part 1 Ministry of Science and Innovation: repealed, on 1 July 2012, by clause 3(1) of the Ombudsmen Act (Schedule 1—Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/90).
 
-> Schedule 1 Part 1 Ministry of Social Development: inserted (with effect on 1 October 2001), on 2 August 2003, by section 12(1) of the State Sector Amendment Act 2003 (2003 No 41).
+> Schedule 1 Part 1 Ministry of Social Development: inserted (with effect on 1 October 2001), on 2 August 2003, by section 12(1) of the State Sector Amendment Act 2003 (2003 No 41).
 
 > Schedule 1 Part 1 Ministry of Women’s Affairs: repealed, on 1 December 2015, by clause 3(1) of the Ombudsmen Act (Schedule 1—Ministry for Women) Order 2015 (LI 2015/247).
 
@@ -372,6 +372,8 @@ Building Practitioners Board
 Callaghan Innovation
 
 Care or custody providers within the meaning of section 8(1) of the Oversight of Oranga Tamariki System Act 2022
+
+Charter Schools Authorisation Board established under section 212A of the Education and Training Act 2020
 
 Chartered Professional Engineers Council and every subsidiary of the Chartered Professional Engineers Council
 
@@ -579,6 +581,8 @@ Small Electricity Consumers Agency
 
 Social Workers Registration Board
 
+Sponsor as defined in section 10(1) of the Education and Training Act 2020
+
 Sport and Recreation New Zealand
 
 SPVs (special purpose vehicles) within the meaning of section 7(1) of the Infrastructure Funding and Financing Act 2020, in their role under that Act and under a levy order made under that Act
@@ -715,6 +719,8 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Charities Commission: repealed, on 1 July 2012, by section 16(2) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 
+> Schedule 1 Part 2 Charter Schools Authorisation Board established under section 212A of the Education and Training Act 2020: inserted, on 1 October 2024, by section 72 of the Education and Training Amendment Act 2024 (2024 No 40).
+
 > Schedule 1 Part 2 Chartered Professional Engineers Council and every subsidiary of the Chartered Professional Engineers Council: inserted, on 1 July 2002, by section 69(1) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
 
 > Schedule 1 Part 2 Children and Young People’s Commission: inserted, on 1 July 2023, by section 41 of the Children and Young People’s Commission Act 2022 (2022 No 44).
@@ -757,9 +763,9 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Crown Health Financing Agency: repealed, on 1 July 2012, by section 34 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
-> Schedule 1 Part 2 Crown Irrigation Investments Limited: inserted, on 8 August 2013, by clause 3 of the Ombudsmen Act (Schedule 1—Crown Irrigation Investments Limited) Order 2013 (SR 2013/291).
+> Schedule 1 Part 2 Crown Irrigation Investments Limited: inserted, on 8 August 2013, by clause 3 of the Ombudsmen Act (Schedule 1—Crown Irrigation Investments Limited) Order 2013 (SR 2013/291).
 
-> Schedule 1 Part 2 Crown Research Institutes: inserted, on 1 July 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).
+> Schedule 1 Part 2 Crown Research Institutes: inserted, on 1 July 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).
 
 > Schedule 1 Part 2 Decimal Currency Board: repealed, on 1 January 2003, by clause 4(1) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 
@@ -995,9 +1001,9 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 National Water and Soil Conservation Authority: repealed, on 1 April 1988, by section 2(b) of the Ombudsmen Amendment Act 1988 (1988 No 77).
 
-> Schedule 1 Part 2 The Network for Learning Limited: inserted, on 27 September 2012, by clause 3 of the Ombudsmen Act (Schedule 1—The Network for Learning Limited) Order 2012 (SR 2012/223).
+> Schedule 1 Part 2 The Network for Learning Limited: inserted, on 27 September 2012, by clause 3 of the Ombudsmen Act (Schedule 1—The Network for Learning Limited) Order 2012 (SR 2012/223).
 
-> Schedule 1 Part 2 New Zealand 1990 Commission: inserted, on 10 December 1988, by section 15 of the New Zealand 1990 Commission Act 1988 (1988 No 168).
+> Schedule 1 Part 2 New Zealand 1990 Commission: inserted, on 10 December 1988, by section 15 of the New Zealand 1990 Commission Act 1988 (1988 No 168).
 
 > Schedule 1 Part 2 New Zealand Antarctic Institute: inserted, on 1 July 1996, by section 18 of the New Zealand Antarctic Institute Act 1996 (1996 No 38).
 
@@ -1041,13 +1047,13 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 New Zealand Historic Places Trust (Pouhere Taonga): repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
-> Schedule 1 Part 2 New Zealand Horticulture Export Authority: inserted, on 16 July 1987, by section 64(4) of the New Zealand Horticulture Export Authority Act 1987 (1987 No 93).
+> Schedule 1 Part 2 New Zealand Horticulture Export Authority: inserted, on 16 July 1987, by section 64(4) of the New Zealand Horticulture Export Authority Act 1987 (1987 No 93).
 
 > Schedule 1 Part 2 New Zealand Infrastructure Commission/Te Waihanga: inserted, on 26 September 2019, by section 27 of the New Zealand Infrastructure Commission/Te Waihanga Act 2019 (2019 No 51).
 
 > Schedule 1 Part 2 New Zealand Institute of Skills and Technology: repealed, on 25 September 2020, by clause 4(2) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 
-> Schedule 1 Part 2 New Zealand Liquid Fuels Investment Limited: repealed, on 20 July 1990, by section 4(1) of the State-Owned Enterprises Amendment Act (No 2) 1990 (1990 No 49).
+> Schedule 1 Part 2 New Zealand Liquid Fuels Investment Limited: repealed, on 20 July 1990, by section 4(1) of the State-Owned Enterprises Amendment Act (No 2) 1990 (1990 No 49).
 
 > Schedule 1 Part 2 New Zealand Lotteries Commission: inserted, on 1 June 1987, by section 12 of the Gaming and Lotteries Amendment Act 1987 (1987 No 76).
 
@@ -1071,9 +1077,9 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 New Zealand Sports Drug Agency: repealed, on 1 July 2007, by section 61 of the Sports Anti-Doping Act 2006 (2006 No 58).
 
-> Schedule 1 Part 2 New Zealand Symphony Orchestra and any subsidiary of the New Zealand Symphony Orchestra: inserted, on 6 April 2004, by section 36 of the New Zealand Symphony Orchestra Act 2004 (2004 No 20).
+> Schedule 1 Part 2 New Zealand Symphony Orchestra and any subsidiary of the New Zealand Symphony Orchestra: inserted, on 6 April 2004, by section 36 of the New Zealand Symphony Orchestra Act 2004 (2004 No 20).
 
-> Schedule 1 Part 2 New Zealand Symphony Orchestra Limited: repealed, on 6 April 2004, by section 36 of the New Zealand Symphony Orchestra Act 2004 (2004 No 20).
+> Schedule 1 Part 2 New Zealand Symphony Orchestra Limited: repealed, on 6 April 2004, by section 36 of the New Zealand Symphony Orchestra Act 2004 (2004 No 20).
 
 > Schedule 1 Part 2 New Zealand Teachers Council: repealed, on 1 July 2015, by section 44(3) of the Education Amendment Act 2015 (2015 No 1).
 
@@ -1091,7 +1097,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 New Zealand Venture Investment Fund: amended, on 25 January 2005, by section 131(1) of the Crown Entities Act 2004 (2004 No 115).
 
-> Schedule 1 Part 2 New Zealand Walking Access Commission: inserted, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
+> Schedule 1 Part 2 New Zealand Walking Access Commission: inserted, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
 
 > Schedule 1 Part 2 Office of Film and Literature Classification: inserted, on 1 October 1994, by section 150(1) of the Films, Videos, and Publications Classification Act 1993 (1993 No 94).
 
@@ -1103,11 +1109,11 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Passenger Complaints Board: repealed, on 10 April 1992, by section 2(3) of the Transport Services Licensing Amendment Act 1992 (1992 No 28).
 
-> Schedule 1 Part 2 Patriotic and Canteen Funds Board: repealed, on 17 May 2005, by section 21 of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+> Schedule 1 Part 2 Patriotic and Canteen Funds Board: repealed, on 17 May 2005, by section 21 of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 
 > Schedule 1 Part 2 Pest Destruction Council: repealed, on 1 July 1983, by section 7(2) of the Ombudsmen Amendment Act (No 2) 1982 (1982 No 164).
 
-> Schedule 1 Part 2 Pesticides Board: repealed, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+> Schedule 1 Part 2 Pesticides Board: repealed, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 
 > Schedule 1 Part 2 Pharmaceutical Management Agency: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
@@ -1115,9 +1121,9 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Poisons Committee: repealed, on 1 August 1984, by section 113(b) of the Medicines Act 1981 (1981 No 118).
 
-> Schedule 1 Part 2 Post Office Bank Limited: repealed, on 17 March 1989, by section 4 of the Post Office Bank Amendment Act 1988 (1988 No 173).
+> Schedule 1 Part 2 Post Office Bank Limited: repealed, on 17 March 1989, by section 4 of the Post Office Bank Amendment Act 1988 (1988 No 173).
 
-> Schedule 1 Part 2 Power Company Limited: repealed, on 20 March 1998, by section 32 of the Southland Electricity Act 1993 (1993 No 147).
+> Schedule 1 Part 2 Power Company Limited: repealed, on 20 March 1998, by section 32 of the Southland Electricity Act 1993 (1993 No 147).
 
 > Schedule 1 Part 2 Privacy Commissioner: inserted, on 25 January 2005, by section 131(1) of the Crown Entities Act 2004 (2004 No 115).
 
@@ -1127,9 +1133,9 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Psychoactive Substances Expert Advisory Committee: inserted, on 18 July 2013, pursuant to section 110(1) of the Psychoactive Substances Act 2013 (2013 No 53).
 
-> Schedule 1 Part 2 Public Health Commission: repealed, on 22 January 1996, by section 3(3) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
+> Schedule 1 Part 2 Public Health Commission: repealed, on 22 January 1996, by section 3(3) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
 
-> Schedule 1 Part 2 Public Trust: inserted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+> Schedule 1 Part 2 Public Trust: inserted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 
 > Schedule 1 Part 2 Queen Elizabeth the Second Arts Council of New Zealand: repealed, on 1 July 1994, by section 34(1) of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
 
@@ -1137,7 +1143,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Quotable Value New Zealand Limited: repealed, on 25 January 2005, by section 5 of the State-Owned Enterprises Amendment Act 2004 (2004 No 116).
 
-> Schedule 1 Part 2 Radio Company Limited: repealed, on 5 July 1996, by section 2 of the Radio New Zealand Act (No 2) 1995 (1995 No 53).
+> Schedule 1 Part 2 Radio Company Limited: repealed, on 5 July 1996, by section 2 of the Radio New Zealand Act (No 2) 1995 (1995 No 53).
 
 > Schedule 1 Part 2 Radio New Zealand Limited: replaced, on 1 December 1995, by section 20 of the Radio New Zealand Act 1995 (1995 No 52).
 
@@ -1205,6 +1211,8 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Specialist Education Services Board: repealed, on 25 October 2001, by section 94(b) of the Education Standards Act 2001 (2001 No 88).
 
+> Schedule 1 Part 2 Sponsor as defined in section 10(1) of the Education and Training Act 2020: inserted, on 1 October 2024, by section 72 of the Education and Training Amendment Act 2024 (2024 No 40).
+
 > Schedule 1 Part 2 Sponsors (within the meaning of section 2(1) of the Education Act 1989) when performing a standing-down, suspension, exclusion, or expulsion function: repealed, on 24 October 2018, by section 24 of the Education Amendment Act 2018 (2018 No 40).
 
 > Schedule 1 Part 2 Sport and Recreation New Zealand: inserted, on 1 January 2003, by section 62 of the Sport and Recreation New Zealand Act 2002 (2002 No 38).
@@ -1213,13 +1221,13 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Standards Council: repealed, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).
 
-> Schedule 1 Part 2 State Insurance Investment Board: repealed, on 28 June 1990, by section 21(2)﻿(b) of the State Insurance Act 1990 (1990 No 36).
+> Schedule 1 Part 2 State Insurance Investment Board: repealed, on 28 June 1990, by section 21(2)﻿(b) of the State Insurance Act 1990 (1990 No 36).
 
 > Schedule 1 Part 2 State Services Commission: repealed, on 24 October 2019, by section 102(2)﻿(g) of the Statutes Amendment Act 2019 (2019 No 56).
 
 > Schedule 1 Part 2 Takeovers Panel: inserted, on 25 January 2005, by section 131(1) of the Crown Entities Act 2004 (2004 No 115).
 
-> Schedule 1 Part 2 Tāmaki Redevelopment Company Limited: inserted, on 31 August 2012, by clause 3 of the Ombudsmen Act (Schedule 1—Tāmaki Redevelopment Company Limited) Order 2012 (SR 2012/251).
+> Schedule 1 Part 2 Tāmaki Redevelopment Company Limited: inserted, on 31 August 2012, by clause 3 of the Ombudsmen Act (Schedule 1—Tāmaki Redevelopment Company Limited) Order 2012 (SR 2012/251).
 
 > Schedule 1 Part 2 Taumata Arowai–the Water Services Regulator: inserted, on 1 March 2021, by section 21 of the Taumata Arowai–the Water Services Regulator Act 2020 (2020 No 52).
 
@@ -1247,7 +1255,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Technicians Certification Authority of New Zealand: repealed, on 1 April 1987, by section 24(3)﻿(e) of the Official Information Amendment Act 1987 (1987 No 8).
 
-> Schedule 1 Part 2 Telecom Corporation of New Zealand Limited: repealed, on 12 September 1990, by section 6 of the Finance Act 1990 (1990 No 20).
+> Schedule 1 Part 2 Telecom Corporation of New Zealand Limited: repealed, on 12 September 1990, by section 6 of the Finance Act 1990 (1990 No 20).
 
 > Schedule 1 Part 2 Television New Zealand Limited: inserted, on 29 November 1988, by section 9 of the State-Owned Enterprises Amendment Act (No 4) 1988 (1988 No 162).
 
@@ -1263,7 +1271,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Toka Tū Ake – Natural Hazards Commission: inserted, on 1 July 2024, by section 163 of the Natural Hazards Insurance Act 2023 (2023 No 1).
 
-> Schedule 1 Part 2 Trade Union Education Authority: repealed, on 4 December 1992, by section 12 of the Union Representatives Education Leave Act Repeal Act 1992 (1992 No 102).
+> Schedule 1 Part 2 Trade Union Education Authority: repealed, on 4 December 1992, by section 12 of the Union Representatives Education Leave Act Repeal Act 1992 (1992 No 102).
 
 > Schedule 1 Part 2 Trans Power New Zealand Limited: repealed, on 21 November 1997, by clause 3(1) of the State-Owned Enterprises (Transpower New Zealand Limited) Order 1997 (SR 1997/299).
 
@@ -1273,7 +1281,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Transitional New Zealand Fish and Game Council: inserted, on 10 April 1990, by section 37 of the Conservation Law Reform Act 1990 (1990 No 31).
 
-> Schedule 1 Part 2 Transmission Holdings Limited: repealed, on 22 March 2007, by clause 4(2)﻿(a) of the State-Owned Enterprises (Kordia Group Limited) Order 2007 (SR 2007/17).
+> Schedule 1 Part 2 Transmission Holdings Limited: repealed, on 22 March 2007, by clause 4(2)﻿(a) of the State-Owned Enterprises (Kordia Group Limited) Order 2007 (SR 2007/17).
 
 > Schedule 1 Part 2 Transport Accident Investigation Commission: inserted, on 1 September 1990, by section 16 of the Transport Accident Investigation Commission Act 1990 (1990 No 99).
 
@@ -1285,7 +1293,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Valuation New Zealand Limited: repealed, on 1 January 2003, by clause 4(5) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 
-> Schedule 1 Part 2 Vehicle Testing New Zealand Limited: repealed, on 6 October 1999, by section 4(7) of the State-Owned Enterprises (Meteorological Service of New Zealand Limited and Vehicle Testing New Zealand Limited) Amendment Act 1999 (1999 No 65).
+> Schedule 1 Part 2 Vehicle Testing New Zealand Limited: repealed, on 6 October 1999, by section 4(7) of the State-Owned Enterprises (Meteorological Service of New Zealand Limited and Vehicle Testing New Zealand Limited) Amendment Act 1999 (1999 No 65).
 
 > Schedule 1 Part 2 Veterans' Affairs New Zealand: inserted, on 1 December 2006, by clause 3(2) of the Ombudsmen Act (Schedule 1) Order (No 3) 2006 (SR 2006/322).
 
@@ -1293,7 +1301,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Vocational Training Council: repealed, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
 
-> Schedule 1 Part 2 Waikato SOE Limited: repealed, on 16 April 1999, by clause 3 of the State-Owned Enterprises (Mighty River Power Limited) Order 1999 (SR 1999/102).
+> Schedule 1 Part 2 Waikato SOE Limited: repealed, on 16 April 1999, by clause 3 of the State-Owned Enterprises (Mighty River Power Limited) Order 1999 (SR 1999/102).
 
 > Schedule 1 Part 2 Wānanga established under Part 4A of the Education and Training Act 2020: inserted, on 23 August 2023, by section 47 of the Education and Training Amendment Act 2023 (2023 No 45).
 
@@ -1467,7 +1475,7 @@ Wellington Regional Water Board
 
 > Schedule 1 Part 3 Education boards: repealed, on 1 October 1989, pursuant to section 143(1) of the Education Act 1989 (1989 No 80).
 
-> Schedule 1 Part 3 Electric power boards: repealed, on 7 October 1994, by section 96(1) of the Energy Companies Act 1992 (1992 No 56).
+> Schedule 1 Part 3 Electric power boards: repealed, on 7 October 1994, by section 96(1) of the Energy Companies Act 1992 (1992 No 56).
 
 > Schedule 1 Part 3 Fire boards: repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
@@ -1475,13 +1483,13 @@ Wellington Regional Water Board
 
 > Schedule 1 Part 3 Governing bodies of community colleges: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
 
-> Schedule 1 Part 3 Governing bodies of secondary schools: repealed, on 18 May 1989, by section 24(3)﻿(a) of the School Trustees Act 1989 (1989 No 3).
+> Schedule 1 Part 3 Governing bodies of secondary schools: repealed, on 18 May 1989, by section 24(3)﻿(a) of the School Trustees Act 1989 (1989 No 3).
 
 > Schedule 1 Part 3 Governing bodies of teachers' colleges: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
 
 > Schedule 1 Part 3 Governing bodies of technical institutes: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
 
-> Schedule 1 Part 3 Greytown Trust Lands Trustees: inserted, on 22 August 1979, by section 38 of the Greytown District Trust Lands Act 1979 (1979 No 4 (L)).
+> Schedule 1 Part 3 Greytown Trust Lands Trustees: inserted, on 22 August 1979, by section 38 of the Greytown District Trust Lands Act 1979 (1979 No 4 (L)).
 
 > Schedule 1 Part 3 Hospital boards: repealed, on 1 December 2006, by clause 4 of the Ombudsmen Act (Schedule 1) Order (No 3) 2006 (SR 2006/322).
 
@@ -1513,11 +1521,11 @@ Wellington Regional Water Board
 
 > Schedule 1 Part 3 River boards: repealed, on 1 July 1991, by section 25(1) of the Local Government Amendment Act 1991 (1991 No 49).
 
-> Schedule 1 Part 3 Rotorua Area Electricity Supply Authority: repealed, on 7 October 1994, by section 96(1) of the Energy Companies Act 1992 (1992 No 56).
+> Schedule 1 Part 3 Rotorua Area Electricity Supply Authority: repealed, on 7 October 1994, by section 96(1) of the Energy Companies Act 1992 (1992 No 56).
 
 > Schedule 1 Part 3 Secondary schools councils: repealed, on 1 October 1989, pursuant to section 143(1) of the Education Act 1989 (1989 No 80).
 
-> Schedule 1 Part 3 Selwyn Plantation Board: repealed, on 8 October 1998, by section 20(2) of the Selwyn Plantation Board Empowering Act 1992 (1992 No 4 (L)).
+> Schedule 1 Part 3 Selwyn Plantation Board: repealed, on 8 October 1998, by section 20(2) of the Selwyn Plantation Board Empowering Act 1992 (1992 No 4 (L)).
 
 > Schedule 1 Part 3 Town councils: repealed, on 1 July 1991, by section 25(1) of the Local Government Amendment Act 1991 (1991 No 49).
 

@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Education and Training Amendment Act 2024 (2024 No 40): section 72
+
 New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16): section 11
 
 Ombudsmen (Social Investment Agency) Order 2024

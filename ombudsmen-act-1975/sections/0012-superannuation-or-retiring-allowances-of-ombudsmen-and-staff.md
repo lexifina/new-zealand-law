@@ -4,5 +4,5 @@ For the purpose of providing superannuation or retiring allowances for any Ombud
 
 ## History
 
-- Section 12: replaced (with effect on 1 July 1992), on 18 December 1992, by section 4 of the Higher Salaries Commission Amendment Act (No 2) 1992 (1992 No 130).
+- Section 12: replaced (with effect on 1 July 1992), on 18 December 1992, by section 4 of the Higher Salaries Commission Amendment Act (No 2) 1992 (1992 No 130).
 - Section 12: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
