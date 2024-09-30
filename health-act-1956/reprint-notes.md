@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Infectious and Notifiable Diseases Order 2024
+
 Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): section 43
 
 Water Services Acts Repeal Act 2024 (2024 No 2): section 12(1)

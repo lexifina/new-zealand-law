@@ -100,6 +100,8 @@ Highly Pathogenic Avian Influenza (including HPAI subtype H5N1)
 
 Hydatid disease
 
+Invasive group A streptococcal infection
+
 Invasive pneumococcal disease
 
 Leprosy
@@ -149,6 +151,8 @@ Verotoxin-producing or shiga toxin-producing *Escherichia coli*
 Viral haemorrhagic fevers
 
 Yellow fever
+
+> Schedule 1 Part 1 Section B: amended, on 1 October 2024, by clause 4(1) of the Infectious and Notifiable Diseases Order 2024 (SL 2024/161).
 
 > Schedule 1 Part 1 Section B: amended, on 9 June 2022, by clause 4 of the Infectious and Notifiable Diseases Order 2022 (SL 2022/167).
 
@@ -292,8 +296,6 @@ Avian influenza (capable of being transmitted between human beings)
 
 Cholera
 
-COVID-19
-
 Middle East Respiratory Syndrome
 
 Non-seasonal influenza (capable of being transmitted between human beings)
@@ -305,6 +307,8 @@ Plague
 Viral haemorrhagic fevers (capable of being transmitted between human beings)
 
 Yellow fever
+
+> Schedule 1 Part 3: amended, on 1 October 2024, by clause 4(2) of the Infectious and Notifiable Diseases Order 2024 (SL 2024/161).
 
 > Schedule 1 Part 3: amended, on 11 March 2020, by clause 3(2) of the Infectious and Notifiable Diseases Order (No 2) 2020 (LI 2020/31).
 
