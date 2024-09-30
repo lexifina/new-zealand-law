@@ -98,9 +98,13 @@ Land owned or used by, and for the purposes of, any of the following as defined 
 
 - **(f)** a private school, except a registered school that operates for profit:
 
+- **(fa)** a charter school, except a charter school that operates for profit:
+
 - **(g)** an institution.
 
 > Schedule 1 Part 1 clause 6: replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+
+> Schedule 1 Part 1 clause 6(fa): inserted, on 1 October 2024, by section 70 of the Education and Training Amendment Act 2024 (2024 No 40).
 
 ## *7*
 
