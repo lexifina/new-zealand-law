@@ -1,6 +1,12 @@
 # Section 99: Search of persons other than prisoners
 
-- **(1)** A person who wishes to enter a prison or to visit a prisoner may, before being admitted to the prison or before being allowed access to any prisoner, be required to undergo a scanner search conducted by an officer for the purpose of detecting any unauthorised item.
+- **(1)** A person who wishes to enter a prison or to visit a prisoner may, before being admitted to the prison or before being allowed access to any prisoner, be required to undergo the following:
+
+  - **(a)** a scanner search (as defined in section 92A(1)﻿(a)) conducted by an officer for the purpose of detecting any unauthorised item:
+
+  - **(b)** a scanner search (as defined in section 92A(1)﻿(b)) conducted by an officer for the purpose of measuring the person’s body temperature to ascertain any risk that they may be carrying a communicable disease.
+
+- **(1A)** A scanner search under subsection (1)﻿(b) may only be carried out in accordance with an authorisation under section 103AAA.
 
 - **(2)** A person who enters a prison or visits a prisoner may, at any time while that person is in the prison or visiting a prisoner, be required to undergo a scanner search conducted by an officer for the purpose of detecting any unauthorised item, and, if that person refuses to submit to a scanner search, reasonable force may be used for the purposes of carrying out the search.
 
@@ -34,4 +40,6 @@
 
 ## History
 
+- Section 99(1): replaced, on 1 October 2024, by section 29 of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 99(1A): inserted, on 1 October 2024, by section 29 of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 99(4A): inserted, on 29 October 2019, by section 26 of the Corrections Amendment Act 2019 (2019 No 57).

@@ -30,8 +30,14 @@
 
   - **(h)** offenders must, so far as is reasonable and practicable in the circumstances within the resources available, be given access to activities that may contribute to their rehabilitation and reintegration into the community:
 
+  - **(ha)** accused prisoners may, so far as is reasonable and practicable in the circumstances within the resources available, be given access to activities including non-offence-based programmes to assist with their successful reintegration into the community:
+
   - **(i)** contact between prisoners and their families must be encouraged and supported, so far as is reasonable and practicable and within the resources available, and to the extent that this contact is consistent with the maintenance of safety and security requirements.
 
 - **(2)** Persons who exercise powers and duties under this Act or any regulations made under this Act must take into account those principles set out in subsection (1) that are applicable (if any), so far as is practicable in the circumstances.
 
 - **(3)** Subsection (1) does not affect the application or operation of any other Act.
+
+## History
+
+- Section 6(1)﻿(ha): inserted, on 1 October 2024, by section 7 of the Corrections Amendment Act 2024 (2024 No 41).

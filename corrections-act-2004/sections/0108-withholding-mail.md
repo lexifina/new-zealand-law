@@ -8,7 +8,7 @@
 
   - **(c)** the other person is a prisoner, and neither prisoner has first notified the prison manager of his or her intention to correspond; or
 
-  - **(d)** the manager believes on reasonable grounds that the correspondence may, directly or indirectly,—
+  - **(d)** the manager believes on reasonable grounds that the correspondence or mail may, directly or indirectly,—
 
     - **(i)** threaten or intimidate any person; or
 
@@ -30,6 +30,7 @@
 
 ## History
 
+- Section 108(1)﻿(d): amended, on 1 October 2024, by section 31 of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 108(1)﻿(d): amended, on 29 October 2019, by section 28(1) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 108(1)﻿(d)﻿(i): amended, on 29 October 2019, by section 28(2) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 108(1)﻿(d)﻿(iv): amended, on 3 April 2009, by section 16(2) of the Corrections Amendment Act 2009 (2009 No 3).

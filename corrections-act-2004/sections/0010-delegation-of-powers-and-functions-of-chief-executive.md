@@ -22,6 +22,8 @@ Despite anything in clauses 2 to 4 of Schedule 6 of the Public Service Act 2020 
 
 - **(ga)** the power to approve an employee for the purposes of any regulations made under this Act; or
 
+- **(gb)** the power under section 127K(1) to approve the monitoring of visits and the collection of information from communications during the visits; or
+
 - **(h)** the power to appoint security monitors under section 172; or
 
 - **(i)** the power to issue guidelines or instructions under section 196; or
@@ -37,4 +39,5 @@ Despite anything in clauses 2 to 4 of Schedule 6 of the Public Service Act 2020 
 - Section 10(g): replaced, on 4 June 2013, by section 5(2) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 10(gaa): inserted, on 29 October 2019, by section 5 of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 10(ga): inserted, on 4 June 2013, by section 5(2) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 10(gb): inserted, on 1 October 2024, by section 8 of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 10(j): amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).

@@ -38,6 +38,8 @@
 
     - **(iii)** subject to cell confinement imposed as a penalty under subpart 5 of Part 2; or
 
+    - **(iv)** an at-risk prisoner; or
+
   - **(b)** if the prisoner is detained in a Police jail and, in the opinion of the manager, having regard to the facilities available at the Police jail and the resources available, it is not practicable to allow the prisoner to keep the item; or
 
   - **(c)** in any other circumstances specified in regulations made under this Act or rules made under section 45A.
@@ -45,4 +47,5 @@
 ## History
 
 - Section 43(1): replaced, on 4 June 2013, by section 11(1) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 43(3)﻿(a)﻿(iv): inserted, on 1 October 2024, by section 10 of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 43(3)﻿(c): amended, on 4 June 2013, by section 11(2) of the Corrections Amendment Act 2013 (2013 No 5).

@@ -10,6 +10,7 @@
 
 - [Section 2: Commencement](sections/0002-commencement.md)
 - [Section 3: Interpretation](sections/0003-interpretation.md)
+- [Section 3A: Transitional, savings, and related provisions](sections/0003a-transitional-savings-and-related-provisions.md)
 - [Section 4: Act binds the Crown](sections/0004-act-binds-the-crown.md)
 - [Section 5: Purpose of corrections system](sections/0005-purpose-of-corrections-system.md)
 - [Section 6: Principles guiding corrections system](sections/0006-principles-guiding-corrections-system.md)
@@ -131,6 +132,7 @@
 - [Section 61A: Ongoing assessment for risk of self-harm](sections/0061a-ongoing-assessment-for-risk-of-self-harm.md)
 - [Section 61B: Initial steps that prison manager and health centre manager must take in respect of at-risk prisoner](sections/0061b-initial-steps-that-prison-manager-and-health-centre-manager-must-take.md)
 - [Section 61C: Confirmation of at-risk prisoner assessment](sections/0061c-confirmation-of-at-risk-prisoner-assessment.md)
+- [Section 61CA: Prison manager may direct that at-risk prisoner’s association with other prisoners be restricted or denied](sections/0061ca-prison-manager-may-direct-that-at-risk-prisoners-association-with-othe.md)
 - [Section 61D: At-risk management plan established](sections/0061d-at-risk-management-plan-established.md)
 - [Section 61E: Content of at-risk management plan](sections/0061e-content-of-at-risk-management-plan.md)
 - [Section 61F: Revocation of confirmed at-risk assessment](sections/0061f-revocation-of-confirmed-at-risk-assessment.md)
@@ -208,12 +210,14 @@
 
 #### Subpart 4: Coercive powers
 
+> Heading: repealed, on 1 October 2024, by section 35 of the Corrections Amendment Act 2024 (2024 No 41).
+
 
 *Use of force and restraints, and related matters*
 
 - [Section 83: Use of force](sections/0083-use-of-force.md)
 - [Section 84: Provoking prisoners](sections/0084-provoking-prisoners.md)
-- [Section 85: Use of non-lethal weapons](sections/0085-use-of-non-lethal-weapons.md)
+- [Section 85: Use of less-lethal weapons](sections/0085-use-of-less-lethal-weapons.md)
 - [Section 86: Possession, carriage, and use of firearms restricted](sections/0086-possession-carriage-and-use-of-firearms-restricted.md)
 - [Section 87: Restraint of prisoners](sections/0087-restraint-of-prisoners.md)
 - [Section 88: Reporting on use of force, weapons, and mechanical restraints](sections/0088-reporting-on-use-of-force-weapons-and-mechanical-restraints.md)
@@ -227,18 +231,26 @@
 - [Section 92A: Meaning of scanner search for purposes of this Act](sections/0092a-meaning-of-scanner-search-for-purposes-of-this-act.md)
 - [Section 92B: Meaning of imaging technology search](sections/0092b-meaning-of-imaging-technology-search.md)
 - [Section 92C: Particular matters relating to imaging technology searches](sections/0092c-particular-matters-relating-to-imaging-technology-searches.md)
-- [Section 92D: Particular restrictions when imaging technology search used as alternative to strip search](sections/0092d-particular-restrictions-when-imaging-technology-search-used-as-alterna.md)
+- [Section 92D: Particular restrictions when imaging technology search used as alternative to rub-down search or strip search](sections/0092d-particular-restrictions-when-imaging-technology-search-used-as-alterna.md)
 - [Section 93: Restrictions on internal examinations](sections/0093-restrictions-on-internal-examinations.md)
 - [Section 94: Restrictions on searches](sections/0094-restrictions-on-searches.md)
+- [Section 94A: Prisoner’s preference in relation to searches](sections/0094a-prisoners-preference-in-relation-to-searches.md)
 - [Section 95: Authority to detain for purposes of search](sections/0095-authority-to-detain-for-purposes-of-search.md)
 - [Section 96: Authority to search property](sections/0096-authority-to-search-property.md)
 - [Section 97: Use of dogs for searching](sections/0097-use-of-dogs-for-searching.md)
-- [Section 98: Search of prisoners and cells](sections/0098-search-of-prisoners-and-cells.md)
+- [Section 98: Search of cells](sections/0098-search-of-cells.md)
+- [Section 98A: Scanner search of prisoners](sections/0098a-scanner-search-of-prisoners.md)
+- [Section 98B: Rub-down search of prisoners](sections/0098b-rub-down-search-of-prisoners.md)
+- [Section 98C: Strip search of prisoner required in specified circumstances](sections/0098c-strip-search-of-prisoner-required-in-specified-circumstances.md)
+- [Section 98D: Strip search of prisoner for purpose of detecting unauthorised item](sections/0098d-strip-search-of-prisoner-for-purpose-of-detecting-unauthorised-item.md)
+- [Section 98E: Strip search of prisoner for purpose of detecting use of drugs or alcohol](sections/0098e-strip-search-of-prisoner-for-purpose-of-detecting-use-of-drugs-or-alco.md)
+- [Section 98F: Imaging technology search may be alternative to strip search](sections/0098f-imaging-technology-search-may-be-alternative-to-strip-search.md)
 - [Section 99: Search of persons other than prisoners](sections/0099-search-of-persons-other-than-prisoners.md)
 - [Section 100: Search of staff lockers and other places](sections/0100-search-of-staff-lockers-and-other-places.md)
 - [Section 101: Search of vehicles](sections/0101-search-of-vehicles.md)
 - [Section 102: Reporting of unauthorised items discovered, certain searches, and placement in dry cells](sections/0102-reporting-of-unauthorised-items-discovered-certain-searches-and-placem.md)
 - [Section 103: Detention pending investigation by Police](sections/0103-detention-pending-investigation-by-police.md)
+- [Section 103AAA: Scanner search authorised to ascertain risk of communicable disease](sections/0103aaa-scanner-search-authorised-to-ascertain-risk-of-communicable-disease.md)
 
 *Opening and reading of mail and withholding of correspondence*
 
@@ -256,18 +268,18 @@
 
 *Telephone calls may be monitored*
 
-- [Section 111: Interpretation](sections/0111-interpretation.md)
-- [Section 112: Purposes of monitoring prisoners' calls](sections/0112-purposes-of-monitoring-prisoners-calls.md)
-- [Section 113: Prisoner calls that may be monitored](sections/0113-prisoner-calls-that-may-be-monitored.md)
-- [Section 114: Certain calls must not be monitored](sections/0114-certain-calls-must-not-be-monitored.md)
-- [Section 115: Only certain persons may monitor](sections/0115-only-certain-persons-may-monitor.md)
-- [Section 116: Warnings](sections/0116-warnings.md)
-- [Section 117: Authorised disclosure of information](sections/0117-authorised-disclosure-of-information.md)
-- [Section 118: Restrictions on disclosure of information](sections/0118-restrictions-on-disclosure-of-information.md)
-- [Section 119: Application of Privacy Act 2020](sections/0119-application-of-privacy-act-2020.md)
-- [Section 120: Destruction of recordings](sections/0120-destruction-of-recordings.md)
-- [Section 121: Notice to be given of intention to produce evidence of recording](sections/0121-notice-to-be-given-of-intention-to-produce-evidence-of-recording.md)
-- [Section 122: Privileged evidence](sections/0122-privileged-evidence.md)
+- [Section 111: Interpretation](sections/0111-interpretation.md) *(repealed)*
+- [Section 112: Purposes of monitoring prisoners' calls](sections/0112-purposes-of-monitoring-prisoners-calls.md) *(repealed)*
+- [Section 113: Prisoner calls that may be monitored](sections/0113-prisoner-calls-that-may-be-monitored.md) *(repealed)*
+- [Section 114: Certain calls must not be monitored](sections/0114-certain-calls-must-not-be-monitored.md) *(repealed)*
+- [Section 115: Only certain persons may monitor](sections/0115-only-certain-persons-may-monitor.md) *(repealed)*
+- [Section 116: Warnings](sections/0116-warnings.md) *(repealed)*
+- [Section 117: Authorised disclosure of information](sections/0117-authorised-disclosure-of-information.md) *(repealed)*
+- [Section 118: Restrictions on disclosure of information](sections/0118-restrictions-on-disclosure-of-information.md) *(repealed)*
+- [Section 119: Application of Privacy Act 2020](sections/0119-application-of-privacy-act-2020.md) *(repealed)*
+- [Section 120: Destruction of recordings](sections/0120-destruction-of-recordings.md) *(repealed)*
+- [Section 121: Notice to be given of intention to produce evidence of recording](sections/0121-notice-to-be-given-of-intention-to-produce-evidence-of-recording.md) *(repealed)*
+- [Section 122: Privileged evidence](sections/0122-privileged-evidence.md) *(repealed)*
 
 *Alcohol and drugs*
 
@@ -276,6 +288,72 @@
 - [Section 125: Obligations of persons carrying out procedure](sections/0125-obligations-of-persons-carrying-out-procedure.md)
 - [Section 126: Prisoner must be informed of result of procedure](sections/0126-prisoner-must-be-informed-of-result-of-procedure.md)
 - [Section 127: Restrictions on use of result of procedure](sections/0127-restrictions-on-use-of-result-of-procedure.md)
+
+#### Subpart 4A: Monitoring, collecting, using, and disclosing prisoner communications and information sources for intelligence purpose
+
+> Subpart 4A heading: inserted, on 1 October 2024, by section 36 of the Corrections Amendment Act 2024 (2024 No 41).
+
+> Heading: inserted, on 1 October 2024, by section 36 of the Corrections Amendment Act 2024 (2024 No 41).
+
+> Heading: inserted, on 1 October 2024, by section 36 of the Corrections Amendment Act 2024 (2024 No 41).
+
+> Heading: inserted, on 1 October 2024, by section 36 of the Corrections Amendment Act 2024 (2024 No 41).
+
+> Heading: inserted, on 1 October 2024, by section 36 of the Corrections Amendment Act 2024 (2024 No 41).
+
+> Heading: inserted, on 1 October 2024, by section 36 of the Corrections Amendment Act 2024 (2024 No 41).
+
+> Heading: inserted, on 1 October 2024, by section 36 of the Corrections Amendment Act 2024 (2024 No 41).
+
+> Heading: inserted, on 1 October 2024, by section 36 of the Corrections Amendment Act 2024 (2024 No 41).
+
+> Heading: inserted, on 1 October 2024, by section 36 of the Corrections Amendment Act 2024 (2024 No 41).
+
+- [Section 127A: Interpretation](sections/0127a-interpretation.md)
+- [Section 127B: Meaning of intelligence purpose](sections/0127b-meaning-of-intelligence-purpose.md)
+- [Section 127C: Relationship of this subpart to monitoring, collecting, using, or disclosing information by other means](sections/0127c-relationship-of-this-subpart-to-monitoring-collecting-using-or-disclos.md)
+
+*Exemptions*
+
+- [Section 127D: Exemptions for specified prisoner communications and information sources](sections/0127d-exemptions-for-specified-prisoner-communications-and-information-sourc.md)
+- [Section 127E: Exemptions for prisoner communications and information sources with specified persons](sections/0127e-exemptions-for-prisoner-communications-and-information-sources-with-sp.md)
+- [Section 127F: Powers of Governor-General and chief executive to exempt prisoner communications and information sources](sections/0127f-powers-of-governor-general-and-chief-executive-to-exempt-prisoner-comm.md)
+
+*Authorised intelligence persons*
+
+- [Section 127G: Authorised intelligence persons](sections/0127g-authorised-intelligence-persons.md)
+
+*General considerations*
+
+- [Section 127H: General considerations](sections/0127h-general-considerations.md)
+
+*Monitoring, collecting, and using information under this subpart*
+
+- [Section 127I: Authorised intelligence person may monitor, collect, and use prisoner communications and information sources](sections/0127i-authorised-intelligence-person-may-monitor-collect-and-use-prisoner-co.md)
+- [Section 127J: Recording of prisoner calls](sections/0127j-recording-of-prisoner-calls.md)
+- [Section 127K: Monitoring of visits and use of information collected](sections/0127k-monitoring-of-visits-and-use-of-information-collected.md)
+- [Section 127L: Monitoring of exempt prisoner communications and information sources](sections/0127l-monitoring-of-exempt-prisoner-communications-and-information-sources.md)
+- [Section 127M: Monitoring that is incidental to other work](sections/0127m-monitoring-that-is-incidental-to-other-work.md)
+
+*Disclosure*
+
+- [Section 127N: Disclosure of prisoner communications and information sources to eligible employees](sections/0127n-disclosure-of-prisoner-communications-and-information-sources-to-eligi.md)
+- [Section 127O: Disclosure of prisoner communications and information sources to persons other than eligible employees](sections/0127o-disclosure-of-prisoner-communications-and-information-sources-to-perso.md)
+- [Section 127P: Employee must not knowingly disclose prisoner communications and information sources](sections/0127p-employee-must-not-knowingly-disclose-prisoner-communications-and-infor.md)
+
+*Warnings*
+
+- [Section 127Q: Warnings](sections/0127q-warnings.md)
+
+*Disposal of records collected under this subpart*
+
+- [Section 127R: Disposal of record held by department delayed pending resolution of complaint](sections/0127r-disposal-of-record-held-by-department-delayed-pending-resolution-of-co.md)
+- [Section 127S: Disposal of records held by Police and other agencies](sections/0127s-disposal-of-records-held-by-police-and-other-agencies.md)
+
+*Evidence and privilege*
+
+- [Section 127T: Notice to be given of intention to produce evidence in disciplinary proceeding](sections/0127t-notice-to-be-given-of-intention-to-produce-evidence-in-disciplinary-pr.md)
+- [Section 127U: Privileged evidence not to be given in court unless waiver of privilege obtained](sections/0127u-privileged-evidence-not-to-be-given-in-court-unless-waiver-of-privileg.md)
 
 #### Subpart 5: Offences
 
@@ -288,12 +366,16 @@
 - [Section 131: Attempting or aiding commission of offence against discipline](sections/0131-attempting-or-aiding-commission-of-offence-against-discipline.md)
 - [Section 132: Minor or unintentional breaches of discipline](sections/0132-minor-or-unintentional-breaches-of-discipline.md)
 - [Section 133: Powers of hearing adjudicator in relation to offences against discipline](sections/0133-powers-of-hearing-adjudicator-in-relation-to-offences-against-discipli.md)
+- [Section 133A: Hearing adjudicator may proceed with hearing without prisoner present](sections/0133a-hearing-adjudicator-may-proceed-with-hearing-without-prisoner-present.md)
 - [Section 134: Decision as to who is to hear charge](sections/0134-decision-as-to-who-is-to-hear-charge.md)
 - [Section 135: Applications for legal representation](sections/0135-applications-for-legal-representation.md)
+- [Section 135A: Imposition of penalties on prisoner who is called to appear before hearing adjudicator](sections/0135a-imposition-of-penalties-on-prisoner-who-is-called-to-appear-before-hea.md)
 - [Section 136: Right to appeal to Visiting Justice against decision of hearing adjudicator](sections/0136-right-to-appeal-to-visiting-justice-against-decision-of-hearing-adjudi.md)
 - [Section 137: Powers of Visiting Justice in relation to offences by prisoners](sections/0137-powers-of-visiting-justice-in-relation-to-offences-by-prisoners.md)
 - [Section 138: Reference of case from Visiting Justice to hearing adjudicator](sections/0138-reference-of-case-from-visiting-justice-to-hearing-adjudicator.md)
-- [Section 139: Mode of hearing or reaching decisions](sections/0139-mode-of-hearing-or-reaching-decisions.md)
+- [Section 138A: Visiting Justice may proceed with hearing without prisoner present](sections/0138a-visiting-justice-may-proceed-with-hearing-without-prisoner-present.md)
+- [Section 138B: Imposition of penalties on prisoner who is called to appear before Visiting Justice](sections/0138b-imposition-of-penalties-on-prisoner-who-is-called-to-appear-before-vis.md)
+- [Section 139: Use of remote access facilities](sections/0139-use-of-remote-access-facilities.md)
 - [Section 139A: Mode of hearing or reaching decisions](sections/0139a-mode-of-hearing-or-reaching-decisions.md) *(repealed)*
 - [Section 140: Commencement of penalties](sections/0140-commencement-of-penalties.md)
 
@@ -336,6 +418,8 @@
 > Heading: inserted, on 3 April 2009, by section 30 of the Corrections Amendment Act 2009 (2009 No 3).
 
 > Heading: replaced, on 9 April 2008, by section 5 of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+
+> Heading: inserted, on 1 October 2024, by section 46 of the Corrections Amendment Act 2024 (2024 No 41).
 
 > Heading: inserted, on 9 April 2008, by section 6 of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
 
@@ -405,6 +489,11 @@
 - [Section 180B: Information that may be requested and disclosed](sections/0180b-information-that-may-be-requested-and-disclosed.md)
 - [Section 180C: Social assistance may be suspended immediately if discrepancy discovered](sections/0180c-social-assistance-may-be-suspended-immediately-if-discrepancy-discover.md)
 - [Section 180D: Notice required by section 180C(1)﻿(d)](sections/0180d-notice-required-by-section-180c-1-d.md)
+
+*Disclosure of prisoner information for taxation purposes*
+
+- [Section 180E: Information may be disclosed for taxation purposes](sections/0180e-information-may-be-disclosed-for-taxation-purposes.md)
+- [Section 180F: Agreement for disclosing prisoner information for taxation purposes](sections/0180f-agreement-for-disclosing-prisoner-information-for-taxation-purposes.md)
 
 *Disclosure of offender information*
 
@@ -576,6 +665,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Substantive amendments to Schedule 5 of Privacy Act 1993](schedules/0001-substantive-amendments-to-schedule-5-of-privacy-act-1993.md)
 - [Schedule 2: Amendments to other Acts](schedules/0002-amendments-to-other-acts.md)
 - [Schedule 3: Regulations amended](schedules/0003-regulations-amended.md)

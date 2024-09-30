@@ -22,6 +22,14 @@
 
   - **(c)** an offence against section 130(1) or (2), the hearing adjudicator may, after giving the prisoner an opportunity to provide reasons why the order should not be made, and whether or not he or she imposes any penalty under subsection (3), order the forfeiture to the Crown of a specified amount not exceeding $100 from earnings payable under section 67 and credited to the prisoner.
 
+- **(4A)** Instead of imposing any penalty under subsection (3) or (4) in relation to an offence that has been proved, the hearing adjudicator may order that—
+
+  - **(a)** the prisoner appear for a hearing for the imposition of any penalties in relation to the offence if the prisoner is called to appear; and
+
+  - **(b)** the prisoner be called to appear only if the prisoner commits a subsequent offence against discipline within a period set out in the order that does not exceed 3 months beginning on the day the order is made.
+
+- **(4B)** However, if the offence proved is the subsequent offence described in subsection (4A), the hearing adjudicator may not make an order under subsection (4A) in respect of the subsequent offence.
+
 - **(5)** If the hearing adjudicator considers that, in the circumstances of the case, the prisoner should be charged before a court with an offence (other than an offence against section 128, section 129, or section 130), instead of being dealt with under this section, the hearing adjudicator may, at his or her discretion, at any time before making a decision as to whether the charge is proved under this section,—
 
   - **(a)** decline to proceed with the hearing; and
@@ -35,3 +43,5 @@
 - Section 133(3)﻿(a): amended, on 4 June 2013, by section 36(1) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 133(3A): inserted, on 4 June 2013, by section 36(2) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 133(4)﻿(a): replaced, on 3 April 2009, by section 23 of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 133(4A): inserted, on 1 October 2024, by section 38 of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 133(4B): inserted, on 1 October 2024, by section 38 of the Corrections Amendment Act 2024 (2024 No 41).

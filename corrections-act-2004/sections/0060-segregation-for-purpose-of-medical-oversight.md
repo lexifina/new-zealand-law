@@ -20,6 +20,8 @@
 
 - **(5)** While a direction under this section is in force, the health centre manager must, unless he or she is satisfied that it is not necessary in the circumstances, ensure that a registered health professional visits the prisoner concerned at least once a day.
 
+- **(6)** As part of the visit referred to in subsection (5), the registered health professional must consider and advise the health centre manager of any matters relevant to a review of the continuing justification for a direction under this section.
+
 - **(6)**
 
 ## History
@@ -30,4 +32,5 @@
 - Section 60(1A): inserted, on 4 June 2013, by section 14(2) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 60(4): amended, on 4 June 2013, by section 14(3) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 60(5): replaced, on 28 April 2020, by section 11(3) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 60(6): inserted, on 1 October 2024, by section 14 of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 60(6): repealed, on 28 April 2020, by section 11(3) of the Corrections Amendment Act 2019 (2019 No 57).

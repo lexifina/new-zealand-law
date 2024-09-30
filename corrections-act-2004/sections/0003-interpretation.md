@@ -2,6 +2,12 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
+  **accused prisoner**—
+
+  - **(a)** means a prisoner detained only by reason of the fact that the prisoner is awaiting trial or is on remand in custody during the trial:
+
+  - **(b)** does not include a prisoner who is on remand awaiting sentence
+
   **at-risk assessment** means, in relation to a prisoner, an assessment of the prisoner’s risk of self-harm made under section 49(2) or 61A
 
   **at-risk cell** means a cell that has been designated as an at-risk cell under section 61H
@@ -27,6 +33,10 @@
   - **(g)**
 
   - **(h)** any other person or body of persons the proceedings, or any part of the proceedings, of whom or of which are deemed to be a judicial proceeding for the purposes of section 108 of the Crimes Act 1961 (which relates to perjury)
+
+  **audio link** means a facility (for example, a telephone) that enables audio communication between people in different places
+
+  **audiovisual link** means a facility that enables audio and visual communication between people in different places
 
   **authorised property** means property that is declared by rules made under section 45A as property that prisoners may be issued with or allowed to keep
 
@@ -180,6 +190,8 @@
 
   **intelligence and security agency** has the same meaning as in section 4 of the Intelligence and Security Act 2017
 
+  **intelligence purpose** has the meaning given in section 127B
+
   **investigating officer** means an officer (within the meaning of section 2(1) of the Defence Act 1990) or other duly authorised person investigating a complaint under section 49 of that Act
 
   **legal adviser**—
@@ -200,6 +212,8 @@
 
   **monitor** means any person appointed under section 199E(1) or (2)
 
+  **non-offence-based programme** means a programme designed for persons under control or supervision to assist them to reintegrate into the community, for example, a medical, social, therapeutic, psychological, te ao Māori, cultural, educational, employment-related, religion-based, or reintegrative programme
+
   **nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
 
   **offender**—
@@ -210,7 +224,7 @@
 
   - **(c)** does not include—
 
-    - **(i)** a person who is under control or supervision by reason only that the person is in custody awaiting trial; or
+    - **(i)** an accused prisoner; or
 
     - **(ii)** a person who is detained solely as a consequence of a warrant or other order issued under the Immigration Act 2009
 
@@ -249,6 +263,8 @@
   - **(f)** the Commissioner for Children; or
 
   - **(g)** the Health and Disability Commissioner; or
+
+  - **(ga)** an advocate within the meaning of section 2(1) of the Health and Disability Commissioner Act 1994; or
 
   - **(h)** the Human Rights Commission; or
 
@@ -322,11 +338,17 @@
 
   **registered health professional** means a health practitioner who is, or is deemed to be, registered with an authority established or continued by the Health Practitioners Competence Assurance Act 2003 as a practitioner of a particular health profession
 
-  **rehabilitative programme**—
+  **rehabilitative programme** means a programme designed for offenders to reduce reoffending by facilitating their rehabilitation and reintegration into the community, for example, a medical, social, therapeutic, psychological, te ao Māori, cultural, educational, employment-related, religion-based, reintegrative, or rehabilitative programme
 
-  - **(a)** means a programme designed to reduce reoffending by facilitating the rehabilitation of prisoners sentenced to imprisonment and their reintegration into society; and
+  **remote access facility** means any of the following:
 
-  - **(b)** includes any medical, psychological, social, therapeutic, cultural, educational, employment-related, rehabilitative, or reintegrative programme
+  - **(a)** audio link:
+
+  - **(b)** audiovisual link:
+
+  - **(c)** visual link:
+
+  - **(d)** any other facility that enables communication between people in different places
 
   **rub-down search** has the meaning given to that term in section 89
 
@@ -444,7 +466,9 @@
 
   - **(a)** means a person (other than a staff member, a security officer, or another prisoner) who visits a prison; and
 
-  - **(b)** includes a statutory visitor and a specified visitor.
+  - **(b)** includes a statutory visitor and a specified visitor
+
+  **visual link** means a facility that enables visual communication between people in different places.
 
 - **(2)** If any provision of this Act requires that any person employed or engaged for any position be suitable for that position, and that position involves dealing with persons under control or supervision, that person's suitability must be determined in accordance with whether or not that person is competent to exercise or perform his or her powers, duties, and functions under this Act, or any regulations made under this Act, in a fair and humane manner, because of—
 
@@ -457,6 +481,9 @@
 ## History
 
 - Section 3(1): amended, on 15 December 2005, by section 3 of the Corrections Amendment Act 2005 (2005 No 97).
+- Section 3(1) *accused prisoner*: inserted, on 1 October 2024, by section 4(4) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 3(1) *audio link*: inserted, on 1 October 2024, by section 4(4) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 3(1) *audiovisual link*: inserted, on 1 October 2024, by section 4(4) of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 3(1) *at-risk assessment*: inserted, on 29 October 2019, by section 4(2) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 3(1) *at-risk cell*: inserted, on 29 October 2019, by section 4(2) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 3(1) *at-risk management plan*: inserted, on 29 October 2019, by section 4(2) of the Corrections Amendment Act 2019 (2019 No 57).
@@ -479,15 +506,19 @@
 - Section 3(1) *imaging technology search*: inserted, on 29 October 2019, by section 4(2) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 3(1) *Independent Police Conduct Authority*: inserted, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) *intelligence and security agency*: inserted, on 29 October 2019, by section 4(2) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 3(1) *intelligence purpose*: inserted, on 1 October 2024, by section 4(4) of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 3(1) *legal adviser* paragraph (a): replaced, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 3(1) *legal adviser* paragraph (b): amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 - Section 3(1) *monitor*: amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 3(1) *non-offence-based programme*: inserted, on 1 October 2024, by section 4(4) of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 3(1) *nurse*: inserted, on 4 June 2013, by section 4(5) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 3(1) *offender* paragraph (c)﻿(i): replaced, on 1 October 2024, by section 4(1) of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 3(1) *offender* paragraph (c)﻿(ii): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 3(1) *officer* paragraph (a)﻿(v): amended, on 3 April 2009, by section 4(2) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *officer* paragraph (a)﻿(v): amended, on 3 April 2009, by section 4(3) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *officer* paragraph (a)﻿(vi): inserted, on 3 April 2009, by section 4(3) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *official agency* paragraph (da): inserted, on 28 September 2017, by section 251 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 3(1) *official agency* paragraph (ga): inserted, on 1 October 2024, by regulation 4(2) of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 3(1) *official agency* paragraph (i): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) *official agency* paragraph (j): amended, on 3 April 2009, by section 4(4) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *official agency* paragraph (k): inserted, on 3 April 2009, by section 4(4) of the Corrections Amendment Act 2009 (2009 No 3).
@@ -495,6 +526,8 @@
 - Section 3(1) *person under control or supervision* paragraph (d): repealed, on 17 December 2016, by section 28(2) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 3(1) *Police Complaints Authority*: repealed, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) *prison management contract*: inserted, on 8 December 2009, by section 4 of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 3(1) *rehabilitative programme*: replaced, on 1 October 2024, by section 4(3) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 3(1) *remote access facility*: inserted, on 1 October 2024, by section 4(4) of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 3(1) *rub-down search*: inserted, on 29 October 2019, by section 4(2) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 3(1) *scanner search*: inserted, on 29 October 2019, by section 4(2) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 3(1) *scope of practice*: inserted, on 29 October 2019, by section 4(2) of the Corrections Amendment Act 2019 (2019 No 57).
@@ -510,3 +543,4 @@
 - Section 3(1) *unauthorised item* paragraph (f): amended, on 5 March 2013, by section 4(3) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) *unauthorised item* paragraph (fa): inserted, on 3 April 2009, by section 4(7) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *unauthorised item* paragraph (fa): amended, on 4 June 2013, by section 4(4) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 3(1) *visual link*: inserted, on 1 October 2024, by section 4(4) of the Corrections Amendment Act 2024 (2024 No 41).

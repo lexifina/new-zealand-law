@@ -1,13 +1,7 @@
 # Section 122: Privileged evidence
 
-- **(1)** This subsection applies to evidence that—
+*[repealed]*
 
-  - **(a)** has been obtained by the monitoring of a prisoner call under sections 112 to 121; and
+## History
 
-  - **(b)** but for the monitoring, would have been privileged by virtue of—
-
-    - **(i)** any provision of Part 3 of the Evidence Amendment Act (No 2) 1980; or
-
-    - **(ii)** any rule of law conferring privilege on communications of a professional character between a barrister or solicitor and a client.
-
-- **(2)** Evidence to which subsection (1) applies remains privileged, and must not be given in any court except with the consent of the person entitled to waive the privilege.
+- Section 122: repealed, on 1 October 2024, by section 35 of the Corrections Amendment Act 2024 (2024 No 41).

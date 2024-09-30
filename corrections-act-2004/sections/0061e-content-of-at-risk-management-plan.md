@@ -2,24 +2,24 @@
 
 - **(1)** An at-risk management plan must specify—
 
-  - **(a)** the restrictions (if any) on the opportunity of the prisoner to associate with other prisoners; and
+  - **(a)** whether any direction is in effect under section 61CA to restrict or deny the opportunity of the prisoner to associate with other prisoners; and
 
   - **(b)** the steps to be taken to address the prisoner’s risk of self-harm; and
 
   - **(c)** the situations in which the prisoner must be strip searched.
 
-- **(2)** The plan may specify restrictions on the opportunity of the prisoner to associate with other prisoners only to the extent that those restrictions are necessary for the safety of the prisoner or the safety of other prisoners.
+- **(2)**
 
-- **(3)** If the plan specifies restrictions on the opportunity of the prisoner to associate with other prisoners, the prison manager must ensure that—
+- **(3)**
 
-  - **(a)** the prisoner is promptly informed in writing of the reasons for the restrictions; and
-
-  - **(b)** the chief executive is promptly informed in writing of the restrictions and of the reasons for those restrictions.
-
-- **(4)** The chief executive may, at any time, revoke or modify a restriction on the opportunity of a prisoner to associate with other prisoners and amend the plan accordingly.
+- **(4)**
 
 - **(5)** The plan must be revised as necessary at regular intervals, in accordance with any requirements prescribed by regulations made under this Act and any relevant instructions issued under section 196.
 
 ## History
 
 - Section 61E: inserted, on 28 April 2020, by section 12 of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 61E(1)﻿(a): replaced, on 1 October 2024, by section 17(1) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 61E(2): repealed, on 1 October 2024, by section 17(2) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 61E(3): repealed, on 1 October 2024, by section 17(2) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 61E(4): repealed, on 1 October 2024, by section 17(2) of the Corrections Amendment Act 2024 (2024 No 41).

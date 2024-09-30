@@ -10,6 +10,14 @@ Regulations made under section 200(1)﻿(c) may include (without limitation) pro
 
   - **(iii)** male and female prisoners:
 
+- **(aa)** despite section 5(1)﻿(b) and any international obligations and standards, regulating the mixing of prisoners in any of the following circumstances:
+
+  - **(i)** mixing of accused and convicted persons for non-offence-based programmes if it is not practicable or therapeutic to provide the programmes separately:
+
+  - **(ii)** mixing of accused and convicted persons who are allowed to keep their children with them in prison if it is not practicable or therapeutic to keep the persons separate:
+
+  - **(iii)** mixing of young persons (within the meaning given in the Oranga Tamariki Act 1989) and adult prisoners if it is in the best interests of the young persons:
+
 - **(b)** regulating communication with, and the visual recording of, prisoners:
 
 - **(c)** regulating—
@@ -38,7 +46,7 @@ Regulations made under section 200(1)﻿(c) may include (without limitation) pro
 
 - **(i)** prescribing classes of prisoners who may be temporarily released from custody or temporarily removed from prison under section 62, prescribing the purposes for which prisoners may be released or removed under that section, and regulating the release and removal of prisoners under that section:
 
-- **(j)** regulating the use and reporting of the use of force, authorising and regulating the use and reporting of the use of specified kinds of mechanical restraints in particular circumstances, and authorising and regulating the use of and reporting of the use of specified kinds of non-lethal weapons:
+- **(j)** regulating the use and reporting of the use of force, authorising and regulating the use and reporting of the use of specified kinds of mechanical restraints in particular circumstances, and authorising and regulating the use of and reporting of the use of specified kinds of less-lethal weapons:
 
 - **(k)** regulating imaging technology searches:
 
@@ -70,8 +78,10 @@ Regulations made under section 200(1)﻿(c) may include (without limitation) pro
 
 ## History
 
+- Section 202(aa): inserted, on 1 October 2024, by section 49(1) of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 202(c): replaced, on 22 August 2017, by section 18 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 202(ca): inserted, on 22 August 2017, by section 18 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 202(g): amended, on 29 October 2019, by section 34(1) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 202(j): amended, on 1 October 2024, by section 49(2) of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 202(k): amended, on 29 October 2019, by section 34(2) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 202(ma): inserted, on 5 March 2013, by section 46 of the Corrections Amendment Act 2013 (2013 No 5).

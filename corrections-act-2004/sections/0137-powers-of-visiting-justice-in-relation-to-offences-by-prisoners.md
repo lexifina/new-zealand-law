@@ -22,11 +22,21 @@
 
   - **(c)** an offence against section 130(1) or (2), the Visiting Justice may, after giving the prisoner an opportunity to provide reasons why the order should not be made, and whether or not he or she imposes any penalty under subsection (3), order the forfeiture to the Crown of any specified amount not exceeding $500 from earnings payable under section 67 and credited to the prisoner.
 
-- **(5)** Despite subsections (3) and (4), if the case was referred to the Visiting Justice for hearing under section 134(2)﻿(b) or section 135(3), the Visiting Justice may only impose 1 or more of the penalties set out in section 133(3) and any applicable penalty set out in section 133(4), unless—
+- **(4A)** Instead of imposing any penalty under subsection (3) or (4) in relation to an offence that has been proved, the Visiting Justice may order that—
+
+  - **(a)** the prisoner appear for a hearing for the imposition of any penalties in relation to the offence if the prisoner is called to appear; and
+
+  - **(b)** the prisoner be called to appear only if the prisoner commits a subsequent offence against discipline within a period set out in the order that does not exceed 3 months beginning on the day the order is made.
+
+- **(4B)** However, if the offence proved is the subsequent offence described in subsection (4A), the Visiting Justice may not make an order under subsection (4A) in respect of the subsequent offence.
+
+- **(5)** Despite subsections (3), (4), and (4A), if the case was referred to the Visiting Justice for hearing under section 134(2)﻿(b) or section 135(3), the Visiting Justice may only impose 1 or more penalties under section 133(3) or (4), or both, or make an order under section 133(4A), unless—
 
   - **(a)** the case was also referred to the Visiting Justice for hearing under section 134(2)﻿(a) or (c); or
 
-  - **(b)** the Visiting Justice considers that the case could have been referred to him or her for hearing under section 134(2)﻿(a), instead of under section 134(2)﻿(b) or section 135(3).
+  - **(b)** the Visiting Justice considers that the case could have been referred to him or her for hearing under section 134(2)﻿(a), instead of under section 134(2)﻿(b) or section 135(3); or
+
+  - **(c)** the offence proved was the subsequent offence described in section 133(4A), in which case the Visiting Justice may not make an order under section 133(4A) in respect of the subsequent offence.
 
 - **(6)** If the Visiting Justice considers that, in the circumstances of the case, the prisoner should be charged before a court with an offence (other than an offence against section 128, section 129, or section 130) instead of being dealt with under this section, the Visiting Justice may, at his or her discretion, at any time before making a decision as to whether the charge is proved,—
 
@@ -39,3 +49,9 @@
 - Section 137(3)﻿(a): amended, on 4 June 2013, by section 37(1) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 137(3A): inserted, on 4 June 2013, by section 37(2) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 137(4)﻿(a): replaced, on 3 April 2009, by section 24 of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 137(4A): inserted, on 1 October 2024, by section 42(1) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 137(4B): inserted, on 1 October 2024, by section 42(1) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 137(5): amended, on 1 October 2024, by section 42(2)﻿(a) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 137(5): amended, on 1 October 2024, by section 42(2)﻿(b) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 137(5)﻿(b): amended, on 1 October 2024, by section 42(3) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 137(5)﻿(c): inserted, on 1 October 2024, by section 42(4) of the Corrections Amendment Act 2024 (2024 No 41).
