@@ -10,7 +10,9 @@
 
     - **(i)** local authorities; and
 
-    - **(ii)** individuals and organisations that are funded (whether wholly or partly and whether directly or indirectly) by a local authority to provide regulated services.
+    - **(ii)** individuals and organisations that are funded (whether wholly or partly and whether directly or indirectly) by a local authority to provide regulated services:
+
+  - **(d)** a sponsor as defined in section 10(1) of the Education and Training Act 2020.
 
 - **(2)** Despite subsection (1), an individual or organisation is not a specified organisation if it is declared by regulations made under section 33(1)﻿(c) not to be a specified organisation for the purposes of this Part.
 
@@ -27,3 +29,7 @@
     - **(i)** is paid by person A to provide some or all of the particular regulated services to child A; or
 
     - **(ii)** receives funding, pursuant to an entitlement of person A, to provide some or all of the particular regulated services to child A.
+
+## History
+
+- Section 24(1)﻿(d): inserted, on 1 October 2024, by section 77 of the Education and Training Amendment Act 2024 (2024 No 40).

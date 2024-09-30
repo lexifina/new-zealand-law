@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Education and Training Amendment Act 2024 (2024 No 40): section 77
+
 Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): section 43
 
 Integrity Sport and Recreation Act 2023 (2023 No 48): section 57

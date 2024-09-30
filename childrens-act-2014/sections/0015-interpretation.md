@@ -52,7 +52,9 @@
 
   - **(a)** a board as defined in section 10(1) of the Education and Training Act 2020; or
 
-  - **(b)** the manager or managers of a private school that is registered under section 214 of that Act.
+  - **(b)** the manager or managers of a private school that is registered under section 214 of that Act; or
+
+  - **(c)** a sponsor as defined in section 10(1) of the Education and Training Act 2020.
 
 - **(2)** The Governor-General may, by Order in Council, prescribe, for the purposes of paragraph (c)﻿(ii) of the definition of children's services in subsection (1), classes, descriptions, or kinds of services—
 
@@ -81,5 +83,6 @@
 - Section 15(1) *Māori Health Authority*: repealed, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 15(1) *prescribed State service* paragraph (aaa): inserted, on 1 July 2024, by section 57 of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 - Section 15(1) *school board*: replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 15(1) *school board* paragraph (c): inserted, on 1 October 2024, by section 77 of the Education and Training Amendment Act 2024 (2024 No 40).
 - Section 15(4)﻿(a): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 15(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
