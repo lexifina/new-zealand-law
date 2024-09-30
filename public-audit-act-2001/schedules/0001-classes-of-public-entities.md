@@ -6,6 +6,8 @@ Administering bodies as defined in section 2(1) of the Reserves Act 1977, except
 
 Airport companies authorised by the Airport Authorities Act 1966 to exercise the functions of a local authority.
 
+Charter Schools Authorisation Board established under section 212A of the Education and Training Act 2020
+
 Community trusts continued in existence by section 298 of the Local Government Act 2002.
 
 Community trusts established or amalgamated under Part 3 of the Sale and Supply of Alcohol Act 2012.
@@ -46,19 +48,21 @@ Trustees as defined in section 2 of the Burial and Cremation Act 1964
 
 Wānanga that are not Crown entities.
 
-> Schedule 1 Community trusts continued in existence by section 298 of the Local Government Act 2002: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+> Schedule 1 Charter Schools Authorisation Board established under section 212A of the Education and Training Act 2020: inserted, on 1 October 2024, by section 74 of the Education and Training Amendment Act 2024 (2024 No 40).
+
+> Schedule 1 Community trusts continued in existence by section 298 of the Local Government Act 2002: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 
 > Schedule 1 Community trusts established or amalgamated under Part 3 of the Sale and Supply of Alcohol Act 2012: inserted, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
-> Schedule 1 Community trusts established or amalgamated under Part 9A of the Sale of Liquor Act 1989: repealed, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+> Schedule 1 Community trusts established or amalgamated under Part 9A of the Sale of Liquor Act 1989: repealed, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 > Schedule 1 Companies named in Schedule 4A of the Public Finance Act 1989: inserted, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50)
 
-> Schedule 1 Council-controlled organisations: inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+> Schedule 1 Council-controlled organisations: inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 
-> Schedule 1 Crown entities: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 Crown entities: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
-> Schedule 1 Educational bodies: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 Educational bodies: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 > Schedule 1 Departments: inserted, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 
@@ -66,26 +70,26 @@ Wānanga that are not Crown entities.
 
 > Schedule 1 Educational bodies: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
-> Schedule 1 Electricity trusts: repealed, on 8 August 2001, by section 22(1) of the Electricity Amendment Act 2001 (2001 No 40).
+> Schedule 1 Electricity trusts: repealed, on 8 August 2001, by section 22(1) of the Electricity Amendment Act 2001 (2001 No 40).
 
-> Schedule 1 Intelligence and security departments: inserted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+> Schedule 1 Intelligence and security departments: inserted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 > Schedule 1 Licensing trusts constituted by section 185 of the Sale of Liquor Act 1989: repealed, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 > Schedule 1 Licensing trusts constituted by section 234 of the Sale and Supply of Alcohol Act 2012: inserted, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
-> Schedule 1 Local authorities: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+> Schedule 1 Local authorities: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 
-> Schedule 1 Local authority trading enterprises: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+> Schedule 1 Local authority trading enterprises: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 
 > Schedule 1 Maori Trust Boards: repealed, on 16 September 2011, by section 8(2) of the Maori Trust Boards Amendment Act 2011 (2011 No 75).
 
 > Schedule 1 Mixed ownership model companies: inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 
-> Schedule 1 Organisations: inserted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+> Schedule 1 Organisations: inserted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
 
-> Schedule 1 Recognised bodies: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 Recognised bodies: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
-> Schedule 1 Security and intelligence departments: repealed, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+> Schedule 1 Security and intelligence departments: repealed, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 > Schedule 1 Wānanga that are not Crown entities: inserted, on 23 August 2023, by section 49 of the Education and Training Amendment Act 2023 (2023 No 45).

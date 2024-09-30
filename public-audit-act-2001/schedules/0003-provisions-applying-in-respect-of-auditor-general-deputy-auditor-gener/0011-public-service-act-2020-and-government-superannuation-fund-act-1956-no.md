@@ -7,4 +7,4 @@
 ## History
 
 - Schedule 3 clause 11 heading: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
-- Schedule 3 clause 11(2): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Schedule 3 clause 11(2): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

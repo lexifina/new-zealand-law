@@ -40,8 +40,8 @@
 - Section 32(1)﻿(c): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 32(1A): inserted, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
 - Section 32(1A): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 32(1A)﻿(a): replaced, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
-- Section 32(1A)﻿(b): replaced, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 32(1A)﻿(a): replaced, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 32(1A)﻿(b): replaced, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 32(1B): inserted, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
 - Section 32(1B): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 32(1C): inserted, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).

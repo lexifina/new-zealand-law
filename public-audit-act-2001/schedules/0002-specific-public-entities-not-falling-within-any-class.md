@@ -110,7 +110,7 @@ Workforce development councils established under section 363 of the Education an
 
 > Schedule 2 A workforce development council established under section 479 of the Education Act 1989: repealed, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
-> Schedule 2 Architects Education and Registration Board: repealed, on 1 July 2006, by section 85(c) of the Registered Architects Act 2005 (2005 No 38).
+> Schedule 2 Architects Education and Registration Board: repealed, on 1 July 2006, by section 85(c) of the Registered Architects Act 2005 (2005 No 38).
 
 > Schedule 2 Arts boards: repealed, on 30 April 2014, by section 27 of the Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1).
 
@@ -154,7 +154,7 @@ Workforce development councils established under section 363 of the Education an
 
 > Schedule 2 Royal New Zealand Foundation for the Blind: repealed, on 30 April 2003, by section 28(1) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
 
-> Schedule 2 Survey Board of New Zealand: repealed, on 1 June 2002, by section 68(1) of the Cadastral Survey Act 2002 (2002 No 12).
+> Schedule 2 Survey Board of New Zealand: repealed, on 1 June 2002, by section 68(1) of the Cadastral Survey Act 2002 (2002 No 12).
 
 > Schedule 2 Te Mātāwai: inserted, on 30 April 2016, by section 50 of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
 

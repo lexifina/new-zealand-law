@@ -10,4 +10,4 @@ The Auditor-General must not do any of the following without the written approva
 
 ## History
 
-- Schedule 3 clause 7(a): substituted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Schedule 3 clause 7(a): substituted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

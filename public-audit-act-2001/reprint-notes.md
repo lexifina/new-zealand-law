@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Education and Training Amendment Act 2024 (2024 No 40): section 74
+
 Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): section 43
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
@@ -81,42 +83,42 @@ Carter Observatory Act Repeal Act 2010 (2010 No 34): section 12
 
 Māori Trustee Amendment Act 2009 (2009 No 12): section 30(1)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
-Overseas Investment Act 2005 (2005 No 82): section 75
+Overseas Investment Act 2005 (2005 No 82): section 75
 
-Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65): section 22
+Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65): section 22
 
-Registered Architects Act 2005 (2005 No 38): sections 82(2), 85(c)
+Registered Architects Act 2005 (2005 No 38): sections 82(2), 85(c)
 
-Crown Entities Act 2004 (2004 No 115): section 200
+Crown Entities Act 2004 (2004 No 115): section 200
 
-Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
+Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
 
-Maori Fisheries Act 2004 (2004 No 78): section 214
+Maori Fisheries Act 2004 (2004 No 78): section 214
 
-Building Act 2004 (2004 No 72): section 414
+Building Act 2004 (2004 No 72): section 414
 
-Local Government (Auckland) Amendment Act 2004 (2004 No 57): section 48(1)﻿(c)
+Local Government (Auckland) Amendment Act 2004 (2004 No 57): section 48(1)﻿(c)
 
-Sale of Liquor Amendment Act 2004 (2004 No 21): section 8(2)
+Sale of Liquor Amendment Act 2004 (2004 No 21): section 8(2)
 
-Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003 (2003 No 21): section 60
+Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003 (2003 No 21): section 60
 
-Masterton District Council (Montfort Trimble Foundation) Act 2003 (2003 No 5 (L)): section 26
+Masterton District Council (Montfort Trimble Foundation) Act 2003 (2003 No 5 (L)): section 26
 
-Local Government Act 2002 (2002 No 84): sections 262, 266
+Local Government Act 2002 (2002 No 84): sections 262, 266
 
-Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54): section 4(1)
+Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54): section 4(1)
 
-Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)): section 28(1)
+Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)): section 28(1)
 
-Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17): sections 69(2), 75(4)
+Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17): sections 69(2), 75(4)
 
-Cadastral Survey Act 2002 (2002 No 12): section 68(1)
+Cadastral Survey Act 2002 (2002 No 12): section 68(1)
 
 Public Audit (West Coast Development Trust) Order 2002
 
-Electricity Amendment Act 2001 (2001 No 40): section 22
+Electricity Amendment Act 2001 (2001 No 40): section 22
 
-Public Finance Act 1989 (1989 No 44): section 65R(3)
+Public Finance Act 1989 (1989 No 44): section 65R(3)
