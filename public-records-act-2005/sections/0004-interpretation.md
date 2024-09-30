@@ -154,6 +154,8 @@ In this Act, unless the context otherwise requires,—
 
   - **(xa)** the Approved Agency under the Harmful Digital Communications Act 2015, in its role under that Act; and
 
+  - **(xb)** the Charter Schools Authorisation Board established under section 212A of the Education and Training Act 2020; and
+
   - **(xi)** any person or class of persons declared by an Order in Council made under section 5(1)﻿(a)﻿(i) to be a public office for the purposes of this Act
 
 **public record**—
@@ -214,4 +216,5 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *public office* paragraph (c)﻿(ia): inserted, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 4 *public office* paragraph (c)﻿(x): repealed, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 *public office* paragraph (c)﻿(xa): inserted, on 21 November 2016, by section 28 of the Harmful Digital Communications Act 2015 (2015 No 63).
+- Section 4 *public office* paragraph (c)﻿(xb): inserted, on 1 October 2024, by section 76 of the Education and Training Amendment Act 2024 (2024 No 40).
 - Section 4 *Statistician*: amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
