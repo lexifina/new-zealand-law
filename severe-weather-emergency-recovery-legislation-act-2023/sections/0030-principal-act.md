@@ -1,3 +1,7 @@
 # Section 30: Principal Act
 
-This subpart amends the Resource Management Act 1991.
+*[repealed]*
+
+## History
+
+- Section 30: repealed, on the close of 1 October 2024, by section 34(3).

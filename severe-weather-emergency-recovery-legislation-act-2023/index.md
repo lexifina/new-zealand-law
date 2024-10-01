@@ -35,7 +35,7 @@
 
 *Further provisions about orders*
 
-- [Section 17: Orders revoked on close of 31 March 2028](sections/0017-orders-revoked-on-close-of-31-march-2028.md)
+- [Section 17: Orders revoked on close of 31 March 2028](sections/0017-orders-revoked-on-close-of-31-march-2028.md)
 - [Section 18: Validity of orders](sections/0018-validity-of-orders.md)
 
 *Other orders*
@@ -45,6 +45,8 @@
 - [Section 21: Reasons for order](sections/0021-reasons-for-order.md)
 
 ### Part 3: Amendments to other legislation
+
+> Part 3: repealed, on the close of 1 October 2024, pursuant to section 34(3).
 
 
 #### Subpart 1: Amendments to Local Government Act 2002
@@ -77,8 +79,10 @@
 
 #### Subpart 3: Amendments to Resource Management Act 1991
 
-- [Section 30: Principal Act](sections/0030-principal-act.md)
-- [Section 31: Section 329A amended (Interpretation)](sections/0031-section-329a-amended-interpretation.md)
+> Subpart 3: repealed, on the close of 1 October 2024, by section 34(3).
+
+- [Section 30: Principal Act](sections/0030-principal-act.md) *(repealed)*
+- [Section 31: Section 329A amended (Interpretation)](sections/0031-section-329a-amended-interpretation.md) *(repealed)*
 - [Section 32: Section 331B amended (Owner or occupier of rural land may take emergency preventive or remedial measures)](sections/0032-section-331b-amended-owner-or-occupier-of-rural-land-may-take-emergenc.md) *(repealed)*
 
 ### Part 4: Reporting on and repeal of this Act
