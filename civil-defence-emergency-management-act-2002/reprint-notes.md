@@ -23,9 +23,6 @@ See also PCO editorial conventions for consolidations.
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
-Severe Weather Emergency Legislation Act 2023 (2023 No 4):
-Part 1
-
 Natural Hazards Insurance Act 2023 (2023 No 1): section 163
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
@@ -72,7 +69,6 @@ Building Act 2004 (2004 No 72): section 414
 
 Local Government Act 2002 (2002 No 84): section 262
 
-Civil Defence Emergency Management Act 2002 (2002 No 33):
-Schedule 1AA clause 7
+Civil Defence Emergency Management Act 2002 (2002 No 33): sections 28A(4), 30B(4), 73A(4), 94FA(4), Schedule 1AA clause 7
 
 Public Finance Act 1989 (1989 No 44): section 65R(3)
