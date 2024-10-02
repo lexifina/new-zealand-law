@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Protection of Personal and Property Rights Order 2024
+
 Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25): subpart 11
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
@@ -69,8 +71,6 @@ Property Law Act 2007 (2007 No 91): section 364(1)
 Protection of Personal and Property Rights Amendment Act 2007
 
 Wills Act 2007 (2007 No 36): section 41
-
-Protection of Personal and Property Rights Order 2007 (SR 2007/196)
 
 Disabled Persons Employment Promotion Repeal Act 2007 (2007 No 11): section 11
 
