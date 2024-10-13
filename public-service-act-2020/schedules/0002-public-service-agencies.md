@@ -140,25 +140,25 @@ The Treasury
 |  |  | Oranga Tamariki—Ministry for Children |  |  |
 |  |  | Public Service Commission |  |  |
 
-> Schedule 2 Part 3: amended, on 30 June 2024, by clause 4 of the Public Service (Spatial Planning Board Disestablishment) Order 2024 (SL 2024/62).
+> Schedule 2 Part 3 Border Executive Board: inserted, on 11 January 2021, by clause 3 of the Public Service (Border Executive Board) Order 2020 (LI 2020/307).
 
-> Schedule 2 Part 3: amended, on 28 September 2023, by clause 4(1)﻿(a) of the Public Service (Digital Executive Board) Order 2023 (SL 2023/211).
+> Schedule 2 Part 3 Climate Change Chief Executives Board: inserted, on 29 July 2022, by clause 4 of the Public Service (Climate Change Chief Executives Board) Order 2022 (SL 2022/197).
 
-> Schedule 2 Part 3: amended, on 28 September 2023, by clause 4(1)﻿(b) of the Public Service (Digital Executive Board) Order 2023 (SL 2023/211).
+> Schedule 2 Part 3 Climate Change Chief Executives Board: amended, on 12 May 2023, by clause 4 of the Public Service (Climate Change Chief Executives Board) Order 2023 (SL 2023/51).
 
-> Schedule 2 Part 3: amended, on 28 September 2023, by clause 4(2) of the Public Service (Digital Executive Board) Order 2023 (SL 2023/211).
+> Schedule 2 Part 3 Digital Executive Board: inserted, on 8 September 2022, by clause 4 of the Public Service (Digital Executive Board) Order 2022 (SL 2022/227).
 
-> Schedule 2 Part 3: amended, on 1 July 2023, by clause 4 of the Public Service (Spatial Planning Board) Order 2023 (SL 2023/72).
+> Schedule 2 Part 3 Digital Executive Board: amended, on 28 September 2023, by clause 4(1)﻿(a) of the Public Service (Digital Executive Board) Order 2023 (SL 2023/211).
 
-> Schedule 2 Part 3: amended, on 12 May 2023, by clause 4 of the Public Service (Climate Change Chief Executives Board) Order 2023 (SL 2023/51).
+> Schedule 2 Part 3 Digital Executive Board: amended, on 28 September 2023, by clause 4(1)﻿(b) of the Public Service (Digital Executive Board) Order 2023 (SL 2023/211).
 
-> Schedule 2 Part 3: amended, on 8 September 2022, by clause 4 of the Public Service (Digital Executive Board) Order 2022 (SL 2022/227).
+> Schedule 2 Part 3 Digital Executive Board: amended, on 28 September 2023, by clause 4(2) of the Public Service (Digital Executive Board) Order 2023 (SL 2023/211).
 
-> Schedule 2 Part 3: amended, on 29 July 2022, by clause 4 of the Public Service (Climate Change Chief Executives Board) Order 2022 (SL 2022/197).
+> Schedule 2 Part 3 Executive Board for the Elimination of Family Violence and Sexual Violence: inserted, on 24 March 2022, by clause 4 of the Public Service (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022 (SL 2022/25).
 
-> Schedule 2 Part 3: amended, on 24 March 2022, by clause 4 of the Public Service (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022 (SL 2022/25).
+> Schedule 2 Part 3 Spatial Planning Board: repealed, on 30 June 2024, by clause 4 of the Public Service (Spatial Planning Board Disestablishment) Order 2024 (SL 2024/62).
 
-> Schedule 2 Part 3: amended, on 11 January 2021, by clause 3 of the Public Service (Border Executive Board) Order 2020 (LI 2020/307).
+> Schedule 2 Part 3 Strategic Planning Reform Board: repealed, on 1 July 2023, by clause 4 of the Public Service (Spatial Planning Board) Order 2023 (SL 2023/72).
 
 ### Part 4: Interdepartmental ventures
 
