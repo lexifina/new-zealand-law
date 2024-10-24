@@ -4,4 +4,8 @@
 
 - **(2)** A board of inquiry appointed under section 47 of the Resource Management Act 1991 to inquire into a proposed national policy statement that directly affects ngā rohe moana must treat the environmental covenant as a relevant matter for the purposes of section 51(1)﻿(e) of that Act.
 
-- **(3)** Any other person who, under a process established under section 46A(3)﻿(b) of the Resource Management Act 1991, prepares a report and recommendations for a proposed national policy statement that directly affects ngā rohe moana must treat the environmental covenant as a relevant matter for the purposes of section 51(1)﻿(e) of that Act.
+- **(3)** A person who, under a process established under section 46A of the Resource Management Act 1991, prepares a report and recommendations for a proposed national policy statement that directly affects ngā rohe moana must consider the environmental covenant.
+
+## History
+
+- Section 31(3): replaced, on 25 October 2024, by section 32 of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
