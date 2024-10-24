@@ -82,3 +82,9 @@
 - [Clause 41: Employment continuous for purpose of certain entitlements](0041-employment-continuous-for-purpose-of-certain-entitlements.md)
 - [Clause 42: Application of sections 14 and 15 of Health Sector (Transfers) Act 1993](0042-application-of-sections-14-and-15-of-health-sector-transfers-act-1993.md)
 - [Clause 43: Employment policies](0043-employment-policies.md)
+
+### Part 3: Provision relating to Pae Ora (Healthy Futures) (Improving Mental Health Outcomes) Amendment Act 2024
+
+> Schedule 1 Part 3: inserted, on 25 October 2024, by section 8(a) of the Pae Ora (Healthy Futures) (Improving Mental Health Outcomes) Amendment Act 2024 (2024 No 45).
+
+- [Clause 44: Requirement for Mental Health and Wellbeing Strategy](0044-requirement-for-mental-health-and-wellbeing-strategy.md)

@@ -16,7 +16,9 @@
 
     - **(v)** Women’s Health Strategy:
 
-    - **(vi)** Rural Health Strategy; and
+    - **(vi)** Rural Health Strategy:
+
+    - **(vii)** Mental Health and Wellbeing Strategy; and
 
   - **(c)** approving the New Zealand Health Plan developed by Health New Zealand; and
 
@@ -32,4 +34,5 @@
 
 ## History
 
+- Section 10(1)﻿(b)﻿(vii): inserted, on 25 October 2024, by section 5 of the Pae Ora (Healthy Futures) (Improving Mental Health Outcomes) Amendment Act 2024 (2024 No 45).
 - Section 10(1)﻿(c): amended, on 30 June 2024, by section 7 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).

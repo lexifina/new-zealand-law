@@ -18,6 +18,8 @@
 
     - **(vi)** Rural Health Strategy:
 
+    - **(vii)** Mental Health and Wellbeing Strategy:
+
   - **(c)** Health New Zealand to develop, for the Minister's approval, a New Zealand Health Plan based on population health needs:
 
   - **(d)** Health New Zealand to develop locality plans for localities:
@@ -30,6 +32,7 @@
 
 ## History
 
+- Section 33(1)﻿(b)﻿(vii): inserted, on 25 October 2024, by section 6 of the Pae Ora (Healthy Futures) (Improving Mental Health Outcomes) Amendment Act 2024 (2024 No 45).
 - Section 33(1)﻿(c): amended, on 30 June 2024, by section 18(1) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 33(1)﻿(d): replaced, on 30 June 2024, by section 18(2) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 33(1)﻿(e): amended, on 30 June 2024, by section 18(3) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).

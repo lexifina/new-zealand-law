@@ -85,6 +85,7 @@
 - [Section 44: Health of Disabled People Strategy](sections/0044-health-of-disabled-people-strategy.md)
 - [Section 45: Women’s Health Strategy](sections/0045-womens-health-strategy.md)
 - [Section 46: Rural Health Strategy](sections/0046-rural-health-strategy.md)
+- [Section 46A: Mental Health and Wellbeing Strategy](sections/0046a-mental-health-and-wellbeing-strategy.md)
 - [Section 47: Process for making health strategy](sections/0047-process-for-making-health-strategy.md)
 - [Section 48: Review and progress of health strategy](sections/0048-review-and-progress-of-health-strategy.md)
 - [Section 49: Health entities must have regard to health strategies](sections/0049-health-entities-must-have-regard-to-health-strategies.md)

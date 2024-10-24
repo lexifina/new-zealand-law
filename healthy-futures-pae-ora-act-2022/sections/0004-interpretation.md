@@ -34,7 +34,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(e)** the Women’s Health Strategy:
 
-- **(f)** the Rural Health Strategy
+- **(f)** the Rural Health Strategy:
+
+- **(g)** the Mental Health and Wellbeing Strategy
 
 **HQSC** means the Health Quality and Safety Commission continued under section 78
 
@@ -109,4 +111,5 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 4 *health entity*: amended, on 30 June 2024, by section 4(1) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 4 *health strategy* paragraph (g): inserted, on 25 October 2024, by section 4 of the Pae Ora (Healthy Futures) (Improving Mental Health Outcomes) Amendment Act 2024 (2024 No 45).
 - Section 4 *Māori Health Authority*: repealed, on 30 June 2024, by section 4(2) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
