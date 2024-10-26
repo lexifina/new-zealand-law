@@ -10,7 +10,7 @@
 
   - **(ca)** an FMC reporting entity has contravened any of sections 460 to 461B, 461D, and 461H (financial reporting obligations); or
 
-  - **(cb)** a climate reporting entity has contravened any of sections 461Z to 461ZC and 461ZI (climate-related disclosure obligations); or
+  - **(cb)** a climate reporting entity has contravened any of sections 461Z to 461ZC, 461ZH, and 461ZI (climate-related disclosure obligations); or
 
   - **(d)** an entity that provided a limited disclosure document under clause 26 of Schedule 1 has contravened clause 27 of that schedule (defective disclosure).
 
@@ -29,6 +29,7 @@
 - Section 534 heading: amended, on 27 October 2022, by section 17(1) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 534(1)﻿(ca): inserted, on 1 April 2014, by section 53(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 534(1)﻿(cb): inserted, on 27 October 2022, by section 17(2) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 534(1)﻿(cb): amended, on 27 October 2024, by section 30 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 534(1)﻿(d): replaced, on 9 August 2017, by section 89 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 534(3): amended, on 27 October 2022, by section 17(3)﻿(a) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 534(3): amended, on 27 October 2022, by section 17(3)﻿(b) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).

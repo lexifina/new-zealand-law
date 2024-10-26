@@ -4,6 +4,6 @@
 
 - **(2)** This clause applies despite the repeal of—
 
-  - **(a)** the Superannuation Schemes Act 1976 by section 32 of the Superannuation Schemes Act 1989; and
+  - **(a)** the Superannuation Schemes Act 1976 by section 32 of the Superannuation Schemes Act 1989; and
 
   - **(b)** section 33 of the Superannuation Schemes Act 1989 by this Act.

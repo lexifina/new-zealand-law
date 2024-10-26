@@ -10,7 +10,11 @@
 
   - **(a)** a statement that the entity is a climate reporting entity for the purposes of this Act; and
 
-  - **(b)** a copy of the climate statements or group climate statements prepared by the entity under any of sections 461Z to 461ZB, or the address of (or a link to) the Internet site where a copy of those statements can be accessed.
+  - **(b)** either—
+
+    - **(i)** a copy of the climate statements or group climate statements prepared by the entity under any of sections 461Z to 461ZB, together with a copy of the assurance practitioner’s report on those statements; or
+
+    - **(ii)** the address of (or a link to) the Internet site where a copy of those statements, together with the assurance practitioner’s report on those statements, can be accessed.
 
 - **(3)** A climate reporting entity that contravenes this section commits an offence and is liable on conviction to a fine not exceeding $50,000.
 
@@ -21,3 +25,4 @@
 ## History
 
 - Section 461ZJ: inserted, on 27 October 2022, by section 8 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 461ZJ(2)﻿(b): replaced, on 27 October 2024, by section 27 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).

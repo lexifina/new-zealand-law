@@ -38,6 +38,8 @@
 
   **associated person** or **associated** has the meaning set out in section 12(1)
 
+  **assurance practitioner**, in Part 7A, means a person who is appointed to carry out an assurance engagement under that Part
+
   **audio or visual service** means an audio or visual service provided to users of the service by means of telecommunications
 
   **authorised body**, in relation to a market services licence, means an entity that is authorised under section 400 to provide a market service under the licence
@@ -46,11 +48,11 @@
 
   **balance date** has the same meaning as in section 41 of the Financial Reporting Act 2013
 
-  **broadcaster** has the same meaning as in section 2(1) of the Broadcasting Act 1989
+  **broadcaster** has the same meaning as in section 2(1) of the Broadcasting Act 1989
 
-  **broadcasting** has the same meaning as in section 2(1) of the Broadcasting Act 1989
+  **broadcasting** has the same meaning as in section 2(1) of the Broadcasting Act 1989
 
-  **building society** has the same meaning as in section 2(1) of the Building Societies Act 1965
+  **building society** has the same meaning as in section 2(1) of the Building Societies Act 1965
 
   **business** includes any profession, trade, or undertaking, whether or not carried on with the intention of making a pecuniary profit
 
@@ -76,9 +78,9 @@
 
   **company**—
 
-  - **(a)** means a company, or an overseas company, within the meaning of section 2(1) of the Companies Act 1993; but
+  - **(a)** means a company, or an overseas company, within the meaning of section 2(1) of the Companies Act 1993; but
 
-  - **(b)** does not include an overseas limited partnership (within the meaning of section 4 of the Limited Partnerships Act 2008)
+  - **(b)** does not include an overseas limited partnership (within the meaning of section 4 of the Limited Partnerships Act 2008)
 
   **complying superannuation fund** means a superannuation scheme or workplace savings scheme that is identified as a complying superannuation fund on the register of managed investment schemes (or, if the scheme is identified as a complying superannuation fund in respect of only a section of the scheme, means the scheme in respect of that section)
 
@@ -116,7 +118,7 @@
 
   **controlling owner**, in relation to any person, has the meaning set out in section 4 of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 (applied to that person as if it were a financial service provider even if it is not)
 
-  **convertible note** has the same meaning as in section YA 1 of the Income Tax Act 2007
+  **convertible note** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **co-operative company** means a company registered as a co-operative company under the Co-operative Companies Act 1996
 
@@ -238,7 +240,7 @@
 
   **equity security** has the meaning set out in section 8(2)
 
-  **exhibiting films to the public** means to exhibit to the public films within the meaning of section 2 of the Films, Videos, and Publications Classification Act 1993
+  **exhibiting films to the public** means to exhibit to the public films within the meaning of section 2 of the Films, Videos, and Publications Classification Act 1993
 
   **financial advice** has the meaning set out in section 431C(1)
 
@@ -438,7 +440,7 @@
 
   **listing rules** means the rules for a financial product market that deal with the matters set out in section 328(3)﻿(a) to (e)
 
-  **local authority** has the meaning set out in section 5(1) of the Local Government Act 2002 (and *see also* section 8 of the Local Government Borrowing Act 2011)
+  **local authority** has the meaning set out in section 5(1) of the Local Government Act 2002 (and *see also* section 8 of the Local Government Borrowing Act 2011)
 
   **managed investment product** has the meaning set out in section 8(3)
 
@@ -748,7 +750,7 @@
 
   **transacting shareholder**, in relation to a co-operative company,—
 
-  - **(a)** has the same meaning as in section 4 of the Co-operative Companies Act 1996; and
+  - **(a)** has the same meaning as in section 4 of the Co-operative Companies Act 1996; and
 
   - **(b)** includes a supplying shareholder within the meaning of section 34 of that Act
 
@@ -859,6 +861,7 @@
 - Section 6(1) *applicable auditing and assurance standard*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *applicable climate standard*: inserted, on 27 October 2022, by section 5(1) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) *applicable financial reporting standard*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *assurance practitioner*: inserted, on 27 October 2024, by section 22 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) *authorised body*: replaced, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *authorised financial adviser*: repealed, on 15 March 2021, by section 5(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *authoritative notice*: inserted, on 27 October 2022, by section 5(1) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).

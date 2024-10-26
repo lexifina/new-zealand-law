@@ -4,11 +4,11 @@ A **government agency** is any of the following:
 
 - **(a)** a public service agency as defined in section 5 of the Public Service Act 2020:
 
-- **(b)** a Crown entity under section 7 of the Crown Entities Act 2004:
+- **(b)** a Crown entity under section 7 of the Crown Entities Act 2004:
 
 - **(c)** a local authority:
 
-- **(d)** a State enterprise (within the meaning of section 2 of the State-Owned Enterprises Act 1986):
+- **(d)** a State enterprise (within the meaning of section 2 of the State-Owned Enterprises Act 1986):
 
 - **(e)** the Reserve Bank:
 

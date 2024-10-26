@@ -28,7 +28,7 @@
 
   - **(b)** exhibiting films to the public
 
-  **newspaper** has the same meaning as in section 2 of the Films, Videos, and Publications Classification Act 1993
+  **newspaper** has the same meaning as in section 2 of the Films, Videos, and Publications Classification Act 1993
 
   **relevant person** means, in relation to—
 

@@ -220,6 +220,13 @@
 - [Clause 97: Applications for financial institution licence may be made before commencement](0097-applications-for-financial-institution-licence-may-be-made-before-comm.md)
 - [Clause 98: Incentives regulations may apply to existing agreements](0098-incentives-regulations-may-apply-to-existing-agreements.md)
 
+### Part 9: Provisions relating to Part 2 of Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021
+
+> Schedule 4 Part 9: inserted, on 27 October 2024, by section 31(3) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+- [Clause 99: Interpretation in this Part](0099-interpretation-in-this-part.md)
+- [Clause 100: Application of Part 7A assurance engagement obligations to accounting periods](0100-application-of-part-7a-assurance-engagement-obligations-to-accounting.md)
+
 ## History
 
 - Schedule 4 heading: amended, on 9 April 2019, by section 59(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).

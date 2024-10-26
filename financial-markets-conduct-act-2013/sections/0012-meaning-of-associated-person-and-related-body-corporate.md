@@ -22,7 +22,7 @@
 
 - **(2)** In this Act, a body corporate (**A**) is **related** to another body corporate (**B**) if—
 
-  - **(a)** B is A's holding company or subsidiary within the meaning of section 5 of the Companies Act 1993; or
+  - **(a)** B is A's holding company or subsidiary within the meaning of section 5 of the Companies Act 1993; or
 
   - **(b)** more than half of A's voting products (other than voting products that carry no right to participate beyond a specified amount in a distribution of either profits or capital) are held by B and bodies corporate that are related to B (whether directly or indirectly, but other than in a fiduciary capacity), or vice versa; or
 

@@ -1082,7 +1082,17 @@
 
 > Subpart 4: inserted, on 27 October 2022, by section 8 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 
-- [Section 461ZH: No requirement for assurance of climate statements on commencement of Part](sections/0461zh-no-requirement-for-assurance-of-climate-statements-on-commencement-of.md)
+> Heading: inserted, on 27 October 2024, by section 25 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+- [Section 461ZH: Assurance engagement required for parts of climate statements relating to greenhouse gas emissions](sections/0461zh-assurance-engagement-required-for-parts-of-climate-statements-relating.md)
+- [Section 461ZHA: Assurance engagement must be carried out in accordance with auditing and assurance standards](sections/0461zha-assurance-engagement-must-be-carried-out-in-accordance-with-auditing-a.md)
+- [Section 461ZHB: Assurance practitioner’s report](sections/0461zhb-assurance-practitioners-report.md)
+- [Section 461ZHC: Assurance engagement may cover other parts of climate statements](sections/0461zhc-assurance-engagement-may-cover-other-parts-of-climate-statements.md)
+
+*Assurance practitioner access to information*
+
+- [Section 461ZHD: Climate reporting entity must give assurance practitioner access to information](sections/0461zhd-climate-reporting-entity-must-give-assurance-practitioner-access-to-in.md)
+- [Section 461ZHE: Assurance practitioner may require information and explanations from director or employee](sections/0461zhe-assurance-practitioner-may-require-information-and-explanations-from-d.md)
 
 #### Subpart 5: Lodgement of climate statements
 

@@ -26,7 +26,7 @@
 
   **financial products of the issuer** means equity securities and debt securities issued by the issuer (regardless of whether or not those products are of the same class or kind as those under offer)
 
-  **income year** has the same meaning as in section YA 1 of the Income Tax Act 2007
+  **income year** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **personal offer** means an offer that is made to, and may only be accepted by, a person who—
 

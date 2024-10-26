@@ -26,7 +26,7 @@
 
     - **(viii)** registered valuer (as defined in section 2 of the Valuers Act 1948):
 
-    - **(ix)** tax agent (as defined in section 3(1) of the Tax Administration Act 1994):
+    - **(ix)** tax agent (as defined in section 3(1) of the Tax Administration Act 1994):
 
     - **(x)** teacher (being a person who holds a teaching position as defined in section 348 of the Education Act 1989):
 

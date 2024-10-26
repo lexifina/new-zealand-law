@@ -14,7 +14,7 @@
 
     - **(v)** registered legal executive (being a member of the New Zealand Institute of Legal Executives Incorporated who holds a current annual registration certificate issued by that body):
 
-    - **(vi)** tax agent (as defined in section 3(1) of the Tax Administration Act 1994):
+    - **(vi)** tax agent (as defined in section 3(1) of the Tax Administration Act 1994):
 
     - **(vii)** an occupation prescribed by the regulations; and
 

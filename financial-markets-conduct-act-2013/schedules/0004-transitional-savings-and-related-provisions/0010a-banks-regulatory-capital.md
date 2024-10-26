@@ -16,7 +16,7 @@
 
   - **(a)** has the same meaning as in clause 4(2); and
 
-  - **(b)** includes the Securities Act (Banks’ Regulatory Capital) Exemption Notice 2014 and the Securities Act (Heartland Bank Regulatory Capital) Exemption Notice (No 3) 2016 as in force on 30 November 2016 (as if those notices continued in force after their revocation).
+  - **(b)** includes the Securities Act (Banks’ Regulatory Capital) Exemption Notice 2014 and the Securities Act (Heartland Bank Regulatory Capital) Exemption Notice (No 3) 2016 as in force on 30 November 2016 (as if those notices continued in force after their revocation).
 
 ## History
 

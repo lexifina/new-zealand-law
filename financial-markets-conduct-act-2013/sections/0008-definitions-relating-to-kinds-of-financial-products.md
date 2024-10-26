@@ -14,7 +14,7 @@
 
   - **(c)** does not include—
 
-    - **(i)** a share in a co-operative company that is issued or transferred to a transacting shareholder and that is, or may become, subject to the right of a transacting shareholder to surrender the share under section 20 of the Co-operative Companies Act 1996; or
+    - **(i)** a share in a co-operative company that is issued or transferred to a transacting shareholder and that is, or may become, subject to the right of a transacting shareholder to surrender the share under section 20 of the Co-operative Companies Act 1996; or
 
     - **(ii)** a derivative of the kind referred to in subsection (4)﻿(b); or
 

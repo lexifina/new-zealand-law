@@ -8,4 +8,4 @@
 >
 > Section 151(2)﻿(ea) of the Companies Act 1993 specifies that a person is disqualified from being a director of a company if the person is prohibited from being a director or promoter under this Act.
 >
-> If a person has been so prohibited under the Securities Act 1978, the Securities Markets Act 1988, or the Financial Advisers Act 2008, the person will be disqualified under section 151(2)﻿(ea) of the Companies Act 1993.
+> If a person has been so prohibited under the Securities Act 1978, the Securities Markets Act 1988, or the Financial Advisers Act 2008, the person will be disqualified under section 151(2)﻿(ea) of the Companies Act 1993.

@@ -18,7 +18,7 @@
 
   - **(h)** a restricted scheme that is an employer-related scheme if paragraph (b), (d), or (g) applies and an Order in Council under subclause (2) has designated the scheme as an employer-related scheme:
 
-  - **(i)** a complying superannuation fund if paragraph (c) applies and, immediately before the effective date, the scheme was approved as a complying superannuation fund under section 35 of the Superannuation Schemes Act 1989.
+  - **(i)** a complying superannuation fund if paragraph (c) applies and, immediately before the effective date, the scheme was approved as a complying superannuation fund under section 35 of the Superannuation Schemes Act 1989.
 
 - **(2)** The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the FMA,—
 

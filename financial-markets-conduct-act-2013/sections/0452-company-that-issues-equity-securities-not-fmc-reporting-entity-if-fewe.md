@@ -1,6 +1,6 @@
 # Section 452: Company that issues equity securities not FMC reporting entity if fewer than 50 shareholders
 
-- **(1)** A company within the meaning of section 2(1) of the Companies Act 1993 is not an FMC reporting entity under section 451(1)﻿(a) if it—
+- **(1)** A company within the meaning of section 2(1) of the Companies Act 1993 is not an FMC reporting entity under section 451(1)﻿(a) if it—
 
   - **(a)** has fewer than 50 shareholders or fewer than 50 parcels of shares that are voting products; and
 
