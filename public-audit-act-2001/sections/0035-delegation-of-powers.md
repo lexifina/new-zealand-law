@@ -6,6 +6,8 @@
 
   - **(a)** the power of appointment of auditors under section 32 or section 33; or
 
+  - **(aa)** the power of appointment of CRD assurance practitioners under section 34A; or
+
   - **(b)** the function of reporting to the House of Representatives; or
 
   - **(c)** the power to require the tabling of a public report by a local authority.
@@ -23,3 +25,7 @@
 - **(4)** A person to whom any functions, duties, or powers are delegated may perform and exercise them in the same manner and with the same effect as if they had been conferred directly by this Act and not by delegation.
 
 - **(5)** A person purporting to act under a delegation is presumed to be acting in accordance with its terms in the absence of evidence to the contrary.
+
+## History
+
+- Section 35(2)﻿(aa): inserted, on 27 October 2024, by section 52 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).

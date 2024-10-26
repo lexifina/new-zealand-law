@@ -29,6 +29,9 @@ Resource Management (Natural and Built Environment and Spatial Planning Repeal a
 
 Education and Training Amendment Act 2023 (2023 No 45): section 49
 
+Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39):
+Part 4 subpart 1
+
 Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 
 Secondary Legislation Act 2021 (2021 No 7): section 3

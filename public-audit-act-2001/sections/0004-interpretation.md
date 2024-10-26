@@ -4,9 +4,13 @@ In this Act, unless the context otherwise requires,—
 
 **appointed auditor** means an auditor appointed under either of section 32 or section 33
 
+**appointed CRD assurance practitioner** means a person appointed under section 34A to carry out 1 or more assurance engagements under section 15B
+
 **auditing and assurance standard** has the same meaning as in section 5 of the Financial Reporting Act 2013
 
-**Auditor-General** means the Controller and Auditor-General appointed under section 7 and, in sections 21 and 24 to 30, includes every employee of the Controller and Auditor-General or every appointed auditor who has been authorised under this Act to act under the section concerned
+**Auditor-General** means the Controller and Auditor-General appointed under section 7 and, in sections 21 and 24 to 30, includes every employee of the Controller and Auditor-General or every appointed auditor or appointed CRD assurance practitioner who has been authorised under this Act to act under the section concerned
+
+**climate reporting entity** has the same meaning as in section 461O of the Financial Markets Conduct Act 2013
 
 **Crown**—
 
@@ -60,8 +64,11 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 4 *appointed CRD assurance practitioner*: inserted, on 27 October 2024, by section 49(1) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 4 *approved financial reporting standard*: repealed, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 4 ***auditing and assurance standard***: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4 *Auditor-General*: amended, on 27 October 2024, by section 49(2) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 4 *climate reporting entity*: inserted, on 27 October 2024, by section 49(1) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 4 *Crown*: editorial change made by the PCO, on 15 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 4 *department*: inserted, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 4 ***financial reporting standard***: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

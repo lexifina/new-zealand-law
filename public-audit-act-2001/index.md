@@ -41,6 +41,7 @@
 - [Section 14: Auditor of public entities](sections/0014-auditor-of-public-entities.md)
 - [Section 15: Financial report audit](sections/0015-financial-report-audit.md)
 - [Section 15A: Auditor-General may ask for quality review in respect of audits of FMC reporting entities](sections/0015a-auditor-general-may-ask-for-quality-review-in-respect-of-audits-of-fmc.md)
+- [Section 15B: CRD assurance practitioner for public entities](sections/0015b-crd-assurance-practitioner-for-public-entities.md)
 - [Section 16: Performance audit](sections/0016-performance-audit.md)
 - [Section 17: Other auditing services](sections/0017-other-auditing-services.md)
 - [Section 18: Inquiries by Auditor-General](sections/0018-inquiries-by-auditor-general.md)
@@ -75,6 +76,7 @@
 - [Section 32: Appointment of auditors for financial report audit](sections/0032-appointment-of-auditors-for-financial-report-audit.md)
 - [Section 33: Appointment of auditors for performance audit or inquiries](sections/0033-appointment-of-auditors-for-performance-audit-or-inquiries.md)
 - [Section 34: Powers of appointed auditor](sections/0034-powers-of-appointed-auditor.md)
+- [Section 34A: Appointment of CRD assurance practitioners](sections/0034a-appointment-of-crd-assurance-practitioners.md)
 
 *Delegations*
 
