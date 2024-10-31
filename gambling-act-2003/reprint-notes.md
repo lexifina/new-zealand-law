@@ -21,7 +21,7 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Gambling (Reinstating COVID-19 Modification) Amendment Act 2021
+Gambling (Definition of Remote Interactive Gambling) Amendment Act 2024
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 
@@ -35,7 +35,7 @@ Racing Industry Act 2020 (2020 No 28): section 129
 
 Trusts Act 2019 (2019 No 38): section 161
 
-Gambling (Problem Gambling Levy) Regulations 2019 (LI 2019/134): regulation 5
+Gambling (Problem Gambling Levy) Regulations 2019 (LI 2019/134): regulation 5
 
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 

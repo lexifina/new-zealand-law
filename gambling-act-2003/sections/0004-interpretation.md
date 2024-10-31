@@ -526,7 +526,9 @@
 
     - **(iii)** gambling by a person in New Zealand conducted by a gambling operator located outside New Zealand; or
 
-    - **(iv)** a sales promotion scheme that is in the form of a lottery and is conducted in New Zealand
+    - **(iv)** a sales promotion scheme that is in the form of a lottery and is conducted in New Zealand; or
+
+    - **(v)** class 3 gambling in the form of a lottery conducted by any gambling operator that holds a class 3 operator’s licence that allows the gambling operator to conduct a lottery
 
   **responsible gambling** means lawful participation in gambling—
 
@@ -641,6 +643,7 @@
 - Section 4(1) *remote interactive gambling* paragraph (a): replaced, on 3 March 2015, by section 5(13) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *remote interactive gambling* paragraph (b)﻿(i): amended, on 3 March 2015, by section 5(14) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *remote interactive gambling* paragraph (b)﻿(ii): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
+- Section 4(1) *remote interactive gambling* paragraph (b)﻿(v): inserted, on 1 November 2024, by section 4 of the Gambling (Definition of Remote Interactive Gambling) Amendment Act 2024 (2024 No 44).
 - Section 4(1) *responsible gambling*: replaced, on 3 March 2015, by section 5(15) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *sales promotion scheme*: amended, on 3 March 2015, by section 5(16) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *sales promotion scheme* paragraph (c): replaced, on 3 March 2015, by section 5(17) of the Gambling Amendment Act 2015 (2015 No 3).

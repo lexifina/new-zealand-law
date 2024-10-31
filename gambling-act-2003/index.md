@@ -11,7 +11,7 @@
 - [Section 2: Commencement](sections/0002-commencement.md)
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
-- [Section 4A: Modification of definition of remote interactive gambling during specified period due to effects of COVID-19](sections/0004a-modification-of-definition-of-remote-interactive-gambling-during-speci.md)
+- [Section 4A: Modification of definition of remote interactive gambling during specified period due to effects of COVID-19](sections/0004a-modification-of-definition-of-remote-interactive-gambling-during-speci.md) *(repealed)*
 - [Section 4A: Modification of definition of remote interactive gambling during specified period due to effects of COVID-19](sections/0004a-modification-of-definition-of-remote-interactive-gambling-during-speci-part-0001.md) *(repealed)*
 - [Section 5: Extended meaning of conduct](sections/0005-extended-meaning-of-conduct.md)
 - [Section 5A: Meaning of net proceeds](sections/0005a-meaning-of-net-proceeds.md)
