@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Gangs Act 2024 (2024 No 36): section 39
+
 Criminal Activity Intervention Legislation Act 2023 (2023 No 7):
 Part 1 subpart 2
 
@@ -39,8 +41,7 @@ Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regu
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
-Arms Legislation Act 2020
-
+Arms Legislation Act 2020 (2020 No 23):
 Part 1
 
 Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12):

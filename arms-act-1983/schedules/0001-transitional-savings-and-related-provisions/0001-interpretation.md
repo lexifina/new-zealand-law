@@ -8,7 +8,7 @@
 
   **amnesty period** means the period—
 
-  - **(a)** beginning at 3 pm on 21 March 2019; and
+  - **(a)** beginning at 3 pm on 21 March 2019; and
 
   - **(b)** ending on—
 
