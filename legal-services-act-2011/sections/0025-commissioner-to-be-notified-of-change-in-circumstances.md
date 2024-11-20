@@ -1,6 +1,6 @@
 # Section 25: Commissioner to be notified of change in circumstances
 
-- **(1)** An aided person (and any person acting for an aided person as a lawyer, next friend, guardian*ad litem*, or in any other capacity) must notify the Commissioner of the following:
+- **(1)** An aided person (and any person acting for an aided person as a lawyer, next friend, guardian *ad litem*, or in any other capacity) must notify the Commissioner of the following:
 
   - **(a)** any increase in the income or disposable capital of (or being treated as being of) the aided person by an amount that could affect the aided person's eligibility for legal aid:
 

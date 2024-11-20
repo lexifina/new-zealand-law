@@ -148,6 +148,8 @@
 
   - **(cb)** by a person who is a respondent to an application under the Terrorism Suppression (Control Orders) Act 2019, or who is subject to an order under that Act, in respect of an application under that Act; or
 
+  - **(cc)** by a person who is a respondent to an application under subpart 2 of Part 3 of the Gangs Act 2024, or who is subject to an order under that Act, in respect of an application under that Act; or
+
   - **(d)** in respect of proceedings under the Protection of Personal and Property Rights Act 1988; or
 
   - **(e)** by a victim in respect of—
@@ -194,7 +196,7 @@
 
 - **(2)** The assistance described in subparagraphs (i), (iii), and (iv) of paragraph (a) of the definition of legal services in subsection (1) does not apply to legal aid for proceedings before the Waitangi Tribunal.
 
-- **(3)** For the purposes of the definitions of offender and victim in subsection (1), the terms *child*, *immediate family*, *incapable*, *offence*, and *young person* have the meanings given to them in section 4 of the Victims' Rights Act 2002.
+- **(3)** For the purposes of the definitions of offender and victim in subsection (1), the terms *child*, *immediate family*, *incapable*, *offence*, and *young person* have the meanings given to them in section 4 of the Victims' Rights Act 2002.
 
 - **(4)** In this Act, a reference to an application by a person or a grant to a person includes a reference to an application made by one person on behalf of another, or a grant made in respect of a person other than the person to whom the grant is made.
 
@@ -207,7 +209,7 @@
 - Section 4(1) *civil proceedings* paragraph (a): amended, on 10 June 2019, by section 69 of the Canterbury Earthquakes Insurance Tribunal Act 2019 (2019 No 21).
 - Section 4(1) *civil proceedings* paragraph (b): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 4(1) *civil proceedings* paragraph (c): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Section 4(1) *criminal proceedings* paragraph (b): amended, on 13 February 2012, by section 26 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 4(1) *criminal proceedings* paragraph (b): amended, on 13 February 2012, by section 26 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 4(1) *criminal proceedings* paragraph (c): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 4(1) *disposable capital* paragraph (b): repealed, on 24 October 2019, by section 75(2) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 4(1) *income* paragraph (b): repealed, on 24 October 2019, by section 75(3) of the Statutes Amendment Act 2019 (2019 No 56).
@@ -216,6 +218,7 @@
 - Section 4(1) *specified application*: inserted, on 2 September 2013, by section 4(2) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 4(1) *specified application* paragraph (ca): inserted, on 12 December 2014, by section 142(2) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
 - Section 4(1) *specified application* paragraph (cb): inserted, on 20 December 2019, by section 37(2) of the Terrorism Suppression (Control Orders) Act 2019 (2019 No 79).
+- Section 4(1) *specified application* paragraph (cc): inserted, on 21 November 2024, by section 35 of the Gangs Act 2024 (2024 No 36).
 - Section 4(1) *specified application* paragraph (f)﻿(i): amended, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).
 - Section 4(1) *specified application* paragraph (g): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 4(1) *user charge*: repealed, on 31 August 2023, by section 4 of the Legal Services Amendment Act 2023 (2023 No 61).
