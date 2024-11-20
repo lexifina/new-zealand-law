@@ -37,8 +37,8 @@
 | Commerce Act 1986 |  | 98A(2) |  | Authorised employee of Commerce Commission may obtain and execute warrant to search for evidence of offence against most provisions of Commerce Act 1986 |  | All (except sections 118 and 119) |
 | Commodity Levies Act 1990 |  | 19(1) |  | Constable or designated person may obtain and execute warrant to enter and search for evidence of offence against Commodity Levies Act 1990 |  | All (except that sections 118 and 119 apply to constables only) |
 | Conservation Act 1987 |  | 40(1) and (5) |  | Warranted officer may seize various things held in contravention of Conservation Act 1987 and exercise other powers; constable or warranted officer may seize thing in respect of which it is believed offence is being committed under Conservation Act 1987 |  | All (except subpart 3) |
-| Coroners Act 2006 |  | 122 |  | Members of the Police may search specified place, craft, or vehicle if warrant issued |  | Section 110 |
 | Construction Contracts Act 2002 |  | 18P |  | Power to enter premises to investigate offences |  | All (except sections 118 and 119) |
+| Coroners Act 2006 |  | 122 |  | Members of the Police may search specified place, craft, or vehicle if warrant issued |  | Section 110 |
 | Credit Contracts and Consumer Finance Act 2003 |  | 113(d) |  | Powers of Commerce Commission to search and seize under sections 98A and 98G of Commerce Act 1986 are applied to Credit Contracts and Consumer Finance Act 2003 (with any necessary modifications) |  | All (except sections 118 and 119) |
 | Criminal Proceeds (Recovery) Act 2009 |  | 59 |  | Court may declare nature, extent, and value of person's interest in property specified in civil forfeiture order, and give directions |  | All (except subpart 6) |
 |  |  | 71 |  | Court may declare nature, extent, and value of person's interest in property specified in instrument forfeiture order, and give directions |  | All (except subpart 6) |

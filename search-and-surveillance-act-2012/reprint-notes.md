@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Gangs Act 2024 (2024 No 36): section 39
+
 European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): section 87
 
 Water Services Acts Repeal Act 2024 (2024 No 2): section 12(1)
