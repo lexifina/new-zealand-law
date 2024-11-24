@@ -592,6 +592,9 @@ The footnotes are at the end of this schedule.
 |  |  | *Panax quinquefolius* |  | American Ginseng |  | #3 |  |  |
 | Asparagaceae—Includes ponytail palms |  | *Beaucarnea* spp |  | Pony Tail Palms |  |  |  |  |
 | Berberidaceae—May-apple |  | *Podophyllum hexandrum* |  | Himalayan May-apple |  | #2 |  |  |
+| Bignoniaceae—Trumpet trees |  | *Handroanthus* spp |  |  |  | #17 |  |  |
+|  |  | *Roseodendron* spp |  |  |  | #17 |  |  |
+|  |  | *Tabebuia* spp |  |  |  | #17 |  |  |
 | Bromeliaceae—Air plants, bromelias |  | *Tillandsia harrisii* |  | Harris' Tillandsia |  | #4 |  |  |
 |  | *Tillandsia kammii* |  | Kamm's Tillandsia |  | #4 |  |  |  |
 |  |  | *Tillandsia xerographica* |  | Xerographic Tillandsia |  | #4 |  |  |
@@ -616,6 +619,7 @@ The footnotes are at the end of this schedule.
 | Leguminosae (Fabaceae)—Afrormosia, cristobal, palisander, rosewood, sandalwood |  | *Caesalpinia echinata* |  | Brazil Wood |  | #10 |  |  |
 |  | *Afzelia*spp |  | Pod Mahoganies |  | #17; only the African populations. No other population is included in the schedules |  |  |  |
 |  | *Dalbergia*spp |  | Rosewood, Palisander |  | #15; except species included in Schedule 1 |  |  |  |
+|  | *Dipteryx* spp |  |  |  | #17 |  |  |  |
 |  | *Guibourtia demeusei* |  | Bubinga |  | #15 |  |  |  |
 |  |  | *Guibourtia pellegriniana* |  | Bubinga |  | #15 |  |  |
 |  |  | *Guibourtia tessmannii* |  | Bubinga |  | #15 |  |  |
@@ -703,6 +707,10 @@ The footnotes are at the end of this schedule.
 | 16 | All parts and derivatives are included, except—aleaves, flowers, pollen, fruits, and seeds; andbfinished products to a maximum weight of wood of the listed species of up to 10 kg per shipment; andcfinished musical instruments, finished musical instrument parts, and finished musical instrument accessories; anddparts and derivatives of *Dalbergia cochinchinensis*, which are covered by annotation # 4; andeparts and derivatives of *Dalbergia* spp originating and exported from Mexico, which are covered by Annotation # 6. |
 | 17 | Seeds, fruits, and oils. |
 | 18 | Logs, sawn wood, veneer sheets, plywood, and transformed wood. |
+
+> Schedule 2 Part 2 Bignoniaceae—Trumpet trees: inserted, on 25 November 2024, by clause 7(1) of the Trade in Endangered Species Order 2023 (SL 2023/139).
+
+> Schedule 2 Part 2 Leguminosae (Fabaceae)—Afrormosia, cristobal, palisander, rosewood, sandalwood: amended, on 25 November 2024, by clause 7(2) of the Trade in Endangered Species Order 2023 (SL 2023/139).
 
 ## History
 
