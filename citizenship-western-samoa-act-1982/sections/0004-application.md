@@ -1,6 +1,6 @@
 # Section 4: Application
 
-- **(1)** Subject to subsections (2) and (3) but without limiting section 7(1)(a), this Act applies to—
+- **(1)** Subject to subsections (2) and (3) but without limiting section 7(1)﻿(a), this Act applies to—
 
   - **(a)** every person—
 
