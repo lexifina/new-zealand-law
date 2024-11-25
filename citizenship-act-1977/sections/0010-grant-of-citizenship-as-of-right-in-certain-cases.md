@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 10(2): inserted, on 10 December 2001, by section 8 of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
+- Section 10(2): inserted, on 10 December 2001, by section 8 of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).

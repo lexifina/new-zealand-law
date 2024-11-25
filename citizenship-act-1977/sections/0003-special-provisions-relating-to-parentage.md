@@ -64,10 +64,10 @@
 
 - Section 3(1)﻿(a): replaced, on 21 April 2005, by section 4(1) of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 3(2): replaced, on 18 November 1992, by section 3 of the Citizenship Amendment Act 1992 (1992 No 104).
-- Section 3(2)﻿(aa): inserted, on 10 December 2001, by section 3(1) of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
+- Section 3(2)﻿(aa): inserted, on 10 December 2001, by section 3(1) of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
 - Section 3(2)﻿(b)﻿(ii): amended, on 1 January 1999, by section 29(1) of the Adoption (Intercountry) Act 1997 (1997 No 109).
 - Section 3(2)﻿(ba): inserted, on 1 January 1999, by section 29(1) of the Adoption (Intercountry) Act 1997 (1997 No 109).
-- Section 3(2) proviso: amended, on 10 December 2001, by section 3(2) of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
+- Section 3(2) proviso: amended, on 10 December 2001, by section 3(2) of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
 - Section 3(2A): inserted, on 18 November 1992 by section 3 of the Citizenship Amendment Act 1992 (1992 No 104).
 - Section 3(2B): inserted, on 21 April 2005, by section 4(2) of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 3(2B)﻿(a): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

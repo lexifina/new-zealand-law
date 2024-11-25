@@ -2,7 +2,11 @@
 
 - **(1)** Every person born outside New Zealand on or after 1 January 1978 is a New Zealand citizen by descent if, at the time of the person's birth,—
 
-  - **(a)** his or her mother or father was a New Zealand citizen otherwise than by descent; or
+  - **(a)** his or her mother or father was a New Zealand citizen otherwise than by—
+
+    - **(i)** descent; or
+
+    - **(ii)** grant under section 7A of the Citizenship (Western Samoa) Act 1982; or
 
   - **(b)** his or her mother or father was a New Zealand citizen by descent, and the person would otherwise be stateless.
 
@@ -15,7 +19,8 @@
 ## History
 
 - Section 7(1): replaced, on 21 April 2005, by section 6 of the Citizenship Amendment Act 2005 (2005 No 43).
-- Section 7(2): replaced, on 10 December 2001, by section 5 of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
+- Section 7(1)﻿(a): replaced, on 26 November 2024, by section 8 of the Citizenship (Western Samoa) (Restoration) Amendment Act 2024 (2024 No 48).
+- Section 7(2): replaced, on 10 December 2001, by section 5 of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
 - Section 7(3): inserted, on 18 November 1992, by section 5 of the Citizenship Amendment Act 1992 (1992 No 104).
 - Section 7(3): amended, on 24 October 2019, by section 21 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 7(4): inserted, on 8 April 2000, by section 3(2) of the Citizenship Amendment Act 2000 (2000 No 9).

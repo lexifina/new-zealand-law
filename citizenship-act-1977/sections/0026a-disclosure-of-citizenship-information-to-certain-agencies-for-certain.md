@@ -33,6 +33,6 @@
 - Section 26A(1): amended, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).
 - Section 26A(2): amended, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).
 - Section 26A(5A): inserted, on 21 April 2005, by section 12(2) of the Citizenship Amendment Act 2005 (2005 No 43).
-- Section 26A(5A): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Section 26A(5A): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 26A(5B): inserted, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).
 - Section 26A(6): replaced, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).

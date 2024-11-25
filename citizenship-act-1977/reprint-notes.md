@@ -21,13 +21,15 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Citizenship (Western Samoa) (Restoration) Amendment Act 2024 (2024 No 48): section 8
+
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
 Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): section 147
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
-Public Service Act 2020 (2020 No 40): section 135
+Public Service Act 2020 (2020 No 40): section 135
 
 Privacy Act 2020 (2020 No 31): section 190
 
@@ -42,15 +44,15 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Immigration Act 2009 (2009 No 51): section 406(1)
 
-Overseas Investment Act 2005 (2005 No 82): section 75
+Overseas Investment Act 2005 (2005 No 82): section 75
 
 Citizenship Amendment Act 2005
 
 State Sector Amendment Act (No 2) 2004 (2004 No 114): section 19(1)
 
-State Sector Amendment Act 2003 (2003 No 41): section 13(1)
+State Sector Amendment Act 2003 (2003 No 41): section 13(1)
 
-New Zealand Trade and Enterprises Act 2003 (2003 No 27): section 84
+New Zealand Trade and Enterprises Act 2003 (2003 No 27): section 84
 
 Citizenship Amendment Act 2002
 
@@ -60,22 +62,22 @@ Citizenship Amendment Act 2001
 
 Citizenship Amendment Act 2000
 
-Adoption (Intercountry) Act 1997 (1997 No 109): section 29
+Adoption (Intercountry) Act 1997 (1997 No 109): section 29
 
-Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16): section 96
+Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16): section 96
 
-Foreign Affairs Amendment Act 1993 (1993 No 48): section 2(3)
+Foreign Affairs Amendment Act 1993 (1993 No 48): section 2(3)
 
 Citizenship Amendment Act 1992
 
-Judicature Amendment Act 1991 (1991 No 60): section 3(4)
+Judicature Amendment Act 1991 (1991 No 60): section 3(4)
 
-Official Information Amendment Act 1987 (1987 No 8): section 25(1)
+Official Information Amendment Act 1987 (1987 No 8): section 25(1)
 
-Citizenship Amendment Act 1985 (1985 No 169)
+Citizenship Amendment Act 1985 (1985 No 169)
 
-Citizenship (Western Samoa) Act 1982 (1982 No 11): section 10
+Citizenship (Western Samoa) Act 1982 (1982 No 11): section 10
 
 Judicature Amendment Act 1979 (1979 No 124): section 12
 
-Citizenship Amendment Act 1979 (1979 No 80)
+Citizenship Amendment Act 1979 (1979 No 80)

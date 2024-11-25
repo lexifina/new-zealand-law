@@ -11,7 +11,7 @@
 | Ministry of Social Development |  | To—averify a person's eligibility or continuing eligibility for benefits, war pensions, grants, loans, or allowances:bverify a person's eligibility or continuing eligibility for a community services card |
 | Ministry of Education |  | To verify and update student information on the National Student Index |
 
-> Schedule 4: amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+> Schedule 4: amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
 > Schedule 4: amended, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).
 
