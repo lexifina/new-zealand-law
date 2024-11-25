@@ -10,7 +10,7 @@
 
 - **(3)** The unit balance of each CAA1 covered by the emissions return is updated to the averaging unit balance calculated under the return.
 
-- **(4)** Each CAA1 covered by the notice becomes a carbon accounting area (averaging) and is to be treated as having become so on 1 January 2023.
+- **(4)** Each CAA1 covered by the notice becomes a carbon accounting area (averaging) and is to be treated as having become so on 1 January 2023.
 
 ## History
 

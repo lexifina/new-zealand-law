@@ -92,7 +92,7 @@
 
 - **(4B)** Regulations made under subsection (1)—
 
-  - **(a)** may permit persons to apply for and receive an allocation in respect of a period beginning on 1 January of the year in which regulations are made even if the regulations come into force on a later date in that year:
+  - **(a)** may permit persons to apply for and receive an allocation in respect of a period beginning on 1 January of the year in which regulations are made even if the regulations come into force on a later date in that year:
 
   - **(b)** may affect the level of allocation a person is entitled to receive for a year in which the person has received a provisional allocation even if the regulations come into force in the year following the year for which the person received the provisional allocation:
 

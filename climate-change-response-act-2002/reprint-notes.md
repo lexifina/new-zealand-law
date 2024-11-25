@@ -21,9 +21,10 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
+Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50):
+Part 1
 
-Climate Change (Animals–Farmer Activities) Order 2023 (SL 2023/282): clause 4
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023
 
@@ -72,7 +73,7 @@ Standards and Accreditation Act 2015 (2015 No 91): section 45(1)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
-Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)
+Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)
 
 Crown Minerals Amendment Act 2013 (2013 No 14): section 65
 

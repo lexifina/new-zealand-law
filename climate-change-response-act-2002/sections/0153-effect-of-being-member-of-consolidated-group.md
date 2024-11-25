@@ -12,7 +12,7 @@
 
     - **(ii)** be signed by the nominated entity in accordance with section 65(2)﻿(f) on behalf of the consolidated group; and
 
-  - **(d)** is responsible for applying for any allocation of units under section 86 for an eligible activity, in place of the eligible person who is a member of the consolidated group.
+  - **(d)** is responsible for applying for any allocation of units under section 86 for an eligible industrial activity, in place of the eligible person who is a member of the consolidated group.
 
 - **(2)** Each member of a consolidated group is jointly and severally liable to surrender or repay the amount of units assessed for the consolidated group or its members in any year.
 
@@ -26,7 +26,7 @@
 
   - **(c)** must be met by transferring units from, or to, the consolidated group’s holding account.
 
-- **(5)** Despite this section, in calculating an allocation or provisional allocation of New Zealand units (including a related adjustment or repayment) for an eligible activity, only the member’s liabilities and entitlements must be used.
+- **(5)** Despite this section, in calculating an allocation or provisional allocation of New Zealand units (including a related adjustment or repayment) for an eligible industrial activity, only the member’s liabilities and entitlements must be used.
 
 - **(5A)** However, subsection (5) does not apply to any calculation of offset units under section 86BB, which must be done in accordance with this section.
 
@@ -48,10 +48,12 @@
 
 - Section 153: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 153(1): replaced, on 23 June 2020, by section 126 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 153(1)﻿(d): amended, on 26 November 2024, by section 25(1) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 153(2): replaced, on 23 June 2020, by section 126 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 153(3): replaced, on 23 June 2020, by section 126 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 153(4): replaced, on 23 June 2020, by section 126 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 153(5): replaced, on 23 June 2020, by section 126 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 153(5): amended, on 26 November 2024, by section 25(2) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 153(5A): inserted, on 23 June 2020, by section 126 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 153(5B): inserted, on 23 June 2020, by section 126 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 153(6)﻿(a)﻿(ii): amended, on 1 January 2023, by section 263 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

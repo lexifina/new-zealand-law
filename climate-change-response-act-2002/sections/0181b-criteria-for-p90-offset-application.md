@@ -12,9 +12,9 @@
 
   - **(a)** the land in area 1 is pre-1990 forest land that is one or other of the following:
 
-    - **(i)** land that was first planted before 1 January 1990; or
+    - **(i)** land that was first planted before 1 January 1990; or
 
-    - **(ii)** land that was harvested and re-established after 1 January 1960; and
+    - **(ii)** land that was harvested and re-established after 1 January 1960; and
 
 ### Area 2 criteria
 

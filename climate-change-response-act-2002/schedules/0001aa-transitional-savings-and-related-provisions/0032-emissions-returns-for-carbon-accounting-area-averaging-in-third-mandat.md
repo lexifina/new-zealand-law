@@ -10,4 +10,4 @@
 
 ## History
 
-- Schedule 1AA clause 32: inserted, on 1 January 2023, by section 274(6) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Schedule 1AA clause 32: inserted, on 1 January 2023, by section 274(6) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

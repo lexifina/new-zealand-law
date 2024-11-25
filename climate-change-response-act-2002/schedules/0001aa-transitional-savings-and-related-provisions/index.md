@@ -137,6 +137,14 @@
 
 - [Clause 42: Calculating electricity allocation factors for 2024 and 2025](0042-calculating-electricity-allocation-factors-for-2024-and-2025.md)
 
+### Part 4: Provisions relating to Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024
+
+> Schedule 1AA Part 4: inserted, on 26 November 2024, by section 32(2)﻿(a) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+
+- [Clause 43: Interpretation](0043-interpretation.md)
+- [Clause 44: Existing obligations on agriculture participants](0044-existing-obligations-on-agriculture-participants.md)
+- [Clause 45: Removal of agriculture participants from register](0045-removal-of-agriculture-participants-from-register.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 14 November 2019, by section 9 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).

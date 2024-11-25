@@ -2,9 +2,9 @@
 
 - **(1)** This section applies if the members of an unincorporated body—
 
-  - **(a)** jointly carry out an eligible activity; or
+  - **(a)** jointly carry out an eligible industrial activity; or
 
-  - **(b)** are required under section 180, 204, or 213 to be treated as jointly carrying out an activity listed in Schedule 3; or
+  - **(b)** are required under section 180 or 204 to be treated as jointly carrying out an activity listed in Schedule 3; or
 
   - **(c)** if paragraph (b) does not apply, jointly carry out an activity listed in Schedule 3 or 4.
 
@@ -12,9 +12,9 @@
 
   - **(a)** the members of the unincorporated body are not individually to be treated as persons carrying out the activity; and
 
-  - **(b)** if the activity is an eligible activity,—
+  - **(b)** if the activity is an eligible industrial activity,—
 
-    - **(i)** the members of the unincorporated body may not apply individually for an allocation of New Zealand units for the eligible activity under section 86; but
+    - **(i)** the members of the unincorporated body may not apply individually for an allocation of New Zealand units for the eligible industrial activity under section 86; but
 
     - **(ii)** the unincorporated body may, as the eligible person, make such an application under section 86; and
 
@@ -58,19 +58,25 @@
 
 - **(5)** A notice that is addressed to an unincorporated body and given in accordance with this Act to the person nominated by the unincorporated body under subsection (2)﻿(d)﻿(ii) or (if relevant) notified under section 157A(2)﻿(a) is to be treated as notice given to the unincorporated body and all members of the unincorporated body.
 
-- **(6)** To avoid doubt, if this Act requires a landowner, registered leaseholder, holder of a registered forestry right, or party to a Crown conservation contract to be treated as the person carrying out an eligible activity or an activity listed in Schedule 3 or 4, and the land, registered lease, registered forestry right, or Crown conservation contract is owned, held, or has been entered into, as the case may be, jointly by 2 persons, those persons—
+- **(6)** To avoid doubt, if this Act requires a landowner, registered leaseholder, holder of a registered forestry right, or party to a Crown conservation contract to be treated as the person carrying out an eligible industrial activity or an activity listed in Schedule 3 or 4, and the land, registered lease, registered forestry right, or Crown conservation contract is owned, held, or has been entered into, as the case may be, jointly by 2 persons, those persons—
 
   - **(a)** must together be treated as the person carrying out the activity for the purposes of this Act; and
 
-  - **(b)** are, as relevant, together the eligible person in respect of the eligible activity, or the participant in respect of any activity listed in Schedule 3, or may together be registered as the participant in respect of an activity listed in Schedule 4; and
+  - **(b)** are, as relevant, together the eligible person in respect of the eligible industrial activity, or the participant in respect of any activity listed in Schedule 3, or may together be registered as the participant in respect of an activity listed in Schedule 4; and
 
   - **(c)** are jointly and severally liable for the obligations, or entitled to the benefits, of an eligible person (or a person to whom units have been allocated) or a participant in respect of the activity.
 
 ## History
 
 - Section 157: substituted, on 8 December 2009, by section 55 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 157(1)﻿(a): amended, on 26 November 2024, by section 28(1) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+- Section 157(1)﻿(b): amended, on 26 November 2024, by section 28(2) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+- Section 157(2)﻿(b): amended, on 26 November 2024, by section 28(1) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+- Section 157(2)﻿(b)﻿(i): amended, on 26 November 2024, by section 28(1) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 157(2)﻿(c)﻿(ii)﻿(A): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 157(2)﻿(c)﻿(ii)﻿(C): amended, on 23 June 2020, by section 131 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 157(2)﻿(c)﻿(ii)﻿(C): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 157(2)﻿(c)﻿(iii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 157(2)﻿(d): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 157(6): amended, on 26 November 2024, by section 28(1) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+- Section 157(6)﻿(b): amended, on 26 November 2024, by section 28(3) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).

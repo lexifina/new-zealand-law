@@ -28,7 +28,7 @@
 
   - **(ia)** section 161FA(6) (assumptions for the model used to determine the electricity allocation factor):
 
-  - **(j)** section 161G(1)﻿(a)﻿(ii) (allocative baseline of eligible agricultural activity):
+  - **(j)**
 
   - **(k)** section 162 (adding further activity to Part 2 of Schedule 4):
 
@@ -54,7 +54,7 @@
 
   - **(q)** section 196F (forestry classifications):
 
-  - **(r)** section 216 (voluntary reporting or surrender for animals–farmer or fertiliser–farmer activity):
+  - **(r)**
 
   - **(s)**
 
@@ -99,6 +99,7 @@
 - Section 3B(1)﻿(ea): inserted, on 1 January 2021, by section 210(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3B(1)﻿(g): replaced, on 1 January 2023, by section 234(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3B(1)﻿(ia): inserted, on 25 August 2023, by section 11 of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+- Section 3B(1)﻿(j): repealed, on 26 November 2024, by section 6 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 3B(1)﻿(na): inserted, on 1 January 2023, by section 234(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3B(1)﻿(o): replaced, on 1 January 2023, by section 234(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3B(1)﻿(oa): inserted, on 1 January 2023, by section 234(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -106,4 +107,5 @@
 - Section 3B(1)﻿(oc): inserted, on 1 January 2023, by section 234(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3B(1)﻿(od): inserted, on 1 January 2023, by section 234(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3B(1)﻿(p): replaced, on 1 January 2023, by section 234(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3B(1)﻿(r): repealed, on 26 November 2024, by section 6 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 3B(1)﻿(s): repealed, on 1 January 2021, by section 210(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

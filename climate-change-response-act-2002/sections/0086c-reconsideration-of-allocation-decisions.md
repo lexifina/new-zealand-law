@@ -1,6 +1,6 @@
 # Section 86C: Reconsideration of allocation decisions
 
-- **(1)** Without limiting section 144, the EPA may reconsider, vary, or revoke any decision made under section 86B or 86BA if in the EPA's opinion the decision has resulted, or would otherwise result, in a person receiving an incorrect allocation because—
+- **(1)** Without limiting section 144, the EPA may reconsider, vary, or revoke any decision made under section 86B if in the EPA's opinion the decision has resulted, or would otherwise result, in a person receiving an incorrect allocation because—
 
   - **(a)** of an error in the calculation of the person’s entitlement to an allocation or liability to repay units under this subpart; or
 
@@ -31,7 +31,7 @@
 ## History
 
 - Section 86C: inserted, on 8 December 2009, by section 32 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 86C(1): amended, on 23 June 2020, by section 92(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 86C(1): amended, on 26 November 2024, by section 17 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 86C(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 86C(2): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 86C(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

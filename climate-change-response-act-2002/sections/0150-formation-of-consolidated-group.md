@@ -6,7 +6,7 @@
 
   - **(a)** 1 or more participants:
 
-  - **(b)** 1 or more eligible persons for an eligible activity:
+  - **(b)** 1 or more eligible persons for an eligible industrial activity:
 
   - **(c)** 1 other member that is not a participant or an eligible person, if that entity is to act as the nominated entity.
 
@@ -26,7 +26,7 @@
 
     - **(i)** to be jointly and severally liable with the other members of the consolidated group for any obligations under the ETS participant provisions in respect of emissions and removals resulting from, or allocations, penalties, or interest relating to, the activities specified in the notice; and
 
-    - **(ii)** to the transfer to the consolidated group's holding account on behalf of the group of any units to which any member of the consolidated group may become entitled in respect of any removal activity, or by an allocation relating to an eligible activity, listed in the notice.
+    - **(ii)** to the transfer to the consolidated group's holding account on behalf of the group of any units to which any member of the consolidated group may become entitled in respect of any removal activity, or by an allocation relating to an eligible industrial activity, listed in the notice.
 
 - **(5)** The EPA must acknowledge the formation of a consolidated group by notice to all members of the group given within 1 month after the EPA's receipt of a notice under subsection (3).
 
@@ -42,9 +42,9 @@
 
   - **(b)** at the same time they all submit an application under section 57 in respect of that activity; or
 
-  - **(c)** at the same time they all submit an application under section 86 in respect of that eligible activity.
+  - **(c)** at the same time they all submit an application under section 86 in respect of that eligible industrial activity.
 
-- **(6B)** Despite sections 56(1), 57(3), and 61, an entity that gives notice to the EPA in accordance with subsection (6A) is not required to have its own holding account under section 61 to comply with its obligations as a participant or an eligible person in respect of an activity specified in the notice given under subsection (3) and is not required to open a holding account when giving notice under section 56 or making an application under section 57 in respect of an activity, or making an application under section 86 in respect of an eligible activity, if—
+- **(6B)** Despite sections 56(1), 57(3), and 61, an entity that gives notice to the EPA in accordance with subsection (6A) is not required to have its own holding account under section 61 to comply with its obligations as a participant or an eligible person in respect of an activity specified in the notice given under subsection (3) and is not required to open a holding account when giving notice under section 56 or making an application under section 57 in respect of an activity, or making an application under section 86 in respect of an eligible industrial activity, if—
 
   - **(a)** the notice given in accordance with subsection (6A) is received by the EPA by 30 September in the year in which that notice is given; and
 
@@ -57,9 +57,11 @@
 - Section 150: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 150(1): replaced, on 23 June 2020, by section 122(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 150(2): replaced, on 23 June 2020, by section 122(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 150(2)﻿(b): amended, on 26 November 2024, by section 22 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 150(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 150(4)﻿(b): amended, on 23 June 2020, by section 122(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 150(4)﻿(c)﻿(i): amended, on 23 June 2020, by section 122(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 150(4)﻿(c)﻿(ii): amended, on 26 November 2024, by section 22 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 150(4)﻿(c)﻿(ii): amended, on 23 June 2020, by section 122(4) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 150(5): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 150(6): amended, on 23 June 2020, by section 122(5) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -74,7 +76,9 @@
 - Section 150(6A): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 150(6A)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 150(6A)﻿(c): inserted, on 23 June 2020, by section 122(7) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 150(6A)﻿(c): amended, on 26 November 2024, by section 22 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 150(6B): inserted, on 8 December 2009, by section 48(5) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 150(6B): amended, on 26 November 2024, by section 22 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 150(6B): amended, on 23 June 2020, by section 122(8)﻿(a) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 150(6B): amended, on 23 June 2020, by section 122(8)﻿(b) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 150(6B): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

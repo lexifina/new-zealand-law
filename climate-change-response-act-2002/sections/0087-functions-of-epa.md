@@ -6,7 +6,7 @@
 
   - **(b)** receive and collate the data and other information provided by participants under the ETS participant provisions; and
 
-  - **(ba)** administer allocations relating to industry and agriculture in accordance with sections 80 to 86E; and
+  - **(ba)** administer allocations relating to industry in accordance with sections 80 to 86E; and
 
   - **(c)** approve the use of unique emissions factors by participants in accordance with section 91; and
 
@@ -29,6 +29,7 @@
 - Section 87(1): amended, on 5 December 2011, by section 12(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 87(1)﻿(b): amended, on 23 June 2020, by section 94(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 87(1)﻿(ba): inserted, on 8 December 2009, by section 33(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 87(1)﻿(ba): amended, on 26 November 2024, by section 20 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 87(1)﻿(d): substituted, on 8 December 2009, by section 33(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 87(1)﻿(e): amended, on 23 June 2020, by section 94(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 87(1)﻿(e): amended, on 23 June 2020, by section 94(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

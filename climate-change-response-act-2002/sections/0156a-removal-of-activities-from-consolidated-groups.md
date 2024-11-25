@@ -10,7 +10,7 @@
 
 - **(3)** The EPA must acknowledge that the activity or activities specified in the notice under subsection (1) are removed from the activities in respect of which the member is treated as a member of the consolidated group by giving notice to all members of the group within 1 month of the EPA's receipt of the notice.
 
-- **(4)** If a member has removed an activity from the activities in respect of which the member is treated as a member of a consolidated group, that member continues to be jointly and severally liable with the other members of the consolidated group for any obligations under the ETS participant provisions in respect of emissions, removals, and allocations related to the activity, and jointly entitled to any units transferred for the activity (if it is a removal activity or an eligible activity), in respect of the period in which the activity was an activity in respect of which the member was treated as a member of the consolidated group.
+- **(4)** If a member has removed an activity from the activities in respect of which the member is treated as a member of a consolidated group, that member continues to be jointly and severally liable with the other members of the consolidated group for any obligations under the ETS participant provisions in respect of emissions, removals, and allocations related to the activity, and jointly entitled to any units transferred for the activity (if it is a removal activity or an eligible industrial activity), in respect of the period in which the activity was an activity in respect of which the member was treated as a member of the consolidated group.
 
 - **(5)** Subsection (6) applies to a member of a consolidated group that—
 
@@ -33,6 +33,7 @@
 - Section 156A(2)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 156A(2)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 156A(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 156A(4): amended, on 26 November 2024, by section 27 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 156A(4): amended, on 23 June 2020, by section 130(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 156A(4): amended, on 23 June 2020, by section 130(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 156A(6)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

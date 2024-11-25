@@ -11,11 +11,11 @@ In addition:
 
 - **(1.)** Conference of the Parties means the Conference of the Parties to the Convention.
 
-- **(2.)** Convention means the United Nations Framework Convention on Climate Change, adopted in New York on 9 May 1992.
+- **(2.)** Convention means the United Nations Framework Convention on Climate Change, adopted in New York on 9 May 1992.
 
 - **(3.)** Intergovernmental Panel on Climate Change means the Intergovernmental Panel on Climate Change established in 1988 jointly by the World Meteorological Organization and the United Nations Environment Programme.
 
-- **(4.)** Montreal Protocol means the Montreal Protocol on Substances that Deplete the Ozone Layer, adopted in Montreal on 16 September 1987 and as subsequently adjusted and amended.
+- **(4.)** Montreal Protocol means the Montreal Protocol on Substances that Deplete the Ozone Layer, adopted in Montreal on 16 September 1987 and as subsequently adjusted and amended.
 
 - **(5.)** Parties present and voting means Parties present and casting an affirmative or negative vote.
 
@@ -65,7 +65,7 @@ In addition:
 - **(1 ter.)** A Party included in Annex B may propose an adjustment to decrease the percentage inscribed in the third column of Annex B of its quantified emission limitation and reduction commitment inscribed in the third column of the table contained in Annex B. A proposal for such an adjustment shall be communicated to the Parties by the secretariat at least three months before the meeting of the Conference of the Parties serving as the meeting of the Parties to this Protocol at which it is proposed for adoption.
 
 - **(1 quater.)** An adjustment proposed by a Party included in Annex I to increase the ambition of its quantified emission limitation and reduction commitment in accordance with Article 3, paragraph 1 ter, above shall be considered adopted by the Conference of the Parties serving as the meeting of the Parties to this Protocol unless more than three-fourths of the Parties present and voting object to its adoption.
-  The adopted adjustment shall be communicated by the secretariat to the Depositary, who shall circulate it to all Parties, and shall enter into force on 1 January of the year following the communication by the Depositary.
+  The adopted adjustment shall be communicated by the secretariat to the Depositary, who shall circulate it to all Parties, and shall enter into force on 1 January of the year following the communication by the Depositary.
   Such adjustments shall be binding upon Parties.
 
 - **(2.)** Each Party included in Annex I shall, by 2005, have made demonstrable progress in achieving its commitments under this Protocol.
@@ -414,7 +414,7 @@ The Secretary-General of the United Nations shall be the Depositary of this Prot
 ### Article 24
 
 - **(1.)** This Protocol shall be open for signature and subject to ratification, acceptance or approval by States and regional economic integration organizations which are Parties to the Convention.
-  It shall be open for signature at United Nations Headquarters in New York from 16 March 1998 to 15 March 1999.
+  It shall be open for signature at United Nations Headquarters in New York from 16 March 1998 to 15 March 1999.
   This Protocol shall be open for accession from the day after the date on which it is closed for signature.
   Instruments of ratification, acceptance, approval or accession shall be deposited with the Depositary.
 

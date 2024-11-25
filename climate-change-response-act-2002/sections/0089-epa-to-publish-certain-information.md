@@ -70,7 +70,7 @@
 
   - **(b)** may publish the information specified in subsections (1) to (1B), in whole or in part, at any other time and in whatever manner and format that the EPA considers appropriate.
 
-- **(2A)** In this section, **reporting year** means a 12-month period starting on 1 July of one year and ending with the close of 30 June of the following year.
+- **(2A)** In this section, **reporting year** means a 12-month period starting on 1 July of one year and ending with the close of 30 June of the following year.
 
 - **(3)**
 

@@ -123,55 +123,23 @@ Manufacturing hydrofluorocarbons or perfluorocarbons other than through producin
 
 ### Part 5: Agriculture
 
+> Schedule 3 Part 5: repealed, on 26 November 2024, by section 33 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+
 ### Subpart 1—Fertiliser (processor)
 
-### (applies on and after 1 January 2011, but is subject to section 219)
-
-Importing or manufacturing synthetic fertilisers containing nitrogen.
-
-> Schedule 3 Part 5 subpart 1: amended, on 23 June 2020, by section 200(6) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+> Schedule 3 Part 5 subpart 1: repealed, on 26 November 2024, by section 33 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 ### Subpart 2—Fertiliser (farmer)
 
-### (applies on and after a date appointed by Order in Council, but is subject to section 219)
-
-Purchasing, other than for on-selling, synthetic fertiliser containing nitrogen for application to land.
-
-> Schedule 3 Part 5 subpart 2: amended, on 23 June 2020, by section 200(7) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-
-> Schedule 3 Part 5 subpart 2: amended, on 8 December 2009, by section 85(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+> Schedule 3 Part 5 subpart 2: repealed, on 26 November 2024, by section 33 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 ### Subpart 3—Animals (processor)
 
-### (applies on and after 1 January 2011, but is subject to section 219)
-
-Slaughtering ruminant animals, pigs, horses, or poultry by a person who is the operator of a risk management programme registered under the Animal Products Act 1999 for the slaughter of animals.
-
-Dairy processing of milk or colostrum.
-
-Exporting from New Zealand live cattle, sheep, or pigs in accordance with an animal welfare export certificate.
-
-> Schedule 3 Part 5 subpart 3: amended, on 23 June 2020, by section 200(8) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-
-> Schedule 3 Part 5 subpart 3: amended, on 1 January 2013, by section 101(7) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-
-> Schedule 3 Part 5 subpart 3: amended, on 1 January 2013, by section 101(8) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-
-> Schedule 3 Part 5 subpart 3: amended, on 8 December 2009, by section 85(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+> Schedule 3 Part 5 subpart 3: repealed, on 26 November 2024, by section 33 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 ### Subpart 4—Animals (farmer)
 
-### (applies on and after 1 January 2024 or a later date appointed by Order in Council, but is subject to section 219)
-
-Farming, raising, growing, or keeping ruminant animals, pigs, horses, or poultry for—
-
-- **(a)** reward; or
-
-- **(b)** the purpose of trade in those animals, or in animal material or animal products taken or derived from those animals.
-
-> Schedule 3 Part 5 subpart 4: 1 January 2026 appointed as later date for the purposes of this subpart, on 2 November 2023, by clause 4 of the Climate Change (Animals–Farmer Activities) Order 2023 (SL 2023/282).
-
-> Schedule 3 Part 5 subpart 4: amended, on 23 June 2020, by section 200(9) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+> Schedule 3 Part 5 subpart 4: repealed, on 26 November 2024, by section 33 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 ### Part 6: Waste
 

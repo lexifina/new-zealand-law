@@ -10,8 +10,8 @@
 
 - [Section 2: Commencement](sections/0002-commencement.md)
 - [Section 2A: Application of Schedules 3 and 4](sections/0002a-application-of-schedules-3-and-4.md)
-- [Section 2B: Orders in Council in relation to subparts 2 and 4 of Part 5 of Schedule 3 (Agriculture)](sections/0002b-orders-in-council-in-relation-to-subparts-2-and-4-of-part-5-of-schedul.md)
-- [Section 2C: Effect of overlapping application of subparts of Part 5 of Schedule 3 (Agriculture)](sections/0002c-effect-of-overlapping-application-of-subparts-of-part-5-of-schedule-3.md)
+- [Section 2B: Orders in Council in relation to subparts 2 and 4 of Part 5 of Schedule 3 (Agriculture)](sections/0002b-orders-in-council-in-relation-to-subparts-2-and-4-of-part-5-of-schedul.md) *(repealed)*
+- [Section 2C: Effect of overlapping application of subparts of Part 5 of Schedule 3 (Agriculture)](sections/0002c-effect-of-overlapping-application-of-subparts-of-part-5-of-schedule-3.md) *(repealed)*
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 3A: Treaty of Waitangi (Te Tiriti o Waitangi)](sections/0003a-treaty-of-waitangi-te-tiriti-o-waitangi.md)
 - [Section 3B: Consultation about certain regulations, orders, and notices](sections/0003b-consultation-about-certain-regulations-orders-and-notices.md)
@@ -363,6 +363,8 @@
 
 > Heading: inserted, on 8 December 2009, by section 32 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 
+> Heading: amended, on 26 November 2024, by section 14 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+
 - [Section 68: Issuing New Zealand units](sections/0068-issuing-new-zealand-units.md)
 - [Section 69: Notification of intention regarding New Zealand units](sections/0069-notification-of-intention-regarding-new-zealand-units.md) *(repealed)*
 
@@ -379,7 +381,7 @@
 - [Section 78: Power to revoke and replace determinations](sections/0078-power-to-revoke-and-replace-determinations.md) *(repealed)*
 - [Section 79: Effect of new determination](sections/0079-effect-of-new-determination.md) *(repealed)*
 
-*Allocation of New Zealand units in relation to industry and agriculture*
+*Allocation of New Zealand units in relation to industry*
 
 - [Section 80: Criteria for allocation of New Zealand units to industry](sections/0080-criteria-for-allocation-of-new-zealand-units-to-industry.md)
 - [Section 81: Entitlement to provisional allocation for eligible industrial activities](sections/0081-entitlement-to-provisional-allocation-for-eligible-industrial-activiti.md)
@@ -391,15 +393,15 @@
 - [Section 84A: Temporary suspension of allocation entitlement for eligible industrial activities](sections/0084a-temporary-suspension-of-allocation-entitlement-for-eligible-industrial.md) *(repealed)*
 - [Section 84B: Regulations setting increased phase-out rates](sections/0084b-regulations-setting-increased-phase-out-rates.md)
 - [Section 84C: Procedure for regulations setting phase-out rates](sections/0084c-procedure-for-regulations-setting-phase-out-rates.md)
-- [Section 85: Allocation of New Zealand units in relation to agriculture](sections/0085-allocation-of-new-zealand-units-in-relation-to-agriculture.md)
-- [Section 85A: Temporary suspension of phase-out rate for assistance under section 85(2)](sections/0085a-temporary-suspension-of-phase-out-rate-for-assistance-under-section-85.md)
+- [Section 85: Allocation of New Zealand units in relation to agriculture](sections/0085-allocation-of-new-zealand-units-in-relation-to-agriculture.md) *(repealed)*
+- [Section 85A: Temporary suspension of phase-out rate for assistance under section 85(2)](sections/0085a-temporary-suspension-of-phase-out-rate-for-assistance-under-section-85.md) *(repealed)*
 - [Section 85B: Temporary suspension of allocation entitlement for eligible agricultural activities](sections/0085b-temporary-suspension-of-allocation-entitlement-for-eligible-agricultur.md) *(repealed)*
-- [Section 86: Applications for allocation of New Zealand units for industry and agriculture](sections/0086-applications-for-allocation-of-new-zealand-units-for-industry-and-agri.md)
+- [Section 86: Applications for allocation of New Zealand units for industry](sections/0086-applications-for-allocation-of-new-zealand-units-for-industry.md)
 - [Section 86A: Provisional allocation to industry in and after 2013](sections/0086a-provisional-allocation-to-industry-in-and-after-2013.md)
 - [Section 86B: Decisions on applications for allocations of New Zealand units to industry](sections/0086b-decisions-on-applications-for-allocations-of-new-zealand-units-to-indu.md)
-- [Section 86BA: Decisions on applications for allocations of New Zealand units to agriculture](sections/0086ba-decisions-on-applications-for-allocations-of-new-zealand-units-to-agri.md)
+- [Section 86BA: Decisions on applications for allocations of New Zealand units to agriculture](sections/0086ba-decisions-on-applications-for-allocations-of-new-zealand-units-to-agri.md) *(repealed)*
 - [Section 86BB: Transfer of allocated units to industry, less any units that must be surrendered or repaid](sections/0086bb-transfer-of-allocated-units-to-industry-less-any-units-that-must-be-su.md)
-- [Section 86BC: Transfer of allocated units to agriculture, less any units that must be surrendered or repaid](sections/0086bc-transfer-of-allocated-units-to-agriculture-less-any-units-that-must-be.md)
+- [Section 86BC: Transfer of allocated units to agriculture, less any units that must be surrendered or repaid](sections/0086bc-transfer-of-allocated-units-to-agriculture-less-any-units-that-must-be.md) *(repealed)*
 - [Section 86C: Reconsideration of allocation decisions](sections/0086c-reconsideration-of-allocation-decisions.md)
 - [Section 86D: Retention of records and materials in relation to allocation](sections/0086d-retention-of-records-and-materials-in-relation-to-allocation.md)
 - [Section 86E: EPA may require further information for purpose of carrying out functions under subpart](sections/0086e-epa-may-require-further-information-for-purpose-of-carrying-out-functi.md)
@@ -549,8 +551,8 @@
 - [Section 161F: When projected data may be provided](sections/0161f-when-projected-data-may-be-provided.md)
 - [Section 161F: Consultation on activities that may be prescribed as eligible industrial activities](sections/0161f-consultation-on-activities-that-may-be-prescribed-as-eligible-industri.md) *(repealed)*
 - [Section 161FA: Determining electricity allocation factors](sections/0161fa-determining-electricity-allocation-factors.md)
-- [Section 161G: Regulations in relation to eligible agricultural activities](sections/0161g-regulations-in-relation-to-eligible-agricultural-activities.md)
-- [Section 161H: Power to request information showing output from eligible agricultural activities](sections/0161h-power-to-request-information-showing-output-from-eligible-agricultural.md)
+- [Section 161G: Regulations in relation to eligible agricultural activities](sections/0161g-regulations-in-relation-to-eligible-agricultural-activities.md) *(repealed)*
+- [Section 161H: Power to request information showing output from eligible agricultural activities](sections/0161h-power-to-request-information-showing-output-from-eligible-agricultural.md) *(repealed)*
 - [Section 162: Order in Council adding further activity to Part 2 of Schedule 4](sections/0162-order-in-council-adding-further-activity-to-part-2-of-schedule-4.md)
 - [Section 162A: Orders are confirmable instruments](sections/0162a-orders-are-confirmable-instruments.md) *(repealed)*
 - [Section 163: Regulations relating to methodologies and verifiers](sections/0163-regulations-relating-to-methodologies-and-verifiers.md)
@@ -580,7 +582,7 @@
 
 #### Subpart 1: Deforestation
 
-> Subpart 1: replaced, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+> Subpart 1: replaced, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 - [Section 179: Forest land to be treated as deforested in certain cases](sections/0179-forest-land-to-be-treated-as-deforested-in-certain-cases.md)
 - [Section 179A: Forest land may not be treated as deforested in certain cases](sections/0179a-forest-land-may-not-be-treated-as-deforested-in-certain-cases.md)
@@ -977,18 +979,18 @@
 
 ### Part 5C: Sector-specific provisions: agriculture
 
-> Part 5C heading: inserted, on 23 June 2020, by section 156(8) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+> Part 5C: repealed, on 26 November 2024, by section 30 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 
 #### Subpart 4: Agriculture
 
 > Subpart 4 heading: repealed, on 23 June 2020, by section 156(8) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
-- [Section 213: Participant in respect of subpart 4 of Part 5 of Schedule 3](sections/0213-participant-in-respect-of-subpart-4-of-part-5-of-schedule-3.md)
-- [Section 214: Units not required to be surrendered for fertilisers embedded in products](sections/0214-units-not-required-to-be-surrendered-for-fertilisers-embedded-in-produ.md)
-- [Section 215: Ministers to report on alternative pricing system for farm-level agriculture emissions](sections/0215-ministers-to-report-on-alternative-pricing-system-for-farm-level-agric.md)
+- [Section 213: Participant in respect of subpart 4 of Part 5 of Schedule 3](sections/0213-participant-in-respect-of-subpart-4-of-part-5-of-schedule-3.md) *(repealed)*
+- [Section 214: Units not required to be surrendered for fertilisers embedded in products](sections/0214-units-not-required-to-be-surrendered-for-fertilisers-embedded-in-produ.md) *(repealed)*
+- [Section 215: Ministers to report on alternative pricing system for farm-level agriculture emissions](sections/0215-ministers-to-report-on-alternative-pricing-system-for-farm-level-agric.md) *(repealed)*
 - [Section 215: Effect of purchasing or farming less than threshold level](sections/0215-effect-of-purchasing-or-farming-less-than-threshold-level.md) *(repealed)*
-- [Section 216: Regulations for voluntary reporting or surrender for animals–farmer or fertiliser–farmer activity](sections/0216-regulations-for-voluntary-reporting-or-surrender-for-animalsfarmer-or.md)
+- [Section 216: Regulations for voluntary reporting or surrender for animals–farmer or fertiliser–farmer activity](sections/0216-regulations-for-voluntary-reporting-or-surrender-for-animalsfarmer-or.md) *(repealed)*
 - [Section 216: Effect of registration by farmers](sections/0216-effect-of-registration-by-farmers.md) *(repealed)*
 
 ### Part 5D: Sector-specific provisions: transitional provisions
@@ -1000,10 +1002,10 @@
 
 > Subpart 5 heading: repealed, on 23 June 2020, by section 156(9) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
-- [Section 217: Transitional provision for penalties](sections/0217-transitional-provision-for-penalties.md)
+- [Section 217: Transitional provision for penalties](sections/0217-transitional-provision-for-penalties.md) *(repealed)*
 - [Section 218: Transitional provision for voluntary reporting](sections/0218-transitional-provision-for-voluntary-reporting.md) *(repealed)*
-- [Section 219: Transitional provision for surrender obligations of certain participants](sections/0219-transitional-provision-for-surrender-obligations-of-certain-participan.md)
-- [Section 220: Commission to report on progress towards meeting farm-level obligations](sections/0220-commission-to-report-on-progress-towards-meeting-farm-level-obligation.md)
+- [Section 219: Transitional provision for surrender obligations of certain participants](sections/0219-transitional-provision-for-surrender-obligations-of-certain-participan.md) *(repealed)*
+- [Section 220: Commission to report on progress towards meeting farm-level obligations](sections/0220-commission-to-report-on-progress-towards-meeting-farm-level-obligation.md) *(repealed)*
 - [Section 221: Additional transitional provisions for Part 3 of Schedule 4 participants](sections/0221-additional-transitional-provisions-for-part-3-of-schedule-4-participan.md) *(repealed)*
 - [Section 222: Transitional provisions regarding regulations that replace existing unit register regulations](sections/0222-transitional-provisions-regarding-regulations-that-replace-existing-un.md) *(repealed)*
 - [Section 222A: Transitional provision for liability to surrender units to cover emissions from activities relating to liquid fossil fuels, stationary energy, and industrial processes](sections/0222a-transitional-provision-for-liability-to-surrender-units-to-cover-emiss.md) *(repealed)*
@@ -1062,7 +1064,7 @@
 - [Section 235: Temporary suspension of levy set by section 233](sections/0235-temporary-suspension-of-levy-set-by-section-233.md) *(repealed)*
 - [Section 236: Maximum price of carbon for purpose of levy calculation](sections/0236-maximum-price-of-carbon-for-purpose-of-levy-calculation.md)
 - [Section 237: Levy rate exclusive of GST](sections/0237-levy-rate-exclusive-of-gst.md)
-- [Section 238: Levy rate for period from 1 July 2013 to 31 December 2013](sections/0238-levy-rate-for-period-from-1-july-2013-to-31-december-2013.md) *(repealed)*
+- [Section 238: Levy rate for period from 1 July 2013 to 31 December 2013](sections/0238-levy-rate-for-period-from-1-july-2013-to-31-december-2013.md) *(repealed)*
 - [Section 239: Levy rate to apply for single calendar year on and after 1 January 2014](sections/0239-levy-rate-to-apply-for-single-calendar-year-on-and-after-1-january-201.md)
 
 *Levies to be paid into Crown Bank Account*
@@ -1148,4 +1150,4 @@
 - [Schedule 2A: Paris Agreement](schedules/0002a-paris-agreement.md)
 - [Schedule 3: Activities with respect to which persons must be participants](schedules/0003-activities-with-respect-to-which-persons-must-be-participants.md)
 - [Schedule 4: Activities with respect to which persons may be participants](schedules/0004-activities-with-respect-to-which-persons-may-be-participants.md)
-- [Schedule 5: Primary sector climate change commitments](schedules/0005-primary-sector-climate-change-commitments/index.md)
+- [Schedule 5: Primary sector climate change commitments](schedules/0005-primary-sector-climate-change-commitments/index.md) *(repealed)*

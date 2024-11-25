@@ -87,12 +87,12 @@ This reference retains the status of the pledge made under the Cancun Agreements
 
 12 Should be full carry-over and there is no acceptance of any cancellation or any limitation on use of this legitimately acquired sovereign property.
 
-13 On 15 December 2011, the Depositary received written notification of Canada’s withdrawal from the Kyoto Protocol.
-This action will become effective for Canada on 15 December 2012.
+13 On 15 December 2011, the Depositary received written notification of Canada’s withdrawal from the Kyoto Protocol.
+This action will become effective for Canada on 15 December 2012.
 
-14 In a communication dated 10 December 2010, Japan indicated that it does not have any intention to be under obligation of the second commitment period of the Kyoto Protocol after 2012.
+14 In a communication dated 10 December 2010, Japan indicated that it does not have any intention to be under obligation of the second commitment period of the Kyoto Protocol after 2012.
 
 15 New Zealand remains a Party to the Kyoto Protocol.
 It will be taking a quantified economy-wide emission reduction target under the United Nations Framework Convention on Climate Change in the period 2013 to 2020.
 
-16 In a communication dated 8 December 2010 that was received by the secretariat on 9 December 2010, the Russian Federation indicated that it does not intend to assume a quantitative emission limitation or reduction commitment for the second commitment period.
+16 In a communication dated 8 December 2010 that was received by the secretariat on 9 December 2010, the Russian Federation indicated that it does not intend to assume a quantitative emission limitation or reduction commitment for the second commitment period.

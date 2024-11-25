@@ -20,7 +20,7 @@
 
   - **(b)** the Crown holding account to which the units must be transferred.
 
-- **(5)** In this section, **second tranche** means the allocation of units under the pre-1990 forest land allocation plan that were transferred on or after 1 January 2013.
+- **(5)** In this section, **second tranche** means the allocation of units under the pre-1990 forest land allocation plan that were transferred on or after 1 January 2013.
 
 ## History
 

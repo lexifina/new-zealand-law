@@ -32,7 +32,7 @@
 
 - **(4)** If a person has failed to notify the EPA of an annual allocation adjustment or a closing allocation adjustment when required by section 83(6)﻿(b) or 84(1)﻿(c)﻿(ii), or if the EPA is satisfied that an annual allocation adjustment or closing allocation adjustment notified by a person to the EPA under section 83(6)﻿(b) or 84(1)﻿(c)﻿(ii) is incorrect, then the EPA may make a decision as to the person’s annual allocation adjustment, or closing allocation adjustment or correct annual allocation adjustment or closing allocation adjustment.
 
-- **(5)** The EPA must, as soon as practicable, after deciding an eligible person’s final allocation for an eligible activity in respect of a year,—
+- **(5)** The EPA must, as soon as practicable, after deciding an eligible person’s final allocation for an eligible industrial activity in respect of a year,—
 
   - **(a)** publish the decision in the *Gazette*; and
 
@@ -42,7 +42,7 @@
 
   - **(a)** the final allocation of a person who received a provisional allocation for an eligible industrial activity is the person’s provisional allocation for the activity in respect of the year adjusted by the annual allocation adjustment for the activity for the year (or closing allocation adjustment, as the case may be); and
 
-  - **(b)** the EPA is not required to publish the final allocation of an eligible person for an eligible activity in respect of a year, or ensure it is accessible via the Internet, if the EPA considers that publishing that information would be likely to prejudice unreasonably the commercial position of the eligible person who received the allocation.
+  - **(b)** the EPA is not required to publish the final allocation of an eligible person for an eligible industrial activity in respect of a year, or ensure it is accessible via the Internet, if the EPA considers that publishing that information would be likely to prejudice unreasonably the commercial position of the eligible person who received the allocation.
 
 ## History
 
@@ -58,6 +58,8 @@
 - Section 86B(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 86B(3)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 86B(4): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 86B(5): amended, on 26 November 2024, by section 16 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 86B(5): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 86B(5)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 86B(6)﻿(b): amended, on 26 November 2024, by section 16 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 86B(6)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

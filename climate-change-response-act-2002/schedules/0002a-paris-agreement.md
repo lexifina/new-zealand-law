@@ -411,7 +411,7 @@ Parties shall cooperate in taking measures, as appropriate, to enhance climate c
 ### Article 20
 
 - **(1.)** This Agreement shall be open for signature and subject to ratification, acceptance or approval by States and regional economic integration organizations that are Parties to the Convention.
-  It shall be open for signature at the United Nations Headquarters in New York from 22 April 2016 to 21 April 2017.
+  It shall be open for signature at the United Nations Headquarters in New York from 22 April 2016 to 21 April 2017.
   Thereafter, this Agreement shall be open for accession from the day following the date on which it is closed for signature.
   Instruments of ratification, acceptance, approval or accession shall be deposited with the Depositary.
 

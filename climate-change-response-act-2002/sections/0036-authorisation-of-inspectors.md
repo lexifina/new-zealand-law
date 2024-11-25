@@ -6,7 +6,7 @@
 
   - **(b)** employees of the Ministry for Primary Industries and employees of any other department of the public service prescribed by regulation; or
 
-  - **(c)** employees of New Zealand Forest Research Institute Limited, Landcare Research New Zealand Limited, AgResearch Limited, and employees of any other Crown Research Institute (within the meaning of the Crown Research Institutes Act 1992) prescribed by regulation; or
+  - **(c)** employees of New Zealand Institute for Bioeconomy Science Limited, and employees of any other Crown Research Institute (within the meaning of the Crown Research Institutes Act 1992) prescribed by regulation; or
 
   - **(d)** employees of the EPA.
 
@@ -27,7 +27,7 @@
 - Section 36(1): amended, on 26 September 2008, by section 39(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 36(1): amended, on 26 September 2008, by section 39(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 36(1)﻿(b): amended, on 1 January 2013, by section 21 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 36(1)﻿(c): amended, on 23 June 2020, by section 58 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 36(1)﻿(c): editorial change made by the PCO, on 11 September 2025, under sections 86(1) and 87(c) and (d) of the Legislation Act 2019 (2019 No 58).
 - Section 36(1)﻿(c): amended, on 5 December 2011, by section 10 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 36(1)﻿(d): added, on 5 December 2011, by section 10 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 36(2): amended, on 26 September 2008, by section 39(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

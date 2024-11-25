@@ -22,7 +22,7 @@ Any of the following activities in respect of post-1989 forest land, where the p
 
 ### Part 1A: Permanent forestry removal activities
 
-> Schedule 4 Part 1A: inserted, on 1 January 2023, by section 276 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+> Schedule 4 Part 1A: inserted, on 1 January 2023, by section 276 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 ### (applies on and after 1 January 2023)
 
@@ -82,7 +82,7 @@ Destroying hydrofluorocarbons or perfluorocarbons where any prescribed threshold
 
 ### Part 3: Liquid fossil fuels
 
-### (applies on and after 1 July 2013)
+### (applies on and after 1 July 2013)
 
 > Schedule 4 Part 3: replaced, on 1 July 2013, by section 102(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 

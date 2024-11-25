@@ -14,7 +14,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 - **(b)** with respect to the following provisions (which relate to powers to make secondary legislation), before recommending the making of secondary legislation, under those provisions, the Minister must consult, or be satisfied that the chief executive has consulted, representatives of iwi and Māori that appear to the Minister or chief executive likely to have an interest in the secondary legislation:
 
-  - **(i)** section 2A(5B) or (5D) (Part 5 of Schedule 3):
+  - **(i)**
 
   - **(ii)** section 30G(1)﻿(b)﻿(i), (c), (j), or (k) (dealings with units under Part 2):
 
@@ -38,7 +38,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
   - **(xa)** section 161FA(6) (assumptions for the model used to determine the electricity allocation factor):
 
-  - **(xi)** section 161G (eligible agricultural activities):
+  - **(xi)**
 
   - **(xii)** section 162 (adding further activity to Part 2 of Schedule 4):
 
@@ -102,9 +102,11 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - Section 3A(ae): inserted, on 14 November 2019, by section 5 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 3A(b): replaced, on 23 June 2020, by section 7(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 3A(b)﻿(i): repealed, on 26 November 2024, by section 5 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 3A(b)﻿(via): inserted, on 1 January 2021, by section 209 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(b)﻿(viii): replaced, on 1 January 2023, by section 233(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(b)﻿(xa): inserted, on 25 August 2023, by section 10 of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+- Section 3A(b)﻿(xi): repealed, on 26 November 2024, by section 5 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 3A(b)﻿(xva): inserted, on 1 January 2023, by section 233(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(b)﻿(xvi): replaced, on 1 January 2023, by section 233(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(b)﻿(xvia): inserted, on 1 January 2023, by section 233(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

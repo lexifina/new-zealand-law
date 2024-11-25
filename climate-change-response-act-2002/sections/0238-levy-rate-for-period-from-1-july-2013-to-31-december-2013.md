@@ -1,4 +1,4 @@
-# Section 238: Levy rate for period from 1 July 2013 to 31 December 2013
+# Section 238: Levy rate for period from 1 July 2013 to 31 December 2013
 
 *[repealed]*
 

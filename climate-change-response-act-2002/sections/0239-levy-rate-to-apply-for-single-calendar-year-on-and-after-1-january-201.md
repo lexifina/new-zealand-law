@@ -14,13 +14,13 @@
 
   - **(b)** the quarters of a levy year are—
 
-    - **(i)** 1 January to 31 March:
+    - **(i)** 1 January to 31 March:
 
-    - **(ii)** 1 April to 30 June:
+    - **(ii)** 1 April to 30 June:
 
-    - **(iii)** 1 July to 30 September:
+    - **(iii)** 1 July to 30 September:
 
-    - **(iv)** 1 October to 31 December.
+    - **(iv)** 1 October to 31 December.
 
 ## History
 

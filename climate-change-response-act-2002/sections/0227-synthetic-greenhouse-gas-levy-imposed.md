@@ -2,11 +2,11 @@
 
 - **(1)** A levy is imposed on—
 
-  - **(a)** a leviable motor vehicle that is registered on or after 1 July 2013, but is not imposed on a motor vehicle that was registered before 1 July 2013 and registered again on or after 1 July 2013; and
+  - **(a)** a leviable motor vehicle that is registered on or after 1 July 2013, but is not imposed on a motor vehicle that was registered before 1 July 2013 and registered again on or after 1 July 2013; and
 
-  - **(b)** an item of leviable goods that is imported into New Zealand on or after 1 July 2013.
+  - **(b)** an item of leviable goods that is imported into New Zealand on or after 1 July 2013.
 
-- **(2)** However, if a leviable motor vehicle is registered more than once on or after 1 July 2013, it is liable for the levy only once.
+- **(2)** However, if a leviable motor vehicle is registered more than once on or after 1 July 2013, it is liable for the levy only once.
 
 ## History
 

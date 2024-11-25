@@ -2,7 +2,7 @@
 
 - **(1)** The Minister may recommend the making of regulations under section 161A(1)﻿(d)﻿(i) that prescribe an allocation factor for electricity for a calendar year only if the Electricity Authority notifies the allocation factor for the year in accordance with this section.
 
-- **(2)** The Electricity Authority must notify the Minister of the allocation factor for a year on or before 31 July in that year determined in accordance with the following formula:
+- **(2)** The Electricity Authority must notify the Minister of the allocation factor for a year on or before 31 July in that year determined in accordance with the following formula:
 
 > a = (b + c + d) ÷ 3
 

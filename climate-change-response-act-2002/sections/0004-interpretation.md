@@ -18,12 +18,6 @@
 
   - **(b)** does not include the transfer of New Zealand units
 
-  **animal material** has the same meaning as in section 4(1) of the Animal Products Act 1999
-
-  **animal product** has the same meaning as in section 4(1) of the Animal Products Act 1999
-
-  **animal welfare export certificate** means an animal welfare export certificate issued under section 46 of the Animal Welfare Act 1999
-
   **annual financial statements of the Government** has the meaning given in section 2(1) of the Public Finance Act 1989
 
   **approved overseas unit** means a unit, other than a New Zealand unit, that is—
@@ -110,8 +104,6 @@
 
   **Crown land** has the same meaning as in section 2(1) of the Crown Minerals Act 1991
 
-  **dairy processing**, in relation to milk or colostrum, means the first occasion, other than at a farm dairy, on which the milk or colostrum is made subject to heat treatment, freezing, separation, concentration, filtering, blending, extraction of milk components, and the addition of other material, including (but not limited to) food, ingredients, additives, or processing aids as defined in the Food Standards Code
-
   **deforest**, in relation to forest land,—
 
   - **(a)** means to convert forest land to land that is not forest land (*see* section 180A, for example); and
@@ -157,14 +149,6 @@
   - **(b)** controlling or protecting electrical circuits and electrical equipment; or
 
   - **(c)** the transmission of electricity
-
-  **eligible activity** means—
-
-  - **(a)** an eligible agricultural activity; or
-
-  - **(b)** an eligible industrial activity
-
-  **eligible agricultural activity** means an activity or subclass of an activity listed in Part 5 of Schedule 3 in respect of which a person is required to surrender units for emissions under this Act
 
   **eligible industrial activity** means an activity that is specified as an eligible industrial activity in regulations made under section 161A
 
@@ -235,8 +219,6 @@
   **exotic forest species** means a forest species that is not an indigenous forest species
 
   **export** has a corresponding meaning to exportation in section 5(1) of the Customs and Excise Act 2018
-
-  **farm dairy** has the same meaning as in section 4(1) of the Animal Products Act 1999
 
   **financial year** has the same meaning as in section 2(1) of the Public Finance Act 1989
 
@@ -342,7 +324,7 @@
 
   **leviable motor vehicle** means a motor vehicle that includes, as part of the motor vehicle, an air-conditioning system containing a specified synthetic greenhouse gas
 
-  **levy year** means the period of 12 months starting on 1 January and ending with the close of 31 December
+  **levy year** means the period of 12 months starting on 1 January and ending with the close of 31 December
 
   **local authority** means a local authority within the meaning of the Local Government Act 2002
 
@@ -478,11 +460,11 @@
 
     - **(i)** land—
 
-      - **(A)** that was forest land on 31 December 1989; and
+      - **(A)** that was forest land on 31 December 1989; and
 
-      - **(B)** that remained as forest land on 31 December 2007 (taking into account subsection (5)); and
+      - **(B)** that remained as forest land on 31 December 2007 (taking into account subsection (5)); and
 
-      - **(C)** where the forest species on the forest land on 31 December 2007 consisted predominantly of exotic forest species; or
+      - **(C)** where the forest species on the forest land on 31 December 2007 consisted predominantly of exotic forest species; or
 
     - **(ii)** land that has become pre-1990 forest land under section 181T; and
 
@@ -666,7 +648,7 @@
 
 - **(5)** Despite anything in this Act, a hectare of land is not to be treated as pre-1990 forest land if,—
 
-  - **(a)** on 1 January 2008, the land had—
+  - **(a)** on 1 January 2008, the land had—
 
     - **(i)** no standing exotic forest species (dead or alive), other than a strip of standing exotic forest species that had, or was likely to have, tree crown cover of an average width of less than 30 metres; and
 
@@ -692,9 +674,9 @@
 - Section 4(1) *agency*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *allocate*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *allocation plan*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 4(1) *animal material*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *animal product*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *animal welfare export certificate*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(1) *animal material*: repealed, on 26 November 2024, by section 7 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+- Section 4(1) *animal product*: repealed, on 26 November 2024, by section 7 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+- Section 4(1) *animal welfare export certificate*: repealed, on 26 November 2024, by section 7 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 4(1) *annual financial statements of the Government*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *approved overseas unit*: replaced, on 23 June 2020, by section 9(1), (2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *assigned amount unit*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -727,7 +709,7 @@
 - Section 4(1) *Crown conservation contract*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *Crown holding account*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *Crown land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *dairy processing*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *dairy processing*: repealed, on 26 November 2024, by section 7 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 4(1) *deforest*: replaced, on 1 January 2021, by section 211 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *deforest*: amended, on 1 January 2023, by section 235(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *designated operational entity*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -737,8 +719,8 @@
 - Section 4(1) *draft allocation plan*: repealed, on 8 December 2009, by section 8(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *elect*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *electrical switchgear*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 4(1) *eligible activity*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 4(1) *eligible agricultural activity*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(1) *eligible activity*: repealed, on 26 November 2024, by section 7 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+- Section 4(1) *eligible agricultural activity*: repealed, on 26 November 2024, by section 7 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 4(1) *eligible industrial activity*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *eligible land*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *eligible person*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
@@ -759,7 +741,7 @@
 - Section 4(1) *expire* or *expiry*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *export*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *export*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
-- Section 4(1) *farm dairy*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *farm dairy*: repealed, on 26 November 2024, by section 7 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 4(1) *financial year*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *first commitment period*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *first rotation forest*: inserted, on 1 January 2023, by section 235(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -859,7 +841,7 @@
 - Section 4(1) *removal unit*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *removals*: replaced, on 14 November 2019, by section 6(3) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 4(1) *representative identifier*: repealed, on 26 September 2008, by section 6(19) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *retire*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 4(1) *retire*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *retirement account*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *reuse*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *sink cancellation account*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

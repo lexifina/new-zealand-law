@@ -86,7 +86,7 @@
 
   - **(a)** all units that are not held in an account in the Registry at the time that the regulation comes into force; and
 
-  - **(b)** approved overseas units that are issued before 1 January 2021 (the start of the third commitment period).
+  - **(b)** approved overseas units that are issued before 1 January 2021 (the start of the third commitment period).
 
 - **(3A)** The amount of fees set under regulations made under subsection (1)﻿(f) must not exceed the amount necessary to enable the recovery of the direct and indirect costs of the Registrar in performing his or her functions under this Part.
 

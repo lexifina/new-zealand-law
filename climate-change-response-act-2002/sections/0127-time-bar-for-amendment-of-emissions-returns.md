@@ -33,7 +33,7 @@
 - Section 127: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 127(1): amended, on 23 June 2020, by section 115(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 127(1)﻿(a): amended, on 1 January 2023, by section 253(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 127(1)﻿(a): amended, on 23 June 2020, by section 115(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22)
+- Section 127(1)﻿(a): amended, on 23 June 2020, by section 115(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22)
 - Section 127(1)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 127(1)﻿(b): amended, on 1 January 2023, by section 253(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 127(1)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

@@ -10,7 +10,7 @@
 
   - **(b)** the application to register the participant, or add the carbon accounting area, was made after 31 December 2018 but before 1 January 2023:
 
-  - **(c)** its constitution date is before 1 January 2023:
+  - **(c)** its constitution date is before 1 January 2023:
 
   - **(d)** it meets the requirements of section 191B(2)﻿(b):
 

@@ -10,7 +10,7 @@
 
   - **(d)** the person fails to surrender or repay the additional units by the due date.
 
-- **(2)** Section 134AB does not apply in relation to the person unless the liability to surrender or repay the additional units resulted from a forestry activity carried out on or after 1 January 2025.
+- **(2)** Section 134AB does not apply in relation to the person unless the liability to surrender or repay the additional units resulted from a forestry activity carried out on or after 1 January 2025.
 
 - **(3)** If, at the time of the failure to surrender or repay the additional units, the first notice specified a penalty calculated under section 134, a penalty for failing to surrender or repay the additional units must also be calculated under section 134.
 

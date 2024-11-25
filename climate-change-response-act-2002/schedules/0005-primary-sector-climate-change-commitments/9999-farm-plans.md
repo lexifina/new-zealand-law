@@ -1,7 +1,7 @@
 # Clause : Farm plans
 
-- **(5)** Guidance is provided to farmers on how to measure and manage greenhouse gas emissions through farm planning by 1 January 2021.
+*[repealed]*
 
-- **(6)** A quarter of farms have a written plan in place to measure and manage their greenhouse gas emissions by 1 January 2022.
+## History
 
-- **(7)** All farms have a written plan in place to measure and manage their greenhouse gas emissions by 1 January 2025.
+- Schedule 5 Farm plans: repealed, on 26 November 2024, by section 34 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).

@@ -10,7 +10,7 @@
 
   - **(b)** that liability to surrender or repay the units resulted from—
 
-    - **(i)** a forestry activity carried out on or after 1 January 2025; and
+    - **(i)** a forestry activity carried out on or after 1 January 2025; and
 
     - **(ii)** 1 or more of the following things in relation to the forestry activity:
 

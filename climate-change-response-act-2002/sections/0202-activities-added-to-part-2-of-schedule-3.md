@@ -28,9 +28,9 @@
 
 - **(3)** An Order in Council made under subsection (1) takes effect for the removal activity or activities concerned on and from—
 
-  - **(a)** 1 January of the next year, if made on or before 30 June in any year; or
+  - **(a)** 1 January of the next year, if made on or before 30 June in any year; or
 
-  - **(b)** 1 July of the next year, if made on or after 1 July in any year.
+  - **(b)** 1 July of the next year, if made on or after 1 July in any year.
 
 - **(4)** An order under this section—
 

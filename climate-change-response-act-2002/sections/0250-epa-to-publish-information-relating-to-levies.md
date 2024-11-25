@@ -34,7 +34,7 @@
 
   - **(b)** the information is already in the public domain.
 
-- **(4)** In this section, **reporting year** means a 12-month period starting on 1 July and ending with the close of 30 June.
+- **(4)** In this section, **reporting year** means a 12-month period starting on 1 July and ending with the close of 30 June.
 
 ## History
 
