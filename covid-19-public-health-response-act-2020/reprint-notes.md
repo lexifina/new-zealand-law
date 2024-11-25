@@ -38,3 +38,5 @@ Secondary Legislation Act 2021 (2021 No 7): section 3
 COVID-19 Public Health Response Amendment Act (No 2) 2020
 
 COVID-19 Public Health Response Amendment Act 2020
+
+COVID-19 Public Health Response Act 2020 (2020 No 12): section 3
