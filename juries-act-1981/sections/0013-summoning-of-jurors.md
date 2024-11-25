@@ -30,8 +30,8 @@
 
 - Section 13(1): replaced, on 30 July 2000, by section 8 of the Juries Amendment Act 2000 (2000 No 2).
 - Section 13(1A): inserted, on 29 April 2013, by section 16 of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
-- Section 13(3A): inserted, on 4 October 2010, by section 11(2) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 13(3A): inserted, on 4 October 2010, by section 11(2) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 13(3A)﻿(b): amended, on 29 April 2013, by section 7(1) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 13(3A)﻿(ba): inserted, on 29 April 2013, by section 7(2) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 13(3A)﻿(c): amended, on 29 April 2013, by section 7(1) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
-- Section 13(4): amended, on 4 October 2010, by section 11(3) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 13(4): amended, on 4 October 2010, by section 11(3) of the Juries Amendment Act 2008 (2008 No 40).

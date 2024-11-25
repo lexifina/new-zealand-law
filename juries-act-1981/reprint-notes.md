@@ -79,3 +79,5 @@ Penal Institutions Amendment Act 1985 (1985 No 123): section 23(1)
 Criminal Justice Act 1985 (1985 No 120): section 150(1)
 
 Juries Amendment Act 1982 (1982 No 174)
+
+Juries Act 1981 (1981 No 23): section 39(1)

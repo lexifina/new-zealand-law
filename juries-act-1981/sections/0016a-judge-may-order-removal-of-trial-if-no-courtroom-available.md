@@ -9,4 +9,4 @@
 ## History
 
 - Section 16A: inserted, on 17 December 1982, by section 2 of the Juries Amendment Act 1982 (1982 No 174).
-- Section 16A(3): replaced (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by section 4(4) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 16A(3): replaced (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by section 4(4) of the Juries Amendment Act 2008 (2008 No 40).

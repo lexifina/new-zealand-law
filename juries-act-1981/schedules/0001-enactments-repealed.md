@@ -6,7 +6,7 @@
 
 Sections 362 and 363, and forms 5 and 6 in Schedule 2
 
-### Crimes Amendment Act (No 2) 1980 (1980 No 85)
+### Crimes Amendment Act (No 2) 1980 (1980 No 85)
 
 Section 25(3)
 
@@ -30,7 +30,7 @@ Section 25(3)
 
 ### Juries Amendment Act 1968 (1968 No 87) (RS Vol 3, p 127)
 
-### Juries Amendment Act 1974 (1974 No 91) (RS Vol 3, p 128)
+### Juries Amendment Act 1974 (1974 No 91) (RS Vol 3, p 128)
 
 ### Juries Amendment Act 1975 (1975 No 81) (RS Vol 3, p 128)
 
@@ -46,10 +46,10 @@ Sections 35 to 38
 
 Section 36
 
-### Statutes Amendment Act 1949 (1949 No 51) (RS Vol 3, p 119)
+### Statutes Amendment Act 1949 (1949 No 51) (RS Vol 3, p 119)
 
 Section 29(5)
 
-### Statutes Amendment Act 1950 (1950 No 91) (RS Vol 3, p 119)
+### Statutes Amendment Act 1950 (1950 No 91) (RS Vol 3, p 119)
 
 Section 13

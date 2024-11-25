@@ -30,11 +30,11 @@
 
 - Section 15 heading: amended, on 29 April 2013, by section 10(1)﻿(a) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 15 heading: amended, on 29 April 2013, by section 10(1)﻿(b) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
-- Section 15(1): replaced, on 4 October 2010, by section 12(1) of the Juries Amendment Act 2008 (2008 No 40).
-- Section 15(1A): inserted, on 4 October 2010, by section 12(1) of the Juries Amendment Act 2008 (2008 No 40).
-- Section 15(1B): inserted, on 4 October 2010, by section 12(1) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 15(1): replaced, on 4 October 2010, by section 12(1) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 15(1A): inserted, on 4 October 2010, by section 12(1) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 15(1B): inserted, on 4 October 2010, by section 12(1) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 15(2): amended, on 29 April 2013, by section 10(2) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 15(2)﻿(aa): inserted, on 30 July 2000, by section 9(2) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 15(2)﻿(aa): amended, on 29 April 2013, by section 10(3) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 15(3): replaced, on 29 April 2013, by section 10(4) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
-- Section 15(4): amended, on 4 October 2010, by section 12(4) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 15(4): amended, on 4 October 2010, by section 12(4) of the Juries Amendment Act 2008 (2008 No 40).

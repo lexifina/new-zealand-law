@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 29C: inserted, on 29 June 2009, by section 19 of the Juries Amendment Act 2008 (2008 No 40).
+- Section 29C: inserted, on 29 June 2009, by section 19 of the Juries Amendment Act 2008 (2008 No 40).
 - Section 29C(4)﻿(b): replaced, on 1 July 2013, by section 4(1) of the Juries Amendment Act 2013 (2013 No 30).
 - Section 29C(5): replaced, on 1 July 2013, by section 4(2) of the Juries Amendment Act 2013 (2013 No 30).

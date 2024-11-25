@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 29D: inserted, on 29 June 2009, by section 19 of the Juries Amendment Act 2008 (2008 No 40).
+- Section 29D: inserted, on 29 June 2009, by section 19 of the Juries Amendment Act 2008 (2008 No 40).

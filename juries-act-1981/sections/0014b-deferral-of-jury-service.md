@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 14B: inserted, on 4 October 2010, by section 11(1) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 14B: inserted, on 4 October 2010, by section 11(1) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 14B(2)﻿(a): amended, on 14 November 2018, by section 144(1) of the Courts Matters Act 2018 (2018 No 50).
 - Section 14B(3)﻿(aa): inserted, on 14 November 2018, by section 144(2) of the Courts Matters Act 2018 (2018 No 50).

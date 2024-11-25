@@ -22,6 +22,6 @@
 
 ## History
 
-- Section 14C: inserted, on 4 October 2010, by section 11(1) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 14C: inserted, on 4 October 2010, by section 11(1) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 14C(3): amended, on 14 November 2018, by section 145 of the Courts Matters Act 2018 (2018 No 50).
 - Section 14C(3): amended, on 29 April 2013, by section 8 of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).

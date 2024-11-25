@@ -36,11 +36,11 @@
 
 ## History
 
-- Section 5(1): amended (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by section 4(1AA) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 5(1): amended (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by section 4(1AA) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 5(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
-- Section 5(3): replaced (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by section 4(1) of the Juries Amendment Act 2008 (2008 No 40).
-- Section 5(3A): repealed (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by section 4(1) of the Juries Amendment Act 2008 (2008 No 40).
-- Section 5(4): replaced (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by section 4(3) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 5(3): replaced (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by section 4(1) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 5(3A): repealed (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by section 4(1) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 5(4): replaced (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by section 4(3) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 5(5): amended, on 14 November 2018, by section 142(1) of the Courts Matters Act 2018 (2018 No 50).
 - Section 5(5): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 5(5): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
