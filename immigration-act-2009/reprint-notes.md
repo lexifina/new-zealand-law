@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Citizenship (Western Samoa) (Restoration) Amendment Act 2024 (2024 No 48):
+Part 2 subpart 3
+
 Immigration (Mass Arrivals) Amendment Act 2024
 
 Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36):
