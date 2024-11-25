@@ -10,11 +10,11 @@
 
 - **(3)** If a declaration of a state of national emergency is made, any other state of emergency then in force in the area to which the state of national emergency applies ceases to have effect.
 
-- **(4)** Despite subsection (3), if a state of national emergency for COVID-19 is declared after the commencement of this subsection, subsection (3) does not terminate any local state of emergency for other emergencies that are not related to COVID-19.
+- **(4)**
 
 - **(5)** Subsection (4) is repealed when the COVID-19 Public Health Response Act 2020 is repealed.
 
 ## History
 
-- Section 66(4): inserted, on 13 May 2020, by section 36 of the COVID-19 Public Health Response Act 2020 (2020 No 12).
+- Section 66(4): repealed, on 26 November 2024, by section 66(5).
 - Section 66(5): inserted, on 13 May 2020, by section 36 of the COVID-19 Public Health Response Act 2020 (2020 No 12).

@@ -42,15 +42,15 @@
 
 - **(11)** However, nothing in this section authorises notice of a local transition period to be given for any part of New Zealand while a national transition period is in force for that part.
 
-- **(12)** Nothing in this section authorises notice of a local transition period to be given for any part of New Zealand for COVID-19 without the prior approval of the Minister, but this subsection does not prevent notice of a local transition period being given for any other purpose.
+- **(12)**
 
-- **(13)** Despite subsection (11), if a national transition period is in force for COVID-19, subsection (11) does not prevent a local transition period being given for any other emergency that is not related to COVID-19.
+- **(13)**
 
 - **(14)** Subsections (12) and (13) are repealed when the COVID-19 Public Health Response Act 2020 is repealed.
 
 ## History
 
 - Section 94B: inserted, at 9.59 pm on 29 November 2016, by section 27 of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
-- Section 94B(12): inserted, on 13 May 2020, by section 38 of the COVID-19 Public Health Response Act 2020 (2020 No 12).
-- Section 94B(13): inserted, on 13 May 2020, by section 38 of the COVID-19 Public Health Response Act 2020 (2020 No 12).
+- Section 94B(12): repealed, on 26 November 2024, by section 94B(14).
+- Section 94B(13): repealed, on 26 November 2024, by section 94B(14).
 - Section 94B(14): inserted, on 13 May 2020, by section 38 of the COVID-19 Public Health Response Act 2020 (2020 No 12).

@@ -28,12 +28,12 @@
 
 - **(7)** If a state of emergency is declared over an area (or any part of an area) to which a transition period applies, the transition period ends without a termination notice being given.
 
-- **(8)** Subsection (7) does not terminate any national transition period that relates to COVID-19 if a state of local emergency is declared as a result of an emergency that is not related to COVID-19.
+- **(8)**
 
 - **(9)** Subsection (8) is repealed when the COVID-19 Public Health Response Act 2020 is repealed.
 
 ## History
 
 - Section 94E: inserted, at 9.59 pm on 29 November 2016, by section 27 of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
-- Section 94E(8): inserted, on 13 May 2020, by section 39 of the COVID-19 Public Health Response Act 2020 (2020 No 12).
+- Section 94E(8): repealed, on 26 November 2024, by section 94E(9).
 - Section 94E(9): inserted, on 13 May 2020, by section 39 of the COVID-19 Public Health Response Act 2020 (2020 No 12).

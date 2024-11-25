@@ -69,6 +69,6 @@ Building Act 2004 (2004 No 72): section 414
 
 Local Government Act 2002 (2002 No 84): section 262
 
-Civil Defence Emergency Management Act 2002 (2002 No 33): sections 28A(4), 30B(4), 73A(4), 94FA(4), Schedule 1AA clause 7
+Civil Defence Emergency Management Act 2002 (2002 No 33): sections 28A(4), 30B(4), 66(5), 68(8), 73A(4), 94B(14), 94E(9), 94FA(4), Schedule 1AA clause 7
 
 Public Finance Act 1989 (1989 No 44): section 65R(3)
