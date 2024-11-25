@@ -24,8 +24,6 @@ See also PCO editorial conventions for consolidations.
 Statutes Amendment Act 2022 (2022 No 75):
 Part 8
 
-COVID-19 Response (Courts Safety) Legislation Bill (2022 No 16): section 3
-
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Public Service Act 2020 (2020 No 40): section 135
@@ -52,3 +50,5 @@ Corrections Act 2004 (2004 No 50): section 206
 Supreme Court Act 2003 (2003 No 53): section 48(1)
 
 State Sector Amendment Act 2003 (2003 No 41): section 14(1)
+
+Courts Security Act 1999 (1999 No 115): section 37(6)

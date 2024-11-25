@@ -72,8 +72,8 @@
 
 *Temporary provisions*
 
-- [Section 37: Application of temporary provisions in Schedule](sections/0037-application-of-temporary-provisions-in-schedule.md)
+- [Section 37: Application of temporary provisions in Schedule](sections/0037-application-of-temporary-provisions-in-schedule.md) *(repealed)*
 
 ### Schedules
 
-- [Schedule : Temporary provisions in respect of COVID-19](schedules/9999-temporary-provisions-in-respect-of-covid-19/index.md)
+- [Schedule : Temporary provisions in respect of COVID-19](schedules/9999-temporary-provisions-in-respect-of-covid-19/index.md) *(repealed)*
