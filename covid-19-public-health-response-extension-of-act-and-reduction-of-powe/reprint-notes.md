@@ -22,3 +22,5 @@ See also PCO editorial conventions for consolidations.
 ### 4: Amendments incorporated in this consolidation
 
 COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act Commencement Order 2022
+
+COVID-19 Public Health Response Act 2020 (2020 No 12): section 3
