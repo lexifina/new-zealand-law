@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Ombudsmen (Ministry of Disabled People) Order 2024
+
 Education and Training Amendment Act 2024 (2024 No 40): section 72
 
 New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16): section 11
@@ -68,8 +70,6 @@ Ombudsmen (Climate Change Chief Executives Board) Order 2022
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
 Ombudsmen (Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency Disestablishment) Order 2022
-
-Ombudsmen (Ministry for Disabled People) Order 2022
 
 Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20): section 40
 

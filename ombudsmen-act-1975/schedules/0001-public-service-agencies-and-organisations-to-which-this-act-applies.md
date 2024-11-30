@@ -36,6 +36,8 @@ Ministry of Business, Innovation, and Employment
 
 Ministry of Defence
 
+Ministry of Disabled People
+
 Ministry of Education
 
 Ministry of Foreign Affairs and Trade
@@ -174,6 +176,8 @@ Treasury
 
 > Schedule 1 Part 1 Ministry of Cultural Affairs: repealed, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 
+> Schedule 1 Part 1 Ministry of Disabled People: inserted, on 1 December 2024, by clause 4(1) of the Ombudsmen (Ministry of Disabled People) Order 2024 (SL 2024/210).
+
 > Schedule 1 Part 1 Ministry of Economic Development: repealed, on 1 July 2012, by clause 3(1) of the Ombudsmen Act (Schedule 1—Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/90).
 
 > Schedule 1 Part 1 Ministry of Education: inserted, on 1 October 1989, by section 142(2) of the Education Act 1989 (1989 No 80).
@@ -283,7 +287,6 @@ Treasury
 | Aroturuki Tamariki—Independent Children’s Monitor |  | Education Review Office |
 | Cancer Control Agency |  | Ministry of Health |
 | Charter School Agency |  | Ministry of Education |
-| Ministry for Disabled People |  | Ministry of Social Development |
 | Ministry for Ethnic Communities |  | Department of Internal Affairs |
 | National Emergency Management Agency |  | Department of the Prime Minister and Cabinet |
 | Office for Māori Crown Relations—Te Arawhiti |  | Ministry of Justice |
@@ -296,7 +299,7 @@ Treasury
 
 > Schedule 1 Part 1A Māori Health Authority: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
-> Schedule 1 Part 1A Ministry for Disabled People: inserted, on 1 July 2022, by clause 4 of the Ombudsmen (Ministry for Disabled People) Order 2022 (SL 2022/140).
+> Schedule 1 Part 1A Ministry for Disabled People: repealed, on 1 December 2024, by clause 4(2) of the Ombudsmen (Ministry of Disabled People) Order 2024 (SL 2024/210).
 
 > Schedule 1 Part 1A Ministry for Ethnic Communities: inserted, on 1 July 2021, by clause 3 of the Ombudsmen (Ministry for Ethnic Communities) Order 2021 (LI 2021/79).
 
