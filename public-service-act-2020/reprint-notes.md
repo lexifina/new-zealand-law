@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Public Service (Ministry of Disabled People) Order 2024
+
 Public Service (Chief Executive for the Government’s Response to the Royal Commission’s Report into Historical Abuse in Care) Order 2024 (SL 2024/194): clause 5
 
 Public Service (Social Investment Agency) Order 2024
@@ -48,8 +50,6 @@ Public Service (Climate Change Chief Executives Board) Order 2022
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
 Public Service (Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency Disestablishment) Order 2022
-
-Public Service (Ministry for Disabled People) Order 2022
 
 Public Service (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022
 
