@@ -100,6 +100,12 @@
 - [Section 52: Powers of inspector](sections/0052-powers-of-inspector.md)
 - [Section 53: Obstructing inspector](sections/0053-obstructing-inspector.md)
 
+#### Subpart 5: Offence relating to greyhounds
+
+> Subpart 5: inserted, on 11 December 2024, by section 4 of the Racing Industry (Unlawful Destruction of Specified Greyhounds) Amendment Act 2024 (2024 No 51).
+
+- [Section 53A: Offence relating to unlawful destruction of specified greyhound](sections/0053a-offence-relating-to-unlawful-destruction-of-specified-greyhound.md)
+
 ### Part 3: TAB New Zealand
 
 - [Section 54: TAB New Zealand established](sections/0054-tab-new-zealand-established.md)
