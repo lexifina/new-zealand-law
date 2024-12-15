@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 83B: inserted, on 6 November 2020, by section 30 of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 83B: inserted, on 6 November 2020, by section 30 of the Equal Pay Amendment Act 2020 (2020 No 45).

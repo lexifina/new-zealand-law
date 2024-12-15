@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 84(1): amended, on 6 November 2020, by section 31 of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 84(1): amended, on 6 November 2020, by section 31 of the Equal Pay Amendment Act 2020 (2020 No 45).

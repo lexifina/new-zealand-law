@@ -18,7 +18,7 @@ In clauses 13 and 14,—
 
   - **(iii)** a free kindergarten (as defined in section 10(1) of that Act); and
 
-- **(c)** includes a person or an organisation whose officers or employees were, immediately before 1 July 1992, entitled to elect or required to become contributors to the Government Superannuation Fund established under the Government Superannuation Fund Act 1956
+- **(c)** includes a person or an organisation whose officers or employees were, immediately before 1 July 1992, entitled to elect or required to become contributors to the Government Superannuation Fund established under the Government Superannuation Fund Act 1956
 
 **State services** includes—
 

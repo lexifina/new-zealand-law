@@ -10,4 +10,4 @@ In sections 82 to 83B,—
 
 ## History
 
-- Section 81: replaced, on 6 November 2020, by section 30 of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 81: replaced, on 6 November 2020, by section 30 of the Equal Pay Amendment Act 2020 (2020 No 45).
