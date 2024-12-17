@@ -8,9 +8,9 @@
 
 - **(2)** A person who contravenes subsection (1)﻿(a) or (b) commits an offence and is liable,—
 
-  - **(a)** in the case of a body corporate, to a fine not exceeding $10,000; and
+  - **(a)** in the case of a body corporate, to a fine not exceeding $100,000; and
 
-  - **(b)** in any other case, to a fine not exceeding $5,000.
+  - **(b)** in any other case, to a fine not exceeding $10,000.
 
 - **(3)** It is a defence to a charge under subsection (2) if the person charged proves that—
 
@@ -37,6 +37,8 @@
 ## History
 
 - Section 40: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 40(2)﻿(a): amended, on 18 December 2024, by section 16(1) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
+- Section 40(2)﻿(b): amended, on 18 December 2024, by section 16(2) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 - Section 40(4A): inserted, on 1 January 2023, by section 21(3) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 40(7): repealed, on 1 January 2023, by section 21(4) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 40(8): repealed, on 1 January 2023, by section 21(4) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).

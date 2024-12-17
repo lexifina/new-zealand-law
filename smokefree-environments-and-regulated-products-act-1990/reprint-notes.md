@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53):
+Part 1
+
 Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6):
 Part 1
 

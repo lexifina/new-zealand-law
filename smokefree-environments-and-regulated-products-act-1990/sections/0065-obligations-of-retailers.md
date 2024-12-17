@@ -10,7 +10,9 @@
 
   - **(d)** whose notification has been expired for more than 3 months; or
 
-  - **(e)** that has been recalled under section 73.
+  - **(e)** that has been recalled under section 73; or
+
+  - **(f)** unless it complies with any applicable requirements in this Act or regulations.
 
 - **(2)** A retailer must not, unless subsection (3) applies, sell a vaping product or smokeless tobacco product that contains a flavour that is not listed in Part 1 of Schedule 2.
 
@@ -30,5 +32,6 @@
 
 - Section 65: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 65(1): amended, on 1 January 2023, by section 36(1) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 65(1)﻿(f): inserted, on 18 December 2024, by section 20 of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 - Section 65(2): amended, on 1 January 2023, by section 36(2) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 65(4): amended, on 1 January 2023, by section 36(3) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).

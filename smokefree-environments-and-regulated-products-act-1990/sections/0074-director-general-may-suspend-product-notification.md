@@ -8,7 +8,9 @@
 
   - **(c)** the Director-General has reasonable grounds for concern because of new information about the safety of the product; or
 
-  - **(d)** the Director-General has reasonable grounds to believe that the product contains a prohibited substance, a prohibited flavour, or a colouring substance, or contains a substance that exceeds any maximum limit.
+  - **(d)** the Director-General has reasonable grounds to believe that the product contains a prohibited substance, a prohibited flavour, or a colouring substance, or contains a substance that exceeds any maximum limit; or
+
+  - **(e)** the Director-General has reasonable grounds to believe that the product does not comply with any applicable requirements in this Act or regulations.
 
 - **(2)** Before suspending a product notification of a notifiable product, the Director-General must give the notifier a reasonable opportunity to be heard.
 
@@ -33,3 +35,4 @@
 ## History
 
 - Section 74: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 74(1)﻿(e): inserted, on 18 December 2024, by section 21 of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).

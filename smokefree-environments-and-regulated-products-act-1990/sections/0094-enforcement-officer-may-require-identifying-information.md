@@ -14,7 +14,7 @@
 
   - **(b)** require the person who appears to be in charge of that place, or part of that place, to give the officer—
 
-    - **(i)** the name and address of the person described in paragraph (a); or
+    - **(i)** the name, address, and, in the case of an individual, date of birth of the person described in paragraph (a); or
 
     - **(ii)** if that information is not within the person’s knowledge, the name or any other identifying information within the person’s knowledge relating to the person described in paragraph (a).
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section 94: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 94(2)﻿(b)﻿(i): amended, on 18 December 2024, by section 26 of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).

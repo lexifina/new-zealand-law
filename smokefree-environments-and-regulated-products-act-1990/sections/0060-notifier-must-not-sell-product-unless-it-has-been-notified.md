@@ -4,7 +4,9 @@
 
   - **(a)** has been notified in accordance with this Part; and
 
-  - **(b)** complies with product safety requirements.
+  - **(b)** complies with product safety requirements; and
+
+  - **(c)** complies with any applicable requirements in this Act or regulations.
 
 - **(2)** A notifier must not sell a notifiable product in New Zealand whose notification has expired.
 
@@ -13,3 +15,4 @@
 ## History
 
 - Section 60: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 60(1)﻿(c): inserted, on 18 December 2024, by section 18 of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).

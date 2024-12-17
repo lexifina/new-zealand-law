@@ -34,12 +34,9 @@
 
     - **(ii)** if the contravention relates to a vaping product or smokeless tobacco product, to a fine not exceeding $70,000; and
 
-  - **(c)** in any other case,—
-
-    - **(i)** to a fine not exceeding $50,000; but
-
-    - **(ii)** if the contravention relates to a vaping product or smokeless tobacco product, to a fine not exceeding $15,000.
+  - **(c)** in any other case, to a fine not exceeding $50,000.
 
 ## History
 
 - Section 23: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 23(5)﻿(c): replaced, on 18 December 2024, by section 10 of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).

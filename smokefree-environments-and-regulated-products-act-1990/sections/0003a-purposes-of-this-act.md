@@ -10,6 +10,8 @@ The purposes of this Act are, in general, as follows:
 
 - **(d)** to minimise harm from regulated products, in particular to children and young people; and
 
+- **(da)** to reduce access to regulated products by children and young people; and
+
 - **(e)** to regulate and control the marketing, advertising, and promotion of regulated products (whether directly, including through the appearance of regulated products and packages, or through the sponsoring of other products, services, or events) in order to improve public health by—
 
   - **(i)** discouraging people, especially children and young people, from taking up smoking; and
@@ -31,3 +33,4 @@ The purposes of this Act are, in general, as follows:
 ## History
 
 - Section 3A: replaced, on 6 March 2024, by section 5 of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 3A(da): inserted, on 18 December 2024, by section 5 of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
