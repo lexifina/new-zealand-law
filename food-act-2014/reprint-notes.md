@@ -21,10 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
+Therapeutic Products Act Repeal Act 2024 (2024 No 55): sections 5, 6
 
-Therapeutic Products Act 2023 (2023 No 37):
-Part 11 subpart 2
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 Organic Products and Production Act 2023 (2023 No 14): section 162
 

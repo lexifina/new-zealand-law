@@ -22,7 +22,7 @@
 
   - **(e)** any other provision relating to the enforcement of obligations imposed under a power in a provision to which subsection (3)﻿(a) applies, such as provisions for the gathering of evidence and the taking of proceedings for an offence.
 
-- **(5)** Section 133 comes into force on 1 July 2016 or an earlier date appointed by the Governor-General by Order in Council.
+- **(5)** Section 133 comes into force on 1 July 2016 or an earlier date appointed by the Governor-General by Order in Council.
 
 - **(6)** Any provision of this Act (other than section 133) that is not already in force on 1 March 2016 comes into force on that date.
 

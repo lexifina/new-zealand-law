@@ -100,7 +100,7 @@
 
     - **(ii)** to send the thing or cause the thing to be sent to, and for it to reach, an agent for the purpose of being held before sending it from within New Zealand territory
 
-  **financial year** means a period of 12 months beginning on 1 July in each year and ending on 30 June in the following year
+  **financial year** means a period of 12 months beginning on 1 July in each year and ending on 30 June in the following year
 
   **food** has the meaning given to it by section 9
 
