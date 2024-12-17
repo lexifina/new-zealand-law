@@ -4,7 +4,19 @@
 
 - **(2)** The non-parole period of a sentence in respect of which the court has imposed a minimum term of imprisonment (whether under section 86, 89, or 103 of the Sentencing Act 2002) is the minimum term imposed.
 
-- **(3)** The non-parole period of a sentence of imprisonment for life (other than one in respect of which the court has imposed a minimum term of imprisonment) is 10 years.
+- **(3)** The non-parole period of a sentence of imprisonment for life is 10 years, unless the court—
+
+  - **(a)** has imposed a minimum term of imprisonment in respect of that sentence; or
+
+  - **(b)** has made an order under section 103(2A) of the Sentencing Act 2002 in respect of that sentence.
+
+- **(3A)** An offender who is subject to an order made under section 103(2A) of the Sentencing Act 2002 is not eligible for parole in respect of the following sentences:
+
+  - **(a)** the sentence to which the order relates:
+
+  - **(b)** any other sentence to which the offender is subject when the order is made:
+
+  - **(c)** any sentence that is later imposed on the offender.
 
 - **(3A)**
 
@@ -23,6 +35,7 @@
 ## History
 
 - Section 84(2): amended, on 16 August 2022, by section 19(1) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
-- Section 84(3): replaced, on 16 August 2022, by section 19(2) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
+- Section 84(3): replaced, on 18 December 2024, by section 23(2) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+- Section 84(3A): inserted, on 18 December 2024, by section 23(2) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
 - Section 84(3A): repealed, on 16 August 2022, by section 19(3) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 - Section 84(5)﻿(ab): repealed, on 16 August 2022, by section 19(3) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).

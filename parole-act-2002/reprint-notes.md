@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54):
+Part 2 subpart 4
+
 Parole Amendment Act 2023
 
 Three Strikes Legislation Repeal Act 2022 (2022 No 40): sections 18–21
