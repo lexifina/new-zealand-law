@@ -8,11 +8,11 @@ Hearing Dogs for Deaf People New Zealand
 
 K9 Medical Detection New Zealand
 
-K9 Search Medical Detection
-
 Mobility Assistance Dogs Trust
 
 New Zealand Epilepsy Assist Dogs Trust
+
+Pawsible Service Dogs
 
 Perfect Partners Assistance Dogs Trust
 
@@ -22,7 +22,9 @@ Royal New Zealand Foundation of the Blind Incorporated
 
 > Schedule 5 *K9 Medical Detection New Zealand*: inserted, on 28 June 2019, by clause 3(2) of the Dog Control (Schedule 5) Order 2019 (LI 2019/145).
 
-> Schedule 5 *K9 Search Medical Detection*: inserted, on 11 June 2021, by clause 3 of the Dog Control (Schedule 5—K9 Search Medical Detection) Order 2021 (LI 2021/140).
+> Schedule 5 *K9 Search Medical Detection*: repealed, on 20 December 2024, by clause 4(1) of the Dog Control (Schedule 5) Order 2024 (SL 2024/236).
+
+> Schedule 5 *Pawsible Service Dogs*: inserted, on 20 December 2024, by clause 4(2) of the Dog Control (Schedule 5) Order 2024 (SL 2024/236).
 
 > Schedule 5 *Perfect Partners Assistance Dogs Trust*: inserted, on 28 June 2019, by clause 3(2) of the Dog Control (Schedule 5) Order 2019 (LI 2019/145).
 

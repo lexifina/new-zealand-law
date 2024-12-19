@@ -21,10 +21,10 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Dog Control (Schedule 5) Order 2024
+
 Statutes Amendment Act 2022 (2022 No 75):
 Part 13
-
-Dog Control (Schedule 5—K9 Search Medical Detection) Order 2021
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
@@ -57,7 +57,7 @@ Dog Control Amendment Act 2010
 
 Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
-Dog Control Amendment Act 2006 (2006 No 23)
+Dog Control Amendment Act 2006
 
 Dog Control Amendment Act 2004
 
