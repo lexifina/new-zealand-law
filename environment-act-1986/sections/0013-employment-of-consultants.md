@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 13(2): substituted, on 1 April 1996, by section 4 of the Environment Amendment Act 1996 (1996 No 11).
+- Section 13(2): substituted, on 1 April 1996, by section 4 of the Environment Amendment Act 1996 (1996 No 11).

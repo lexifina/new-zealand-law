@@ -65,11 +65,11 @@ and which it is necessary to obtain before the lawful commencement of any undert
 ## History
 
 - Section 2 *consent* paragraph (c): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 2 *contaminant*: substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 2 *environment* paragraph (a): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 2 *environment* paragraph (c): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 2 *environment* paragraph (d): added, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 2 *hazardous substance*: substituted, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
-- Section 2 *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2 *pollution*: amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 2 *territorial sea*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Section 2 *contaminant*: substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 2 *environment* paragraph (a): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 2 *environment* paragraph (c): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 2 *environment* paragraph (d): added, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 2 *hazardous substance*: substituted, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 2 *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2 *pollution*: amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 2 *territorial sea*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).

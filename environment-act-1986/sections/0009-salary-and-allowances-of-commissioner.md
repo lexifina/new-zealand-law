@@ -16,9 +16,9 @@
 
 ## History
 
-- Section 9(1): amended (with effect on 1 July 1989), on 26 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
-- Section 9(1)﻿(a): amended, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 9(1)﻿(b): amended, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 9(4): substituted, on 1 April 1988, by section 87 of the State Sector Act 1988 (1988 No 20).
-- Section 9(5): editorial change made by the PCO, on 8 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
+- Section 9(1): amended (with effect on 1 July 1989), on 26 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
+- Section 9(1)﻿(a): amended, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 9(1)﻿(b): amended, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 9(4): substituted, on 1 April 1988, by section 87 of the State Sector Act 1988 (1988 No 20).
+- Section 9(5): editorial change made by the PCO, on 8 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 9(5): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

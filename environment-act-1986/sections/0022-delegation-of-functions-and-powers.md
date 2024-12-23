@@ -45,5 +45,5 @@
 
 ## History
 
-- Section 22(3)﻿(b): repealed, on 1 April 1996, by section 5 of the Environment Amendment Act 1996 (1996 No 11).
-- Section 22(3)﻿(c): repealed, on 1 April 1996, by section 5 of the Environment Amendment Act 1996 (1996 No 11).
+- Section 22(3)﻿(b): repealed, on 1 April 1996, by section 5 of the Environment Amendment Act 1996 (1996 No 11).
+- Section 22(3)﻿(c): repealed, on 1 April 1996, by section 5 of the Environment Amendment Act 1996 (1996 No 11).

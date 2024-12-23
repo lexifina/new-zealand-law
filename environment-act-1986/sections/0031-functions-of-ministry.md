@@ -35,4 +35,4 @@ The Ministry shall have the following functions:
 ## History
 
 - Section 31(c)﻿(i): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 31(g): added, on 1 August 2003, by section 53 of the Climate Change Response Act 2002 (2002 No 40).
+- Section 31(g): added, on 1 August 2003, by section 53 of the Climate Change Response Act 2002 (2002 No 40).

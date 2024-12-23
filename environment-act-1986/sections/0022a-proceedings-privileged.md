@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 22A: inserted, on 1 April 1996, by section 6 of the Environment Amendment Act 1996 (1996 No 11).
+- Section 22A: inserted, on 1 April 1996, by section 6 of the Environment Amendment Act 1996 (1996 No 11).
 - Section 22A(3)﻿(a): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 22A(3)﻿(b): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 22A(3)﻿(c): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
