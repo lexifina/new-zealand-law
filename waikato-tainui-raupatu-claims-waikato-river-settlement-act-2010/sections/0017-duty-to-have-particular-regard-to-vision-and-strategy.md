@@ -18,6 +18,8 @@
 
   - **(a)** Conservation Act 1987:
 
+  - **(aa)** Fast-track Approvals Act 2024:
+
   - **(b)** National Parks Act 1980:
 
   - **(c)** Reserves Act 1977:
@@ -82,6 +84,7 @@
 
 ## History
 
+- Section 17(4)﻿(aa): inserted, on 24 December 2024, by section 121 of the Fast-track Approvals Act 2024 (2024 No 56).
 - Section 17(7)﻿(e): replaced, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 17(8): inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 17(9): inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
