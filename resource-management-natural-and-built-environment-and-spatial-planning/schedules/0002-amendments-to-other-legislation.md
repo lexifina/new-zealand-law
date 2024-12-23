@@ -3354,7 +3354,7 @@ Repeal section 79A.
 
 ### Section 80A
 
-In section 80A(4)﻿(b), replace 31 December 2024 with 31 December 2027.
+In section 80A(4)﻿(b), replace 31 December 2024 with 31 December 2027.
 
 ### New section 87AAE
 
