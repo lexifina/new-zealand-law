@@ -6,6 +6,8 @@ Section 109(2) applies to the following Acts:
 
 - **(b)** Conservation Act 1987 (in relation to functions performed by the Minister of Conservation and the Director-General of Conservation, and in relation to freshwater management and freshwater fisheries management functions performed by the New Zealand Fish and Game Council):
 
+- **(ba)** Fast-track Approvals Act 2024:
+
 - **(c)** Local Government Act 1974:
 
 - **(d)** Local Government Act 2002:
@@ -23,3 +25,7 @@ Section 109(2) applies to the following Acts:
 - **(j)** Resource Management Act 1991 (in relation to preparing, varying, changing, or approving a regional policy statement, regional plan, or district plan):
 
 - **(k)** Walking Access Act 2008 (in relation to functions performed by the New Zealand Walking Access Commission).
+
+## History
+
+- Schedule 5 clause 1(ba): inserted, on 24 December 2024, by section 121 of the Fast-track Approvals Act 2024 (2024 No 56).

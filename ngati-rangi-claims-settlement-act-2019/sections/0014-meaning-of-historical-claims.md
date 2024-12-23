@@ -40,7 +40,7 @@
 
     - **(iv)** Wai 554 (Mākotuku and Ruapehu Survey Districts claim):
 
-    - **(v)** Wai 569 (Murimotu 3B1a No 1 Block claim):
+    - **(v)** Wai 569 (Murimotu 3B1a No 1 Block claim):
 
     - **(vi)** Wai 1250 (Ngāti Rangi (Paerangi-i-te-Whare-toka) claim):
 
@@ -58,7 +58,7 @@
 
     - **(iii)** Wai 146 (King Country Lands claim):
 
-    - **(iv)** Wai 221 (Waimarino No 1 Block and Railway Lands claim):
+    - **(iv)** Wai 221 (Waimarino No 1 Block and Railway Lands claim):
 
     - **(v)** Wai 759 (Whanganui Vested Lands claim):
 

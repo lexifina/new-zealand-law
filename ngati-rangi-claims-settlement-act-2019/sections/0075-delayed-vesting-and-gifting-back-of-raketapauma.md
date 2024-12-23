@@ -32,4 +32,4 @@
   - **(b)** 51.0814 hectares, more or less, being Part Subdivision 1 SO 18558.
     Part Proclamation 3593
 
-  **vesting date** means the first occurrence of 9 November following the settlement date.
+  **vesting date** means the first occurrence of 9 November following the settlement date.

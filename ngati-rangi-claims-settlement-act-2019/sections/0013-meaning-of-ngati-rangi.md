@@ -25,7 +25,7 @@
 
     - **(iv)** any other recognised ancestor of a hapū referred to in clause 13.6.2 of the deed of settlement; and
 
-  - **(c)** exercised the customary rights predominantly in relation to the area of interest at any time after 6 February 1840
+  - **(c)** exercised the customary rights predominantly in relation to the area of interest at any time after 6 February 1840
 
   **customary rights** means rights exercised according to tikanga, including—
 

@@ -10,7 +10,7 @@
 | Raketapauma Conservation Area |  | 438.2746 hectares, more or less, being Section 9 Block III Maungakaretu Survey District. |
 | Raketapauma Scenic Reserve |  | 80.0653 hectares, more or less, being Lot 2 DP 409259.69.9448 hectares, more or less, being Lot 3 DP 409259. |
 | Rangataua Conservation Area (including part Rotokura Ecological Area) |  | 6709.6400 hectares, more or less, being Sections 2, 4, and 5 SO 523847 and Section 2 SO 36623. |
-| Rangataua No 2 Conservation Area |  | 1290.00 hectares, more or less, being Section 2 SO 36750. |
+| Rangataua No 2 Conservation Area |  | 1290.00 hectares, more or less, being Section 2 SO 36750. |
 | Rangataua Scenic Reserve |  | 58.4224 hectares, approximately, being Parts Section 45 Block V Karioi Survey District. |
 
 *Made under ss 94, 98, 100*

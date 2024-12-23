@@ -30,7 +30,7 @@ In this subpart and Schedule 4,—
 
 - **(g)** Rangataua Conservation Area (including part Rotokura Ecological Area):
 
-- **(h)** Rangataua No 2 Conservation Area:
+- **(h)** Rangataua No 2 Conservation Area:
 
 - **(i)** Rangataua Scenic Reserve
 

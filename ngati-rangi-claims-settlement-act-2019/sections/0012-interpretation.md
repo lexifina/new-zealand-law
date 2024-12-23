@@ -122,9 +122,9 @@ In this Act, unless the context otherwise requires,—
 
 **Ngā Wai Tōtā o Te Waiū** and **Ngā Wai Tōtā** mean the authority established by section 114
 
-**Ngāti Hāua Iwi Trust** means the trust of that name established by trust deed dated 12 November 2001
+**Ngāti Hāua Iwi Trust** means the trust of that name established by trust deed dated 12 November 2001
 
-**Ngāti Rangi Trust** means the trust of that name established by a trust deed dated 17 March 1992
+**Ngāti Rangi Trust** means the trust of that name established by a trust deed dated 17 March 1992
 
 **property redress schedule** means the property redress schedule of the deed of settlement
 
@@ -172,7 +172,7 @@ In this Act, unless the context otherwise requires,—
 
 **Te Tāpora** has the meaning given in section 40
 
-**Te Tōtarahoe o Paerangi** means the trust of that name established by a trust deed dated 9 March 2018
+**Te Tōtarahoe o Paerangi** means the trust of that name established by a trust deed dated 9 March 2018
 
 **Te Waiū-o-Te-Ika catchment** and **catchment** mean the catchment of the Whangaehu River shown as the Te Waiū-o-Te-Ika catchment on SO 512816
 
@@ -184,7 +184,7 @@ In this Act, unless the context otherwise requires,—
 
 **trustees of Te Tōtarahoe o Paerangi** and **trustees** mean the trustees, acting in their capacity as trustees, of Te Tōtarahoe o Paerangi
 
-**Uenuku Charitable Trust** means the trust of that name established by trust deed dated 3 April 2014
+**Uenuku Charitable Trust** means the trust of that name established by trust deed dated 3 April 2014
 
 **Whangaehu River**, also known to Ngāti Rangi as Te Waiū-o-Te-Ika, means—
 
@@ -206,7 +206,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(d)** the Ngāti Hāua Iwi Trust, and, when that entity is succeeded by a governance entity, that governance entity
 
-**Whanganui Land Settlement Negotiation Trust** means the trust of that name established by trust deed dated 25 January 2017
+**Whanganui Land Settlement Negotiation Trust** means the trust of that name established by trust deed dated 25 January 2017
 
 **working day** means a day other than—
 
@@ -214,7 +214,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** if Waitangi Day or Anzac Day falls on a Saturday or Sunday, the following Monday:
 
-- **(c)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
+- **(c)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
 
 - **(d)** the day observed as the anniversary of the province of Wellington.
 

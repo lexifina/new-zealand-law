@@ -4,7 +4,7 @@
 
   - **(a)** the Rangataua Conservation Area (including part Rotokura Ecological Area):
 
-  - **(b)** the Rangataua No 2 Conservation Area:
+  - **(b)** the Rangataua No 2 Conservation Area:
 
   - **(c)** the adjoining or adjacent reserve sites of the Kiokio Conservation Area, the Mangaehuehu Scenic Reserve, and the Rangataua Scenic Reserve.
 
