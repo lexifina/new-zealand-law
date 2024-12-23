@@ -30,4 +30,4 @@
 
   - **(a)** the Fisheries Act 1996; or
 
-  - **(b)** the deed of settlement dated 23 September 1992 signed by the Crown and Māori and referred to in the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992.
+  - **(b)** the deed of settlement dated 23 September 1992 signed by the Crown and Māori and referred to in the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992.

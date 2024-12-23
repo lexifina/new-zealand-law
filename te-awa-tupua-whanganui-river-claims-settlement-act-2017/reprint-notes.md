@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Fast-track Approvals Act 2024 (2024 No 56): section 121
+
 Water Services Acts Repeal Act 2024 (2024 No 2): section 12(1)
 
 Statutes Amendment Act 2022 (2022 No 75):

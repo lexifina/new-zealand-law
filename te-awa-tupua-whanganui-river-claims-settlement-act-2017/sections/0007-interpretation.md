@@ -20,7 +20,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** Ruruku Whakatupua—Te Mana o Te Iwi o Whanganui; and
 
-- **(b)** dated 5 August 2014 and signed by—
+- **(b)** dated 5 August 2014 and signed by—
 
   - **(i)** the Honourable Christopher Finlayson and the Honourable William English, for and on behalf of the Crown; and
 

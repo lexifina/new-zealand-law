@@ -1,8 +1,8 @@
 # Clause 1: Requirement for annual notice
 
-- **(1)** Not later than 30 November each year, the trustees must give written notice (**annual notice**) to any relevant authority of—
+- **(1)** Not later than 30 November each year, the trustees must give written notice (**annual notice**) to any relevant authority of—
 
-  - **(a)** the authorised customary activities that will be carried out in the 12-month period beginning on 1 January of the following year; and
+  - **(a)** the authorised customary activities that will be carried out in the 12-month period beginning on 1 January of the following year; and
 
   - **(b)** the likely dates and locations of those activities.
 

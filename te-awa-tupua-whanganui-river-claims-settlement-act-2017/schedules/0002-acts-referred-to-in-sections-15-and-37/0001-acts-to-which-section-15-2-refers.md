@@ -6,6 +6,8 @@ Section 15(2) applies to the following Acts:
 
 - **(b)** Conservation Act 1987:
 
+- **(ba)** Fast-track Approvals Act 2024:
+
 - **(c)** Fisheries Act 1996:
 
 - **(d)** Forests Act 1949:
@@ -58,5 +60,6 @@ Section 15(2) applies to the following Acts:
 
 ## History
 
+- Schedule 2 clause 1(ba): inserted, on 24 December 2024, by section 121 of the Fast-track Approvals Act 2024 (2024 No 56).
 - Schedule 2 clause 1(ua): inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Schedule 2 clause 1(wa): inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).

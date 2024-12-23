@@ -8,7 +8,7 @@
 
   **liabilities** includes debts, charges, duties, and other obligations, whether present, future, actual, contingent, payable, or to be observed or performed in New Zealand or elsewhere
 
-  **Pakaitore Trust** means the whenua tōpū trust of that name established by an order of the Maori Land Court dated 28 February 2007, as amended by an order of the Maori Land Court dated 21 July 2009
+  **Pakaitore Trust** means the whenua tōpū trust of that name established by an order of the Maori Land Court dated 28 February 2007, as amended by an order of the Maori Land Court dated 21 July 2009
 
   **subsidiary** means Whanganui Iwi Fisheries Limited, a subsidiary of Te Whiringa Muka Trust immediately before the commencement of this Act
 
