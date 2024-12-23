@@ -162,7 +162,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** if Waitangi Day or Anzac Day falls on a Saturday or Sunday, the following Monday:
 
-- **(c)** a day in the period commencing with 20 December in any year and ending with 10 January in the following year.
+- **(c)** a day in the period commencing with 20 December in any year and ending with 10 January in the following year.
 
 ## History
 
