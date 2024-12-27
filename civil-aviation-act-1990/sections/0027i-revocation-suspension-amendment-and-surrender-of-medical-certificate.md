@@ -67,4 +67,4 @@
 ## History
 
 - Section 27I: inserted, on 1 April 2002, by section 5 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Section 27I(9): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 27I(9): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

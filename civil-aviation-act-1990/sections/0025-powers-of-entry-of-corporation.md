@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 25(3)﻿(b): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 25(3)﻿(b): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).

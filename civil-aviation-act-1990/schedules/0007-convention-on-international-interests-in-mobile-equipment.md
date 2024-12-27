@@ -893,11 +893,11 @@ The provisions of this Chapter are not applicable to insolvency proceedings.
 
 ### Article 45 bis: Relationship with the United Nations Convention on the Assignment of Receivables in International Trade
 
-This Convention shall prevail over the *United Nations Convention on the Assignment of Receivables in International Trade*, opened for signature in New York on 12 December 2001, as it relates to the assignment of receivables which are associated rights related to international interests in aircraft objects, railway rolling stock and space assets.
+This Convention shall prevail over the *United Nations Convention on the Assignment of Receivables in International Trade*, opened for signature in New York on 12 December 2001, as it relates to the assignment of receivables which are associated rights related to international interests in aircraft objects, railway rolling stock and space assets.
 
 ### Article 46: Relationship with the UNIDROIT Convention on International Financial Leasing
 
-The Protocol may determine the relationship between this Convention and the *UNIDROIT Convention on International Financial Leasing*, signed at Ottawa on 28 May 1988.
+The Protocol may determine the relationship between this Convention and the *UNIDROIT Convention on International Financial Leasing*, signed at Ottawa on 28 May 1988.
 
 ### Chapter XIV: Final provisions
 
@@ -905,8 +905,8 @@ The Protocol may determine the relationship between this Convention and the *UNI
 
 ## 1.
 
-This Convention shall be open for signature in Cape Town on 16 November 2001 by States participating in the Diplomatic Conference to Adopt a Mobile Equipment Convention and an Aircraft Protocol held at Cape Town from 29 October to 16 November 2001.
-After 16 November 2001, the Convention shall be open to all States for signature at the Headquarters of the International Institute for the Unification of Private Law (UNIDROIT) in Rome until it enters into force in accordance with Article 49.
+This Convention shall be open for signature in Cape Town on 16 November 2001 by States participating in the Diplomatic Conference to Adopt a Mobile Equipment Convention and an Aircraft Protocol held at Cape Town from 29 October to 16 November 2001.
+After 16 November 2001, the Convention shall be open to all States for signature at the Headquarters of the International Institute for the Unification of Private Law (UNIDROIT) in Rome until it enters into force in accordance with Article 49.
 
 ## 2.
 
@@ -1170,4 +1170,4 @@ DONE at Cape Town, this sixteenth day of November, two thousand and one, in a si
 
 ## History
 
-- Schedule 7: added, on 1 November 2010, by section 13 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
+- Schedule 7: added, on 1 November 2010, by section 13 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).

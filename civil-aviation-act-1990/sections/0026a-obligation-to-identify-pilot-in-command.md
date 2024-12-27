@@ -13,4 +13,4 @@
 ## History
 
 - Section 26A: inserted, on 1 June 2002, by section 10 of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 26A(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 26A(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

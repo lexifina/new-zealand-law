@@ -7,4 +7,4 @@
 ## History
 
 - Section 65R: inserted, on 1 June 2004, by section 28 of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 65R(2): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
+- Section 65R(2): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).

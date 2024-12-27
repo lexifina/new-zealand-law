@@ -10,7 +10,7 @@
 
 ### Civil Aviation Amendment Act 1969 (1969 No 9) (RS Vol 16, p 76)
 
-### Civil Aviation Amendment Act 1970 (1970 No 52) (RS Vol 16, p 77)
+### Civil Aviation Amendment Act 1970 (1970 No 52) (RS Vol 16, p 77)
 
 ### Civil Aviation Amendment Act 1971 (1971 No 22) (RS Vol 16, p 77)
 
@@ -28,6 +28,6 @@
 
 ### Civil Aviation Amendment Act (No 2) 1987 (1987 No 108)
 
-### Civil Aviation Amendment Act 1988 (1988 No 53)
+### Civil Aviation Amendment Act 1988 (1988 No 53)
 
 ### Civil Aviation Amendment Act 1989 (1989 No 146)

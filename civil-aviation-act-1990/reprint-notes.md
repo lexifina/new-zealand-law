@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269): clause 4
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): section 55
@@ -28,8 +30,6 @@ Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): section 55
 Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): section 30
 
 Public Service Act 2020 (2020 No 40): section 135
-
-Civil Aviation (Montreal Convention) Order 2020
 
 Privacy Act 2020 (2020 No 31): section 217
 

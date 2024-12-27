@@ -5,5 +5,5 @@ Every person commits an offence and is liable on conviction to imprisonment for 
 ## History
 
 - Section 51: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 51: amended, on 1 October 2008, pursuant to section 116(a)﻿(iii) of the Policing Act 2008 (2008 No 72).
+- Section 51: amended, on 1 October 2008, pursuant to section 116(a)﻿(iii) of the Policing Act 2008 (2008 No 72).
 - Section 51: amended, on 20 August 1993, by section 17 of the Civil Aviation Amendment Act 1993 (1993 No 90).

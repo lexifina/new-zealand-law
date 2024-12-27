@@ -4,4 +4,4 @@ The Director may not exercise any power that the Director may exercise under thi
 
 ## History
 
-- Section 113: added, on 1 November 2010, by section 12 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
+- Section 113: added, on 1 November 2010, by section 12 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).

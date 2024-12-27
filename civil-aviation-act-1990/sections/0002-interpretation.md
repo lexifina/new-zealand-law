@@ -122,7 +122,7 @@
 
   **convener** means a medical practitioner appointed as convener by the Minister under section 27J or the deputy convener acting as convener
 
-  **Convention** means the Convention on International Civil Aviation signed on behalf of the Government of New Zealand in Chicago on 7 December 1944, and includes—
+  **Convention** means the Convention on International Civil Aviation signed on behalf of the Government of New Zealand in Chicago on 7 December 1944, and includes—
 
   - **(a)** any amendment to the Convention that has entered into force under Article 94(a) of the Convention and has been ratified by New Zealand; and
 
@@ -259,7 +259,7 @@
 - Section 2(1) *Director*: substituted, on 10 August 1992, by section 2(4) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 2(1) *General Manager*: inserted, on 20 August 1993, by section 2(1) of the Civil Aviation Amendment Act 1993 (1993 No 90).
 - Section 2(1) *health professional*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2(1) *judicial officer*: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) *judicial officer*: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) *judicial officer*: amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 2(1) *medical examiner*: inserted, on 1 April 2002, by section 4 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 - Section 2(1) *medical examiner*: amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -281,4 +281,4 @@
 - Section 2(1) *specified examination*: added, on 1 April 2002, by section 4 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 - Section 2(1) *sterile area*: added, on 26 September 2007, by section 4(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 2(1) *unruly passenger offence*: added, on 1 June 2004, by section 4(3) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 2(2): added, on 11 April 2008, by section 4(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 2(2): added, on 11 April 2008, by section 4(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).

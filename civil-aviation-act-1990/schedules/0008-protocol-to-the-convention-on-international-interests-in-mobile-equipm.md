@@ -503,14 +503,14 @@ A waiver under the preceding paragraph must be in writing and contain a descript
 
 ### Article XXIII: Relationship with the Convention on the International Recognition of Rights in Aircraft
 
-The Convention shall, for a Contracting State that is a party to the *Convention on the International Recognition of Rights in Aircraft*, signed at Geneva on 19 June 1948, supersede that Convention as it relates to aircraft, as defined in this Protocol, and to aircraft objects.
+The Convention shall, for a Contracting State that is a party to the *Convention on the International Recognition of Rights in Aircraft*, signed at Geneva on 19 June 1948, supersede that Convention as it relates to aircraft, as defined in this Protocol, and to aircraft objects.
 However, with respect to rights or interests not covered or affected by the present Convention, the Geneva Convention shall not be superseded.
 
 ### Article XXIV: Relationship with the Convention for the Unification of Certain Rules Relating to the Precautionary Attachment of Aircraft
 
 ## 1.
 
-The Convention shall, for a Contracting State that is a Party to the *Convention for the Unification of Certain Rules Relating to the Precautionary Attachment of Aircraft*, signed at Rome on 29 May 1933, supersede that Convention as it relates to aircraft, as defined in this Protocol.
+The Convention shall, for a Contracting State that is a Party to the *Convention for the Unification of Certain Rules Relating to the Precautionary Attachment of Aircraft*, signed at Rome on 29 May 1933, supersede that Convention as it relates to aircraft, as defined in this Protocol.
 
 ## 2.
 
@@ -518,7 +518,7 @@ A Contracting State Party to the above Convention may declare, at the time of ra
 
 ### Article XXV: Relationship with the UNIDROIT Convention on International Financial Leasing
 
-The Convention shall supersede the *UNIDROIT Convention on International Financial Leasing*, signed at Ottawa on 28 May 1988, as it relates to aircraft objects.
+The Convention shall supersede the *UNIDROIT Convention on International Financial Leasing*, signed at Ottawa on 28 May 1988, as it relates to aircraft objects.
 
 ### Chapter VI: Final provisions
 
@@ -526,8 +526,8 @@ The Convention shall supersede the *UNIDROIT Convention on International Financi
 
 ## 1.
 
-This Protocol shall be open for signature in Cape Town on 16 November 2001 by States participating in the Diplomatic Conference to Adopt a Mobile Equipment Convention and an Aircraft Protocol held at Cape Town from 29 October to 16 November 2001.
-After 16 November 2001, this Protocol shall be open to all States for signature at the Headquarters of the International Institute for the Unification of Private Law (UNIDROIT) in Rome until it enters into force in accordance with Article XXVIII.
+This Protocol shall be open for signature in Cape Town on 16 November 2001 by States participating in the Diplomatic Conference to Adopt a Mobile Equipment Convention and an Aircraft Protocol held at Cape Town from 29 October to 16 November 2001.
+After 16 November 2001, this Protocol shall be open to all States for signature at the Headquarters of the International Institute for the Unification of Private Law (UNIDROIT) in Rome until it enters into force in accordance with Article XXVIII.
 
 ## 2.
 
@@ -774,4 +774,4 @@ Please acknowledge your agreement to this request and its terms by appropriate n
 
 ## History
 
-- Schedule 8: added, on 1 November 2010, by section 13 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
+- Schedule 8: added, on 1 November 2010, by section 13 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).

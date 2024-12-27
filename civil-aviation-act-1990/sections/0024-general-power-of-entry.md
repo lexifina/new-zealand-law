@@ -70,5 +70,5 @@
 - Section 24(6)﻿(b): amended, on 30 March 2007, by section 14(8) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 24(6)﻿(b): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 24(6)﻿(c): added, on 30 March 2007, by section 14(8) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 24(8): amended, on 1 October 2008, pursuant to section 116(a)﻿(vii) of the Policing Act 2008 (2008 No 72).
+- Section 24(8): amended, on 1 October 2008, pursuant to section 116(a)﻿(vii) of the Policing Act 2008 (2008 No 72).
 - Section 24(8): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).

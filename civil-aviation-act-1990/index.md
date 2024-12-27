@@ -468,7 +468,7 @@
 
 ### Part 12: Cape Town Convention and Aircraft Protocol
 
-> Part 12: added, on 1 November 2010, by section 12 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
+> Part 12: added, on 1 November 2010, by section 12 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
 
 - [Section 104: Interpretation](sections/0104-interpretation.md)
 - [Section 105: Cape Town Convention and Aircraft Protocol to have force of law](sections/0105-cape-town-convention-and-aircraft-protocol-to-have-force-of-law.md)

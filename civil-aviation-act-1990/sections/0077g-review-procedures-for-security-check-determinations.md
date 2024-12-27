@@ -56,6 +56,6 @@
 
 ## History
 
-- Section 77G: inserted, on 26 September 2007, by section 12(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77G: inserted, on 26 September 2007, by section 12(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 77G(1): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 77G(5): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).

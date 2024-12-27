@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 107: added, on 1 November 2010, by section 12 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
+- Section 107: added, on 1 November 2010, by section 12 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
 - Section 107(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

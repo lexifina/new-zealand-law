@@ -14,7 +14,7 @@ RECOGNIZING the need to modernize and consolidate the Warsaw Convention and rela
 
 RECOGNIZING the importance of ensuring protection of the interests of consumers in international carriage by air and the need for equitable compensation based on the principle of restitution;
 
-REAFFIRMING the desirability of an orderly development of international air transport operations and the smooth flow of passengers, baggage and cargo in accordance with the principles and objectives of the Convention on International Civil Aviation, done at Chicago on 7 December 1944;
+REAFFIRMING the desirability of an orderly development of international air transport operations and the smooth flow of passengers, baggage and cargo in accordance with the principles and objectives of the Convention on International Civil Aviation, done at Chicago on 7 December 1944;
 
 CONVINCED that collective State action for further harmonization and codification of certain rules governing international carriage by air through a new Convention is the most adequate means of achieving an equitable balance of interests;
 
@@ -206,26 +206,26 @@ This Article applies to all the liability provisions in the Convention, includin
 
 ### Article 21: Compensation in case of death or injury of passengers
 
-- **(1.)** For damages arising under paragraph 1 of Article 17 not exceeding 128 821 Special Drawing Rights for each passenger, the carrier shall not be able to exclude or limit its liability.
+- **(1.)** For damages arising under paragraph 1 of Article 17 not exceeding 151 880 Special Drawing Rights for each passenger, the carrier shall not be able to exclude or limit its liability.
 
-- **(2.)** The carrier shall not be liable for damages arising under paragraph 1 of Article 17 to the extent that they exceed for each passenger 128 821 Special Drawing Rights if the carrier proves that:
+- **(2.)** The carrier shall not be liable for damages arising under paragraph 1 of Article 17 to the extent that they exceed for each passenger 151 880 Special Drawing Rights if the carrier proves that:
 
   - **(a)** such damage was not due to the negligence or other wrongful act or omission of the carrier or its servants or agents; or
 
   - **(b)** such damage was solely due to the negligence or other wrongful act or omission of a third party.
 
-> Schedule 6 Article 21 paragraph 1: amended, on 28 August 2020, by clause 3(a) of the Civil Aviation (Montreal Convention) Order 2020 (LI 2020/163).
+> Schedule 6 Article 21 paragraph 1: amended, on 28 December 2024, by clause 4(a) of the Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269).
 
-> Schedule 6 Article 21 paragraph 2: amended, on 28 August 2020, by clause 3(a) of the Civil Aviation (Montreal Convention) Order 2020 (LI 2020/163).
+> Schedule 6 Article 21 paragraph 2: amended, on 28 December 2024, by clause 4(b) of the Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269).
 
 ### Article 22: Limits of liability in relation to delay, baggage and cargo
 
-- **(1.)** In the case of damage caused by delay as specified in Article 19 in the carriage of persons, the liability of the carrier for each passenger is limited to 5 346 Special Drawing Rights.
+- **(1.)** In the case of damage caused by delay as specified in Article 19 in the carriage of persons, the liability of the carrier for each passenger is limited to 6 303 Special Drawing Rights.
 
-- **(2.)** In the carriage of baggage, the liability of the carrier in the case of destruction, loss, damage or delay is limited to 1 288 Special Drawing Rights for each passenger unless the passenger has made, at the time when the checked baggage was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires.
+- **(2.)** In the carriage of baggage, the liability of the carrier in the case of destruction, loss, damage or delay is limited to 1 519 Special Drawing Rights for each passenger unless the passenger has made, at the time when the checked baggage was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires.
   In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the passenger's actual interest in delivery at destination.
 
-- **(3.)** In the carriage of cargo, the liability of the carrier in the case of destruction, loss, damage or delay is limited to a sum of 22 Special Drawing Rights per kilogramme, unless the consignor has made, at the time when the package was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires.
+- **(3.)** In the carriage of cargo, the liability of the carrier in the case of destruction, loss, damage or delay is limited to a sum of 26 Special Drawing Rights per kilogramme, unless the consignor has made, at the time when the package was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires.
   In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the consignor's actual interest in delivery at destination.
 
 - **(4.)** In the case of destruction, loss, damage or delay of part of the cargo, or of any object contained therein, the weight to be taken into consideration in determining the amount to which the carrier's liability is limited shall be only the total weight of the package or packages concerned.
@@ -236,11 +236,11 @@ This Article applies to all the liability provisions in the Convention, includin
 - **(6.)** The limits prescribed in Article 21 and in this Article shall not prevent the court from awarding, in accordance with its own law, in addition, the whole or part of the court costs and of the other expenses of the litigation incurred by the plaintiff, including interest.
   The foregoing provision shall not apply if the amount of the damages awarded, excluding court costs and other expenses of the litigation, does not exceed the sum which the carrier has offered in writing to the plaintiff within a period of six months from the date of the occurrence causing the damage, or before the commencement of the action, if that is later.
 
-> Schedule 6 Article 22 paragraph 1: amended, on 28 August 2020, by clause 3(b) of the Civil Aviation (Montreal Convention) Order 2020 (LI 2020/163).
+> Schedule 6 Article 22 paragraph 1: amended, on 28 December 2024, by clause 4(c) of the Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269).
 
-> Schedule 6 Article 22 paragraph 2: amended, on 28 August 2020, by clause 3(c) of the Civil Aviation (Montreal Convention) Order 2020 (LI 2020/163).
+> Schedule 6 Article 22 paragraph 2: amended, on 28 December 2024, by clause 4(d) of the Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269).
 
-> Schedule 6 Article 22 paragraph 3: amended, on 28 August 2020, by clause 3(d) of the Civil Aviation (Montreal Convention) Order 2020 (LI 2020/163).
+> Schedule 6 Article 22 paragraph 3: amended, on 28 December 2024, by clause 4(e) of the Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269).
 
 ### Article 23: Conversion of Monetary Units
 
@@ -440,8 +440,8 @@ The expression days when used in this Convention means calendar days, not workin
 
 ### Article 53: Signature, ratification and entry into force
 
-- **(1.)** This Convention shall be open for signature in Montreal on 28 May 1999 by States participating in the International Conference on Air Law held at Montreal from 10 to 28 May 1999.
-  After 28 May 1999, the Convention shall be open to all States for signature at the Headquarters of the International Civil Aviation Organization in Montreal until it enters into force in accordance with paragraph 6 of this Article.
+- **(1.)** This Convention shall be open for signature in Montreal on 28 May 1999 by States participating in the International Conference on Air Law held at Montreal from 10 to 28 May 1999.
+  After 28 May 1999, the Convention shall be open to all States for signature at the Headquarters of the International Civil Aviation Organization in Montreal until it enters into force in accordance with paragraph 6 of this Article.
 
 - **(2.)** The Convention shall similarly be open for signature by Regional Economic Integration Organisations.
   For the purpose of this Convention, a Regional Economic Integration Organisation means any organisation which is constituted by sovereign States of a given region which has competence in respect of certain matters governed by this Convention and has been duly authorized to sign and to ratify, accept, approve or accede to this Convention.
@@ -483,13 +483,13 @@ This Convention shall prevail over any rules which apply to international carria
 
 - **(1.)** between State Parties to this Convention by virtue of those States commonly being Party to
 
-  - **(a)** the *Convention for the Unification of Certain Rules Relating to International Carriage by Air* Signed at Warsaw on 12 October 1929 (hereinafter called the Warsaw Convention);
+  - **(a)** the *Convention for the Unification of Certain Rules Relating to International Carriage by Air* Signed at Warsaw on 12 October 1929 (hereinafter called the Warsaw Convention);
 
-  - **(b)** the *Protocol to Amend the Convention for the Unification of Certain Rules Relating to International Carriage by Air Signed at Warsaw on 12 October 1929*, Done at The Hague on 28 September 1955 (hereinafter called The Hague Protocol);
+  - **(b)** the *Protocol to Amend the Convention for the Unification of Certain Rules Relating to International Carriage by Air Signed at Warsaw on 12 October 1929*, Done at The Hague on 28 September 1955 (hereinafter called The Hague Protocol);
 
-  - **(c)** the *Convention, Supplementary to the Warsaw Convention, for the Unification of Certain Rules Relating to International Carriage by Air Performed by a Person Other than the Contracting Carrier*, signed at Guadalajara on 18 September 1961 (hereinafter called the Guadalajara Convention);
+  - **(c)** the *Convention, Supplementary to the Warsaw Convention, for the Unification of Certain Rules Relating to International Carriage by Air Performed by a Person Other than the Contracting Carrier*, signed at Guadalajara on 18 September 1961 (hereinafter called the Guadalajara Convention);
 
-  - **(d)** the *Protocol to Amend the Convention for the Unification of Certain Rules Relating to International Carriage by Air Signed at Warsaw on 12 October 1929 as Amended by the Protocol Done at The Hague on 28 September 1955* Signed at Guatemala City on 8 March 1971 (hereinafter called the Guatemala City Protocol);
+  - **(d)** the *Protocol to Amend the Convention for the Unification of Certain Rules Relating to International Carriage by Air Signed at Warsaw on 12 October 1929 as Amended by the Protocol Done at The Hague on 28 September 1955* Signed at Guatemala City on 8 March 1971 (hereinafter called the Guatemala City Protocol);
 
   - **(e)** Additional Protocol Nos. 1 to 3 and Montreal Protocol No. 4 to amend the Warsaw Convention as amended by The Hague Protocol or the Warsaw Convention as amended by both The Hague Protocol and the Guatemala City Protocol Signed at Montreal on 25 September 1975 (hereinafter called the Montreal Protocols); or
 
