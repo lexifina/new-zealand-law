@@ -28,7 +28,7 @@
 *Service charter*
 
 - [Clause 6: Service charter](0006-service-charter.md)
-- [Clause 7: Making of*Gazette* notice under section 35](0007-making-of-gazette-notice-under-section-35.md)
+- [Clause 7: Making of *Gazette* notice under section 35](0007-making-of-gazette-notice-under-section-35.md)
 
 *Remaking of civil aviation rules*
 

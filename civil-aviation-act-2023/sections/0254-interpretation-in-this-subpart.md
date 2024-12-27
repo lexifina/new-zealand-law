@@ -8,9 +8,9 @@ In this subpart, unless the context otherwise requires,—
 
 - **(b)** that appears before the Additional Provisions of the Hague Protocol affecting the Warsaw Convention in the amended Convention, as set out in Schedule 4
 
-**Additional Protocol No 1** means Additional Protocol No 1 to amend the Warsaw Convention, which opened for signature at Montreal on 25 September 1975
+**Additional Protocol No 1** means Additional Protocol No 1 to amend the Warsaw Convention, which opened for signature at Montreal on 25 September 1975
 
-**Additional Protocol No 2** means Additional Protocol No 2 to amend the Warsaw Convention and the Hague Protocol, which opened for signature at Montreal on 25 September 1975
+**Additional Protocol No 2** means Additional Protocol No 2 to amend the Warsaw Convention and the Hague Protocol, which opened for signature at Montreal on 25 September 1975
 
 **amended Convention** means the Convention—
 
@@ -18,7 +18,7 @@ In this subpart, unless the context otherwise requires,—
 
   - **(i)** the Hague Protocol:
 
-  - **(ii)** Additional Protocols Nos 1 and 2, and Protocol No 4:
+  - **(ii)** Additional Protocols Nos 1 and 2, and Protocol No 4:
 
 - **(b)** the English text of which is set out in Schedule 4
 
@@ -44,6 +44,6 @@ In this subpart, unless the context otherwise requires,—
 
 - **(b)** the English text of which is set out in Schedule 6
 
-**Protocol No 4** means Protocol No 4 to amend the Warsaw Convention and the Hague Protocol that opened for signature at Montreal on 25 September 1975
+**Protocol No 4** means Protocol No 4 to amend the Warsaw Convention and the Hague Protocol that opened for signature at Montreal on 25 September 1975
 
 **Warsaw Convention** means the Convention for the Unification of Certain Rules Relating to International Carriage by Air, which opened for signature at Warsaw on 12 October 1929, and includes the Additional Protocol to that Convention.

@@ -10,11 +10,11 @@
 
     - **(iii)** the Parties to the Hague Protocol; or
 
-    - **(iv)** the Parties to Additional Protocol No 1; or
+    - **(iv)** the Parties to Additional Protocol No 1; or
 
-    - **(v)** the Parties to Additional Protocol No 2; or
+    - **(v)** the Parties to Additional Protocol No 2; or
 
-    - **(vi)** the Parties to Protocol No 4; or
+    - **(vi)** the Parties to Protocol No 4; or
 
     - **(vii)** the High Contracting Parties to the Warsaw Convention; or
 

@@ -206,22 +206,26 @@ This Article applies to all the liability provisions in the Convention, includin
 
 ### Article 21: Compensation in case of death or injury of passengers
 
-- **(1.)** For damages arising under paragraph 1 of Article 17 not exceeding 128 821 Special Drawing Rights for each passenger, the carrier shall not be able to exclude or limit its liability.
+- **(1.)** For damages arising under paragraph 1 of Article 17 not exceeding 151 880 Special Drawing Rights for each passenger, the carrier shall not be able to exclude or limit its liability.
 
-- **(2.)** The carrier shall not be liable for damages arising under paragraph 1 of Article 17 to the extent that they exceed for each passenger 128 821 Special Drawing Rights if the carrier proves that:
+- **(2.)** The carrier shall not be liable for damages arising under paragraph 1 of Article 17 to the extent that they exceed for each passenger 151 880 Special Drawing Rights if the carrier proves that:
 
   - **(a)** such damage was not due to the negligence or other wrongful act or omission of the carrier or its servants or agents; or
 
   - **(b)** such damage was solely due to the negligence or other wrongful act or omission of a third party.
 
+> Schedule 6 Article 21 paragraph 1: amended, on 28 December 2024, by clause 6(a) of the Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269).
+
+> Schedule 6 Article 21 paragraph 2: amended, on 28 December 2024, by clause 6(b) of the Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269).
+
 ### Article 22: Limits of liability in relation to delay, baggage and cargo
 
-- **(1.)** In the case of damage caused by delay as specified in Article 19 in the carriage of persons, the liability of the carrier for each passenger is limited to 5 346 Special Drawing Rights.
+- **(1.)** In the case of damage caused by delay as specified in Article 19 in the carriage of persons, the liability of the carrier for each passenger is limited to 6 303 Special Drawing Rights.
 
-- **(2.)** In the carriage of baggage, the liability of the carrier in the case of destruction, loss, damage or delay is limited to 1 288 Special Drawing Rights for each passenger unless the passenger has made, at the time when the checked baggage was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires.
+- **(2.)** In the carriage of baggage, the liability of the carrier in the case of destruction, loss, damage or delay is limited to 1 519 Special Drawing Rights for each passenger unless the passenger has made, at the time when the checked baggage was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires.
   In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the passenger's actual interest in delivery at destination.
 
-- **(3.)** In the carriage of cargo, the liability of the carrier in the case of destruction, loss, damage or delay is limited to a sum of 22 Special Drawing Rights per kilogramme, unless the consignor has made, at the time when the package was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires.
+- **(3.)** In the carriage of cargo, the liability of the carrier in the case of destruction, loss, damage or delay is limited to a sum of 26 Special Drawing Rights per kilogramme, unless the consignor has made, at the time when the package was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires.
   In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the consignor's actual interest in delivery at destination.
 
 - **(4.)** In the case of destruction, loss, damage or delay of part of the cargo, or of any object contained therein, the weight to be taken into consideration in determining the amount to which the carrier's liability is limited shall be only the total weight of the package or packages concerned.
@@ -231,6 +235,12 @@ This Article applies to all the liability provisions in the Convention, includin
 
 - **(6.)** The limits prescribed in Article 21 and in this Article shall not prevent the court from awarding, in accordance with its own law, in addition, the whole or part of the court costs and of the other expenses of the litigation incurred by the plaintiff, including interest.
   The foregoing provision shall not apply if the amount of the damages awarded, excluding court costs and other expenses of the litigation, does not exceed the sum which the carrier has offered in writing to the plaintiff within a period of six months from the date of the occurrence causing the damage, or before the commencement of the action, if that is later.
+
+> Schedule 6 Article 22 paragraph 1: amended, on 28 December 2024, by clause 6(c) of the Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269).
+
+> Schedule 6 Article 22 paragraph 2: amended, on 28 December 2024, by clause 6(d) of the Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269).
+
+> Schedule 6 Article 22 paragraph 3: amended, on 28 December 2024, by clause 6(e) of the Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269).
 
 ### Article 23: Conversion of Monetary Units
 

@@ -14,9 +14,9 @@ In this Act, unless the context otherwise requires,—
 
 **Additional Protocol**, in subpart 2 of Part 8, has the meaning given to it in section 254
 
-**Additional Protocol No 1**, in subpart 2 of Part 8, has the meaning given to it in section 254
+**Additional Protocol No 1**, in subpart 2 of Part 8, has the meaning given to it in section 254
 
-**Additional Protocol No 2**, in subpart 2 of Part 8, has the meaning given to it in section 254
+**Additional Protocol No 2**, in subpart 2 of Part 8, has the meaning given to it in section 254
 
 **aerodrome**—
 
@@ -418,7 +418,7 @@ In this Act, unless the context otherwise requires,—
 
 **privileges to which a medical certificate relates**, in Schedule 2, has the meaning given to it in clause 1(3) of Schedule 2
 
-**Protocol No 4**, in subpart 2 of Part 8, has the meaning given to it in section 254
+**Protocol No 4**, in subpart 2 of Part 8, has the meaning given to it in section 254
 
 **qualifying person**, in subpart 9 of Part 9, has the meaning given to it in section 339(2)
 

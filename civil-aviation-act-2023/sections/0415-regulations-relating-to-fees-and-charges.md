@@ -40,4 +40,8 @@
 
   - **(a)** a notice given by the Minister is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
 
-  - **(b)** the notice must contain a statement to that effect.
+  - **(b)** the regulations must contain a statement to that effect.
+
+## History
+
+- Section 415(9)﻿(b): editorial change made by the PCO, on 3 June 2025, under sections 86(1) and 87(l)﻿(i) of the Legislation Act 2019 (2019 No 58).
