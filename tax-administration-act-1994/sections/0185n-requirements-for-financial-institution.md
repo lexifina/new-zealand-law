@@ -26,13 +26,13 @@
 
 - **(5)** The financial institution must, for each reporting period, give to the Commissioner a report of the information that the CRS applied standard and subsection (11) require the financial institution to provide to the competent authority.
 
-- **(6)** The report by the financial institution for a reporting period must be given to the Commissioner by the 30 June following the 31 March that is the end of the reporting period, except as given by subsection (7).
+- **(6)** The report by the financial institution for a reporting period must be given to the Commissioner by the 30 June following the 31 March that is the end of the reporting period, except as given by subsection (7).
 
 - **(7)** The first report by the financial institution for information with respect to a financial account that is maintained by a financial institution in a reporting period must be given to the Commissioner by—
 
-  - **(a)** 30 June 2018, if the financial account is identified before that date as being a reportable account that is a pre-existing individual account and a high value account:
+  - **(a)** 30 June 2018, if the financial account is identified before that date as being a reportable account that is a pre-existing individual account and a high value account:
 
-  - **(b)** 30 June 2019, if the financial account is identified before that date as being a reportable account that is a pre-existing entity account or that is a pre-existing individual account and a lower value account.
+  - **(b)** 30 June 2019, if the financial account is identified before that date as being a reportable account that is a pre-existing entity account or that is a pre-existing individual account and a lower value account.
 
 - **(8)** For the purposes of this section, a financial account is not an undocumented account except in a situation described in Section III, subparagraph B(5) or C(5)﻿(c) of the CRS applied standard.
 
@@ -48,7 +48,7 @@
 
 - **(14)** The financial institution is not permitted to choose for a report for a reporting period—
 
-  - **(a)** to use a reporting period other than a period ending with 31 March:
+  - **(a)** to use a reporting period other than a period ending with 31 March:
 
   - **(b)** to give the average balance of a financial account for a reporting period as being the balance for the financial account for the reporting period.
 
@@ -56,4 +56,4 @@
 
 ## History
 
-- Section 185N: inserted, on 1 July 2017 (applying for arrangements affecting the requirements of a person under this Part for a reporting period ending after 31 March 2017), by section 28(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 185N: inserted, on 1 July 2017 (applying for arrangements affecting the requirements of a person under this Part for a reporting period ending after 31 March 2017), by section 28(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

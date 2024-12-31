@@ -22,7 +22,7 @@
 
     - **(i)** the date on which the trust is formed, if a trustee is not a natural person or is a professional trustee; or
 
-    - **(ii)** the later of the date on which the trust is formed and 30 June 2013, if subparagraph (i) does not apply and a trustee becomes required to register the trust on the date on which the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 receives the Royal assent; or
+    - **(ii)** the later of the date on which the trust is formed and 30 June 2013, if subparagraph (i) does not apply and a trustee becomes required to register the trust on the date on which the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 receives the Royal assent; or
 
     - **(iii)** the later of the date on which the trust is formed and the date that is 4 years before the earliest date on which a trustee becomes required to register the trust, if subparagraphs (i) and (ii) do not apply:
 

@@ -18,8 +18,8 @@
 - Section 94(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 94(1): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 483(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 94(2)﻿(a): amended, on 25 November 2003 (applying to late payment penalties that arise with respect to 1997–98 and subsequent income years), by section 123(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 94(2)﻿(b): amended (with effect on 1 October 1996), on 30 June 2014, by section 160(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 94(2)﻿(b): amended (with effect on 1 October 1996), on 30 June 2014, by section 160(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 94(2)﻿(c): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 453 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 94(2)﻿(c): amended (with effect on 1 October 1996), on 30 June 2014, by section 160(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 94(2)﻿(c): amended (with effect on 1 October 1996), on 30 June 2014, by section 160(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 94(2)﻿(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 94(3): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

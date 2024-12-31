@@ -2,7 +2,7 @@
 
 - **(1)** The purpose of this clause is to facilitate the exchange of information between the Inland Revenue Department and the Accident Compensation Corporation for the purpose of establishing an information matching programme to enable the Corporation to assess levies for employers, self-employed persons, private domestic workers, and shareholder-employees in accordance with the Accident Compensation Act 2001.
 
-- **(2)** For the purposes of subclause (1), for the year commencing on 1 April 2002 and every subsequent year, on application by the chief executive of the Corporation, section 18 does not prevent the Commissioner supplying to any authorised officer of the Corporation all of the following information that is held by the department:
+- **(2)** For the purposes of subclause (1), for the year commencing on 1 April 2002 and every subsequent year, on application by the chief executive of the Corporation, section 18 does not prevent the Commissioner supplying to any authorised officer of the Corporation all of the following information that is held by the department:
 
   - **(a)** the names, addresses, and ACC file numbers for employers, self-employed persons, private domestic workers, and shareholder-employees:
 

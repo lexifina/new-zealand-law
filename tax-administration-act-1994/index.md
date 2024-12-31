@@ -532,6 +532,9 @@
 - [Section 78E: Information for underlying foreign credits](sections/0078e-information-for-underlying-foreign-credits.md) *(repealed)*
 - [Section 78F: Time for providing information in relation to underlying foreign credits](sections/0078f-time-for-providing-information-in-relation-to-underlying-foreign-credi.md) *(repealed)*
 - [Section 78G: Country-by-country report from large multinational group](sections/0078g-country-by-country-report-from-large-multinational-group.md)
+- [Section 78H: Registration for purposes of applied global anti-base erosion rules](sections/0078h-registration-for-purposes-of-applied-global-anti-base-erosion-rules.md)
+- [Section 78I: Pre-assessment annual information reporting requirements for purposes of applied global anti-base erosion rules](sections/0078i-pre-assessment-annual-information-reporting-requirements-for-purposes.md)
+- [Section 78J: Annual multinational top-up tax return](sections/0078j-annual-multinational-top-up-tax-return.md)
 - [Section 79: Other annual returns](sections/0079-other-annual-returns.md)
 - [Section 80: Commissioner may require other returns to be made](sections/0080-commissioner-may-require-other-returns-to-be-made.md)
 
@@ -860,6 +863,7 @@
 - [Section 92AA: Assessment for tax credits under Part M of Income Tax Act 2007](sections/0092aa-assessment-for-tax-credits-under-part-m-of-income-tax-act-2007.md) *(repealed)*
 - [Section 92AB: Assessments of liabilities of shareholders of qualifying companies](sections/0092ab-assessments-of-liabilities-of-shareholders-of-qualifying-companies.md)
 - [Section 92A: Basic rates of income tax](sections/0092a-basic-rates-of-income-tax.md)
+- [Section 92BA: Taxpayer assessment of multinational top-up tax](sections/0092ba-taxpayer-assessment-of-multinational-top-up-tax.md)
 - [Section 92B: Taxpayer assessment of GST](sections/0092b-taxpayer-assessment-of-gst.md)
 - [Section 93: Assessment of FBT](sections/0093-assessment-of-fbt.md)
 - [Section 93B: Trustee income: Commissioner’s power to assess](sections/0093b-trustee-income-commissioners-power-to-assess.md)
@@ -869,6 +873,7 @@
 - [Section 94B: Liability of wholly-owned group and other bodies to pay shortfall penalties](sections/0094b-liability-of-wholly-owned-group-and-other-bodies-to-pay-shortfall-pena.md)
 - [Section 94BB: Assessment of penalty for large multinational group failing to meet country-by-country reporting requirements](sections/0094bb-assessment-of-penalty-for-large-multinational-group-failing-to-meet-co.md)
 - [Section 94BC: Assessment of penalty for member of large multinational group failing to provide information](sections/0094bc-assessment-of-penalty-for-member-of-large-multinational-group-failing.md)
+- [Section 94BCB: Assessment of penalty for failing to register or provide information for purposes of applied global anti-base erosion rules](sections/0094bcb-assessment-of-penalty-for-failing-to-register-or-provide-information-f.md)
 - [Section 94BD: Assessment of penalty for trustee failing to register, or provide information for, foreign exemption trust](sections/0094bd-assessment-of-penalty-for-trustee-failing-to-register-or-provide-infor.md)
 - [Section 94C: Assessment of penalties under sections 142H and 142I](sections/0094c-assessment-of-penalties-under-sections-142h-and-142i.md)
 - [Section 94D: Assessment of penalties related to requirements under model rules](sections/0094d-assessment-of-penalties-related-to-requirements-under-model-rules.md)
@@ -1127,6 +1132,7 @@
 - [Section 139AA: Non-electronic filing penalty](sections/0139aa-non-electronic-filing-penalty.md)
 - [Section 139AAB: Penalty for large multinational group failing to meet country-by-country reporting requirements](sections/0139aab-penalty-for-large-multinational-group-failing-to-meet-country-by-count.md)
 - [Section 139AB: Penalty for member of large multinational group failing to provide information](sections/0139ab-penalty-for-member-of-large-multinational-group-failing-to-provide-inf.md)
+- [Section 139ABB: Penalty for failing to register or provide information for purposes of applied global anti-base erosion rules](sections/0139abb-penalty-for-failing-to-register-or-provide-information-for-purposes-of.md)
 - [Section 139AC: Penalty for trustee’s failure to register, provide information for, foreign exemption trust](sections/0139ac-penalty-for-trustees-failure-to-register-provide-information-for-forei.md)
 - [Section 139B: Late payment penalty](sections/0139b-late-payment-penalty.md)
 - [Section 139BA: Imposition of late payment penalties when financial relief sought](sections/0139ba-imposition-of-late-payment-penalties-when-financial-relief-sought.md)
@@ -1359,9 +1365,9 @@
 
 > Heading: inserted, on 1 July 2017, by section 21 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
-> Heading: inserted, on 1 July 2017 (applying for arrangements affecting the requirements of a person under this Part for a reporting period ending after 31 March 2017), by section 28(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+> Heading: inserted, on 1 July 2017 (applying for arrangements affecting the requirements of a person under this Part for a reporting period ending after 31 March 2017), by section 28(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
-> Heading: inserted, on 1 July 2017 (applying for arrangements affecting the requirements of a person under this Part for a reporting period ending after 31 March 2017), by section 28(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+> Heading: inserted, on 1 July 2017 (applying for arrangements affecting the requirements of a person under this Part for a reporting period ending after 31 March 2017), by section 28(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 > Heading: inserted, on 1 January 2024, by section 211 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
@@ -1480,6 +1486,7 @@
 - [Section 226D: Reportable jurisdictions for CRS standard and Part 11B](sections/0226d-reportable-jurisdictions-for-crs-standard-and-part-11b.md)
 - [Section 226E: Application of changes to CRS standard](sections/0226e-application-of-changes-to-crs-standard.md)
 - [Section 226F: Application of changes to model reporting standards for digital platforms](sections/0226f-application-of-changes-to-model-reporting-standards-for-digital-platfo.md)
+- [Section 226G: Application of changes to commentary or guidance relating to global anti-base erosion model rules](sections/0226g-application-of-changes-to-commentary-or-guidance-relating-to-global-an.md)
 
 ### Part 14: Transitional provisions and savings
 

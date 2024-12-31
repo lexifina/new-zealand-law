@@ -56,6 +56,8 @@
 
     - **(vi)** section EA 3(8) of the Income Tax Act 2007 in relation to accrual expenditure; or
 
+  - **(ed)** the applied global anti-base erosion rules, including commentary and guidance described in section HP 3(3)﻿(b) of the Income Tax Act 2007; or
+
   - **(f)** any Order in Council or regulation made under section 225 of this Act or under any of the Acts listed in paragraphs (a) to (ec) of this subsection, except—
 
     - **(i)** any provision to the extent that it is or could be the subject of a determination referred to in paragraph (e), (eb), or (ec); or
@@ -118,6 +120,7 @@
 - Section 91C(1)﻿(eb): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 91C(1)﻿(ec): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 91C(1)﻿(ec)﻿(i): amended, on 18 March 2019, by section 54(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91C(1)﻿(ed): inserted, on 1 January 2025, by section 145 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 91C(1)﻿(f): amended (with effect on 1 April 2008), on 17 July 2013, by section 113(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 91C(1)﻿(f): amended (with effect on 1 April 2005), on 19 December 2007 (applying for 2005–06 and later income years), by section 230(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91C(1)﻿(f)﻿(i): amended (with effect on 1 April 2008), on 17 July 2013, by section 113(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

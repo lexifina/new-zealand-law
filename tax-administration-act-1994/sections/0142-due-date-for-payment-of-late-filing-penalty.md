@@ -1,6 +1,6 @@
 # Section 142: Due date for payment of late filing penalty
 
-- **(1)** Except in the case of employment income information or a return required by sections 16 to 18 of the Goods and Services Tax Act 1985, the due date for payment of a late filing penalty is the later of a date specified by the Commissioner (being a date not less than 30 days after the day on which the Commissioner notifies the taxpayer that the penalty is payable), and—
+- **(1)** Except in the case of employment income information, or a multinational top-up tax return, or a return required by sections 16 to 18 of the Goods and Services Tax Act 1985, the due date for payment of a late filing penalty is the later of a date specified by the Commissioner (being a date not less than 30 days after the day on which the Commissioner notifies the taxpayer that the penalty is payable), and—
 
   - **(a)** the terminal tax date for the tax year to which the annual tax return relates; or
 
@@ -13,6 +13,8 @@
   - **(e)**
 
 - **(1A)** The due date for the payment of a late filing penalty for failing to provide employment income information is 30 days after the end of the month in which the employer is required to deliver their employment income information to the Commissioner.
+
+- **(1AB)** The due date for the payment of a late filing penalty for a multinational top-up tax return is the date specified by the Commissioner, which must not be less than 30 days after the day on which the Commissioner notifies the taxpayer that the penalty is payable.
 
 - **(1B)** The due date for the payment of a late filing penalty for a return required by sections 16 to 18 of the Goods and Services Tax Act 1985 for a taxable period is—
 
@@ -27,6 +29,7 @@
 ## History
 
 - Section 142: replaced, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 142(1): amended, on 1 January 2025, by section 155(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 142(1): amended, on 1 April 2019, by section 357(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 142(1): amended, on 1 April 2008 (applying for a tax return required to be furnished under sections 16–18 of the Goods and Services Tax Act 1985 and due on or after 1 April 2008), by section 260(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 142(1): amended, on 7 October 1998 (applying on and after 1 April 1999), by section 34(1)﻿(a) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
@@ -42,5 +45,6 @@
 - Section 142(1)﻿(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 142(1)﻿(e): repealed, on 7 October 1998 (applying to an annual tax return and reconciliation statements required to be furnished for 1999–2000 and subsequent income years), by section 34(1)﻿(c) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 142(1A): replaced, on 1 April 2019, by section 357(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 142(1AB): inserted, on 1 January 2025, by section 155(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 142(1B): inserted, on 1 April 2008 (applying for a tax return required to be furnished under sections 16–18 of the Goods and Services Tax Act 1985 and due on or after 1 April 2008), by section 260(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 142(2): amended, on 1 April 2019, by section 357(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

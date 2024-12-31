@@ -20,9 +20,9 @@
 
   - **(a)** in electronic form and by means of an electronic communication as prescribed by the Commissioner; and
 
-  - **(b)** for the period in the tax year from 1 April to 30 September, by 20th October after the end of the period; and
+  - **(b)** for the period in the tax year from 1 April to 30 September, by 20th October after the end of the period; and
 
-  - **(c)** for the period in the tax year from 1 October to 31 March, by 20th April after the end of the period.
+  - **(c)** for the period in the tax year from 1 October to 31 March, by 20th April after the end of the period.
 
 ## History
 

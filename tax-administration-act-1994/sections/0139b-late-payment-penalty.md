@@ -36,9 +36,9 @@
 
 - **(2B)** Despite subsection (2)﻿(b), a taxpayer is not liable to pay an incremental late payment penalty to the extent to which the relevant tax to pay is—
 
-  - **(a)** GST for a GST return period ending within 8 days of 31 March 2017:
+  - **(a)** GST for a GST return period ending within 8 days of 31 March 2017:
 
-  - **(b)** GST for a GST return period ending after 31 March 2017:
+  - **(b)** GST for a GST return period ending after 31 March 2017:
 
   - **(bb)** further income tax under section OB 65, OB 66, OK 21, or OK 22 of the Income Tax Act 2007 imposed for the 2018–19 and later income years:
 

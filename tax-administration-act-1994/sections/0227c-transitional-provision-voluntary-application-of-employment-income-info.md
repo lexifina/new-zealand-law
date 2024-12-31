@@ -1,6 +1,6 @@
 # Section 227C: Transitional provision: voluntary application of employment income information provisions
 
-- **(1)** This section applies for the purposes of this Act and the Income Tax Act 2007, when an employer or PAYE intermediary, other than an employer who provides their employment income information by non-electronic means, is required to provide an employer monthly schedule and a PAYE income payment form in the period that starts on 1 April 2018 and ends on 31 March 2019 (the *transitional period*).
+- **(1)** This section applies for the purposes of this Act and the Income Tax Act 2007, when an employer or PAYE intermediary, other than an employer who provides their employment income information by non-electronic means, is required to provide an employer monthly schedule and a PAYE income payment form in the period that starts on 1 April 2018 and ends on 31 March 2019 (the *transitional period*).
 
 - **(2)** Despite the commencement provisions in the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (the *amendment Act*) relating to the provision of employment income information, the application of new thresholds, and the consequential amendments to the KiwiSaver Act 2006, the employer may choose to apply the provisions in the amendment Act for the transitional period, or a part of it, in place of the provisions in this Act and the Income Tax Act 2007 for the delivery of the employer monthly schedule and PAYE income payment form.
 

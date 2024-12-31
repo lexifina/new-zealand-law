@@ -18,7 +18,7 @@
 - Section 93(1): amended, on 1 October 1996, by section 15(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 93(1): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 483(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 93(2)﻿(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 93(2)﻿(b): amended (with effect on 1 October 1996), on 30 June 2014, by section 159 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 93(2)﻿(b): amended (with effect on 1 October 1996), on 30 June 2014, by section 159 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 93(2)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 93(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 93(3): amended, on 1 October 1996, by section 15(2)﻿(a) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).

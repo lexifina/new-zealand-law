@@ -44,7 +44,7 @@
 
   - **(c)** in relation to which information must be provided under this Act to the Commissioner by—
 
-    - **(i)** for the items referred to in paragraph (a)﻿(i) to (iv), 31 May in the next tax year:
+    - **(i)** for the items referred to in paragraph (a)﻿(i) to (iv), 31 May in the next tax year:
 
     - **(ii)** for the item referred to in paragraph (a)﻿(v), the date referred to in section 25K.
 

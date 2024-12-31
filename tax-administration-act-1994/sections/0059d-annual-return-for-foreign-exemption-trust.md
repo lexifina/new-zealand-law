@@ -12,7 +12,7 @@
 
     - **(i)** a date (the *balance date*) for which the trustee prepares financial statements or is required to prepare financial statements; or
 
-    - **(ii)** 31 March if the trustee does not prepare financial statements and is not required to prepare financial statements; and
+    - **(ii)** 31 March if the trustee does not prepare financial statements and is not required to prepare financial statements; and
 
   - **(c)** begins after 31 March 2023, if a trustee becomes required to register the trust on the date of enactment of this subsection; and
 
@@ -58,7 +58,7 @@
 
     - **(i)** 6 months after the balance date for the trust and the return year, if the trust has a balance date; or
 
-    - **(ii)** the 30 September following the end of the return year, if the trust does not have a balance date.
+    - **(ii)** the 30 September following the end of the return year, if the trust does not have a balance date.
 
 ## History
 

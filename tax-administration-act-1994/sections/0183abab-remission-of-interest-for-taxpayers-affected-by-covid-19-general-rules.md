@@ -4,13 +4,13 @@
 
   - **(a)** the taxpayer’s ability to make a payment required by a tax law on or before the due date for the payment is significantly adversely affected by COVID-19; and
 
-  - **(b)** the due date for the payment is no earlier than 14 February 2020; and
+  - **(b)** the due date for the payment is no earlier than 14 February 2020; and
 
   - **(c)** the taxpayer is charged with interest under Part 7 for failing to make the payment by the due date; and
 
   - **(d)** the requirement for the payment does not arise from an election under section IZ 8 of the Income Tax Act 2007 by the taxpayer, or by a company in the same group of companies as the taxpayer.
 
-- **(2)** The taxpayer may ask the Commissioner to remit interest accrued after 14 February 2020 (the *interest*) on the payment.
+- **(2)** The taxpayer may ask the Commissioner to remit interest accrued after 14 February 2020 (the *interest*) on the payment.
 
 - **(3)** The Commissioner may remit the interest if—
 

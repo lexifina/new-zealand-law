@@ -8,7 +8,7 @@
 
   - **(b)** any other information required by the Commissioner.
 
-- **(3)** The form described in subsection (2) must be given to the Commissioner on or before the 31 May following the end of the relevant tax year.
+- **(3)** The form described in subsection (2) must be given to the Commissioner on or before the 31 May following the end of the relevant tax year.
 
 ## History
 

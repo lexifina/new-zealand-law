@@ -38,9 +38,9 @@
 
 > Example for section 120F(1) (illustrative only)
 >
-> On 1 September 2019, an assessment of $100 tax to pay is raised for the 2018–19 tax year.
+> On 1 September 2019, an assessment of $100 tax to pay is raised for the 2018–19 tax year.
 > This amount incurs $5 use of money interest.
-> On 1 September 2020 a re-assessment of $120 tax to pay is raised for the 2018–19 tax year along with an additional amount of $3 UOMI.
+> On 1 September 2020 a re-assessment of $120 tax to pay is raised for the 2018–19 tax year along with an additional amount of $3 UOMI.
 > The taxpayer pays the balance of $128.
 > Payments are applied against the $5 use of money interest (i.e. interest on the earliest unpaid amount), then against the $100 tax.
 > Next, payments are applied against the $3 use of money interest on $20 tax to pay, then against the $20 tax.

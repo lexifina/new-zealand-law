@@ -4,7 +4,7 @@ A payer referred to in section 25E(1)﻿(d) must deliver the investment income i
 
 - **(a)** in electronic form and by means of an electronic communication as prescribed by the Commissioner; and
 
-- **(b)** by 31 May after the end of the tax year.
+- **(b)** by 31 May after the end of the tax year.
 
 ## History
 

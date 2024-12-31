@@ -26,7 +26,7 @@
 
     - **(i)** 365, if subparagraph (ii) does not apply:
 
-    - **(ii)** 366, if the income year or income years corresponding to the tax year include a 29 February:
+    - **(ii)** 366, if the income year or income years corresponding to the tax year include a 29 February:
 
   - **(c)** *income year days* is the total days in the income year or income years corresponding to the tax year.
 

@@ -146,7 +146,7 @@
 
   - **(cb)** a promoter penalty; or
 
-  - **(cbb)** a penalty under section 139AAB, 139AB, or 139AC; or
+  - **(cbb)** a penalty under section 139AAB, 139AB, 139ABB, or 139AC; or
 
   - **(cc)** a penalty under section 142H, 142I, 142J, or 142K; or
 
@@ -228,7 +228,7 @@
 
   - **(a)** developed by the Organisation for Economic Co-operation and Development and the Group of Twenty countries; and
 
-  - **(b)** agreed by the Council for the Organisation for Economic Co-operation and Development on 15 July 2014; and
+  - **(b)** agreed by the Council for the Organisation for Economic Co-operation and Development on 15 July 2014; and
 
   - **(c)** contained in Part IIB of the CRS publication
 
@@ -580,6 +580,8 @@
   - **(a)** developed by the Organisation for Economic Co-operation and Development and the Group of Twenty countries; and
 
   - **(b)** agreed by the Council for the Organisation for Economic Co-operation and Development
+
+  **multinational top-up tax return** means a return required under section 78J
 
   **natural person**—
 
@@ -1256,7 +1258,7 @@
 - Section 3(1) *civil penalty*: replaced (with effect on 1 April 1997), on 23 September 1997, by section 68(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 3(1) *civil penalty* paragraph (c): amended, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 3(1)﻿(b) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) *civil penalty* paragraph (cb): inserted, on 26 March 2003, by section 82(6) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 3(1) *civil penalty* paragraph (cbb): inserted, on 29 March 2024, by section 129(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 3(1) *civil penalty* paragraph (cbb): replaced, on 1 January 2025, by section 129(3) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 3(1) *civil penalty* paragraph (cc): inserted, on 1 July 2017, by section 9(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *civil penalty* paragraph (cc): amended (with effect on 1 January 2024), on 28 March 2024, by section 129(5) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 3(1) *civil penalty* paragraph (cc): amended (with effect on 1 April 2023), on 28 March 2024, by section 129(4) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
@@ -1448,6 +1450,7 @@
 - Section 3(1) *Maori authority distribution penalty tax*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *Ministry*: inserted, on 18 March 2019, by section 5(34) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *model reporting standard for digital platforms*: inserted, on 1 January 2024, by section 162(7) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 3(1) *multinational top-up tax return*: inserted, on 1 January 2025, by section 129(7) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 3(1) *natural person*: inserted, on 29 March 2018, by section 261(11) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) *new provisional taxpayer*: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *new return date*: repealed (with effect on 1 April 2005), on 18 December 2006, by section 169(3)﻿(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -1458,7 +1461,7 @@
 - Section 3(1) *non-filing taxpayer*: inserted, on 1 April 2019, by section 5(36) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *non-qualifying objection*: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(35) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *non-qualifying objection* paragraph (c): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 3(1) *non-resident seasonal worker*: inserted (with effect on 1 April 2008), on 30 June 2014, by section 151(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 3(1) *non-resident seasonal worker*: inserted (with effect on 1 April 2008), on 30 June 2014, by section 151(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) *notice*: replaced, on 2 June 2016, by section 76(7) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) *notice of proposed adjustment*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(36) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *notice of proposed adjustment*: amended, on 26 November 1998 (applying on and after 1 April 1999), by section 25(1) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).

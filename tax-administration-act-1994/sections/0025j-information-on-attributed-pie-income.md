@@ -6,7 +6,7 @@ A payer referred to in section 25E(1)﻿(f) must deliver the investment income i
 
 - **(b)** by the following relevant date:
 
-  - **(i)** 15 May after the end of the tax year, if the PIE has a corresponding income year that does not end after the end of the tax year:
+  - **(i)** 15 May after the end of the tax year, if the PIE has a corresponding income year that does not end after the end of the tax year:
 
   - **(ii)** the end of the second month after that in which the PIE’s corresponding income year ends, if the PIE has a corresponding income year that ends after the end of the tax year:
 

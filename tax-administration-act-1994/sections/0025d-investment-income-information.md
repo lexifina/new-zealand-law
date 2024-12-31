@@ -24,7 +24,7 @@
 
 ### When information obtained before April 2018
 
-- **(5)** Despite subsection (1), if the following items of information have been obtained before 1 April 2018, the requirement to include the item in investment income information provided to the Commissioner applies only when it is held in electronic form:
+- **(5)** Despite subsection (1), if the following items of information have been obtained before 1 April 2018, the requirement to include the item in investment income information provided to the Commissioner applies only when it is held in electronic form:
 
   - **(a)** a person’s date of birth:
 

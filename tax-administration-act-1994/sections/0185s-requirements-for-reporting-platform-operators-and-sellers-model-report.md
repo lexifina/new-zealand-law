@@ -14,13 +14,13 @@
 
   - **(c)** the optional provision contained in section I, A(3) of the reporting standard relating to excluded platform operators does not apply in New Zealand:
 
-  - **(d)** the commencement provision contained in section II, F(2)﻿(a) in the reporting standard is treated as a reference to 1 January 2024:
+  - **(d)** the commencement provision contained in section II, F(2)﻿(a) in the reporting standard is treated as a reference to 1 January 2024:
 
   - **(e)** the provision contained in section III, B(2)﻿(c) and B(3)﻿(c) in the reporting standard is treated as a reference to the list maintained by the Commissioner that outlines those receiving jurisdictions using financial account identifier information:
 
   - **(f)** Annex A in the reporting standard does not apply:
 
-  - **(g)** for the purposes of section III, A(1) and A(2) of the reporting standard, a reference to 31 January is treated as a reference to 7 February.
+  - **(g)** for the purposes of section III, A(1) and A(2) of the reporting standard, a reference to 31 January is treated as a reference to 7 February.
 
 ## History
 

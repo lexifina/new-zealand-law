@@ -15,7 +15,7 @@
 
 ### Application of section 6I
 
-- **(4)** Section 6I applies in relation to a variation of a provision for some or all of the period starting on 17 March 2020 and ending on 30 September 2021.
+- **(4)** Section 6I applies in relation to a variation of a provision for some or all of the period starting on 17 March 2020 and ending on 30 September 2021.
   However, the Governor-General may, by Order in Council made on the recommendation of the Minister of Revenue, extend the application of section 6I if it is reasonably necessary in the circumstances because of the continuing impact of COVID-19 related measures or circumstances.
 
 ### Extended meaning of Inland Revenue Acts

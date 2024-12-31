@@ -33,7 +33,7 @@
 - **(4)** In this section, *tax* does not include a civil penalty.
 
 - **(5)** This section comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more orders may be made appointing different dates for different tax types and for different purposes.
-  To the extent to which it is not previously brought into force, this section comes into force on 1 April 2023.
+  To the extent to which it is not previously brought into force, this section comes into force on 1 April 2023.
 
 - **(6)** For a tax type in relation to which an order is made under subsection (5), this section applies to a new assessment for the tax type or an increased assessment for the tax type and section 142A does not apply for that tax type.
 
