@@ -4161,6 +4161,15 @@
 - [Section HM 75: Transition: treatment of shares held in certain companies](sections/hm-0075-transition-treatment-of-shares-held-in-certain-companies.md)
 - [Section HM 76: Transition: FDPA companies](sections/hm-0076-transition-fdpa-companies.md) *(repealed)*
 
+#### Subpart HP: Taxation of members of certain multinational groups
+
+> Subpart HP: inserted, on 1 January 2025, by section 102(1) (and see section 102(2) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+- [Section HP 1: Liability for multinational top-up tax](sections/hp-0001-liability-for-multinational-top-up-tax.md)
+- [Section HP 2: Payment date for multinational top-up tax](sections/hp-0002-payment-date-for-multinational-top-up-tax.md)
+- [Section HP 3: Application of global anti-base erosion model rules](sections/hp-0003-application-of-global-anti-base-erosion-model-rules.md)
+- [Section HP 4: Meaning of terms defined in global anti-base erosion model rules](sections/hp-0004-meaning-of-terms-defined-in-global-anti-base-erosion-model-rules.md)
+
 #### Subpart HR: Other entities
 
 > Heading: repealed (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -6634,6 +6643,7 @@
 - [Schedule 23: Meaning of permanent establishment](schedules/0023-meaning-of-permanent-establishment/index.md)
 - [Schedule 24: International tax rules: grey list countries](schedules/0024-international-tax-rules-grey-list-countries.md)
 - [Schedule 25: Foreign investment funds](schedules/0025-foreign-investment-funds.md)
+- [Schedule 25B: Items modifying global anti-base erosion model rules](schedules/0025b-items-modifying-global-anti-base-erosion-model-rules.md)
 - [Schedule 26: Low tax jurisdictions or territories](schedules/0026-low-tax-jurisdictions-or-territories.md) *(repealed)*
 - [Schedule 27: Countries and types of income with unrecognised tax](schedules/0027-countries-and-types-of-income-with-unrecognised-tax.md)
 - [Schedule 28: Requirements for complying fund rules](schedules/0028-requirements-for-complying-fund-rules.md)

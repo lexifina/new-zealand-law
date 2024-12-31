@@ -334,6 +334,8 @@ In this Act, unless the context requires otherwise,—
 
 - **(h)** qualifying company election tax:
 
+- **(hb)** multinational top-up tax:
+
 - **(i)** PAYE:
 
 - **(j)** FBT:
@@ -369,6 +371,8 @@ In this Act, unless the context requires otherwise,—
 **annual taxing Act** means the provisions of any Act by which the rates of income tax are fixed for a tax year
 
 **annual total deduction** is defined in section BC 3 (Annual total deduction)
+
+**applied global anti-base erosion rules** means the global anti-base erosion model rules as applied by section HP 3 (Application of global anti-base erosion model rules)
 
 **apply**, for a mode of communication, has the meaning set out in section 14C of the Tax Administration Act 1994
 
@@ -4499,6 +4503,8 @@ Canterbury earthquake relief) for the purposes of that section
 
   - **(ii)** does not include a vehicle the gross laden weight of which is more than 3500 kilograms
 
+**multinational top-up tax** means tax payable under subpart HP (Taxation of members of certain multinational groups)
+
 **multi-rate PIE** means a company, superannuation fund, or group investment fund that—
 
 - **(a)** meets the requirements of section HM 7 (Requirements); and
@@ -7806,12 +7812,14 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *ancillary tax* paragraph (e): repealed, on 1 April 2017, by section 288(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *ancillary tax* paragraph (f): repealed, on 1 April 2017, by section 288(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *ancillary tax* paragraph (g): repealed, on 1 April 2017, by section 288(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 *ancillary tax* paragraph (hb): inserted, on 1 January 2025, by section 118(7) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *ancillary tax* paragraph (kb): inserted, on 1 April 2008, by section 550(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *ancillary tax* paragraph (kc): inserted, on 1 July 2016, by section 50(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 *ancillary tax* paragraph (n): repealed, on 2 June 2016, by section 71(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 *annual branch equivalent tax account return*: amended (with effect on 1 July 2012), on 30 March 2021, by section 135(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 *annual FDPA return*: repealed, on 1 April 2017, by section 288(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *annual PCA return*: repealed, on 30 March 2017, by section 288(5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 *applied global anti-base erosion rules*: inserted, on 1 January 2025, by section 118(8) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *apply*: inserted, on 2 June 2016, by section 71(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 *approved AIM provider*: inserted, on 1 April 2018, by section 46(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 *approved research and development cap*: inserted, on 1 April 2019, by section 21(2) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
@@ -8606,6 +8614,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *monthly instalment plan*: amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *mortality profit*: repealed, on 1 July 2010, by section 557(120) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *mortality profit formula*: repealed, on 1 July 2010, by section 557(120) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *multinational top-up tax*: inserted, on 1 January 2025, by section 118(32) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *multi-rate PIE*: inserted, on 1 April 2010, by section 557(121) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *multi-rate PIE* paragraph (d): amended, on 18 March 2019, by section 278(19) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 *multi-rate PIE* paragraph (e): repealed, on 1 July 2010, by section 557(122) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

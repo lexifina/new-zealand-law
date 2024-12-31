@@ -44,13 +44,33 @@
 
 ### Overriding effect
 
-- **(4)** Despite anything in this Act, except subsection (5), or section RF 11C (Interest paid by non-resident companies to non-residents) or (5B) or section BG 1 or GB 54 (which relate to tax avoidance) or, or in any other Inland Revenue Act or the Official Information Act 1982 or the Privacy Act 2020, a double tax agreement has effect in relation to—
+- **(4)** Despite anything in this Act, except the provisions listed in subsection (4B), or in any other Inland Revenue Act or the Official Information Act 1982 or the Privacy Act 2020, a double tax agreement has effect in relation to—
 
   - **(a)** income tax:
 
   - **(b)** any other tax imposed by this Act:
 
-  - **(c)** the exchange of information that relates to a tax, as defined in paragraphs (a)﻿(i) to (v) of the definition of **tax** in section 3 of the Tax Administration Act 1994.
+  - **(c)** the exchange of information that relates to a tax, as defined in paragraph (a)﻿(i) to (v) of the definition of **tax** in section 3(1) of the Tax Administration Act 1994.
+
+### Provisions
+
+- **(4B)** The provisions of this Act referred to in subsection (4) are—
+
+  - **(a)** subsection (4C):
+
+  - **(b)** subsection (5):
+
+  - **(c)** subsection (5B):
+
+  - **(d)** section BG 1 (Tax avoidance):
+
+  - **(e)** section GB 54 (Arrangements involving establishments):
+
+  - **(f)** section RF 11C (Interest paid by non-resident companies to non-residents).
+
+### Exclusion: multinational top-up tax
+
+- **(4C)** A double tax agreement does not have effect in relation to multinational top-up tax unless the double tax agreement expressly provides otherwise.
 
 ### Agreement for recovery of tax
 
@@ -68,7 +88,7 @@
 
 - **(7)** A reference in a double tax agreement to 2 persons being unrelated is to be read, if possible, as a reference to 2 persons being not associated.
 
-*Defined in this Act: associated, business, double tax agreement, income, income tax, Inland Revenue Acts, net income, New Zealand, New Zealand resident, non-resident, pay, source in New Zealand, tax*
+*Defined in this Act: associated, business, double tax agreement, income, income tax, Inland Revenue Acts, multinational top-up tax, net income, New Zealand, New Zealand resident, non-resident, pay, source in New Zealand, tax*
 
 ## History
 
@@ -76,12 +96,15 @@
 - Section BH 1(3): replaced, on 30 March 2017, by section 6(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section BH 1(3B) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section BH 1(3B): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section BH 1(4): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
-- Section BH 1(4): amended, on 1 July 2018, by section 4(2) (and see section 4(4) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
-- Section BH 1(4): amended (with effect on 1 April 2008), on 27 June 2018, by section 4(1) (and see section 4(3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
-- Section BH 1(4): amended, on 30 March 2017, by section 6(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section BH 1(4) heading: replaced, on 1 January 2025, by section 7(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section BH 1(4): replaced, on 1 January 2025, by section 7(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section BH 1(4B) heading: inserted, on 1 January 2025, by section 7(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section BH 1(4B): inserted, on 1 January 2025, by section 7(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section BH 1(4C) heading: inserted, on 1 January 2025, by section 7(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section BH 1(4C): inserted, on 1 January 2025, by section 7(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section BH 1(5B) heading: inserted, on 1 July 2014, by section 6(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section BH 1(5B): inserted, on 1 July 2014, by section 6(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section BH 1(7) heading: added, on 8 December 2009, by section 5 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section BH 1(7): added, on 8 December 2009, by section 5 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section BH 1 list of defined terms *associated*: inserted, on 8 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section BH 1 list of defined terms *multinational top-up tax*: inserted, on 1 January 2025, by section 7(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

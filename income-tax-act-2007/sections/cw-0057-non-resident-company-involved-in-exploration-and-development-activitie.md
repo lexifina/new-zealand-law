@@ -4,9 +4,9 @@
 
 - **(1)** An amount of income derived by a non-resident company from exploration and development activities in an offshore permit area is exempt income if it is derived in the period that—
 
-  - **(a)** starts on 1 January 2020; and
+  - **(a)** starts on 1 January 2025; and
 
-  - **(b)** ends on 31 December 2024.
+  - **(b)** ends on 31 December 2029.
 
 ### Some definitions
 
@@ -35,5 +35,7 @@
 ## History
 
 - Section CW 57(1)﻿(a): replaced, on 1 January 2020, by section 51 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section CW 57(1)﻿(a): amended, on 1 January 2025, by section 24(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CW 57(1)﻿(b): replaced, on 1 January 2020, by section 51 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section CW 57(1)﻿(b): amended, on 1 January 2025, by section 24(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CW 57(2) *exploration and development activities*: replaced, on 1 January 2015, by section 34(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
