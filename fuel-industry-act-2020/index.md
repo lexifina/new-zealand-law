@@ -164,6 +164,41 @@
 
 - [Section 51: Interpretation](sections/0051-interpretation.md)
 
+#### Subpart 2: Stockholding obligation
+
+> Subpart 2: inserted, on 1 January 2025, by section 14 of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+> Heading: inserted, on 1 January 2025, by section 14 of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+> Heading: inserted, on 1 January 2025, by section 14 of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+> Heading: inserted, on 1 January 2025, by section 14 of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+> Heading: inserted, on 1 January 2025, by section 14 of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+
+*Application*
+
+- [Section 52: Purpose of this subpart](sections/0052-purpose-of-this-subpart.md)
+- [Section 53: Persons to which obligation applies](sections/0053-persons-to-which-obligation-applies.md)
+- [Section 54: Fuel on which obligation is based](sections/0054-fuel-on-which-obligation-is-based.md)
+- [Section 55: Disregarded fuels](sections/0055-disregarded-fuels.md)
+
+*Imposition of stockholding obligation*
+
+- [Section 56: Imposition of obligation](sections/0056-imposition-of-obligation.md)
+- [Section 57: Initial obligation](sections/0057-initial-obligation.md)
+- [Section 58: Regulations relating to stockholding obligation](sections/0058-regulations-relating-to-stockholding-obligation.md)
+- [Section 59: Exemptions from stockholding obligation](sections/0059-exemptions-from-stockholding-obligation.md)
+
+*Entitlement agreements*
+
+- [Section 60: Entitlement agreements as mechanism for meeting obligations](sections/0060-entitlement-agreements-as-mechanism-for-meeting-obligations.md)
+
+*Review*
+
+- [Section 61: Review](sections/0061-review.md)
+
 #### Subpart 3: Information disclosure requirements for purpose of this Part
 
 > Subpart 3: inserted, on 1 July 2024, by section 14 of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
