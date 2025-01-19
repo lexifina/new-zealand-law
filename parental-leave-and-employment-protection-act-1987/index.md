@@ -109,67 +109,67 @@
 
 ### Part 3B: COVID-19 response workers
 
-> Part 3B: inserted, on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+> Part 3B: repealed, on 20 January 2025, by section 30JA.
 
-> Heading: inserted, on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+> Heading: repealed, on 20 January 2025, by section 30JA.
 
-> Heading: inserted, on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+> Heading: repealed, on 20 January 2025, by section 30JA.
 
-> Heading: inserted, on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+> Heading: repealed, on 20 January 2025, by section 30JA.
 
-> Heading: inserted, on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+> Heading: repealed, on 20 January 2025, by section 30JA.
 
-> Heading: inserted, on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+> Heading: repealed, on 20 January 2025, by section 30JA.
 
-> Heading: inserted, on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+> Heading: repealed, on 20 January 2025, by section 30JA.
 
-> Heading: inserted, on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+> Heading: repealed, on 20 January 2025, by section 30JA.
 
-> Heading: inserted, on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+> Heading: repealed, on 20 January 2025, by section 30JA.
 
-- [Section 30JA: Repeal of this Part](sections/0030ja-repeal-of-this-part.md)
-- [Section 30JB: Retrospective application of this Part](sections/0030jb-retrospective-application-of-this-part.md)
-- [Section 30JC: Interpretation](sections/0030jc-interpretation.md)
-- [Section 30JD: Meaning of COVID-19 response worker](sections/0030jd-meaning-of-covid-19-response-worker.md)
-- [Section 30JE: COVID-19 response work day is not keeping-in-touch day](sections/0030je-covid-19-response-work-day-is-not-keeping-in-touch-day.md)
+- [Section 30JA: Repeal of this Part](sections/0030ja-repeal-of-this-part.md) *(repealed)*
+- [Section 30JB: Retrospective application of this Part](sections/0030jb-retrospective-application-of-this-part.md) *(repealed)*
+- [Section 30JC: Interpretation](sections/0030jc-interpretation.md) *(repealed)*
+- [Section 30JD: Meaning of COVID-19 response worker](sections/0030jd-meaning-of-covid-19-response-worker.md) *(repealed)*
+- [Section 30JE: COVID-19 response work day is not keeping-in-touch day](sections/0030je-covid-19-response-work-day-is-not-keeping-in-touch-day.md) *(repealed)*
 
 *Parental leave payments*
 
-- [Section 30JF: Application for parental leave payments after period of COVID-19 response work](sections/0030jf-application-for-parental-leave-payments-after-period-of-covid-19-respo.md)
-- [Section 30JG: COVID-19 response worker must notify temporary return to work if receiving payment](sections/0030jg-covid-19-response-worker-must-notify-temporary-return-to-work-if-recei.md)
-- [Section 30JH: No payments in relation to period of COVID-19 response work](sections/0030jh-no-payments-in-relation-to-period-of-covid-19-response-work.md)
-- [Section 30JI: End of parental leave payments](sections/0030ji-end-of-parental-leave-payments.md)
-- [Section 30JJ: Primary carer leave need not be for 1 continuous period](sections/0030jj-primary-carer-leave-need-not-be-for-1-continuous-period.md)
-- [Section 30JK: Payment need not relate to 1 continuous period](sections/0030jk-payment-need-not-relate-to-1-continuous-period.md)
+- [Section 30JF: Application for parental leave payments after period of COVID-19 response work](sections/0030jf-application-for-parental-leave-payments-after-period-of-covid-19-respo.md) *(repealed)*
+- [Section 30JG: COVID-19 response worker must notify temporary return to work if receiving payment](sections/0030jg-covid-19-response-worker-must-notify-temporary-return-to-work-if-recei.md) *(repealed)*
+- [Section 30JH: No payments in relation to period of COVID-19 response work](sections/0030jh-no-payments-in-relation-to-period-of-covid-19-response-work.md) *(repealed)*
+- [Section 30JI: End of parental leave payments](sections/0030ji-end-of-parental-leave-payments.md) *(repealed)*
+- [Section 30JJ: Primary carer leave need not be for 1 continuous period](sections/0030jj-primary-carer-leave-need-not-be-for-1-continuous-period.md) *(repealed)*
+- [Section 30JK: Payment need not relate to 1 continuous period](sections/0030jk-payment-need-not-relate-to-1-continuous-period.md) *(repealed)*
 
 *Extended leave*
 
-- [Section 30JL: Applicable end date for extended leave](sections/0030jl-applicable-end-date-for-extended-leave.md)
+- [Section 30JL: Applicable end date for extended leave](sections/0030jl-applicable-end-date-for-extended-leave.md) *(repealed)*
 
 *Preterm baby payments*
 
-- [Section 30JM: Preterm baby payments](sections/0030jm-preterm-baby-payments.md)
+- [Section 30JM: Preterm baby payments](sections/0030jm-preterm-baby-payments.md) *(repealed)*
 
 *Remuneration and holiday pay for COVID-19 response workers*
 
-- [Section 30JN: Remuneration and holiday pay for COVID-19 response workers](sections/0030jn-remuneration-and-holiday-pay-for-covid-19-response-workers.md)
+- [Section 30JN: Remuneration and holiday pay for COVID-19 response workers](sections/0030jn-remuneration-and-holiday-pay-for-covid-19-response-workers.md) *(repealed)*
 
 *Subsequent children*
 
-- [Section 30JO: Parental leave within 6 months of end of previous period of parental leave in respect of another child](sections/0030jo-parental-leave-within-6-months-of-end-of-previous-period-of-parental-l.md)
-- [Section 30JP: Subsequent parental leave payments](sections/0030jp-subsequent-parental-leave-payments.md)
+- [Section 30JO: Parental leave within 6 months of end of previous period of parental leave in respect of another child](sections/0030jo-parental-leave-within-6-months-of-end-of-previous-period-of-parental-l.md) *(repealed)*
+- [Section 30JP: Subsequent parental leave payments](sections/0030jp-subsequent-parental-leave-payments.md) *(repealed)*
 
 *Regulations*
 
-- [Section 30JQ: Regulations](sections/0030jq-regulations.md)
+- [Section 30JQ: Regulations](sections/0030jq-regulations.md) *(repealed)*
 
 *Department’s discretion in relation to this Part*
 
-- [Section 30JR: Department’s discretion about irregular applications](sections/0030jr-departments-discretion-about-irregular-applications.md)
+- [Section 30JR: Department’s discretion about irregular applications](sections/0030jr-departments-discretion-about-irregular-applications.md) *(repealed)*
 
 *Role of Labour Inspectors in relation to this Part*
 
-- [Section 30JS: Labour Inspectors may make determinations](sections/0030js-labour-inspectors-may-make-determinations.md)
+- [Section 30JS: Labour Inspectors may make determinations](sections/0030js-labour-inspectors-may-make-determinations.md) *(repealed)*
 
 ### Part 4: Requirements concerning notice
 

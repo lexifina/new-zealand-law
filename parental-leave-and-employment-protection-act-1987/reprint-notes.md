@@ -29,8 +29,6 @@ Public Service Act 2020 (2020 No 40): section 135
 
 Education and Training Act 2020 (2020 No 38): section 668
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
-
 Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63):
 Part 3
 
@@ -78,3 +76,5 @@ Employment Relations Act 2000 (2000 No 24): section 240
 Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28)
 
 Public Finance Act 1989 (1989 No 44): section 65R(3)
+
+Parental Leave and Employment Protection Act 1987 (1987 No 129): section 30JA
