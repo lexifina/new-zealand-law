@@ -48,6 +48,8 @@ The Governor of the Reserve Bank of New Zealand
 
 The Health and Disability Commissioner
 
+The Inspector-General of Defence and the Deputy Inspector-General of Defence
+
 The Inspector-General of Intelligence and Security and the Deputy Inspector-General of Intelligence and Security
 
 Māori Trustee
@@ -101,6 +103,8 @@ The Registrar of the Summary Appeal Court of New Zealand
 The Retirement Commissioner
 
 The Solicitor-General
+
+> Schedule 4: amended, on 26 January 2025, by section 56 of the Inspector-General of Defence Act 2023 (2023 No 42).
 
 > Schedule 4: amended, on 1 July 2024, by section 71 of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 
@@ -192,5 +196,5 @@ The Solicitor-General
 
 ## History
 
-- Schedule 4: replaced, on 1 April 1988, by section 14 of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
+- Schedule 4: replaced, on 1 April 1988, by section 14 of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
 - Schedule 4 heading: amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).

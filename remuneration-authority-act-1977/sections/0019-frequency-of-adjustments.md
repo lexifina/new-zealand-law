@@ -36,13 +36,13 @@
 
 - **(8)** The determination under subsection (7) must set out the salaries and allowances of members of Parliament for the following periods:
 
-  - **(a)** the period beginning on the day after polling day and ending on the next 30 June; and
+  - **(a)** the period beginning on the day after polling day and ending on the next 30 June; and
 
-  - **(b)** the period beginning on 1 July after the 30 June referred to in paragraph (a) and ending on the next 30 June; and
+  - **(b)** the period beginning on 1 July after the 30 June referred to in paragraph (a) and ending on the next 30 June; and
 
-  - **(c)** the period beginning on 1 July after the 30 June referred to in paragraph (b) and ending on the next 30 June; and
+  - **(c)** the period beginning on 1 July after the 30 June referred to in paragraph (b) and ending on the next 30 June; and
 
-  - **(d)** the period beginning on 1 July after the 30 June referred to in paragraph (c) and ending on polling day for the next general election.
+  - **(d)** the period beginning on 1 July after the 30 June referred to in paragraph (c) and ending on polling day for the next general election.
 
 ## History
 
