@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Inspector-General of Defence Act 2023 (2023 No 42): section 56
+
 Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20): section 40
 
 Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): section 147

@@ -20,11 +20,14 @@
 
   - **(e)** the Independent Police Conduct Authority:
 
-  - **(f)** the Public Service Commissioner.
+  - **(f)** the Public Service Commissioner:
 
-- **(4)** Nothing in this section limits the functions, duties, or powers of the Auditor-General, an Ombudsman, the Privacy Commissioner, a Human Rights Commissioner, the Independent Police Conduct Authority, or the Public Service Commissioner under any enactment.
+  - **(g)** the Inspector-General of Defence.
+
+- **(4)** Nothing in this section limits the functions, duties, or powers of the Auditor-General, an Ombudsman, the Privacy Commissioner, a Human Rights Commissioner, the Independent Police Conduct Authority, the Public Service Commissioner, or the Inspector-General of Defence under any enactment.
 
 ## History
 
 - Section 161(3)﻿(f): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
-- Section 161(4): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 161(3)﻿(g): inserted, on 26 January 2025, by section 56 of the Inspector-General of Defence Act 2023 (2023 No 42).
+- Section 161(4): amended, on 26 January 2025, by section 56 of the Inspector-General of Defence Act 2023 (2023 No 42).
