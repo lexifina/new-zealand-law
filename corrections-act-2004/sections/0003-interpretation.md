@@ -272,7 +272,9 @@
 
   - **(j)** the Privacy Commissioner; or
 
-  - **(k)** a national preventive mechanism (as defined in section 16 of the Crimes of Torture Act 1989)
+  - **(k)** a national preventive mechanism (as defined in section 16 of the Crimes of Torture Act 1989); or
+
+  - **(l)** the Inspector-General of Defence
 
   **Ombudsman** includes any employee of the Office of the Ombudsmen
 
@@ -522,6 +524,7 @@
 - Section 3(1) *official agency* paragraph (i): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) *official agency* paragraph (j): amended, on 3 April 2009, by section 4(4) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *official agency* paragraph (k): inserted, on 3 April 2009, by section 4(4) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) *official agency* paragraph (l): inserted, on 26 January 2025, by section 56 of the Inspector-General of Defence Act 2023 (2023 No 42).
 - Section 3(1) *person under control or supervision*: replaced, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 3(1) *person under control or supervision* paragraph (d): repealed, on 17 December 2016, by section 28(2) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 3(1) *Police Complaints Authority*: repealed, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).

@@ -26,6 +26,8 @@ Part 1
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
+Inspector-General of Defence Act 2023 (2023 No 42): section 56
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): section 30
