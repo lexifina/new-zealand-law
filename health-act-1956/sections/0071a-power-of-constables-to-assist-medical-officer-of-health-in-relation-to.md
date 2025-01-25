@@ -39,9 +39,9 @@
 ## History
 
 - Section 71A: inserted, on 19 December 2006, by section 7 of the Health Amendment Act 2006 (2006 No 86).
-- Section 71A heading: amended, on 1 October 2008, pursuant to section 116(a)﻿(i) of the Policing Act 2008 (2008 No 72).
-- Section 71A(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
-- Section 71A(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
-- Section 71A(4): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 71A heading: amended, on 1 October 2008, pursuant to section 116(a)﻿(i) of the Policing Act 2008 (2008 No 72).
+- Section 71A(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 71A(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 71A(4): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 71A(5): replaced, on 1 October 2012, by section 330 of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 71A(6): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 71A(6): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

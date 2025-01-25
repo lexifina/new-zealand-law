@@ -18,5 +18,5 @@
 
 - Section 99: replaced, on 1 July 1993, by section 28(1) of the Health Amendment Act 1993 (1993 No 24).
 - Section 99(1)﻿(b): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
-- Section 99(1)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 99(1)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 99(1)﻿(b): amended, on 1 July 1995, pursuant to section 4(1)﻿(a) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).

@@ -155,7 +155,7 @@
 - Section 2(1) *local authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *Māori Health Authority*: repealed, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 2(1) *medical examination*: inserted, on 4 January 2017, by section 4(4) of the Health (Protection) Amendment Act 2016 (2016 No 35).
-- Section 2(1) *medical examination order*: inserted, on 4 January 2017, by section 4(4) of the Health (Protection) Amendment Act 2016 (2016 No  35).
+- Section 2(1) *medical examination order*: inserted, on 4 January 2017, by section 4(4) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) *medical officer of health*: amended, on 1 July 1993, by section 2(6) of the Health Amendment Act 1993 (1993 No 24).
 - Section 2(1) *medical officer of health*: amended, on 26 November 1982, by section 2(a) of the Health Amendment Act 1982 (1982 No 34).
 - Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

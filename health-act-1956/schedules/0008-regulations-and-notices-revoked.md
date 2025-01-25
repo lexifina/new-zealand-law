@@ -34,19 +34,19 @@
 
 ### Eclampsia Declared to be a Notifiable Disease (*Gazette* Vol I 1923, p 1061)
 
-### Extension of Health Act 1920, Schedule 3 (Offensive Trades) (SR 1936/92)
+### Extension of Health Act 1920, Schedule 3 (Offensive Trades) (SR 1936/92)
 
 ### Impetigo Contagiosa Declared to be an Infectious Disease (*Gazette* Vol I 1921, p 620)
 
-### Infectious Diseases Notice 1954 (SR 1954/58)
+### Infectious Diseases Notice 1954 (SR 1954/58)
 
-### Infectious Diseases Notice 1955 (SR 1955/172)
+### Infectious Diseases Notice 1955 (SR 1955/172)
 
-### Notifiable Diseases Notice 1953 (SR 1953/31)
+### Notifiable Diseases Notice 1953 (SR 1953/31)
 
-### Notifiable Diseases Order 1944 (SR 1944/79)
+### Notifiable Diseases Order 1944 (SR 1944/79)
 
-### Notifiable Infectious Diseases Notice 1952 (SR 1952/113)
+### Notifiable Infectious Diseases Notice 1952 (SR 1952/113)
 
 ### Notifiable Infectious Diseases Notice 1956 (SR 1956/41)
 
@@ -60,8 +60,8 @@
 
 ### Revocation of Notifiable Infectious Diseases Notice (SR 1955/48)
 
-### Sanitary Works Regulations 1936 (SR 1937/103)
+### Sanitary Works Regulations 1936 (SR 1937/103)
 
-### Sanitary Works Regulations 1938 (SR 1938/129)
+### Sanitary Works Regulations 1938 (SR 1938/129)
 
-### Sanitary Works Regulations 1941 (SR 1941/16)
+### Sanitary Works Regulations 1941 (SR 1941/16)

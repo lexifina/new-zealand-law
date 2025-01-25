@@ -166,7 +166,7 @@ Yellow fever
 
 > Schedule 1 Part 1 Section B: amended, on 5 September 2014, by clause 3(2) of the Infectious and Notifiable Diseases Order 2014 (LI 2014/293).
 
-> Schedule 1 Part 1 Section B: amended, on 6 September 2013, by clause 3(2) of the Infectious and Notifiable Diseases Order 2013 (SR 2013/355).
+> Schedule 1 Part 1 Section B: amended, on 6 September 2013, by clause 3(2) of the Infectious and Notifiable Diseases Order 2013 (SR 2013/355).
 
 > Schedule 1 Part 1 Section B: amended, on 13 December 2012, by clause 3(a) of the Infectious and Notifiable Diseases Order 2012 (SR 2012/339).
 
@@ -174,29 +174,29 @@ Yellow fever
 
 > Schedule 1 Part 1 Section B: amended, on 13 December 2012, by clause 3(c) of the Infectious and Notifiable Diseases Order 2012 (SR 2012/339).
 
-> Schedule 1 Part 1 Section B: amended, at 4 pm on 29 April 2009, by clause 3(a) of the Health (Non-Seasonal Influenza) Order 2009 (SR 2009/113).
+> Schedule 1 Part 1 Section B: amended, at 4 pm on 29 April 2009, by clause 3(a) of the Health (Non-Seasonal Influenza) Order 2009 (SR 2009/113).
 
-> Schedule 1 Part 1 Section B: amended, on 16 October 2008, by clause 3 of the Infectious and Notifiable Disease (Invasive Pneumococcal Disease) Order 2008 (SR 2008/312).
+> Schedule 1 Part 1 Section B: amended, on 16 October 2008, by clause 3 of the Infectious and Notifiable Disease (Invasive Pneumococcal Disease) Order 2008 (SR 2008/312).
 
-> Schedule 1 Part 1 Section B: amended, on 12 February 2004, by clause 3 of the Infectious and Notifiable Disease (Highly Pathogenic Avian Influenza) Order 2004 (SR 2004/8).
+> Schedule 1 Part 1 Section B: amended, on 12 February 2004, by clause 3 of the Infectious and Notifiable Disease (Highly Pathogenic Avian Influenza) Order 2004 (SR 2004/8).
 
-> Schedule 1 Part 1 Section B: amended, on 1 April 2003, by clause 3 of the Infectious and Notifiable Disease (SARS) Order 2003 (SR 2003/70).
+> Schedule 1 Part 1 Section B: amended, on 1 April 2003, by clause 3 of the Infectious and Notifiable Disease (SARS) Order 2003 (SR 2003/70).
 
-> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(a) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(a) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(b) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(b) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(c) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(c) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(d) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(d) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(e) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(e) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(f) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(f) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(g) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(g) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(h) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(h) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
 > Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(i) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 

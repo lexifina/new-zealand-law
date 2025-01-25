@@ -74,7 +74,7 @@
 
 ### Part 2: Powers and duties of local authorities
 
-> Heading: amended, on 26 July 1988, pursuant to section 2(4) of the Health Amendment Act 1988 (1988 No 99).
+> Heading: amended, on 26 July 1988, pursuant to section 2(4) of the Health Amendment Act 1988 (1988 No 99).
 
 > Heading: repealed, on 1 April 1980, pursuant to section 9(1) of the Local Government Amendment Act 1979 (1979 No 59).
 

@@ -2,7 +2,7 @@
 
 *Made under s 140(1)*
 
-### Cemeteries Act 1908 (1908 No 19)
+### Cemeteries Act 1908 (1908 No 19)
 
 *Amendment(s) incorporated in the Act(s).*
 

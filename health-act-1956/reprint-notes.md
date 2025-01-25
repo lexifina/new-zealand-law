@@ -29,7 +29,9 @@ Water Services Acts Repeal Act 2024 (2024 No 2): section 12(1)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
-Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
+Inspector-General of Defence Act 2023 (2023 No 42): section 56
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
 Infectious and Notifiable Diseases Order 2022
 
@@ -55,7 +57,7 @@ Infectious and Notifiable Diseases Order (No 2) 2020
 
 Infectious and Notifiable Diseases Order 2020
 
-End of Life Choice Act 2019 (2019 No 67): section 41
+End of Life Choice Act 2019 (2019 No 67): section 41
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51):
 Part 1 subpart 6
@@ -94,7 +96,7 @@ Immigration Act 2009 (2009 No 51): section 406(1)
 
 Health (Non-Seasonal Influenza) Order 2009
 
-Policing Act 2008 (2008 No 72): section 116(a)﻿(i), (ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(i), (ii)
 
 Infectious and Notifiable Disease (Invasive Pneumococcal Disease) Order 2008
 
@@ -124,11 +126,11 @@ Local Government Act 1974 Amendment Act 2004 (2004 No 64): section 21
 
 Corrections Act 2004 (2004 No 50): section 206
 
-Infectious and Notifiable Disease (Highly Pathogenic Avian Influenza) Order 2004 (SR 2004/8)
+Infectious and Notifiable Disease (Highly Pathogenic Avian Influenza) Order 2004 (SR 2004/8)
 
 Health (National Cervical Screening Programme) Amendment Act 2004
 
-Infectious and Notifiable Disease (SARS) Order 2003 (SR 2003/70)
+Infectious and Notifiable Disease (SARS) Order 2003 (SR 2003/70)
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): section 175(1)
 
@@ -154,9 +156,9 @@ Health Amendment Act 1998
 
 Health and Disability Services Amendment Act 1998 (1998 No 74): section 5(4)
 
-Infectious and Notifiable Diseases Order 1996 (SR 1996/92)
+Infectious and Notifiable Diseases Order 1996 (SR 1996/92)
 
-Hazardous Substances and New Organisms Act 1996 (1996 No 30): section 149
+Hazardous Substances and New Organisms Act 1996 (1996 No 30): section 149
 
 Medical Practitioners Act 1995 (1995 No 95): section 143(1)
 
@@ -232,6 +234,6 @@ Health Amendment Act 1962 (1962 No 76)
 
 Health Amendment Act 1960 (1960 No 96)
 
-Offensive Trades Order 1959 (SR 1959/79): clause 2
+Offensive Trades Order 1959 (SR 1959/79): clause 2
 
 Health Act 1956 (1956 No 65): section 22J

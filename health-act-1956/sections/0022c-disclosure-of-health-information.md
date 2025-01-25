@@ -42,7 +42,9 @@
 
   - **(k)**
 
-  - **(l)** an employee of the New Zealand Blood and Organ Service, for the purposes of exercising or performing any of that entity’s powers, duties, or functions under the Pae Ora (Healthy Futures) Act 2022.
+  - **(l)** an employee of the New Zealand Blood and Organ Service, for the purposes of exercising or performing any of that entity’s powers, duties, or functions under the Pae Ora (Healthy Futures) Act 2022:
+
+  - **(m)** the Inspector-General of Defence, for the purposes of exercising or performing any of that person’s powers, duties, or functions under the Inspector-General of Defence Act 2023.
 
 - **(3)** For the purposes of information privacy principle 11(1)﻿(c) set out in section 22 of the Privacy Act 2020, the disclosure of health information about an individual may be authorised—
 
@@ -64,12 +66,13 @@
 - Section 22C(2)﻿(c): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 22C(2)﻿(d): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 22C(2)﻿(d): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 22C(2)﻿(f): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 22C(2)﻿(f): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 22C(2)﻿(g)﻿(i): amended, on 13 December 2021, by section 8 of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
 - Section 22C(2)﻿(h): replaced, on 1 November 1999, by section 8(1) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Section 22C(2)﻿(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 22C(2)﻿(j): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 22C(2)﻿(k): repealed, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 22C(2)﻿(l): inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 22C(2)﻿(m): inserted, on 26 January 2025, by section 56 of the Inspector-General of Defence Act 2023 (2023 No 42).
 - Section 22C(3): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 22C(4): inserted, on 4 January 2017, by section 6 of the Health (Protection) Amendment Act 2016 (2016 No 35).

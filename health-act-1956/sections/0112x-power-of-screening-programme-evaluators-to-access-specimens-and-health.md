@@ -34,7 +34,7 @@
 
 - **(6)** When a screening programme evaluator accesses health information under subsection (2)﻿(c)﻿(i) that is held by, or otherwise in the power or control of, a health practitioner, that health practitioner may oversee that access.
 
-- **(7)** To avoid doubt, subsection (2) does not affect the Health (Cervical Screening (Kaitiaki)) Regulations 1995 (SR 1995/29).
+- **(7)** To avoid doubt, subsection (2) does not affect the Health (Cervical Screening (Kaitiaki)) Regulations 1995 (SR 1995/29).
 
 ## History
 
