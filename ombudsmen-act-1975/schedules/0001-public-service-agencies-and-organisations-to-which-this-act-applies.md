@@ -444,6 +444,8 @@ Heritage New Zealand Pouhere Taonga
 
 Human Rights Commission
 
+Inspector-General of Defence
+
 Institutions established under subpart 3 of Part 4 of the Education and Training Act 2020
 
 Integrity Sport and Recreation Commission
@@ -899,6 +901,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Hydro Energy Limited: repealed, on 16 April 1999, by clause 3 of the State-Owned Enterprises (Meridian Energy Limited) Order 1999 (SR 1999/101).
 
 > Schedule 1 Part 2 Industry New Zealand: repealed, on 1 July 2003, by section 84 of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
+
+> Schedule 1 Part 2 Inspector-General of Defence: inserted, on 26 January 2025, by section 56 of the Inspector-General of Defence Act 2023 (2023 No 42).
 
 > Schedule 1 Part 2 Institutions established under Part 14 of the Education Act 1989: repealed, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 

@@ -47,6 +47,8 @@ Integrity Sport and Recreation Act 2023 (2023 No 48): section 71
 
 Education and Training Amendment Act 2023 (2023 No 45): section 47
 
+Inspector-General of Defence Act 2023 (2023 No 42): section 56
+
 Ombudsmen (Spatial Planning Board) Order 2023
 
 Ombudsmen (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023

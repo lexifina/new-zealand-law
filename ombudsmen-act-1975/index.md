@@ -38,6 +38,7 @@
 - [Section 21A: Consultation with Privacy Commissioner](sections/0021a-consultation-with-privacy-commissioner.md)
 - [Section 21B: Consultation with Health and Disability Commissioner](sections/0021b-consultation-with-health-and-disability-commissioner.md)
 - [Section 21C: Consultation with Inspector-General of Intelligence and Security](sections/0021c-consultation-with-inspector-general-of-intelligence-and-security.md)
+- [Section 21D: Consultation with Inspector-General of Defence](sections/0021d-consultation-with-inspector-general-of-defence.md)
 - [Section 22: Procedure after investigation](sections/0022-procedure-after-investigation.md)
 - [Section 23: Ombudsman may require publication of summary of report](sections/0023-ombudsman-may-require-publication-of-summary-of-report.md)
 - [Section 24: Complainant to be informed of result of investigation](sections/0024-complainant-to-be-informed-of-result-of-investigation.md)
