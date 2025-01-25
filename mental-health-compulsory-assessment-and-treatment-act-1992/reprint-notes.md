@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Inspector-General of Defence Act 2023 (2023 No 42): section 56
+
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
 Rights for Victims of Insane Offenders Act 2021 (2021 No 55):

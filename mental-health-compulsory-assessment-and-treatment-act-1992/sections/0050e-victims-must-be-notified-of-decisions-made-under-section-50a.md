@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 50E: inserted, on 13 December 2022, by section 13 of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+- Section 50E: inserted, on 13 December 2022, by section 13 of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
