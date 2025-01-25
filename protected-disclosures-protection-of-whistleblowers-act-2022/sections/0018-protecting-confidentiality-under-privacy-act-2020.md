@@ -8,4 +8,8 @@
 
   - **(b)** the receiver has the onus of proving that section 17(2) of this Act authorises the release (and section 101 of that Act does not apply):
 
-  - **(c)** Part 5 of that Act applies subject to section 27 of this Act.
+  - **(c)** Part 5 of that Act applies subject to sections 27 and 27A of this Act.
+
+## History
+
+- Section 18(2)﻿(c): amended, on 26 January 2025, by section 56 of the Inspector-General of Defence Act 2023 (2023 No 42).

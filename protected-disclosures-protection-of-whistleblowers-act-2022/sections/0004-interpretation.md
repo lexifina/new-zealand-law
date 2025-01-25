@@ -6,6 +6,8 @@ In this Act, unless the context otherwise requires,—
 
 **classified information** has the meaning given in section 78AA of the Crimes Act 1961
 
+**defence information** means information that relates to the activities of the New Zealand Defence Force other than activities of Veterans’ Affairs New Zealand
+
 **discloser** has the meaning given in section 8
 
 **environment** has the meaning given in section 2 of the Environment Act 1986
@@ -26,9 +28,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** the Ministry of Foreign Affairs and Trade:
 
-- **(c)** the Ministry of Defence:
+- **(c)** the Ministry of Defence
 
-- **(d)** the New Zealand Defence Force
+- **(d)**
 
 **international relations information** means information that—
 
@@ -81,3 +83,8 @@ In this Act, unless the context otherwise requires,—
 **retaliate** has the meaning given in section 21
 
 **serious wrongdoing** has the meaning given in section 10.
+
+## History
+
+- Section 4 *defence information*: inserted, on 26 January 2025, by section 56 of the Inspector-General of Defence Act 2023 (2023 No 42).
+- Section 4 *international relations agency* paragraph (d): repealed, on 26 January 2025, by section 56 of the Inspector-General of Defence Act 2023 (2023 No 42).

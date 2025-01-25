@@ -22,4 +22,8 @@
 
   - **(b)** section 32, which enables an Ombudsman to refer or investigate certain protected disclosures.
 
-- **(5)** However, if the disclosure is or includes intelligence and security information or international relations information, this section is subject to sections 27 and 28.
+- **(5)** However, if the disclosure is or includes intelligence and security information, defence information, or international relations information, this section is subject to sections 27, 27A, and 28.
+
+## History
+
+- Section 14(5): replaced, on 26 January 2025, by section 56 of the Inspector-General of Defence Act 2023 (2023 No 42).

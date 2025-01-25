@@ -28,4 +28,8 @@
 
 - **(6)** In this section, **law enforcement or regulatory agency** includes bodies within the meaning of **law enforcement agency** given in section 3(1) of the Search and Surveillance Act 2012.
 
-- **(7)** *See* section 27 for special rules relating to intelligence and security information.
+- **(7)** *See* section 27 for special rules relating to intelligence and security information and section 27A for special rules relating to defence information.
+
+## History
+
+- Section 17(7): amended, on 26 January 2025, by section 56 of the Inspector-General of Defence Act 2023 (2023 No 42).

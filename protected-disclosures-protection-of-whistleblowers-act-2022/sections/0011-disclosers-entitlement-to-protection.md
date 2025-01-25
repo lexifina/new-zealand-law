@@ -25,4 +25,8 @@
 
     - **(ii)** for the purposes of seeking advice about whether or how to make a protected disclosure in accordance with this Act.
 
-- **(5)** If the disclosure is or includes intelligence and security information or international relations information, this section is subject to sections 25(2), 27, and 28.
+- **(5)** If the disclosure is or includes intelligence and security information, defence information, or international relations information, this section is subject to sections 25(2), 27, 27A, and 28.
+
+## History
+
+- Section 11(5): replaced, on 26 January 2025, by section 56 of the Inspector-General of Defence Act 2023 (2023 No 42).

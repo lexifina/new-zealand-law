@@ -23,3 +23,9 @@
   - **(b)** otherwise provide advice and assistance to organisations and other persons about the duty of confidentiality in section 17.
 
 - **(4)** This section does not apply to a disclosure that is or includes intelligence and security information (and section 27 applies instead).
+
+- **(5)** This section does not apply to a disclosure that is or includes defence information (and section 27A applies instead).
+
+## History
+
+- Section 30(5): inserted, on 26 January 2025, by section 56 of the Inspector-General of Defence Act 2023 (2023 No 42).

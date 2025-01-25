@@ -11,6 +11,7 @@
 | Child welfare and child protection |  | Oranga Tamariki—Ministry for ChildrenOmbudsman |
 | Consumer protection |  | Commerce Commission |
 | Crime |  | Commissioner of PoliceDirector of the Serious Fraud Office |
+| Defence information |  | Inspector-General of Defence only (*see* section 27A) |
 | Discrimination |  | Human Rights Commission |
 | Education service |  | Ministry of EducationEducation Review Office |
 | Energy safety |  | WorkSafe New Zealand (where work-related) |
@@ -38,5 +39,7 @@
 | State services |  | Public Service CommissionThe Treasury (for State-owned enterprises, Crown companies, and organisations named or described in Schedule 4 of the Public Finance Act 1989) |
 | Transport and transport safety issues |  | Ministry of Transport |
 | Whistleblowing and protected disclosures |  | Ombudsman |
+
+> Schedule 2 Defence information: inserted, on 26 January 2025, by section 56 of the Inspector-General of Defence Act 2023 (2023 No 42).
 
 > Schedule 2 Sport and recreation: inserted, on 1 July 2024, by section 59 of the Integrity Sport and Recreation Act 2023 (2023 No 48).

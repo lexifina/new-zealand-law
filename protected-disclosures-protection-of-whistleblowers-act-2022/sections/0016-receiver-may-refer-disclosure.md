@@ -17,3 +17,9 @@
 - **(6)** A disclosure may be referred on more than 1 occasion.
 
 - **(7)** The Inspector-General of Intelligence and Security may refer a disclosure under this section in a way that is consistent with section 27(1).
+
+- **(8)** The Inspector-General of Defence may refer a disclosure under this section in a way that is consistent with section 27A(1).
+
+## History
+
+- Section 16(8): inserted, on 26 January 2025, by section 56 of the Inspector-General of Defence Act 2023 (2023 No 42).

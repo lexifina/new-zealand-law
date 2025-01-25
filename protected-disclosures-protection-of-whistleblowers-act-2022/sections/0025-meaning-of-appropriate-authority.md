@@ -22,8 +22,22 @@
 
   - **(b)** the **appropriate authority** for a protected disclosure that is or includes intelligence and security information is the Inspector-General of Intelligence and Security only. *See*—
 
-    - **(i)** section 27(3) for a disclosure relating to serious wrongdoing in or by the office of the Inspector-General:
+    - **(i)** section 27(3) for a disclosure relating to serious wrongdoing in or by the office of the Inspector-General of Intelligence and Security:
 
-    - **(ii)** section 16(7) for the Inspector-General’s ability to refer:
+    - **(ii)** section 16(7) for the ability of the Inspector-General of Intelligence and Security to refer:
 
     - **(iii)** sections 14 and 27 for the discloser’s entitlement to disclose further.
+
+  - **(c)** the **appropriate authority** for a protected disclosure that is or includes defence information is the Inspector-General of Defence only. *See*—
+
+    - **(i)** section 27A(3) for a disclosure relating to serious wrongdoing in or by the office of the Inspector-General of Defence:
+
+    - **(ii)** section 16(8) for the ability of the Inspector-General of Defence to refer:
+
+    - **(iii)** sections 14 and 27A for the discloser’s entitlement to disclose further.
+
+## History
+
+- Section 25(2)﻿(b)﻿(i): replaced, on 26 January 2025, by section 56 of the Inspector-General of Defence Act 2023 (2023 No 42).
+- Section 25(2)﻿(b)﻿(ii): replaced, on 26 January 2025, by section 56 of the Inspector-General of Defence Act 2023 (2023 No 42).
+- Section 25(2)﻿(c): inserted, on 26 January 2025, by section 56 of the Inspector-General of Defence Act 2023 (2023 No 42).

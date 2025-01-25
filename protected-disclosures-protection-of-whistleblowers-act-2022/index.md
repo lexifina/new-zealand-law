@@ -67,6 +67,7 @@
 #### Subpart 2: Special rules for intelligence, security, and international relations information
 
 - [Section 27: Special rules for intelligence and security information](sections/0027-special-rules-for-intelligence-and-security-information.md)
+- [Section 27A: Special rules for defence information](sections/0027a-special-rules-for-defence-information.md)
 - [Section 28: Special rules for international relations information](sections/0028-special-rules-for-international-relations-information.md)
 
 #### Subpart 3: Special rules for all public sector organisations

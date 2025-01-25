@@ -23,3 +23,7 @@
 - **(4)** A person who discloses information in support of, or relating to, a protected disclosure is also entitled to protection under this Act (*see* section 12).
 
 - **(5)** This section is only a guide to the general scheme and effect of this Act.
+
+## History
+
+- Section 7(1) flowchart: replaced, on 26 January 2025, by section 56 of the Inspector-General of Defence Act 2023 (2023 No 42).

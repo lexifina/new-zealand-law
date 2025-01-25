@@ -26,4 +26,10 @@
 
 - **(5)** This section does not apply if a disclosure is or includes intelligence and security information (and section 27 applies instead).
 
+- **(5A)** This section does not apply if a disclosure is or includes defence information (and section 27A applies instead).
+
 - **(6)** In relation to a disclosure that is or includes international relations information, an Ombudsman must comply with this section in a way that is consistent with section 28.
+
+## History
+
+- Section 32(5A): inserted, on 26 January 2025, by section 56 of the Inspector-General of Defence Act 2023 (2023 No 42).
