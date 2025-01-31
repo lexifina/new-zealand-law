@@ -74,7 +74,7 @@ In this Act, unless the context otherwise requires,—
 
 **Minister of Conservation**—
 
-- **(a)** has the meaning given to Minister in section 2(1) of the Conservation Act 1997; and
+- **(a)** has the meaning given to Minister in section 2(1) of the Conservation Act 1987; and
 
 - **(b)** includes, if relevant, a delegate appointed by the Minister, including on the terms provided by section 57 of the Conservation Act 1987
 
@@ -230,3 +230,7 @@ Te Iwi o Maruwharanui
 - **(c)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
 
 - **(d)** the day observed as anniversary day in Wellington or Taranaki.
+
+## History
+
+- Section 9 *Minister of Conservation* paragraph (a): editorial change made by the PCO, on 4 June 2025, under sections 86(1) and 87(l)﻿(i) of the Legislation Act 2019 (2019 No 58).
