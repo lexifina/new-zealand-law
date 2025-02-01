@@ -442,6 +442,8 @@
 *Expenditure other than for entities’ purposes*
 
 - [Section CH 11: Te Awa Tupua and Te Pou Tupua](sections/ch-0011-te-awa-tupua-and-te-pou-tupua.md)
+- [Section CH 11B: Te Kāhui Tupua and Te Tōpuni Kōkōrangi](sections/ch-0011b-te-kahui-tupua-and-te-topuni-kokorangi.md)
+- [Section CH 11C: Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 asset management company](sections/ch-0011c-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-r.md)
 
 *Financial instruments and hybrid mismatches*
 
@@ -719,6 +721,8 @@
 - [Section CW 40: Local and regional promotion bodies](sections/cw-0040-local-and-regional-promotion-bodies.md)
 - [Section CW 40B: Te Urewera Board](sections/cw-0040b-te-urewera-board.md)
 - [Section CW 40C: Te Pou Tupua](sections/cw-0040c-te-pou-tupua.md)
+- [Section CW 40D: Te Tōpuni Kōkōrangi](sections/cw-0040d-te-topuni-kokorangi.md)
+- [Section CW 40E: Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 asset management company](sections/cw-0040e-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-r.md)
 - [Section CW 41: Charities: non-business income](sections/cw-0041-charities-non-business-income.md)
 - [Section CW 42: Charities: business income](sections/cw-0042-charities-business-income.md)
 - [Section CW 42B: Community housing trusts and companies](sections/cw-0042b-community-housing-trusts-and-companies.md)
