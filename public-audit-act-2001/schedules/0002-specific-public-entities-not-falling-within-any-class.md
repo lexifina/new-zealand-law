@@ -88,6 +88,8 @@ Te Mātāwai
 
 Te Pou Tupua, as defined in section 7 of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017
 
+Te Tōpuni Kōkōrangi, as defined in section 9 of Te Ture Whakatupua mō Te Kāhui Tupua 2025/the Taranaki Maunga Collective Redress Act 2025
+
 Te Urewera Board as defined in section 7 of the Te Urewera Act 2014
 
 The board established under Part 7 of the Local Government (Auckland Council) Act 2009
@@ -159,6 +161,8 @@ Workforce development councils established under section 363 of the Education an
 > Schedule 2 Te Mātāwai: inserted, on 30 April 2016, by section 50 of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
 
 > Schedule 2 Te Pou Tupua: inserted, on 21 March 2017, by section 124(2) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
+
+> Schedule 2 Te Tōpuni Kōkōrangi: inserted, on 2 February 2025, by section 127 of the Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1).
 
 > Schedule 2 Te Urewera Board: inserted, on 28 July 2014, by section 138 of the Te Urewera Act 2014 (2014 No 51).
 
