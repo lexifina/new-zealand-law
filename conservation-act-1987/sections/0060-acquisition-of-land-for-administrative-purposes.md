@@ -17,4 +17,4 @@
 - Section 60 heading: substituted, on 21 December 1988, by section 2(1) of the Conservation Amendment Act (No 2) 1988 (1988 No 237).
 - Section 60(1): amended, on 21 December 1988, by section 2(1) of the Conservation Amendment Act (No 2) 1988 (1988 No 237).
 - Section 60(2): added, on 21 December 1988, by section 2(2) of the Conservation Amendment Act (No 2) 1988 (1988 No 237).
-- Section 60(2): editorial change made by the PCO, on 16 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
+- Section 60(2): editorial change made by the PCO, on 16 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).

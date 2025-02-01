@@ -46,11 +46,11 @@
 
 - **(5A)** The Minister must, before making an appointment under subsection (2) to the Board whose area of jurisdiction includes Tongariro National Park, also have regard to any endorsement by the trustees of Te Kotahitanga o Ngāti Tūwharetoa of a person to be a member of the Board.
 
-- **(6)** The Board whose area of jurisdiction includes the Egmont National Park shall consist of—
+- **(6)** The Board whose area of jurisdiction includes Te Papa-Kura-o-Taranaki shall consist of—
 
   - **(a)** not more than 11 persons appointed under subsection (2); and
 
-  - **(b)** 1 person to be appointed by the Minister on the recommendation of the Taranaki Maori Trust Board.
+  - **(b)** 1 person to be appointed by the Minister on the recommendation of Te Tōpuni Ngārahu.
 
 - **(7)** The Board whose area of jurisdiction includes the Whanganui National Park shall consist of—
 
@@ -94,6 +94,8 @@
 - Section 6P(5)﻿(b): amended, on 19 December 2018, by section 196(3) of the Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55).
 - Section 6P(5)﻿(c): inserted, on 19 December 2018, by section 196(4) of the Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55).
 - Section 6P(5A): inserted, on 19 December 2018, by section 196(5) of the Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55).
+- Section 6P(6): amended, on 2 February 2025, by section 127 of the Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1).
+- Section 6P(6)﻿(b): amended, on 2 February 2025, by section 127 of the Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1).
 - Section 6P(7)﻿(b): amended, on 21 March 2017, by section 122(2) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
 - Section 6P(7A): inserted, on 1 September 1996, by section 25(2) of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
 - Section 6P(7B): inserted, on 22 October 1998, by section 273(1) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).

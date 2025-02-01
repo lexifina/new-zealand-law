@@ -26,7 +26,7 @@
 
 - Section 59(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 59(3A): inserted, on 10 April 1990, by section 31(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 59(7): editorial change made by the PCO, on 16 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
+- Section 59(7): editorial change made by the PCO, on 16 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 59(7): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 59(9): amended, on 13 March 2017, by section 12(2) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
 - Section 59(9): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

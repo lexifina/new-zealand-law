@@ -16,8 +16,6 @@ Marine Mammals Protection Act 1978
 
 Marine Reserves Act 1971
 
-Mount Egmont Vesting Act 1978
-
 National Parks Act 1980
 
 Native Plants Protection Act 1934
@@ -34,6 +32,8 @@ Stewart Island Reserves Empowering Act 1976
 
 Sugar Loaf Islands Marine Protected Area Act 1991
 
+Te Ture Whakatupua mō Te Kāhui Tupua 2025/the Taranaki Maunga Collective Redress Act 2025
+
 Trade in Endangered Species Act 1989
 
 Tutae-Ka-Wetoweto Forest Act 2001
@@ -49,6 +49,8 @@ West Coast Wind-blown Timber (Conservation Lands) Act 2014
 Wild Animal Control Act 1977
 
 Wildlife Act 1953
+
+> Schedule 1: amended, on 2 February 2025, by section 127 of the Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1).
 
 > Schedule 1: amended, on 3 July 2014, by section 21 of the West Coast Wind-blown Timber (Conservation Lands) Act 2014 (2014 No 48).
 
