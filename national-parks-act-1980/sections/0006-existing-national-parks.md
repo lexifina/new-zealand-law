@@ -26,10 +26,13 @@
 
 - **(3)** By virtue of section 162 of the Ngāi Tahu Claims Settlement Act 1998, the Mount Cook National Park is now called the Aoraki/Mount Cook National Park.
 
+- **(4)** By virtue of section 23(1) and (3) of Te Ture Whakatupua mō Te Kāhui Tupua 2025/the Taranaki Maunga Collective Redress Act 2025, the Egmont National Park is now named Te Papa-Kura-o-Taranaki.
+
 - **(4)**
 
 ## History
 
 - Section 6(1)﻿(g): repealed, on 28 July 2014, by section 14 of the Te Urewera Act 2014 (2014 No 51).
 - Section 6(3): inserted, on 1 October 1998, by section 162(3) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 6(4): inserted, on 2 February 2025, by section 127 of Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1).
 - Section 6(4): repealed, on 28 July 2014, by section 14 of the Te Urewera Act 2014 (2014 No 51).

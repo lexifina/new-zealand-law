@@ -12,6 +12,8 @@
 
   - **(b)** making any bylaw under section 56 that affects the administration of the Tourist and Health Resorts Control Act 1908.
 
+- **(5)** Nothing in subsection (2) applies to Te Papa-Kura-o-Taranaki.
+
 ## History
 
 - Section 10(1): amended, on 23 March 1990, by section 21(2) of the Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130).
@@ -19,3 +21,4 @@
 - Section 10(3): amended, on 23 March 1990, by section 21(2) of the Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130).
 - Section 10(4)﻿(a): amended, on 23 March 1990, by section 21(2) of the Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130).
 - Section 10(4)﻿(b): amended, on 23 March 1990, by section 21(2) of the Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130).
+- Section 10(5): inserted, on 2 February 2025, by section 127 of Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1).

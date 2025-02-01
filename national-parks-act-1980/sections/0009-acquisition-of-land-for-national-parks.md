@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 9(1)﻿(a): editorial change made by the PCO, on 6 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
-- Section 9(2): editorial change made by the PCO, on 6 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
+- Section 9(1)﻿(a): editorial change made by the PCO, on 6 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
+- Section 9(2): editorial change made by the PCO, on 6 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
