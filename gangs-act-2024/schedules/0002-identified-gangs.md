@@ -10,6 +10,8 @@
 
 - **(4)** Black Power
 
+- **(4A)** Bloods
+
 - **(5)** Comanchero MC
 
 - **(6)** Crips
@@ -68,6 +70,12 @@
 
 - **(33)** Tribesmen MC
 
+- **(33A)** TwoEight Brotherhood
+
 - **(34)** Uru Taha
 
 - **(35)** West Side
+
+> Schedule 2 item 4A: inserted, on 3 February 2025, by clause 4(1) of the Gangs (Identified Gangs) Order 2024 (SL 2024/270).
+
+> Schedule 2 item 33A: inserted, on 3 February 2025, by clause 4(2) of the Gangs (Identified Gangs) Order 2024 (SL 2024/270).
