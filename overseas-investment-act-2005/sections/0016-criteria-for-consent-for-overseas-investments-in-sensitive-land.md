@@ -16,6 +16,8 @@
 
       - **(B)** the increased housing test:
 
+      - **(BA)** the large rental development test:
+
       - **(C)** the non-residential use test:
 
       - **(D)** the incidental residential use test; or
@@ -80,6 +82,7 @@
 - Section 16(1)﻿(a): replaced, on 22 October 2018, by section 12(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 16(1)﻿(b) heading: inserted, on 16 June 2020, by section 12(2) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 16(1)﻿(b): replaced, on 22 October 2018, by section 12(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 16(1)﻿(b)﻿(i)﻿(BA): inserted, on 25 February 2025, by section 5 of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
 - Section 16(1)﻿(c) heading: inserted, on 16 June 2020, by section 12(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 16(1)﻿(c): replaced, on 22 October 2018, by section 12(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 16(1)﻿(d) heading: inserted, on 16 June 2020, by section 12(4) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).

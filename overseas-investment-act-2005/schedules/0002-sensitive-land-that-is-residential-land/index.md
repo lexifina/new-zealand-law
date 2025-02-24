@@ -32,7 +32,11 @@
 
 - [Clause 9: Exemption from definition of key individual](0009-exemption-from-definition-of-key-individual.md)
 
-### Part 3: Increased housing, non-residential use, and incidental residential use tests
+### Part 3: Increased housing, large rental development, non-residential use, and incidental residential use tests
+
+> Schedule 2 Part 3 heading: amended, on 25 February 2025, by section 6(2) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
+
+> Heading: inserted, on 25 February 2025, by section 6(4) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
 
 
 *Availability of tests*
@@ -42,6 +46,10 @@
 *Increased housing test*
 
 - [Clause 11: How increased housing test is met](0011-how-increased-housing-test-is-met.md)
+
+*Large rental development test*
+
+- [Clause 11A: How large rental development test is met](0011a-how-large-rental-development-test-is-met.md)
 
 *Non-residential use test and incidental residential use test*
 

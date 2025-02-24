@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4):
+Part 1
+
 European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): section 89
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6

@@ -56,5 +56,5 @@
 - Schedule 3 clause 6(4)﻿(b)﻿(ii): replaced, on 5 July 2021, by section 35(3) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Schedule 3 clause 6(5): amended, on 16 August 2022, by section 10(2) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
 - Schedule 3 clause 6(5)﻿(b)﻿(i): amended, on 16 June 2020, by section 56(4) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
-- Schedule 3 clause 6(5)﻿(b)﻿(ii): amended, on 16 June 2020, by section 56(4) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Schedule 3 clause 6(5)﻿(b)﻿(ii): amended, on 16 June 2020, by section 56(4) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Schedule 3 clause 6(7): inserted, on 16 August 2022, by section 10(3) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).

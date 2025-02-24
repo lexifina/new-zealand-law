@@ -6,4 +6,4 @@
 
 ## History
 
-- Schedule 1AA clause 48: inserted, on 5 July 2021, by section 31(2) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Schedule 1AA clause 48: inserted, on 5 July 2021, by section 31(2) of the Overseas Investment Amendment Act 2021 (2021 No 17).

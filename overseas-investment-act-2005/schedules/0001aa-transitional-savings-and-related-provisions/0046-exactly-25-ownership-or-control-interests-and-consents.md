@@ -6,7 +6,7 @@
 
   - **(b)** consent was granted to the overseas person or associate to acquire that interest; and
 
-  - **(c)** the amendments made by the Overseas Investment (Urgent Measures) Amendment Act 2020 did not apply to the consent (for example, because it was granted before 16 June 2020).
+  - **(c)** the amendments made by the Overseas Investment (Urgent Measures) Amendment Act 2020 did not apply to the consent (for example, because it was granted before 16 June 2020).
 
 - **(2)** The person is treated as if their existing ownership or control interest limit is 50% for the purpose of sections 12(2) and 82(3) provided that the person or associate continues to have an exactly 25% ownership or control interest immediately before the increase referred to in the relevant provision.
 

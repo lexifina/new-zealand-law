@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 20C: inserted, on 16 June 2020, by section 17 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 20C: inserted, on 16 June 2020, by section 17 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 20C(3): inserted, on 5 July 2021, by section 14 of the Overseas Investment Amendment Act 2021 (2021 No 17).

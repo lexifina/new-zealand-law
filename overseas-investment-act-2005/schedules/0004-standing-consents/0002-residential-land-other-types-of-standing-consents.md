@@ -6,6 +6,8 @@
 
   - **(a)** the increased housing test; or
 
+  - **(aa)** the large rental development test; or
+
   - **(b)** the non-residential use test; or
 
   - **(c)** the incidental residential use test.
@@ -45,3 +47,7 @@
 ### Use-by date
 
 - **(5)** The standing consent may specify a use-by date.
+
+## History
+
+- Schedule 4 clause 2(1)﻿(aa): inserted, on 25 February 2025, by section 7 of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).

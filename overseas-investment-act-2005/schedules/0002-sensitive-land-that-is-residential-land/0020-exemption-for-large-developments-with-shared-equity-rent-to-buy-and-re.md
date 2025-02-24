@@ -18,16 +18,21 @@
 
     - **(ii)** OP will divest ownership of the new residential dwelling to the occupier over a period of time (for example, an arrangement commonly referred to as a rent-to-buy arrangement):
 
-    - **(iii)** OP will lease the new residential dwelling to an occupier:
+    - **(iii)** lease of the new residential dwelling to an occupier:
 
     - **(iv)** OP will divest ownership of the new residential dwelling; and
 
-  - **(b)** there is no reason to believe that the large development will not be dealt with according to those arrangements; and
+  - **(b)** there is no reason to believe that the large development will not be dealt with according to those arrangements.
 
-  - **(c)** OP is in the business of providing new residential dwellings by 1 or more of those arrangements.
+  - **(c)**
 
 - **(3)** The exemption is subject to the following conditions:
 
   - **(a)** all of the new residential dwellings in the large development are dealt with under 1 or more of the arrangements referred to in subclause (2)﻿(a); and
 
   - **(b)** OP meets the non-occupation outcome.
+
+## History
+
+- Schedule 2 clause 20(2)﻿(a)﻿(iii): amended, on 25 February 2025, by section 6(9) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
+- Schedule 2 clause 20(2)﻿(c): repealed, on 25 February 2025, by section 6(10) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).

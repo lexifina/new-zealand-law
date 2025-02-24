@@ -1,6 +1,6 @@
 # Clause 19: Conditions for consent if benefit to New Zealand test is met and residential land is involved
 
-- **(1)** This clause applies for the purposes of sections 16A(1)﻿(c) and 16B and the grant of a consent for an overseas investment on the basis that the benefit to New Zealand test is met and the relevant land is or includes residential land.
+- **(1)** This clause applies for the purposes of section 16B and the grant of a consent for an overseas investment on the basis that the benefit to New Zealand test is met and the relevant land is or includes residential land.
 
 - **(2)** In the following table,—
 
@@ -23,8 +23,14 @@
 | 5 |  | Residential purposes incidental to a relevant business |  | The incidental residential use outcome (as defined in clause 14) |  |  |
 | 6 |  | Occupation as main home or residence (but this outcome is only available to the extent that the commitment to reside in New Zealand test is met) |  | The occupation requirement (as defined in clause 6) |  | No key individuals are overseas persons |
 |  |  |  | The disposal requirement (as defined in clause 6) |  | No key individuals are overseas persons |  |
-| 7 |  | Operation of existing shared equity, rent-to-buy, or rental arrangements (as defined in subclause (3)) in a development of 20 or more residential dwellings (but this outcome is only available if the consent holder (**OP**) is in the business of providing residential dwellings by 1 or more of those arrangements) |  | All of the residential dwellings in the development are dealt with by OP under 1 or more of the arrangements referred to in clause 20(2)﻿(a) |  |  |
+| 7 |  | Operation of existing shared equity, rent-to-buy, or rental arrangements (as referred to in the next column) in a development of 20 or more residential dwellings |  | All of the residential dwellings in the development are dealt with under 1 or more of the following arrangements that are satisfactory to the relevant Ministers:ajoint ownership of the residential dwelling with an occupier (for example, an arrangement commonly referred to as a shared equity arrangement):bdivestment of ownership of the residential dwelling to the occupier over a period of time (for example, an arrangement commonly referred to as a rent-to-buy arrangement):clease of the residential dwelling to an occupier:ddivestment of ownership of the residential dwelling |  |  |
 | The non-occupation outcome (as defined in clause 17) |  |  |  |  |  |  |
 | 8 |  | Any other case |  | The non-occupation outcome (as defined in clause 17) |  |  |
 
-- **(3)** In item 7 of the table in subclause (2), **shared equity, rent-to-buy, or rental arrangements**, in relation to an existing development, means arrangements corresponding to those referred to in clause 20(2)﻿(a).
+- **(3)**
+
+## History
+
+- Schedule 2 clause 19(1): amended, on 25 February 2025, by section 6(6) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
+- Schedule 2 clause 19(2)﻿(c) item 7: replaced, on 25 February 2025, by section 6(7) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
+- Schedule 2 clause 19(3): repealed, on 25 February 2025, by section 6(8) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).

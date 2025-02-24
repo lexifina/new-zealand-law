@@ -172,6 +172,8 @@
 
   **land decision** means a decision under this Act on whether or not to consent to an overseas investment in sensitive land
 
+  **large rental development test** means the test set out in clause 11A of Schedule 2
+
   **LINZ** means Land Information New Zealand
 
   **listed issuer**—
@@ -615,6 +617,7 @@
 - Section 6(1) *kaitiakitanga*: inserted, on 5 July 2021, by section 4(1) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) *kaitiakitanga*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6(1) *lake*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 6(1) *large rental development test*: inserted, on 25 February 2025, by section 4 of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
 - Section 6(1) *listed issuer*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *long-term accommodation facility*: inserted, on 22 October 2018, by section 8(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *long-term accommodation facility* paragraph (a)﻿(ii): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
