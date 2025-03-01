@@ -25,6 +25,7 @@
 - [Section 8A: Use of audio links in criminal procedural matters](sections/0008a-use-of-audio-links-in-criminal-procedural-matters.md)
 - [Section 8A: Use of audio links in criminal procedural matters](sections/0008a-use-of-audio-links-in-criminal-procedural-matters-part-0002.md) *(repealed)*
 - [Section 9: Use of audio-visual links in criminal substantive matters](sections/0009-use-of-audio-visual-links-in-criminal-substantive-matters.md)
+- [Section 9A: Use of audio-visual links and audio links by victims and support persons to observe trial and sentencing](sections/0009a-use-of-audio-visual-links-and-audio-links-by-victims-and-support-perso.md)
 - [Section 10: Judicial officer or Registrar may vary or revoke determination](sections/0010-judicial-officer-or-registrar-may-vary-or-revoke-determination.md)
 - [Section 11: Judicial officer or Registrar may make direction](sections/0011-judicial-officer-or-registrar-may-make-direction.md)
 - [Section 12: Direction to jury](sections/0012-direction-to-jury.md)
