@@ -46,9 +46,12 @@
 - [Section 16: Searching people in public place without warrant for evidential material relating to certain offences](sections/0016-searching-people-in-public-place-without-warrant-for-evidential-materi.md)
 - [Section 17: Warrantless entry and search of vehicle for evidential material relating to certain offences](sections/0017-warrantless-entry-and-search-of-vehicle-for-evidential-material-relati.md)
 
-#### Subpart 6: Warrantless powers in relation to arms offences
+#### Subpart 6: Warrantless powers in relation to arms
+
+> Subpart 6 heading: amended, on 2 March 2025, by section 13 of the Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34).
 
 - [Section 18: Warrantless searches associated with arms](sections/0018-warrantless-searches-associated-with-arms.md)
+- [Section 18AA: Warrantless searches associated with FPOs](sections/0018aa-warrantless-searches-associated-with-fpos.md)
 
 #### Subpart 6A: Warrants to search and seize weapons when there is gang conflict
 

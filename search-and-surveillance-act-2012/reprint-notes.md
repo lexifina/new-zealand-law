@@ -23,6 +23,9 @@ See also PCO editorial conventions for consolidations.
 
 Gangs Act 2024 (2024 No 36): section 39
 
+Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34):
+Part 2 subpart 2
+
 European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): section 87
 
 Water Services Acts Repeal Act 2024 (2024 No 2): section 12(1)
@@ -137,7 +140,7 @@ Crown Minerals Amendment Act 2013 (2013 No 14): section 65
 
 Electronic Identity Verification Act 2012 (2012 No 123): section 76
 
-Sale and Supply of Alcohol Act 2012 (2012 No 120): section 417(1)
+Sale and Supply of Alcohol Act 2012 (2012 No 120): section 417(1)
 
 Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72): section 177
 
