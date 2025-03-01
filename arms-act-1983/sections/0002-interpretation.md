@@ -110,6 +110,8 @@
 
   **firearms prohibition order** or **FPO** means an order made against a person by a court under section 39A
 
+  **gang** has the meaning given to it by section 4 of the Gangs Act 2024
+
   **health practitioner** means a health practitioner registered with the Medical Council of New Zealand, a nurse practitioner registered with the Nursing Council of New Zealand, a psychologist registered with the New Zealand Psychologists Board, or a duly authorised officer under the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
   **imitation firearm** means anything that has the appearance of being a firearm capable of discharging any shot, bullet, missile, or other projectile, whether or not it is capable of discharging any shot, bullet, missile, or other projectile
@@ -137,6 +139,8 @@
   **non-prohibited magazine** means a magazine that is not a prohibited magazine
 
   **non-prohibited part** means a part that is not a prohibited part
+
+  **organised criminal group** has the meaning given to it by section 98A of the Crimes Act 1961
 
   **part**, in relation to any firearm or restricted weapon,—
 
@@ -280,6 +284,7 @@
 - Section 2(1) *exempt person*: amended, on 25 June 2020, by section 6(4) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) *explosive* paragraph (d): substituted, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Section 2(1) *firearms prohibition order* or *FPO*: inserted, on 15 November 2022, by section 4 of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+- Section 2(1) *gang*: inserted, on 2 March 2025, by section 4 of the Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34).
 - Section 2(1) *health practitioner*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) *improvement notice*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) *manufacture*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
@@ -289,6 +294,7 @@
 - Section 2(1) *non-prohibited firearm*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) *non-prohibited magazine*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) *non-prohibited part*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) *organised criminal group*: inserted, on 2 March 2025, by section 4 of the Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34).
 - Section 2(1) *part*: replaced, on 25 June 2020, by section 6(5) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) *pistol*: replaced, on 25 June 2020, by section 6(6) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) *pistol carbine conversion kit*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).

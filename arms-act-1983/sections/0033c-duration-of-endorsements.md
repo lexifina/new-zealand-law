@@ -14,7 +14,7 @@
 
   - **(f)** the employee ceases to be employed by the licensed dealer.
 
-- **(2)** However, unless earlier revoked or surrendered, an endorsement made under section 30B at any time after 12 April 2019 on a firearms licence held by a person described in section 4A(1)﻿(f), (g), (h), (i), or (j) continues in force until the earlier of the following dates:
+- **(2)** However, unless earlier revoked or surrendered, an endorsement made under section 30B at any time after 12 April 2019 on a firearms licence held by a person described in section 4A(1)﻿(f), (g), (h), (i), or (j) continues in force until the earlier of the following dates:
 
   - **(a)** the date that is 2 years and 6 months after the date on which the endorsement was made:
 

@@ -262,7 +262,8 @@
 - [Section 39D: Varying or modifying standard conditions of FPO](sections/0039d-varying-or-modifying-standard-conditions-of-fpo.md)
 - [Section 39E: Special conditions of FPO](sections/0039e-special-conditions-of-fpo.md)
 - [Section 39F: Commencement and duration of FPO](sections/0039f-commencement-and-duration-of-fpo.md)
-- [Section 39G: Modifying or replacing FPO on subsequent conviction](sections/0039g-modifying-or-replacing-fpo-on-subsequent-conviction.md)
+- [Section 39FA: Varying, modifying, or revoking FPOs](sections/0039fa-varying-modifying-or-revoking-fpos.md)
+- [Section 39G: Varying, modifying, or replacing FPO on subsequent conviction](sections/0039g-varying-modifying-or-replacing-fpo-on-subsequent-conviction.md)
 - [Section 39H: Appeal against decision to make or not make FPO is appeal against sentence](sections/0039h-appeal-against-decision-to-make-or-not-make-fpo-is-appeal-against-sent.md)
 
 ### Part 8: Offences

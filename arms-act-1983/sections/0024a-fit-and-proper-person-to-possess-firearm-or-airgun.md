@@ -84,14 +84,11 @@
 
 - **(6)** In this section,—
 
-  **family violence** has the meaning given in section 9 of the Family Violence Act 2018
-
-  **gang** has the meaning given in section 4 of the Gangs Act 2024
-
-  **organised criminal group** has the meaning given in section 98A of the Crimes Act 1961.
+  **family violence** has the meaning given in section 9 of the Family Violence Act 2018.
 
 ## History
 
 - Section 24A: inserted, on 24 December 2020, by section 42 of the Arms Legislation Act 2020 (2020 No 23).
 - Section 24A(1)﻿(ca): inserted, on 15 November 2022, by section 7 of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
-- Section 24A(6) *gang*: amended, on 21 November 2024, by section 39 of the Gangs Act 2024 (2024 No 36).
+- Section 24A(6) *gang*: repealed, on 2 March 2025, by section 5(a) of the Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34).
+- Section 24A(6) *organised criminal group*: repealed, on 2 March 2025, by section 5(b) of the Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34).

@@ -10,7 +10,7 @@ Notwithstanding anything in this Act, a person who is not entitled under this Ac
 
 ## History
 
-- Section 31: substituted, on 1 November 1992, by section 14 of the Arms Amendment Act 1992 (1992 No 95).
+- Section 31: substituted, on 1 November 1992, by section 14 of the Arms Amendment Act 1992 (1992 No 95).
 - Section 31 heading: amended, on 12 April 2019, by section 31(1) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 31: amended, on 25 June 2020, by section 53 of the Arms Legislation Act 2020 (2020 No 23).
 - Section 31: amended, on 12 April 2019, by section 31(2) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
