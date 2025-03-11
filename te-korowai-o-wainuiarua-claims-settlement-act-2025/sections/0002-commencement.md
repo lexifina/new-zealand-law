@@ -1,3 +1,7 @@
 # Section 2: Commencement
 
-This Act comes into force on the day after the date on which it receives the Royal assent.
+This Act comes into force on 13 March 2025.
+
+## History
+
+- Section 2: editorial change made by the PCO, on 10 April 2025, under sections 86(1) and 87(m) of the Legislation Act 2019 (2019 No 58).
