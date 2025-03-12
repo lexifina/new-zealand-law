@@ -124,6 +124,8 @@ Te Awa Tupua (Whanganui River Claims Settlement) Act 2017, section 87(4) and (5)
 
 Te Kawerau ā Maki Claims Settlement Act 2015 section 14(4) and (5)
 
+Te Korowai o Wainuiārua Claims Settlement Act 2025, section 15(4) and (5)
+
 Te Rarawa Claims Settlement Act 2015, section 15(4) and (5)
 
 Te Roroa Claims Settlement Act 2008, section 13(2) and (3)
@@ -139,6 +141,8 @@ Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
 Waitaha Claims Settlement Act 2013, section 12(4) and (5)
 
 Whakatōhea Claims Settlement Act 2024, section 15(4) to (6)
+
+> Schedule 3: amended, on 13 March 2025, by section 16(2) of the Te Korowai o Wainuiārua Claims Settlement Act 2025 (2025 No 5).
 
 > Schedule 3: amended, on 5 June 2024, by section 16(2) of the Whakatōhea Claims Settlement Act 2024 (2024 No 15).
 
@@ -200,59 +204,59 @@ Whakatōhea Claims Settlement Act 2024, section 15(4) to (6)
 
 > Schedule 3: amended, on 16 December 2014, by section 16(2) of the Ngāti Koroki Kahukura Claims Settlement Act 2014 (2014 No 74).
 
-> Schedule 3: amended, on 28 July 2014, by section 16 of the Tūhoe Claims Settlement Act 2014 (2014 No 50).
+> Schedule 3: amended, on 28 July 2014, by section 16(2) of the Tūhoe Claims Settlement Act 2014 (2014 No 50).
 
-> Schedule 3: amended, on 23 April 2014, by section 26 of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014 (2014 No 20).
+> Schedule 3: amended, on 23 April 2014, by section 26(2) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014 (2014 No 20).
 
-> Schedule 3: amended, on 23 April 2014, by section 23 of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014 (2014 No 19).
+> Schedule 3: amended, on 23 April 2014, by section 23(2) of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014 (2014 No 19).
 
-> Schedule 3: amended, on 23 April 2014, by section 17 of the Ngati Toa Rangatira Claims Settlement Act 2014 (2014 No 17).
+> Schedule 3: amended, on 23 April 2014, by section 17(2) of the Ngati Toa Rangatira Claims Settlement Act 2014 (2014 No 17).
 
-> Schedule 3: amended, on 17 April 2014, by section 16 of the Tapuika Claims Settlement Act 2014 (2014 No 15).
+> Schedule 3: amended, on 17 April 2014, by section 16(2) of the Tapuika Claims Settlement Act 2014 (2014 No 15).
 
-> Schedule 3: amended, on 17 April 2014, by section 17 of the Ngāti Rangiwewehi Claims Settlement Act 2014 (2014 No 14).
+> Schedule 3: amended, on 17 April 2014, by section 17(2) of the Ngāti Rangiwewehi Claims Settlement Act 2014 (2014 No 14).
 
-> Schedule 3: amended, on 17 April 2014, by section 17 of the Ngāti Rangiteaorere Claims Settlement Act 2014 (2014 No 13).
+> Schedule 3: amended, on 17 April 2014, by section 17(2) of the Ngāti Rangiteaorere Claims Settlement Act 2014 (2014 No 13).
 
-> Schedule 3: amended, on 17 April 2014, by section 15 of the Maungaharuru-Tangitū Hapū Claims Settlement Act 2014 (2014 No 12).
+> Schedule 3: amended, on 17 April 2014, by section 15(2) of the Maungaharuru-Tangitū Hapū Claims Settlement Act 2014 (2014 No 12).
 
-> Schedule 3: amended, on 20 March 2014, by section 16 of the Raukawa Claims Settlement Act 2014 (2014 No 7).
+> Schedule 3: amended, on 20 March 2014, by section 16(2) of the Raukawa Claims Settlement Act 2014 (2014 No 7).
 
-> Schedule 3: amended, on 13 June 2013, by section 13 of the Waitaha Claims Settlement Act 2013 (2013 No 38).
+> Schedule 3: amended, on 13 June 2013, by section 13(2) of the Waitaha Claims Settlement Act 2013 (2013 No 38).
 
-> Schedule 3: amended, on 13 June 2013, by section 15 of the Ngāti Whātua o Kaipara Claims Settlement Act 2013 (2013 No 37)
+> Schedule 3: amended, on 13 June 2013, by section 15(2) of the Ngāti Whātua o Kaipara Claims Settlement Act 2013 (2013 No 37)
 
-> Schedule 3: amended, on 1 February 2013, by section 14 of the Ngāti Whātua Ōrākei Claims Settlement Act 2012 (2012 No 91).
+> Schedule 3: amended, on 1 February 2013, by section 14(2) of the Ngāti Whātua Ōrākei Claims Settlement Act 2012 (2012 No 91).
 
-> Schedule 3: amended, on 20 November 2012, by section 15 of the Ngāti Manuhiri Claims Settlement Act 2012 (2012 No 90).
+> Schedule 3: amended, on 20 November 2012, by section 15(2) of the Ngāti Manuhiri Claims Settlement Act 2012 (2012 No 90).
 
-> Schedule 3: amended, on 1 August 2012, by section 14 of the Ngai Tāmanuhiri Claims Settlement Act 2012 (2012 No 55).
+> Schedule 3: amended, on 1 August 2012, by section 14(2) of the Ngai Tāmanuhiri Claims Settlement Act 2012 (2012 No 55).
 
-> Schedule 3: amended, on 1 August 2012, by section 16 of the Rongowhakaata Claims Settlement Act 2012 (2012 No 54).
+> Schedule 3: amended, on 1 August 2012, by section 16(2) of the Rongowhakaata Claims Settlement Act 2012 (2012 No 54).
 
-> Schedule 3: amended, on 1 August 2012, by section 12 of the Ngāti Mākino Claims Settlement Act 2012 (2012 No 53).
+> Schedule 3: amended, on 1 August 2012, by section 12(2) of the Ngāti Mākino Claims Settlement Act 2012 (2012 No 53).
 
-> Schedule 3: amended, on 31 July 2012, by section 15 of the Maraeroa A and B Blocks Claims Settlement Act 2012 (2012 No 52).
+> Schedule 3: amended, on 31 July 2012, by section 15(2) of the Maraeroa A and B Blocks Claims Settlement Act 2012 (2012 No 52).
 
-> Schedule 3: amended, on 6 April 2012, by section 14 of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
+> Schedule 3: amended, on 6 April 2012, by section 14(2) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
 
-> Schedule 3: amended, on 6 April 2012, by section 15 of the Ngāti Pāhauwera Treaty Claims Settlement Act 2012 (2012 No 30).
+> Schedule 3: amended, on 6 April 2012, by section 15(2) of the Ngāti Pāhauwera Treaty Claims Settlement Act 2012 (2012 No 30).
 
-> Schedule 3: amended, on 6 April 2012, by section 14 of the Ngāti Whare Claims Settlement Act 2012 (2012 No 28).
+> Schedule 3: amended, on 6 April 2012, by section 14(2) of the Ngāti Whare Claims Settlement Act 2012 (2012 No 28).
 
-> Schedule 3: amended, on 6 April 2012, by section 14 of the Ngāti Manawa Claims Settlement Act 2012 (2012 No 27).
+> Schedule 3: amended, on 6 April 2012, by section 14(2) of the Ngāti Manawa Claims Settlement Act 2012 (2012 No 27).
 
-> Schedule 3: amended, on 16 December 2010, by section 14 of the Ngāti Apa (North Island) Claims Settlement Act 2010 (2010 No 129).
+> Schedule 3: amended, on 16 December 2010, by section 14(2) of the Ngāti Apa (North Island) Claims Settlement Act 2010 (2010 No 129).
 
 > Schedule 3: amended, on 25 November 2010, by section 96 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (2010 No 24).
 
-> Schedule 3: amended, on 5 August 2009, by section 11 of the Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 (2009 No 26).
+> Schedule 3: amended, on 5 August 2009, by section 11(2) of the Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 (2009 No 26).
 
 > Schedule 3: amended, on 4 June 2009, by section 15 of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (2008 No 98).
 
 > Schedule 3: amended, on 30 September 2008, by section 14 of the Te Roroa Claims Settlement Act 2008 (2008 No 100).
 
-> Schedule 3: amended, on 30 September 2008, by section 33 of the Central North Island Forests Land Collective Settlement Act 2008 (2008 No 99).
+> Schedule 3: amended, on 30 September 2008, by section 33(2) of the Central North Island Forests Land Collective Settlement Act 2008 (2008 No 99).
 
 ## History
 
