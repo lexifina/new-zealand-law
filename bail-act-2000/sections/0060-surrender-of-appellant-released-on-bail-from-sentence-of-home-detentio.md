@@ -4,7 +4,7 @@
 
 - **(2)** If an appellant applies for the discharge of bail under subsection (1), the District Court Judge may,—
 
-  - **(a)** if the appellant has been on bail for longer than 2 months, adjourn the matter to enable a probation officer to obtain the information required under subsection (3); and
+  - **(a)** if the appellant has been on bail for longer than 2 months, adjourn the matter to enable a probation officer to obtain the information required under subsection (3); and
 
   - **(b)** either—
 

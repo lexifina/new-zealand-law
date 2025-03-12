@@ -10,67 +10,67 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Crimes Act 1961 (1961 No 43)
+### Crimes Act 1961 (1961 No 43)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Crimes Amendment Act (No 2) 1980 (1980 No 85)
+### Crimes Amendment Act (No 2) 1980 (1980 No 85)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Crimes Amendment Act (No 2) 1985 (1985 No 121)
+### Crimes Amendment Act (No 2) 1985 (1985 No 121)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Crimes Amendment Act (No 2) 1995 (1995 No 68)
+### Crimes Amendment Act (No 2) 1995 (1995 No 68)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Crimes Amendment Act 1998 (1998 No 35)
+### Crimes Amendment Act 1998 (1998 No 35)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Crimes Amendment Act (No 2) 1998 (1998 No 79)
+### Crimes Amendment Act (No 2) 1998 (1998 No 79)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Criminal Justice Act 1985 (1985 No 120)
+### Criminal Justice Act 1985 (1985 No 120)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### District Courts Act 1947 (1947 No 16)
+### District Courts Act 1947 (1947 No 16)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### District Courts Amendment Act 1998 (1998 No 76)
+### District Courts Amendment Act 1998 (1998 No 76)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Domestic Violence Act 1995 (1995 No 86)
+### Domestic Violence Act 1995 (1995 No 86)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Extradition Act 1999 (1999 No 55)
+### Extradition Act 1999 (1999 No 55)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### International War Crimes Tribunal Act 1995 (1995 No 27)
+### International War Crimes Tribunal Act 1995 (1995 No 27)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Misuse of Drugs Amendment Act 1978 (1975 No 116)
+### Misuse of Drugs Amendment Act 1978 (1975 No 116)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Misuse of Drugs Amendment Act 1998 (1998 No 14)
+### Misuse of Drugs Amendment Act 1998 (1998 No 14)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Privacy Act 1993 (1993 No 28)
+### Privacy Act 1993 (1993 No 28)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Summary Proceedings Act 1957 (1957 No 87)
+### Summary Proceedings Act 1957 (1957 No 87)
 
 *Amendment(s) incorporated in the Act(s).*
 

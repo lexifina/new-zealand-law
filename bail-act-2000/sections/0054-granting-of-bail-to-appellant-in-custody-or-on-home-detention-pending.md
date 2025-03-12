@@ -26,7 +26,7 @@
 
 - **(6)** Section 53(6) applies for the purposes of this section.
 
-- **(7)** If an appeal is filed on a question of law under subpart 8 of Part 6 of the Criminal Procedure Act 2011 and the appeal relates to a person’s conviction, this section applies to the convicted person as it does to the appellant.
+- **(7)** If an appeal is filed on a question of law under subpart 8 of Part 6 of the Criminal Procedure Act 2011 and the appeal relates to a person’s conviction, this section applies to the convicted person as it does to the appellant.
 
 ## History
 

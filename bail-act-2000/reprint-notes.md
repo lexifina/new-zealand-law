@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Bail (Electronic Monitoring) Amendment Act 2025
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Oranga Tamariki Legislation Act 2019 (2019 No 30):
@@ -58,22 +60,22 @@ Bail Amendment Act 2009
 
 Bail Amendment Act 2008
 
-Policing Act 2008 (2008 No 72): section 130(1)
+Policing Act 2008 (2008 No 72): section 130(1)
 
-Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): section 18
+Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): section 18
 
 Bail Amendment Act 2007
 
-Sentencing Amendment Act 2004 (2004 No 68): sections 20–24
+Sentencing Amendment Act 2004 (2004 No 68): sections 20–24
 
-Corrections Act 2004 (2004 No 50): section 206
+Corrections Act 2004 (2004 No 50): section 206
 
 Bail Amendment Act 2003
 
-Supreme Court Act 2003 (2003 No 53): section 48(1)
+Supreme Court Act 2003 (2003 No 53): section 48(1)
 
 Bail Amendment Act 2002
 
-Parole Act 2002 (2002 No 10): section 125
+Parole Act 2002 (2002 No 10): section 125
 
-Sentencing Act 2002 (2002 No 9): section 186
+Sentencing Act 2002 (2002 No 9): section 186

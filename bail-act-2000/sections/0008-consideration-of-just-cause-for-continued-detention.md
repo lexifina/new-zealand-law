@@ -32,7 +32,7 @@
 
 - **(3)**
 
-- **(3A)** In deciding, in relation to a defendant charged with a family violence offence, whether or not to grant bail to the defendant or to allow the defendant to go at large, the court’s primary consideration is the need to protect—
+- **(3A)** In deciding, in relation to a defendant charged with a family violence offence, whether or not to grant bail to the defendant or to allow the defendant to go at large, the court’s primary consideration is the need to protect—
 
   - **(a)** the victim of the alleged offence; and
 

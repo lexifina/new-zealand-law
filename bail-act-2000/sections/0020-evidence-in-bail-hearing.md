@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 20(2): substituted, on 19 December 2002, by section 3 of the Bail Amendment Act 2002 (2002 No 57).
+- Section 20(2): substituted, on 19 December 2002, by section 3 of the Bail Amendment Act 2002 (2002 No 57).

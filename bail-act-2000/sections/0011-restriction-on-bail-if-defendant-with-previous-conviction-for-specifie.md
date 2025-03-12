@@ -7,4 +7,4 @@
 ## History
 
 - Section 11(1): amended, on 1 July 2019, by section 20(1) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
-- Section 11(2): inserted, on 1 July 2019, by section 20(2) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 11(2): inserted, on 1 July 2019, by section 20(2) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).

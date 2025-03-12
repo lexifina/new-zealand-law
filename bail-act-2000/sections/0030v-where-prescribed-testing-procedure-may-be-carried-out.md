@@ -10,7 +10,7 @@
 
 - **(3)** However, a defendant cannot be required to undergo a prescribed testing procedure in a place specified in subsection (2)﻿(a) or (b) if the testing procedure involves the collection of blood or urine.
 
-- **(4)** A defendant given notice personally (in writing or orally) by the authorised person may be required by the authorised person, if subsection (3) applies or if it is not reasonably practicable to require the defendant to undergo testing at the place where the defendant is given notice, to accompany the authorised person to any other place where it is likely that it will be reasonably practicable for the defendant to undergo testing.
+- **(4)** A defendant given notice personally (in writing or orally) by the authorised person may be required by the authorised person, if subsection (3) applies or if it is not reasonably practicable to require the defendant to undergo testing at the place where the defendant is given notice, to accompany the authorised person to any other place where it is likely that it will be reasonably practicable for the defendant to undergo testing.
 
 - **(5)** A defendant given a notice under section 30U(1)﻿(c) or (2) that requires the defendant to undergo testing is required to report to the testing facility whose name and location are specified in the notice, at the time or times specified, to undergo testing.
 

@@ -11,8 +11,8 @@
 ## History
 
 - Section 23(1): amended, on 3 December 2018, by section 10(1) of the Family Violence (Amendments) Act 2018 (2018 No 47).
-- Section 23(1): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
-- Section 23(3): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 23(1): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 23(3): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Section 23(4): amended, on 3 December 2018, by section 10(2) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 23(4): amended, on 28 October 2009, by section 7 of the Bail Amendment Act 2009 (2009 No 45).
-- Section 23(4): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 23(4): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

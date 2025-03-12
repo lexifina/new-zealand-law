@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 34A: inserted, on 4 September 2013, by section 24 of the Bail Amendment Act 2013 (2013 No 66).
+- Section 34A: inserted, on 4 September 2013, by section 24 of the Bail Amendment Act 2013 (2013 No 66).
 - Section 34A(3): amended, on 1 July 2019, by section 24(1) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 34A(3): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 34A(4): inserted, on 1 July 2019, by section 24(2) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).

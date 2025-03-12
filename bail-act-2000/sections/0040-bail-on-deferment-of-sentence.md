@@ -23,6 +23,6 @@
 ## History
 
 - Section 40: replaced, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
-- Section 40(4): amended, on 14 November 2018, by section 94(1) of the Courts Matters Act 2018 (2018 No 50).
+- Section 40(4): amended, on 14 November 2018, by section 94(1) of the Courts Matters Act 2018 (2018 No 50).
 - Section 40(5): replaced, on 14 November 2018, by section 94(2) of the Courts Matters Act 2018 (2018 No 50).
 - Section 40(6): repealed, on 14 November 2018, by section 94(2) of the Courts Matters Act 2018 (2018 No 50).

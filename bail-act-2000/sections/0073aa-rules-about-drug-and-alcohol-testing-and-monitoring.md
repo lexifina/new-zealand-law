@@ -2,7 +2,7 @@
 
 - **(1)** The Commissioner may make rules for all or any of the following purposes:
 
-  - **(a)** prescribing, for the purposes of section 30T(1)﻿(a) and (c), 1 or more types of testing procedure that defendants on bail with a drug or alcohol condition may be required to undergo:
+  - **(a)** prescribing, for the purposes of section 30T(1)﻿(a) and (c), 1 or more types of testing procedure that defendants on bail with a drug or alcohol condition may be required to undergo:
 
   - **(b)** specifying how often each of the prescribed testing procedures may be carried out:
 
