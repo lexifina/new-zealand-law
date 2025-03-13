@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2025
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2023

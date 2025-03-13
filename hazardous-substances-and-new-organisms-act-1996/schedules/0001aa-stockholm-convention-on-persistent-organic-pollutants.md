@@ -655,6 +655,8 @@ Done at Stockholm on this twenty-second day of May, two thousand and one.
 | Use | None |  |
 | Decabromodiphenyl ether (BDE-209) present in commercial decabromodiphenyl ether CAS No: 1163-19-5 | Production | As allowed for the Parties listed in the Register |
 | Use | In accordance with Part IX of this Annex:Parts for use in vehicles specified in paragraph 2 of Part IX of this AnnexAircraft for which type approval has been applied for before December 2018 and has been received before December 2022 and spare parts for those aircraft Textile products that require anti-flammable characteristics, excluding clothing and toysAdditives in plastic housings and parts used for heating home appliances, irons, fans, immersion heaters that contain or are in direct contact with electrical parts or are required to comply with fire retardancy standards, at concentrations lower than 10 per cent by weight of the part Polyurethane foam for building insulation |  |
+| Dechlorane PlusCAS No: 13560-89-9“Dechlorane Plus” includes its *syn*-isomer (CAS No: 135821-03-3) and its *anti*-isomer (CAS No: 135821-74-8) | Production | None |
+| Use | In accordance with part XI of this Annex:AerospaceSpace and defence applicationsMedical imaging and radiotherapy devices and installationsReplacement parts for, and repair of, articles in applications in accordance with the provisions of paragraphs 2 and 3 of part XI of this Annex |  |
 | Dicofol CAS No. 115-32-2 CAS No. 10606-46-9 | Production | None |
 | Use | None |  |
 | Dieldrin*CAS No: 60-57-1 | Production | None |
@@ -675,6 +677,8 @@ Done at Stockholm on this twenty-second day of May, two thousand and one.
 | Use | None |  |
 | Lindane*CAS No: 58-89-9 | Production | None |
 | Use | Human health pharmaceutical for control of head lice and scabies as second line treatment |  |
+| Methoxychlor*“Methoxychlor” refers to any possible isomer of dimethoxydiphenyltrichloroethane or any combination thereof.For example:CAS No: 72-43-5;CAS No: 30667-99-3;CAS No: 76733-77-2;CAS No: 255065-25-9;CAS No: 255065-26-0;CAS No: 59424-81-6;CAS No: 1348358-72-4. | Production | None |
+| Use | None |  |
 | Mirex*CAS No: 2385-85-5 | Production | As allowed for the Parties listed in the Register |
 | Use | Termiticide |  |
 | Pentachlorobenzene*CAS No: 608-93-5 | Production | None |
@@ -697,6 +701,8 @@ Done at Stockholm on this twenty-second day of May, two thousand and one.
 | Use | Articles in accordance with the provisions of Part IV of this Annex |  |
 | Toxaphene*CAS No: 8001-35-2 | Production | None |
 | Use | None |  |
+| UV-328CAS No: 25973-55-1 | Production | As allowed for the Parties listed in the Register in accordance with the provisions of part XII of this Annex |
+| Use | In accordance with part XII of this Annex:Parts of motor vehicles (covering all land-based vehicles, such as cars, motorcycles, agricultural and construction vehicles and industrial trucks), such as bumper systems, radiator grills, spoilers, car garnish, roof modules, soft/hard tops, trunk lids and rear window wipersIndustrial coating applications for motor vehicles, engineering machines, rail transportation vehicles, and heavy-duty coatings for large steel structuresMechanical separators in blood collection tubesTriacetyl cellulose (TAC) film in polarizersPhotographic paperReplacement parts for articles in applications in accordance with the provisions of paragraphs 2 and 3 of part XII of this Annex |  |
 
 *Notes*:
 
@@ -723,15 +729,47 @@ Done at Stockholm on this twenty-second day of May, two thousand and one.
 
 - **(vii)** Note (i) does not apply to quantities of a chemical that has a plus sign (+) following its name in the Chemical column in Part I of this Annex that occurs in mixtures at concentrations greater than or equal to 1 per cent by weight.
 
-> Schedule 1AA Annex A Part I table: amended, on 5 October 2023, by clause 4 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2023 (SL 2023/233).
+> Schedule 1AA Annex A Part I table Alpha hexachlorocyclohexane: inserted, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 
-> Schedule 1AA Annex A Part I table: amended, on 3 December 2020, by clause 4(1) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2020 (LI 2020/286).
+> Schedule 1AA Annex A Part I table Beta hexachlorocyclohexane: inserted, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 
-> Schedule 1AA Annex A Part I table: amended, on 18 December 2018, by clause 4(1) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018 (LI 2018/256).
+> Schedule 1AA Annex A Part I table Chlordecone: inserted, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 
-> Schedule 1AA Annex A Part I table: amended, on 15 December 2016, by clause 4(1) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
+> Schedule 1AA Annex A Part I table Decabromodiphenyl ether (BDE-209): inserted, on 18 December 2018, by clause 4(1) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018 (LI 2018/256).
 
-> Schedule 1AA Annex A Part I table: amended, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+> Schedule 1AA Annex A Part I table Dechlorane Plus: inserted, on 14 March 2025, by clause 4(1) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2025 (SL 2025/44).
+
+> Schedule 1AA Annex A Part I table Dicofol: inserted, on 3 December 2020, by clause 4(1) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2020 (LI 2020/286).
+
+> Schedule 1AA Annex A Part I table Hexabromobiphenyl: inserted, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+> Schedule 1AA Annex A Part I table Hexabromocyclododecane: inserted, on 15 December 2016, by clause 4(1) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
+
+> Schedule 1AA Annex A Part I table Hexabromodiphenyl ether and heptabromodiphenyl ether: inserted, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+> Schedule 1AA Annex A Part I table Hexachlorobutadiene: inserted, on 15 December 2016, by clause 4(1) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
+
+> Schedule 1AA Annex A Part I table Lindane: inserted, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+> Schedule 1AA Annex A Part I table Methoxychlor: inserted, on 14 March 2025, by clause 4(1) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2025 (SL 2025/44).
+
+> Schedule 1AA Annex A Part I table Pentachlorobenzene: inserted, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+> Schedule 1AA Annex A Part I table Pentachlorophenol: inserted, on 15 December 2016, by clause 4(1) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
+
+> Schedule 1AA Annex A Part I table Perfluorohexane sulfonic acid (PFHxS): inserted, on 5 October 2023, by clause 4 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2023 (SL 2023/233).
+
+> Schedule 1AA Annex A Part I table Perfluorooctanoic acid (PFOA): inserted, on 3 December 2020, by clause 4(1) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2020 (LI 2020/286).
+
+> Schedule 1AA Annex A Part I table Polychlorinated naphthalenes: inserted, on 15 December 2016, by clause 4(1) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
+
+> Schedule 1AA Annex A Part I table Short-chain chlorinated paraffins: inserted, on 18 December 2018, by clause 4(1) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018 (LI 2018/256).
+
+> Schedule 1AA Annex A Part I table Technical endosulfan: inserted, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+> Schedule 1AA Annex A Part I table Tetrabromodiphenyl ether and pentabromodiphenyl ether: inserted, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+> Schedule 1AA Annex A Part I table UV-328: inserted, on 14 March 2025, by clause 4(1) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2025 (SL 2025/44).
 
 > Schedule 1AA Annex A Part I note (iv): substituted, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 
@@ -935,6 +973,54 @@ Each Party that has registered for a specific exemption pursuant to Article 4 fo
 
 With regard to the specific exemption for the use of perfluorooctyl iodide for the production of perfluorooctyl bromide for the purpose of producing pharmaceutical products, at its thirteenth ordinary meeting and at every second ordinary meeting thereafter, the Conference of the Parties shall review the continued need for this specific exemption.
 This specific exemption shall in any case expire at the latest in 2036.
+
+### Part XI: Dechlorane Plus
+
+> Schedule 1AA Annex A Part XI: inserted, on 14 March 2025, by clause 4(2) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2025 (SL 2025/44).
+
+- **(1.)** The use of Dechlorane Plus shall be eliminated except for Parties that have notified the Secretariat of their intention to use it in accordance with Article 4.
+
+- **(2.)** Specific exemptions for the use of Dechlorane Plus for replacement parts for, and repair of, articles shall apply where Dechlorane Plus was originally used in the manufacture of those articles and may be available, limited to the following applications, until the end of the service life of the articles or 2044, whichever comes earlier:
+
+  - **(a)** Aerospace (such as aircraft engine fan case rub strip products and void‑filling and edge-sealing products, aircraft engine manufacturing repairs, electrical items, structural panels and aircraft cabin interiors);
+
+  - **(b)** Space (such as satellites, probes and other exploration equipment, manned cabins and laboratories, heat-insulating materials for rocket motors and ground support equipment);
+
+  - **(c)** Defence (such as naval vessels, missiles, launch platforms, ordnance, communication equipment, radar and lidar systems and support equipment);
+
+  - **(d)** Motor vehicles (covering all land-based vehicles, such as cars, motorcycles, agricultural and construction vehicles and industrial trucks; applications include cables, wire harnesses, connectors and insulation tapes);
+
+  - **(e)** Stationary industrial machines (such as tower cranes, concrete plants and hydraulic crushers; applications include cables, wire harnesses, connectors and insulation tapes) for use in agriculture, forestry and construction;
+
+  - **(f)** Marine, garden, forestry and outdoor power equipment;
+
+  - **(g)** Instruments for analysis, measurements, control, monitoring, testing, production and inspection.
+
+- **(3.)** Specific exemptions for the use of Dechlorane Plus for replacement parts for, and repair of, articles shall apply where Dechlorane Plus was originally used in the manufacture of those articles and may be available, limited to the following applications, until the end of the service life of those articles, subject to review by the Conference of the Parties no later than 2041:
+
+  - **(a)** Medical devices (such as ultrasound diagnostic devices, magnetic resonance imaging systems, X-ray imaging systems, flexible endoscopes and radiotherapy devices and installations);
+
+  - **(b)** In-vitro diagnostic devices (such as immunoassay analysers, haematology analysers, polymerase chain reaction (PCR) testing systems, genetic analysers, clinical chemistry analysers, blood coagulation analysers and urinalysis analysers).
+
+### Part XII: UV-328
+
+> Schedule 1AA Annex A Part XII: inserted, on 14 March 2025, by clause 4(2) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2025 (SL 2025/44).
+
+- **(1.)** The production and use of UV-328 shall be eliminated except for Parties that have notified the Secretariat of their intention to produce and/or use it in accordance with Article 4.
+
+- **(2.)** Specific exemptions for the production and use of UV-328 for replacement parts for articles shall apply where UV-328 was originally used in the manufacture of those articles and may be available, limited to the following applications, until the end of the service life of the articles or 2044, whichever comes earlier:
+
+  - **(a)** Motor vehicles (covering all land-based vehicles, such as cars, motorcycles, agricultural and construction vehicles and industrial trucks);
+
+  - **(b)** Stationary industrial machines (such as tower cranes, concrete plants and hydraulic crushers) for use in agriculture, forestry and construction;
+
+  - **(c)** Liquid crystal displays in instruments for analysis, measurements, control, monitoring, testing, production and inspection (such as recorders, infrared radiation thermometers, digital storage oscilloscopes and radiographic testing instruments) other than for medical applications.
+
+- **(3.)** Specific exemptions for the use of UV-328 for replacement parts for articles for the following applications for medical purposes shall apply where UV-328 was originally used in the manufacture of those articles and may be available until the end of the service life of those articles, subject to review by the Conference of the Parties no later than 2041:
+
+  - **(a)** Liquid crystal displays in medical and in-vitro diagnostic devices (such as ultrasound diagnostic devices, flexible endoscopes, immunoassay analysers, clinical chemistry analysers and blood coagulation analysers);
+
+  - **(b)** Liquid crystal displays in instruments for analysis, measurements, control, monitoring, testing, production and inspection (such as recorders, infrared radiation thermometers, digital storage oscilloscopes and radiographic testing instruments).
 
 ### Annex B: Restriction
 

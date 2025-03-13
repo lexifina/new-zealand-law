@@ -11,6 +11,7 @@
 | ChlordeconeCAS No: 143-50-0 |  |  |  |  |  |  |
 | DDT (1,1,1-trichloro-2,2-bis(4-chlorophenyl)ethane)CAS No: 50-29-3 |  |  |  |  |  |  |
 | Decabromodiphenyl ether (BDE-209) present in commercial decabromodiphenyl ether CAS No: 1163-19-5 |  | aparts for use in vehicles, including vehicles containing those parts:baircraft for which type approval has been applied for before December 2018 and has been received before December 2022 and spare parts for those aircraft:carticles where DecaBDE has been used as an additive in plastics (such as in electrical and electronic equipment, wires, cables, and pipes), in textiles (such as in carpets, upholstery, window blinds and curtains, and mattresses), and in adhesives, sealants, and coatings—present in New Zealand before 18 December 2018 |  |  |  | aend of the service life of vehicles or in 2036, whichever comes earlier:bend of the service life of those aircraft:c(no expiry date) |
+| Dechlorane Plus CAS No: 13560-89-9“Dechlorane Plus” includes its *syn*-isomer (CAS No: 135821-03-3) and its *anti*-isomer (CAS No: 135821-74-8) |  | aaerospace applications:bspace applications:cdefence applications:dmedical imaging and radiotherapy devices and installations:ereplacement parts for, and repair of, articles where Dechlorane Plus was used in the manufacture of those articles in the following applications:iaerospace:iispace:iiidefence:ivland-based motor vehicles:vstationary industrial machines for use in agriculture, forestry, and construction:vimarine, garden, forestry, and outdoor power equipment:viiinstruments for analysis, measurements, control, monitoring, testing, production, and inspection (other than for medical devices or in-vitro diagnostic devices):freplacement parts for, and repair of, articles where Dechlorane Plus was used in the manufacture of those articles in the following applications:imedical devices:iiin-vitro diagnostic devices:garticles where Dechlorane Plus has been used as an additive in adhesives, sealants, polymers, cables and wires, wire harnesses, and connectors (in applications such as land-based motor vehicles, power equipment, industrial machinery, marine machinery, garden machinery, forestry machinery, medical equipment, aerospace, defence, electrical equipment, electronic equipment, air conditioning, and heat pumps) present in New Zealand on or before 26 February 2025 |  |  |  | a25 February 2030:b25 February 2030:c25 February 2030:d25 February 2030:eend of the service life of the articles or 31 December 2043, whichever comes earlier:fend of the service life of the articles:g(no expiry date) |
 | Dicofol CAS No. 115-32-2 CAS No. 10606-46-9 |  |  |  |  |  |  |
 | DieldrinCAS No: 60-57-1 |  |  |  |  |  |  |
 | EndrinCAS No: 72-20-8 |  |  |  |  |  |  |
@@ -21,6 +22,7 @@
 | HexachlorobenzeneCAS No: 118-74-1 |  |  |  |  |  |  |
 | Hexachlorobutadiene CAS No: 87-68-3 |  |  |  |  |  |  |
 | LindaneCAS No: 58-89-9 |  | In accordance with an exemption registered under article 4 of the Stockholm Convention:Human health pharmaceutical for control of head lice and scabies as second line treatment |  |  |  | 25 August 2015 |
+| Methoxychlor“Methoxychlor” refers to any isomer of dimethoxydiphenyltri-chloroethane or any combination of isomersFor example:CAS No: 72-43-5;CAS No: 30667-99-3;CAS No: 76733-77-2;CAS No: 255065-25-9;CAS No: 255065-26-0;CAS No: 59424-81-6;CAS No: 1348358-72-4 |  |  |  |  |  |  |
 | MirexCAS No: 2385-85-5 |  |  |  |  |  |  |
 | PentachlorobenzeneCAS No: 608-93-5 |  |  |  |  |  |  |
 | Pentachlorophenol and its salts and esters |  |  |  |  |  |  |
@@ -35,20 +37,55 @@
 | Technical endosulfan (CAS No: 115-29-7) and its related isomers (CAS No: 959-98-8 and CAS No: 33213-65-9) |  |  |  |  |  |  |
 | Tetrabromodiphenyl ether and pentabromodiphenyl ether |  |  |  |  |  |  |
 | ToxapheneCAS No: 8001-35-2 |  |  |  |  |  |  |
+| UV-328CAS No: 25973-55-1Phenol, 2-(*2H*-benzotriazol-2-yl)-4,6-*bis*(1,1-dimethylpropyl)- |  | aparts of land-based motor vehicles:bindustrial coating applications for land-based motor vehicles, engineering machines, and rail transportation vehicles, and heavy-duty coatings for large steel structures:cmechanical separators in blood collection tubes:dtriacetyl cellulose (TAC) film in polarizers:ephotographic paper:freplacement parts for articles where UV-328 was used in the manufacture of those articles in the following applications:iland-based motor vehicles:iistationary industrial machines for use in agriculture, forestry, and construction:iiiliquid crystal displays in instruments for analysis, measurements, control, monitoring, testing, production, and inspection (other than for medical applications):greplacement parts for articles where UV-328 was used in the manufacture of those articles in the following applications for medical purposes:iliquid crystal displays in medical devices and in-vitro diagnostic devices:iiliquid crystal displays in instruments for analysis, measurements, control, monitoring, testing, production, and inspection:harticles where UV-328 has been used as an additive in paints, coatings, sealants, adhesives, plastics and rubbers, printing inks, cooling and hydraulic liquids, lubricants, and construction materials (in applications such as land-based motor vehicles, industrial machinery, electrical equipment, electronic equipment, medical and analytical equipment, air conditioning, and heat pumps) present in New Zealand on or before 26 February 2025 |  |  |  | a25 February 2030:b25 February 2030:c25 February 2030:d25 February 2030:e25 February 2030:fend of the service life of the articles or 31 December 2043, whichever comes earlier:gend of the service life of the articles:h(no expiry date) |
 
-> Schedule 2A: amended, on 5 October 2023, by clause 5 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2023 (SL 2023/233).
+> Schedule 2A Alpha hexachlorocyclohexane: inserted, on 18 August 2011, by clause 4 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 
-> Schedule 2A: amended, on 3 December 2020, by clause 5 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2020 (SR 2020/286).
+> Schedule 2A Beta hexachlorocyclohexane: inserted, on 18 August 2011, by clause 4 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 
-> Schedule 2A: amended, on 18 December 2018, by clause 5(1) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018 (LI 2018/256).
+> Schedule 2A Chlordecone: inserted, on 18 August 2011, by clause 4 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 
-> Schedule 2A: amended, on 18 December 2018, by clause 5(2) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018 (LI 2018/256).
+> Schedule 2A Decabromodiphenyl ether (BDE-209): inserted, on 18 December 2018, by clause 5(1) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018 (LI 2018/256).
 
-> Schedule 2A: amended, on 15 December 2016, by clause 5 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
+> Schedule 2A Dechlorane Plus: inserted, on 14 March 2025, by clause 5 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2025 (SL 2025/44).
 
-> Schedule 2A: amended, on 5 September 2015, by section 52 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+> Schedule 2A Dicofol: inserted, on 3 December 2020, by clause 5 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2020 (SL 2020/286).
 
-> Schedule 2A: amended, on 18 August 2011, by clause 4 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+> Schedule 2A Hexabromobiphenyl: inserted, on 18 August 2011, by clause 4 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+> Schedule 2A Hexabromocyclododecane: inserted, on 15 December 2016, by clause 5 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
+
+> Schedule 2A Hexabromodiphenyl ether and heptabromodiphenyl ether: inserted, on 18 August 2011, by clause 4 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+> Schedule 2A Hexachlorobutadiene: inserted, on 15 December 2016, by clause 5 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
+
+> Schedule 2A Lindane: inserted, on 18 August 2011, by clause 4 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+> Schedule 2A Methoxychlor: inserted, on 14 March 2025, by clause 5 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2025 (SL 2025/44).
+
+> Schedule 2A Pentachlorobenzene: inserted, on 18 August 2011, by clause 4 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+> Schedule 2A Pentachlorophenol: inserted, on 15 December 2016, by clause 5 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
+
+> Schedule 2A Perfluorohexane sulfonic acid (PFHxS): inserted, on 5 October 2023, by clause 5 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2023 (SL 2023/233).
+
+> Schedule 2A Perfluorooctane sulfonic acid and perfluorooctane sulfonyl fluoride: inserted, on 18 August 2011, by clause 4 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+> Schedule 2A Perfluorooctane sulfonic acid (formerly Perfluorooctane sulfonic acid and perfluorooctane sulfonyl fluoride): amended, on 18 December 2018, by clause 5(2) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018 (LI 2018/256).
+
+> Schedule 2A Perfluorooctanoic acid (PFOA): inserted, on 3 December 2020, by clause 5 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2020 (SL 2020/286).
+
+> Schedule 2A Polychlorinated dibenzo-p-dioxins and dibenzofurans (PCDD/PCDF): inserted, on 5 September 2015, by section 52 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+> Schedule 2A Polychlorinated naphthalenes: inserted, on 15 December 2016, by clause 5 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
+
+> Schedule 2A Short-chain chlorinated paraffins: inserted, on 18 December 2018, by clause 5(1) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018 (LI 2018/256).
+
+> Schedule 2A Technical endosulfan: inserted, on 18 August 2011, by clause 4 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+> Schedule 2A Tetrabromodiphenyl ether and pentabromodiphenyl ether: inserted, on 18 August 2011, by clause 4 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+> Schedule 2A UV-328: inserted, on 14 March 2025, by clause 5 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2025 (SL 2025/44).
 
 ## History
 
