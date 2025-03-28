@@ -28,4 +28,8 @@
 
   - **(b)** if the amount is negative, the person must treat the amount as a positive amount of output tax and attribute it to a taxable period under section 20(4).
 
-- **(3)** Subsection (2) applies from a registered person’s adjustment period starting on or after 1 April 2023.
+- **(3)** Subsection (2) applies to a registered person’s adjustments made in returns for taxable periods starting on or after 1 April 2023.
+
+## History
+
+- Section 143(3): replaced (with effect on 1 April 2023), on 29 March 2025, by section 263(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
