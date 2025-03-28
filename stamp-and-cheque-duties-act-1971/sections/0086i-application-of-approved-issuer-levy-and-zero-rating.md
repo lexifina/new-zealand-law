@@ -14,11 +14,11 @@
 
     - **(ii)** by the time that would be required by section 86K(1)﻿(b) for a payment of the levy in relation to the payment of interest, or by a later date for the statement if that date is set by the Commissioner in a notice given to the approved issuer.
 
-- **(2)** For the purposes of section 86G and subpart FG of the Income Tax Act 2007, when a payment is made by a New Zealand branch of a foreign bank that is notional interest under section FG 3 of that Act,—
+- **(2)** For the purposes of section 86G and subpart FG of the Income Tax Act 2007, when a payment is made by a New Zealand branch of a foreign bank that is notional interest under section FG 3 of that Act,—
 
   - **(a)** the payment is treated as made by an approved issuer; and
 
-  - **(b)** the notional loan referred to in section FG 2(1) of that Act is a registered security.
+  - **(b)** the notional loan referred to in section FG 2(1) of that Act is a registered security.
 
 ## History
 

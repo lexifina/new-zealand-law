@@ -19,15 +19,15 @@
 
 ### Part 2: Liability for stamp duty
 
-> Part 2: repealed, on 20 May 1999, by section 6 of the Stamp Duty Abolition Act 1999 (1999 No 61).
+> Part 2: repealed, on 20 May 1999, by section 6 of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
-> Heading: repealed, on 20 May 1999, by section 6 of the Stamp Duty Abolition Act 1999 (1999 No 61).
+> Heading: repealed, on 20 May 1999, by section 6 of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
-> Heading: repealed, on 20 May 1999, by section 6 of the Stamp Duty Abolition Act 1999 (1999 No 61).
+> Heading: repealed, on 20 May 1999, by section 6 of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
-> Heading: repealed, on 17 March 1988, pursuant to section 6(1) of the Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+> Heading: repealed, on 17 March 1988, pursuant to section 6(1) of the Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
 
-> Heading: repealed, on 17 March 1988, pursuant to section 6(2) of the Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+> Heading: repealed, on 17 March 1988, pursuant to section 6(2) of the Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
 
 - [Section 10: Stamp duty payable](sections/0010-stamp-duty-payable.md) *(repealed)*
 - [Section 11: No stamp duty payable on certain instruments](sections/0011-no-stamp-duty-payable-on-certain-instruments.md) *(repealed)*
@@ -78,7 +78,7 @@
 
 ### Part 3: Valuation
 
-> Part 3: repealed, on 20 May 1999, by section 6 of the Stamp Duty Abolition Act 1999 (1999 No 61).
+> Part 3: repealed, on 20 May 1999, by section 6 of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 - [Section 40: Value of property as at date instrument executed](sections/0040-value-of-property-as-at-date-instrument-executed.md) *(repealed)*
 - [Section 41: Valuation not to be less than value expressed in instrument](sections/0041-valuation-not-to-be-less-than-value-expressed-in-instrument.md) *(repealed)*
@@ -92,7 +92,7 @@
 
 ### Part 4: Assessment and collection of stamp duty
 
-> Part 4: repealed, on 20 May 1999, by section 6 of the Stamp Duty Abolition Act 1999 (1999 No 61).
+> Part 4: repealed, on 20 May 1999, by section 6 of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 - [Section 49: Presentation for stamping](sections/0049-presentation-for-stamping.md) *(repealed)*
 - [Section 50: Time for presentation](sections/0050-time-for-presentation.md) *(repealed)*
@@ -122,7 +122,7 @@
 
 ### Part 5: Objections to assessments
 
-> Part 5: repealed, on 1 October 1996, by section 14(1) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
+> Part 5: repealed, on 1 October 1996, by section 14(1) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
 
 - [Section 72: Objections to assessments](sections/0072-objections-to-assessments.md) *(repealed)*
 - [Section 73: Commissioner may alter assessment, or objection may be submitted to Taxation Review Authority](sections/0073-commissioner-may-alter-assessment-or-objection-may-be-submitted-to-tax.md) *(repealed)*
@@ -174,7 +174,7 @@
 
 ### Part 7: Miscellaneous offences
 
-> Part 7: repealed, on 20 May 1999, by section 6 of the Stamp Duty Abolition Act 1999 (1999 No 61).
+> Part 7: repealed, on 20 May 1999, by section 6 of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 - [Section 87: Time for laying informations](sections/0087-time-for-laying-informations.md) *(repealed)*
 - [Section 88: Offence to defraud Crown of duty or penalty payable under this Act](sections/0088-offence-to-defraud-crown-of-duty-or-penalty-payable-under-this-act.md) *(repealed)*

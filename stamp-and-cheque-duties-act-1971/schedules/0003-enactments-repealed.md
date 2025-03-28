@@ -10,7 +10,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Cinematograph Films Act 1961 (1961 No 59)
+### Cinematograph Films Act 1961 (1961 No 59)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -70,7 +70,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Housing Act 1955 (1955 No 51) (1957 Reprint, Vol 6, p 246)
+### Housing Act 1955 (1955 No 51) (1957 Reprint, Vol 6, p 246)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -78,7 +78,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Industrial and Provident Societies Act 1908 (1908 No 81) (1957 Reprint, Vol 6, p 401)
+### Industrial and Provident Societies Act 1908 (1908 No 81) (1957 Reprint, Vol 6, p 401)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -90,7 +90,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Insolvency Act 1967 (1967 No 54)
+### Insolvency Act 1967 (1967 No 54)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -118,7 +118,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Milk Act 1967 (1967 No 53)
+### Milk Act 1967 (1967 No 53)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -126,7 +126,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### National Expenditure Adjustment Act 1932 (1932 No 8) (1957 Reprint, Vol 10, p 723)
+### National Expenditure Adjustment Act 1932 (1932 No 8) (1957 Reprint, Vol 10, p 723)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -134,7 +134,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### National Provident Fund Act 1950 (1950 No 55) (1957 Reprint, Vol 10, p 831)
+### National Provident Fund Act 1950 (1950 No 55) (1957 Reprint, Vol 10, p 831)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -154,11 +154,11 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Property Law Act 1952 (1952 No 51) (1957 Reprint, Vol 12, pp 197, 220)
+### Property Law Act 1952 (1952 No 51) (1957 Reprint, Vol 12, pp 197, 220)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Queen Elizabeth the Second Arts Council of New Zealand Act 1963 (1963 No 54)
+### Queen Elizabeth the Second Arts Council of New Zealand Act 1963 (1963 No 54)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -174,7 +174,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Rural Intermediate Credit Amendment Act 1946 (1946 No 5) (1957 Reprint, Vol 13, p 614)
+### Rural Intermediate Credit Amendment Act 1946 (1946 No 5) (1957 Reprint, Vol 13, p 614)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -188,9 +188,9 @@
 
 ### Stamp Duties Amendment Act 1952 (1952 No 22) (Reprinted 1964, Vol 3, p 2306)
 
-### Stamp Duties Amendment Act 1953 (1953 No 54) (Reprinted 1964, Vol 3, p 2307)
+### Stamp Duties Amendment Act 1953 (1953 No 54) (Reprinted 1964, Vol 3, p 2307)
 
-### Stamp Duties Act 1954 (1954 No 52) (Reprinted 1964, Vol 3, p 2241)
+### Stamp Duties Act 1954 (1954 No 52) (Reprinted 1964, Vol 3, p 2241)
 
 ### Stamp Duties Amendment Act 1955 (1955 No 7) (Reprinted 1964, Vol 3, p 2308)
 
@@ -202,7 +202,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Stamp Duties Amendment Act 1961 (1961 No 55) (Reprinted 1964, Vol 3, p 2312)
+### Stamp Duties Amendment Act 1961 (1961 No 55) (Reprinted 1964, Vol 3, p 2312)
 
 ### Stamp Duties Amendment Act 1963 (1963 No 115) (Reprinted 1964, Vol 3, p 2314)
 
@@ -222,7 +222,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Tenancy Act 1955 (1955 No 50) (1957 Reprint, Vol 15, pp 534, 543, 567)
+### Tenancy Act 1955 (1955 No 50) (1957 Reprint, Vol 15, pp 534, 543, 567)
 
 *Amendment(s) incorporated in the Act(s).*
 

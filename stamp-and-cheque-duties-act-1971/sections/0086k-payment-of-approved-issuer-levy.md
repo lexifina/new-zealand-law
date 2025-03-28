@@ -19,4 +19,4 @@
 ## History
 
 - Section 86K: inserted, on 1 August 1991, by section 2 of the Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
-- Section 86K(1): amended, on 27 March 2001 (applying on and after 1 August 1991), by section 73(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 86K(1): amended, on 27 March 2001 (applying on and after 1 August 1991), by section 73(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).

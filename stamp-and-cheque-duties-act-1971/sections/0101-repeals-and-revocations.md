@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 101(2)﻿(b): repealed, on 1 August 1991, by section 2(1) of the Rehabilitation Act Repeal Act 1991 (1991 No 80).
-- Section 101(2)﻿(c): repealed, on 1 August 1991, by section 2(1) of the Rehabilitation Act Repeal Act 1991 (1991 No 80).
+- Section 101(2)﻿(b): repealed, on 1 August 1991, by section 2(1) of the Rehabilitation Act Repeal Act 1991 (1991 No 80).
+- Section 101(2)﻿(c): repealed, on 1 August 1991, by section 2(1) of the Rehabilitation Act Repeal Act 1991 (1991 No 80).

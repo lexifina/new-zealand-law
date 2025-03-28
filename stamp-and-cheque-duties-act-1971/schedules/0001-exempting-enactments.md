@@ -10,7 +10,7 @@ Sections 4 and 7.
 
 Section 20.
 
-### Family Protection Act 1955 (1955 No 88) (Reprinted 1968, Vol 2, p 1569)
+### Family Protection Act 1955 (1955 No 88) (Reprinted 1968, Vol 2, p 1569)
 
 Subsection (3) of section 16.
 
@@ -26,7 +26,7 @@ Section 23.
 
 Section 23.
 
-### Maori Affairs Act 1953 (1953 No 94) (Reprinted 1968, Vol 3, p 2199)
+### Maori Affairs Act 1953 (1953 No 94) (Reprinted 1968, Vol 3, p 2199)
 
 Sections 62, 148, and 154; subsections (2) and (5) of section 214; and subsection (7) of section 339.
 
@@ -34,7 +34,7 @@ Sections 62, 148, and 154; subsections (2) and (5) of section 214; and subsectio
 
 Section 29.
 
-### Maori Trustee Act 1953 (1953 No 95) (Reprinted 1969, Vol 3, p 2349)
+### Maori Trustee Act 1953 (1953 No 95) (Reprinted 1969, Vol 3, p 2349)
 
 Section 41F.
 
@@ -46,8 +46,8 @@ Subsection (4) of section 5.
 
 Section 13.
 
-> Schedule 1: amended, on 16 December 2013, by section 66 of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+> Schedule 1: amended, on 16 December 2013, by section 66 of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 
-> Schedule 1: amended, on 9 December 1991, by section 11 of the Securities Transfer Act 1991 (1991 No 119).
+> Schedule 1: amended, on 9 December 1991, by section 11 of the Securities Transfer Act 1991 (1991 No 119).
 
 > Schedule 1: amended, on 1 April 1990, by section 32(3) of the Superannuation Schemes Act 1989 (1989 No 10).

@@ -2,7 +2,7 @@
 
 - **(1)** This Act may be cited as the Stamp and Cheque Duties Act 1971.
 
-- **(2)** This Act shall come into force on 1 January 1972.
+- **(2)** This Act shall come into force on 1 January 1972.
 
 - **(3)** This Act is hereby declared to be one of the Inland Revenue Acts within the meaning of the Tax Administration Act 1994.
 
