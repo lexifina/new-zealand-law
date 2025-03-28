@@ -1,6 +1,6 @@
 # Section 2: Commencement
 
-- **(1)** This Act comes into force on the day after the date on which it receives the Royal assent, except as provided in this section.
+- **(1)** This Act comes into force on 30 March 2025, except as provided in this section.
 
 - **(2)** Section 250(2) comes into force on 20 December 1991.
 
@@ -75,3 +75,7 @@
 - **(37)** Section 148(5) comes into force on 1 April 2029.
 
 - **(38)** Sections 86(2) and 87(3) and (4)﻿(b) come into force on the date on which section 10 of the Deposit Takers Act 2023 comes into force.
+
+## History
+
+- Section 2(1): editorial change made by the PCO, on 10 April 2025, under sections 86(1) and 87(m) of the Legislation Act 2019 (2019 No 58).
