@@ -84,7 +84,7 @@
 
   - **(d)** give public notice of an action under subsection (6)﻿(b) or this subsection, in a publication chosen by the Commissioner.
 
-- **(8)** A registered person who is required under this section to keep and maintain records that are in a language other than English must comply with the requirements of sections 24, 24BA, and 25 relating to English words that must appear on a tax invoice, or a debit note or credit note, provided by the registered person.
+- **(8)**
 
 ## History
 
@@ -115,4 +115,4 @@
 - Section 75(6): amended, on 2 June 2016, by section 201(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 75(6)﻿(a)﻿(i): amended, on 26 June 2019, by section 40(4) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 75(7): inserted (with effect on 2 November 2012), on 17 July 2013, by section 144(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section 75(8): inserted, on 26 June 2019, by section 40(5) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 75(8): repealed (with effect on 1 April 2023), on 29 March 2025, by section 237 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

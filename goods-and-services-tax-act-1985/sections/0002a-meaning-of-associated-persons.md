@@ -103,7 +103,7 @@
 - Section 2A(1)﻿(c): substituted, on 26 April 2005, by section 3(1) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
 - Section 2A(1)﻿(c)﻿(iv): repealed, on 18 December 2006, by section 211(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 2A(1)﻿(cb): inserted, on 18 December 2006, by section 211(b) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 2A(1)﻿(db): inserted (with effect on 30 August 2022), on 31 March 2023, by section 122(1) (and see section 122(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 2A(1)﻿(db): inserted (with effect on 30 August 2022), on 31 March 2023, by section 122(1) (and see section 122(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 2A(1)﻿(e): repealed, on 26 June 2019, by section 6(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 2A(1)﻿(f): substituted, on 8 December 2009, by section 145(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 2A(1)﻿(g): substituted, on 27 March 2001 (applying on and after 10 October 2000), by section 61(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).

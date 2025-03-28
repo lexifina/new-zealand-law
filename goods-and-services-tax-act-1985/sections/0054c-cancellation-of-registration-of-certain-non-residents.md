@@ -18,5 +18,5 @@
 
 - Section 54C: inserted, on 1 April 2014, by section 141 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 54C heading: replaced, on 30 March 2017, by section 368 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 54C(3)﻿(a): amended (with effect on 1 April 2014), on 30 June 2014, by section 195(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 54C(3)﻿(b): amended (with effect on 1 April 2014), on 30 June 2014, by section 195(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 54C(3)﻿(a): amended (with effect on 1 April 2014), on 30 June 2014, by section 195(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 54C(3)﻿(b): amended (with effect on 1 April 2014), on 30 June 2014, by section 195(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

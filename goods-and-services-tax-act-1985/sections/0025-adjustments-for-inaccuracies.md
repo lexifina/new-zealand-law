@@ -1,6 +1,6 @@
 # Section 25: Adjustments for inaccuracies
 
-- **(1)** This section applies where, in relation to a supply of goods and services by a registered person, the registered person issues a tax invoice, credit note, or debit note, or makes a return for a taxable period, containing an inaccuracy that is or arises from 1 or more of—
+- **(1)** This section applies where, in relation to a supply of goods and services by a registered person, the registered person issues taxable supply information or supply correction information, or makes a return for a taxable period, containing an inaccuracy that is or arises from 1 or more of—
 
   - **(a)** a cancellation of the supply:
 
@@ -19,6 +19,8 @@
   - **(h)** an incorrect amount of tax charged:
 
   - **(i)** an incorrect description of the supplier or recipient of the supply.
+
+- **(1B)** For the purposes of subsection (1)﻿(d), the previously agreed consideration for the supply of a pharmaceutical is not an incorrect amount of consideration if part of the consideration for the supply has been rebated to Pharmac (acting on its own account or as an agent for a public authority) under a Pharmac agreement.
 
 - **(1B)**
 
@@ -52,6 +54,8 @@
 
 - Section 25 heading: replaced, on 30 March 2022, by section 31(1) (and see section 31(11) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 25(1): replaced, on 30 March 2022, by section 31(2) (and see section 31(11) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 25(1): amended (with effect on 1 April 2023), on 29 March 2025, by section 227(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 25(1B): inserted (with effect on 1 April 2023), on 29 March 2025, by section 227(2) (and see section 227(3) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 25(1B): repealed, on 1 April 2023, by section 31(3) (and see section 31(12) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 25(2): amended, on 30 March 2022, by section 31(4) (and see section 31(11) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 25(2)﻿(a): amended, on 21 June 2005, by section 157 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).

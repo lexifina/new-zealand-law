@@ -28,7 +28,7 @@
 
   - **(d)** any activity to the extent to which the activity involves the making of exempt supplies; or
 
-  - **(e)** an activity involving the supply of goods by way of sale that a registered person has elected is not a taxable activity, provided—
+  - **(e)** an activity involving the supply of goods, including a deemed supply under section 5(3), that a registered person has elected is not a taxable activity, provided—
 
     - **(i)** the person has not previously claimed a deduction under section 20(3) for the supply of goods before the goods are sold; and
 
@@ -56,7 +56,8 @@
 - Section 6(3)﻿(c)﻿(iia): inserted (with effect on 3 December 1985), on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 5(3) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
 - Section 6(3)﻿(c)﻿(iii): amended, on 30 March 2022, by section 9 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 6(3)﻿(c)﻿(iii): amended, on 30 June 2014, by section 187(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 6(3)﻿(e): inserted (with effect on 1 April 2011), on 31 March 2023, by section 125(1) (and see section 125(3) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 6(3)﻿(e): inserted (with effect on 1 April 2011), on 31 March 2023, by section 125(1) (and see section 125(3) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 6(3)﻿(e): amended (with effect on 1 April 2011), on 29 March 2025, by section 207(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 6(3)﻿(e)﻿(iv): amended, on 1 April 2023, by section 125(2) (and see section 125(4) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 6(4): inserted, on 30 June 2014, by section 187(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 6(5): inserted, on 30 June 2014, by section 187(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

@@ -86,6 +86,8 @@
 
   - **(de)** for a supply of listed services referred to in section 8C when the underlying supplier has not notified the operator of the electronic marketplace that they are a registered person at the time of the supply, the amount of input tax that the operator of an electronic marketplace is required under section 8C(3)﻿(b)﻿(ii) to pass on to the underlying supplier as a flat-rate credit; and
 
+  - **(df)** in relation to a supply of distantly taxable goods to which section 8(1) applies, an amount included in the consideration for the supply that the supplier repays to a recipient under section 12B(2); and
+
   - **(e)** any amount calculated under sections 21D(1) and (3)﻿(a), 21F, and 21FB(2); and
 
   - **(ea)**
@@ -103,6 +105,8 @@
   - **(hd)** the amount given by section 20H in relation to the supply during the taxable period of certain financial services:
 
   - **(i)** any amount calculated in accordance with section 26; and
+
+  - **(ib)** in the case of a registered person who receives a resale royalty during the taxable period for the resale of an original visual artwork under section 18 of the Resale Right for Visual Artists Act 2023, the tax fraction of the amount of the resale royalty retained by the collection agency under section 20 of that Act; and
 
   provided that a registered person who is entitled to deduct an amount from the output tax attributable to a taxable period may deduct that amount from the output tax attributable to a later taxable period if the amount has not previously been deducted from the output tax of the registered person and—
 
@@ -296,10 +300,12 @@
 
   - **(d)** in the case of a registered person who elected to return output tax under section 91(3), the taxable period in which the election was made.
 
+  - **(e)** in the case of a registered person who has chosen under section 19DB(3) to account for output tax on a supply of listed services made through an electronic marketplace, the taxable period in which the person chooses to account for the tax which may be no later than the taxable period that includes the date that is 7 days after the performance of the services is completed.
+
 - **(4B)** A person who is treated under section 5(23B) as a supplier of goods under section 11(1)﻿(mb) is denied a deduction under subsection (3) in relation to the supply.
   However, this subsection does not apply to a person required to account for tax under section 5(23B) who is either a registered person or later becomes a registered person and uses the relevant goods for making taxable supplies.
 
-- **(4C)** For a supply of distantly taxable goods by a non-resident to which section 8(3)﻿(ab) applies or a supply of remote services to which section 8(3)﻿(c) applies, a recipient of the supply is denied a deduction of input tax in relation to the supply unless the recipient has obtained taxable supply information under section 24(5B) or (5BB).
+- **(4C)** For a supply of distantly taxable goods by a non-resident to which section 8(3)﻿(ab) applies or a supply of remote services to which section 8(3)﻿(c) applies, a recipient of the supply is denied a deduction of input tax in relation to the supply unless the recipient has obtained taxable supply information under section 19K(8) or (9).
 
 - **(4D)** Subsection (4C) does not apply to a supply of distantly taxable goods to which section 8(3)﻿(ab) applies or of remote services, that is treated by section 5B as being made by the recipient, if the recipient has accounted for the output tax charged on the supply.
 
@@ -309,7 +315,7 @@
 
 ## History
 
-- Section 20(2): replaced (with effect on 30 March 2022), on 31 March 2023, by section 137(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 20(2): replaced (with effect on 30 March 2022), on 31 March 2023, by section 137(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(2)﻿(a): amended, on 1 April 2023, by section 137(2)﻿(a) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(2)﻿(b): amended, on 1 April 2023, by section 137(3) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(2)﻿(c): amended, on 1 April 2023, by section 137(2)﻿(b) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
@@ -347,7 +353,7 @@
 - Section 20(3)﻿(d) proviso subparagraph (iva): amended, on 25 November 2003, by section 154(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 20(3)﻿(d) proviso subparagraph (v): substituted, on 19 December 1998, by section 416(1) of the Accident Insurance Act 1998 (1998 No 114).
 - Section 20(3)﻿(d) proviso subparagraph (v): amended (with effect on 1 January 2005), on 2 November 2012, by section 214(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 20(3)﻿(d) proviso subparagraph (v): amended, on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 20(3)﻿(d) proviso subparagraph (v): amended, on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 20(3)﻿(d) proviso subparagraph (v): amended, on 1 April 2002, by section 338 of the Accident Compensation Act 2001 (2001 No 49).
 - Section 20(3)﻿(d) proviso subparagraph (vi): inserted (with effect on 1 January 2005), on 2 November 2012, by section 214(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 20(3)﻿(d) proviso subparagraph (vi): amended, on 1 October 2016, by section 60(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -357,6 +363,7 @@
 - Section 20(3)﻿(dc): inserted, on 1 October 2016, by section 60(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 20(3)﻿(dd): inserted, on 1 December 2019, by section 21(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 20(3)﻿(de): inserted, on 1 April 2024, by section 137(4) (and see section 137(29) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 20(3)﻿(df): inserted (with effect on 30 March 2022), on 29 March 2025, by section 221(4) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 20(3)﻿(e): substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(3)﻿(e): amended, on 30 March 2017, by section 356(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 20(3)﻿(ea): repealed, on 10 October 2000 (applying on 10 October 2000), by section 99(7) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
@@ -369,6 +376,7 @@
 - Section 20(3)﻿(hc): inserted (with effect on 1 October 2011), on 24 February 2016, by section 276 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 20(3)﻿(hd): inserted, on 1 April 2017, by section 356(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 20(3)﻿(i): added, on 25 November 2003, by section 154(6) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)﻿(ib): inserted (with effect on 1 December 2024), on 29 March 2025, by section 221(5) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 20(3) proviso: substituted, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by section 149(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 20(3) proviso paragraph (a)﻿(ii): amended, on 1 April 2023, by section 21(4)﻿(a) (and see section 21(11) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 20(3) proviso paragraph (b)﻿(i): amended, on 1 April 2023, by section 21(4)﻿(b) (and see section 21(11) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
@@ -381,8 +389,8 @@
 - Section 20(3C): amended (with effect on 30 March 2022), on 28 March 2024, by section 166(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 20(3C): amended, on 1 April 2023, by section 137(7) (and see section 137(30) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(3C): amended, on 1 April 2014, by section 130(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section 20(3C)﻿(a): amended (with effect on 1 April 2011), on 31 March 2023, by section 137(8) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
-- Section 20(3C)﻿(b): amended (with effect on 1 April 2011), on 31 March 2023, by section 137(9) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 20(3C)﻿(a): amended (with effect on 1 April 2011), on 31 March 2023, by section 137(8) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 20(3C)﻿(b): amended (with effect on 1 April 2011), on 31 March 2023, by section 137(9) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(3CB): inserted, on 1 April 2023, by section 137(10) (and see section 137(30) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(3CC): inserted, on 1 April 2023, by section 137(10) (and see section 137(30) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(3CD): inserted, on 1 April 2023, by section 137(10) (and see section 137(30) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
@@ -415,9 +423,9 @@
 - Section 20(3KC): inserted (with effect on 15 May 2018), on 18 March 2019, by section 301(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20(3L): replaced, on 30 March 2022, by section 21(8) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 20(3L): amended, on 1 April 2023, by section 137(18) (and see section 137(30) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
-- Section 20(3L): amended (with effect on 1 April 2014), on 31 March 2023, by section 137(19) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
-- Section 20(3L): amended (with effect on 30 March 2022), on 31 March 2023, by section 137(20) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
-- Section 20(3LB): replaced (with effect on 30 March 2022), on 31 March 2023, by section 137(21) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 20(3L): amended (with effect on 1 April 2014), on 31 March 2023, by section 137(19) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 20(3L): amended (with effect on 30 March 2022), on 31 March 2023, by section 137(20) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 20(3LB): replaced (with effect on 30 March 2022), on 31 March 2023, by section 137(21) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(3LB): amended (with effect on 30 March 2022), on 28 March 2024, by section 166(3) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 20(3LB): amended, on 1 April 2023, by section 137(22) (and see section 137(30) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(3LC): replaced, on 30 March 2022, by section 21(8) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
@@ -434,10 +442,12 @@
 - Section 20(4)﻿(c): amended, on 1 April 2023, by section 137(25) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(4)﻿(c): amended, on 30 March 2017, by section 356(9) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 20(4)﻿(d): inserted, on 1 April 2023, by section 137(25) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 20(4)﻿(e): inserted (with effect on 1 April 2024), on 29 March 2025, by section 221(7) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 20(4B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(4B): amended, on 1 April 2023, by section 137(26) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
-- Section 20(4B): amended (with effect on 1 April 2011 and applying to supplies made on or after 1 April 2011), on 30 June 2014, by section 190(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 20(4B): amended (with effect on 1 April 2011 and applying to supplies made on or after 1 April 2011), on 30 June 2014, by section 190(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 20(4C): inserted, on 1 October 2016, by section 60(5) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 20(4C): amended (with effect on 1 April 2023), on 29 March 2025, by section 221(8) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 20(4C): amended, on 1 April 2023, by section 21(9) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 20(4C): amended, on 1 December 2019, by section 21(5) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 20(4C): amended, on 1 December 2019, by section 21(6) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

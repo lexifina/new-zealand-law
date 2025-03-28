@@ -55,9 +55,11 @@
 - [Section 15AB: Transitional provision: alignment of taxable periods with balance dates](sections/0015ab-transitional-provision-alignment-of-taxable-periods-with-balance-dates.md) *(repealed)*
 - [Section 15B: Taxable periods aligned with balance dates](sections/0015b-taxable-periods-aligned-with-balance-dates.md)
 - [Section 15C: Changes in taxable periods](sections/0015c-changes-in-taxable-periods.md)
-- [Section 15D: When change in taxable period takes effect](sections/0015d-when-change-in-taxable-period-takes-effect.md)
+- [Section 15D: When changes in basis of taxable periods take effect](sections/0015d-when-changes-in-basis-of-taxable-periods-take-effect.md)
 - [Section 15E: Meaning of end of taxable period](sections/0015e-meaning-of-end-of-taxable-period.md)
-- [Section 15EB: Approval of taxable period not consisting of whole calendar months](sections/0015eb-approval-of-taxable-period-not-consisting-of-whole-calendar-months.md)
+- [Section 15EB: Commissioner’s approval for changes in end dates of taxable periods](sections/0015eb-commissioners-approval-for-changes-in-end-dates-of-taxable-periods.md)
+- [Section 15EC: When changes in end dates of taxable periods take effect: initial approval](sections/0015ec-when-changes-in-end-dates-of-taxable-periods-take-effect-initial-appro.md)
+- [Section 15ED: When changes in end dates of taxable periods take effect: post-approval changes](sections/0015ed-when-changes-in-end-dates-of-taxable-periods-take-effect-post-approval.md)
 - [Section 16: Taxable period returns](sections/0016-taxable-period-returns.md)
 - [Section 17: Special returns](sections/0017-special-returns.md)
 - [Section 18: Other returns](sections/0018-other-returns.md)
@@ -67,6 +69,7 @@
 - [Section 19B: Particulars to be furnished and prepared where change in accounting basis](sections/0019b-particulars-to-be-furnished-and-prepared-where-change-in-accounting-ba.md)
 - [Section 19C: Tax payable, or refund, where change in accounting basis](sections/0019c-tax-payable-or-refund-where-change-in-accounting-basis.md)
 - [Section 19D: Invoice basis for supplies over $225,000](sections/0019d-invoice-basis-for-supplies-over-225-000.md)
+- [Section 19DB: Optional accounting rule for supplies of taxable accommodation through electronic marketplaces](sections/0019db-optional-accounting-rule-for-supplies-of-taxable-accommodation-through.md)
 
 *Records of supplies*
 
@@ -129,6 +132,7 @@
 - [Section 26: Bad debts](sections/0026-bad-debts.md)
 - [Section 26AA: Marketplace operators: bad debts for amounts of tax](sections/0026aa-marketplace-operators-bad-debts-for-amounts-of-tax.md)
 - [Section 26A: Factored debts](sections/0026a-factored-debts.md)
+- [Section 26B: Resale royalties](sections/0026b-resale-royalties.md)
 
 ### Part 4: Assessment of tax
 
@@ -265,4 +269,4 @@
 
 ### Schedules
 
-- [Schedule : Non-taxable legislative charges](schedules/9999-non-taxable-legislative-charges.md)
+- [Schedule : Non-taxable legislative charges](schedules/9999-non-taxable-legislative-charges/index.md)

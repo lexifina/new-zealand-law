@@ -106,7 +106,9 @@
 
   - **(a)** the assignment or other transfer of a right to receive payment in relation to a taxable supply if, as a result of the assignment or transfer, output tax for the supply would not be or become attributable to a taxable period for the purpose of section 20(4):
 
-  - **(b)** debt collection services provided by a person other than the creditor whose debt is being collected.
+  - **(b)** debt collection services provided by a person other than the creditor whose debt is being collected:
+
+  - **(c)** services provided by the collection agency under section 24 of the Resale Right for Visual Artists Act 2023.
 
 - **(5)** Notwithstanding anything in this section, where any person supplies goods and services (being the supply of general accounting and record package services) to any person who is a supplier of financial services, or to a customer of the person who is a supplier of financial services, that supply shall, for the purposes of this Act, be deemed not to be a supply of financial services.
 
@@ -128,7 +130,7 @@
 - Section 3(2) *credit contract*: substituted (with effect on 1 April 2005), on 3 April 2006, by section 284(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(2) *general accounting and record package services*: inserted, on 19 December 1989 (applying to supplies made on or after 19 December 1989), by section 3(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 3(2) *life insurance contract*: substituted, on 8 September 1999 (applying on and after 1 April 1999), by section 78(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
-- Section 3(2) *life insurance contract*: amended (with effect on 1 April 2002), on 30 June 2014, by section 186 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 3(2) *life insurance contract*: amended (with effect on 1 April 2002), on 30 June 2014, by section 186 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(2) *life insurance contract*: amended, on 1 April 2007, by section 3(2) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
 - Section 3(2) *participatory security*: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 3(2) *retirement scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -139,4 +141,5 @@
 - Section 3(3B): inserted (with effect on 1 April 2005), on 3 April 2006, by section 284(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(3C): inserted (with effect on 1 April 2005), on 3 April 2006, by section 284(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(4): substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 84(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 3(4)﻿(c): inserted (with effect on 1 December 2024), on 29 March 2025, by section 204 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(5): added, on 19 December 1989 (applying to supplies made on or after 19 December 1989), by section 3(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).

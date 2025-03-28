@@ -6,7 +6,7 @@
 
   - **(b)** their GST registration status.
 
-- **(1B)** If a listing intermediary is treated as if they were the operator of the electronic marketplace under section 60CB(5) or (7), the underlying supplier must also treat the listing intermediary as if they were the operator for the purposes of subsections (1), (2), and (4).
+- **(1B)** If a listing intermediary is treated as if they were the operator of the electronic marketplace under section 60CB(5) or (7), the underlying supplier must treat the listing intermediary as if they were the operator for the purposes of subsections (1) and (2) to (4).
 
 - **(2)** For the purposes of subsection (1)﻿(b), if the GST registration status of an underlying supplier changes, the underlying supplier must notify the operator of the electronic marketplace as soon as practicable.
 
@@ -19,3 +19,5 @@
 ## History
 
 - Section 60H: inserted, on 1 April 2024, by section 153(1) (and see section 153(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 60H(1B): amended (with effect on 1 April 2024), on 29 March 2025, by section 236(1)﻿(a) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 60H(1B): amended (with effect on 1 April 2024), on 29 March 2025, by section 236(1)﻿(b) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

@@ -26,4 +26,4 @@
 - Section 55B(1): amended, on 1 April 2023, by section 38(2) (and see section 38(5) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 55B(2)﻿(a)﻿(i): amended, on 1 April 2023, by section 38(3) (and see section 38(5) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 55B(2)﻿(a)﻿(ii): amended, on 1 April 2023, by section 38(3) (and see section 38(5) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section 55B(3): amended (with effect on 30 March 2022), on 31 March 2023, by section 149(1) (and see section 149(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 55B(3): amended (with effect on 30 March 2022), on 31 March 2023, by section 149(1) (and see section 149(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

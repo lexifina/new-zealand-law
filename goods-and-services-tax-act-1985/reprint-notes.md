@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9):
+Part 4
+
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): sections 163–168
 
 Water Services Acts Repeal Act 2024 (2024 No 2): section 12(1)
@@ -28,7 +31,7 @@ Water Services Acts Repeal Act 2024 (2024 No 2): section 12(1)
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5):
-Part 3 (as amended by Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11))
+Part 3 (as amended by Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11) and Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9))
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
@@ -39,7 +42,7 @@ Part 2 (as amended by Taxation (Annual Rates for 2022–23, Platform Economy, an
 
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): sections 182–187
 
-Secondary Legislation Act 2021 (2021 No 7): section 3
+Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Infrastructure Funding and Financing Act 2020 (2020 No 47): section 161
 

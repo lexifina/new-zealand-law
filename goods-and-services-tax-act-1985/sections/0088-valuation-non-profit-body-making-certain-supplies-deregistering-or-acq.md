@@ -6,13 +6,13 @@
 
   - **(b)** makes in a taxable period a supply in the course or furtherance of an activity that is not a taxable activity; and
 
-  - **(c)** before 15 May 2018, makes a return for the taxable period.
+  - **(c)** before 15 May 2018, makes a return for the taxable period.
 
-- **(2)** The registered person may not, on or after 15 May 2018, take a tax position relating to the supply that differs from the tax position taken in the return for the taxable period.
+- **(2)** The registered person may not, on or after 15 May 2018, take a tax position relating to the supply that differs from the tax position taken in the return for the taxable period.
 
 - **(3)** A person may make an election under subsection (4) if—
 
-  - **(a)** the person is deregistered and deemed under section 5(3) to supply goods and services on a date (the *supply date*) that is on or after 15 May 2018 and before 1 April 2021; and
+  - **(a)** the person is deregistered and deemed under section 5(3) to supply goods and services on a date (the *supply date*) that is on or after 15 May 2018 and before 1 April 2021; and
 
   - **(b)** immediately before the supply date, the person uses the goods and services in the course or furtherance of an activity that is not a taxable activity and section 20(3K) applies to the goods and services.
 

@@ -4,7 +4,7 @@
 
   - **(a)** a registered person determines the extent to which goods or services are applied for the purposes of making supplies other than taxable supplies under sections 21 to 21H (the *old apportionment rules*) as they were before the enactment of the Taxation (GST and Remedial Matters) Act 2010:
 
-  - **(b)** no adjustment was made or was required to be made under the old apportionment rules before 1 April 2011 for goods or services other than those referred to in section 21HB.
+  - **(b)** no adjustment was made or was required to be made under the old apportionment rules before 1 April 2011 for goods or services other than those referred to in section 21HB.
 
 - **(2)** The person must continue to apply the old apportionment rules in relation to the supply.
   However, the making of these adjustments is limited as follows:

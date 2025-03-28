@@ -205,7 +205,7 @@
 
     - **(ii)** if the supplier of the goods and services and the issuer or seller of the token, stamp, or voucher are, or could be, different persons, the issuer and the supplier, or the seller and the supplier, agree or are parties to an agreement.
 
-- **(11GA)** For the purpose of subsection (11G)﻿(a), a situation in which it may not be practical to treat the issue or sale as a supply of goods and services includes one in which the issuer or seller of a token, stamp or voucher and the supplier of the goods and services for which the token, stamp or voucher is redeemed may be different persons.
+- **(11GA)** For the purpose of subsection (11G)(b)﻿(i), a situation in which it may not be practical to treat the issue or sale as a supply of goods and services includes one in which the issuer or seller of a token, stamp or voucher and the supplier of the goods and services for which the token, stamp or voucher is redeemed may be different persons.
 
 - **(11H)** Subsection (11G) does not apply to the extent that the consideration that is received for the supply is more than the face value of the token, stamp or voucher.
 
@@ -370,6 +370,8 @@
 
   - **(c)** the person’s behaviour described in paragraph (a) is a repeated occurrence or the amount of tax on the supply that was not collected by the marketplace operator is substantial.
 
+- **(29)** The amount of a resale royalty retained by the collection agency under section 20 of the Resale Right for Visual Artists Act 2023 is treated as a fee paid by the right holder for the collection agency’s services.
+
 ## History
 
 - Section 5(2): substituted, on 19 December 1989, by section 4(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
@@ -448,8 +450,9 @@
 - Section 5(11G): amended, on 24 October 2001 (applying on and after 10 October 2000), by section 238(1)﻿(a) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 5(11G)﻿(a): replaced, on 1 December 2019, by section 8(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 5(11G)﻿(a): amended, on 1 April 2024, by section 124(5) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
-- Section 5(11G)﻿(b): replaced (with effect on 1 December 2019), on 31 March 2023, by section 124(6) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 5(11G)﻿(b): replaced (with effect on 1 December 2019), on 31 March 2023, by section 124(6) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(11GA): inserted, on 27 March 2001 (applying on and after 10 October 2000), by section 62(5) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 5(11GA): amended (with effect on 1 December 2019), on 29 March 2025, by section 206(5) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 5(11GA): amended (with effect on 10 October 2000), on 24 February 2016, by section 274(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 5(11H): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 86(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 5(11I): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 86(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
@@ -458,7 +461,7 @@
 - Section 5(13) proviso: substituted (with effect on 23 September 1987), on 11 December 1987 (applying to supplies made on or after 23 September 1987), by section 2(1) of the Goods and Services Tax Amendment Act (No 2) 1987 (1987 No 191).
 - Section 5(13) proviso: amended, on 10 October 2000 (applying on and after 10 October 2000), by section 86(6) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 5(13) proviso paragraph (b): substituted, on 19 December 1998, by section 416(1) of the Accident Insurance Act 1998 (1998 No 114).
-- Section 5(13) proviso paragraph (b): amended, on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 5(13) proviso paragraph (b): amended, on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 5(13) proviso paragraph (b): amended (with effect on 1 January 2005), on 2 November 2012, by section 209(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 5(13) proviso paragraph (b): amended, on 1 April 2002, by section 338 of the Accident Compensation Act 2001 (2001 No 49).
 - Section 5(13) proviso paragraph (c): inserted (with effect on 1 January 2005), on 2 November 2012, by section 209(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -473,7 +476,7 @@
 - Section 5(14): substituted, on 6 October 2009, by section 705 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 5(14B): inserted, on 3 April 2006 (applying for supplies of financial services that are made on or after 3 April 2006), by section 285(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 5(15): substituted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 236(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 5(15)﻿(c): inserted (with effect on 1 April 2011), on 31 March 2023, by section 124(7) (and see section 124(15) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 5(15)﻿(c): inserted (with effect on 1 April 2011), on 31 March 2023, by section 124(7) (and see section 124(15) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(15)﻿(d): inserted, on 1 April 2023, by section 124(8) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(16): replaced, on 1 April 2023, by section 124(9) (and see section 124(16) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(16B): inserted, on 1 April 2023, by section 124(9) (and see section 124(16) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
@@ -499,3 +502,4 @@
 - Section 5(27)﻿(b)﻿(ii): amended, on 1 December 2019, by section 8(6) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 5(27)﻿(b)﻿(iii): inserted, on 1 December 2019, by section 8(7) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 5(28): inserted, on 1 December 2019, by section 8(8) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 5(29): inserted (with effect on 1 December 2024), on 29 March 2025, by section 206(8) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

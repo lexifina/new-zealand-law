@@ -42,9 +42,9 @@
 
   - **(b)** the supply of goods or services was incorrectly treated—
 
-    - **(i)** under section 8(4D) or (4E) as being made in New Zealand when the supply should have been treated as being made outside New Zealand; or
+    - **(i)** as being made in New Zealand when the supply should have been treated as being made outside New Zealand under section 8(4D) or (4E); or
 
-    - **(ii)** under section 11A(1)﻿(x) as not being zero-rated when the supply should have been zero-rated; and
+    - **(ii)** as not being zero-rated when the supply should have been zero-rated under section 11A(1)﻿(x); and
 
   - **(c)** the value of the supply, in New Zealand currency as at the time of the supply, does not exceed $1,000; and
 
@@ -63,3 +63,4 @@
 ## History
 
 - Section 19K: inserted, on 1 April 2023, by section 19(1) (and see section 19(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 19K(9)﻿(b): replaced (with effect on 1 April 2023), on 29 March 2025, by section 218(1) (and see section 218(2) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

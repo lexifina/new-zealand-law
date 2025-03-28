@@ -1,6 +1,6 @@
 # Section 21HB: Transitional rules related to treatment of dwellings
 
-- **(1)** Subsections (2) and (3) apply when goods or services acquired or produced in the period between 1 October 1986 and 1 April 2011 were not acquired or produced for the principal purpose of making taxable supplies but, because of the changes made by section 4(3) and (4) of the Taxation (GST and Remedial Matters) Act 2010 to the definitions of **commercial dwelling** and **dwelling**, the goods or services are treated from 1 April 2011 as being used for making taxable supplies.
+- **(1)** Subsections (2) and (3) apply when goods or services acquired or produced in the period between 1 October 1986 and 1 April 2011 were not acquired or produced for the principal purpose of making taxable supplies but, because of the changes made by section 4(3) and (4) of the Taxation (GST and Remedial Matters) Act 2010 to the definitions of **commercial dwelling** and **dwelling**, the goods or services are treated from 1 April 2011 as being used for making taxable supplies.
   For the purposes of this section, the person must be a person registered under section 51(1) before or after 1 April 2011.
 
 - **(2)** Input tax in relation to the acquisition referred to in subsection (3) may be deducted under section 20(3C) to the extent to which a deduction has not been made under the old apportionment rules.
@@ -33,8 +33,8 @@
 
 - Section 21HB: inserted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 241(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 21HB heading: amended, on 30 June 2014, by section 192(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 21HB(1): amended, on 30 June 2014 (applying to a tax position taken by a person after 22 November 2013), by section 192(2)﻿(a) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 21HB(1): amended, on 30 June 2014 (applying to a tax position taken by a person after 22 November 2013), by section 192(2)﻿(b) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 21HB(1): amended, on 30 June 2014 (applying to a tax position taken by a person after 22 November 2013), by section 192(2)﻿(a) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 21HB(1): amended, on 30 June 2014 (applying to a tax position taken by a person after 22 November 2013), by section 192(2)﻿(b) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 21HB(4): replaced (with effect on 1 April 2011), on 24 February 2016, by section 278 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 21HB(4)﻿(aa): inserted (with effect on 1 April 2011), on 26 June 2019, by section 24 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 21HB(5): replaced (with effect on 1 April 2011), on 24 February 2016, by section 278 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

@@ -4,4 +4,4 @@ Despite section 25 of this Act, and sections 113 and 113A of the Tax Administrat
 
 ## History
 
-- Section 81B: inserted (with effect on 30 August 2022), on 31 March 2023, by section 156 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 81B: inserted (with effect on 30 August 2022), on 31 March 2023, by section 156 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

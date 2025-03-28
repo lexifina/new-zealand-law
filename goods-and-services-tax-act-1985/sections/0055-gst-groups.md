@@ -50,7 +50,7 @@
 
 - **(1AJ)** Subsections (1AK) to (8) apply to the members of a GST group unless a provision of the Act expressly provides otherwise or the context requires another result.
 
-- **(1AK)** When part of the GST group, the members of the GST group have the same taxable period under sections 15 to 15E and the same accounting basis under section 19 or 19A.
+- **(1AK)** When part of the GST group, the members of the GST group have the same taxable period under sections 15 to 15ED and the same accounting basis under section 19 or 19A.
 
 - **(1AL)** The representative member is—
 
@@ -78,7 +78,7 @@
 
   - **(b)** the responsibilities and liabilities of a member of the GST group under the provisions of—
 
-    - **(i)** sections 24 and 25; and
+    - **(i)** sections 19J, 19L, and 25; and
 
     - **(ii)** section 75, for the activities of the member while the member is part of the GST group; and
 
@@ -194,6 +194,7 @@
 - Section 55(1AI): inserted, on 30 March 2022, by section 37(2) (and see section 37(20) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 55(1AJ): inserted, on 30 March 2022, by section 37(2) (and see section 37(20) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 55(1AK): inserted, on 30 March 2022, by section 37(2) (and see section 37(20) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 55(1AK): amended (with effect on 30 March 2022), on 29 March 2025, by section 233(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 55(1AL): inserted, on 30 March 2022, by section 37(2) (and see section 37(20) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 55(1AM): inserted, on 30 March 2022, by section 37(2) (and see section 37(20) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 55(1AM): amended, on 1 April 2023, by section 37(7) (and see section 37(21) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
@@ -201,6 +202,7 @@
 - Section 55(1AN): amended, on 1 April 2023, by section 37(8)﻿(a) (and see section 37(21) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 55(1AN): amended, on 1 April 2023, by section 37(8)﻿(b) (and see section 37(21) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 55(1AO): inserted, on 30 March 2022, by section 37(2) (and see section 37(20) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 55(1AO)﻿(b)﻿(i): amended (with effect on 1 April 2023), on 29 March 2025, by section 233(4) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 55(1AP): inserted, on 30 March 2022, by section 37(2) (and see section 37(20) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 55(1AQ): inserted, on 30 March 2022, by section 37(2) (and see section 37(20) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 55(1): substituted (with effect on 1 October 2007), on 19 December 2007, by section 279(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

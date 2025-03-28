@@ -74,6 +74,8 @@
 
   - **(c)** the value of the supply is less than or equal to $1,000.
 
+- **(4G)** Despite subsections (4D) and (4E), if an election is made under section 19K(9) to provide taxable supply information for a supply in circumstances when the supply was incorrectly treated as being made in New Zealand when the supply should have been treated as being made outside New Zealand, the supply is treated as being made in New Zealand.
+
 - **(5)** Subsections (3), (4), (4B), and (4D) do not apply to supplies of telecommunications services.
 
 - **(6)** Despite subsection (2), telecommunications services are treated as being supplied in New Zealand if the supplier is a non-resident and a person, physically in New Zealand, initiates the supply from a telecommunications supplier, whether or not the person initiates the supply on behalf of another person.
@@ -144,6 +146,7 @@
 - Section 8(4D): inserted, on 1 October 2016, by section 54(4) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 8(4E): inserted, on 1 December 2019, by section 10(6) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 8(4F): inserted, on 1 December 2019, by section 10(6) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 8(4G): inserted (with effect on 1 April 2023), on 29 March 2025, by section 208(1) (and see section 208(2) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 8(5): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 8(5): amended, on 1 October 2016, by section 54(5) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 8(5): amended, on 1 January 2005, by section 146(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

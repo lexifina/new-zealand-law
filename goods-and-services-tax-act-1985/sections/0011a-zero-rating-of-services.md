@@ -54,7 +54,11 @@
 
   - **(jbb)** the services are the arranging of underlying services that are supplied directly in connection with moveable personal property, other than choses in action, situated outside New Zealand when the services are performed; or
 
-  - **(jc)** the services are a supply of services to which section 60(1C)﻿(a) applies, being a supply from an underlying supplier to an operator of a marketplace; or
+  - **(jc)** the services are a supply of services to which section 60(1C)﻿(a) applies, being a supply from an underlying supplier to—
+
+    - **(i)** an operator of a marketplace; or
+
+    - **(ii)** for the purposes of section 60CB(7), a listing intermediary; or
 
   - **(jd)** the services are a supply of services to which section 60(1D)﻿(a) and (b) applies, being supplies made by an underlying supplier to a listing intermediary and by a listing intermediary to an operator of an electronic marketplace, including a supply referred to in section 60CB(3)﻿(a); or
 
@@ -170,7 +174,7 @@
 
 - **(6)** The availability of a deduction under subsection (1)﻿(q) and (r) must be determined using a method allowed by section 20E.
 
-- **(7)** Subsection (1)﻿(x) does not apply to a supply of services for which the supplier subsequently makes an election under section 24(5B).
+- **(7)** Subsection (1)﻿(x) does not apply to a supply of services for which the supplier subsequently makes an election under section 19K(9).
 
 ## History
 
@@ -187,7 +191,7 @@
 - Section 11A(1)﻿(j): replaced (with effect on 1 October 2016), on 30 March 2017, by section 353(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)﻿(jb): inserted (with effect on 1 October 2016), on 30 March 2017, by section 353(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)﻿(jbb): inserted (with effect on 1 October 2016), on 26 June 2019, by section 16(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
-- Section 11A(1)﻿(jc): inserted (with effect on 1 October 2016), on 30 March 2017, by section 353(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 11A(1)﻿(jc): replaced (with effect on 1 April 2024), on 29 March 2025, by section 209(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 11A(1)﻿(jd): inserted, on 1 April 2024, by section 134 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 11A(1)﻿(k): amended, on 25 November 2003, by section 149(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)﻿(k)﻿(i): replaced, on 1 April 2017, by section 353(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -222,3 +226,4 @@
 - Section 11A(5): added, on 1 July 2003, by section 156(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 11A(6): added, on 1 January 2005, by section 145(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 11A(7): inserted, on 1 October 2016, by section 58(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 11A(7): amended (with effect on 1 April 2023), on 29 March 2025, by section 209(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

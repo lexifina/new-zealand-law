@@ -12,7 +12,7 @@
 
     - **(iv)** the goods or services or part of the goods or services supplied have been returned to the non-resident:
 
-    - **(v)** the supplier has provided the recipient with taxable supply information under section 24(5B) or (5BB); and
+    - **(v)** the supplier has provided the recipient with taxable supply information under section 19K(8) or (9); and
 
   - **(b)** an incorrect return has been made for the taxable period for which output tax on the supply is attributable.
 
@@ -39,5 +39,5 @@
 - Section 25AA(1)﻿(a)﻿(iv): amended, on 1 December 2019, by section 29(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 25AA(1)﻿(a)﻿(iv): amended, on 1 October 2016, by section 65(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 25AA(1)﻿(a)﻿(v): inserted, on 1 October 2016, by section 65(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 25AA(1)﻿(a)﻿(v): amended (with effect on 1 April 2023), on 29 March 2025, by section 228 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 25AA(1)﻿(a)﻿(v): amended, on 1 April 2023, by section 32(1) (and see section 32(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section 25AA(1)﻿(a)﻿(v): amended, on 1 December 2019, by section 29(4) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

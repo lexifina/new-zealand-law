@@ -24,13 +24,13 @@
 
   - **(b)** a supply of those goods and services from the agent to the recipient, treating the agent as if they were the principal for the purpose of the supply.
 
-- **(1C)** For the purposes of sections 60C and 60D, an operator of a marketplace or a supplier who makes supplies of goods or services to recipients through the marketplace may treat a supply as 2 separate supplies, being—
+- **(1C)** For the purposes of sections 60C, 60CB(7), and 60D, an operator of a marketplace or an underlying supplier who makes supplies of goods or services to recipients through the marketplace may treat a supply as 2 separate supplies, being—
 
   - **(a)** a supply of goods and services from the underlying supplier to the operator of the marketplace; and
 
   - **(b)** a supply of those goods and services from the operator of the marketplace to the recipient, treating the operator as if they were the underlying supplier of the goods and services.
 
-- **(1D)** For the purposes of sections 60C and 60CB, when a listing intermediary is interposed between an operator of an electronic marketplace and an underlying supplier, the operator, supplier, and listing intermediary must treat the supply as 3 separate supplies, being—
+- **(1D)** For the purposes of sections 60C and 60CB(2), when a listing intermediary is interposed between an operator of an electronic marketplace and an underlying supplier, the operator, supplier, and listing intermediary must treat the supply as 3 separate supplies, being—
 
   - **(a)** a supply from the underlying supplier to the listing intermediary:
 
@@ -91,10 +91,13 @@
 - Section 60(1B): inserted, on 17 July 2013, by section 143 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 60(1B): amended, on 2 June 2016, by section 199 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 60(1C): inserted, on 1 October 2016, by section 71(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 60(1C): amended (with effect on 1 April 2024), on 29 March 2025, by section 234(1)﻿(a) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 60(1C): amended (with effect on 1 April 2024), on 29 March 2025, by section 234(1)﻿(b) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 60(1C): amended, on 1 December 2019, by section 36(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 60(1C)﻿(a): amended, on 1 December 2019, by section 36(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 60(1C)﻿(b): amended, on 1 December 2019, by section 36(4) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 60(1D): inserted, on 1 April 2024, by section 151(1B) (and see section 151(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 60(1D): amended (with effect on 1 April 2024), on 29 March 2025, by section 234(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 60(2) proviso: amended, on 1 April 2023, by section 39(2)﻿(a) (and see section 39(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 60(2) proviso: amended, on 1 April 2023, by section 39(2)﻿(b) (and see section 39(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 60(2B): inserted, on 30 March 2017, by section 370 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

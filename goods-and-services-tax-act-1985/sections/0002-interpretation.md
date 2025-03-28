@@ -18,6 +18,8 @@
 
     - **(ii)** not a supply relating to the control of the issuer of the equity security or participatory security
 
+  **Auckland Future Fund** has the same meaning as in section YA 1 of the Income Tax Act 2007
+
   **balance date** is defined in section 15B for the purposes of that section
 
   **challenge** means—
@@ -27,6 +29,8 @@
   - **(b)** the proceedings,—
 
   as the context requires; and any variant of the word *challenge* is to have a like meaning
+
+  **collection agency** has the same meaning as in section 4 of the Resale Right for Visual Artists Act 2023
 
   **commercial dwelling**—
 
@@ -60,8 +64,6 @@
 
   **content** means the signals, writing, images, sounds or information of any kind that are transmitted, emitted or received by a telecommunications service
 
-  **credit note** means a document provided pursuant to section 25(3)﻿(a), and includes a document deemed to be a credit note under section 25(3A)
-
   **cryptoasset** means a digital representation of value that exists in—
 
   - **(a)** a database that is secured cryptographically and contains ledgers, recording transactions and contracts involving digital representations of value, that are maintained in decentralised form and shared across different locations and persons; or
@@ -71,8 +73,6 @@
   **cryptocurrency** means a cryptoasset that is not a non-fungible token
 
   **dealer in fine metal** means any person who satisfies the Commissioner that a principal part of that person's business is the regular purchase and supply, for use as an investment item, of any fine metal
-
-  **debit note** means a document provided pursuant to section 25(3)﻿(b), and includes a document deemed to be a debit note under section 25(3A)
 
   **document** means a document as defined in the Tax Administration Act 1994
 
@@ -204,6 +204,8 @@
 
   **listed services** means a service described in section 8C(2)
 
+  **listing intermediary** has the meaning set out in section 60CB(8)
+
   **local authority**—
 
   - **(a)** means a local authority within the meaning of the Local Government Act 2002; and
@@ -226,7 +228,9 @@
 
     - **(viii)** Auckland Regional Holdings established by section 18 of the Local Government (Auckland) Amendment Act 2004:
 
-    - **(ix)** the Auckland Council Independent Maori Statutory Board established by section 81 of the Local Government (Auckland Council) Act 2009
+    - **(ix)** the Auckland Council Independent Maori Statutory Board established by section 81 of the Local Government (Auckland Council) Act 2009:
+
+    - **(x)** the trustee of the Auckland Future Fund
 
   **loyalty programme** means a consumer incentive scheme under which a customer can obtain loyalty points that are redeemable for goods or services
 
@@ -266,7 +270,7 @@
 
   - **(a)** the name (if any) specified by the registered person as a trading name in the person's application for registration under this Act; or
 
-  - **(b)** any trading name subsequently notified to the Commissioner under section 53(2) as the name the registered person wishes to use for the purpose of issuing or creating tax invoices and credit or debit notes under this Act
+  - **(b)** any trading name subsequently notified to the Commissioner under section 53(2) as the name the registered person wishes to use for the purpose of issuing or creating taxable supply information and supply correction information under this Act
 
   **new fine metal** means any fine metal which has been refined into fine metal by a refiner of fine metal
 
@@ -303,6 +307,8 @@
   - **(d)** the Controller and Auditor-General
 
   **officer of the department** means an officer of the department as defined in the Tax Administration Act 1994
+
+  **original visual artwork** has the same meaning as in section 4 of the Resale Right for Visual Artists Act 2023
 
   **output tax**, in relation to any registered person, means the tax charged pursuant to section 8(1) in respect of the supply of goods and services made by that person
 
@@ -343,6 +349,8 @@
   **public authority** means all instruments of the Crown in respect of the Government of New Zealand, whether departments, Crown entities, State enterprises, or other instruments; and includes offices of Parliament, the Parliamentary Service, the Office of the Clerk of the House of Representatives, public purpose Crown-controlled companies, and the New Zealand Lottery Grants Board; but does not include the Governor-General, members of the Executive Council, Ministers of the Crown, or members of Parliament
 
   **public purpose Crown-controlled company** has the same meaning as in section YA 1 of the Income Tax Act 2007
+
+  **qualifying resale** has the same meaning as in section 4 of the Resale Right for Visual Artists Act 2023
 
   **quarter** means a quarter as defined in section YA 1 of the Income Tax Act 2007
 
@@ -396,6 +404,8 @@
 
   **request**, for a mode of communication, has the meaning set out in section 14B of the Tax Administration Act 1994
 
+  **resale royalty** has the same meaning as in section 4 of the Resale Right for Visual Artists Act 2023
+
   **resident** means resident as determined in accordance with sections YD 1 and YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007:
 
   provided that, notwithstanding anything in those sections,—
@@ -421,6 +431,8 @@
   - **(a)** any goods and services tax, chargeable in accordance with the provisions of this Act, on the supply of outputs by that public authority:
 
   - **(b)** any revenue collected by that public authority as agent on behalf of the Crown
+
+  **right holder** has the same meaning as in section 4 of the Resale Right for Visual Artists Act 2023
 
   **secondhand goods**, does not include—
 
@@ -482,7 +494,9 @@
 
   - **(b)** any late payment penalty or shortfall penalty:
 
-  - **(c)** any amount of tax refundable by the Commissioner pursuant to section 19C or section 20; and, for the purposes of section 57, includes interest payable under Part 7 of the Tax Administration Act 1994
+  - **(c)** any amount of tax refundable by the Commissioner pursuant to section 19C or section 20; and, for the purposes of section 57, includes interest payable under Part 7 of the Tax Administration Act 1994:
+
+  - **(d)** an amount calculated under section 26B
 
   **tax year** means a tax year as defined in section YA 1 of the Income Tax Act 2007
 
@@ -536,27 +550,29 @@
 - Section 2(1) *ask*: inserted, on 2 June 2016, by section 182 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) *associated persons*: repealed, on 10 October 2000 (applying on 10 October 2000), by section 82(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *associated supply*: inserted, on 3 April 2006, by section 283(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 2(1) *Auckland Future Fund*: inserted (with effect on 1 April 2024), on 29 March 2025, by section 203(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 2(1) *balance date*: substituted, on 1 October 2007, by section 283(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) *challenge*: inserted, on 1 October 1996 (applying on and after 1 October 1996 (unless necessary for the enforcement of other provisions in this Act)), by section 2(2) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 2(1) *collection agency*: inserted (with effect on 1 December 2024), on 29 March 2025, by section 203(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 2(1) *commercial dwelling*: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 2(1) *commercial dwelling* paragraph (b)﻿(ii): replaced (with effect on 1 April 2011 and applying for the 2011–12 and later income years, but not applying to a person in relation to a tax position taken by them in the period from 1 April 2011 to 31 March 2015 and relating to tax treatment of a residential unit in a rest home or retirement village and relying on the definitions of commercial dwelling and dwelling as they were before the amendments made by section 185(1) and (2)), on 30 June 2014, by section 185(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 2(1) *commercial dwelling* paragraph (b)﻿(ii): replaced (with effect on 1 April 2011 and applying for the 2011–12 and later income years, but not applying to a person in relation to a tax position taken by them in the period from 1 April 2011 to 31 March 2015 and relating to tax treatment of a residential unit in a rest home or retirement village and relying on the definitions of commercial dwelling and dwelling as they were before the amendments made by section 185(1) and (2)), on 30 June 2014, by section 185(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 2(1) *Commissioner*: amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 2(1) *common property*: inserted (with effect on 26 February 2015), on 24 February 2016, by section 273(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 2(1) *company*: amended, on 1 April 2008, by section 30 of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section 2(1) *consideration*: amended, on 1 October 1988 (applying with respect to payments made on or after 1 October 1988), by section 2(1) of the Goods and Services Tax Amendment Act (No 3) 1988 (1988 No 125).
 - Section 2(1) *consideration*: amended (with effect on 3 December 1985), on 8 August 1986, by section 2(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *content*: inserted, on 1 July 2003, by section 152(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 2(1) *credit note*: inserted, on 13 March 1992, by section 2 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
+- Section 2(1) *credit note*: repealed (with effect on 1 April 2023), on 29 March 2025, by section 203(4) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 2(1) *cryptoasset*: inserted (with effect on 1 January 2009), on 30 March 2022, by section 5(2)﻿(a) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) *cryptocurrency*: inserted (with effect on 1 January 2009), on 30 March 2022, by section 5(2)﻿(b) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) *dealer in fine metal*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 2(1) *debit note*: inserted, on 13 March 1992, by section 2 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
+- Section 2(1) *debit note*: repealed (with effect on 1 April 2023), on 29 March 2025, by section 203(5) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 2(1) *District Commissioner*: repealed (with effect on 1 April 1995), on 2 September 1996, by section 51(1) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
 - Section 2(1) *document*: substituted, on 29 August 2011, by section 235(1)﻿(a) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 2(1) *due date*: substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 82(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *dwelling*: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 2(1) *dwelling* paragraph (b)﻿(ii): amended (with effect on 1 April 2011), on 30 June 2014, by section 185(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 2(1) *dwelling* paragraph (b)﻿(iii): inserted (with effect on 1 April 2011 and applying for the 2011–12 and later income years, but not applying to a person in relation to a tax position taken by them in the period from 1 April 2011 to 31 March 2015 and relating to tax treatment of a residential unit in a rest home or retirement village and relying on the definitions of commercial dwelling and dwelling as they were before the amendments made by section 185(1) and (2)), on 30 June 2014, by section 185(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 2(1) *dwelling* paragraph (b)﻿(ii): amended (with effect on 1 April 2011), on 30 June 2014, by section 185(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 2(1) *dwelling* paragraph (b)﻿(iii): inserted (with effect on 1 April 2011 and applying for the 2011–12 and later income years, but not applying to a person in relation to a tax position taken by them in the period from 1 April 2011 to 31 March 2015 and relating to tax treatment of a residential unit in a rest home or retirement village and relying on the definitions of commercial dwelling and dwelling as they were before the amendments made by section 185(1) and (2)), on 30 June 2014, by section 185(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 2(1) *electronic marketplace*: inserted, on 1 October 2016, by section 52(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) *electronic marketplace* paragraph (a): replaced, on 1 April 2024, by section 121(2) (and see section 121(9) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 2(1) *emissions unit*: substituted (with effect on 1 January 2009), on 6 October 2009, by section 704(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -586,11 +602,13 @@
 - Section 2(1) *late payment penalty*: inserted, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by section 2(3) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) *licence to occupy*: inserted, on 1 August 1990 (applying to supplies made on or after 1 August 1990), by section 2(2) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
 - Section 2(1) *listed services*: inserted, on 1 April 2024, by section 121(4) (and see section 121(9) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 2(1) *listing intermediary*: inserted (with effect on 1 April 2024), on 29 March 2025, by section 203(6) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *local authority* paragraph (b)﻿(vii): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 2(1) *local authority* paragraph (b)﻿(viii): added, on 1 July 2004, by section 47 of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
 - Section 2(1) *local authority* paragraph (b)﻿(viii): amended (with effect on 1 November 2010), on 2 November 2012, by section 207(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 2(1) *local authority* paragraph (b)﻿(ix): inserted (with effect on 1 November 2010), on 2 November 2012, by section 207(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 2(1) *local authority* paragraph (b)﻿(x): inserted (with effect on 1 April 2024), on 29 March 2025, by section 203(7) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 2(1) *loyalty programme*: inserted, on 6 October 2009, by section 704(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) *marketplace*: inserted, on 1 October 2016, by section 52(5) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) *marketplace* paragraph (b): amended, on 1 December 2019, by section 5(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
@@ -598,6 +616,7 @@
 - Section 2(1) *member supply*: inserted, on 30 March 2022, by section 5(1)﻿(c) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) *mobile roaming services*: inserted, on 1 April 2022, by section 182 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 2(1) *name*: inserted, on 13 March 1992, by section 2 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
+- Section 2(1) *name* paragraph (b): amended (with effect on 1 April 2023), on 29 March 2025, by section 203(8) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 2(1) *new fine metal*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *New Zealand*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *New Zealand unit*: repealed (with effect on 1 January 2009), on 6 October 2009, by section 704(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -610,6 +629,7 @@
 - Section 2(1) *Office of Parliament*: inserted, on 1 July 1991, by section 2(2) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 2(1) *Office of Parliament* paragraph (b): repealed, on 1 July 1993, by section 129(1) of the Privacy Act 1993 (1993 No 28).
 - Section 2(1) *officer of the department*: inserted (with effect on 1 April 1995), on 2 September 1996, by section 51(2) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 2(1) *original visual artwork*: inserted (with effect on 1 December 2024), on 29 March 2025, by section 203(9) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 2(1) *partnership* and *partner*: inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 82(6) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *partnership* and *partner*: amended, on 21 April 2020, by section 86 of the Partnership Law Act 2019 (2019 No 53).
 - Section 2(1) *penal tax*: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by section 2(4) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
@@ -635,6 +655,7 @@
 - Section 2(1) *public authority*: amended (with effect in relation to the Parliamentary Service on 1 October 1986 and in relation to the Office of the Clerk of the House of Representatives on 1 August 1988), on 6 October 2009, by section 704(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) *public authority*: amended, on 10 April 1995, by section 2(2)﻿(a) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Section 2(1) *public purpose Crown-controlled company*: inserted, on 18 March 2019, by section 295(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 2(1) *qualifying resale*: inserted (with effect on 1 December 2024), on 29 March 2025, by section 203(10) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 2(1) *quarter*: inserted, on 1 December 2019, by section 5(4) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 2(1) *Railways assets and liabilities, Railways assets*, and *Railways liabilities*: inserted (with effect on 31 December 2012), on 17 July 2013, by section 120(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 2(1) *Railways vesting*: inserted (with effect on 31 December 2012), on 17 July 2013, by section 120(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -644,6 +665,7 @@
 - Section 2(1) *regional fuel tax*: inserted, on 27 June 2018, by section 7(2) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
 - Section 2(1) *remote services*: inserted, on 1 October 2016, by section 52(9) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) *request*: inserted, on 2 June 2016, by section 182 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 2(1) *resale royalty*: inserted (with effect on 1 December 2024), on 29 March 2025, by section 203(11) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 2(1) *resident*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *resident* proviso: substituted (with effect on 3 December 1985), on 8 August 1986, by section 2(6) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *resident* proviso: amended, on 21 December 2004, by section 144(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
@@ -653,6 +675,7 @@
 - Section 2(1) *return of income*: inserted, on 1 October 2007, by section 283(7) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) *revenue from the Crown*: substituted (with effect on 1 July 1989), on 19 December 1989 (applying to supplies made on or after 1 July 1989), by section 2(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 2(1) *revenue from the Crown*: amended, on 10 April 1995, by section 2(2)﻿(b) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
+- Section 2(1) *right holder*: inserted (with effect on 1 December 2024), on 29 March 2025, by section 203(12) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 2(1) *secondhand goods*: substituted, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 2(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
 - Section 2(1) *secondhand goods* paragraph (b): replaced, on 30 March 2017, by section 345(3) (and see section 345(5) and (6)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 2(1) *secondhand goods* paragraph (c): added, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 2(4) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
@@ -674,6 +697,7 @@
 - Section 2(1) *tax payable* paragraph (c): added (with effect on 3 December 1985), on 8 August 1986, by section 2(8) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *tax payable* paragraph (c): amended, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by section 2(7) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) *tax payable* paragraph (c): amended, on 1 April 1991, by section 2(4) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 2(1) *tax payable* paragraph (d): inserted (with effect on 1 December 2024), on 29 March 2025, by section 203(13) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 2(1) *tax year*: inserted, on 1 October 2007, by section 283(8) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) *tax year*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *taxable period*: amended, on 1 October 2007, by section 283(9) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

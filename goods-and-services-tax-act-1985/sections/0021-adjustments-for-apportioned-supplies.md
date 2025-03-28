@@ -2,7 +2,7 @@
 
 - **(1)** A registered person must ascertain at the end of an adjustment period whether an adjustment is required to be made for any percentage difference in a supply of goods or services for the period in relation to the actual use of those goods or services for making taxable supplies.
 
-- **(2)** Despite subsection (1), the person is not permitted to make an adjustment if—
+- **(2)** Despite subsection (1) but subject to subsections (4) and (4B), the person is not permitted to make an adjustment if—
 
   - **(a)** section 20(3D) applies to them:
 
@@ -40,12 +40,13 @@
 ## History
 
 - Section 21: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 15(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 21(2): amended (with effect on 18 March 2019), on 29 March 2025, by section 223 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 21(2): amended, on 18 March 2019, by section 303 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 21(2)﻿(ab): inserted, on 30 March 2017, by section 358(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 21(2)﻿(ac): inserted, on 30 March 2022, by section 23(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 21(2)﻿(b): amended, on 1 April 2023, by section 139(1) (and see section 139(6) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
-- Section 21(2)﻿(d): amended (with effect on 1 April 2011), on 31 March 2023, by section 139(2) (and see section 139(7) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
-- Section 21(2)﻿(e): inserted (with effect on 1 April 2011), on 31 March 2023, by section 139(3) (and see section 139(7) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 21(2)﻿(d): amended (with effect on 1 April 2011), on 31 March 2023, by section 139(2) (and see section 139(7) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 21(2)﻿(e): inserted (with effect on 1 April 2011), on 31 March 2023, by section 139(3) (and see section 139(7) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 21(4): replaced, on 1 April 2023, by section 139(4) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 21(4B): replaced, on 1 April 2023, by section 139(5) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 21(5): inserted (with effect on 1 April 2011), on 2 November 2012, by section 216 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

@@ -1,6 +1,6 @@
 # Section 19: Accounting basis
 
-- **(1)** Subject to sections 19A to 19D, every registered person must account for tax payable on an invoice basis for the purpose of section 20.
+- **(1)** Subject to sections 19A to 19DB, every registered person must account for tax payable on an invoice basis for the purpose of section 20.
 
 - **(1B)** Despite subsection (1), if the Commissioner registers a non-resident person under section 54B, the person must account for tax payable on a payments basis for the purpose of section 20.
 
@@ -32,6 +32,7 @@
 
 - Section 19: substituted, on 1 April 1991 (applying to allow changes in a registered person's accounting basis in respect of taxable periods commencing on and after 1 April 1991), by section 3(1) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 19(1): substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 95(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 19(1): amended (with effect on 1 April 2024), on 29 March 2025, by section 216 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 19(1B): inserted, on 1 April 2014, by section 126 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 19(2): amended, on 2 June 2016, by section 187(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 19(3): amended, on 2 June 2016, by section 187(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

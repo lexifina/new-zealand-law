@@ -4,13 +4,13 @@
 
   - **(a)** a registered person has previously claimed a deduction under section 20(3) for goods, or acquired them as zero-rated supplies; and
 
-  - **(b)** the goods were acquired before 1 April 2023; and
+  - **(b)** the goods were acquired before 1 April 2023; and
 
   - **(c)** the goods were not acquired for the principal purpose of making taxable supplies; and
 
   - **(d)** the goods were not used for the principal purpose of making taxable supplies.
 
-- **(2)** The person may elect to return output tax equal to the amount set out in subsection (3) by notifying the Commissioner before 1 April 2025, in a way acceptable to the Commissioner, of—
+- **(2)** The person may elect to return output tax equal to the amount set out in subsection (3) by notifying the Commissioner before 1 April 2025, in a way acceptable to the Commissioner, of—
 
   - **(a)** the election; and
 
