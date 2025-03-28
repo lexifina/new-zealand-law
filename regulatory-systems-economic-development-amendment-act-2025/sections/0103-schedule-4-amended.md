@@ -14,7 +14,7 @@
 
   - **(a)** the complaint is about—
 
-    - **(i)** the conduct of a person (**A**) in that person’s capacity as a financial adviser under the Financial Advisers Act 2008, where that conduct occurred before 15 March 2021; or
+    - **(i)** the conduct of a person (**A**) in that person’s capacity as a financial adviser under the Financial Advisers Act 2008, where that conduct occurred before 15 March 2021; or
 
     - **(ii)** a breach of code standard 13 of the former code (to the extent continued by clause 41 of Schedule 1 of the FMC Regulations (as in force immediately before its revocation)) by a person to whom that clause applied (**A**); and
 
@@ -42,9 +42,9 @@
 
   - **(b)** make all necessary consequential amendments.
 
-- **(5)** In Schedule 4, after clause 100 (as inserted by subsection (4)), insert:
+- **(5)** In Schedule 4, after clause 102 (as inserted by subsection (4)), insert:
 
-## 101: Unfair contract terms in existing standard form contracts
+## 102A: Unfair contract terms in existing standard form contracts
 
 - **(1)** The prohibitions in section 32A do not apply to the following contracts:
 
@@ -63,3 +63,7 @@
   - **(a)** a contract of insurance (as defined in section 7 of the Insurance (Prudential Supervision) Act 2010) entered into before the commencement date, including as varied or renewed at any time; or
 
   - **(b)** a new contract that has the effect of operating as a renewal of a contract described in paragraph (a) or this paragraph, including as varied or renewed at any time.
+
+## History
+
+- Section 103(5): editorial changes made by the PCO, on 11 July 2025, under sections 86(1) and 87(l)﻿(iii) of the Legislation Act 2019 (2019 No 58).

@@ -1,8 +1,8 @@
 # Section 178: Section 155ZD amended (Ongoing rights of access)
 
-- **(1)** In section 155ZD(1)﻿(a), delete at any time before or after 1 January 2025,.
+- **(1)** In section 155ZD(1)﻿(a), delete at any time before or after 1 January 2025,.
 
-- **(2)** In section 155ZD(1)﻿(b), replace at any time before 1 January 2025 with for the period described in subsection (1A).
+- **(2)** In section 155ZD(1)﻿(b), replace at any time before 1 January 2025 with for the period described in subsection (1A).
 
 - **(3)** After section 155ZD(1), insert:
 
