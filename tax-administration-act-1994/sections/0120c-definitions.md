@@ -20,6 +20,8 @@
 
     - **(iii)** for a provisional taxpayer to whom section 120KE(7) applies, the day after whichever dates of instalments B, D, and F for their corresponding income year occur 30 days after their last ratio instalment date; and
 
+    - **(iv)** for a person who receives an entitlement under the final-year fees-free scheme that exceeds the amount the person is entitled to, the day after the date on which the entitlement was paid to the person; and
+
   - **(b)** for overpaid tax, other than a GST refund provided by section 19C(8) or 20(5) of the Goods and Services Tax Act 1985, or FBT for the final quarter of a tax year, means the later of the following days—
 
     - **(i)** if a taxpayer pays too much tax by or after a due date and subparagraph (iv) does not apply—
@@ -94,11 +96,13 @@
 
   **taxpayer's paying rate** means the rate of interest established and notified as the taxpayer's paying rate by an Order in Council made under section 120H.
 
-- **(2)** For the purposes of this Part, where, at any time,—
+- **(2)** For the purposes of this Part, when, at any time,—
 
   - **(a)** the tax paid by a taxpayer exceeds the tax payable, the excess is **overpaid tax**; and
 
-  - **(b)** the tax payable by a taxpayer exceeds the tax paid, the excess is **unpaid tax**.
+  - **(b)** the tax payable by a taxpayer exceeds the tax paid, the excess is **unpaid tax**; and
+
+  - **(c)** an entitlement paid to a person under the final-year fees-free scheme exceeds the amount the person is entitled to, the excess is *unpaid tax*.
 
 - **(3)** In the definition of **tax paid**, paragraph (a)﻿(i) includes tax paid in excess that is applied under either section MZ 5 or section MZ 6 of the Income Tax Act 2004.
 
@@ -109,6 +113,7 @@
 - Section 120C(1) *date interest starts* paragraph (a)﻿(iib): inserted, on 1 April 2019, by section 77(1) (and see section 77(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 120C(1) *date interest starts* paragraph (a)﻿(iib): amended (with effect on 1 April 2019), on 23 March 2020, by section 220(1) (and see section 220(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 120C(1) *date interest starts* paragraph (a)﻿(iii): inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 242(1)﻿(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 120C(1) *date interest starts* paragraph (a)﻿(iv): inserted (with effect on 1 January 2025), on 29 March 2025, by section 182(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 120C(1) *date interest starts* paragraph (b): amended (with effect on 5 February 2017), on 21 February 2017, by section 113(a) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 120C(1) *date interest starts* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 120C(1) *date interest starts* paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
@@ -136,6 +141,8 @@
 - Section 120C(1) *interest period* paragraph (b)﻿(iii): repealed, on 21 June 2005 (applying for 2004–05 and later tax years), by section 145(2) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 120C(1) *tax paid*: replaced, on 6 October 2009, by section 662 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 120C(1) *tax payable*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 120C(2): amended (with effect on 1 January 2025), on 29 March 2025, by section 182(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 120C(2)﻿(c): inserted (with effect on 1 January 2025), on 29 March 2025, by section 182(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 120C(3): inserted, on 24 October 2001 (applying to income years from 1997–98 to 2001–02 (both income years inclusive)), by section 220(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 120C(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 120C(3): amended, on 26 March 2003 (applying for income years beginning with 1997–98 income year and ending with 2001–02 income year), by section 109(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

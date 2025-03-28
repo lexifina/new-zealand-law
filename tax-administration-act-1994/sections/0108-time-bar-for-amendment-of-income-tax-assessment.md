@@ -30,6 +30,8 @@
 
 - **(1E)** Despite subsection (1), the Commissioner may not amend an assessment so as to increase an amount of research and development tax credit if 1 year has passed from the latest date to provide a return of income for the relevant tax year, except if the increase is to take into account—
 
+  - **(aa)** a supplementary return filed using an extension of time under section 33G:
+
   - **(a)** a notice of proposed adjustment initiated by a taxpayer in accordance with section 113E:
 
   - **(b)** a request under section 113 initiated by a taxpayer in accordance with section 113E.
@@ -75,6 +77,7 @@
 - Section 108(1C)﻿(b): amended, on 1 April 2019, by section 72(2)﻿(e) (and see section 72(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 108(1D): inserted (with effect on 3 May 2016), on 30 March 2017, by section 335 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 108(1E): replaced (with effect on 1 April 2019), on 30 March 2021, by section 168 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 108(1E)﻿(aa): inserted (with effect on 1 April 2020), on 29 March 2025, by section 181(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 108(2): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 236(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 108(2)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 108(2)﻿(b): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 483(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).

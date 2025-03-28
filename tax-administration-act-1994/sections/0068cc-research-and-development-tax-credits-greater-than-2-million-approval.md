@@ -40,6 +40,8 @@
 
   - **(b)** both the person named in the original approval and the person applying for the amendment are members of the same wholly-owned group.
 
+- **(4C)**
+
 - **(5)** The Commissioner may approve—
 
   - **(a)** appropriate criteria and methodologies for determining whether an activity is a core research and development activity, a supporting research and development activity, or not a research and development activity at all:
@@ -65,4 +67,5 @@
 - Section 68CC(3): amended (with effect on 1 April 2020), on 30 March 2022, by section 196(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CC(3): amended, on 1 April 2021, by section 164(2) (and see section 164(4) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 68CC(4B): inserted (with effect on 1 April 2020), on 31 March 2023, by section 184(1) (and see section 184(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
-- Section 68CC(4C): inserted (with effect on 1 April 2021), on 4 June 2024, by section 43(1) (and see section 43(2) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section 68CC(4C): inserted (with effect on 1 April 2020), on 29 March 2025, by section 174(2) (and see section 174(3) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 68CC(4C) (as inserted by 2024 No 19 s 43): repealed (with effect on 1 April 2021), on 29 March 2025, by section 174(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

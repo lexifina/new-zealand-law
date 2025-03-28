@@ -4,7 +4,7 @@
 
 - **(2)** The person who is the platform operator must comply with all the requirements for reporting platform operators set out in the model reporting standard for digital platforms.
 
-- **(3)** The seller operating on the digital platform must comply with all the requirements to provide information under the model reporting standard for digital platforms to the platform operator.
+- **(3)** The seller operating on the digital platform must comply with all the requirements to provide information to the platform operator to enable the platform operator to comply with its requirements under the model reporting standard for digital platforms.
 
 - **(4)** For the purposes of Part 11B, in the application of the model reporting standard for digital platforms,—
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 185S: inserted, on 1 January 2024, by section 211 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 185S(3): replaced (with effect on 1 January 2024), on 29 March 2025, by section 195 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

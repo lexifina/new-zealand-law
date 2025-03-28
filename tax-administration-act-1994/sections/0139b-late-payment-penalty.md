@@ -52,6 +52,8 @@
 
   - **(f)** an electronic sales suppression penalty under section 141EE.
 
+- **(2C)** Despite subsection (2), a taxpayer is not liable to pay a late payment penalty or an incremental late payment penalty to the extent to which the relevant tax to pay is the repayment of an overpaid FamilyBoost tax credit calculated under subpart MH of the Income Tax Act 2007.
+
 - **(3)** An initial late payment penalty is added to the unpaid tax to which it relates—
 
   - **(a)** on the day after the default date for the unpaid tax, if it is imposed under subsection (2)﻿(a)﻿(i):
@@ -118,6 +120,7 @@
 - Section 139B(2B)﻿(bb): inserted (with effect on 1 April 2018), on 18 March 2019, by section 95 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 139B(2B)﻿(bc): inserted (with effect on 1 April 2018), on 18 March 2019, by section 95 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 139B(2B)﻿(f): inserted, on 30 March 2022, by section 213(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 139B(2C): inserted (with effect on 1 July 2024), on 29 March 2025, by section 187 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 139B(3): replaced, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(3A): repealed, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(3B): replaced, on 17 October 2002 (applying on and after 1 December 2002), by section 88(4) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).

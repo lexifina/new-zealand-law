@@ -310,6 +310,8 @@
 
     - **(v)** to issue, or to decline to issue, a Commissioner’s COVID-19 response variation under section 6I; or
 
+    - **(vba)** to make, or to decline to make, an entitlement under the final-year fees-free scheme under section 7AAAA; or
+
     - **(vb)** to make, or to decline to make, a grant under the cost of living payments scheme under section 7AAA; or
 
     - **(vi)** to grant, or to decline to grant, a loan under the small business cashflow scheme under section 7AA; or
@@ -413,9 +415,13 @@
 
   **family trust** is defined in section 173M(5) for the purpose of that section
 
+  **FamilyBoost tax credit** has the same meaning as in section MH 2 of the Income Tax Act 2007
+
   **FATCA agreement** means the *Agreement between the Government of New Zealand and the Government of the United States of America to Improve International Tax Compliance and to Implement FATCA*, commonly known as the intergovernmental agreement, which was brought into force for New Zealand by the Double Tax Agreements (United States of America—FATCA) Order 2014 (LI 2014/209), as amended from time to time
 
   **final account**, for an individual and a tax year, is defined in section 22D(6) for the purposes of Part 3, subpart 3B, sections 4A, 33, 37, 38, 42C, 89D, 106, 110, and 143, and the definitions of *tax return* and *taxpayer’s tax position*
+
+  **final-year fees-free scheme** means the scheme established and administered by the Crown to provide financial support to persons who have completed their first qualification or programme
 
   **fines defaulter** is defined in schedule 7, part C, subpart 2, clause 43(8) for the purposes of that clause
 
@@ -557,6 +563,8 @@
 
   **legal practitioner** is defined in section 20 for the purposes of that section
 
+  **licensed early childhood service** has the same meaning as in section MH 2 of the Income Tax Act 2007
+
   **life insurer**, in section 112, has the same meaning as in paragraph (a) of the definition of that term in section YA 1 of the Income Tax Act 2007
 
   **maintain**, for a financial institution to which the CRS applied standard or the FATCA agreement applies in relation to a financial account, includes,—
@@ -593,6 +601,10 @@
 
   **New Zealand superannuation qualification age** means the age at which a person becomes entitled to receive New Zealand superannuation under the New Zealand Superannuation and Retirement Income Act 2001
 
+  **nil value distribution** is defined in section 59BA(7) for the purposes of that section
+
+  **nil value settlement** is defined in section 59BA(7) for the purposes of that section
+
   **nominated person** means a person who—
 
   - **(a)** is nominated under section 124F by another person to act on their behalf in relation to—
@@ -604,6 +616,10 @@
   - **(b)** is treated by the Commissioner as a nominated person; and
 
   - **(c)** does not later have their status as a nominated person disallowed by the Commissioner
+
+  **non-cash distribution** is defined in section 59BA(7) for the purposes of that section
+
+  **non-cash settlement** is defined in section 59BA(7) for the purposes of that section
 
   **non-filing taxpayer**, for a person and a tax year, means—
 
@@ -983,6 +999,8 @@
 
   - **(ce)** for the purposes of sections 6 to 6B, 156 to 165, 174AA, and 176 to 177CA, includes an amount payable in relation to a grant made under the cost of living payments scheme:
 
+  - **(cf)** for the purposes of sections 6 to 6B, 120C, 156 to 165, 174AA, 177B, 177CA, and 183C, includes an amount payable in relation to an entitlement under the final-year fees-free scheme:
+
   - **(d)** for the purpose of sections 176, 177, and 177A to 177D, means—
 
     - **(i)** a tax, levy or duty of any type imposed by a tax law, regardless of how the tax, levy or duty is described:
@@ -1034,6 +1052,8 @@
   **tax code** is defined in section 24B(1)
 
   **tax contextual information** is defined in section 20F(3)
+
+  **tax credit quarter** has the same meaning as in section MH 2 of the Income Tax Act 2007
 
   **tax file number** means an identification number that the Commissioner allocates to a person
 
@@ -1318,7 +1338,6 @@
 - Section 3(1) *disclosure notice*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(15) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *discovery obligation*: inserted, on 6 October 2009, by section 596(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 3(1) *discretion*: inserted (with effect on 1 April 1995), on 10 April 1995, by section 3(4) of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 3(1) *District Commissioner of Inland Revenue*: repealed, on 10 April 1995, by section 3(3) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 3(1) *disposition*: replaced, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *disposition*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *disputable decision*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A), by section 3(16) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1327,6 +1346,7 @@
 - Section 3(1) *disputable decision* paragraph (b)﻿(iv): replaced, on 29 August 2011 (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011), by section 142(7) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) *disputable decision* paragraph (b)﻿(iv): amended (with effect on 17 March 2020), on 30 April 2020, by section 17 of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 3(1) *disputable decision* paragraph (b)﻿(v): inserted (with effect on 17 March 2020), on 30 April 2020, by section 17 of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 3(1) *disputable decision* paragraph (b)﻿(vba): inserted (with effect on 1 January 2025), on 29 March 2025, by section 150(12) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) *disputable decision* paragraph (b)﻿(vb): inserted, on 25 May 2022, by section 4(3) of the Taxation (Cost of Living Payments) Act 2022 (2022 No 25).
 - Section 3(1) *disputable decision* paragraph (b)﻿(vi): inserted (with effect on 17 March 2020), on 30 April 2020, by section 17 of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 3(1) *disputable decision* paragraph (b)﻿(vi): amended, on 18 February 2021, by section 4(3)﻿(a) of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
@@ -1336,6 +1356,7 @@
 - Section 3(1) *disputant's statement of position*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(16) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *disqualifying offence*: inserted, on 21 December 2004, by section 88(4) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) *disqualifying penalty*: inserted, on 21 December 2004, by section 88(4) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 3(1) *District Commissioner of Inland Revenue*: repealed, on 10 April 1995, by section 3(3) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 3(1) *dividend*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(17) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *dividend treated as interest*: repealed, on 1 April 2020, by section 261(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) *document*: inserted, on 29 August 2011, by section 142(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -1368,8 +1389,10 @@
 - Section 3(1) *family support credit of tax*: repealed, on 1 July 1996, by section 2 of the Tax Administration Amendment Act 1996 (1996 No 19).
 - Section 3(1) *family tax credit*: repealed, on 24 May 1999 (applying on and after 1 October 1999), by section 15 of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
 - Section 3(1) *family trust*: inserted, on 17 October 2002 (applying to 2002–03 and subsequent income years), by section 73(3) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 3(1) *FamilyBoost tax credit*: inserted (with effect on 1 July 2024), on 29 March 2025, by section 150(15) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) *FATCA agreement*: inserted, on 1 July 2017, by section 9(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *final account*: inserted, on 1 April 2019, by section 5(21) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *final-year fees-free scheme*: inserted (with effect on 1 January 2025), on 29 March 2025, by section 150(16) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) *fines defaulter*: inserted, on 18 March 2019, by section 5(22) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *fines defaulter information*: inserted, on 18 March 2019, by section 5(22) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *first instalment date*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(22) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1444,6 +1467,7 @@
 - Section 3(1) *late payment penalty* paragraph (b)﻿(v): repealed, on 21 September 2021, by section 32 of the Racing Reform Act 2019 (2019 No 32).
 - Section 3(1) *late payment penalty* paragraph (b)﻿(viii): amended, on 21 December 2004, by section 88(6) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) *legal personal representative*: replaced, on 18 March 2019, by section 5(33) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *licensed early childhood service*: inserted (with effect on 1 July 2024), on 29 March 2025, by section 150(17) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) *life insurer*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *maintain*: inserted, on 1 July 2017, by section 9(6) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *Maori*: repealed, on 26 March 2003 (applying for 2004–05 and subsequent income years), by section 82(8) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
@@ -1456,7 +1480,11 @@
 - Section 3(1) *new return date*: repealed (with effect on 1 April 2005), on 18 December 2006, by section 169(3)﻿(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 3(1) *New Zealand superannuation qualification age*: inserted (with effect on 1 April 2020), on 30 March 2021, by section 144(3) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 3(1) *New Zealand tax*: repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by section 189(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 3(1) *nil value distribution*: inserted (with effect on 1 April 2024), on 29 March 2025, by section 150(18) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 3(1) *nil value settlement*: inserted (with effect on 1 April 2024), on 29 March 2025, by section 150(18) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) *nominated person*: inserted, on 18 March 2019, by section 5(35) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *non-cash distribution*: inserted (with effect on 1 April 2024), on 29 March 2025, by section 150(18) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 3(1) *non-cash settlement*: inserted (with effect on 1 April 2024), on 29 March 2025, by section 150(18) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) *non-exempt person*: repealed, on 1 April 2020, by section 261(12) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) *non-filing taxpayer*: inserted, on 1 April 2019, by section 5(36) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *non-qualifying objection*: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(35) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1627,6 +1655,7 @@
 - Section 3(1) *tax* paragraph (cd): inserted, on 18 February 2021, by section 4(4) of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
 - Section 3(1) *tax* paragraph (cd): amended, on 25 November 2021, by section 4(5) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section 3(1) *tax* paragraph (ce): inserted, on 25 May 2022, by section 4(4) of the Taxation (Cost of Living Payments) Act 2022 (2022 No 25).
+- Section 3(1) *tax* paragraph (cf): inserted (with effect on 1 January 2025), on 29 March 2025, by section 150(23) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) *tax* paragraph (d): inserted, on 10 October 2000 (applying to 2001–2002 and subsequent income years), by section 60(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 3(1) *tax* paragraph (d): amended, on 17 October 2002 (applying on or after 1 December 2002), by section 73(7)﻿(b) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 3(1) *tax* paragraph (d)﻿(iii)﻿(A): repealed (with effect on 30 June 2009 and applying for all income years beginning on or after 1 July 2009), on 6 October 2009, by section 596(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -1646,6 +1675,7 @@
 - Section 3(1) *tax code certificate*: repealed, on 1 April 2019, by section 261(26) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) *tax code notification*: repealed, on 1 April 2019, by section 261(26) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) *tax contextual information*: inserted, on 21 June 2005, by section 120(6) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 3(1) *tax credit quarter*: inserted (with effect on 1 July 2024), on 29 March 2025, by section 150(24) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) *tax deduction*: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *tax file number*: inserted, on 1 October 2015, by section 4(3) of the Tax Administration Amendment Act 2015 (2015 No 83).
 - Section 3(1) *tax form*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(61) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).

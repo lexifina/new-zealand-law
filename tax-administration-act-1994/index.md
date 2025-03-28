@@ -60,6 +60,7 @@
 > Subpart 2C heading: inserted, on 26 June 2019, by section 86 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 - [Section 7: Delegation of powers by Commissioner](sections/0007-delegation-of-powers-by-commissioner.md)
+- [Section 7AAAA: Administration of final-year fees-free scheme](sections/0007aaaa-administration-of-final-year-fees-free-scheme.md)
 - [Section 7AAA: Administration of cost of living payments scheme](sections/0007aaa-administration-of-cost-of-living-payments-scheme.md)
 - [Section 7AA: Authorisation to make payments under small business cashflow loan scheme](sections/0007aa-authorisation-to-make-payments-under-small-business-cashflow-loan-sche.md)
 - [Section 7AAB: Authorisation to make COVID-19 support payments](sections/0007aab-authorisation-to-make-covid-19-support-payments.md)
@@ -366,7 +367,9 @@
 - [Section 32G: Evidence of annual gross income and consequences of failure to meet threshold](sections/0032g-evidence-of-annual-gross-income-and-consequences-of-failure-to-meet-th.md)
 - [Section 32H: RWT-exempt status when persons meet requirements](sections/0032h-rwt-exempt-status-when-persons-meet-requirements.md)
 - [Section 32I: Providing RWT-exempt status to person who does not meet requirements](sections/0032i-providing-rwt-exempt-status-to-person-who-does-not-meet-requirements.md)
+- [Section 32IB: Calculation of amounts for partnerships](sections/0032ib-calculation-of-amounts-for-partnerships.md)
 - [Section 32J: RWT-exempt status for unincorporated bodies](sections/0032j-rwt-exempt-status-for-unincorporated-bodies.md)
+- [Section 32JB: RWT-exempt status for limited partnerships](sections/0032jb-rwt-exempt-status-for-limited-partnerships.md)
 - [Section 32K: Failing to meet basis of exemption](sections/0032k-failing-to-meet-basis-of-exemption.md)
 - [Section 32L: Revocation of RWT-exempt status](sections/0032l-revocation-of-rwt-exempt-status.md)
 
@@ -404,6 +407,7 @@
 - [Section 33E: Research and development tax credits: supplementary return](sections/0033e-research-and-development-tax-credits-supplementary-return.md)
 - [Section 33F: Research and development tax credits: extension of time for 2019–20 income year](sections/0033f-research-and-development-tax-credits-extension-of-time-for-201920-inco.md)
 - [Section 33G: Research and development tax credits: extension of time if approval corrected](sections/0033g-research-and-development-tax-credits-extension-of-time-if-approval-cor.md)
+- [Section 33G: Research and development tax credits: extension of time if approval corrected](sections/0033g-research-and-development-tax-credits-extension-of-time-if-approval-cor-part-0003.md) *(repealed)*
 - [Section 34: Presumption as to authority of person making return](sections/0034-presumption-as-to-authority-of-person-making-return.md)
 - [Section 34B: Commissioner to list tax agents](sections/0034b-commissioner-to-list-tax-agents.md) *(repealed)*
 - [Section 35: Power of Commissioner to prescribe forms](sections/0035-power-of-commissioner-to-prescribe-forms.md)
@@ -978,6 +982,7 @@
 - [Section 120VB: Interest on overpaid AIM method provisional tax](sections/0120vb-interest-on-overpaid-aim-method-provisional-tax.md)
 - [Section 120VC: Interest on some provisional tax](sections/0120vc-interest-on-some-provisional-tax.md)
 - [Section 120VD: Interest on tax credits for charitable or other public benefit gifts](sections/0120vd-interest-on-tax-credits-for-charitable-or-other-public-benefit-gifts.md)
+- [Section 120VE: Interest on FamilyBoost tax credits](sections/0120ve-interest-on-familyboost-tax-credits.md)
 - [Section 120W: Commissioner's official opinions](sections/0120w-commissioner-s-official-opinions.md)
 - [Section 120X: Petroleum miners’ tax losses](sections/0120x-petroleum-miners-tax-losses.md) *(repealed)*
 - [Section 121: Interest to be charged where residual income tax exceeds provisional tax](sections/0121-interest-to-be-charged-where-residual-income-tax-exceeds-provisional-t.md) *(repealed)*

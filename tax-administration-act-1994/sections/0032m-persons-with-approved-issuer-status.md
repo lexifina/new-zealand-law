@@ -6,6 +6,12 @@
 
   - **(b)** an exemption under a double tax agreement.
 
+- **(1B)** A limited partnership that borrows or lends money, ignoring section HG 2 of the Income Tax Act 2007, is also a person who is eligible to elect to pay approved issuer levy in relation to a security for the purposes of—
+
+  - **(a)** the NRWT rules:
+
+  - **(b)** an exemption under a double tax agreement.
+
 - **(2)** For the purposes of subsection (1), the person elects to pay approved issuer levy in relation to a security by—
 
   - **(a)** either being an approved issuer or becoming an approved issuer under subsection (2B); and
@@ -40,7 +46,9 @@
 
 - Section 32M: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 32M(1): replaced (with effect on 1 August 2010), on 21 December 2010, by section 145(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 32M(1B): inserted (with effect on 1 April 2008), on 29 March 2025, by section 164(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 32M(2): replaced (with effect on 1 August 2010), on 21 December 2010, by section 145(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 32M(2): amended (with effect on 1 April 2008, until the replacement of section 32M(2) with effect on 1 August 2010), on 29 March 2025, by section 164(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 32M(2B): replaced, on 30 March 2017, by section 311(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 32M(3)﻿(b): replaced, on 30 March 2017, by section 311(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 32M(4B): inserted (with effect on 1 August 2010), on 21 December 2010, by section 145(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
