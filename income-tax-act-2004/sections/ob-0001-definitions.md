@@ -493,7 +493,7 @@ where—
 
 > business tool: this definition was inserted, as from 1 April 2006, by section 191(6) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for a person's liability for fringe benefit tax for a period beginning on or after 1 April 2006.
 
-**business use**, for a motor vehicle and for a person, means travel undertaken by the vehicle wholly in deriving the person's income
+**business use**, for a motor vehicle and for a person, means travel undertaken by the vehicle wholly and exclusively in deriving the person's income
 
 **calculation method**, for the calculation of FIF income or FIF loss, means any of the accounting profits method, the branch equivalent method, the comparative value method, the deemed rate of return method, the fair dividend rate method, and the cost method
 
@@ -7298,6 +7298,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *attribution company*: inserted (with effect from 1 October 2007), on 19 December 2007, by section 182(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *base amount*: inserted, on 1 October 2007, by section 191(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section OB 1 *bonus issue*: amended (with effect on 1 April 2005, applying for the 2005–06 and later tax years), on 17 July 2013, by section 160(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section OB 1 *business use*: amended (with effect on 1 April 2005), on 29 March 2025, by section 256(1) (and see section 256(2) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section OB 1 *cancellation*: amended (with effect on 25 February 2008), on 6 October 2009, by section 844(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *child* paragraph (b): amended (with effect from 1 April 2007), on 19 December 2007, by section 182(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - child: paragraph (b) of this definition was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by omitting between a man and a woman.
