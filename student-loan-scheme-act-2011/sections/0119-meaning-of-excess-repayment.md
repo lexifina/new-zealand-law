@@ -16,8 +16,11 @@
 
   - **(c)** treat a borrower's repayment obligation as if any relief granted under section 147 had not been granted; and
 
-  - **(d)** disregard any fee refunded by an education provider to the loan manager or the Commissioner.
+  - **(d)** disregard any fee refunded by an education provider to the loan manager or the Commissioner; and
+
+  - **(e)** disregard an entitlement under the final-year fees-free scheme.
 
 ## History
 
 - Section 119: replaced, on 1 April 2013 (applying for 2013–14 and later tax years), by section 57 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 119(2)﻿(e): inserted (with effect on 1 January 2025), on 29 March 2025, by section 259 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

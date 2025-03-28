@@ -62,6 +62,8 @@
 
   **extra pay** has the same meaning as in section RD 7 of the Income Tax Act 2007
 
+  **final-year fees-free scheme** has the same meaning as in section 3(1) of the Tax Administration Act 1994
+
   **formally notify** has the meaning given to it in section 213
 
   **income tax** has the same meaning as in section YA 1 of the Income Tax Act 2007
@@ -276,6 +278,7 @@
 - Section 4(1) *declaration of adjusted net income*: repealed, on 14 May 2016, by section 4(4) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) *end-of-year repayment obligation*: inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *entity*: inserted, on 14 May 2016, by section 4(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 4(1) *final-year fees-free scheme*: inserted (with effect on 1 January 2025), on 29 March 2025, by section 258(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 4(1) *interim payment*: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(4) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *late filing penalty*: repealed, on 14 May 2016, by section 4(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) *late notification penalty*: inserted, on 14 May 2016, by section 4(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).

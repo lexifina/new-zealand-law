@@ -420,6 +420,7 @@
 - [Section 193C: Changes relating to contact details of borrower](sections/0193c-changes-relating-to-contact-details-of-borrower.md)
 - [Section 194: Order in which certain deductions and payments offset against borrower's consolidated loan balance](sections/0194-order-in-which-certain-deductions-and-payments-offset-against-borrower.md)
 - [Section 195: Date on which salary or wage deductions and payments treated as being made and credited](sections/0195-date-on-which-salary-or-wage-deductions-and-payments-treated-as-being.md)
+- [Section 195B: Date on which final-year fees-free entitlement treated as being credited](sections/0195b-date-on-which-final-year-fees-free-entitlement-treated-as-being-credit.md)
 - [Section 196: Cancellation of interest if consolidated loan balance repaid early](sections/0196-cancellation-of-interest-if-consolidated-loan-balance-repaid-early.md)
 - [Section 197: Write-off of consolidated loan balance](sections/0197-write-off-of-consolidated-loan-balance.md)
 - [Section 198: Commissioner may remedy incorrect application of Act](sections/0198-commissioner-may-remedy-incorrect-application-of-act.md)
