@@ -12,7 +12,7 @@
 
   - **(d)** applying fertiliser after the planting of the trees:
 
-  - **(e)** disease control, pest control, or weed control (excluding releasing):
+  - **(e)** disease control, pest control, or weed control:
 
   - **(f)** repair or maintenance of plant, machinery, or equipment used by the person mainly in—
 
@@ -43,4 +43,5 @@
 
 ## History
 
+- Section DP 1(1)﻿(e): amended (with effect on 1 April 2008), on 29 March 2025, by section 44(1) (and see section 44(2) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section DP 1 list of defined terms *forestry business*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

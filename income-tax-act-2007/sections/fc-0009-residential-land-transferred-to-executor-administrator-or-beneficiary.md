@@ -6,7 +6,7 @@
 
 ### Residential land
 
-- **(2)** Section CB 6A (Disposal within 2 years: bright-line test for residential land) does not apply to the transfer of residential land, including any intervening transfer to an executor or administrator (*see also*: section CB 6A(5)﻿(b)).
+- **(2)** Section CB 6A (Disposal within 2 years: bright-line test for residential land) does not apply to the transfer of residential land (*see also*: section CB 6A(5)﻿(c)).
 
 ### Cost of residential land
 
@@ -26,6 +26,8 @@
 
 - Section FC 9: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by section 15(1) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section FC 9(2): replaced, on 1 July 2024, by section 127 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section FC 9(2): amended (with effect on 1 July 2024), on 29 March 2025, by section 60(a) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section FC 9(2): amended (with effect on 1 July 2024), on 29 March 2025, by section 60(b) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section FC 9(4) heading: inserted (with effect on 27 March 2021), on 31 March 2023, by section 66(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section FC 9(4): inserted (with effect on 27 March 2021), on 31 March 2023, by section 66(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section FC 9(4): amended, on 1 July 2024, by section 127 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

@@ -24,9 +24,18 @@
 
   - **(d)** the pension is paid for the former partner’s services in the old partnership.
 
+### Relationship with section HG 2
+
+- **(3B)** Section HG 2 (Partnerships are transparent) does not apply for the purposes of this section.
+
 ### Link with subpart DA
 
 - **(4)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
 
 *Defined in this Act: amount, business, capital limitation, deduction, estate, general limitation, general permission, interest, land, pay, share, supplement*
+
+## History
+
+- Section DC 3(3B) heading: inserted (with effect on 1 April 2008), on 29 March 2025, by section 41(1) (and see section 41(2) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section DC 3(3B): inserted (with effect on 1 April 2008), on 29 March 2025, by section 41(1) (and see section 41(2) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

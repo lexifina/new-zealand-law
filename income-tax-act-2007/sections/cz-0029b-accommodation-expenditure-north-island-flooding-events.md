@@ -44,6 +44,10 @@
 
 - **(6)** Section CZ 30 does not apply to modify the application of this section.
 
+### Secondary legislation
+
+- **(7)** An Order in Council under subsection (4) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 *Defined in this Act: accommodation, distant workplace, employee, employer, exempt income, land, North Island flooding events, period of continuous work, project of limited duration*
 
 ## History
@@ -54,6 +58,8 @@
 - Section CZ 29B(3B): inserted (with effect on 8 January 2023), on 28 March 2024, by section 31(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CZ 29B(4): amended (with effect on 8 January 2023), on 28 March 2024, by section 31(3) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CZ 29B(4)﻿(b): amended (with effect on 8 January 2023), on 28 March 2024, by section 31(4) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section CZ 29B(7) heading: inserted (with effect on 8 January 2023), on 29 March 2025, by section 36(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CZ 29B(7): inserted (with effect on 8 January 2023), on 29 March 2025, by section 36(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CZ 29B list of defined terms *North Island flooding event*: repealed (with effect on 8 January 2023), on 28 March 2024, by section 31(6) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CZ 29B list of defined terms *North Island flooding events*: inserted (with effect on 8 January 2023), on 28 March 2024, by section 31(6) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CZ 29B list of defined terms *period of continuous work*: inserted (with effect on 8 January 2023), on 28 March 2024, by section 31(5) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

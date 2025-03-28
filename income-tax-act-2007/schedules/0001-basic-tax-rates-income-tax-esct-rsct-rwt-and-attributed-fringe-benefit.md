@@ -87,13 +87,15 @@ To the extent to which a trustee does not have a basic rate under clause 4, the 
 
 - **(a)** a disabled beneficiary trust:
 
-- **(b)** an estate referred to in section HC 8B (Trustee income in income year of person’s death and following 3 income years):
+- **(b)** an estate referred to in section HC 8B (Income in income year of person’s death and following 3 income years):
 
 - **(c)** a lines trust:
 
 - **(d)** a de minimis trust.
 
 > Schedule 1 part A clause 6B: inserted, on 1 April 2024, by section 121(4) (and see section 121(6) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+> Schedule 1 part A clause 6B(b): amended (with effect on 1 April 2024), on 29 March 2025, by section 146(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 ## 7: Taxable income: Maori authorities
 
@@ -141,15 +143,29 @@ The basic rate of income tax on each dollar of taxable income derived by the Cro
 
 ## 13: Schedular taxable income: accident compensation payments for period of more than 1 year
 
-The basic rate of income tax for a person on each dollar of the person’s schedular taxable income that is income from a payment to which section RD 20B (Payments of accident compensation for periods of more than 1 year) applies is the tax rate given by section RD 20B(3) for the payment and the tax year in which the person derives the payment.
+The basic rate of income tax for a person on each dollar of the person’s schedular taxable income that is income from a payment to which section RD 20B (Treatment of certain support payments made for period of more than 1 year) applies is the tax rate given by section RD 20B(3) for the payment and the tax year in which the person derives the payment.
 
 > Schedule 1 part A clause 13: inserted, on 1 April 2024, by section 121(5) (and see section 121(7) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+> Schedule 1 part A clause 13: amended (with effect on 1 April 2024), on 29 March 2025, by section 146(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 ## 14: Schedular taxable income: recalculated main benefit payments
 
 The basic rate of income tax for a person on each dollar of the person’s schedular taxable income that is income from a payment to which section RD 20C (Payments of recalculated main benefit) applies is the rate of income tax given by section RD 20C(3) for the payment and the tax year in which the person derives the payment.
 
 > Schedule 1 part A clause 14: inserted, on 1 April 2024, by section 121(5) (and see section 121(7) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+## 15: Schedular taxable income: beneficiary income of minors
+
+The basic rate of income tax for a person on each dollar of the person’s schedular taxable income that is income from a trust to which section HC 35 (Beneficiary income of minors) applies is 0.39.
+
+> Schedule 1 part A clause 15: inserted (with effect on 1 April 2024), on 29 March 2025, by section 146(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+## 16: Schedular taxable income: beneficiary income of certain close companies
+
+The basic rate of income tax for a person on each dollar of the person’s schedular taxable income that is income from a trust to which section HC 38 (Beneficiary income of certain close companies) applies is 0.39.
+
+> Schedule 1 part A clause 16: inserted (with effect on 1 April 2024), on 29 March 2025, by section 146(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 ### Part B: Low income amount
 

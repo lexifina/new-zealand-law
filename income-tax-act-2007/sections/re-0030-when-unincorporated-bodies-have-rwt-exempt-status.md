@@ -8,6 +8,10 @@
 
   - **(b)** the exemption relates to the carrying on of the taxable activity.
 
+### When this section does not apply
+
+- **(1B)** This section does not apply to a limited partnership.
+
 ### Treatment of payments made by unincorporated bodies
 
 - **(2)** For the purposes of the RWT rules, a payment that the body makes in the course of carrying on the taxable activity is treated as a payment made by the body and not by a member of the body.
@@ -56,13 +60,16 @@
 
   **member** means a partner, joint venturer, a trustee, or a member of a body.
 
-*Defined in this Act: amount, member, notify, partner, partnership, pay, RWT, RWT-exempt status, RWT rules, taxable activity, trustee*
+*Defined in this Act: amount, limited partnership, member, notify, partner, partnership, pay, RWT, RWT-exempt status, RWT rules, taxable activity, trustee*
 
 ## History
 
 - Section RE 30 heading: amended, on 1 April 2020, by section 229(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RE 30(1)﻿(a): amended, on 1 April 2020, by section 229(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RE 30(1B) heading: inserted (with effect on 1 April 2008), on 29 March 2025, by section 124(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RE 30(1B): inserted (with effect on 1 April 2008), on 29 March 2025, by section 124(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section RE 30(10) *partnership* and *partner*: repealed, on 1 April 2008, by section 22(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section RE 30 list of defined terms *limited partnership*: inserted (with effect on 1 April 2008), on 29 March 2025, by section 124(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section RE 30 list of defined terms *notify*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RE 30 list of defined terms *RWT-exempt status*: inserted, on 1 April 2020, by section 229(3)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RE 30 list of defined terms *RWT exemption certificate*: repealed, on 1 April 2020, by section 229(3)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

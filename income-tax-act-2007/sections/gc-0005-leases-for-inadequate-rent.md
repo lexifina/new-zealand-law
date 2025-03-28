@@ -26,7 +26,7 @@
 
   - **(c)** a lease by 2 or more persons to a relative or a related company of any of those persons:
 
-  - **(d)** a lease by a partnership to a relative of a partner or a related company of the partnership.
+  - **(d)** a lease by a partnership, ignoring section HG 2 (Partnerships are transparent), to a relative of a partner or a related company of the partnership.
 
 ### Lease treated as having adequate rent
 
@@ -65,5 +65,6 @@
 - Section GC 5(1): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 48(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section GC 5(1B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 59(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section GC 5(1B): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 59(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section GC 5(2)﻿(d): amended (with effect on 1 April 2008), on 29 March 2025, by section 66(1) (and see section 66(2) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section GC 5(5) *related company*: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 245(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GC 5 list of defined terms *asset*: inserted (with effect on 1 April 2013), on 17 July 2013, by section 59(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

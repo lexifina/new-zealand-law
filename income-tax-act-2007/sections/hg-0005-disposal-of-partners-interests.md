@@ -43,9 +43,9 @@
 
 - **(7)** This section does not apply for the partners of a small partnership if section HG 3(2) applies.
 
-### Relationship with section HG 4
+### Exclusion: final dissolution
 
-- **(8)** Section HG 4 overrides this section.
+- **(8)** This section does not apply for the partners of a partnership if section HG 3(1) applies.
 
 *Defined in this Act: deduction, depreciable property, dispose, entering partner, excluded income, exiting partner, financial arrangement, income tax liability, partner, partner’s interests, partnership, partnership share, return of income, revenue account property, year*
 
@@ -55,6 +55,8 @@
 - Section HG 5(1): amended, on 30 March 2017, by section 134(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HG 5(2)﻿(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 271(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HG 5(7): amended (with effect on 1 April 2008), on 6 October 2009, by section 271(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HG 5(8) heading: replaced (with effect on 1 April 2008), on 29 March 2025, by section 78(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section HG 5(8): replaced (with effect on 1 April 2008), on 29 March 2025, by section 78(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section HG 5 list of defined terms *depreciable property*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 271(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HG 5 list of defined terms *exiting partner*: inserted, on 30 March 2017, by section 134(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HG 5 list of defined terms *financial arrangement*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 271(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

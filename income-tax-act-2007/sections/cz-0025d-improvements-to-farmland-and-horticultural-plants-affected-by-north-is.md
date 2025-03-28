@@ -14,7 +14,7 @@
 
     - **(i)** replacing the affected property; and
 
-    - **(ii)** meeting the requirements of subsection (4); and
+    - **(ii)** meeting the requirements of subsection (5); and
 
   - **(e)** notifies the Commissioner under subsection (7) in relation to the affected property.
 
@@ -93,3 +93,4 @@
 ## History
 
 - Section CZ 25D: inserted (with effect on 1 April 2022), on 28 March 2024, by section 29(1) (and see section 29(2) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section CZ 25D(1)﻿(d)﻿(ii): amended (with effect on 1 April 2022), on 29 March 2025, by section 35 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

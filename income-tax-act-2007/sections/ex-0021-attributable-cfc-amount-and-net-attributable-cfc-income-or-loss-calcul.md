@@ -170,7 +170,7 @@
 
 ### Crown acquisition of land
 
-- **(20)** The reference in section EI 8(1) (Disposal of land to the Crown) to the Crown includes any relevant government outside New Zealand.
+- **(20)**
 
 ### Amount of depreciation loss recovered
 
@@ -286,6 +286,8 @@
 - Section EX 21(16): substituted (with effect on 30 June 2009), on 6 October 2009, by section 161(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(17) heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 161(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(17): repealed (with effect on 30 June 2009), on 6 October 2009, by section 161(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(20) heading: repealed (with effect on 26 August 2024), on 29 March 2025, pursuant to section 51 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section EX 21(20): repealed (with effect on 26 August 2024), on 29 March 2025, by section 51 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section EX 21(24)﻿(b): substituted (with effect on 30 June 2009), on 6 October 2009, by section 161(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(26): amended (with effect on 2 November 2012), on 30 March 2021, by section 51(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EX 21(26): amended (with effect on 1 April 2008), on 7 December 2009, by section 26(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

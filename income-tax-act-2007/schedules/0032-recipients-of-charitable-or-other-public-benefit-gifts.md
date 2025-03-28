@@ -16,6 +16,8 @@ Against Malaria Foundation (New Zealand)
 
 Alhay Buhay Foundation Trust
 
+Altus Pacific Aid
+
 Amnesty International
 
 Anglican World Aid (Aotearoa) Limited
@@ -44,13 +46,11 @@ Christian World Service
 
 Circuit International
 
-Community Action Overseas (Oxfam NZ)
-
 Community Transformation Trust
 
 CORSO (Incorporated)
 
-Cotton On Foundation Limited
+Cotton On Foundation New Zealand Limited
 
 Cry for the World Foundation New Zealand Humanitarian Aid Fund
 
@@ -148,6 +148,8 @@ Joyya Trust
 
 Kailakuri Health Care Project – New Zealand Link
 
+Kapuna Education Charitable Trust
+
 Karunai Illam Trust
 
 Kiwilink
@@ -157,6 +159,8 @@ LIFT International
 Limbs 4 All Charitable Trust
 
 Little Brothers and Sisters International
+
+Kiwi Trust for Palestinian Children Relief
 
 Marama Global – Education
 
@@ -210,6 +214,8 @@ Orphans Aid International Charitable Trust
 
 Orphans of Nepal
 
+Oxfam Aotearoa
+
 Pacific Island Food Revolution Limited
 
 Partners Relief & Development - New Zealand
@@ -227,6 +233,10 @@ Raphael (The Ryder-Cheshire Foundations of New Zealand)
 Reemi Charitable Trust
 
 Register of Engineers for Disaster Relief New Zealand
+
+ReliefAid
+
+Rescue and Prevent Trust
 
 RNZWCS Limited
 
@@ -262,6 +272,8 @@ Sport and Recreation New Zealand
 St Columban’s Mission Society Trust Board
 
 St Stanislas Charitable Trust of New Zealand
+
+Support Services for Humanity
 
 Surf Aid International Incorporated
 
@@ -350,6 +362,12 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Akha Rescue Ministry Charitable Trust*: repealed, on 29 March 2024, by section 124(4)﻿(a) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
+> Schedule 32 *Altus Pacific Aid*: inserted (with effect on 8 May 2024), on 29 March 2025, by section 148(6) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+> Schedule 32 *Altus Resource Trust*: repealed (with effect on 8 May 2024), on 29 March 2025, by section 148(6) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+> Schedule 32 *Altus Resource Trust*: inserted (with effect on 1 April 2024), on 29 March 2025, by section 148(2)﻿(a) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
 > Schedule 32 *Anglican World Aid (Aotearoa) Limited*: inserted (with effect on 11 April 2022), on 31 March 2023, by section 119(8) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 > Schedule 32 *Aotearoa Development Cooperative*: repealed (with effect on 1 April 2015), on 24 February 2016, by section 240(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -386,9 +404,13 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Circuit International*: inserted (with effect on 10 April 2016), on 18 March 2019, by section 291(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
+> Schedule 32 *Community Action Overseas (Oxfam NZ)*: repealed (with effect on 25 May 2021), on 29 March 2025, by section 148(7) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
 > Schedule 32 *Community Transformation Trust*: inserted (with effect on 1 April 2021), on 30 March 2022, by section 178(4)﻿(a) (and see section 178(6) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
-> Schedule 32 *Cotton On Foundation Limited*: inserted (with effect on 1 April 2022), on 31 March 2023, by section 119(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+> Schedule 32 *Cotton On Foundation Limited*: repealed (with effect on 1 April 2022), on 29 March 2025, by section 148(8) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+> Schedule 32 *Cotton On Foundation New Zealand Limited*: inserted (with effect on 1 April 2022), on 29 March 2025, by section 148(8) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 > Schedule 32 *Cure Kids*: inserted (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 124(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
@@ -478,7 +500,11 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Kailakuri Health Care Project – New Zealand Link*: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 129(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
+> Schedule 32 *Kapuna Education Charitable Trust*: inserted (with effect on 1 April 2024), on 29 March 2025, by section 148(2)﻿(b) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
 > Schedule 32 *Kiwilink*: inserted (with effect on 1 April 2020), on 30 March 2021, by section 139(1) (and see section 139(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+> Schedule 32 *Kiwi Trust for Palestinian Children Relief*: inserted (with effect on 1 April 2024), on 29 March 2025, by section 148(2)﻿(c) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 > Schedule 32 *Kyrgyzstan New Zealand Rural Trust*: repealed, on 30 March 2022, by section 178(5)﻿(e) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
@@ -538,6 +564,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Orphans Refugees and Aid (ORA International) of NZ Charitable Trust*: repealed (with effect on 15 June 2019), on 23 March 2020, by section 189(4)﻿(b) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
+> Schedule 32 *Oxfam Aotearoa*: inserted (with effect on 25 May 2021), on 29 March 2025, by section 148(7) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
 > Schedule 32 *Pacific Island Food Revolution Limited*: inserted (with effect on 1 April 2022), on 31 March 2023, by section 119(6) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 > Schedule 32 *Partners Relief & Development - New Zealand*: inserted (with effect on 1 April 2019), on 23 March 2020, by section 189(2) (and see section 189(5) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -553,6 +581,10 @@ Zonta International District 16 (New Zealand) Charitable Trust
 > Schedule 32 *Queen Elizabeth II Diamond Jubilee Trust*: repealed, on 1 April 2014, by section 168(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 > Schedule 32 *Reemi Charitable Trust*: inserted (with effect on 1 April 2021), on 30 March 2022, by section 178(4)﻿(i) (and see section 178(6) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+> Schedule 32 *ReliefAid*: inserted (with effect on 1 April 2024), on 29 March 2025, by section 148(2)﻿(d) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+> Schedule 32 *Rescue and Prevent Trust*: inserted (with effect on 1 April 2024), on 29 March 2025, by section 148(2)﻿(e) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 > Schedule 32 *RNZWCS Limited*: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by section 138(1)﻿(d) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
@@ -577,6 +609,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 > Schedule 32 *So They Can*: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 240(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 > Schedule 32 *SpinningTop Trust*: inserted (with effect on 28 March 2011), on 24 February 2016, by section 240(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+> Schedule 32 *Support Services for Humanity*: inserted (with effect on 1 April 2024), on 29 March 2025, by section 148(2)﻿(f) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 > Schedule 32 *St Columban’s Mission Society Trust Board*: inserted (with effect on 1 April 2018), on 18 March 2019, by section 291(1) (and see section 291(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 

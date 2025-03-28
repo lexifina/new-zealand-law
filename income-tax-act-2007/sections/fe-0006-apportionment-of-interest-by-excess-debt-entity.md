@@ -2,7 +2,7 @@
 
 ### Who this section applies to
 
-- **(1)** This section applies to an excess debt entity or a natural person if section FE 5 requires the entity or person to apportion their interest expenditure for an income year under this section.
+- **(1)** This section applies to an excess debt entity or a natural person if section FE 5 requires the entity or person to apportion their interest expenditure for an income year under this section or the entity or person has a debt percentage equal to zero under section FE 12(3) because the relevant New Zealand group’s non-debt liabilities equal or exceed its assets.
   A natural person is treated as an excess debt entity for the purposes of this section other than in the item *threshold amount*.
 
 ### General formula
@@ -128,6 +128,7 @@
 
 - Section FE 6(1) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 211(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 6(1): substituted (with effect on 30 June 2009), on 6 October 2009, by section 211(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 6(1): amended (with effect on 1 July 2018), on 29 March 2025, by section 62 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section FE 6(2) heading: replaced, on 30 March 2021, by section 64(1) (and see section 64(11) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FE 6(2): amended, on 30 March 2021, by section 64(2) (and see section 64(11) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FE 6(2) formula: amended (with effect on 1 July 2018), on 30 March 2021, by section 64(3) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

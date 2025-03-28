@@ -18,7 +18,7 @@
 
   - **(b)** **subscriptions**, subject to subsections (6) to (21), is the total amount of consideration that the company received, after 30 June 1994 and before the calculation time, for the issue of shares of the same class (the **class**) as the share, ignoring section HB 1 (Look-through companies are transparent), and including consideration for the issue of shares by the company as a result of the application of section CE 6 (Trusts are nominees):
 
-  - **(c)** **returns**, subject to subsections (22) and (23), is the total amount of consideration that the company paid, after 30 June 1994 and before the calculation time, on the cancellation of shares in the relevant class and that was not a dividend because of section CD 22, CD 23B, or CD 24 or a corresponding provision of an earlier Act:
+  - **(c)** **returns**, subject to subsections (22) to (25), is the total amount of consideration that the company paid, after 30 June 1994 and before the calculation time, on the cancellation of shares in the relevant class and that was not a dividend because of section CD 22, CD 23B, or CD 24 or a corresponding provision of an earlier Act:
 
   - **(d)** *look-through company returns* is the total amount of consideration that the company paid, before the calculation time, on the cancellation or buyback of shares in the relevant class while the company was a look-through company, ignoring section HB 1.
 
@@ -330,6 +330,7 @@
 - Section CD 43(1) formula: amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 29(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CD 43(2)﻿(b): amended, on 30 March 2021, by section 16 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section CD 43(2)﻿(b): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 29(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CD 43(2)﻿(c): amended (with effect on 1 April 2008), on 29 March 2025, by section 11(1) (and see section 11(2) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CD 43(2)﻿(c): amended (with effect on 1 October 2012), on 2 November 2012, by section 10(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CD 43(2)﻿(c): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 29(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CD 43(2)﻿(d): added, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 29(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

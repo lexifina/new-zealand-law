@@ -32,7 +32,7 @@
 
 ### Relationship with subject matter
 
-- **(6)** This section overrides sections HG 5 to HG 10.
+- **(6)**
 
 ### Market value of debt owed
 
@@ -44,6 +44,8 @@
 
 - Section HG 4: substituted (with effect on 1 April 2008), on 6 October 2009, by section 270(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HG 4(4): amended (with effect on 1 April 2008), on 28 March 2024, by section 100(1) (and see section 100(2) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section HG 4(6) heading: repealed (with effect on 1 April 2008), on 29 March 2025, pursuant to section 77(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section HG 4(6): repealed (with effect on 1 April 2008), on 29 March 2025, by section 77(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section HG 4(7) heading: inserted, on 29 March 2018 (with effect on 1 April 2011 and applying for income years beginning on or after that date), by section 122(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HG 4(7): inserted, on 29 March 2018 (with effect on 1 April 2011 and applying for income years beginning on or after that date), by section 122(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HG 4 list of defined terms *financial arrangement*: inserted, on 29 March 2018 (with effect on 1 April 2011), by section 122(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

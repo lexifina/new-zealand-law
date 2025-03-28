@@ -1,19 +1,22 @@
 # Section YB 12: Partnership and partner
 
-### Association
+### Partnerships other than limited partnerships
 
-- **(1)** A partnership and a partner in the partnership are associated persons.
+- **(1)** For a partnership other than a limited partnership, the partnership and a partner in the partnership are associated persons.
 
-### Limited partnerships
+### Limited partnerships and general partners
 
-- **(2)** Subsection (1) does not apply if the partner is a limited partner.
-  Instead a limited partnership and a limited partner are associated persons if the limited partner has a partnership share of 25% or more in a right, obligation, or other property, status, or thing of the limited partnership.
+- **(1B)** A limited partnership and a general partner in the limited partnership are associated persons.
 
-### Limited partnerships: general aggregation rule
+### Limited partnerships and holders of 25% partnership shares
+
+- **(2)** If section YB 16B does not apply, a limited partnership and a person, other than a general partner in the limited partnership, are associated persons if the person has a partnership share of 25% or more in a right, obligation, or other property, status, or thing of the limited partnership.
+
+### Holders of 25% partnership shares: general aggregation rule
 
 - **(3)** For the purposes of subsection (2), if a person (*person A*) and another person (*person B*) are associated under any of sections YB 2 to YB 11 and YB 14, person A is treated as holding anything held by person B.
 
-### Limited partnerships: aggregation rule for land provisions
+### Holders of 25% partnership shares: aggregation rule for land provisions
 
 - **(4)** For the purposes of subsection (2), if a person (*person A*) and another person (*person B*) are associated under any of sections YB 2, YB 3, YB 4(1)﻿(b) and (2) to (4), YB 7, YB 8, YB 10, YB 11, and YB 14, person A is treated as holding anything held by person B.
 
@@ -22,3 +25,12 @@
 ## History
 
 - Section YB 12: substituted, on 1 April 2010, by section 563(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YB 12(1) heading: replaced (with effect on 1 April 2010), on 29 March 2025, by section 138(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YB 12(1): replaced (with effect on 1 April 2010), on 29 March 2025, by section 138(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YB 12(1B) heading: inserted (with effect on 1 April 2010), on 29 March 2025, by section 138(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YB 12(1B): inserted (with effect on 1 April 2010), on 29 March 2025, by section 138(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YB 12(2) heading: replaced (with effect on 1 April 2010), on 29 March 2025, by section 138(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YB 12(2): replaced (with effect on 1 April 2010), on 29 March 2025, by section 138(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YB 12(2): amended (with effect on 26 August 2024), on 29 March 2025, by section 138(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YB 12(3) heading: amended (with effect on 1 April 2010), on 29 March 2025, by section 138(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YB 12(4) heading: amended (with effect on 1 April 2010), on 29 March 2025, by section 138(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

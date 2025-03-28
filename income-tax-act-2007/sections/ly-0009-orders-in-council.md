@@ -6,7 +6,7 @@
 
 ### Order in Council
 
-- **(2)** The Governor-General may, by Order in Council made on the joint recommendation of the Minister of Revenue and the Minister of Research, Science, and Innovation,—
+- **(2)** The Governor-General may, by Order in Council made on the joint recommendation of the Minister of Revenue and the Minister of Science, Innovation, and Technology,—
 
   - **(a)** add the description of an activity or of an expenditure or loss, as applicable, to—
 
@@ -51,6 +51,7 @@
 ## History
 
 - Section LY 9: inserted, on 1 April 2019, by section 10 (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LY 9(2): amended (with effect on 27 November 2023), on 29 March 2025, by section 108 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section LY 9(4B) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section LY 9(4B): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section LY 9 list of defined terms *research and development tax credit*: inserted (with effect on 1 April 2019), on 30 March 2022, by section 132 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

@@ -32,7 +32,7 @@
 
     - **(i)** a tax charity, other than a tax charity as defined in paragraph (c) of the definition of tax charity:
 
-    - **(ii)** a New Zealand resident person, other than a natural person, that derives exempt income under any of sections CW 38 to CW 52, CW 55BA, or CW 64 (which relate to exempt income of certain entities):
+    - **(ii)** a New Zealand resident person, other than a natural person, that derives exempt income under any of sections CW 38 to CW 52, CW 55BA, and CW 64 (which relate to exempt income of certain entities):
 
   - **(b)** assets received from the Crown—
 
@@ -93,6 +93,7 @@
 - Section HR 12(2): replaced, on 1 April 2019, by section 226(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HR 12(3): amended, on 1 April 2019, by section 226(4) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HR 12(3)﻿(a): replaced, on 1 April 2024, by section 103(1) (and see section 103(2) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section HR 12(3)﻿(a)﻿(ii): amended (with effect on 1 April 2024), on 29 March 2025, by section 95(1) (and see section 95(2) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section HR 12(3)﻿(c): amended, on 1 April 2019, by section 226(6) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HR 12(3)﻿(d): inserted (with effect on 14 April 2014), on 18 March 2019, by section 226(7) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HR 12(3)﻿(d): amended, on 1 April 2023, by section 82 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

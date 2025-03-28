@@ -2,13 +2,13 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of sections CB 6A and CB 16A (which relate to the bright-line test for residential land) and Part D (Deductions) to a transfer of residential land within the bright-line period that is—
+- **(1)** This section applies for the purposes of sections CB 6A and CB 16A (which relate to the bright-line test for residential land) and Part D (Deductions) to a disposal of residential land that is—
 
   - **(a)** subject to Te Ture Whenua Maori Act 1993; and
 
   - **(b)** made as part of the settlement of a claim under the Treaty of Waitangi; and
 
-  - **(c)** transferred to a trustee of a trust that is a Maori authority or is eligible to be a Maori authority under section HF 2(3)﻿(e)﻿(i) (Who is eligible to be a Maori authority?).
+  - **(c)** disposed of to a trustee of a trust that is a Maori authority or is eligible to be a Maori authority under section HF 2(3)﻿(e)﻿(i) (Who is eligible to be a Maori authority?).
 
 ### Transfer by transferor
 
@@ -22,8 +22,12 @@
 
 - **(4)** The transferee’s bright-line start date for the land is the transferor’s bright-line start date.
 
-*Defined in this Act: bright-line period, bright-line start date, Maori authority, residential land, trust, trustee*
+### Transitional rule for change in terminology
+
+- **(5)** For the purposes of subsection (4), if the transferor acquired the land before 1 July 2024, the transferor’s bright-line acquisition date is treated as a bright-line start date.
+
+*Defined in this Act: bright-line period, bright-line start date, dispose, Maori authority, residential land, trust, trustee*
 
 ## History
 
-- Section FD 3: inserted, on 1 July 2024, by section 77(1) (and see section 77(2) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section FD 3: replaced (with effect on 1 July 2024), on 29 March 2025, by section 61(1) (and see section 61(2) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

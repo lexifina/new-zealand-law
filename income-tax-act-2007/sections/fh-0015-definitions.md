@@ -29,7 +29,7 @@
 
     - **(ii)** members of a group of companies for which an applicable financial reporting standard requires the preparation of group financial statements for an accounting period:
 
-  - **(b)** the members are companies that are associated under section YB 2 (Two companies):
+  - **(b)** the members are companies, or limited partnerships that are treated as companies under section YB 16B (Limited partnerships treated as companies), or a combination of them that are associated under section YB 2 (Two companies):
 
   - **(c)** 1 of the members is a company and the other person has, or is a member of a group of persons acting together that has,—
 
@@ -91,7 +91,7 @@
 
   **related**, for 2 persons, means a relationship under which—
 
-  - **(a)** the 2 persons are companies—
+  - **(a)** the 2 persons are companies, or limited partnerships that are treated as companies under section YB 16B, or a combination of them—
 
     - **(i)** that are associated under section YB 2 (Two companies):
 
@@ -144,7 +144,9 @@
 ## History
 
 - Section FH 15: inserted, on 1 July 2018, by section 35(1) (and see section 35(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FH 15(1) *control group* paragraph (b): amended (with effect on 26 August 2024), on 29 March 2025, by section 64(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section FH 15(1) *hybrid mismatch*: replaced (with effect on 1 July 2018), on 30 March 2022, by section 106(1) (and see section 106(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section FH 15(1) *hybrid mismatch legislation* paragraph (b): amended (with effect on 1 July 2018), on 30 March 2022, by section 106(2) (and see section 106(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section FH 15(1) *mismatch amount*: amended (with effect on 1 July 2018), on 18 March 2019, by section 200(1) (and see section 200(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section FH 15(1) *mismatch situation*: amended (with effect on 1 July 2018), on 18 March 2019, by section 200(2) (and see section 200(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section FH 15(1) *related* paragraph (a): amended (with effect on 26 August 2024), on 29 March 2025, by section 64(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

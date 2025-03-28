@@ -20,6 +20,10 @@
 
 - **(4)** This section is overridden by section GB 23 (Excessive remuneration to relatives).
 
+### Relationship with section HG 2
+
+- **(4B)** Section HG 2 (Partnerships are transparent) does not apply for the purposes of this section.
+
 ### Meaning of contract of service
 
 - **(5)** In this section, **contract of service**, for a partner and a partnership, means an agreement that—
@@ -38,3 +42,8 @@
   The general limitations still apply.
 
 *Defined in this Act: amount, business, contract of service, deduction, estate, general limitation, general permission, interest, land, pay, share, supplement*
+
+## History
+
+- Section DC 4(4B) heading: inserted (with effect on 1 April 2008), on 29 March 2025, by section 42(1) (and see section 42(2) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section DC 4(4B): inserted (with effect on 1 April 2008), on 29 March 2025, by section 42(1) (and see section 42(2) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

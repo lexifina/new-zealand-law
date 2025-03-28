@@ -6,7 +6,7 @@
 
   - **(a)** a person has failed to disclose their control interest or income interest in a CFC or attributing interest in a FIF, under section 61 of the Tax Administration Act 1994:
 
-  - **(b)** a person has failed to disclose information regarding their control interest or income interest in a CFC or attributing interest in a FIF, requested under section 17 of that Act:
+  - **(b)** a person has failed to disclose information regarding their control interest or income interest in a CFC or attributing interest in a FIF, requested under section 17B of that Act:
 
   - **(c)** a person cannot obtain enough information to calculate their attributed CFC income or loss or FIF income or loss for a period.
 
@@ -34,6 +34,7 @@
 
 ## History
 
+- Section EX 72(1)﻿(b): amended (with effect on 18 March 2019), on 29 March 2025, by section 55 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section EX 72(1)﻿(c): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 49(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 72(2): amended, on 24 February 2016, by section 155 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 72(3)﻿(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 49(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

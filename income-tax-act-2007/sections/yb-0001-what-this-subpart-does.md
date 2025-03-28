@@ -36,6 +36,8 @@
 
   - **(j)** a partnership and a partner, *see* section YB 12:
 
+  - **(jb)** a look-through company and a holder of an interest, *see* section YB 13:
+
   - **(k)** two persons who are each associated with the same third person, *see* section YB 14.
 
 ### Application
@@ -63,6 +65,7 @@
 ## History
 
 - Section YB 1: substituted, on 1 April 2010, by section 563(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YB 1(3)﻿(jb): inserted (with effect on 1 April 2011), on 29 March 2025, by section 135(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YB 1(5) heading: repealed, on 17 July 2013, pursuant to section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YB 1(5): repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YB 1(8) heading: repealed, on 1 April 2011, pursuant to section 119 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

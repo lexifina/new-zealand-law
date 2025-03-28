@@ -4,17 +4,17 @@
 
 - **(1)** This section applies to a person for a disposal of land acquired from a co-owner on a partition or subdivision if—
 
-  - **(a)** the person derives income from the disposal under section CB 10(2) or CB 15(1); and
+  - **(a)** the person derives income from the disposal under section CB 15(1); and
 
-  - **(b)** at the time the person originally acquired their interest in the land that was partitioned or subdivided, the person was not associated with a person that carried on a business of developing land or dividing land into lots.
+  - **(b)** had the person disposed of their interest in the land that was partitioned or subdivided immediately before the partition or subdivision, section CB 15(1) would not have applied to the disposal.
 
-### Exclusion from some land provisions where no or minor acquisition of land while associated
+### Exempt income when no or minor acquisition of land on partition or subdivision
 
-- **(2)** The amount of income the person derives under section CB 10(2) or CB 15(1) from disposing of the land is exempt income if the person’s end value proportion under section CW 3C (Certain partitions or subdivisions of land) is no more than 105% of their acquisition proportion under section CW 3C.
+- **(2)** The amount of income the person derives under section CB 15(1) from disposing of the land is exempt income if the person’s end value proportion under section CW 3C (Certain partitions or subdivisions of land) is no more than 105% of their acquisition proportion under section CW 3C.
 
-### Partial exclusion from some land provisions where more than minor acquisition of land while associated
+### Partially exempt income when more than minor acquisition of land on partition or subdivision
 
-- **(3)** If subsection (2) does not apply, the amount of income the person derives under section CB 10(2) or CB 15(1) from disposing of the land is reduced by the amount calculated by the formula—
+- **(3)** If subsection (2) does not apply, the amount of income the person derives under section CB 15(1) from disposing of the land is exempt income to the extent given by the formula—
 
 > amount derived x (acquisition proportion ÷ end value proportion).
 
@@ -43,3 +43,12 @@
 ## History
 
 - Section CB 15E: inserted (with effect on 27 March 2021), on 28 March 2024, by section 11 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section CB 15E(1)﻿(a): replaced (with effect on 27 March 2021), on 29 March 2025, by section 6(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CB 15E(1)﻿(b): replaced (with effect on 27 March 2021), on 29 March 2025, by section 6(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CB 15E(2) heading: replaced (with effect on 27 March 2021), on 29 March 2025, by section 6(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CB 15E(2): amended (with effect on 27 March 2021), on 29 March 2025, by section 6(4) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CB 15E(3) heading: replaced (with effect on 27 March 2021), on 29 March 2025, by section 6(5) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CB 15E(3): amended (with effect on 27 March 2021), on 29 March 2025, by section 6(6)﻿(a) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CB 15E(3): amended (with effect on 27 March 2021), on 29 March 2025, by section 6(6)﻿(b) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CB 15E list of defined terms *acquisition proportion*: inserted (with effect on 27 March 2021), on 29 March 2025, by section 6(7) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CB 15E list of defined terms *end value proportion*: inserted (with effect on 27 March 2021), on 29 March 2025, by section 6(7) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

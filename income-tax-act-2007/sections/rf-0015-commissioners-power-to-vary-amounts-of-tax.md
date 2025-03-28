@@ -10,10 +10,14 @@
 
 ### Exclusion for certain payments of interest
 
-- **(2)** This section does not apply to an amount of tax for a payment of interest derived jointly with a person resident in New Zealand as described in section RF 12(1).
+- **(2)** This section does not apply to an amount of tax for a payment of interest derived jointly with a person resident in New Zealand as described in section RF 12B(1).
 
 ### NRWT rules apply as if amended
 
 - **(3)** On the exercise of a power under subsection (1), the NRWT rules apply in the particular case as if they were amended in the way in which the power is exercised.
 
 *Defined in this Act: amount of tax, Commissioner, interest, NRWT, NRWT rules, pay, resident in New Zealand*
+
+## History
+
+- Section RF 15(2): amended (with effect on 1 April 2008), on 29 March 2025, by section 130(1) (and see section 130(2) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

@@ -24,9 +24,9 @@
 
 - **(6)** This section does not apply for the partners of a small partnership if section HG 3(2) applies.
 
-### Relationship with section HG 4
+### Exclusion: final dissolution
 
-- **(7)** Section HG 4 overrides this section.
+- **(7)** This section does not apply for the partners of a partnership if section HG 3(1) applies.
 
 *Defined in this Act: deduction, dispose, entering partner, excluded income, exiting partner, income tax liability, partner, partner’s interests, partnership, short-term agreement for sale and purchase, small partnership*
 
@@ -41,6 +41,8 @@
 - Section HG 9(4): amended (with effect on 1 April 2008), on 6 October 2009, by section 275(1)﻿(e) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HG 9(5): amended (with effect on 1 April 2008), on 6 October 2009, by section 275(1)﻿(f) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HG 9(6): amended (with effect on 1 April 2008), on 6 October 2009, by section 275(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HG 9(7) heading: replaced (with effect on 1 April 2008), on 29 March 2025, by section 82(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section HG 9(7): replaced (with effect on 1 April 2008), on 29 March 2025, by section 82(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section HG 9 list of defined terms *disposal*: repealed, on 30 March 2017, by section 138(2)﻿(a) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HG 9 list of defined terms *dispose*: inserted, on 30 March 2017, by section 138(2)﻿(b) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HG 9 list of defined terms *exiting partner*: inserted, on 30 March 2017, by section 138(2)﻿(b) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

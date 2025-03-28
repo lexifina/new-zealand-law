@@ -84,6 +84,8 @@
 
   - **(a)** an emissions unit transferred under Part 4, subpart 2, of the Climate Change Response Act 2002 in an income year for no payment of a price, and to which section ED 1B does not apply, has a value of zero for the period beginning with the transfer and ending before the end of the income year:
 
+  - **(ab)** a forest land emissions unit transferred under section 64 of the Climate Change Response Act 2002 in an income year for no payment of a price, and to which section ED 1B does not apply, has a value of zero for the period beginning with the transfer and ending before the end of the income year:
+
   - **(b)** a forest land emissions unit has a value of zero at the end of each income year:
 
   - **(c)** a replacement forest land emissions unit has a value of zero at the end of each income year:
@@ -130,6 +132,7 @@
 - Section ED 1(7B): inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1(7B)﻿(a): substituted (with effect on 1 July 2010), on 21 December 2010, by section 47(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section ED 1(7B)﻿(a): amended (with effect on 1 July 2010), on 2 November 2012, by section 31 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section ED 1(7B)﻿(ab): inserted (with effect on 1 July 2010), on 29 March 2025, by section 48 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section ED 1(7B)﻿(cb): inserted (with effect on 1 July 2010), on 21 December 2010, by section 47(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section ED 1(8B) heading: repealed (with effect on 1 January 2009), on 6 October 2009, pursuant to section 115(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1(8B): repealed (with effect on 1 January 2009), on 6 October 2009, by section 115(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

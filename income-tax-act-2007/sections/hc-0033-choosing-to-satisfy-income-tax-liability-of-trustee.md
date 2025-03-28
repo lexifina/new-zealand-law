@@ -16,7 +16,7 @@
 
     - **(i)** for a trustee that is required to file a return of income for the non-complying year, in the return of income and by the due date for the return of income:
 
-    - **(ii)** for a trustee that is not required to file a return of income for the non-complying year, by the due date for a return, by a resident foreign trustee, required by section 59D of the Tax Administration Act 1994 for the non-complying year.
+    - **(ii)** for a trustee that is not required to file a return of income for the non-complying year, by the due date for a return, by a trustee of a foreign exemption trust, required by section 59D of the Tax Administration Act 1994 for the non-complying year.
 
 ### Status of person making election and settlor
 
@@ -104,6 +104,7 @@
 - Section HC 33(1B): amended, on 23 March 2020, by section 144(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 33(1B)﻿(b): replaced, on 23 March 2020, by section 144(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 33(1B)﻿(c): replaced, on 23 March 2020, by section 144(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(1B)﻿(c)﻿(ii): amended (with effect on 1 April 2023), on 29 March 2025, by section 73 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section HC 33(1C) heading: inserted, on 23 March 2020, by section 144(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 33(1C): inserted, on 23 March 2020, by section 144(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 33(2): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 188(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

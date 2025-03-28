@@ -82,11 +82,11 @@
 
 ### Cost method for shares in foreign companies
 
-- **(9)** A person may use the cost method to calculate FIF income or loss from an attributing interest in a FIF that is a share in a foreign company only if—
+- **(9)** A person may use the cost method to calculate FIF income or loss from an attributing interest in a FIF if—
 
-  - **(a)**
+  - **(a)** the attributing interest is a share in a foreign company for which the fair dividend rate method is allowed; and
 
-  - **(b)** use of the fair dividend rate method is allowed but is not practical because the person cannot determine the market value of the attributing interest at the start of the income year except by an independent valuation.
+  - **(b)** the market value of the attributing interest at the start of the income year is not readily available.
 
 ### Certain non-ordinary shares
 
@@ -167,7 +167,7 @@
 - Section EX 46(7): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(6) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46(8): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(7) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46(8)﻿(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 173(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 46(9)﻿(a): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(8) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 46(9): replaced (with effect on 1 July 2011), on 29 March 2025, by section 52 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section EX 46(10) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 173(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(10): amended (with effect on 1 April 2008), on 6 October 2009, by section 173(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(10)﻿(a): substituted (with effect on 30 June 2009), on 29 August 2011, by section 39(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

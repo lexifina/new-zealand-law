@@ -15,6 +15,7 @@
 | 3 | An instrument to transfer the land to the person was not registered before the person’s bright-line end date | The date the person acquired an estate or interest in the land under section CB 15B |
 | 4 | The land was acquired from another person on completion of a land development or subdivision | The date the sale and purchase agreement for the developed or subdivided land was entered into |
 | 5 | The land results from the person subdividing their land (the *undivided land*) | The person’s bright-line start date for the undivided land |
+| 5B | The land results from the person subdividing land they co-own | The date given by section CW 3C (Certain partitions or subdivisions of land) |
 | 6 | The land is a freehold estate converted from a lease with perpetual right of renewal | The date of the grant of the leasehold estate |
 | 7 | A joint tenancy is converted to a tenancy in common or a tenancy in common is converted to a joint tenancy | To the extent the person’s share or notional share in the land is unchanged, the person’s bright-line start date for the land before the conversion |
 | 8 | A change of trustees | Where land is transferred from a trustee of a trust (*trustee A*) to another trustee of the trust *(trustee B*) as a result of a change in trustees, trustee B’s bright-line start date is the bright-line start date trustee A had for the land |
@@ -42,13 +43,21 @@
 
 ### When this section does not apply
 
-- **(5)** This section does not apply to a person’s disposal of residential land if—
+- **(5)** This section does not apply—
 
-  - **(a)** any of sections CB 6 to CB 12 apply:
+  - **(a)** to a disposal of land by—
 
-  - **(b)** section CB 16A applies:
+    - **(i)** an executor or administrator who acquired the land in the circumstances described in section FC 1(1)﻿(a) (Disposals to which this subpart applies):
 
-  - **(c)** section FC 9 (Residential land transferred to executor, administrator, or beneficiary on death of person) applies.
+    - **(ii)** a beneficiary who acquired the land in the circumstances described in section FC 1(1)﻿(b):
+
+  - **(b)** if—
+
+    - **(i)** any of sections CB 6 to CB 12 apply:
+
+    - **(ii)** section CB 16A applies:
+
+    - **(iii)** section FC 9 (Residential land transferred to executor, administrator, or beneficiary on death of person) applies.
 
 ### Relationship with subject matter
 
@@ -59,3 +68,5 @@
 ## History
 
 - Section CB 6A: replaced, on 1 July 2024, by section 8(3) (and see section 8(4) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section CB 6A table row 5B: inserted (with effect on 1 July 2024), on 29 March 2025, by section 5(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CB 6A(5): replaced (with effect on 1 July 2024), on 29 March 2025, by section 5(2) (and see section 5(3) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

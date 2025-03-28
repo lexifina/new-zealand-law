@@ -36,7 +36,7 @@
 
     - **(ii)** for the second payment period, the last day of the month:
 
-  - **(b)** for PAYE, RWT, NRWT, RSCT, and RLWT payable monthly under section RD 4(1)﻿(a), RE 21(2) and (7), RF 3, RF 13(3), RH 2(2), or RL 5 (which set out the basis for payment of PAYE, RWT, NRWT, RSCT, and RLWT), as applicable, the last day of a month:
+  - **(b)** for PAYE, RWT, NRWT, RSCT, and RLWT payable monthly under section RD 4(1)﻿(a), RE 21(2) and (7), RF 3, RF 13(3), RH 2(4), or RL 5 (which set out the basis for payment of PAYE, RWT, NRWT, RSCT, and RLWT), as applicable, the last day of a month:
 
   - **(c)** for FBT payable quarterly under sections RD 58, RD 59, and RD 62 (which set out the basis for payment of FBT), the last day of a quarter:
 
@@ -79,6 +79,7 @@
 - Section RA 15(2)﻿(cb): inserted (with effect on 1 April 2009), on 6 October 2009, by section 492(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 15(2)﻿(d): substituted (with effect on 1 April 2008), on 6 October 2009, by section 492(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 15(3)﻿(b): substituted, on 1 April 2008, by section 524(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RA 15(3)﻿(b): amended (with effect on 1 April 2008), on 29 March 2025, by section 121(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section RA 15(3)﻿(b): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by section 256(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RA 15(3)﻿(b): amended, on 1 July 2016, by section 48(2)﻿(a) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section RA 15(3)﻿(b): amended, on 1 July 2016, by section 48(2)﻿(b) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).

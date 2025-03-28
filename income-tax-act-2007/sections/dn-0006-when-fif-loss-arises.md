@@ -28,6 +28,8 @@
 
     - **(vii)** the 10-year exemption for a grey list company owning a New Zealand venture capital company in section EX 37 (Grey list company owning New Zealand venture capital company: 10-year exemption):
 
+    - **(viib)** the exemption for shares in a grey list company acquired under a venture investment agreement in section EX 37B (Share in grey list company acquired under venture investment agreement):
+
     - **(viii)** the exemption for an employee share scheme of a grey list company in section EX 38 (Exemptions for employee share schemes):
 
     - **(ix)** the terminating exemption for a grey list company with numerous New Zealand shareholders in section EX 39 (Terminating exemption for grey list company with numerous New Zealand shareholders):
@@ -39,6 +41,8 @@
     - **(xii)** the exemption for a non-resident or transitional resident, in section EX 41 (Income interest of non-resident or transitional resident):
 
     - **(xiii)**
+
+    - **(xiva)** the exemption for an interest in a foreign superannuation scheme that is not a FIF superannuation interest in section EX 42B (Interests in foreign superannuation scheme other than FIF superannuation interests):
 
     - **(xiv)** the annuity or pension exemption in section EX 43 (Non-resident’s pension or annuity exception):
 
@@ -100,16 +104,18 @@
 
   - **(d)** the settlor of the trust is the Accident Compensation Corporation.
 
-*Defined in this Act: accounting period, amount, attributable FIF income method, attributing interest, calculation method, CFC, employee share scheme, FIF, FIF income, FIF loss, foreign company, foreign superannuation scheme, grey list, grey list company, income interest, income year, life insurance policy, loss, New Zealand resident, non-attributing Australian CFC, non-resident, relative, settlor, share, shareholder, transitional resident, trustee, unit trust*
+*Defined in this Act: accounting period, amount, attributable FIF income method, attributing interest, calculation method, CFC, employee share scheme, FIF, FIF income, FIF loss, FIF superannuation interest, foreign company, foreign superannuation scheme, grey list, grey list company, income interest, income year, life insurance policy, loss, New Zealand resident, non-attributing Australian CFC, non-resident, relative, settlor, share, shareholder, transitional resident, trustee, unit trust, venture investment agreement*
 
 ## History
 
 - Section DN 6(1)﻿(c)﻿(iii): replaced (with effect on 1 April 2014), on 24 February 2016, by section 108(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DN 6(1)﻿(c)﻿(iv): amended, on 24 February 2016, by section 108(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DN 6(1)﻿(c)﻿(v): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 6(1)﻿(c)﻿(viib): inserted (with effect on 1 April 2008), on 29 March 2025, by section 43(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section DN 6(1)﻿(c)﻿(viii): amended (with effect on 29 September 2018), on 31 March 2023, by section 48(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section DN 6(1)﻿(c)﻿(viii): amended, on 29 September 2018, by section 50 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section DN 6(1)﻿(c)﻿(xiii): repealed, on 1 April 2014, by section 36 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DN 6(1)﻿(c)﻿(xiva): inserted (with effect on 1 April 2014), on 29 March 2025, by section 43(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section DN 6(1)﻿(c)﻿(xiv): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6(1)﻿(c)﻿(xv): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6(1)﻿(d): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -126,6 +132,8 @@
 - Section DN 6 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 15(5)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6 list of defined terms *employee share scheme*: inserted (with effect on 29 September 2018), on 31 March 2023, by section 48(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section DN 6 list of defined terms *FIF income*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 15(5)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 6 list of defined terms *FIF superannuation interest*: inserted (with effect on 1 April 2014), on 29 March 2025, by section 43(5) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section DN 6 list of defined terms *loss*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 15(5)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6 list of defined terms *non-attributing Australian CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 91(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DN 6 list of defined terms *settlor*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DN 6 list of defined terms *venture investment agreement*: inserted (with effect on 1 April 2008), on 29 March 2025, by section 43(4) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

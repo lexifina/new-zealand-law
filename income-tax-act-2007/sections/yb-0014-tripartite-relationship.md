@@ -22,7 +22,7 @@
 
 ### Applying test to limited partnership
 
-- **(4)** For the purpose of applying subsection (1), a limited partnership is treated as being a company.
+- **(4)** For the purpose of applying subsections (1) and (2), a limited partnership is treated as being a company.
 
 *Defined in this Act: associated person, company, limited partnership, tax credit*
 
@@ -37,4 +37,5 @@
 - Section YB 14(3): repealed (with effect on 1 April 2009), on 30 March 2017, by section 290 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YB 14(4) heading: inserted (with effect on 1 April 2010 and applying for the purposes of provisions other than the land provisions, for the 2010–11 and later income years, or of the land provisions other than section CB 11, for land acquired on or after 6 October 2009, or of section CB 11, for land on which improvements are begun on or after 6 October 2009), on 17 July 2013, by section 100(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YB 14(4): inserted (with effect on 1 April 2010 and applying for the purposes of provisions other than the land provisions, for the 2010–11 and later income years, or of the land provisions other than section CB 11, for land acquired on or after 6 October 2009, or of section CB 11, for land on which improvements are begun on or after 6 October 2009), on 17 July 2013, by section 100(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YB 14(4): amended (with effect on 1 April 2010), on 29 March 2025, by section 140(1) (and see section 140(2) and (3) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YB 14 list of defined terms *limited partnership*: inserted (with effect on 1 April 2010), on 17 July 2013, by section 100(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

@@ -26,7 +26,7 @@
 
 ### Surrender of unit: emissions relating to post-1989 forest land
 
-- **(4)** The person is treated as selling the unit for an amount of zero if the person surrenders the emissions unit in relation to post-1989 forest land.
+- **(4)** The person is treated as selling the unit for an amount of zero if the person surrenders the emissions unit in relation to post-1989 forest land, including for ceasing an activity in relation to post-1989 forest land.
 
 ### Surrender of unit: under forest sink covenant
 
@@ -46,7 +46,9 @@
 
   - **(a)** for emissions in relation to post-1989 forest land:
 
-  - **(b)** by a transfer to the Crown required by a permanent forestry scheme.
+  - **(b)** by a transfer to the Crown required by a permanent forestry scheme:
+
+  - **(c)** for ceasing an activity in relation to post-1989 forest land.
 
 ### Surrender of unit: free unit other than forest land unit
 
@@ -97,12 +99,14 @@
 ## History
 
 - Section CB 36: substituted (with effect on 1 January 2009), on 6 October 2009, by section 10 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CB 36(4): amended (with effect on 1 January 2009), on 29 March 2025, by section 8(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CB 36(4): amended (with effect on 1 July 2010), on 17 July 2013, by section 5 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CB 36(4B) heading: inserted (with effect on 1 January 2009), on 7 September 2010, by section 6(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36(4B): inserted (with effect on 1 January 2009), on 7 September 2010, by section 6(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36(6) heading: substituted (with effect on 1 January 2009), on 7 September 2010, by section 6(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36(6): substituted (with effect on 1 January 2009), on 7 September 2010, by section 6(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36(6)﻿(b): replaced, on 23 June 2020, by section 279 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section CB 36(6)﻿(c): inserted (with effect on 1 January 2009), on 29 March 2025, by section 8(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CB 36(7): substituted (with effect on 1 July 2010), on 21 December 2010, by section 27 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CB 36(8): amended, on 23 June 2020, by section 279 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section CB 36(8B) heading: inserted, on 23 June 2020, by section 279 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

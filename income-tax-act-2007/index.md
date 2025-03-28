@@ -229,6 +229,8 @@
 *Royalties*
 
 - [Section CC 9: Royalties](sections/cc-0009-royalties.md)
+- [Section CC 9B: Resale royalties](sections/cc-0009b-resale-royalties.md)
+- [Section CC 9C: Amount of resale royalty retained by collection agency](sections/cc-0009c-amount-of-resale-royalty-retained-by-collection-agency.md)
 - [Section CC 10: Films](sections/cc-0010-films.md)
 
 *Finance leases*
@@ -423,6 +425,7 @@
 *Goods and services tax (GST)*
 
 - [Section CH 5: Adjustment for GST](sections/ch-0005-adjustment-for-gst.md)
+- [Section CH 5B: Adjustments for certain flat-rate credits under platform economy rules](sections/ch-0005b-adjustments-for-certain-flat-rate-credits-under-platform-economy-rules.md)
 
 *Finance leases*
 
@@ -718,6 +721,7 @@
 - [Section CW 38: Public authorities](sections/cw-0038-public-authorities.md)
 - [Section CW 38B: Public purpose Crown-controlled companies](sections/cw-0038b-public-purpose-crown-controlled-companies.md)
 - [Section CW 39: Local authorities](sections/cw-0039-local-authorities.md)
+- [Section CW 39B: Auckland Future Fund](sections/cw-0039b-auckland-future-fund.md)
 - [Section CW 40: Local and regional promotion bodies](sections/cw-0040-local-and-regional-promotion-bodies.md)
 - [Section CW 40B: Te Urewera Board](sections/cw-0040b-te-urewera-board.md)
 - [Section CW 40C: Te Pou Tupua](sections/cw-0040c-te-pou-tupua.md)
@@ -789,6 +793,8 @@
 > Heading: added, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 36 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 > Heading: inserted, on 1 July 2018, by section 8(1) (and see section 8(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+> Heading: inserted (with effect on 1 April 2008), on 29 March 2025, by section 34(1) (and see section 34(2) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 
 *Goods and services tax*
@@ -948,10 +954,15 @@
 *Look-through companies*
 
 - [Section CX 63: Dividends derived after company ceased to be look-through company](sections/cx-0063-dividends-derived-after-company-ceased-to-be-look-through-company.md)
+- [Section CX 63B: Amounts of excluded income for owners](sections/cx-0063b-amounts-of-excluded-income-for-owners.md)
 
 *Financial instruments and hybrid mismatches*
 
 - [Section CX 64: Income from financial instrument](sections/cx-0064-income-from-financial-instrument.md)
+
+*Tax credits paid in cash*
+
+- [Section CX 65: Tax credits paid in cash](sections/cx-0065-tax-credits-paid-in-cash.md)
 
 #### Subpart CZ: Terminating provisions
 
@@ -1048,6 +1059,8 @@
 > Heading: inserted (with effect on 1 April 2020), on 30 March 2021, by section 32(1) (and see section 32(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 > Heading: inserted (with effect on 1 April 2008), on 31 March 2023, by section 38(1) (and see section 38(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+
+> Heading: inserted (with effect on 1 December 2024), on 29 March 2025, by section 39 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 
 *Taxes and other amounts*
@@ -1227,6 +1240,10 @@
 *Utilities distribution assets*
 
 - [Section DB 68: Amounts paid for utilities distribution assets](sections/db-0068-amounts-paid-for-utilities-distribution-assets.md)
+
+*Deemed payments for services*
+
+- [Section DB 69: Amount of resale royalty retained by collection agency](sections/db-0069-amount-of-resale-royalty-retained-by-collection-agency.md)
 
 #### Subpart DC: Employee or contractor expenditure
 
@@ -2113,7 +2130,7 @@
 - [Section EI 5: Amount paid to lessor for non-compliance with covenant for repair](sections/ei-0005-amount-paid-to-lessor-for-non-compliance-with-covenant-for-repair.md)
 - [Section EI 6: Amount paid for non-compliance: when lessor ceases to own land](sections/ei-0006-amount-paid-for-non-compliance-when-lessor-ceases-to-own-land.md)
 - [Section EI 7: Leases: income derived in anticipation](sections/ei-0007-leases-income-derived-in-anticipation.md)
-- [Section EI 8: Disposal of land to the Crown](sections/ei-0008-disposal-of-land-to-the-crown.md)
+- [Section EI 8: Disposal of land to the Crown](sections/ei-0008-disposal-of-land-to-the-crown.md) *(repealed)*
 
 *Shareholder-employees*
 
@@ -2711,6 +2728,8 @@
 
 #### Subpart EZ: Terminating provisions
 
+> Heading: inserted (with effect on 26 August 2024), on 29 March 2025, by section 56 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
 > Heading: inserted, on 1 July 2010, by section 199(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Heading: inserted, on 1 July 2010, by section 199(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -2758,6 +2777,10 @@
 *Leases of land*
 
 - [Section EZ 8: Premium paid on land leased before 1 April 1993](sections/ez-0008-premium-paid-on-land-leased-before-1-april-1993.md)
+
+*Transitional rule: treatment of income from disposal of land to the Crown*
+
+- [Section EZ 8B: Disposal of land to the Crown](sections/ez-0008b-disposal-of-land-to-the-crown.md)
 
 *Depreciation*
 
@@ -3010,7 +3033,7 @@
 
 #### Subpart FD: Rollover relief from the bright-line test
 
-> Subpart FD: inserted, on 1 July 2024, by section 77(1) (and see section 77(2) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+> Subpart FD: replaced (with effect on 1 July 2024), on 29 March 2025, by section 61(1) (and see section 61(2) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 - [Section FD 1: Relief from bright-line test for transfers between associated persons](sections/fd-0001-relief-from-bright-line-test-for-transfers-between-associated-persons.md)
 - [Section FD 2: Relief from bright-line test for Māori rollover trusts](sections/fd-0002-relief-from-bright-line-test-for-maori-rollover-trusts.md)
@@ -3714,7 +3737,7 @@
 - [Section HC 6: Beneficiary income](sections/hc-0006-beneficiary-income.md)
 - [Section HC 7: Trustee income](sections/hc-0007-trustee-income.md)
 - [Section HC 8: Amounts received after person’s death](sections/hc-0008-amounts-received-after-persons-death.md)
-- [Section HC 8B: Trustee income in income year of person’s death and following 3 income years](sections/hc-0008b-trustee-income-in-income-year-of-persons-death-and-following-3-income.md)
+- [Section HC 8B: Income in income year of person’s death and following 3 income years](sections/hc-0008b-income-in-income-year-of-persons-death-and-following-3-income-years.md)
 
 *Classification of trusts*
 
@@ -6058,7 +6081,7 @@
 - [Section RD 18: Schedular payments without notification](sections/rd-0018-schedular-payments-without-notification.md) *(repealed)*
 - [Section RD 19: Schedular payments to non-resident entertainers](sections/rd-0019-schedular-payments-to-non-resident-entertainers.md)
 - [Section RD 20: Schedular payments to subcontractors](sections/rd-0020-schedular-payments-to-subcontractors.md)
-- [Section RD 20B: Payments of accident compensation for period of more than 1 year](sections/rd-0020b-payments-of-accident-compensation-for-period-of-more-than-1-year.md)
+- [Section RD 20B: Treatment of certain support payments made for period of more than 1 year](sections/rd-0020b-treatment-of-certain-support-payments-made-for-period-of-more-than-1-y.md)
 - [Section RD 20C: Payments of recalculated main benefit](sections/rd-0020c-payments-of-recalculated-main-benefit.md)
 
 *Paying amounts of tax*
@@ -6203,6 +6226,7 @@
 - [Section RE 28: When RWT-exempt status ends](sections/re-0028-when-rwt-exempt-status-ends.md)
 - [Section RE 29: Establishing whether persons have RWT-exempt status](sections/re-0029-establishing-whether-persons-have-rwt-exempt-status.md)
 - [Section RE 30: When unincorporated bodies have RWT-exempt status](sections/re-0030-when-unincorporated-bodies-have-rwt-exempt-status.md)
+- [Section RE 31: When limited partnerships have RWT-exempt status](sections/re-0031-when-limited-partnerships-have-rwt-exempt-status.md)
 
 #### Subpart RF: Withholding tax on non-resident passive income (NRWT)
 
@@ -6511,10 +6535,11 @@
 - [Section YB 10: Who is a settlor?](sections/yb-0010-who-is-a-settlor.md)
 - [Section YB 11: Trustee and person with power of appointment or removal](sections/yb-0011-trustee-and-person-with-power-of-appointment-or-removal.md)
 - [Section YB 12: Partnership and partner](sections/yb-0012-partnership-and-partner.md)
-- [Section YB 13: Look-through companies and owners of interests](sections/yb-0013-look-through-companies-and-owners-of-interests.md)
+- [Section YB 13: Look-through companies and holders of interests](sections/yb-0013-look-through-companies-and-holders-of-interests.md)
 - [Section YB 14: Tripartite relationship](sections/yb-0014-tripartite-relationship.md)
 - [Section YB 15: Exceptions for employee trusts](sections/yb-0015-exceptions-for-employee-trusts.md)
 - [Section YB 16: Exceptions for certain trusts and charitable organisations](sections/yb-0016-exceptions-for-certain-trusts-and-charitable-organisations.md)
+- [Section YB 16B: Limited partnerships treated as companies](sections/yb-0016b-limited-partnerships-treated-as-companies.md)
 - [Section YB 17: Partnerships: partnership and associate of partner](sections/yb-0017-partnerships-partnership-and-associate-of-partner.md) *(repealed)*
 - [Section YB 18: Persons habitually acting together: 1988 version provisions](sections/yb-0018-persons-habitually-acting-together-1988-version-provisions.md) *(repealed)*
 - [Section YB 19: Person and controlled non-profit organisation: 1990 version provisions](sections/yb-0019-person-and-controlled-non-profit-organisation-1990-version-provisions.md) *(repealed)*
