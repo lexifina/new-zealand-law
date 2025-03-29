@@ -25,7 +25,6 @@ With respect to the registry of societies the following provisions shall have ef
 ## History
 
 - Section 5(b): amended, on 20 September 2007, by section 4 of the Industrial and Provident Societies Amendment Act 2007 (2007 No 65).
-- Paragraph (b) was amended, as from 16 October 1957, by section 7(2)﻿(a) Industrial and Provident Societies Amendment Act 1957 by substituting the figure 3 for the figure 2.
 - Paragraph (c) was substituted, as from 22 October 1952, by section 2 Industrial and Provident Societies Amendment Act 1952 (1952 No 45).
 - Paragraph (ca) was inserted, as from 14 October 1981, by section 2 Industrial and Provident Societies Amendment Act 1981 (1981 No 42).
 - Paragraph (d) was substituted , as from 22 October 1952, by section 3 Industrial and Provident Societies Amendment Act 1952 (1952 No 45).

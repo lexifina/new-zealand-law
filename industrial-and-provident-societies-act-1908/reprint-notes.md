@@ -12,6 +12,9 @@ This consolidation is not an official version of the legislation under section 7
 
 ### 3: Amendments incorporated in this consolidation
 
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11):
+Part 14
+
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
