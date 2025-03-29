@@ -56,4 +56,4 @@
 
 ### Motor Vehicle Securities (Fees) Regulations 1999 (SR 1999/148)
 
-> Schedule 4 *Motor Vehicle Securities (Fees) Regulations 1999*: amended, on 1 May 2002, by section 14(2) of the Personal Property Securities Amendment Act 2001 (2001 No 23).
+> Schedule 4 *Motor Vehicle Securities (Fees) Regulations 1999*: amended, on 1 May 2002, by section 14(2) of the Personal Property Securities Amendment Act 2001 (2001 No 23).

@@ -12,6 +12,6 @@ For the avoidance of doubt, a beneficial interest in personal property held by a
 
 ## History
 
-- Section 17A: inserted, on 15 April 2004, by section 6 of the Personal Property Securities Amendment Act 2004 (2004 No 30).
+- Section 17A: inserted, on 15 April 2004, by section 6 of the Personal Property Securities Amendment Act 2004 (2004 No 30).
 - Section 17A(a): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Section 17A(b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

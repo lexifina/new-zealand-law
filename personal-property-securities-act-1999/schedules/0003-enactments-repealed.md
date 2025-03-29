@@ -40,7 +40,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Credit (Repossession) Act 1997 (1997 No 85)
+### Credit (Repossession) Act 1997 (1997 No 85)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -56,7 +56,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Maritime Transport Act 1994 (1994 No 104)
+### Maritime Transport Act 1994 (1994 No 104)
 
 *Amendment(s) incorporated in the Act(s).*
 

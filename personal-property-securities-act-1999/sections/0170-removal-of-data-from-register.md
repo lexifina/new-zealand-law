@@ -6,7 +6,9 @@
 
   - **(b)** on the registration of a financing change statement discharging or partially discharging the registration; or
 
-  - **(c)** if the Registrar is satisfied that the data is frivolous or vexatious.
+  - **(c)** if the Registrar is satisfied that the data is frivolous or vexatious; or
+
+  - **(d)** in accordance with section 170B.
 
 - **(2)** The Registrar must, before he or she makes a decision under subsection (1)﻿(c), give the secured party notice to show cause, within 10 working days of the date on which the notice is given, why the data is not frivolous or vexatious.
 
@@ -21,3 +23,4 @@
 ## History
 
 - Section 170: substituted, on 15 April 2004, by section 23 of the Personal Property Securities Amendment Act 2004 (2004 No 30).
+- Section 170(1)﻿(d): inserted, on 30 March 2025, by section 157 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).

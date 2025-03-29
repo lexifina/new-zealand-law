@@ -113,7 +113,7 @@
 
 ### Part 5: When buyers or lessees of goods or other collateral take goods or other collateral free of security interest
 
-> Part 5 heading: amended, on 15 April 2004, by section 13 of the Personal Property Securities Amendment Act 2004 (2004 No 30).
+> Part 5 heading: amended, on 15 April 2004, by section 13 of the Personal Property Securities Amendment Act 2004 (2004 No 30).
 
 - [Section 52: Buyer or lessee of collateral takes collateral free of unperfected security interests](sections/0052-buyer-or-lessee-of-collateral-takes-collateral-free-of-unperfected-sec.md)
 - [Section 53: Buyer or lessee of goods sold or leased in ordinary course of business takes goods free of certain security interests](sections/0053-buyer-or-lessee-of-goods-sold-or-leased-in-ordinary-course-of-business.md)
@@ -186,7 +186,7 @@
 
 > Heading: added, on 24 November 2009, by section 22 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
-> Heading: amended, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+> Heading: amended, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
 > Heading: inserted, on 31 August 2019, by section 21 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 
@@ -355,6 +355,7 @@
 
 - [Section 170: Removal of data from register](sections/0170-removal-of-data-from-register.md)
 - [Section 170A: Correction of errors or omissions](sections/0170a-correction-of-errors-or-omissions.md)
+- [Section 170B: Registrar must remove registration for failure to pay prescribed fee](sections/0170b-registrar-must-remove-registration-for-failure-to-pay-prescribed-fee.md)
 
 *Searches of register*
 

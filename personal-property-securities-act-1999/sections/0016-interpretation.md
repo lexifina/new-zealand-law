@@ -394,5 +394,5 @@
 - Section 16(1) *related company*: inserted, on 15 April 2004, by section 5 of the Personal Property Securities Amendment Act 2004 (2004 No 30).
 - Section 16(1) *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 16(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
-- Section 16(1) *working day* paragraph (b)﻿(i): amended, on 13 February 2012, by section 4 of the Personal Property Securities Amendment Act 2011 (2011 No 42).
-- Section 16(1) *working day* paragraph (b)﻿(ii): amended, on 13 February 2012, by section 4 of the Personal Property Securities Amendment Act 2011 (2011 No 42).
+- Section 16(1) *working day* paragraph (b)﻿(i): amended, on 13 February 2012, by section 4 of the Personal Property Securities Amendment Act 2011 (2011 No 42).
+- Section 16(1) *working day* paragraph (b)﻿(ii): amended, on 13 February 2012, by section 4 of the Personal Property Securities Amendment Act 2011 (2011 No 42).
