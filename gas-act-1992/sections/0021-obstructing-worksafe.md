@@ -20,14 +20,14 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 
 ## History
 
-- Section 21 heading: amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 21 heading: amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 21: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 21: amended, on 4 May 2010, by section 10(1) of the Gas Amendment Act 2006 (2006 No 71).
-- Section 21(a): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 21(b)﻿(i): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 21(b)﻿(ii): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 21(b)﻿(iii): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 21(b)﻿(iv): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 21(c): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 21(d): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 21(a): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 21(b)﻿(i): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 21(b)﻿(ii): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 21(b)﻿(iii): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 21(b)﻿(iv): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 21(c): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 21(d): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 21(d): amended, on 4 May 2010, by section 10(2) of the Gas Amendment Act 2006 (2006 No 71).

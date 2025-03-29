@@ -247,7 +247,7 @@
 
 ### Part 5: Miscellaneous provisions
 
-> Heading: inserted, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
+> Heading: replaced, on 30 March 2025, by section 14 of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 
 
 *General*
@@ -277,9 +277,11 @@
 - [Section 56: Information to be supplied to Secretary](sections/0056-information-to-be-supplied-to-secretary.md)
 - [Section 56A: Reasonable charge may be imposed for providing copies of statements](sections/0056a-reasonable-charge-may-be-imposed-for-providing-copies-of-statements.md)
 
-*Safe work instruments—Legal effect*
+*Gas safety instruments*
 
-- [Section 56AB: Legal effect of safe work instruments](sections/0056ab-legal-effect-of-safe-work-instruments.md)
+- [Section 56AB: Minister may approve gas safety instruments](sections/0056ab-minister-may-approve-gas-safety-instruments.md)
+- [Section 56AC: Legal effect of gas safety instruments](sections/0056ac-legal-effect-of-gas-safety-instruments.md)
+- [Section 56AD: Minister may delegate approval of gas safety instruments to WorkSafe](sections/0056ad-minister-may-delegate-approval-of-gas-safety-instruments-to-worksafe.md)
 
 *Miscellaneous provisions*
 

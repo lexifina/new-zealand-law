@@ -6,7 +6,7 @@
 
   - **(b)** a report on the exercise of the powers conferred on it by this Part during the year; and
 
-  - **(c)** audited financial statements for the industry body for that financial year that have been prepared in accordance with generally accepted accounting practice (within the meaning of section 8 of the Financial Reporting Act 2013); and
+  - **(c)** audited financial statements for the industry body for that financial year that have been prepared in accordance with generally accepted accounting practice (within the meaning of section 8 of the Financial Reporting Act 2013); and
 
   - **(d)** the report on those financial statements that is signed by an auditor who was appointed or reappointed by the industry body within 12 months before the end of the period to which the statements relate; and
 

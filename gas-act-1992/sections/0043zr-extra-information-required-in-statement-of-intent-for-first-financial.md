@@ -2,7 +2,7 @@
 
 The industry body’s statement of intent must contain the following information for the first financial year to which it relates:
 
-- **(a)** forecast financial statements for the industry body that have been prepared in accordance with generally accepted accounting practice (within the meaning of section 8 of the Financial Reporting Act 2013); and
+- **(a)** forecast financial statements for the industry body that have been prepared in accordance with generally accepted accounting practice (within the meaning of section 8 of the Financial Reporting Act 2013); and
 
 - **(b)** other measures and standards necessary to judge the industry body’s performance at the end of the financial year; and
 
