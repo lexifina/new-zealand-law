@@ -24,14 +24,16 @@
 
 #### Subpart 1: Who does what
 
+> Heading: amended, on 30 March 2025, by section 52 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
 > Heading: inserted, on 1 September 2022, by section 12 of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
 
-*Industry participants*
+*Industry participants *and specified persons**
 
 - [Section 7: Industry participants](sections/0007-industry-participants.md)
 - [Section 8: Transpower is system operator](sections/0008-transpower-is-system-operator.md)
-- [Section 9: Industry participants to register and comply with Code](sections/0009-industry-participants-to-register-and-comply-with-code.md)
+- [Section 9: Obligation to register and comply with Code](sections/0009-obligation-to-register-and-comply-with-code.md)
 - [Section 10: Exemption from obligation to register](sections/0010-exemption-from-obligation-to-register.md)
 - [Section 11: Exemption from obligation to comply with Code](sections/0011-exemption-from-obligation-to-comply-with-code.md)
 

@@ -20,6 +20,6 @@
 
   - **(b)** the person is offered a suitable alternative position by the Authority, the Commerce Commission, the Energy Efficiency and Conservation Authority, Transpower, or the Ministry, and—
 
-    - **(i)** the offer is made in the period between the date on which this Act receives the Royal assent and the earlier of 1 January 2011 and the date on which the person's employment with the Authority ceases; and
+    - **(i)** the offer is made in the period between the date on which this Act receives the Royal assent and the earlier of 1 January 2011 and the date on which the person's employment with the Authority ceases; and
 
     - **(ii)** the offer is made for employment that commences on or after the commencement date.

@@ -1,6 +1,6 @@
 # Clause 6: Regulations regarding Small Electricity Consumers Agency
 
-Regulations made under section 128(3)﻿(da) may provide for the recovery of costs incurred in the year ending 30 June 2022, even if the regulations come into effect after that date.
+Regulations made under section 128(3)﻿(da) may provide for the recovery of costs incurred in the year ending 30 June 2022, even if the regulations come into effect after that date.
 
 ## History
 

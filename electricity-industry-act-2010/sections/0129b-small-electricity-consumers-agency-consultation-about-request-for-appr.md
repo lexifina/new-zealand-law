@@ -8,7 +8,7 @@
 
 - **(2)** The Small Electricity Consumers Agency must, when it submits the request, report to the Minister on the outcome of that consultation.
 
-- **(3)** This section applies to requests in respect of the financial year beginning 1 July 2021 and later financial years.
+- **(3)** This section applies to requests in respect of the financial year beginning 1 July 2021 and later financial years.
 
 ## History
 

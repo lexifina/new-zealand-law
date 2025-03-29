@@ -12,11 +12,11 @@
 
   - **(c)** a portion of the costs of the Energy Efficiency and Conservation Authority in performing its functions and exercising its powers and duties under the Energy Efficiency and Conservation Act 2000 where the size of the portion to be met by levies under this Act is determined by the Minister; and
 
-  - **(d)** the costs incurred by the Crown before 1 May 2014 in promoting to customers the benefits of comparing and switching retailers, subject to both of the following limits:
+  - **(d)** the costs incurred by the Crown before 1 May 2014 in promoting to customers the benefits of comparing and switching retailers, subject to both of the following limits:
 
     - **(i)** a limit of $5 million per financial year; and
 
-    - **(ii)** an overall limit of $15 million for the period commencing on 1 November 2010 and ending with 30 April 2014; and
+    - **(ii)** an overall limit of $15 million for the period commencing on 1 November 2010 and ending with 30 April 2014; and
 
   - **(da)** the costs incurred by the person or persons performing the function of the Small Electricity Consumers Agency, or a portion of those costs, where the size of the portion to be met by levies under this Act is determined by the Minister; and
 
@@ -26,7 +26,7 @@
 
   - **(g)** the costs incurred by the Crown in relation to developing and publishing regional electricity supply and demand forecasts and scenarios, and related information and analysis, for the purpose of assisting investment planning by industry participants; and
 
-  - **(h)** for the first financial year to which the levy applies, the costs incurred by the Crown on or after 1 January 2010 relating to establishing the Authority, disestablishing the Electricity Commission, transferring functions to other agencies, and preparing the initial Code; and
+  - **(h)** for the first financial year to which the levy applies, the costs incurred by the Crown on or after 1 January 2010 relating to establishing the Authority, disestablishing the Electricity Commission, transferring functions to other agencies, and preparing the initial Code; and
 
   - **(i)** the costs of collecting the levy money.
 

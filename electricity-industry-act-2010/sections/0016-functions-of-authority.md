@@ -6,7 +6,7 @@
 
   - **(b)** to make and administer the Electricity Industry Participation Code in accordance with subpart 3:
 
-  - **(c)** to monitor compliance with the Act, the regulations, and the Code, and to exempt individual industry participants from the obligation to comply with the Code or specific provisions of the Code:
+  - **(c)** to monitor compliance with the Act, the regulations, and the Code, and to exempt individual industry participants and specified persons from the obligation to comply with the Code or specific provisions of the Code:
 
   - **(d)** to investigate and enforce compliance with this Part, Part 4, the regulations, and the Code (*see* subpart 4 of this Part):
 
@@ -32,5 +32,6 @@
 
 ## History
 
+- Section 16(1)﻿(c): amended, on 30 March 2025, by section 55 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 16(1)﻿(f): amended, on 1 September 2022, by section 11(1) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 - Section 16(1)﻿(ia): inserted, on 1 September 2022, by section 11(2) of the Electricity Industry Amendment Act 2022 (2022 No 46).

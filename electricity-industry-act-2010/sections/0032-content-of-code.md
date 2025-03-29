@@ -32,12 +32,9 @@
 
 - **(5)** Subsections (3) and (4) do not limit subsection (1).
 
-- **(6)** In this section,—
-
-  **pricing methodologies** has the meaning given in section 52C of the Commerce Act 1986
-
-  **specified person** means a person (other than an industry participant) who is involved in both classes of industry participant that are the subject of any provisions made in accordance with subsection (3).
+- **(6)** In this section, **pricing methodologies** has the meaning given in section 52C of the Commerce Act 1986.
 
 ## History
 
 - Section 32: replaced, on 1 September 2022, by section 14 of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 32(6): replaced, on 30 March 2025, by section 56 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).

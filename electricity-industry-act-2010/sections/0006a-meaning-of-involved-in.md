@@ -30,7 +30,7 @@
 
   **equity return right** has the meaning given in clause 6 of Schedule 2
 
-  **financial year** means a period of 12 months ending with 31 March
+  **financial year** means a period of 12 months ending with 31 March
 
   **involvement** has a corresponding meaning to involved in
 

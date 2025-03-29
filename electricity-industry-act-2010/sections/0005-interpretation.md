@@ -150,6 +150,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** if no such regulations have been made, that consumes less than 40 MWh of electricity per year
 
+**specified person** means a person (other than an industry participant) who is involved in both classes of industry participants that are the subject of any provisions made in accordance with section 32(3)
+
 **system operator** means the person who ensures the real-time co-ordination of the electricity system, and is the person referred to in section 8
 
 **trader in electricity** means a person who trades in electricity or electricity derivatives, and includes—
@@ -178,3 +180,4 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *load aggregator*: amended, on 1 September 2022, by section 5(2) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 - Section 5 *manager*: inserted, on 1 September 2022, by section 5(3) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 - Section 5 *small business consumer*: inserted, on 1 September 2022, by section 5(3) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 5 *specified person*: inserted, on 30 March 2025, by section 51 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
