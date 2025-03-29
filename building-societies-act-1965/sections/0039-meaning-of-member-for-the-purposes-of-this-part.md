@@ -1,4 +1,4 @@
-# Section 39: Meaning of *member* for the purposes of this Part
+# Section 39: Meaning of member for the purposes of this Part
 
 *[repealed]*
 

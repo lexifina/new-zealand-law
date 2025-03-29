@@ -44,6 +44,7 @@
 *Establishment and incorporation of societies*
 
 - [Section 13: Mode of establishing society](sections/0013-mode-of-establishing-society.md)
+- [Section 13A: Transitional arrangements](sections/0013a-transitional-arrangements.md)
 - [Section 14: Registration of rules of society](sections/0014-registration-of-rules-of-society.md)
 - [Section 15: Incorporation of society](sections/0015-incorporation-of-society.md)
 - [Section 16: Appeal against refusal to register](sections/0016-appeal-against-refusal-to-register.md)
@@ -122,7 +123,7 @@
 
 *General provisions as to advances on mortgage*
 
-- [Section 39: Meaning of *member* for the purposes of this Part](sections/0039-meaning-of-member-for-the-purposes-of-this-part.md) *(repealed)*
+- [Section 39: Meaning of member for the purposes of this Part](sections/0039-meaning-of-member-for-the-purposes-of-this-part.md) *(repealed)*
 - [Section 40: Valuation of security](sections/0040-valuation-of-security.md) *(repealed)*
 - [Section 41: Additional security for advances](sections/0041-additional-security-for-advances.md) *(repealed)*
 - [Section 42: Record of advances](sections/0042-record-of-advances.md) *(repealed)*
