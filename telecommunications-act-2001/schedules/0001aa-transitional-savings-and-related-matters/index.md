@@ -41,6 +41,18 @@
 - [Clause 15: Requirements for initial regulations made under section 228 (direct fibre access services)](0015-requirements-for-initial-regulations-made-under-section-228-direct-fib.md)
 - [Clause 16: Procedural requirements for initial regulations made under section 229 (unbundled fibre services)](0016-procedural-requirements-for-initial-regulations-made-under-section-229.md)
 
+### Part 3: Provisions relating to Regulatory Systems (Economic Development) Amendment Act 2025
+
+> Schedule 1AA Part 3: inserted, on 30 March 2025, by section 180(a) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+> Heading: inserted, on 30 March 2025, by section 180(a) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+- [Clause 17: Interpretation](0017-interpretation.md)
+
+*Orders for FTTP services placed before commencement date*
+
+- [Clause 18: Subpart 3 of Part 4 applies if consent process not begun before commencement date](0018-subpart-3-of-part-4-applies-if-consent-process-not-begun-before-commen.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 3 May 2017, by section 20 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).

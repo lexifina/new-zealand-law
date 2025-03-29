@@ -30,7 +30,7 @@ Chorus must give undertakings that—
 
   - **(ii)** internally audit the effectiveness of that policy, at the end of each of the first two 6-month periods following separation day and then annually after that; and
 
-- **(i)** require Chorus to supply the UBA service in a bundle with the local access and calling service; and
+- **(i)**
 
 - **(j)** require the directors of Chorus to certify that Chorus has complied with the undertakings; and
 
@@ -41,3 +41,4 @@ Chorus must give undertakings that—
 ## History
 
 - Section 69XB: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 51 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 69XB(i): repealed, on 30 March 2025, by section 176 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).

@@ -8,20 +8,6 @@ In this schedule, unless the context otherwise requires,—
 
 **Chorus's local telephone exchange** means a local telephone exchange (or equivalent facility) where Chorus's local loop network terminates, whether that local telephone exchange is owned and operated by Chorus or by any other person
 
-**fixed telecommunications network** means—
-
-- **(a)** any lines between a user's premises and the local telephone exchange or equivalent facility:
-
-- **(b)** any fixed PSTN:
-
-- **(c)** any telecommunications links between fixed PSTNs:
-
-- **(d)** any fixed PDN:
-
-- **(e)** any telecommunications links between fixed PDNs:
-
-- **(f)** any value-added telecommunications services associated with telecommunications services provided by those assets
-
 **forward-looking common costs**—
 
 - **(a)** means those costs efficiently incurred by the service provider in providing the service that are not directly attributable to providing an additional unit to that service; but
@@ -43,5 +29,6 @@ In this schedule, unless the context otherwise requires,—
 ## History
 
 - Schedule 1 clause 1 *Chorus's local telephone exchange*: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 68 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Schedule 1 clause 1 *fixed telecommunications network*: repealed, on 30 March 2025, by section 181 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Schedule 1 clause 1 *geographically averaged price*: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 68 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Schedule 1 clause 1 *local loop network*: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 68 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

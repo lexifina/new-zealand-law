@@ -2,7 +2,7 @@
 
 - **(1)** Every FTTP service provider and network operator that relies on a statutory right of access under this subpart (other than an FTTP service provider or network operator and that is referred to in subsection (2)),—
 
-  - **(a)** in order to install fibre optic media, must be a member of the dispute resolution scheme and must remain a member of the scheme until 1 January 2026:
+  - **(a)** in order to install fibre optic media, must be a member of the dispute resolution scheme and must remain a member of the scheme until the day that is the fourth anniversary of Royal assent of the Regulatory Systems (Economic Development) Amendment Act 2025:
 
   - **(b)** in order to install a prescribed other technology, must be a member of the dispute resolution scheme for the period that—
 
@@ -39,4 +39,5 @@
 ## History
 
 - Section 155ZH: inserted, on 9 June 2017, by section 13 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+- Section 155ZH(1)﻿(a): amended, on 30 March 2025, by section 179 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 155ZH(7): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
