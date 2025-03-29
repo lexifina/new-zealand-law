@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 51: repealed, on 1 April 1997, by section 55.
+- Section 51: repealed, on 1 April 1997, by section 55.

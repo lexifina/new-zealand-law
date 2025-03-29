@@ -112,19 +112,19 @@
 
 ### Part 6A: Restriction on new fossil-fuelled thermal electricity generating capacity
 
-> Part 6A: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
+> Part 6A: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
 
-> Heading: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
+> Heading: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
 
-> Heading: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
+> Heading: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
 
-> Heading: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
+> Heading: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
 
-> Heading: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
+> Heading: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
 
-> Heading: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
+> Heading: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
 
-> Heading: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
+> Heading: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
 
 
 *Preliminary provisions*
@@ -162,7 +162,7 @@
 
 ### Part 7: Price restraint
 
-> Part 7: repealed, on 1 April 1997, by section 67(a).
+> Part 7: repealed, on 1 April 1997, by section 67(a).
 
 - [Section 63: Regulations relating to price of electricity](sections/0063-regulations-relating-to-price-of-electricity.md) *(repealed)*
 - [Section 64: Definition of domestic premises](sections/0064-definition-of-domestic-premises.md) *(repealed)*
@@ -172,7 +172,7 @@
 
 ### Part 8: Licensing of electricity suppliers
 
-> Part 8: repealed, on 1 April 1994, by section 73.
+> Part 8: repealed, on 1 April 1994, by section 73.
 
 - [Section 68: Definition of consumer for purposes of this Part](sections/0068-definition-of-consumer-for-purposes-of-this-part.md) *(repealed)*
 - [Section 69: Licence to supply electricity](sections/0069-licence-to-supply-electricity.md) *(repealed)*
@@ -425,7 +425,8 @@
 - [Section 149: Functions of Board](sections/0149-functions-of-board.md)
 - [Section 150: Membership](sections/0150-membership.md)
 - [Section 151: Registrar](sections/0151-registrar.md)
-- [Section 152: Delegation of functions and powers](sections/0152-delegation-of-functions-and-powers.md)
+- [Section 152: Power of Board to delegate to Registrar](sections/0152-power-of-board-to-delegate-to-registrar.md)
+- [Section 152A: Power of Registrar to delegate](sections/0152a-power-of-registrar-to-delegate.md)
 - [Section 153: Meetings to be held in public](sections/0153-meetings-to-be-held-in-public.md)
 
 *Complaints Assessment Committees*
@@ -454,7 +455,7 @@
 
 > Heading: inserted, on 1 April 2010, by section 24 of the Electricity Amendment Act 2006 (2006 No 70).
 
-> Heading: inserted, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
+> Heading: replaced, on 30 March 2025, by section 7 of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 
 > Heading: repealed, on 8 August 2001, by section 14(1) of the Electricity Amendment Act 2001 (2001 No 40).
 
@@ -511,9 +512,11 @@
 - [Section 169A: Regulations that prescribe requirements for safety management systems](sections/0169a-regulations-that-prescribe-requirements-for-safety-management-systems.md)
 - [Section 169B: Miscellaneous provisions relating to regulations that prescribe requirements for safety management systems](sections/0169b-miscellaneous-provisions-relating-to-regulations-that-prescribe-requir.md)
 
-*Safe work instruments—Legal effect*
+*Electricity safety instruments*
 
-- [Section 169C: Legal effect of safe work instruments](sections/0169c-legal-effect-of-safe-work-instruments.md)
+- [Section 169C: Minister may approve electricity safety instruments](sections/0169c-minister-may-approve-electricity-safety-instruments.md)
+- [Section 169D: Legal effect of electricity safety instruments](sections/0169d-legal-effect-of-electricity-safety-instruments.md)
+- [Section 169E: Minister may delegate approval of electricity safety instruments to WorkSafe](sections/0169e-minister-may-delegate-approval-of-electricity-safety-instruments-to-wo.md)
 
 *Regulations—Information disclosure*
 

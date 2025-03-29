@@ -39,7 +39,7 @@
 ## History
 
 - Section 24(1): amended, on 9 August 2005, by section 3(1) of the Electricity Amendment Act 2005 (2005 No 88).
-- Section 24(2): substituted, on 6 August 2010, by section 14 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
+- Section 24(2): substituted, on 6 August 2010, by section 14 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
 - Section 24(4): substituted, on 9 August 2005, by section 3(2) of the Electricity Amendment Act 2005 (2005 No 88).
 - Section 24(5): added, on 9 August 2005, by section 3(2) of the Electricity Amendment Act 2005 (2005 No 88).
 - Section 24(6): added, on 9 August 2005, by section 3(2) of the Electricity Amendment Act 2005 (2005 No 88).

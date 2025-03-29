@@ -329,7 +329,7 @@
 - Section 2(1) *electricity governance organisation*: repealed, on 18 October 2004, by section 4(1) of the Electricity Amendment Act 2004 (2004 No 80).
 - Section 2(1) *electricity governance regulations*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) *electricity operator*: substituted, on 14 May 1999, by section 100 of the Electricity Industry Reform Act 1998 (1998 No 88).
-- Section 2(1) *electricity operator* paragraph (b): amended, on 22 October 2003, by section 3 of the Electricity Amendment Act 2003 (2003 No 72).
+- Section 2(1) *electricity operator* paragraph (b): amended, on 22 October 2003, by section 3 of the Electricity Amendment Act 2003 (2003 No 72).
 - Section 2(1) *employer licence*: substituted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *fire brigade*: repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 2(1) *GPS objectives and outcomes*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
@@ -375,14 +375,14 @@
 - Section 2(1) *Secretary*: replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 2(1) *serious harm*: inserted, on 5 December 2006, by section 6(1) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *serious harm* paragraph (c): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
-- Section 2(1) *subsidiary*: repealed, on 28 September 1993, by section 2(1) of the Electricity Amendment Act 1993 (1993 No 143).
+- Section 2(1) *subsidiary*: repealed, on 28 September 1993, by section 2(1) of the Electricity Amendment Act 1993 (1993 No 143).
 - Section 2(1) *supervision*: amended, on 1 April 2010, by section 6(8) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *supervisor of electrical work*: repealed, on 1 April 2010, by section 6(4) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *telecommunications line*: amended, on 20 December 2001, by section 158 of the Telecommunications Act 2001 (2001 No 103).
 - Section 2(1) *tradesperson*: repealed, on 1 April 2010, by section 6(4) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *trainee*: repealed, on 1 April 2010, by section 6(4) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *Transpower*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
-- Section 2(1) *vehicle*: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
+- Section 2(1) *vehicle*: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
 - Section 2(1) *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) *works* paragraph (b): substituted, on 1 November 2010, by section 162(2) of the Electricity Industry Act 2010 (2010 No 116).

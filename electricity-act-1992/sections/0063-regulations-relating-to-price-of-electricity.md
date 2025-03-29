@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 63: repealed, on 1 April 1997, by section 67(a).
+- Section 63: repealed, on 1 April 1997, by section 67(a).

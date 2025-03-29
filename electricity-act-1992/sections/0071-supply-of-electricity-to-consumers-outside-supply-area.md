@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 71: repealed, on 1 April 1994, by section 73.
+- Section 71: repealed, on 1 April 1994, by section 73.
