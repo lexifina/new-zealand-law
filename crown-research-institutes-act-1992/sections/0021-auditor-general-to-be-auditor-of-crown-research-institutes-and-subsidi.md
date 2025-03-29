@@ -6,7 +6,7 @@
 
 ## History
 
-- Section 21: substituted, on 1 July 2001, by section 53 of the Public Audit Act 2001 (2001 No 10).
+- Section 21: substituted, on 1 July 2001, by section 53 of the Public Audit Act 2001 (2001 No 10).
 - Section 21(1): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 21(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 21(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

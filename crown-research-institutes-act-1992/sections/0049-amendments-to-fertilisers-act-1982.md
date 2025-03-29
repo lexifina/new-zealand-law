@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 49(1): repealed (without coming into force), on 2 July 2001, by section 86(1) of the Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87).
+- Section 49(1): repealed (without coming into force), on 2 July 2001, by section 86(1) of the Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87).

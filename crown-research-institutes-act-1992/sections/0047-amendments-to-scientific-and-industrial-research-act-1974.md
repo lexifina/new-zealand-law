@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 47: repealed, on 10 April 1998, by section 48(4).
+- Section 47: repealed, on 10 April 1998, by section 48(4).

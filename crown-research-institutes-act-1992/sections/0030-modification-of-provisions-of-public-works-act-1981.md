@@ -6,7 +6,7 @@
 
   - **(b)** by another Crown Research Institute,—
 
-  where that transfer occurs not later than 30 June 1994.
+  where that transfer occurs not later than 30 June 1994.
 
 - **(2)** Nothing in sections 40 to 42 of the Public Works Act 1981 shall apply to the transfer of land or an interest in land to a Crown Research Institute (being a transfer to which this section applies) so long as the land or interest in land continues to be used for the purposes of a Crown Research Institute, but, if all or any part of the land or interest in land is no longer required for such purposes, sections 40 and 41 of that Act shall apply to the land or interest no longer required as if the Crown Research Institute were the Crown and the transfer of that land or interest to that Crown Research Institute were not a transfer to which this section applies.
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 30(3)﻿(a): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 30(3)﻿(a): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
