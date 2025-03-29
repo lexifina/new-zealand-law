@@ -16,6 +16,8 @@ Consumer Guarantees Act 1993
 
 Credit Contracts and Consumer Finance Act 2003
 
+Customer and Product Data Act 2025
+
 Fair Trading Act 1986
 
 Fencing Act 1978
@@ -25,6 +27,8 @@ Friendly Societies and Credit Unions Act 1982
 Motor Vehicle Securities Act 1989
 
 Subpart 6 of Part 2 of the Contract and Commercial Law Act 2017
+
+> Schedule 1 Part 2: amended, on 30 March 2025, by section 148 of the Customer and Product Data Act 2025 (2025 No 14).
 
 > Schedule 1 Part 2: amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
 
