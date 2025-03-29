@@ -14,11 +14,7 @@
 
     - **(ii)** the documents referred to in section 257(1)﻿(a) of the Companies Act 1993 (as applied by section 137A or 138 of this Act) have not been sent or delivered to the Registrar within 6 months after the liquidation is completed; or
 
-  - **(d)** if a liquidator sends or delivers to the Registrar—
-
-    - **(i)** the documents referred to in section 257(1)﻿(a) of the Companies Act 1993 (as applied by section 137A or 138 of this Act); and
-
-    - **(ii)** a copy of the notice referred to in section 140A(1)﻿(a).
+  - **(d)** if a liquidator sends or delivers to the Registrar the documents referred to in section 257(1)﻿(a) of the Companies Act 1993 (as applied by section 137A or 138 of this Act).
 
 - **(3)** A request may be made on the grounds—
 
@@ -31,3 +27,4 @@
 ## History
 
 - Section 140: replaced, on 1 April 2019, by section 41 of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 140(2)﻿(d): replaced, on 30 March 2025, by section 119 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).

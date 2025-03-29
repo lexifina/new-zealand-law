@@ -1,6 +1,6 @@
 # Section 70: Annual return
 
-- **(1)** Every registered society and branch shall once in every year, within 3 months after the close of the financial year of the society or branch or such extended period as the Registrar may in any particular case allow, send to the Registrar an annual return.
+- **(1)** Every registered society and branch shall once in every year, within 4 months after the balance date of the society or branch or such extended period as the Registrar may in any particular case allow, send to the Registrar an annual return.
 
 - **(2)** Every annual return shall relate to the affairs of the society or branch for the financial year preceding that in which the return is required to be sent, and, subject to subsection (3), shall be made in such form and contain such particulars as the Registrar may from time to time require.
 
@@ -22,6 +22,7 @@
 
 ## History
 
+- Section 70(1): amended, on 30 March 2025, by section 117 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 70(3)﻿(b): replaced, on 1 April 2014, by section 73(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 70(3)﻿(c): repealed, on 1 April 2014, by section 73(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 70(5): replaced, on 1 April 2014, by section 73(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

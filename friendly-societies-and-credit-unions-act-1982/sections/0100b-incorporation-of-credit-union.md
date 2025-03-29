@@ -12,7 +12,13 @@
 
   - **(e)** that the credit union’s name will comply with section 103; and
 
-  - **(f)** that there is no reason to expect that the credit union will not be operated in accordance with its rules and this Part.
+  - **(f)** that there is no reason to expect that the credit union will not be operated in accordance with its rules and this Part; and
+
+  - **(g)** that the credit union has at least 1 officer who lives in—
+
+    - **(i)** New Zealand; or
+
+    - **(ii)** an enforcement country (within the meaning of section 2(1) of the Companies Act 1993) and is a director or an officer of a body corporate that is incorporated in an enforcement country.
 
 - **(2)** The Registrar must—
 
@@ -43,3 +49,4 @@
 ## History
 
 - Section 100B: inserted, on 1 April 2019, by section 16 of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 100B(1)﻿(g): inserted, on 30 March 2025, by section 118 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).

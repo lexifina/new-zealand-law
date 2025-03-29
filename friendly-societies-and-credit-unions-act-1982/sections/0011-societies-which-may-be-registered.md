@@ -16,6 +16,12 @@
 
 - **(3A)** Subsection (3) does not apply to a licensed insurer.
 
+- **(3B)** No society or branch may be registered under this Part unless it has at least 1 officer who lives in—
+
+  - **(a)** New Zealand; or
+
+  - **(b)** an enforcement country (within the meaning of section 2(1) of the Companies Act 1993) and is a director or an officer of a body corporate that is incorporated in an enforcement country.
+
 - **(4)** In the case of specially authorised societies and their registered branches (if any) established pursuant to subsection (1)﻿(d)—
 
   - **(a)** the rules shall bind the society or registered branch and its members, and all persons claiming through them respectively, to the same extent as if each member had subscribed his name and (where appropriate) affixed his seal, and there were in such rules a covenant on the part of himself, his executors and administrators, to conform to such rules subject to the provisions of this Act:
@@ -28,4 +34,5 @@
 
 - Section 11(1)﻿(d): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 11(3A): inserted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 11(3B): inserted, on 30 March 2025, by section 116 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 11(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

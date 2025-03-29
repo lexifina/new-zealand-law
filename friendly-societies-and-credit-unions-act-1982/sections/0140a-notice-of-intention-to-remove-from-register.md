@@ -2,7 +2,7 @@
 
 - **(1)** The Registrar may remove a credit union from the register under section 140(2)﻿(b) to (d) only if—
 
-  - **(a)** the Registrar is satisfied that notice of the intention to remove the credit union from the register has been given in the prescribed manner to the public and all other prescribed persons (if any); and
+  - **(a)** the Registrar has given notice to the public and all other prescribed persons (if any) of the Registrar’s intention to remove the credit union from the register in the prescribed manner and containing the prescribed information; and
 
   - **(b)** the Registrar—
 
@@ -15,3 +15,4 @@
 ## History
 
 - Section 140A: inserted, on 1 April 2019, by section 41 of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 140A(1)﻿(a): replaced, on 30 March 2025, by section 120 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
