@@ -10,10 +10,13 @@
 
   - **(a)** before or at the time of sale; and
 
-  - **(b)** using a weighing or measuring instrument that is situated where the purchaser can easily see that instrument, any necessary weights or measures, and the recorded or indicated weight or measurement of the goods.
+  - **(b)** using a weighing or measuring instrument that is situated where the purchaser can easily see that instrument, any necessary weights or measures, and the recorded or indicated weight or measurement of the goods; and
+
+  - **(c)** if the goods are being weighed or measured by the seller, using a weighing or measuring instrument that is situated where the seller can easily see that instrument, any necessary weights or measures, and the recorded or indicated weight or measurement of the goods.
 
 - **(5)** A person who contravenes this section commits an offence.
 
 ## History
 
 - Section 15A: inserted, on 18 December 2013, by section 11 of the Weights and Measures Amendment Act 2013 (2013 No 145).
+- Section 15A(4)﻿(c): inserted, on 30 March 2025, by section 185 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
