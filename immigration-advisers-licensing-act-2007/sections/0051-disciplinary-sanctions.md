@@ -6,11 +6,21 @@
 
   - **(b)** a requirement to undertake specified training or otherwise remedy any deficiency within a specified period:
 
-  - **(c)** suspension of licence for the unexpired period of the licence, or until the person meets specified conditions:
+  - **(c)** suspension of licence for the unexpired period of the licence:
+
+  - **(ca)** suspension of licence until the Registrar is satisfied that the person meets specified conditions:
+
+  - **(cb)** a downgrade to the type of licence (for example, downgrading a full licence to a limited licence or a provisional licence):
 
   - **(d)** cancellation of licence:
 
-  - **(e)** an order preventing the person from reapplying for a licence for a period not exceeding 2 years, or until the person meets specified conditions:
+  - **(e)** an order preventing the person from reapplying for a licence—
+
+    - **(i)** for a specified period that the Tribunal considers appropriate; or
+
+    - **(ii)** until the Registrar is satisfied that the person meets specified conditions; or
+
+    - **(iii)** until the Tribunal is satisfied that the order may be lifted or varied in accordance with section 51A:
 
   - **(f)** an order for the payment of a penalty not exceeding $10,000:
 
@@ -27,3 +37,10 @@
 - **(4)** If an immigration adviser fails to demonstrate, to the satisfaction of the Registrar, compliance with a requirement imposed under subsection (1)﻿(b), the adviser's licence is deemed to be cancelled at the end of the specified period.
 
 - **(5)** Any payment ordered by the Tribunal under subsection (1)﻿(f) or (g) may be recovered as a debt due to the Crown.
+
+## History
+
+- Section 51(1)﻿(c): replaced, on 30 March 2025, by section 35(1) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Section 51(1)﻿(ca): inserted, on 30 March 2025, by section 35(1) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Section 51(1)﻿(cb): inserted, on 30 March 2025, by section 35(1) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Section 51(1)﻿(e): replaced, on 30 March 2025, by section 35(2) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).

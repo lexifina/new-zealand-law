@@ -10,7 +10,7 @@ The following persons are exempt from the requirement to be licensed:
 
 - **(d)** employees of the public service who provide immigration advice within the scope of their employment agreement:
 
-- **(e)** lawyers:
+- **(e)** lawyers and employees of lawyers and of incorporated law firms:
 
 - **(f)** persons employed by or working as volunteers for community law centres (as defined in section 6 of the Lawyers and Conveyancers Act 2006), where at least 1 lawyer—
 
@@ -30,5 +30,6 @@ The following persons are exempt from the requirement to be licensed:
 
 ## History
 
+- Section 11(e): amended, on 30 March 2025, by section 27 of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 - Section 11(h): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 11(h)﻿(ii): substituted, on 25 February 2011, by regulation 3 of the Immigration Advisers Licensing (Partial Removal of Exemption) Regulations 2011 (SR 2011/19).

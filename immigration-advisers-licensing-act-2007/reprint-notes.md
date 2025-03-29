@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10):
+Part 5
+
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
@@ -47,4 +50,4 @@ Immigration Advisers Licensing (Partial Removal of Exemption) Regulations 2011 (
 
 Immigration Advisers Licensing Amendment Act 2010
 
-Immigration Act 2009 (2009 No 51): section 406(1)
+Immigration Act 2009 (2009 No 51): section 406(1)

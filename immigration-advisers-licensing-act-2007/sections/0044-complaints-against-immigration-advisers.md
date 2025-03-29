@@ -18,14 +18,18 @@
 
   - **(e)** a breach of the code of conduct.
 
-- **(3)** A complaint—
+- **(3)** A complaint must—
 
-  - **(a)** must be made in writing; and
+  - **(a)** be made in writing; and
 
-  - **(b)** must specify the ground or grounds that form the basis of the complaint; and
+  - **(b)** include the name and contact details of the complainant; and
 
-  - **(c)** must state whether or not the complainant has made attempts to resolve the complaint using the immigration adviser's (or former licensed immigration adviser's) own complaints procedure, and the outcome (if any) of that process; and
+  - **(c)** state the subject matter of the complaint; and
 
-  - **(d)** must be accompanied by copies of any supporting documentation; and
+  - **(d)** include any appropriate documentation held by, or available to, the complainant; and
 
-  - **(e)** may not be made anonymously.
+  - **(e)** state whether or not the complainant has made attempts to resolve the complaint using the immigration adviser’s (or former licensed immigration adviser’s) own complaints procedure, and the outcome (if any) of that process.
+
+## History
+
+- Section 44(3): replaced, on 30 March 2025, by section 34 of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).

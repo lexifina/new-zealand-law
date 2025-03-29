@@ -48,6 +48,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(f)** an appeal in relation to an immigration matter
 
+**incorporated law firm** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
+
 **lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
 
 **licence** means a licence granted under this Act to operate as an immigration adviser
@@ -86,6 +88,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *competency standards*: replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 5 *immigration application or request*: substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 5 *immigration matter*: substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 5 *incorporated law firm*: inserted, on 30 March 2025, by section 25 of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 - Section 5 *permit*: repealed, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 5 *settlement services*: amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 5 *visa*: substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

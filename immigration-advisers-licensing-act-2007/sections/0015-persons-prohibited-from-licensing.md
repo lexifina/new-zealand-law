@@ -12,17 +12,14 @@
 
   - **(e)** is unlawfully in New Zealand.
 
-- **(2)** Persons who hold or have held any of the following offices or employment are prohibited from being licensed while holding the office or employment or at any time within 12 months after leaving the office or employment:
+- **(2)** A Minister of Immigration or an Associate Minister of Immigration in the New Zealand Government may not be licensed while holding that office and for the 12-month period after leaving that office.
 
-  - **(a)** Ministers of Immigration and Associate Ministers of Immigration in the New Zealand Government:
-
-  - **(b)** any immigration officer, visa officer, or refugee status officer (as defined in the Immigration Act 1987):
-
-  - **(c)** any immigration officer or refugee and protection officer (as defined in the Immigration Act 2009).
+- **(3)** An immigration officer or a refugee and protection officer (as defined in the Immigration Act 2009) may not be licensed while employed in that role.
 
 ## History
 
 - Section 15(1)﻿(b): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 15(1)﻿(c): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 15(1)﻿(d): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
-- Section 15(2)﻿(c): added, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 15(2): replaced, on 30 March 2025, by section 28 of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Section 15(3): inserted, on 30 March 2025, by section 28 of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).

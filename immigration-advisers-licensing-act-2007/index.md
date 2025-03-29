@@ -21,7 +21,7 @@
 - [Section 6: Prohibition on providing immigration advice unless licensed or exempt](sections/0006-prohibition-on-providing-immigration-advice-unless-licensed-or-exempt.md)
 - [Section 7: What constitutes immigration advice](sections/0007-what-constitutes-immigration-advice.md)
 - [Section 8: Offshore immigration advice](sections/0008-offshore-immigration-advice.md)
-- [Section 9: No acceptance of immigration applications or requests from unlicensed immigration advisers](sections/0009-no-acceptance-of-immigration-applications-or-requests-from-unlicensed.md)
+- [Section 9: Immigration applications or requests from unlicensed immigration advisers](sections/0009-immigration-applications-or-requests-from-unlicensed-immigration-advis.md)
 - [Section 10: Who may be licensed as immigration adviser](sections/0010-who-may-be-licensed-as-immigration-adviser.md)
 - [Section 11: Persons exempt from licensing](sections/0011-persons-exempt-from-licensing.md)
 - [Section 12: Exemption, or removal of exemption, by Order in Council](sections/0012-exemption-or-removal-of-exemption-by-order-in-council.md)
@@ -82,6 +82,7 @@
 - [Section 50: Determination of complaint by Tribunal](sections/0050-determination-of-complaint-by-tribunal.md)
 - [Section 50A: Suppression orders](sections/0050a-suppression-orders.md)
 - [Section 51: Disciplinary sanctions](sections/0051-disciplinary-sanctions.md)
+- [Section 51A: Lifting or varying order](sections/0051a-lifting-or-varying-order.md)
 - [Section 52: Enforcement of disciplinary sanctions](sections/0052-enforcement-of-disciplinary-sanctions.md)
 - [Section 53: Suspension of licence pending outcome of complaint](sections/0053-suspension-of-licence-pending-outcome-of-complaint.md)
 - [Section 54: Appeal to Tribunal against determination by Registrar to reject complaint](sections/0054-appeal-to-tribunal-against-determination-by-registrar-to-reject-compla.md)
@@ -128,6 +129,7 @@
 
 - [Section 77: Register of licensed immigration advisers](sections/0077-register-of-licensed-immigration-advisers.md)
 - [Section 78: Contents of register](sections/0078-contents-of-register.md)
+- [Section 78A: Registrar may restrict public access to register](sections/0078a-registrar-may-restrict-public-access-to-register.md)
 - [Section 79: Alterations to register](sections/0079-alterations-to-register.md)
 - [Section 80: Search of register](sections/0080-search-of-register.md)
 
@@ -135,7 +137,7 @@
 
 - [Section 81: Right of appeal](sections/0081-right-of-appeal.md)
 - [Section 82: District Court may make interim order](sections/0082-district-court-may-make-interim-order.md)
-- [Section 83: Duties of Registrar if interim order made](sections/0083-duties-of-registrar-if-interim-order-made.md)
+- [Section 83: Effect of interim order](sections/0083-effect-of-interim-order.md)
 - [Section 84: Determination of appeal](sections/0084-determination-of-appeal.md)
 - [Section 85: Appeal to High Court on question of law](sections/0085-appeal-to-high-court-on-question-of-law.md)
 

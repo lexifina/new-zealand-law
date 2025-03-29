@@ -27,3 +27,9 @@
   - **(a)** whose licence has been cancelled or suspended at any time; or
 
   - **(b)** whose application for a licence has been refused.
+
+- **(3)** The register may also contain any other information that the Registrar considers relevant, taking into account the purposes of the register as set out in section 77(2).
+
+## History
+
+- Section 78(3): inserted, on 30 March 2025, by section 39 of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).

@@ -1,14 +1,16 @@
 # Section 53: Suspension of licence pending outcome of complaint
 
-- **(1)** The Tribunal may suspend a licence where—
+- **(1)** The Tribunal may suspend a licence if—
 
   - **(a)** a complaint has been made about the licensed immigration adviser; and
 
-  - **(b)** the complaint has been referred to the Tribunal by the Registrar under section 45(3) or 46(2); and
+  - **(b)** the complaint—
 
-  - **(c)** the complaint is being prepared for submission to the Tribunal; and
+    - **(i)** has been referred to the Tribunal by the Registrar under section 45(3) or 46(2); or
 
-  - **(d)** the Tribunal considers that it is necessary or desirable to suspend the licence having regard to the interests of the public.
+    - **(ii)** is being prepared for submission to the Tribunal; and
+
+  - **(c)** the Tribunal considers that it is necessary or desirable to suspend the licence having regard to the interests of the public.
 
 - **(2)** The process for suspending a licence under this section is as follows:
 
@@ -34,4 +36,5 @@
 
 ## History
 
+- Section 53(1): replaced, on 30 March 2025, by section 37 of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 - Section 53(3)﻿(a): amended, on 24 October 2019, by section 71 of the Statutes Amendment Act 2019 (2019 No 56).

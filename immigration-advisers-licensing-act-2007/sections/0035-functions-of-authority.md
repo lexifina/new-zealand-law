@@ -16,6 +16,8 @@
 
   - **(g)** to provide procedures for the lodging of complaints, including requiring immigration advisers to set up their own complaints processes:
 
+  - **(ga)** to refer complaints to the Tribunal:
+
   - **(h)** to carry out such other functions as may be conferred on the Authority by this Act or any other enactment:
 
   - **(i)** to carry out any functions that are incidental and related to, or consequential on, the functions referred to in paragraphs (a) to (h).
@@ -25,3 +27,4 @@
 ## History
 
 - Section 35(1)﻿(c): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 35(1)﻿(ga): inserted, on 30 March 2025, by section 33 of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
