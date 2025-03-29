@@ -26,7 +26,7 @@
 
   - **(i)** to refer the following to the Board:
 
-    - **(i)** proposals for membership of standards development committees:
+    - **(i)** proposals for persons to be appointed or removed as members of standards development committees or other development committees:
 
     - **(ii)** draft standards:
 
@@ -61,3 +61,7 @@
     - **(iii)** the importance of maintaining expert input into the standards development process.
 
 - **(3)** In performing the functions referred to in subsection (1)﻿(o), the NZ Standards Executive must act under the direction of the Minister and the chief executive.
+
+## History
+
+- Section 7(1)﻿(i)﻿(i): replaced, on 30 March 2025, by section 162 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).

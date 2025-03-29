@@ -14,10 +14,21 @@
 
   - **(b)** decline the proposal with reasons.
 
-- **(4)** The NZ Standards Executive may—
+- **(4)** The NZ Standards Executive may, by written notice to the relevant member,—
 
   - **(a)** appoint any person to be a member of a standards development committee whose membership has been approved by the Board:
 
   - **(b)** appoint any member to be the chairperson of a standards development committee whose appointment as chairperson has been approved by the Board.
 
 - **(5)** The NZ Standards Executive must not appoint any person to be chairperson of a standards development committee who is personally interested in the work of that committee.
+
+- **(6)** The NZ Standards Executive must give a copy of a notice—
+
+  - **(a)** appointing a person as a member of a standards development committee to the chairperson as soon as practicable after giving the notice to the relevant member; and
+
+  - **(b)** appointing a member of a standards development committee as the chairperson to the other members of the committee as soon as practicable after giving the notice to the relevant member.
+
+## History
+
+- Section 16(4): amended, on 30 March 2025, by section 164(1) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 16(6): inserted, on 30 March 2025, by section 164(2) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).

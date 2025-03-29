@@ -48,10 +48,18 @@
 - [Section 22: Standards development committees’ work product and working materials](sections/0022-standards-development-committees-work-product-and-working-materials.md)
 - [Section 23: Liability of members](sections/0023-liability-of-members.md)
 - [Section 24: Insurance for liability of member](sections/0024-insurance-for-liability-of-member.md)
+- [Section 24A: Removal of members of standards development committees](sections/0024a-removal-of-members-of-standards-development-committees.md)
+- [Section 24B: Just cause for removal of members](sections/0024b-just-cause-for-removal-of-members.md)
+- [Section 24C: Process for removal of members](sections/0024c-process-for-removal-of-members.md)
+- [Section 24D: No compensation for member’s loss of office](sections/0024d-no-compensation-for-members-loss-of-office.md)
+- [Section 24E: Resignation of members](sections/0024e-resignation-of-members.md)
+- [Section 24F: Members ceasing to hold office](sections/0024f-members-ceasing-to-hold-office.md)
 
 *Membership of other development committees*
 
 - [Section 25: Membership of other development committees](sections/0025-membership-of-other-development-committees.md)
+- [Section 25A: Removal of members of other development committees](sections/0025a-removal-of-members-of-other-development-committees.md)
+- [Section 25B: Application of sections 24B to 24F](sections/0025b-application-of-sections-24b-to-24f.md)
 
 *Fees for New Zealand Standards and cost recovery*
 
