@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): section 264
+
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): sections 173, 174
 
 Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27):
@@ -166,7 +168,7 @@ Department of Justice (Restructuring) Act 1995 (1995 No 39): section 10(1)
 
 Banking Act Repeal Act 1995 (1995 No 32): section 2(2)
 
-Government Superannuation Fund Amendment Act 1995 (1995 No 28): section 31
+Government Superannuation Fund Amendment Act 1995 (1995 No 28): section 31
 
 Income Tax Act 1994 (1994 No 164): section YB 1
 

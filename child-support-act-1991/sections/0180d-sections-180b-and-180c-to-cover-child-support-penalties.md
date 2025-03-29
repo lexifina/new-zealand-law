@@ -10,7 +10,7 @@ In sections 180B and 180C, **child support debt** includes the following:
 
 - **(bb)** a pre-2021 penalty (as defined in section 135) imposed in relation to child support:
 
-- **(c)** a penalty imposed under section 45 as in force before 1 April 2015 (including as applied on and after that date by clauses 1A and 2A of Schedule 1).
+- **(c)** a penalty imposed under section 45 as in force before 1 April 2015 (including as applied on and after that date by clauses 1A and 2A of Schedule 1).
 
 ## History
 

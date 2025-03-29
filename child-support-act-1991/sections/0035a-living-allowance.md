@@ -2,7 +2,7 @@
 
 - **(1)** A parent's **living allowance** in a child support year is the appropriate amount referred to in subsection (2)—
 
-  - **(a)** increased by the total amount of income tax deductions that would be required to make the rate a gross, rather than a net, rate (as determined as at 1 January in the immediately preceding child support year, in accordance with section RD 11(3) of the Income Tax Act 2007); and
+  - **(a)** increased by the total amount of income tax deductions that would be required to make the rate a gross, rather than a net, rate (as determined as at 1 January in the immediately preceding child support year, in accordance with section RD 11(3) of the Income Tax Act 2007); and
 
   - **(b)** annualised.
 

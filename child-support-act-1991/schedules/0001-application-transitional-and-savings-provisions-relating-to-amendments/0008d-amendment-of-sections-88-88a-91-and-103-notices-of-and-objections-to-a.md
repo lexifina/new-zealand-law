@@ -2,7 +2,7 @@
 
 - **(1)** The amendments made by sections 25, 26, 29, and 39 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 apply only in relation to assessments (including amended assessments) made after the date on which that Act receives the Royal assent in respect of the child support year commencing on 1 April 2015 or a later child support year (subject to subclause (2)).
 
-- **(2)** The amendments made by section 29(1), (2), and (4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 also apply in relation to amended assessments made on or before the date on which that Act receives the Royal assent in respect of the child support year commencing on 1 April 2015 or a later child support year.
+- **(2)** The amendments made by section 29(1), (2), and (4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 also apply in relation to amended assessments made on or before the date on which that Act receives the Royal assent in respect of the child support year commencing on 1 April 2015 or a later child support year.
 
 - **(3)** The Commissioner must, despite section 92(1) and (2), accept for consideration an objection to an amended assessment in relation to which the amendments referred to in subclause (2) apply if—
 

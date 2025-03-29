@@ -35,4 +35,4 @@ The objects of this Act are—
 - Section 4(h): amended, on 1 April 2015, by section 7(5) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 4(j): amended, on 1 April 2015, by section 7(6)﻿(a) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 4(j): amended, on 1 April 2015, by section 7(6)﻿(b) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 4(k): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 4(k): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).

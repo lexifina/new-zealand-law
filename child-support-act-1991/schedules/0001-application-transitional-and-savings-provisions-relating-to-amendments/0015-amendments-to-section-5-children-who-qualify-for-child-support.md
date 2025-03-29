@@ -6,7 +6,7 @@
 
 - **(3)** The old section 5 continues to apply if the child turned 18 before commencement of section 5(2) of the 2021 Amendment Act as if section 5(2) of the 2021 Amendment Act had not been enacted.
 
-- **(4)** The old section 5(4) continues to apply in relation to the child support year starting on 1 April 2015.
+- **(4)** The old section 5(4) continues to apply in relation to the child support year starting on 1 April 2015.
 
 ## History
 

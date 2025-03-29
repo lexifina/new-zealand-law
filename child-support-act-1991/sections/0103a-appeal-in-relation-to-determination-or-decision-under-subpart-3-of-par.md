@@ -24,6 +24,6 @@
 
 ## History
 
-- Section 103A: inserted, on 26 September 2006, by section 25 of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 103A: inserted, on 26 September 2006, by section 25 of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 103A(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 103A(2)﻿(b): amended, on 6 October 2023, by section 35 of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).

@@ -378,7 +378,7 @@
 
 ### Part 6B: Departure from formula assessment of child support initiated by Commissioner
 
-> Part 6B: inserted, on 26 September 2006, by section 24 of the Child Support Amendment Act 2006 (2006 No 42).
+> Part 6B: inserted, on 26 September 2006, by section 24 of the Child Support Amendment Act 2006 (2006 No 42).
 
 - [Section 96Q: Commissioner may make determination under this Part](sections/0096q-commissioner-may-make-determination-under-this-part.md)
 - [Section 96R: Matters that Commissioner must be satisfied of before making determination](sections/0096r-matters-that-commissioner-must-be-satisfied-of-before-making-determina.md)
@@ -480,7 +480,7 @@
 
 ### Part 8: Collection of financial support
 
-> Heading: inserted, on 26 September 2006, by section 32(1) of the Child Support Amendment Act 2006 (2006 No 42).
+> Heading: inserted, on 26 September 2006, by section 32(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
 > Heading: inserted, on 25 February 2016, by section 41 of the Child Support Amendment Act 2013 (2013 No 12).
 

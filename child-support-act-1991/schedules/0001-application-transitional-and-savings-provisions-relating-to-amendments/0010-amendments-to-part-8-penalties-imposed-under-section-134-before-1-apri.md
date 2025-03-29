@@ -4,7 +4,7 @@
 
 - **(2)** The reference in section 134(1) (as substituted on 1 April 2016) to a financial support debt incurred before 1 April 2016 includes any initial late payment penalties or incremental penalties or both that are imposed under section 134(1) (as in force before 1 April 2016) in respect of, and that are deemed under section 134(2) (as in force before 1 April 2016) to be of the same nature as, that debt.
 
-- **(3)** An initial late payment penalty (seventh day after due date) under section 134(3) (as substituted on 1 April 2016) must not be imposed on a financial support debt on which an initial late payment penalty under section 134(1)﻿(a) (as in force before 1 April 2016) was imposed on or after 25 March 2016.
+- **(3)** An initial late payment penalty (seventh day after due date) under section 134(3) (as substituted on 1 April 2016) must not be imposed on a financial support debt on which an initial late payment penalty under section 134(1)﻿(a) (as in force before 1 April 2016) was imposed on or after 25 March 2016.
 
 - **(4)** Section 134(4) (as substituted on 1 April 2016) applies to a financial support debt on which an initial late payment penalty under section 134(1)﻿(a) (as in force before 1 April 2016) was imposed on or after 1 March 2016.
 

@@ -102,7 +102,7 @@
 
   **income percentage** means, in relation to a parent of a qualifying child, that parent's percentage of the combined child support income amounts of all the child's parents, as determined under section 33
 
-  **inflation percentage** means, in relation to a child support year, the movement in the all groups index number of the Consumers Price Index during the 12-month period that ends with 31 December before the start of the child-support year
+  **inflation percentage** means, in relation to a child support year, the movement in the all groups index number of the Consumers Price Index during the 12-month period that ends with 31 December before the start of the child-support year
 
   **last relevant tax year** means,—
 
@@ -180,7 +180,7 @@
 
   - **(c)** the trustees of a trust
 
-  **unsupported child’s benefit** means unsupported child’s benefit under section 46 of the Social Security Act 2018
+  **unsupported child’s benefit** means unsupported child’s benefit under section 46 of the Social Security Act 2018
 
   **withholding income** means—
 
@@ -270,7 +270,7 @@
 - Section 2(1) *receiving carer*: replaced, on 25 February 2016, by section 4(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 2(1) *relevant average weekly earnings amount*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *shared custody child*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 2(1) *social security beneficiary*: inserted (with effect on 26 November 2018), on 24 March 2021, by section 4(2) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 2(1) *social security beneficiary*: inserted (with effect on 26 November 2018), on 24 March 2021, by section 4(2) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 2(1) *social security benefit*: replaced, on 1 July 2023, by section 4(2) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 2(1) *source deduction payment*: substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *spousal maintenance*: repealed, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).

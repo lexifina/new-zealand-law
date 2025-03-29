@@ -16,7 +16,7 @@
 
   - **(b)** an overseas school.
 
-- **(3)** A child who is enrolled at a registered school and attends it until the end of the school's academic year is deemed to be enrolled at and attending the school until 31 December in that year.
+- **(3)** A child who is enrolled at a registered school and attends it until the end of the school's academic year is deemed to be enrolled at and attending the school until 31 December in that year.
 
 - **(4)** However, the latest that a child qualifies for child support is 31 December in the year in which they turn 18, regardless of whether they are still enrolled at and attending a school after that date.
 

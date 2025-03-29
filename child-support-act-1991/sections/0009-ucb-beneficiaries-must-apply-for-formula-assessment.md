@@ -72,7 +72,7 @@
 
   - **(f)** a sibling of the qualifying child
 
-  **violence** has the same meaning as in section 9 of the Family Violence Act 2018.
+  **violence** has the same meaning as in section 9 of the Family Violence Act 2018.
 
 ## History
 
