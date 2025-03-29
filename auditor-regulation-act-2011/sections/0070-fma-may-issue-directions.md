@@ -1,6 +1,6 @@
 # Section 70: FMA may issue directions
 
-- **(1)** Subsection (2) applies if, after a quality review is completed, the FMA is satisfied on reasonable grounds that the systems, policies, and procedures of the audit firm or the licensed auditor are not sufficient in terms of—
+- **(1)** Subsection (2) applies if the FMA is satisfied on reasonable grounds that the systems, policies, and procedures of the audit firm or the licensed auditor are not sufficient in terms of—
 
   - **(a)** promoting compliance with—
 
@@ -30,6 +30,7 @@
 
 ## History
 
+- Section 70(1): amended, on 30 March 2025, by section 19 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 70(1)﻿(a)﻿(i): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 70(1)﻿(b): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 70(3): amended, on 1 April 2014, by section 128(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

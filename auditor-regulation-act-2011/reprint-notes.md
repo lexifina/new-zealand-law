@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11):
+Part 2, section 106(1)
+
 Companies Office Registers Funding Validation Act 2022 (2022 No 27): section 5
 
 Secondary Legislation Act 2021 (2021 No 7): section 3

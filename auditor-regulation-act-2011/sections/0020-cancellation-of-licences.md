@@ -42,9 +42,10 @@
 
   - **(a)** treated as cancelled under section 61:
 
-  - **(b)** cancelled by the FMA under subpart 6 or 7.
+  - **(b)** cancelled by the FMA under subpart 6A or 7.
 
 ## History
 
 - Section 20(1)﻿(c): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 20(1)﻿(c)﻿(i): amended, on 1 April 2014, by section 128(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 20(4)﻿(b): amended, on 30 March 2025, by section 10 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).

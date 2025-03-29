@@ -12,6 +12,12 @@ The FMA's functions under this Act are as follows:
 
 - **(e)** to conduct quality reviews and investigations under subparts 6 and 7 of Part 2:
 
+- **(ea)** to issue directions under subpart 6A of Part 2:
+
 - **(f)** to take over and perform regulatory functions under subpart 8 of Part 2:
 
 - **(g)** to perform or exercise any other functions, powers, and duties conferred or imposed on it by or under this Act.
+
+## History
+
+- Section 5(ea): inserted, on 30 March 2025, by section 8 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).

@@ -1,3 +1,7 @@
 # Section 82: Amendments to other Acts
 
-The enactments specified in the Schedule are amended in the manner indicated in that schedule.
+*[repealed]*
+
+## History
+
+- Section 82: repealed, on 30 March 2025, by section 22 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).

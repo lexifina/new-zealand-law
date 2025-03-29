@@ -17,6 +17,7 @@
 - [Section 5: FMA's functions under this Act](sections/0005-fma-s-functions-under-this-act.md)
 - [Section 6: Interpretation](sections/0006-interpretation.md)
 - [Section 7: Act binds the Crown](sections/0007-act-binds-the-crown.md)
+- [Section 7A: Transitional, savings, and related provisions](sections/0007a-transitional-savings-and-related-provisions.md)
 
 *Key provisions*
 
@@ -126,13 +127,20 @@
 - [Section 65: FMA must ensure that regular quality reviews are carried out](sections/0065-fma-must-ensure-that-regular-quality-reviews-are-carried-out.md)
 - [Section 66: FMA may make arrangements for quality review to be carried out on its behalf](sections/0066-fma-may-make-arrangements-for-quality-review-to-be-carried-out-on-its.md)
 - [Section 67: Restrictions on application of section 65](sections/0067-restrictions-on-application-of-section-65.md)
-- [Section 68: Quality review must include certain matters](sections/0068-quality-review-must-include-certain-matters.md)
+- [Section 68: Miscellaneous matters relating to quality review](sections/0068-miscellaneous-matters-relating-to-quality-review.md)
 - [Section 69: Offence to hinder, obstruct, or delay FMA](sections/0069-offence-to-hinder-obstruct-or-delay-fma.md)
+- [Section 69A: FMA must prepare report on quality reviews](sections/0069a-fma-must-prepare-report-on-quality-reviews.md)
+- [Section 69B: FMA may prepare reports about particular quality reviews](sections/0069b-fma-may-prepare-reports-about-particular-quality-reviews.md)
+
+#### Subpart 6A: Directions and orders
+
+> Subpart 6A heading: inserted, on 30 March 2025, by section 18 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
 - [Section 70: FMA may issue directions](sections/0070-fma-may-issue-directions.md)
 - [Section 71: Consequences of failing to comply with directions](sections/0071-consequences-of-failing-to-comply-with-directions.md)
 - [Section 72: Miscellaneous matters relating to directions and orders](sections/0072-miscellaneous-matters-relating-to-directions-and-orders.md)
-- [Section 73: FMA must prepare annual report](sections/0073-fma-must-prepare-annual-report.md)
-- [Section 74: FMA may prepare reports about particular quality reviews](sections/0074-fma-may-prepare-reports-about-particular-quality-reviews.md)
+- [Section 73: FMA must prepare annual report](sections/0073-fma-must-prepare-annual-report.md) *(repealed)*
+- [Section 74: FMA may prepare reports about particular quality reviews](sections/0074-fma-may-prepare-reports-about-particular-quality-reviews.md) *(repealed)*
 
 #### Subpart 7: Investigations by FMA
 
@@ -152,7 +160,7 @@
 
 #### Subpart 1: Amendments to other enactments
 
-- [Section 82: Amendments to other Acts](sections/0082-amendments-to-other-acts.md)
+- [Section 82: Amendments to other Acts](sections/0082-amendments-to-other-acts.md) *(repealed)*
 - [Section 83: Amendment to Securities Regulations 2009](sections/0083-amendment-to-securities-regulations-2009.md)
 
 #### Subpart 2: Regulations
@@ -185,4 +193,4 @@
 
 ### Schedules
 
-- [Schedule : Amendments to other Acts relating to auditor regulation](schedules/9999-amendments-to-other-acts-relating-to-auditor-regulation.md)
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)

@@ -14,7 +14,7 @@
 
   **company** has the same meaning as in section 2(1) of the Companies Act 1993
 
-  **director** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
+  **director** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
   **disciplinary body**,—
 
@@ -42,7 +42,7 @@
 
     - **(iii)** the financial statements referred to in section 461B of the Financial Markets Conduct Act 2013; and
 
-  - **(b)** includes any audit or review required to be carried out under the regulations made, or exemptions granted, under the Financial Markets Conduct Act 2013 or the Securities Act 1978 by a qualified auditor (within the meaning of either of those Acts); and
+  - **(b)** includes any audit or review required to be carried out under the regulations made, or exemptions granted, under the Financial Markets Conduct Act 2013 by a qualified FMC auditor (within the meaning of that Act); and
 
   - **(c)** includes any audit of the financial statements or group financial statements prepared under the Financial Reporting Act 1993 in accordance with section 55 of the Financial Reporting Act 2013; and
 
@@ -72,7 +72,7 @@
 
   **limited partnership** means—
 
-  - **(a)** a limited partnership that is registered under section 51 of the Limited Partnerships Act 2008; or
+  - **(a)** a limited partnership that is registered under section 51 of the Limited Partnerships Act 2008; or
 
   - **(b)** an overseas limited partnership within the meaning of the Limited Partnerships Act 2008
 
@@ -142,6 +142,7 @@
 - Section 6(1) *engagement partner or director*: amended, on 1 July 2015, by section 4(2) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 - Section 6(1) *financial statements*: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *FMC audit*: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *FMC audit* paragraph (b): amended, on 30 March 2025, by section 106(1) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 6(1) *FMC reporting entity*: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *group financial statements*: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *issuer*: repealed, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

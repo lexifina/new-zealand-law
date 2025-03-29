@@ -14,7 +14,7 @@
 
   - **(d)** has failed to comply with a condition of its registration; or
 
-  - **(e)** has failed to comply with a direction issued under subpart 6; or
+  - **(e)** has failed to comply with a direction issued under subpart 6A; or
 
   - **(f)** has failed to comply with section 87(6).
 
@@ -37,6 +37,7 @@
 - Section 29(1)﻿(a): replaced, on 1 July 2015, by section 9(3) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 - Section 29(1)﻿(ca): inserted, on 1 July 2015, by section 9(4) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 - Section 29(1)﻿(cb): inserted, on 1 July 2015, by section 9(4) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 29(1)﻿(e): amended, on 30 March 2025, by section 13 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 29(2): replaced, on 1 July 2015, by section 9(5) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 - Section 29(3): inserted, on 1 July 2015, by section 9(5) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 - Section 29(4): inserted, on 1 July 2015, by section 9(5) of the Auditor Regulation Amendment Act 2014 (2014 No 62).

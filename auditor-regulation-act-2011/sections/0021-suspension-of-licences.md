@@ -28,9 +28,10 @@
 
   - **(a)** treated as suspended under section 61:
 
-  - **(b)** suspended by the FMA under subpart 6 or 7.
+  - **(b)** suspended by the FMA under subpart 6A or 7.
 
 ## History
 
 - Section 21(1)﻿(b): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 21(1)﻿(b)﻿(i): amended, on 1 April 2014, by section 128(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 21(5)﻿(b): amended, on 30 March 2025, by section 11 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
