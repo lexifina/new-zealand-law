@@ -10,7 +10,7 @@
 
 - **(2)** The chairperson must also give a copy of the notice to any complainant.
 
-- **(3)** The notice must require the social worker to inform the Tribunal in writing, not later than a date specified in it (being not less than 10 working days after the date on which the social worker receives the notice), whether he or she wishes to be heard by the Tribunal, either personally or by a representative.
+- **(3)** The notice must require the social worker to inform the Tribunal in writing, not later than a date specified in it (being not less than 10 working days after the date on which the social worker receives the notice), whether the social worker wishes to be heard by the Tribunal, either personally or by a representative.
 
 - **(4)** If the social worker fails to notify the Tribunal as required by subsection (3), the social worker is entitled to appear and to be heard at the hearing, but only on conditions (as to payment of costs and expenses or otherwise) that the Tribunal thinks fit and orders.
 
@@ -18,3 +18,4 @@
 
 - Section 76(1): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 76(1)﻿(a): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 76(3): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).

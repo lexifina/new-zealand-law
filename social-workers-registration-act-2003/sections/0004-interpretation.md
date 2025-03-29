@@ -52,7 +52,7 @@ In this Act, unless the context otherwise requires,—
 
 **transition day** means the day 6 months after the commencement of Parts 2 to 4
 
-**Tribunal** means the Social Workers Complaints and Disciplinary Tribunal established by section 114
+**Tribunal** means the Social Workers Disciplinary Tribunal established by section 114
 
 **working day** means a day of the week other than—
 
@@ -73,5 +73,6 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *scope of practice*: replaced, on 27 February 2021, by section 6(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 4 *social work service*: inserted, on 28 February 2019, by section 5(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 4 *social worker*: inserted, on 28 February 2019, by section 5(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 4 *Tribunal*: amended, on 30 March 2025, by section 22 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 4 *working day*: replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 4 *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).

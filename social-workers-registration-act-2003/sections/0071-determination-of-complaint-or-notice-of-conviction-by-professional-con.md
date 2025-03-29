@@ -1,6 +1,6 @@
 # Section 71: Determination of complaint or notice of conviction by professional conduct committee
 
-- **(1)** As soon as is reasonably practicable after a complaint or notice of conviction is referred to a professional conduct committee, it must determine whether—
+- **(1)** As soon as is reasonably practicable after a complaint or notice of conviction is referred to a professional conduct committee, the committee must make 1 or more of the following determinations—
 
   - **(a)** the Board should review the competence or fitness of the social worker concerned to practise as a social worker (or both); or
 
@@ -28,7 +28,7 @@
 
   - **(d)** no further steps should be taken under this Act in relation to the complaint or conviction.
 
-- **(2)** In making its determination, the committee—
+- **(2)** In making a determination, the committee—
 
   - **(a)** may undertake or arrange for any investigations it thinks necessary; and
 
@@ -38,25 +38,25 @@
 
     - **(ii)** the consequences (if any) of any investigation or consideration carried out.
 
-- **(3)** Before making its determination,—
+- **(3)** Before making a determination,—
 
   - **(a)** the committee—
 
     - **(i)** must give the social worker a reasonable opportunity to make a written explanation or statement in relation to the complaint or conviction; and
 
-    - **(ii)** may, on the social worker's application or of its own motion, give him or her a reasonable opportunity to appear before it to make an explanation or statement in relation to the complaint or conviction; and
+    - **(ii)** may, on the social worker's application or of its own motion, give the social worker a reasonable opportunity to appear before it to make an explanation or statement in relation to the complaint or conviction; and
 
   - **(b)** in the case of a complaint, the committee—
 
     - **(i)** must give the complainant a reasonable opportunity to make a written statement in relation to it; and
 
-    - **(ii)** may, on the complainant's application or of its own motion, give him or her a reasonable opportunity to appear before the committee to make a statement in relation to it.
+    - **(ii)** may, on the complainant's application or of its own motion, give the social worker a reasonable opportunity to appear before the committee to make a statement in relation to it.
 
 - **(4)** The committee may require a complaint referred to it to be supported by a statutory declaration.
 
-- **(5)** A person exercising his or her right to appear before the committee to make a statement in relation to a complaint is entitled to be accompanied by 1 person of his or her choice who agrees to attend.
+- **(5)** A person exercising the person’s right to appear before the committee to make a statement in relation to a complaint is entitled to be accompanied by 1 person of the person’s choice who agrees to attend.
 
-- **(6)** The committee may permit a person exercising his or her right to appear before the committee to make a statement in relation to a complaint to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection (5).
+- **(6)** The committee may permit a person exercising the person’s right to appear before the committee to make a statement in relation to a complaint to be accompanied by any number of people of the person’s choice who agree to attend, in addition to the person by whom the person is entitled to be accompanied by subsection (5).
 
 - **(7)** If the committee makes a determination that no further steps should be taken under this Act in relation to a complaint or conviction,—
 
@@ -72,8 +72,17 @@
 
 - Section 71 heading: amended, on 28 February 2019, by section 96(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 71 heading: amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 71(1): amended, on 30 March 2025, by section 12(1) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 71(1): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 71(1)﻿(a): amended, on 27 February 2021, by section 144(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 71(1)﻿(a): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 71(1)﻿(ab): inserted, on 27 February 2021, by section 97 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 71(1)﻿(b): replaced, on 28 February 2019, by section 96(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 71(2): amended, on 30 March 2025, by section 12(2) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 71(3): amended, on 30 March 2025, by section 12(2) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 71(3)﻿(a)﻿(ii): editorial change made by the PCO, on 7 May 2025, under sections 86(1) and 87(l)﻿(ii) and (iv) of the Legislation Act 2019 (2019 No 58).
+- Section 71(3)﻿(a)﻿(ii): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 71(3)﻿(b)﻿(ii): editorial change made by the PCO, on 7 May 2025, under sections 86(1) and 87(l)﻿(ii) and (iv) of the Legislation Act 2019 (2019 No 58).
+- Section 71(3)﻿(b)﻿(ii): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 71(5): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 71(6): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).

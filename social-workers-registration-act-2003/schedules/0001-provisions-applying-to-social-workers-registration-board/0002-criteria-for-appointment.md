@@ -18,7 +18,7 @@
 
     - **(iv)** Māori; and
 
-    - **(v)** different ethnic and cultural groups in New Zealand.
+    - **(v)** various ethnic and cultural groups in New Zealand.
 
 - **(3)** Subclauses (1) and (2) do not limit section 29 of the Crown Entities Act 2004.
 
@@ -29,5 +29,6 @@
 - Schedule 1 clause 2(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 clause 2(2)﻿(a): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 clause 2(2)﻿(b)﻿(ia): inserted, on 28 February 2019, by section 146(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Schedule 1 clause 2(2)﻿(b)﻿(v): amended, on 30 March 2025, by section 22 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Schedule 1 clause 2(3): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 clause 2(4): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

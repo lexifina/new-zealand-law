@@ -13,7 +13,7 @@
 ## History
 
 - Section 128(1): substituted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 128(1): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Section 128(1): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 128(1): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 128(3): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 128(3): amended, on 31 January 2018, by section 11 of the Burial and Cremation Amendment Act 2016 (2016 No 74).

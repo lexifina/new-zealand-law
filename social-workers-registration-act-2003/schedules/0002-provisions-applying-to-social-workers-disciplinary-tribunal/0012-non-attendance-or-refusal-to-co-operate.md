@@ -18,8 +18,9 @@
 
 - **(4)** Every person who commits an offence against this clause is liable on conviction to a fine not exceeding $1,500.
 
-- **(5)** No person summoned to attend before the Tribunal may be convicted of an offence against subclause (1) unless travelling expenses were tendered or paid to him or her in accordance with clause 10.
+- **(5)** No person summoned to attend before the Tribunal may be convicted of an offence against subclause (1) unless travelling expenses were tendered or paid to the person in accordance with clause 10.
 
 ## History
 
 - Schedule 2 clause 12(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Schedule 2 clause 12(5): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).

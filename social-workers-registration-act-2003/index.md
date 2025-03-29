@@ -216,7 +216,11 @@
 - [Section 95: Orders as to publication of names](sections/0095-orders-as-to-publication-of-names.md)
 - [Section 96: Appeal on question of law](sections/0096-appeal-on-question-of-law.md)
 
-### Part 6: Social Workers Registration Board and Social Workers Complaints and Disciplinary Tribunal
+### Part 6: Social Workers Registration Board and Social Workers Disciplinary Tribunal
+
+> Part 6 heading: amended, on 30 March 2025, by section 22 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+
+> Heading: amended, on 30 March 2025, by section 22 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 
 
 *Social Workers Registration Board*
@@ -239,9 +243,9 @@
 - [Section 112: Directions and resolutions to be in writing](sections/0112-directions-and-resolutions-to-be-in-writing.md) *(repealed)*
 - [Section 113: Other provisions relating to Board](sections/0113-other-provisions-relating-to-board.md)
 
-*Social Workers Complaints and Disciplinary Tribunal*
+*Social Workers Disciplinary Tribunal*
 
-- [Section 114: Social Workers Complaints and Disciplinary Tribunal established](sections/0114-social-workers-complaints-and-disciplinary-tribunal-established.md)
+- [Section 114: Social Workers Disciplinary Tribunal established](sections/0114-social-workers-disciplinary-tribunal-established.md)
 - [Section 115: Function of Tribunal](sections/0115-function-of-tribunal.md)
 - [Section 116: Membership of Tribunal](sections/0116-membership-of-tribunal.md)
 - [Section 117: Suitability of certain people to be appointed](sections/0117-suitability-of-certain-people-to-be-appointed.md)
@@ -303,5 +307,5 @@
 
 - [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Provisions applying to Social Workers Registration Board](schedules/0001-provisions-applying-to-social-workers-registration-board/index.md)
-- [Schedule 2: Provisions applying to Social Workers Complaints and Disciplinary Tribunal](schedules/0002-provisions-applying-to-social-workers-complaints-and-disciplinary-trib/index.md)
+- [Schedule 2: Provisions applying to Social Workers Disciplinary Tribunal](schedules/0002-provisions-applying-to-social-workers-disciplinary-tribunal/index.md)
 - [Schedule 3: Consequential amendments](schedules/0003-consequential-amendments.md)

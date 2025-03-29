@@ -12,7 +12,7 @@
 
   - **(e)** to consider applications for practising certificates referred to it by the Registrar:
 
-  - **(f)** to recognise or prescribe New Zealand educational qualifications for the purposes of this Act:
+  - **(f)** to prescribe New Zealand educational qualifications for the purposes of this Act and monitor the provision and delivery of those qualifications:
 
   - **(g)** to review the competence of social workers:
 
@@ -63,7 +63,7 @@
 ## History
 
 - Section 99(1)﻿(d): amended, on 27 February 2021, by section 113 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
-- Section 99(1)﻿(f): amended, on 28 February 2019, by section 112(1)) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 99(1)﻿(f): replaced, on 30 March 2025, by section 14 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 99(1)﻿(ga): inserted, on 28 February 2019, by section 112(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 99(1)﻿(h): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 99(1)﻿(m): repealed, on 28 February 2019, by section 112(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

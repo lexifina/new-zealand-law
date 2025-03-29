@@ -1,10 +1,10 @@
 # Section 148: Offences
 
-- **(1)** Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000 or both, who, for the purpose of obtaining registration or a practising certificate (for himself or herself or for any other person),—
+- **(1)** Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000 or both, who, for the purpose of obtaining registration or a practising certificate (for the person or for any other person),—
 
-  - **(a)** makes an oral or written declaration or representation that, to his or her knowledge, is false or misleading in a material particular; or
+  - **(a)** makes an oral or written declaration or representation that, to the person’s knowledge, is false or misleading in a material particular; or
 
-  - **(b)** produces a document to the Board, or otherwise uses a document, knowing that it contains a declaration or representation that, to his or her knowledge, is false or misleading in a material particular; or
+  - **(b)** produces a document to the Board, or otherwise uses a document, knowing that it contains a declaration or representation that, to the person’s knowledge, is false or misleading in a material particular; or
 
   - **(c)** produces a document to the Board, or otherwise uses a document, knowing that it is not genuine.
 
@@ -26,11 +26,11 @@
 
 - **(5)** A social worker commits an offence, and is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $10,000 or both, who—
 
-  - **(a)** holds himself or herself out as holding a current practising certificate when—
+  - **(a)** holds themselves out as holding a current practising certificate when—
 
-    - **(i)** he or she does not hold a current practising certificate; or
+    - **(i)** the social worker does not hold a current practising certificate; or
 
-    - **(ii)** his or her current practising certificate is suspended; or
+    - **(ii)** the social worker’s current practising certificate is suspended; or
 
   - **(b)** fails or refuses to comply with a condition imposed by the Board or the Tribunal in their individual scope of practice.
 
@@ -52,12 +52,18 @@
 
 ## History
 
+- Section 148(1): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 148(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 148(1)﻿(a): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 148(1)﻿(b): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 148(2): replaced, on 27 February 2021, by section 142(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 148(3): replaced, on 27 February 2021, by section 142(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 148(4): replaced, on 28 February 2019, by section 141(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 148(5): amended, on 28 February 2019, by section 141(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 148(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 148(5)﻿(a): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 148(5)﻿(a)﻿(i): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 148(5)﻿(a)﻿(ii): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 148(5)﻿(b): replaced, on 27 February 2021, by section 142(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 148(6): inserted, on 28 February 2019, by section 141(4) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 148(7): inserted, on 28 February 2019, by section 141(4) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

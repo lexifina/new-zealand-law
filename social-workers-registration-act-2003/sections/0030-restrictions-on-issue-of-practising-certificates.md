@@ -1,6 +1,6 @@
 # Section 30: Restrictions on issue of practising certificates
 
-- **(1)** The Registrar must refer an application for a practising certificate to the Board if he or she—
+- **(1)** The Registrar must refer an application for a practising certificate to the Board if the Registrar—
 
   - **(a)** believes on reasonable grounds that—
 
@@ -32,9 +32,10 @@
 
 ## History
 
+- Section 30(1): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 30(1)﻿(b)﻿(ii): amended, on 27 February 2021, by section 144(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 30(1)﻿(b)﻿(ii): amended, on 28 February 2019, by section 42(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
-- Section 30(1)﻿(b)﻿(iii): amended, on 27 February 2021, by section 144(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 30(1)﻿(b)﻿(iii): amended, on 27 February 2021, by section 144(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 30(1)﻿(b)﻿(iv): inserted, on 27 February 2021, by section 43 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 30(2A): inserted, on 28 February 2019, by section 42(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 30(4): repealed, on 28 February 2019, by section 42(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

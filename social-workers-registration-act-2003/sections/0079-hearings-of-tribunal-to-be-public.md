@@ -18,7 +18,7 @@
 
 - **(4)** If the Tribunal of its own motion proposes to make an order under subsection (2), it must consider the matter in private; but the parties to the proceedings and any complainant are entitled to be present and to make submissions.
 
-- **(5)** Even if a hearing of the Tribunal is otherwise held in private, the Tribunal may allow any particular person to attend it if satisfied that he or she has a particular interest in the matter to be heard.
+- **(5)** Even if a hearing of the Tribunal is otherwise held in private, the Tribunal may allow any particular person to attend it if satisfied that the person has a particular interest in the matter to be heard.
 
 - **(6)** An order made under this section continues in force—
 
@@ -37,3 +37,4 @@
 ## History
 
 - Section 79(2A): inserted, on 28 February 2019, by section 105 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 79(5): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).

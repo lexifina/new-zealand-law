@@ -12,7 +12,7 @@
 
 - **(2)** Before a witness at a hearing by the Tribunal begins to give oral evidence to which this section applies, the presiding officer must—
 
-  - **(a)** tell the witness that he or she has a right to give the evidence in private; and
+  - **(a)** tell the witness that the witness has a right to give the evidence in private; and
 
   - **(b)** ask if the witness wishes to give the evidence in private.
 
@@ -20,9 +20,9 @@
 
   - **(a)** ensure that only people referred to in subsection (4) are present in the room in which the hearing is being held; and
 
-  - **(b)** tell the witness that he or she has a right to request the presence of any person of his or her choice who agrees to be present; and
+  - **(b)** tell the witness that the witness has a right to request the presence of any person of the witness’s choice who agrees to be present; and
 
-  - **(c)** tell the social worker that he or she has a right to request the presence of any person of his or her choice who agrees to be present.
+  - **(c)** tell the social worker that the witness has a right to request the presence of any person of the witness’s choice who agrees to be present.
 
 - **(4)** If the witness is aged under 18 years, or is a witness described in subsection (1)﻿(b) and wishes to give the evidence in private, only the following people may be present in the room while the witness is giving the evidence:
 
@@ -69,7 +69,10 @@
 ## History
 
 - Section 80(1): replaced, on 28 February 2019, by section 106(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 80(2)﻿(a): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 80(3): amended, on 28 February 2019, by section 106(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 80(3)﻿(b): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 80(3)﻿(c): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 80(4): amended, on 28 February 2019, by section 106(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 80(6): replaced, on 28 February 2019, by section 106(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 80(6A): inserted, on 28 February 2019, by section 106(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

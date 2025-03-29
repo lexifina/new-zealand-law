@@ -12,7 +12,7 @@ The purpose of this Act is—
 
   - **(i)** establish a board to register social workers, and provide for its powers; and
 
-  - **(ii)** establish a tribunal to consider complaints about social workers; and
+  - **(ii)** establish a tribunal to exercise the disciplinary powers over social workers conferred by this Act; and
 
 - **(c)**
 
@@ -21,5 +21,5 @@ The purpose of this Act is—
 ## History
 
 - Section 3(b): amended, on 27 February 2021, by section 4(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
-- Section 3(b)﻿(ii): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 3(b)﻿(ii): amended, on 30 March 2025, by section 4 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 3(c): repealed, on 27 February 2021, by section 4(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

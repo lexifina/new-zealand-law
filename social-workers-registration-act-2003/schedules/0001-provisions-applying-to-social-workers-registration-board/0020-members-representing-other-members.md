@@ -1,6 +1,6 @@
 # Clause 20: Members representing other members
 
-- **(1)** A member of the Board (the **appointing member**) may give the Registrar notice appointing another member of the Board (the **representative**) to represent him or her at 1 or more meetings of the Board stated in the notice.
+- **(1)** A member of the Board (the **appointing member**) may give the Registrar notice appointing another member of the Board (the **representative**) to represent the appointing member at 1 or more meetings of the Board stated in the notice.
 
 - **(2)** The appointment of the representative ceases if—
 
@@ -14,11 +14,11 @@
 
 - **(3)** A notice may be given in writing, or by mail or electronic transmission.
 
-- **(4)** At a meeting of the Board stated in the notice appointing him or her (other than a meeting that the appointing member in fact attends), the representative may vote on behalf of the appointing member, as well as voting on his or her own behalf.
+- **(4)** At a meeting of the Board stated in the notice appointing the representative (other than a meeting that the appointing member in fact attends), the representative may vote on behalf of the appointing member, as well as voting on the representative’s own behalf.
 
 - **(5)** The representative—
 
-  - **(a)** may not, in his or her capacity as a representative,—
+  - **(a)** may not, in the representative’s capacity as a representative,—
 
     - **(i)** act as chairperson or deputy chairperson of the Board; or
 
@@ -31,3 +31,9 @@
   - **(c)** may not assent twice to a resolution under clause 40; and
 
   - **(d)** may not vote twice on a matter being considered by a teleconference meeting.
+
+## History
+
+- Schedule 1 clause 20(1): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Schedule 1 clause 20(4): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Schedule 1 clause 20(5)﻿(a): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).

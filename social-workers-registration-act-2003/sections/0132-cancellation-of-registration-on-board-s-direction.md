@@ -1,6 +1,6 @@
 # Section 132: Cancellation of registration on Board's direction
 
-- **(1)** The Board may direct the Registrar to cancel the entry in the Register relating to a social worker, and give him or her notice of the cancellation, if it is satisfied that he or she—
+- **(1)** The Board may direct the Registrar to cancel the entry in the Register relating to a social worker, and give the social worker notice of the cancellation, if it is satisfied that the social worker—
 
   - **(a)** obtained registration by making a false or misleading representation or declaration (whether oral or written); or
 
@@ -32,6 +32,7 @@
 
 ## History
 
+- Section 132(1): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 132(1): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 132(1A): inserted, on 28 February 2019, by section 130 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 132(1B): inserted, on 28 February 2019, by section 130 of the Social Workers Registration Legislation Act 2019 (2019 No 3).

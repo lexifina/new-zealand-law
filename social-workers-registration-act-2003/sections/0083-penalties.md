@@ -6,17 +6,17 @@
 
     - **(i)** the registration of the social worker concerned be cancelled, or their registration or practising certificate be suspended for a period of not more than 3 years; or
 
-    - **(ii)** for a period of not more than 3 years, he or she may practise as a social worker only in accordance with stated conditions in their individual scope of practice (as to employment, supervision, or otherwise):
+    - **(ii)** for a period of not more than 3 years, the social worker may practise as a social worker only in accordance with stated conditions in their individual scope of practice (as to employment, supervision, or otherwise):
 
-  - **(b)** an order that he or she is censured:
+  - **(b)** an order that the social worker is censured:
 
-  - **(c)** an order that he or she pay a fine of not more than $10,000 to the Board:
+  - **(c)** an order that the social worker pay a fine of not more than $10,000 to the Board:
 
-  - **(ca)** an order that they apologise to the complainant:
+  - **(ca)** an order that the social worker apologise to the complainant:
 
-  - **(d)** an order that he or she undergo stated additional training, professional development, or both:
+  - **(d)** an order that the social worker undergo stated additional training, professional development, or both:
 
-  - **(e)** an order that he or she pay part or all of the costs and expenses of and incidental to any or all of the following:
+  - **(e)** an order that the social worker pay part or all of the costs and expenses of and incidental to any or all of the following:
 
     - **(i)** any investigation made by the Health and Disability Commissioner under the Health and Disability Commissioner Act 1994 in relation to the subject matter of any charge concerned:
 
@@ -32,7 +32,7 @@
 
 - **(4)** The Tribunal must have regard to the amount of any award of damages against the social worker under section 57 of the Health and Disability Commissioner Act 1994 in respect of the conduct concerned, when determining—
 
-  - **(a)** whether to make an order that he or she pay a fine; or
+  - **(a)** whether to make an order that the social worker pay a fine; or
 
   - **(b)** the amount of any fine.
 
@@ -43,11 +43,18 @@
 - Section 83(1)﻿(a)﻿(i): amended, on 28 February 2019, by section 109(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 83(1)﻿(a)﻿(i): amended, on 28 February 2019, by section 109(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 83(1)﻿(a)﻿(i): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 83(1)﻿(a)﻿(ii): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 83(1)﻿(a)﻿(ii): amended, on 27 February 2021, by section 110(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 83(1)﻿(a)﻿(ii): amended, on 28 February 2019, by section 109(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 83(1)﻿(b): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 83(1)﻿(c): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 83(1)﻿(ca): inserted, on 28 February 2019, by section 109(4) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 83(1)﻿(ca): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 83(1)﻿(d): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 83(1)﻿(e): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 83(1)﻿(e)﻿(ii): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 83(1)﻿(e)﻿(iii): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 83(2): replaced, on 28 February 2019, by section 109(5) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 83(2): amended, on 27 February 2021, by section 110(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 83(4)﻿(a): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 83(5): inserted, on 27 February 2021, by section 110(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

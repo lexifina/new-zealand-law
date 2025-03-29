@@ -14,7 +14,7 @@
 
   - **(b)** state the reasons for the social worker’s or employer's belief; and
 
-  - **(c)** if the report is made under subsection (1C), describe the action (if any) the employer has taken in relation to the allegation.
+  - **(c)** if the report is made under subsection (1C), describe the action (if any) the employer has taken in relation to the matter.
 
 - **(2)** No civil, criminal, or disciplinary proceedings may be taken against a person who makes a report under this section, unless that person has acted in bad faith.
 
@@ -29,5 +29,6 @@
 - Section 51(1B): inserted, on 28 February 2019, by section 74(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 51(1C): inserted, on 28 February 2019, by section 74(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 51(1D): inserted, on 28 February 2019, by section 74(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 51(1D)﻿(c): amended, on 30 March 2025, by section 8 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 51(2): replaced, on 28 February 2019, by section 74(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 51(3): replaced, on 28 February 2019, by section 74(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

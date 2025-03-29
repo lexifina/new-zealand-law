@@ -1,4 +1,4 @@
-# Schedule 2: Provisions applying to Social Workers Complaints and Disciplinary Tribunal
+# Schedule 2: Provisions applying to Social Workers Disciplinary Tribunal
 
 *Made under s 120*
 
@@ -21,3 +21,7 @@
 - [Clause 15: Adjournments](0015-adjournments.md)
 - [Clause 16: Legal and medical advisers](0016-legal-and-medical-advisers.md)
 - [Clause 17: Immunity of members of Tribunal](0017-immunity-of-members-of-tribunal.md)
+
+## History
+
+- Schedule 2 heading: amended, on 30 March 2025, by section 22 of the Social Workers Registration Amendment Act 2025 (2025 No 17).

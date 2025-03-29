@@ -14,7 +14,7 @@
 
 - **(1B)** A conciliator (if the committee is not acting as the conciliator) or a mediator must report back to the committee on the outcome of the conciliation meeting or mediation.
 
-- **(2)** If the committee thinks that the complaint has been successfully resolved by agreement, it must promptly give the chairperson of the Tribunal written notice to that effect.
+- **(2)** If the committee thinks that the complaint has been successfully resolved by agreement, it must promptly give the Board written notice to that effect.
 
 - **(3)** If the committee thinks that the complaint has not been successfully resolved by agreement, it must promptly determine whether—
 
@@ -50,3 +50,4 @@
 - Section 73(1): replaced, on 28 February 2019, by section 100(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 73(1A): inserted, on 28 February 2019, by section 100(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 73(1B): inserted, on 28 February 2019, by section 100(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 73(2): amended, on 30 March 2025, by section 13 of the Social Workers Registration Amendment Act 2025 (2025 No 17).

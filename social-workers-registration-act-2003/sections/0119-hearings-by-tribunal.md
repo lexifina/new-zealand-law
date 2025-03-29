@@ -4,7 +4,7 @@
 
   - **(a)** as presiding officer, the chairperson of the Tribunal or a deputy chairperson chosen by the chairperson; and
 
-  - **(b)** of the 5 members who are social workers appointed under section 116(1)﻿(b), 3 members chosen by the chairperson; and
+  - **(b)** of the members who are social workers appointed under section 116(1)﻿(b), 3 members chosen by the chairperson; and
 
   - **(c)** the layperson appointed under section 116(1)﻿(c) or, if 2 or more persons are appointed, 1 of those persons chosen by the chairperson.
 
@@ -19,3 +19,4 @@
 ## History
 
 - Section 119(1): replaced, on 28 February 2019, by section 122 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 119(1)﻿(b): amended, on 30 March 2025, by section 22 of the Social Workers Registration Amendment Act 2025 (2025 No 17).

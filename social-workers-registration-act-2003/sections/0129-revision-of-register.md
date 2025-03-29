@@ -6,7 +6,7 @@
 
   - **(b)** is living, or intends to continue to live, overseas; or
 
-  - **(c)** for any reason wishes to have the entry in the Register relating to him or her cancelled.
+  - **(c)** for any reason wishes to have the entry in the Register relating to the social worker cancelled.
 
 - **(2)** The Registrar must ask—
 
@@ -26,6 +26,7 @@
 
 - Section 129(1): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 129(1)﻿(a): amended, on 27 February 2021, by section 144(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 129(1)﻿(c): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 129(1)﻿(c): amended, on 28 February 2019, by section 128(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 129(2): replaced, on 28 February 2019, by section 128(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 129(3): replaced, on 28 February 2019, by section 128(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

@@ -2,7 +2,7 @@
 
 - **(1)** The Board must not direct the renewal of provisional registration unless satisfied,—
 
-  - **(a)** in the case of an applicant to whom section 14 applies, that he or she—
+  - **(a)** in the case of an applicant to whom section 14 applies, that the applicant—
 
     - **(i)** still intends to work towards meeting the criteria in section 6 or section 7 within the time frame originally set by the Board; or
 
@@ -18,4 +18,5 @@
 
 ## History
 
+- Section 23(1)﻿(a): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 23(1)﻿(a): amended, on 28 February 2019, by section 34 of the Social Workers Registration Legislation Act 2019 (2019 No 3).

@@ -20,12 +20,14 @@
 
 - **(4)** The notice must also state the substance of the grounds on which the Board is considering whether to act.
 
-- **(5)** A person exercising his or her right to be heard personally is entitled to be accompanied by 1 person of his or her choice who agrees to attend.
+- **(5)** A person exercising the person’s right to be heard personally is entitled to be accompanied by 1 person of the person’s choice who agrees to attend.
 
-- **(6)** The Board may permit a person exercising his or her right to be heard personally to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection (5).
+- **(6)** The Board may permit a person exercising the person’s right to be heard personally to be accompanied by any number of people of the person’s choice who agree to attend, in addition to the person by whom the person is entitled to be accompanied by subsection (5).
 
 ## History
 
 - Section 32(1)﻿(a): amended, on 27 February 2021, by section 46(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 32(3)﻿(a)﻿(i): amended, on 27 February 2021, by section 46(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 32(3)﻿(b): amended, on 28 February 2019, by section 45(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 32(5): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 32(6): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).

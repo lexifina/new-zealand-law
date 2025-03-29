@@ -21,9 +21,11 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Social Workers Registration Amendment Act 2025
+
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
 
-Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): section 147
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): section 147
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
@@ -42,13 +44,13 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
 
-Evidence Act 2006 (2006 No 69): section 216
+Evidence Act 2006 (2006 No 69): section 216
 
-Insolvency Act 2006 (2006 No 55): section 445
+Insolvency Act 2006 (2006 No 55): section 445
 
-Crown Entities Act 2004 (2004 No 115): section 200
+Crown Entities Act 2004 (2004 No 115): section 200
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): section 175(1)
 

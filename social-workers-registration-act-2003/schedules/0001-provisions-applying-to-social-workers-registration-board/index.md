@@ -91,7 +91,7 @@
 **Committees and delegations**
 
 - [Clause 42: Committees](0042-committees.md) *(repealed)*
-- [Clause 43: Restriction on delegation](0043-restriction-on-delegation.md)
+- [Clause 43: Restriction on delegation](0043-restriction-on-delegation.md) *(repealed)*
 - [Clause 44: Effect of delegation](0044-effect-of-delegation.md) *(repealed)*
 - [Clause 45: Presumption of acting in accordance with delegation](0045-presumption-of-acting-in-accordance-with-delegation.md) *(repealed)*
 - [Clause 46: Other matters relating to delegation](0046-other-matters-relating-to-delegation.md) *(repealed)*
