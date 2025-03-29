@@ -21,11 +21,13 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): section 40(1)
+
 Racing Industry (Unlawful Destruction of Specified Greyhounds) Amendment Act 2024
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
-Secondary Legislation Act 2021 (2021 No 7): section 3
+Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Racing Industry Act Commencement Order 2021
 

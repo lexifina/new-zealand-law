@@ -12,9 +12,9 @@
 
 - **(2)** However, regulations made under subsection (1)﻿(a) must not result in an amount to be distributed that exceeds,—
 
-  - **(a)** for the period beginning on 1 July 2020 and ending on 30 June 2021, 2.67% of TAB NZ’s betting profits:
+  - **(a)** for the period beginning on 1 July 2020 and ending on 30 June 2021, 2.67% of TAB NZ’s betting profits:
 
-  - **(b)** for any period on or after 1 July 2021, 4% of TAB NZ’s betting profits.
+  - **(b)** for any period on or after 1 July 2021, 4% of TAB NZ’s betting profits.
 
 - **(3)** In this section, **betting profits** means profits for totalisator racing betting, sports betting, and fixed-odds racing betting or other betting (if any) conducted by TAB NZ calculated in accordance with the following formula:
 
