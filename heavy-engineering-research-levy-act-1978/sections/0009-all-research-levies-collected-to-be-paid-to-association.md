@@ -1,7 +1,7 @@
 # Section 9: All research levies collected to be paid to Association
 
-Subject to section 10, all research levies received under this Act by the Customs shall be paid to the Association by the Customs.
+Subject to section 10, all research levies received under this Act by Customs shall be paid to the Association by Customs.
 
 ## History
 
-- Section 9: amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 9: amended, on 30 March 2025, by section 125 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).

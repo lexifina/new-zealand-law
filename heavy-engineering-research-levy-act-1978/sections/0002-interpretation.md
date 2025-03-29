@@ -6,7 +6,7 @@ In this Act, unless the context otherwise requires,—
 
 **chief executive** means the chief executive of the Ministry (within the meaning of the Research, Science, and Technology Act 2010)
 
-**Customs** or **the Customs** has the meaning given to Customs by section 5(1) of the Customs and Excise Act 2018
+**Customs** has the same meaning as in section 5(1) of the Customs and Excise Act 2018
 
 **fabricate** means to use any levied item to make machines, equipment, or structures in which the original form of the levied item is substantially modified; and **fabrication** has a corresponding meaning
 
@@ -37,8 +37,8 @@ and which typically produces items of the kind described in Schedule 1
 - Section 2 *chief executive*: inserted, on 2 August 1990, by section 14(1) of the Foundation for Research, Science, and Technology Act 1990 (1990 No 72).
 - Section 2 *chief executive*: amended, on 1 February 2011, by section 18 of the Research, Science, and Technology Act 2010 (2010 No 131).
 - Section 2 *Collector of Customs*: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 2 *Customs* or *the Customs*: inserted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 2 *Customs* or *the Customs*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 2 *Customs*: inserted, on 30 March 2025, by section 122 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 2 *Customs* or *the Customs*: repealed, on 30 March 2025, by section 122 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 2 *Director-General*: repealed, on 2 August 1990, by section 14(1) of the Foundation for Research, Science, and Technology Act 1990 (1990 No 72).
 - Section 2 *importer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2 *levied items*: amended, on 6 November 1986, by section 2 of the Heavy Engineering Research Levy Amendment Act 1986 (1986 No 89).
