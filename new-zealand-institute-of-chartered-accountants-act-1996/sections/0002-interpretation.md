@@ -26,7 +26,7 @@ In this Act, unless the context otherwise requires,—
 
 **Professional Conduct Committee** means the Professional Conduct Committee referred to in section 6(1)﻿(f)
 
-**Registrar** means the Registrar of Companies at Wellington
+**Registrar** has the same meaning as in section 2(1) of the Companies Act 1993
 
 **registration** means registration by the Registrar on a public file
 
@@ -40,4 +40,5 @@ In this Act, unless the context otherwise requires,—
 
 - Section 2 *Executive Board*: inserted, on 25 November 2014, by section 4 of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
 - Section 2 *Institute*: amended, on 7 July 2010, by section 6 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Section 2 *Registrar*: replaced, on 30 March 2025, by section 151 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 2 *specified association*: inserted, on 25 November 2014, by section 4 of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
