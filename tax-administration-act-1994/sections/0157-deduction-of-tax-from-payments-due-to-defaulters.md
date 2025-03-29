@@ -78,11 +78,9 @@
 
     whether the deposit or the depositing is on current account, or so as to bear interest for a fixed term or without limitation of time, and whether or not the taxpayer has made any application to withdraw or uplift the money:
 
-  - **(cb)** where the person is a tax pooling intermediary, money that is paid to the Commissioner, on the date the Commissioner receives the payment;—
+  - **(cb)** where the person is a tax pooling intermediary, money that is paid to the Commissioner, on the date the Commissioner receives the payment
 
-  but does not include money deposited in any account that is—
-
-  - **(d)** a Home Lay-by Account within the meaning of the Post Office Act 1959
+  - **(d)**
 
   - **(e)**
 
@@ -156,6 +154,9 @@
 - Section 157(6): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 157(10) *amount payable* paragraph (c): amended, on 29 August 2011, by section 186 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 157(10) *amount payable* paragraph (cb): inserted, on 29 August 2011, by section 186 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 157(10) *amount payable* paragraph (cb): amended, on 30 March 2025, by section 191(a) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 157(10) *amount payable* paragraph (cb): amended, on 30 March 2025, by section 191(b) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 157(10) *amount payable* paragraph (d): repealed, on 30 March 2025, by section 191(c) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 157(10) *amount payable* paragraph (e): repealed, on 2 June 2016, by section 172(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 157(10) *amount payable* paragraph (f): repealed, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 157(10) *amount payable* paragraph (g): repealed, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).

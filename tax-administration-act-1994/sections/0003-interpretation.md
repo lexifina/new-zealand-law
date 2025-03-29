@@ -14,6 +14,14 @@
 
   **activities undertaken as an airport operator**, in section 42, has the meaning given to airport operator activities in section HR 7 of the Income Tax Act 2007
 
+  **affected property** means—
+
+  - **(a)** affected depreciable property:
+
+  - **(b)** affected improvements to land:
+
+  - **(c)** affected revenue property
+
   **agency** is defined in section 18E(6) for the purposes of that section and section 18F
 
   **amount payable** is defined in section 157(10) for the purposes of that section
@@ -185,6 +193,12 @@
   **Commissioner's statement of position** means the statement of position that the Commissioner issues pursuant to a disclosure notice; and includes any additional information the Commissioner provides in respect of the statement under section 89M(8) or section 89M(11)
 
   **company** is defined in schedule 7, part C, subpart 1, clause 35(4) for the purposes of that clause
+
+  **compensation** means—
+
+  - **(a)** insurance or another amount in recognition of loss:
+
+  - **(b)** for affected revenue property, an amount that a person derives from insurance, a government or local authority buy-out, or other amount in recognition of loss, or a combination of these, that would be income of the person under section CB 6, CB 7, CB 12, CB 13, or CG 6 of the Income Tax Act 2007 in the absence of subpart FP of that Act
 
   **competent authority**—
 
@@ -1234,6 +1248,7 @@
 - Section 3(1) *activities undertaken as an airport operator*: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *activities undertaken as an airport operator*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *additional tax*: repealed, on 26 July 1997 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A), by section 3(2) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) *affected property*: inserted, on 30 March 2025, by section 150(5) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) *agency*: inserted, on 18 March 2019, by section 5(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *applicant*: inserted, on 18 March 2019, by section 5(4) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *applicant information*: inserted, on 18 March 2019, by section 5(4) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -1296,6 +1311,7 @@
 - Section 3(1) *Commissioner’s official opinion* paragraph (a)﻿(ii): amended, on 2 June 2016, by section 76(5)﻿(b) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) *Commissioner's statement of position*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(7) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *company*: inserted, on 18 March 2019, by section 5(13) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *compensation*: inserted, on 30 March 2025, by section 150(9) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) *competent authority*: replaced, on 1 July 2014, by section 151(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) *competent objection*: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(9) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *consideration*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

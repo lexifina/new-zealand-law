@@ -1,26 +1,33 @@
 # Section 138L: Challenging civil penalties
 
-- **(1)** A taxpayer assessed by the Commissioner for a civil penalty—
+- **(1)** A person assessed by the Commissioner for a civil penalty—
 
-  - **(a)** may challenge the penalty in the same way as a taxpayer may challenge the assessment of tax to which the penalty relates; and
+  - **(a)** may challenge the penalty in the same way as a person may challenge the assessment of tax to which the penalty relates; and
 
   - **(b)** has the same rights and obligations, in relation to proceedings concerning the penalty, as a person has in relation to proceedings concerning the tax.
 
-- **(2)** Notwithstanding subsection (1), a taxpayer has no right to challenge—
+- **(1B)** A person assessed by the Commissioner for a civil penalty that is unrelated to an assessment of tax may challenge the assessment by commencing proceedings in a hearing authority if—
 
-  - **(a)** a civil penalty imposed for—
+  - **(a)** the assessment was the subject of an adjustment proposed by the person which the Commissioner rejected by notice within the applicable response period; and
 
-    - **(i)** the late provision of a tax return; or
+  - **(b)** the Commissioner has issued a challenge notice to the person; and
 
-    - **(ii)** the late payment of tax; or
+  - **(c)** the person files the proceedings in accordance with the Taxation Review Authorities Regulations 1998 or the High Court Rules 2016 within 2 months.
 
-  - **(ab)** a civil penalty imposed under section 215 of the KiwiSaver Act 2006; or
+- **(2)** Despite subsections (1) and (1B), a person has no right to challenge—
 
-  - **(b)** the percentage applicable to the civil penalty.
+  - **(a)** a civil penalty that is a late filing penalty; or
+
+  - **(b)** a civil penalty for the late payment of tax; or
+
+  - **(c)** a civil penalty imposed under section 215 of the KiwiSaver Act 2006; or
+
+  - **(d)** the percentage applicable to the civil penalty.
 
 ## History
 
 - Section 138L: inserted, on 1 October 1996, by section 42 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 138L(2)﻿(ab): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
-- Section 138L(2)﻿(ab): amended, on 1 April 2009, by section 20 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 138L(2)﻿(b): replaced (with effect on 1 April 1997), on 23 September 1997, by section 88 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 138L(1): amended, on 30 March 2025, by section 185(1)﻿(a) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 138L(1)﻿(a): amended, on 30 March 2025, by section 185(1)﻿(b) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 138L(1B): inserted, on 30 March 2025, by section 185(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 138L(2): replaced, on 30 March 2025, by section 185(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

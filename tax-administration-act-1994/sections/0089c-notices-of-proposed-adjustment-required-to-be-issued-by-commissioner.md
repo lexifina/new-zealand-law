@@ -34,6 +34,8 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 
 - **(ka)** the assessment corrects a tax position taken by the taxpayer in relation to a tax position taken by a look-through company in a return of income under section 42B, and the Commissioner and the company have completed the disputes process for that return of income and that tax position; or
 
+- **(kb)** the taxpayer, who is a qualifying individual, has provided information to the Commissioner under section 22F or 22G and the assessment is made following the subsequent failure by the taxpayer to respond within 2 months to a request by the Commissioner for additional information; or
+
 - **(l)** the assessment results from an amendment made under section 22G(6); or
 
 - **(lbaa)** the Commissioner is making an amendment before finalising the account of a qualifying individual under section 22H; or
@@ -62,6 +64,7 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 - Section 89C(k): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 202(3)﻿(b) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89C(k): amended, on 7 October 1998 (applying to assessments made or deemed to be made on or after 1 April 1999), by section 25(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 89C(ka): inserted, on 1 April 2011, by section 152 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 89C(kb): inserted, on 30 March 2025, by section 176(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 89C(l): replaced, on 1 April 2019, by section 51 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 89C(lbaa): inserted (with effect on 1 April 2019), on 23 March 2020, by section 211 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 89C(lba): replaced, on 29 March 2024, by section 143(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

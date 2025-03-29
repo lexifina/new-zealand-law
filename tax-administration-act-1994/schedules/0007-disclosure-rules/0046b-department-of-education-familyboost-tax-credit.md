@@ -2,7 +2,7 @@
 
 - **(1)** Section 18 does not prevent the Commissioner communicating information to a person who is an officer or employee of the department for the time being responsible for the administration of the Education and Training Act 2020 (the *Ministry of Education*), being information reasonably necessary for the Commissioner’s administration of the FamilyBoost tax credit, including—
 
-  - **(a)** identification of a child enrolled in an early childhood education and care service, including their national student number:
+  - **(a)** identification of a child enrolled in an licensed early childhood service, including their national student number:
 
   - **(b)** a child’s address:
 
@@ -21,3 +21,4 @@
 ## History
 
 - Schedule 7 clause 46B: inserted, on 1 July 2024, by section 24 of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Schedule 7 clause 46B(1)﻿(a): amended, on 30 March 2025, by section 201(7) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
