@@ -2,8 +2,6 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **authorised person** means a person who is authorised by the chief executive to exercise the powers conferred by section 13
-
   **board** means the board recognised under section 7
 
   **chief executive** means the chief executive of the department
@@ -88,6 +86,7 @@
 
 ## History
 
+- Section 4(1) *authorised person*: repealed, on 30 March 2025, by section 45 of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 - Section 4(1) *coal*: amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 4(1) *mineral*: amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 4(1) *tourist mining operation*: amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).

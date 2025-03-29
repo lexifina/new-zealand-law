@@ -23,3 +23,9 @@
   - **(a)** before or on entry to the place; and
 
   - **(b)** whenever reasonably required to do so by the apparent occupier after entry.
+
+- **(4)** In this section, **authorised person** means a person who is authorised by the chief executive of WorkSafe to exercise the powers conferred by this section.
+
+## History
+
+- Section 13(4): inserted, on 30 March 2025, by section 46 of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).

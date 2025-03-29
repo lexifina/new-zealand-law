@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10):
+Part 6
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Health and Safety at Work Act 2015 (2015 No 70): section 232
