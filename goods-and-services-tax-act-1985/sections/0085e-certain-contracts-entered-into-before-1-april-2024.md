@@ -1,4 +1,4 @@
-# Section 85E: Certain contracts entered into before 1 April 2024
+# Section 85E: Certain contracts entered into before 1 April 2024
 
 - **(1)** This section applies to a supply of listed services described in section 8C(2)﻿(a) when—
 

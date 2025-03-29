@@ -550,7 +550,7 @@
 - Section 2(1) *ask*: inserted, on 2 June 2016, by section 182 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) *associated persons*: repealed, on 10 October 2000 (applying on 10 October 2000), by section 82(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *associated supply*: inserted, on 3 April 2006, by section 283(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 2(1) *Auckland Future Fund*: inserted (with effect on 1 April 2024), on 29 March 2025, by section 203(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 2(1) *Auckland Future Fund*: inserted (with effect on 1 April 2024), on 29 March 2025, by section 203(2) (and see section 203(14) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 2(1) *balance date*: substituted, on 1 October 2007, by section 283(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) *challenge*: inserted, on 1 October 1996 (applying on and after 1 October 1996 (unless necessary for the enforcement of other provisions in this Act)), by section 2(2) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) *collection agency*: inserted (with effect on 1 December 2024), on 29 March 2025, by section 203(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
@@ -608,7 +608,7 @@
 - Section 2(1) *local authority* paragraph (b)﻿(viii): added, on 1 July 2004, by section 47 of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
 - Section 2(1) *local authority* paragraph (b)﻿(viii): amended (with effect on 1 November 2010), on 2 November 2012, by section 207(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 2(1) *local authority* paragraph (b)﻿(ix): inserted (with effect on 1 November 2010), on 2 November 2012, by section 207(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 2(1) *local authority* paragraph (b)﻿(x): inserted (with effect on 1 April 2024), on 29 March 2025, by section 203(7) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 2(1) *local authority* paragraph (b)﻿(x): inserted (with effect on 1 April 2024), on 29 March 2025, by section 203(7) (and see section 203(14) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 2(1) *loyalty programme*: inserted, on 6 October 2009, by section 704(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) *marketplace*: inserted, on 1 October 2016, by section 52(5) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) *marketplace* paragraph (b): amended, on 1 December 2019, by section 5(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

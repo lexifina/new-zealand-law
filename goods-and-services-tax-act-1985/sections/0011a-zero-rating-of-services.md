@@ -38,6 +38,8 @@
 
   - **(i)** the services are supplied directly in connection with goods referred to in section 136 of the Customs and Excise Act 2018 (including goods referred to in section 137 of that Act); or
 
+  - **(iba)** the services are supplied directly in connection with goods referred to in regulation 25(1)﻿(a), (b), (ba), (bb), (c), (d), (da), (g), or (h) of the Customs and Excise Regulations 1996; or
+
   - **(ib)** the services are supplied directly in connection with goods to which section 11(1)﻿(i) applies; or
 
   - **(j)** the services—
@@ -187,6 +189,7 @@
 - Section 11A(1)﻿(d): amended, on 25 November 2003 (applying to supplies made on or after 25 November 2003), by section 149(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)﻿(e): replaced, on 1 April 2017, by section 353(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)﻿(i): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 11A(1)﻿(iba): inserted, on 30 March 2025, by section 209(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 11A(1)﻿(ib): inserted, on 30 March 2017, by section 353(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)﻿(j): replaced (with effect on 1 October 2016), on 30 March 2017, by section 353(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)﻿(jb): inserted (with effect on 1 October 2016), on 30 March 2017, by section 353(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

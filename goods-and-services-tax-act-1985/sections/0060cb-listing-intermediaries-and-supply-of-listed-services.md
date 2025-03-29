@@ -22,7 +22,7 @@
 
 - **(4)** In relation to a supply described in subsection (2)﻿(a) or (b) or (3)﻿(a), the supply of listed services facilitated by a listing intermediary or a supply of other services by a listing intermediary does not create a requirement to provide taxable supply information.
 
-- **(5)** For a supply described in subsection (2)﻿(c), the listing intermediary is treated for the purposes of the definition of **flat-rate credit** and sections 8C(3)﻿(b)﻿(ii) and (6), 20(3)﻿(de) and (3N), 25AAA, and 60H as if they were the operator of the electronic marketplace and must meet all the requirements placed on the operator in relation to the flat-rate credit under those provisions for that supply.
+- **(5)** For a supply described in subsection (2)﻿(c), the listing intermediary is treated for the purposes of the definition of **flat-rate credit** and sections 8C(3)﻿(b)﻿(ii) and (6), 20(3)﻿(de) and (3N), 25AAA, 60H, and schedule 7, part A, clause 3B of the Tax Administration Act 1994 as if they were the operator of the electronic marketplace and must meet all the requirements placed on the operator in relation to the flat-rate credit under those provisions for that supply.
 
 - **(6)** Subsection (7) applies, in relation to an operator of an electronic marketplace, when a listing intermediary resident in New Zealand—
 
@@ -32,7 +32,7 @@
 
   - **(c)** has agreed with the operator of the electronic marketplace, recording their agreement in a document, that the listing intermediary is liable for the payment of tax in relation to the supplies of listed services on that electronic marketplace.
 
-- **(7)** Despite subsections (2) and (3), the listing intermediary is treated for the purposes of this section, the definition of *flat-rate credit*, and sections 8C, 11A(1)﻿(jc), 20(3)﻿(de) and (3N), 25AAA, 60(1C), 60C(2)﻿(ab), (2BB), (2BE), (2BF), (3B), and (3C), 60H, and 85E as if they were the operator of the electronic marketplace and must meet all the requirements placed on the operator.
+- **(7)** Despite subsections (2) and (3), the listing intermediary is treated for the purposes of this section, the definition of *flat-rate credit*, and sections 8C, 11A(1)﻿(jc), 20(3)﻿(de) and (3N), 25AAA, 60(1C), 60C(2)﻿(ab), (2BB), (2BE), (2BF), (3B), and (3C), 60H, 85E, and schedule 7, part A, clause 3B of the Tax Administration Act 1994 as if they were the operator of the electronic marketplace and must meet all the requirements placed on the operator.
   The operator has no liability under this Act in relation to the supply of the listed services other than, in the absence of an agreement under subsection (7B), the provision of taxable supply information and supply correction information as required under section 19NB.
   For the avoidance of doubt, the operator is treated as the supplier for the provision of that information.
 
@@ -49,6 +49,8 @@
 
 - Section 60CB: inserted, on 1 April 2024, by section 152B of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 60CB(4): amended (with effect on 1 April 2024), on 29 March 2025, by section 235(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 60CB(5): amended, on 30 March 2025, by section 235(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 60CB(7): amended, on 30 March 2025, by section 235(3)﻿(b) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 60CB(7): amended (with effect on 1 April 2024), on 29 March 2025, by section 235(3)﻿(a) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 60CB(7): amended (with effect on 1 April 2024), on 29 March 2025, by section 235(3)﻿(c) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 60CB(7B): inserted (with effect on 1 April 2024), on 29 March 2025, by section 235(4) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

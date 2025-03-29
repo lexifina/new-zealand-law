@@ -1,4 +1,4 @@
-# Section 85B: Certain contracts entered into before 1 October 2016
+# Section 85B: Certain contracts entered into before 1 October 2016
 
 - **(1)** This section applies to a supply of remote services when—
 

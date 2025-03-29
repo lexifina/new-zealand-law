@@ -18,17 +18,17 @@
 
 - **(3)** If a person is treated by subsection (1)﻿(c) as being a registered person, the person is treated as being registered from the original date of registration to the date when the Commissioner cancels the registration.
 
-- **(4)** For the purposes of this Act, in relation to a supply to which section 11(1)﻿(mb) applies, a recipient who is treated as a supplier under section 5(23B)—
+- **(4)** A person to whom either section 5(16C) or (23B) applies—
 
-  - **(a)** is treated as registered from the date of the supply under section 5(23B); and
+  - **(a)** becomes liable to be registered from the date of the supply under section 5(16C) or (23B), as applicable; and
 
-  - **(b)** must apply under section 51(2) to the Commissioner for registration.
+  - **(b)** must provide the Commissioner with the particulars the Commissioner may require to register the person as if the person were applying for registration under section 51(2).
 
-- **(5)** A person who is treated as registered under subsection (4)﻿(b) may ask the Commissioner to cancel their registration under section 52(2) once they have accounted for output tax as required under section 5(23B).
+- **(5)** A person who becomes liable to be registered under subsection (4)﻿(b) may ask the Commissioner to cancel their registration under section 52(2) once they have accounted for output tax as required under section 5(16C) or (23B), as applicable.
 
 - **(6)** For the purposes of subsection (5), section 5(3) does not apply if—
 
-  - **(a)** the person seeks cancellation of their registration by the end of the taxable period in which they have accounted for the output tax under section 5(23B); or
+  - **(a)** the person seeks cancellation of their registration by the end of the taxable period in which they have accounted for the output tax under section 5(16C) or (23B), as applicable; or
 
   - **(b)** the Commissioner so determines, on application by the person.
 
@@ -46,12 +46,11 @@
 - Section 51B(1): amended, on 1 December 2019, by section 34(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 51B(1)﻿(b): replaced, on 30 March 2017, by section 366 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 51B(1)﻿(d): inserted, on 1 April 2014, by section 138 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section 51B(4): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 19(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 51B(4): amended, on 1 April 2023, by section 148(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
-- Section 51B(4)﻿(a): amended, on 1 April 2023, by section 148(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 51B(4): replaced, on 30 March 2025, by section 232(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 51B(5): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 19(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 51B(5): amended, on 1 April 2023, by section 148(3) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 51B(5): amended, on 30 March 2025, by section 232(2)﻿(a) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 51B(5): amended, on 30 March 2025, by section 232(2)﻿(b) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 51B(6): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 19(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 51B(6)﻿(a): amended, on 1 April 2023, by section 148(4) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 51B(6)﻿(a): amended, on 30 March 2025, by section 232(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 51B(7): replaced, on 1 December 2019, by section 34(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 51B(8): inserted, on 1 December 2019, by section 34(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

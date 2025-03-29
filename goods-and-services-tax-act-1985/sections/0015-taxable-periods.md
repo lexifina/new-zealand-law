@@ -32,7 +32,7 @@
 
   - **(c)** the Governor-General, from time to time, may declare by Order in Council another amount as the limit applying to the value of a person's taxable supplies.
 
-- **(6)** Despite subsections (1) to (4), the taxable period of a non-resident supplier whose only supplies are supplies of distantly taxable goods or remote services to which section 8(3)﻿(c) applies, or listed services referred to in section 8C,, is a 3-month period, based on a first quarter ending on 31 March.
+- **(6)** Despite subsections (1) to (4), the taxable period of a non-resident supplier whose only supplies in New Zealand are supplies of distantly taxable goods, or remote services to which section 8(3)﻿(c) applies, or listed services referred to in section 8C, is a 3-month period, based on a first quarter ending on 31 March.
 
 - **(7)** Despite subsection (6), a non-resident supplier of distantly taxable goods that becomes a registered person in the period beginning on 1 December 2019 and ending on 31 December 2019 has a first taxable period of 1 December 2019 to 31 March 2020.
 
@@ -46,7 +46,7 @@
 - Section 15(5)﻿(a): amended (with effect on 30 March 2022), on 29 March 2025, by section 210(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 15(5)﻿(a): amended, on 30 March 2022, by section 13(2) (and see section 13(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 15(6): replaced, on 1 April 2017, by section 59(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
-- Section 15(6): amended, on 1 April 2024, by section 135(1) (and see section 135(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
-- Section 15(6): amended, on 1 December 2019, by section 20(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 15(6): amended, on 30 March 2025, by section 210(3)﻿(a) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 15(6): amended, on 30 March 2025, by section 210(3)﻿(b) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 15(7): inserted, on 1 December 2019, by section 20(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 15(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

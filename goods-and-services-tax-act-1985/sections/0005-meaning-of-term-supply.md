@@ -18,7 +18,7 @@
 
   - **(b)** any services that would be performed in New Zealand as part of the taxable activity carried on by the person at the time the person ceases to be registered are treated as performed by the person in the course of the taxable activity at a time immediately before the person ceases to be registered.
 
-- **(3C)** For an asset affected by subsection (3) or (3B), if a transfer of ownership of the asset would be a financial service, the subsection deems the person to make a supply of the asset by a transfer of ownership.
+- **(3C)** For an asset affected by subsection (3) or (3B), if a transfer of ownership of the asset would be a financial service or the transfer of an emissions unit, the subsection deems the person to make a supply of the asset by a transfer of ownership.
 
 - **(4)** For the purposes of this Act, a credit agreement to which subpart 2 of Part 4A of the Fair Trading Act 1986 applies shall not constitute a supply of goods and services unless the purchaser has failed to exercise the right under section 36M of that Act to cancel the agreement within the period made available to the purchaser by that section.
 
@@ -79,29 +79,23 @@
 
   that payment shall be deemed to be consideration for a supply of goods and services by the person to whom or for whose benefit the payment is made in the course or furtherance of that person's taxable activity.
 
-- **(6E)** For the purposes of subsection (6D), the term **payment in the nature of a grant or subsidy**—
+- **(6E)** For the purposes of subsection (6D), a *payment in the nature of a grant or subsidy*—
 
-  - **(a)** includes—
-
-    - **(i)** any suspensory loan or advance, when that loan or advance becomes non-repayable by reason of its conditions for non-repayment being satisfied; and
-
-    - **(ii)** any payment in the nature of a grant or subsidy of a kind that is declared by the Governor-General by Order in Council to be a taxable grant or subsidy for the purposes of subsection (6D), being a payment that, but for such declaration, would be excluded from this definition by virtue of paragraph (b)﻿(ii):
+  - **(a)** includes a suspensory loan or advance when the loan or advance becomes non-repayable by reason of its conditions for non-repayment being satisfied:
 
   - **(b)** does not include—
 
-    - **(i)** any payment of a benefit paid under the Social Security Act 2018; or
+    - **(i)** a non-taxable amount referred to in schedule 2:
 
-    - **(ii)** subject to paragraph (a)﻿(ii), any other payment made to a person where the payment is for the personal use and benefit of the person or, as the case may be, a relative (as defined in paragraph (a) of the definition of that term in section YA 1 of the Income Tax Act 2007) of the person; or
+    - **(ii)** a payment that is declared by the Governor-General by Order in Council to be a non-taxable amount for the purposes of subsection (6D) and listed in schedule 2.
 
-    - **(iii)** any payment of a kind that is declared by the Governor-General by Order in Council not to be a taxable grant or subsidy for the purposes of subsection (6D).
-
-- **(6EB)** An order under subsection (6E)﻿(a)﻿(ii) or (b)﻿(iii) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+- **(6EB)** An order under subsection (6E)﻿(b)﻿(ii) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 - **(6EC)** A charge, including a fee or a levy, payable under legislation is deemed to be consideration for a supply of goods and services.
 
 - **(6ED)** Subsection (6EC) does not apply to a charge—
 
-  - **(a)** listed in the schedule:
+  - **(a)** listed in schedule 1:
 
   - **(b)** that is, or is in the nature of,—
 
@@ -253,11 +247,25 @@
 
   the amount recovered is deemed to be consideration received for a supply of services performed in the course of that insurer's taxable activity, and a supply of services is deemed to be performed on the day of the insurer's receipt of the amount.
 
+- **(13C)** Subsection (13D) applies when—
+
+  - **(a)** a registered person is a member of a unit title body corporate; and
+
+  - **(b)** the unit title body corporate pays a distribution to the registered person for which the unit title body corporate is allowed a deduction under section 20(3)﻿(j).
+
+- **(13D)** A distribution the registered person referred to in subsection (13C) receives from the unit title body corporate is deemed to be consideration received for a supply of services performed by the registered person—
+
+  - **(a)** to the extent to which the registered person is using the unit to make taxable supplies; and
+
+  - **(b)** on the day the registered person receives the distribution; and
+
+  - **(c)** in the course or furtherance of the registered person’s taxable activity.
+
 - **(14)** If a supply is charged with a tax under section 8, but section 11, 11A, 11AB, 11B, or 11C requires part of the supply to be charged at the rate of 0%, that part of the supply is treated as being a separate supply.
 
 - **(14B)** If part of a supply of an equity security or participatory security is the supply of a right to receive supplies of goods and services that are not exempt supplies, the supply of the right is treated as being a supply of goods and services made for a consideration.
 
-- **(15)** When either of the following supplies are included in a supply, they are deemed to be a separate supply from the supply of any other real property that is included in the supply:
+- **(15)** When any of the following supplies are included in a supply, they are deemed to be a separate supply from the supply of any other real property that is included in the supply:
 
   - **(a)** a supply of a principal place of residence:
 
@@ -382,6 +390,7 @@
 - Section 5(3A): repealed, on 10 October 2000 (applying on 10 October 2000), by section 86(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 5(3B): inserted, on 1 April 2014, by section 121(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 5(3C): inserted (with effect on 1 October 1986), on 30 March 2017, by section 347(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 5(3C): amended, on 30 March 2025, by section 206(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 5(4): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 5(5): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 5(5)﻿(a): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
@@ -401,15 +410,12 @@
 - Section 5(6CA): inserted, on 28 February 2002, by section 102(1) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 5(6D): inserted (with effect on 1 October 1986), on 28 June 1991, by section 2(1) of the Goods and Services Tax Amendment Act (No 3) 1991 (1991 No 48).
 - Section 5(6D)﻿(a): amended, on 1 April 2023, by section 124(3) (and see section 124(12) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
-- Section 5(6E): inserted (with effect on 1 October 1986), on 28 June 1991, by section 2(1) of the Goods and Services Tax Amendment Act (No 3) 1991 (1991 No 48).
-- Section 5(6E)﻿(b)﻿(i): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
-- Section 5(6E)﻿(b)﻿(i): amended, on 1 October 1998, by section 57 of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 5(6E)﻿(b)﻿(ii): amended (with effect on 1 April 2010), on 30 March 2022, by section 8(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section 5(6E)﻿(b)﻿(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 5(6E)﻿(b)﻿(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 5(6E): replaced, on 30 March 2025, by section 206(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 5(6EB): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 5(6EB): amended, on 30 March 2025, by section 206(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 5(6EC): inserted, on 1 July 2023, by section 124(4) (and see section 124(13) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(6ED): inserted, on 1 July 2023, by section 124(4) (and see section 124(13) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 5(6ED)﻿(a): amended, on 30 March 2025, by section 206(4) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 5(6EE): inserted, on 1 July 2023, by section 124(4) (and see section 124(13) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(6F): inserted, on 28 May 2015, by section 4 of the Taxation (Social Housing Reform) Act 2015 (2015 No 51).
 - Section 5(6F): amended (with effect on 28 May 2015), on 23 March 2020, by section 242 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -473,9 +479,12 @@
 - Section 5(13A): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
 - Section 5(13B): inserted, on 2 September 1996 (applying to supplies made on or after 1 October 1986), by section 52(1) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
 - Section 5(13B)﻿(b): substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 86(8) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 5(13C): inserted, on 30 March 2025, by section 206(6) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 5(13D): inserted, on 30 March 2025, by section 206(6) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 5(14): substituted, on 6 October 2009, by section 705 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 5(14B): inserted, on 3 April 2006 (applying for supplies of financial services that are made on or after 3 April 2006), by section 285(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 5(15): substituted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 236(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 5(15): amended, on 30 March 2025, by section 206(7) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 5(15)﻿(c): inserted (with effect on 1 April 2011), on 31 March 2023, by section 124(7) (and see section 124(15) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(15)﻿(d): inserted, on 1 April 2023, by section 124(8) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(16): replaced, on 1 April 2023, by section 124(9) (and see section 124(16) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

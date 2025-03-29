@@ -256,17 +256,18 @@
 - [Section 84: Supplies prior to 1 October 1986](sections/0084-supplies-prior-to-1-october-1986.md)
 - [Section 84B: Supplies of services made before insertion of section 8(4B)](sections/0084b-supplies-of-services-made-before-insertion-of-section-8-4b.md)
 - [Section 85: Certain contracts entered into on or before 20 August 1985](sections/0085-certain-contracts-entered-into-on-or-before-20-august-1985.md)
-- [Section 85B: Certain contracts entered into before 1 October 2016](sections/0085b-certain-contracts-entered-into-before-1-october-2016.md)
+- [Section 85B: Certain contracts entered into before 1 October 2016](sections/0085b-certain-contracts-entered-into-before-1-october-2016.md)
 - [Section 85C: Certain contracts entered into before 1 December 2019](sections/0085c-certain-contracts-entered-into-before-1-december-2019.md)
 - [Section 85D: Transitional provision for certain supplies of listed services](sections/0085d-transitional-provision-for-certain-supplies-of-listed-services.md)
-- [Section 85E: Certain contracts entered into before 1 April 2024](sections/0085e-certain-contracts-entered-into-before-1-april-2024.md)
+- [Section 85E: Certain contracts entered into before 1 April 2024](sections/0085e-certain-contracts-entered-into-before-1-april-2024.md)
 - [Section 86: Alternative method of accounting for transitional supplies](sections/0086-alternative-method-of-accounting-for-transitional-supplies.md)
 - [Section 87: Change of accounting basis: transitional provision for certain local authorities](sections/0087-change-of-accounting-basis-transitional-provision-for-certain-local-au.md)
 - [Section 88: Valuation: non-profit body making certain supplies, deregistering, or acquiring certain assets of non-profit body](sections/0088-valuation-non-profit-body-making-certain-supplies-deregistering-or-acq.md)
-- [Section 89: COVID-19-related payments made before commencement of Goods and Services Tax (Grants and Subsidies) Amendment Order 2020](sections/0089-covid-19-related-payments-made-before-commencement-of-goods-and-servic.md)
+- [Section 89: COVID-19-related payments made before commencement of Goods and Services Tax (Grants and Subsidies) Amendment Order 2020](sections/0089-covid-19-related-payments-made-before-commencement-of-goods-and-servic.md) *(repealed)*
 - [Section 90: Transitional regulation-making power: legislative charges](sections/0090-transitional-regulation-making-power-legislative-charges.md)
-- [Section 91: Certain private goods removed from tax base before 1 April 2025](sections/0091-certain-private-goods-removed-from-tax-base-before-1-april-2025.md)
+- [Section 91: Certain private goods removed from tax base before 1 April 2025](sections/0091-certain-private-goods-removed-from-tax-base-before-1-april-2025.md)
 
 ### Schedules
 
-- [Schedule : Non-taxable legislative charges](schedules/9999-non-taxable-legislative-charges/index.md)
+- [Schedule 1: Non-taxable legislative charges](schedules/0001-non-taxable-legislative-charges/index.md)
+- [Schedule 2: Government grants and subsidies: non-taxable amounts](schedules/0002-government-grants-and-subsidies-non-taxable-amounts/index.md)

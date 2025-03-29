@@ -16,13 +16,11 @@
 
     - **(ii)** on any day following the day referred to in subparagraph (i) is on deposit or is deposited, before any revocation (under subsection (4)) of the notice so given, with the person to the credit of the registered person,—
 
-    whether the deposit or the depositing is on current account, or so as to bear interest for a fixed term or without limitation of time, and whether or not the registered person has made any application to withdraw or uplift the money,—
+    whether the deposit or the depositing is on current account, or so as to bear interest for a fixed term or without limitation of time, and whether or not the registered person has made any application to withdraw or uplift the money
 
-  but does not include money deposited in any account that is—
+  - **(d)**
 
-  - **(d)** a Home Layby Account within the meaning of the Post Office Act 1959; or
-
-  - **(e)** a Home Ownership Account within the meaning of the Home Ownership Savings Act 1974; or
+  - **(e)**
 
   - **(f)**
 
@@ -106,6 +104,10 @@
 
 ## History
 
+- Section 43(1) *amount payable* paragraph (c): amended, on 30 March 2025, by section 230(a) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 43(1) *amount payable* paragraph (c): amended, on 30 March 2025, by section 230(b) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 43(1) *amount payable* paragraph (d): repealed, on 30 March 2025, by section 230(c) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 43(1) *amount payable* paragraph (e): repealed, on 30 March 2025, by section 230(c) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 43(1) *amount payable* paragraph (f): repealed, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 43(1) *amount payable* paragraph (g): repealed, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 43(1) *bank* paragraph (a): repealed (with effect on 1 July 1994), on 14 September 1994, by section 6 of the Goods and Services Tax Amendment Act 1994 (1994 No 77).

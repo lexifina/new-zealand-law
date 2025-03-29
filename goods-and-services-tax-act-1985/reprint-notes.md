@@ -31,9 +31,7 @@ Water Services Acts Repeal Act 2024 (2024 No 2): section 12(1)
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5):
-Part 3 (as amended by Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11) and Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9))
-
-Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
+Part 3 (as amended by Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11) and Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9))
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
 
@@ -52,8 +50,6 @@ Land Transport (Rail) Legislation Act 2020 (2020 No 33): section 16
 
 Racing Industry Act 2020 (2020 No 28): section 129
 
-COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8): section 35
-
 Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): sections 242–254
 
 Partnership Law Act 2019 (2019 No 53): section 86
@@ -66,8 +62,6 @@ Part 2
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): sections 295–306
 
 New Plymouth District Council (Waitara Lands) Act 2018 (2018 No 2 (L)): section 66
-
-Social Security Act 2018 (2018 No 32): section 459
 
 Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15): section 7
 
@@ -139,7 +133,7 @@ Land Transport Amendment Act 2009 (2009 No 17): section 35(4)
 
 Māori Trustee Amendment Act 2009 (2009 No 12): section 30(2)﻿(a)
 
-Taxation (Business Tax Measures) Act 2009 (2009 No 5): sections 25–27
+Taxation (Business Tax Measures) Act 2009 (2009 No 5): sections 26, 27
 
 Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): sections 79, 80
 
@@ -206,11 +200,9 @@ Taxation (Remedial Matters) Act 1999 (1999 No 98): section 78(1)
 
 Accident Insurance Act 1998 (1998 No 114): section 416(1)
 
-Social Security Amendment Act 1998 (1998 No 19): section 57
-
 Taxation (Remedial Provisions) Act 1998 (1998 No 7): section 51
 
-Taxation (Remedial Provisions) Act 1997 (1997 No 74): sections 109, 111, 112, 114, 115
+Taxation (Remedial Provisions) Act 1997 (1997 No 74): sections 109, 111, 114, 115
 
 Taxation (Remedial Provisions) Act 1996 (1996 No 159): sections 51–53
 
@@ -221,8 +213,6 @@ Goods and Services Tax Amendment Act 1996
 Customs and Excise Act 1996 (1996 No 27): section 289(1)
 
 Goods and Services Tax Amendment Act (No 2) 1995
-
-Banking Act Repeal Act 1995 (1995 No 32): section 2(2)
 
 Goods and Services Tax Amendment Act 1995 (1995 No 22)
 

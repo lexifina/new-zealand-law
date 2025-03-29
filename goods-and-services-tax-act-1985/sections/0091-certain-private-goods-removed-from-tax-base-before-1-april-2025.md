@@ -1,4 +1,4 @@
-# Section 91: Certain private goods removed from tax base before 1 April 2025
+# Section 91: Certain private goods removed from tax base before 1 April 2025
 
 - **(1)** This section applies when—
 
