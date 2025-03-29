@@ -4,7 +4,7 @@
 
 ### Part 1: Replacing Securities Commission with Financial Markets Authority in Acts
 
-### Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97)
+### Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97)
 
 Section 67(d)
 
@@ -48,7 +48,7 @@ Regulation 13(1)
 
 ### Part 3: Replacing Commission with FMA in Acts
 
-### Financial Advisers Act 2008 (2008 No 91)
+### Financial Advisers Act 2008 (2008 No 91)
 
 Definition of **authorised** in section 5
 
@@ -450,7 +450,7 @@ Heading to regulation 37 and regulation 37
 
 ### Part 5: Replacing Commission's with FMA's in Acts
 
-### Financial Advisers Act 2008 (2008 No 91)
+### Financial Advisers Act 2008 (2008 No 91)
 
 Heading above section 49
 
@@ -506,7 +506,7 @@ Section 55G(5)
 
 Heading to section 65B and section 65B
 
-### Securities Markets Act 1988 (1988 No 234)
+### Securities Markets Act 1988 (1988 No 234)
 
 Section 36ZL(1)
 
@@ -530,15 +530,15 @@ Heading to section 43W and section 43W
 
 ### Part 6: Replacing Government Actuary with FMA in Acts
 
-### Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97)
+### Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97)
 
 Schedule 2
 
-### Human Rights Act 1993 (1993 No 82)
+### Human Rights Act 1993 (1993 No 82)
 
 Section 71
 
-### Income Tax Act 2007 (2007 No 97)
+### Income Tax Act 2007 (2007 No 97)
 
 Heading immediately above section EY 11(9)
 
@@ -550,7 +550,7 @@ Section EY 11(12)
 
 Clause 3(d) of Schedule 28
 
-### KiwiSaver Act 2006 (2006 No 40)
+### KiwiSaver Act 2006 (2006 No 40)
 
 Section 25(1) and (2)﻿(b)
 
@@ -668,7 +668,7 @@ Clause 3 of Part 2 of Schedule 2
 
 Clause 3 of Part 3 of Schedule 2
 
-### Superannuation Schemes Act 1989 (1989 No 10)
+### Superannuation Schemes Act 1989 (1989 No 10)
 
 Section 3(1)
 
@@ -730,7 +730,7 @@ Clause (e) of Schedule 1
 
 Clause (1)﻿(o)﻿(iv) of Schedule 2
 
-### Tax Administration Act 1994 (1994 No 166)
+### Tax Administration Act 1994 (1994 No 166)
 
 Section 125(i)
 

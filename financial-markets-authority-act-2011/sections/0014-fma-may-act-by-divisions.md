@@ -8,4 +8,4 @@
 
 - **(4)** The powers in this section are an exception to clause 14 of Schedule 5 of the Crown Entities Act 2004.
 
-- **(5)** This section does not limit the power of the board of the FMA to delegate any of the functions or powers of the FMA or the board under section 73 of the Crown Entities Act 2004.
+- **(5)** This section does not limit the power of the board of the FMA to delegate any of the functions or powers of the FMA or the board under section 73 of the Crown Entities Act 2004.

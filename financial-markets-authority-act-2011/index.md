@@ -192,7 +192,7 @@
 - [Section 77: Office of Government Actuary disestablished](sections/0077-office-of-government-actuary-disestablished.md)
 - [Section 78: Consequences of disestablishment](sections/0078-consequences-of-disestablishment.md)
 - [Section 79: References to Government Actuary](sections/0079-references-to-government-actuary.md)
-- [Section 80: Office of Government Actuary continues for limited purpose until 30 September 2011](sections/0080-office-of-government-actuary-continues-for-limited-purpose-until-30-se.md)
+- [Section 80: Office of Government Actuary continues for limited purpose until 30 September 2011](sections/0080-office-of-government-actuary-continues-for-limited-purpose-until-30-se.md)
 
 *Miscellaneous provisions*
 
@@ -201,7 +201,7 @@
 #### Subpart 3: Amendments to other enactments
 
 - [Section 82: Amendments to other enactments](sections/0082-amendments-to-other-enactments.md)
-- [Section 83: Transitional provisions relating to consequential amendments to Unit Trusts Act 1960](sections/0083-transitional-provisions-relating-to-consequential-amendments-to-unit-t.md)
+- [Section 83: Transitional provisions relating to consequential amendments to Unit Trusts Act 1960](sections/0083-transitional-provisions-relating-to-consequential-amendments-to-unit-t.md)
 - [Section 84: Amendments consequential on replacement of Commission by FMA](sections/0084-amendments-consequential-on-replacement-of-commission-by-fma.md)
 - [Section 85: Amendments consequential on replacement of Government Actuary by FMA](sections/0085-amendments-consequential-on-replacement-of-government-actuary-by-fma.md)
 

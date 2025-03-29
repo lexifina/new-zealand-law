@@ -4,7 +4,7 @@
 
 ### Part 1: Amendments to Acts
 
-### Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35)
+### Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35)
 
 Section 130(1)﻿(b): omit Securities Commission and substitute Financial Markets Authority.
 
@@ -18,7 +18,7 @@ Section 140(2): insert after paragraph (d):
 
 - **(da)** the Financial Markets Authority Act 2011:
 
-### Building Societies Act 1965 (1965 No 22)
+### Building Societies Act 1965 (1965 No 22)
 
 Section 2(1): insert in its appropriate alphabetical order:
 
@@ -273,7 +273,7 @@ Part 3 of Schedule 1: insert in its appropriate alphabetical order:
 
 Item relating to the Securities Commission in Part 3 of Schedule 1: omit.
 
-### Defence Act 1990 (1990 No 28)
+### Defence Act 1990 (1990 No 28)
 
 Section 73A: omit to 73D and substitute and 73C.
 
@@ -297,7 +297,7 @@ Section 48A: repeal and substitute:
 
 - **(4)** Nothing in this section limits the Privacy Act 1993.
 
-### Financial Advisers Act 2008 (2008 No 91)
+### Financial Advisers Act 2008 (2008 No 91)
 
 Definition of **Commission** in section 5: repeal.
 
@@ -355,7 +355,7 @@ Section 153: repeal.
 
 Section 161A: repeal.
 
-### Financial Reporting Act 1993 (1993 No 106)
+### Financial Reporting Act 1993 (1993 No 106)
 
 Section 2(1): insert in its appropriate alphabetical order:
 
@@ -447,13 +447,13 @@ Section 35E: repeal.
 
 Section 42B(1) and (2): omit Securities Commission in each place where it appears and substitute in each case FMA.
 
-### Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97)
+### Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97)
 
 Section 79A(1): omit Commission and substitute Financial Markets Authority.
 
 Section 79B(2): omit Commission and substitute Financial Markets Authority.
 
-### Friendly Societies and Credit Unions Act 1982 (1982 No 118)
+### Friendly Societies and Credit Unions Act 1982 (1982 No 118)
 
 Definition of **Government Actuary** in section 2: repeal.
 
@@ -471,7 +471,7 @@ Section 7(3): omit their respective and substitute his or her.
 
 Section 158(2): omit or the Government Actuary,.
 
-### Government Superannuation Fund Act 1956 (1956 No 47)
+### Government Superannuation Fund Act 1956 (1956 No 47)
 
 Section 2(1): insert in its appropriate alphabetical order:
 
@@ -513,7 +513,7 @@ Section 95(2): omit Government Actuary and substitute Authority, after receiving
 
 Section 11: omit , on the advice of the Government Actuary,.
 
-### Human Rights Act 1993 (1993 No 82)
+### Human Rights Act 1993 (1993 No 82)
 
 Section 2(1): insert in its appropriate alphabetical order:
 
@@ -527,7 +527,7 @@ Section 48(2)﻿(b): omit the Government Actuary and substitute an actuary.
 
 Section 70(6)﻿(b): omit the Government Actuary and substitute an actuary.
 
-### Income Tax Act 2007 (2007 No 97)
+### Income Tax Act 2007 (2007 No 97)
 
 Section EY 6(1): omit the Government Actuary or any other actuary and substitute an actuary.
 
@@ -545,7 +545,7 @@ Section YA 1: insert in its appropriate alphabetical order:
 
 Definition of **complying superannuation fund** in section YA 1: omit by the Government Actuary.
 
-### Industrial and Provident Societies Act 1908 (1908 No 81)
+### Industrial and Provident Societies Act 1908 (1908 No 81)
 
 Section 16(a) and (c): insert , the Financial Markets Authority, after Registrar in each place where it appears.
 
@@ -687,7 +687,7 @@ Section 210(2)﻿(a): omit 38F(9)﻿(b), 38F(13), 44(6)﻿(b), or 44(7) and subs
 
 Section 228(t): omit or the Securities Regulations 1983 and substitute or any regulations made under that Act.
 
-### Life Insurance Act 1908 (1908 No 105)
+### Life Insurance Act 1908 (1908 No 105)
 
 Section 22: repeal and substitute:
 
@@ -715,7 +715,7 @@ Section 89(2): add:
 
 - **(e)** in the case of a limited partnership that is a financial markets participant (within the meaning of section 4 of the Financial Markets Authority Act 2011, the Financial Markets Authority.
 
-### National Provident Fund Restructuring Act 1990 (1990 No 126)
+### National Provident Fund Restructuring Act 1990 (1990 No 126)
 
 Definition of **Government Actuary** in section 2: repeal.
 
@@ -729,7 +729,7 @@ Section 2: insert in its appropriate alphabetical order:
 
 Section 44(4): omit and (in the case of the Minister) taking advice from the Government Actuary,.
 
-### National Provident Fund Restructuring Amendment Act 1991 (1991 No 114)
+### National Provident Fund Restructuring Amendment Act 1991 (1991 No 114)
 
 Section 15(2): omit the Government Actuary and.
 
@@ -751,7 +751,7 @@ Financial Markets Authority
 
 Item relating to Securities Commission in Part 2 of Schedule 1: omit.
 
-### Privacy Act 1993 (1993 No 28)
+### Privacy Act 1993 (1993 No 28)
 
 Part 1 of Schedule 2: insert in its appropriate alphabetical order:
 
@@ -828,7 +828,7 @@ Section 7(6): repeal and substitute:
 
   - **(b)** the FMA has considered those comments.
 
-### Summary Proceedings Act 1957 (1957 No 87)
+### Summary Proceedings Act 1957 (1957 No 87)
 
 Item relating to section 385(9) of the Companies Act 1993 in Part 2 of Schedule 1: insert or Financial Markets Authority after Registrar.
 
@@ -1036,7 +1036,7 @@ Definition of *Commission* in regulation 2(1): revoke.
 
 Regulation 15: revoke and substitute:
 
-## 15: Exercise of FMA's powers under Securities Act 1978
+## 15: Exercise of FMA's powers under Securities Act 1978
 
 - **(1)** If the FMA makes an order under section 44B(2)﻿(a) or (b) of the Act, the Registrar must, upon receiving a copy of that order, place the order on the register of documents maintained under regulation 8.
 

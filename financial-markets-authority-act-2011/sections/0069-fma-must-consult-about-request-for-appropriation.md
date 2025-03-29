@@ -10,6 +10,6 @@
 
 - **(3)** The FMA must, at the time when the request is submitted, report to the Minister on the outcome of that consultation.
 
-- **(4)** This section applies to requests in respect of the financial year beginning on 1 July 2013 and later financial years.
+- **(4)** This section applies to requests in respect of the financial year beginning on 1 July 2013 and later financial years.
 
 - **(5)** A failure to comply with this section does not affect the validity of any regulations made under section 68.

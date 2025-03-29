@@ -32,7 +32,7 @@
 
     - **(ii)** a person who participates in an offer of financial products as an issuer or offeror and who is required to give a disclosure document under clause 26 of Schedule 1 of the Financial Markets Conduct Act 2013:
 
-    - **(iii)** a person who acts, in respect of regulated products, as a supervisor, a manager, an investment manager, an administration manager, a custodian, or a qualified auditor (within the meaning of those terms in section 6(1) of the Financial Markets Conduct Act 2013):
+    - **(iii)** a person who acts, in respect of regulated products, as a supervisor, a manager, an investment manager, an administration manager, a custodian, or a qualified FMC auditor (within the meaning of those terms in section 6(1) of the Financial Markets Conduct Act 2013):
 
     - **(iiia)** a listed issuer (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013):
 
@@ -110,6 +110,7 @@
 - Section 4(1) *financial markets participant* paragraph (b)﻿(i): replaced, on 1 December 2014, by section 63(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *financial markets participant* paragraph (b)﻿(ii): replaced, on 1 December 2014, by section 63(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *financial markets participant* paragraph (b)﻿(iii): replaced, on 1 December 2014, by section 63(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *financial markets participant* paragraph (b)﻿(iii): amended, on 30 March 2025, by section 106(1) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 4(1) *financial markets participant* paragraph (b)﻿(iiia): inserted, on 1 December 2014, by section 63(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *financial markets participant* paragraph (b)﻿(iiib): inserted, on 11 May 2021, by section 162 of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 4(1) *financial markets participant* paragraph (b)﻿(iv): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

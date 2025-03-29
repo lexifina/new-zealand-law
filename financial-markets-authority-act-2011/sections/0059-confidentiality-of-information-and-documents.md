@@ -8,7 +8,7 @@
 
   - **(c)** information derived from information and documents referred to in paragraph (a) or (b).
 
-- **(2)** However, this section does not apply to information and documents to which section 23 of the Corporations (Investigation and Management) Act 1989 applies.
+- **(2)** However, this section does not apply to information and documents to which section 23 of the Corporations (Investigation and Management) Act 1989 applies.
 
 - **(3)** The FMA must not publish or disclose, or direct an authorised person to publish or disclose, any information or document to which this section applies unless—
 
