@@ -7,6 +7,7 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 2A: Principal Act to bind the Crown](sections/0002a-principal-act-to-bind-the-crown.md)
+- [Section 2B: Transitional, savings, and related provisions](sections/0002b-transitional-savings-and-related-provisions.md)
 
 ### Part 1: Vesting of property
 
@@ -26,21 +27,26 @@
 - [Section 13: Effect of incorporation](sections/0013-effect-of-incorporation.md)
 - [Section 14: Vesting of property](sections/0014-vesting-of-property.md)
 - [Section 15: Name of board](sections/0015-name-of-board.md)
-- [Section 16: Change of name](sections/0016-change-of-name.md)
+- [Section 15A: Registrar may change name](sections/0015a-registrar-may-change-name.md)
+- [Section 16: Change of name at application of board](sections/0016-change-of-name-at-application-of-board.md)
+- [Section 16A: Effect of change of name](sections/0016a-effect-of-change-of-name.md)
 - [Section 17: Right to appeal to court](sections/0017-right-to-appeal-to-court.md)
 - [Section 18: Service on a board](sections/0018-service-on-a-board.md)
 - [Section 19: Form of contracts](sections/0019-form-of-contracts.md)
 - [Section 20: Presumption of validity of acts of trustees, etc](sections/0020-presumption-of-validity-of-acts-of-trustees-etc.md)
 - [Section 21: Powers in respect of property](sections/0021-powers-in-respect-of-property.md)
 - [Section 22: Power to incorporate for charitable purposes under other Acts](sections/0022-power-to-incorporate-for-charitable-purposes-under-other-acts.md)
+- [Section 22A: Acknowledgement of registration](sections/0022a-acknowledgement-of-registration.md)
 - [Section 23: New trusts, and alterations of rules, trusts, or registered office](sections/0023-new-trusts-and-alterations-of-rules-trusts-or-registered-office.md)
 - [Section 24: Voluntary liquidation of society as a board](sections/0024-voluntary-liquidation-of-society-as-a-board.md)
 - [Section 25: Liquidation of a board by court](sections/0025-liquidation-of-a-board-by-court.md)
 - [Section 25A: COVID-19 business debt hibernation may apply](sections/0025a-covid-19-business-debt-hibernation-may-apply.md) *(repealed)*
-- [Section 26: Dissolution by Registrar](sections/0026-dissolution-by-registrar.md)
+- [Section 26: Removal by Registrar](sections/0026-removal-by-registrar.md)
+- [Section 26AA: Restoration to register](sections/0026aa-restoration-to-register.md)
 - [Section 26A: Registrar may inquire whether board still carrying on operations](sections/0026a-registrar-may-inquire-whether-board-still-carrying-on-operations.md)
 - [Section 27: Distribution of surplus assets](sections/0027-distribution-of-surplus-assets.md)
 - [Section 28: Register of boards and seal of Registrar](sections/0028-register-of-boards-and-seal-of-registrar.md)
+- [Section 28A: Amendments to register](sections/0028a-amendments-to-register.md)
 - [Section 29: Inspection, production, and evidence of documents kept by Registrar](sections/0029-inspection-production-and-evidence-of-documents-kept-by-registrar.md)
 - [Section 30: Exemption from fees](sections/0030-exemption-from-fees.md)
 - [Section 30A: Society may reregister under Incorporated Societies Act 2022](sections/0030a-society-may-reregister-under-incorporated-societies-act-2022.md)
@@ -91,6 +97,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Memorandum of appointment of new trustees](schedules/0001-memorandum-of-appointment-of-new-trustees.md)
 - [Schedule 2: Forms of application for incorporation as a board](schedules/0002-forms-of-application-for-incorporation-as-a-board.md)
 - [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)
