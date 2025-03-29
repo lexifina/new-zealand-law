@@ -24,6 +24,10 @@
 
   - **(b)** the FMA gives the manager or the manager's representative an opportunity to make written submissions on the matter within that notice period.
 
+- **(2A)** In addition, the FMA must not direct cancellation under subsection (1) in the prescribed circumstances.
+
+- **(2B)** Before making a recommendation for regulations for the purposes of subsection (2A), the Minister must be satisfied that the regulations are necessary or desirable for the purpose of enabling a recognition regime or an application regime (or both) to be implemented under subpart 6 of Part 9.
+
 - **(3)** If the FMA makes a direction under this section,—
 
   - **(a)** the FMA must notify the manager and the supervisor of the registered scheme of the direction; and
@@ -35,3 +39,5 @@
 ## History
 
 - Section 195(1)﻿(c): amended, on 9 August 2017, by section 61 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 195(2A): inserted, on 30 March 2025, by section 97 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 195(2B): inserted, on 30 March 2025, by section 97 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).

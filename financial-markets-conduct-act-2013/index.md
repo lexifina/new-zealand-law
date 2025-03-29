@@ -994,7 +994,7 @@
 *Audit of financial statements*
 
 - [Section 461D: Financial statements must be audited](sections/0461d-financial-statements-must-be-audited.md)
-- [Section 461E: Meaning of qualified auditor](sections/0461e-meaning-of-qualified-auditor.md)
+- [Section 461E: Meaning of qualified FMC auditor](sections/0461e-meaning-of-qualified-fmc-auditor.md)
 - [Section 461F: Audit must be carried out in accordance with auditing and assurance standards](sections/0461f-audit-must-be-carried-out-in-accordance-with-auditing-and-assurance-st.md)
 - [Section 461G: Auditor's report](sections/0461g-auditor-s-report.md)
 

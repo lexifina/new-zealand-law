@@ -195,6 +195,7 @@
 - [Clause 87: Certification for eligible investors under Financial Advisers Act 2008 continues under this Act](0087-certification-for-eligible-investors-under-financial-advisers-act-2008.md)
 - [Clause 88: Disciplinary committee continues](0088-disciplinary-committee-continues.md)
 - [Clause 89: Continuation of pending investigations and disciplinary proceedings](0089-continuation-of-pending-investigations-and-disciplinary-proceedings.md)
+- [Clause 89A: Complaints about financial adviser conduct under former code of conduct](0089a-complaints-about-financial-adviser-conduct-under-former-code-of-conduc.md)
 
 #### Subpart 5: Transitional and savings regulations
 
@@ -226,6 +227,13 @@
 
 - [Clause 99: Interpretation in this Part](0099-interpretation-in-this-part.md)
 - [Clause 100: Application of Part 7A assurance engagement obligations to accounting periods](0100-application-of-part-7a-assurance-engagement-obligations-to-accounting.md)
+
+### Part 10: Provisions relating to Regulatory Systems (Economic Development) Amendment Act 2025
+
+> Schedule 4 Part 10: inserted, on 30 March 2025, by section 103(4) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+- [Clause 101: Exemptions relating to transition from Securities Act 1978 may continue in force indefinitely](0101-exemptions-relating-to-transition-from-securities-act-1978-may-continu.md)
+- [Clause 102: References to qualified auditor treated as references to qualified FMC auditor](0102-references-to-qualified-auditor-treated-as-references-to-qualified-fmc.md)
 
 ## History
 

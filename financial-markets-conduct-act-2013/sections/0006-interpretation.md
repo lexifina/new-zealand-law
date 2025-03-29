@@ -590,7 +590,7 @@
 
   **provider of a discretionary investment management service** has the meaning set out in section 432A(3)
 
-  **qualified auditor** has the meaning set out in section 461E
+  **qualified FMC auditor** has the meaning set out in section 461E
 
   **qualified statutory accountant** has the same meaning as in section 5(1) of the Financial Reporting Act 2013
 
@@ -920,7 +920,7 @@
 - Section 6(1) *provider of a discretionary investment management service*: amended, on 15 March 2021, by section 5(10) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *QFE* or *qualifying financial entity*: repealed, on 15 March 2021, by section 5(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *QFE adviser*: repealed, on 15 March 2021, by section 5(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
-- Section 6(1) *qualified auditor*: replaced, on 1 April 2014, by section 46(4) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *qualified FMC auditor* (previously *qualified auditor*): replaced, on 30 March 2025, by section 88 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 6(1) *qualified statutory accountant*: inserted, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 6(1) *register entry*: replaced, on 9 August 2017, by section 47(3) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 6(1) *registered bank*: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

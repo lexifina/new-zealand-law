@@ -20,6 +20,10 @@
 
   - **(b)** the FMA gives the manager or the manager's representative an opportunity to make written submissions on the matter within that notice period.
 
+- **(2A)** In addition, the FMA must not direct removal under subsection (1) in the prescribed circumstances.
+
+- **(2B)** Before making a recommendation for regulations for the purposes of subsection (2A), the Minister must be satisfied that the regulations are necessary or desirable for the purpose of enabling a recognition regime or an application regime (or both) to be implemented under subpart 6 of Part 9.
+
 - **(3)** The FMA may direct that a registered scheme be registered as a particular type of scheme on the written request of the manager of the scheme if the FMA is satisfied that the scheme meets the registration requirements for that type of scheme that apply to it under sections 128 to 132.
 
 - **(4)** A direction under subsection (1)﻿(a) in relation to the removal of a registration as a restricted scheme must not take effect before the expiry of 6 months after the direction is made (unless the manager consents to an earlier date).
@@ -33,3 +37,5 @@
 ## History
 
 - Section 134(1)﻿(b): amended, on 9 August 2017, by section 54 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 134(2A): inserted, on 30 March 2025, by section 96 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 134(2B): inserted, on 30 March 2025, by section 96 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).

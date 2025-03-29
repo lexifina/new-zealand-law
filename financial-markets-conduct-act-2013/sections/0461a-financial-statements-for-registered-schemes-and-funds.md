@@ -22,8 +22,17 @@
 
   - **(b)** is not required to comply with sections 460 and 461.
 
+- **(5)** This section does not apply in relation to a registered scheme and an accounting period if—
+
+  - **(a)** the scheme was established during the accounting period; and
+
+  - **(b)** no interests in the scheme were issued during the accounting period; and
+
+  - **(c)** as at the balance date of the scheme, there are no liabilities in respect of the scheme.
+
 ## History
 
 - Section 461A: inserted, on 1 April 2014, by section 48 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 461A(2): amended, on 9 August 2017, by section 80 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 461A(3): amended, on 9 August 2017, by section 80 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 461A(5): inserted, on 30 March 2025, by section 99 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
