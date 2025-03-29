@@ -70,6 +70,8 @@
 
   - **(ba)** section 207Z of the Companies Act 1993; or
 
+  - **(bb)** section 63 of the Customer and Product Data Act 2025; or
+
   - **(c)** section 32A of the Weights and Measures Act 1987; or
 
   - **(ca)** section 57C of the Gas Act 1992; or
@@ -185,6 +187,7 @@
 - Section 2(1) *infringement notice* paragraph (a): repealed, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *infringement notice* paragraph (baa): inserted, on 1 April 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *infringement notice* paragraph (ba): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2(1) *infringement notice* paragraph (bb): inserted, on 30 March 2025, by section 153 of the Customer and Product Data Act 2025 (2025 No 14).
 - Section 2(1) *infringement notice* paragraph (ca): inserted, on 4 May 2010, by section 18 of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *infringement notice* paragraph (da): inserted, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Section 2(1) *infringement notice* paragraph (e): replaced, on 7 May 1999, by section 6 of the Biosecurity Amendment Act 1999 (1999 No 29).
