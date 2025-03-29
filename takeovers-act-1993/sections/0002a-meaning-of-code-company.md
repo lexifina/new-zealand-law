@@ -8,9 +8,11 @@
 
   - **(c)** that—
 
-    - **(i)** has 50 or more shareholders and 50 or more share parcels; and
+    - **(i)** has 50 or more shareholders; and
 
     - **(ii)** is at least medium-sized.
+
+- **(2)** If a financial product that confers a voting right is held jointly by 2 or more persons, those persons must be treated as a single shareholder for the purposes of counting the number of shareholders under subsection (1)﻿(c)﻿(i).
 
 - **(2)**
 
@@ -34,6 +36,8 @@
 - Section 2A(1)﻿(a): amended, on 13 January 2020, by section 117(2) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 2A(1)﻿(b): amended, on 13 January 2020, by section 117(3) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 2A(1)﻿(c): replaced, on 13 January 2020, by section 117(4) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 2A(1)﻿(c)﻿(i): amended, on 30 March 2025, by section 169(1) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 2A(2): inserted, on 30 March 2025, by section 169(2) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 2A(2): repealed, on 13 January 2020, by section 117(5) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 2A(3): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2A(4): inserted, on 13 January 2020, by section 117(6) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
