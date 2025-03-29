@@ -10,7 +10,7 @@
 
   - **(d)** prohibited from being a director of, or being concerned or taking part in the management of, an incorporated or unincorporated body under any enactment or order made under any enactment; or
 
-  - **(e)** a person who has been convicted of a crime involving dishonesty within the preceding 5 years; or
+  - **(e)** a person who has been convicted of a crime involving dishonesty (as defined in section 2(1) of the Crimes Act 1961) within the preceding 5 years; or
 
   - **(f)** a person who has been convicted, within the preceding 5 years, of—
 
@@ -28,6 +28,8 @@
 
   - **(a)** a person concerned in the management of the company is disqualified from registration under subsection (1); or
 
+  - **(aa)** the company is not registered under the Companies Act 1993; or
+
   - **(b)** the company's registration under this Act has been cancelled within the preceding 5 years; or
 
   - **(c)** the company has been convicted, within the preceding 5 years, of—
@@ -43,3 +45,8 @@
   - **(f)** the company is in liquidation, receivership, or voluntary administration; or
 
   - **(g)** the name of the company has been removed from the register of companies kept under section 360(1)﻿(a) of the Companies Act 1993.
+
+## History
+
+- Section 6(1)﻿(e): amended, on 30 March 2025, by section 4(1) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 6(2)﻿(aa): inserted, on 30 March 2025, by section 4(2) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).

@@ -36,4 +36,8 @@
 
   - **(b)** include, if available, the applicant's fax number and email address; and
 
-  - **(c)** not be that of a PO Box number, a document exchange, or a rural delivery.
+  - **(c)** not be that of a PO Box number or a document exchange.
+
+## History
+
+- Section 9(3)﻿(c): amended, on 30 March 2025, by section 5 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
