@@ -21,7 +21,7 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): section 250(2)
+Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): sections 247–250
 
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): sections 179, 180
 

@@ -18,7 +18,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(b)** any person who conducts, otherwise than pursuant to a licence issued under that Act, any dutiable game;—
 
-and, in relation to any return period and to the obligations and liabilities under sections 12D to 12F and section 12K of any person who was at any time during that period a gaming machine operator, includes any such person notwithstanding that the person may have ceased during or after that return period to be a gaming machine operator within the meaning of paragraph (a) or paragraph (b)
+and, in relation to any return period and to the obligations and liabilities under sections 12D, 12E, and 12K of any person who was at any time during that period a gaming machine operator, includes any such person notwithstanding that the person may have ceased during or after that return period to be a gaming machine operator within the meaning of paragraph (a) or paragraph (b)
 
 **gaming machine profits**, in relation to any gaming machine operator and any return period, means an amount (not being less than zero) calculated in accordance with the following formula:
 
@@ -44,6 +44,7 @@ where—
 - Section 12B *corporate society*: inserted, on 3 March 2015, by section 129(4) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 12B *dutiable game*: replaced, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 12B *gaming machine*: amended, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 12B *gaming machine operator*: amended, on 30 March 2025, by section 247 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 12B *gaming machine operator* paragraph (a): replaced, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 12B *gaming machine operator* paragraph (a): amended, on 3 March 2015, by section 129(2) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 12B *society*: repealed, on 3 March 2015, by section 129(3) of the Gambling Amendment Act 2015 (2015 No 3).

@@ -10,7 +10,7 @@
 
   - **(d)** the Commissioner has reason to suppose that any person, although the person has not delivered a statement under section 12D, is liable to pay gaming machine duty,—
 
-  the Commissioner may make an assessment of the amount of gaming machine profits on which, in the Commissioner's judgment, gaming machine duty ought to be paid or to have been paid by the person, and of the amount of gaming machine duty payable and, if appropriate, the amount of any interest payable under section 12F.
+  the Commissioner may make an assessment of the amount of gaming machine profits on which, in the Commissioner's judgment, gaming machine duty ought to be paid or to have been paid by the person, and of the amount of gaming machine duty payable.
 
 - **(2)** The Commissioner may from time to time and at any time make all such alterations in or additions to an assessment made under this section as the Commissioner thinks necessary to ensure its correctness, notwithstanding that gaming machine duty already assessed may have been paid.
 
@@ -27,4 +27,5 @@
 ## History
 
 - Section 12G: inserted, on 20 December 1991 (applying to all dutiable games played on or after 1 March 1992 by means of a gaming machine), by section 3 of the Gaming Duties Amendment Act 1991 (1991 No 148).
+- Section 12G(1): amended, on 30 March 2025, by section 249 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 12G(4)﻿(b): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 265(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

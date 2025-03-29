@@ -53,7 +53,7 @@
 - [Section 12O: Monthly returns to be furnished to Commissioner](sections/0012o-monthly-returns-to-be-furnished-to-commissioner.md)
 - [Section 12P: Payment of casino duty](sections/0012p-payment-of-casino-duty.md)
 - [Section 12Q: Interest on unpaid casino duty](sections/0012q-interest-on-unpaid-casino-duty.md) *(repealed)*
-- [Section 12R: Assessments, objections, and recovery of duty](sections/0012r-assessments-objections-and-recovery-of-duty.md)
+- [Section 12R: Assessments, challenges, and recovery of duty](sections/0012r-assessments-challenges-and-recovery-of-duty.md)
 
 ### Part 2C: Offshore gambling duty
 
