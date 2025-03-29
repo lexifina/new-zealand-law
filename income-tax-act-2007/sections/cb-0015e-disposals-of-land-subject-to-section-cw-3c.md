@@ -38,7 +38,7 @@
 
 - **(8)** If subsection (2) or (3) applies to prevent an amount from being income of a person who is a member of a wholly-owned group of companies or a consolidated group, the amount is not income of the person under section CV 1 or CV 2 (which apply to group companies and consolidated groups).
 
-*Defined in this Act: amount, associated, consolidated group, co-owner, dispose, exempt income, income, land, wholly-owned group of companies*
+*Defined in this Act: acquisition proportion, amount, associated, consolidated group, co-owner, dispose, end value proportion, exempt income, income, land, wholly-owned group of companies*
 
 ## History
 

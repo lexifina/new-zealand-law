@@ -1,12 +1,12 @@
 # Section EX 63: Consequences of changes in method
 
-### Changes between cost-based methods and look-through methods
+### Changes between cost-based methods and attributable FIF income method
 
 - **(1)** Subsection (2) applies if a person holding an attributing interest in a FIF changes the calculation method for calculating FIF income or loss from the interest—
 
   - **(a)** from 1 of the 4 cost-based calculation methods (the comparative value method, the deemed rate of return method, the fair dividend rate method, or the cost method) to the attributable FIF income method; or
 
-  - **(b)** from a look-through calculation method (the attributable FIF income method or the accounting profits method) to 1 of the 4 cost-based calculation methods.
+  - **(b)** from the attributable FIF income method to 1 of the 4 cost-based calculation methods.
 
 ### Treatment as disposal for market value
 
@@ -52,18 +52,19 @@
 
   - **(c)** received for the disposal and paid for the reacquisition an amount equal to the market value of the interest at the time of the disposal.
 
-*Defined in this Act: accounting period, accounting profits method, amount, attributable FIF income method, attributing interest, calculation method, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, FIF income, income year, loss, market value, pay*
+*Defined in this Act: accounting period, amount, attributable FIF income method, attributing interest, calculation method, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, FIF income, income year, loss, market value, pay*
 
 ## History
 
+- Section EX 63(1) heading: amended, on 30 March 2025, by section 54(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section EX 63(1)﻿(a): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 42(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 63(1)﻿(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 42(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 63(1)﻿(b): amended, on 24 February 2016, by section 154(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 63(1)﻿(b): replaced, on 30 March 2025, by section 54(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section EX 63(2) heading: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 63(2)﻿(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 17 July 2013, by section 53(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EX 63(3)﻿(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 17 July 2013, by section 53(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EX 63(4)﻿(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 17 July 2013, by section 53(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EX 63(5) heading: added, on 1 April 2008, by section 399 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 63(5): added, on 1 April 2008, by section 399 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 63 list of defined terms *accounting profits method*: repealed, on 30 March 2025, by section 54(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section EX 63 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 42(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 63 list of defined terms *branch equivalent method*: repealed, on 24 February 2016, by section 154(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

@@ -18,11 +18,11 @@
 
 ### General aggregation rule
 
-- **(4)** For the purposes of subsections (1) to (3), if a person (**person A**) and another person (**person B**) are associated under any of sections YB 4 to YB 14, person A is treated as holding anything held by person B.
+- **(4)** For the purposes of subsections (1) to (3), and if subsection (5) does not apply, if a person (**person A**) and another person (**person B**) are associated under any of sections YB 4 to YB 14, person A is treated as holding anything held by person B.
 
 ### Aggregation rule for land provisions
 
-- **(5)** For the purposes of subsections (1) to (3), if a person (*person A*) and another person (*person B*) are associated under any of sections YB 4(1)﻿(b) and (2) to (4), YB 7, YB 8, and YB 10 to YB 14, person A is treated as holding anything held by person B.
+- **(5)** For the purposes of subsections (1) to (3) and the land provisions, if a person (*person A*) and another person (*person B*) are associated under any of sections YB 4(1)﻿(b) and (2) to (4), YB 7, YB 8, and YB 10 to YB 14, person A is treated as holding anything held by person B.
 
 ### Exception for certain government entities
 
@@ -44,12 +44,22 @@
 
 ### Exception for managed funds
 
-- **(8)** For the purposes of the land provisions, 2 companies are not associated persons if 1 is a portfolio investment entity or an entity that qualifies for PIE status.
+- **(8)** For the purposes of the land provisions, 2 companies are not associated persons if either or both are—
 
-*Defined in this Act: associated person, company, Crown Research Institute, group of companies, group of persons, international tax rules, land provisions, market value circumstance, market value interest, mixed-ownership enterprise, non-resident, PIE, portfolio investment entity, state enterprise, voting interest*
+  - **(a)** a portfolio investment entity:
+
+  - **(b)** an entity that qualifies for PIE status:
+
+  - **(c)** a foreign PIE equivalent.
+
+*Defined in this Act: associated person, company, Crown Research Institute, foreign PIE equivalent, group of companies, group of persons, international tax rules, land provisions, market value circumstance, market value interest, mixed-ownership enterprise, non-resident, PIE, portfolio investment entity, state enterprise, voting interest*
 
 ## History
 
 - Section YB 2: substituted, on 1 April 2010, by section 563(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YB 2(4): amended, on 30 March 2025, by section 136(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YB 2(5): amended, on 30 March 2025, by section 136(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YB 2(6)﻿(ab): inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section YB 2(8): replaced, on 30 March 2025, by section 136(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YB 2 list of defined terms *foreign PIE equivalent*: inserted, on 30 March 2025, by section 136(4) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YB 2 list of defined terms *mixed-ownership enterprise*: inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).

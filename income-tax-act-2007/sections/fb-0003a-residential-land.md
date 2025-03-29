@@ -8,11 +8,11 @@
 
 - **(2)** The transfer is treated as a disposal and acquisition for an amount that equals the total cost of the residential land to the transferor at the date of transfer.
 
-### Date of acquisition
+### Bright-line start date
 
-- **(3)** The transferee is treated as having acquired property in the residential land on the relevant date, for the transferor’s acquisition, in section CB 6A.
+- **(3)** The transferee’s bright-line start date for the land is the transferor’s bright-line start date.
 
-*Defined in this Act: date of transfer, dispose, residential land, settlement of relationship property*
+*Defined in this Act: bright-line start date, date of transfer, dispose, residential land, settlement of relationship property*
 
 ## History
 
@@ -20,4 +20,6 @@
 - Section FB 3A(1): amended, on 1 July 2024, by section 127 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section FB 3A(1): amended (with effect on 27 March 2021), on 30 March 2021, by section 61(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FB 3A(1): amended, on 23 March 2020, by section 115(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section FB 3A(3): amended, on 1 July 2024, by section 127 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section FB 3A(3) heading: replaced, on 30 March 2025, by section 59(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section FB 3A(3): replaced, on 30 March 2025, by section 59(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section FB 3A list of defined terms *bright-line start date*: inserted, on 30 March 2025, by section 59(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

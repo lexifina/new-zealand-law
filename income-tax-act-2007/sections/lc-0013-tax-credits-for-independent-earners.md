@@ -10,9 +10,9 @@
 
   - **(c)** is not receiving New Zealand superannuation; and
 
-  - **(d)** is not entitled to a WFF tax credit; and
+  - **(d)** is not entitled to or is not receiving a WFF tax credit; and
 
-  - **(e)** is not the spouse, civil union partner, or de facto partner of a person who is entitled to a WFF tax credit; and
+  - **(e)** is not the spouse, civil union partner, or de facto partner of a person who is entitled to and is receiving a WFF tax credit; and
 
   - **(f)** is not receiving an amount that is—
 
@@ -57,6 +57,8 @@
 
 - Section LC 13: added, on 1 April 2009, by section 31 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section LC 13(1)﻿(a): amended, on 30 March 2021, by section 141 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section LC 13(1)﻿(d): amended, on 30 March 2025, by section 105(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section LC 13(1)﻿(e): amended, on 30 March 2025, by section 105(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section LC 13(5): amended, on 31 July 2024, by section 26 of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section LC 13 list of defined terms *income-tested benefit*: repealed, on 30 March 2021, by section 141 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section LC 13 list of defined terms *main benefit*: inserted, on 30 March 2021, by section 141 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

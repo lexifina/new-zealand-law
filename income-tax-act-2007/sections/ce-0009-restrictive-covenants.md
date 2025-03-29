@@ -28,7 +28,7 @@
 
 - **(4)** For the purposes of subsection (3),—
 
-  - **(a)** the sale of a business includes the sale of shares in a company, but only if the sale is of all the shares in the company and the company—
+  - **(a)** the sale of a business includes the sale of shares in a company, but only if the sale is of all the shares in the company held by person A or an associated person and the company—
 
     - **(i)** carries on a business; or
 
@@ -45,3 +45,7 @@
 - **(6)** Section GB 30 (Arrangements to avoid taxation of restrictive covenant payments) may apply to treat an amount as income under this section.
 
 *Defined in this Act: amount, arrangement, associated person, business, company, employee, income, share*
+
+## History
+
+- Section CE 9(4)﻿(a): amended, on 30 March 2025, by section 15(1) (and see section 15(2) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

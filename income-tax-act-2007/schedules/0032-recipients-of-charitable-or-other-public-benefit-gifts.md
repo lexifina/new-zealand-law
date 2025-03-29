@@ -120,8 +120,6 @@ Hands Across the Water New Zealand Trust
 
 Heilala Vanilla Foundation
 
-Help a Child Foundation New Zealand
-
 Himalayan Trust
 
 Hope Foundation Development Trust
@@ -208,8 +206,6 @@ Open Home Foundation International Trust
 
 Operation Restore Hope Charitable Trust
 
-Operation Vanuatu Charitable Trust
-
 Orphans Aid International Charitable Trust
 
 Orphans of Nepal
@@ -244,8 +240,6 @@ Ruel Foundation
 
 Rwenzori Special Needs Foundation (NZ)
 
-Sampoerna Foundation Limited
-
 Save the Children New Zealand (and its branches)
 
 School Aid:
@@ -264,8 +258,6 @@ Solomon Island Medical Mission Charitable Trust
 Solomon Outreach Society
 
 So They Can
-
-SpinningTop Trust
 
 Sport and Recreation New Zealand
 
@@ -293,8 +285,6 @@ The Commonwealth Foundation
 The Evangelical Alliance Relief Fund (TEAR Fund)
 
 The Fred Hollows Foundation (NZ)
-
-The Food Bank of New Zealand
 
 The Hillary Himalayan Foundation
 
@@ -325,8 +315,6 @@ The Unions Aotearoa International Development Trust
 The United Nations International Children’s Emergency Fund (UNICEF)
 
 The Winston Churchill Memorial Trust
-
-Together for Uganda
 
 Tony McClean Nepal Trust
 
@@ -476,6 +464,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Heilala Vanilla Foundation*: inserted (with effect on 15 January 2022), on 31 March 2023, by section 119(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
+> Schedule 32 *Help a Child Foundation New Zealand*: repealed, on 30 March 2025, by section 148(4)﻿(a) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
 > Schedule 32 *Himalayan Trust*: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 240(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 > Schedule 32 *Hope Foundation Development Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -558,6 +548,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Operation Restore Hope Charitable Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
+> Schedule 32 *Operation Vanuatu Charitable Trust*: repealed, on 30 March 2025, by section 148(4)﻿(b) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
 > Schedule 32 *Orphans Aid International Charitable Trust*: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 240(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 > Schedule 32 *Orphans of Nepal*: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 168(1)﻿(c) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -592,6 +584,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Rwenzori Special Needs Foundation (NZ)*: inserted (with effect on 1 April 2018), on 18 March 2019, by section 291(1) (and see section 291(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
+> Schedule 32 *Sampoerna Foundation Limited*: repealed, on 30 March 2025, by section 148(4)﻿(c) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
 > Schedule 32 *School Aid: Global Partnerships Through Schools*: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 168(1)﻿(e) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 > Schedule 32 *ShelterBox New Zealand Charitable Trust*: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 240(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -608,7 +602,7 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *So They Can*: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 240(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
-> Schedule 32 *SpinningTop Trust*: inserted (with effect on 28 March 2011), on 24 February 2016, by section 240(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+> Schedule 32 *SpinningTop Trust*: repealed, on 30 March 2025, by section 148(4)﻿(d) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 > Schedule 32 *Support Services for Humanity*: inserted (with effect on 1 April 2024), on 29 March 2025, by section 148(2)﻿(f) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
@@ -634,6 +628,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *The Destitute Children’s Home, Pokhara, Charitable Trust*: repealed (with effect on 1 April 2013), on 30 March 2017, by section 297(2)﻿(a) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
+> Schedule 32 *The Food Bank of New Zealand*: repealed, on 30 March 2025, by section 148(4)﻿(e) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
 > Schedule 32 *The Hunger Project New Zealand*: inserted, (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 105(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 > Schedule 32 *The Limapela Foundation*: inserted (with effect on 1 April 2023), on 28 March 2024, by section 124(2)﻿(e) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
@@ -655,6 +651,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 > Schedule 32 *The Volunteer Service Abroad (Incorporated)*: repealed, on 21 December 2010, by section 139(1)﻿(e) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 > Schedule 32 *The World Swim for Malaria Foundation (New Zealand)*: repealed, on 29 March 2018 (with effect on 3 July 2008), by section 256(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+> Schedule 32 *Together for Uganda*: repealed, on 30 March 2025, by section 148(4)﻿(f) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 > Schedule 32 *Tony McClean Nepal Trust*: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by section 256(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 

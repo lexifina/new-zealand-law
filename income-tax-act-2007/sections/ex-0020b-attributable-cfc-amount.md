@@ -26,7 +26,7 @@
 
     - **(v)** section EX 37B:
 
-    - **(vi)** section EX 39:
+    - **(vi)**
 
   - **(b)** a dividend that is paid by a company resident in New Zealand to the extent to which the dividend is not fully imputed:
 
@@ -320,6 +320,7 @@
 - Section EX 20B(1) formula: replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20B(2): amended (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20B(3)﻿(a): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20B(3)﻿(a)﻿(vi): repealed, on 30 March 2025, by section 50 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section EX 20B(3)﻿(c): replaced, on 1 April 2023, by section 58(1) (and see section 58(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section EX 20B(3)﻿(f): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 41(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20B(3)﻿(m)﻿(ii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

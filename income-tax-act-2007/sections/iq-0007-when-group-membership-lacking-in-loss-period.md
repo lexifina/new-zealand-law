@@ -16,7 +16,7 @@
 
   - **(a)** the amount of ring-fenced tax loss referred to in subsection (1) that the company could use to reduce its net income in the tax year under section IQ 2 or IQ 3 as applicable, if it were not in the tax year part of a consolidated group; and
 
-  - **(b)** the amount of ring-fenced tax loss referred to in subsection (1) that the company could group with other companies in the group under section IQ 4 or IQ 5, as applicable, determining—
+  - **(b)** the amount of ring-fenced tax loss referred to in subsection (1) that the company could group with other companies in the group under section IQ 4, determining—
 
     - **(i)** the net income for each of the companies using the group’s calculation of each company’s net income; and
 
@@ -38,5 +38,6 @@
 - Section IQ 7(1)﻿(b): amended (with effect on 1 April 2008), on 7 December 2009, by section 66(1)﻿(b) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IQ 7(2)﻿(a): amended (with effect on 1 April 2008), on 7 December 2009, by section 66(2)﻿(a)﻿(i) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IQ 7(2)﻿(a): amended (with effect on 1 April 2008), on 7 December 2009, by section 66(2)﻿(a)﻿(ii) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IQ 7(2)﻿(b): amended, on 30 March 2025, by section 102 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section IQ 7(2)﻿(b): amended (with effect on 1 April 2008), on 7 December 2009, by section 66(2)﻿(b)﻿(i) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IQ 7(2)﻿(b): amended (with effect on 1 April 2008), on 7 December 2009, by section 66(2)﻿(b)﻿(ii) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

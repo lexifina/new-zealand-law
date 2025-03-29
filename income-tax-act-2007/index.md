@@ -79,6 +79,8 @@
 
 > Heading: inserted (with effect on 27 March 2021), on 28 March 2024, by section 11 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
+> Heading: inserted, on 30 March 2025, by section 7 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
 > Heading: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 26(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 > Heading: added, on 1 April 2008, by section 5(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -150,6 +152,9 @@
 *Exclusion for investment land*
 
 - [Section CB 23: Investment exclusion from sections CB 12 and CB 13](sections/cb-0023-investment-exclusion-from-sections-cb-12-and-cb-13.md)
+
+*Partial or multiple disposals of land*
+
 - [Section CB 23B: Land partially disposed of or disposed of with other land](sections/cb-0023b-land-partially-disposed-of-or-disposed-of-with-other-land.md)
 
 *Timber*
@@ -1641,6 +1646,7 @@
 - [Section EA 2: Other revenue account property](sections/ea-0002-other-revenue-account-property.md)
 - [Section EA 3: Prepayments](sections/ea-0003-prepayments.md)
 - [Section EA 4: Deferred payment of employment income](sections/ea-0004-deferred-payment-of-employment-income.md)
+- [Section EA 5: Income from disposal of original shares under share-lending arrangements](sections/ea-0005-income-from-disposal-of-original-shares-under-share-lending-arrangemen.md)
 
 #### Subpart EB: Valuation of trading stock (including dealer’s livestock)
 
@@ -4234,9 +4240,11 @@
 *Debt funding special purpose vehicles*
 
 - [Section HR 9: Debt funding special purpose vehicles are transparent if election made by originator](sections/hr-0009-debt-funding-special-purpose-vehicles-are-transparent-if-election-made.md)
+- [Section HR 9BAA: Meaning of originator](sections/hr-0009baa-meaning-of-originator.md)
 - [Section HR 9BA: Elections to treat debt funding special purpose vehicles as transparent](sections/hr-0009ba-elections-to-treat-debt-funding-special-purpose-vehicles-as-transparen.md)
 - [Section HR 9B: Bankruptcy-remote property during application of section HR 9](sections/hr-0009b-bankruptcy-remote-property-during-application-of-section-hr-9.md)
 - [Section HR 10: What happens when vehicle stops being transparent debt funding special purpose vehicle?](sections/hr-0010-what-happens-when-vehicle-stops-being-transparent-debt-funding-special.md)
+- [Section HR 10B: What happens when persons stop being originators?](sections/hr-0010b-what-happens-when-persons-stop-being-originators.md)
 
 *Non-exempt charities: cessation of tax-exempt status*
 

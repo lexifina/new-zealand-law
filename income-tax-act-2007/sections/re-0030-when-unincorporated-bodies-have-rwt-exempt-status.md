@@ -23,7 +23,7 @@
 
 ### Joint and several liability for amounts of tax
 
-- **(4)** Each member of the body is jointly and severally liable for the RWT that the body is required to pay for as long as the member remains part of the body.
+- **(4)** A person is jointly and severally liable for the RWT that the body is required to pay if the person was a member of the body when the body incurred the RWT liability.
 
 ### Natural persons, partnerships, joint ventures, trustees
 
@@ -66,10 +66,11 @@
 
 - Section RE 30 heading: amended, on 1 April 2020, by section 229(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RE 30(1)﻿(a): amended, on 1 April 2020, by section 229(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section RE 30(1B) heading: inserted (with effect on 1 April 2008), on 29 March 2025, by section 124(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
-- Section RE 30(1B): inserted (with effect on 1 April 2008), on 29 March 2025, by section 124(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RE 30(1B) heading: inserted (with effect on 1 April 2008), on 29 March 2025, by section 124(1) (and see section 124(4) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RE 30(1B): inserted (with effect on 1 April 2008), on 29 March 2025, by section 124(1) (and see section 124(4) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RE 30(4): replaced, on 30 March 2025, by section 124(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section RE 30(10) *partnership* and *partner*: repealed, on 1 April 2008, by section 22(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section RE 30 list of defined terms *limited partnership*: inserted (with effect on 1 April 2008), on 29 March 2025, by section 124(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RE 30 list of defined terms *limited partnership*: inserted (with effect on 1 April 2008), on 29 March 2025, by section 124(3) (and see section 124(4) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section RE 30 list of defined terms *notify*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RE 30 list of defined terms *RWT-exempt status*: inserted, on 1 April 2020, by section 229(3)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RE 30 list of defined terms *RWT exemption certificate*: repealed, on 1 April 2020, by section 229(3)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

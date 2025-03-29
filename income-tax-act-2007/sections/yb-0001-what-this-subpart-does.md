@@ -60,7 +60,7 @@
 
 - **(8)**
 
-*Defined in this Act: associated person, company, low-turnover trader, New Zealand resident, nominee, non-resident, relative, settlor, shareholder, supplementary dividend holding company, trustee*
+*Defined in this Act: associated person, company, look-through company, low-turnover trader, New Zealand resident, nominee, non-resident, partner, partnership, relative, settlor, trustee*
 
 ## History
 
@@ -70,4 +70,9 @@
 - Section YB 1(5): repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YB 1(8) heading: repealed, on 1 April 2011, pursuant to section 119 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YB 1(8): repealed, on 1 April 2011, by section 119 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YB 1 list of defined terms *look-through company*: inserted, on 30 March 2025, by section 135(2)﻿(a) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YB 1 list of defined terms *loss attributing qualifying company*: repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YB 1 list of defined terms *partner*: inserted, on 30 March 2025, by section 135(2)﻿(a) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YB 1 list of defined terms *partnership*: inserted, on 30 March 2025, by section 135(2)﻿(a) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YB 1 list of defined terms *shareholder*: repealed, on 30 March 2025, by section 135(2)﻿(b) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YB 1 list of defined terms *supplementary dividend holding company*: repealed, on 30 March 2025, by section 135(2)﻿(b) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

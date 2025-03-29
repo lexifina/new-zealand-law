@@ -78,7 +78,7 @@
 > All of Daniel’s income will be exempt.
 > However, because he has made a more than minor acquisition of land (more than the 5% safe-harbour), his acquisition date for the land will be as follows – 5/6ths of Daniel’s property will be treated as being acquired on 5 February 2025 under section CW 3C(4)﻿(a) (as it relates to what he held originally), and the remaining 1/6th will be treated as being acquired on 15 June 2026 under section CW 3C(4)﻿(b).
 
-*Defined in this Act: amount, bright-line acquisition date, bright-line start date, co-owner, company, dispose, exempt income, land, land provisions, look-through company, partner, partnership, shareholder, trustee*
+*Defined in this Act: acquisition proportion, amount, bright-line acquisition date, bright-line start date, co-owner, company, dispose, end value proportion, exempt income, land, land provisions, look-through company, partner, partnership, shareholder, trustee*
 
 ## History
 

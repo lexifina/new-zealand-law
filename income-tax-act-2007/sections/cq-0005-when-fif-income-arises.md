@@ -32,9 +32,9 @@
 
     - **(viii)** the exemption for an employee share scheme of a grey list company in section EX 38 (Exemptions for employee share schemes):
 
-    - **(ix)** the terminating exemption for a grey list company with numerous New Zealand shareholders in section EX 39 (Terminating exemption for grey list company with numerous New Zealand shareholders):
+    - **(ix)**
 
-    - **(x)** the terminating exemption for a grey list company investing in Australasian equities in section EZ 32 (Terminating exemption for grey list FIF investing in Australasian listed equities):
+    - **(x)**
 
     - **(xi)** the foreign exchange control exemption in section EX 40 (Foreign exchange control exemption):
 
@@ -117,6 +117,8 @@
 - Section CQ 5(1)﻿(c)﻿(viib): inserted (with effect on 1 April 2008), on 29 March 2025, by section 18(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CQ 5(1)﻿(c)﻿(viii): amended (with effect on 29 September 2018), on 31 March 2023, by section 19(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CQ 5(1)﻿(c)﻿(viii): amended, on 29 September 2018, by section 24(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CQ 5(1)﻿(c)﻿(ix): repealed, on 30 March 2025, by section 18(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CQ 5(1)﻿(c)﻿(x): repealed, on 30 March 2025, by section 18(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CQ 5(1)﻿(c)﻿(xiii): repealed, on 1 April 2014, by section 9 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CQ 5(1)﻿(c)﻿(xiva): inserted (with effect on 1 April 2014), on 29 March 2025, by section 18(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CQ 5(1)﻿(c)﻿(xiv): amended, on 24 February 2016, by section 82(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

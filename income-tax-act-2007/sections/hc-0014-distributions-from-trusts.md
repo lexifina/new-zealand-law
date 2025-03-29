@@ -12,7 +12,7 @@
 
   - **(b)** when sections EW 50 or EZ 39 (which relate to forgiveness of debt) applies, if the property being settled is an amount forgiven and treated as paid as described in section EW 44(1) or (2) (Consideration when debt forgiven for natural love and affection) or EZ 39(1).
 
-### Payment of interest at rate above market rate not distribution
+### Payment of interest
 
 - **(2B)** If a trustee pays to a beneficiary interest on an amount owed to the beneficiary, the payment is not a distribution by the trustee except to the extent to which the interest exceeds the amount given by the rate that is the greater of the market rate and the prescribed rate of interest.
 
@@ -37,6 +37,7 @@
 ## History
 
 - Section HC 14(2B) heading: inserted, on 23 March 2020, by section 136(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 14(2B) heading: amended, on 30 March 2025, by section 71 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section HC 14(2B): inserted, on 23 March 2020, by section 136(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 14 list of defined terms *interest*: inserted, on 23 March 2020, by section 136(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 14 list of defined terms *prescribed rate of interest*: inserted, on 23 March 2020, by section 136(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

@@ -32,7 +32,7 @@
 ### FIF net losses
 
 - **(6)** The general rules do not apply to a FIF net loss except a surplus amount under section IQ 3(3) (Ring-fencing cap on FIF net losses).
-  The provisions that deal with this net loss are sections IQ 3, IQ 5, and IQ 6 to IQ 9.
+  The provisions that deal with this net loss are sections IQ 3 and IQ 6 to IQ 9.
 
 ### Mining net losses
 
@@ -63,6 +63,7 @@
 - Section IA 7(3) heading: repealed, on 1 July 2010, pursuant to section 296(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7(3): repealed, on 1 July 2010, by section 296(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7(5): amended (with effect on 1 April 2008), on 6 October 2009, by section 296(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7(6): amended, on 30 March 2025, by section 98 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section IA 7(6): amended (with effect on 1 April 2008), on 7 December 2009, by section 59(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 7(6): amended (with effect on 1 April 2008), on 6 October 2009, by section 296(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7(7): amended (with effect on 1 April 2008 and applying for the 2008–09 income year and later income years beginning before 1 April 2011), on 30 March 2017, by section 149(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

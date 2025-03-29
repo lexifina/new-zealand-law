@@ -8,6 +8,8 @@
 
   - **(b)** the other party to the arrangement or, if the other party is a controlled foreign company (CFC), a person with an income interest in the CFC, applies to the Commissioner within 6 months after an assessment is made for the taxpayer which reflects the substitution; and
 
+  - **(bb)** the difference between the arm’s length amount and either the consideration payable in the absence of section GC 7 or the consideration receivable in the absence of section GC 8, as the case may be, is not a dividend; and
+
   - **(c)** the Commissioner considers it is fair and reasonable to apply subsection (2), having regard to an adjustment made under a double tax agreement or any other matter; and
 
   - **(d)** the Commissioner has notified the other party.
@@ -16,7 +18,7 @@
 
 - **(2)** The substitution applies for the purposes of the application of this Act to the other party—
 
-  - **(a)** excluding the determination of the extent to which the other party has derived or been paid a dividend; and
+  - **(a)**
 
   - **(b)** including, when the other party is a CFC, the calculation of net attributable CFC income or net attributable CFC loss in relation to the other party, and the resultant calculation of the attributed CFC income or an attributed CFC loss or attributed CFC net loss of a person.
 
@@ -26,6 +28,8 @@
 
 - Section GC 11 heading: amended, on 2 June 2016, by section 47(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section GC 11(1)﻿(b): amended, on 2 June 2016, by section 47(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section GC 11(1)﻿(bb): inserted, on 30 March 2025, by section 67(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section GC 11(2)﻿(a): repealed, on 30 March 2025, by section 67(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section GC 11(2)﻿(b): substituted (with effect on 30 June 2009), on 6 October 2009, by section 248(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GC 11 list of defined terms *apply*: inserted, on 2 June 2016, by section 47(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section GC 11 list of defined terms *branch equivalent income*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 248(2)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

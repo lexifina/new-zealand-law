@@ -8,7 +8,7 @@
 
   - **(b)** has a tax loss for part of a tax year before the date of amalgamation; and
 
-  - **(c)** may use the tax loss under section IC 5, IQ 4, or IQ 5 (which relate to a company’s use of another company’s loss, including foreign losses).
+  - **(c)** may use the tax loss under section IC 5 or IQ 4 (which relate to a company’s use of another company’s loss, including foreign losses).
 
 ### Use by amalgamated company
 
@@ -19,3 +19,4 @@
 ## History
 
 - Section IE 4(1)﻿(a): amended (with effect on 1 April 2020), on 30 March 2021, by section 108(1) (and see section 108(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section IE 4(1)﻿(c): amended, on 30 March 2025, by section 99 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

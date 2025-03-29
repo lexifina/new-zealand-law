@@ -22,7 +22,7 @@
 
   - **(a)** subtract the remaining amount from its net income for the tax year; or
 
-  - **(b)** make the remaining amount available to another consolidated group to subtract from its net income for the tax year under section IQ 4 or IQ 5; or
+  - **(b)** make the remaining amount available to another consolidated group to subtract from its net income for the tax year under section IQ 4; or
 
   - **(c)** make the remaining amount available under section IC 5 (Company B using company A’s tax loss).
 
@@ -31,3 +31,4 @@
 ## History
 
 - Section IQ 6(1): amended (with effect on 1 April 2008), on 7 December 2009, by section 65(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IQ 6(5)﻿(b): amended, on 30 March 2025, by section 101 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
