@@ -10,6 +10,17 @@
 
   - **(a)** a share of the profits that are made after the dissolution of the partnership and that the court finds to be attributable to the use of A’s share of the partnership assets; or
 
-  - **(b)** interest at the rate of 5% per year on the amount of A’s share of the partnership assets.
+  - **(b)** interest on the amount of A’s share of the partnership assets.
+
+- **(2A)** The interest—
+
+  - **(a)** is payable from the date of dissolution of the partnership; and
+
+  - **(b)** must be calculated in accordance with Schedule 2 of the Interest on Money Claims Act 2016.
 
 - **(3)** Subsection (2) does not apply if there is an agreement to the contrary.
+
+## History
+
+- Section 79(2)﻿(b): replaced, on 30 March 2025, by section 154(1) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 79(2A): inserted, on 30 March 2025, by section 154(2) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
