@@ -353,6 +353,7 @@
 - [Section 200: Members, Governor, office holders, and employees are officials](sections/0200-members-governor-office-holders-and-employees-are-officials.md)
 - [Section 201: Evidence](sections/0201-evidence.md)
 - [Section 202: Policy advice](sections/0202-policy-advice.md)
+- [Section 202A: Consent to licence under Financial Markets Conduct Act 2013](sections/0202a-consent-to-licence-under-financial-markets-conduct-act-2013.md)
 
 ### Part 5: Financial and accountability matters
 

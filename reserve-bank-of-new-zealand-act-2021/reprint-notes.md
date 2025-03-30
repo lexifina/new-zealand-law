@@ -25,4 +25,6 @@ Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023
 
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
+Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36): section 26
+
 Reserve Bank of New Zealand Act 2021 Commencement Order 2022 (SL 2022/145): clause 2
