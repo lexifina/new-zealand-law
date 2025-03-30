@@ -26,6 +26,8 @@ Part 11
 
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
+Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36): section 26
+
 Companies Office Registers Funding Validation Act 2022 (2022 No 27): section 13
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37): section 57

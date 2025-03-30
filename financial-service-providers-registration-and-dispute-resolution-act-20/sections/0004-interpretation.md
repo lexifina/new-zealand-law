@@ -68,11 +68,11 @@ In this Act, unless the context otherwise requires,—
 
 **FATF Recommendations** means all of the following recommendations:
 
-- **(a)** the 40 Recommendations adopted by FATF at its plenary meeting on 20 June 2003:
+- **(a)** the 40 Recommendations adopted by FATF at its plenary meeting on 20 June 2003:
 
-- **(b)** the Special Recommendations on Terrorist Financing adopted by FATF at its extraordinary plenary meeting on 31 October 2001:
+- **(b)** the Special Recommendations on Terrorist Financing adopted by FATF at its extraordinary plenary meeting on 31 October 2001:
 
-- **(c)** Special Recommendation IX on Terrorist Financing adopted by FATF at its plenary meeting between 20 and 22 October 2004
+- **(c)** Special Recommendation IX on Terrorist Financing adopted by FATF at its plenary meeting between 20 and 22 October 2004
 
 **financial advice provider** has the meaning given by section 6(1) of the Financial Markets Conduct Act 2013
 

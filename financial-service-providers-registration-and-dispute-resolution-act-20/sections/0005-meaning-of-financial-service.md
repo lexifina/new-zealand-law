@@ -46,6 +46,8 @@
 
     - **(vi)** acting as an administrator of a financial benchmark:
 
+    - **(vii)** acting as a financial institution:
+
   - **(ic)** acting as a custodian in respect of a registered scheme or a discretionary investment management service provided by a DIMS licensee:
 
   - **(id)** operating a financial product market:
@@ -85,6 +87,7 @@
 - Section 5(1)﻿(i): replaced, on 15 March 2021, by section 63(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 5(1)﻿(ia): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1)﻿(ib): replaced, on 15 March 2021, by section 63(4) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 5(1)﻿(ib)﻿(vii): inserted, on 31 March 2025, by section 26 of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 5(1)﻿(ic): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1)﻿(id): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1)﻿(k): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

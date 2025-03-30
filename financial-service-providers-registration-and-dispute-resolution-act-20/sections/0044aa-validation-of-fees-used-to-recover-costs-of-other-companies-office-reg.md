@@ -4,13 +4,13 @@
 
   - **(a)** that—
 
-    - **(i)** is or was payable or purportedly payable on or before 30 June 2022 under any of the Acts listed in subsection (4) or any regulations made under any of those Acts; and
+    - **(i)** is or was payable or purportedly payable on or before 30 June 2022 under any of the Acts listed in subsection (4) or any regulations made under any of those Acts; and
 
     - **(ii)** was (or is or will be) used in whole or in part to recover the costs or a share of the costs of the Registrar in operating 1 or more registers under this Act or in exercising or performing any other powers, functions, and duties of the Registrar under this Act or any regulations made under this Act; or
 
   - **(b)** that—
 
-    - **(i)** is or was payable or purportedly payable on or before 30 June 2022 under this Act or any regulations made under this Act; and
+    - **(i)** is or was payable or purportedly payable on or before 30 June 2022 under this Act or any regulations made under this Act; and
 
     - **(ii)** was (or is or will be) used in whole or in part to recover the costs or a share of the costs of 1 or more registers operated under any of the Acts listed in subsection (5) or in exercising or performing the powers, functions, and duties of a Registrar under any of those Acts or any regulations made under any of those Acts.
 
