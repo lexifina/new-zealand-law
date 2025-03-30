@@ -23,6 +23,8 @@ See also PCO editorial conventions for consolidations.
 
 Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): section 106(1)
 
+Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36): section 25
+
 Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39): section 55(2)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulations 51, 52

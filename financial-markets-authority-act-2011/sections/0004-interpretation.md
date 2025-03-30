@@ -38,6 +38,8 @@
 
     - **(iiib)** an operator of an FMI within the meaning of section 5 of the Financial Market Infrastructures Act 2021 (other than a pure payment system within the meaning of section 10(2) of that Act):
 
+    - **(iiic)** a Lloyd’s managing agent (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013):
+
     - **(iv)** an FMC reporting entity (within the meaning of section 451 of the Financial Markets Conduct Act 2013); and
 
     - **(v)** a climate reporting entity (within the meaning of section 461O of the Financial Markets Conduct Act 2013); and
@@ -113,6 +115,7 @@
 - Section 4(1) *financial markets participant* paragraph (b)﻿(iii): amended, on 30 March 2025, by section 106(1) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 4(1) *financial markets participant* paragraph (b)﻿(iiia): inserted, on 1 December 2014, by section 63(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *financial markets participant* paragraph (b)﻿(iiib): inserted, on 11 May 2021, by section 162 of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 4(1) *financial markets participant* paragraph (b)﻿(iiic): inserted, on 31 March 2025, by section 25 of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 4(1) *financial markets participant* paragraph (b)﻿(iv): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4(1) *financial markets participant* paragraph (b)﻿(v): inserted, on 27 October 2022, by section 55(2) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 4(1) *financial markets participant* paragraph (c)﻿(i): replaced, on 1 December 2014, by section 63(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
