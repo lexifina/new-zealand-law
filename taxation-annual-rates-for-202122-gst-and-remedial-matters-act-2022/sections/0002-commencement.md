@@ -78,4 +78,10 @@
 
 - **(39)** Section 231(2) comes into force on a date to be set by Order in Council.
 
+> | *Provisions commenced by Order in Council* |  |  |  |  |
+> | --- | --- | --- | --- | --- |
+> | *Provisions* |  | *Commencement date* |  | *Order in Council* |
+> | Section 231(2) |  | 1 October 2026 |  | Clause 2 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act Commencement Order 2026 |
+> | *This note is not part of the Act.* |  |  |  |  |
+
 - **(40)** An Order in Council made under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
