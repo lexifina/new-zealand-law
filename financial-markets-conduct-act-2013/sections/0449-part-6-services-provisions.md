@@ -22,7 +22,15 @@
 
   - **(f)** section 445 (requirements for custodian):
 
-  - **(g)** section 446 (certain client money or property service obligations under subpart 5B apply to DIMS licensees and custodians).
+  - **(g)** section 446 (certain client money or property service obligations under subpart 5B apply to DIMS licensees and custodians):
+
+  - **(h)** sections 446G, 446H, and 446I (duties to have effective fair conduct programme, to make information about it publicly available, and to comply with it):
+
+  - **(i)** section 446K (financial institution’s duty to comply with incentives regulations):
+
+  - **(j)** section 446L (intermediary’s duty to comply with incentives regulations):
+
+  - **(k)** section 446V(3)﻿(b) (Lloyd’s managing agent’s duties relating to its fair conduct programme).
 
 - **(4)** A contravention of any of the following may give rise to civil liability (*see* subpart 3 of Part 8), including a pecuniary penalty not exceeding $200,000 in the case of an individual or $600,000 in any other case:
 
@@ -66,6 +74,8 @@
 
   - **(ka)** section 448C, 448D, or 448G (directions to a contributor or an administrator of a financial benchmark):
 
+  - **(kb)** section 449A (requirements relating to exemption for Lloyd’s underwriters):
+
   - **(l)** those conditions imposed on a market services licence by the regulations that are stated by those regulations to be Part 6 services provisions:
 
   - **(m)** those provisions of the regulations made under subpart 7 that are stated by those regulations to be Part 6 services provisions.
@@ -76,6 +86,10 @@
 - Section 449(3)﻿(ea): inserted, on 15 March 2021, by section 32(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 449(3)﻿(eb): inserted, on 15 March 2021, by section 32(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 449(3)﻿(g): replaced, on 15 March 2021, by section 32(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 449(3)﻿(h): inserted, on 31 March 2025, by section 13(1) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 449(3)﻿(i): inserted, on 31 March 2025, by section 13(1) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 449(3)﻿(j): inserted, on 31 March 2025, by section 13(1) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 449(3)﻿(k): inserted, on 31 March 2025, by section 13(1) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 449(4)﻿(g): amended, on 30 March 2018, by section 79(2) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 449(4)﻿(ga): inserted, on 30 March 2018, by section 79(3) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 449(4)﻿(gb): inserted, on 15 March 2021, by section 32(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
@@ -86,3 +100,4 @@
 - Section 449(4)﻿(gg): inserted, on 15 March 2021, by section 32(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 449(4)﻿(gh): inserted, on 15 March 2021, by section 32(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 449(4)﻿(ka): inserted, on 14 March 2021, by section 44 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 449(4)﻿(kb): inserted, on 31 March 2025, by section 13(2) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).

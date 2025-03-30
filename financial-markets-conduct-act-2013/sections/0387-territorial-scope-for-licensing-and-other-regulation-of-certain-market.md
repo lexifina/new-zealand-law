@@ -10,9 +10,16 @@
 
   - **(d)** a client money or property service.
 
+- **(1A)** For the service of acting as a financial institution, *see*—
+
+  - **(a)** section 446B (which provides for subpart 6A to apply to certain financial services and associated products that are provided to consumers in New Zealand); and
+
+  - **(b)** section 446E (which provides for registered banks, licensed insurers, and licensed NBDTs to be financial institutions).
+
 - **(2)** For other licensed market services that relate to regulated offers, *see* section 47 as to the territorial scope of Part 3.
 
 ## History
 
 - Section 387 heading: amended, on 15 March 2021, by section 14(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 387(1): replaced, on 15 March 2021, by section 14(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 387(1A): inserted, on 31 March 2025, by section 7 of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).

@@ -737,6 +737,7 @@
 - [Section 407: Duration of licence](sections/0407-duration-of-licence.md)
 - [Section 408: When FMA may suspend or cancel licence](sections/0408-when-fma-may-suspend-or-cancel-licence.md)
 - [Section 409: Effect of expiry, suspension, or cancellation of licence on appointments](sections/0409-effect-of-expiry-suspension-or-cancellation-of-licence-on-appointments.md)
+- [Section 409A: Restriction on suspending or cancelling licence to act as financial institution](sections/0409a-restriction-on-suspending-or-cancelling-licence-to-act-as-financial-in.md)
 
 #### Subpart 3: Monitoring and enforcement of licences
 
@@ -916,6 +917,59 @@
 - [Section 445: Requirements for custodian](sections/0445-requirements-for-custodian.md)
 - [Section 446: Certain client money or property service obligations under subpart 5B apply](sections/0446-certain-client-money-or-property-service-obligations-under-subpart-5b.md)
 
+#### Subpart 6A: Regulating conduct of financial institutions
+
+> Subpart 6A: inserted, on 31 March 2025, by section 12 of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+> Heading: inserted, on 31 March 2025, by section 12 of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+> Heading: inserted, on 31 March 2025, by section 12 of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+> Heading: inserted, on 31 March 2025, by section 12 of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+> Heading: inserted, on 31 March 2025, by section 12 of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+> Heading: inserted, on 31 March 2025, by section 12 of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+- [Section 446A: Overview](sections/0446a-overview.md)
+- [Section 446B: Territorial scope of subpart](sections/0446b-territorial-scope-of-subpart.md)
+
+*Fair conduct principle*
+
+- [Section 446C: What is the fair conduct principle](sections/0446c-what-is-the-fair-conduct-principle.md)
+- [Section 446D: When fair conduct principle applies](sections/0446d-when-fair-conduct-principle-applies.md)
+
+*Key definitions*
+
+- [Section 446E: Meaning of financial institution](sections/0446e-meaning-of-financial-institution.md)
+- [Section 446F: Meaning of relevant service and associated product](sections/0446f-meaning-of-relevant-service-and-associated-product.md)
+
+*Fundamental duties to meet fair conduct principle*
+
+- [Section 446G: Duty to establish, implement, and maintain effective fair conduct programme](sections/0446g-duty-to-establish-implement-and-maintain-effective-fair-conduct-progra.md)
+- [Section 446H: Duty to make information about fair conduct programme publicly available](sections/0446h-duty-to-make-information-about-fair-conduct-programme-publicly-availab.md)
+- [Section 446I: Duty to comply with fair conduct programme](sections/0446i-duty-to-comply-with-fair-conduct-programme.md)
+- [Section 446J: Minimum requirements for fair conduct programme](sections/0446j-minimum-requirements-for-fair-conduct-programme.md)
+
+*Duties relating to incentives regulations*
+
+- [Section 446K: Financial institution must comply with incentives regulations](sections/0446k-financial-institution-must-comply-with-incentives-regulations.md)
+- [Section 446L: Intermediary must comply with incentives regulations](sections/0446l-intermediary-must-comply-with-incentives-regulations.md)
+- [Section 446M: Meaning of incentive](sections/0446m-meaning-of-incentive.md)
+
+*Miscellaneous provisions*
+
+- [Section 446N: FMA must obtain consent of Commerce Commission before commencing certain proceedings](sections/0446n-fma-must-obtain-consent-of-commerce-commission-before-commencing-certa.md)
+- [Section 446O: Pecuniary penalty order may not be made if failure relates only to certain legal obligations](sections/0446o-pecuniary-penalty-order-may-not-be-made-if-failure-relates-only-to-cer.md)
+- [Section 446P: Other definitions used in subpart](sections/0446p-other-definitions-used-in-subpart.md)
+- [Section 446Q: Meaning of intermediary](sections/0446q-meaning-of-intermediary.md)
+- [Section 446R: Protection of person who reports contravention or failure to comply](sections/0446r-protection-of-person-who-reports-contravention-or-failure-to-comply.md)
+- [Section 446S: Presumption relating to consumer insurance contract](sections/0446s-presumption-relating-to-consumer-insurance-contract.md)
+- [Section 446T: Effect of certificate from policyholder or client](sections/0446t-effect-of-certificate-from-policyholder-or-client.md)
+- [Section 446U: Revocation of certification](sections/0446u-revocation-of-certification.md)
+- [Section 446V: Application of subpart to Lloyd's underwriters](sections/0446v-application-of-subpart-to-lloyd-s-underwriters.md)
+- [Section 446W: Review of subpart and licensing requirement for financial institutions](sections/0446w-review-of-subpart-and-licensing-requirement-for-financial-institutions.md)
+
 #### Subpart 7: Holding and application of investor funds and property by derivatives issuers
 
 - [Section 447: Application of regulations made under this subpart](sections/0447-application-of-regulations-made-under-this-subpart.md)
@@ -938,10 +992,16 @@
 
 #### Subpart 8: Miscellaneous provisions
 
+> Heading: inserted, on 31 March 2025, by section 14 of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
 
 *Civil liability*
 
 - [Section 449: Part 6 services provisions](sections/0449-part-6-services-provisions.md)
+
+*Requirements relating to exemption for Lloyd’s underwriters*
+
+- [Section 449A: Lloyd’s, Lloyd’s underwriter, or Lloyd’s managing agent must comply with term or condition of licensing exemption for Lloyd’s underwriters](sections/0449a-lloyds-lloyds-underwriter-or-lloyds-managing-agent-must-comply-with-te.md)
 
 ### Part 7: Financial reporting
 
@@ -1217,7 +1277,7 @@
 *Interrelationship of civil liability orders*
 
 - [Section 505: More than 1 civil liability order may be made for same conduct](sections/0505-more-than-1-civil-liability-order-may-be-made-for-same-conduct.md)
-- [Section 506: Only 1 pecuniary penalty order may be made for same conduct](sections/0506-only-1-pecuniary-penalty-order-may-be-made-for-same-conduct.md)
+- [Section 506: Only 1 pecuniary penalty may be imposed for same conduct](sections/0506-only-1-pecuniary-penalty-may-be-imposed-for-same-conduct.md)
 - [Section 507: No pecuniary penalty and fine for same conduct](sections/0507-no-pecuniary-penalty-and-fine-for-same-conduct.md)
 
 *Limitation defences*

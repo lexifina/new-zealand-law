@@ -242,6 +242,10 @@
 
   **exhibiting films to the public** means to exhibit to the public films within the meaning of section 2 of the Films, Videos, and Publications Classification Act 1993
 
+  **fair conduct principle** has the meaning set out in section 446C
+
+  **fair conduct programme** means a fair conduct programme under subpart 6A of Part 6
+
   **financial advice** has the meaning set out in section 431C(1)
 
   **financial advice product** means—
@@ -269,6 +273,8 @@
   - **(b)** does not include a financial advice provider
 
   **financial benchmark** has the meaning set out subsections (6) and (7)
+
+  **financial institution** has the meaning set out in section 446E
 
   **financial markets**—
 
@@ -372,6 +378,8 @@
 
   **interim stop order** has the meaning set out in section 465
 
+  **intermediary**, in subpart 6A of Part 6, has the meaning set out in section 446Q
+
   **investment authority** has the meaning set out in section 432A(3)
 
   **investment manager** means, in relation to a managed investment scheme, a person to whom a manager of the scheme has contracted the investment of some or all of the scheme property
@@ -430,6 +438,8 @@
 
   - **(b)** for which a person holds a licence under Part 6 (whether or not required to do so)
 
+  **licensed NBDT** has the same meaning as in section 4(1) of the Non-bank Deposit Takers Act 2013
+
   **limited disclosure document** or **LDD**, in relation to an offer referred to in clause 26(1) of Schedule 1, means a limited disclosure document for the offer required by regulations made for the purposes of that clause
 
   **listed issuer** means—
@@ -439,6 +449,12 @@
   - **(b)** a person to which paragraph (a) previously applied, in respect of any action or event or circumstance to which this Act applied at that time
 
   **listing rules** means the rules for a financial product market that deal with the matters set out in section 328(3)﻿(a) to (e)
+
+  **Lloyd’s** means the society of that name incorporated by the Imperial Act known as the Lloyd’s Act 1871
+
+  **Lloyd’s managing agent** means a person who has the permission of Lloyd’s to manage 1 or more syndicates and carry on underwriting and other functions on behalf of 1 or more Lloyd’s underwriters
+
+  **Lloyd’s underwriter** means an underwriting member of Lloyd’s that is treated as being a licensed insurer under section 204 of the Insurance (Prudential Supervision) Act 2010
 
   **local authority** has the meaning set out in section 5(1) of the Local Government Act 2002 (and *see also* section 8 of the Local Government Borrowing Act 2011)
 
@@ -477,6 +493,8 @@
   - **(b)** acting as an independent trustee of a restricted scheme:
 
   - **(c)** acting as a provider of a discretionary investment management service:
+
+  - **(ca)** acting as a financial institution:
 
   - **(d)** acting as a derivatives issuer:
 
@@ -664,7 +682,11 @@
 
   **restricted scheme** means a scheme that is registered on the register of managed investment schemes as a KiwiSaver scheme, a superannuation scheme, or a workplace savings scheme and that is identified as a restricted scheme on that register
 
-  **retail client**, in relation to a financial advice service or a client money or property service, has the meaning set out in clause 3 of Schedule 5
+  **retail client**,—
+
+  - **(a)** in relation to a financial advice service or a client money or property service, has the meaning set out in clause 3 of Schedule 5:
+
+  - **(b)** in subpart 6A of Part 6, has the meaning set out in section 446P
 
   **retail investor** has the meaning set out in clause 35 of Schedule 1
 
@@ -889,25 +911,34 @@
 - Section 6(1) *dispose of* paragraph (b): amended, on 15 March 2021, by section 5(6) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *dispose of* paragraph (ba): inserted, on 15 March 2021, by section 5(7) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *engaged*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *fair conduct principle*: inserted, on 31 March 2025, by section 5(2) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 6(1) *fair conduct programme*: inserted, on 31 March 2025, by section 5(2) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 6(1) *financial advice*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *financial advice product*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *financial advice provider*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *financial advice service*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *financial adviser*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *financial benchmark*: inserted, on 14 March 2021, by section 33(2) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 6(1) *financial institution*: inserted, on 31 March 2025, by section 5(2) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 6(1) *financial statements*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *FMC reporting entity*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *generally accepted accounting practice*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *group*: replaced, on 27 October 2022, by section 5(2) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) *group climate statements*: inserted, on 27 October 2022, by section 5(1) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) *group financial statements*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *intermediary*: inserted, on 31 March 2025, by section 5(2) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 6(1) *investment authority*: amended, on 15 March 2021, by section 5(8) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *issuer obligation* paragraph (f): replaced, on 1 May 2014, by section 102 of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 6(1) *licensed insurer*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *licensed insurer* paragraph (b): amended, on 27 October 2022, by section 5(3) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) *licensed insurer* paragraph (c): inserted, on 27 October 2022, by section 5(4) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 6(1) *licensed NBDT*: inserted, on 31 March 2025, by section 5(2) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 6(1) *limited disclosure document*: inserted, on 9 August 2017, by section 47(2) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 6(1) *Lloyd’s*: inserted, on 31 March 2025, by section 5(2) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 6(1) *Lloyd’s managing agent*: inserted, on 31 March 2025, by section 5(2) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 6(1) *Lloyd’s underwriter*: inserted, on 31 March 2025, by section 5(2) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 6(1) *local authority*: amended, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 6(1) *market service* paragraph (ca): inserted, on 31 March 2025, by section 5(1) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 6(1) *market service* paragraph (ea): inserted, on 15 March 2021, by section 5(9) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *market service* paragraph (eb): inserted, on 15 March 2021, by section 5(9) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *market service* paragraph (g): inserted, on 14 March 2021, by section 33(1) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
@@ -926,7 +957,7 @@
 - Section 6(1) *registered bank*: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 6(1) *regulated client money or property service*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *regulated financial advice*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
-- Section 6(1) *retail client*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *retail client*: replaced, on 31 March 2025, by section 5(3) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 6(1) *separate fund*: inserted, on 27 October 2022, by section 5(1) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) *subsidiary*: replaced, on 1 April 2014, by section 46(5) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *subsidiary*: amended, on 27 October 2022, by section 5(5) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).

@@ -38,6 +38,20 @@
 
   - **(b)** the service is a prescribed exempt service.
 
+### Exemptions for service of acting as financial institution
+
+- **(4)** A person is exempt from the licensing requirement under section 388(ca) in respect of a service to the extent that—
+
+  - **(a)** the person acts as a Lloyd’s underwriter; or
+
+  - **(b)** the service is a prescribed exempt service.
+
+### Regulations may prescribe terms and conditions of exemption
+
+- **(5)** The exemptions in subsections (2)﻿(b), (3)﻿(b), and (4)﻿(a) and (b) are subject to the prescribed terms and conditions (if any).
+
+- **(6)** *See* section 449A, which relates to prescribed terms and conditions in connection with the exemption for Lloyd’s underwriters under subsection (4)﻿(a).
+
 ## History
 
 - Section 389(1) heading: inserted, on 15 March 2021, by section 17(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
@@ -47,3 +61,8 @@
 - Section 389(2): replaced, on 15 March 2021, by section 17(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 389(3) heading: inserted, on 15 March 2021, by section 17(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 389(3): inserted, on 15 March 2021, by section 17(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 389(4) heading: inserted, on 31 March 2025, by section 9 of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 389(4): inserted, on 31 March 2025, by section 9 of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 389(5) heading: inserted, on 31 March 2025, by section 9 of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 389(5): inserted, on 31 March 2025, by section 9 of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 389(6): inserted, on 31 March 2025, by section 9 of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).

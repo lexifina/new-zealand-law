@@ -10,8 +10,11 @@ A person must not provide any of the following market services without holding, 
 
 - **(c)** acting as a provider of a discretionary investment management service (*see* subparts 4 to 6):
 
+- **(ca)** acting as a financial institution (*see* subpart 6A):
+
 - **(d)** acting as a derivatives issuer in respect of a regulated offer of derivatives that is made by the derivatives issuer (*see* subpart 5).
 
 ## History
 
 - Section 388(ba): inserted, on 15 March 2021, by section 16 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 388(ca): inserted, on 31 March 2025, by section 8 of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).

@@ -56,6 +56,8 @@
 
     - **(iii)** imposing other conduct obligations on providers of discretionary investment management services and on their custodians:
 
+    - **(iiia)** providing for financial institutions to treat consumers fairly, including by requiring those institutions to establish, implement, maintain, and comply with effective fair conduct programmes:
+
     - **(iv)** providing for the making of regulations regulating the holding and application of investor funds and property by issuers of derivatives:
 
   - **(g)** Part 7 provides for financial reporting obligations:
@@ -87,5 +89,6 @@
 - Section 5(1)﻿(f)﻿(i): amended, on 15 March 2021, by section 4(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 5(1)﻿(f)﻿(iia): inserted, on 15 March 2021, by section 4(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 5(1)﻿(f)﻿(iib): inserted, on 15 March 2021, by section 4(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 5(1)﻿(f)﻿(iiia): inserted, on 31 March 2025, by section 4 of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 5(1)﻿(ga): inserted, on 27 October 2022, by section 4 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 5(1)﻿(h)﻿(iv): amended, on 15 March 2021, by section 4(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).

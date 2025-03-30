@@ -26,7 +26,8 @@ Part 9
 
 Water Services Acts Repeal Act 2024 (2024 No 2): section 12(1)
 
-Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36): sections 21, 22, 23
+Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36):
+Part 1
 
 Companies Office Registers Funding Validation Act 2022 (2022 No 27): section 11
 
