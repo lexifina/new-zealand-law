@@ -14,4 +14,8 @@
 
 - **(2)** Repeal schedule 7, part C, subpart 1, clause 36.
 
-- **(3)** Subsection (2) is repealed on 1 April 2025.
+- **(3)** Subsection (2) is repealed on 1 April 2027.
+
+## History
+
+- Section 231(3): amended, on 31 March 2025, by section 262(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
