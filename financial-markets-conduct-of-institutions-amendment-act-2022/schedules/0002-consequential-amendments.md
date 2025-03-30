@@ -2,13 +2,13 @@
 
 *Made under s 26*
 
-### Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97)
+### Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97)
 
 After section 5(1)﻿(ib)﻿(vi), insert:
 
 - **(vii)** acting as a financial institution:
 
-### Reserve Bank of New Zealand Act 2021 (2021 No 31)
+### Reserve Bank of New Zealand Act 2021 (2021 No 31)
 
 After section 202, insert:
 

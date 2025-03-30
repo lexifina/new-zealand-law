@@ -10,4 +10,5 @@
 
 ## History
 
+- Section 2(2): the rest of this Act brought into force, on 31 March 2025, by clause 2(2) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 Commencement Order 2023 (SL 2023/122).
 - Section 2(2): section 23 brought into force, on 25 July 2023, by clause 2(1) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 Commencement Order 2023 (SL 2023/122).
