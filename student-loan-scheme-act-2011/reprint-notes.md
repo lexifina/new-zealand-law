@@ -23,6 +23,8 @@ See also PCO editorial conventions for consolidations.
 
 Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): sections 258–261
 
+Taxation (Budget Measures) Act 2024 (2024 No 19): section 44
+
 Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10): sections 265, 266
 
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): sections 142, 189, 190

@@ -12,7 +12,7 @@
 
   **base interest rate** means the interest rate that applies for a tax year, calculated in accordance with the formula—
 
-> a% = b% + 0.74%
+> a% = b% + 1.74%
 
   where—
 
@@ -270,6 +270,7 @@
 - Section 4(1) *adjusted net income*: amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *annual gross income*: repealed, on 1 April 2014 (applying for 2014–2015 and later tax years), by section 71 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *annual total deduction*: repealed, on 1 April 2014 (applying for 2014–2015 and later tax years), by section 71 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) *base interest rate* formula: amended, on 1 April 2025, by section 44(2) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section 4(1) *borrower deduction*: replaced (with effect on 1 April 2012), on 8 March 2014, by section 4 of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
 - Section 4(1) *charity*: replaced, on 14 May 2016, by section 4(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) *chief executive*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
