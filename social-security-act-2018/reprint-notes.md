@@ -21,7 +21,7 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Social Security (Rates of Benefits and Allowances) Order 2024
+Social Security (Rates of Benefits and Allowances) Order 2025
 
 Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3):
 Part 1
