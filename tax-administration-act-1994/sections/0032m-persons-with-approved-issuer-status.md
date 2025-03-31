@@ -30,6 +30,8 @@
 
     - **(ii)** an amount of the interest was apportioned to a New Zealand source under section YD 5(4) of the Income Tax Act 2007, and NRWT was not withheld from the amount under section RF 3 of that Act.
 
+- **(2C)** Despite subsection (2B), if the Commissioner backdates a person’s date of registration of a security under section 86H(3) of the Stamp and Cheque Duties Act 1971, the person is treated as being an approved issuer from that backdated date of registration.
+
 - **(3)** The Commissioner may revoke a person’s approved issuer status at a particular time if—
 
   - **(a)** the Commissioner considers that the person has been responsible for serious default or neglect in complying with their obligations under the Inland Revenue Acts in the 2-year period leading up to that time; or
@@ -50,6 +52,7 @@
 - Section 32M(2): replaced (with effect on 1 August 2010), on 21 December 2010, by section 145(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 32M(2): amended (with effect on 1 April 2008, until the replacement of section 32M(2) with effect on 1 August 2010), on 29 March 2025, by section 164(2) (and see section 164(4) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 32M(2B): replaced, on 30 March 2017, by section 311(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 32M(2C): inserted, on 1 April 2025, by section 164(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 32M(3)﻿(b): replaced, on 30 March 2017, by section 311(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 32M(4B): inserted (with effect on 1 August 2010), on 21 December 2010, by section 145(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 32M(5): amended (with effect on 1 August 2010), on 21 December 2010, by section 145(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

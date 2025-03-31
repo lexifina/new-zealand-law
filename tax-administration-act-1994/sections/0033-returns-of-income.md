@@ -1,6 +1,6 @@
 # Section 33: Returns of income
 
-- **(1)** In each tax year, a person must file a return of income for a tax year in the form and with the particulars prescribed by the Commissioner.
+- **(1)** In each tax year, a person, other than a person who derives only exempt income, must file a return of income for a tax year in the form and with the particulars prescribed by the Commissioner.
 
 - **(1B)** In an income year, a trust, society or institution to which section CW 41 or CW 42 of the Income Tax Act 2007 applies, may furnish to the Commissioner a return of income in the prescribed form for the preceding tax year, together with such other particulars as may be prescribed if the trust, society or institution receives a taxable Maori authority distribution.
 
@@ -22,6 +22,7 @@
 - Section 33 heading: amended (with effect on 1 October 2007), on 19 December 2007, by section 196(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 33 heading: amended, on 26 March 2003 (applying for 2004–05 and subsequent income years), by section 89(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 33(1): replaced, on 1 April 2019, by section 31(1) (and see section 31(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 33(1): amended, on 1 April 2025, by section 165 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 33(1B): inserted, on 26 March 2003 (applying for 2004–05 and subsequent income years), by section 89(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 33(1B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 33(1B): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

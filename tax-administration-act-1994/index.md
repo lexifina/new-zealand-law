@@ -54,6 +54,7 @@
 
 - [Section 6H: COVID-19 response: powers to vary provisions of Inland Revenue Acts](sections/0006h-covid-19-response-powers-to-vary-provisions-of-inland-revenue-acts.md)
 - [Section 6I: COVID-19 response: Commissioner’s variations](sections/0006i-covid-19-response-commissioners-variations.md)
+- [Section 6J: Tax relief for emergencies](sections/0006j-tax-relief-for-emergencies.md)
 
 #### Subpart 2C: Functions and powers of Commissioner
 
@@ -1492,6 +1493,8 @@
 - [Section 226E: Application of changes to CRS standard](sections/0226e-application-of-changes-to-crs-standard.md)
 - [Section 226F: Application of changes to model reporting standards for digital platforms](sections/0226f-application-of-changes-to-model-reporting-standards-for-digital-platfo.md)
 - [Section 226G: Application of changes to commentary or guidance relating to global anti-base erosion model rules](sections/0226g-application-of-changes-to-commentary-or-guidance-relating-to-global-an.md)
+- [Section 226H: Notification requirements relating to tax relief for emergencies: affected property](sections/0226h-notification-requirements-relating-to-tax-relief-for-emergencies-affec.md)
+- [Section 226I: Notification requirements relating to tax relief for emergencies: group assets](sections/0226i-notification-requirements-relating-to-tax-relief-for-emergencies-group.md)
 
 ### Part 14: Transitional provisions and savings
 

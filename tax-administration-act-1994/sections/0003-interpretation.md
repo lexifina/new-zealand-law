@@ -14,6 +14,32 @@
 
   **activities undertaken as an airport operator**, in section 42, has the meaning given to airport operator activities in section HR 7 of the Income Tax Act 2007
 
+  **affected class** means 1 of the following classes of the person’s depreciable property that the affected depreciable property is included in:
+
+  - **(a)** buildings:
+
+  - **(b)** commercial fit-out not referred to in paragraph (c):
+
+  - **(c)** commercial fit-out for which the person uses the pool method:
+
+  - **(d)** depreciable property for which the person uses the pool method, other than commercial fit-out:
+
+  - **(e)** depreciable property not referred to in paragraphs (a) to (d)
+
+  **affected depreciable property** means depreciable property that—
+
+  - **(a)** is not depreciable intangible property; and
+
+  - **(b)** is included in an affected class; and
+
+  - **(c)** as a result of an emergency event, is affected by—
+
+    - **(i)** damage that meets the requirements of section EE 47(4) of the Income Tax Act 2007; or
+
+    - **(ii)** a disposal and reacquisition under section FP 14 of that Act
+
+  **affected improvement to land** means an improvement to land subject to section DO 4 or DO 5 of the Income Tax Act 2007 that has been damaged or destroyed in an emergency event
+
   **affected property** means—
 
   - **(a)** affected depreciable property:
@@ -21,6 +47,16 @@
   - **(b)** affected improvements to land:
 
   - **(c)** affected revenue property
+
+  **affected revenue property** means a person’s land or building that is—
+
+  - **(a)** revenue account property under section CB 6, CB 7, CB 12, or CB 13 of the Income Tax Act 2007; and
+
+  - **(b)** damaged by an emergency event; and
+
+  - **(c)** useless for the purposes of deriving income as a result of that event; and
+
+  - **(d)** if it is a building, required to be demolished or abandoned for later demolition due to the damage to the land, building, or the neighbourhood of the building
 
   **agency** is defined in section 18E(6) for the purposes of that section and section 18F
 
@@ -248,6 +284,8 @@
 
   **CSP terms** is defined in section 7AAB(9)
 
+  **current year** means an income year that falls within the emergency event period
+
   **date interest starts** is defined in section 120C for the purposes of Part 7
 
   **day of determination of final liability**—
@@ -385,6 +423,28 @@
     - **(ii)** is, or would be, created by a system that is or includes an electronic point of sale system; and
 
   - **(b)** the use of which would lead to a reasonable conclusion that 1 of its principal functions is to facilitate the concealment, modification, falsification, destruction, or prevention of the creation of a record
+
+  **emergency event**—
+
+  - **(a)** means an emergency as defined in section 4 of the Civil Defence Emergency Management Act 2002 that is—
+
+    - **(i)** declared as a state of emergency under that Act:
+
+    - **(ii)** subject to a power exercised under section 121 of the Biosecurity Act 1993:
+
+    - **(iii)** subject to a direction given under section 122 of the Biosecurity Act 1993:
+
+  - **(b)** for the purposes of section 91AAS, means an event declared to be an emergency event by the Commissioner in a determination under that section
+
+  **emergency event period** means the period—
+
+  - **(a)** beginning with the start of the income year in which the emergency event first occurs; and
+
+  - **(b)** ending with either—
+
+    - **(i)** the last day of the income year that is 5 income years after the income year referred to in paragraph (a); or
+
+    - **(ii)** a later date specified by the Governor-General by Order in Council made under section 6J
 
   **employee**—
 
@@ -849,6 +909,20 @@
 
   **relinquishment**, in section 91, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
+  **replacement cost** means the amount of expenditure a person incurs to acquire replacement property
+
+  **replacement property** means property that replaces affected property and is,—
+
+  - **(a)** for affected revenue property, a building or land that is revenue account property located in New Zealand:
+
+  - **(b)** for affected depreciable property, property—
+
+    - **(i)** included in the same class, as described in the definition of affected class, as the affected depreciable property; and
+
+    - **(ii)** located in New Zealand:
+
+  - **(c)** for an affected improvement to land, an improvement to farmland as described in schedule 20, part A of the Income Tax Act 2007 or a listed horticultural plant located in New Zealand
+
   **reportable income** is defined in section 22D(3) for the purposes of this Act and the Income Tax Act 2007
 
   **reportable unpaid tax** is defined in schedule 7, part C, subpart 1, clause 33(12) for the purposes of that clause
@@ -928,6 +1002,14 @@
   **status ruling** means a ruling made under section 91GA
 
   **student allowance** means an allowance paid under regulations made under section 645 of the Education and Training Act 2020
+
+  **suspended recovery income**—
+
+  - **(a)** is defined in section FP 6 of the Income Tax Act 2007 for the purposes of affected revenue property:
+
+  - **(b)** is defined in section FP 9 of that Act for the purposes of an affected class of depreciable property:
+
+  - **(c)** is defined in section FP 12(3) of that Act for the purposes of affected improvements to land
 
   **tax**—
 
@@ -1248,7 +1330,11 @@
 - Section 3(1) *activities undertaken as an airport operator*: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *activities undertaken as an airport operator*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *additional tax*: repealed, on 26 July 1997 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A), by section 3(2) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) *affected class*: inserted, on 1 April 2025, by section 150(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 3(1) *affected depreciable property*: inserted, on 1 April 2025, by section 150(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 3(1) *affected improvement to land*: inserted, on 1 April 2025, by section 150(4) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) *affected property*: inserted, on 30 March 2025, by section 150(5) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 3(1) *affected revenue property*: inserted, on 1 April 2025, by section 150(6) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) *agency*: inserted, on 18 March 2019, by section 5(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *applicant*: inserted, on 18 March 2019, by section 5(4) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *applicant information*: inserted, on 18 March 2019, by section 5(4) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -1332,6 +1418,7 @@
 - Section 3(1) *CRS standard*: inserted, on 1 July 2017, by section 9(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *credit report*: replaced, on 18 March 2019, by section 5(15) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *CSP terms*: inserted, on 25 November 2021, by section 4(3) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
+- Section 3(1) *current year*: inserted, on 1 April 2025, by section 150(11) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) *date interest starts*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(10) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *day of determination of final liability*: replaced, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(11) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *day of determination of final liability* paragraph (a)﻿(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
@@ -1383,6 +1470,8 @@
 - Section 3(1) *earnings as a shareholder-employee*: inserted, on 18 March 2019, by section 5(17) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *earnings-related compensation*: replaced, on 18 March 2019, by section 5(18) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *electronic sales suppression tool*: inserted, on 30 March 2022, by section 180(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 3(1) *emergency event*: inserted, on 1 April 2025, by section 150(13) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 3(1) *emergency event period*: inserted, on 1 April 2025, by section 150(14) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) *employee*: replaced, on 18 March 2019, by section 5(19) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *employee*: amended, on 1 April 2019, by section 261(4) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) *employer*: replaced, on 18 March 2019, by section 5(20) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -1594,6 +1683,8 @@
 - Section 3(1) *relative*: inserted, on 17 October 2002 (applying to 2002–03 and subsequent income years), by section 73(5) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 3(1) *relief company*: inserted, on 30 June 2014, by section 151(5) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) *relinquishment*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *replacement cost*: inserted, on 1 April 2025, by section 150(20) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 3(1) *replacement property*: inserted, on 1 April 2025, by section 150(21) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) *reportable income*: inserted, on 1 April 2019, by section 5(51) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *reportable unpaid tax*: replaced, on 18 March 2019, by section 5(52) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *reporting platform operator*: inserted, on 1 January 2024, by section 162(9) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
@@ -1641,6 +1732,7 @@
 - Section 3(1) *status ruling*: inserted, on 20 May 1999 (applying on or after 20 May 1999), by section 62(1)﻿(g) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) *student allowance*: inserted, on 21 December 2004, by section 88(9) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) *student allowance*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 3(1) *suspended recovery income*: inserted, on 1 April 2025, by section 150(22) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) *tax*: replaced, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(60) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *tax* paragraph (a)﻿(iii)﻿(A): repealed (with effect on 30 June 2009 and applying for all income years beginning on or after 1 July 2009), on 6 October 2009, by section 596(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 3(1) *tax* paragraph (a)﻿(iii)﻿(B): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 430(f) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
