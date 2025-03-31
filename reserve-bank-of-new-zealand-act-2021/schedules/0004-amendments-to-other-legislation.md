@@ -120,7 +120,7 @@ Schedule 2
 
 ### Part 3: Amendments to other Acts
 
-### Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35)
+### Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35)
 
 In section 5(1), definition of **registered bank**, replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
@@ -134,7 +134,7 @@ In section 137(2) and (3), replace Reserve Bank of New Zealand Act 1989 with Res
 
 In section 140(2)﻿(t), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Biosecurity Act 1993 (1993 No 95)
+### Biosecurity Act 1993 (1993 No 95)
 
 In section 100O(3)﻿(a)﻿(i), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
@@ -142,25 +142,25 @@ In section 100ZE(3)﻿(a)﻿(i), replace Reserve Bank of New Zealand Act 1989 wi
 
 In section 140A(1), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Burial and Cremation Act 1964 (1964 No 75)
+### Burial and Cremation Act 1964 (1964 No 75)
 
 In section 2(1), definition of **registered bank**, replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17)
+### Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17)
 
 In Schedule 1, clause 41(1), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Child Support Act 1991 (1991 No 142)
+### Child Support Act 1991 (1991 No 142)
 
 In section 155(4)﻿(a), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Community Trusts Act 1999 (1999 No 54)
+### Community Trusts Act 1999 (1999 No 54)
 
 In the heading to section 20, replace *Reserve Bank of New Zealand Act 1989* with *Banking (Prudential Supervision) Act 1989*.
 
 In section 20, replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Companies Act 1993 (1993 No 105)
+### Companies Act 1993 (1993 No 105)
 
 In section 2(1), definition of **designated settlement system**, replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
@@ -176,15 +176,15 @@ In section 365(3), replace Reserve Bank of New Zealand Act 1989 with Banking (Pr
 
 In Schedule 7, clause 2(3B) and (3C), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Compensation for Live Organ Donors Act 2016 (2016 No 96)
+### Compensation for Live Organ Donors Act 2016 (2016 No 96)
 
 In Schedule 2, clause 1(1), definition of **registered bank**, replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Construction Contracts Act 2002 (2002 No 46)
+### Construction Contracts Act 2002 (2002 No 46)
 
 In section 18FB(8), definition of **registered bank**, replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Corporations (Investigation and Management) Act 1989 (1989 No 11)
+### Corporations (Investigation and Management) Act 1989 (1989 No 11)
 
 In section 8(1), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989 in each place.
 
@@ -200,23 +200,23 @@ In section 45(3), replace Reserve Bank of New Zealand Act 1989 with Banking (Pru
 
 In section 51(9) and (10), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Crown Entities Act 2004 (2004 No 115)
+### Crown Entities Act 2004 (2004 No 115)
 
 In section 136(1), definition of **registered bank**, replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Customs and Excise Act 2018 (2018 No 4)
+### Customs and Excise Act 2018 (2018 No 4)
 
 In section 415(7), definition of **registered bank**, replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Electoral Act 1993 (1993 No 87)
+### Electoral Act 1993 (1993 No 87)
 
 In section 212, definition of **registered bank**, replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Evidence Act 2006 (2006 No 69)
+### Evidence Act 2006 (2006 No 69)
 
 In section 75(3)﻿(a), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Financial Markets Authority Act 2011 (2011 No 5)
+### Financial Markets Authority Act 2011 (2011 No 5)
 
 After section 9(2), insert:
 
@@ -224,7 +224,7 @@ After section 9(2), insert:
 
 In Schedule 1, Part 2, replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Financial Markets Conduct Act 2013 (2013 No 69)
+### Financial Markets Conduct Act 2013 (2013 No 69)
 
 In section 6(1), definition of **registered bank**, replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
@@ -238,7 +238,7 @@ In section 389(1)﻿(b), replace Reserve Bank of New Zealand Act 1989 with Banki
 
 In section 426(1), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Financial Market Infrastructures Act 2021 (2021 No 13)
+### Financial Market Infrastructures Act 2021 (2021 No 13)
 
 In section 5, definition of **insolvency manager**, paragraph (c)﻿(ii), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
@@ -274,13 +274,13 @@ In Schedule 3, item relating to section 338(4) of the Financial Markets Conduct 
 
 In Schedule 3, heading to item relating to Reserve Bank of New Zealand Act 1989, replace *Reserve Bank of New Zealand Act 1989* with *Banking (Prudential Supervision) Act 1989*.
 
-### Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97)
+### Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97)
 
 In section 67(1)﻿(c)﻿(i), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
 In Schedule 2, replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Fisheries Act 1996 (1996 No 88)
+### Fisheries Act 1996 (1996 No 88)
 
 In section 59(11)﻿(c), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
@@ -290,11 +290,11 @@ In section 79(6)﻿(c), replace Reserve Bank of New Zealand Act 1989 with Bankin
 
 In section 255(6), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Gambling Act 2003 (2003 No 51)
+### Gambling Act 2003 (2003 No 51)
 
 In section 4(1), definition of **registered bank**, replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Income Tax Act 2007 (2007 No 97)
+### Income Tax Act 2007 (2007 No 97)
 
 In section FE 20(2), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
@@ -308,23 +308,23 @@ In section RP 6(1), replace Reserve Bank of New Zealand Act 1989 with Banking (P
 
 In section YA 1, definition of **registered bank**, replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Infrastructure Funding and Financing Act 2020 (2020 No 47)
+### Infrastructure Funding and Financing Act 2020 (2020 No 47)
 
 In section 106, definition of **registered bank**, replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Insolvency Act 2006 (2006 No 55)
+### Insolvency Act 2006 (2006 No 55)
 
 In section 202(3), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Insolvency (Cross-border) Act 2006 (2006 No 57)
+### Insolvency (Cross-border) Act 2006 (2006 No 57)
 
 In Schedule 1, Article 1(2), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Insurance Intermediaries Act 1994 (1994 No 41)
+### Insurance Intermediaries Act 1994 (1994 No 41)
 
 In section 17(1)﻿(e), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Insurance (Prudential Supervision) Act 2010 (2010 No 111)
+### Insurance (Prudential Supervision) Act 2010 (2010 No 111)
 
 In section 6(1), replace the definition of **Bank** with:
 
@@ -380,43 +380,43 @@ In Schedule 1, clause 3(1)﻿(c), replace Governor with Bank.
 
 In Schedule 1, clause 6(2)﻿(c), replace Governor with Bank.
 
-### International Finance Agreements Act 1961 (1961 No 3)
+### International Finance Agreements Act 1961 (1961 No 3)
 
 In section 4(2), replace Reserve Bank of New Zealand Act 1989 with Reserve Bank of New Zealand Act 2021.
 
-### KiwiSaver Act 2006 (2006 No 40)
+### KiwiSaver Act 2006 (2006 No 40)
 
 In section 221(4), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Lawyers and Conveyancers Act 2006 (2006 No 1)
+### Lawyers and Conveyancers Act 2006 (2006 No 1)
 
 In section 6, definition of **bank**, replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
 In section 322(3)﻿(b)﻿(ii), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Legal Services Act 2011 (2011 No 4)
+### Legal Services Act 2011 (2011 No 4)
 
 In section 41E(2), replace established under the Reserve Bank of New Zealand Act 1989 with continued under the Reserve Bank of New Zealand Act 2021.
 
-### Legislation Act 2019 (2019 No 58)
+### Legislation Act 2019 (2019 No 58)
 
 In Schedule 4, Part 1, replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Limitation Act 2010 (2010 No 110)
+### Limitation Act 2010 (2010 No 110)
 
 In section 16(1)﻿(j) and (2), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
 In section 38(1)﻿(e) and (2), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003 (2003 No 21)
+### Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003 (2003 No 21)
 
 In Schedule 2, clause 31(1)﻿(a), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Masterton Trust Lands Act 2003 (2003 No 1(L))
+### Masterton Trust Lands Act 2003 (2003 No 1(L))
 
 In Schedule 2, clause 10(1), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Non-bank Deposit Takers Act 2013 (2013 No 104)
+### Non-bank Deposit Takers Act 2013 (2013 No 104)
 
 In section 4(1), replace the definition of **Bank** with:
 
@@ -458,43 +458,43 @@ In Schedule 1, clause 5(1)﻿(b), replace Governor with Bank.
 
 In Schedule 1, clause 6(1), replace Governor with Bank in each place.
 
-### Ombudsmen Act 1975 (1975 No 9)
+### Ombudsmen Act 1975 (1975 No 9)
 
 In Schedule 1, Part 2, insert in its appropriate alphabetical order:
 
 Reserve Bank of New Zealand and any subsidiary of the Reserve Bank of New Zealand
 
-### Overseas Investment Act 2005 (2005 No 82)
+### Overseas Investment Act 2005 (2005 No 82)
 
 In section 111(1)﻿(a), (b), and (e), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Personal Property Securities Act 1999 (1999 No 126)
+### Personal Property Securities Act 1999 (1999 No 126)
 
 In section 103A(6) and (7), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989 in each place.
 
 In section 103B(2) and (3), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Pork Industry Board Act 1997 (1997 No 106)
+### Pork Industry Board Act 1997 (1997 No 106)
 
 In section 41(1), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Primary Products Marketing Act 1953 (1953 No 10)
+### Primary Products Marketing Act 1953 (1953 No 10)
 
 In section 3(7)﻿(a), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Prisoners’ and Victims’ Claims Act 2005 (2005 No 74)
+### Prisoners’ and Victims’ Claims Act 2005 (2005 No 74)
 
 In section 54(2), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Property Law Act 2007 (2007 No 91)
+### Property Law Act 2007 (2007 No 91)
 
 In section 153(8) and (9), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Public and Community Housing Management Act 1992 (1992 No 76)
+### Public and Community Housing Management Act 1992 (1992 No 76)
 
 In section 150(2), replace established under the Reserve Bank of New Zealand Act 1989 with continued under the Reserve Bank of New Zealand Act 2021.
 
-### Public Audit Act 2001 (2001 No 10)
+### Public Audit Act 2001 (2001 No 10)
 
 Replace section 16(3) with:
 
@@ -504,21 +504,21 @@ Replace section 18(2) with:
 
 - **(2)** Subsection (1) does not apply to any registered bank (as defined in section 2(1) of the Banking (Prudential Supervision) Act 1989).
 
-### Public Finance Act 1989 (1989 No 44)
+### Public Finance Act 1989 (1989 No 44)
 
 In section 2(1), definition of **bank**, replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
 Repeal section 71AA(3)﻿(c).
 
-### Receiverships Act 1993 (1993 No 122)
+### Receiverships Act 1993 (1993 No 122)
 
 In section 30(7) and (8), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Registered Architects Act 2005 (2005 No 38)
+### Registered Architects Act 2005 (2005 No 38)
 
 In the Schedule, clause 41(1), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Remuneration Authority Act 1977 (1977 No 110)
+### Remuneration Authority Act 1977 (1977 No 110)
 
 In Schedule 4, insert in their appropriate alphabetical order:
 
@@ -526,19 +526,19 @@ The Governor of the Reserve Bank of New Zealand
 
 The members of the board of the Reserve Bank of New Zealand
 
-### Search and Surveillance Act 2012 (2012 No 24)
+### Search and Surveillance Act 2012 (2012 No 24)
 
 In the Schedule, item relating to the Reserve Bank of New Zealand Act 1989, replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989 in each place and reposition the item in its appropriate alphabetical order.
 
-### Social Security Act 2018 (2018 No 32)
+### Social Security Act 2018 (2018 No 32)
 
 In section 111(2), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### State-Owned Enterprises Act 1986 (1986 No 124)
+### State-Owned Enterprises Act 1986 (1986 No 124)
 
 In section 30(1), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Summary Proceedings Act 1957 (1957 No 87)
+### Summary Proceedings Act 1957 (1957 No 87)
 
 In section 2(1), definition of **bank**, paragraph (b), replace established under the Reserve Bank of New Zealand Act 1989 with continued under the Reserve Bank of New Zealand Act 2021.
 
@@ -546,13 +546,13 @@ In section 2(1), definition of **infringement notice**, after paragraph (hb), in
 
 - **(hc)** section 276 of the Reserve Bank of New Zealand Act 2021; or
 
-### Tax Administration Act 1994 (1994 No 166)
+### Tax Administration Act 1994 (1994 No 166)
 
 In section 25MB(2) and (7)﻿(b), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
 In section 80KL(2)﻿(a), replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 
-### Wages Protection Act 1983 (1983 No 143)
+### Wages Protection Act 1983 (1983 No 143)
 
 In section 2, definition of **financial institution**, replace Reserve Bank of New Zealand Act 1989 with Banking (Prudential Supervision) Act 1989.
 

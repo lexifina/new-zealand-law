@@ -25,7 +25,7 @@
 - [Clause 16: Bank continues to be liable to pay bank notes or coins that have ceased to be legal tender](0016-bank-continues-to-be-liable-to-pay-bank-notes-or-coins-that-have-cease.md)
 - [Clause 17: First financial policy remit](0017-first-financial-policy-remit.md)
 - [Clause 18: Current funding agreement continues](0018-current-funding-agreement-continues.md)
-- [Clause 19: Determination of annual dividend for financial year that starts on 1 July 2021](0019-determination-of-annual-dividend-for-financial-year-that-starts-on-1-j.md)
+- [Clause 19: Determination of annual dividend for financial year that starts on 1 July 2021](0019-determination-of-annual-dividend-for-financial-year-that-starts-on-1-j.md)
 - [Clause 20: Former statement of intent requirements cease to apply](0020-former-statement-of-intent-requirements-cease-to-apply.md)
 - [Clause 21: First statement of intent under this Act](0021-first-statement-of-intent-under-this-act.md)
 - [Clause 22: First statement of performance expectations under this Act](0022-first-statement-of-performance-expectations-under-this-act.md)

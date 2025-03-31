@@ -18,6 +18,8 @@
 
     - **(iv)** taking appropriate action in respect of persons that have contravened, are contravening, or are likely to contravene that legislation or are otherwise in financial or other difficulties:
 
+  - **(ba)** to manage and administer the depositor compensation scheme under the Deposit Takers Act 2023, including doing the things set out in section 195 of that Act:
+
   - **(c)** to monitor the financial system, including by collecting and analysing information and publishing statistics and other information in connection with the financial system (for example, publishing a financial stability report under section 170); and
 
   - **(d)** to monitor the needs of the public for bank notes and coins; and
@@ -55,3 +57,4 @@
 ## History
 
 - Section 10(1)﻿(a)﻿(i): amended, on 20 December 2023, by section 6 of the Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023 (2023 No 64).
+- Section 10(1)﻿(ba): inserted, on 1 April 2025, by section 479(3) of the Deposit Takers Act 2023 (2023 No 35).

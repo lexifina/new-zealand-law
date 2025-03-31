@@ -2,7 +2,7 @@
 
 - **(1)** This clause applies to the first annual report under sections 239 to 247 (despite anything to the contrary in those sections).
 
-- **(2)** The annual report must relate to the financial year that starts on 1 July 2021 (and, accordingly, sections 163, 164, and 165 of the 1989 Act do not apply to that financial year).
+- **(2)** The annual report must relate to the financial year that starts on 1 July 2021 (and, accordingly, sections 163, 164, and 165 of the 1989 Act do not apply to that financial year).
 
 - **(3)** The Bank must provide to the Minister the annual report under section 239 before the later of the following:
 

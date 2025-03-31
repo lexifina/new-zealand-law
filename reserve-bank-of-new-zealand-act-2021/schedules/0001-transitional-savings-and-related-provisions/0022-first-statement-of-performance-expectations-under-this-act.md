@@ -8,7 +8,7 @@
 
   - **(b)** the final statement of performance expectations as soon as practicable after receiving the comments (if any) provided under section 234(2)﻿(b).
 
-- **(3)** The statement of performance expectations must relate to the financial year that starts on 1 July 2022.
+- **(3)** The statement of performance expectations must relate to the financial year that starts on 1 July 2022.
 
 - **(4)** The Minister must present a copy of the final statement of performance expectations to the House of Representatives as soon as practicable after receiving it under subclause (2)﻿(b).
 

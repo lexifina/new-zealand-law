@@ -8,7 +8,7 @@
 
   - **(c)** the remit is revoked on the earlier of the following:
 
-    - **(i)** the close of 13 February 2024:
+    - **(i)** the close of 13 February 2024:
 
     - **(ii)** the close of a date specified under subclause (2).
 

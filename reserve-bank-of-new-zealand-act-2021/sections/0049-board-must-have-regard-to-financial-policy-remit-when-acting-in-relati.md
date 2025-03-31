@@ -26,4 +26,10 @@
 
   - **(b)** solvency standards issued under section 55 of the Insurance (Prudential Supervision) Act 2010:
 
-  - **(c)** standards issued under section 31 of the Financial Market Infrastructures Act 2021.
+  - **(c)** standards issued under section 31 of the Financial Market Infrastructures Act 2021:
+
+  - **(d)** standards issued under subpart 2 of Part 3 of the Deposit Takers Act 2023.
+
+## History
+
+- Section 49(2) *standards* paragraph (d): inserted, on 1 April 2025, by section 495(1) of the Deposit Takers Act 2023 (2023 No 35).
