@@ -21,9 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024
+Social Security (Rates of Benefits and Allowances) Order 2025 (SL 2025/9): clauses 6, 7(2)
 
-Social Security (Rates of Benefits and Allowances) Order 2024 (SL 2024/11): clauses 6, 7(2)
+New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024
 
 Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65): section 11
 
