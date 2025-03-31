@@ -1,0 +1,29 @@
+# Section FP 15: Insurance for damage of property caused by emergency event: limit on depreciation recovery income
+
+### When this section applies
+
+- **(1)** This section applies for a person and an item of depreciable property when—
+
+  - **(a)** the item is damaged by an emergency event; and
+
+  - **(b)** the person is entitled to an amount of compensation for the damage to the item; and
+
+  - **(c)** the person would, in the absence of this section, derive depreciation recovery income under section EE 52 (Amount of depreciation recovery income when compensation received) in an income year for the item; and
+
+  - **(d)** the damage does not meet the requirements of section EE 47(4) (Events for purposes of section EE 44); and
+
+  - **(e)** section FP 14 does not apply in relation to the item.
+
+### Limit on depreciation recovery income under section EE 52
+
+- **(2)** The person derives an amount of depreciation recovery income in the income year that is equal to the lesser of—
+
+  - **(a)** the amount of depreciation recovery income that the person would derive in the income year for the item under section EE 52 in the absence of this section; and
+
+  - **(b)** the total amount of depreciation loss for which the person has a deduction for the item.
+
+### Relationship with section EE 52
+
+- **(3)** This section overrides section EE 52.
+
+*Defined in this Act: amount, compensation, deduction, depreciable property, depreciation loss, depreciation recovery income, emergency event, income year*

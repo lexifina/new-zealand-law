@@ -109,7 +109,7 @@ If an employee has notified their employer that the employee's tax code is SB un
 | *Row* | *Condition* | *Tax rate* |
 | --- | --- | --- |
 | 1 | Section RD 10(2C) applies. | 0.105 |
-| 2 | Section RD 17(2)﻿(a) applies and the sum is $14,000 or less. | 0.105 |
+| 2 | Section RD 17(2)﻿(a) applies and the sum is $15,600 or less. | 0.105 |
 | 3 | Section RD 10(2)﻿(a) or RD 17(2)﻿(b) applies. | 0.175 |
 | 4 | Section RD 10(2)﻿(b) or RD 17(2)﻿(c) applies. | 0.300 |
 | 5 | Section RD 10(2)﻿(c) or RD 17(2)﻿(d) applies. | 0.330 |
@@ -120,6 +120,8 @@ If an employee has notified their employer that the employee's tax code is SB un
 | --- |
 
 > Schedule 2 part B table 1: replaced, on 1 April 2021, by section 24 (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+
+> Schedule 2 part B table 1 row 2: amended, on 1 April 2025, by section 38(1) (and see section 38(2) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 
 ## History
 

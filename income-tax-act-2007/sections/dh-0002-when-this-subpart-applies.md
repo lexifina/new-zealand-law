@@ -1,9 +1,7 @@
 # Section DH 2: When this subpart applies
 
-This subpart applies to interest incurred on or after 1 October 2021.
-
-*Defined in this Act: interest*
+*[repealed]*
 
 ## History
 
-- Section DH 2: inserted (with effect on 27 March 2021), on 30 March 2022, by section 75 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section DH 2: repealed, on 1 April 2025, by section 48 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

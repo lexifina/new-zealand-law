@@ -8,7 +8,7 @@
 
     - **(i)** the shares were granted or acquired for purposes not including the purpose of avoiding the future application of the employee share scheme provisions in that Act (the *new ESS provisions*); and
 
-    - **(ii)** the share scheme taxing date for the shares is before 1 April 2022:
+    - **(ii)** the share scheme taxing date for the shares is before 1 April 2022:
 
   - **(b)** the shares were granted or acquired under the employee share scheme before 12 May 2016.
 

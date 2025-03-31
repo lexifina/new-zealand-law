@@ -17,23 +17,20 @@ To the extent to which a person does not have a basic rate under clauses 2 to 14
 
 | *Row* | *Range of dollar in taxable income* | *Tax rate* |
 | --- | --- | --- |
-| 1 | $0 – $14,000 | 0.1050 |
-| 2 | $14,001 – $15,600 | 0.1282 |
-| 3 | $15,601 – $48,000 | 0.1750 |
-| 4 | $48,001 – $53,500 | 0.2164 |
-| 5 | $53,501 – $70,000 | 0.3000 |
-| 6 | $70,001 – $78,100 | 0.3099 |
-| 7 | $78,101 – $180,000 | 0.3300 |
-| 8 | $180,001 upwards | 0.3900 |
+| 1 | $0 – $15,600 | 0.105 |
+| 2 | $15,601 – $53,500 | 0.175 |
+| 3 | $53,501 – $78,100 | 0.300 |
+| 4 | $78,101 – $180,000 | 0.330 |
+| 5 | $180,001 upwards | 0.390 |
 
-| *How to use this table:*Find the range in the second column for each dollar in the person's taxable income, and apply the relevant rate for the dollar in the third column. |
+| *How to use this table:*Find the range in the second column for each dollar in the person’s taxable income, and apply the relevant rate for the dollar in the third column. |
 | --- |
 
 > Schedule 1 part A clause 1: amended, on 1 April 2024, by section 121(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 > Schedule 1 part A clause 1: amended (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 27 February 2014, by section 128(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-> Schedule 1 part A table 1: replaced (with effect on 1 April 2024), on 4 June 2024, by section 7(1) (and see section 7(4) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+> Schedule 1 part A table 1: replaced, on 1 April 2025, by section 37(1) (and see section 37(4) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 
 ## 2: Taxable income: companies
 
@@ -133,7 +130,7 @@ The basic rate of income tax on each dollar of taxable income derived by the Cro
 
 The basic rate of income tax for a person on each dollar of the person’s schedular taxable income that is income under section CR 3B (Lloyd’s of London: income from life insurance premiums) is 0.28.
 
-> Schedule 1 part A clause 11: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying in relation to a life insurance premium that is derived on or after that date by Lloyd’s of London), by section 251(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+> Schedule 1 part A clause 11: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying in relation to a life insurance premium that is derived on or after that date by Lloyd’s of London), by section 251(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 ## 12: Taxable income: Venture Capital Fund
 
@@ -177,20 +174,16 @@ The basic rate of income tax for a person on each dollar of the person’s sched
 
 | *Row* | *Range of dollar in pay* | *Tax rate* |
 | --- | --- | --- |
-| 1 | $0 – $12,530 | 0.1173 |
-| 2 | $12,531 – $40,580 | 0.2121 |
-| 3 | $40,581 – $55,980 | 0.4286 |
-| 4 | $55,981 – $129,680 | 0.4925 |
-| 5 | $129,681 upwards | 0.6393 |
+| 1 | $0 – $13,962 | 0.1173 |
+| 2 | $13,963 – $45,230 | 0.2121 |
+| 3 | $45,231 – $62,450 | 0.4286 |
+| 4 | $62,451 – $130,723 | 0.4925 |
+| 5 | $130,724 upwards | 0.6393 |
 
-| *How to use this table:*Find the range in the second column for each dollar in the person's pay, and apply the relevant rate for the dollar in the third column. |
+| *How to use this table:*Find the range in the second column for each dollar in the person’s pay, and apply the relevant rate for the dollar in the third column. |
 | --- |
 
-> Schedule 1 part C table 1: replaced, on 1 April 2021, by section 17 (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
-
-> Schedule 1 part C table 1: amended (with effect on 1 April 2024), on 4 June 2024, by section 7(2) (and see section 7(5) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
-
-> Schedule 1 part C table 1: amended (with effect on 1 April 2024), on 4 June 2024, by section 7(3) (and see section 7(5) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+> Schedule 1 part C table 1: replaced, on 1 April 2025, by section 37(2) (and see section 37(4) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 
 ### Part D: Basic rates for withholding
 
@@ -205,13 +198,13 @@ For the purposes of section RD 67(a), the amount of tax is determined by applyin
 
 | *Row* | *ESCT rate threshold amount* | *Tax rate* |
 | --- | --- | --- |
-| 1 | $0 – $16,800 | 0.105 |
-| 2 | $16,801 – $57,600 | 0.175 |
-| 3 | $57,601 – $84,000 | 0.300 |
-| 4 | $84,001 – $216,000 | 0.330 |
+| 1 | $0 – $18,720 | 0.105 |
+| 2 | $18,721 – $64,200 | 0.175 |
+| 3 | $64,201 – $93,720 | 0.300 |
+| 4 | $93,721 – $216,000 | 0.330 |
 | 5 | $216,001 upwards | 0.390 |
 
-| *How to use this table:*Find the range in the second column for the last dollar of the ESCT rate threshold amount, and apply the relevant rate in the third column. |
+| *How to use this table:*Find the range in the second column for the last dollar of the amount of the ESCT rate threshold amount, and apply the relevant rate in the third column. |
 | --- |
 
 > Schedule 1 part D clause 1 heading: amended, on 1 April 2012, by section 136(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -220,7 +213,7 @@ For the purposes of section RD 67(a), the amount of tax is determined by applyin
 
 > Schedule 1 part D clause 1: amended, on 1 April 2012, by section 14(b) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 
-> Schedule 1 part D table 1: replaced, on 1 April 2021, by section 18 (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+> Schedule 1 part D table 1: replaced, on 1 April 2025, by section 37(3) (and see section 37(4) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 
 ## 2: Amount of tax for section RD 67(b)
 

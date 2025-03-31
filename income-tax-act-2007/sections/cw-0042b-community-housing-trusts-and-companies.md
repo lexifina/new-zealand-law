@@ -32,7 +32,7 @@
 
 - **(3)** Despite subsection (2), **community housing entity** does not include a trustee or company (the *entity*) if—
 
-  - **(a)** more than 15% of the people who become beneficiaries or clients of the entity on a date that is or is after 14 April 2014 have, on that date, income or assets exceeding a value (the *entry threshold*) set out in schedule 34 (Community housing trusts and companies: income and assets of beneficiaries and clients) that is relevant to the beneficiary or client:
+  - **(a)** more than 15% of the people who become beneficiaries or clients of the entity on a date that is or is after 14 April 2014 have, on that date, income or assets exceeding a value (the *entry threshold*) set out in schedule 34 (Community housing trusts and companies: income and assets of beneficiaries and clients) that is relevant to the beneficiary or client:
 
   - **(b)** the provision of housing or housing assistance to a beneficiary or client who has income and assets not exceeding the entry thresholds is substantially different from the provision of housing or housing assistance to a beneficiary or client who has income or assets exceeding an entry threshold.
 

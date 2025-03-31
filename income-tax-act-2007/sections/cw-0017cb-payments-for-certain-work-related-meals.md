@@ -67,6 +67,6 @@
 ## History
 
 - Section CW 17CB: inserted, on 1 April 2015, by section 26 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section CW 17CB(7B) heading: inserted, on 29 March 2018 (with effect on 1 April 2015), by section 34(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section CW 17CB(7B): inserted, on 29 March 2018 (with effect on 1 April 2015), by section 34(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section CW 17CB list of defined terms *employer’s workplace*: inserted, on 29 March 2018 (with effect on 1 April 2015), by section 34(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CW 17CB(7B) heading: inserted, on 29 March 2018 (with effect on 1 April 2015), by section 34(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CW 17CB(7B): inserted, on 29 March 2018 (with effect on 1 April 2015), by section 34(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CW 17CB list of defined terms *employer’s workplace*: inserted, on 29 March 2018 (with effect on 1 April 2015), by section 34(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

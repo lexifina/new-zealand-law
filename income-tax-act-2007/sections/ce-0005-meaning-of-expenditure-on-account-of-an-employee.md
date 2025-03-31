@@ -26,6 +26,8 @@
 
     - **(v)** section CW 17CC (Payments for distinctive work clothing):
 
+    - **(vb)** section CW 17D (Payments related to health or safety):
+
     - **(vi)** section CW 18 (Allowance for additional transport costs):
 
   - **(bb)**
@@ -58,6 +60,7 @@
 - Section CE 5(2) heading: repealed, on 30 March 2017, pursuant to section 25(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CE 5(2): repealed, on 30 March 2017, by section 25(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CE 5(3)﻿(b): replaced, on 1 April 2015, by section 16(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CE 5(3)﻿(b)﻿(vb): inserted, on 1 April 2025, by section 14 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CE 5(3)﻿(bb): repealed, on 1 April 2015, by section 16(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 5(3)﻿(c): replaced, on 1 April 2015, by section 16(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 5(3)﻿(f): repealed, on 30 March 2017, by section 25(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

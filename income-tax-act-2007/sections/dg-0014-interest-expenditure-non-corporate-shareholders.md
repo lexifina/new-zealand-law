@@ -30,11 +30,7 @@
 
 ### Relationship with subpart DH
 
-- **(4)** Despite subsections (1) and (2), the following are ignored for the purposes of applying this section:
-
-  - **(a)** interest, incurred by the person as shareholder in relation to shares of company A, for which a deduction is denied under section DH 8 (Deduction not allowed); and
-
-  - **(b)** the debt to which that interest relates *multiplied by* the quarterly interposed residential property percentage described in section DH 8(4)﻿(b).
+- **(4)**
 
 > Example
 >
@@ -54,6 +50,6 @@
 - Section DG 14(1): amended (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 24 February 2016, by section 106(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DG 14(1)﻿(b): amended (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 24 February 2016, by section 106(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DG 14(1)﻿(b)﻿(i): amended, on 29 March 2018, by section 258 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section DG 14(4) heading: inserted (with effect on 27 March 2021), on 30 March 2022, by section 74 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section DG 14(4): inserted (with effect on 27 March 2021), on 30 March 2022, by section 74 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section DG 14(4) heading: repealed, on 1 April 2025, pursuant to section 44 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section DG 14(4): repealed, on 1 April 2025, by section 44 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section DG 14 list of defined terms *trustee*: repealed, on 29 March 2018, by section 258 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

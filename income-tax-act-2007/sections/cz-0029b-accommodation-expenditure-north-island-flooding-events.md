@@ -30,7 +30,7 @@
 
 ### Definitions for this section
 
-- **(5)** In this section,—
+- **(5)** In this section and section FP 22 (Accommodation expenditure incurred during emergency events),—
 
   - **(a)** *rebuilding* includes—
 
@@ -58,6 +58,7 @@
 - Section CZ 29B(3B): inserted (with effect on 8 January 2023), on 28 March 2024, by section 31(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CZ 29B(4): amended (with effect on 8 January 2023), on 28 March 2024, by section 31(3) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CZ 29B(4)﻿(b): amended (with effect on 8 January 2023), on 28 March 2024, by section 31(4) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section CZ 29B(5): amended, on 1 April 2025, by section 36(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CZ 29B(7) heading: inserted (with effect on 8 January 2023), on 29 March 2025, by section 36(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CZ 29B(7): inserted (with effect on 8 January 2023), on 29 March 2025, by section 36(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CZ 29B list of defined terms *North Island flooding event*: repealed (with effect on 8 January 2023), on 28 March 2024, by section 31(6) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

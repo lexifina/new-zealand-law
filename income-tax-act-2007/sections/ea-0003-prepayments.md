@@ -64,7 +64,7 @@
 
 ### Allowances reimbursing employees
 
-- **(7)** In the case of expenditure subject to sections CW 16B to CW 16F, CW 17, CW 17B, CW 17C, CW 17CB, CW 17CC, and CW 18 (which relate to expenditure, reimbursement, and allowances of employees), this section applies on the basis that the relevant services were performed in the income year in which the employee’s expenditure is expected to occur.
+- **(7)** In the case of expenditure subject to sections CW 16B to CW 16F, CW 17, CW 17B, CW 17C, CW 17CB, CW 17CC, CW 17D, and CW 18 (which relate to expenditure, reimbursement, and allowances of employees), this section applies on the basis that the relevant services were performed in the income year in which the employee’s expenditure is expected to occur.
 
 ### Commissioner’s discretionary relief
 
@@ -79,6 +79,7 @@
 - Section EA 3(3)﻿(b): amended, on 1 April 2017, by section 55(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EA 3(4B) heading: inserted, on 1 April 2017, by section 55(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EA 3(4B): inserted, on 1 April 2017, by section 55(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EA 3(7): amended, on 1 April 2025, by section 45 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section EA 3(7): amended, on 1 April 2015, by section 64 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EA 3(7): amended (with effect on 1 April 2008), on 6 October 2009, by section 111 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EA 3 list of defined terms *aircraft engine*: inserted, on 1 April 2017, by section 55(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

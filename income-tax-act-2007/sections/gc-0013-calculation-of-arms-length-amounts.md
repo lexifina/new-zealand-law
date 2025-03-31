@@ -62,7 +62,11 @@
 
 ### Amendment of assessment
 
-- **(6)** Despite the time bar, the Commissioner may amend an assessment for a tax year (the *assessed year*) in order to give effect to this section and to sections GC 6 to GC 12 and GC 14 to GC 19 at any time in the period of 7 tax years after the tax year (the *return year*) in which a return of income is made for the assessed year if, at any time in the period of 4 tax years after the return year, the Commissioner notifies the taxpayer that a tax audit or investigation has commenced and this subsection applies.
+- **(6)** Despite the time bar, the Commissioner may amend a taxpayer’s assessment for a tax year (the *assessed year*) in order to give effect to this section and to sections GC 6 to GC 12 and GC 14 to GC 19 at any time in the period of 7 tax years after the tax year (the *return year*) in which a return of income is made for the assessed year if, at any time in the period of 4 tax years after the return year, the Commissioner notifies the taxpayer or another taxpayer that a relevant tax audit or investigation affecting them has commenced and this subsection applies.
+
+### Further amendment of assessment
+
+- **(7)** Despite the time bar, at any time in the period of 7 tax years after the return year for an amendment (a *transfer pricing amendment*) that was made under subsection (6), the Commissioner may amend an assessment if such amendment is related to the transfer pricing amendment.
 
 *Defined in this Act: amount, arm's length amount, assessment, associated person, Commissioner, OECD transfer pricing guidelines, return of income, tax year, time bar, transfer pricing arrangement*
 
@@ -84,6 +88,10 @@
 - Section GC 13(5): repealed, on 1 July 2018, by section 41(4) (and see section 41(7) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section GC 13(6) heading: inserted, on 1 July 2018, by section 41(5) (and see section 41(7) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section GC 13(6): inserted, on 1 July 2018, by section 41(5) (and see section 41(7) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 13(6): amended, on 1 April 2025, by section 69(1)﻿(a) (and see section 69(3) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section GC 13(6): amended, on 1 April 2025, by section 69(1)﻿(b) (and see section 69(3) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section GC 13(7) heading: inserted, on 1 April 2025, by section 69(2) (and see section 69(3) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section GC 13(7): inserted, on 1 April 2025, by section 69(2) (and see section 69(3) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section GC 13 list of defined terms *arm's length amount*: inserted, on 1 July 2018, by section 41(6) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section GC 13 list of defined terms *assessment*: inserted, on 1 July 2018, by section 41(6) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section GC 13 list of defined terms *associated person*: inserted, on 1 July 2018, by section 41(6) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).

@@ -56,7 +56,11 @@
 
   - **(c)** **tax rate** is the basic rate of income tax set out in schedule 1, part A (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
-*Defined in this Act: amount, deduction, income tax, income tax liability, loss balance, net income, New Zealand, New Zealand tax, segment of foreign-sourced income, tax loss component, tax year*
+### Deductions for beneficiaries
+
+- **(7)** If the person is a beneficiary of a trust and has a segment of foreign-sourced income (the *foreign income*) that was received by the trust and is beneficiary income of the person, the person is treated for the purposes of this section as having the amount of deductions relating to the foreign income that a trustee of the trust would have had if the trustee were calculating their New Zealand tax for the foreign income under this section.
+
+*Defined in this Act: amount, beneficiary income, deduction, income tax, income tax liability, loss balance, net income, New Zealand, New Zealand tax, segment of foreign-sourced income, tax loss component, tax year, trustee*
 
 ## History
 
@@ -75,4 +79,8 @@
 - Section LJ 5(4C): inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 101(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section LJ 5(6)﻿(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 338(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 5(6)﻿(c): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LJ 5(7) heading: inserted, on 1 April 2025, by section 107(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section LJ 5(7): inserted, on 1 April 2025, by section 107(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section LJ 5 list of defined terms *beneficiary income*: inserted, on 1 April 2025, by section 107(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section LJ 5 list of defined terms *New Zealand*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 338(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 5 list of defined terms *trustee*: inserted, on 1 April 2025, by section 107(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

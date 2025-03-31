@@ -220,6 +220,8 @@
 - [Section CC 1B: Consideration relating to grant, renewal, extension, or transfer of leasehold estate or licence](sections/cc-0001b-consideration-relating-to-grant-renewal-extension-or-transfer-of-lease.md)
 - [Section CC 1C: Consideration for agreement to surrender leasehold estate or terminate licence](sections/cc-0001c-consideration-for-agreement-to-surrender-leasehold-estate-or-terminate.md)
 - [Section CC 2: Non-compliance with covenant for repair](sections/cc-0002-non-compliance-with-covenant-for-repair.md)
+- [Section CC 2B: Compensation for land or buildings affected by emergency events](sections/cc-0002b-compensation-for-land-or-buildings-affected-by-emergency-events.md)
+- [Section CC 2C: Compensation for improvements to land affected by emergency events](sections/cc-0002c-compensation-for-improvements-to-land-affected-by-emergency-events.md)
 
 *Financial instruments*
 
@@ -684,8 +686,10 @@
 - [Section CW 17C: Payments for overtime meals and certain other allowances](sections/cw-0017c-payments-for-overtime-meals-and-certain-other-allowances.md)
 - [Section CW 17CB: Payments for certain work-related meals](sections/cw-0017cb-payments-for-certain-work-related-meals.md)
 - [Section CW 17CC: Payments for distinctive work clothing](sections/cw-0017cc-payments-for-distinctive-work-clothing.md)
+- [Section CW 17D: Payments related to health or safety](sections/cw-0017d-payments-related-to-health-or-safety.md)
 - [Section CW 18: Allowance for additional transport costs](sections/cw-0018-allowance-for-additional-transport-costs.md)
 - [Section CW 19: Amounts derived during short-term visits](sections/cw-0019-amounts-derived-during-short-term-visits.md)
+- [Section CW 19B: Certain amounts derived by employees during emergency events: exempt income](sections/cw-0019b-certain-amounts-derived-by-employees-during-emergency-events-exempt-in.md)
 - [Section CW 20: Amounts derived by visiting entertainers including sportspersons](sections/cw-0020-amounts-derived-by-visiting-entertainers-including-sportspersons.md)
 - [Section CW 21: Amounts derived by visiting crew of pleasure craft](sections/cw-0021-amounts-derived-by-visiting-crew-of-pleasure-craft.md)
 - [Section CW 22: Amounts derived by overseas experts and trainees in New Zealand by government arrangement](sections/cw-0022-amounts-derived-by-overseas-experts-and-trainees-in-new-zealand-by-gov.md)
@@ -769,7 +773,7 @@
 - [Section CW 61: Providing standard-cost household service](sections/cw-0061-providing-standard-cost-household-service.md)
 - [Section CW 62: Interest paid under the KiwiSaver Act 2006](sections/cw-0062-interest-paid-under-the-kiwisaver-act-2006.md)
 - [Section CW 62B: Voluntary activities](sections/cw-0062b-voluntary-activities.md)
-- [Section CW 62C: Income from foreign-currency loans used for disallowed residential property](sections/cw-0062c-income-from-foreign-currency-loans-used-for-disallowed-residential-pro.md)
+- [Section CW 62C: Income from foreign-currency loans used for disallowed residential property](sections/cw-0062c-income-from-foreign-currency-loans-used-for-disallowed-residential-pro.md) *(repealed)*
 - [Section CW 63: Avoidance arrangements](sections/cw-0063-avoidance-arrangements.md)
 - [Section CW 64: Exemption under other Acts](sections/cw-0064-exemption-under-other-acts.md)
 
@@ -1067,6 +1071,8 @@
 
 > Heading: inserted (with effect on 1 December 2024), on 29 March 2025, by section 39 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
+> Heading: inserted, on 1 April 2025, by section 40 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
 
 *Taxes and other amounts*
 
@@ -1250,6 +1256,10 @@
 
 - [Section DB 69: Amount of resale royalty retained by collection agency](sections/db-0069-amount-of-resale-royalty-retained-by-collection-agency.md)
 
+*Emergency events*
+
+- [Section DB 70: Deduction for interruption expenditure due to emergency event](sections/db-0070-deduction-for-interruption-expenditure-due-to-emergency-event.md)
+
 #### Subpart DC: Employee or contractor expenditure
 
 - [Section DC 1: Lump sum payments on retirement](sections/dc-0001-lump-sum-payments-on-retirement.md)
@@ -1377,20 +1387,20 @@
 
 #### Subpart DH: Interest incurred in relation to certain land
 
-> Subpart DH: inserted (with effect on 27 March 2021), on 30 March 2022, by section 75 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+> Subpart DH: repealed, on 1 April 2025, by section 48 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
-- [Section DH 1: Interest related to certain land](sections/dh-0001-interest-related-to-certain-land.md)
-- [Section DH 2: When this subpart applies](sections/dh-0002-when-this-subpart-applies.md)
-- [Section DH 3: When this subpart applies: companies](sections/dh-0003-when-this-subpart-applies-companies.md)
-- [Section DH 4: When this subpart does not apply: exemptions for new builds, development, social or emergency or transitional housing, and council housing](sections/dh-0004-when-this-subpart-does-not-apply-exemptions-for-new-builds-development.md)
-- [Section DH 5: Key terms](sections/dh-0005-key-terms.md)
-- [Section DH 6: Interposed residential property percentage](sections/dh-0006-interposed-residential-property-percentage.md)
-- [Section DH 7: Grandparented residential interest](sections/dh-0007-grandparented-residential-interest.md)
-- [Section DH 8: Deduction not allowed](sections/dh-0008-deduction-not-allowed.md)
+- [Section DH 1: Interest related to certain land](sections/dh-0001-interest-related-to-certain-land.md) *(repealed)*
+- [Section DH 2: When this subpart applies](sections/dh-0002-when-this-subpart-applies.md) *(repealed)*
+- [Section DH 3: When this subpart applies: companies](sections/dh-0003-when-this-subpart-applies-companies.md) *(repealed)*
+- [Section DH 4: When this subpart does not apply: exemptions for new builds, development, social or emergency or transitional housing, and council housing](sections/dh-0004-when-this-subpart-does-not-apply-exemptions-for-new-builds-development.md) *(repealed)*
+- [Section DH 5: Key terms](sections/dh-0005-key-terms.md) *(repealed)*
+- [Section DH 6: Interposed residential property percentage](sections/dh-0006-interposed-residential-property-percentage.md) *(repealed)*
+- [Section DH 7: Grandparented residential interest](sections/dh-0007-grandparented-residential-interest.md) *(repealed)*
+- [Section DH 8: Deduction not allowed](sections/dh-0008-deduction-not-allowed.md) *(repealed)*
 - [Section DH 9: Exception to limited denial of deductions: loans denominated in foreign currencies](sections/dh-0009-exception-to-limited-denial-of-deductions-loans-denominated-in-foreign.md) *(repealed)*
-- [Section DH 10: Limited denial of deductibility: simplified calculation of interest affected](sections/dh-0010-limited-denial-of-deductibility-simplified-calculation-of-interest-aff.md)
-- [Section DH 11: Denied amounts: treatment upon disposal of disallowed residential property](sections/dh-0011-denied-amounts-treatment-upon-disposal-of-disallowed-residential-prope.md)
-- [Section DH 12: Valuation](sections/dh-0012-valuation.md)
+- [Section DH 10: Limited denial of deductibility: simplified calculation of interest affected](sections/dh-0010-limited-denial-of-deductibility-simplified-calculation-of-interest-aff.md) *(repealed)*
+- [Section DH 11: Denied amounts: treatment upon disposal of disallowed residential property](sections/dh-0011-denied-amounts-treatment-upon-disposal-of-disallowed-residential-prope.md) *(repealed)*
+- [Section DH 12: Valuation](sections/dh-0012-valuation.md) *(repealed)*
 
 #### Subpart DN: Attributed losses from foreign equity
 
@@ -1636,6 +1646,7 @@
 - [Section DZ 21: Transfer in 2013–14 income year of assets to which subpart DG applies](sections/dz-0021-transfer-in-201314-income-year-of-assets-to-which-subpart-dg-applies.md)
 - [Section DZ 22: Aircraft maintenance: aircraft engines acquired before 2017–18 income year](sections/dz-0022-aircraft-maintenance-aircraft-engines-acquired-before-201718-income-ye.md)
 - [Section DZ 23: Aircraft maintenance: tax accounting provisions for expenditure incurred after 2016–17 income year](sections/dz-0023-aircraft-maintenance-tax-accounting-provisions-for-expenditure-incurre.md)
+- [Section DZ 24: Amounts denied before 1 April 2025: treatment upon disposal of certain residential property](sections/dz-0024-amounts-denied-before-1-april-2025-treatment-upon-disposal-of-certain.md)
 
 ### Part E: Timing and quantifying rules
 
@@ -2921,8 +2932,8 @@
 
 *Income equalisation schemes*
 
-- [Section EZ 80: Refund of excess deposit in main income equalisation account as consequence of election under section EZ 4B](sections/ez-0080-refund-of-excess-deposit-in-main-income-equalisation-account-as-conseq.md)
-- [Section EZ 81: Refund of excess deposit in adverse event income equalisation account as consequence of election under section EZ 4B](sections/ez-0081-refund-of-excess-deposit-in-adverse-event-income-equalisation-account.md)
+- [Section EZ 80: Refund of excess deposit in main income equalisation account as consequence of election under section EZ 4B or FP 23](sections/ez-0080-refund-of-excess-deposit-in-main-income-equalisation-account-as-conseq.md)
+- [Section EZ 81: Refund of excess deposit in adverse event income equalisation account as consequence of election under section EZ 4B or FP 23](sections/ez-0081-refund-of-excess-deposit-in-adverse-event-income-equalisation-account.md)
 
 *Adverse event income equalisation accounts*
 
@@ -3327,6 +3338,108 @@
 - [Section FO 20: Calculation of outstanding accrued balance: amounts remitted](sections/fo-0020-calculation-of-outstanding-accrued-balance-amounts-remitted.md)
 - [Section FO 21: When amalgamating companies are parties to financial arrangements: economic groups](sections/fo-0021-when-amalgamating-companies-are-parties-to-financial-arrangements-econ.md)
 
+#### Subpart FP: Tax relief for emergencies
+
+> Subpart FP: inserted, on 1 April 2025, by section 65 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+> Heading: inserted, on 1 April 2025, by section 65 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+> Heading: inserted, on 1 April 2025, by section 65 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+> Heading: inserted, on 1 April 2025, by section 65 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+> Heading: inserted, on 1 April 2025, by section 65 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+> Heading: inserted, on 1 April 2025, by section 65 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+> Heading: inserted, on 1 April 2025, by section 65 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+> Heading: inserted, on 1 April 2025, by section 65 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+> Heading: inserted, on 1 April 2025, by section 65 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+> Heading: inserted, on 1 April 2025, by section 65 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+> Heading: inserted, on 1 April 2025, by section 65 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+> Heading: inserted, on 1 April 2025, by section 65 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+> Heading: inserted, on 1 April 2025, by section 65 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+> Heading: inserted, on 1 April 2025, by section 65 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+> Heading: inserted, on 1 April 2025, by section 65 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+
+*General provisions*
+
+- [Section FP 1: Outline of subpart](sections/fp-0001-outline-of-subpart.md)
+- [Section FP 2: Application to emergency events](sections/fp-0002-application-to-emergency-events.md)
+- [Section FP 3: Definitions for the purposes of subpart FP](sections/fp-0003-definitions-for-the-purposes-of-subpart-fp.md)
+
+*Rollover relief: property*
+
+- [Section FP 4: Summary of property rollover relief provisions](sections/fp-0004-summary-of-property-rollover-relief-provisions.md)
+
+*Replacements: revenue account property*
+
+- [Section FP 5: Replacement property for land or buildings affected by emergency events](sections/fp-0005-replacement-property-for-land-or-buildings-affected-by-emergency-event.md)
+- [Section FP 6: Meaning of suspended recovery income for affected revenue property](sections/fp-0006-meaning-of-suspended-recovery-income-for-affected-revenue-property.md)
+- [Section FP 7: Cost of replacement property for section DB 23](sections/fp-0007-cost-of-replacement-property-for-section-db-23.md)
+
+*Replacements: depreciable property*
+
+- [Section FP 8: Replacement property for depreciable property affected by emergency events](sections/fp-0008-replacement-property-for-depreciable-property-affected-by-emergency-ev.md)
+- [Section FP 9: Meaning of suspended recovery income for affected class](sections/fp-0009-meaning-of-suspended-recovery-income-for-affected-class.md)
+- [Section FP 10: Replacement reduction for affected depreciable property](sections/fp-0010-replacement-reduction-for-affected-depreciable-property.md)
+- [Section FP 11: Effect of replacing affected depreciable property on subpart EE](sections/fp-0011-effect-of-replacing-affected-depreciable-property-on-subpart-ee.md)
+
+*Replacements: improvements to land*
+
+- [Section FP 12: Replacement property for improvements to land affected by emergency events](sections/fp-0012-replacement-property-for-improvements-to-land-affected-by-emergency-ev.md)
+
+*Deductions and depreciation*
+
+
+*Interruption expenditure*
+
+- [Section FP 13: Treatment of expenditure when income-earning activity interrupted](sections/fp-0013-treatment-of-expenditure-when-income-earning-activity-interrupted.md)
+
+*When certain items of depreciable property damaged*
+
+- [Section FP 14: When property uneconomic to repair](sections/fp-0014-when-property-uneconomic-to-repair.md)
+- [Section FP 15: Insurance for damage of property caused by emergency event: limit on depreciation recovery income](sections/fp-0015-insurance-for-damage-of-property-caused-by-emergency-event-limit-on-de.md)
+- [Section FP 16: Item treated as available for use if access restricted due to emergency event](sections/fp-0016-item-treated-as-available-for-use-if-access-restricted-due-to-emergenc.md)
+
+*Optional timing rules*
+
+
+*Certain optional timing rules for depreciable property*
+
+- [Section FP 17: Insurance for emergency event damage causing disposal: optional timing rule for income, deductions](sections/fp-0017-insurance-for-emergency-event-damage-causing-disposal-optional-timing.md)
+- [Section FP 18: Insurance for repairs of emergency event damage: optional timing rule for income, deductions](sections/fp-0018-insurance-for-repairs-of-emergency-event-damage-optional-timing-rule-f.md)
+
+*Optional rule for valuation of group assets*
+
+- [Section FP 19: Optional rules for valuation of group assets](sections/fp-0019-optional-rules-for-valuation-of-group-assets.md)
+
+*Employment-related relief*
+
+- [Section FP 20: Certain amounts derived by employees during emergency events](sections/fp-0020-certain-amounts-derived-by-employees-during-emergency-events.md)
+- [Section FP 21: Employee benefits for emergency: not fringe benefit](sections/fp-0021-employee-benefits-for-emergency-not-fringe-benefit.md)
+- [Section FP 22: Accommodation expenditure incurred during emergency events](sections/fp-0022-accommodation-expenditure-incurred-during-emergency-events.md)
+
+*Income spreading for forced livestock sales*
+
+- [Section FP 23: Livestock destroyed because of emergency events](sections/fp-0023-livestock-destroyed-because-of-emergency-events.md)
+- [Section FP 24: Calculation of income for section FP 23](sections/fp-0024-calculation-of-income-for-section-fp-23.md)
+- [Section FP 25: Livestock number for section FP 24](sections/fp-0025-livestock-number-for-section-fp-24.md)
+- [Section FP 26: Livestock specified by regulations](sections/fp-0026-livestock-specified-by-regulations.md)
+
+*Relief from bright-line test and other land sale rules*
+
+- [Section FP 27: Certain land and buildings affected by emergency event](sections/fp-0027-certain-land-and-buildings-affected-by-emergency-event.md)
+
 #### Subpart FZ: Terminating provisions
 
 > Heading: inserted (with effect on 4 September 2010), on 2 November 2012 (applying for income years ending after 4 September 2010 and before the 2016–17 income year), by section 73(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -3398,7 +3511,7 @@
 
 > Heading: inserted (with effect on 1 October 2015), on 16 November 2015, by section 18 of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 
-> Heading: inserted (with effect on 27 March 2021), on 30 March 2022, by section 112 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+> Heading: repealed, on 1 April 2025, by section 80 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 > Heading: inserted, on 1 July 2018, by section 39(1) (and see section 39(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
@@ -3557,8 +3670,8 @@
 
 *Interest incurred in relation to certain land*
 
-- [Section GB 53B: Interposed residential property percentage: increases or decreases in value](sections/gb-0053b-interposed-residential-property-percentage-increases-or-decreases-in-v.md)
-- [Section GB 53C: On-lending at lower rate](sections/gb-0053c-on-lending-at-lower-rate.md)
+- [Section GB 53B: Interposed residential property percentage: increases or decreases in value](sections/gb-0053b-interposed-residential-property-percentage-increases-or-decreases-in-v.md) *(repealed)*
+- [Section GB 53C: On-lending at lower rate](sections/gb-0053c-on-lending-at-lower-rate.md) *(repealed)*
 
 *Arrangements involving establishments and non-resident businesses*
 
@@ -4065,6 +4178,7 @@
 - [Section HM 8: Residence in New Zealand](sections/hm-0008-residence-in-new-zealand.md)
 - [Section HM 9: Collective schemes](sections/hm-0009-collective-schemes.md)
 - [Section HM 10: Exclusion: life insurance business](sections/hm-0010-exclusion-life-insurance-business.md)
+- [Section HM 10B: Exclusion: banks and licensed non-bank deposit takers](sections/hm-0010b-exclusion-banks-and-licensed-non-bank-deposit-takers.md)
 - [Section HM 11: Investment types](sections/hm-0011-investment-types.md)
 - [Section HM 12: Income types](sections/hm-0012-income-types.md)
 - [Section HM 13: Maximum shareholdings in investments](sections/hm-0013-maximum-shareholdings-in-investments.md)
@@ -6642,7 +6756,7 @@
 - [Section YZ 2: Saving of effect of section 394L(4A) of Income Tax Act 1976](sections/yz-0002-saving-of-effect-of-section-394l-4a-of-income-tax-act-1976.md)
 - [Section YZ 3: Saving effect of section DF 5 of Income Tax Act 1994](sections/yz-0003-saving-effect-of-section-df-5-of-income-tax-act-1994.md)
 - [Section YZ 4: Saving of effect of certain terms defined in Canterbury Earthquake Recovery Act 2011](sections/yz-0004-saving-of-effect-of-certain-terms-defined-in-canterbury-earthquake-rec.md)
-- [Section YZ 5: New Zealand Memorial Museum Trust — Le Quesnoy: sunset](sections/yz-0005-new-zealand-memorial-museum-trust-le-quesnoy-sunset.md)
+- [Section YZ 5: New Zealand Memorial Museum Trust — Le Quesnoy: sunset](sections/yz-0005-new-zealand-memorial-museum-trust-le-quesnoy-sunset.md) *(repealed)*
 
 ### Part Z: Repeals, amendments, and savings
 
@@ -6666,7 +6780,7 @@
 - [Schedule 12: Old banded rates of depreciation](schedules/0012-old-banded-rates-of-depreciation.md)
 - [Schedule 13: Depreciable land improvements](schedules/0013-depreciable-land-improvements.md)
 - [Schedule 14: Depreciable intangible property](schedules/0014-depreciable-intangible-property.md)
-- [Schedule 15: Excepted residential land](schedules/0015-excepted-residential-land.md)
+- [Schedule 15: Excepted residential land](schedules/0015-excepted-residential-land.md) *(repealed)*
 - [Schedule 17: Types and classes of livestock](schedules/0017-types-and-classes-of-livestock.md)
 - [Schedule 18: Categories of livestock for which national standard costs to be declared](schedules/0018-categories-of-livestock-for-which-national-standard-costs-to-be-declar.md)
 - [Schedule 18B: Premier yearling sales](schedules/0018b-premier-yearling-sales.md)

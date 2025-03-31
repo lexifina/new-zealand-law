@@ -20,7 +20,7 @@
 
   - **(b)** 80% or more of the associated entity’s income from personal services during the income year is derived through services personally performed by the working person, a relative of the working person, or a combination of them; and
 
-  - **(c)** the working person’s net income for the income year, assuming section GB 29 applies in relation to the associated entity and working person, is more than $70,000; and
+  - **(c)** the working person’s net income for the income year, assuming section GB 29 applies in relation to the associated entity and working person, is more than $78,100; and
 
   - **(d)** substantial business assets are not a necessary part of the business structure that is used to derive the total income referred to in paragraph (a).
 
@@ -76,7 +76,7 @@
 
 - Section GB 27(1)﻿(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section GB 27(2)﻿(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section GB 27(2)﻿(c): amended (with effect on 1 April 2008), on 6 October 2009, by section 238(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 27(2)﻿(c): amended, on 1 April 2025, by section 34 of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section GB 27(3)﻿(d): replaced, on 24 February 2016, by section 184 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section GB 27(3)﻿(e): replaced, on 24 February 2016, by section 184 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section GB 27(4) heading: added, on 1 April 2008, by section 407(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

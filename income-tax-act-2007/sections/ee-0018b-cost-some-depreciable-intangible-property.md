@@ -6,7 +6,7 @@ For the purposes of section EE 16 and this subpart, the cost to a person for an 
 
 - **(b)** the amount of expenditure is incurred by the person on or after 7 November 2013, if the amortising item is 1 of—
 
-  - **(i)** a patent or a patent application with a complete specification lodged on or after 1 April 2005:
+  - **(i)** a patent or a patent application with a complete specification lodged on or after 1 April 2005:
 
   - **(ii)** plant variety rights:
 

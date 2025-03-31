@@ -26,10 +26,11 @@
 
   - **(c)** the last day of the previous tax year for the remainder of the imputation debit.
 
-*Defined in this Act: amount, consolidated imputation group, imputation credit, imputation credit account, imputation debit, tax pooling account, tax year*
+*Defined in this Act: amount, consolidated imputation group, imputation credit, imputation credit account, imputation debit, tax pooling account, tax year, transfer*
 
 ## History
 
 - Section OP 33 heading: substituted (with effect on 1 April 2008), on 7 September 2010, by section 108(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OP 33(1): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 108(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OP 33(4)﻿(b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 108(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OP 33 list of defined terms *transfer*: inserted, on 1 April 2025, by section 118 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

@@ -4,7 +4,7 @@
 
 - **(1)** A person may, in their return of income for an income year, choose to apply the kilometre rate method described in section DE 12 to calculate a deduction for the business use of a motor vehicle and for the income year that includes the latest of—
 
-  - **(a)** 1 April 2017, unless the person disposes of the motor vehicle in that income year:
+  - **(a)** 1 April 2017, unless the person disposes of the motor vehicle in that income year:
 
   - **(b)** the day on which they acquire the motor vehicle:
 

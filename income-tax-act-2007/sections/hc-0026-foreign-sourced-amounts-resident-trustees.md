@@ -36,7 +36,9 @@
 
     - **(iv)** the trustee complies with the requirements under sections 22, 59B, 59C, and 59D of the Tax Administration Act 1994 that the trustee must meet during the income year; and
 
-  - **(e)** the amount is not beneficiary income derived by a minor that is treated as if it were trustee income.
+  - **(e)** the amount is not beneficiary income derived by a minor that is treated as if it were trustee income under section HC 35(2); and
+
+  - **(f)** the amount is not beneficiary income derived by a close company that is treated as if it were trustee income under section HC 38(3).
 
 ### Time for compliance with requirements
 
@@ -58,7 +60,7 @@
 
 - **(4)**
 
-*Defined in this Act: beneficiary income, Commissioner, exempt income, foreign-sourced amount, foreign trust, income year, minor, New Zealand resident, non-resident, settlor, superannuation fund, transitional resident, trustee, trustee income*
+*Defined in this Act: beneficiary income, close company, Commissioner, exempt income, foreign-sourced amount, foreign trust, income year, minor, New Zealand resident, non-resident, settlor, superannuation fund, transitional resident, trustee, trustee income*
 
 ## History
 
@@ -74,7 +76,8 @@
 - Section HC 26(1)﻿(d): amended, on 1 April 2023, by section 78(4) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section HC 26(1)﻿(d)﻿(i): amended (with effect on 21 February 2017), on 31 March 2023, by section 78(5) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section HC 26(1)﻿(d)﻿(iv): amended, on 23 March 2020, by section 140(4) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section HC 26(1)﻿(e): inserted, on 23 March 2020, by section 140(5) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 26(1)﻿(e): replaced, on 1 April 2025, by section 72(1) (and see section 72(3) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section HC 26(1)﻿(f): inserted, on 1 April 2025, by section 72(1) (and see section 72(3) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section HC 26(1B) heading: inserted, on 21 February 2017, by section 6(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section HC 26(1B): inserted, on 21 February 2017, by section 6(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section HC 26(1B): amended, on 1 April 2023, by section 78(6) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
@@ -86,6 +89,7 @@
 - Section HC 26(4) heading: repealed, on 21 February 2017, pursuant to section 6(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section HC 26(4): repealed, on 21 February 2017, by section 6(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section HC 26 list of defined terms *beneficiary income*: inserted, on 23 March 2020, by section 140(6) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 26 list of defined terms *close company*: inserted, on 1 April 2025, by section 72(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section HC 26 list of defined terms *minor*: inserted, on 23 March 2020, by section 140(6) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 26 list of defined terms *non-resident*: inserted, on 23 March 2020, by section 140(6) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 26 list of defined terms *trustee income*: inserted, on 23 March 2020, by section 140(6) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

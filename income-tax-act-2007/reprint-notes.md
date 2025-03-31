@@ -27,7 +27,7 @@ Part 2
 Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1): section 57
 
 Taxation (Budget Measures) Act 2024 (2024 No 19):
-Part 1, sections 9–16, 26–29
+Parts 1, 4, sections 9–16, 26–29
 
 New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16): sections 13–17
 

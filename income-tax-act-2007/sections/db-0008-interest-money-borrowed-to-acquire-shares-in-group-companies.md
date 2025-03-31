@@ -34,7 +34,7 @@
 
 ### Relationship with subpart DH
 
-- **(6C)** Subpart DH (Interest incurred in relation to certain land) overrides this section for interest to which that subpart relates.
+- **(6C)**
 
 ### Conduit financing arrangements
 
@@ -53,8 +53,8 @@
 - Section DB 8(6BA): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 70(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section DB 8(6B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 26(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section DB 8(6B): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 26(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section DB 8(6C) heading: inserted (with effect on 27 March 2021), on 30 March 2022, by section 64 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section DB 8(6C): inserted (with effect on 27 March 2021), on 30 March 2022, by section 64 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section DB 8(6C) heading: repealed, on 1 April 2025, pursuant to section 37 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section DB 8(6C): repealed, on 1 April 2025, by section 37 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section DB 8(7) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 71(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 8(7): repealed (with effect on 30 June 2009), on 6 October 2009, by section 71(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 8 list of defined terms *close company*: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 70(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

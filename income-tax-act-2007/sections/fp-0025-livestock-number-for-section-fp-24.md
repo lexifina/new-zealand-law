@@ -1,0 +1,31 @@
+# Section FP 25: Livestock number for section FP 24
+
+### What this section does
+
+- **(1)** When a person calculates an amount of income under the formula in section FP 24, this section provides the formula to calculate the number for a class of livestock that is referred to in subsection (5)﻿(a) of that section.
+
+### Calculation of number
+
+- **(2)** The number for a class of livestock is calculated under the following formula:
+
+> valuation method breeding stock + culled stock – opening stock.
+
+### Definition of items in formula
+
+- **(3)** In the formula in subsection (2), for a class of livestock,—
+
+  - **(a)** *valuation method breeding stock* is the number of livestock of that class that—
+
+    - **(i)** were breeding stock or stock that the person expected to be capable of, and intended be used for, breeding upon reaching maturity; and
+
+    - **(ii)** the person valued under the national standard cost scheme or the cost price method in the income year before the cull year:
+
+  - **(b)** *culled stock* is the number of livestock of that class that are part of the destroyed livestock referred to in section FP 23(1)﻿(b):
+
+  - **(c)** *opening stock* is the number of livestock of that class that the person had on hand at the start of the cull year.
+
+*Defined in this Act: amount, class, income, income year, national standard cost scheme*
+
+## History
+
+- Section FP 25: inserted, on 1 April 2025, by section 65 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

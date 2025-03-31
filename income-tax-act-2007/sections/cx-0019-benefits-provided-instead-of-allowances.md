@@ -16,7 +16,7 @@
 
     - **(ii)** would have been attributable to any 1 or more of the factors set out in section CW 18(3) (Allowance for additional transport costs); or
 
-  - **(c)** an amount that, if it had been paid, would have been exempt income under sections CW 16B to CW 16F, CW 17B, CW 17CB, and CW 17CC (which relate to certain expenditure of an employer on an employee's accommodation, work-related meals, relocation, and clothing).
+  - **(c)** an amount that, if it had been paid, would have been exempt income under sections CW 16B to CW 16F, CW 17B, CW 17CB, CW 17CC, and CW 17D (which relate to certain expenditure of an employer on an employee’s accommodation, work-related meals, relocation, clothing, and health and safety).
 
 ### Temporary change in workplace
 
@@ -36,4 +36,5 @@
 
 - Section CX 19(1)﻿(b)﻿(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 53 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CX 19(1)﻿(c): added (with effect on 1 April 2008), on 6 October 2009, by section 53 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CX 19(1)﻿(c): amended, on 1 April 2025, by section 32 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CX 19(1)﻿(c): amended, on 1 April 2015, by section 35 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

@@ -35,6 +35,6 @@
 ## History
 
 - Section HM 42: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HM 42(1): replaced, on 29 March 2018 (with effect on 1 April 2010), by section 128(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HM 42(1): replaced, on 29 March 2018 (with effect on 1 April 2010), by section 128(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HM 42 list of defined terms *attribution period*: inserted, on 29 March 2018 (with effect on 1 April 2010), by section 128(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HM 42 list of defined terms *notify*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

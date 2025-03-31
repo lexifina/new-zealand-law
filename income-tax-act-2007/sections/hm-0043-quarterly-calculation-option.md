@@ -27,7 +27,7 @@
 ## History
 
 - Section HM 43: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HM 43(1): replaced, on 29 March 2018 (with effect on 1 April 2010), by section 129(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HM 43(1): replaced, on 29 March 2018 (with effect on 1 April 2010), by section 129(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HM 43(3): amended, on 2 November 2012, by section 102(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 43(3): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 97(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HM 43(4): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 97(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

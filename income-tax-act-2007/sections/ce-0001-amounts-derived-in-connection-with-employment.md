@@ -48,7 +48,7 @@
 
 ### Meaning of accommodation
 
-- **(2)** For the purposes of this section, and sections CE 1B to CE 1E, CW 16B to CW 16F, CW 17CB, CZ 23, CZ 23B, and CZ 29 to CZ 30 (which relate to accommodation provided in connection with employment), **accommodation**—
+- **(2)** For the purposes of this section, and sections CE 1B to CE 1E, CW 16B to CW 16F, CW 17CB, CW 19B, CZ 23, CZ 23B, CZ 29 to CZ 30, and FP 22 (which relate to accommodation provided in connection with employment), **accommodation**—
 
   - **(a)** includes—
 
@@ -70,13 +70,13 @@
 
 - **(3)** **Employer**,—
 
-  - **(a)** in this section, in sections CE 1B, CW 16B to CW 16F, CZ 23B, and CZ 29 to CZ 30 (which relate to accommodation provided in connection with employment), and in the definition of **employee**, paragraph (e), includes a person, whether resident or non-resident, who, in connection with the employment or service of an employee of the employer,—
+  - **(a)** in this section, in sections CE 1B, CW 16B to CW 16F, CZ 23B, CZ 29 to CZ 30, and FP 22 (which relate to accommodation provided in connection with employment), and in the definition of **employee**, paragraph (e), includes a person, whether resident or non-resident, who, in connection with the employment or service of an employee of the employer,—
 
     - **(i)** provides accommodation for the employee at a distant workplace; or
 
     - **(ii)** pays an amount for the employee's accommodation at a distant workplace:
 
-  - **(b)** in sections CW 16B to CW 16F, CZ 23B, and CZ 29 to CZ 30, includes a company that is part of the same group of companies as the employer.
+  - **(b)** in sections CW 16B to CW 16F, CZ 23B, CZ 29 to CZ 30, and FP 22, includes a company that is part of the same group of companies as the employer.
 
 ### Persons on shadow payrolls
 
@@ -118,10 +118,14 @@
 - Section CE 1(1D): inserted, on 1 April 2019, by section 132(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CE 1(2) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 24(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CE 1(2): replaced, on 1 April 2015, by section 14(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CE 1(2): amended, on 1 April 2025, by section 13(1)﻿(a) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CE 1(2): amended, on 1 April 2025, by section 13(1)﻿(b) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CE 1(2): amended (with effect on 8 January 2023), on 28 March 2024, by section 16(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CE 1(3) heading: inserted, on 1 April 2015, by section 14(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(3): inserted, on 1 April 2015, by section 14(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CE 1(3)﻿(a): amended, on 1 April 2025, by section 13(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CE 1(3)﻿(a): amended (with effect on 8 January 2023), on 28 March 2024, by section 16(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section CE 1(3)﻿(b): amended, on 1 April 2025, by section 13(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CE 1(3)﻿(b): amended (with effect on 8 January 2023), on 28 March 2024, by section 16(3) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CE 1(3B) heading: inserted, on 1 April 2019, by section 17(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CE 1(3B): replaced, on 1 April 2023, by section 16(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

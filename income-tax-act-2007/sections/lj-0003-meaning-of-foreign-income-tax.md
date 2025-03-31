@@ -22,6 +22,8 @@ For the purposes of this Part, **foreign income tax**—
 
   - **(ii)** Articles 2.4 to 2.6 of those model rules.
 
+*Defined in this Act: amount, amount of tax, double tax agreement, global anti-base erosion model rules, tax*
+
 ## History
 
 - Section LJ 3: replaced (with effect on 1 January 2024), on 28 March 2024, by section 105(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

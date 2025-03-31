@@ -17,4 +17,4 @@
 
 ## History
 
-- Section CX 55B: inserted, on 29 March 2018 (with effect on 1 April 2012 and applying for the 2012–13 and later income years), by section 39(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CX 55B: inserted, on 29 March 2018 (with effect on 1 April 2012 and applying for the 2012–13 and later income years), by section 39(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

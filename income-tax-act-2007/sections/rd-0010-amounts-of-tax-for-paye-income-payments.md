@@ -9,9 +9,9 @@
 
 - **(2)** An employee who notifies their employer of their tax code may choose to have the amount of tax for an extra pay fixed as follows:
 
-  - **(a)** for an employee whose taxable income for the income year is expected to be not more than $48,000, the rate set out in schedule 2, part B, table 1, row 3; or
+  - **(a)** for an employee whose taxable income for the income year is expected to be not more than $53,500, the rate set out in schedule 2, part B, table 1, row 3; or
 
-  - **(b)** for an employee whose taxable income for the income year is expected to be not more than $70,000, the rate set out in schedule 2, part B, table 1, row 4; or
+  - **(b)** for an employee whose taxable income for the income year is expected to be not more than $78,100, the rate set out in schedule 2, part B, table 1, row 4; or
 
   - **(c)** for an employee whose taxable income for the income year is expected to be not more than $180,000, the rate set out in schedule 2, part B, table 1, row 5; or
 
@@ -54,6 +54,8 @@
 - Section RD 10(1): amended, on 1 April 2024, by section 114 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section RD 10(1): amended, on 29 March 2018, by section 198(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 10(2): replaced, on 1 April 2021, by section 5(1) (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+- Section RD 10(2)﻿(a): amended, on 1 April 2025, by section 35(1) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section RD 10(2)﻿(b): amended, on 1 April 2025, by section 35(2) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section RD 10(2B) heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 10(2B): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 10(2C) heading: inserted, on 29 March 2018, by section 198(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

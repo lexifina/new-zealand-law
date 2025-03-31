@@ -1,10 +1,10 @@
-# Section EZ 80: Refund of excess deposit in main income equalisation account as consequence of election under section EZ 4B
+# Section EZ 80: Refund of excess deposit in main income equalisation account as consequence of election under section EZ 4B or FP 23
 
 ### When this section applies
 
 - **(1)** This section applies when—
 
-  - **(a)** a person makes an election under section EZ 4B(2) (Cattle destroyed because of *Mycoplasma bovis*: spreading); and
+  - **(a)** a person makes an election under section EZ 4B(2) (Cattle destroyed because of *Mycoplasma bovis*: spreading) or FP 23(3) (Livestock destroyed because of emergency events); and
 
   - **(b)** as a consequence of the election, the person’s deposits for an accounting year, less the amount of any refund made to the person for the accounting year under section EH 8 (Refund of excess deposit), are more than their main maximum deposit for the accounting year.
 
@@ -61,3 +61,5 @@
 ## History
 
 - Section EZ 80: inserted (with effect on 1 April 2017), on 30 March 2021, by section 57(1) (and see section 57(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EZ 80 heading: amended, on 1 April 2025, by section 57(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section EZ 80(1)﻿(a): amended, on 1 April 2025, by section 57(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

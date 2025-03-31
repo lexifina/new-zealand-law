@@ -1,10 +1,10 @@
-# Section EZ 81: Refund of excess deposit in adverse event income equalisation account as consequence of election under section EZ 4B
+# Section EZ 81: Refund of excess deposit in adverse event income equalisation account as consequence of election under section EZ 4B or FP 23
 
 ### When this section applies
 
 - **(1)** This section applies when—
 
-  - **(a)** a person makes an election under section EZ 4B(2) (Cattle destroyed because of *Mycoplasma bovis*: spreading); and
+  - **(a)** a person makes an election under section EZ 4B(2) (Cattle destroyed because of *Mycoplasma bovis*: spreading) or FP 23(3) (Livestock destroyed because of emergency events); and
 
   - **(b)** as a consequence of the election, the person’s adverse event deposits for an accounting year ignoring section EH 60 (Transfer of deposit), less the amount of any refund made to the person for the accounting year under section EH 42 (Refund of excess deposit), are more than their adverse event maximum deposit for the accounting year.
 
@@ -77,4 +77,6 @@
 ## History
 
 - Section EZ 81: inserted (with effect on 1 April 2017), on 30 March 2021, by section 57(1) (and see section 57(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EZ 81 heading: amended, on 1 April 2025, by section 58(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section EZ 81(1)﻿(a): amended, on 1 April 2025, by section 58(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section EZ 81(9) *deposit* paragraph (b): amended (with effect on 18 March 2019), on 30 March 2021, by section 60 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

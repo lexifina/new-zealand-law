@@ -190,6 +190,8 @@ New Zealand Good Samaritan Heart Mission to Samoa Trust
 
 New Zealand Jesuits in India Trust
 
+New Zealand Memorial Museum Trust — Le Quesnoy
+
 New Zealand Red Cross Incorporated
 
 New Zealand Sports Foundation (Incorporated)
@@ -533,6 +535,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 > Schedule 32 *New Zealand for UNHCR (United Nations High Commissioner for Refugees)*: inserted (with effect on 15 February 2022), on 31 March 2023, by section 119(4) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 > Schedule 32 *New Zealand Good Samaritan Heart Mission to Samoa Trust*: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by section 138(1)﻿(b) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+> Schedule 32 *New Zealand Memorial Museum Trust — Le Quesnoy*: inserted, on 1 April 2025, by section 148(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 > Schedule 32 *New Zealand Red Cross Incorporated*: inserted (with effect on 14 December 1993), on 30 March 2017, by section 297(1)﻿(a) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 

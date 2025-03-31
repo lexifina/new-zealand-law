@@ -18,9 +18,9 @@
 
   - **(a)** the shares are available for no more than their market value at the date of purchase or subscription; and
 
-  - **(b)** the market value of the shares purchased or subscribed for by an employee, or a trustee for an employee, under the arrangement is less than or equal to $5,000 in a year; and
+  - **(b)** the market value of the shares purchased or subscribed for by an employee, or a trustee for an employee, under the arrangement is less than or equal to $7,500 in a year; and
 
-  - **(c)** the difference between the market value of the shares purchased or subscribed for by an employee or a trustee and the amount that an employee spends on buying shares under the arrangement is less than or equal to $2,000 in a year.
+  - **(c)** the difference between the market value of the shares purchased or subscribed for by an employee or a trustee and the amount that an employee spends on buying shares under the arrangement is less than or equal to $3,000 in a year.
 
 ### Eligibility
 
@@ -138,6 +138,8 @@
 ## History
 
 - Section CW 26C: inserted, on 29 March 2018, by section 35 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CW 26C(2)﻿(b): amended, on 1 April 2025, by section 27(1)﻿(a) (and see section 27(2) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CW 26C(2)﻿(c): amended, on 1 April 2025, by section 27(1)﻿(b) (and see section 27(2) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CW 26C(3B) heading: inserted (with effect on 29 March 2018), on 23 March 2020, by section 95(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CW 26C(3B): inserted (with effect on 29 March 2018), on 23 March 2020, by section 95(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CW 26C(7)﻿(a): amended (with effect on 29 March 2018), on 23 March 2020, by section 95(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

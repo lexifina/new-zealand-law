@@ -9,6 +9,14 @@
 
   - **(b)** the annualised value of all PAYE income payments made to the employee in the period that starts 4 weeks before the date of the payment of the extra pay and ends on the date of that payment.
 
+### End of employment
+
+- **(1BA)** Despite subsection (1), if the extra pay includes an amount that arises from the ending of the employee’s employment, the amount of tax for the extra pay is based on the sum of—
+
+  - **(a)** the amount of the extra pay; and
+
+  - **(b)** the annualised value of the PAYE income payments for the last 2 pay periods before the PAYE income payment for the extra pay.
+
 ### Calculating annualised value
 
 - **(1B)** For the purposes of calculating the amount that is the annualised value referred to in subsection (1)﻿(b), the amount of the extra pay referred to in subsection (1)﻿(a) and of extra pays paid to the employee in the period referred to in subsection (1)﻿(b) is excluded.
@@ -29,13 +37,13 @@
 
 - **(2)** For the sum of the amounts referred to in subsection (1) listed in the following paragraphs, the amount of tax for the extra pay that must be withheld is the amount determined using the basic amounts of tax for PAYE income payments set out in the relevant row of schedule 2, part B, table 1 (Basic tax rates for PAYE income payments):
 
-  - **(a)** if the sum of the amounts is $14,000 or less, the amount determined by applying row 2:
+  - **(a)** if the sum of the amounts is $15,600 or less, the amount determined by applying row 2:
 
-  - **(b)** if the sum of the amounts is more than $14,000 but not more than $48,000, the amount determined by applying row 3:
+  - **(b)** if the sum of the amounts is more than $15,600 but not more than $53,500, the amount determined by applying row 3:
 
-  - **(c)** if the sum of the amounts is more than $48,000 but not more than $70,000, the amount determined by applying row 4:
+  - **(c)** if the sum of the amounts is more than $53,500 but not more than $78,100, the amount determined by applying row 4:
 
-  - **(d)** if the sum of the amounts is more than $70,000 but not more than $180,000, the amount determined by applying row 5:
+  - **(d)** if the sum of the amounts is more than $78,100 but not more than $180,000, the amount determined by applying row 5:
 
   - **(e)** if the sum of the amounts is more than $180,000, the amount determined by applying row 6.
 
@@ -57,20 +65,23 @@
 
     - **(i)** for secondary code SB, $0:
 
-    - **(ii)** for secondary code S, $14,001:
+    - **(ii)** for secondary code S, $15,601:
 
-    - **(iii)** for secondary code SH, $48,001:
+    - **(iii)** for secondary code SH, $53,501:
 
-    - **(iv)** for secondary code ST, $70,001:
+    - **(iv)** for secondary code ST, $78,101:
 
     - **(v)** for secondary code SA, $180,001.
 
-*Defined in this Act: amount, amount of tax, employee, extra pay, non-resident seasonal worker, notify, pay, PAYE income payment, tax code*
+*Defined in this Act: amount, amount of tax, employee, extra pay, non-resident seasonal worker, notify, pay, pay period, PAYE income payment, tax code*
 
 ## History
 
 - Section RD 17(1) heading: substituted (with effect on 1 April 2008), on 7 December 2009, by section 104(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(1): substituted (with effect on 1 April 2008), on 7 December 2009, by section 104(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 17(1BA) heading: inserted, on 1 April 2025, by section 115(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section RD 17(1BA): inserted, on 1 April 2025, by section 115(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section RD 17(1BA): amended, on 1 April 2025, by section 122 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section RD 17(1B) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by section 104(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(1B): inserted (with effect on 1 April 2008), on 7 December 2009, by section 104(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(1B): amended (with effect on 1 April 2008), on 18 March 2019, by section 256(1) (and see section 256(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -78,14 +89,20 @@
 - Section RD 17(1C): replaced, on 1 April 2019, by section 206(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 17(2) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(2): replaced, on 1 April 2021, by section 6(1) (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+- Section RD 17(2)﻿(a): amended, on 1 April 2025, by section 36(1) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section RD 17(2)﻿(b): amended, on 1 April 2025, by section 36(2) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section RD 17(2)﻿(b): amended, on 1 April 2025, by section 36(3) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section RD 17(2)﻿(c): amended, on 1 April 2025, by section 36(4) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section RD 17(2)﻿(c): amended, on 1 April 2025, by section 36(5) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section RD 17(2)﻿(d): amended, on 1 April 2025, by section 36(6) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section RD 17(3) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(3): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(3): amended, on 1 April 2021, by section 6(2) (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section RD 17(3): amended, on 1 April 2019, by section 206(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 17(4) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(4): added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section RD 17(4)﻿(c)﻿(iv): amended, on 1 April 2021, by section 6(3) (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
-- Section RD 17(4)﻿(c)﻿(v): inserted, on 1 April 2021, by section 6(4) (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+- Section RD 17(4)﻿(c): replaced, on 1 April 2025, by section 36(7) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section RD 17 list of defined terms *non-resident seasonal worker*: inserted, on 29 March 2018, by section 206(4) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 17 list of defined terms *notify*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 17 list of defined terms *pay period*: inserted, on 1 April 2025, by section 115(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section RD 17 list of defined terms *tax code*: inserted, on 29 March 2018, by section 206(4) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

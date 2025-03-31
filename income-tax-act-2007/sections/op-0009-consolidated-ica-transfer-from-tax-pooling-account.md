@@ -20,10 +20,11 @@
 
   - **(c)** for an entitlement that is transferred by the intermediary from the group to another person, the date of the transfer.
 
-*Defined in this Act: amount, Commissioner, consolidated imputation group, imputation credit, intermediary, tax account with the Commissioner, tax pooling account*
+*Defined in this Act: amount, Commissioner, consolidated imputation group, imputation credit, intermediary, tax account with the Commissioner, tax pooling account, transfer*
 
 ## History
 
 - Section OP 9(1): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 106(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OP 9(3): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 106(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OP 9(3)﻿(ab): inserted (with effect on 6 October 2009), on 30 March 2017, by section 229 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OP 9 list of defined terms *transfer*: inserted, on 1 April 2025, by section 117 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

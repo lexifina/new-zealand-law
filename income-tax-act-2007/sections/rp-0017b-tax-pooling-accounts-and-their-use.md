@@ -161,6 +161,8 @@
 
 - **(14)** The categories of tax that may be included in a new liability for the purposes of subsection (12) are—
 
+  - **(aa)** approved issuer levy:
+
   - **(a)** ESCT:
 
   - **(b)** FBT:
@@ -228,6 +230,7 @@
 - Section RP 17B(13): inserted, on 30 March 2022, by section 169(6) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RP 17B(14) heading: inserted, on 30 March 2022, by section 169(6) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RP 17B(14): inserted, on 30 March 2022, by section 169(6) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section RP 17B(14)﻿(aa): inserted, on 1 April 2025, by section 133 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section RP 17B list of defined terms *apply*: inserted, on 2 June 2016, by section 65(4) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RP 17B list of defined terms *ask*: inserted, on 2 June 2016, by section 65(4) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RP 17B list of defined terms *balance date*: inserted, on 29 August 2011, by section 126(6) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
