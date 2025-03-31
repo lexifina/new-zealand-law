@@ -48,26 +48,17 @@ In this Act, unless the context otherwise requires,—
 
 **welfare guardian** means a person appointed under section 12 as a welfare guardian.
 
-> Section 2 *court*: substituted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+## History
 
-> Section 2 *court* paragraph (b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
-
-> Section 2 *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-
-> Section 2 *parent*: substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-
-> Section 2 *psychologist*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-
-> Section 2 *relative* paragraph (a): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-
-> Section 2 *social worker*: substituted, on 1 April 1990, by section 36(5) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
-
-> Section 2 *social worker*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
-
-> Section 2 *social worker*: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-
-> Section 2 *social worker*: amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-
-> Section 2 *trustee corporation*: amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-
-> Section 2 *trustee corporation*: amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 2 *court*: substituted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 2 *court* paragraph (b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 2 *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2 *parent*: substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2 *psychologist*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2 *relative* paragraph (a): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2 *social worker*: substituted, on 1 April 1990, by section 36(5) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- Section 2 *social worker*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 2 *social worker*: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 2 *social worker*: amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2 *trustee corporation*: amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 2 *trustee corporation*: amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

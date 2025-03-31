@@ -30,14 +30,14 @@
 
 ## History
 
-- Section 76(1): substituted, on 18 May 2009, by section 5(1) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
-- Section 76(2): amended, on 18 May 2009, by section 5(2) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
+- Section 76(1): substituted, on 18 May 2009, by section 5(1) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
+- Section 76(2): amended, on 18 May 2009, by section 5(2) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
 - Section 76(3)﻿(a): amended, on 31 March 2014, by section 6(1) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 - Section 76(3)﻿(b): amended, on 31 March 2014, by section 6(1) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 - Section 76(3)﻿(b): amended, on 31 March 2014, by section 6(2) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 - Section 76(4): amended, on 31 March 2014, by section 6(1) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 - Section 76(5): substituted, on 1 July 1994, by section 8 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
-- Section 76(5)﻿(b): substituted, on 3 June 1998, by section 3 of the Protection of Personal and Property Rights Amendment Act 1998 (1998 No 58).
+- Section 76(5)﻿(b): substituted, on 3 June 1998, by section 3 of the Protection of Personal and Property Rights Amendment Act 1998 (1998 No 58).
 - Section 76(5A): inserted, on 1 July 1994, by section 8 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
 - Section 76(5A): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 76(6): amended, on 31 March 2014, by section 6(1) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).

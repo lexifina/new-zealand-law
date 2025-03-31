@@ -8,6 +8,6 @@ Sections 11B to 11D of the Family Court Act 1980 apply to the publication of a r
 
 ## History
 
-- Section 80: substituted, on 18 May 2009, by section 7 of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
+- Section 80: substituted, on 18 May 2009, by section 7 of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
 - Section 80: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 80(a): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

@@ -21,7 +21,7 @@
 ## History
 
 - Section 57(1)﻿(a): amended, on 1 July 1994, by section 6 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
-- Section 57(1)﻿(c): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 57(1)﻿(d): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 57(1)﻿(c): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 57(1)﻿(d): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Section 57(2): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 57(3): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).

@@ -16,7 +16,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Maori Affairs Amendment Act 1974 (1974 No 73)
+### Maori Affairs Amendment Act 1974 (1974 No 73)
 
 *Amendment(s) incorporated in the Act(s).*
 

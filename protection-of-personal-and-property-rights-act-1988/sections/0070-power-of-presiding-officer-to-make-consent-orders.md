@@ -9,7 +9,7 @@
 ## History
 
 - Section 70 heading: amended, on 6 October 2023, by section 91(1) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
-- Section 70(1): amended, on 6 October 2023, by section 91(2) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+- Section 70(1): amended, on 6 October 2023, by section 91(2) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 70(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 70(2): amended, on 6 October 2023, by section 91(2) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 70(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

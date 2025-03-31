@@ -36,4 +36,4 @@
 
 ## History
 
-- Section 55(5): substituted, on 1 November 2007, by section 41 of the Wills Act 2007 (2007 No 36).
+- Section 55(5): substituted, on 1 November 2007, by section 41 of the Wills Act 2007 (2007 No 36).

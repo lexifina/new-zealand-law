@@ -134,7 +134,7 @@ Subject to the terms of the property order (or, in a case where a trustee corpor
 
 > Schedule 1 clause 1(a)﻿(iii): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 
-> Schedule 1 clause 1(a)﻿(iii): amended, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+> Schedule 1 clause 1(a)﻿(iii): amended, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 > Schedule 1 clause 1(a)﻿(vii): added, on 1 July 1994, by section 13 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
 
@@ -150,9 +150,9 @@ Subject to the terms of the property order (or, in a case where a trustee corpor
 
 > Schedule 1 clause 1(k): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
-> Schedule 1 clause 1(k): amended, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+> Schedule 1 clause 1(k): amended, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
-> Schedule 1 clause 1(l): amended, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+> Schedule 1 clause 1(l): amended, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 > Schedule 1 clause 1(n) proviso: amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 

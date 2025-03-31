@@ -32,15 +32,15 @@
 
 - Section 65 heading: replaced, on 31 March 2014, by section 4(1) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 - Section 65(1): amended, on 31 March 2014, by section 4(2) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
-- Section 65(1): amended, on 18 May 2009, by section 4(2)﻿(a) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
-- Section 65(1): amended, on 18 May 2009, by section 4(2)﻿(b) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
+- Section 65(1): amended, on 18 May 2009, by section 4(2)﻿(a) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
+- Section 65(1): amended, on 18 May 2009, by section 4(2)﻿(b) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
 - Section 65(2): amended, on 31 March 2014, by section 4(2) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 - Section 65(3): repealed, on 31 March 2014, by section 4(3) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
-- Section 65(3): amended, on 18 May 2009, by section 4(3) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
+- Section 65(3): amended, on 18 May 2009, by section 4(3) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
 - Section 65(4): amended, on 31 March 2014, by section 4(2) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 - Section 65(5): substituted, on 1 July 1994, by section 7 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
 - Section 65(5): amended, on 31 March 2014, by section 4(4) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
-- Section 65(5)﻿(b): substituted, on 3 June 1998, by section 2 of the Protection of Personal and Property Rights Amendment Act 1998 (1998 No 58).
+- Section 65(5)﻿(b): substituted, on 3 June 1998, by section 2 of the Protection of Personal and Property Rights Amendment Act 1998 (1998 No 58).
 - Section 65(6): replaced, on 8 September 2018, by section 78 of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 65(7): amended, on 31 March 2014, by section 4(2) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 - Section 65(7): amended, on 31 March 2014, by section 4(6) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
