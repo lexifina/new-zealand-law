@@ -6,7 +6,9 @@
 
   - **(a)** for a supply, meet the requirements of section 19F; and
 
-  - **(b)** for a supply that a registered person intends to claim a deduction for under section 20(3) because of an adjustment made under section 25(2)﻿(b) to correct an inaccuracy, have provided supply correction information if required by section 19N; and; and
+  - **(b)** for a supply that a registered person intends to claim a deduction for under section 20(3) because of an adjustment made under section 25(2)﻿(b) to correct an inaccuracy, have provided supply correction information if required by section 19N; and
+
+  - **(bb)** for a supply in relation to which a registered person intends to claim a deduction under subsection (3)﻿(de), have obtained the information referred to in section 60H(1); and
 
   - **(c)** for a supply, other than a taxable supply, of secondhand goods, meet the requirements of section 19H; and
 
@@ -84,7 +86,7 @@
 
   - **(dd)** an amount of output tax charged on a supply of distantly taxable goods to the extent that the supplier has, in relation to the supply, incurred liability for, returned, and paid, a consumption tax in another country or territory when the goods are supplied to a person in New Zealand who is not a registered person; and
 
-  - **(de)** for a supply of listed services referred to in section 8C when the underlying supplier has not notified the operator of the electronic marketplace that they are a registered person at the time of the supply, the amount of input tax that the operator of an electronic marketplace is required under section 8C(3)﻿(b)﻿(ii) to pass on to the underlying supplier as a flat-rate credit; and
+  - **(de)** for a supply of listed services referred to in section 8C when the underlying supplier is not a registered person at the time of the supply, the amount of input tax that the operator of an electronic marketplace is required under section 8C(3)﻿(b)﻿(ii) to pass on to the underlying supplier as a flat-rate credit; and
 
   - **(df)** in relation to a supply of distantly taxable goods to which section 8(1) applies, an amount included in the consideration for the supply that the supplier repays to a recipient under section 12B(2); and
 
@@ -107,6 +109,8 @@
   - **(i)** any amount calculated in accordance with section 26; and
 
   - **(ib)** in the case of a registered person who receives a resale royalty during the taxable period for the resale of an original visual artwork under section 18 of the Resale Right for Visual Artists Act 2023, the tax fraction of the amount of the resale royalty retained by the collection agency under section 20 of that Act; and
+
+  - **(j)** the amount equal to the tax fraction of a payment by a unit title body corporate where the payment is a monetary distribution to its members to reimburse the members for a levy or other amount that is treated as consideration for a taxable supply under section 5(8A) or (8AB); and
 
   provided that a registered person who is entitled to deduct an amount from the output tax attributable to a taxable period may deduct that amount from the output tax attributable to a later taxable period if the amount has not previously been deducted from the output tax of the registered person and—
 
@@ -317,7 +321,9 @@
 
 - Section 20(2): replaced (with effect on 30 March 2022), on 31 March 2023, by section 137(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(2)﻿(a): amended, on 1 April 2023, by section 137(2)﻿(a) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 20(2)﻿(b): amended, on 1 April 2025, by section 221(1) (and see section 221(9) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 20(2)﻿(b): amended, on 1 April 2023, by section 137(3) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 20(2)﻿(bb): inserted, on 1 April 2025, by section 221(2) (and see section 221(9) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 20(2)﻿(c): amended, on 1 April 2023, by section 137(2)﻿(b) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(3)﻿(a): amended, on 25 November 2003, by section 154(3)﻿(a) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 20(3)﻿(a)﻿(i): amended, on 25 November 2003, by section 154(3)﻿(b) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
@@ -363,6 +369,7 @@
 - Section 20(3)﻿(dc): inserted, on 1 October 2016, by section 60(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 20(3)﻿(dd): inserted, on 1 December 2019, by section 21(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 20(3)﻿(de): inserted, on 1 April 2024, by section 137(4) (and see section 137(29) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 20(2)﻿(de): amended, on 1 April 2025, by section 221(3) (and see section 221(9) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 20(3)﻿(df): inserted (with effect on 30 March 2022), on 29 March 2025, by section 221(4) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 20(3)﻿(e): substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(3)﻿(e): amended, on 30 March 2017, by section 356(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -377,6 +384,7 @@
 - Section 20(3)﻿(hd): inserted, on 1 April 2017, by section 356(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 20(3)﻿(i): added, on 25 November 2003, by section 154(6) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 20(3)﻿(ib): inserted (with effect on 1 December 2024), on 29 March 2025, by section 221(5) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 20(3)﻿(j): inserted, on 1 April 2025, by section 221(6) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 20(3) proviso: substituted, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by section 149(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 20(3) proviso paragraph (a)﻿(ii): amended, on 1 April 2023, by section 21(4)﻿(a) (and see section 21(11) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 20(3) proviso paragraph (b)﻿(i): amended, on 1 April 2023, by section 21(4)﻿(b) (and see section 21(11) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
