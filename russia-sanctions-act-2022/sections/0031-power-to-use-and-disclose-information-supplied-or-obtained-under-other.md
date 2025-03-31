@@ -28,6 +28,8 @@
 
   - **(e)** the Customs and Excise Act 1996:
 
+  - **(ea)** the Deposit Takers Act 2023:
+
   - **(f)** the Financial Markets Authority Act 2011:
 
   - **(g)** the Financial Markets Conduct Act 2013:
@@ -74,6 +76,7 @@
 
 ## History
 
+- Section 31(3)﻿(ea): inserted, on 1 April 2025, by section 495(1) of the Deposit Takers Act 2023 (2023 No 35).
 - Section 31(3)﻿(ia): inserted, on 17 May 2022, by regulation 8(1) of the Russia Sanctions Amendment Regulations (No 5) 2022 (SL 2022/137).
 - Section 31(3)﻿(ka): inserted, on 21 July 2023, by regulation 8 of the Russia Sanctions Amendment Regulations (No 6) 2023 (SL 2023/174).
 - Section 31(3)﻿(na): inserted, on 17 May 2022, by regulation 8(2) of the Russia Sanctions Amendment Regulations (No 5) 2022 (SL 2022/137).

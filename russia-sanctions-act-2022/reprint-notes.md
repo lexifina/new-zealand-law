@@ -23,4 +23,6 @@ See also PCO editorial conventions for consolidations.
 
 Russia Sanctions Amendment Regulations (No 6) 2023 (SL 2023/174): regulation 8
 
+Deposit Takers Act 2023 (2023 No 35): section 495(1)
+
 Russia Sanctions Amendment Regulations (No 5) 2022 (SL 2022/137): regulation 8
