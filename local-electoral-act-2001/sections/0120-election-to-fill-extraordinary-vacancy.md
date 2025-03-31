@@ -4,7 +4,7 @@
 
   - **(a)** the chief executive of the local authority concerned must give notice of the vacancy to the electoral officer; and
 
-  - **(b)** the election must be held not later than 89 days after the date on which the electoral officer receives notice of the vacancy, and the provisions of this Act and any regulations made under this Act apply accordingly and with any necessary modifications.
+  - **(b)** the election must be held not later than 103 days after the date on which the electoral officer receives notice of the vacancy, and the provisions of this Act and any regulations made under this Act apply accordingly and with any necessary modifications.
 
 - **(2)** If an election is to be held under subsection (1), an election must be held at the same time to fill every extraordinary vacancy on the local authority or local board or community board—
 
@@ -25,5 +25,5 @@
 ## History
 
 - Section 120(1)﻿(a): amended, on 25 December 2002, by section 41 of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 120(1)﻿(b): amended, on 26 March 2015, by section 10 of the Local Electoral Amendment Act 2015 (2015 No 19).
+- Section 120(1)﻿(b): amended, on 1 April 2025, by section 14 of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
 - Section 120(2): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).

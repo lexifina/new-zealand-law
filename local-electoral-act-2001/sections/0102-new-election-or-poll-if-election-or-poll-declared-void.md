@@ -4,9 +4,9 @@
 
 - **(2)** The new election or poll must be held or taken,—
 
-  - **(a)** in a case where the election or poll is declared void in the period beginning on 25 December in any year and ending on 8 November in the following year, as soon as is practicable, but not later than 89 days after the date on which the electoral officer is notified of the declaration:
+  - **(a)** in a case where the election or poll is declared void in the period beginning on 25 December in any year and ending on 25 October in the following year, as soon as is practicable, but not later than 103 days after the date on which the electoral officer is notified of the declaration:
 
-  - **(b)** in a case where the election or poll is declared void in the period after 8 November and before 25 December in any year, on a day not more than 89 days after 27 December.
+  - **(b)** in a case where the election or poll is declared void in the period after 25 October and before 25 December in any year, on a day not more than 103 days after 27 December.
 
 - **(3)** The only persons eligible to vote at the new election or poll are the persons who were eligible to vote at the void election or poll.
 
@@ -24,5 +24,7 @@
 
 ## History
 
-- Section 102(2)﻿(a): amended, on 26 March 2015, by section 9 of the Local Electoral Amendment Act 2015 (2015 No 19).
-- Section 102(2)﻿(b): amended, on 26 March 2015, by section 9 of the Local Electoral Amendment Act 2015 (2015 No 19).
+- Section 102(2)﻿(a): amended, on 1 April 2025, by section 13(a) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+- Section 102(2)﻿(a): amended, on 1 April 2025, by section 13(b) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+- Section 102(2)﻿(b): amended, on 1 April 2025, by section 13(a) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+- Section 102(2)﻿(b): amended, on 1 April 2025, by section 13(b) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).

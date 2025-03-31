@@ -28,7 +28,7 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### New Zealand Public Health and Disability Act 2000 (2000 No 91)
+### New Zealand Public Health and Disability Act 2000 (2000 No 91)
 
 *Amendment(s) incorporated in the Act(s)*.
 

@@ -26,7 +26,7 @@ Part 1
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
-Local Government Electoral Legislation Act 2023 (2023 No 57):
+Local Government Electoral Legislation Act 2023 (2023 No 57):
 Part 1
 
 Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62):
@@ -53,8 +53,6 @@ Part 2
 Electoral Amendment Act 2017 (2017 No 9): section 114
 
 District Court Act 2016 (2016 No 49): section 261
-
-Local Electoral Amendment Act 2015
 
 Local Government Act 2002 Amendment Act 2014 (2014 No 55): section 76
 

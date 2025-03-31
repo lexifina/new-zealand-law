@@ -28,7 +28,7 @@
 
   **incapacitated** means that a candidate, because he or she is suffering from a serious illness or has sustained a serious injury, would be unlikely to be capable of performing the functions and duties of office if elected to the office
 
-  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
+  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
 
 ## History
 

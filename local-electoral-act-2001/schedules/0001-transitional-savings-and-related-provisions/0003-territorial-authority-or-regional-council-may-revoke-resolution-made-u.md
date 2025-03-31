@@ -2,7 +2,7 @@
 
 - **(1)** This clause applies to a resolution of a territorial authority or regional council made under section 19Z at any time during the period—
 
-  - **(a)** commencing on 13 October 2019; and
+  - **(a)** commencing on 13 October 2019; and
 
   - **(b)** ending on the day before the commencement date.
 

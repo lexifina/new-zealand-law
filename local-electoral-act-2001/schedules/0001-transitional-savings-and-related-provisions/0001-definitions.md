@@ -6,7 +6,7 @@ In this Part, unless the context otherwise requires,—
 
 **commencement date** means the date on which the amendment Act comes into force
 
-**transition period** means the period beginning on the commencement date and ending on 21 May 2021.
+**transition period** means the period beginning on the commencement date and ending on 21 May 2021.
 
 ## History
 

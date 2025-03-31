@@ -128,7 +128,7 @@
 
   **New Zealand method of counting single transferable votes** means the method of counting votes described in Schedule 1A of the Local Electoral Regulations 2001
 
-  **nomination day** means the 57th day before polling day
+  **nomination day** means the 71st day before polling day
 
   **official document** includes any facsimile, electronic document, or electronic message created or transmitted by or to an electoral officer or other electoral official under this Act or regulations made under this Act
 
@@ -188,7 +188,7 @@
 
   - **(a)** if booth voting is the method of voting used at the election or poll, the period between 9 am and 7 pm on polling day and any earlier prescribed period:
 
-  - **(b)** if postal voting is the method of voting used at the election or poll, the period of 22 and a half days ending with 12 noon on polling day:
+  - **(b)** if postal voting is the method of voting used at the election or poll, the period of 32 and a half days ending with 12 noon on polling day:
 
   - **(c)** if any other method of voting is used at the election or poll, the prescribed period during which an elector may cast a vote at the election or poll
 
@@ -236,7 +236,7 @@
 - Section 5(1) *Meek's method of counting votes*: repealed, on 25 December 2002, by section 4(3) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) *New Zealand method of counting single transferable votes*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) *New Zealand method of counting single transferable votes*: amended, on 7 July 2004, by section 3(2) of the Local Electoral Amendment Act 2004 (2004 No 62).
-- Section 5(1) *nomination day*: amended, on 29 June 2013, by section 4(3) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 5(1) *nomination day*: amended, on 1 April 2025, by section 4(1) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
 - Section 5(1) *on census day*: inserted, on 31 March 2023, by section 14(1) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
 - Section 5(1) *region*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 5(1) *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
@@ -246,4 +246,5 @@
 - Section 5(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 5(1) *unitary authority*: inserted, on 31 August 2023, by section 4(1) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Section 5(1) *voting method* paragraph (d): amended, on 9 April 2019, by section 4 of the Local Electoral Matters Act 2019 (2019 No 7).
+- Section 5(1) *voting period* paragraph (b): amended, on 1 April 2025, by section 4(2) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
 - Section 5(1) *ward*: added, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).

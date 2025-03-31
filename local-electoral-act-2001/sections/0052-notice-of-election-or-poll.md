@@ -24,7 +24,7 @@
 
   - **(h)** containing any other information that is required or allowed to be included in the notice by regulations made under this Act.
 
-- **(2)** Notice under subsection (1) must be given not later than 28 days before the earlier of—
+- **(2)** Notice under subsection (1) must be given not later than 25 days before the earlier of—
 
   - **(a)** the closing of the electoral roll; or
 
@@ -37,3 +37,4 @@
 ## History
 
 - Section 52(1)﻿(g): repealed, on 25 December 2002, by section 18 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 52(2): amended, on 1 April 2025, by section 12 of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).

@@ -2,7 +2,7 @@
 
 Section 19M applies as if,—
 
-- **(a)** in subsection (1), the words “must, within 14 days after making the resolution (but, in the year immediately before the year of a triennial general election, not later than 8 August)” were replaced with “must, within 7 days after making the resolution and not later than 20 September 2024”; and
+- **(a)** in subsection (1), the words “must, within 14 days after making the resolution (but, in the year immediately before the year of a triennial general election, not later than 8 August)” were replaced with “must, within 7 days after making the resolution and not later than 20 September 2024”; and
 
 - **(b)** in subsection (2)﻿(d), the words “specify a period of not less than 1 month from” were replaced with the words “specify a period that ends not later than 11 October 2024 and that is of not less than 3 weeks from”.
 

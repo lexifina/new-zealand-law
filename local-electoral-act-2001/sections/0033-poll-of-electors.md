@@ -4,7 +4,7 @@
 
 - **(2)** Despite subsection (1), if an electoral officer for a local authority receives 1 or more notices under both sections 30(4) and 31(3), or more than 1 notice under either section, in any period between 2 triennial general elections, the polls required to be taken under each notice may, to the extent that the result of those polls would take effect at the same election, and if it is practicable to combine those polls, be combined.
 
-- **(3)** A poll held under this section must be held not later than 89 days after the date on which—
+- **(3)** A poll held under this section must be held not later than 103 days after the date on which—
 
   - **(a)** the notice referred to in subsection (1) is received; or
 
@@ -14,7 +14,7 @@
 
 - **(3B)** Voters at a poll held under this section decide the proposal or proposals that are the subject of the poll by voting for one of the electoral systems named in the voting document or, as the case may require, expressing a preference in respect of each of the electoral systems named in the voting document.
 
-- **(4)** Every poll under this section that is held in conjunction with a triennial general election or held after that election but not later than 14 March in the year immediately before the year in which the next triennial general election is to be held determines whether the electoral system to be used for the next 2 triennial general elections of the local authority and its local boards or community boards (if any) and any associated election is to be—
+- **(4)** Every poll under this section that is held in conjunction with a triennial general election or held after that election but not later than 28 March in the year immediately before the year in which the next triennial general election is to be held determines whether the electoral system to be used for the next 2 triennial general elections of the local authority and its local boards or community boards (if any) and any associated election is to be—
 
   - **(a)** the electoral system used at the previous general election of the local authority; or
 
@@ -37,11 +37,11 @@
 ## History
 
 - Section 33(2): substituted, on 25 December 2002, by section 15(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 33(3): amended, on 26 March 2015, by section 8 of the Local Electoral Amendment Act 2015 (2015 No 19).
+- Section 33(3): amended, on 1 April 2025, by section 10(1) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
 - Section 33(3A): inserted, on 25 December 2002, by section 15(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 33(3B): inserted, on 25 December 2002, by section 15(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 33(4): substituted, on 25 December 2002, by section 15(3) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 33(4): amended, on 31 August 2023, by section 27 of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Section 33(4): amended, on 1 April 2025, by section 10(2) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
 - Section 33(4): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 33(5): added, on 25 December 2002, by section 15(3) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 33(5): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).

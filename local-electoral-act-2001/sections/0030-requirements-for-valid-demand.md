@@ -36,7 +36,7 @@
 
 - **(3A)** If a valid demand is received after 11 December in the year that is 2 years before the next triennial general election, the poll required by the demand—
 
-  - **(a)** must be held after 14 March in the year before that election; and
+  - **(a)** must be held after 28 March in the year before that election; and
 
   - **(b)** has effect in accordance with section 34(2) (which provides that the poll has effect for the purposes of the next but one triennial general election of the local authority and the subsequent triennial general election).
 
@@ -51,6 +51,7 @@
 - Section 30(2)﻿(c)﻿(i): amended, on 21 March 2017, by section 114 of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 30(3A): inserted, on 25 December 2002, by section 12(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 30(3A): amended, on 31 August 2023, by section 25(1) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Section 30(3A)﻿(a): amended, on 1 April 2025, by section 9 of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
 - Section 30(3A)﻿(a): amended, on 31 August 2023, by section 25(2) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Section 30(4): amended, on 31 August 2023, by section 25(3) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Section 30(4): amended, on 25 December 2002, by section 12(3) of the Local Electoral Amendment Act 2002 (2002 No 85).
