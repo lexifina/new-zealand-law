@@ -649,6 +649,16 @@ An employee member may, at any time, take a savings suspension in accordance wit
 
 > Schedule 1 clause 16(2): amended, on 1 December 2014, by section 108(33) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
+## 16B: Transfer of QROPS accumulation
+
+- **(1)** A member may, at any time during that person’s membership of a KiwiSaver scheme, give notice to the provider of the scheme to transfer the member’s QROPS accumulation to a QROPS.
+
+- **(2)** On notification by a member, the provider must, if the member has obtained the written consent of the QROPS to accept that transfer, transfer the member’s QROPS accumulation to the QROPS in accordance with section 220C.
+
+- **(3)** A member’s QROPS accumulation may, at any time during that person’s membership of a KiwiSaver scheme, be transferred to a QROPS by the provider in the circumstances provided for in section 220D.
+
+> Schedule 1 clause 16B: inserted, on 1 April 2025, by section 245 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
 ## 17: Crown contributions: tax credits
 
 Despite rules 4 to 14C, the amount of the Crown contribution arising from a tax credit under section MK 1 of the Income Tax Act 2007 (disregarding any positive or negative returns for the purposes of calculating that amount of Crown contribution) may not be withdrawn—

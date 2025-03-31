@@ -468,6 +468,8 @@
 
 > Heading: repealed, on 1 December 2014, by section 94 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
+> Heading: inserted, on 1 April 2025, by section 244 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
 - [Section 205: No Crown guarantee of KiwiSaver schemes or products](sections/0205-no-crown-guarantee-of-kiwisaver-schemes-or-products.md) *(repealed)*
 - [Section 205A: Investment statements must contain responsible investment statement](sections/0205a-investment-statements-must-contain-responsible-investment-statement.md) *(repealed)*
 - [Section 206: Factual description of, or transmission of information about, KiwiSaver scheme not financial adviser service](sections/0206-factual-description-of-or-transmission-of-information-about-kiwisaver.md) *(repealed)*
@@ -498,6 +500,11 @@
 - [Section 219: Consent to electronic transactions](sections/0219-consent-to-electronic-transactions.md)
 - [Section 220: Special rules about giving of product disclosure statements](sections/0220-special-rules-about-giving-of-product-disclosure-statements.md)
 - [Section 220B: Information sharing](sections/0220b-information-sharing.md)
+
+*Transfers of QROPS accumulation*
+
+- [Section 220C: Members may transfer QROPS accumulations to QROPS](sections/0220c-members-may-transfer-qrops-accumulations-to-qrops.md)
+- [Section 220D: Providers may transfer QROPS accumulations to QROPS](sections/0220d-providers-may-transfer-qrops-accumulations-to-qrops.md)
 
 *Miscellaneous provisions*
 

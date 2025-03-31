@@ -130,6 +130,8 @@
 
   **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
+  **foreign superannuation withdrawal** has the same meaning as in section YA 1 of the Income Tax Act 2007
+
   **gross salary or wages** means salary or wages before the deduction of tax (as tax is defined in section 3(1) of the Tax Administration Act 1994)
 
   **guardian** has the same meaning as in the Care of Children Act 2004, but excludes a Oranga Tamariki guardian
@@ -196,7 +198,7 @@
 
   - **(a)** in relation to contributions, the values of the contributions once appropriate debits and credits have been made for positive and negative returns; and
 
-  - **(b)** in relation to a member’s accumulation, or a member’s interest, means the value of the member’s accumulation or member’s interest (as applicable) once any other appropriate debits and credits have been made to account for things like fees, permitted withdrawals, and positive and negative returns
+  - **(b)** in relation to a member’s accumulation, a member’s QROPS accumulation, or a member’s interest, means the value of the member’s accumulation, the member’s QROPS accumulation, or member’s interest (as applicable) once any other appropriate debits and credits have been made to account for things like fees, permitted withdrawals, and positive and negative returns
 
   **new employment** has the meaning given to it by sections 11 to 14
 
@@ -243,6 +245,16 @@
   **provider** has the meaning given by section 5
 
   **provisionally allocated** means provisionally allocated to a KiwiSaver scheme under section 50
+
+  **QROPS** has the same meaning as in section YA 1 of the Income Tax Act 2007
+
+  **QROPS accumulation**, in relation to a member of a KiwiSaver scheme, means the net value of the amount of the foreign superannuation withdrawal derived by the member from an interest in a superannuation scheme constituted in the United Kingdom and reinvested in the KiwiSaver scheme in accordance with section CF 3(2)﻿(b) of the Income Tax Act 2007 before 17 June 2015, whether directly or through 1 or more of the following:
+
+  - **(a)** a KiwiSaver scheme:
+
+  - **(b)** a QROPS:
+
+  - **(c)** a superannuation scheme constituted outside New Zealand that is a qualifying recognised overseas pension scheme for the purposes of the Finance Act 2004 (UK)
 
   **register of managed investment schemes** means the register of managed investment schemes kept under Schedule 2 of the Financial Markets Conduct Act 2013
 
@@ -341,6 +353,7 @@
 - Section 4(1) *fee* paragraph (d): amended, on 1 December 2014, by section 75(8) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *fee subsidy*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 4(1) *foreign superannuation withdrawal*: inserted, on 1 April 2025, by section 242(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 4(1) *Government Actuary*: repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 4(1) *guardian*: inserted, on 7 September 2010, by section 176(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 4(1) *guardian*: amended, on 27 August 2019, by section 4(2) of the KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019 (2019 No 45).
@@ -359,6 +372,8 @@
 - Section 4(1) *member's accumulation*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *member's interest*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *Minister*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *net value* paragraph (b): amended, on 1 April 2025, by section 242(3)﻿(a) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 4(1) *net value* paragraph (b): amended, on 1 April 2025, by section 242(3)﻿(b) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 4(1) *New Zealand resident*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) *nominated person*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *nominee*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -372,6 +387,8 @@
 - Section 4(1) *private domestic worker*: substituted, on 1 April 2008, by section 27(12) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *product disclosure statement*: inserted, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *promoter*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *QROPS*: inserted, on 1 April 2025, by section 242(4) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 4(1) *QROPS accumulation*: inserted, on 1 April 2025, by section 242(5) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 4(1) *register of managed investment schemes*: inserted, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *registered superannuation scheme*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *related company*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
