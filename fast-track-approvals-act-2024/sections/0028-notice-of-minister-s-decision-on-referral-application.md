@@ -14,7 +14,7 @@
 
   - **(a)** the panel convener; and
 
-  - **(b)** any iwi authorities or Treaty settlement entities (other than those that must be notified under subsection (1)﻿(b)) that the Minister considers have an interest in the matter; and
+  - **(b)** any iwi authorities or Treaty settlement entities (other than those that must be notified under subsection (1)﻿(a)﻿(ii)) that the Minister considers have an interest in the matter; and
 
   - **(c)** the EPA; and
 
@@ -49,3 +49,7 @@
   - **(c)** the report obtained under section 18; and
 
   - **(d)** if a report was obtained under section 19, that report.
+
+## History
+
+- Section 28(2)﻿(b): editorial change made by the PCO, on 12 May 2025, under sections 86(1) and 87(l)﻿(iii) of the Legislation Act 2019 (2019 No 58).

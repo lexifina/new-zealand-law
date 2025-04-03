@@ -1,6 +1,6 @@
 # Section 33: Land exchange application lodged with Director-General of Conservation
 
-- **(1)** Before lodging the substantive application, the authorised person for the project must lodge with the Department of Conservation a land exchange application that consists of—
+- **(1)** Before lodging the substantive application, the authorised person for the project must lodge with the Director-General of Conservation a land exchange application that consists of—
 
   - **(a)** the information set out in clause 24 of Schedule 6; and
 
@@ -17,3 +17,7 @@
 - **(3)** The information must not be lodged unless any fee, charge, or levy payable under regulations in respect of the land exchange application is paid.
 
 - **(4)** If there is more than 1 authorised person for a project, any 1 of the authorised persons may comply with subsection (1) on behalf of all of them (and, if that occurs, each reference in sections 34 to 36 to the applicant must be read as a reference to that authorised person).
+
+## History
+
+- Section 33(1): editorial change made by the PCO, on 12 May 2025, under sections 86(1) and 87(l)﻿(i) of the Legislation Act 2019 (2019 No 58).

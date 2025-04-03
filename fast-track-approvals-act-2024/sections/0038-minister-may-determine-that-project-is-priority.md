@@ -14,7 +14,7 @@
 
   - **(b)** there is a risk that, if a substantive application for the project is lodged, a panel may not be set up within a period that reflects the urgency of the project; and
 
-  - **(c)** there is no information before the Minister to indicate that the substantive application would be a competing application.
+  - **(c)** there is no information before the Minister to indicate that the substantive application would have a competing application.
 
 - **(4)** The Minister must give written notice of a decision under this section, and the reasons for it, to—
 
@@ -33,3 +33,7 @@
   - **(b)** give the written agreement referred to in subsection (1)﻿(b).
 
 - **(6)** *See* section 50(2) (which relates to setting up panels for priority projects).
+
+## History
+
+- Section 38(3)﻿(c): editorial change made by the PCO, on 12 May 2025, under sections 86(1) and 87(l)﻿(i) of the Legislation Act 2019 (2019 No 58).

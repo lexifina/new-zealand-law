@@ -26,7 +26,7 @@
 
   - **(a)** specify the persons primarily responsible for paying the levy; and
 
-  - **(b)** specify the amount of the levy or a method of calculating or ascertaining the amount of the levy:
+  - **(b)** specify the amount of the levy or a method of calculating or ascertaining the amount of the levy; and
 
   - **(c)** specify whether the levy is payable at the time of lodging a referral application, substantive application, both applications, or at some other time.
 
@@ -59,3 +59,7 @@
   - **(a)** an instrument granting an exemption, waiver, or refund is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only in a particular case; and
 
   - **(b)** the regulations must contain a statement to that effect.
+
+## History
+
+- Section 109(2)﻿(b): editorial change made by the PCO, on 12 May 2025, under sections 86(1) and 87(l)﻿(ii) of the Legislation Act 2019 (2019 No 58).

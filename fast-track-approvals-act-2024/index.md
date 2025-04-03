@@ -154,7 +154,7 @@
 
 *Role of appropriate Minister in relation to concessions, land exchanges, and access arrangements*
 
-- [Section 73: Sections 74 and 78 apply to concession, land exchange, and access arrangement](sections/0073-sections-74-and-78-apply-to-concession-land-exchange-and-access-arrang.md)
+- [Section 73: Sections 74 to 78 apply to concession, land exchange, and access arrangement](sections/0073-sections-74-to-78-apply-to-concession-land-exchange-and-access-arrange.md)
 - [Section 74: Appropriate Minister may call in decision](sections/0074-appropriate-minister-may-call-in-decision.md)
 - [Section 75: Panel may transfer decision to appropriate Minister](sections/0075-panel-may-transfer-decision-to-appropriate-minister.md)
 - [Section 76: Process if decision is called in by, or transferred to, appropriate Minister](sections/0076-process-if-decision-is-called-in-by-or-transferred-to-appropriate-mini.md)

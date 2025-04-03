@@ -44,7 +44,7 @@
 
 - **(3)** The requirements referred to in subsection (1)﻿(e)﻿(ii) are those set out in,—
 
-  - **(a)** for an approval described in section 42(4)﻿(a) (resource consent), clauses 5 to 8 of Schedule 5:
+  - **(a)** for an approval described in section 42(4)﻿(a) (resource consent), clauses 5 to 9 of Schedule 5:
 
   - **(b)** for an approval described in section 42(4)﻿(b) (change or cancellation of resource consent condition), clause 10 of Schedule 5:
 
@@ -71,3 +71,7 @@
   - **(m)** for an approval described in section 42(4)﻿(n) (mining permit), clause 16 of Schedule 11.
 
 - **(4)** The EPA must approve an application form for the purposes of this section and ensure that it is made available on an internet site administered by or on behalf of the EPA.
+
+## History
+
+- Section 43(3)﻿(a): editorial change made by the PCO, on 12 May 2025, under sections 86(1) and 87(l)﻿(i) and (iii) of the Legislation Act 2019 (2019 No 58).
