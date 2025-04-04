@@ -198,7 +198,7 @@ Land vested in the Crown or a local authority that is formed and used for a road
 
 ## *18*
 
-Land vested in and occupied by the Crown, or by any airport authority, that is—
+Land vested in and occupied by the Crown, or by any airport authority or airport operator, that is—
 
 - **(a)** within the operational area of an aerodrome; and
 
@@ -207,6 +207,8 @@ Land vested in and occupied by the Crown, or by any airport authority, that is�
   - **(i)** for the landing, departure, or movement of aircraft; or
 
   - **(ii)** for the loading of goods and passengers on to or from aircraft.
+
+> Schedule 1 Part 1 clause 18: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 
 ## *19*
 
@@ -260,9 +262,11 @@ Structures that are—
 
 - **(1)** For the purposes of this Part, unless the context otherwise requires,—
 
-  *aerodrome* has the same meaning as in section 2 of the Civil Aviation Act 1990
+  *aerodrome* has the same meaning as in section 5 of the Civil Aviation Act 2023
 
   *airport authority* has the same meaning as in section 2 of the Airport Authorities Act 1966
+
+  **airport operator** has the same meaning as in section 5 of the Civil Aviation Act 2023
 
   **meeting place** means any church, meeting house, hall, dining hall, kitchen, or other building (other than a dwelling) used as a meeting place and includes any land attached or appurtenant to and commonly used in connection with any such building
 
@@ -319,6 +323,10 @@ Structures that are—
   - **(a)** those persons are admitted to the institution regardless of their ability to pay for the maintenance or relief; and
 
   - **(b)** no charge is made to those persons or any other persons if payment of the charge would cause those persons to suffer hardship.
+
+> Schedule 1 Part 1 note 1 *aerodrome*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+
+> Schedule 1 Part 1 note 1 *airport operator*: inserted, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 
 > Schedule 1 Part 1 note 1 *meeting place*: inserted, on 1 July 2021, by section 52(5) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
