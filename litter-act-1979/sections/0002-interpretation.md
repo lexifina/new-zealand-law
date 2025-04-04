@@ -22,7 +22,7 @@
 
   **public authority** means—
 
-  - **(a)** a territorial authority, the New Zealand Transport Agency, the Wellington Regional Water Board, the Auckland Harbour Bridge Authority, a harbour board, an airport authority within the meaning of section 2 of the Airport Authorities Act 1966, and an administering body within the meaning of section 2 of the Reserves Act 1977:
+  - **(a)** a territorial authority, the New Zealand Transport Agency, the Wellington Regional Water Board, the Auckland Harbour Bridge Authority, a harbour board, an airport authority within the meaning of section 2 of the Airport Authorities Act 1966, an airport operator within the meaning of section 5 of the Civil Aviation Act 2023, and an administering body within the meaning of section 2 of the Reserves Act 1977:
 
   - **(b)** in relation to any cemetery, any persons for the time being holding office as trustees of that cemetery under the Burial and Cremation Act 1964:
 
@@ -44,7 +44,7 @@
 
   - **(g)** any conservation area within the meaning of the Conservation Act 1987:
 
-  - **(h)** any airport within the meaning of section 2 of the Airport Authorities Act 1966:
+  - **(h)** any aerodrome within the meaning of section 5 of the Civil Aviation Act 2023:
 
   - **(i)** any cemetery within the meaning of section 2 of the Burial and Cremation Act 1964:
 
@@ -66,11 +66,13 @@
 
 - Section 2(1) *depositing* paragraph (b): amended, on 28 June 2006, by section 4 of the Litter Amendment Act 2006 (2006 No 24).
 - Section 2(1) *Litter Control Council*: repealed, on 17 December 1985, by section 2(2) of the Litter Amendment Act 1985 (1985 No 185).
+- Section 2(1) *public authority* paragraph (a): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) *public authority* paragraph (a): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 2(1) *public authority* paragraph (a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *public authority* paragraph (a): amended, on 1 April 1981, by section 80(1) of the National Parks Act 1980 (1980 No 66).
 - Section 2(1) *public authority* paragraph (c): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *public place* paragraph (g): substituted, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 2(1) *public place* paragraph (h): replaced, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) *public place* paragraph (j): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *public place* paragraph (k): amended, on 1 April 1981, by section 80(1) of the National Parks Act 1980 (1980 No 66).
 - Section 2(1) *public place* paragraph (l): amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
