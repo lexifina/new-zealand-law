@@ -10,19 +10,13 @@
 
   **in-flight security officer** means a member of the police authorised under section 15A of the Aviation Crimes Act 1972
 
-  .
-
 - **(2)** Section 2 is amended by inserting the following definition in its appropriate alphabetical order:
 
   **security enhanced area** means an area that the Director has declared to be a security enhanced area under section 84(1A)
 
-  .
-
 - **(3)** Section 2 is amended by inserting the following definition in its appropriate alphabetical order:
 
   **sterile area** means the area at an aerodrome, between the passenger inspection and screening station and the aircraft, into which access is strictly controlled
-
-  .
 
 - **(4)** Section 2 is amended by adding the following subsection as subsection (2):
 

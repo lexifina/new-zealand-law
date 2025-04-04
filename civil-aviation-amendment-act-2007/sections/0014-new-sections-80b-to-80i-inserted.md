@@ -28,7 +28,7 @@
 
   - **(c)** deliver the item or substance to a member of the police.
 
-- **(6)** If an aviation security officer delivers an item or substance to a member of the police under subsection (5)(c), the aviation security officer must record the delivery and the relevant details of the seizure.
+- **(6)** If an aviation security officer delivers an item or substance to a member of the police under subsection (5)﻿(c), the aviation security officer must record the delivery and the relevant details of the seizure.
 
 - **(7)** Despite anything in this section, if the aviation security officer has reasonable grounds to believe that an item or substance poses an imminent risk to safety, the aviation security officer may destroy or otherwise dispose of the item or substance.
 
@@ -108,9 +108,9 @@
 
 - **(5)** An aviation security officer, or any person assisting an aviation security officer, may use reasonable force, or any assistance that is reasonably necessary in the circumstances, to—
 
-  - **(a)** prevent a person from entering a security enhanced area under subsection (2)(a):
+  - **(a)** prevent a person from entering a security enhanced area under subsection (2)﻿(a):
 
-  - **(b)** remove a person from a security enhanced area under subsection (2)(b):
+  - **(b)** remove a person from a security enhanced area under subsection (2)﻿(b):
 
   - **(c)** detain a person under subsection (3).
 

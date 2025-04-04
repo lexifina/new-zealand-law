@@ -8,10 +8,6 @@
 
   **in-flight security officer** has the same meaning as in section 2 of the Civil Aviation Act 1990
 
-  .
-
-- **(3)** Section 3(2)(a) is amended by adding ; or and the following subparagraph:
+- **(3)** Section 3(2)﻿(a) is amended by adding ; or and the following subparagraph:
 
   - **(viii)** an in-flight security officer or a foreign in-flight security officer:
-
-  .

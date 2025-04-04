@@ -44,7 +44,7 @@ The Director may approve firearms, weapons, ammunition, and other equipment for 
 
 - **(4)** For the purpose of determining whether a person poses a threat to aviation security, the Director may—
 
-  - **(a)** seek and receive any information that the Director considers relevant, including (but not limited to) a recommendation made by the New Zealand Security Intelligence Service under section 4(1)(bb) of the New Zealand Security Intelligence Service Act 1969; and
+  - **(a)** seek and receive any information that the Director considers relevant, including (but not limited to) a recommendation made by the New Zealand Security Intelligence Service under section 4(1)﻿(bb) of the New Zealand Security Intelligence Service Act 1969; and
 
   - **(b)** give weight to any component of the information as the Director considers appropriate in the circumstances.
 
@@ -80,7 +80,7 @@ The Director may approve firearms, weapons, ammunition, and other equipment for 
 
 ## 77G: Review procedures for security check determinations
 
-- **(1)** If the Director makes an adverse security check determination with respect to a New Zealand person based on a recommendation made by the New Zealand Security Intelligence Service under section 4(1)(bb) of the New Zealand Security Intelligence Service Act 1969, the Director must advise the New Zealand person that the person may lodge a complaint regarding the recommendation with the Inspector-General of Intelligence and Security in accordance with sections 11 and 16 of the Inspector-General of Intelligence and Security Act 1996.
+- **(1)** If the Director makes an adverse security check determination with respect to a New Zealand person based on a recommendation made by the New Zealand Security Intelligence Service under section 4(1)﻿(bb) of the New Zealand Security Intelligence Service Act 1969, the Director must advise the New Zealand person that the person may lodge a complaint regarding the recommendation with the Inspector-General of Intelligence and Security in accordance with sections 11 and 16 of the Inspector-General of Intelligence and Security Act 1996.
 
 - **(2)** If the Director proposes to make an adverse security check determination with respect to a person based on information other than a recommendation made by the New Zealand Security Intelligence Service, the Director must—
 
@@ -134,7 +134,7 @@ The Director may approve firearms, weapons, ammunition, and other equipment for 
 
 - **(1)** Every person commits an offence who carries out an activity that requires an authorisation—
 
-  - **(a)** during a period when that authorisation has been withdrawn under section 77F(7)(d) or (e); or
+  - **(a)** during a period when that authorisation has been withdrawn under section 77F(7)﻿(d) or (e); or
 
   - **(b)** if that authorisation has been revoked under section 77G(4).
 
@@ -144,8 +144,8 @@ The Director may approve firearms, weapons, ammunition, and other equipment for 
 
 - **(1)** Every person commits an offence who fails, without reasonable excuse, to comply with the Director's requirement to—
 
-  - **(a)** withdraw an authorisation under section 77F(7)(e); or
+  - **(a)** withdraw an authorisation under section 77F(7)﻿(e); or
 
-  - **(b)** revoke an authorisation under section 77G(4)(b).
+  - **(b)** revoke an authorisation under section 77G(4)﻿(b).
 
 - **(2)** Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $10,000.

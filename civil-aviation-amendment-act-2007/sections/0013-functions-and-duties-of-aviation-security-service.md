@@ -4,4 +4,4 @@
 
 - **(2)** Section 80 is amended by omitting functions in the second place where it appears and substituting powers, functions,.
 
-- **(3)** Section 80(a)(ii) is amended by inserting , reasonable searches, or seizures after screening.
+- **(3)** Section 80(a)﻿(ii) is amended by inserting , reasonable searches, or seizures after screening.

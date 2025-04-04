@@ -2,7 +2,7 @@
 
 *Made under s 19*
 
-### 1: Rules amended on day after date on which Act receives Royal assent
+### Part 1: Rules amended on day after date on which Act receives Royal assent
 
 ### Rule 1.1
 
@@ -22,15 +22,15 @@ Revoke and substitute:
 
 Add:
 
-- **(h)** The security checks referred to in 19.357(a)(1) and (2) are not required if the person making an application for an identity card is issued with a temporary identity card approved by the Director that entitles the person to enter and remain in a security area when escorted by a person issued with an airport identity card in accordance with the security check process referred to in 19.357(a)(1) and (2).
+- **(h)** The security checks referred to in 19.357(a)﻿(1) and (2) are not required if the person making an application for an identity card is issued with a temporary identity card approved by the Director that entitles the person to enter and remain in a security area when escorted by a person issued with an airport identity card in accordance with the security check process referred to in 19.357(a)﻿(1) and (2).
 
 ### Rule 140
 
-Appendix A.5(a)(3): omit may and substitute must.
+Appendix A﻿.﻿5(a)﻿(3): omit may and substitute must.
 
-Appendix A.8: revoke.
+Appendix A﻿.﻿8: revoke.
 
-### 2: Rules amended when specified by Order in Council
+### Part 2: Rules amended when specified by Order in Council
 
 ### Rule 1.1
 
@@ -58,11 +58,11 @@ Insert or security enhanced area after security area.
 
 Insert or security enhanced area after security area.
 
-### Rule 19.357(g)(3)
+### Rule 19.357(g)﻿(3)
 
 Insert or security enhanced area after security area.
 
-### Rule 19.357(g)(4)
+### Rule 19.357(g)﻿(4)
 
 Insert or security enhanced area after security area.
 
@@ -70,11 +70,11 @@ Insert or security enhanced area after security area.
 
 Insert or security enhanced area after security area.
 
-### Rule 108.53(b)(4)
+### Rule 108.53(b)﻿(4)
 
 Insert or security enhanced area after security area.
 
-### Rule 108.55(b)(4)
+### Rule 108.55(b)﻿(4)
 
 Insert or security enhanced area after security area.
 
@@ -82,11 +82,11 @@ Insert or security enhanced area after security area.
 
 Insert or security enhanced area after security area.
 
-### Rule 139.203(b)(1)
+### Rule 139.203(b)﻿(1)
 
 Insert or security enhanced areas after security areas.
 
-### Rule 139.203(b)(2)
+### Rule 139.203(b)﻿(2)
 
 Omit the security area or security areas and substitute any security area or security enhanced area.
 
@@ -100,21 +100,21 @@ Insert after subparagraph (4):
 
 - **(4A)** when considered necessary by the Minister or the Director, provide areas at their aerodrome for the screening and searching of persons, items, substances, and vehicles entering and within security enhanced areas; and
 
-### Rule 139.203(d)(11)
+### Rule 139.203(d)﻿(11)
 
 Insert or security enhanced areas after security areas.
 
 ### Rule 139.205(1)
 
-Insert and under 139.203(d)(4A) after baggage).
+Insert and under 139.203(d)﻿(4A) after baggage).
 
 ### Rule 140.3
 
 Insert in its appropriate alphabetical order:
 
-**security enhanced area screening point** means an area provided by an aerodrome operator under 139.203(d)(4A) for carrying out screening and searching in relation to a security enhanced area or a point in a security enhanced area where screening and searching is undertaken
+**security enhanced area screening point** means an area provided by an aerodrome operator under 139.203(d)﻿(4A) for carrying out screening and searching in relation to a security enhanced area or a point in a security enhanced area where screening and searching is undertaken
 
-### Rule 140.11(a)(1)
+### Rule 140.11(a)﻿(1)
 
 Add:
 
@@ -122,33 +122,33 @@ Add:
 
 ### Rule 140
 
-Appendix A.11(a): insert and, as appropriate, each security enhanced area screening point after point.
+Appendix A﻿.﻿11(a): insert and, as appropriate, each security enhanced area screening point after point.
 
-Appendix A.11(b): omit The and substitute In relation to each screening point, the.
+Appendix A﻿.﻿11(b): omit The and substitute In relation to each screening point, the.
 
-Appendix A.11: add:
+Appendix A﻿.﻿11: add:
 
 - **(c)** In relation to each security enhanced area screening point that has a procedure under paragraph (a), the certificate holder must, if appropriate, include in that procedure any of the items listed in paragraph (b).
 
-Appendix A.12(b)(4): insert or security enhanced area after security area.
+Appendix A﻿.﻿12(b)﻿(4): insert or security enhanced area after security area.
 
-Appendix A.12(b)(5): insert and security enhanced areas after security areas.
+Appendix A﻿.﻿12(b)﻿(5): insert and security enhanced areas after security areas.
 
-Appendix A.12(b)(6): insert and security enhanced areas after security areas.
+Appendix A﻿.﻿12(b)﻿(6): insert and security enhanced areas after security areas.
 
-Appendix A.12(b)(7): insert or security enhanced area after security area.
+Appendix A﻿.﻿12(b)﻿(7): insert or security enhanced area after security area.
 
-Appendix A.12(b)(8)(iii): insert and security enhanced area signs after signs.
+Appendix A﻿.﻿12(b)﻿(8)﻿(iii): insert and security enhanced area signs after signs.
 
-Appendix A.14(1): insert or security enhanced areas after security areas.
+Appendix A﻿.﻿14(1): insert or security enhanced areas after security areas.
 
-Appendix A.14(2): insert or security enhanced area after security area.
+Appendix A﻿.﻿14(2): insert or security enhanced area after security area.
 
-Appendix A.16(c): insert or security enhanced area after security area.
+Appendix A﻿.﻿16(c): insert or security enhanced area after security area.
 
-Appendix A.19: insert or security enhanced areas after security areas.
+Appendix A﻿.﻿19: insert or security enhanced areas after security areas.
 
-Appendix A.24: add:
+Appendix A﻿.﻿24: add:
 
 - **(k)** The certificate holder must, when vehicle search testing is being carried out, ensure that the examiner—
 
@@ -158,7 +158,7 @@ Appendix A.24: add:
 
 Appendix A: add:
 
-## A.25: Security enhanced areas
+## A﻿.﻿25: Security enhanced areas
 
 ### Security enhanced area screening point and equipment
 
@@ -218,19 +218,19 @@ Appendix A: add:
 
     - **(i)** the thoroughness of any screening, within each 28-day cycle; and
 
-    - **(ii)** the proficiency of each aviation security officer carrying out the screenings, within each 150-day cycle, in accordance with the recurrent testing provisions under A.24.
+    - **(ii)** the proficiency of each aviation security officer carrying out the screenings, within each 150-day cycle, in accordance with the recurrent testing provisions under A﻿.﻿24.
 
 ### Hand search of items or substances
 
-- **(d)** The certificate holder must ensure that, if there is any cause to suspect any item or substance contains an explosive device or a suspected explosive device has been discovered, its aviation security officers comply with the procedure required by A.11(b)(5).
+- **(d)** The certificate holder must ensure that, if there is any cause to suspect any item or substance contains an explosive device or a suspected explosive device has been discovered, its aviation security officers comply with the procedure required by A﻿.﻿11(b)﻿(5).
 
 - **(e)** The certificate holder must carry out tests or checks, and record the results of those tests or checks, to confirm—
 
   - **(1)** the thoroughness of any hand search, within each 28-day cycle; and
 
-  - **(2)** the proficiency of each aviation security officer carrying out hand searches, within each 150-day cycle, in accordance with the recurrent testing provisions under A.24.
+  - **(2)** the proficiency of each aviation security officer carrying out hand searches, within each 150-day cycle, in accordance with the recurrent testing provisions under A﻿.﻿24.
 
-### 3: Rules amended when specified by Order in Council
+### Part 3: Rules amended when specified by Order in Council
 
 ### Rule 91.9(a)
 
@@ -240,7 +240,7 @@ Insert provided by statute for in-flight security officers and foreign in-flight
 
 Insert by statute for in-flight security officers and foreign in-flight security officers and after provided.
 
-### Rule 91.9(d)(2)(ii)
+### Rule 91.9(d)﻿(2)﻿(ii)
 
 Omit persons. and substitute persons; or.
 
@@ -262,11 +262,11 @@ Add:
 
 - **(d)** This Part does not apply to the carriage or use of ammunition by an in-flight security officer or a foreign in-flight security officer.
 
-### Rule 108.53(b)(8)
+### Rule 108.53(b)﻿(8)
 
 Insert (other than in-flight security officers authorised by the Commissioner of Police and foreign in-flight security officers authorised by the Director) after all passengers.
 
-### Rule 108.55(b)(12)
+### Rule 108.55(b)﻿(12)
 
 Insert (other than in-flight security officers authorised by the Commissioner of Police and foreign in-flight security officers authorised by the Director) after all passengers.
 
@@ -280,8 +280,8 @@ Add ; and and also the following subparagraph:
 
 Add:
 
-- **(f)** The procedures required by paragraph (b)(19) must include evidence of consultation with the Commissioner of Police which is acceptable to the Director.
+- **(f)** The procedures required by paragraph (b)﻿(19) must include evidence of consultation with the Commissioner of Police which is acceptable to the Director.
 
 ### Rule 140
 
-Appendix A.4(1): insert (other than in-flight security officers authorised by the Commissioner of Police and foreign in-flight security officers authorised by the Director) after person.
+Appendix A﻿.﻿4(1): insert (other than in-flight security officers authorised by the Commissioner of Police and foreign in-flight security officers authorised by the Director) after person.

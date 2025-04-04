@@ -60,4 +60,4 @@
 
 - **(3)** Section 77A(2) is amended by omitting , to determine whether or not the direction is necessary to improve or enhance aviation security to enable New Zealand to be part of a concerted international response to a threat to aviation security,.
 
-- **(4)** Section 77A(2)(b) is amended by omitting appropriate, and substituting appropriate and practical, other ministers,.
+- **(4)** Section 77A(2)﻿(b) is amended by omitting appropriate, and substituting appropriate and practical, other ministers,.
