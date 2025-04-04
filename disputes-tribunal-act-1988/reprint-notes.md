@@ -23,6 +23,8 @@ See also PCO editorial conventions for consolidations.
 
 Customer and Product Data Act 2025 (2025 No 14): section 148
 
+Civil Aviation Act 2023 (2023 No 10): section 486
+
 Remuneration Authority Legislation Act 2022 (2022 No 74):
 Part 2 subpart 1
 

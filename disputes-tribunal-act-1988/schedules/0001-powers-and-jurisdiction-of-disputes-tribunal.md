@@ -12,6 +12,8 @@ Subparts 1, 2, 3, 4, and 5 of Part 2 of the Contract and Commercial Law Act 2017
 
 > Schedule 1 Part 2 heading: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No  49).
 
+Civil Aviation Act 2023, subparts 2 and 3 of Part 8
+
 Consumer Guarantees Act 1993
 
 Credit Contracts and Consumer Finance Act 2003
@@ -27,6 +29,8 @@ Friendly Societies and Credit Unions Act 1982
 Motor Vehicle Securities Act 1989
 
 Subpart 6 of Part 2 of the Contract and Commercial Law Act 2017
+
+> Schedule 1 Part 2: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 
 > Schedule 1 Part 2: amended, on 30 March 2025, by section 148 of the Customer and Product Data Act 2025 (2025 No 14).
 
