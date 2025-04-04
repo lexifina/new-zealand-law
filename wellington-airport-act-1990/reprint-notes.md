@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Civil Aviation Act 2023 (2023 No 10): section 486
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Local Government Act 2002 (2002 No 84): section 262

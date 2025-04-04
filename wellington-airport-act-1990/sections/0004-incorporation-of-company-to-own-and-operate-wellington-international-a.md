@@ -18,8 +18,13 @@
 
 - **(7)** On and after the vesting day the company shall be deemed to be an airport company within the meaning, and for the purposes, of the Airport Authorities Act 1966.
 
-- **(8)** Nothing in section 134 of the Companies Act 1955 or section 3A of the Airport Authorities Act 1966 applies to the company.
+- **(7A)** Subsection (7) is subject to clause 39 of Schedule 1 of the Civil Aviation Act 2023.
+
+- **(8)** Nothing in section 134 of the Companies Act 1955, section 3A of the Airport Authorities Act 1966, or sections 228 to 230 of the Civil Aviation Act 2023 applies to the company.
 
 ## History
 
 - Section 4(5): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
+- Section 4(7A): inserted, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 4(8): editorial change made by the PCO, on 10 July 2025, under sections 86(1) and 87(l)﻿(ii) of the Legislation Act 2019 (2019 No 58).
+- Section 4(8): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
