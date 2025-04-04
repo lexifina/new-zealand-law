@@ -28,4 +28,8 @@
 
 - **(5)** For the purposes of this section, **landing** includes the hovering of any aircraft and the setting down or taking on of goods or persons from an aircraft.
 
-- **(6)** In this clause, **certified aerodrome** means an aerodrome licensed under the Civil Aviation Regulations 1953 or certificated under rules made under the Civil Aviation Act 1990.
+- **(6)** In this clause, **certified aerodrome** means an aerodrome certificated under rules made under the Civil Aviation Act 2023.
+
+## History
+
+- Schedule 3 clause 29(6): replaced, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
