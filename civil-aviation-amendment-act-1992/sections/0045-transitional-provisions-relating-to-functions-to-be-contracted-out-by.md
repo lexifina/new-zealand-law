@@ -10,4 +10,4 @@ At the request of the Secretary and on such terms and conditions as it may agree
 
 ## History
 
-- Paragraph (b) was repealed, as from 13 August 1996, by section 35 Civil Aviation Amendment Act 1996 (1996 No 91).
+- Paragraph (b) was repealed, as from 13 August 1996, by section 35 Civil Aviation Amendment Act 1996 (1996 No 91).

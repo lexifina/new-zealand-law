@@ -12,7 +12,7 @@
 
   - **(b)** Any period recognised by the Secretary as continuous service in the Ministry shall be deemed to have been a period of continuous service in the Authority.
 
-- **(3)** No person who becomes, by virtue of subsection (1)(a) of this section, a person employed by the Authority shall be entitled to any payment, benefit, or compensation by reason only of that person having ceased to be a person employed in the Ministry.
+- **(3)** No person who becomes, by virtue of subsection (1)﻿(a) of this section, a person employed by the Authority shall be entitled to any payment, benefit, or compensation by reason only of that person having ceased to be a person employed in the Ministry.
 
 - **(4)** No person employed in the Ministry before the commencement of this Act shall be entitled to be paid any compensation for redundancy if—
 
