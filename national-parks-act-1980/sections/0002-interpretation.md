@@ -4,7 +4,7 @@ In this Act, unless the context otherwise requires,—
 
 **activity** includes a trade, business, or occupation
 
-**aircraft** has the same meaning as in the Civil Aviation Act 1990
+**aircraft** has the same meaning as in the Civil Aviation Act 2023
 
 **animal** means any mammal, bird, reptile, amphibian, fish (including shellfish) or related organism, insect, crustacean, or organism of every kind; but does not include a human being
 
@@ -14,7 +14,7 @@ In this Act, unless the context otherwise requires,—
 
 **boat** means every description of vessel (including barges, rafts, lighters, and like vessels) however propelled; and includes a hovercraft
 
-**certified aerodrome** means an aerodrome licensed under the Civil Aviation Regulations 1953 or certificated under rules made under the Civil Aviation Act 1990
+**certified aerodrome** means an aerodrome certificated under rules made under the Civil Aviation Act 2023
 
 **Chief Surveyor** means the Chief Surveyor for each land district in which the park or any part of the park is situated
 
@@ -191,10 +191,10 @@ and **permit holder** has a corresponding meaning
 ## History
 
 - Section 2 *activity*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 2 *aircraft*: amended, on 1 September 1990, pursuant to section 101(1) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2 *aircraft*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2 *Authority*: inserted, on 10 April 1990, by section 109(2) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2 *Board*: inserted, on 10 April 1990, by section 109(2) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2 *certified aerodrome*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 2 *certified aerodrome*: replaced, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2 *Commissioner*: repealed, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 2 *companion dog*: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
 - Section 2 *concession* or *concession document*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).

@@ -25,6 +25,8 @@ Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress A
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
+Civil Aviation Act 2023 (2023 No 10): section 486
+
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulation 9
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
@@ -90,8 +92,6 @@ National Parks Amendment Act 1994 (1994 No 112)
 Crown Minerals Act 1991 (1991 No 70): section 121
 
 Resource Management Act 1991 (1991 No 69): section 362
-
-Civil Aviation Act 1990 (1990 No 98): section 101(1)
 
 Conservation Law Reform Act 1990 (1990 No 31): sections 109, 111, 112(2), 113, 114(2), 115–119, 121(1)﻿(a), (2), 124–126
 
