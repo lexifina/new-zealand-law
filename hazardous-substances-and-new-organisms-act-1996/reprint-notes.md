@@ -27,6 +27,8 @@ Resource Management (Natural and Built Environment and Spatial Planning Repeal a
 
 Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2023
 
+Civil Aviation Act 2023 (2023 No 10): section 486
+
 Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104

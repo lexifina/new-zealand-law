@@ -4,7 +4,7 @@
 
   **advertisement** means any publication to the community or to any section of the community of any words, whether written or printed, spoken, or in any electronic form, or of any pictorial representation or design or device, used to promote the sale of any hazardous substance; and **to advertise** has a corresponding meaning
 
-  **aircraft** has the same meaning as in section 2 of the Civil Aviation Act 1990
+  **aircraft** has the same meaning as in section 5 of the Civil Aviation Act 2023
 
   **amenity values** means those natural or physical qualities and characteristics of an area that contribute to people's appreciation of its pleasantness, aesthetic coherence, and cultural and recreational attributes
 
@@ -429,6 +429,7 @@
 ## History
 
 - Section 2(1) *aerodrome*: repealed, on 20 April 2010, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 2(1) *aircraft*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) *approved form*: inserted, on 31 December 2000, by section 3(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 2(1) *approved form*: amended, on 1 July 2011, by section 12 of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 2(1) *Authority* or *EPA*: substituted, on 1 July 2011, by section 4 of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
