@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Civil Aviation Act 2023 (2023 No 10): sections 475, 476, 486
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Family Violence (Amendments) Act 2018 (2018 No 47): section 31
@@ -35,15 +37,11 @@ Aviation Crimes Amendment Act 2007
 
 Civil Aviation Amendment Act 2004 (2004 No 8): section 41(3)
 
-Civil Aviation Amendment Act 2002 (2002 No 15): section 43
-
 Aviation Crimes Amendment Act 1999
 
 Extradition Act 1999 (1999 No 55): section 111
 
 Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): section 5(4)
-
-Civil Aviation Act 1990 (1990 No 98): section 101(1)
 
 Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28): section 33(2)﻿(a)
 

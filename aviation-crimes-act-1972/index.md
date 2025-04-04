@@ -23,7 +23,7 @@
 
 *Taking firearms, explosives, etc, on to aircraft*
 
-- [Section 11: Taking firearms, explosives, etc, on to aircraft or into sterile area or security enhanced area](sections/0011-taking-firearms-explosives-etc-on-to-aircraft-or-into-sterile-area-or.md)
+- [Section 11: Taking firearms, explosives, etc, on to aircraft or into landside security area, sterile area, or security enhanced area](sections/0011-taking-firearms-explosives-etc-on-to-aircraft-or-into-landside-securit.md)
 
 *Search of passengers, baggage, and cargo*
 
