@@ -56,19 +56,19 @@ The principal Act is amended by inserting, after Part 2, the following Part:
 
 - **(7)** The Director must maintain a register of current medical certificates issued under this section.
 
-- **(8)** Any decision made under this section by the Director in relation to a medical certificate other than a decision under subsection (5)(b) is subject to section 27L (review of decisions regarding medical certificates or applications).
+- **(8)** Any decision made under this section by the Director in relation to a medical certificate other than a decision under subsection (5)﻿(b) is subject to section 27L (review of decisions regarding medical certificates or applications).
 
 ## 27C: Changes in medical condition of licence holder
 
-- **(1)** Subject to any directions that the Director may issue under section 27G(1)(b), if a licence holder is aware of, or has reasonable grounds to suspect, any change in his or her medical condition or the existence of any previously undetected medical condition that may interfere with the safe exercise of the privileges to which his or her medical certificate relates, the licence holder—
+- **(1)** Subject to any directions that the Director may issue under section 27G(1)﻿(b), if a licence holder is aware of, or has reasonable grounds to suspect, any change in his or her medical condition or the existence of any previously undetected medical condition that may interfere with the safe exercise of the privileges to which his or her medical certificate relates, the licence holder—
 
   - **(a)** must advise the Director of the change as soon as practicable; and
 
   - **(b)** may not exercise the privileges to which the licence holder's medical certificate relates.
 
-- **(2)** Subject to any directions that the Director may issue under section 27G(1)(b), if an aviation examiner or medical examiner or operator is aware of, or has reasonable grounds to suspect, any change in the medical condition of a licence holder or the existence of any previously undetected medical condition in the licence holder that may interfere with the safe exercise of the privileges to which the licence holder's medical certificate relates, the aviation examiner or medical examiner or operator must advise both the licence holder and the Director of the change as soon as practicable.
+- **(2)** Subject to any directions that the Director may issue under section 27G(1)﻿(b), if an aviation examiner or medical examiner or operator is aware of, or has reasonable grounds to suspect, any change in the medical condition of a licence holder or the existence of any previously undetected medical condition in the licence holder that may interfere with the safe exercise of the privileges to which the licence holder's medical certificate relates, the aviation examiner or medical examiner or operator must advise both the licence holder and the Director of the change as soon as practicable.
 
-- **(3)** Subject to any directions that the Director may issue under section 27G(1)(b), if a registered medical practitioner has reasonable grounds to believe that a person is a licence holder and is aware, or has reasonable grounds to suspect, that the licence holder has a medical condition that may interfere with the safe exercise of the privileges to which the licence holder's medical certificate relates, the registered medical practitioner must, as soon as practicable,—
+- **(3)** Subject to any directions that the Director may issue under section 27G(1)﻿(b), if a registered medical practitioner has reasonable grounds to believe that a person is a licence holder and is aware, or has reasonable grounds to suspect, that the licence holder has a medical condition that may interfere with the safe exercise of the privileges to which the licence holder's medical certificate relates, the registered medical practitioner must, as soon as practicable,—
 
   - **(a)** inform the licence holder that the Director will be advised of the condition; and
 
@@ -138,7 +138,7 @@ The Director may, on receiving an application for a medical certificate from a l
 
 - **(2)** Before issuing general directions under subsection (1), the Director must consult with those persons, health professionals with aviation medical experience, representative groups within the aviation industry or elsewhere, government departments, and Crown agencies that he or she considers appropriate.
 
-- **(3)** General directions issued in relation to the matters specified in subsection (1)(a) or (c) must be—
+- **(3)** General directions issued in relation to the matters specified in subsection (1)﻿(a) or (c) must be—
 
   - **(a)** notified in writing to aviation examiners or medical examiners; and
 
@@ -210,9 +210,9 @@ The Director may, on receiving an application for a medical certificate from a l
 
 - **(4)** Any notice issued under this section must state the grounds for the Director's decision.
 
-- **(5)** A notice of suspension issued under subsection (1)(a) or subsection (2)(a) or subsection (3)(a)(i) remains in force until the Director determines what action, if any, referred to in subsection (7) is to be taken, but any such suspension expires 10 working days after the date that the suspension is imposed unless, before the expiry of that 10-working-day period, the Director extends the suspension for a further specified period not exceeding 10 working days (the aggregate suspension period may not exceed 20 working days after the date on which the suspension is imposed).
+- **(5)** A notice of suspension issued under subsection (1)﻿(a) or subsection (2)﻿(a) or subsection (3)﻿(a)﻿(i) remains in force until the Director determines what action, if any, referred to in subsection (7) is to be taken, but any such suspension expires 10 working days after the date that the suspension is imposed unless, before the expiry of that 10-working-day period, the Director extends the suspension for a further specified period not exceeding 10 working days (the aggregate suspension period may not exceed 20 working days after the date on which the suspension is imposed).
 
-- **(6)** Any conditions, restrictions, or endorsements that are imposed or made under subsection (1)(b) or subsection (2)(c) or subsection (3)(a)(iii) remain in force until the Director determines what action, if any, referred to in subsection (7) is to be taken, but any of those conditions, restrictions, or endorsements expire 10 working days after the date that they are imposed unless, before the expiry of that 10-working-day period, the Director extends the conditions, restrictions, or endorsements for a further specified period not exceeding 10 working days (the aggregate period may not exceed 20 working days after the date on which the conditions, restrictions, or endorsements are imposed).
+- **(6)** Any conditions, restrictions, or endorsements that are imposed or made under subsection (1)﻿(b) or subsection (2)﻿(c) or subsection (3)﻿(a)﻿(iii) remain in force until the Director determines what action, if any, referred to in subsection (7) is to be taken, but any of those conditions, restrictions, or endorsements expire 10 working days after the date that they are imposed unless, before the expiry of that 10-working-day period, the Director extends the conditions, restrictions, or endorsements for a further specified period not exceeding 10 working days (the aggregate period may not exceed 20 working days after the date on which the conditions, restrictions, or endorsements are imposed).
 
 - **(7)** If a notice is issued under subsection (1) or subsection (2) or subsection (3), the Director may, by written notice, take 1 or more of the following actions:
 
@@ -226,7 +226,7 @@ The Director may, on receiving an application for a medical certificate from a l
 
   - **(e)** cancel the suspension.
 
-- **(8)** If the Director revokes a medical certificate under subsection (2)(b) or subsection (3)(a)(ii) or subsection (7)(d) or subsection (11) or imposes any conditions, restrictions, or endorsements on a medical certificate under subsection (7)(a) or disqualifies a licence holder under subsection (7)(c), the licence holder has 20 working days from the date of the decision to ask the convener to review the decision under section 27L, after which time the decision may not be referred to the convener.
+- **(8)** If the Director revokes a medical certificate under subsection (2)﻿(b) or subsection (3)﻿(a)﻿(ii) or subsection (7)﻿(d) or subsection (11) or imposes any conditions, restrictions, or endorsements on a medical certificate under subsection (7)﻿(a) or disqualifies a licence holder under subsection (7)﻿(c), the licence holder has 20 working days from the date of the decision to ask the convener to review the decision under section 27L, after which time the decision may not be referred to the convener.
 
 - **(9)** A person who has had his or her medical certificate revoked, withdrawn, or suspended or who is disqualified from holding the medical certificate for a specified period must surrender the medical certificate to the Director, a person authorised by the Director, or a member of the police.
 
@@ -294,19 +294,19 @@ The Director may, on receiving an application for a medical certificate from a l
 
 - **(1)** A licence holder or an applicant may, within 20 working days of a decision being made, ask the convener in writing to review the following decisions made by the Director about that person's medical certificate or application:
 
-  - **(a)** any decision made under section 27B, other than a decision made under section 27B(5)(b):
+  - **(a)** any decision made under section 27B, other than a decision made under section 27B(5)﻿(b):
 
   - **(b)** any decision made under section 27I, other than a decision made under—
 
     - **(i)** section 27I(1); or
 
-    - **(ii)** section 27I(2)(a); or
+    - **(ii)** section 27I(2)﻿(a); or
 
-    - **(iii)** section 27I(2)(c); or
+    - **(iii)** section 27I(2)﻿(c); or
 
-    - **(iv)** section 27I(3)(a)(i); or
+    - **(iv)** section 27I(3)﻿(a)﻿(i); or
 
-    - **(v)** section 27I(3)(a)(iii).
+    - **(v)** section 27I(3)﻿(a)﻿(iii).
 
 - **(2)** If such a request is made, the convener must, as soon as practicable, review the decision.
 
@@ -422,7 +422,7 @@ The Director may, on receiving an application for a medical certificate from a l
 
 ## 27P: Right of appeal to District Court
 
-Any person affected by a decision of the Director under section 27B (other than a decision made under section 27B(5)(b)), section 27I(7), section 27I(11), section 27L, or section 27M has a right of appeal to a District Court under section 66.
+Any person affected by a decision of the Director under section 27B (other than a decision made under section 27B(5)﻿(b)), section 27I(7), section 27I(11), section 27L, or section 27M has a right of appeal to a District Court under section 66.
 
 ## 27Q: Transitional provisions
 
@@ -446,7 +446,7 @@ Any person affected by a decision of the Director under section 27B (other than 
 
   - **(c)** the Director may designate, by issuing an aviation document under section 9, 1 or more aviation examiners to conduct specified examinations that the Director may require under this Part.
 
-- **(3)** In the absence of rules under section 30(b)(x) or section 30(b)(xi), the Minister must establish the criteria for the grant of delegations, including—
+- **(3)** In the absence of rules under section 30(b)﻿(x) or section 30(b)﻿(xi), the Minister must establish the criteria for the grant of delegations, including—
 
   - **(a)** any requirements for the grant of delegations by the Director under section 27O(2); and
 
