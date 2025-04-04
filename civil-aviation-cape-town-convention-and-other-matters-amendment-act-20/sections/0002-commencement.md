@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 2(1): sections 12–14 brought into force, on 1 November 2010, by the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act Commencement Order 2010 (SR 2010/365).
+- Section 2(1): sections 12–14 brought into force, on 1 November 2010, by clause 2 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act Commencement Order 2010 (SR 2010/365).

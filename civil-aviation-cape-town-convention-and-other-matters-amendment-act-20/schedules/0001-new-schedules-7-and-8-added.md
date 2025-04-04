@@ -62,7 +62,7 @@ In this Convention, except where the context otherwise requires, the following t
 
   - **(iii)** any other person having rights in or over the object;
 
-- **(n)** internal transaction means a transaction of a type listed in Article 2(2)(a) to (c) where the centre of the main interests of all parties to such transaction is situated, and the relevant object located (as specified in the Protocol), in the same Contracting State at the time of the conclusion of the contract and where the interest created by the transaction has been registered in a national registry in that Contracting State which has made a declaration under Article 50(1);
+- **(n)** internal transaction means a transaction of a type listed in Article 2(2)﻿(a) to (c) where the centre of the main interests of all parties to such transaction is situated, and the relevant object located (as specified in the Protocol), in the same Contracting State at the time of the conclusion of the contract and where the interest created by the transaction has been registered in a national registry in that Contracting State which has made a declaration under Article 50(1);
 
 - **(o)** international interest means an interest held by a creditor to which Article 2 applies;
 
@@ -78,7 +78,7 @@ In this Convention, except where the context otherwise requires, the following t
 
 - **(u)** object means an object of a category to which Article 2 applies;
 
-- **(v)** pre-existing right or interest means a right or interest of any kind in or over an object created or arising before the effective date of this Convention as defined by Article 60(2)(a);
+- **(v)** pre-existing right or interest means a right or interest of any kind in or over an object created or arising before the effective date of this Convention as defined by Article 60(2)﻿(a);
 
 - **(w)** proceeds means money or non-money proceeds of an object arising from the total or partial loss or physical destruction of the object or its total or partial confiscation, condemnation or requisition;
 
@@ -96,7 +96,7 @@ In this Convention, except where the context otherwise requires, the following t
 
 - **(dd)** registrable non-consensual right or interest means a non-consensual right or interest registrable pursuant to a declaration deposited under Article 40;
 
-- **(ee)** Registrar means, in respect of the Protocol, the person or body designated by that Protocol or appointed under Article 17(2)(b);
+- **(ee)** Registrar means, in respect of the Protocol, the person or body designated by that Protocol or appointed under Article 17(2)﻿(b);
 
 - **(ff)** regulations means regulations made or approved by the Supervisory Authority pursuant to the Protocol;
 
@@ -250,9 +250,9 @@ A remedy shall be deemed to be exercised in a commercially reasonable manner whe
 
 A chargee proposing to sell or grant a lease of an object under paragraph 1 shall give reasonable prior notice in writing of the proposed sale or lease to:
 
-- **(a)** interested persons specified in Article 1(m)(i) and (ii); and
+- **(a)** interested persons specified in Article 1(m)﻿(i) and (ii); and
 
-- **(b)** interested persons specified in Article 1(m)(iii) who have given notice of their rights to the chargee within a reasonable time prior to the sale or lease.
+- **(b)** interested persons specified in Article 1(m)﻿(iii) who have given notice of their rights to the chargee within a reasonable time prior to the sale or lease.
 
 ## 5.
 
@@ -278,12 +278,12 @@ The court shall grant an application under the preceding paragraph only if the a
 
 ## 4.
 
-At any time after default as provided in Article 11 and before sale of the charged object or the making of an order under paragraph 2, the chargor or any interested person may discharge the security interest by paying in full the amount secured, subject to any lease granted by the chargee under Article 8(1)(b) or ordered under Article 8(2).
+At any time after default as provided in Article 11 and before sale of the charged object or the making of an order under paragraph 2, the chargor or any interested person may discharge the security interest by paying in full the amount secured, subject to any lease granted by the chargee under Article 8(1)﻿(b) or ordered under Article 8(2).
 Where, after such default, the payment of the amount secured is made in full by an interested person other than the debtor, that person is subrogated to the rights of the chargee.
 
 ## 5.
 
-Ownership or any other interest of the chargor passing on a sale under Article 8(1)(b) or passing under paragraph 1 or 2 of this Article is free from any other interest over which the chargee’s security interest has priority under the provisions of Article 29.
+Ownership or any other interest of the chargor passing on a sale under Article 8(1)﻿(b) or passing under paragraph 1 or 2 of this Article is free from any other interest over which the chargee’s security interest has priority under the provisions of Article 29.
 
 ### Article 10: Remedies of conditional seller or lessor
 
@@ -857,11 +857,11 @@ Any such agreement shall be in writing or otherwise concluded in accordance with
 
 ## 1.
 
-The courts of a Contracting State chosen by the parties and the courts of the Contracting State on the territory of which the object is situated have jurisdiction to grant relief under Article 13(1)(a), (b), (c) and Article 13(4) in respect of that object.
+The courts of a Contracting State chosen by the parties and the courts of the Contracting State on the territory of which the object is situated have jurisdiction to grant relief under Article 13(1)﻿(a), (b), (c) and Article 13(4) in respect of that object.
 
 ## 2.
 
-Jurisdiction to grant relief under Article 13(1)(d) or other interim relief by virtue of Article 13(4) may be exercised either:
+Jurisdiction to grant relief under Article 13(1)﻿(d) or other interim relief by virtue of Article 13(4) may be exercised either:
 
 - **(a)** by the courts chosen by the parties; or
 
@@ -1268,7 +1268,7 @@ The following provisions of the Convention apply as if references to an agreemen
 
 Articles 3 and 4;
 
-Article 16(1)(a);
+Article 16(1)﻿(a);
 
 Article 19(4);
 
@@ -1330,7 +1330,7 @@ In such case, that person is entitled to assert rights and interests under the C
 
 ### Article VII: Description of aircraft objects
 
-A description of an aircraft object that contains its manufacturer’s serial number, the name of the manufacturer and its model designation is necessary and sufficient to identify the object for the purposes of Article 7(c) of the Convention and Article V(1)(c) of this Protocol.
+A description of an aircraft object that contains its manufacturer’s serial number, the name of the manufacturer and its model designation is necessary and sufficient to identify the object for the purposes of Article 7(c) of the Convention and Article V(1)﻿(c) of this Protocol.
 
 ### Article VIII: Choice of law
 
@@ -1385,9 +1385,9 @@ The registry authority in a Contracting State shall, subject to any applicable s
 
 A chargee proposing to procure the de-registration and export of an aircraft under paragraph 1 otherwise than pursuant to a court order shall give reasonable prior notice in writing of the proposed de-registration and export to:
 
-- **(a)** interested persons specified in Article 1(m)(i) and (ii) of the Convention; and
+- **(a)** interested persons specified in Article 1(m)﻿(i) and (ii) of the Convention; and
 
-- **(b)** interested persons specified in Article 1(m)(iii) of the Convention who have given notice of their rights to the chargee within a reasonable time prior to the de-registration and export.
+- **(b)** interested persons specified in Article 1(m)﻿(iii) of the Convention who have given notice of their rights to the chargee within a reasonable time prior to the de-registration and export.
 
 ### Article X: Modification of provisions regarding relief pending final determination
 
@@ -1405,7 +1405,7 @@ Article 13(1) of the Convention applies with the following being added immediate
 
 - **(“(e))** if at any time the debtor and the creditor specifically agree, sale and application of proceeds therefrom”,
 
-and Article 43(2) applies with the insertion after the words Article 13(1)(d) of the words and (e).
+and Article 43(2) applies with the insertion after the words Article 13(1)﻿(d) of the words and (e).
 
 ## 4.
 
@@ -1642,7 +1642,7 @@ For the purposes of Article 25(2) of the Convention and in the circumstances the
 
 ## 3.
 
-The fees referred to in Article 17(2)(h) of the Convention shall be determined so as to recover the reasonable costs of establishing, operating and regulating the International Registry and the reasonable costs of the Supervisory Authority associated with the performance of the functions, exercise of the powers, and discharge of the duties contemplated by Article 17(2) of the Convention.
+The fees referred to in Article 17(2)﻿(h) of the Convention shall be determined so as to recover the reasonable costs of establishing, operating and regulating the International Registry and the reasonable costs of the Supervisory Authority associated with the performance of the functions, exercise of the powers, and discharge of the duties contemplated by Article 17(2) of the Convention.
 
 ## 4.
 

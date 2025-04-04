@@ -94,4 +94,4 @@ New section 42: insert after section 41:
 
 Rule 47.69: add:
 
-- **(c)** Despite paragraph (a)(1), the holder of a certificate of registration may not request the Director to revoke the certificate for the aircraft if the Authority has recorded an irrevocable de-registration and export request authorisation submitted under section 109 of the Act in relation to the aircraft.
+- **(c)** Despite paragraph (a)﻿(1), the holder of a certificate of registration may not request the Director to revoke the certificate for the aircraft if the Authority has recorded an irrevocable de-registration and export request authorisation submitted under section 109 of the Act in relation to the aircraft.

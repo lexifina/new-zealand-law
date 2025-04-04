@@ -8,7 +8,7 @@ The following section is inserted after section 34:
 
 - **(2)** The Minister must have regard to the criteria specified in section 33(2) before making a recommendation under subsection (1).
 
-- **(3)** Sections 32(1)(a) and 34(1) do not apply to an ordinary rule made by Order in Council under subsection (1).
+- **(3)** Sections 32(1)﻿(a) and 34(1) do not apply to an ordinary rule made by Order in Council under subsection (1).
 
 - **(4)** An ordinary rule or an amendment to an ordinary rule made by Order in Council under subsection (1) must be published as part of the rules as if the Minister had made the rule or the amendment to the rule.
 
