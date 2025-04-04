@@ -15,7 +15,7 @@
 - [Section 6: Liability of the Crown in tort](sections/0006-liability-of-the-crown-in-tort.md)
 - [Section 7: Provisions as to industrial property](sections/0007-provisions-as-to-industrial-property.md)
 - [Section 8: Application of law as to indemnity, contribution, and joint and several tortfeasors](sections/0008-application-of-law-as-to-indemnity-contribution-and-joint-and-several.md)
-- [Section 9: Crown not liable to pay compensation or damages for death or disablement of members of New Zealand armed forces where pension may be claimed](sections/0009-crown-not-liable-to-pay-compensation-or-damages-for-death-or-disableme.md)
+- [Section 9: Crown not liable to pay compensation or damages for death or disablement of members of New Zealand armed forces where pension may be claimed](sections/0009-crown-not-liable-to-pay-compensation-or-damages-for-death-or-disableme.md) *(repealed)*
 - [Section 10: Claims in respect of visiting forces](sections/0010-claims-in-respect-of-visiting-forces.md) *(repealed)*
 - [Section 11: Saving in respect of acts done under prerogative and statutory powers](sections/0011-saving-in-respect-of-acts-done-under-prerogative-and-statutory-powers.md)
 

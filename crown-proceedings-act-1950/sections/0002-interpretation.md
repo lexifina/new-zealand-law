@@ -30,8 +30,6 @@
 
   **servant**, in relation to the Crown, means any servant of the Sovereign, and accordingly (but without prejudice to the generality of the foregoing provision) includes a Minister of the Crown, and a member of the New Zealand armed forces; but does not include the Governor-General, or any Judge, District Court Judge, Justice of the Peace, Community Magistrate, or other judicial officer
 
-  **service aircraft** means any aircraft within the meaning of the Civil Aviation Act 1990 which is being used exclusively for the purposes of the Armed Forces of New Zealand
-
   **ship** includes every description of vessel used in navigation not propelled by oars
 
   **the Sovereign** or **the Crown** means the Sovereign in right of his or her Government in New Zealand
@@ -56,4 +54,4 @@
 - Section 2(1) *servant*: inserted, on 2 October 1958, by section 2 of the Crown Proceedings Amendment Act 1958 (1958 No 61).
 - Section 2(1) *servant*: amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 2(1) *servant*: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 2(1) *service aircraft*: replaced, on 1 September 1990, by section 101(3) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2(1) *service aircraft*: repealed, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).

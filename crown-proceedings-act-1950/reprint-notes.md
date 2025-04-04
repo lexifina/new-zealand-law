@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Civil Aviation Act 2023 (2023 No 10): section 486
+
 Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72): section 86
 
 Public Service Act 2020 (2020 No 40): section 135
@@ -41,8 +43,6 @@ Judicial Review Procedure Act 2016 (2016 No 50): section 24
 District Court Act 2016 (2016 No 49): section 261
 
 Senior Courts Act 2016 (2016 No 48): section 183(b)
-
-Veterans’ Support Act 2014 (2014 No 56): section 278
 
 Food Act 2014 (2014 No 32): section 447
 
@@ -68,11 +68,7 @@ District Courts Amendment Act 1998 (1998 No 76): section 7
 
 Te Ture Whenua Maori Act 1993 (1993 No 4): section 362(2)
 
-Civil Aviation Amendment Act 1991 (1991 No 116): section 12
-
 District Courts Amendment Act 1991 (1991 No 61): section 22
-
-Civil Aviation Act 1990 (1990 No 98): section 101(3)
 
 Public Finance Act 1989 (1989 No 44): section 83(7)
 
@@ -93,8 +89,6 @@ Crown Proceedings Amendment Act 1974 (1974 No 81)
 Judicature Amendment Act 1972 (1972 No 130): sections 14(1), 18(3)
 
 Crown Proceedings Amendment Act 1969 (1969 No 74)
-
-Crown Proceedings Amendment Act 1962 (1962 No 120)
 
 Carriage by Air Act 1962 (1962 No 19): section 14
 
