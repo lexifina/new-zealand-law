@@ -16,7 +16,7 @@
 
   - **(a)** the Comptroller of Customs, if the regulations relate to the processing of travellers by Customs:
 
-  - **(b)** the General Manager of the Aviation Security Service if the regulations relate to the processing of travellers by the Aviation Security Service.
+  - **(b)** the Director of Civil Aviation if the regulations relate to the processing of travellers by the Aviation Security Service.
 
 - **(4)** The process for consultation must, to the extent practicable in the circumstances, include—
 
@@ -25,3 +25,7 @@
   - **(b)** providing a reasonable opportunity for interested persons to make submissions.
 
 - **(5)** A failure to comply with this section does not affect the validity of any regulations.
+
+## History
+
+- Section 13(3)﻿(b): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).

@@ -8,9 +8,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** the Customs and Excise Act 2018, Customs:
 
-- **(c)** the Civil Aviation Act 1990, the Aviation Security Service
+- **(c)** the Civil Aviation Act 2023, the Aviation Security Service
 
-**Aviation Security Service** means the Aviation Security Service established and continued by the Civil Aviation Authority under section 72B(2)﻿(ca) of the Civil Aviation Act 1990
+**Aviation Security Service** means the Aviation Security Service established and continued by the Civil Aviation Authority under section 23(d) of the Civil Aviation Act 2023
 
 **chief executive** means one of the following:
 
@@ -18,7 +18,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** in relation to Customs, the Comptroller of Customs:
 
-- **(c)** in relation to the Aviation Security Service, the General Manager of the Aviation Security Service
+- **(c)** in relation to the Aviation Security Service, the Director of Civil Aviation
 
 **cost recovery period** means—
 
@@ -42,7 +42,7 @@ In this Act, unless the context otherwise requires,—
 
 **Minister** means the Minister for Primary Industries
 
-**operator**, in relation to an international airport, means the holder of an aerodrome operating certificate issued in relation to the international airport in accordance with a rule made under section 30 or 34A of the Civil Aviation Act 1990
+**operator**, in relation to an international airport, means the holder of an aerodrome operating certificate issued in relation to the international airport in accordance with a rule made under section 52 or 63 of the Civil Aviation Act 2023
 
 **prescribed charge** means a charge prescribed or provided for by regulations made under section 11
 
@@ -54,9 +54,9 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** ascertain whether any or all of the goods may be cleared for entry into New Zealand under section 26 of that Act; or
 
-- **(b)** the activities carried out at international airports by the Aviation Security Service under the Civil Aviation Act 1990 to—
+- **(b)** the activities carried out at international airports by the Aviation Security Service under the Civil Aviation Act 2023 to—
 
-  - **(i)** screen the traveller and the traveller's baggage; and
+  - **(i)** search the traveller and the traveller's baggage; and
 
   - **(ii)** ensure the safety and security of the civil aviation system; or
 
@@ -79,5 +79,11 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 4 *agency* paragraph (b): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 4 *agency* paragraph (c): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 4 *Aviation Security Service*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 4 *chief executive* paragraph (c): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 4 *Customs*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 4 *operator*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 4 *processing* paragraph (b): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 4 *processing* paragraph (b)﻿(i): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 4 *processing* paragraph (c): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
