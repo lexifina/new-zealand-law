@@ -2,7 +2,7 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **aircraft** has the same meaning as in section 2 of the Civil Aviation Act 1990
+  **aircraft** has the same meaning as in section 5 of the Civil Aviation Act 2023
 
   **approved** means approved by the Minister
 
@@ -95,6 +95,7 @@
 ## History
 
 - Section 2(1) *aircraft*: substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 2(1) *aircraft*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) *aquatic life*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) *Board*: inserted, on 10 April 1990, by section 106 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *Conservation Authority*: inserted, on 10 April 1990, by section 106 of the Conservation Law Reform Act 1990 (1990 No 31).

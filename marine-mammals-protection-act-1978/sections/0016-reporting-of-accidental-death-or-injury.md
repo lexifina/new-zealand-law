@@ -1,6 +1,6 @@
 # Section 16: Reporting of accidental death or injury
 
-- **(1)** Where any person, in the course of fishing pursuant to any licence, permit, or permission granted or given under the Fisheries Act 1983, accidentally or incidentally kills or injures a marine mammal he shall—
+- **(1)** Where any person, in the course of fishing pursuant to any licence, permit, or permission granted or given under the Fisheries Act 1996, accidentally or incidentally kills or injures a marine mammal he shall—
 
   - **(a)** if fishing from a vessel, record the event in the vessel's log and report the event in writing to an officer or a fishery officer (as defined in section 2(1) of the Fisheries Act 1996) not later than 48 hours after the arrival of the vessel in port; and
 
@@ -26,6 +26,7 @@
 
 ## History
 
+- Section 16(1): editorial change made by the PCO, on 18 March 2026, under sections 86(1) and 87(l)﻿(iii) and (iv) of the Legislation Act 2019 (2019 No 58).
 - Section 16(1): amended, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 16(1): amended, on 1 October 1983, by section 108(1) of the Fisheries Act 1983 (1983 No 14).
 - Section 16(1)﻿(a): amended, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
