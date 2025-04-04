@@ -8,8 +8,6 @@ Insert in section 2(1), after *aviation security officer*:
 
 **carrier and contract** in relation to any contract of carriage, have the same meanings as in section 91U of the Civil Aviation Act 1990, whether the contract of carriage is for international carriage or domestic carriage; and passenger includes a person who has reported to a servant or agent of the carrier for the purpose of going on board an aircraft pursuant to a contract to carry him or her as a passenger
 
-.
-
 Insert, in section 2(1), after the definition of *ordinarily resident in New Zealand*, the following definition:
 
 **passenger** means a person carried under a contract for carriage other than a person—
@@ -18,13 +16,11 @@ Insert, in section 2(1), after the definition of *ordinarily resident in New Zea
 
 - **(b)** carried for the sole purpose of receiving or giving instruction in the control or navigation of aircraft in flight
 
-.
-
 Repeal the definition of *baggage*, *cargo*, *carrier*, *contract*, and *passenger* in section 2(1).
 
 ### Civil Aviation Amendment Act 2002 (2002 No 15)
 
-> The item relating to the Civil Aviation Amendment Act 2002 was repealed, as from 1 December 2004, by section 12(1) Civil Aviation Amendment Act (No 2) 2004 (2004 No 95). *See* section 13 of that Act for the transitional provisions relating to rules.
+> The item relating to the Civil Aviation Amendment Act 2002 was repealed, as from 1 December 2004, by section 12(1) Civil Aviation Amendment Act (No 2) 2004 (2004 No 95). *See* section 13 of that Act for the transitional provisions relating to rules.
 
 ### Crimes Act 1961 (1961 No 43)
 
@@ -32,7 +28,7 @@ Insert in sections 8(7) and 400(2), after the expression 1994, the words or Part
 
 ### Goods and Services Tax Act 1985 (1985 No 141)
 
-Omit from section 11A(1)(b) the words the Carriage by Air Act 1967, and substitute the words that Act.
+Omit from section 11A(1)﻿(b) the words the Carriage by Air Act 1967, and substitute the words that Act.
 
 ### Judicature Act 1908 (1908 No 89)
 

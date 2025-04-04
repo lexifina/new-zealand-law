@@ -7,5 +7,3 @@ Section 80 of the principal Act is amended by inserting, after paragraph (e), th
   - **(i)** the Commissioner of Police is satisfied that the provision of those services to the New Zealand Police is necessary to enable the New Zealand Police to carry out its security duties; and
 
   - **(ii)** the Aviation Security Service is satisfied that the provision of those services to the New Zealand Police will not compromise aviation security:
-
-.

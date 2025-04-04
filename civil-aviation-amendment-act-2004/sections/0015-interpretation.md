@@ -7,5 +7,3 @@ Section 27A(1) of the principal Act is amended by repealing the definition of *m
 - **(a)** issued by the Director under this Part to an applicant or licence holder; or
 
 - **(b)** recognised by the Director under the rules
-
-.

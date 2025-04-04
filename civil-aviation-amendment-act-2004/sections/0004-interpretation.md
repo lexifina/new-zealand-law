@@ -4,7 +4,7 @@
 
   **ANZA** means Australia New Zealand Aviation
 
-  **ANZA mutual recognition agreements** means the agreements or arrangements specified in regulations made under section 100(1)(ed)
+  **ANZA mutual recognition agreements** means the agreements or arrangements specified in regulations made under section 100(1)﻿(ed)
 
   **Australia** means the Commonwealth of Australia; and, when used in a geographical sense, includes any external territory of Australia
 
@@ -22,8 +22,6 @@
 
   **New Zealand temporary stop notice** means a notice issued under section 11C(1)
 
-  .
-
 - **(2)** Section 2 of the principal Act is amended by repealing the definition of *dangerous goods*, and substituting the following definition:
 
   **dangerous goods** means articles or substances that are capable of posing risk to health, safety, property, or the environment and—
@@ -31,8 +29,6 @@
   - **(a)** are listed in, or classified in accordance with, the ICAO's Technical Instructions for the Safe Transport of Dangerous Goods by Air ; or
 
   - **(b)** have properties that would result in the articles or substances being classified as dangerous goods under the ICAO's Technical Instructions for the Safe Transport of Dangerous Goods by Air
-
-  .
 
 - **(3)** Section 2 of the principal Act is amended by adding the following definition:
 

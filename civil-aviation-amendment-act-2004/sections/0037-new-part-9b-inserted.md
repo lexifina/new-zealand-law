@@ -84,7 +84,7 @@ The principal Act is amended by inserting, after Part 9A, the following Part:
 
   - **(d)** any special agreement under which the contracting carrier assumes obligations not imposed by this Part, or any waiver of rights conferred by this Part, does not affect the actual carrier unless agreed to by the actual carrier.
 
-- **(2)** An act or omission specified in subsection (1)(c) does not subject the actual carrier to liability exceeding the limits specified in section 91ZC.
+- **(2)** An act or omission specified in subsection (1)﻿(c) does not subject the actual carrier to liability exceeding the limits specified in section 91ZC.
 
 ## 91Y: Provisions if carriage performed by successive carriers
 
@@ -239,5 +239,3 @@ This Part does not—
 ## 91ZM: Combined carriage
 
 If a contract of carriage made with an air carrier provides for the carriage to be performed partly by air and partly by a mode of carriage other than by air, this Part applies only to the carriage by air.
-
-.

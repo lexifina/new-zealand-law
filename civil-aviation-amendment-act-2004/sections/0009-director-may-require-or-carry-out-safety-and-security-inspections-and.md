@@ -1,6 +1,6 @@
 # Section 9: Director may require or carry out safety and security inspections and monitoring
 
-- **(1)** Section 15(1)(a) of the principal Act is amended by inserting, after the words aviation document, the words or an Australian AOC with ANZA privileges.
+- **(1)** Section 15(1)﻿(a) of the principal Act is amended by inserting, after the words aviation document, the words or an Australian AOC with ANZA privileges.
 
 - **(2)** Section 15 of the principal Act is amended by inserting, after subsection (1), the following subsection:
 

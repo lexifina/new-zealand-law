@@ -10,11 +10,11 @@
 
   - **(ab)** in the case of an Australian AOC with ANZA privileges, a breach of the Civil Aviation 1988 (Aust) or of regulations or orders made under that Act is being, or is about to be, committed; or
 
-- **(4)** Section 24(2)(b) of the principal Act is amended by inserting, after the word document, the words or Australian AOC with ANZA privileges.
+- **(4)** Section 24(2)﻿(b) of the principal Act is amended by inserting, after the word document, the words or Australian AOC with ANZA privileges.
 
 - **(5)** Section 24(3) of the principal Act is amended by inserting, after the word authorised, the words to have access to or.
 
-- **(6)** Section 24(3)(a) of the principal Act is amended by inserting, after the word Act, the words or, in the case of an Australian AOC with ANZA privileges, under Australian law.
+- **(6)** Section 24(3)﻿(a) of the principal Act is amended by inserting, after the word Act, the words or, in the case of an Australian AOC with ANZA privileges, under Australian law.
 
 - **(7)** Section 24(3) of the principal Act is amended by repealing paragraph (b), and substituting the following paragraph:
 

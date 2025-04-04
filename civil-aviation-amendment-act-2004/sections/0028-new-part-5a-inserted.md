@@ -52,7 +52,7 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
 - **(2)** To avoid doubt, a person may, in respect of an unruly passenger offence, be arrested, charged, remanded in custody, or released on bail before the Attorney-General decides whether or not to consent to proceedings.
 
-- **(3)** Despite subsection (1)(b), proceedings for an unruly passenger offence committed on a foreign aircraft outside of New Zealand may be commenced without the Attorney-General's consent if—
+- **(3)** Despite subsection (1)﻿(b), proceedings for an unruly passenger offence committed on a foreign aircraft outside of New Zealand may be commenced without the Attorney-General's consent if—
 
   - **(a)** a copy of the infringement notice is filed under section 65S(1); or
 
@@ -66,9 +66,9 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
 ## 65E: Proceedings for offences
 
-- **(1)** Subject to section 65Q(2), the offences specified in this Part (except sections 65F and 65G(1)(d)) are triable summarily.
+- **(1)** Subject to section 65Q(2), the offences specified in this Part (except sections 65F and 65G(1)﻿(d)) are triable summarily.
 
-- **(2)** The offences specified in sections 65F and 65G(l)(d) are triable on indictment.
+- **(2)** The offences specified in sections 65F and 65G(l)﻿(d) are triable on indictment.
 
 - **(3)** Despite anything to the contrary in the Summary Proceedings Act 1957, any information for an offence referred to in subsection (1) may be laid at any time within 12 months after the date of the offence.
 
@@ -94,11 +94,11 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
   - **(d)** intentionally interferes with the performance by a crew member of his or her duties.
 
-- **(2)** Every person who commits an offence against subsection (1)(a) or (b) or (c) is liable to a fine not exceeding $5,000.
+- **(2)** Every person who commits an offence against subsection (1)﻿(a) or (b) or (c) is liable to a fine not exceeding $5,000.
 
-- **(3)** Every person who commits an offence against subsection (1)(d) is liable to imprisonment for a term not exceeding 2 years or a fine not exceeding $10,000.
+- **(3)** Every person who commits an offence against subsection (1)﻿(d) is liable to imprisonment for a term not exceeding 2 years or a fine not exceeding $10,000.
 
-- **(4)** It is a defence in a prosecution under subsection (1)(a) for using offensive or insulting words if the defendant proves that he or she had reasonable grounds to believe that his or her words would not be overheard by a crew member.
+- **(4)** It is a defence in a prosecution under subsection (1)﻿(a) for using offensive or insulting words if the defendant proves that he or she had reasonable grounds to believe that his or her words would not be overheard by a crew member.
 
 ## 65H: Interference with aircraft
 
@@ -116,9 +116,9 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
 - **(2)** Every person who commits an offence against—
 
-  - **(a)** subsection (1)(a) is liable to a fine not exceeding $5,000:
+  - **(a)** subsection (1)﻿(a) is liable to a fine not exceeding $5,000:
 
-  - **(b)** subsection (1)(b) is liable to a fine not exceeding $3,000.
+  - **(b)** subsection (1)﻿(b) is liable to a fine not exceeding $3,000.
 
 - **(3)** For the purposes of this section, a person is intoxicated if the pilot-in-command (or senior flight attendant authorised by the pilot-in-command for this purpose) has reasonable grounds to believe that the person is under the influence of an intoxicating liquor, or substance to such an extent as to—
 
@@ -150,7 +150,7 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
 - **(2)** Every person who commits an offence against subsection (1) is liable to a fine not exceeding $2,500.
 
-- **(3)** It is a defence in a prosecution under subsection (1)(b) for using offensive or insulting words if the defendant proves that he or she had reasonable grounds to believe that his or her words would not be overheard.
+- **(3)** It is a defence in a prosecution under subsection (1)﻿(b) for using offensive or insulting words if the defendant proves that he or she had reasonable grounds to believe that his or her words would not be overheard.
 
 ## 65L: Portable electronic devices not to be operated
 
@@ -202,7 +202,7 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
   - **(b)** the Director or the person authorised by the Director may issue an infringement notice in respect of the alleged offence.
 
-- **(3)** If the Director or a person authorised by the Director has reasonable cause to suspect that a person has committed any offence specified in section 65G(1)(a) to (c) or section 65H or section 65J or section 65K or section 65Q(2), he or she may require the person to give his or her full name, address, and date of birth.
+- **(3)** If the Director or a person authorised by the Director has reasonable cause to suspect that a person has committed any offence specified in section 65G(1)﻿(a) to (c) or section 65H or section 65J or section 65K or section 65Q(2), he or she may require the person to give his or her full name, address, and date of birth.
 
 - **(4)** If the Director or the person authorised by the Director has reasonable grounds to suppose that any details provided under subsection (3) are false or misleading, he or she may require the person to give such verification of those details as it is reasonable in the circumstances to require that person to provide.
 
@@ -246,9 +246,9 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
 - **(2)** The infringement fee is,—
 
-  - **(a)** in the case of an offence against section 65I(1)(a), $1,000:
+  - **(a)** in the case of an offence against section 65I(1)﻿(a), $1,000:
 
-  - **(b)** in the case of an offence against section 65I(1)(b), $600:
+  - **(b)** in the case of an offence against section 65I(1)﻿(b), $600:
 
   - **(c)** in the case of an offence against section 65L, $500:
 
@@ -276,7 +276,7 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
 - **(3)** If an infringement notice under section 65P has been issued and served, the Summary Proceedings Act 1957 applies as if that notice were a reminder notice served under section 21(2) of that Act, and the provisions of that Act apply, with all necessary modifications, to the alleged offence as if—
 
-  - **(a)** the reference in section 21(1)(b) to filing a copy of a reminder notice under the section were a reference to filing a copy of the infringement notice under subsection (1) of this section; and
+  - **(a)** the reference in section 21(1)﻿(b) to filing a copy of a reminder notice under the section were a reference to filing a copy of the infringement notice under subsection (1) of this section; and
 
   - **(b)** subsection (1) of this section were in the place of section 21(3); and
 
@@ -284,7 +284,7 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
   - **(d)** the reference in section 21(5) to a copy of a reminder notice filed under section 21(3) were a reference to a copy of the infringement notice filed under subsection (1) of this section; and
 
-  - **(e)** the reference in section 21(6)(b) and (10)(a) to a period of 28 days after the service of a reminder notice were a reference to the period of 14 days after the service of the infringement notice; and
+  - **(e)** the reference in section 21(6)﻿(b) and (10)﻿(a) to a period of 28 days after the service of a reminder notice were a reference to the period of 14 days after the service of the infringement notice; and
 
   - **(f)** the references to reminder notices in the definition of defendant in sections 2 and 78B, and in any other relevant provisions of that Act, were references to the infringement notice.
 

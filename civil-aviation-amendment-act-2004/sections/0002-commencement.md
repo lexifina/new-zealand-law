@@ -8,5 +8,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 15 December 2005, by section 3(1) Civil Aviation Amendment Act 2005 (2005 No 94) by substituting the expression 29(1), 29(2) for the expression 29.
-- Subsection (1) was amended, as from 15 December 2005, by section 3(2) Civil Aviation Amendment Act 2005 (2005 No 94) by inserting the words ; and 1 or more Orders in Council may be made appointing different dates for different provisions.
+- Subsection (1) was amended, as from 15 December 2005, by section 3(1) Civil Aviation Amendment Act 2005 (2005 No 94) by substituting the expression 29(1), 29(2) for the expression 29.
+- Subsection (1) was amended, as from 15 December 2005, by section 3(2) Civil Aviation Amendment Act 2005 (2005 No 94) by inserting the words ; and 1 or more Orders in Council may be made appointing different dates for different provisions.

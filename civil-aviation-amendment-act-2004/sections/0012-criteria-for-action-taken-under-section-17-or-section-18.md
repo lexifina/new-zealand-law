@@ -8,7 +8,7 @@ Section 19 of the principal Act is amended by repealing subsection (7), and subs
 
     - **(i)** inform the individual that the individual may, under the Privacy Act 1993, complain to the Privacy Commissioner about that non-disclosure; and
 
-    - **(ii)** the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under section 27(1)(d) of that Act; and
+    - **(ii)** the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under section 27(1)﻿(d) of that Act; and
 
   - **(b)** in any other case,—
 

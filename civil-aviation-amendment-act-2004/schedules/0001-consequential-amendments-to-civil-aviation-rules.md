@@ -2,7 +2,7 @@
 
 *Made under s 41(1), (2)*
 
-### 1: Amendments coming into force on a date appointed by Order in Council
+### Part 1: Amendments coming into force on a date appointed by Order in Council
 
 ### Rule 1.1
 
@@ -12,15 +12,11 @@ Insert, in their appropriate alphabetical order:
 
 **New Zealand AOC with ANZA privileges** has the meaning set out in section 11G of the Act
 
-.
-
 ### Rule 1.3
 
 Insert, after the abbreviation *AMSL*, the following abbreviation:
 
 **ANZA** means Australia New Zealand Aviation
-
-.
 
 ### Rule 19.15
 
@@ -50,7 +46,7 @@ Add the following paragraph:
 
   - **(5)** 91.123:
 
-  - **(6)** 91.201(1)(i):
+  - **(6)** 91.201(1)﻿(i):
 
   - **(7)** 91.201(3):
 
@@ -144,7 +140,7 @@ Omit paragraph (a) and substitute the following paragraph:
 
   - **(1)** the applicant meets the applicable requirements of sub-part B; and
 
-  - **(2)** the applicant, where the applicant is a natural person, and the applicant's senior persons required by 119.51(a)(1) and (2) are fit and proper persons; and
+  - **(2)** the applicant, where the applicant is a natural person, and the applicant's senior persons required by 119.51(a)﻿(1) and (2) are fit and proper persons; and
 
   - **(3)** the granting of the certificate is not contrary to the interests of aviation safety; and
 
@@ -206,7 +202,7 @@ Revoke this rule and substitute the following rule:
 
 - **(b)** The requirements in paragraph (a) do not apply to air operations conducted in New Zealand under an Australian AOC with ANZA privileges.
 
-### 2: Amendments coming into force on 1 June 2004
+### Part 2: Amendments coming into force on 1 June 2004
 
 ### Rule 1.1
 
@@ -238,11 +234,11 @@ Revoke and substitute:
 
 A person must not tamper or interfere with any aircraft, any component of an aircraft, or its equipment, including, but not limited to, smoke detectors, or with fixed or mobile equipment used for the operation or navigation of any aircraft.
 
-### Rule 108.53(b)(5)
+### Rule 108.53(b)﻿(5)
 
 Insert, before the word cargo, the word baggage,.
 
-### Rule 108.53(b)(8)
+### Rule 108.53(b)﻿(8)
 
 Omit the words and baggage in both places where they appear and substitute in each case the words , crew, and baggage.
 
@@ -250,7 +246,7 @@ Omit the words an aviation security organisation certificate issued under Part 1
 
 Insert, before the word Director, the words Minister or the.
 
-### Rule 108.55(b)(12)
+### Rule 108.55(b)﻿(12)
 
 Omit the words a passenger and substitute the words passenger, crew,.
 
