@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Civil Aviation Act 2023 (2023 No 10): section 486
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012
@@ -36,8 +38,6 @@ International Crimes and International Criminal Court Act 2000 (2000 No 26): se
 Foreign Affairs Amendment Act 1993 (1993 No 48): section 6(1)
 
 Legal Services Act 1991 (1991 No 71): section 159(1)
-
-Civil Aviation Act 1990 (1990 No 98): section 101(1)
 
 Geneva Conventions Amendment Act 1987 (1987 No 144)
 
