@@ -66,7 +66,7 @@ but does not include any person who has seized or taken custody of the dog under
 
 - **(a)** means—
 
-  - **(i)** the Aviation Security Service established under section 72B(2)﻿(ca) of the Civil Aviation Act 1990:
+  - **(i)** AvSec as defined in section 5 of the Civil Aviation Act 2023:
 
   - **(ii)** the Department of Conservation:
 
@@ -114,7 +114,7 @@ but does not include any person who has seized or taken custody of the dog under
 
   - **(iva)** kept by the Department of Corrections or any officer or employee of that department solely or principally for the purposes of carrying out the functions, duties, and powers of that department; or
 
-  - **(ivb)** kept by the Aviation Security Service established under section 72B(2)﻿(ca) of the Civil Aviation Act 1990, or any officer or employee of that service solely or principally for the purposes of carrying out the functions, duties, and powers of that service; or
+  - **(ivb)** kept by AvSec as defined in section 5 of the Civil Aviation Act 2023, or any officer or employee of that service solely or principally for the purposes of carrying out the functions, duties, and powers of that service; or
 
   - **(ivc)** certified for use by the Director of Civil Defence Emergency Management for the purposes of carrying out the functions, duties, and powers conferred by the Civil Defence Emergency Management Act 2002; or
 
@@ -135,6 +135,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2 *register*: inserted, on 28 June 2006, by section 4(2) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 2 *registration year*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2 *specified agency*: inserted, on 1 December 2003, by section 3(2) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 2 *specified agency* paragraph (a)﻿(i): replaced, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2 *stock* paragraph (b): amended, on 12 December 2012, by section 4 of the Dog Control Amendment Act 2012 (2012 No 100).
 - Section 2 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2 *veterinarian*: inserted, on 28 June 2006, by section 4(2) of the Dog Control Amendment Act 2006 (2006 No 23).
@@ -144,5 +145,6 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2 *working dog* paragraph (b)﻿(iv): amended, on 18 September 2012, by section 93 of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2 *working dog* paragraph (b)﻿(iva): inserted, on 1 December 2003, by section 3(3) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 2 *working dog* paragraph (b)﻿(ivb): inserted, on 1 December 2003, by section 3(3) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 2 *working dog* paragraph (b)﻿(ivb): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2 *working dog* paragraph (b)﻿(ivc): inserted, on 1 December 2003, by section 3(3) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 2 *working dog* paragraph (b)﻿(v): substituted, on 1 April 2011, by section 121(1) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).

@@ -23,6 +23,8 @@ See also PCO editorial conventions for consolidations.
 
 Dog Control (Schedule 5) Order 2024
 
+Civil Aviation Act 2023 (2023 No 10): section 486
+
 Statutes Amendment Act 2022 (2022 No 75):
 Part 13
 
