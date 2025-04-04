@@ -22,7 +22,9 @@ See also PCO editorial conventions for consolidations.
 ### 4: Amendments incorporated in this consolidation
 
 Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18):
-Part 1
+Part 1
+
+Civil Aviation Act 2023 (2023 No 10): section 486
 
 Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72): sections 63–84 (as amended by Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18))
 

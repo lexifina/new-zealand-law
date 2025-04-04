@@ -8,7 +8,7 @@ Proceedings may be brought in a New Zealand court for any offence against this A
 
 - **(c)** by any other person on board any aircraft—
 
-  - **(i)** registered or required to be registered in New Zealand under the Civil Aviation Act 1990; or
+  - **(i)** registered or required to be registered in New Zealand under the Civil Aviation Act 2023; or
 
   - **(ii)** for the time being used as an aircraft of the New Zealand Defence Force:
 
@@ -23,4 +23,5 @@ Proceedings may be brought in a New Zealand court for any offence against this A
 ## History
 
 - Section 15: amended, on 12 December 2003, by section 9(2) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 15(c)﻿(i): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 15(d)﻿(ii): amended, on 5 October 2021, by section 18 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
