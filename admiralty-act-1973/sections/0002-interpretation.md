@@ -2,7 +2,7 @@
 
 In this Act, unless the context otherwise requires,—
 
-**aircraft** has the same meaning as in the Civil Aviation Act 1990
+**aircraft** has the same meaning as in the Civil Aviation Act 2023
 
 **Collision Regulations** has the same meaning as in section 168 of the Maritime Transport Act 1994
 
@@ -24,7 +24,7 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
-- Section 2 *aircraft*: amended, on 1 September 1990, pursuant to section 101(1) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2 *aircraft*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2 *Collision Regulations*: replaced, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
 - Section 2 *New Zealand territorial waters*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2 *New Zealand territorial waters*: amended, on 1 October 1977, pursuant to section 33(2)﻿(a) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28).
