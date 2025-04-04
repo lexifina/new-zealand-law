@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Civil Aviation Act 2023 (2023 No 10): section 486
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Search and Surveillance Act 2012 (2012 No 24): section 199

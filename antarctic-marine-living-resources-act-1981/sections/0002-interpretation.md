@@ -2,7 +2,7 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **aircraft** has the same meaning as in section 2 of the Civil Aviation Act 1990
+  **aircraft** has the same meaning as in section 5 of the Civil Aviation Act 2023
 
   **another contracting party** means a contracting party to the Convention other than New Zealand
 
@@ -53,6 +53,7 @@
 ## History
 
 - Section 2(1) *aircraft*: substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 2(1) *aircraft*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) *hovercraft*: substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
 - Section 2(1) *inspector*: inserted, on 1 May 2001, by section 2(2) of the Antarctic Marine Living Resources Amendment Act 1999 (1999 No 104).
 - Section 2(1) *inspector of sea fishing*: repealed, on 1 May 2001, by section 2(2) of the Antarctic Marine Living Resources Amendment Act 1999 (1999 No 104).
