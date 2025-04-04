@@ -16,6 +16,10 @@
 
 ### Meaning of airport
 
-- **(2)** In this section, **airport** has the meaning given in section 2 of the Airport Authorities Act 1966.
+- **(2)** In this section, **airport** means an aerodrome as defined in section 5 of the Civil Aviation Act 2023.
 
 *Defined in this Act: airport, airport operator, airport operator’s activities*
+
+## History
+
+- Section HR 7(2): replaced, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).

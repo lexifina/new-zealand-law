@@ -258,7 +258,11 @@ In this Act, unless the context requires otherwise,—
 
 **airport asset** is defined in section HR 6(7) (Airport operator’s assets) for the purposes of that section
 
-**airport authority** is defined in section 2 of the Airport Authorities Act 1966
+**airport authority** means—
+
+- **(a)** an airport authority as defined in section 2 of the Airport Authorities Act 1966:
+
+- **(b)** an airport operator as defined in section 5 of the Civil Aviation Act 2023
 
 **airport operator** means the Crown, acting by and through the Minister of Transport, and any local authority that is an airport authority, in their respective capacities as joint venturers under a joint venture agreement
 
@@ -3621,7 +3625,7 @@ Canterbury earthquake relief) for the purposes of that section
 
 - **(a)** means an agreement made between an airport authority and the Crown acting by and through the Minister of Transport under section 94 of the Civil Aviation Act 1990; and
 
-- **(b)** includes any other agreement of a similar nature made between the Crown and an airport authority, whether or not the airport authority was, at the time the agreement was made, an airport authority, and whether or not the agreement was made before the commencement of the Civil Aviation Act 1990
+- **(b)** includes any other agreement of a similar nature made between the Crown and an airport authority, whether or not the airport authority was, at the time the agreement was made, an airport authority, and whether or not the agreement was made before the commencement of the Civil Aviation Act 2023
 
 **jurisdictional attributed income** is defined in section IQ 2B(9) (Effect of attributed CFC net loss and some FIF net loss from before first affected year) for the purposes of that section and section LK 5B (Credits from tax year before first affected year)
 
@@ -7900,6 +7904,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *air transport to New Zealand*: inserted (with effect on 1 April 2008), on 23 March 2020, by section 185(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 *aircraft engine*: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 288(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *aircraft engine overhaul*: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 288(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 *airport authority*: replaced, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section YA 1 *amalgamated company*: substituted (with effect on 30 September 2010), on 29 August 2011, by section 130(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *amalgamating company*: substituted (with effect on 30 September 2010), on 29 August 2011, by section 130(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *amalgamation*: substituted (with effect on 30 September 2010), on 29 August 2011, by section 130(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -8574,6 +8579,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *in-work payment*: repealed, on 1 April 2008, by section 550(27) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *in-work tax credit*: inserted, on 1 April 2008, by section 550(27) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *in-work tax credit*: amended, on 1 July 2018, by section 23(16) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section YA 1 *joint venture agreement* paragraph (b): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section YA 1 *jurisdictional attributed income*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 557(104) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *jurisdictional attributed income*: amended (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by section 130(8) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *jurisdictional BE income*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 557(104) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

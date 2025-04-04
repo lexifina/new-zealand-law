@@ -4,7 +4,7 @@
 
 - **(1)** A person may elect to quantify and allocate under this section the amount of a deduction allowed by section DW 5 or DW 6 (which relate to the acquisition, overhaul, and leasing of aircraft engines) in relation to an aircraft or aircraft engine and an income year if—
 
-  - **(a)** the person is a New Zealand resident or holds a valid certificate of registration for the aircraft from the Director of Civil Aviation under the Civil Aviation Act 1990; and
+  - **(a)** the person is a New Zealand resident or holds a valid certificate of registration for the aircraft from the Director of Civil Aviation under the Civil Aviation Act 2023; and
 
   - **(b)** the person uses IFRS rules to prepare financial statements; and
 
@@ -41,3 +41,4 @@
 ## History
 
 - Section EJ 25: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 69(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EJ 25(1)﻿(a): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).

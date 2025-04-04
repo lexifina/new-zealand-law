@@ -46,6 +46,8 @@ Income Tax (Tax Credit) Order 2023
 
 Education and Training Amendment Act 2023 (2023 No 45): section 43
 
+Civil Aviation Act 2023 (2023 No 10): section 486
+
 Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5):
 Part 2
 
