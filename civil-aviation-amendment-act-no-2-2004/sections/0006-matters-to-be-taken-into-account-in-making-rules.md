@@ -15,5 +15,3 @@ Section 33(2) of the principal Act is amended by repealing paragraphs (e) and (f
   - **(iv)** ensures environmental sustainability:
 
 - **(fa)** the costs of implementing measures for which the rule is being proposed:
-
-.

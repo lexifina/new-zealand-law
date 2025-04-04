@@ -44,18 +44,18 @@ The functions of the Minister under this Act are—
 
 - **(2)** The Minister may authorise the payment, out of money appropriated for the purpose by Parliament, of an amount that the Minister considers appropriate to—
 
-  - **(a)** any person who assisted in a search and rescue operation specified in subsection (1)(a) at the request of a person appointed under subsection (1)(c); or
+  - **(a)** any person who assisted in a search and rescue operation specified in subsection (1)﻿(a) at the request of a person appointed under subsection (1)﻿(c); or
 
-  - **(b)** the owner of any vehicle, ship, or aircraft used in a search and rescue operation specified in subsection (1)(a) in response to a request by a person appointed under subsection (1)(c).
+  - **(b)** the owner of any vehicle, ship, or aircraft used in a search and rescue operation specified in subsection (1)﻿(a) in response to a request by a person appointed under subsection (1)﻿(c).
 
 ## 14C: Minister may direct agencies with respect to search and rescue operations
 
 The Minister may direct the Civil Aviation Authority or the Maritime Safety Authority, or any other Crown entity or government agency for which the Minister is responsible and whose functions are consistent with search and rescue operations, to do any or all of the following:
 
-- **(a)** operate and maintain the search and rescue co-ordination centre established under section 14B(1)(a):
+- **(a)** operate and maintain the search and rescue co-ordination centre established under section 14B(1)﻿(a):
 
-- **(b)** co-ordinate, or participate in the co-ordination of, any search and rescue operation specified in section 14B(1)(a):
+- **(b)** co-ordinate, or participate in the co-ordination of, any search and rescue operation specified in section 14B(1)﻿(a):
 
-- **(c)** perform, or participate in the performance of, any search and rescue operation specified in section 14B(1)(a):
+- **(c)** perform, or participate in the performance of, any search and rescue operation specified in section 14B(1)﻿(a):
 
-- **(d)** exercise any or all of the powers of the Minister under section 14B(1)(b) and (c) and section 14B(2).
+- **(d)** exercise any or all of the powers of the Minister under section 14B(1)﻿(b) and (c) and section 14B(2).

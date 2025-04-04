@@ -1,6 +1,6 @@
 # Section 9: Director of Civil Aviation
 
-Section 72I of the principal Act is amended by inserting, after subsection (3)(b), the word ; and and the following paragraphs:
+Section 72I of the principal Act is amended by inserting, after subsection (3)﻿(b), the word ; and and the following paragraphs:
 
 - **(c)** monitor adherence, within the civil aviation system, to any regulatory requirements relating to—
 

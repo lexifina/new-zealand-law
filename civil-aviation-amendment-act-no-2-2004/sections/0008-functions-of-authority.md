@@ -10,27 +10,23 @@
 
   - **(b)** to promote civil aviation safety and security beyond New Zealand in accordance with New Zealand's international obligations:
 
-  .
-
 - **(4)** Section 72B(2) of the principal Act is amended by repealing paragraph (i), and substituting the following paragraphs:
 
   - **(i)** to co-operate with, or to provide advice and assistance to, any government agency or local government agency when requested to do so by the Minister, but only if the Minister and the Authority are satisfied that the performance of the functions and duties of the Authority will not be compromised:
 
   - **(ia)** to provide information and advice with respect to civil aviation, and to foster appropriate information education programmes with respect to civil aviation, that promote its objective:
 
-  .
-
 - **(5)** Section 72B of the principal Act is amended by repealing subsection (2A), and substituting the following subsection:
 
   - **(2A)** The Authority must, if directed to do so by the Minister under section 14C, do any or all of the following:
 
-    - **(a)** operate and maintain the search and rescue co-ordination centre established under section 14B(1)(a):
+    - **(a)** operate and maintain the search and rescue co-ordination centre established under section 14B(1)﻿(a):
 
-    - **(b)** co-ordinate, or participate in the co-ordination of, any search and rescue operation specified in section 14B(1)(a):
+    - **(b)** co-ordinate, or participate in the co-ordination of, any search and rescue operation specified in section 14B(1)﻿(a):
 
-    - **(c)** perform, or participate in the performance of, any search and rescue operation specified in section 14B(1)(a):
+    - **(c)** perform, or participate in the performance of, any search and rescue operation specified in section 14B(1)﻿(a):
 
-    - **(d)** exercise any or all of the powers of the Minister under section 14B(1)(b) and (c) and section 14B(2).
+    - **(d)** exercise any or all of the powers of the Minister under section 14B(1)﻿(b) and (c) and section 14B(2).
 
 - **(6)** Section 72B of the principal Act is amended by repealing subsection (3), and substituting the following subsection:
 

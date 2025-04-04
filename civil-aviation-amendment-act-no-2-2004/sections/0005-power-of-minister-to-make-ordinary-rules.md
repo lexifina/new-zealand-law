@@ -23,5 +23,3 @@ Section 28(1) of the principal Act is amended by repealing paragraph (c), and su
   - **(iv)** the Authority's functions and duties under section 72B:
 
   - **(v)** the Director's functions and powers under section 72I:
-
-.

@@ -6,7 +6,7 @@
 
   - **(b)** has been made but is to come into force after the commencement of this Act.
 
-- **(2)** If a notice of intention to make a rule has been published under section 34(1)(a) of the principal Act as in force immediately before the commencement of this Act, but has not been made before that commencement,—
+- **(2)** If a notice of intention to make a rule has been published under section 34(1)﻿(a) of the principal Act as in force immediately before the commencement of this Act, but has not been made before that commencement,—
 
   - **(a)** the proposed rule may be made in accordance with the law in force immediately before that commencement; or
 
