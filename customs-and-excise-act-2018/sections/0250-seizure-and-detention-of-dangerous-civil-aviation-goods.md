@@ -8,7 +8,7 @@
 
 - **(2)** If a Customs officer detains goods under this section, he or she must, as soon as practicable, deliver those goods into the custody of—
 
-  - **(a)** the Aviation Security Service to be dealt with under section 80A of the Civil Aviation Act 1990; or
+  - **(a)** the Aviation Security Service to be dealt with under section 149 of the Civil Aviation Act 2023 as if the goods are suspected by an aviation security officer under that section of being a relevant item or substance; or
 
   - **(b)** the operator.
 
@@ -16,8 +16,18 @@
 
 - **(4)** In this section,—
 
-  **Aviation Security Service** has the meaning given to that term in section 2(1) of the Civil Aviation Act 1990
+  **Aviation Security Service** has the meaning given to that term in section 5 of the Civil Aviation Act 2023
 
-  **dangerous civil aviation goods** has the meaning given to dangerous goods in section 2(1) of the Civil Aviation Act 1990
+  **dangerous civil aviation goods** has the meaning given to dangerous goods in section 5 of the Civil Aviation Act 2023
 
-  **operator** has the meaning given to that term in section 2(1) of the Civil Aviation Act 1990.
+  **operator** has the meaning given to that term in section 5 of the Civil Aviation Act 2023.
+
+  **relevant item or substance** has the meaning given to that term in section 5 of the Civil Aviation Act 2023.
+
+## History
+
+- Section 250(2)﻿(a): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 250(4) *Aviation Security Service*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 250(4) *dangerous civil aviation goods*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 250(4) *operator*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 250(4) *relevant item or substance*: inserted, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
