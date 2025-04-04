@@ -18,7 +18,7 @@
 
 - Section 38(1): amended, on 12 October 1982, by section 10(1) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 - Section 38(2): amended, on 1 October 1999, by section 12(1) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
-- Section 38(3): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 38(3): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 38(4): added, on 12 October 1982, by section 10(2) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 - Section 38(4): amended, on 1 October 1999, by section 12(2)﻿(a) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 38(4)﻿(a): amended, on 1 October 1999, by section 12(2)﻿(b) of the Wild Animal Control Amendment Act 1997 (1997 No 80).

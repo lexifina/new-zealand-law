@@ -14,9 +14,9 @@
 
 ## History
 
-- Section 14 heading: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 14(1): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 14(2): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 14 heading: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 14(1): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 14(2): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 14(2) proviso: amended, on 1 October 2012, by section 308(10) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 14(2) proviso: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 14(2) proviso: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 14(3): inserted, on 1 October 2012, by section 308(11) of the Search and Surveillance Act 2012 (2012 No 24).

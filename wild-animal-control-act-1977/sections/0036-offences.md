@@ -20,12 +20,12 @@
 
 ## History
 
-- Section 36(1)﻿(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 36(1)﻿(b): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 36(1)﻿(c): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 36(1)﻿(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 36(1)﻿(b): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 36(1)﻿(c): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 36(1)﻿(d): substituted, on 14 December 1979, by section 11(1) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
-- Section 36(1)﻿(d): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 36(1)﻿(e): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 36(2): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 36(1)﻿(d): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 36(1)﻿(e): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 36(2): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 36(2): amended, on 14 December 1979, by section 11(2) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
 - Section 36(3): added, on 1 October 1999, by section 11 of the Wild Animal Control Amendment Act 1997 (1997 No 80).

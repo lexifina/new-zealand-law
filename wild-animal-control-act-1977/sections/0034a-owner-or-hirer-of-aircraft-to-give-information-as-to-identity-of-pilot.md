@@ -6,7 +6,7 @@
 
 ## History
 
-- Section 34A: inserted, on 12 October 1982, by section 8 of the Wild Animal Control Amendment Act 1982 (1982 No 26).
-- Section 34A(1): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 34A: inserted, on 12 October 1982, by section 8 of the Wild Animal Control Amendment Act 1982 (1982 No 26).
+- Section 34A(1): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 34A(1): amended, on 11 June 1985, by section 2(a) of the Wild Animal Control Amendment Act 1985 (1985 No 100).
 - Section 34A(2): amended, on 11 June 1985, by section 2(b) of the Wild Animal Control Amendment Act 1985 (1985 No 100).

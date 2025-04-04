@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 15(2): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 15(2): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

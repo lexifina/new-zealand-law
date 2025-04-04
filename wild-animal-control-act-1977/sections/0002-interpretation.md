@@ -4,9 +4,9 @@
 
   **activity** includes a business, trade, or occupation
 
-  **aerodrome** has the meaning for the time being defined in section 2 of the Civil Aviation Act 1990; and includes any casual landing site or take-off site used by aircraft
+  **aerodrome** has the meaning for the time being defined in section 5 of the Civil Aviation Act 2023; and includes any casual landing site or take-off site used by aircraft
 
-  **aircraft** has the meaning for the time being defined in section 2 of the Civil Aviation Act 1990; and includes a helicopter
+  **aircraft** has the meaning for the time being defined in section 5 of the Civil Aviation Act 2023; and includes a helicopter
 
   **brand** has the meaning for the time being defined in Part 5 of the Animals Act 1967
 
@@ -151,8 +151,8 @@
 ## History
 
 - Section 2(1) *activity*: inserted, on 1 October 1999, by section 2(1) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
-- Section 2(1) *aerodrome*: amended, on 1 September 1990, pursuant to section 101(1) of the Civil Aviation Act 1990 (1990 No 98).
-- Section 2(1) *aircraft*: amended, on 1 September 1990, pursuant to section 101(1) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2(1) *aerodrome*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 2(1) *aircraft*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) *catchment authority*: repealed, on 1 October 1997, by section 2(2) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 2(1) *concession*: inserted, on 1 October 1999, by section 2(3) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 2(1) *Conservancy*: repealed, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
@@ -179,7 +179,7 @@
 - Section 2(1) *wild animal* paragraph (a)﻿(ii): amended, on 18 September 2012, by section 90(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) *wild animal* paragraph (a)﻿(iii): substituted, on 25 November 1994, by section 2(2) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
 - Section 2(1) *wild animal* paragraph (a)﻿(iii)﻿(B): amended, on 21 February 2012, by section 75 of the National Animal Identification and Tracing Act 2012 (2012 No 2).
-- Section 2(1) *wild animal* paragraph (a)﻿(iii)﻿(B): amended, on 7 May 1999, by section 2 of the Wild Animal Control Amendment Act 1999 (1999 No 52).
+- Section 2(1) *wild animal* paragraph (a)﻿(iii)﻿(B): amended, on 7 May 1999, by section 2 of the Wild Animal Control Amendment Act 1999 (1999 No 52).
 - Section 2(1) *wild animal* paragraph (a)﻿(v): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *wild animal* paragraph (c): amended, on 12 October 1982, by section 3(1) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 - Section 2(1) *wild animal* paragraph (d): inserted, on 28 November 2013, by section 41(2) of the Game Animal Council Act 2013 (2013 No 98).

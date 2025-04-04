@@ -42,8 +42,8 @@
 
 ## History
 
-- Section 16(2): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 16(2)﻿(b): amended, on 1 March 1983, pursuant to regulation 29(a) of the Pesticides (Vertebrate Pest Control) Regulations 1983 (SR 1983/16).
-- Section 16(3): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 16(4): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 16(5): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 16(2): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 16(2)﻿(b): amended, on 1 March 1983, pursuant to regulation 29(a) of the Pesticides (Vertebrate Pest Control) Regulations 1983 (SR 1983/16).
+- Section 16(3): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 16(4): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 16(5): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

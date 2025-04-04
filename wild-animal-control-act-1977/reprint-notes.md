@@ -21,9 +21,11 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Secondary Legislation Act 2021 (2021 No 7): section 3
+Civil Aviation Act 2023 (2023 No 10): section 486
 
-Public Service Act 2020 (2020 No 40): section 135
+Secondary Legislation Act 2021 (2021 No 7): section 3
+
+Public Service Act 2020 (2020 No 40): section 135
 
 Conservation (Infringement System) Act 2018 (2018 No 61):
 Part 7
@@ -49,40 +51,38 @@ Wild Animal Control Amendment Act 2010
 
 Local Government Act 2002 (2002 No 84): section 262
 
-Animal Welfare Act 1999 (1999 No 142): section 194
+Animal Welfare Act 1999 (1999 No 142): section 194
 
 Wild Animal Control Amendment Act 1999
 
-District Courts Amendment Act 1998 (1998 No 76): section 7
+District Courts Amendment Act 1998 (1998 No 76): section 7
 
 Wild Animal Control Amendment Act 1997
 
-Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31): section 6(1)﻿(a), (b)
+Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31): section 6(1)﻿(a), (b)
 
 Wild Animal Control Amendment Act 1994
 
-Civil Aviation Act 1990 (1990 No 98): section 101(1)
+Conservation Law Reform Act 1990 (1990 No 31): section 37
 
-Conservation Law Reform Act 1990 (1990 No 31): section 37
+Public Finance Act 1989 (1989 No 44): section 83(7)
 
-Public Finance Act 1989 (1989 No 44): section 83(7)
+State-Owned Enterprises Amendment Act 1987 (1987 No 117): section 11(1)
 
-State-Owned Enterprises Amendment Act 1987 (1987 No 117): section 11(1)
+Conservation Act 1987 (1987 No 65): section 65(1)
 
-Conservation Act 1987 (1987 No 65): section 65(1)
+Residential Tenancies Act 1986 (1986 No 120): section 144(1)
 
-Residential Tenancies Act 1986 (1986 No 120): section 144(1)
+Wild Animal Control Amendment Act 1985
 
-Wild Animal Control Amendment Act 1985 (1985 No 100)
-
-Arms Act 1983 (1983 No 44): section 77
+Arms Act 1983 (1983 No 44): section 77
 
 Pesticides (Vertebrate Pest Control) Regulations 1983 (SR 1983/16): regulation 29(a)
 
-Wild Animal Control Amendment Act 1982 (1982 No 26)
+Wild Animal Control Amendment Act 1982
 
 Trespass Act 1980 (1980 No 65): section 14
 
-Wild Animal Control Amendment Act 1979 (1979 No 146)
+Wild Animal Control Amendment Act 1979
 
-Wild Animal Control Amendment Act 1978 (1978 No 135)
+Wild Animal Control Amendment Act 1978

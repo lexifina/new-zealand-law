@@ -4,4 +4,4 @@ The Director-General shall, in his annual report with respect to all operations 
 
 ## History
 
-- Section 43: amended (with effect on 1 April 1987), on 1 July 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 43: amended (with effect on 1 April 1987), on 1 July 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).

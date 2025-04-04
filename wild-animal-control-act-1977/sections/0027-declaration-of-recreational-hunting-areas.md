@@ -17,5 +17,5 @@
 ## History
 
 - Section 27(3)﻿(a): amended, on 1 October 1999, by section 10 of the Wild Animal Control Amendment Act 1997 (1997 No 80).
-- Section 27(3)﻿(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 27(3)﻿(b): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 27(3)﻿(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 27(3)﻿(b): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

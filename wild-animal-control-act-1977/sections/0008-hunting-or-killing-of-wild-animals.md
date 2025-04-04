@@ -38,7 +38,7 @@
 - Section 8(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 8(4): amended, on 1 October 1999, by section 5 of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 8(4) proviso: amended, on 7 July 2010, by section 4 of the Wild Animal Control Amendment Act 2010 (2010 No 92).
-- Section 8(4) proviso: amended, on 1 April 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 8(4) proviso: amended, on 1 April 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
 - Section 8(4)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 8(4)﻿(b): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 8(6): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

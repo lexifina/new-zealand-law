@@ -59,29 +59,29 @@
 
 ## History
 
-- Section 13 heading: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 13 heading: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 13(1): amended, on 1 October 2012, by section 308(5) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 13(1): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 13(1): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 13(1)﻿(c): amended, on 12 October 1982, by section 5(1)﻿(a) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
-- Section 13(1)﻿(g): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
-- Section 13(1)﻿(g): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 13(1)﻿(g): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
+- Section 13(1)﻿(g): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 13(2): repealed, on 21 December 2018, by section 56 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 13(3A): inserted, on 19 October 1978, by section 3(1) of the Wild Animal Control Amendment Act 1978 (1978 No 135).
-- Section 13(3A): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 13(3A): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 13(3A): amended, on 12 October 1982, by section 5(1)﻿(c) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
-- Section 13(5): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 13(5): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 13(5A): inserted, on 1 October 2012, by section 308(6) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 13(6): amended, on 1 October 2012, by section 308(7)﻿(a) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 13(6): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 13(6): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 13(6) proviso: amended, on 1 October 2012, by section 308(7)﻿(b) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 13(6) proviso: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 13(6) proviso: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 13(7): amended, on 1 October 2012, by section 308(8)﻿(a) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 13(7): amended, on 1 October 2012, by section 308(8)﻿(b) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 13(7): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 13(7): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 13(7): amended, on 19 October 1978, by section 3(2) of the Wild Animal Control Amendment Act 1978 (1978 No 135).
-- Section 13(8): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 13(8): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 13(8): amended, on 12 October 1982, by section 5(1)﻿(d) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 - Section 13(8): amended, on 14 December 1979, by section 7(2) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
 - Section 13(9): added, on 14 December 1979, by section 7(3) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
-- Section 13(9): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 13(9): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 13(10): inserted, on 1 October 2012, by section 308(9) of the Search and Surveillance Act 2012 (2012 No 24).

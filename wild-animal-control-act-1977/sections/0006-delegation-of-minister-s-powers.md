@@ -17,5 +17,5 @@
 ## History
 
 - Section 6(1): amended, on 1 October 1999, by section 4(1) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
-- Section 6(1): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 6(1): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 6(1A): inserted, on 1 October 1999, by section 4(2) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
