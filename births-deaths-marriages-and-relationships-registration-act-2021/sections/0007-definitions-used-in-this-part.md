@@ -12,7 +12,7 @@ In this Part,—
 
 **New Zealand aircraft** means—
 
-- **(a)** an aircraft registered in New Zealand under the Civil Aviation Act 1990; or
+- **(a)** an aircraft registered in New Zealand under the Civil Aviation Act 2023; or
 
 - **(b)** an aircraft of the armed forces (within the meaning of the Armed Forces Discipline Act 1971)
 
@@ -23,3 +23,7 @@ In this Part,—
 - **(b)** a ship of the armed forces (within the meaning of the Armed Forces Discipline Act 1971)
 
 **service marriage** has the meaning given to it by section 2(1) of the Marriage Act 1955.
+
+## History
+
+- Section 7 *New Zealand aircraft* paragraph (a): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
