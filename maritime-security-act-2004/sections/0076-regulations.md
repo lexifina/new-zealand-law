@@ -34,7 +34,7 @@
 
   - **(b)** in the case of a body corporate, a fine of $50,000.
 
-- **(3)** For the purposes of this section, **Crown entity** includes the Aviation Security Service established under the Civil Aviation Act 1990.
+- **(3)** For the purposes of this section, **Crown entity** includes the AvSec as defined in section 5 of the Civil Aviation Act 2023.
 
 - **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
@@ -43,4 +43,5 @@
 - Section 76(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 76(2)﻿(a): amended, on 1 April 2021, by section 25(1) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 76(2)﻿(b): amended, on 1 April 2021, by section 25(2) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 76(3): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 76(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
