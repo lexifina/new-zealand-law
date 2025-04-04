@@ -30,8 +30,8 @@
 
 ## History
 
-- Section 12: substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
-- Section 12(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 12(1)﻿(c): substituted, on 13 August 1996, by section 3 of the Transport Accident Investigation Commission Amendment Act 1996 (1996 No 92).
-- Section 12(1)﻿(ca): added, as section 12(1)﻿(d), on 13 August 1996, by section 3 of the Transport Accident Investigation Commission Amendment Act 1996 (1996 No 92).
-- Section 12(1)﻿(ca) paragraph number: substituted on 3 June 1998, by section 2 of the Transport Accident Investigation Commission Amendment Act 1998 (1998 No 63).
+- Section 12: substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 12(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 12(1)﻿(c): substituted, on 13 August 1996, by section 3 of the Transport Accident Investigation Commission Amendment Act 1996 (1996 No 92).
+- Section 12(1)﻿(ca): added, as section 12(1)﻿(d), on 13 August 1996, by section 3 of the Transport Accident Investigation Commission Amendment Act 1996 (1996 No 92).
+- Section 12(1)﻿(ca) paragraph number: substituted on 3 June 1998, by section 2 of the Transport Accident Investigation Commission Amendment Act 1998 (1998 No 63).

@@ -14,7 +14,7 @@
 
 - **(4)** Only the following persons are permitted to be present at the hearing of an application under this section:
 
-  - **(a)** the Judge or Master and officers of the court:
+  - **(a)** the Judge or Associate Judge of the High Court and officers of the court:
 
   - **(b)** the applicant and the applicant's counsel:
 
@@ -24,7 +24,7 @@
 
   - **(e)** any person referred to in subsection (3).
 
-- **(5)** The Judge or Master may exclude any witness or person referred to in subsection (3) from any part of the hearing of the application.
+- **(5)** The Judge or Associate Judge of the High Court may exclude any witness or person referred to in subsection (3) from any part of the hearing of the application.
 
 - **(6)** The court may adjourn the hearing of an application under section 14E or section 14F at any time if it appears to the court, on the application of any person or on the court's own motion, that the making of a disclosure order will prejudice any investigation into an accident or incident that is being undertaken by the Commission.
 
@@ -34,5 +34,7 @@
 
 ## History
 
-- Section 14G: inserted, on 10 September 1999, by section 7 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
-- Section 14G(8): added, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 14G: inserted, on 10 September 1999, by section 7 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
+- Section 14G(4)﻿(a): editorial change made by the PCO, on 29 April 2026, under sections 86(1) and 87(c) of the Legislation Act 2019 (2019 No 58).
+- Section 14G(5): editorial change made by the PCO, on 29 April 2026, under sections 86(1) and 87(c) of the Legislation Act 2019 (2019 No 58).
+- Section 14G(8): added, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

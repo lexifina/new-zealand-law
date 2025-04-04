@@ -16,6 +16,6 @@
 
 ## History
 
-- Section 14E: inserted, on 10 September 1999, by section 7 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
+- Section 14E: inserted, on 10 September 1999, by section 7 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
 - Section 14E(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
-- Section 14E(1): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 14E(1): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).

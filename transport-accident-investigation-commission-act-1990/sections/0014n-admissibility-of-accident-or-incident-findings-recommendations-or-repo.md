@@ -8,6 +8,6 @@ No findings or recommendations published, or report made after an investigation 
 
 ## History
 
-- Section 14N: inserted, on 10 September 1999, by section 7 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
+- Section 14N: inserted, on 10 September 1999, by section 7 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
 - Section 14N(a): amended, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
-- Section 14N(a): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 14N(a): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).

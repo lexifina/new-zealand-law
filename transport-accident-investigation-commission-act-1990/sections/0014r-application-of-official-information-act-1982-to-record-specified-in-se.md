@@ -4,4 +4,4 @@ Nothing in the Official Information Act 1982 applies to a record specified in se
 
 ## History
 
-- Section 14R: inserted, on 10 September 1999, by section 7 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
+- Section 14R: inserted, on 10 September 1999, by section 7 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).

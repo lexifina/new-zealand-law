@@ -6,4 +6,4 @@ An Act—
 
 - **(b)** to regulate the disclosure and admissibility of certain transport accident or incident investigation information
 
-> Title: substituted, on 10 September 1999, by section 2 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
+> Title: substituted, on 10 September 1999, by section 2 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).

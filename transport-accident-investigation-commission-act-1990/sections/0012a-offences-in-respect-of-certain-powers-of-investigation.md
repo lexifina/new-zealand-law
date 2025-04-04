@@ -14,7 +14,7 @@
 
 ## History
 
-- Section 12A: inserted, on 13 August 1996, by section 4 of the Transport Accident Investigation Commission Amendment Act 1996 (1996 No 92).
-- Section 12A(1): amended, on 3 June 1998, by section 3(1) of the Transport Accident Investigation Commission Amendment Act 1998 (1998 No 63).
-- Section 12A(2)﻿(b): amended, on 3 June 1998, by section 3(2) of the Transport Accident Investigation Commission Amendment Act 1998 (1998 No 63).
-- Section 12A(4): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 12A: inserted, on 13 August 1996, by section 4 of the Transport Accident Investigation Commission Amendment Act 1996 (1996 No 92).
+- Section 12A(1): amended, on 3 June 1998, by section 3(1) of the Transport Accident Investigation Commission Amendment Act 1998 (1998 No 63).
+- Section 12A(2)﻿(b): amended, on 3 June 1998, by section 3(2) of the Transport Accident Investigation Commission Amendment Act 1998 (1998 No 63).
+- Section 12A(4): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

@@ -8,14 +8,14 @@
 
 ### Part 1: Preliminary provisions
 
-> Part 1 heading: inserted, on 10 September 1999, by section 3 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
+> Part 1 heading: inserted, on 10 September 1999, by section 3 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 2A: Application of Act](sections/0002a-application-of-act.md)
 
 ### Part 2: Transport Accident Investigation Commission
 
-> Part 2 heading: added, on 10 September 1999, by section 4 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
+> Part 2 heading: added, on 10 September 1999, by section 4 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
 
 - [Section 3: Establishment of Commission](sections/0003-establishment-of-commission.md)
 - [Section 4: Purpose of Commission](sections/0004-purpose-of-commission.md)
@@ -35,7 +35,7 @@
 
 ### Part 3: Disclosure and admissibility of transport accident and incident investigation information
 
-> Part 3 heading: added, on 10 September 1999, by section 7 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
+> Part 3 heading: added, on 10 September 1999, by section 7 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
 
 - [Section 14A: Interpretation](sections/0014a-interpretation.md)
 - [Section 14B: Circumstances of disclosure, and admissibility, of certain investigation records](sections/0014b-circumstances-of-disclosure-and-admissibility-of-certain-investigation.md)

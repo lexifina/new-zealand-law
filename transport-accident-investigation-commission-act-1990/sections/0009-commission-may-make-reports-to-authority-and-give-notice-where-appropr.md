@@ -16,9 +16,9 @@
 
 ## History
 
-- Section 9(1): substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
-- Section 9(1)﻿(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 9(1)﻿(b): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
-- Section 9(1)﻿(c): amended, on 1 July 2005, by section 11(3) of the Maritime Transport Amendment Act 2004 (2004 No 98).
-- Section 9(2): amended, on 1 April 1993, by section 6(2) of the Transport Accident Investigation Commission Amendment Act 1992 (1992 No 112).
-- Section 9(3): added, on 20 August 1993, by section 35(1) of the Land Transport Act 1993 (1993 No 88).
+- Section 9(1): substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 9(1)﻿(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 9(1)﻿(b): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 9(1)﻿(c): amended, on 1 July 2005, by section 11(3) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 9(2): amended, on 1 April 1993, by section 6(2) of the Transport Accident Investigation Commission Amendment Act 1992 (1992 No 112).
+- Section 9(3): added, on 20 August 1993, by section 35(1) of the Land Transport Act 1993 (1993 No 88).

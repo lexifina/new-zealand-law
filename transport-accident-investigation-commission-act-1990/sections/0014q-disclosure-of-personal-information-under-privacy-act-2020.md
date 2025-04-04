@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 14Q: inserted, on 10 September 1999, by section 7 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
+- Section 14Q: inserted, on 10 September 1999, by section 7 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
 - Section 14Q heading: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 14Q(1): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 14Q(4): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
