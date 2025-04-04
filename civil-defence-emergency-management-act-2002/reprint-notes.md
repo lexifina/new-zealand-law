@@ -23,6 +23,8 @@ See also PCO editorial conventions for consolidations.
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
+Civil Aviation Act 2023 (2023 No 10): section 486
+
 Natural Hazards Insurance Act 2023 (2023 No 1): section 163
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104

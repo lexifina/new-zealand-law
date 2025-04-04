@@ -18,11 +18,15 @@ The company (as defined in section 2 of the Wellington Airport Act 1990) that op
 
 ## 4
 
-The airport company (as defined in section 2 of the Airport Authorities Act 1966) that operates Christchurch international airport.
+The company that operates Christchurch International Airport.
+
+> Schedule 1 Part A clause 4: replaced, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 
 ## 5
 
-The entity (being an airport authority as defined in section 2 of the Airport Authorities Act 1966, whether or not it is also an airport company as defined in that section) that operates the primary airport at Bay of Islands, Blenheim, Dunedin, Gisborne, Hamilton, Hokitika, Invercargill, Napier, Nelson, New Plymouth, Palmerston North, Queenstown, Rotorua, Tauranga, Wanganui, Westport, Whakatane, or Whangarei.
+The entity (being an airport authority as defined in section 2 of the Airport Authorities Act 1966, whether or not it is also an airport company as defined in that section, or an airport operator as defined in section 5 of the Civil Aviation Act 2023) that operates the primary airport at Bay of Islands, Blenheim, Dunedin, Gisborne, Hamilton, Hokitika, Invercargill, Napier, Nelson, New Plymouth, Palmerston North, Queenstown, Rotorua, Tauranga, Wanganui, Westport, Whakatane, or Whangarei.
+
+> Schedule 1 Part A clause 5: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 
 ## 6
 
