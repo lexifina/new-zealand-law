@@ -10,7 +10,7 @@
 
     - **(iii)** from a place outside New Zealand to a place in New Zealand; or
 
-  - **(b)** the services are the transport of passengers from a place in New Zealand to another place in New Zealand to the extent that the transport is by *aircraft*, as defined in section 2 of the Civil Aviation Act 1990, and is *international carriage* for the purpose of that Act; or
+  - **(b)** the services are the transport of passengers from a place in New Zealand to another place in New Zealand to the extent that the transport is by *aircraft*, as defined in section 5 of the Civil Aviation Act 2023, and is *international carriage* for the purpose of that Act; or
 
   - **(bb)** the services are the transport of passengers from a place in New Zealand to another place in New Zealand by sea as part of an international cruise if either the first place of departure, or the final place of destination, of the cruise is outside New Zealand; or
 
@@ -181,6 +181,7 @@
 ## History
 
 - Section 11A: inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 90(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 11A(1)﻿(b): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 11A(1)﻿(b): amended, on 1 June 2004, by section 41(3) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 11A(1)﻿(bb): inserted, on 26 March 2003, by section 156(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 11A(1)﻿(c): amended, on 30 March 2022, by section 11 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

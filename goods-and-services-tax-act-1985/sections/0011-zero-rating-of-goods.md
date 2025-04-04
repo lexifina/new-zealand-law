@@ -182,7 +182,7 @@
 
 - **(9)** For the purpose of this section—
 
-  **aircraft** has the meaning set out in section 2 of the Civil Aviation Act 1990
+  **aircraft** has the meaning set out in section 5 of the Civil Aviation Act 2023
 
   **consumable stores** means—
 
@@ -268,6 +268,7 @@
 - Section 11(8D)﻿(c)﻿(iii): amended, on 30 March 2017, by section 352(6) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11(8D)﻿(d): inserted, on 30 March 2017, by section 352(7) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11(8D)﻿(d): amended, on 18 March 2019, by section 300 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 11(9) *aircraft*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 11(9) *consumable stores*: inserted, on 24 October 2001 (applying on and after 24 October 2001), by section 240(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 11(9) *consumable stores* paragraph (a): amended (with effect on 24 October 2001), on 19 December 2007, by section 273(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(9) *foreign-going ship*: substituted (with effect on 24 October 2001), on 19 December 2007, by section 273(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
