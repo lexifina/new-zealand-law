@@ -18,7 +18,7 @@
 
   - **(c)** in relation to a vaping substance, means a substance that is not propylene glycol or vegetable glycerin
 
-  **aircraft** has the same meaning as in section 2 of the Civil Aviation Act 1990
+  **aircraft** has the same meaning as in section 5 of the Civil Aviation Act 2023
 
   **approved evidence of age document** has the meaning given by section 5(1) of the Sale and Supply of Alcohol Act 2012
 
@@ -466,7 +466,7 @@
 
 - Section 2(1) *additive*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *additive* paragraph (c): inserted, on 11 November 2020, by section 5(4) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
-- Section 2(1) *aircraft*: amended, on 1 September 1990, pursuant to section 101(1) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2(1) *aircraft*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) *approved evidence of age document*: inserted, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 2(1) *approved Internet site*: inserted, on 11 November 2020, by section 5(2) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) *approved smoked tobacco retail premises*: repealed, on 6 March 2024, by section 4 of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).

@@ -27,6 +27,8 @@ Part 1
 Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6):
 Part 1
 
+Civil Aviation Act 2023 (2023 No 10): section 486
+
 Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
@@ -95,5 +97,3 @@ Electoral Act 1993 (1993 No 87): section 284
 Health Sector (Transfers) Act 1993 (1993 No 23): section 32
 
 Public Finance Amendment Act 1992 (1992 No 142): section 42
-
-Civil Aviation Act 1990 (1990 No 98): section 101(1)
