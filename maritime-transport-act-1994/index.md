@@ -574,6 +574,8 @@
 *Safety services*
 
 - [Section 199: Search and rescue operations](sections/0199-search-and-rescue-operations.md) *(repealed)*
+- [Section 199: Search and rescue operations](sections/0199-search-and-rescue-operations-part-0014.md)
+- [Section 199A: Minister may direct agencies with respect to search and rescue operations](sections/0199a-minister-may-direct-agencies-with-respect-to-search-and-rescue-operati.md)
 - [Section 200: Navigational aids](sections/0200-navigational-aids.md)
 
 *Provisions relating to special maritime events*

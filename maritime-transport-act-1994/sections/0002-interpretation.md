@@ -42,7 +42,7 @@
 
   - **(h)** the ship is foundering, capsizing, being abandoned, stranding, missing, or has foundered, capsized, been abandoned, stranded, been in a collision, or has had a major fire on board
 
-  **aircraft** has the same meaning as in the Civil Aviation Act 1990
+  **aircraft** has the same meaning as in the Civil Aviation Act 2023
 
   **Articles of Agreement** means an agreement between an employer and 1 or more seafarers setting out the terms and conditions of the seafarers’ employment
 
@@ -348,6 +348,7 @@
 
 ## History
 
+- Section 2(1) *aircraft*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) *all practicable steps*: repealed, on 5 May 2003, by section 35(1)﻿(b) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(1) *Authority*: substituted, on 1 July 2005, by section 11(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 2(1) *ballast water*: inserted, on 8 September 2017, by section 86(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).

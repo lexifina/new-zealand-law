@@ -34,15 +34,15 @@
 
 - **(2)** The Authority shall carry out such other maritime functions, and such maritime duties, as the Minister may from time to time direct in accordance with section 112 of the Crown Entities Act 2004.
 
-- **(3)** The Authority must, if directed by the Minister under section 14C of the Civil Aviation Act 1990, do any or all of the following:
+- **(3)** The Authority must, if directed by the Minister under section 199A, do any or all of the following:
 
-  - **(a)** maintain and operate the search and rescue co-ordination centre established under section 14B(1)﻿(a) of the Civil Aviation Act 1990:
+  - **(a)** maintain and operate the search and rescue co-ordination centre established under section 199(1)﻿(a):
 
-  - **(b)** co-ordinate, or participate in the co-ordination of, any search and rescue operation specified in section 14B(1)﻿(a) of the Civil Aviation Act 1990:
+  - **(b)** co-ordinate, or participate in the co-ordination of, any search and rescue operation specified in section 199(1)﻿(a):
 
-  - **(c)** perform, or participate in the performance of, any search and rescue operation specified in section 14B(1)﻿(a) of the Civil Aviation Act 1990:
+  - **(c)** perform, or participate in the performance of, any search and rescue operation specified in section 199(1)﻿(a):
 
-  - **(d)** exercise any or all of the powers of the Minister under section 14B(1)﻿(b) and (c) and section 14B(2) of the Civil Aviation Act 1990.
+  - **(d)** exercise any or all of the powers of the Minister under section 199(1)﻿(b) and (c) and (2).
 
 ## History
 
@@ -56,4 +56,4 @@
 - Section 431(1)﻿(ia): inserted, on 1 December 2004, by section 9(3) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 431(1)﻿(j): amended, on 6 April 2004, by section 81(8) of the Maritime Security Act 2004 (2004 No 16).
 - Section 431(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 431(3): added, on 1 December 2004, by section 9(4) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 431(3): replaced, on 5 April 2025, by section 479 of the Civil Aviation Act 2023 (2023 No 10).

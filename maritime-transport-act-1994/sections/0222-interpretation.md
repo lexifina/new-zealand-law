@@ -88,7 +88,7 @@
 
   **National On-Scene Commander** has the meaning given to it by section 281
 
-  **New Zealand aircraft** has the same meaning as the term New Zealand registered aircraft is given by section 2 of the Civil Aviation Act 1990
+  **New Zealand aircraft** has the same meaning as the term New Zealand registered aircraft is given by section 5 of the Civil Aviation Act 2023
 
   **New Zealand continental waters** means—
 
@@ -213,6 +213,7 @@
 - Section 222(1) *marine protection product*: replaced, on 16 November 2021, by section 4(3) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 222(1) *mining activity*: inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 222(1) *mining discharge*: inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 222(1) *New Zealand aircraft*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 222(1) *New Zealand structure*: inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 222(1) *oil*: amended, on 23 October 2013, by section 41(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 222(1) *reception facility*: repealed, on 16 November 2021, by section 4(4) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
