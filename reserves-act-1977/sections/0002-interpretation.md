@@ -16,8 +16,6 @@
 
   **boat** means every description of vessel (including barges, rafts, lighters, and like vessels) used in navigation, however propelled
 
-  **certified aerodrome** means an aerodrome licensed under the Civil Aviation Regulations 1953 or certificated under rules made under the Civil Aviation Act 1990
-
   **Commissioner**, in relation to any reserve, means an officer designated by the Director-General for the purposes of this Act
 
   **concession** or **concession document**—
@@ -221,7 +219,7 @@
 - Section 2(1) *antiquity*: repealed, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 2(1) *applicable financial reporting standard*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *Authority*: inserted, on 10 April 1990, by section 91 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *certified aerodrome*: inserted, on 1 July 1996, by section 2(2) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 2(1) *certified aerodrome*: repealed, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) *Commissioner*: replaced, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) *concession* or *concession document*: inserted, on 1 July 1996, by section 2(3) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 2(1) *concessionaire*: inserted, on 1 July 1996, by section 2(3) of the Reserves Amendment Act 1996 (1996 No 3).
