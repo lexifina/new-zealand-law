@@ -40,7 +40,7 @@ In this Act, unless the context otherwise requires,—
 
 **liabilities** has the same meaning as in section 29(1) of the State-Owned Enterprises Act 1986
 
-**local authority** has the same meaning as in section 2 of the Airport Authorities Act 1966
+**local authority** has the same meaning as in section 5(1) of the Local Government Act 2002
 
 **Ministers** means the Minister of Finance and the Minister for State-Owned Enterprises acting on behalf of the Crown
 
@@ -51,6 +51,7 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 2 *contributing percentage*: inserted, on 28 March 1988, by section 2(1) of the Auckland Airport Amendment Act 1988 (1988 No 18).
+- Section 2 *local authority*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2 *Ministers*: substituted, on 1 February 1998, by section 2 of the Auckland Airport Amendment Act 1996 (1996 No 94).
 - Section 2 *shareholding percentage*: inserted, on 28 March 1988, by section 2(2) of the Auckland Airport Amendment Act 1988 (1988 No 18).
 - Section 2 *specified percentage*: repealed, on 28 March 1988, by section 2(2) of the Auckland Airport Amendment Act 1988 (1988 No 18).
