@@ -26,6 +26,8 @@ Part 1
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
+Civil Aviation Act 2023 (2023 No 10): section 486
+
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
@@ -85,8 +87,6 @@ Forests Amendment Act 1994 (1994 No 33)
 Forests Amendment Act 1993
 
 Te Ture Whenua Maori Act 1993 (1993 No 4): section 362(2)
-
-Civil Aviation Act 1990 (1990 No 98): section 101(1)
 
 Regulations (Disallowance) Act 1989 (1989 No 143): section 11
 

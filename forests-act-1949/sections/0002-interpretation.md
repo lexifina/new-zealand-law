@@ -2,7 +2,7 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **aircraft** has the same meaning as in section 2 of the Civil Aviation Act 1990
+  **aircraft** has the same meaning as in section 5 of the Civil Aviation Act 2023
 
   **amenity values** means those natural or physical qualities and characteristics of an area that contribute to people's appreciation of its pleasantness, aesthetic coherence, and cultural and recreational attributes
 
@@ -151,7 +151,7 @@
 ## History
 
 - Section 2(1) *aircraft*: inserted, on 19 November 1976, by section 2(1) of the Forests Amendment Act 1976 (1976 No 45).
-- Section 2(1) *aircraft*: amended, on 1 September 1990, pursuant to section 101(1) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2(1) *aircraft*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) *amenity values*: inserted, on 1 July 1993, by section 2(1) of the Forests Amendment Act 1993 (1993 No 7).
 - Section 2(1) *animal*: inserted, on 19 November 1976, by section 2(1) of the Forests Amendment Act 1976 (1976 No 45).
 - Section 2(1) *approved*: inserted, on 1 July 1993, by section 2(1) of the Forests Amendment Act 1993 (1993 No 7).
