@@ -8,6 +8,8 @@ Administering bodies of reserves as defined in section 2(1) of the Reserves Act 
 
 Airport authorities (other than airport companies (as defined in section 2 of the Airport Authorities Act 1966))
 
+Airport operator as defined in section 5 of the Civil Aviation Act 2023 (other than an airport operator that is a company in which more than 50% of the ordinary shares are owned by, or by any combination of, the Crown, any local authority (as defined in section 5(1) of the Local Government Act 2002), or any council-controlled organisation (as defined in section 6(1) of the Local Government Act 2002))
+
 Community boards
 
 Community boards, boards of inquiry, freshwater hearings panels, public bodies, special tribunals, or any person given authority to conduct hearings under section 33, 34, 34A, 117, 149J, or 202 or clause 58 of Schedule 1 of the Resource Management Act 1991
@@ -23,6 +25,8 @@ Public reserves special boards, trusts, or trust boards
 Regional councils
 
 Territorial authorities within the meaning of the Local Government Act 2002
+
+> Schedule 1 Part 1: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 
 > Schedule 1 Part 1: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 

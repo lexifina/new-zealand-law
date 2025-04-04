@@ -30,6 +30,8 @@ Education and Training Amendment Act 2023 (2023 No 45): section 45
 Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41):
 Part 2
 
+Civil Aviation Act 2023 (2023 No 10): section 486
+
 Statutes Amendment Act 2022 (2022 No 75):
 Part 23
 
