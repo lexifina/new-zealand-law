@@ -10,7 +10,7 @@
 
   - **(d)** prescribing precautions to be taken for the protection of persons or property from accident or damage:
 
-  - **(e)** regulating traffic, whether pedestrian or vehicular, and the provision and use of parking places for vehicles at the airport:
+  - **(e)** regulating (other than on a road as defined in section 2(1) of the Land Transport Act 1998) traffic, whether pedestrian or vehicular, and the provision and use of parking places for vehicles at the airport:
 
   - **(f)** prescribing the times, terms, and conditions upon which the public may enter or be in or upon the airport:
 
@@ -20,11 +20,11 @@
 
   - **(g)** prescribing charges for the use of parking spaces for vehicles or for the admission of members of the public to the airport or to any land adjacent to the airport owned or controlled by the airport authority:
 
-  - **(h)** prescribing charges for the use of the airport or any part thereof for air pageants, sports meetings, and such other matters in respect of which no charge is prescribed by regulations under the Civil Aviation Act 1990:
+  - **(h)** prescribing charges for the use of the airport or any part thereof for air pageants, sports meetings, and such other matters in respect of which no charge is prescribed by regulations under the Civil Aviation Act 2023:
 
-  - **(i)** prescribing charges in respect of the commercial use of any part of the airport, including the delivery of goods to or from the airport and the provision of services at the airport, in respect of which no charge is prescribed under the Civil Aviation Act 1990:
+  - **(i)** prescribing charges in respect of the commercial use of any part of the airport, including the delivery of goods to or from the airport and the provision of services at the airport, in respect of which no charge is prescribed under the Civil Aviation Act 2023:
 
-  - **(ia)** prescribing charges in respect of aviation security services provided at the airport, in respect of which no charge is prescribed under the Civil Aviation Act 1990:
+  - **(ia)** prescribing charges in respect of aviation security services provided at the airport, in respect of which no charge is prescribed under the Civil Aviation Act 2023:
 
   - **(j)** generally for the administration of the airport, or for the control of trading activities thereon or for the management of any business ancillary thereto that may be carried on pursuant to this Act:
 
@@ -50,6 +50,8 @@
 
 - **(7)** For the purposes of the Land Transport Act 1998, any bylaw made under subsection (1)﻿(e) or (g) is to be treated as being made by the authority under section 22AB of the Land Transport Act 1998.
 
+- **(7A)** For the purpose of a bylaw to which subsection (7) applies, the definition of enforcement authority in section 2(1) of the Land Transport Act 1998 and sections 22AD(1A), 139(7), and 141(8) of that Act (as they were immediately before the date on which section 487 of the Civil Aviation Act 2023 came into force) continue to have effect despite their repeal by section 486 of the Civil Aviation Act 2023.
+
 - **(8)** Every person who commits a breach of any bylaw in force under this section is liable on conviction to a fine not exceeding $500 and, where the breach is a continuing one, to a further fine not exceeding $50 for every day or part of a day during which the breach has continued.
 
 - **(9)** Where a person commits a continuing breach of any bylaw, then, notwithstanding anything in any other Act, the District Court may, on application by the airport authority, grant an injunction restraining the further continuance of the breach by that person.
@@ -66,11 +68,13 @@
 
 ## History
 
+- Section 9(1)﻿(e): replaced, on 5 April 2025, by section 470(1) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 9(1)﻿(ff): inserted, on 13 December 1968, by section 2(1) of the Airport Authorities Amendment Act 1968 (1968 No 66).
 - Section 9(1)﻿(ff): amended, on 17 December 2016, by section 6 of the Statutes Amendment Act 2016 (2016 No 104).
-- Section 9(1)﻿(h): amended, on 1 February 1998, by section 8(1) of the Airport Authorities Amendment Act 1996 (1996 No 93).
-- Section 9(1)﻿(i): amended, on 1 February 1998, by section 8(1) of the Airport Authorities Amendment Act 1996 (1996 No 93).
+- Section 9(1)﻿(h): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 9(1)﻿(i): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 9(1)﻿(ia): inserted, on 1 September 1990, by section 101(3) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 9(1)﻿(ia): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 9(1) proviso: inserted, on 18 December 1986, by section 7(1) of the Airport Authorities Amendment Act 1986 (1986 No 128).
 - Section 9(1A): inserted, on 13 December 1968, by section 2(2) of the Airport Authorities Amendment Act 1968 (1968 No 66).
 - Section 9(1A): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
@@ -80,6 +84,7 @@
 - Section 9(5): replaced, on 18 December 1986, by section 7(2) of the Airport Authorities Amendment Act 1986 (1986 No 128).
 - Section 9(6): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 9(7): replaced, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 9(7A): inserted, on 5 April 2025, by section 470(2) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 9(8): inserted, on 18 December 1986, by section 7(2) of the Airport Authorities Amendment Act 1986 (1986 No 128).
 - Section 9(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 9(9): inserted, on 18 December 1986, by section 7(2) of the Airport Authorities Amendment Act 1986 (1986 No 128).

@@ -1,4 +1,4 @@
-# Schedule: Enactments repealed
+# Schedule 2: Enactments repealed
 
 *Made under s 10*
 
@@ -11,3 +11,7 @@
 ### Statutes Amendment Act 1936 (1936 No 58) (1957 Reprint, Vol 8, p 441)
 
 *Amendment(s) incorporated in the Act(s).*
+
+## History
+
+- Schedule 2 schedule number: inserted, on 5 April 2025, by section 473 of the Civil Aviation Act 2023 (2023 No 10).

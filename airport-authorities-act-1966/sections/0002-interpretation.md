@@ -60,7 +60,7 @@
 
   **Minister** means the Minister of Transport
 
-  **security area** means an area of an airport that the Director has declared to be a security area under section 84 of the Civil Aviation Act 1990
+  **security area** has the meaning given to that term in section 5 of the Civil Aviation Act 2023
 
   **specified airport company** means an airport company that, in its last accounting period, received revenue that exceeded $10 million, or such other amount of revenue that the Governor-General may from time to time prescribe for the purposes of this definition by Order in Council (*see* subsection (2))
 
@@ -102,8 +102,7 @@
 - Section 2(1) *local authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *Minister*: replaced, on 20 July 1973, by section 6(1) of the Ministry of Transport Amendment Act 1973 (1973 No 6).
 - Section 2(1) *Minister*: amended, on 1 September 1990, pursuant to section 102(1) of the Civil Aviation Act 1990 (1990 No 98).
-- Section 2(1) *security area*: inserted, on 26 November 1998, by section 2 of the Airport Authorities Amendment Act 1997 (1997 No 90).
-- Section 2(1) *security area*: amended, on 10 August 1992, pursuant to section 46(3) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 2(1) *security area*: replaced, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) *specified airport company*: inserted, on 26 November 1998, by section 2 of the Airport Authorities Amendment Act 1997 (1997 No 90).
 - Section 2(1) *specified airport company*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *specified passenger terminal activities*: inserted, on 26 November 1998, by section 2 of the Airport Authorities Amendment Act 1997 (1997 No 90).

@@ -7,6 +7,7 @@
 - [Section 1: Short Title](sections/0001-short-title.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 2A: Meaning of substantial customer](sections/0002a-meaning-of-substantial-customer.md)
+- [Section 2AB: Transitional, savings, and related provisions](sections/0002ab-transitional-savings-and-related-provisions.md)
 - [Section 3: Airport authorities may establish and carry on airports](sections/0003-airport-authorities-may-establish-and-carry-on-airports.md)
 - [Section 3A: Powers of Crown and local authorities](sections/0003a-powers-of-crown-and-local-authorities.md)
 - [Section 3AA: Provisions relating to holding of securities by Minister](sections/0003aa-provisions-relating-to-holding-of-securities-by-minister.md)
@@ -32,4 +33,5 @@
 
 ### Schedules
 
-- [Schedule: Enactments repealed](schedules/schedule-enactments-repealed.md)
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
+- [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)
