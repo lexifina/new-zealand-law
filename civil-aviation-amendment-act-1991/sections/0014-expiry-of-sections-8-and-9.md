@@ -10,5 +10,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 20 August 1993, by section 22 Civil Aviation Amendment Act 1993 (1993 No 90) by substituting the expression 5 years for the expression 3 years.
-- Section 14 was substituted, as from 13 August 1996, by section 34 Civil Aviation Amendment Act 1996 (1996 No 91).
+- Subsection (1) was amended, as from 20 August 1993, by section 22 Civil Aviation Amendment Act 1993 (1993 No 90) by substituting the expression 5 years for the expression 3 years.
+- Section 14 was substituted, as from 13 August 1996, by section 34 Civil Aviation Amendment Act 1996 (1996 No 91).

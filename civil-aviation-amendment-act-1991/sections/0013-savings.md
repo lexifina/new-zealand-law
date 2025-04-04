@@ -14,4 +14,4 @@
 
 ## History
 
-- Subsections (1) and (2) were amended, as from 20 August 1993, by section 22 Civil Aviation Amendment Act 1993 (1993 No 90) by substituting the expression 5 years for the expression 3 years.
+- Subsections (1) and (2) were amended, as from 20 August 1993, by section 22 Civil Aviation Amendment Act 1993 (1993 No 90) by substituting the expression 5 years for the expression 3 years.

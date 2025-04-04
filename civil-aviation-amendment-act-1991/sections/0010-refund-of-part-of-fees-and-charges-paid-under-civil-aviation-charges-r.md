@@ -10,4 +10,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 10 August 1992, by section 39 Civil Aviation Amendment Act 1992 (1992 No 75) by substituting the word Authority for the word Secretary.
+- Subsection (1) was amended, as from 10 August 1992, by section 39 Civil Aviation Amendment Act 1992 (1992 No 75) by substituting the word Authority for the word Secretary.
