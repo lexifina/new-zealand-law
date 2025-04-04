@@ -23,9 +23,11 @@ See also PCO editorial conventions for consolidations.
 
 Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269): clause 4
 
-Secondary Legislation Act 2021 (2021 No 7): section 3
+Civil Aviation Act 2023 (2023 No 10): section 487
 
 Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): section 55
+
+Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): section 30
 
