@@ -44,7 +44,7 @@
 
 - **(6A)** Despite section 24(1)﻿(e) of the Summary Proceedings Act 1957, a reminder notice may be served on a person for the purposes of section 21(2) of that Act by serving the notice in accordance with subsection (2)﻿(c)﻿(ii) or (d)﻿(ii) in addition to the other modes of service set out in section 24(1) of that Act and without otherwise limiting or affecting the operation of section 24 of that Act.
 
-- **(7)** For the purposes of any proceedings in respect of an infringement offence that is an offence against a bylaw made under section 9(1)﻿(e) or (g) of the Airport Authorities Act 1966, **enforcement officer** includes officers appointed by an airport authority.
+- **(7)**
 
 - **(8)** In this section, unless the context otherwise requires, **electronic address**, in relation to a person, means—
 
@@ -80,7 +80,7 @@
 - Section 139(6)﻿(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 139(6A) heading: inserted, on 1 March 2024, by section 25(5) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 139(6A): inserted, on 1 March 2024, by section 25(5) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
-- Section 139(7): added, on 10 May 2011, by section 75 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 139(7): repealed, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 139(8): inserted, on 1 March 2024, by section 25(6) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 139(8) heading: repealed, on 20 October 2022, by section 139(13).
 - Section 139(8): repealed, on 20 October 2022, by section 139(13).

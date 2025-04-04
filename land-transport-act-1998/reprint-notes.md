@@ -29,6 +29,8 @@ Part 1
 Land Transport (Road Safety) Amendment Act 2023 (2023 No 62):
 Part 1
 
+Civil Aviation Act 2023 (2023 No 10): section 486
+
 Criminal Activity Intervention Legislation Act 2023 (2023 No 7):
 Part 2
 

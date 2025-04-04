@@ -146,7 +146,7 @@
 
   - **(b)** the Agency or the Director, in the case of an infringement offence for which an infringement notice is issued by an employee of the Agency or the Director or on behalf of the Agency:
 
-  - **(ba)** an airport authority:
+  - **(ba)** an airport operator, in the case of an infringement offence for which an infringement notice is issued by an employee of the airport operator or on behalf of the airport operator:
 
   - **(c)**
 
@@ -992,7 +992,7 @@
 - Section 2(1) *enforcement authority*: amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *enforcement authority* paragraph (b): replaced, on 1 September 2020, by section 24(5) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *enforcement authority* paragraph (b): amended, on 1 April 2021, by section 175(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 2(1) *enforcement authority* paragraph (ba): inserted, on 10 May 2011, by section 4(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *enforcement authority* paragraph (ba): replaced, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) *enforcement authority* paragraph (c): repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *enforcement authority* paragraph (d): substituted, on 10 May 2011, by section 4(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *enforcement officer* paragraph (a): amended, on 1 October 2008, pursuant to section 116(a)﻿(vii) of the Policing Act 2008 (2008 No 72).

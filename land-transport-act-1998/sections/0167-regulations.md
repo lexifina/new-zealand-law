@@ -90,6 +90,8 @@
 
   - **(mf)** providing for any matter necessary to establish, maintain, and operate the register of land transport records established by section 200E:
 
+  - **(mg)** specifying any stationary vehicle offence for which a parking warden appointed by an airport operator is not permitted to issue an infringement notice:
+
   - **(n)** providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
 - **(2)** The maximum number of demerit points that may be set by regulations made under subsection (1) in respect of any offence—
@@ -134,6 +136,7 @@
 - Section 167(1)﻿(md): inserted, on 2 January 2020, by section 6 of the Land Transport (Wheel Clamping) Amendment Act 2019 (2019 No 70).
 - Section 167(1)﻿(me): inserted, on 2 January 2020, by section 6 of the Land Transport (Wheel Clamping) Amendment Act 2019 (2019 No 70).
 - Section 167(1)﻿(mf): inserted, on 1 September 2020, by section 118(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 167(1)﻿(mg): inserted, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 167(2)﻿(aaa): inserted, on 11 March 2023, by section 36 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 167(2)﻿(a)﻿(ii): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 167(2)﻿(a)﻿(ii): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).

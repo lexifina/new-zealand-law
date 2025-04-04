@@ -28,9 +28,10 @@
 
 - **(7)** For the purposes of subsections (4) and (5), the Minister of Finance may approve the retention of different portions for road controlling authorities or enforcement authorities and different categories of infringement offences.
 
-- **(8)** For the purposes of this section, **road controlling authority** includes an airport authority.
+- **(8)**
 
 ## History
 
 - Section 141: substituted, on 10 May 2011, by section 77 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 141(4): amended, on 1 April 2021, by section 109 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 141(8): repealed, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
