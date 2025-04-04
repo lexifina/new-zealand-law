@@ -31,6 +31,8 @@ Resource Management (Natural and Built Environment and Spatial Planning Repeal a
 
 Inspector-General of Defence Act 2023 (2023 No 42): section 56
 
+Civil Aviation Act 2023 (2023 No 10): section 486
+
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
 Infectious and Notifiable Diseases Order 2022
@@ -179,8 +181,6 @@ Health Amendment Act 1993
 Health and Safety in Employment Act 1992 (1992 No 96): section 62(1)
 
 Building Act 1991 (1991 No 150): section 92(1)
-
-Civil Aviation Act 1990 (1990 No 98): section 101(1)
 
 Regulations (Disallowance) Act 1989 (1989 No 143): section 11
 

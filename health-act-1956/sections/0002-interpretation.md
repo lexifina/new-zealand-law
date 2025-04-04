@@ -2,9 +2,9 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **aerodrome** has the same meaning as in the Civil Aviation Act 1990
+  **aerodrome** has the same meaning as in the Civil Aviation Act 2023
 
-  **aircraft** has the same meaning as in the Civil Aviation Act 1990
+  **aircraft** has the same meaning as in the Civil Aviation Act 2023
 
   **animal** includes any bird, reptile, amphibian, or insect
 
@@ -128,8 +128,8 @@
 
 ## History
 
-- Section 2(1) *aerodrome*: amended, on 1 September 1990, pursuant to section 101(1) of the Civil Aviation Act 1990 (1990 No 98).
-- Section 2(1) *aircraft*: amended, on 1 September 1990, pursuant to section 101(1) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2(1) *aerodrome*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 2(1) *aircraft*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) *Board*: repealed, on 1 October 1988, by section 4(3) of the Health Amendment Act 1988 (1988 No 99).
 - Section 2(1) *chemical works*: repealed, on 1 April 1974, by section 56(1) of the Clean Air Act 1972 (1972 No 31).
 - Section 2(1) *communicable disease*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
