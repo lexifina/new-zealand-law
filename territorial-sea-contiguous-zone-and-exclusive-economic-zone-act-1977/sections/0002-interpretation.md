@@ -38,7 +38,7 @@
 
   - **(a)** that is a New Zealand ship within the meaning of section 2(1) of the Maritime Transport Act 1994; or
 
-  - **(b)** that is an aircraft registered in New Zealand under the Civil Aviation Act 1990; or
+  - **(b)** that is an aircraft registered in New Zealand under the Civil Aviation Act 2023; or
 
   - **(c)** in which no person who is not a New Zealand citizen has any legal or equitable interest (except by way of security only for any advance made by him or her to the owner)
 
@@ -62,6 +62,7 @@
 - Section 2(1) *master*: repealed, on 1 October 2001, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) *New Zealand fisheries waters*: substituted, on 1 October 1983, pursuant to section 108(1) of the Fisheries Act 1983 (1983 No 14).
 - Section 2(1) *New Zealand fishing craft*: substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Sectino 2(1) *New Zealand fishing craft* paragraph (b): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) *New Zealand Government ship*: substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
 - Section 2(1) *New Zealand Government ship*: editorial changes made by the PCO, on 4 November 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) *owner*: repealed, on 1 October 2001, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
