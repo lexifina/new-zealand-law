@@ -4,7 +4,7 @@
 
   **accredited reviewer** means a person accredited under section 109 to carry out independent reviews under section 105
 
-  **aircraft** has the meaning given to it by section 2 of the Civil Aviation Act 1990
+  **aircraft** has the meaning given to it by section 5 of the Civil Aviation Act 2023
 
   **animal**—
 
@@ -268,6 +268,7 @@
 
 ## History
 
+- Section 2(1) *aircraft*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) *animal* paragraph (a)﻿(vii): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *controlled surgical procedure*: repealed, on 9 May 2021, by section 5(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) *cosmetic*: inserted, on 10 May 2015, by section 5(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

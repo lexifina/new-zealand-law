@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Civil Aviation Act 2023 (2023 No 10): section 486
+
 Statutes Amendment Act 2022 (2022 No 75): section 9
 
 Animal Welfare Amendment Act 2022

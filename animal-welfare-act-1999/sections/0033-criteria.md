@@ -8,7 +8,7 @@ The Minister must, in deciding whether or not to recommend the making of an Orde
 
 - **(c)** whether the use of other instruments under this Act, or instruments under other Acts, are adequate to manage the effects of the trap or device on animal welfare; and
 
-- **(d)** whether the trap or device conforms to any relevant New Zealand standard within the meaning of the Standards Act 1988; and
+- **(d)** whether the trap or device conforms to any relevant New Zealand standard within the meaning of the Standards and Accreditation Act 2015; and
 
 - **(e)** the availability and cost-effectiveness of, and the feasibility of a transition to, other means of achieving the purpose of the trap or device (whether by means of another trap or device or by different means); and
 
@@ -20,4 +20,5 @@ The Minister must, in deciding whether or not to recommend the making of an Orde
 
 ## History
 
+- Section 33(d): editorial change made by the PCO, on 27 May 2025, under sections 86(1) and 87(l)﻿(iii) of the Legislation Act 2019 (2019 No 58).
 - Section 33(e): substituted, on 19 December 2002, by section 8 of the Animal Welfare Amendment Act 2002 (2002 No 53).
