@@ -4,7 +4,7 @@
 
 Administering bodies as defined in section 2(1) of the Reserves Act 1977, except any Board as defined in that section.
 
-Airport companies authorised by the Airport Authorities Act 1966 to exercise the functions of a local authority.
+Airport companies authorised by the Airport Authorities Act 1966 to exercise the functions of a local authority and airport operators as defined in section 5 of the Civil Aviation Act 2023.
 
 Charter Schools Authorisation Board established under section 212A of the Education and Training Act 2020
 
@@ -47,6 +47,8 @@ State enterprises as listed in Schedule 1 of the State-Owned Enterprises Act 198
 Trustees as defined in section 2 of the Burial and Cremation Act 1964
 
 Wānanga that are not Crown entities.
+
+> Schedule 1 Airport companies authorised by the Airport Authorities Act 1966: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 
 > Schedule 1 Charter Schools Authorisation Board established under section 212A of the Education and Training Act 2020: inserted, on 1 October 2024, by section 74 of the Education and Training Amendment Act 2024 (2024 No 40).
 

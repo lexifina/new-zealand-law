@@ -31,6 +31,8 @@ Resource Management (Natural and Built Environment and Spatial Planning Repeal a
 
 Education and Training Amendment Act 2023 (2023 No 45): section 49
 
+Civil Aviation Act 2023 (2023 No 10): section 486
+
 Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39):
 Part 4 subpart 1
 
