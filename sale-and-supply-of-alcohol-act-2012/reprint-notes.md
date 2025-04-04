@@ -32,6 +32,8 @@ Sale and Supply of Alcohol (Rugby World Cup 2023 Extended Trading Hours) Amendme
 
 Sale and Supply of Alcohol (Exemption for Race Meetings) Amendment Act 2023
 
+Civil Aviation Act 2023 (2023 No 10): section 486
+
 Statutes Amendment Act 2022 (2022 No 75):
 Part 38
 
