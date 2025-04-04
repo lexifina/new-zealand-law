@@ -15,7 +15,7 @@
 
 ### Part 2: 1999-2000 America's Cup Regatta
 
-> Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to section 7 of this Act.
+> Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to section 7 of this Act.
 
 - [Section 6: Commencement](sections/0006-commencement.md) *(repealed)*
 - [Section 7: Expiry of this Part](sections/0007-expiry-of-this-part.md) *(repealed)*

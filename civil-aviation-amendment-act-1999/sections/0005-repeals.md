@@ -6,4 +6,4 @@ The following enactments are repealed:
 
 - **(b)** The Carriage by Air Amendment Act 1990:
 
-- **(c)** The Carriage by Air Amendment Act (No 2) 1990.
+- **(c)** The Carriage by Air Amendment Act (No 2) 1990.
