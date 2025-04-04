@@ -10,7 +10,7 @@
 
     - **(ii)** the death occurred on or from—
 
-      - **(A)** a New Zealand registered aircraft (as defined in section 2(1) of the Civil Aviation Act 1990); or
+      - **(A)** a New Zealand registered aircraft (as defined in section 5 of the Civil Aviation Act 2023); or
 
       - **(B)** a New Zealand ship (as defined in section 2(1) of the Maritime Transport Act 1994); or
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 92: replaced, on 21 July 2016, by section 52 of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 92(1)﻿(b)﻿(ii)﻿(A): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).

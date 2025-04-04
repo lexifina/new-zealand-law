@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Civil Aviation Act 2023 (2023 No 10): section 486
+
 Coroners Amendment Act 2023
 
 Children and Young People's Commission Act 2022 (2022 No 44): section 41

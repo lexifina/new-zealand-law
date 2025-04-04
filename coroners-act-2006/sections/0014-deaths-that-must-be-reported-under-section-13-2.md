@@ -2,7 +2,7 @@
 
 - **(1)** A death of a kind described in subsection (2) must be reported under section 13(2) if the death occurred in New Zealand or on or from—
 
-  - **(a)** a New Zealand registered aircraft (as defined in section 2(1) of the Civil Aviation Act 1990); or
+  - **(a)** a New Zealand registered aircraft (as defined in section 5 of the Civil Aviation Act 2023); or
 
   - **(b)** a New Zealand ship (as defined in section 2(1) of the Maritime Transport Act 1994); or
 
@@ -39,3 +39,4 @@
 ## History
 
 - Section 14: replaced, on 21 July 2016, by section 10 of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 14(1)﻿(a): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).

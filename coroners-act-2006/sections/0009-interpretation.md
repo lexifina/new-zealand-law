@@ -144,7 +144,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)**
 
-- **(b)** the Civil Aviation Authority of New Zealand established by section 72A of the Civil Aviation Act 1990:
+- **(b)** the Civil Aviation Authority of New Zealand continued by section 20 of the Civil Aviation Act 2023:
 
 - **(c)** the Corporation as defined in section 39 of the Accident Compensation Act 2001:
 
@@ -174,7 +174,7 @@ In this Act, unless the context otherwise requires,—
 
 **overseas death** means a death that occurs outside New Zealand other than a death on or from—
 
-- **(a)** a New Zealand registered aircraft (as defined in section 2(1) of the Civil Aviation Act 1990); or
+- **(a)** a New Zealand registered aircraft (as defined in section 5 of the Civil Aviation Act 2023; or
 
 - **(b)** a New Zealand ship (as defined in section 2(1) of the Maritime Transport Act 1994); or
 
@@ -231,6 +231,7 @@ In this Act, unless the context otherwise requires,—
 - Section 9 *listed pathologist*: repealed, on 21 July 2016, by section 7(7) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 *medical procedure*: inserted, on 21 July 2016, by section 7(6) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 *other investigating authority* paragraph (a): repealed, on 1 July 2023, by section 41 of the Children and Young People's Commission Act 2022 (2022 No 44).
+- Section 9 *other investigating authority* paragraph (b): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 9 *other investigating authority* paragraph (c): amended, on 21 July 2016, by section 7(5) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 *other investigating authority* paragraph (g): replaced, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 9 *other investigating authority* paragraph (h): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
@@ -238,6 +239,7 @@ In this Act, unless the context otherwise requires,—
 - Section 9 *other investigating authority* paragraph (l): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 9 *other investigating authority* paragraph (o): inserted, on 27 August 2013, by section 39 of the Inquiries Act 2013 (2013 No 60).
 - Section 9 *overseas death*: inserted, on 21 July 2016, by section 7(6) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 *overseas death* paragraph (a): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 9 *pathologist’s report*: inserted, on 21 July 2016, by section 7(6) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 *responsible coroner*: inserted, on 21 July 2016, by section 7(6) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 *specified recommendations or comments*: repealed, on 21 July 2016, by section 7(7) of the Coroners Amendment Act 2016 (2016 No 29).
