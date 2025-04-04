@@ -46,7 +46,7 @@
 
     - **(iii)** is consistent with New Zealand’s international obligations; and
 
-    - **(iv)** complies with New Zealand law, including, without limitation, the Civil Aviation Act 1990, any regulations and rules made under that Act, and all health and safety and environmental legislation; and
+    - **(iv)** complies with New Zealand law, including, without limitation, the Civil Aviation Act 2023, any regulations and rules made under that Act, and all health and safety and environmental legislation; and
 
   - **(h)** comply with any conditions prescribed by regulations relating to the launch and operation of a launch vehicle; and
 
@@ -71,3 +71,7 @@
   - **(a)** any claim brought against the Crown under the Liability Convention or the Outer Space Treaty; or
 
   - **(b)** any other claim brought against the Crown under international law in relation to an act or omission of the licensee under this Act.
+
+## History
+
+- Section 10(1)﻿(g)﻿(iv): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).

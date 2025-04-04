@@ -14,7 +14,7 @@
 
   - **(b)** in relation to each high-altitude vehicle proposed to be launched under the licence that is an aircraft, the Minister—
 
-    - **(i)** has received confirmation from the Director of Civil Aviation that the aircraft or (where relevant) the operator of the aircraft has the appropriate permits, certificates, or other documents under the Civil Aviation Act 1990 (if any) or, in the case of a foreign aircraft, that the aircraft is recognised under New Zealand law; and
+    - **(i)** has received confirmation from the Director of Civil Aviation that the aircraft or (where relevant) the operator of the aircraft has the appropriate permits, certificates, or other documents under the Civil Aviation Act 2023 (if any) or, in the case of a foreign aircraft, that the aircraft is recognised under New Zealand law; and
 
     - **(ii)** has taken into account any advice or information provided by the Director of Civil Aviation in relation to the safety of the operation of the aircraft at high altitude.
 
@@ -39,3 +39,7 @@
 - **(4)** Before granting a high-altitude licence, the Minister must consult the security Ministers in accordance with section 55.
 
 - **(5)** The Minister must not grant a high-altitude licence if a certificate is issued under section 55 in relation to a proposed launch or launches under the licence.
+
+## History
+
+- Section 47(1)﻿(b)﻿(i): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).

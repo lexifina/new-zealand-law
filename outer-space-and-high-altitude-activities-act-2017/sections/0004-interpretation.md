@@ -4,17 +4,17 @@ In this Act, unless the context otherwise requires,—
 
 **accident** includes a launch failure
 
-**aircraft** has the same meaning as in section 2 of the Civil Aviation Act 1990
+**aircraft** has the same meaning as in section 5 of the Civil Aviation Act 2023
 
 **chief executive** means the chief executive of the department of State that, with the authority of the Prime Minister, is responsible for the administration of this Act
 
-**Director of Civil Aviation** means the Director of Civil Aviation appointed under section 72I of the Civil Aviation Act 1990
+**Director of Civil Aviation** means the Director of Civil Aviation appointed under section 31 of the Civil Aviation Act 2023
 
 **enforcement officer** means a person appointed under section 57
 
 **facility licence** means a licence granted under subpart 5 of Part 2
 
-**flight level**, if defined in rules made under the Civil Aviation Act 1990, has the meaning given to it in those rules
+**flight level**, if defined in rules made under the Civil Aviation Act 2023, has the meaning given to it in those rules
 
 **ground station**, subject to any regulations made under section 88(1)﻿(12), means a facility or place in New Zealand in which equipment is used to track or communicate with—
 
@@ -28,7 +28,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** flight level 600; and
 
-- **(b)** the highest upper limit of controlled airspace under the Civil Aviation Act 1990
+- **(b)** the highest upper limit of controlled airspace under the Civil Aviation Act 2023
 
 **high-altitude licence** means a licence granted under subpart 6 of Part 2
 
@@ -151,3 +151,10 @@ In this Act, unless the context otherwise requires,—
   - **(ii)** that is required for the design, engineering, development, production, processing, manufacture, use, operation, overhaul, repair, maintenance, modification, enhancement, or modernisation of launch vehicles, payloads, high-altitude vehicles, high-altitude payloads, or related equipment; but
 
 - **(b)** does not include publicly available information.
+
+## History
+
+- Section 4 *aircraft*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 4 *Director of Civil Aviation*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 4 *flight level*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 4 *high altitude* paragraph (b): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).

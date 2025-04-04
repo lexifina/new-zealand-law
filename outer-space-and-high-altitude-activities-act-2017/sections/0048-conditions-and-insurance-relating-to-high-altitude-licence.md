@@ -16,7 +16,7 @@
 
   - **(d)** obtain advance approval from the Minister for any intended deviation from operational parameters; and
 
-  - **(e)** conduct the launch and operation in a manner that complies with the Civil Aviation Act 1990 and any regulations and rules made under that Act; and
+  - **(e)** conduct the launch and operation in a manner that complies with the Civil Aviation Act 2023 and any regulations and rules made under that Act; and
 
   - **(f)** comply with any other conditions prescribed by regulations relating to the launch and operation of a high-altitude vehicle; and
 
@@ -27,3 +27,7 @@
     - **(ii)** protect national security or other national interests.
 
 - **(2)** The Minister may require a licensee, as a condition of the licence, to hold insurance of a type and an amount (including a type and an amount calculated in a manner prescribed in regulations) specified by the Minister.
+
+## History
+
+- Section 48(1)﻿(e): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
