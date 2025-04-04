@@ -12,6 +12,8 @@
 
   - **(c)** the extent to which each alternative arrangement, facility, and system would assist the Director-General in managing the risks associated with the importation of risk goods.
 
+- **(3A)** The Director-General must, when considering the arrangements, facilities, and systems available at an airport in accordance with subsection (1), have regard to any regulatory airport spatial undertaking given by the airport operator under subpart 3 of Part 7 of the Civil Aviation Act 2023 that is in effect.
+
 - **(4)** All arrangements, facilities (other than office or parking facilities), and systems required in accordance with subsection (1) are available for use by the Crown at no expense to the Crown.
 
 - **(5)** The Director-General must,—
@@ -49,6 +51,7 @@
 ## History
 
 - Section 37: replaced, on 26 November 1997, by section 19 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 37(3A): inserted, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 37(10): inserted, on 8 September 2018, by section 16 of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 37(11): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 37(12): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

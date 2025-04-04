@@ -23,6 +23,8 @@ See also PCO editorial conventions for consolidations.
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
+Civil Aviation Act 2023 (2023 No 10): section 486
+
 Statutes Amendment Act 2022 (2022 No 75):
 Part 5
 

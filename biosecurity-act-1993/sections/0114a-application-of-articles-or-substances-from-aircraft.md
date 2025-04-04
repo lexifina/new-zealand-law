@@ -10,7 +10,7 @@
 
 - **(3)** Any person specified in an approval or person of the class specified in an approval given in accordance with subsection (1) may, after public notice has been given in accordance with this section, act in accordance with that approval.
 
-- **(4)** Nothing in this section derogates from any provision of the Civil Aviation Act 1990 or any rule or regulation made under that Act.
+- **(4)** Nothing in this section derogates from any provision of the Civil Aviation Act 2023 or any rule or regulation made under that Act.
 
 - **(5)** Subject to subsection (6), public notice for the purposes of this section is given by publishing, at least 2 weeks before the intended date when the article or substance is to be applied, in a newspaper circulating in the area in which the place is situated, a notice specifying the following information:
 
@@ -45,6 +45,7 @@
 ## History
 
 - Section 114A: inserted, on 26 November 1997, by section 78 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 114A(4): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 114A(5): amended, on 8 July 2003, by section 18(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 114A(6): inserted, on 8 July 2003, by section 18(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 114A(7): inserted, on 8 July 2003, by section 18(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
