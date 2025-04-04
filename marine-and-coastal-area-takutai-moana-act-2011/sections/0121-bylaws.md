@@ -6,7 +6,7 @@
 
   - **(b)** regulating the use or mooring of vessels in the specified part of a common marine and coastal area:
 
-  - **(c)** prohibiting the hovering or landing of any aircraft, as defined in section 2 of the Civil Aviation Act 1990, over or in a specified part of the common marine and coastal area:
+  - **(c)** prohibiting the hovering or landing of any aircraft, as defined in section 5 of the Civil Aviation Act 2023, over or in a specified part of the common marine and coastal area:
 
   - **(d)** prescribing fines, not exceeding $500 in any one case, for the breach of any bylaws made under this section.
 
@@ -21,4 +21,5 @@
 ## History
 
 - Section 121(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 121(1)﻿(c): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 121(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
