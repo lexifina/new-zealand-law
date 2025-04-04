@@ -1326,6 +1326,8 @@ WorkSafe New Zealand
 
 Airport authorities
 
+Airport operators as defined in section 5 of the Civil Aviation Act 2023
+
 Aotea Centre Board of Management
 
 Area welfare executive committees established under section 7K of the Social Security Act 1964
@@ -1422,6 +1424,8 @@ Wairarapa Cadet Training Farm Trust Board
 
 Wellington Regional Water Board
 
+> Schedule 1 Part 3 Airport operators as defined in section 5 of the Civil Aviation Act 2023: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+
 > Schedule 1 Part 3 America's Cup Planning Authority: repealed, on 1 August 1990, by section 2(2) of the America's Cup (Planning) Act Repeal Act 1990 (1990 No 76).
 
 > Schedule 1 Part 3 Aotea Centre Board of Management: inserted, on 17 December 1985, by section 19(7) of the Auckland Aotea Centre Empowering Act 1985 (1985 No 9 (L)).
@@ -1514,7 +1518,7 @@ Wellington Regional Water Board
 
 > Schedule 1 Part 3 Museum of Transport and Technology Board: inserted, on 1 April 2000, by section 28(1) of the Museum of Transport and Technology Act 2000 (2000 No 1 (P)).
 
-> Schedule 1 Part 3 National park board committees: repealed, on 1 April 1981, pursuant to section 72(1) of the Naitonal Parks Act 1980 (1980 No 66).
+> Schedule 1 Part 3 National park board committees: repealed, on 1 April 1981, pursuant to section 72(1) of the National Parks Act 1980 (1980 No 66).
 
 > Schedule 1 Part 3 National park boards: repealed, on 1 April 1981, by section 80(1) of the National Parks Act 1980 (1980 No 66).
 

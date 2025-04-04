@@ -51,6 +51,8 @@ Inspector-General of Defence Act 2023 (2023 No 42): section 56
 
 Ombudsmen (Spatial Planning Board) Order 2023
 
+Civil Aviation Act 2023 (2023 No 10): section 486
+
 Ombudsmen (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023
 
 Natural Hazards Insurance Act 2023 (2023 No 1): section 163
