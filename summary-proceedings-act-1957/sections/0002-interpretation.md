@@ -76,7 +76,7 @@
 
   - **(ca)** section 57C of the Gas Act 1992; or
 
-  - **(d)** section 58 of the Civil Aviation Act 1990; or
+  - **(d)** section 373 of the Civil Aviation Act 2023; or
 
   - **(da)** section 129 of the Plumbers, Gasfitters, and Drainlayers Act 2006; or
 
@@ -189,6 +189,7 @@
 - Section 2(1) *infringement notice* paragraph (ba): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *infringement notice* paragraph (bb): inserted, on 30 March 2025, by section 153 of the Customer and Product Data Act 2025 (2025 No 14).
 - Section 2(1) *infringement notice* paragraph (ca): inserted, on 4 May 2010, by section 18 of the Gas Amendment Act 2006 (2006 No 71).
+- Section 2(1) *infringement notice* paragraph (d): replaced, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) *infringement notice* paragraph (da): inserted, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Section 2(1) *infringement notice* paragraph (e): replaced, on 7 May 1999, by section 6 of the Biosecurity Amendment Act 1999 (1999 No 29).
 - Section 2(1) *infringement notice* paragraph (ea): inserted, on 1 December 2017, by section 55 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).

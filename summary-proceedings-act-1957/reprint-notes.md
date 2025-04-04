@@ -36,6 +36,8 @@ Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24): section 58
 
 Organic Products and Production Act 2023 (2023 No 14): section 166
 
+Civil Aviation Act 2023 (2023 No 10): section 486
+
 Data and Statistics Act 2022 (2022 No 39): section 106
 
 Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53): section 29
