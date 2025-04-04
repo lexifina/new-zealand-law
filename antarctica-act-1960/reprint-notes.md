@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Civil Aviation Act 2023 (2023 No 10): section 486
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
@@ -28,8 +30,6 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 Antarctica (Environmental Protection) Act 1994 (1994 No 119): section 56(1)
 
 Foreign Affairs Amendment Act 1993 (1993 No 48): section 6(1)
-
-Civil Aviation Act 1990 (1990 No 98): section 101(1)
 
 Antarctica Amendment Act 1970 (1970 No 34)
 
