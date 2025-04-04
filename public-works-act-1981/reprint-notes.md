@@ -23,6 +23,8 @@ See also PCO editorial conventions for consolidations.
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
+Civil Aviation Act 2023 (2023 No 10): section 483
+
 Plant Variety Rights Act 2022 (2022 No 61): section 159
 
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
@@ -155,8 +157,6 @@ Public Works Amendment Act (No 2) 1987 (1987 No 67)
 Conservation Act 1987 (1987 No 65): section 65(1)
 
 Public Works Amendment Act 1987 (1987 No 62)
-
-Airport Authorities Amendment Act 1986 (1986 No 128): section 9
 
 Public Works Amendment Act 1983 (1983 No 150)
 

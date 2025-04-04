@@ -2,10 +2,6 @@
 
 In this Act, unless the context otherwise requires,—
 
-**aerodrome** means any defined area of land or water intended or designed to be used either wholly or partly for the landing, departure, movement, and servicing of aircraft; and includes any buildings, installations, roads, and equipment on or adjacent to any such area used in connection with the aerodrome or its administration; and also includes any defined air space required for the safe operation of aircraft using the aerodrome; and also includes a military airfield
-
-**airport authority** has the same meaning as in the Airport Authorities Act 1966
-
 **Chief Surveyor** means the Chief Surveyor appointed for the land district in which is situated any land to be dealt with under this Act; and includes his deputy
 
 **common marine and coastal area** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
@@ -48,7 +44,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(iv)** Te Pūkenga—New Zealand Institute of Skills and Technology or any of its subsidiaries that provide education or training (or both):
 
-- **(c)** an airport authority:
+- **(c)**
 
 - **(d)** any other person or body (however designated) having authority, under any Act, to undertake the construction or execution of any public work
 
@@ -120,7 +116,8 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
-- Section 2 *airport authority*: inserted, on 18 December 1986, by section 9 of the Airport Authorities Amendment Act 1986 (1986 No 128).
+- Section 2 *aerodrome*: repealed, on 5 April 2025, by section 483(1) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 2 *airport authority*: repealed, on 5 April 2025, by section 483(2) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2 *common marine and coastal area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2 *District Land Registrar*: repealed, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 2 *eligible infrastructure*: inserted, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
@@ -137,6 +134,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *intellectual property*: amended, on 1 January 1995, by section 236(1) of the Copyright Act 1994 (1994 No 143).
 - Section 2 *local authority*: replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2 *local authority* paragraph (b)﻿(iv): amended, on 25 September 2020, by clause 4(2) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 2 *local authority* paragraph (c): repealed, on 5 April 2025, by section 483(3) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2 *local SPV work*: inserted, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 2 *local work*: replaced, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 2 *Minister*: repealed, on 1 April 1988, by section 2(1) of the Public Works Amendment Act 1988 (1988 No 43).
