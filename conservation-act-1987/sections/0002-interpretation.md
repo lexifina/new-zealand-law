@@ -4,7 +4,7 @@
 
   **activity** includes a trade, business, or occupation
 
-  **aircraft** has the same meaning as in the Civil Aviation Act 1990
+  **aircraft** has the same meaning as in the Civil Aviation Act 2023
 
   **amend**, in relation to any conservation management strategy, conservation management plan, freshwater fisheries management plan, or sports fish and game management plan, means any change that does not affect the objectives of the strategy or plan
 
@@ -22,7 +22,7 @@
 
   - **(b)** in relation to a lake, the space of land which the waters of the lake cover at its highest level without exceeding its physical margin
 
-  **certified aerodrome** means an aerodrome licensed under the Civil Aviation Regulations 1953 or certificated under rules made under the Civil Aviation Act 1990
+  **certified aerodrome** means an aerodrome certificated under rules made under the Civil Aviation Act 2023
 
   **common marine and coastal area** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
@@ -389,13 +389,13 @@
 ## History
 
 - Section 2(1) *activity*: inserted, on 13 March 1996, by section 2(4) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 2(1) *aircraft*: amended, on 1 September 1990, pursuant to section 101(1) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2(1) *aircraft*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) *amend*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *Anglers Notice*: inserted, on 13 March 1996, by section 2(3) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) *Anglers Notice*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *aquatic life*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *bed*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *certified aerodrome*: inserted, on 13 March 1996, by section 2(4) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(1) *certified aerodrome*: replaced, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) *common marine and coastal area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) *companion dog*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) *concession* or *concession document*: inserted, on 13 March 1996, by section 2(4) of the Conservation Amendment Act 1996 (1996 No 1).

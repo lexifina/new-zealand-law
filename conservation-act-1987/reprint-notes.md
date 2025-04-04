@@ -25,6 +25,8 @@ Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress A
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
+Civil Aviation Act 2023 (2023 No 10): section 486
+
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulations 4, 5
@@ -181,8 +183,6 @@ Resource Management Act 1991 (1991 No 69): section 362
 Sugar Loaf Islands Marine Protected Area Act 1991 (1991 No 8): section 12
 
 Conservation Amendment Act 1990 (1990 No 106)
-
-Civil Aviation Act 1990 (1990 No 98): section 101(1)
 
 Conservation Act Commencement Order (No 2) 1990
 
