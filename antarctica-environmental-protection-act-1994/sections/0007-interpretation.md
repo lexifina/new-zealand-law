@@ -46,7 +46,7 @@
 
   **Minister** means the Minister of Foreign Affairs and Trade
 
-  **New Zealand aircraft** means any aircraft that is registered or required to be registered in New Zealand under the Civil Aviation Act 1990; and includes any aircraft for the time being used as an aircraft of the New Zealand Defence Force
+  **New Zealand aircraft** means any aircraft that is registered or required to be registered in New Zealand under the Civil Aviation Act 2023; and includes any aircraft for the time being used as an aircraft of the New Zealand Defence Force
 
   **New Zealand corporation** means a body corporate that is incorporated in New Zealand or whose activities are carried on principally in New Zealand
 
@@ -73,3 +73,7 @@
   - **(d)** the person is a New Zealand corporation or an unincorporated body the majority of whose members are New Zealand citizens or persons ordinarily resident in New Zealand.
 
 - **(3)** Terms and expressions used and not defined in this Act but defined in the Protocol shall, unless the context otherwise requires, have the same meaning as in the Protocol.
+
+## History
+
+- Section 7(1) *New Zealand aircraft*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
