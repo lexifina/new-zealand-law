@@ -20,7 +20,7 @@ And whereas it is also desired to provide for the application of the proceeds of
 
 Be it therefore enacted as follows:
 
-- **(1)** Notwithstanding the Airport Authorities Act 1966 or the Civil Aviation Act 1964 or any other enactment or rule of law, the Corporation shall hold, administer, and dispose of the land first and secondly described in subsection (12) in accordance with the provisions of this section.
+- **(1)** Notwithstanding the Airport Authorities Act 1966 or the Civil Aviation Act 2023 or any other enactment or rule of law, the Corporation shall hold, administer, and dispose of the land first and secondly described in subsection (12) in accordance with the provisions of this section.
 
 - **(2)** The Corporation shall, as long as any parts of the land are still required for the purposes of an aerodrome, continue to hold those parts of the land for those purposes.
 
@@ -61,6 +61,7 @@ Be it therefore enacted as follows:
 
 ## History
 
+- Section 9(1): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 9(2A): inserted, on 23 September 2015, by section 32 of the Reserves and Other Lands Disposal Act 2015 (2015 No 84).
 - Section 9(2B): inserted, on 23 September 2015, by section 32 of the Reserves and Other Lands Disposal Act 2015 (2015 No 84).
 - Section 9(2C): inserted, on 23 September 2015, by section 32 of the Reserves and Other Lands Disposal Act 2015 (2015 No 84).
