@@ -24,6 +24,8 @@ See also PCO editorial conventions for consolidations.
 Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11):
 Part 18
 
+Civil Aviation Act 2023 (2023 No 10): section 486
+
 Companies Office Registers Funding Validation Act 2022 (2022 No 27): section 23
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
