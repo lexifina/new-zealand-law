@@ -18,7 +18,7 @@
 
     - **(ii)** a ship used as a ship of the New Zealand Defence Force; or
 
-    - **(iii)** an aircraft registered, or required to be registered, in New Zealand under the Civil Aviation Act 1990; or
+    - **(iii)** an aircraft registered, or required to be registered, in New Zealand under the Civil Aviation Act 2023; or
 
     - **(iv)** an aircraft for the time being used as an aircraft of the New Zealand Defence Force; or
 
@@ -47,3 +47,7 @@
     - **(ii)** an event necessary to the completion of an offence; or
 
   - **(c)** the application of section 8A of the Crimes Act 1961.
+
+## History
+
+- Section 13(1)﻿(b)﻿(iii): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
