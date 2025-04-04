@@ -8,7 +8,7 @@ In this Act, unless the context otherwise requires,—
 
 **administrative error**, in relation to the granting of a visa or entry permission, has the meaning given to it in section 8
 
-**airport** has the meaning given to it in section 2 of the Airport Authorities Act 1966
+**airport** means an aerodrome as defined in section 5 of the Civil Aviation Act 2023
 
 **appeal on humanitarian grounds** means an appeal to the Tribunal against liability for deportation on the grounds set out in section 207
 
@@ -74,7 +74,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** the chief executive of the Department:
 
-- **(b)** when used in relation to a relevant agency, the chief executive of that agency (including, where appropriate, the Commissioner of Police, the Chief of Defence Force, and the General Manager of the Aviation Security Service)
+- **(b)** when used in relation to a relevant agency, the chief executive of that agency (including, where appropriate, the Commissioner of Police, the Chief of Defence Force, and the Director of Civil Aviation)
 
 **claim** means a claim by a person in New Zealand for recognition, as the case may be, as—
 
@@ -266,11 +266,11 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** if the owner is not responsible for the operation or management of the port, the manager of the port or any other person who is, for the time being, responsible for the operation or management of the port:
 
-- **(b)** in relation to an airport,—
+- **(b)** in relation to an airport, means—
 
-  - **(i)** means a local authority for the time being authorised under section 3 of the Airport Authorities Act 1966 to operate or manage the airport; and
+  - **(i)** an airport authority within the meaning of the Airport Authorities Act 1966 that operates or manages the airport; and
 
-  - **(ii)** includes any person or association of persons or airport company authorised under section 3(3) of the Airport Authorities Act 1966 to exercise the powers or functions of a local authority under that section
+  - **(ii)** an airport operator registered under Part 7 of the Civil Aviation Act 2023 in relation to the airport
 
 **passenger**, in relation to a craft,—
 
@@ -467,10 +467,12 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 4 *address for service*: inserted, on 7 May 2015, by section 4(8) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 *airport*: replaced, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 4 *approved system*: replaced, on 28 September 2017, by section 267(1) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 *arrival hall*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4 *biometric information*: replaced, on 22 August 2017, by section 30 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 4 *chief executive* paragraph (b): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 4 *chief executive* paragraph (b): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 4 *commercial craft infringement offence*: inserted, on 6 January 2024, by section 13 of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 - Section 4 *compulsory education* paragraph (a): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 4 *conservation*: inserted, on 1 July 2019, by section 5(1) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
@@ -492,6 +494,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *Minister*: amended, on 1 July 2019, by section 5(2)﻿(b) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 *New Zealand* paragraph (c): amended, on 7 May 2015, by section 4(4) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *New Zealand address*: repealed, on 7 May 2015, by section 4(7) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 *operator* paragraph (b): replaced, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 4 *passenger*: replaced, on 5 June 2024, by section 4 of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
 - Section 4 *review proceedings* paragraph (a): amended, on 1 March 2017, by section 24 of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 4 *scheduled international service*: inserted, on 28 September 2017, by section 267(2) of the Intelligence and Security Act 2017 (2017 No 10).

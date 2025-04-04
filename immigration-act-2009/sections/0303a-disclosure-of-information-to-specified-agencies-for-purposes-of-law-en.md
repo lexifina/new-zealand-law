@@ -82,9 +82,10 @@
 
   - **(c)** the department of State responsible for the administration of the Customs and Excise Act 1996:
 
-  - **(d)** the Civil Aviation Authority of New Zealand established under section 72A(1) of the Civil Aviation Act 1990.
+  - **(d)** the Civil Aviation Authority of New Zealand continued by section 20 of the Civil Aviation Act 2023.
 
 ## History
 
 - Section 303A: inserted, on 28 September 2017, by section 276 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 303A(5) *person of interest* paragraph (a): replaced, on 5 October 2021, by section 57 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 303A(5) *specified agency* paragraph (d): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).

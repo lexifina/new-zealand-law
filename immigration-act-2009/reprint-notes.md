@@ -29,6 +29,8 @@ Immigration (Mass Arrivals) Amendment Act 2024
 Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36):
 Part 1
 
+Civil Aviation Act 2023 (2023 No 10): section 486
+
 Remuneration Authority Legislation Act 2022 (2022 No 74): subpart 4
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
