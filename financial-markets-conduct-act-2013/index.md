@@ -964,7 +964,7 @@
 - [Section 446P: Other definitions used in subpart](sections/0446p-other-definitions-used-in-subpart.md)
 - [Section 446Q: Meaning of intermediary](sections/0446q-meaning-of-intermediary.md)
 - [Section 446R: Protection of person who reports contravention or failure to comply](sections/0446r-protection-of-person-who-reports-contravention-or-failure-to-comply.md)
-- [Section 446S: Presumption relating to consumer insurance contract](sections/0446s-presumption-relating-to-consumer-insurance-contract.md)
+- [Section 446S: Presumption relating to consumer insurance contract](sections/0446s-presumption-relating-to-consumer-insurance-contract.md) *(repealed)*
 - [Section 446T: Effect of certificate from policyholder or client](sections/0446t-effect-of-certificate-from-policyholder-or-client.md)
 - [Section 446U: Revocation of certification](sections/0446u-revocation-of-certification.md)
 - [Section 446V: Application of subpart to Lloyd's underwriters](sections/0446v-application-of-subpart-to-lloyd-s-underwriters.md)

@@ -42,7 +42,7 @@
 
   **consumer insurance contract**—
 
-  - **(a)** means a contract of insurance entered into by a New Zealand policyholder wholly or predominantly for personal, domestic, or household purposes (*see* section 446S); and
+  - **(a)** means a contract of insurance ordinarily entered into by a New Zealand policyholder wholly or predominantly for personal, domestic, or household purposes; and
 
   - **(b)** also includes a contract referred to in subsection (2); but
 
@@ -52,11 +52,7 @@
 
     - **(ii)** a contract that is subject to a certificate under section 446T(1)
 
-  **contract of insurance** has the same meaning as in section 7 of the Insurance (Prudential Supervision) Act 2010 (but does not include a contract of reinsurance within the meaning of that Act)
-
   **creditor** has the same meaning as in section 5 of the Credit Contracts and Consumer Finance Act 2003
-
-  **health insurance** means insurance against a liability to pay fees or charges relating to the provision of a health service (within the meaning of section 5(1) of the Health Practitioners Competence Assurance Act 2003)
 
   **incentive** has the meaning set out in section 446M
 
@@ -71,8 +67,6 @@
     - **(ii)** a contract of insurance that provides for life insurance or health insurance (or both)
 
   **involved** has the meaning set out in section 446Q(3) and (4)
-
-  **life insurance** means insurance of the kind described in section 84(1)﻿(a) to (f) of the Insurance (Prudential Supervision) Act 2010
 
   **New Zealand policyholder** has the same meaning as in section 6 of the Insurance (Prudential Supervision) Act 2010
 
@@ -90,7 +84,7 @@
 
   - **(b)** those other persons are not parties to the contract; and
 
-  - **(c)** those other persons have the benefit of that insurance cover wholly or predominantly for personal, domestic, or household purposes.
+  - **(c)** those other persons would ordinarily have the benefit of that insurance cover wholly or predominantly for personal, domestic, or household purposes.
 
 > Example
 >
@@ -101,6 +95,14 @@
 > The bank enters into the contract of insurance for commercial purposes.
 > However, the contract is a consumer insurance contract to the extent that its customers have the benefit of the travel insurance cover for their personal purposes.
 
+- **(3)** Subsection (2) does not apply to a contract if the insurance cover referred to in that subsection is only a minor or an incidental part of the insurance cover provided by the contract as a whole.
+
 ## History
 
 - Section 446P: inserted, on 31 March 2025, by section 12 of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 446P(1) *consumer insurance contract* paragraph (a): replaced, on 7 April 2025, by section 17(2) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
+- Section 446P(1) *contract of insurance*: repealed, on 7 April 2025, by section 17(1) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
+- Section 446P(1) *health insurance*: repealed, on 7 April 2025, by section 17(1) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
+- Section 446P(1) *life insurance*: repealed, on 7 April 2025, by section 17(1) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
+- Section 446P(2)﻿(c): amended, on 7 April 2025, by section 17(3) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
+- Section 446P(3): inserted, on 7 April 2025, by section 17(4) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).

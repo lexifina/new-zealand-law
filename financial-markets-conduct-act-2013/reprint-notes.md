@@ -24,6 +24,8 @@ See also PCO editorial conventions for consolidations.
 Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11):
 Part 9
 
+Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47): sections 14(1) and (2), 17–19
+
 Water Services Acts Repeal Act 2024 (2024 No 2): section 12(1)
 
 Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36):

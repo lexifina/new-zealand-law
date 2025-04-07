@@ -98,6 +98,8 @@
 
   **consumer credit contract** has the same meaning as in section 11 of the Credit Contracts and Consumer Finance Act 2003
 
+  **consumer insurance contract** has the meaning set out in section 446P(1)
+
   **continuous disclosure exemption** means an exemption or a waiver of a continuous disclosure provision or provisions of the listing rules of the licensed market
 
   **continuous disclosure obligation** means an obligation under section 270 and any listing rules with which that section requires compliance
@@ -112,7 +114,11 @@
 
   **continuous issuer** means an issuer that in the ordinary course of its business continuously offers financial products
 
-  **contract of insurance** has the same meaning as in section 7 of the Insurance (Prudential Supervision) Act 2010
+  **contract of insurance**—
+
+  - **(a)** has the same meaning as in section 7 of the Insurance (Prudential Supervision) Act 2010; but
+
+  - **(b)** in subparts 6A and 6B of Part 6, does not include a contract of reinsurance within the meaning of that Act
 
   **contributor**, in relation to a financial benchmark, has the meaning set out in section 448C(4)
 
@@ -334,6 +340,8 @@
 
   **group financial statements** has the same meaning as in section 7 of the Financial Reporting Act 2013
 
+  **health insurance** means insurance against a liability to pay fees or charges relating to the provision of a health service (within the meaning of section 5(1) of the Health Practitioners Competence Assurance Act 2003)
+
   **in the business of**, in relation to any service or other activity, means carrying on a business of that type (whether or not the business is the person's only business or the person's principal business)
 
   **indemnify** includes relieve, exempt, or excuse from liability, whether before or after the liability arises
@@ -439,6 +447,12 @@
   - **(b)** for which a person holds a licence under Part 6 (whether or not required to do so)
 
   **licensed NBDT** has the same meaning as in section 4(1) of the Non-bank Deposit Takers Act 2013
+
+  **life insurance**—
+
+  - **(a)** means insurance of the kind described in section 84(1)﻿(a) to (f) of the Insurance (Prudential Supervision) Act 2010; but
+
+  - **(b)** does not include insurance under a contract referred to in section 84(3) or (4) of that Act
 
   **limited disclosure document** or **LDD**, in relation to an offer referred to in clause 26(1) of Schedule 1, means a limited disclosure document for the offer required by regulations made for the purposes of that clause
 
@@ -897,7 +911,8 @@
 - Section 6(1) *climate statements*: inserted, on 27 October 2022, by section 5(1) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) *code of conduct* or *code*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *consumer credit contract*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
-- Section 6(1) *contract of insurance*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *consumer insurance contract*: inserted, on 7 April 2025, by section 14(2) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
+- Section 6(1) *contract of insurance*: replaced, on 7 April 2025, by section 14(1) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
 - Section 6(1) *contributor*: replaced, on 14 March 2021, by section 33(2) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 6(1) *CRD records*: inserted, on 27 October 2022, by section 5(1) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) *custodial service*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
@@ -926,6 +941,7 @@
 - Section 6(1) *group*: replaced, on 27 October 2022, by section 5(2) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) *group climate statements*: inserted, on 27 October 2022, by section 5(1) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) *group financial statements*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *health insurance*: inserted, on 7 April 2025, by section 14(2) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
 - Section 6(1) *intermediary*: inserted, on 31 March 2025, by section 5(2) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 6(1) *investment authority*: amended, on 15 March 2021, by section 5(8) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *issuer obligation* paragraph (f): replaced, on 1 May 2014, by section 102 of the Non-bank Deposit Takers Act 2013 (2013 No 104).
@@ -933,6 +949,7 @@
 - Section 6(1) *licensed insurer* paragraph (b): amended, on 27 October 2022, by section 5(3) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) *licensed insurer* paragraph (c): inserted, on 27 October 2022, by section 5(4) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) *licensed NBDT*: inserted, on 31 March 2025, by section 5(2) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 6(1) *life insurance*: inserted, on 7 April 2025, by section 14(2) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
 - Section 6(1) *limited disclosure document*: inserted, on 9 August 2017, by section 47(2) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 6(1) *Lloyd’s*: inserted, on 31 March 2025, by section 5(2) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 6(1) *Lloyd’s managing agent*: inserted, on 31 March 2025, by section 5(2) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
