@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Oranga Tamariki (Repeal of Section 7AA) Amendment Act 2025 (2025 No 20):
+Part 2 subpart 1
+
 Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): section 43
 
 Oversight of Oranga Tamariki System Act Commencement Order 2023

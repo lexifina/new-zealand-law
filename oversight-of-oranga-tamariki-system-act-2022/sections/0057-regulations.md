@@ -18,7 +18,7 @@
 
   - **(e)** prescribing the minimum matters to be contained in the 3-yearly State of the Oranga Tamariki system report to be prepared by the Monitor under section 22, as those matters pertain generally, and with a specific focus on,—
 
-    - **(i)** the application of section 7AA of the Oranga Tamariki Act 1989; and
+    - **(i)** the performance of the duties of the chief executive of Oranga Tamariki set out in section 7(2)﻿(h) and (i) of the Oranga Tamariki Act 1989; and
 
     - **(ii)** Māori children and young people and their whānau; and
 
@@ -35,3 +35,7 @@
   - **(i)** providing for anything incidental that is necessary for carrying out, or giving full effect to, this Act.
 
 - **(2)** Regulations made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 57(1)﻿(e)﻿(i): replaced, on 8 April 2025, by section 9 of the Oranga Tamariki (Repeal of Section 7AA) Amendment Act 2025 (2025 No 20).
