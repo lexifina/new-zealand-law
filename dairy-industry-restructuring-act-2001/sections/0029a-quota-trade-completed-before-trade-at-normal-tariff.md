@@ -16,10 +16,11 @@
 
   - **(a)** publish a notice in the *Gazette*; and
 
-  - **(b)** notify the eligible participants in any manner that the competent authority considers effective and appropriate, including electronically.
+  - **(b)** notify the eligible participants and eligible reserve participants in any manner that the competent authority considers effective and appropriate, including electronically.
 
 - **(6)** An export licence holder may use the export licence for trade at the normal tariff only for the remainder of the quota year in which publication and notification are made in accordance with subsection (5).
 
 ## History
 
 - Section 29A: inserted, on 15 December 2007, by section 14 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 29A(5)﻿(b): amended, on 1 May 2025, by section 11 of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).

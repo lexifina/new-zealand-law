@@ -4,8 +4,6 @@
 
   **Access Panel** means the Access Panel established by regulations made under section 63
 
-  **allocation period** means the quota year or years for which export licences are allocated in accordance with section 26
-
   **amalgamation date** means the date on which the new co-op amalgamation becomes effective
 
   **application period** means a period set by new co-op as an application period under section 75
@@ -84,11 +82,21 @@
 
   **designated market** means a market listed in Schedule 5A
 
-  **eligible participant** means a person who—
+  **eligible participant**, in relation to the allocation of export licences for a designated market, means a person who—
 
   - **(a)** is eligible to hold an export licence; and
 
-  - **(b)** collects at least 0.1% of total milk solids collected from farmers in New Zealand based on the most representative data of total milk solids collected in New Zealand in the latest year that data is available prior to an allocation period
+  - **(b)** based on their export volume history, is entitled to receive a share of export licences (not including reserve export licences) that equates to a volume of 20 tonnes or more of the product for the quota year that the participant is applying for
+
+  **eligible reserve participant**, in relation to the allocation of reserve export licences for a designated market, means a person who—
+
+  - **(a)** is eligible to hold an export licence; and
+
+  - **(b)** based on their export volume history, is one of the following:
+
+    - **(i)** a person who does not fall within the definition of eligible participant because they do not meet the criteria set out in paragraph (b) of that definition:
+
+    - **(ii)** an eligible participant who is only entitled to receive a share of export licences (not including reserve export licences) that equates to a volume of less than 200 tonnes of the product for the quota year that the participant is applying for
 
   **entity** means any of the following:
 
@@ -108,7 +116,9 @@
 
   **export** means any shipment in any craft for transportation to a point outside New Zealand
 
-  **export licence**, in respect of a designated market, means a licence allocated under section 26
+  **export licence**, in respect of a designated market, means a licence allocated under section 26 and includes a reserve export licence
+
+  **export volume history**, in relation to a person eligible to hold an export licence, means the total volume of products exported under a Tariff heading to all export markets over the previous 3 consecutive seasons
 
   **farm gate milk price** means the total cost of milk divided by kilograms of milk solids that new co-op pays out to shareholder farmers in a season
 
@@ -268,6 +278,10 @@
 
   **relevant interest** has the same meaning as in sections 235 to 238 of the Financial Markets Conduct Act 2013
 
+  **reserve export licence** means an export licence that has been reserved under section 26AA
+
+  **reserve portion** means the portion of available export licences, per designated market, that have been reserved under section 26AA
+
   **restricted by an organic standard** has the meaning given in section 10 of the Organic Products and Production Act 2023
 
   **season** means a period of 12 months beginning on 1 June in a year and ending on 31 May in the following year
@@ -281,6 +295,8 @@
   **supply redemption rights** means the rights issued or to be issued by new co-op and defined as supply redemption rights in the constitution of new co-op
 
   **surrender amount** means the amount payable to a shareholding farmer who reduces or ceases supply under section 97
+
+  **Tariff heading** has the same meaning as in section 2(1) of the Tariff Act 1988
 
   **tariff quota** includes trade restrictions with similar effect to a tariff quota
 
@@ -299,6 +315,8 @@
     - **(i)** the total organic milk premium for the season; and
 
     - **(ii)** the total winter milk premium for the season
+
+  **total export volume history** means the combined total volume of all products exported under a Tariff heading to all export markets over the previous 3 consecutive seasons by the eligible participants and eligible reserve participants who are seeking to be allocated export licences in the upcoming quota year
 
   **total organic milk premium** means the total premium paid to shareholding farmers for the supply of organic milk to new co-op and any body that is an interconnected body corporate of new co-op in a season
 
@@ -325,7 +343,7 @@
 ## History
 
 - Section 5(1) *Access Panel*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
-- Section 5(1) *allocation period*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *allocation period*: repealed, on 1 May 2025, by section 4(1) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
 - Section 5(1) *approved restructuring day*: repealed, on 1 June 2021, by section 5(4) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *base milk price*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) *chief executive*: substituted, on 15 December 2007, by section 4(2) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
@@ -336,11 +354,14 @@
 - Section 5(1) *core database*: replaced, on 1 June 2021, by section 5(2) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *described as organic*: inserted, on 6 April 2023, by section 161(2) of the Organic Products and Production Act 2023 (2023 No 14).
 - Section 5(1) *designated market*: replaced, on 1 May 2024, by section 6(1) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
-- Section 5(1) *eligible participant*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *eligible participant*: replaced, on 1 May 2025, by section 4(2) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
+- Section 5(1) *eligible reserve participant*: inserted, on 1 May 2025, by section 4(4) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
 - Section 5(1) *entity*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *EU FTA*: inserted, on 1 May 2024, by section 6(5) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 5(1) *exiting company*: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) *export licence*: replaced, on 1 May 2024, by section 6(2) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Section 5(1) *export licence*: amended, on 1 May 2025, by section 4(3) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
+- Section 5(1) *export volume history*: inserted, on 1 May 2025, by section 4(4) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
 - Section 5(1) *farm gate milk price*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *general export licence*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) *holder*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
@@ -384,9 +405,13 @@
 - Section 5(1) *registered market*: repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) *relative*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) *relevant interest*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1) *reserve export licence*: inserted, on 1 May 2025, by section 4(4) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
+- Section 5(1) *reserve portion*: inserted, on 1 May 2025, by section 4(4) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
 - Section 5(1) *restricted by an organic standard*: inserted, on 6 April 2023, by section 161(2) of the Organic Products and Production Act 2023 (2023 No 14).
 - Section 5(1) *specified subpart 5 provisions*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 5(1) *Tariff heading*: inserted, on 1 May 2025, by section 4(4) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
 - Section 5(1) *total cost of milk*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 5(1) *total export volume history*: inserted, on 1 May 2025, by section 4(4) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
 - Section 5(1) *total organic milk premium*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *total winter milk premium*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *trade*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

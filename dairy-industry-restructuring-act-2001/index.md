@@ -82,6 +82,7 @@
 
 > Heading: inserted, on 15 December 2007, by section 14 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 
+- [Section 20: Application of this subpart](sections/0020-application-of-this-subpart.md)
 
 *Access to designated markets*
 
@@ -94,9 +95,11 @@
 - [Section 24: Licences during initial period](sections/0024-licences-during-initial-period.md) *(repealed)*
 - [Section 25: Reduction of licences in respect of designated markets in European Communities during the interim period](sections/0025-reduction-of-licences-in-respect-of-designated-markets-in-european-com.md) *(repealed)*
 - [Section 25A: Export licence conferred on Board by section 24 or 25 must be recorded in register of export licence holders](sections/0025a-export-licence-conferred-on-board-by-section-24-or-25-must-be-recorded.md) *(repealed)*
-- [Section 26: Later allocation of export licences](sections/0026-later-allocation-of-export-licences.md)
+- [Section 26: Allocation of export licences](sections/0026-allocation-of-export-licences.md)
+- [Section 26AA: Reserve export licences](sections/0026aa-reserve-export-licences.md)
 - [Section 26A: Commencement and expiry of UK quotas](sections/0026a-commencement-and-expiry-of-uk-quotas.md)
 - [Section 26B: Commencement of EU FTA tariff quotas](sections/0026b-commencement-of-eu-fta-tariff-quotas.md)
+- [Section 27: Quota compliance programmes](sections/0027-quota-compliance-programmes.md)
 - [Section 27: Increases in rights to export to designated markets during initial period](sections/0027-increases-in-rights-to-export-to-designated-markets-during-initial-per.md) *(repealed)*
 - [Section 27A: Increases or reductions in rights to export to designated markets](sections/0027a-increases-or-reductions-in-rights-to-export-to-designated-markets.md)
 - [Section 28: Restriction on transfer of initial licences](sections/0028-restriction-on-transfer-of-initial-licences.md) *(repealed)*
@@ -124,7 +127,7 @@
 - [Section 29E: Power of entry without search warrant](sections/0029e-power-of-entry-without-search-warrant.md)
 - [Section 29F: Power to examine, etc](sections/0029f-power-to-examine-etc.md)
 - [Section 29G: Power to require information](sections/0029g-power-to-require-information.md)
-- [Section 29H: Power to audit milk solids collection data](sections/0029h-power-to-audit-milk-solids-collection-data.md)
+- [Section 29H: Power to audit export volume history](sections/0029h-power-to-audit-export-volume-history.md)
 
 *Search warrants*
 
