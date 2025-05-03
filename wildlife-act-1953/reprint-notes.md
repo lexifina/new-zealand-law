@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Wildlife Order 2025
+
 Wildlife Order 2022
 
 Secondary Legislation Act 2021 (2021 No 7) section 3

@@ -43,6 +43,10 @@
 
 > Schedule 3 Part 2: inserted, on 2 August 2019, by clause 6(3) (and see clause 4 for interpretation) of the Wildlife Order 2019 (LI 2019/154).
 
+### Northland Fish and Game Region
+
+- **(aaa)** Mangakahia (Whangārei): 359 ha, more or less, being Sections 6–8 and 16 Block XI Mangakahia SD, and Lot 1 DP 64375, Lot 2 DP 497257, Lots 2 and 3 DP 40927, Pt Lot 1 DP 208325, and Pt Lot 1 DP 45308 North Auckland Land District:
+
 ### Eastern Fish and Game Region
 
 - **(a)** Equine and Cropp Farms (Rotoma): 283 ha, more or less, being Pt Section 2 Blk I Rotoma SD (SO 17091) and Lot 5 DPS 34925; and 316 ha, more or less, being Secs 17 (SO 17091), 22 and 23 (SO 49960) Blk I Rotoma SD:
@@ -74,6 +78,8 @@
 
 - **(j)** Te Para Hut (Taihape): 128 ha, more or less, being Lots 1 and 2 DP 58801 Block VI Hautapu SD:
 
+- **(ja)** Lagoon Hill (southern Wairarapa): 653 ha, more or less, being Lots 1 and 4 DP 579663 Wellington Land District:
+
 - **(k)** Papanui (Wellington): 302 ha, more or less, being Lot 3 DP 423315:
 
 ### Nelson/Marlborough Fish and Game Region
@@ -88,6 +94,8 @@
 
 - **(m)** Craigmore (Timaru): 1291 ha, more or less, being Lots 1–3 DP 14945, Section 3 SO 18577, and Lots 1 and 2 DP 315289:
 
+- **(ma)** Grange Hill (Timaru): 2481 ha, more or less, being the area covered by Certificates of Title CB24B/742, CB24B/723, CB20B/632, and CB529/225 Canterbury Land District:
+
 - **(n)** Pinegrove (Timaru): 65 ha, more or less, being Lot 2 DP 437900 and Lot 2 DP 321973:
 
 - **(o)** Waituna (Waimate): 1044 ha, more or less, being the land covered by Titles 330672, 656084, 749455, 749453, CB37C/1038, CB23K/728-729, and CB774/85; and the land covered by Titles 305507 and 330671:
@@ -96,10 +104,18 @@
 
 - **(p)** Rough Ridge (Oturehua): 841 ha, more or less, being Section 3 Block VI Poolburn SD and Section 2 Block XVII, Section 24 Block XVI, Pt Section 10 Block XVI, and Section 42 Block XVI Blackstone SD.
 
+> Schedule 3 Part 2 paragraph (aaa) heading: inserted, on 3 May 2025, by clause 5(1) of the Wildlife Order 2025 (SL 2025/22).
+
+> Schedule 3 Part 2 paragraph (aaa): inserted, on 3 May 2025, by clause 5(1) of the Wildlife Order 2025 (SL 2025/22).
+
 > Schedule 3 Part 2 paragraph (ha): inserted, on 6 May 2022, by clause 5(1) of the Wildlife Order 2022 (SL 2022/122).
 
 > Schedule 3 Part 2 paragraph (hb): inserted, on 6 May 2022, by clause 5(1) of the Wildlife Order 2022 (SL 2022/122).
 
+> Schedule 3 Part 2 paragraph (ja): inserted, on 3 May 2025, by clause 5(2) of the Wildlife Order 2025 (SL 2025/22).
+
 > Schedule 3 Part 2 paragraph (ka) heading: inserted, on 6 May 2022, by clause 5(2) of the Wildlife Order 2022 (SL 2022/122).
 
 > Schedule 3 Part 2 paragraph (ka): inserted, on 6 May 2022, by clause 5(2) of the Wildlife Order 2022 (SL 2022/122).
+
+> Schedule 3 Part 2 paragraph (ma): inserted, on 3 May 2025, by clause 5(3) of the Wildlife Order 2025 (SL 2025/22).
