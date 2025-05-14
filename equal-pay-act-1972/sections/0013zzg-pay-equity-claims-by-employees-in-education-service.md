@@ -8,7 +8,7 @@
 
   - **(b)** has the same rights, duties, and obligations under this Act as the Commissioner would have if the Commissioner were the employer.
 
-- **(2)** If the Commissioner decides that a pay equity claim by an education service claimant is arguable, or if the Authority or the court determines that such a claim is arguable, the Commissioner must enter into the pay equity bargaining process described in sections 13ZC to 13ZZE—
+- **(2)** If the Commissioner decides that a pay equity claim by an education service claimant has merit, or if the Authority or the court determines that such a claim has merit, the Commissioner must enter into the pay equity bargaining process described in sections 13ZC to 13ZZC—
 
   - **(a)** with the education service claimant; and
 
@@ -24,7 +24,7 @@
 
 ### Employees of tertiary education institutions
 
-- **(5)** For the purposes of a pay equity claim by 1 or more employees of a tertiary education institution or by a union representing those employees, the chief executive of the tertiary education institution is responsible (either individually or jointly through an organisation of employers of persons employed in tertiary education institutions) for determining whether the claim is arguable and, if so, entering into the pay equity bargaining process described in sections 13ZC to 13ZZE.
+- **(5)** For the purposes of a pay equity claim by 1 or more employees of a tertiary education institution or by a union representing those employees, the chief executive of the tertiary education institution is responsible (either individually or jointly through an organisation of employers of persons employed in tertiary education institutions) for deciding whether the claim meets all requirements set out in section 13E and has merit and, if so, entering into the pay equity bargaining process described in sections 13ZC to 13ZZC.
 
 - **(6)** Before entering into a pay equity claim settlement, the chief executive of a tertiary education institution, or an organisation of employers of persons employed in tertiary education institutions, must consult with the Public Service Commissioner.
 
@@ -41,3 +41,6 @@
 ## History
 
 - Section 13ZZG: inserted, on 6 November 2020, by section 18 of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 13ZZG(2): amended, on 14 May 2025, by section 45(1)﻿(a) of the Equal Pay Amendment Act 2025 (2025 No 21).
+- Section 13ZZG(2): amended, on 14 May 2025, by section 45(1)﻿(b) of the Equal Pay Amendment Act 2025 (2025 No 21).
+- Section 13ZZG(5): amended, on 14 May 2025, by section 45(2) of the Equal Pay Amendment Act 2025 (2025 No 21).

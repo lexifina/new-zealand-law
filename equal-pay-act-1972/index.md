@@ -49,11 +49,13 @@
 
 > Heading: inserted, on 6 November 2020, by section 18 of the Equal Pay Amendment Act 2020 (2020 No 45).
 
-> Heading: inserted, on 6 November 2020, by section 18 of the Equal Pay Amendment Act 2020 (2020 No 45).
+> Heading: replaced, on 14 May 2025, by section 19 of the Equal Pay Amendment Act 2025 (2025 No 21).
 
 > Heading: inserted, on 6 November 2020, by section 18 of the Equal Pay Amendment Act 2020 (2020 No  45).
 
 > Heading: inserted, on 6 November 2020, by section 18 of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+> Heading: inserted, on 14 May 2025, by section 29 of the Equal Pay Amendment Act 2025 (2025 No 21).
 
 > Heading: inserted, on 6 November 2020, by section 18 of the Equal Pay Amendment Act 2020 (2020 No 45).
 
@@ -74,8 +76,9 @@
 *Raising pay equity claims*
 
 - [Section 13D: Union right to represent members](sections/0013d-union-right-to-represent-members.md)
-- [Section 13E: Unions and employees may raise pay equity claims](sections/0013e-unions-and-employees-may-raise-pay-equity-claims.md)
-- [Section 13F: Meaning of arguable](sections/0013f-meaning-of-arguable.md)
+- [Section 13DA: Eligibility of pay equity claim to be raised](sections/0013da-eligibility-of-pay-equity-claim-to-be-raised.md)
+- [Section 13E: Circumstances in which unions and employees may raise pay equity claims](sections/0013e-circumstances-in-which-unions-and-employees-may-raise-pay-equity-claim.md)
+- [Section 13F: Meaning of has merit](sections/0013f-meaning-of-has-merit.md)
 - [Section 13G: Requirements relating to all pay equity claims](sections/0013g-requirements-relating-to-all-pay-equity-claims.md)
 - [Section 13H: Requirements for claim raised by individual employee](sections/0013h-requirements-for-claim-raised-by-individual-employee.md)
 - [Section 13I: Requirements for claim raised by union or unions](sections/0013i-requirements-for-claim-raised-by-union-or-unions.md)
@@ -93,14 +96,16 @@
 - [Section 13O: Process to request consent to consolidate](sections/0013o-process-to-request-consent-to-consolidate.md)
 - [Section 13P: Effect of consolidation](sections/0013p-effect-of-consolidation.md)
 
-*Employers’ obligations to give notice of arguable claims*
+*Employer decisions about claims*
 
-- [Section 13Q: Employer must form view as to whether pay equity claim is arguable](sections/0013q-employer-must-form-view-as-to-whether-pay-equity-claim-is-arguable.md)
-- [Section 13R: Notice extending time limit for employer’s decision as to whether claim arguable](sections/0013r-notice-extending-time-limit-for-employers-decision-as-to-whether-claim.md)
-- [Section 13S: Employer’s obligations after deciding whether claim is arguable](sections/0013s-employers-obligations-after-deciding-whether-claim-is-arguable.md)
-- [Section 13T: Deciding if multi-employer pay equity claim is arguable](sections/0013t-deciding-if-multi-employer-pay-equity-claim-is-arguable.md)
-- [Section 13U: Employer must give notice of first arguable pay equity claim raised by individual employee](sections/0013u-employer-must-give-notice-of-first-arguable-pay-equity-claim-raised-by.md)
-- [Section 13V: Employer must give notice of first arguable pay equity claim raised by union](sections/0013v-employer-must-give-notice-of-first-arguable-pay-equity-claim-raised-by.md)
+- [Section 13PA: Time limit for employer’s decisions about pay equity claim](sections/0013pa-time-limit-for-employers-decisions-about-pay-equity-claim.md)
+- [Section 13PB: Employer’s decision about whether claim meets requirements of section 13E](sections/0013pb-employers-decision-about-whether-claim-meets-requirements-of-section-1.md)
+- [Section 13Q: Employer’s decision about whether claim has merit](sections/0013q-employers-decision-about-whether-claim-has-merit.md)
+- [Section 13R: Notice extending time limit for employer’s decisions about pay equity claim](sections/0013r-notice-extending-time-limit-for-employers-decisions-about-pay-equity-c.md)
+- [Section 13S: Employer’s obligations after deciding whether claim has merit](sections/0013s-employers-obligations-after-deciding-whether-claim-has-merit.md)
+- [Section 13T: Employer decisions about multi-employer pay equity claim](sections/0013t-employer-decisions-about-multi-employer-pay-equity-claim.md)
+- [Section 13U: Employer must give notice of first pay equity claim that has merit raised by individual employee](sections/0013u-employer-must-give-notice-of-first-pay-equity-claim-that-has-merit-rai.md)
+- [Section 13V: Employer must give notice of first pay equity claim that has merit raised by union](sections/0013v-employer-must-give-notice-of-first-pay-equity-claim-that-has-merit-rai.md)
 
 *Affected employees automatically covered by union claims*
 
@@ -112,10 +117,15 @@
 
 *Pay equity bargaining process*
 
-- [Section 13ZB: Process applies to arguable claims](sections/0013zb-process-applies-to-arguable-claims.md)
+- [Section 13ZB: Process applies to claims that have merit](sections/0013zb-process-applies-to-claims-that-have-merit.md)
 - [Section 13ZC: Duty to provide information](sections/0013zc-duty-to-provide-information.md)
 - [Section 13ZD: Matters to be assessed](sections/0013zd-matters-to-be-assessed.md)
-- [Section 13ZE: Identifying appropriate comparators](sections/0013ze-identifying-appropriate-comparators.md)
+- [Section 13ZE: Selecting appropriate comparators](sections/0013ze-selecting-appropriate-comparators.md)
+- [Section 13ZEA: Employer decides no appropriate comparators available](sections/0013zea-employer-decides-no-appropriate-comparators-available.md)
+
+*New employer decision about work covered by claim*
+
+- [Section 13ZEB: New decision about same or substantially similar work](sections/0013zeb-new-decision-about-same-or-substantially-similar-work.md)
 
 *Settling pay equity claim*
 
@@ -150,11 +160,15 @@
 
 - [Section 13ZY: Parties may apply for determination by Authority](sections/0013zy-parties-may-apply-for-determination-by-authority.md)
 - [Section 13ZZ: Union must notify employees covered by union-raised claim before applying for determination by Authority](sections/0013zz-union-must-notify-employees-covered-by-union-raised-claim-before-apply.md)
-- [Section 13ZZA: If Authority or court determines pay equity claim is arguable](sections/0013zza-if-authority-or-court-determines-pay-equity-claim-is-arguable.md)
+- [Section 13ZZA: Effect of determinations on discontinued claims](sections/0013zza-effect-of-determinations-on-discontinued-claims.md)
+- [Section 13ZZAA: Decision that claim does not meet section 13E requirements](sections/0013zzaa-decision-that-claim-does-not-meet-section-13e-requirements.md)
+- [Section 13ZZAB: Decision that claim does not have merit](sections/0013zzab-decision-that-claim-does-not-have-merit.md)
+- [Section 13ZZAC: Decision that no appropriate comparators are available](sections/0013zzac-decision-that-no-appropriate-comparators-are-available.md)
+- [Section 13ZZAD: Later decision on work performed by employees covered by claim](sections/0013zzad-later-decision-on-work-performed-by-employees-covered-by-claim.md)
 - [Section 13ZZB: Process on application to fix remuneration](sections/0013zzb-process-on-application-to-fix-remuneration.md)
 - [Section 13ZZC: Limitation on challenge to determination of Authority fixing remuneration](sections/0013zzc-limitation-on-challenge-to-determination-of-authority-fixing-remunerat.md)
-- [Section 13ZZD: Determination may provide for recovery of remuneration for past work](sections/0013zzd-determination-may-provide-for-recovery-of-remuneration-for-past-work.md)
-- [Section 13ZZE: Limitation periods for recovery of remuneration for past work](sections/0013zze-limitation-periods-for-recovery-of-remuneration-for-past-work.md)
+- [Section 13ZZD: Determination may provide for recovery of remuneration for past work](sections/0013zzd-determination-may-provide-for-recovery-of-remuneration-for-past-work.md) *(repealed)*
+- [Section 13ZZE: Limitation periods for recovery of remuneration for past work](sections/0013zze-limitation-periods-for-recovery-of-remuneration-for-past-work.md) *(repealed)*
 
 *Obligation on employers to keep pay equity records*
 

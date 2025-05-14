@@ -4,7 +4,7 @@
 
   - **(a)** offered the same remuneration (and other terms and conditions of employment included in the settlement, if any) as the other employee or employees who are covered by the pay equity claim settlement; and
 
-  - **(b)** offered the same offer of remuneration for past work, if remuneration for past work is included in the settlement, and if the employee would qualify for that offer; and
+  - **(b)** offered the same offer of remuneration for past work, if the parties agreed to include remuneration for past work in the pay equity claim settlement, and if the employee would qualify for that offer; and
 
   - **(c)** advised that acceptance of the offer will have the effect that the employee is barred from raising a claim in relation to pay equity in accordance with sections 2B and 13E(6).
 
@@ -53,3 +53,4 @@
 ## History
 
 - Section 13ZL: inserted, on 6 November 2020, by section 18 of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 13ZL(1)﻿(b): amended, on 14 May 2025, by section 32 of the Equal Pay Amendment Act 2025 (2025 No 21).

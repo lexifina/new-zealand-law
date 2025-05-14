@@ -12,10 +12,15 @@
 
 - **(4)** A request to consolidate must be made in writing and must include—
 
-  - **(a)** a brief description of the work performed by the employees who are covered by each of the claims; and
+  - **(a)** a description of the work performed by the employees who are covered by each of the claims; and
 
-  - **(b)** a brief explanation of how the work performed by the employees who are covered by each of the claims is considered to be the same or substantially similar.
+  - **(b)** an explanation of how the work performed by the employees who are covered by each of the claims is considered to be the same or substantially similar; and
+
+  - **(c)** the evidence that the union or employer requesting the consolidation relies on in support of the explanation included under paragraph (b) (including any evidence required by regulations).
 
 ## History
 
 - Section 13O: inserted, on 6 November 2020, by section 18 of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 13O(4)﻿(a): amended, on 14 May 2025, by section 17(1) of the Equal Pay Amendment Act 2025 (2025 No 21).
+- Section 13O(4)﻿(b): amended, on 14 May 2025, by section 17(2) of the Equal Pay Amendment Act 2025 (2025 No 21).
+- Section 13O(4)﻿(c): inserted, on 14 May 2025, by section 17(3) of the Equal Pay Amendment Act 2025 (2025 No 21).

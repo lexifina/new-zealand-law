@@ -1,39 +1,57 @@
 # Section 13ZD: Matters to be assessed
 
-- **(1)** The parties to a pay equity claim must determine whether the employee’s work is undervalued by assessing—
+- **(1)** The parties to a pay equity claim must assess all matters set out in subsection (2)—
 
-  - **(a)** the nature of the work to which the claim relates, and the nature of comparators, including, in each case, the following:
+  - **(a)** to determine whether, and the extent to which, the work to which the claim relates has been subject to sex-based undervaluation when compared with the valuation of the work performed by appropriate comparators; and
+
+  - **(b)** by reference to—
+
+    - **(i)** the reasons for historical undervaluation set out in section 13F(2); and
+
+    - **(ii)** in relation to continued systemic undervaluation, all relevant matters including the reasons set out in section 13F(3).
+
+- **(2)** The matters to be assessed are as follows:
+
+  - **(a)** the nature of the work to which the claim relates, and the nature of the work of appropriate comparators, including, in each case, the following:
 
     - **(i)** the skills required:
 
     - **(ii)** the responsibilities imposed:
 
-    - **(iii)** the conditions of work:
+    - **(iii)** the level of experience required to perform the work:
 
-    - **(iv)** the degree of effort required to perform the work:
+    - **(iv)** the conditions of work:
 
-    - **(v)** the level of experience required to perform the work:
+    - **(v)** the degree of effort required to perform the work:
 
-    - **(vi)** any other relevant work features; and
+    - **(vi)** any other relevant work features:
 
-  - **(b)** terms and conditions of employment (other than remuneration) of the persons who perform the work to which the claim relates; and
+  - **(b)** the terms and conditions of employment (other than remuneration) of—
 
-  - **(c)** terms and conditions of employment (other than remuneration) of persons who perform comparable work; and
+    - **(i)** the persons who perform the work to which the claim relates; and
 
-  - **(d)** the remuneration that is paid to the persons who perform the work to which the claim relates; and
+    - **(ii)** appropriate comparators:
 
-  - **(e)** the remuneration that is paid to persons who perform comparable work; and
+  - **(c)** the remuneration that is paid to—
 
-  - **(f)** any other matters prescribed by regulations made under section 19 for the purpose of this section.
+    - **(i)** the persons who perform the work to which the claim relates; and
 
-- **(2)** In making the assessments required by subsection (1), the parties—
+    - **(ii)** appropriate comparators:
 
-  - **(a)** must consider matters objectively and without assumptions based on sex (and prevailing views as to the value of work must not be assumed to be free of assumptions based on sex); and
+  - **(d)** any other matters prescribed by regulations.
 
-  - **(b)** must recognise the importance of skills, responsibilities, effort, and conditions that are or have been commonly overlooked or undervalued in female-dominated work (for example, social and communication skills, taking responsibility for the well-being of others, cultural knowledge, and sensitivity); and
+- **(3)** In making the assessments, the parties must—
 
-  - **(c)** must consider the list of factors in section 13F(3).
+  - **(a)** consider matters objectively and without assumptions based on sex, taking the following into account:
+
+    - **(i)** prevailing views as to the value of work are not necessarily free of assumptions based on sex:
+
+    - **(ii)** undervaluations or other differences in remuneration that are identified are not necessarily based on sex; and
+
+  - **(b)** recognise the importance of skills, responsibilities, effort, and conditions that are or have been commonly overlooked or undervalued in work that is performed by a workforce that is at least 70% female (for example, social and communication skills, taking responsibility for the well-being of others, cultural knowledge, and sensitivity); and
+
+  - **(c)** make the determination referred to in subsection (1)﻿(a) only by considering the work to which the claim relates since the time when that work came to be performed by a workforce that is at least 70% female.
 
 ## History
 
-- Section 13ZD: inserted, on 6 November 2020, by section 18 of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 13ZD: replaced, on 14 May 2025, by section 29 of the Equal Pay Amendment Act 2025 (2025 No 21).

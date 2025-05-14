@@ -4,6 +4,8 @@ In this Part, unless the context otherwise requires,—
 
 **affected employee** means an employee who performs work that is the same as, or substantially similar to, the work performed by another employee of the same employer, if a pay equity claim has been raised with the employer in respect of that work (whether by an employee or by 1 or more unions)
 
+**appropriate comparator** means a comparator selected by parties to a pay equity bargaining process in accordance with section 13ZE for use as a comparator in the assessment of a pay equity claim under section 13ZD
+
 **claimant** means—
 
 - **(a)** an individual employee who raises a pay equity claim:
@@ -45,3 +47,4 @@ In this Part, unless the context otherwise requires,—
 ## History
 
 - Section 13B: inserted, on 6 November 2020, by section 18 of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 13B *appropriate comparator*: inserted, on 14 May 2025, by section 7 of the Equal Pay Amendment Act 2025 (2025 No 21).

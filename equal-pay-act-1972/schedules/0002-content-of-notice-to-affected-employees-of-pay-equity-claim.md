@@ -62,7 +62,7 @@ A notice to an affected employee under section 13V(1) (which relates to a claim 
 
 - **(9.)** A statement that, if the employee wants to raise their own pay equity claim, the employee must opt out of the union-raised claim before—
 
-  - **(a)** the claimant files an application with the Authority under section 13ZY(1)﻿(d) for the Authority to fix remuneration; or
+  - **(a)** the claimant files an application with the Authority under section 13ZY(1)﻿(i) for the Authority to fix remuneration; or
 
   - **(b)** the final date for voting on a proposed pay equity claim settlement under section 13ZF(4)﻿(c)﻿(ii).
 
@@ -75,6 +75,8 @@ A notice to an affected employee under section 13V(1) (which relates to a claim 
 - **(11.)** An explanation of the steps that the affected employee may take to raise their own pay equity claim.
 
 - **(12.)** A recommendation that the employee seek independent legal advice.
+
+> Schedule 2 Part 2 clause 9(a): amended, on 14 May 2025, by section 49 of the Equal Pay Amendment Act 2025 (2025 No 21).
 
 ## History
 

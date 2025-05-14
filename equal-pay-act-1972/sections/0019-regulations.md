@@ -1,19 +1,17 @@
 # Section 19: Regulations
 
-- **(1)** The Governor-General may from time to time, by Order in Council, make regulations providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration, including regulations for the following purposes:
+- **(1)** The Governor-General may, by Order in Council, make regulations for either or both of the following purposes:
 
-  - **(a)** prescribing matters that must be taken into account when assessing a pay equity claim; and
+  - **(a)** providing for anything this Act says may or must be provided for by regulations:
 
-  - **(b)** prescribing matters that must be taken into account when identifying comparable work under section 13ZE.
+  - **(b)** providing for anything incidental that is necessary for carrying out, or giving full effect to, this Act.
 
-- **(1A)** Regulations may not be made under this section that require the comparators against which a pay equity claim is to be assessed to be ranked or weighted.
+- **(1A)**
 
 - **(2)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
-- Section 19(1): amended, on 6 November 2020, by section 24(1) (see also section 24(2)) of the Equal Pay Amendment Act 2020 (2020 No 45).
-- Section 19(1)﻿(a): inserted, on 6 November 2020, by section 24(1) of the Equal Pay Amendment Act 2020 (2020 No 45).
-- Section 19(1)﻿(b): inserted, on 6 November 2020, by section 24(1) of the Equal Pay Amendment Act 2020 (2020 No 45).
-- Section 19(1A): inserted, on 30 November 2022, by section 34 of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 19(1): replaced, on 14 May 2025, by section 47 of the Equal Pay Amendment Act 2025 (2025 No 21).
+- Section 19(1A): repealed, on 14 May 2025, by section 47 of the Equal Pay Amendment Act 2025 (2025 No 21).
 - Section 19(2): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

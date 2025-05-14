@@ -38,9 +38,17 @@
 
   - **(a)** in a written agreement between the parties as described in section 13ZH(3); or
 
-  - **(b)** in a determination of the Authority or the Court as described in section 13ZH(1)﻿(b)﻿(ii)
+  - **(b)** in a determination of the Authority or the Court as described in section 13ZH(1)﻿(b)﻿(ii) or (iii)
 
-  **predominantly performed by female employees** has the meaning set out in section 13F(2)
+  **predominantly performed by female employees**—
+
+  - **(a)** in Part 2, in relation to work, means that the work is performed by a workforce that is at least 70% female; and
+
+  - **(b)** in Part 4, in relation to work to which a pay equity claim relates, means that the work—
+
+    - **(i)** is performed by a workforce that is at least 70% female; and
+
+    - **(ii)** has been performed by a workforce described in subparagraph (i) for at least 10 consecutive years immediately before the date on which the claim was raised
 
   **remuneration**, in relation to any employee, means the salary or wages actually and legally payable to that employee; and includes—
 
@@ -77,7 +85,8 @@
 - Section 2(1) *instrument*: repealed, on 6 November 2020, by section 5(3) of the Equal Pay Amendment Act 2020 (2020 No 45).
 - Section 2(1) *pay equity claim*: inserted, on 6 November 2020, by section 5(1) of the Equal Pay Amendment Act 2020 (2020 No 45).
 - Section 2(1) *pay equity claim settlement*: inserted, on 6 November 2020, by section 5(1) of the Equal Pay Amendment Act 2020 (2020 No 45).
-- Section 2(1) *predominantly performed by female employees*: inserted, on 6 November 2020, by section 5(1) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 2(1) *pay equity claim settlement* paragraph (b): amended, on 14 May 2025, by section 4(1) of the Equal Pay Amendment Act 2025 (2025 No 21).
+- Section 2(1) *predominantly performed by female employees*: replaced, on 14 May 2025, by section 4(2) of the Equal Pay Amendment Act 2025 (2025 No 21).
 - Section 2(1) *waterfront industry order*: repealed, on 6 November 2020, by section 5(3) of the Equal Pay Amendment Act 2020 (2020 No 45).
 - Section 2(2): amended, on 6 November 2020, by section 5(4) of the Equal Pay Amendment Act 2020 (2020 No 45).
 - Section 2(3): inserted, on 6 November 2020, by section 5(5) of the Equal Pay Amendment Act 2020 (2020 No 45).

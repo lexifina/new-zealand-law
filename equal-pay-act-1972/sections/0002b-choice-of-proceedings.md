@@ -16,7 +16,7 @@
 
   - **(c)** in the case of a pay equity claim raised by an individual employee, the employee—
 
-    - **(i)** files an application with the Authority under section 13ZY(1)﻿(d) for the Authority to fix remuneration; or
+    - **(i)** files an application with the Authority under section 13ZY(1)﻿(i) for the Authority to fix remuneration; or
 
     - **(ii)** settles the claim in accordance with section 13ZH(1)﻿(a); or
 
@@ -26,7 +26,7 @@
 
     - **(i)** is covered by the union-raised claim at the time when the claimant—
 
-      - **(A)** files an application with the Authority under section 13ZY(1)﻿(d) for the Authority to fix remuneration; or
+      - **(A)** files an application with the Authority under section 13ZY(1)﻿(i) for the Authority to fix remuneration; or
 
       - **(B)** settles the claim in accordance with section 13ZH(1)﻿(a); or
 
@@ -43,3 +43,5 @@
 ## History
 
 - Section 2B: inserted, on 6 November 2020, by section 9 of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 2B(2)﻿(c)﻿(i): amended, on 14 May 2025, by section 5 of the Equal Pay Amendment Act 2025 (2025 No 21).
+- Section 2B(2)﻿(d)﻿(i)﻿(A): amended, on 14 May 2025, by section 5 of the Equal Pay Amendment Act 2025 (2025 No 21).

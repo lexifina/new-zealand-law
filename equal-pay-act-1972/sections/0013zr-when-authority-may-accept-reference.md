@@ -18,7 +18,11 @@
 
 - **(3)** The Authority must not accept a reference for facilitation in relation to a pay equity claim for which the Authority has already acted as a facilitator unless—
 
-  - **(a)** the earlier facilitation related only to the issue of whether the claim is arguable and the subsequent reference relates to the pay equity bargaining process; or
+  - **(a)** the earlier facilitation related only to one of the following issues and the subsequent reference relates to the pay equity bargaining process:
+
+    - **(i)** whether the claim meets all requirements set out in section 13E:
+
+    - **(ii)** whether the claim has merit; or
 
   - **(b)** the circumstances relating to the pay equity claim have changed; or
 
@@ -27,3 +31,4 @@
 ## History
 
 - Section 13ZR: inserted, on 6 November 2020, by section 18 of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 13ZR(3)﻿(a): replaced, on 14 May 2025, by section 36 of the Equal Pay Amendment Act 2025 (2025 No 21).

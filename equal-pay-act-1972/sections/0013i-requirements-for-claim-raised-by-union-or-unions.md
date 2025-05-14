@@ -8,9 +8,19 @@
 
     - **(ii)** state the date on which the claim is made; and
 
-    - **(iii)** include a brief description of the work performed by the employees to be covered by the union-raised claim; and
+    - **(iii)** contain a description of the work performed by the employees to be covered by the union-raised claim; and
 
-  - **(b)** must briefly set out the information that the claimant relies on in support of the elements required for an arguable pay equity claim under section 13F; and
+  - **(b)** must—
+
+    - **(i)** explain how all of the employees to be covered by the claim perform work that is the same or substantially similar; and
+
+    - **(ii)** include the evidence that the union or unions rely on in support of that explanation, including any evidence prescribed by regulations; and
+
+  - **(ba)** must include—
+
+    - **(i)** the elements required for a pay equity claim to have merit; and
+
+    - **(ii)** the evidence that the union or unions rely on in support of those elements; and
 
   - **(c)** in the case of a claim raised with multiple employers, must include a notice to each of the employers of their obligations under section 13K to enter a multi-employer pay equity process agreement with the other employers with whom the claim is raised.
 
@@ -25,3 +35,6 @@
 ## History
 
 - Section 13I: inserted, on 6 November 2020, by section 18 of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 13I(1)﻿(a)﻿(iii): amended, on 14 May 2025, by section 13(1) of the Equal Pay Amendment Act 2025 (2025 No 21).
+- Section 13I(1)﻿(b): replaced, on 14 May 2025, by section 13(2) of the Equal Pay Amendment Act 2025 (2025 No 21).
+- Section 13I(1)﻿(ba): inserted, on 14 May 2025, by section 13(2) of the Equal Pay Amendment Act 2025 (2025 No 21).
