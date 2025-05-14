@@ -36,8 +36,8 @@
 
 > Schedule 7A: amended, on 3 January 2013, by clause 3 of the Wildlife (Oceanic Whitetip Shark) Order 2012 (SR 2012/356).
 
-> Schedule 7A: amended, on 16 December 2010, by clause 3 of the Wildlife (Basking Shark) Order 2010 (SR 2010/411).
+> Schedule 7A: amended, on 16 December 2010, by clause 3 of the Wildlife (Basking Shark) Order 2010 (SR 2010/411).
 
 ## History
 
-- Schedule 7A: replaced, on 8 July 2010, by clause 3 of the Wildlife Order 2010 (SR 2010/159).
+- Schedule 7A: replaced, on 8 July 2010, by clause 3 of the Wildlife Order 2010 (SR 2010/159).

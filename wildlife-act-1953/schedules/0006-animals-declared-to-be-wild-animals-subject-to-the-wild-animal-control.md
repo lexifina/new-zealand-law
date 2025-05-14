@@ -24,7 +24,7 @@
 
 > Schedule 6: amended, on 18 September 2012, by section 91(5) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
-> Schedule 6: amended, on 8 July 2010, by clause 3 of the Wildlife Order 2010 (SR 2010/159).
+> Schedule 6: amended, on 8 July 2010, by clause 3 of the Wildlife Order 2010 (SR 2010/159).
 
 ## History
 

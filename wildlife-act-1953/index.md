@@ -7,6 +7,7 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 2A: Meaning of possession](sections/0002a-meaning-of-possession.md)
+- [Section 2AA: Transitional, savings, and related provisions](sections/0002aa-transitional-savings-and-related-provisions.md)
 - [Section 2B: Application of certain provisions restricted](sections/0002b-application-of-certain-provisions-restricted.md)
 
 ### Part 1: Protection of wildlife
@@ -155,6 +156,9 @@
 > Heading: inserted, on 21 December 2018, by section 69 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 
 - [Section 53: Director-General may authorise taking or killing of wildlife for certain purposes](sections/0053-director-general-may-authorise-taking-or-killing-of-wildlife-for-certa.md)
+- [Section 53A: Authority may be granted under section 53 to kill wildlife incidentally](sections/0053a-authority-may-be-granted-under-section-53-to-kill-wildlife-incidentall.md)
+- [Section 53B: Authority under section 53 to kill wildlife incidentally: consistency with protection of wildlife](sections/0053b-authority-under-section-53-to-kill-wildlife-incidentally-consistency-w.md)
+- [Section 53C: Conditions that may be imposed on authority under section 53 to kill wildlife incidentally](sections/0053c-conditions-that-may-be-imposed-on-authority-under-section-53-to-kill-w.md)
 - [Section 54: Director-General may authorise hunting or killing of wildlife causing damage](sections/0054-director-general-may-authorise-hunting-or-killing-of-wildlife-causing.md)
 - [Section 55: Keeping of specimens in museums](sections/0055-keeping-of-specimens-in-museums.md)
 - [Section 56: Restrictions on liberation or export of animals, birds, etc](sections/0056-restrictions-on-liberation-or-export-of-animals-birds-etc.md)
@@ -231,6 +235,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Wildlife declared to be game](schedules/0001-wildlife-declared-to-be-game.md)
 - [Schedule 2: Partially protected wildlife](schedules/0002-partially-protected-wildlife.md)
 - [Schedule 3: Wildlife that may be hunted or killed subject to Minister's notification](schedules/0003-wildlife-that-may-be-hunted-or-killed-subject-to-minister-s-notificati.md)

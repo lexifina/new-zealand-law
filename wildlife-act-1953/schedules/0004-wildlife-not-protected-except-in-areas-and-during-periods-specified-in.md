@@ -5,5 +5,5 @@
 ## History
 
 - Schedule 4: replaced (with effect on 1 April 1956), on 10 May 1956, by section 2(2)﻿(a) of the Wildlife Amendment Act 1956 (1956 No 5).
-- Schedule 4: amended, on 10 May 1996, by clause 2(1) of the Wildlife Order 1996 (SR 1996/95).
-- Schedule 4: amended, on 24 March 1959, by clause 2 of the Wildlife (Canada Goose) Order 1959 (SR 1959/43).
+- Schedule 4: amended, on 10 May 1996, by clause 2(1) of the Wildlife Order 1996 (SR 1996/95).
+- Schedule 4: amended, on 24 March 1959, by clause 2 of the Wildlife (Canada Goose) Order 1959 (SR 1959/43).

@@ -65,7 +65,7 @@
 |  |  | all species |  |
 |  | *Rhytidarex buddlei* (Powell 1948) |  |  |
 
-> Schedule 7: amended, on 8 July 2010, by clause 3 of the Wildlife Order 2010 (SR 2010/159).
+> Schedule 7: amended, on 8 July 2010, by clause 3 of the Wildlife Order 2010 (SR 2010/159).
 
 ## History
 

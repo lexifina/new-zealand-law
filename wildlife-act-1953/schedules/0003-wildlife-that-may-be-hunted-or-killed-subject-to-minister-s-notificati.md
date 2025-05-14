@@ -37,7 +37,7 @@
 
 > Schedule 3 Part 1: amended, on 2 August 2019, by clause 6(2) of the Wildlife Order 2019 (LI 2019/154).
 
-> Schedule 3 Part 1: amended, on 5 May 1973, by clause 2 of the Wildlife (Canada Goose) Order 1973 (SR 1973/2).
+> Schedule 3 Part 1: amended, on 5 May 1973, by clause 2 of the Wildlife (Canada Goose) Order 1973 (SR 1973/2).
 
 ### 2: Specified areas (commonly known as upland game preserves) where certain wildlife may be hunted or killed subject to conditions
 

@@ -23,8 +23,8 @@
 
 > Schedule 1: amended, on 2 August 2019, by clause 5 of the Wildlife Order 2019 (LI 2019/154).
 
-> Schedule 1: amended, on 9 June 2011, by clause 3 of the Wildlife (Canada Goose) Order 2011 (SR 2011/128).
+> Schedule 1: amended, on 9 June 2011, by clause 3 of the Wildlife (Canada Goose) Order 2011 (SR 2011/128).
 
-> Schedule 1: amended, on 8 July 2010, by clause 3 of the Wildlife Order 2010 (SR 2010/159).
+> Schedule 1: amended, on 8 July 2010, by clause 3 of the Wildlife Order 2010 (SR 2010/159).
 
-> Schedule 1: amended, on 5 November 1970, by clause 3 of the Wildlife Order (No 2) 1970 (SR 1970/208).
+> Schedule 1: amended, on 5 November 1970, by clause 3 of the Wildlife Order (No 2) 1970 (SR 1970/208).

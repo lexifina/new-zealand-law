@@ -83,18 +83,18 @@
 
 > Schedule 5: amended, on 9 June 2011, by clause 4 of the Wildlife (Canada Goose) Order 2011 (SR 2011/128).
 
-> Schedule 5: amended, on 8 July 2010, by clause 3 of the Wildlife Order 2010 (SR 2010/159).
+> Schedule 5: amended, on 8 July 2010, by clause 3 of the Wildlife Order 2010 (SR 2010/159).
 
-> Schedule 5: amended, on 17 October 1996, by clause 2(1) of the Wildlife Order (No 2) 1996 (SR 1996/258).
+> Schedule 5: amended, on 17 October 1996, by clause 2(1) of the Wildlife Order (No 2) 1996 (SR 1996/258).
 
-> Schedule 5: amended, on 10 May 1996, by clause 2(2) of the Wildlife Order 1996 (SR 1996/95).
+> Schedule 5: amended, on 10 May 1996, by clause 2(2) of the Wildlife Order 1996 (SR 1996/95).
 
-> Schedule 5: amended, on 13 February 1986, by clause 4 of the Wildlife Order 1986 (SR 1986/7).
+> Schedule 5: amended, on 13 February 1986, by clause 4 of the Wildlife Order 1986 (SR 1986/7).
 
-> Schedule 5: amended, on 24 August 1973, by clause 3 of the Wildlife (Cape Barren Goose) Order 1973 (SR 1973/210).
+> Schedule 5: amended, on 24 August 1973, by clause 3 of the Wildlife (Cape Barren Goose) Order 1973 (SR 1973/210).
 
-> Schedule 5: amended, on 25 June 1970, by clause 4 of the Wildlife Order 1970 (SR 1970/124).
+> Schedule 5: amended, on 25 June 1970, by clause 4 of the Wildlife Order 1970 (SR 1970/124).
 
-> Schedule 5: amended, on 25 June 1970, by clause 5 of the Wildlife Order 1970 (SR 1970/124).
+> Schedule 5: amended, on 25 June 1970, by clause 5 of the Wildlife Order 1970 (SR 1970/124).
 
 > Schedule 5: amended, on 24 March 1955, by *Gazette* 1955, p 431.

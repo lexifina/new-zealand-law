@@ -21,13 +21,15 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Wildlife (Authorisations) Amendment Act 2025
+
 Wildlife Order 2025
 
 Wildlife Order 2022
 
 Secondary Legislation Act 2021 (2021 No 7) section 3
 
-Public Service Act 2020 (2020 No 40): section 135
+Public Service Act 2020 (2020 No 40): section 135
 
 Wildlife Order 2019
 
@@ -63,7 +65,7 @@ Wildlife (Canada Goose) Order 2011
 
 Wildlife (Basking Shark) Order 2010
 
-Wildlife Order 2010 (SR 2010/159): clause 3
+Wildlife Order 2010 (SR 2010/159): clause 3
 
 Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
 
@@ -110,7 +112,7 @@ Public Finance Act 1989 (1989 No 44): section 83(7)
 
 Conservation Act 1987 (1987 No 65): section 65(1)
 
-Wildlife Order (No 2) 1986
+Wildlife Order (No 2) 1986 (SR 1986/330)
 
 Wildlife Order 1986
 
@@ -140,7 +142,7 @@ Wildlife Amendment Act 1973 (1973 No 99)
 
 Wildlife (Cape Barren Goose) Order 1973
 
-Wildlife (Canada Goose) Order 1973 (SR 1973/2): clause 2
+Wildlife (Canada Goose) Order 1973 (SR 1973/2): clause 2
 
 Wildlife Amendment Act 1972 (1972 No 116)
 
