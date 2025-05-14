@@ -6,7 +6,7 @@
 
 - **(3)** The Commissioner’s responsibility under subsection (1)—
 
-  - **(a)** includes, without limiting that subsection, responsibility for acknowledging receipt of and giving notice of the claim, forming a view on whether the claim is arguable, conducting the pay equity bargaining process, and settling a pay equity claim; but
+  - **(a)** includes, without limiting that subsection, responsibility for acknowledging receipt of and giving notice of the claim, forming views on whether the claim meets all requirements set out in section 13E of the Equal Pay Act 1972 and on whether the claim has merit, conducting the pay equity bargaining process, and settling a pay equity claim; but
 
   - **(b)** does not include responsibility for the following, unless the Commissioner thinks it appropriate to continue the Commissioner’s responsibility during that time:
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 82: replaced, on 6 November 2020, by section 30 of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 82(3)﻿(a): amended, on 14 May 2025, by section 54 of the Equal Pay Amendment Act 2025 (2025 No 21).

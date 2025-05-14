@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Equal Pay Amendment Act 2025 (2025 No 21): sections 54, 55
+
 Public Service (Chief Executive for School Property) Order 2024 (SL 2024/226): clause 5
 
 Public Service (Ministry of Disabled People) Order 2024
