@@ -156,7 +156,7 @@ After section 236D, insert:
 
   - **(a)** P has not met the requirements that apply to P under section 236E(4) (*see also* section 236F(2) and (3)); and
 
-  - **(b)** P has satisfied MSD within the reasonable period specified in section 236H(4) that a good and sufficient reason existed as to why P could not meet those requirements.
+  - **(b)** P has satisfied MSD within the reasonable period specified in section 236F(4) that a good and sufficient reason existed as to why P could not meet those requirements.
 
 ### MSD must impose replacement sanction
 
@@ -353,3 +353,7 @@ After section 236D, insert:
 ### Relationship with other sections
 
 - **(4)** This section is subject to sections 243AAA, 243, 245 to 248, and 320 to 322.
+
+## History
+
+- Section 19: editorial change made by the PCO, on 20 November 2025, under sections 86(1) and 87(l)﻿(iii) of the Legislation Act 2019 (2019 No 58).
