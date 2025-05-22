@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Ngā Hapū o Ngāti Ranginui Claims Settlement Act 2025 (2025 No 24): section 15(2)
+
 Te Korowai o Wainuiārua Claims Settlement Act 2025 (2025 No 5): section 16
 
 Whakatōhea Claims Settlement Act 2024 (2024 No 15): section 16

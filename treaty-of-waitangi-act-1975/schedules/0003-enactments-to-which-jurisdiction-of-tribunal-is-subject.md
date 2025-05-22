@@ -22,6 +22,8 @@ Maungaharuru-Tangitū Hapū Claims Settlement Act 2014, section 14(4) and (5)
 
 Moriori Claims Settlement Act 2021, section 15(4) and (5)
 
+Ngā Hapū o Ngāti Ranginui Claims Settlement Act 2025, section 14(4) and (5)
+
 Ngaa Rauru Kiitahi Claims Settlement Act 2005, section 15(3) and (4)
 
 Ngāi Tahu Claims Settlement Act 1998, section 461(3) and (4)
@@ -141,6 +143,8 @@ Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
 Waitaha Claims Settlement Act 2013, section 12(4) and (5)
 
 Whakatōhea Claims Settlement Act 2024, section 15(4) to (6)
+
+> Schedule 3: amended, on 22 May 2025, by section 15(2) of the Ngā Hapū o Ngāti Ranginui Claims Settlement Act 2025 (2025 No 24).
 
 > Schedule 3: amended, on 13 March 2025, by section 16(2) of the Te Korowai o Wainuiārua Claims Settlement Act 2025 (2025 No 5).
 
