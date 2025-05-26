@@ -12,4 +12,4 @@
 
   - **(a)** on or after 1 April 1972; and
 
-  - **(b)** before their repeal, on 1 October 1999, by section 14(a) of the Department of Child, Youth and Family Services Act 1999.
+  - **(b)** before their repeal, on 1 October 1999, by section 14(a) of the Department of Child, Youth and Family Services Act 1999.

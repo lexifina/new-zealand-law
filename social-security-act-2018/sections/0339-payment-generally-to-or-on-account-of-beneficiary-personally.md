@@ -16,8 +16,15 @@
 
   - **(a)** exceptions provided for in regulations made under section 442; and
 
-  - **(b)** sections 341 and 344, on when certain payments to a young person are or may be subject to money management; and
+  - **(aa)** section 340A, on the manner of payment of certain payments to people subject to a sanction for a first failure; and
+
+  - **(b)** sections 341 and 344, on when certain payments to a young person are or may be subject to youth money management; and
 
   - **(c)** section 351, which requires an amount for tax paid under section 350(2) by MSD to the Commissioner of Inland Revenue to be considered to be a payment of a benefit made on account of, and received by, the beneficiary; and
 
   - **(d)** sections 368 to 370, on when MSD must pay a disability allowance, special assistance granted under a programme approved under section 100 or 101, or an advance payment, to a preferred supplier of goods or services).
+
+## History
+
+- Section 339(2)﻿(aa): inserted, on 26 May 2025, by section 52 of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 339(2)﻿(b): amended, on 26 May 2025, by section 61 of the Social Security Amendment Act 2025 (2025 No 25).

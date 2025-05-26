@@ -34,8 +34,12 @@
 
   - **(d)** sections 341 and 378:
 
-  - **(e)** regulations 4 and 5 and Part 2 of the Social Security (Criteria for Incentive Payments and Money Management) Regulations 2012 (as saved by clauses 12 and 41(3) of Schedule 1), or regulations made under section 418(1)﻿(c), (d), (k), and (l).
+  - **(e)** regulations made under section 418(1)﻿(c), (d), (k), and (l).
 
 - **(8)** MSD may from time to time review a requirement placed on a young person under subsection (2) and may confirm or revoke it.
 
 - **(9)** In this section, **risk of long-term welfare dependency**, in relation to a person, means the risk, determined using risk factors set by the Minister for the purposes of this section and section 168 by direction under section 7, that the person will, for an indefinite period, not be able to obtain full-time employment and will be likely to remain wholly or largely dependent for the person’s financial support on all or part of a main benefit under this Act.
+
+## History
+
+- Section 165(7)﻿(e): amended, on 26 May 2025, by section 61 of the Social Security Amendment Act 2025 (2025 No 25).

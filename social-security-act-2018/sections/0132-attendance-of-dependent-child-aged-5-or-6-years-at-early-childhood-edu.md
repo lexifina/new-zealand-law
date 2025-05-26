@@ -8,6 +8,6 @@
 
 - **(2)** This section does not apply if A qualifies for an exemption from his or her work-test obligations on the active teaching out of school grounds specified by—
 
-  - **(a)** regulation 6(2)﻿(c) of the Social Security (Exemptions under Section 105) Regulations 1998 (as saved by clause 27 of Schedule 1); or
+  - **(a)** regulation 6(2)﻿(c) of the Social Security (Exemptions under Section 105) Regulations 1998 (as saved by clause 27 of Schedule 1); or
 
   - **(b)** any regulations made under section 431(1)﻿(e).

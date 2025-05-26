@@ -4,4 +4,4 @@ A determination by MSD under regulations made under section 418(1)﻿(k) for the
 
 - **(a)** may be reviewed under subpart 3 of this Part; but
 
-- **(b)** cannot be reviewed, or appealed against, under Part 7.
+- **(b)** cannot be reviewed, or appealed against, under Part 7.

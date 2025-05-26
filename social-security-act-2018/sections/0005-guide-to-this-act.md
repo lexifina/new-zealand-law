@@ -60,7 +60,7 @@
 
 ### Factors affecting benefits
 
-- **(4)** Part 4 contains provisions on factors affecting benefits (for example, insurance, entitlement to overseas pensions, shared care of a dependent child, hospitalisation, being in custody in prison or on remand, and absence from New Zealand—*see* the guide in section 183).
+- **(4)** Part 4 contains provisions on factors affecting benefits (for example, jobseeker profiles, insurance, entitlement to overseas pensions, shared care of a dependent child, hospitalisation, being in custody in prison or on remand, and absence from New Zealand—*see* the guide in section 183).
 
 ### Enforcement, sanctions, and offences
 
@@ -94,4 +94,5 @@
 
 ## History
 
+- Section 5(4): amended, on 26 May 2025, by section 4 of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 5(4): amended, on 1 April 2020, by section 4 of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).

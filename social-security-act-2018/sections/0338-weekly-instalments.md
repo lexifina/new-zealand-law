@@ -10,4 +10,8 @@
 
 - **(5)** A main benefit under this Act and the winter energy payment are payable in respect of a 7-day week.
 
-- **(6)** This section is subject to section 74 (winter energy payment: instalments, rates, and payment) and section 341 (required manner of payment: money management for certain payments to young people).
+- **(6)** This section is subject to section 74 (winter energy payment: instalments, rates, and payment) and section 341 (required manner of payment: youth money management for certain payments to young people).
+
+## History
+
+- Section 338(6): amended, on 26 May 2025, by section 61 of the Social Security Amendment Act 2025 (2025 No 25).

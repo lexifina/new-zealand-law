@@ -6,8 +6,13 @@
 
 - **(3)** If P is not single, and P’s spouse’s or partner’s young parent payment is not also cancelled under section 281(2),—
 
-  - **(a)** any accommodation supplement or temporary additional support otherwise payable to P must be reduced by half and be paid to P’s spouse or partner; and
+  - **(a)** the rate of any accommodation supplement or temporary additional support otherwise payable to P must be reduced by half and be paid to P’s spouse or partner; and
 
-  - **(b)** any accommodation supplement or temporary additional support otherwise payable to P’s spouse or partner must be reduced by half.
+  - **(b)** the rate of any accommodation supplement or temporary additional support otherwise payable to P’s spouse or partner must be reduced by half.
 
 - **(4)** If P is not single, and the young parent payment of P’s spouse or partner is also cancelled under section 281(2), P and P’s spouse or partner are each entitled to receive only half of any accommodation supplement or temporary additional support that would otherwise be payable to P or P’s spouse or partner.
+
+## History
+
+- Section 283(3)﻿(a): amended, on 26 May 2025, by section 41 of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 283(3)﻿(b): amended, on 26 May 2025, by section 41 of the Social Security Amendment Act 2025 (2025 No 25).

@@ -6,7 +6,7 @@
 
   - **(b)** to be again entitled to a main benefit under this Act, P must apply for the benefit and establish that P is eligible for it.
 
-- **(2)** Subsection (1) is subject to subsection (3) and to sections 320 to 324 (restoration of entitlement after suspension, reduction, cancellation, or non-entitlement).
+- **(2)** Subsection (1) is subject to subsection (3) and to sections 320 to 324 (restoration of entitlement after suspension, reduction, non-financial sanction, cancellation, or non-entitlement).
 
 - **(3)** However, during the period of cancellation,—
 
@@ -25,3 +25,7 @@
   - **(c)** participation in any other activity that MSD considers will enhance skills or improve motivation.
 
 - **(5)** In order to satisfy itself that a young person has established continued eligibility for a young parent payment, MSD may require the young person to comply with the requirements of section 297(1) as if applying for a young parent payment (and that section, with all necessary modifications, applies accordingly).
+
+## History
+
+- Section 282(2): amended, on 26 May 2025, by section 40 of the Social Security Amendment Act 2025 (2025 No 25).

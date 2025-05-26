@@ -1,6 +1,6 @@
-# Section 344: Young person beneficiaries may elect money management
+# Section 344: Young person beneficiaries may elect youth money management
 
-- **(1)** A young person to whom section 166 or 167 applies may elect to have all or any amounts stated in subsection (3) payable to the young person paid in a money management manner of payment.
+- **(1)** A young person to whom section 166 or 167 applies may elect to have all or any amounts stated in subsection (3) payable to the young person paid in a youth money management manner of payment.
 
 - **(2)** However, the election may be made by the young person only—
 
@@ -21,3 +21,8 @@
   - **(e)** any other benefit or payment under this Act to which the young person is entitled.
 
 - **(4)** The young person may revoke the election at any time.
+
+## History
+
+- Section 344 heading: amended, on 26 May 2025, by section 61 of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 344(1): amended, on 26 May 2025, by section 61 of the Social Security Amendment Act 2025 (2025 No 25).

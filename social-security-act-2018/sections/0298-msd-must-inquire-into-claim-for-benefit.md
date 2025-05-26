@@ -4,6 +4,8 @@
 
 - **(2)** Subsection (1) is subject to—
 
+  - **(aaa)** sections 183A to 183D (requirement to complete jobseeker profile):
+
   - **(a)** section 299 (inquiry: exception during epidemic):
 
   - **(b)** section 303 (grant: after death of applicant):
@@ -21,3 +23,7 @@
   - **(a)** subsection (1); or
 
   - **(b)** subpart 3 (review of entitlement to, or rate of, benefit granted).
+
+## History
+
+- Section 298(2)﻿(aaa): inserted, on 26 May 2025, by section 44 of the Social Security Amendment Act 2025 (2025 No 25).

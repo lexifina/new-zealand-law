@@ -341,10 +341,19 @@
 
 #### Subpart 2: Factors affecting benefits
 
+> Heading: inserted, on 26 May 2025, by section 11 of the Social Security Amendment Act 2025 (2025 No 25).
+
 > Heading: repealed, on 1 April 2020, by section 6(b) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 
 > Heading: repealed, on 8 November 2021, by section 7 of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
 
+
+*Factors affecting benefits: jobseeker profiles*
+
+- [Section 183A: Requirement to have completed jobseeker profile](sections/0183a-requirement-to-have-completed-jobseeker-profile.md)
+- [Section 183B: If person does not have jobseeker profile completed](sections/0183b-if-person-does-not-have-jobseeker-profile-completed.md)
+- [Section 183C: If person’s spouse or partner does not have jobseeker profile completed](sections/0183c-if-persons-spouse-or-partner-does-not-have-jobseeker-profile-completed.md)
+- [Section 183D: Period allowed for completion](sections/0183d-period-allowed-for-completion.md)
 
 *Factors affecting benefits: pre-benefit activities*
 
@@ -467,15 +476,20 @@
 
 - [Section 232: Sanctions for failure to comply with certain obligations under this Act](sections/0232-sanctions-for-failure-to-comply-with-certain-obligations-under-this-ac.md)
 - [Section 233: Obligations that carry sanction for failure to comply](sections/0233-obligations-that-carry-sanction-for-failure-to-comply.md)
+- [Section 233A: Cancellation of main benefit for continuing failure to comply](sections/0233a-cancellation-of-main-benefit-for-continuing-failure-to-comply.md)
 
 *Hierarchy of sanctions*
 
 - [Section 234: Hierarchy of sanctions](sections/0234-hierarchy-of-sanctions.md)
 - [Section 235: Failure, and first, second, and third failure, defined for obligations other than young person or young parent obligations](sections/0235-failure-and-first-second-and-third-failure-defined-for-obligations-oth.md)
-- [Section 236: Sanction for first failure: reduction in main benefit](sections/0236-sanction-for-first-failure-reduction-in-main-benefit.md)
+- [Section 236: Sanction for first failure: reduction of rate of main benefit](sections/0236-sanction-for-first-failure-reduction-of-rate-of-main-benefit.md)
+- [Section 236A: Sanction for first failure: money management](sections/0236a-sanction-for-first-failure-money-management.md)
+- [Section 236B: Sanction for first failure: community work experience: general](sections/0236b-sanction-for-first-failure-community-work-experience-general.md)
+- [Section 236C: Sanction for first failure: community work experience: failure without good and sufficient reason to meet requirements](sections/0236c-sanction-for-first-failure-community-work-experience-failure-without-g.md)
+- [Section 236D: Sanction for first failure: community work experience: replacement sanction if good and sufficient reason why cannot meet requirements](sections/0236d-sanction-for-first-failure-community-work-experience-replacement-sanct.md)
 - [Section 237: Sanction for second failure: suspension of main benefit](sections/0237-sanction-for-second-failure-suspension-of-main-benefit.md)
 - [Section 238: Sanction for third failure: cancellation of main benefit](sections/0238-sanction-for-third-failure-cancellation-of-main-benefit.md)
-- [Section 239: Reduction or suspension of reduced benefit](sections/0239-reduction-or-suspension-of-reduced-benefit.md)
+- [Section 239: Continuation of sanction following regrant of specified benefit](sections/0239-continuation-of-sanction-following-regrant-of-specified-benefit.md)
 
 *How number of failures is counted*
 
@@ -485,12 +499,14 @@
 
 *Special cases: variations on ordinary sanctions rules*
 
+- [Section 243AAA: Exclusion of sanction for first or second failure, if not failure to accept offer of suitable employment, and timely recompliance occurs](sections/0243aaa-exclusion-of-sanction-for-first-or-second-failure-if-not-failure-to-ac.md)
 - [Section 243: Exclusion of sanction if failure is subject of prosecution under Education and Training Act 2020](sections/0243-exclusion-of-sanction-if-failure-is-subject-of-prosecution-under-educa.md)
 - [Section 244: Variation for failure to comply with work-test obligation to accept offer of suitable employment](sections/0244-variation-for-failure-to-comply-with-work-test-obligation-to-accept-of.md)
-- [Section 245: Variation for breach of work-test obligation by 1 spouse or partner](sections/0245-variation-for-breach-of-work-test-obligation-by-1-spouse-or-partner.md)
-- [Section 246: Variation for breach of work-test obligation by both partners or spouses](sections/0246-variation-for-breach-of-work-test-obligation-by-both-partners-or-spous.md)
-- [Section 247: Variation for suspension or cancellation of benefit or non-entitlement period affecting couple with 1 or more dependent children](sections/0247-variation-for-suspension-or-cancellation-of-benefit-or-non-entitlement.md)
-- [Section 248: Variation for suspension or cancellation of main benefit or non-entitlement period affecting sole parent](sections/0248-variation-for-suspension-or-cancellation-of-main-benefit-or-non-entitl.md)
+- [Section 244A: Meaning of default amount of main benefit payable](sections/0244a-meaning-of-default-amount-of-main-benefit-payable.md)
+- [Section 245: Variation for breach of specified obligation by one spouse or partner](sections/0245-variation-for-breach-of-specified-obligation-by-one-spouse-or-partner.md)
+- [Section 246: Variation for breach of specified obligation by both spouses or partners](sections/0246-variation-for-breach-of-specified-obligation-by-both-spouses-or-partne.md)
+- [Section 247: Variation for reduction of rate of benefit (by half or to zero), or money management, suspension, or cancellation of benefit, or non-entitlement period, affecting couple with 1 or more dependent children](sections/0247-variation-for-reduction-of-rate-of-benefit-by-half-or-to-zero-or-money.md)
+- [Section 248: Variation for reduction to zero of rate of main benefit, or suspension or cancellation of main benefit, or non-entitlement period, affecting sole parent](sections/0248-variation-for-reduction-to-zero-of-rate-of-main-benefit-or-suspension.md)
 
 *Good and sufficient reason for non-compliance*
 
@@ -501,10 +517,11 @@
 *Procedure for imposing sanction*
 
 - [Section 252: MSD must give notice of sanction](sections/0252-msd-must-give-notice-of-sanction.md)
+- [Section 252A: MSD must give notice of non-financial sanction](sections/0252a-msd-must-give-notice-of-non-financial-sanction.md)
 - [Section 253: Notice relates to single failure](sections/0253-notice-relates-to-single-failure.md)
-- [Section 254: How notice of sanction may be given](sections/0254-how-notice-of-sanction-may-be-given.md)
+- [Section 254: How notice of sanction or of non-financial sanction may be given](sections/0254-how-notice-of-sanction-or-of-non-financial-sanction-may-be-given.md)
 - [Section 255: Breach of obligation in relation to dependent children: additional steps before notice may be given](sections/0255-breach-of-obligation-in-relation-to-dependent-children-additional-step.md)
-- [Section 256: When reduction, suspension, or cancellation of benefit takes effect](sections/0256-when-reduction-suspension-or-cancellation-of-benefit-takes-effect.md)
+- [Section 256: When sanction takes effect](sections/0256-when-sanction-takes-effect.md)
 
 *Evidential drug test*
 
@@ -516,7 +533,9 @@
 *Recompliance*
 
 - [Section 261: How person recomplies after failure to comply with obligation](sections/0261-how-person-recomplies-after-failure-to-comply-with-obligation.md)
-- [Section 262: Impossibility of remedying failure of work-test obligation](sections/0262-impossibility-of-remedying-failure-of-work-test-obligation.md)
+- [Section 261A: How person recomplies after failure that resulted in money management being imposed and taking effect](sections/0261a-how-person-recomplies-after-failure-that-resulted-in-money-management.md)
+- [Section 261B: How person recomplies after failure that resulted in community work experience being imposed and taking effect](sections/0261b-how-person-recomplies-after-failure-that-resulted-in-community-work-ex.md)
+- [Section 262: Impossibility of remedying failure of work-preparation or work-test obligation](sections/0262-impossibility-of-remedying-failure-of-work-preparation-or-work-test-ob.md)
 - [Section 263: How person recomplies after failure to comply with drug-testing obligation](sections/0263-how-person-recomplies-after-failure-to-comply-with-drug-testing-obliga.md)
 - [Section 264: Drug testing for purposes of recompliance](sections/0264-drug-testing-for-purposes-of-recompliance.md)
 - [Section 265: Failure of drug test for purposes of recompliance constitutes third failure](sections/0265-failure-of-drug-test-for-purposes-of-recompliance-constitutes-third-fa.md)
@@ -528,6 +547,8 @@
 
 #### Subpart 3: Sanctions for breach of young person or young parent obligations
 
+> Heading: inserted, on 26 May 2025, by section 42 of the Social Security Amendment Act 2025 (2025 No 25).
+
 
 *Interpretation*
 
@@ -537,24 +558,30 @@
 
 - [Section 269: Sanction for failure to comply with young person obligation](sections/0269-sanction-for-failure-to-comply-with-young-person-obligation.md)
 - [Section 270: Sanction for first or second failure: suspension of in-hand allowance and incentive payments](sections/0270-sanction-for-first-or-second-failure-suspension-of-in-hand-allowance-a.md)
+- [Section 270A: Cancellation of youth payment and incentive payments for continuing failure to comply](sections/0270a-cancellation-of-youth-payment-and-incentive-payments-for-continuing-fa.md)
 - [Section 271: Sanction for third failure: cancellation of youth payment and incentive payments](sections/0271-sanction-for-third-failure-cancellation-of-youth-payment-and-incentive.md)
 - [Section 272: Effect of cancellation of youth payment on accommodation supplement or temporary additional support](sections/0272-effect-of-cancellation-of-youth-payment-on-accommodation-supplement-or.md)
 - [Section 273: Effect of cancellation of youth payment on emergency benefit](sections/0273-effect-of-cancellation-of-youth-payment-on-emergency-benefit.md)
 - [Section 274: Effect of cancellation of youth payment on disability allowance or child disability allowance](sections/0274-effect-of-cancellation-of-youth-payment-on-disability-allowance-or-chi.md)
-- [Section 275: Sanctions for failure by young person required to receive youth services to comply with obligations: money management](sections/0275-sanctions-for-failure-by-young-person-required-to-receive-youth-servic.md)
+- [Section 275: Sanctions for failure by young person required to receive youth services to comply with obligations: youth money management](sections/0275-sanctions-for-failure-by-young-person-required-to-receive-youth-servic.md)
 - [Section 276: Sanctions for failure by young person required to receive youth services to comply with obligations: other cases](sections/0276-sanctions-for-failure-by-young-person-required-to-receive-youth-servic.md)
-- [Section 277: Sanctions for failure by young spouse or partner of specified beneficiary to comply with obligations: money management](sections/0277-sanctions-for-failure-by-young-spouse-or-partner-of-specified-benefici.md)
+- [Section 277: Sanctions for failure by young spouse or partner of specified beneficiary to comply with obligations: youth money management](sections/0277-sanctions-for-failure-by-young-spouse-or-partner-of-specified-benefici.md)
 - [Section 278: Sanctions for failure by young spouse or partner of specified beneficiary to comply with obligations: other cases](sections/0278-sanctions-for-failure-by-young-spouse-or-partner-of-specified-benefici.md)
 
 *Sanctions: young parent obligations*
 
 - [Section 279: Sanction for failure to comply with young parent obligation](sections/0279-sanction-for-failure-to-comply-with-young-parent-obligation.md)
 - [Section 280: Sanction for first or second failure: suspension of in-hand allowance and incentive payments](sections/0280-sanction-for-first-or-second-failure-suspension-of-in-hand-allowance-a.md)
+- [Section 280A: Cancellation of young parent payment and incentive payments for continuing failure to comply](sections/0280a-cancellation-of-young-parent-payment-and-incentive-payments-for-contin.md)
 - [Section 281: Sanction for third failure: cancellation of young parent payment and incentive payments](sections/0281-sanction-for-third-failure-cancellation-of-young-parent-payment-and-in.md)
 - [Section 282: Effect of cancellation of young parent payment](sections/0282-effect-of-cancellation-of-young-parent-payment.md)
 - [Section 283: Effect of cancellation of young parent payment on accommodation supplement or temporary additional support](sections/0283-effect-of-cancellation-of-young-parent-payment-on-accommodation-supple.md)
 - [Section 284: Effect of cancellation of young parent payment on emergency benefit](sections/0284-effect-of-cancellation-of-young-parent-payment-on-emergency-benefit.md)
 - [Section 285: Effect of cancellation of young parent payment on disability allowance or child disability allowance](sections/0285-effect-of-cancellation-of-young-parent-payment-on-disability-allowance.md)
+
+*Special cases: variations on ordinary sanctions rules*
+
+- [Section 285A: Exclusion of sanction for first or second failure if timely recompliance occurs](sections/0285a-exclusion-of-sanction-for-first-or-second-failure-if-timely-recomplian.md)
 
 *How obligation satisfied*
 
@@ -563,6 +590,7 @@
 *Procedure*
 
 - [Section 287: Procedure for imposing sanctions for failure to comply with young person or young parent obligation](sections/0287-procedure-for-imposing-sanctions-for-failure-to-comply-with-young-pers.md)
+- [Section 287A: Procedure for imposing sanctions under section 276(2) or 278(2)](sections/0287a-procedure-for-imposing-sanctions-under-section-276-2-or-278-2.md)
 
 *Incentive payments*
 
@@ -617,6 +645,8 @@
 
 #### Subpart 4: Commencement, stand downs, ending, and expiry and regrant
 
+> Heading: amended, on 26 May 2025, by section 45 of the Social Security Amendment Act 2025 (2025 No 25).
+
 
 *Commencement of benefits*
 
@@ -630,7 +660,7 @@
 - [Section 318: No consent unless benefit not granted earlier because of error](sections/0318-no-consent-unless-benefit-not-granted-earlier-because-of-error.md)
 - [Section 319: Commencement of winter energy payment](sections/0319-commencement-of-winter-energy-payment.md)
 
-*Restoration of entitlement after suspension, reduction, cancellation, or non-entitlement*
+*Restoration of entitlement after suspension, reduction, non-financial sanction, cancellation, or non-entitlement*
 
 - [Section 320: Effect of no longer being subject to work-test or young person obligations](sections/0320-effect-of-no-longer-being-subject-to-work-test-or-young-person-obligat.md)
 - [Section 321: Effect of no longer being subject to dependent children obligations](sections/0321-effect-of-no-longer-being-subject-to-dependent-children-obligations.md)
@@ -665,11 +695,13 @@
 - [Section 338: Weekly instalments](sections/0338-weekly-instalments.md)
 - [Section 339: Payment generally to, or on account of, beneficiary personally](sections/0339-payment-generally-to-or-on-account-of-beneficiary-personally.md)
 - [Section 340: Required manner of payment: general](sections/0340-required-manner-of-payment-general.md)
-- [Section 341: Required manner of payment: money management for certain payments to young people](sections/0341-required-manner-of-payment-money-management-for-certain-payments-to-yo.md)
-- [Section 342: Money management for certain payments to young people: exception if young person meets prescribed criteria for managing own payments](sections/0342-money-management-for-certain-payments-to-young-people-exception-if-you.md)
+- [Section 340A: Required manner of payment: money management for certain payments to people subject to sanction for first failure](sections/0340a-required-manner-of-payment-money-management-for-certain-payments-to-pe.md)
+- [Section 340B: Credit on payment card at end of money management](sections/0340b-credit-on-payment-card-at-end-of-money-management.md)
+- [Section 341: Required manner of payment: youth money management for certain payments to young people](sections/0341-required-manner-of-payment-youth-money-management-for-certain-payments.md)
+- [Section 342: Youth money management for certain payments to young people: exception if young person meets prescribed criteria for managing own payments](sections/0342-youth-money-management-for-certain-payments-to-young-people-exception.md)
 - [Section 343: Review and appeal of specified determinations made by MSD under regulations](sections/0343-review-and-appeal-of-specified-determinations-made-by-msd-under-regula.md)
-- [Section 344: Young person beneficiaries may elect money management](sections/0344-young-person-beneficiaries-may-elect-money-management.md)
-- [Section 345: Credit on payment card, etc, at end of money management](sections/0345-credit-on-payment-card-etc-at-end-of-money-management.md)
+- [Section 344: Young person beneficiaries may elect youth money management](sections/0344-young-person-beneficiaries-may-elect-youth-money-management.md)
+- [Section 345: Credit on payment card, etc, at end of youth money management](sections/0345-credit-on-payment-card-etc-at-end-of-youth-money-management.md)
 - [Section 346: Required manner of payment: payment on death of beneficiary](sections/0346-required-manner-of-payment-payment-on-death-of-beneficiary.md)
 - [Section 347: Advance payment of instalments of benefit](sections/0347-advance-payment-of-instalments-of-benefit.md)
 - [Section 348: Requirement for beneficiary, spouse or partner, or both, to undertake budgeting activity](sections/0348-requirement-for-beneficiary-spouse-or-partner-or-both-to-undertake-bud.md)
@@ -695,9 +727,11 @@
 - [Section 362: MSD’s duty to recover debts](sections/0362-msds-duty-to-recover-debts.md)
 - [Section 363: Duty unaffected by law on mistaken payments](sections/0363-duty-unaffected-by-law-on-mistaken-payments.md)
 
-#### Subpart 5A: Use of automated electronic systems in respect of information share child support payments
+#### Subpart 5A: Use of automated electronic systems
 
 > Subpart 5A: inserted, on 1 July 2023, by section 34 of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+> Subpart 5A heading: amended, on 26 May 2025, by section 56 of the Social Security Amendment Act 2025 (2025 No 25).
 
 - [Section 363A: Use of automated electronic systems to make decisions, exercise powers, comply with obligations, and take related actions](sections/0363a-use-of-automated-electronic-systems-to-make-decisions-exercise-powers.md)
 - [Section 363B: Publication of details of arrangements for use of automated electronic systems](sections/0363b-publication-of-details-of-arrangements-for-use-of-automated-electronic.md)

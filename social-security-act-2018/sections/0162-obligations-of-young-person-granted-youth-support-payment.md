@@ -32,7 +32,7 @@
 
     - **(i)** details of the young person’s accommodation costs and service costs and other lawful debts and liabilities; and
 
-    - **(ii)** any other information reasonably required by MSD to effect money management under section 341.
+    - **(ii)** any other information reasonably required by MSD to effect youth money management under section 341.
 
 - **(2)** In this section,—
 
@@ -56,4 +56,5 @@
 
 ## History
 
+- Section 162(1)﻿(i)﻿(ii): amended, on 26 May 2025, by section 61 of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 162(3) *full-time course* paragraph (b): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).

@@ -214,6 +214,8 @@ In this Act, unless the context otherwise requires,—
 
     - **(B)** is, or is not, a resident assessed as requiring care in respect of whom a funder is paying some or all of the cost of contracted care services under section 54, 55, 56, 57, or 58 of the Residential Care and Disability Support Services Act 2018
 
+**community work experience** means the non-financial sanction with that name imposed under sections 232(2)﻿(a) and 236B
+
 **compensation or damages** is defined in section 197(5) for the purposes of section 197
 
 **competent institution** is defined in section 382 for the purposes of subpart 7 of Part 6
@@ -238,7 +240,7 @@ In this Act, unless the context otherwise requires,—
 
 **CPI** is defined in section 453(6) for the purposes of section 453
 
-**custody in prison** is defined in section 217(2) for the purposes of sections 217 and 218
+**custody in prison** is defined in section 217(2) for the purposes of sections 217 and 218
 
 **custody on remand** is defined in section 217(2) for the purposes of sections 217 and 218
 
@@ -277,6 +279,8 @@ In this Act, unless the context otherwise requires,—
 **deemed receipt**, of an information share child support payment, has the meaning given to it in clause 15D of Schedule 3
 
 **de facto partner** and **de facto relationship** have the same meanings as in sections 29 and 29A of the Interpretation Act 1999
+
+**default amount of main benefit payable**, for a spouse or partner or sole parent, is defined in section 244A for the purposes of sections 245 to 248
 
 **dependent child**,—
 
@@ -332,7 +336,7 @@ In this Act, unless the context otherwise requires,—
 
 **drug test failure** is defined in section 263(1) for the purposes of section 263
 
-**drug-testing obligation**, in sections 250, 261, 263, and 418(1)﻿(j), means an obligation under section 146(1)﻿(e) (*see also* sections 265 and 411)
+**drug-testing obligation**, in sections 236B, 250, 261, 261A, 263, and 418(1)﻿(j), means an obligation under section 146(1)﻿(e) (*see also* sections 265 and 411)
 
 **employee** is defined in clause 20(5) of Schedule 6 for the purposes of clause 20 of Schedule 6
 
@@ -396,7 +400,7 @@ In this Act, unless the context otherwise requires,—
 
 **former assistance**—
 
-- **(a)** is defined in clause 4 of Schedule 1 for the purposes of clauses 4 and 5 of Schedule 1; and
+- **(a)** is defined in clause 4 of Schedule 1 for the purposes of clauses 4 and 5 of Schedule 1; and
 
 - **(b)** is defined in clause 6(1)﻿(a)﻿(i) of Schedule 1 for the purposes of clause 6 of Schedule 1
 
@@ -534,7 +538,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** in a de facto relationship
 
-**in-hand allowance** means, for the purposes of sections 270, 280, and 341, the component of a youth support payment set out in clause 7 of Part 6 of Schedule 4
+**in-hand allowance** means, for the purposes of sections 270, 280, and 341, the component of a youth support payment set out in clause 7 of Part 6 of Schedule 4
 
 **incentive payment**, for the purposes of sections 55, 62, 166, 167, 270, 271, 276, 280 to 282, 288, 289, 418(1)﻿(c) and (d), 452(2)﻿(i), and 453(2)﻿(f), means a payment referred to in any of clauses 8 to 10 of Part 6 of Schedule 4
 
@@ -600,7 +604,9 @@ In this Act, unless the context otherwise requires,—
 
 **job-search activity** means an activity undertaken by a work-tested beneficiary for the purpose of seeking or obtaining employment
 
-**lawyer** is defined in clause 4(7) of Schedule 6 for the purposes of clauses 4 and 9 of Schedule 6
+**jobseeker profile** is defined in section 183A(4) for the purposes of sections 183A to 183D
+
+**lawyer** is defined in clause 4(7) of Schedule 6 for the purposes of clauses 4 and 9 of Schedule 6
 
 **liable parent** has the same meaning as in section 2(1) of the Child Support Act 1991
 
@@ -654,7 +660,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** the non-UCB child or children
 
-**money management manner of payment**, in relation to payment of a benefit, means a manner of payment, prescribed in regulations made under section 418(1)﻿(k), that is designed to assist certain young people to manage their money effectively
+**money management** means the non-financial sanction with that name imposed under sections 232(2)﻿(a) and 236A
 
 **mortgage security**, for the purposes of subpart 10 of Part 2 and Part 7 of Schedule 4 (accommodation supplement), includes—
 
@@ -684,7 +690,7 @@ In this Act, unless the context otherwise requires,—
 
 **NCEA level 2**, in sections 50, 57, 162, 166, and 167, means a level 2 National Certificate of Educational Achievement issued by the New Zealand Qualifications Authority continued by section 430 of the Education and Training Act 2020
 
-**necessary consents and authorisations** is defined in section 257(3) for the purposes of sections 257 and 258
+**necessary consents and authorisations** is defined in section 257(3) for the purposes of sections 257 and 258
 
 **New Zealand superannuation** means New Zealand superannuation payable under Part 1 of the New Zealand Superannuation and Retirement Income Act 2001
 
@@ -701,6 +707,12 @@ In this Act, unless the context otherwise requires,—
 - **(d)** failed to comply with an obligation under section 162 (obligations of young person granted youth support payment) or 166 or 167 (obligations of young person who is spouse or partner of specified beneficiary); or
 
 - **(e)** failed to comply with an obligation under section 164 (obligations of young person granted young parent payment)
+
+**non-financial sanction** means a sanction that is either of the following:
+
+- **(a)** money management:
+
+- **(b)** community work experience
 
 **nurse** is defined in clause 1(4) of Schedule 9 for the purposes of clause 1(3)﻿(b) of Schedule 9
 
@@ -860,7 +872,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** any other institution in which the child is being cared for
 
-**property** is defined in clause 16(3) of Schedule 3 for the purposes of clauses 16 and 17 of Schedule 3
+**property** is defined in clause 16(3) of Schedule 3 for the purposes of clauses 16 and 17 of Schedule 3
 
 **psychologist** is defined in clause 1(7) of Schedule 9 for the purposes of clause 1(3)﻿(e) of Schedule 9
 
@@ -922,7 +934,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(g)** clinical support services, including personal health services (within the meaning of the Pae Ora (Healthy Futures) Act 2022), consultations with a medical practitioner, pharmaceuticals, incontinence aids, and other treatment costs
 
-**residential requirement** is defined in section 16 for the purposes of Part 2
+**residential requirement** is defined in section 16 for the purposes of Part 2
 
 **responsible department**, for the provisions of this Act, means—
 
@@ -949,6 +961,8 @@ In this Act, unless the context otherwise requires,—
 - **(b)** is defined in section 268 for the purposes of subpart 3 of Part 5
 
 **section 252 notice** has the same meaning as in section 252 (MSD must give notice of sanction)
+
+**section 252A notice** has the same meaning as in section 252A (MSD must give notice of non-financial sanction)
 
 **service costs**—
 
@@ -1098,7 +1112,7 @@ In this Act, unless the context otherwise requires,—
 
 > Example
 >
-> The person’s obligation under section 147(1) to undertake and pass a drug test which, under section 147(2), is included in, forms part of, and does not arise apart from, an obligation of the person under section 144(a), 144(c), 146(1)﻿(d)﻿(ii), or 146(1)﻿(d)﻿(iv).
+> The person’s obligation under section 147(1) to undertake and pass a drug test which, under section 147(2), is included in, forms part of, and does not arise apart from, an obligation of the person under section 144(a), 144(c), 146(1)﻿(d)﻿(ii), or 146(1)﻿(d)﻿(iv).
 
 **work-test couple rate**,—
 
@@ -1210,6 +1224,8 @@ In this Act, unless the context otherwise requires,—
 
 **young person obligation** is defined in section 268 for the purposes of subpart 3 of Part 5
 
+**youth money management manner of payment**, in relation to payment of a benefit, means a manner of payment, prescribed in regulations made under section 418(1)﻿(k), that is designed to assist certain young people to manage their money effectively
+
 **youth payment**—
 
 - **(a)** means a youth payment payable under subpart 7 of Part 2; but
@@ -1236,6 +1252,8 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *community spouse or partner*: inserted, on 26 November 2022, by section 8 of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
 
+> Schedule 2 *community work experience*: inserted, on 26 May 2025, by section 63(1) of the Social Security Amendment Act 2025 (2025 No 25).
+
 > Schedule 2 *COVID-19 income relief payment*: repealed, on 11 February 2021, by clause 80(2) of Schedule 1.
 
 > Schedule 2 *COVID-19 Income Relief Payment Programme*: repealed, on 11 February 2021, by clause 80(2) of Schedule 1.
@@ -1244,7 +1262,13 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *deemed receipt*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
+> Schedule 2 *default amount of main benefit payable*: inserted, on 26 May 2025, by section 63(1) of the Social Security Amendment Act 2025 (2025 No 25).
+
 > Schedule 2 *disruption*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+> Schedule 2 *drug-testing obligation*: amended, on 26 May 2025, by section 63(2)﻿(a) of the Social Security Amendment Act 2025 (2025 No 25).
+
+> Schedule 2 *drug-testing obligation*: amended, on 26 May 2025, by section 63(2)﻿(b) of the Social Security Amendment Act 2025 (2025 No 25).
 
 > Schedule 2 *earner levies*: repealed, on 22 February 2024, by section 7(1) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 
@@ -1286,15 +1310,23 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *information share child support payment*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
+> Schedule 2 *jobseeker profile*: inserted, on 26 May 2025, by section 63(1) of the Social Security Amendment Act 2025 (2025 No 25).
+
 > Schedule 2 *liable parent*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 > Schedule 2 *main benefit under this Act* or *main benefit*: replaced, on 30 March 2021, by section 142 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 > Schedule 2 *mixed child support payment*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
+> Schedule 2 *money management*: inserted, on 26 May 2025, by section 63(1) of the Social Security Amendment Act 2025 (2025 No 25).
+
+> Schedule 2 *money management manner of payment*: repealed, on 26 May 2025, by section 63(7) of the Social Security Amendment Act 2025 (2025 No 25).
+
 > Schedule 2 *MSD* paragraph (b)﻿(ii): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 
 > Schedule 2 *NCEA level 2*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+
+> Schedule 2 *non-financial sanction*: inserted, on 26 May 2025, by section 63(1) of the Social Security Amendment Act 2025 (2025 No 25).
 
 > Schedule 2 *offset child support payment*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
@@ -1305,6 +1337,8 @@ In this Act, unless the context otherwise requires,—
 > Schedule 2 *residential care services* paragraph (g): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 > Schedule 2 *responsible department* paragraph (b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+
+> Schedule 2 *section 252A notice*: inserted, on 26 May 2025, by section 63(1) of the Social Security Amendment Act 2025 (2025 No 25).
 
 > Schedule 2 *specified abatement exemptions*: inserted, on 26 November 2022, by section 8 of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
 
@@ -1327,6 +1361,8 @@ In this Act, unless the context otherwise requires,—
 > Schedule 2 *UCB beneficiary*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 > Schedule 2 *working day* paragraph (a)﻿(i): amended, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
+
+> Schedule 2 *youth money management manner of payment*: inserted, on 26 May 2025, by section 63(1) of the Social Security Amendment Act 2025 (2025 No 25).
 
 ## History
 

@@ -8,4 +8,4 @@ Section 198(2) does not apply if—
 
 - **(c)** P was immediately before 1 July 1999 receiving compensation for loss of earnings or loss of potential earning capacity under the Accident Rehabilitation and Compensation Insurance Act 1992; and
 
-- **(d)** section 71A(2) of the Social Security Act 1964 (as that section was before it was repealed and substituted by the Accident Insurance Act 1998) required the compensation payments to be brought to charge as income in the assessment of P’s income-tested benefit under that Act.
+- **(d)** section 71A(2) of the Social Security Act 1964 (as that section was before it was repealed and substituted by the Accident Insurance Act 1998) required the compensation payments to be brought to charge as income in the assessment of P’s income-tested benefit under that Act.

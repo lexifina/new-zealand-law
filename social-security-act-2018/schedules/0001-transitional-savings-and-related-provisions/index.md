@@ -183,3 +183,13 @@
 - [Clause 96: MSD must exclude as income specified child support notified to MSD](0096-msd-must-exclude-as-income-specified-child-support-notified-to-msd.md)
 - [Clause 97: MSD must ensure beneficiary’s allowable costs for temporary additional support or special benefit during specified period include certain child support liability](0097-msd-must-ensure-beneficiarys-allowable-costs-for-temporary-additional.md)
 - [Clause 98: Regulations for transitional and savings purposes](0098-regulations-for-transitional-and-savings-purposes.md)
+
+### Part 10: Provisions relating to Social Security Amendment Act 2025
+
+> Schedule 1 Part 10: inserted, on 26 May 2025, by section 62(a) of the Social Security Amendment Act 2025 (2025 No 25).
+
+- [Clause 99: Definitions for this Part](0099-definitions-for-this-part.md)
+- [Clause 100: Application of requirement to have completed jobseeker profile](0100-application-of-requirement-to-have-completed-jobseeker-profile.md)
+- [Clause 101: Application of amendments relating to obligations failures](0101-application-of-amendments-relating-to-obligations-failures.md)
+- [Clause 102: Application of amendments about work gap eligibility for, and expiry and regrant of, jobseeker support or other specified benefits](0102-application-of-amendments-about-work-gap-eligibility-for-and-expiry-an.md)
+- [Clause 103: Regulations for transitional and savings purposes](0103-regulations-for-transitional-and-savings-purposes.md)

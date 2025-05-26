@@ -4,7 +4,11 @@
 
   - **(a)** is doing work as part of a job search activity in accordance with P’s work-test obligations or under section 261 or 324; or
 
-  - **(b)** is a beneficiary and is doing work as part of an employment-related activity or activity in the community arranged by MSD.
+  - **(b)** is a beneficiary and is doing work as part of—
+
+    - **(i)** an employment-related activity arranged by MSD; or
+
+    - **(ii)** an activity in the community arranged by MSD.
 
 - **(2)** The Health and Safety at Work Act 2015 and the Human Rights Act 1993 apply to P, and to the person (**B**) providing the work that person P is doing, as if P were—
 
@@ -13,3 +17,7 @@
   - **(b)** B’s employee.
 
 - **(3)** Except as provided in subsection (2), nothing in this Part creates or implies an employment relationship between P and B.
+
+## History
+
+- Section 181(1)﻿(b): replaced, on 26 May 2025, by section 9(2) of the Social Security Amendment Act 2025 (2025 No 25).

@@ -16,13 +16,19 @@
 
   **specified provision** has the same meaning as in clause 11 of Schedule 3.
 
-### Specified provision must be about effect of child support income
+### What specified provision must be about
 
-- **(3)** The specified provision must be about how an information share child support payment is or affects any person’s assets, income, or other means of any kind (however described), for the purposes of, or for any purpose related to,—
+- **(3)** The specified provision must be about—
 
-  - **(a)** a benefit; or
+  - **(a)** how an information share child support payment is or affects any person’s assets, income, or other means of any kind (however described), for the purposes of, or for any purpose related to,—
 
-  - **(b)** any other assistance under this Act.
+    - **(i)** a benefit; or
+
+    - **(ii)** any other assistance under this Act; or
+
+  - **(b)** sanctions for breach of obligations other than young person or young parent obligations; or
+
+  - **(c)** sanctions for breach of young person or young parent obligations.
 
 ### Requirements for approval
 
@@ -61,3 +67,5 @@
 ## History
 
 - Section 363A: inserted, on 1 July 2023, by section 34 of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 363A(3) heading: replaced, on 26 May 2025, by section 57(1) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 363A(3): replaced, on 26 May 2025, by section 57(2) of the Social Security Amendment Act 2025 (2025 No 25).

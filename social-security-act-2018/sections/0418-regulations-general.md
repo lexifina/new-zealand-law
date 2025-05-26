@@ -26,6 +26,14 @@
 
   - **(i)**
 
+  - **(ia)** section 236A(4)﻿(a) (money management: prescribed proportion of an instalment of P’s main benefit that is an instalment payable to P that is paid by the required manner of payment for money management (prescribed by regulations made under paragraph (jb) of this subsection)):
+
+  - **(ib)** section 236A(5) and (6)﻿(b) (money management: prescribed period starting when the sanction takes effect under section 236A(6)﻿(a) within which P must recomply and until the end of which money management has effect):
+
+  - **(ic)** sections 236B(4) and 236C (community work experience: prescribed search period starting when the sanction takes effect under section 236B(5)﻿(a) for finding 1 or more positions that comply with section 236B(4)﻿(a)):
+
+  - **(id)** sections 236B(4) and 236C (community work experience: prescribed minimum number of hours per week for prescribed minimum number of weeks (that start as specified in section 236B(4)﻿(b)﻿(ii))):
+
 ### Part 5—Enforcement: sanctions and offences
 
   - **(j)** section 250(1)﻿(e) (excuse of good and sufficient reason: failure to comply with drug-testing obligation):
@@ -34,9 +42,11 @@
 
   - **(ja)** section 304A(1)﻿(g) (additional grounds for review of whether person’s information share child support payment is or was all or any of their weekly income):
 
+  - **(jb)** section 340A (required manner of payment: money management for certain payments to people subject to sanction for first failure):
+
   - **(k)** sections 341(1) and (3)﻿(d) and 342(1)﻿(b) (which relate to youth support payments):
 
-  - **(l)** section 344(2) (young person beneficiaries may elect money management):
+  - **(l)** section 344(2) (young person beneficiaries may elect youth money management):
 
   - **(m)** section 373(1)﻿(a)﻿(ii) and (b) (administration service providers: contracts):
 
@@ -61,7 +71,13 @@
 ## History
 
 - Section 418(1)﻿(i): repealed, on 1 April 2020, by section 7 of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Section 418(1)﻿(ia): inserted, on 26 May 2025, by section 59(1) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 418(1)﻿(ib): inserted, on 26 May 2025, by section 59(1) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 418(1)﻿(ic): inserted, on 26 May 2025, by section 59(1) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 418(1)﻿(id): inserted, on 26 May 2025, by section 59(1) of the Social Security Amendment Act 2025 (2025 No 25).
 - Subpart 418(1)﻿(ja): inserted, on 1 July 2023, by section 35(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 418(1)﻿(jb): inserted, on 26 May 2025, by section 59(3) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 418(1)﻿(l): amended, on 26 May 2025, by section 61 of the Social Security Amendment Act 2025 (2025 No 25).
 - Subpart 418(1)﻿(na): inserted, on 1 July 2023, by section 35(2) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 418(1)﻿(p): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 418(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -8,4 +8,8 @@
 
   - **(b)** to be again entitled to a main benefit under this Act, P must apply for the benefit and establish that P is eligible for it.
 
-- **(3)** This section is subject to sections 245 to 248 and 320 to 324.
+- **(3)** This section is subject to sections 243, 245 to 248, and 320 to 324.
+
+## History
+
+- Section 238: amended, on 26 May 2025, by section 20 of the Social Security Amendment Act 2025 (2025 No 25).

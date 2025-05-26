@@ -8,4 +8,4 @@ In section 213,—
 
 - **(b)** a person who falls within a class, description, or kind of beneficiary that is excluded from the operation of section 213 by regulations made under section 435
 
-**offence** excludes an offence of a class, description, or kind excluded from the operation of section 213 by regulations made under section 435.
+**offence** excludes an offence of a class, description, or kind excluded from the operation of section 213 by regulations made under section 435.
