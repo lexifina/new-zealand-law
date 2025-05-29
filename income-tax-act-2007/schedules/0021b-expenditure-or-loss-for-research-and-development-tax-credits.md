@@ -6,15 +6,19 @@
 
 > Schedule 21B Part A: inserted, on 1 April 2019, by section 22 (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 
-- **(1)** Depreciation loss for an item of depreciable property to the extent to which the depreciable property is used in performing a research and development activity.
+- **(1)** Depreciation loss and amounts deductible under section DI 5 for an item of depreciable property to the extent to which the depreciable property is used in performing a research and development activity.
 
-- **(2)** Expenditure or loss, including amounts deductible under sections DB 49 and DB 50, that is not for employees and is incurred in acquiring goods and services that are not depreciable property, to the extent to which—
+- **(2)** Expenditure or loss, including amounts deductible under sections DB 49, DB 50, and DI 5, that is not for employees and is incurred in acquiring goods and services that are not depreciable property, to the extent to which—
 
   - **((a))** the goods and services relate to performing a research and development activity; and
 
   - **((b))** the expenditure or loss is not an unexpired amount under section CH 1 or CH 2 (which relate to end of year adjustments).
 
 - **(3)** Amounts for employees, to the extent to which the employee’s employment relates to performing a research and development activity.
+
+> Schedule 21B Part A clause 1: amended (with effect on 22 May 2025), on 29 May 2025, by section 15(1) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+> Schedule 21B Part A clause 2: amended (with effect on 22 May 2025), on 29 May 2025, by section 15(2) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 
 ### B: Ineligible expenditure or loss for research and development tax credits
 

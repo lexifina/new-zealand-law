@@ -4635,6 +4635,8 @@ Canterbury earthquake relief) for the purposes of that section
 
 **new asset** is defined in section EZ 24 (Meaning of new asset)
 
+**new asset transferee** is defined in section DI 3 (Meaning of new asset transferee)
+
 **new build land**
 
 **new business** is defined in section EY 29 (Shareholder base other profit: profit participation policies that are new business) for the purposes of that section
@@ -4646,6 +4648,8 @@ Canterbury earthquake relief) for the purposes of that section
 - **(b)** includes, for the purposes of subpart OZ (Terminating provisions), a multi-rate PIE:
 
 - **(c)** does not include, for the purposes of subpart RZ (Terminating provisions), a multi-rate PIE
+
+**new investment asset** is defined in section DI 4 (Meaning of new investment asset)
 
 **new personal tax rate person** means a person whose basic rate of income tax is calculated under schedule 1, part A, clause 1 for the 2010–11 income year or a later income year
 
@@ -8767,9 +8771,11 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *net loss*: amended (with effect on 1 April 2015), on 24 February 2016, by section 235(34) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *net mining loss*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 118(14) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *net mining loss*: amended, on 1 April 2014, by section 127(36) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 *new asset transferee*: inserted (with effect on 22 May 2025), on 29 May 2025, by section 14(3) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section YA 1 *new build land*: repealed, on 1 April 2025, by section 118(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *new business*: inserted, on 1 July 2010, by section 557(124) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *new company tax rate person*: inserted, on 1 October 2010, by section 30(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section YA 1 *new investment asset*: inserted (with effect on 22 May 2025), on 29 May 2025, by section 14(4) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section YA 1 *new personal tax rate person*: substituted, on 1 October 2010, by section 30(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 *new reporting standard*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 118(15) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *new start grant*: repealed (with effect on 1 April 2015), on 24 February 2016, by section 235(35) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

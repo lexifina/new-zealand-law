@@ -213,6 +213,8 @@
 
 > Heading: inserted (with effect on 1 January 2019), on 30 March 2021, by section 14(1) (and see section 14(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
+> Heading: inserted (with effect on 22 May 2025), on 29 May 2025, by section 4 of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
 
 *Land use*
 
@@ -252,6 +254,10 @@
 *IFRS leases*
 
 - [Section CC 14: NZ IFRS 16 leases](sections/cc-0014-nz-ifrs-16-leases.md)
+
+*New investment assets: change of use*
+
+- [Section CC 15: New investment assets: change of use](sections/cc-0015-new-investment-assets-change-of-use.md)
 
 #### Subpart CD: Income from equity
 
@@ -1401,6 +1407,17 @@
 - [Section DH 10: Limited denial of deductibility: simplified calculation of interest affected](sections/dh-0010-limited-denial-of-deductibility-simplified-calculation-of-interest-aff.md) *(repealed)*
 - [Section DH 11: Denied amounts: treatment upon disposal of disallowed residential property](sections/dh-0011-denied-amounts-treatment-upon-disposal-of-disallowed-residential-prope.md) *(repealed)*
 - [Section DH 12: Valuation](sections/dh-0012-valuation.md) *(repealed)*
+
+#### Subpart DI: New investment assets
+
+> Subpart DI: inserted (with effect on 22 May 2025), on 29 May 2025, by section 5 of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+- [Section DI 1: New investment assets](sections/di-0001-new-investment-assets.md)
+- [Section DI 2: When this subpart applies and does not apply](sections/di-0002-when-this-subpart-applies-and-does-not-apply.md)
+- [Section DI 3: Meaning of new asset transferee](sections/di-0003-meaning-of-new-asset-transferee.md)
+- [Section DI 4: Meaning of new investment asset](sections/di-0004-meaning-of-new-investment-asset.md)
+- [Section DI 5: New investment asset deduction](sections/di-0005-new-investment-asset-deduction.md)
+- [Section DI 6: Relationship to cost, calculations, etc, in other provisions](sections/di-0006-relationship-to-cost-calculations-etc-in-other-provisions.md)
 
 #### Subpart DN: Attributed losses from foreign equity
 
