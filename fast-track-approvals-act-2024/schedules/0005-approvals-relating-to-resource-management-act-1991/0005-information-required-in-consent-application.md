@@ -18,7 +18,7 @@
 
     - **(i)** each owner of the site and of land adjacent to the site; and
 
-    - **(ii)** each occupier of the site and of land adjacent to the site whom the applicant is unable to identify after reasonable inquiry; and
+    - **(ii)** each occupier of the site and of land adjacent to the site whom the applicant is able to identify after reasonable inquiry; and
 
   - **(e)** a description of any other activities that are part of the proposal to which the consent application relates; and
 
@@ -85,3 +85,7 @@
 - **(6)** If the applicant is not able to supply the name and address of the owner and each occupier of the site and of land adjacent to the site because the land is Māori land in multiple ownership, the applicant must include a statement to that effect.
 
 - **(7)** If the substantive application is to be lodged by more than 1 authorised person, the references to the applicant in subclauses (1)﻿(d), (k), (l) and (6) must be read as references to the authorised person who is to be identified in the application as the proposed holder of the resource consent.
+
+## History
+
+- Schedule 5 clause 5(1)﻿(d)﻿(ii): editorial change made by the PCO, on 17 July 2025, under sections 86(1) and 87(l)﻿(i) of the Legislation Act 2019 (2019 No 58).

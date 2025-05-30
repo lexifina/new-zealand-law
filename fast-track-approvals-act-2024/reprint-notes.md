@@ -21,4 +21,6 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Fast-track Approvals (Southpark Agri Development Limited and Others) Order 2025
+
 Fast-track Approvals (Pukerua Property Group Limited Partnership) Order 2025

@@ -24,11 +24,11 @@
 
 - **(9)** The area described in the Otahu Dedicated Area Notice 1976 (*Gazette* 1976, p 654).
 
-- **(10)** The area described in the Parakawai Geological Area Notice 1980 (*Gazette* 1980, p 2408).
+- **(10)** The area described in the Parakawai Geological Area Notice 1980 (*Gazette* 1980, p 2408).
 
 - **(11)** All land—
 
-  - **(a)** held, managed, or administered under the Conservation Act 1987, or under any enactment set out in Schedule 1 of that Act, as at 1 October 1991; and
+  - **(a)** held, managed, or administered under the Conservation Act 1987, or under any enactment set out in Schedule 1 of that Act, as at 1 October 1991; and
 
   - **(b)** situated on any island in the area bounded by latitude 35°50′S and latitude 37°10′S, and longitude 177°E and longitude 174°35′E, other than the following islands in the Mercury Islands group:
 
