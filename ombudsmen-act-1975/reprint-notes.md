@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Ombudsmen (Office of Treaty Settlements and Takutai Moana—Te Tari Whakatau) Order 2025
+
 Ombudsmen (Ministry of Disabled People) Order 2024
 
 Education and Training Amendment Act 2024 (2024 No 40): section 72
