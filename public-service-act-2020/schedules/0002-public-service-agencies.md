@@ -91,7 +91,7 @@ The Treasury
 | Charter School Agency |  | Ministry of Education |  |  | ✓ |
 | Ministry for Ethnic Communities |  | Department of Internal Affairs |  |  |  |
 | National Emergency Management Agency |  | Department of the Prime Minister and Cabinet |  |  |  |
-| Office for Māori Crown Relations—Te Arawhiti |  | Ministry of Justice |  |  |  |
+| Office of Treaty Settlements and Takutai Moana—Te Tari Whakatau |  | Ministry of Justice |  |  |  |
 
 > Schedule 2 Part 2 Aroturuki Tamariki—Independent Children’s Monitor: inserted, on 1 May 2023, by clause 4 of the Public Service (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023 (SL 2023/32).
 
@@ -104,6 +104,10 @@ The Treasury
 > Schedule 2 Part 2 Ministry for Disabled People: repealed, on 1 December 2024, by clause 4(2) of the Public Service (Ministry of Disabled People) Order 2024 (SL 2024/209).
 
 > Schedule 2 Part 2 Ministry for Ethnic Communities: inserted, on 1 July 2021, by clause 3 of the Public Service (Ministry for Ethnic Communities) Order 2021 (LI 2021/75).
+
+> Schedule 2 Part 2 Office for Māori Crown Relations—Te Arawhiti: repealed, on 12 June 2025, by clause 4 of the Public Service (Office of Treaty Settlements and Takutai Moana—Te Tari Whakatau) Order 2025 (SL 2025/81).
+
+> Schedule 2 Part 2 Office of Treaty Settlements and Takutai Moana—Te Tari Whakatau: inserted, on 12 June 2025, by clause 4 of the Public Service (Office of Treaty Settlements and Takutai Moana—Te Tari Whakatau) Order 2025 (SL 2025/81).
 
 > Schedule 2 Part 2 Social Wellbeing Agency: repealed, on 1 July 2024, by clause 4(2) of the Public Service (Social Investment Agency) Order 2024 (SL 2024/73).
 

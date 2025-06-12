@@ -10,4 +10,4 @@ Despite sections 78, 79, and 81 to 83B,—
 
 ## History
 
-- Section 77: amended, on 6 November 2020, by section 32 of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 77: amended, on 6 November 2020, by section 32 of the Equal Pay Amendment Act 2020 (2020 No 45).
