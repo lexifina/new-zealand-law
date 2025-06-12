@@ -21,11 +21,11 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+New Zealand Business Number Order 2025
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
-New Zealand Business Number (Māori Entity Identifier) Order 2020
-
-Public Service Act 2020 (2020 No 40): section 135
+Public Service Act 2020 (2020 No 40): section 135
 
 New Zealand Business Number (Organisation Parts Data) Order 2020
 

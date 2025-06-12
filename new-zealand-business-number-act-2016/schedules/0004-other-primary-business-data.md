@@ -20,11 +20,22 @@ Invoice address
 
 GST number
 
+Payment bank account name
+
 Payment bank account number
 
 Australian Business Number (**ABN**)
 
-Whether the entity is a Māori entity and, if it is, the factors that indicate that the entity is a Māori entity
+Whether the entity is a Māori entity.
+This means an entity that—
+
+- **(a)** is a Māori individual; or
+
+- **(b)** has 1 or more members or shareholders who are Māori individuals; or
+
+- **(c)** is a partnership (within the meaning of section 8(1) of the Partnership Law Act 2019) in which 1 or more of the partners are Māori individuals; or
+
+- **(d)** is wholly or partly owned by a company that has 1 or more shareholders who are Māori individuals
 
 For each organisation part that the entity wants recorded on the register—
 
@@ -34,9 +45,11 @@ For each organisation part that the entity wants recorded on the register—
 
 - **(c)** purpose or purposes (such as functions, scopes, areas of operation, or intended uses or services)
 
-> Schedule 4 Part 1: amended, on 14 September 2020, by clause 3 of the New Zealand Business Number (Māori Entity Identifier) Order 2020 (LI 2020/200).
+> Schedule 4 Part 1 Māori entity data: replaced, on 12 June 2025, by clause 4(2) of the New Zealand Business Number Order 2025 (SL 2025/85).
 
-> Schedule 4 Part 1: amended, on 12 May 2020, by clause 3 of the New Zealand Business Number (Organisation Parts Data) Order 2020 (LI 2020/79).
+> Schedule 4 Part 1 Organisation parts data: inserted, on 12 May 2020, by clause 3 of the New Zealand Business Number (Organisation Parts Data) Order 2020 (LI 2020/79).
+
+> Schedule 4 Part 1 Payment bank account name: inserted, on 12 June 2025, by clause 4(1) of the New Zealand Business Number Order 2025 (SL 2025/85).
 
 ### Part 2: Other primary business data for unincorporated entities
 
@@ -64,11 +77,22 @@ Invoice address
 
 GST number
 
+Payment bank account name
+
 Payment bank account number
 
 Australian Business Number (**ABN**)
 
-Whether the entity is a Māori entity and, if it is, the factors that indicate that the entity is a Māori entity
+Whether the entity is a Māori entity.
+This means an entity that—
+
+- **(a)** is a Māori individual; or
+
+- **(b)** has 1 or more members or shareholders who are Māori individuals; or
+
+- **(c)** is a partnership (within the meaning of section 8(1) of the Partnership Law Act 2019) in which 1 or more of the partners are Māori individuals; or
+
+- **(d)** is wholly or partly owned by a company that has 1 or more shareholders who are Māori individuals
 
 For each organisation part that the entity wants recorded on the register—
 
@@ -78,9 +102,11 @@ For each organisation part that the entity wants recorded on the register—
 
 - **(c)** purpose or purposes (such as functions, scopes, areas of operation, or intended uses or services)
 
-> Schedule 4 Part 2: amended, on 14 September 2020, by clause 3 of the New Zealand Business Number (Māori Entity Identifier) Order 2020 (LI 2020/200).
+> Schedule 4 Part 2 Māori entity data: replaced, on 12 June 2025, by clause 4(2) of the New Zealand Business Number Order 2025 (SL 2025/85).
 
-> Schedule 4 Part 2: amended, on 12 May 2020, by clause 3 of the New Zealand Business Number (Organisation Parts Data) Order 2020 (LI 2020/79).
+> Schedule 4 Part 2 Organisation parts data: inserted, on 12 May 2020, by clause 3 of the New Zealand Business Number (Organisation Parts Data) Order 2020 (LI 2020/79).
+
+> Schedule 4 Part 2 Payment bank account name: inserted, on 12 June 2025, by clause 4(1) of the New Zealand Business Number Order 2025 (SL 2025/85).
 
 ## History
 
