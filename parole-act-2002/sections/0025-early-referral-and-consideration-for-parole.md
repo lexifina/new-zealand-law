@@ -12,7 +12,7 @@
 
   - **(a)** an order made under section 80 or section 105 of the Criminal Justice Act 1985:
 
-  - **(b)** an order made under section 86, section 89, or section 103 of the Sentencing Act 2002:
+  - **(b)** an order made under section 86, 86O(2), 86P(2), 86R(3), 86S(2), 89, or 103 of the Sentencing Act 2002:
 
   - **(c)** an order made under section 107.
 
@@ -23,3 +23,7 @@
   - **(b)** in the Board's opinion, the interests of justice require that the offender be released before his or her parole eligibility date.
 
 - **(7)** An offender released on parole under this section is to be treated for all purposes as an offender released on parole under section 28(1).
+
+## History
+
+- Section 25(5)﻿(b): amended, on 17 June 2025, by section 22 of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
