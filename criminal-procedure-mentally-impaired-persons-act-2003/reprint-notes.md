@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54):
+Part 2 subpart 2
+
 Rights for Victims of Insane Offenders Act 2021 (2021 No 55):
 Part 1
 

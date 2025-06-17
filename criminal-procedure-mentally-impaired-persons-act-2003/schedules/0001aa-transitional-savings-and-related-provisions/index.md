@@ -18,6 +18,12 @@
 - [Clause 4: Validity of proceedings under section 20](0004-validity-of-proceedings-under-section-20.md)
 - [Clause 5: Matters initiated under section 31 or 33](0005-matters-initiated-under-section-31-or-33.md)
 
+### Part 3: Provision relating to Sentencing (Reinstating Three Strikes) Amendment Act 2024
+
+> Schedule 1AA Part 3: inserted, on 17 June 2025, by section 17(a) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+- [Clause 6: Offences affected by amendment](0006-offences-affected-by-amendment.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 14 November 2018, by section 135 of the Courts Matters Act 2018 (2018 No 50).

@@ -27,3 +27,12 @@
   - **(c)** is to receive care under a care programme completed under section 26 of that Act.
 
 - **(5)** No order may be made under this section in respect of an offender who is, at the time of the conviction, subject to a sentence of imprisonment.
+
+- **(6)** No order may be made under subsection (1)﻿(b) in respect of an offender who is convicted of a stage-2 offence, or a stage-3 offence, for which the court would, in the absence of that paragraph, have imposed a qualifying sentence.
+
+- **(7)** In this section, **qualifying sentence**, **stage-2 offence**, and **stage-3 offence** have the same meanings as in section 86J of the Sentencing Act 2002.
+
+## History
+
+- Section 34(6): inserted, on 17 June 2025, by section 16 of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+- Section 34(7): inserted, on 17 June 2025, by section 16 of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
