@@ -20,7 +20,7 @@
 
   - **(d)** the time within which the infringement fee must be paid; and
 
-  - **(e)** a summary of the provisions of section 21(10) of the Summary Proceedings Act 1957; and
+  - **(e)** a summary of the provisions of section 21(10) of the Summary Proceedings Act 1957; and
 
   - **(f)** a statement that the person served with the notice has a right to request a hearing; and
 

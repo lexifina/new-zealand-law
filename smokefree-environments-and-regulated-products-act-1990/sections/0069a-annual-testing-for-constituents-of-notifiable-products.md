@@ -8,7 +8,7 @@
 
   - **(b)** a test for the constituents of any emissions.
 
-- **(3)** The tests must be conducted each year by 31 December in accordance with any requirements in regulations.
+- **(3)** The tests must be conducted each year by 31 December in accordance with any requirements in regulations.
 
 - **(4)** If regulations require it, each variant of the brand must be tested separately.
 

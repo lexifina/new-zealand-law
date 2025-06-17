@@ -64,36 +64,36 @@ Smoke-free Environments (Controls and Enforcement) Amendment Act 2011
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): section 861
 
-Public Transport Management Act 2008 (2008 No 87): section 63(2)
+Public Transport Management Act 2008 (2008 No 87): section 63(2)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
-Education Amendment Act 2006 (2006 No 19): section 60(1)
+Education Amendment Act 2006 (2006 No 19): section 60(1)
 
-Crown Entities Act 2004 (2004 No 115): section 200
+Crown Entities Act 2004 (2004 No 115): section 200
 
-Civil Aviation Amendment Act 2004 (2004 No 8): section 41(3)
+Civil Aviation Amendment Act 2004 (2004 No 8): section 41(3)
 
 Smoke-free Environments Amendment Act 2003
 
-Gambling Act 2003 (2003 No 51): section 374
+Gambling Act 2003 (2003 No 51): section 374
 
-Local Government Act 2002 (2002 No 84): section 262
+Local Government Act 2002 (2002 No 84): section 262
 
-Trade Marks Act 2002 (2002 No 49): section 201
+Trade Marks Act 2002 (2002 No 49): section 201
 
-Health and Disability Services (Safety) Act 2001 (2001 No 93): section 58(1)
+Health and Disability Services (Safety) Act 2001 (2001 No 93): section 58(1)
 
 Smoke-free Environments Amendment Act 1997
 
-Maritime Transport Act 1994 (1994 No 104): section 202(1)
+Maritime Transport Act 1994 (1994 No 104): section 202(1)
 
-Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): section 2
+Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): section 2
 
-Films, Videos, and Publications Classification Act 1993 (1993 No 94): section 150(2)
+Films, Videos, and Publications Classification Act 1993 (1993 No 94): section 150(2)
 
-Electoral Act 1993 (1993 No 87): section 284
+Electoral Act 1993 (1993 No 87): section 284
 
-Health Sector (Transfers) Act 1993 (1993 No 23): section 32
+Health Sector (Transfers) Act 1993 (1993 No 23): section 32
 
-Public Finance Amendment Act 1992 (1992 No 142): section 42
+Public Finance Amendment Act 1992 (1992 No 142): section 42

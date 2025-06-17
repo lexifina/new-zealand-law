@@ -57,6 +57,12 @@
 
 - [Section 20F: Offences in respect of constables](sections/0020f-offences-in-respect-of-constables.md)
 
+### Part 1AA: Prohibition of disposable vaping devices
+
+> Part 1AA: inserted, on 17 June 2025, by section 7 of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
+
+- [Section 20FA: Prohibition of disposable vaping devices](sections/0020fa-prohibition-of-disposable-vaping-devices.md)
+
 ### Part 1B: Regulation of entry into vaping products market
 
 > Part 1B: inserted, on 1 January 2023, by section 14 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
@@ -137,7 +143,7 @@
 
 > Subpart 5: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 
-- [Section 37: Regulated product (other than vaping product) must not be visible from place of business](sections/0037-regulated-product-other-than-vaping-product-must-not-be-visible-from-p.md)
+- [Section 37: Regulated product must not be visible from place of business](sections/0037-regulated-product-must-not-be-visible-from-place-of-business.md)
 
 #### Subpart 6: Information and warnings at point of sale and on Internet
 
@@ -161,7 +167,7 @@
 
 > Subpart 8: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 
-- [Section 46: Regulated product (other than vaping product) must not be visible from outside automatic vending machines](sections/0046-regulated-product-other-than-vaping-product-must-not-be-visible-from-o.md)
+- [Section 46: Regulated product must not be visible from outside automatic vending machines](sections/0046-regulated-product-must-not-be-visible-from-outside-automatic-vending-m.md)
 - [Section 47: Automatic vending machines must not be located in public place](sections/0047-automatic-vending-machines-must-not-be-located-in-public-place.md)
 - [Section 48: Automatic vending machines must display health messages required by or under this Act](sections/0048-automatic-vending-machines-must-display-health-messages-required-by-or.md)
 

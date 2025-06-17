@@ -24,7 +24,7 @@
 
     - **(ii)** by a person authorised by the Director-General for that purpose.
 
-- **(4)** Subsection (1) does not apply to a specialist vape retailer who offers any gift or cash rebate, or the right to participate in any contest, lottery, or game in the manner described in subsection (1) with respect to vaping products.
+- **(4)**
 
 - **(5)** A person who, without reasonable excuse, contravenes subsection (1) or (2) commits an offence and is liable,—
 
@@ -35,3 +35,4 @@
 ## History
 
 - Section 36: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 36(4): repealed, on 17 June 2025, by section 14 of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).

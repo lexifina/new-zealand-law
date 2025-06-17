@@ -48,7 +48,7 @@
 
   - **(a)** an aircraft:
 
-  - **(b)** a ship (as defined in section 2(1) of the Maritime Transport Act 1994)
+  - **(b)** a ship (as defined in section 2(1) of the Maritime Transport Act 1994)
 
   **database** means the database established under section 77
 
@@ -59,6 +59,14 @@
   - **(b)** enable patients or residents who vape to vape, or to socialise with each other in a place where vaping is permitted
 
   **Director-General** means the Director-General of Health
+
+  **disposable vaping device** means a vaping device that is not designed or intended to be reused, and includes a vaping device that—
+
+  - **(a)** is not designed to be refilled by the user with a vaping substance or by using a pod, cartridge, or similar storage container; or
+
+  - **(b)** is not designed to be recharged; or
+
+  - **(c)** is described by both paragraphs (a) and (b)
 
   **distributor** means a person engaged in the business of selling regulated products otherwise than at retail only
 
@@ -486,14 +494,15 @@
 - Section 2(1) *company name*: amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2(1) *constituent*: inserted, on 1 January 2023, by section 4(1) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 2(1) *Council*: repealed, on 1 July 2012, by section 14(2) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
-- Section 2(1) *craft* paragraph (b): amended, on 1 February 1995, pursuant to section 202(1) of the Maritime Transport Act 1994 (1994 No 104).
+- Section 2(1) *craft* paragraph (b): amended, on 1 February 1995, pursuant to section 202(1) of the Maritime Transport Act 1994 (1994 No 104).
 - Section 2(1) *database*: inserted, on 1 January 2023, by section 4(1) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 2(1) *dedicated room*: inserted, on 11 November 2020, by section 5(2) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) *dedicated smoking room*: repealed, on 11 November 2020, by section 5(1) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) *Director*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 2(1) *disposable vaping device*: inserted, on 17 June 2025, by section 4 of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 - Section 2(1) *distributor*: replaced, on 11 November 2020, by section 5(2) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
-- Section 2(1) *early childhood centre*: repealed, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
-- Section 2(1) *early childhood education and care centre*: inserted, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 2(1) *early childhood centre*: repealed, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 2(1) *early childhood education and care centre*: inserted, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
 - Section 2(1) *early childhood education and care centre*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) *emissions*: inserted, on 11 November 2020, by section 5(2) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) *employer*: substituted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
@@ -514,18 +523,18 @@
 - Section 2(1) *hospital care institution*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *internal area*: replaced, on 11 November 2020, by section 5(2) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) *internal area* paragraph (a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 2(1) *Internet sale*: inserted, on 23 July 2012, by section 7(2) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 2(1) *Internet sale*: inserted, on 23 July 2012, by section 7(2) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 2(1) *Internet sale*: amended, on 11 November 2020, by section 5(5) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) *iwi-Māori partnership board*: repealed, on 6 March 2024, by section 4 of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 - Section 2(1) *large retailer*: inserted, on 14 March 2018, by section 4 of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
 - Section 2(1) *licensed premises*: replaced, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 2(1) *managers*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *manufacturer*: amended, on 1 April 2010, by section 861 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 2(1) *manufacturer*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) *manufacturer*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *Māori Health Authority*: repealed, on 6 March 2024, by section 4 of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 - Section 2(1) *Ministry*: inserted, on 1 January 2023, by section 4(1) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 2(1) *New Zealand continental waters*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 2(1) *New Zealand resident* paragraph (b): amended, on 1 July 1994, pursuant to section 284 of the Electoral Act 1993 (1993 No 87).
+- Section 2(1) *New Zealand resident* paragraph (b): amended, on 1 July 1994, pursuant to section 284 of the Electoral Act 1993 (1993 No 87).
 - Section 2(1) *New Zealand ship*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *notifiable product*: inserted, on 1 January 2023, by section 4(1) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 2(1) *notifier*: inserted, on 1 January 2023, by section 4(1) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
@@ -564,7 +573,7 @@
 - Section 2(1) *specialist vape retailer*: inserted, on 11 November 2020, by section 5(2) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) *specialist vape retailer*: amended, on 1 January 2023, by section 4(4) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 2(1) *suitably qualified health worker*: inserted, on 11 November 2020, by section 5(2) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
-- Section 2(1) *taxi*: substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 2(1) *taxi*: substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 2(1) *to smoke*: substituted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *to vape*: inserted, on 11 November 2020, by section 5(2) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) *tobacco carton*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

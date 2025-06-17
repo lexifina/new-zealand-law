@@ -14,7 +14,7 @@
 
   - **(a)** prepare a return showing sales-related information required by regulations in respect of the regulated products or class of regulated products sold by the retailer; and
 
-  - **(b)** file the return with the Director-General no later than 31 January.
+  - **(b)** file the return with the Director-General no later than 31 January.
 
 - **(2A)**
 

@@ -30,7 +30,7 @@ Section 23 does not apply to—
 
 - **(g)** the following activities:
 
-  - **(i)** the display, in accordance with any regulations, of vaping products that are available for sale within the retail premises or on the Internet site of the retailer; and
+  - **(i)** the display, in accordance with any regulations, of vaping products that are available for sale within the retail premises of a specialist vape retailer; and
 
   - **(ii)** if regulations made under section 81(1)﻿(5)﻿(ii) are in force and apply to the retailer, a retailer providing within their retail premises or on their Internet site information (in any medium) relating to vaping products in accordance with regulations; and
 
@@ -50,13 +50,15 @@ Section 23 does not apply to—
 
   - **(ii)** are not sponsored by the manufacturer, importer, retailer, or distributor of that product:
 
-- **(k)** information provided by manufacturers and importers, in accordance with any regulations, to retailers about the use of vaping products and smokeless tobacco products:
+- **(k)** information provided by manufacturers and importers, in accordance with any regulations, to retailers about the use of vaping products and smokeless tobacco products.
 
-- **(l)** communications about vaping products made, in accordance with any regulations, by specialist vape retailers to their existing customers.
+- **(l)**
 
 ## History
 
 - Section 24: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 24(g)﻿(i): amended, on 17 June 2025, by section 11(1) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 - Section 24(g)﻿(i): amended, on 1 January 2023, by section 17 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 24(g)﻿(ii): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 24(g)﻿(iii): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 24(l): repealed, on 17 June 2025, by section 11(2) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).

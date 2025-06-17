@@ -36,14 +36,14 @@
 
 - Section 7A: inserted, on 1 January 2004, by section 6(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 7A heading: amended, on 11 November 2020, by section 13(1) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
-- Section 7A heading: amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 7A heading: amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
 - Section 7A(1)﻿(a): amended, on 11 November 2020, by section 13(2) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 7A(1)﻿(b): amended, on 11 November 2020, by section 13(3) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 7A(3): amended, on 11 November 2020, by section 13(4) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
-- Section 7A(3)﻿(a): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 7A(3)﻿(a): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
 - Section 7A(3)﻿(b): amended, on 11 November 2020, by section 13(3) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 7A(3)﻿(b): amended, on 11 November 2020, by section 13(5) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 7A(3)﻿(b): amended, on 11 November 2020, by section 13(6) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
-- Section 7A(3)﻿(b): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
-- Section 7A(4)﻿(a): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
-- Section 7A(4)﻿(b): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 7A(3)﻿(b): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 7A(4)﻿(a): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 7A(4)﻿(b): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).

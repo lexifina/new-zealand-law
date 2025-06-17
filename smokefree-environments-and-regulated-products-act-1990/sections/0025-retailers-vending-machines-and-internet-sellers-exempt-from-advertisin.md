@@ -44,7 +44,9 @@
 
   - **(c)** complies with any requirements in regulations.
 
-- **(5)** Subsections (1)﻿(a) and (b) and (4) do not limit the exemption in section 24(g) relating to the display of, and provision of information relating to, vaping products.
+- **(4A)** To avoid doubt, subsection (4) does not permit publication on an Internet site of a link to a regulated product advertisement that does not comply with this Act or regulations.
+
+- **(5)**
 
 - **(6)** In this section, **reserved name** means,—
 
@@ -73,4 +75,6 @@
 - Section 25: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 25(1)﻿(c): replaced, on 1 January 2023, by section 18(1) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 25(2): repealed, on 1 January 2023, by section 18(2) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 25(4A): inserted, on 17 June 2025, by section 12(1) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
+- Section 25(5): repealed, on 17 June 2025, by section 12(2) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 - Section 25(6): inserted, on 1 January 2023, by section 18(3) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
