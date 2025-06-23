@@ -44,7 +44,9 @@
 
   - **(q)** tattoos himself or herself:
 
-  - **(r)** contacts a person in breach of a court order or direction of any court.
+  - **(r)** contacts a person in breach of a court order or direction of any court:
+
+  - **(s)** contacts a person, or solicits anyone else to contact a person, who the prisoner knows or ought reasonably to know does not want to be so contacted.
 
 - **(2)** If an allegation referred to in subsection (1)﻿(j) is against a staff member of a prison or a security officer,—
 
@@ -70,3 +72,4 @@
 - Section 128(1)﻿(p): inserted, on 29 October 2019, by section 32 of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 128(1)﻿(q): inserted, on 29 October 2019, by section 32 of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 128(1)﻿(r): inserted, on 29 October 2019, by section 32 of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 128(1)﻿(s): inserted, on 23 June 2025, by section 7 of the Corrections (Victim Protection) Amendment Act 2024 (2024 No 57).

@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Corrections (Victim Protection) Amendment Act 2024
+
 Corrections Amendment Act 2024 (2024 No 41):
 Part 1
 

@@ -22,6 +22,8 @@
 
   - **(j)** issuing instructions or guidelines under section 196:
 
+  - **(ja)** ensuring that processes are established and maintained to inform visitors of prisoners and recipients of prisoner communications of measures that they can take if they do not want to be contacted by a prisoner:
+
   - **(k)** ensuring that processes are established and maintained to—
 
     - **(i)** identify the communities significantly affected by policies and practices in the corrections system; and
@@ -44,3 +46,4 @@
 
 - Section 8(1)﻿(c): replaced, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 8(1)﻿(c): amended, on 17 December 2016, by section 29 of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 8(1)﻿(ja): inserted, on 23 June 2025, by section 4 of the Corrections (Victim Protection) Amendment Act 2024 (2024 No 57).
