@@ -36,7 +36,10 @@
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $50,000.
 
+- **(4)** An individual may not be convicted of an offence under subsection (1)﻿(a) for placing a bet with an offshore betting operator (as defined in section 105 of the Racing Industry Act 2020) in contravention of section 74AAA of the Racing Industry Act 2020.
+
 ## History
 
 - Section 19(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 19(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 19(4): inserted, on 28 June 2025, by section 22 of the Racing Industry Amendment Act 2025 (2025 No 32).

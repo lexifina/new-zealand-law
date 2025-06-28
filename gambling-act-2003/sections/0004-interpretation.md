@@ -524,7 +524,7 @@
 
     - **(ii)** gambling authorised under the Racing Industry Act 2020; or
 
-    - **(iii)** gambling by a person in New Zealand conducted by a gambling operator located outside New Zealand; or
+    - **(iii)** subject to section 74AAA of the Racing Industry Act 2020, gambling by a person in New Zealand conducted by a gambling operator located outside New Zealand; or
 
     - **(iv)** a sales promotion scheme that is in the form of a lottery and is conducted in New Zealand; or
 
@@ -643,6 +643,7 @@
 - Section 4(1) *remote interactive gambling* paragraph (a): replaced, on 3 March 2015, by section 5(13) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *remote interactive gambling* paragraph (b)﻿(i): amended, on 3 March 2015, by section 5(14) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *remote interactive gambling* paragraph (b)﻿(ii): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
+- Section 4(1) *remote interactive gambling* paragraph (b)﻿(iii): amended, on 28 June 2025, by section 21 of the Racing Industry Amendment Act 2025 (2025 No 32).
 - Section 4(1) *remote interactive gambling* paragraph (b)﻿(v): inserted, on 1 November 2024, by section 4 of the Gambling (Definition of Remote Interactive Gambling) Amendment Act 2024 (2024 No 44).
 - Section 4(1) *responsible gambling*: replaced, on 3 March 2015, by section 5(15) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *sales promotion scheme*: amended, on 3 March 2015, by section 5(16) of the Gambling Amendment Act 2015 (2015 No 3).
