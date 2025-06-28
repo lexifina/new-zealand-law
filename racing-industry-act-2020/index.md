@@ -113,6 +113,7 @@
 - [Section 56: Selection panel](sections/0056-selection-panel.md)
 - [Section 57: Objectives of TAB NZ](sections/0057-objectives-of-tab-nz.md)
 - [Section 58: Functions of TAB NZ](sections/0058-functions-of-tab-nz.md)
+- [Section 58A: Minister and chief executive may require information from TAB NZ](sections/0058a-minister-and-chief-executive-may-require-information-from-tab-nz.md)
 - [Section 59: Accounts and audit](sections/0059-accounts-and-audit.md)
 - [Section 60: Performance and efficiency audit](sections/0060-performance-and-efficiency-audit.md)
 - [Section 61: TAB NZ must operate in financially responsible manner](sections/0061-tab-nz-must-operate-in-financially-responsible-manner.md)
@@ -143,7 +144,8 @@
 
 #### Subpart 1: Betting
 
-- [Section 74: TAB NZ may conduct betting](sections/0074-tab-nz-may-conduct-betting.md)
+- [Section 74AAA: Prohibition on offering betting to persons in New Zealand](sections/0074aaa-prohibition-on-offering-betting-to-persons-in-new-zealand.md)
+- [Section 74: Conduct of betting by TAB NZ](sections/0074-conduct-of-betting-by-tab-nz.md)
 - [Section 75: Racing clubs may conduct equalisator betting](sections/0075-racing-clubs-may-conduct-equalisator-betting.md)
 
 *Racing betting*
@@ -174,8 +176,12 @@
 - [Section 90: Power to require particulars](sections/0090-power-to-require-particulars.md)
 - [Section 91: Betting contracts enforceable](sections/0091-betting-contracts-enforceable.md)
 - [Section 92: Bets may be refused](sections/0092-bets-may-be-refused.md)
+- [Section 92A: Department to monitor compliance](sections/0092a-department-to-monitor-compliance.md)
+- [Section 92B: Delegation](sections/0092b-delegation.md)
 
-#### Subpart 2: TAB venues
+#### Subpart 2: TAB venues and operations
+
+> Subpart 2 heading: amended, on 28 June 2025, by section 13 of the Racing Industry Amendment Act 2025 (2025 No 32).
 
 - [Section 93: When territorial authority consent is required](sections/0093-when-territorial-authority-consent-is-required.md)
 - [Section 94: Application for territorial authority consent](sections/0094-application-for-territorial-authority-consent.md)
@@ -186,8 +192,9 @@
 *Regulations relating to TAB NZ operations*
 
 - [Section 98: Regulations relating to harm prevention and minimisation](sections/0098-regulations-relating-to-harm-prevention-and-minimisation.md)
+- [Section 98A: Regulations relating to consumer protection](sections/0098a-regulations-relating-to-consumer-protection.md)
 - [Section 99: Regulations relating to admission to and exclusion from TAB venues](sections/0099-regulations-relating-to-admission-to-and-exclusion-from-tab-venues.md)
-- [Section 100: Regulations relating to exclusion of problem gamblers from TAB venues and racecourses](sections/0100-regulations-relating-to-exclusion-of-problem-gamblers-from-tab-venues.md)
+- [Section 100: Regulations relating to exclusion of problem gamblers from betting](sections/0100-regulations-relating-to-exclusion-of-problem-gamblers-from-betting.md)
 
 *Problem gambling levy*
 

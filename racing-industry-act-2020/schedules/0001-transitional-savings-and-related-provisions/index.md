@@ -65,3 +65,9 @@
 *Application of revenue from sports betting*
 
 - [Clause 28: Application of revenue from sports betting](0028-application-of-revenue-from-sports-betting.md)
+
+### Part 2: Provision relating to Racing Industry Amendment Act 2025
+
+> Schedule 1 Part 2: inserted, on 28 June 2025, by section 18(a) of the Racing Industry Amendment Act 2025 (2025 No 32).
+
+- [Clause 29: Chief executive may require offshore betting operator to provide relevant information for purpose of assessing financial viability of collecting consumption charges](0029-chief-executive-may-require-offshore-betting-operator-to-provide-relev.md)

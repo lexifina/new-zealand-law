@@ -30,7 +30,9 @@
 
   - **(f)** preventing and minimising harm associated with gambling:
 
-  - **(g)** business, marketing, or economics.
+  - **(g)** business, marketing, or economics:
+
+  - **(h)** monitoring of legal compliance, contractual obligations, and financial performance.
 
 - **(6)** The Minister must notify an appointment in the *Gazette* as soon as practicable after making the appointment.
 
@@ -47,3 +49,7 @@
 - **(10)** The governing body has all the powers necessary for managing, and for directing or supervising the management of, the business and affairs of TAB NZ.
 
 - **(11)** Schedule 3 applies to TAB NZ and its governing body.
+
+## History
+
+- Section 55(5)﻿(h): inserted, on 28 June 2025, by section 4 of the Racing Industry Amendment Act 2025 (2025 No 32).

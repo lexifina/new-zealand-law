@@ -1,6 +1,6 @@
 # Section 83: Rules relating to other racing or sports betting conducted by TAB NZ
 
-- **(1)** TAB NZ may make rules not inconsistent with this Act for, or with respect to, the conduct and operation of other racing or sports betting it conducts.
+- **(1)** TAB NZ may make rules not inconsistent with this Act or regulations made under this Act for, or with respect to, the conduct and operation of other racing or sports betting it conducts.
 
 - **(2)** The rules must be approved by the Gambling Commission.
 
@@ -30,4 +30,5 @@
 
 ## History
 
+- Section 83(1): amended, on 28 June 2025, by section 10 of the Racing Industry Amendment Act 2025 (2025 No 32).
 - Section 83(3): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

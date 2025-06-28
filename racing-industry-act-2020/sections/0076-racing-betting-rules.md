@@ -22,9 +22,12 @@
 
 - **(5)** However, subsection (4) does not apply if TAB NZ and a racing code or the Racing Integrity Board (as the case may be) agree otherwise in any particular case.
 
+- **(5A)** Rules made under this section apply subject to any regulations made under section 98A.
+
 - **(6)** Rules under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 76(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 76(5A): inserted, on 28 June 2025, by section 8 of the Racing Industry Amendment Act 2025 (2025 No 32).
 - Section 76(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

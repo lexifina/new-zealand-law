@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Racing Industry Amendment Act 2025 (2025 No 32):
+Part 1
+
 Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): section 40(1)
 
 Racing Industry (Unlawful Destruction of Specified Greyhounds) Amendment Act 2024
