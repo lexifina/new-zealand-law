@@ -283,6 +283,15 @@
 |  |  | 79J | . | . | . | . | . | . | Of wall thickness not exceeding 2.6 mm |  |  |
 |  |  | 80B | . | . | . | . | . | . | Other |  |  |
 |  |  | 81L | . | . | . | . | Other |  |  |  |  |
+| *73.08* |  |  | *Structures (excluding prefabricated buildings of heading 94.06) and parts of structures (for example, bridges and bridge-sections, lock-gates, towers, lattice masts, roofs, roofing frame-works, doors and windows and their frames and thresholds for doors, shutters, balustrades, pillars and columns), of iron or steel; plates, rods, angles, shapes, sections, tubes and the like, prepared for use in structures, of iron or steel:* |  |  |  |  |  |  |  |  |
+| 7308.10.00 |  | 00H | – | Bridges and bridge-sections |  |  |  |  |  |  |  |
+|  |  |  | – | Other |  |  |  |  |  |  |  |
+| 7308.90.90 |  |  | – | – | Other |  |  |  |  |  |  |
+|  |  | 10C | . | . | . | Channels, joists, girders, beams and columns |  |  |  |  |  |
+|  |  | 15D | . | . | . | Tubes and the like, prepared for use in structures |  |  |  |  |  |
+|  |  | 29D | . | . | . | Other |  |  |  |  |  |
+
+> Schedule 2: amended, on 29 June 2025, by section 132 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 ## History
 
