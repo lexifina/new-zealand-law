@@ -1,6 +1,6 @@
 # Section 38E: Commissioner may make inquiries and request further information
 
-On receipt of an application for approval made under section 38D, the Commissioner—
+On receipt of an application for approval, the Commissioner—
 
 - **(a)** may make whatever inquiries the Commissioner considers necessary to determine whether the application should be granted; and
 
@@ -8,4 +8,4 @@ On receipt of an application for approval made under section 38D, the Commission
 
 ## History
 
-- Section 38E: inserted, on 24 June 2022, by section 63 of the Arms Legislation Act 2020 (2020 No 23).
+- Section 38E: replaced, on 29 June 2025, by section 5 of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).

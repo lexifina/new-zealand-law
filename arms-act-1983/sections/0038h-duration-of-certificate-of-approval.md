@@ -1,11 +1,11 @@
 # Section 38H: Duration of certificate of approval
 
-A certificate of approval granted to a shooting club continues until—
+A certificate of approval granted to a pistol shooting club continues until—
 
-- **(a)** surrendered by the shooting club; or
+- **(a)** surrendered by the pistol shooting club; or
 
 - **(b)** cancelled by the Commissioner.
 
 ## History
 
-- Section 38H: inserted, on 24 June 2022, by section 63 of the Arms Legislation Act 2020 (2020 No 23).
+- Section 38H: replaced, on 29 June 2025, by section 5 of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).

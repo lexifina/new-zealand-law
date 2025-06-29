@@ -1,6 +1,6 @@
 # Section 74D: Regulations providing for transitional matters relating to Arms Legislation Act 2020
 
-- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister of Police, make regulations—
+- **(1)** The Governor-General may, by Order in Council made on the recommendation of the responsible Minister, make regulations—
 
   - **(a)** providing transitional and savings provisions concerning the coming into force of the amendment Act that may be in addition to, or in substitution for, the transitional and savings provisions in Part 2 of Schedule 1:
 
@@ -35,4 +35,5 @@
 ## History
 
 - Section 74D: inserted, on 25 June 2020, by section 103 of the Arms Legislation Act 2020 (2020 No 23).
+- Section 74D(1): amended, on 29 June 2025, by section 14 of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
 - Section 74D(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

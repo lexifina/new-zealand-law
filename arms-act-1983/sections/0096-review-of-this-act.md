@@ -1,6 +1,6 @@
 # Section 96: Review of this Act
 
-- **(1)** The Minister of Police must—
+- **(1)** The responsible Minister must—
 
   - **(a)** review the operation of this Act when all of the provisions of the amendment Act, except sections 106 and 108, have been in force for 3 years; and
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 96: inserted, on 25 June 2020, by section 104 of the Arms Legislation Act 2020 (2020 No 23).
+- Section 96(1): amended, on 29 June 2025, by section 23 of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).

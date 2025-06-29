@@ -1,6 +1,6 @@
-# Section 38M: Application to have shooting range certified
+# Section 38S: Application for certification of pistol shooting range
 
-- **(1)** An application for certification of a shooting range may be made,—
+- **(1)** An application for certification of a pistol shooting range may be made,—
 
   - **(a)** if the person who is proposing to operate the range is an individual, by that individual; or
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 38M: inserted, on 24 June 2022, by section 63 of the Arms Legislation Act 2020 (2020 No 23).
+- Section 38S: replaced, on 29 June 2025, by section 5 of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).

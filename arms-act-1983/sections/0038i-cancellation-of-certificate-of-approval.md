@@ -1,14 +1,14 @@
 # Section 38I: Cancellation of certificate of approval
 
-- **(1)** The Commissioner must cancel a shooting club’s certificate of approval if the Commissioner is satisfied that—
+- **(1)** The Commissioner must cancel a pistol shooting club’s certificate of approval if the Commissioner is satisfied that—
 
-  - **(a)** the shooting club is not using a certified shooting range for its shooting activities; or
+  - **(a)** the pistol shooting club is not using a certified pistol shooting range for its shooting activities; or
 
-  - **(b)** the shooting club is no longer carrying on its operations; or
+  - **(b)** the pistol shooting club is no longer carrying on its operations; or
 
-  - **(c)** the shooting club no longer meets the requirements in section 38C or 38F; or
+  - **(c)** the pistol shooting club no longer meets the requirements in section 38C or 38F; or
 
-  - **(d)** the shooting club has failed to comply with an improvement notice issued under section 38V.
+  - **(d)** the pistol shooting club has failed to comply with an improvement notice issued under section 38XL.
 
 - **(2)** The Commissioner may cancel a shooting club’s certificate of approval if the Commissioner is satisfied that—
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 38I: inserted, on 24 June 2022, by section 63 of the Arms Legislation Act 2020 (2020 No 23).
+- Section 38I: replaced, on 29 June 2025, by section 5 of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).

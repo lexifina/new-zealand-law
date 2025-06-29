@@ -1,6 +1,6 @@
 # Section 81: Criteria for cost recovery
 
-The Minister of Police may recommend that regulations be made under section 86 only if the Minister is satisfied that,—
+The responsible Minister may recommend that regulations be made under section 86 only if the responsible Minister is satisfied that,—
 
 - **(a)** subject to the provisions of section 86, the fee or charge recovers no more than the actual and reasonable costs (including both direct and indirect costs) of the activity to which the fee or charge relates; and
 
@@ -13,3 +13,5 @@ The Minister of Police may recommend that regulations be made under section 86 o
 ## History
 
 - Section 81: inserted, on 25 June 2020, by section 104 of the Arms Legislation Act 2020 (2020 No 23).
+- Section 81: amended, on 29 June 2025, by section 16(1) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
+- Section 81: amended, on 29 June 2025, by section 16(2) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).

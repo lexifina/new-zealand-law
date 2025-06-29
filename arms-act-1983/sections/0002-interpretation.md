@@ -126,6 +126,10 @@
 
   **member of the Police** means a Police employee within the meaning of section 4 of the Policing Act 2008
 
+  **non-pistol shooting club** has the meaning given in section 38A
+
+  **non-pistol shooting range** has the meaning given in section 38A
+
   **non-prohibited ammunition** means ammunition that is not prohibited ammunition
 
   **non-prohibited firearm** means a firearm that is not—
@@ -184,6 +188,10 @@
 
   - **(b)** includes a frame or kit described in paragraph (a) that is also capable of being used as an air pistol carbine conversion kit
 
+  **pistol shooting club** has the meaning given in section 38A
+
+  **pistol shooting range** has the meaning given in section 38A
+
   **prohibited ammunition** has the meaning given in section 2D
 
   **prohibited firearm** has the meaning given in section 2A
@@ -196,7 +204,11 @@
 
   **public place** has the meaning given to it by section 2 of the Summary Offences Act 1981
 
+  **range operator** has the meaning given in section 38A
+
   **registry** means the registry kept and operated under section 93
+
+  **responsible Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
   **restricted airgun** means an airgun that,—
 
@@ -232,7 +244,9 @@
 
   **senior manager**, in relation to a body corporate, means a person who occupies a position that allows the person to exercise significant influence over the management or administration of the body corporate (for example, a chief executive)
 
-  **shooting club** has the meaning given in section 38A
+  **shooting club** means a pistol shooting club or non-pistol shooting club
+
+  **shooting range** means a pistol shooting range or a non-pistol shooting range
 
   **small semi-automatic pistol** means a semi-automatic pistol that—
 
@@ -290,6 +304,8 @@
 - Section 2(1) *manufacture*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) *member of the Police*: substituted, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) *military style semi-automatic firearm*: repealed, on 12 April 2019, by section 4(2) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 2(1) *non-pistol shooting club*: inserted, on 29 June 2025, by section 4(2) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
+- Section 2(1) *non-pistol shooting range*: inserted, on 29 June 2025, by section 4(2) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
 - Section 2(1) *non-prohibited ammunition*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) *non-prohibited firearm*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) *non-prohibited magazine*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
@@ -298,19 +314,24 @@
 - Section 2(1) *part*: replaced, on 25 June 2020, by section 6(5) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) *pistol*: replaced, on 25 June 2020, by section 6(6) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) *pistol carbine conversion kit*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) *pistol shooting club*: inserted, on 29 June 2025, by section 4(2) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
+- Section 2(1) *pistol shooting range*: inserted, on 29 June 2025, by section 4(2) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
 - Section 2(1) *prohibited ammunition*: inserted, on 12 April 2019, by section 4(1) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 2(1) *prohibited firearm*: inserted, on 12 April 2019, by section 4(1) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 2(1) *prohibited item*: inserted, on 12 April 2019, by section 4(1) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 2(1) *prohibited magazine*: inserted, on 12 April 2019, by section 4(1) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 2(1) *prohibited part*: inserted, on 12 April 2019, by section 4(1) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 2(1) *range operator*: inserted, on 29 June 2025, by section 4(2) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
 - Section 2(1) *registry*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) *responsible Minister*: inserted, on 29 June 2025, by section 11 of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
 - Section 2(1) *restricted airgun*: inserted, on 11 December 2013, by section 4(1) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
 - Section 2(1) *restricted airgun* paragraph (a): amended, on 12 April 2019, by section 4(4) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 2(1) *restricted airgun* paragraph (b): amended, on 12 April 2019, by section 4(4) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 2(1) *semi-automatic firearm*: inserted, on 11 December 2013, by section 4(1) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
 - Section 2(1) *semi-automatic pistol*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) *senior manager*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
-- Section 2(1) *shooting club*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) *shooting club*: replaced, on 29 June 2025, by section 4(1) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
+- Section 2(1) *shooting range*: inserted, on 29 June 2025, by section 4(2) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
 - Section 2(1) *small semi-automatic pistol*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) *specified ammunition*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) *sporting configuration*: repealed, on 11 December 2013, by section 4(1) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).

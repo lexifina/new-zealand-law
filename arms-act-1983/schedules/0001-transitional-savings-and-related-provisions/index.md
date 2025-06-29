@@ -41,6 +41,18 @@
 - [Clause 20: Application made by firearms licence holder for new licence pending on commencement date](0020-application-made-by-firearms-licence-holder-for-new-licence-pending-on.md)
 - [Clause 21: Endorsements to continue in force](0021-endorsements-to-continue-in-force.md)
 
+### Part 4: Provisions relating to Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025
+
+> Schedule 1 Part 4: inserted, on 29 June 2025, by section 10 of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
+
+- [Clause 22: Interpretation](0022-interpretation.md)
+- [Clause 23: Pistol shooting clubs approved before commencement date](0023-pistol-shooting-clubs-approved-before-commencement-date.md)
+- [Clause 24: Non-pistol shooting clubs approved before commencement date](0024-non-pistol-shooting-clubs-approved-before-commencement-date.md)
+- [Clause 25: Pistol shooting ranges certified before commencement date](0025-pistol-shooting-ranges-certified-before-commencement-date.md)
+- [Clause 26: Non-pistol shooting ranges certified before commencement date](0026-non-pistol-shooting-ranges-certified-before-commencement-date.md)
+- [Clause 27: Non-pistol shooting ranges treated as certified before commencement date](0027-non-pistol-shooting-ranges-treated-as-certified-before-commencement-da.md)
+- [Clause 28: Applications pending on commencement date](0028-applications-pending-on-commencement-date.md)
+
 ## History
 
 - Schedule 1: replaced, on 12 April 2019, by section 72 of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).

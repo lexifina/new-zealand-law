@@ -20,9 +20,13 @@
 
     - **(viii)** a permit under section 35A to possess a prohibited item:
 
-    - **(ix)** a certificate of approval for a shooting club under section 38G:
+    - **(ix)** a certificate of approval for a pistol shooting club under section 38G:
 
-    - **(x)** certification of a shooting range under section 38P:
+    - **(x)** certification of a shooting range under section 38V:
+
+    - **(xi)** enrolment of a non-pistol shooting club under section 38O:
+
+    - **(xii)** enrolment of a non-pistol shooting range under section 38XH:
 
   - **(b)** a decision to issue subject to conditions imposed by a member of the Police, or to revoke, any of the following:
 
@@ -40,9 +44,13 @@
 
     - **(vii)** a permit under section 35A to possess a prohibited item:
 
-    - **(viii)** a certificate of approval for a shooting club under section 38G:
+    - **(viii)** a certificate of approval for a pistol shooting club:
 
-    - **(ix)** certification of a shooting range under section 38P:
+    - **(ix)** certification of a shooting range:
+
+    - **(x)** enrolment of a non-pistol shooting club:
+
+    - **(xi)** enrolment of a non-pistol shooting range:
 
   - **(c)** a person who has been served with a notice under section 59 or 66C.
 
@@ -65,3 +73,11 @@
 ## History
 
 - Section 62B: inserted, on 24 December 2020, by section 90 of the Arms Legislation Act 2020 (2020 No 23).
+- Section 62B(1)﻿(a)﻿(ix): replaced, on 29 June 2025, by section 6(1) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
+- Section 62B(1)﻿(a)﻿(x): replaced, on 29 June 2025, by section 6(1) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
+- Section 62B(1)﻿(a)﻿(xi): inserted, on 29 June 2025, by section 6(1) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
+- Section 62B(1)﻿(a)﻿(xii): inserted, on 29 June 2025, by section 6(1) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
+- Section 62B(1)﻿(b)﻿(viii): replaced, on 29 June 2025, by section 6(2) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
+- Section 62B(1)﻿(b)﻿(ix): replaced, on 29 June 2025, by section 6(2) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
+- Section 62B(1)﻿(b)﻿(x): inserted, on 29 June 2025, by section 6(2) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
+- Section 62B(1)﻿(b)﻿(xi): inserted, on 29 June 2025, by section 6(2) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).

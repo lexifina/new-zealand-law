@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025
+
 Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34):
 Part 1
 

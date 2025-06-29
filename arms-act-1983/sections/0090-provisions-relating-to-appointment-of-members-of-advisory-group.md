@@ -2,7 +2,7 @@
 
 - **(1)** The membership of the advisory group must comprise a balance of people from both the firearm-owning and the non-firearm-owning community, including people who are concerned about the mitigation of harm from firearms from a health perspective.
 
-- **(2)** In appointing any member of the advisory group, the Minister of Police must have regard to the need for the advisory group to possess knowledge and experience in some or all of the following areas:
+- **(2)** In appointing any member of the advisory group, the responsible Minister must have regard to the need for the advisory group to possess knowledge and experience in some or all of the following areas:
 
   - **(a)** New Zealand and international firearms regulatory systems:
 
@@ -18,7 +18,7 @@
 
 - **(3)** A member may be appointed for a term of up to 3 years as specified in the notice of appointment and be reappointed in the same manner.
 
-- **(4)** The Minister of Police must, by notice in the *Gazette*, notify the appointment of members and their terms of office.
+- **(4)** The responsible Minister must, by notice in the *Gazette*, notify the appointment of members and their terms of office.
 
 - **(5)** A member is entitled to be—
 
@@ -31,3 +31,5 @@
 ## History
 
 - Section 90: inserted, on 25 June 2020, by section 104 of the Arms Legislation Act 2020 (2020 No 23).
+- Section 90(2): amended, on 29 June 2025, by section 21 of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
+- Section 90(4): amended, on 29 June 2025, by section 21 of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).

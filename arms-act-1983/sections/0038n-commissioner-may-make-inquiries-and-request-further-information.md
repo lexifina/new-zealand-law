@@ -1,11 +1,11 @@
 # Section 38N: Commissioner may make inquiries and request further information
 
-On receipt of an application for certification made under section 38M, the Commissioner—
+On receipt of an application for enrolment from a non-pistol shooting club, the Commissioner may, for the purpose of determining whether the information provided is complete and correct,—
 
-- **(a)** may make whatever inquiries the Commissioner considers necessary to determine whether the application should be granted; and
+- **(a)** make whatever inquiries the Commissioner considers necessary; and
 
-- **(b)** may request the applicant to provide any further information or documents that the Commissioner considers necessary to determine whether the application should be granted.
+- **(b)** request the applicant to provide any further information or documents.
 
 ## History
 
-- Section 38N: inserted, on 24 June 2022, by section 63 of the Arms Legislation Act 2020 (2020 No 23).
+- Section 38N: replaced, on 29 June 2025, by section 5 of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).

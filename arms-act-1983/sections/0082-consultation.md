@@ -1,6 +1,6 @@
 # Section 82: Consultation
 
-- **(1)** The Minister of Police may recommend that regulations be made under section 86 only if the Minister is satisfied that the Commissioner has done everything reasonable on the Commissioner’s part to consult the persons or organisations (or representatives of those organisations) that appear to the Commissioner to be affected or likely to be affected by the fee or charge.
+- **(1)** The responsible Minister may recommend that regulations be made under section 86 only if the responsible Minister is satisfied that the Secretary for Justice has done everything reasonable to consult the persons or organisations (or representatives of those organisations) that appear to the Secretary for Justice to be affected or likely to be affected by the fee or charge.
 
 - **(2)** The process for consultation must, to the extent practicable in the circumstances, include—
 
@@ -15,3 +15,4 @@
 ## History
 
 - Section 82: inserted, on 25 June 2020, by section 104 of the Arms Legislation Act 2020 (2020 No 23).
+- Section 82(1): replaced, on 29 June 2025, by section 17 of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).

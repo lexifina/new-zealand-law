@@ -8,7 +8,9 @@
 
   - **(c)** the issuing of identifying markings for firearms and magazines manufactured in or imported into New Zealand:
 
-  - **(d)** the approval of any shooting club or certification of any shooting range:
+  - **(d)** the approval of any pistol shooting club or certification of any pistol shooting range:
+
+  - **(da)** the enrolment of any non-pistol shooting club or non-pistol shooting range:
 
   - **(e)** how to demonstrate the positive behaviours, skills, and knowledge that are expected of a fit and proper person:
 
@@ -31,4 +33,6 @@
 ## History
 
 - Section 87: inserted, on 25 June 2020, by section 104 of the Arms Legislation Act 2020 (2020 No 23).
+- Section 87(1)﻿(d): replaced, on 29 June 2025, by section 9 of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
+- Section 87(1)﻿(da): inserted, on 29 June 2025, by section 9 of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
 - Section 87(4): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

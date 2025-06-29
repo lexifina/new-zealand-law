@@ -26,11 +26,15 @@
 
   - **(ga)** prescribing the details that persons carrying on business are required under section 22E to enter in the registry relating to the sale or supply of ammunition:
 
-  - **(gb)** prescribing the particulars that are required to be included in annual reports of shooting clubs, including (but not limited to) finances, storage, safety, discipline, training, competitions, office holders, membership, participating non-members, attendance, and ratios of members who are licence holders, endorsement holders, or trained range officers to those who are not:
+  - **(gb)** prescribing the particulars that are required to be included in annual reports of pistol shooting clubs, including (but not limited to) finances, storage, safety, discipline, training, competitions, office holders, membership, participating non-members, attendance, and ratios of members who are licence holders, endorsement holders, or trained range officers to those who are not:
 
-  - **(gc)** prescribing the information and documents required to support an application under section 38D for approval of a shooting club:
+  - **(gc)** prescribing the information and documents required to support an application under section 38D for approval of a pistol shooting club:
 
-  - **(gd)** prescribing the information and documents required to support an application under section 38M for certification of a shooting range, including the types of firearms and ammunition for which the range is certified:
+  - **(gd)** prescribing the information and documents required to support an application under section 38M for enrolment of a non-pistol shooting club:
+
+  - **(ge)** prescribing the information and documents required to support an application under section 38S for certification of a pistol shooting range, including the types of firearms and ammunition for which the range is certified:
+
+  - **(gf)** prescribing the information and documents required to support an application under section 38XE for enrolment of a non-pistol shooting range, including the types of firearms and ammunition for which the range is enrolled:
 
   - **(h)** prescribing the particulars to be recorded by licensed dealers:
 
@@ -130,11 +134,19 @@
 
 - **(2)**
 
-- **(3)** Regulations under subsection (1)﻿(pa) may be made only on the recommendation of the Minister of Police after being satisfied that the Commissioner has consulted the Privacy Commissioner about the proposed regulations.
+- **(3)** Regulations under subsection (1)﻿(pa) may be made only on the recommendation of the responsible Minister after being satisfied that the Secretary for Justice has—
 
-- **(4)** Subject to subsection (3), regulations may be made under this section only on the recommendation of the Minister of Police after being satisfied that the Commissioner has done everything reasonable to consult persons or organisations (or representatives of those organisations) that appear to the Commissioner to be affected or likely to be affected by the regulations, except where the Minister is satisfied that in the circumstances it was not practicable to consult to that extent or to carry out any consultation.
+  - **(a)** consulted the Privacy Commissioner about the proposed regulations; and
 
-- **(5)** No regulations made under subsection (1)﻿(ja) may come into force earlier than 3 months after the date of their publication under the Legislation Act 2019 unless the Minister is satisfied that in all the circumstances there are reasons that justify an earlier commencement date and recommends accordingly.
+  - **(b)** complied with the consultation requirements in subsection (4).
+
+- **(4)** Regulations may be made under this section only on the recommendation of the responsible Minister after being satisfied that the Secretary for Justice has—
+
+  - **(a)** consulted the Police; and
+
+  - **(b)** done everything reasonable to consult other persons or organisations (or representatives of those organisations) that appear to the Secretary for Justice to be affected or likely to be affected by the regulations, unless the responsible Minister is satisfied that in the circumstances it was not practicable to consult to that extent or to carry out any consultation.
+
+- **(5)** No regulations made under subsection (1)﻿(ja) may come into force earlier than 3 months after the date of their publication under the Legislation Act 2019 unless the responsible Minister is satisfied that in all the circumstances there are reasons that justify an earlier commencement date and recommends accordingly.
 
 - **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
@@ -156,8 +168,11 @@
 - Section 74(1)﻿(f): repealed, on 25 June 2020, by section 100(5) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 74(1)﻿(ga): inserted, on 25 June 2020, by section 100(6) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 74(1)﻿(gb): inserted, on 25 June 2020, by section 100(6) of the Arms Legislation Act 2020 (2020 No 23).
-- Section 74(1)﻿(gc): inserted, on 25 June 2020, by section 100(6) of the Arms Legislation Act 2020 (2020 No 23).
-- Section 74(1)﻿(gd): inserted, on 25 June 2020, by section 100(6) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 74(1)﻿(gb): amended, on 29 June 2025, by section 7(1) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
+- Section 74(1)﻿(gc): replaced, on 29 June 2025, by section 7(2) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
+- Section 74(1)﻿(gd): replaced, on 29 June 2025, by section 7(2) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
+- Section 74(1)﻿(ge): inserted, on 29 June 2025, by section 7(2) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
+- Section 74(1)﻿(gf): inserted, on 29 June 2025, by section 7(2) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
 - Section 74(1)﻿(ha): inserted, on 12 April 2019, by section 69(2) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 74(1)﻿(i): amended, on 25 June 2020, by section 100(7) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 74(1)﻿(i): amended, on 12 April 2019, by section 69(3) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
@@ -184,9 +199,10 @@
 - Section 74(1)﻿(rd): inserted, on 25 June 2020, by section 100(15) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 74(1)﻿(re): inserted, on 25 June 2020, by section 100(15) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 74(2): repealed, on 25 June 2020, by section 100(5) of the Arms Legislation Act 2020 (2020 No 23).
-- Section 74(3): inserted, on 25 June 2020, by section 100(16) of the Arms Legislation Act 2020 (2020 No 23).
-- Section 74(4): inserted, on 25 June 2020, by section 100(16) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 74(3): replaced, on 29 June 2025, by section 12(1) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
+- Section 74(4): replaced, on 29 June 2025, by section 12(1) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
 - Section 74(5): inserted, on 25 June 2020, by section 100(16) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 74(5): amended, on 29 June 2025, by section 12(2) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
 - Section 74(5): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 74(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 74(7): inserted, on 28 October 2021, by regulation 99 of the Legislation Act (Amendments to Legislation) Regulations 2021 (SL 2021/247).
