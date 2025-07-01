@@ -36,4 +36,4 @@
 
   - **(b)** a fine not exceeding $5,000.
 
-- **(5)** This section does not limit sections 290 and 291 of the Social Security Act 2018.
+- **(5)** This section does not limit sections 290 and 291 of the Social Security Act 2018.

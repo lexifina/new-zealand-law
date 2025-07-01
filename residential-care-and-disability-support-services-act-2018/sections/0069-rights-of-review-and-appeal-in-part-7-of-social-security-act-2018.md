@@ -1,4 +1,4 @@
-# Section 69: Rights of review and appeal in Part 7 of Social Security Act 2018
+# Section 69: Rights of review and appeal in Part 7 of Social Security Act 2018
 
 - **(1)** This section applies to decisions or determinations of MSD made under any of the provisions of—
 

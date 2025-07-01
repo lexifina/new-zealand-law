@@ -1,6 +1,6 @@
 # Section 76: Annual published notice of amount of income-from-assets exemption
 
-- **(1)** The Director-General of Health must, as soon as practicable after 1 July in each year, give written notice of the current amount of the income-from-assets exemption.
+- **(1)** The Director-General of Health must, as soon as practicable after 1 July in each year, give written notice of the current amount of the income-from-assets exemption.
 
 - **(2)** A notice under this section must, as soon as practicable after it is given, be published on an Internet site administered by or on behalf of the Ministry of Health and be notified in the *Gazette*.
 

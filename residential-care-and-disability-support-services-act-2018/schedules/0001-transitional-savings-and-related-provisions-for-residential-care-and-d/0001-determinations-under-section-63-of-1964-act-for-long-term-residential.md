@@ -4,7 +4,7 @@
 
   - **(a)** made under section 63 of the Social Security Act 1964; and
 
-  - **(b)** made, or so far as they were made, for the purposes of section 69FA or 132D, Part 4, or Schedule 27 or 30 of that Act (*see* clause 3 of Schedule 1 of the Social Security Act 2018); and
+  - **(b)** made, or so far as they were made, for the purposes of section 69FA or 132D, Part 4, or Schedule 27 or 30 of that Act (*see* clause 3 of Schedule 1 of the Social Security Act 2018); and
 
   - **(c)** in force on the repeal of section 63 of the Social Security Act 1964.
 

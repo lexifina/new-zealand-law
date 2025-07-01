@@ -24,7 +24,7 @@ For the purpose of an assets assessment conducted under section 34,—
 
   - **(i)** money withdrawn from a scheme of that kind:
 
-  - **(ii)** money that the member is entitled to withdraw from the scheme under  clause 4(3)  of  the  KiwiSaver  scheme  rules  under  the KiwiSaver Act 2006:
+  - **(ii)** money that the member is entitled to withdraw from the scheme under clause 4(3) of the KiwiSaver scheme rules under the KiwiSaver Act 2006:
 
   - **(iii)** money that the member has applied to withdraw and that would be a permitted withdrawal under those rules:
 

@@ -2,11 +2,11 @@
 
 - **(1)** This clause specifies the applicable asset thresholds that apply annually for—
 
-  - **(a)** the year 1 July 2018 to 30 June 2019; and
+  - **(a)** the year 1 July 2018 to 30 June 2019; and
 
   - **(b)** all later years beginning on 1 July.
 
-- **(2)** Threshold A is $284,636 and applies to every qualifying person or special case person (**P**)—
+- **(2)** Threshold A is $291,825 and applies to every qualifying person or special case person (**P**)—
 
   - **(a)** who has no spouse or partner; or
 
@@ -14,7 +14,7 @@
 
   - **(c)** whose spouse or partner is not a qualifying person or special case person but who has elected, under clause 2, to have Threshold A apply to P rather than Threshold B.
 
-- **(3)** Threshold B is $155,873 and applies to every qualifying person or special case person (**P**)—
+- **(3)** Threshold B is $159,810 and applies to every qualifying person or special case person (**P**)—
 
   - **(a)** whose spouse or partner is not a qualifying person or special case person; and
 
@@ -22,5 +22,5 @@
 
 ## History
 
-- Schedule 2 clause 1(2): amended, on 1 July 2024, by regulation 4(1) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2024 (SL 2024/78).
-- Schedule 2 clause 1(3): amended, on 1 July 2024, by regulation 4(2) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2024 (SL 2024/78).
+- Schedule 2 clause 1(2): amended, on 1 July 2025, by regulation 4(1) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2025 (2025/122).
+- Schedule 2 clause 1(3): amended, on 1 July 2025, by regulation 4(2) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2025 (2025/122).

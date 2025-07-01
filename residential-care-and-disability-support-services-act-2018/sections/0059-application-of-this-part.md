@@ -10,7 +10,7 @@
 
     - **(i)** a community services card issued under the Health Entitlement Cards Regulations 1993; or
 
-    - **(ii)** a corresponding card issued under corresponding regulations made or deemed to have been under either or both of section 102(1) of the Pae Ora (Healthy Futures) Act 2022 and section 437 of the Social Security Act 2018.
+    - **(ii)** a corresponding card issued under corresponding regulations made or deemed to have been under either or both of section 102(1) of the Pae Ora (Healthy Futures) Act 2022 and section 437 of the Social Security Act 2018.
 
 - **(2)** For the purposes of this Part and Schedules 1 and 3, **home-based disability support services** means disability services that are supplied to a person, and that are services—
 

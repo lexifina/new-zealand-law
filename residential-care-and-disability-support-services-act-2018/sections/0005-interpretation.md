@@ -24,7 +24,7 @@ In this Act and in Schedules 1 to 3, unless the context otherwise requires,—
 
 **date of means assessment** has the meaning given in section 52
 
-**de facto partner** and **de facto relationship** have the meanings given to them by sections 29 and 29A of the Interpretation Act 1999
+**de facto partner** and **de facto relationship** have the meanings given to them by sections 29 and 29A of the Interpretation Act 1999
 
 **dependent child** has the same meaning as in Schedule 2 of the Social Security Act 2018
 
@@ -76,7 +76,7 @@ In this Act and in Schedules 1 to 3, unless the context otherwise requires,—
 
 - **(a)** within the meaning of section 6 of the Health and Disability Services (Safety) Act 2001; and
 
-- **(b)** that is therefore health care services required by that Act to be provided in accordance with section 9 of that Act
+- **(b)** that is therefore health care services required by that Act to be provided in accordance with section 9 of that Act
 
 **section 94 notice** means a notice—
 

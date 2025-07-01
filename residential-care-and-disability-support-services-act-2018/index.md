@@ -149,8 +149,8 @@
 
 ### Part 9: Miscellaneous
 
-- [Section 68: Information gathering under Schedule 6 of Social Security Act 2018](sections/0068-information-gathering-under-schedule-6-of-social-security-act-2018.md)
-- [Section 69: Rights of review and appeal in Part 7 of Social Security Act 2018](sections/0069-rights-of-review-and-appeal-in-part-7-of-social-security-act-2018.md)
+- [Section 68: Information gathering under Schedule 6 of Social Security Act 2018](sections/0068-information-gathering-under-schedule-6-of-social-security-act-2018.md)
+- [Section 69: Rights of review and appeal in Part 7 of Social Security Act 2018](sections/0069-rights-of-review-and-appeal-in-part-7-of-social-security-act-2018.md)
 - [Section 70: Residential care loan scheme](sections/0070-residential-care-loan-scheme.md)
 - [Section 71: Clothing allowance](sections/0071-clothing-allowance.md)
 - [Section 72: Offences: false statements, misleading, or attempting to mislead, to receive or continue to receive advantages](sections/0072-offences-false-statements-misleading-or-attempting-to-mislead-to-recei.md)

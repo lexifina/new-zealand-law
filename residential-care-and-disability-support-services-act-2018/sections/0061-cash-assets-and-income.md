@@ -10,17 +10,17 @@
 
     - **(ii)** money invested in securities, bonds, or debentures, or advanced on mortgage:
 
-    - **(iii)** money withdrawn from a KiwiSaver scheme registered under subpart 2 of Part 4 of the Financial Markets Conduct Act 2013:
+    - **(iii)** money withdrawn from a KiwiSaver scheme registered under subpart 2 of Part 4 of the Financial Markets Conduct Act 2013:
 
     - **(iv)** money invested in shares in a partnership or limited liability company or other incorporated or unincorporated body; but
 
-  - **(b)** does not include any contributions to, or any member’s interest in, any KiwiSaver scheme that is registered under subpart 2 of Part 4 of the Financial Markets Conduct Act 2013; and
+  - **(b)** does not include any contributions to, or any member’s interest in, any KiwiSaver scheme that is registered under subpart 2 of Part 4 of the Financial Markets Conduct Act 2013; and
 
   - **(c)** does not include any assets or any amount of cash assets excluded by regulations made under section 74(1)﻿(k) or (l)
 
   **income** means any thing that—
 
-  - **(a)** is income as defined in Schedule 2 of the Social Security Act 2018, or is the gross amount of a payment received in consideration of providing board and lodgings to any person in excess of 2 people, or is a benefit or allowance received under or pursuant to—
+  - **(a)** is income as defined in Schedule 2 of the Social Security Act 2018, or is the gross amount of a payment received in consideration of providing board and lodgings to any person in excess of 2 people, or is a benefit or allowance received under or pursuant to—
 
     - **(i)** the Social Security Act 2018; or
 
