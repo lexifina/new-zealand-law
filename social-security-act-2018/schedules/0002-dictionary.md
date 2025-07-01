@@ -836,7 +836,7 @@ In this Act, unless the context otherwise requires,—
 
 **prescribed** means prescribed by or under an enactment (for example, prescribed by applicable regulations made under this Act)
 
-**prescribed circumstances** is defined in section 334(4) for the purposes of section 334(1)
+**prescribed circumstances** is defined in section 334(5) for the purposes of section 334
 
 **prescribed health practitioner**, for a provision, means a health practitioner—
 
@@ -1329,6 +1329,8 @@ In this Act, unless the context otherwise requires,—
 > Schedule 2 *non-financial sanction*: inserted, on 26 May 2025, by section 63(1) of the Social Security Amendment Act 2025 (2025 No 25).
 
 > Schedule 2 *offset child support payment*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+> Schedule 2 *prescribed circumstances*: replaced, on 1 July 2025, by section 63(8) of the Social Security Amendment Act 2025 (2025 No 25).
 
 > Schedule 2 *principal temporary caregiver*: inserted, on 1 July 2021, by section 6 of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 

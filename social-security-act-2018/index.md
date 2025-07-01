@@ -682,7 +682,7 @@
 - [Section 331: Expiry date, and specified benefit, defined](sections/0331-expiry-date-and-specified-benefit-defined.md)
 - [Section 332: General rule](sections/0332-general-rule.md)
 - [Section 333: Exception for specified benefit expiring in week of or before 26 December](sections/0333-exception-for-specified-benefit-expiring-in-week-of-or-before-26-decem.md)
-- [Section 334: Exemptions](sections/0334-exemptions.md)
+- [Section 334: Exceptions for specified benefit based on prescribed circumstances](sections/0334-exceptions-for-specified-benefit-based-on-prescribed-circumstances.md)
 - [Section 335: MSD must notify or advise beneficiary](sections/0335-msd-must-notify-or-advise-beneficiary.md)
 - [Section 336: Requirements for regrant](sections/0336-requirements-for-regrant.md)
 

@@ -8,10 +8,8 @@
 
 - **(2)** For the purposes of subsection (1)﻿(b), P may treat as a loss of P’s earnings a payment made to any other person who acts as P’s substitute during the period of P’s health condition or injury.
 
-- **(3)** Despite subsection (1)﻿(a), P still has a work gap if—
+- **(3)**
 
-  - **(a)** P is receiving jobseeker support at the rate in clause 1(c), (e), or (f) of Part 1 of Schedule 4; and
+## History
 
-  - **(b)** during a temporary period, P engages in full-time employment; and
-
-  - **(c)** the income from that employment and P’s other income (if any) when calculated over a 52-week period is less than the amount that would, under the appropriate income test, reduce the applicable rate of jobseeker support to zero.
+- Section 21(3): repealed, on 1 July 2025, by section 5 of the Social Security Amendment Act 2025 (2025 No 25).

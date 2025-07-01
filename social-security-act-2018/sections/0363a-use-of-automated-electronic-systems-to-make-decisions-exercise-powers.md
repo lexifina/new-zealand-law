@@ -28,7 +28,9 @@
 
   - **(b)** sanctions for breach of obligations other than young person or young parent obligations; or
 
-  - **(c)** sanctions for breach of young person or young parent obligations.
+  - **(c)** sanctions for breach of young person or young parent obligations; or
+
+  - **(d)** expiry and regrant of specified benefits.
 
 ### Requirements for approval
 
@@ -69,3 +71,4 @@
 - Section 363A: inserted, on 1 July 2023, by section 34 of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 363A(3) heading: replaced, on 26 May 2025, by section 57(1) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 363A(3): replaced, on 26 May 2025, by section 57(2) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 363A(3)﻿(d): inserted, on 1 July 2025, by section 58 of the Social Security Amendment Act 2025 (2025 No 25).
