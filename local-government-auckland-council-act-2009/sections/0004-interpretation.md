@@ -8,15 +8,7 @@
 
   **Auckland Transport** means the entity established by section 38
 
-  **Auckland water organisation**,—
-
-  - **(a)** until 1 July 2015, means Watercare Services Limited; and
-
-  - **(b)** on and after 1 July 2015, means—
-
-    - **(i)** the Auckland Council (except in section 61); and
-
-    - **(ii)** a council-controlled organisation of the Auckland Council that provides water supply or wastewater services, or both, in Auckland
+  **Auckland water organisation** means Watercare Services Limited, and includes any subsidiary of Watercare Services Limited
 
   **governing body** means the entity comprising the members of the Auckland Council (being the persons referred to in section 8(1))
 
@@ -91,7 +83,7 @@
 ## History
 
 - Section 4(1) *Auckland Transport*: inserted, on 15 June 2010, by section 7 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 4(1) *Auckland water organisation*: inserted, on 15 June 2010, by section 7 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 4(1) *Auckland water organisation*: replaced, on 1 July 2025, by section 108 of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 - Section 4(1) *local board plan*: inserted, on 15 June 2010, by section 7 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 4(1) *LTCCP*: repealed, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 4(1) *LTP*: inserted, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).

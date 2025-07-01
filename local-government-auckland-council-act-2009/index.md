@@ -158,7 +158,9 @@
 
 > Part 5: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 
-> Heading: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+> Heading: inserted, on 1 July 2025, by section 109 of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+
+> Heading: inserted, on 1 July 2025, by section 109 of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 
 > Heading: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 
@@ -169,11 +171,23 @@
 > Heading: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 
 > Heading: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+
+> Heading: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+
+
+*Auckland Council*
+
+- [Section 56A: Limits on Auckland Council](sections/0056a-limits-on-auckland-council.md)
+
+*Auckland water organisations*
 
 - [Section 57: Obligations of Auckland water organisation](sections/0057-obligations-of-auckland-water-organisation.md)
+- [Section 57A: Auckland water organisation must repay debt to Auckland Council](sections/0057a-auckland-water-organisation-must-repay-debt-to-auckland-council.md)
+- [Section 57B: Repeal of section 57A](sections/0057b-repeal-of-section-57a.md)
 - [Section 58: Auckland water organisation must give effect to LTP and act consistently with other specified plans and strategies of Council](sections/0058-auckland-water-organisation-must-give-effect-to-ltp-and-act-consistent.md)
 - [Section 59: Auckland water organisation may occupy certain Crown land without charge](sections/0059-auckland-water-organisation-may-occupy-certain-crown-land-without-char.md)
 - [Section 60: Status of Auckland water organisation under Public Works Act 1981](sections/0060-status-of-auckland-water-organisation-under-public-works-act-1981.md)
+- [Section 60A: Charges as security](sections/0060a-charges-as-security.md)
 
 *Auckland water organisation may propose bylaws*
 
