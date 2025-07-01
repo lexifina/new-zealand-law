@@ -26,6 +26,8 @@ Part 4
 
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): sections 163–168
 
+Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9): section 14
+
 Water Services Acts Repeal Act 2024 (2024 No 2): section 12(1)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
@@ -64,8 +66,6 @@ Part 2
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): sections 295–306
 
 New Plymouth District Council (Waitara Lands) Act 2018 (2018 No 2 (L)): section 66
-
-Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15): section 7
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): sections 396–402
 
@@ -123,7 +123,7 @@ Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101): section 5
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): section 113(1)
 
-Taxation (Budget Measures) Act 2010 (2010 No 27): sections 45–47, 50–53
+Taxation (Budget Measures) Act 2010 (2010 No 27): sections 45–47, 50–53
 
 Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): sections 145–147
 
@@ -196,9 +196,9 @@ Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial M
 Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39):
 Part 3
 
-Personal Property Securities Act 1999 (1999 No 126): section 191(1)
+Personal Property Securities Act 1999 (1999 No 126): section 191(1)
 
-Taxation (Remedial Matters) Act 1999 (1999 No 98): section 78(1)
+Taxation (Remedial Matters) Act 1999 (1999 No 98): section 78(1)
 
 Accident Insurance Act 1998 (1998 No 114): section 416(1)
 
@@ -208,7 +208,7 @@ Taxation (Remedial Provisions) Act 1997 (1997 No 74): sections 109, 111, 114, 1
 
 Taxation (Remedial Provisions) Act 1996 (1996 No 159): sections 51–53
 
-Taxation (Core Provisions) Act 1996 (1996 No 67): section 484
+Taxation (Core Provisions) Act 1996 (1996 No 67): section 484
 
 Goods and Services Tax Amendment Act 1996
 
@@ -244,7 +244,7 @@ Public Finance Act 1989 (1989 No 44): sections 65R(3), 86
 
 Finance Act 1989 (1989 No 13): sections 15, 16, 20–23
 
-Goods and Services Tax Amendment Act 1989 (1989 No 8)
+Goods and Services Tax Amendment Act 1989 (1989 No 8)
 
 Goods and Services Tax Amendment Act (No 3) 1988 (1988 No 125)
 

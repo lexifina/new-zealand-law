@@ -34,7 +34,7 @@
 
 ## History
 
-- Section 78(2): amended, on 20 May 2010, by section 52 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 78(2): amended, on 20 May 2010, by section 52 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 78(2): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(1)﻿(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 78(2) first proviso: substituted, on 23 March 1989, by section 20 of the Finance Act 1989 (1989 No 13).
 - Section 78(2) second proviso: added, on 23 March 1989, by section 20 of the Finance Act 1989 (1989 No 13).

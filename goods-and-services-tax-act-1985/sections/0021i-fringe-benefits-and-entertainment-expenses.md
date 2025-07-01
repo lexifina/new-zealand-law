@@ -41,7 +41,7 @@
 - Section 21I(4): substituted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 21I(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 21I(4)﻿(a): amended, on 1 April 2018, by section 361 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 21I(4)﻿(b): amended, on 20 May 2010, by section 50(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section 21I(4B): inserted, on 20 May 2010, by section 50(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 21I(4)﻿(b): amended, on 20 May 2010, by section 50(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 21I(4B): inserted, on 20 May 2010, by section 50(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 21I(5): amended (with effect on 1 April 2005), on 6 October 2009, by section 712 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 21I(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

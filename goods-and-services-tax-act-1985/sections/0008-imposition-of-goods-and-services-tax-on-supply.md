@@ -108,7 +108,7 @@
 
 ## History
 
-- Section 8(1): amended, on 20 May 2010 (applying to supplies made on or after 1 October 2010), by section 45(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 8(1): amended, on 20 May 2010 (applying to supplies made on or after 1 October 2010), by section 45(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 8(1): amended, on 1 July 1989 (applying to supplies made on or after 1 July 1989), by section 15(1) of the Finance Act 1989 (1989 No 13).
 - Section 8(2): amended, on 25 November 2003, by section 146(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 8(2) proviso: repealed, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

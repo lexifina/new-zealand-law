@@ -87,7 +87,7 @@
 ## History
 
 - Section 12: substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 12(1): amended, on 20 May 2010 (applying to the importation of goods on or after 1 October 2010), by section 47(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 12(1): amended, on 20 May 2010 (applying to the importation of goods on or after 1 October 2010), by section 47(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 12(1)﻿(a): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 12(1)﻿(b): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 12(1)﻿(c): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

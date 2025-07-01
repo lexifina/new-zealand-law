@@ -254,9 +254,9 @@
 - Section 10(5B): inserted (with effect on 1 April 2005), on 3 April 2006, by section 287(5) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 10(5C): inserted (with effect on 1 April 2005), on 3 April 2006, by section 287(5) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 10(6): substituted (with effect on 3 December 1985), on 8 August 1986, by section 8(6) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 10(6): amended, on 20 May 2010 (applying to supplies made on or after 1 October 2010), by section 46(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 10(6): amended, on 20 May 2010 (applying to supplies made on or after 1 October 2010), by section 46(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 10(6): amended, on 1 July 1989 (applying to supplies made on and after 1 July 1989), by section 16(1) of the Finance Act 1989 (1989 No 13).
-- Section 10(6) proviso: amended, on 20 May 2010 (applying to supplies made on or after 1 October 2010), by section 46(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 10(6) proviso: amended, on 20 May 2010 (applying to supplies made on or after 1 October 2010), by section 46(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 10(6) proviso: amended, on 1 July 1989 (applying to supplies made on and after 1 July 1989), by section 16(1) of the Finance Act 1989 (1989 No 13).
 - Section 10(6B): inserted, on 1 April 2024, by section 132(1) (and see section 132(5) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 10(7): substituted, on 18 December 2006 (applying for fringe benefits provided or granted on or after 18 December 2006), by section 213(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

@@ -144,7 +144,7 @@
 - Section 78B(1)﻿(a)﻿(ii): amended, on 1 April 1991, by section 6(1)﻿(a) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 78B(1)﻿(a) second subparagraph (ii): added, on 1 April 1991, by section 6(1)﻿(b) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 78B(2): substituted, on 23 March 1989, by section 22(1) of the Finance Act 1989 (1989 No 13).
-- Section 78B(2)﻿(b): repealed, on 20 May 2010, by section 53(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 78B(2)﻿(b): repealed, on 20 May 2010, by section 53(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 78B(2A): inserted, on 23 March 1989, by section 22(1) of the Finance Act 1989 (1989 No 13).
 - Section 78B(2A)﻿(a)﻿(iii): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 117(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 78B(2A)﻿(aa): inserted, on 1 April 1991, by section 6(2) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
@@ -159,11 +159,11 @@
 - Section 78B(2A)﻿(f)﻿(iii): replaced, on 1 April 2023, by section 43(1) (and see section 43(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 78B(2B): inserted, on 7 September 2010, by section 194(5) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 78B(2B)﻿(a): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
-- Section 78B(4): amended, on 20 May 2010, by section 53(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section 78B(4)﻿(a): added, on 20 May 2010, by section 53(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section 78B(4)﻿(b): added, on 20 May 2010, by section 53(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section 78B(5): amended, on 20 May 2010, by section 53(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section 78B(5)﻿(c): substituted, on 20 May 2010, by section 53(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 78B(4): amended, on 20 May 2010, by section 53(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 78B(4)﻿(a): added, on 20 May 2010, by section 53(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 78B(4)﻿(b): added, on 20 May 2010, by section 53(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 78B(5): amended, on 20 May 2010, by section 53(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 78B(5)﻿(c): substituted, on 20 May 2010, by section 53(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 78B(6): amended (with effect on 1 July 1989), on 19 December 1989, by section 16(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 78B(6A): inserted (with effect on 1 July 1989), on 19 December 1989, by section 16(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 78B(6A)﻿(a): amended, on 1 April 1991, by section 6(3)﻿(a) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).

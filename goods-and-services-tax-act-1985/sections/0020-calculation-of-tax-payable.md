@@ -48,9 +48,9 @@
 
     - **(iv)** any amount calculated in accordance with any one of sections 25(2)﻿(b), 25(5), 25AA(2)﻿(b) or 25AA(3)﻿(b), to the extent that a payment has been made in respect of that amount; and
 
-  - **(bb)** in the case of a registered person, an amount equal to the tax fraction of an amount of regional fuel tax rebate the person pays under section 65ZC of the Land Transport Management Act 2003, except to the extent to which the amount is otherwise deducted under this section as input tax for the person; and
+  - **(bb)**
 
-  - **(bc)** an amount equal to the tax fraction of a regional fuel tax rebate that the New Zealand Transport Agency pays to an unregistered person under the Land Transport Management Act 2003, except to the extent to which the amount is otherwise deducted under this section as input tax for the New Zealand Transport Agency; and
+  - **(bc)**
 
   - **(c)**
 
@@ -346,8 +346,8 @@
 - Section 20(3)﻿(b)﻿(iii): amended, on 25 November 2003, by section 154(4)﻿(d) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 20(3)﻿(b)﻿(iii): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(7) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 20(3)﻿(b)﻿(iv): substituted, on 25 November 2003, by section 154(4)﻿(e) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 20(3)﻿(bb): inserted (with effect on 1 July 2018), on 18 March 2019, by section 301(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 20(3)﻿(bc): inserted (with effect on 1 July 2018), on 18 March 2019, by section 301(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 20(3)﻿(bb): repealed, on 1 July 2025, by section 14 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
+- Section 20(3)﻿(bc): repealed, on 1 July 2025, by section 14 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 - Section 20(3)﻿(c): repealed (with effect on 3 December 1985), on 8 August 1986, by section 17(9)﻿(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 20(3)﻿(d): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 99(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 20(3)﻿(d) proviso subparagraph (i): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(9)﻿(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).

@@ -390,8 +390,6 @@
 
   **refiner of fine metal** means any person who satisfies the Commissioner that, in the regular course of business, that person converts or refines any fine metal
 
-  **regional fuel tax** has the same meaning as in section 65A of the Land Transport Management Act 2003
-
   **registered person** means a person who is registered or is liable to be registered under this Act
 
   **registration number**, in relation to any registered person, means the number allocated to that registered person for the purposes of this Act
@@ -662,7 +660,7 @@
 - Section 2(1) *recipient details*: inserted, on 1 April 2023, by section 5(4)﻿(b) (and see section 5(5) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) *redeliverer*: inserted, on 1 December 2019, by section 5(5) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 2(1) *refiner of fine metal*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 2(1) *regional fuel tax*: inserted, on 27 June 2018, by section 7(2) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 2(1) *regional fuel tax*: repealed, on 1 July 2025, by section 14 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 - Section 2(1) *remote services*: inserted, on 1 October 2016, by section 52(9) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) *request*: inserted, on 2 June 2016, by section 182 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) *resale royalty*: inserted (with effect on 1 December 2024), on 29 March 2025, by section 203(11) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

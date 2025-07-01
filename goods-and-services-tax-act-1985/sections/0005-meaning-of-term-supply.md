@@ -61,11 +61,7 @@
 
 - **(6B)** For the purposes of this Act, any amount of road user charges paid pursuant to the Road User Charges Act 2012 is deemed to be a consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
 
-- **(6BB)** For the purposes of this Act,—
-
-  - **(a)** any amount of regional fuel tax (**RFT**) that is paid is treated as being consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency, as agent for and on behalf of the local authority responsible for the RFT scheme under which the RFT is paid:
-
-  - **(b)** any amount of RFT rebate paid under section 65ZC of the Land Transport Management Act 2003 to a registered person is treated as being consideration for a supply of services in the course or furtherance of the registered person’s taxable activity to the extent to which the RFT rebate relates to fuel used by the person for, or available for use by the person in, making taxable supplies.
+- **(6BB)**
 
 - **(6C)** For the purposes of this Act, the amount of any deposit specified in, and paid under, section 127A or section 144 or section 146F of the Electoral Act 1993 is deemed to be consideration (inclusive of tax) for a supply of services by the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of the Electoral Act 1993 in the course or furtherance of a taxable activity, and that supply is deemed to take place when and if the deposit is forfeited under section 127A(3) or section 144(3) or section 146F(3) of that Act.
 
@@ -405,7 +401,7 @@
 - Section 5(6AB): amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 5(6AC): inserted (with effect on 1 July 2009), on 8 December 2009, by section 147 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 5(6B): replaced, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
-- Section 5(6BB): inserted, on 27 June 2018, by section 7(3) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 5(6BB): repealed, on 1 July 2025, by section 14 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 - Section 5(6C): substituted, on 28 February 2002, by section 102(1) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 5(6CA): inserted, on 28 February 2002, by section 102(1) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 5(6D): inserted (with effect on 1 October 1986), on 28 June 1991, by section 2(1) of the Goods and Services Tax Amendment Act (No 3) 1991 (1991 No 48).
