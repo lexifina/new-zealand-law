@@ -16,6 +16,10 @@ A person must not, in trade, in connection with any dealing in financial product
 
 - **(g)** concerning the need for the products or services; or
 
-- **(h)** concerning the existence, exclusion, or effect of any condition, warranty, guarantee, right, or remedy, including (to avoid doubt) in relation to any guarantee, right, or remedy available under the Consumer Guarantees Act 1993; or
+- **(h)** concerning the existence, exclusion, or effect of any condition, warranty, guarantee, right, or remedy, including (to avoid doubt) in relation to any guarantee, right, or remedy available under the Consumer Guarantees Act 1993 or Part 6 of the Deposit Takers Act 2023; or
 
 - **(i)** concerning the place of origin of the products or services.
+
+## History
+
+- Section 22(h): amended, on 1 July 2025, by section 487 of the Deposit Takers Act 2023 (2023 No 35).

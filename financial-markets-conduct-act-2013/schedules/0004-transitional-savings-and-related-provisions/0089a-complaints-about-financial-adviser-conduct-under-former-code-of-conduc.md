@@ -4,7 +4,7 @@
 
   - **(a)** the complaint is about—
 
-    - **(i)** the conduct of a person (**A**) in that person’s capacity as a financial adviser under the Financial Advisers Act 2008, where that conduct occurred before 15 March 2021; or
+    - **(i)** the conduct of a person (**A**) in that person’s capacity as a financial adviser under the Financial Advisers Act 2008, where that conduct occurred before 15 March 2021; or
 
     - **(ii)** a breach of code standard 13 of the former code (to the extent continued by clause 41 of Schedule 1 of the FMC Regulations (as in force immediately before its revocation)) by a person to whom that clause applied (**A**); and
 

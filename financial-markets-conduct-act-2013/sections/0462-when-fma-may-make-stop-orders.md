@@ -57,5 +57,5 @@
 - Section 462(1)﻿(ga): inserted, on 1 April 2014, by section 49 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 462(1)﻿(ga): amended, on 27 October 2022, by section 9 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 462(1)﻿(h): amended, on 15 March 2021, by section 35(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
-- Section 462(1)﻿(i): inserted, on 30 March 2025, by section 102(1) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
-- Section 462(3): inserted, on 30 March 2025, by section 102(2) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 462(1)﻿(i): inserted, on 30 March 2025, by section 102(1) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 462(3): inserted, on 30 March 2025, by section 102(2) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).

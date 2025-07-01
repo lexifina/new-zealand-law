@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 461ZD: inserted, on 27 October 2022, by section 8 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 461ZD: inserted, on 27 October 2022, by section 8 of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).

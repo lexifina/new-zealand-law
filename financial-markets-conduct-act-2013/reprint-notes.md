@@ -28,7 +28,9 @@ Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47): sections
 
 Water Services Acts Repeal Act 2024 (2024 No 2): section 12(1)
 
-Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36):
+Deposit Takers Act 2023 (2023 No 35): section 487
+
+Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36):
 Part 1
 
 Companies Office Registers Funding Validation Act 2022 (2022 No 27): section 11
@@ -40,7 +42,7 @@ Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 
 Financial Market Infrastructures Act 2021 (2021 No 13): section 163(1) (as amended by Reserve Bank of New Zealand Act 2021 (2021 No 31))
 
-Secondary Legislation Act 2021 (2021 No 7): section 3
+Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Public Service Act 2020 (2020 No 40): section 135
 
