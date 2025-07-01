@@ -5048,6 +5048,7 @@
 *Tax credits for fund providers*
 
 - [Section MK 2: Eligibility requirements](sections/mk-0002-eligibility-requirements.md)
+- [Section MK 2B: Taxable income](sections/mk-0002b-taxable-income.md)
 - [Section MK 3: Payment of tax credits](sections/mk-0003-payment-of-tax-credits.md)
 - [Section MK 4: Amount of tax credit](sections/mk-0004-amount-of-tax-credit.md)
 - [Section MK 5: Crown contributions for members](sections/mk-0005-crown-contributions-for-members.md)

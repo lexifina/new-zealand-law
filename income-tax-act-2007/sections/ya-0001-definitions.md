@@ -1290,6 +1290,8 @@ Canterbury earthquake relief) for the purposes of that section
 
 **corresponding income year**, for a tax year, means an income year that ends in the period starting on 1 October in the tax year and ending on 30 September immediately after the tax year
 
+**corresponding tax year** is defined in section MK 2B(2) (Taxable income) for the purposes of that section
+
 **cost**,—
 
 - **(a)** in subpart EB (Valuation of trading stock (including dealer’s livestock)), for trading stock, means costs incurred in the ordinary course of business to bring trading stock to its present location and condition, including acquisition costs and costs of production, calculated under sections EB 6 to EB 8 (which relate to costs for standard valuations), EB 15 to EB 18 (which relate to costs for low-turnover traders), and EB 22 (Valuing closing stock consistently for low-turnover traders):
@@ -7223,6 +7225,8 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 **tax credit quarter** is defined in section MH 2 (Some definitions) for the purposes of subpart MH (FamilyBoost tax credits)
 
+**tax credit year** is defined in section MK 1(5) (Tax credits for superannuation contributions) for the purposes of subpart MK (Tax credits for KiwiSaver schemes and complying superannuation funds)
+
 **tax file number** means an identification number that the Commissioner has allocated to a person—
 
 - **(a)** generally for the purposes of this Act; or
@@ -8103,6 +8107,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *core research and development activity*: inserted, on 1 April 2019, by section 21(6) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 *core technology*: inserted (with effect on 1 April 2015), on 24 February 2016, by section 235(7) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *corpus*: replaced (with effect on 4 September 2010), on 27 February 2014, by section 127(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 *corresponding tax year*: inserted, on 1 July 2025, by section 14(2) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section YA 1 *cost* paragraph (a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *cost deductions*: inserted, on 1 April 2025, by section 134(23) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 *cost of timber*: substituted (with effect on 1 April 2008), on 7 December 2009, by section 118(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -9318,6 +9323,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *tax charity*: replaced, on 1 April 2019, by section 278(39) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 *tax credit income*: inserted, on 1 July 2024, by section 16(7) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section YA 1 *tax credit quarter*: inserted (with effect on 1 July 2024), on 29 March 2025, by section 134(60) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YA 1 *tax credit year*: inserted, on 1 July 2025, by section 14(5) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section YA 1 *tax file number* paragraph (b): replaced, on 1 April 2020, by section 243(83) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *tax loss*: substituted (with effect on 1 April 2008), on 7 December 2009, by section 118(31) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *tax pooling account*: substituted (with effect on 1 April 2009), on 6 October 2009, by section 557(209) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
