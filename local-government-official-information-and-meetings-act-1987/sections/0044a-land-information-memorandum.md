@@ -4,11 +4,13 @@
 
 - **(2)** The matters which shall be included in that memorandum are—
 
-  - **(a)** information identifying each (if any) special feature or characteristic of the land concerned, including but not limited to potential erosion, avulsion, falling debris, subsidence, slippage, alluvion, or inundation, or likely presence of hazardous contaminants, being a feature or characteristic that—
+  - **(a)** the information about natural hazards that is required by section 44B:
+
+  - **(aa)** information about other special features or characteristics of the land concerned, including information about the likely presence of hazardous contaminants, that—
 
     - **(i)** is known to the territorial authority; but
 
-    - **(ii)** is not apparent from the district scheme under the Town and Country Planning Act 1977 or a district plan under the Resource Management Act 1991:
+    - **(ii)** is not apparent from a district plan under the Resource Management Act 1991:
 
   - **(b)** information on private and public stormwater and sewerage drains as shown in the territorial authority's records:
 
@@ -67,6 +69,8 @@
 ## History
 
 - Section 44A: inserted, on 1 December 1992, by section 2 of the Local Government Official Information and Meetings Amendment Act (No 2) 1991 (1991 No 151).
+- Section 44A(2)﻿(a): replaced, on 1 July 2025, by section 7 of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
+- Section 44A(2)﻿(aa): inserted, on 1 July 2025, by section 7 of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
 - Section 44A(2)﻿(ba): repealed, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 - Section 44A(2)﻿(bb): inserted, on 1 July 2008, by section 18 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 - Section 44A(2)﻿(bb)﻿(i): amended, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).

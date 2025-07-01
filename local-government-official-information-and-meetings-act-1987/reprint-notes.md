@@ -27,8 +27,9 @@ Natural and Built Environment Act 2023 (2023 No 46): section 805(1)
 
 Education and Training Amendment Act 2023 (2023 No 45): section 45
 
-Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41):
-Part 2
+Local Government Official Information and Meetings Amendment Act 2023
+
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023
 
 Civil Aviation Act 2023 (2023 No 10): section 486
 
@@ -43,11 +44,11 @@ Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Education (Name Change for NZIST) Order 2020 (LI 2020/260): clause 4(2)
 
-Infrastructure Funding and Financing Act 2020 (2020 No 47): section 161
+Infrastructure Funding and Financing Act 2020 (2020 No 47): section 161
 
-Urban Development Act 2020 (2020 No 42): section 300
+Urban Development Act 2020 (2020 No 42): section 300
 
-Education and Training Act 2020 (2020 No 38): section 668
+Education and Training Act 2020 (2020 No 38): section 668
 
 Privacy Act 2020 (2020 No 31): section 217
 

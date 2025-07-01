@@ -2,6 +2,8 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
+  **climate change** has the meaning given in section 2(1) of the Resource Management Act 1991
+
   **department** means a government department named in Part 1 of Schedule 1 of the Ombudsmen Act 1975 (other than the Parliamentary Counsel Office)
 
   **document** means a document in any form, and includes—
@@ -41,6 +43,8 @@
   - **(d)** a committee of the whole local authority
 
   **member**, in relation to a local authority, means any person elected or appointed to that local authority or to any committee or subcommittee of that local authority, and includes the presiding member of that local authority or of any committee or subcommittee of that local authority
+
+  **natural hazard** has the meaning given in section 2(1) of the Resource Management Act 1991
 
   **official information**—
 
@@ -82,11 +86,17 @@
 
     - **(ii)** 1 or more other newspapers that have a combined circulation in that region or district at least equivalent to that of a daily newspaper circulating in that region or district
 
+  **regional council** has the meaning given in section 5(1) of the Local Government Act 2002
+
+  **regulations** means regulations made under section 55
+
   **statutory officer** means a person—
 
   - **(a)** holding or performing the duties of an office established by an enactment; or
 
   - **(b)** performing duties expressly conferred on that person by virtue of that person's office by an enactment
+
+  **territorial authority** has the meaning given in section 5(1) of the Local Government Act 2002
 
   **working day** means any day of the week other than—
 
@@ -96,7 +106,7 @@
 
   - **(b)** the day observed in the appropriate area as the anniversary of the province of which the area forms a part; and
 
-  - **(c)** a day in the period commencing with 20 December in any year and ending with 10 January in the following year.
+  - **(c)** a day in the period commencing with 20 December in any year and ending with 10 January in the following year.
 
 - **(2)**
 
@@ -110,17 +120,22 @@
 
 ## History
 
+- Section 2(1) *climate change*: inserted, on 1 July 2025, by section 4 of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
 - Section 2(1) *enactment* paragraph (a)﻿(ii): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *Internet site*: inserted, on 21 March 2019, by section 29(1) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+- Section 2(1) *natural hazard*: inserted, on 1 July 2025, by section 4 of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
 - Section 2(1) *official information* paragraph (b): amended, on 1 July 1993, by section 2(1) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
 - Section 2(1) *official information* paragraph (c): added, on 1 July 1993, by section 2(2) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
 - Section 2(1) *official information* paragraph (c): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 2(1) *publicly notified*: replaced, on 21 March 2019, by section 29(2) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+- Section 2(1) *regional council*: inserted, on 1 July 2025, by section 4 of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
+- Section 2(1) *regulations*: inserted, on 1 July 2025, by section 4 of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
+- Section 2(1) *territorial authority*: inserted, on 1 July 2025, by section 4 of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
 - Section 2(1) *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) *working day* paragraph (b): replaced, on 21 March 2019, by section 29(3) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 2(1) *working day* paragraph (c): inserted, on 21 March 2019, by section 29(3) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 2(2): repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 2(4): substituted, on 1 July 1993, by section 2(3) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
-- Section 2(5): repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(5): repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(6): replaced, on 26 March 2015, by section 4 of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).

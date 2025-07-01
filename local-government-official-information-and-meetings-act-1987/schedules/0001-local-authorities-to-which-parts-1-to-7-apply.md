@@ -24,7 +24,9 @@ Public reserves special boards, trusts, or trust boards
 
 Regional councils
 
-Territorial authorities within the meaning of the Local Government Act 2002
+Territorial authorities
+
+> Schedule 1 Part 1: amended, on 1 July 2025, by section 10 of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
 
 > Schedule 1 Part 1: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 

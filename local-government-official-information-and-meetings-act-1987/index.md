@@ -75,16 +75,24 @@
 
 ### Part 6: Miscellaneous provisions relating to access to official information
 
-> Heading: inserted, on 1 December 1992, by section 2 of the Local Government Official Information and Meetings Amendment Act (No 2) 1991 (1991 No 151).
-
 - [Section 41: Protection against certain actions](sections/0041-protection-against-certain-actions.md)
 - [Section 42: Delegation of powers by local authority](sections/0042-delegation-of-powers-by-local-authority.md)
 - [Section 43: Delegation of powers by officers](sections/0043-delegation-of-powers-by-officers.md)
 - [Section 44: Savings](sections/0044-savings.md)
 
+### Part 6A: Land information memoranda
+
+> Part 6A: inserted, on 1 July 2025, by section 6 of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
+
+> Heading: repealed, on 1 July 2025, by section 6 of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
+
+
 *Land information memoranda*
 
 - [Section 44A: Land information memorandum](sections/0044a-land-information-memorandum.md)
+- [Section 44B: Natural hazard information to be included in land information memoranda](sections/0044b-natural-hazard-information-to-be-included-in-land-information-memorand.md)
+- [Section 44C: Regional council must provide territorial authority with natural hazard information](sections/0044c-regional-council-must-provide-territorial-authority-with-natural-hazar.md)
+- [Section 44D: Territorial authority and regional council protected against certain actions when providing information in good faith](sections/0044d-territorial-authority-and-regional-council-protected-against-certain-a.md)
 
 ### Part 7: Local authority meetings
 
