@@ -21,11 +21,15 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Invest New Zealand Act 2025 (2025 No 33): section 18
+
 Ombudsmen (Office of Treaty Settlements and Takutai Moana—Te Tari Whakatau) Order 2025
 
 Ombudsmen (Ministry of Disabled People) Order 2024
 
 Education and Training Amendment Act 2024 (2024 No 40): section 72
+
+Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31): section 117
 
 New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16): section 11
 
@@ -294,11 +298,11 @@ Building Act 2004 (2004 No 72): section 414
 
 Local Government (Auckland) Amendment Act 2004 (2004 No 57): section 47
 
+State-Owned Enterprises (AgriQuality Limited) Order 2004 (SR 2004/87): clause 4
+
 New Zealand Symphony Orchestra Act 2004 (2004 No 20): section 36
 
 Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14): section 7(b)
-
-State-Owned Enterprises (AgriQuality Limited) Order 2004 (SR 2004/87): clause 4
 
 Children's Commissioner Act 2003 (2003 No 121): section 37
 

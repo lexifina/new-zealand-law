@@ -402,6 +402,8 @@ Crown entities within the meaning of section 7 of the Crown Entities Act 2004 (o
 
 Crown Irrigation Investments Limited
 
+Crown monitor appointed under section 72 of the Local Government (Water Services Preliminary Arrangements) Act 2024
+
 Crown Research Institutes
 
 Dispute resolution panels established under subpart 9 of Part 3 of the Education and Training Act 2020
@@ -453,6 +455,8 @@ Inspector-General of Defence
 Institutions established under subpart 3 of Part 4 of the Education and Training Act 2020
 
 Integrity Sport and Recreation Commission
+
+Invest New Zealand
 
 Kāinga Ora–Homes and Communities
 
@@ -774,6 +778,8 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Crown Irrigation Investments Limited: inserted, on 8 August 2013, by clause 3 of the Ombudsmen Act (Schedule 1—Crown Irrigation Investments Limited) Order 2013 (SR 2013/291).
 
+> Schedule 1 Part 2 Crown monitor appointed under section 72 of the Local Government (Water Services Preliminary Arrangements) Act 2024: inserted, on 1 July 2025, by section 117 of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+
 > Schedule 1 Part 2 Crown Research Institutes: inserted, on 1 July 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).
 
 > Schedule 1 Part 2 Decimal Currency Board: repealed, on 1 January 2003, by clause 4(1) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
@@ -913,6 +919,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Institutions established under subpart 3 of Part 4 of the Education and Training Act 2020: inserted, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 1 Part 2 Integrity Sport and Recreation Commission: inserted, on 1 July 2024, by section 71 of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+> Schedule 1 Part 2 Invest New Zealand: inserted, on 1 July 2025, by section 18 of the Invest New Zealand Act 2025 (2025 No 33).
 
 > Schedule 1 Part 2 Kāinga Ora–Homes and Communities: inserted, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
