@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35): section 14
+
 Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 
 Employment Relations Amendment Act 2018 (2018 No 53): section 50
