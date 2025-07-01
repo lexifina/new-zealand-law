@@ -18,7 +18,15 @@
 
   provided that the amount of a penalty added under section 57 of the Local Government (Rating) Act 2002 must be calculated as if the rebate had not been granted.
 
-- **(6)** The chief executive of the territorial authority or other authorised officer shall not be under any obligation to verify the accuracy of any statement as to his income or the income of any other person or as to the occupancy of the property made by any ratepayer in his application for a rebate.
+- **(6)** The chief executive of the territorial authority or other authorised officer is not required to verify a statement about any of the following matters made by a ratepayer in their application for a rebate:
+
+  - **(a)** the ratepayer’s income:
+
+  - **(b)** the income of any other person:
+
+  - **(c)** the occupancy of the property:
+
+  - **(d)** the ratepayer’s status as a SuperGold Card cardholder.
 
 ## History
 
@@ -28,4 +36,4 @@
 - Section 5(5): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 5(5) proviso: amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 5(5) proviso: amended, on 29 June 1988, by section 208(1) of the Rating Powers Act 1988 (1988 No 97).
-- Section 5(6): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 5(6): replaced, on 1 July 2025, by section 6 of the Rates Rebate Amendment Act 2025 (2025 No 31).

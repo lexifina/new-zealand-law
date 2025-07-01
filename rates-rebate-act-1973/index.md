@@ -6,6 +6,7 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Transitional, savings, and related provisions](sections/0002a-transitional-savings-and-related-provisions.md)
 - [Section 3: Rates rebate](sections/0003-rates-rebate.md)
 - [Section 4: Assessment of income if more than 1 ratepayer](sections/0004-assessment-of-income-if-more-than-1-ratepayer.md)
 - [Section 5: Applications to territorial authority for rates rebate](sections/0005-applications-to-territorial-authority-for-rates-rebate.md)
@@ -20,3 +21,7 @@
 - [Section 12: Secrecy](sections/0012-secrecy.md)
 - [Section 13: Form of verification](sections/0013-form-of-verification.md)
 - [Section 14: Offences](sections/0014-offences.md)
+
+### Schedules
+
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
