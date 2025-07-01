@@ -46,8 +46,8 @@
 
 ## History
 
-- Section 94(1)﻿(c): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 94(3)﻿(b): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 94(1)﻿(c): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 94(3)﻿(b): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
 - Section 94(3A): inserted, on 16 January 2006, by section 48(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 94(3A): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 94(4): substituted, on 16 January 2006, by section 48(2) of the Land Transport Amendment Act 2005 (2005 No 77).

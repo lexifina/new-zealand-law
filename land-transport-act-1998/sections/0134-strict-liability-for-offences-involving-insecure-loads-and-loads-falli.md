@@ -29,5 +29,5 @@
 ## History
 
 - Section 134(4)﻿(a): amended, on 1 April 2021, by section 107 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 134(4)﻿(a): amended, on 29 June 2009, by section 24 of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 134(4)﻿(a): amended, on 29 June 2009, by section 24 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 134(4)﻿(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

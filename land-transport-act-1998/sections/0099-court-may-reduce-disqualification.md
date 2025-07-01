@@ -81,7 +81,7 @@
 - Section 99(3)﻿(b): amended, on 16 January 2006, by section 53(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 99(3)﻿(c): amended, on 16 January 2006, by section 53(6) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 99(3)﻿(d): amended, on 7 November 2018, by section 17 of the Land Transport Amendment Act 2016 (2016 No 77).
-- Section 99(3)﻿(d): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 99(3)﻿(d): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 99(5): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 99(5): amended, on 16 January 2006, by section 53(7) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 99(7): amended, on 1 July 2018, by section 32 of the Land Transport Amendment Act 2017 (2017 No 34).

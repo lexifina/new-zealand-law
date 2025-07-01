@@ -47,7 +47,7 @@
 ## History
 
 - Section 79(1): amended, on 7 November 2018, by section 16 of the Land Transport Amendment Act 2016 (2016 No 77).
-- Section 79(1): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 79(1): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 79(2): amended, on 1 November 2009, by section 20(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 79(2)﻿(a): amended, on 5 November 2011, by section 39(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 79(2)﻿(b): amended, on 5 November 2011, by section 39(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

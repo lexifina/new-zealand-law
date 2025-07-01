@@ -22,7 +22,7 @@
 
 ## History
 
-- Section 270: added, on 29 June 2009, by section 32(16) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 270: added, on 29 June 2009, by section 32(16) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 270(1): amended, on 23 April 2014, by section 5(a) of the Land Transport Amendment Act 2014 (2014 No 22).
 - Section 270(1): amended, on 23 April 2014, by section 5(b) of the Land Transport Amendment Act 2014 (2014 No 22).
 - Section 270(2): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

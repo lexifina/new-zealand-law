@@ -20,4 +20,4 @@
 - Section 146(1): amended, on 1 October 2008, pursuant to section 116(d) of the Policing Act 2008 (2008 No 72).
 - Section 146(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 146(1): amended, on 22 June 2005, by section 74 of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 146(1): amended, on 19 December 2001, by section 11 of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 146(1): amended, on 19 December 2001, by section 11 of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).

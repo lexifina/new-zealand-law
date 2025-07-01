@@ -56,7 +56,7 @@
 - Section 199A(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 199A(2)﻿(ca): inserted, on 1 March 2024, by section 32(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 199A(2)﻿(da): inserted, on 1 March 2024, by section 32(2) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
-- Section 199A(3): repealed, on 1 October 2017, by section 88(1) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 199A(3): repealed, on 1 October 2017, by section 88(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 199A(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 199A(4)﻿(b): replaced, on 1 October 2017, by section 88(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 199A(5)﻿(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

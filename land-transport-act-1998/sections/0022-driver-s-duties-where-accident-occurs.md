@@ -48,4 +48,4 @@
 - Section 22(4): amended, on 1 March 2024, by section 5(4)﻿(b) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 22(4)﻿(aa): inserted, on 1 March 2024, by section 5(5) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 22(5): amended, on 1 October 2008, by section 124(3) of the Policing Act 2008 (2008 No 72).
-- Section 22(8): added, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 22(8): added, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).

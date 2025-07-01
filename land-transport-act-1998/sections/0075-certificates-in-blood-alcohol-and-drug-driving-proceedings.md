@@ -64,17 +64,17 @@
 - Section 75(2): substituted, on 5 November 2011, by section 36(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 75(2): amended, on 7 November 2018, by section 14(1) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 75(3): amended, on 7 November 2018, by section 14(2)﻿(a) of the Land Transport Amendment Act 2016 (2016 No 77).
-- Section 75(3): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 75(3): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 75(3)﻿(a): amended, on 7 November 2018, by section 14(2)﻿(b) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 75(3)﻿(b): amended, on 7 November 2018, by section 14(2)﻿(a) of the Land Transport Amendment Act 2016 (2016 No 77).
-- Section 75(3)﻿(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 75(3)﻿(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 75(3)﻿(c): substituted, on 5 November 2011, by section 36(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 75(3)﻿(c): amended, on 7 November 2018, by section 14(2)﻿(b) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 75(4): amended, on 7 November 2018, by section 14(3) of the Land Transport Amendment Act 2016 (2016 No 77).
-- Section 75(4): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 75(4): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 75(4)﻿(b): amended, on 30 November 2022, by section 66(1) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 75(4)﻿(b): amended, on 5 November 2011, by section 36(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 75(4)﻿(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 75(4)﻿(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 75(4)﻿(c): substituted, on 5 November 2011, by section 36(4) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 75(5)﻿(a): amended, on 30 November 2022, by section 66(2) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 75(5)﻿(a): amended, on 5 November 2011, by section 36(5) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

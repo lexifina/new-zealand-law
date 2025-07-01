@@ -36,7 +36,7 @@
 
 ## History
 
-- Section 36A: inserted, on 2 May 2003, by section 6 of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 36A: inserted, on 2 May 2003, by section 6 of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 36A(2): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 36A(2A): inserted, on 1 July 2018, by section 11(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 36A(3): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

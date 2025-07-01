@@ -29,7 +29,7 @@
 
 ## History
 
-- Section 75A: inserted, on 29 December 2001, by section 8 of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 75A: inserted, on 29 December 2001, by section 8 of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 75A(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 75A(5): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 75A(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

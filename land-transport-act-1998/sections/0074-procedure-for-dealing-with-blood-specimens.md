@@ -53,7 +53,7 @@
 - Section 74(3): amended, on 30 November 2022, by section 65(1) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 74(3): amended, on 5 November 2011, by section 35(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(4): amended, on 7 November 2018, by section 13 of the Land Transport Amendment Act 2016 (2016 No 77).
-- Section 74(4): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 74(4): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 74(4)﻿(a): amended, on 30 November 2022, by section 65(2) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 74(4)﻿(a): amended, on 5 November 2011, by section 35(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(4)﻿(b): amended, on 5 November 2011, by section 35(4) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

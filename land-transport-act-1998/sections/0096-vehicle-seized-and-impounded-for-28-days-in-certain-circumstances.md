@@ -180,26 +180,26 @@
 
 ## History
 
-- Section 96 heading: amended, on 2 May 2003, by section 8(1) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 96 heading: amended, on 2 May 2003, by section 8(1) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 96(1)﻿(ba): inserted, on 10 September 2012, by section 59(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 96(1)﻿(c): amended, on 1 March 2024, by section 12(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96(1)﻿(c): amended, on 16 January 2006, by section 50(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(1)﻿(d): replaced, on 11 March 2023, by section 29 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 96(1AA): inserted, on 1 December 2009, by section 22(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(1AAB): inserted, on 5 April 2023, by section 16 of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
-- Section 96(1A): inserted, on 2 May 2003, by section 8(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 96(1A): inserted, on 2 May 2003, by section 8(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 96(1A): amended, on 1 December 2009, by section 22(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(1AB): repealed, on 1 March 2024, by section 12(2) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
-- Section 96(1B): inserted, on 2 May 2003, by section 8(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
-- Section 96(1C): inserted, on 2 May 2003, by section 8(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
-- Section 96(1D): inserted, on 2 May 2003, by section 8(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 96(1B): inserted, on 2 May 2003, by section 8(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 96(1C): inserted, on 2 May 2003, by section 8(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 96(1D): inserted, on 2 May 2003, by section 8(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 96(1E): inserted, on 16 January 2006, by section 50(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(1E): amended, on 1 March 2024, by section 12(3) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96(1E): amended, on 1 March 2024, by section 12(4) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96(2): amended, on 1 March 2024, by section 12(4) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96(2)﻿(a)﻿(i): amended, on 1 December 2009, by section 22(4) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(2)﻿(a)﻿(ia): inserted, on 1 March 2024, by section 12(5) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
-- Section 96(2)﻿(a)﻿(iia): inserted, on 2 May 2003 by section 8(3) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 96(2)﻿(a)﻿(iia): inserted, on 2 May 2003 by section 8(3) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 96(2)﻿(c): replaced, on 1 March 2024, by section 12(6) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96(2)﻿(d): replaced, on 1 March 2024, by section 12(6) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96(2)﻿(da): inserted, on 1 March 2024, by section 12(6) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
@@ -227,4 +227,4 @@
 - Section 96(8)﻿(b): amended, on 1 April 2021, by section 90(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 96(8)﻿(b): amended, on 16 January 2006, by section 50(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(8)﻿(b)﻿(i): amended, on 1 April 2021, by section 90(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 96(9): added, on 2 May 2003, by section 8(5) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 96(9): added, on 2 May 2003, by section 8(5) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).

@@ -40,7 +40,7 @@
 
 ## History
 
-- Section 241: added, on 29 June 2009, by section 32(4) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 241: added, on 29 June 2009, by section 32(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 241(1): amended, on 1 March 2024, by section 36(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 241(2): amended, on 1 March 2024, by section 36(2) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 241(4): amended, on 1 March 2024, by section 36(3)﻿(a) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).

@@ -121,7 +121,7 @@
 - Section 167(1)﻿(e)﻿(iv): amended, on 11 August 2017, by section 60(1)﻿(a) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 167(1)﻿(e)﻿(iv): amended, on 11 August 2017, by section 60(1)﻿(b) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 167(1)﻿(f): amended, on 11 August 2017, by section 60(2) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 167(1)﻿(fa): inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+- Section 167(1)﻿(fa): inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 167(1)﻿(i): substituted, on 10 May 2011, by section 87(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 167(1)﻿(i): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 167(1)﻿(ia): inserted, on 10 May 2011, by section 87(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

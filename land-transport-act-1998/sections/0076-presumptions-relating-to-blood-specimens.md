@@ -14,4 +14,4 @@
 
 - Section 76(1)﻿(c): amended, on 7 November 2018, by section 15 of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 76(1)﻿(c): amended, on 5 November 2011, by section 37 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 76(1)﻿(c): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 76(1)﻿(c): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

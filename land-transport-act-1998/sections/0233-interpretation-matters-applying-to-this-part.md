@@ -72,7 +72,7 @@
 
 ## History
 
-- Section 233: added, on 29 June 2009, by section 32(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 233: added, on 29 June 2009, by section 32(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 233(1) *accident insurance levy*: amended, on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 233(1) *enforcement authority* paragraph (b): replaced, on 1 April 2021, by section 126 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 233(1) *moped*: repealed, on 10 May 2011, by section 96(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

@@ -8,5 +8,5 @@
 
 - Section 145(1): amended, on 1 November 2023, by section 29(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 145(1): amended, on 1 July 2017, by section 19(1) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
-- Section 145(1): amended, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+- Section 145(1): amended, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 145(2): replaced, on 1 November 2023, by section 29(2) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).

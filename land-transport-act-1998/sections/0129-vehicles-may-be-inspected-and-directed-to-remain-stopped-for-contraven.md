@@ -28,7 +28,7 @@
 
 ## History
 
-- Section 129(1): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 129(1): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 129(2A): inserted, on 11 August 2017, by section 94 of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 129(2B): inserted, on 11 August 2017, by section 94 of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 129(2C): inserted, on 11 August 2017, by section 94 of the Land Transport Amendment Act 2017 (2017 No 34).

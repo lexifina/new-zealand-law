@@ -77,7 +77,7 @@
 ## History
 
 - Section 64(1): amended, on 7 November 2018, by section 8 of the Land Transport Amendment Act 2016 (2016 No 77).
-- Section 64(1): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 64(1): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 64(1AA): inserted, on 1 December 2014, by section 7 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 64(1A): inserted, on 1 November 2009, by section 13 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 64(1A): amended, on 11 March 2023, by section 16(1) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
@@ -86,11 +86,11 @@
 - Section 64(1AB): inserted, on 11 March 2023, by section 16(2) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 64(1B): inserted, on 1 November 2009, by section 13 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 64(2): amended, on 11 March 2023, by section 16(3) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
-- Section 64(2): amended, on 29 December 2001, by section 5(1) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 64(2): amended, on 29 December 2001, by section 5(1) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 64(3): substituted, on 7 August 2011, by section 28 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 64(3)﻿(a)﻿(iii): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 64(3)﻿(b)﻿(iii): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 64(3A): inserted, on 22 June 2005, by section 35 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 64(3A)﻿(a): amended, on 11 March 2023, by section 16(4) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
-- Section 64(4)﻿(a): amended, on 29 December 2001, by section 5(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 64(4)﻿(a): amended, on 29 December 2001, by section 5(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 64(6): inserted, on 11 March 2023, by section 16(5) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).

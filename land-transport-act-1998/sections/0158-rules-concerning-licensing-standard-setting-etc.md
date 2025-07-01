@@ -95,7 +95,7 @@
 ## History
 
 - Section 158(1)﻿(a)﻿(ia): inserted, on 23 February 2022, by section 6 of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
-- Section 158(1)﻿(a)﻿(ix): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 158(1)﻿(a)﻿(ix): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 158(1)﻿(b)﻿(vi)﻿(A): amended, on 22 June 2005, by section 76(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 158(1)﻿(b)﻿(vi)﻿(C): amended, on 1 October 2017, by section 87(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 158(1)﻿(b)﻿(vii): substituted, on 10 May 2011, by section 82 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

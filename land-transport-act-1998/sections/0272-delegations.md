@@ -38,5 +38,5 @@
 
 ## History
 
-- Section 272: added, on 29 June 2009, by section 32(17) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 272: added, on 29 June 2009, by section 32(17) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 272(2): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

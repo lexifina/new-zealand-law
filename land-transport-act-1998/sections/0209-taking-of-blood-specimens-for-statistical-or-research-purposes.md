@@ -21,7 +21,7 @@
 ## History
 
 - Section 209(1): amended, on 7 November 2018, by section 20 of the Land Transport Amendment Act 2016 (2016 No 77).
-- Section 209(1): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 209(1): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 209(1)﻿(b): amended, on 11 March 2023, by section 38 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 209(2): amended, on 11 March 2023, by section 38 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 209(2): amended, on 1 August 2007, by section 216 of the Evidence Act 2006 (2006 No 69).

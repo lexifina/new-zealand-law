@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 131(1)﻿(a)﻿(i): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
-- Section 131(1)﻿(a)﻿(ii): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
-- Section 131(2): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 131(1)﻿(a)﻿(i): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 131(1)﻿(a)﻿(ii): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 131(2): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 131(4): amended, on 1 April 2021, by section 106 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

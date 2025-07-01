@@ -23,5 +23,5 @@
 - Section 13(1): replaced, on 11 March 2023, by section 6 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 13(2): replaced, on 11 March 2023, by section 6 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 13(3): amended, on 7 November 2018, by section 5 of the Land Transport Amendment Act 2016 (2016 No 77).
-- Section 13(3): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 13(4)﻿(a): amended, on 2 May 2003, by section 4 of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 13(3): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 13(4)﻿(a): amended, on 2 May 2003, by section 4 of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).

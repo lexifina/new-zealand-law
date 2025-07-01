@@ -8,13 +8,13 @@
 
 - **(2)** The charges are,—
 
-  - **(a)** from 1 January 2023,—
+  - **(a)** from 1 January 2023,—
 
     - **(i)** $22.50 per gram of carbon dioxide in excess multiplied by the number of used vehicles in the fleet; and
 
     - **(ii)** $45.00 per gram of carbon dioxide in excess multiplied by the number of new vehicles in the fleet; and
 
-  - **(b)** from 1 January 2025,—
+  - **(b)** from 1 January 2025,—
 
     - **(i)** $33.75 per gram of carbon dioxide in excess multiplied by the number of used vehicles in the fleet; and
 

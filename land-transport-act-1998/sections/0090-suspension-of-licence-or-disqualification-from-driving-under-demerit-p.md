@@ -38,7 +38,7 @@
 - Section 90(2): amended, on 11 August 2017, by section 91(2)﻿(b) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 90(2)﻿(a): amended, on 1 April 2021, by section 81(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 90(2)﻿(b): amended, on 1 April 2021, by section 81(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 90(3): amended, on 11 August 2017, by section 91(3) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 90(3): amended, on 11 August 2017, by section 91(3) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 90(3)﻿(a): amended, on 11 August 2017, by section 91(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 90(3)﻿(b): amended, on 1 April 2021, by section 81(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 90(5): amended, on 11 August 2017, by section 91(4) of the Land Transport Amendment Act 2017 (2017 No 34).

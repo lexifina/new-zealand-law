@@ -32,9 +32,9 @@
 
 ## History
 
-- Section 130 heading: amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
-- Section 130(1)﻿(a): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
-- Section 130(2): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
-- Section 130(2)﻿(b): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
-- Section 130(3)﻿(a): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 130 heading: amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 130(1)﻿(a): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 130(2): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 130(2)﻿(b): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 130(3)﻿(a): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 130(5): amended, on 1 April 2021, by section 105 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

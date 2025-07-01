@@ -26,5 +26,5 @@
 
 ## History
 
-- Section 22A: inserted, on 2 May 2003, by section 5 of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 22A: inserted, on 2 May 2003, by section 5 of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 22A(3A): inserted, on 1 December 2009, by section 7 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).

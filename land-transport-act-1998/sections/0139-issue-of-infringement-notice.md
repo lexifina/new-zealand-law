@@ -82,10 +82,10 @@
 - Section 139(6A): inserted, on 1 March 2024, by section 25(5) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 139(7): repealed, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 139(8): inserted, on 1 March 2024, by section 25(6) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
-- Section 139(8) heading: repealed, on 20 October 2022, by section 139(13).
-- Section 139(8): repealed, on 20 October 2022, by section 139(13).
-- Section 139(9): repealed, on 20 October 2022, by section 139(13).
-- Section 139(10): repealed, on 20 October 2022, by section 139(13).
-- Section 139(11): repealed, on 20 October 2022, by section 139(13).
-- Section 139(12): repealed, on 20 October 2022, by section 139(13).
-- Section 139(13): repealed, on 20 October 2022, by section 139(13).
+- Section 139(8) heading: repealed, on 20 October 2022, by section 139(13).
+- Section 139(8): repealed, on 20 October 2022, by section 139(13).
+- Section 139(9): repealed, on 20 October 2022, by section 139(13).
+- Section 139(10): repealed, on 20 October 2022, by section 139(13).
+- Section 139(11): repealed, on 20 October 2022, by section 139(13).
+- Section 139(12): repealed, on 20 October 2022, by section 139(13).
+- Section 139(13): repealed, on 20 October 2022, by section 139(13).

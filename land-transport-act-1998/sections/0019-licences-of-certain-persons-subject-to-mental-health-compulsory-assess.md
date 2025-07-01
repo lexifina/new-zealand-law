@@ -31,13 +31,13 @@
 ## History
 
 - Section 19(1)﻿(a): amended, on 1 April 2021, by section 27(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 19(1)﻿(a): amended, on 1 December 2004, by section 10 of the Land Transport Amendment Act 2004 (2004 No 96).
+- Section 19(1)﻿(a): amended, on 1 December 2004, by section 10 of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 19(3)﻿(a): amended, on 1 April 2021, by section 27(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 19(3)﻿(a): amended, on 1 December 2004, by section 10 of the Land Transport Amendment Act 2004 (2004 No 96).
+- Section 19(3)﻿(a): amended, on 1 December 2004, by section 10 of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 19(4): amended, on 1 April 2021, by section 27(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 19(4): amended, on 1 December 2004, by section 10 of the Land Transport Amendment Act 2004 (2004 No 96).
+- Section 19(4): amended, on 1 December 2004, by section 10 of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 19(5): amended, on 1 April 2021, by section 27(4) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 19(5): amended, on 1 December 2004, by section 10 of the Land Transport Amendment Act 2004 (2004 No 96).
+- Section 19(5): amended, on 1 December 2004, by section 10 of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 19(7): amended, on 1 April 2021, by section 27(5) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 19(7): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 19(7): amended, on 1 December 2004, by section 10 of the Land Transport Amendment Act 2004 (2004 No 96).
+- Section 19(7): amended, on 1 December 2004, by section 10 of the Land Transport Amendment Act 2004 (2004 No 96).

@@ -21,10 +21,10 @@
 - Section 18 heading: amended, on 1 April 2021, by section 26(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 18 heading: amended, on 7 November 2018, by section 6(1) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 18(1): amended, on 7 November 2018, by section 6(2) of the Land Transport Amendment Act 2016 (2016 No 77).
-- Section 18(1): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 18(1): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 18(2): amended, on 1 April 2021, by section 26(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 18(2): amended, on 7 November 2018, by section 6(3) of the Land Transport Amendment Act 2016 (2016 No 77).
-- Section 18(2): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 18(2): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 18(3): amended, on 7 November 2018, by section 6(4) of the Land Transport Amendment Act 2016 (2016 No 77).
-- Section 18(3): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 18(3): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 18(4): repealed, on 10 May 2011, by section 9 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

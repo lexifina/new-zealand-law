@@ -83,12 +83,12 @@
 - Section 95(1)﻿(c)﻿(i): amended, on 1 March 2024, by section 11 of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 95(1)﻿(c)﻿(i): amended, on 1 April 2021, by section 89 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 95(1)﻿(c)﻿(ii): amended, on 1 March 2024, by section 11 of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
-- Section 95(1A): inserted, on 29 December 2001, by section 10(1) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 95(1A): inserted, on 29 December 2001, by section 10(1) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 95(1A): amended, on 16 January 2006, by section 49(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 95(1A)﻿(b): amended, on 16 January 2006, by section 49(4) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 95(2)﻿(b): amended, on 11 August 2017, by section 92(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 95(2)﻿(c): amended, on 11 August 2017, by section 92(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 95(6)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
-- Section 95(8): added, on 29 December 2001, by section 10(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 95(8): added, on 29 December 2001, by section 10(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 95(8)﻿(a): amended, on 16 January 2006, by section 49(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 95(9): added, on 10 May 2011, by section 57(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

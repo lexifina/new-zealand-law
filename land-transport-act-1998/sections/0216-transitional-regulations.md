@@ -20,6 +20,6 @@
 
 ## History
 
-- Section 216(1)﻿(b): amended, on 29 June 2009, by section 28 of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 216(1)﻿(b): amended, on 29 June 2009, by section 28 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 216(1)﻿(d): added, on 22 June 2005, by section 88 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 216(2): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

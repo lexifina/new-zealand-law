@@ -45,33 +45,33 @@
 - Section 73 heading: amended, on 7 November 2018, by section 12(1) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 73(1): amended, on 7 November 2018, by section 12(2)﻿(a) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 73(1)﻿(a): amended, on 7 November 2018, by section 12(2)﻿(b) of the Land Transport Amendment Act 2016 (2016 No 77).
-- Section 73(1)﻿(a): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 73(1)﻿(a): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 73(1)﻿(b): amended, on 7 November 2018, by section 12(2)﻿(b) of the Land Transport Amendment Act 2016 (2016 No 77).
-- Section 73(1)﻿(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 73(1)﻿(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 73(2): amended, on 7 November 2018, by section 12(3)﻿(a) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 73(2)﻿(a): amended, on 7 November 2018, by section 12(3)﻿(b) of the Land Transport Amendment Act 2016 (2016 No 77).
-- Section 73(2)﻿(a): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 73(2)﻿(a): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 73(2)﻿(b): amended, on 7 November 2018, by section 12(3)﻿(b) of the Land Transport Amendment Act 2016 (2016 No 77).
-- Section 73(2)﻿(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 73(2)﻿(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 73(3): amended, on 7 November 2018, by section 12(4)﻿(a) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 73(3): amended, on 7 November 2018, by section 12(4)﻿(b) of the Land Transport Amendment Act 2016 (2016 No 77).
-- Section 73(3): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 73(3): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 73(3)﻿(a): amended, on 7 November 2018, by section 12(4)﻿(a) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 73(3)﻿(a): amended, on 5 November 2011, by section 34(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 73(3)﻿(a): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 73(3)﻿(a): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 73(3)﻿(b): amended, on 7 November 2018, by section 12(4)﻿(a) of the Land Transport Amendment Act 2016 (2016 No 77).
-- Section 73(3)﻿(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 73(3)﻿(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 73(4): amended, on 7 November 2018, by section 12(5) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 73(4): amended, on 5 November 2011, by section 34(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 73(4): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 73(4): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 73(5): amended, on 7 November 2018, by section 12(6) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 73(5): amended, on 5 November 2011, by section 34(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 73(5): amended, on 22 June 2005, by section 37(a) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 73(5): amended, on 22 June 2005, by section 37(b) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 73(5): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 73(5): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 73(5)﻿(a): substituted, on 1 November 2009, by section 17 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 73(5)﻿(a): amended, on 7 November 2018, by section 12(7) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 73(6): amended, on 7 November 2018, by section 12(8) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 73(7): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 73(7): amended, on 5 November 2011, by section 34(4) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 73(7): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 73(7): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).

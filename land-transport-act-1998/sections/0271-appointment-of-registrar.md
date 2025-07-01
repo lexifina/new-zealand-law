@@ -4,5 +4,5 @@ Nothing in this Part prevents the Minister from appointing the Agency or the Dir
 
 ## History
 
-- Section 271: added, on 29 June 2009, by section 32(17) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 271: added, on 29 June 2009, by section 32(17) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 271: amended, on 1 April 2021, by section 127 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

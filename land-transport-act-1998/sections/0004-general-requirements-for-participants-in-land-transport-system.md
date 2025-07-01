@@ -18,6 +18,6 @@
 
 ## History
 
-- Section 4(3): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 4(3): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 4(4): amended, on 1 April 2021, by section 25 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 4(4): amended, on 1 October 2007, by section 5 of the Land Transport Amendment Act 2005 (2005 No 77).

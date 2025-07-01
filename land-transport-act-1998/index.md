@@ -665,6 +665,8 @@
 - [Section 167AAB: Ministers may appoint independent experts for purposes of section 167AAA](sections/0167aab-ministers-may-appoint-independent-experts-for-purposes-of-section-167a.md)
 - [Section 167A: Regulations imposing fees and charges for purposes of clean vehicle discount scheme](sections/0167a-regulations-imposing-fees-and-charges-for-purposes-of-clean-vehicle-di.md) *(repealed)*
 - [Section 167B: Regulations setting fees and charges for purpose of Part 13 (clean vehicle standard) requirements to import vehicles with zero carbon dioxide emissions](sections/0167b-regulations-setting-fees-and-charges-for-purpose-of-part-13-clean-vehi.md)
+- [Section 167BA: Regulations relating to cost recovery for administering Part 13 (clean vehicle standard)](sections/0167ba-regulations-relating-to-cost-recovery-for-administering-part-13-clean.md)
+- [Section 167BB: Regulations relating to power of Registrar and Director if fee or charge unpaid](sections/0167bb-regulations-relating-to-power-of-registrar-and-director-if-fee-or-char.md)
 - [Section 167C: Regulations for purposes of Part 13 (clean vehicle standard)](sections/0167c-regulations-for-purposes-of-part-13-clean-vehicle-standard.md)
 - [Section 168: Regulations relating to fees and charges for land transport](sections/0168-regulations-relating-to-fees-and-charges-for-land-transport.md)
 - [Section 168AAA: Regulations relating to register of land transport records](sections/0168aaa-regulations-relating-to-register-of-land-transport-records.md)
@@ -805,13 +807,13 @@
 
 > Part 14 heading: substituted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: repealed, on 1 December 2004, by section 11(1)﻿(f) of the Land Transport Amendment Act 2004 (2004 No 96).
+> Heading: repealed, on 1 December 2004, by section 11(1)﻿(f) of the Land Transport Amendment Act 2004 (2004 No 96).
 
-> Heading: repealed, on 1 December 2004, by section 11(1)﻿(h) of the Land Transport Amendment Act 2004 (2004 No 96).
+> Heading: repealed, on 1 December 2004, by section 11(1)﻿(h) of the Land Transport Amendment Act 2004 (2004 No 96).
 
 > Heading: inserted, on 1 September 2020, by section 123 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
-> Heading: repealed, on 1 December 2004, by section 11(1)﻿(i) of the Land Transport Amendment Act 2004 (2004 No 96).
+> Heading: repealed, on 1 December 2004, by section 11(1)﻿(i) of the Land Transport Amendment Act 2004 (2004 No 96).
 
 - [Section 184: Land Transport Safety Authority of New Zealand continued](sections/0184-land-transport-safety-authority-of-new-zealand-continued.md) *(repealed)*
 - [Section 185: Authority to be Crown entity](sections/0185-authority-to-be-crown-entity.md) *(repealed)*
@@ -910,9 +912,9 @@
 
 ### Part 17: Motor vehicle registration and licensing
 
-> Part 17: added, on 29 June 2009, by section 32(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+> Part 17: added, on 29 June 2009, by section 32(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 
-> Heading: added, on 29 June 2009, by section 32(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+> Heading: added, on 29 June 2009, by section 32(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 > Heading: inserted, on 1 May 2011, by section 32(2) of the Land Transport Amendment Act 2009 (2009 No 17).
 
@@ -928,11 +930,11 @@
 
 > Heading: inserted, on 1 May 2011, by section 32(15) of the Land Transport Amendment Act 2009 (2009 No 17).
 
-> Heading: added, on 29 June 2009, by section 32(16) of the Land Transport Amendment Act 2009 (2009 No 17).
+> Heading: added, on 29 June 2009, by section 32(16) of the Land Transport Amendment Act 2009 (2009 No 17).
 
-> Heading: added, on 29 June 2009, by section 32(17) of the Land Transport Amendment Act 2009 (2009 No 17).
+> Heading: added, on 29 June 2009, by section 32(17) of the Land Transport Amendment Act 2009 (2009 No 17).
 
-> Heading: added, on 29 June 2009, by section 32(17) of the Land Transport Amendment Act 2009 (2009 No 17).
+> Heading: added, on 29 June 2009, by section 32(17) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 > Heading: inserted, on 1 May 2011, by section 32(18) of the Land Transport Amendment Act 2009 (2009 No 17).
 

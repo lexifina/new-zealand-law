@@ -34,8 +34,8 @@
 
 - Section 52(1)﻿(aa): repealed, on 11 August 2017, by section 40(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 52(1)﻿(a): amended, on 16 January 2006, by section 30(2) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 52(1)﻿(a): amended, on 2 May 2003, by section 7(a) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
-- Section 52(1)﻿(b): amended, on 2 May 2003, by section 7(b) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 52(1)﻿(a): amended, on 2 May 2003, by section 7(a) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 52(1)﻿(b): amended, on 2 May 2003, by section 7(b) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 52(1)﻿(c): amended, on 11 August 2017, by section 40(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 52(3): repealed, on 11 August 2017, by section 40(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 52(4): repealed, on 11 August 2017, by section 40(1) of the Land Transport Amendment Act 2017 (2017 No 34).

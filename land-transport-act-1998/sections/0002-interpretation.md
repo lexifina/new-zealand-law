@@ -286,10 +286,6 @@
 
   - **(d)** any other offence against this Act or any other enactment that is specified as an infringement offence against this Act (other than an offence that carries a penalty of imprisonment or mandatory disqualification from holding or obtaining a driver licence)
 
-  **large passenger service** means a passenger service provided in a large passenger service vehicle
-
-  **large passenger service licence** means a licence granted or deemed to be granted under subpart 3 of Part 4A that authorises its holder to carry on a large passenger service
-
   **land transport** means transport on land by any means and the infrastructure facilitating such transport; and includes rail, surface-effect vehicles, and harbour ferries
 
   **land transport Act** means—
@@ -317,6 +313,10 @@
   - **(a)** registers kept under this Act, the Railways Act 2005, or the Road User Charges Act 2012; and
 
   - **(b)** other information and records relating to vehicle and operator licensing kept by the Agency
+
+  **large passenger service** means a passenger service provided in a large passenger service vehicle
+
+  **large passenger service licence** means a licence granted or deemed to be granted under subpart 3 of Part 4A that authorises its holder to carry on a large passenger service
 
   **large passenger service vehicle** means any passenger service vehicle that is designed or adapted to carry more than 12 persons (including the driver)
 
@@ -978,7 +978,7 @@
 - Section 2(1) *control*: amended, on 1 October 2017, by section 61(2)﻿(c) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *controlled drug*: repealed (without coming into force), on 1 November 2009, by section 4(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 2(1) *court*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
-- Section 2(1) *convert*: inserted, on 1 March 2024, by section 4(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 2(1) *convert*: inserted, on 1 March 2024, by section 4(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 2(1) *cruising*: inserted, on 1 December 2009, by section 4(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 2(1) *cumulative work day*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *cumulative work period*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -1090,12 +1090,12 @@
 - Section 2(1) *passenger service licence*: repealed, on 1 October 2017, by section 61(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *passenger service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *passive breath-testing device*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 2(1) *performance agreement*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Amendment Act 2004 (2004 No 96).
+- Section 2(1) *performance agreement*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) *permanent speed limit*: replaced, on 1 September 2020, by section 24(12) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *point-to-point average speed system*: inserted, on 1 March 2024, by section 4(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 2(1) *positive*: replaced, on 11 March 2023, by section 4(3) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 2(1) *positive evidential breath test*: repealed, on 7 August 2011, by section 4(9) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 2(1) *premises*: amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 2(1) *premises*: amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *prescription medicine*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *proceedings*: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) *qualifying bylaw*: inserted, on 1 December 2009, by section 4(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
@@ -1104,17 +1104,17 @@
 - Section 2(1) *qualifying drug*: inserted, on 1 November 2009, by section 4(3) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 2(1) *qualifying drug* paragraph (a): replaced, on 11 March 2023, by section 4(4) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 2(1) *qualifying offence*: inserted, on 1 July 2018, by section 5(4) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 2(1) *rail operator*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
-- Section 2(1) *rail participant*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
-- Section 2(1) *rail service operator*: repealed, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
-- Section 2(1) *rail service vehicle*: repealed, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
-- Section 2(1) *rail vehicle*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
-- Section 2(1) *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) *rail operator*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 2(1) *rail participant*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 2(1) *rail service operator*: repealed, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 2(1) *rail service vehicle*: repealed, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 2(1) *rail vehicle*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 2(1) *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *regional land transport strategy*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *register of motor vehicles*: substituted, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *registered*: amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 2(1) *registered medical practitioner*: repealed, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2(1) *registered optometrist*: repealed, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *registered medical practitioner*: repealed, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *registered optometrist*: repealed, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *Registrar*: inserted, on 1 December 2009, by section 4(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 2(1) *Registrar*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2(1) *rental service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -1128,27 +1128,27 @@
 - Section 2(1) *second oral fluid test*: inserted, on 11 March 2023, by section 4(1) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 2(1) *secondary legislation*: repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *service*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) *service charter*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Amendment Act 2004 (2004 No 96).
+- Section 2(1) *service charter*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) *small passenger service*: inserted, on 1 October 2017, by section 61(7) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *small passenger service licence*: inserted, on 1 October 2017, by section 61(7) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *small passenger service operator*: inserted, on 1 October 2017, by section 61(7) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *small passenger service vehicle*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) *special vehicle lane*: inserted, on 28 June 2006, by section 4(2) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
+- Section 2(1) *special vehicle lane*: inserted, on 28 June 2006, by section 4(2) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
 - Section 2(1) *speed limit*: replaced, on 1 September 2020, by section 24(13) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *stationary vehicle offence*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *stationary vehicle offence* paragraph (a): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *taxi*: repealed, on 1 October 2017, by section 61(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *taxi service*: repealed, on 1 October 2017, by section 61(4) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 2(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *tolerance level*: inserted, on 11 March 2023, by section 4(1) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
-- Section 2(1) *toll*: inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
-- Section 2(1) *toll offence*: inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+- Section 2(1) *toll*: inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+- Section 2(1) *toll offence*: inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) *towage fee*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *towage fee*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *traction engine*: inserted, on 22 June 2005, by section 4(4) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) *traction engine* paragraph (b): substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 2(1) *traction engine* paragraph (b): substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 2(1) *Transit* and *Transit New Zealand*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 2(1) *transport instrument*: inserted, on 1 April 2021, by section 4 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 2(1) *transport instrument*: inserted, on 1 April 2021, by section 4 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 2(1) *transport service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *transport service* paragraph (b)﻿(i): substituted, on 10 May 2011, by section 4(13) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *transport service driver*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -1161,7 +1161,7 @@
 - Section 2(1) *unlisted qualifying drug*: inserted, on 11 March 2023, by section 4(1) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 2(1) *vehicle* paragraph (c)﻿(iv): repealed, on 22 June 2005, by section 4(11) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *vehicle* paragraph (c)﻿(viii): amended, on 22 June 2005, by section 4(12) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) *vehicle* paragraph (c)﻿(x): added, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 2(1) *vehicle* paragraph (c)﻿(x): added, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *vehicle recovery service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *vehicle recovery service* paragraph (b)﻿(vii): amended, on 1 April 2021, by section 24(14) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *vehicle recovery service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).

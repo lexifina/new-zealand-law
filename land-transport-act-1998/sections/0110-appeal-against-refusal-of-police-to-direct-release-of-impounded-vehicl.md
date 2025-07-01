@@ -24,5 +24,5 @@
 - Section 110(1A): inserted, on 1 December 2009, by section 28 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 110(1A): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 110(1B): inserted, on 1 December 2009, by section 28 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 110(2): amended, on 2 May 2003, by section 10(1) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
-- Section 110(3): substituted, on 2 May 2003, by section 10(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 110(2): amended, on 2 May 2003, by section 10(1) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 110(3): substituted, on 2 May 2003, by section 10(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).

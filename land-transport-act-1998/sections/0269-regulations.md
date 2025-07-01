@@ -178,7 +178,7 @@
 
 ## History
 
-- Section 269: added, on 29 June 2009, by section 32(16) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 269: added, on 29 June 2009, by section 32(16) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 269(1)﻿(a)﻿(iii): replaced, on 11 August 2017, by section 101(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 269(1)﻿(a)﻿(iiia): inserted, on 11 August 2017, by section 101(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 269(1)﻿(h): replaced, on 11 August 2017, by section 101(2) of the Land Transport Amendment Act 2017 (2017 No 34).

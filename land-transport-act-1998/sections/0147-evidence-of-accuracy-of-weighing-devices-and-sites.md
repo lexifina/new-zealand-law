@@ -45,11 +45,11 @@
 - Section 147(1): amended, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
 - Section 147(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(vii) of the Policing Act 2008 (2008 No 72).
 - Section 147(1): amended, on 1 October 2008, pursuant to section 116(d) of the Policing Act 2008 (2008 No 72).
-- Section 147(1): amended, on 19 December 2001, by section 12 of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 147(1): amended, on 19 December 2001, by section 12 of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 147(2)﻿(b)﻿(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 147(2)﻿(b)﻿(ii): amended, on 1 October 2008, pursuant to section 116(a)﻿(vii) of the Policing Act 2008 (2008 No 72).
 - Section 147(2)﻿(b)﻿(ii): amended, on 1 October 2008, pursuant to section 116(d) of the Policing Act 2008 (2008 No 72).
 - Section 147(3): repealed, on 11 August 2017, by section 55(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 147(7): amended, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
-- Section 147(7): amended, on 19 December 2001, by section 12 of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 147(7): amended, on 19 December 2001, by section 12 of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 147(8): inserted, on 11 August 2017, by section 55(2) of the Land Transport Amendment Act 2017 (2017 No 34).

@@ -23,6 +23,8 @@ See also PCO editorial conventions for consolidations.
 
 Land Transport (Clean Vehicle Standard) Amendment Act 2024
 
+Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9): section 14
+
 Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66):
 Part 1
 
@@ -74,8 +76,6 @@ Local Government Act 2002 Amendment Act 2019 (2019 No 54): section 38
 
 Courts Matters Act 2018 (2018 No 50):
 Part 4 subpart 9
-
-Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15): section 8
 
 Land Transport (Facilitated Cost-sharing Arrangement Maximum Reimbursement) Notice 2017 (LI 2017/274): clause 3
 

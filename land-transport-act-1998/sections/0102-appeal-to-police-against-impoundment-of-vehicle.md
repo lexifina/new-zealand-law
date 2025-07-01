@@ -76,7 +76,7 @@
 - Section 102(1)﻿(b): replaced, on 1 March 2024, by section 18(2) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 102(1)﻿(c): amended, on 1 March 2024, by section 18(3) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 102(1)﻿(d): amended, on 1 March 2024, by section 18(3) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
-- Section 102(1)﻿(e): amended, on 2 May 2003, by section 9(1) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 102(1)﻿(e): amended, on 2 May 2003, by section 9(1) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 102(1)﻿(f): replaced, on 1 March 2024, by section 18(4) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 102(1)﻿(g): replaced, on 1 March 2024, by section 18(4) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 102(1)﻿(ga): inserted, on 11 August 2017, by section 43(3) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -85,7 +85,7 @@
 - Section 102(1)﻿(h): added, on 1 October 2007, by section 56(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 102(1)﻿(h): amended, on 1 March 2024, by section 18(3) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 102(2): amended, on 1 December 2009, by section 27(3) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 102(3): substituted, on 2 May 2003, by section 9(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 102(3): substituted, on 2 May 2003, by section 9(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 102(3)﻿(a): amended, on 1 March 2024, by section 18(7)﻿(a) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 102(3)﻿(a): amended, on 1 March 2024, by section 18(7)﻿(b) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 102(3)﻿(b): amended, on 1 March 2024, by section 18(8) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).

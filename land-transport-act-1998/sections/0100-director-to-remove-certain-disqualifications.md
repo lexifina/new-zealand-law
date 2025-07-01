@@ -22,7 +22,7 @@
 - Section 100(1): amended, on 1 April 2021, by section 93(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 100(1)﻿(a)﻿(i): amended, on 1 April 2021, by section 93(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 100(1)﻿(a)﻿(i): amended, on 7 November 2018, by section 18 of the Land Transport Amendment Act 2016 (2016 No 77).
-- Section 100(1)﻿(a)﻿(i): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48)
+- Section 100(1)﻿(a)﻿(i): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48)
 - Section 100(1)﻿(a)﻿(ii): amended, on 1 April 2021, by section 93(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 100(1)﻿(b): repealed, on 16 January 2006, by section 55(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 100(2): amended, on 1 April 2021, by section 93(4) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

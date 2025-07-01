@@ -43,4 +43,4 @@
 - Section 77(3): replaced, on 1 December 2014, by section 13 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 77(3A): inserted, on 1 December 2014, by section 13 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 77(3B): inserted, on 1 December 2014, by section 13 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
-- Section 77(5): repealed, on 29 December 2001, by section 9(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 77(5): repealed, on 29 December 2001, by section 9(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
