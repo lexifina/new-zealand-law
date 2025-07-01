@@ -180,7 +180,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(ab)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 
-- **(b)** a day in the period beginning on 25 December in any year and ending with 15 January in the following year.
+- **(b)** a day in the period beginning on 25 December in any year and ending with 15 January in the following year.
 
 ## History
 
@@ -213,8 +213,8 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 4 *State services*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 4 *Taumata Arowai*: inserted, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
-- Section 4 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 4 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 4 *transition period*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
-- Section 4 *unitary authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 4 *unitary authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 4 *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 4 *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).

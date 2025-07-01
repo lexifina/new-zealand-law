@@ -24,7 +24,7 @@
 
 ## History
 
-- Section 20(1)﻿(b): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 20(1)﻿(b): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Section 20(1)﻿(c): replaced, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 20(1)﻿(d): replaced, at 9.59 pm on 29 November 2016, by section 11(1) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 20(1A): inserted, at 9.59 pm on 29 November 2016, by section 11(2) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).

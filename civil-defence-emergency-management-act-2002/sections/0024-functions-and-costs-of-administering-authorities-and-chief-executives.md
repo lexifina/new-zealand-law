@@ -11,4 +11,4 @@
 ## History
 
 - Section 24(2): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 24(2): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 24(2): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
