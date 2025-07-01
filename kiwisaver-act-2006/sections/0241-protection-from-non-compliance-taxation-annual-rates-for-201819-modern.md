@@ -6,7 +6,7 @@ Non-compliance with an enactment related to securities is ignored if the non-com
 
 - **(b)** relates to a product disclosure statement, or to information lodged on the relevant disclosure register, under the Financial Markets Conduct Act 2013; and
 
-- **(c)** the period of the non-compliance ends before 1 September 2019.
+- **(c)** the period of the non-compliance ends before 1 September 2019.
 
 ## History
 

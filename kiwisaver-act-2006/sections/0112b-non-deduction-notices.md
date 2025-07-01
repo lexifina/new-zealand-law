@@ -9,6 +9,6 @@
 
 ## History
 
-- Section 112B: inserted (with effect on 1 July 2012), on 2 November 2012, by section 235 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 112B: inserted (with effect on 1 July 2012), on 2 November 2012, by section 235 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 112B(1): amended, on 1 July 2019, by section 318 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 112B(3): amended, on 1 April 2020, by section 45 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

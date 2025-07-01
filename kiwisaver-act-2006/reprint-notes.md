@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Taxation (Budget Measures) Act 2025 (2025 No 26): sections 18–26
+
 Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): sections 242–245
 
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): sections 170, 171
@@ -34,7 +36,7 @@ Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): sections 192, 193
 
-Secondary Legislation Act 2021 (2021 No 7): section 3
+Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Public Service Act 2020 (2020 No 40): section 135
 

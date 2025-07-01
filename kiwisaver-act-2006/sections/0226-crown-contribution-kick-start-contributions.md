@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 226 heading: amended, on 2 November 2012, by section 236 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 226 heading: amended, on 2 November 2012, by section 236 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 226(1): repealed (with effect at 2 pm on 21 May 2015), on 27 May 2015, by section 5 of the KiwiSaver Budget Measures Act 2015 (2015 No 55).
 - Section 226(1A): inserted (with effect on 1 July 2007), on 19 December 2007, by section 98(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 226(1B): replaced (with effect on 1 May 2015), on 27 May 2015, by section 4(2) of the KiwiSaver Budget Measures Act 2015 (2015 No 55).

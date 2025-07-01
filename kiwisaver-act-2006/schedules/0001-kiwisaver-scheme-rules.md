@@ -94,7 +94,7 @@ The KiwiSaver scheme rules apply to all KiwiSaver schemes.
 
 > Schedule 1 clause 3(2): amended, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
-> Schedule 1 clause 3(2): amended (with effect on 1 July 2012), on 2 November 2012, by section 238(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+> Schedule 1 clause 3(2): amended (with effect on 1 July 2012), on 2 November 2012, by section 238(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 ## 4: Withdrawal age
 
@@ -130,7 +130,7 @@ The KiwiSaver scheme rules apply to all KiwiSaver schemes.
 
   **grandparented member**—
 
-  - **(a)** means a member for whom 1 of the following dates is before 1 July 2019:
+  - **(a)** means a member for whom 1 of the following dates is before 1 July 2019:
 
     - **(i)** the date on which the member first became a member of a KiwiSaver scheme:
 

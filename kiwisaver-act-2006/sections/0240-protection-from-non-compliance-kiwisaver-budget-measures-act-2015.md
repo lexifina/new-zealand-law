@@ -4,13 +4,13 @@ Non-compliance with either **financial markets legislation**, as defined in sect
 
 - **(a)** relates to a prospectus that is registered under the Securities Act 1978 and,—
 
-  - **(i)** the prospectus is registered on or before 21 May 2015; and
+  - **(i)** the prospectus is registered on or before 21 May 2015; and
 
   - **(ii)** the issuer takes reasonable steps to ensure that copies of the prospectus that are distributed on or after 22 July 2015 by or on behalf of the issuer include or are accompanied by written notice of the effect of the enactment of the KiwiSaver Budget Measures Act 2015; or
 
 - **(b)** relates to an investment statement under the Securities Act 1978 and,—
 
-  - **(i)** the investment statement is dated on or before 21 May 2015; and
+  - **(i)** the investment statement is dated on or before 21 May 2015; and
 
   - **(ii)** the issuer takes reasonable steps to ensure that copies of the investment statement that are distributed on or after 22 July 2015 by or on behalf of the issuer include or are accompanied by written notice of the effect of the enactment of the KiwiSaver Budget Measures Act 2015; or
 

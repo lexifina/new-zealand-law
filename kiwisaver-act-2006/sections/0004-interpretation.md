@@ -248,7 +248,7 @@
 
   **QROPS** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-  **QROPS accumulation**, in relation to a member of a KiwiSaver scheme, means the net value of the amount of the foreign superannuation withdrawal derived by the member from an interest in a superannuation scheme constituted in the United Kingdom and reinvested in the KiwiSaver scheme in accordance with section CF 3(2)﻿(b) of the Income Tax Act 2007 before 17 June 2015, whether directly or through 1 or more of the following:
+  **QROPS accumulation**, in relation to a member of a KiwiSaver scheme, means the net value of the amount of the foreign superannuation withdrawal derived by the member from an interest in a superannuation scheme constituted in the United Kingdom and reinvested in the KiwiSaver scheme in accordance with section CF 3(2)﻿(b) of the Income Tax Act 2007 before 17 June 2015, whether directly or through 1 or more of the following:
 
   - **(a)** a KiwiSaver scheme:
 
@@ -319,7 +319,7 @@
 - Section 4(1) *administration manager*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *assessment*: inserted, on 30 March 2022, by section 246(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 4(1) *Australian complying superannuation scheme*: replaced, on 8 December 2021, by section 192(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
-- Section 4(1) *benefit*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 4(1) *benefit*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) *complying superannuation fund*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *contributions holiday*: repealed, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 4(1) *Crown contribution*: substituted, on 1 July 2007, by section 58 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
@@ -329,7 +329,7 @@
 - Section 4(1) *deduction rate*: substituted, on 1 April 2008, by section 27(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *default investment product*: amended, on 1 December 2014, by section 75(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *default KiwiSaver provider*: amended, on 1 December 2014, by section 75(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4(1) *default KiwiSaver provider*: amended, on 1 May 2011, by section 4(1) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 4(1) *default KiwiSaver provider*: amended, on 1 May 2011, by section 4(1) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) *default KiwiSaver scheme*: amended, on 1 December 2014, by section 75(5) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *defined benefit scheme member*: inserted, on 1 April 2008, by section 27(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *defined benefit scheme member* paragraph (a): amended, on 1 December 2014, by section 75(6) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -374,7 +374,7 @@
 - Section 4(1) *Minister*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *net value* paragraph (b): amended, on 1 April 2025, by section 242(3)﻿(a) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 4(1) *net value* paragraph (b): amended, on 1 April 2025, by section 242(3)﻿(b) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
-- Section 4(1) *New Zealand resident*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 4(1) *New Zealand resident*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) *nominated person*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *nominee*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *non-deduction notice*: inserted (with effect on 1 July 2012), on 2 November 2012, by section 228 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

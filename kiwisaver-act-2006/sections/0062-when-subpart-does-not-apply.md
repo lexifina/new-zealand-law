@@ -13,5 +13,5 @@ This subpart does not apply to an employer in respect of an employee, or to a pa
 ## History
 
 - Section 62(b): amended, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 62(bb): inserted (with effect on 1 July 2012), on 2 November 2012, by section 230 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 62(bb): inserted (with effect on 1 July 2012), on 2 November 2012, by section 230 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 62(c): amended (with effect on 1 July 2007), on 19 December 2007, by section 48 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

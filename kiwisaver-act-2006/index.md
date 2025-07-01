@@ -533,6 +533,7 @@
 - [Section 241: Protection from non-compliance: Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019](sections/0241-protection-from-non-compliance-taxation-annual-rates-for-201819-modern.md)
 - [Section 242: Protection from non-compliance: KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019](sections/0242-protection-from-non-compliance-kiwisaver-oranga-tamariki-guardians-ame.md)
 - [Section 243: Protection from non-compliance: Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020](sections/0243-protection-from-non-compliance-taxation-kiwisaver-student-loans-and-re.md)
+- [Section 244: Protection for non-compliance: Taxation (Budget Measures) Act 2025](sections/0244-protection-for-non-compliance-taxation-budget-measures-act-2025.md)
 
 ### Schedules
 

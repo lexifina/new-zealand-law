@@ -13,5 +13,5 @@
 ## History
 
 - Section 46(2): amended, on 19 December 2007, by section 41(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 46(3): substituted, on 21 May 2007, by section 62 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 46(3): substituted, on 21 May 2007, by section 62 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 46(3)﻿(b): amended, on 19 December 2007, by section 41(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

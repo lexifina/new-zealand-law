@@ -2,7 +2,7 @@
 
 - **(1)** A person who is less than 18 years may only opt in in accordance with this section.
 
-- **(2)** A person who is less than 16 years may opt in if all their guardians contract directly with a provider, in the name of the person.
+- **(2)** A person who is less than 16 years may opt in if a guardian contracts directly with a provider, in the name of the person.
   If the provider accepts the person, then the person is treated as—
 
   - **(a)** contracting directly with the provider; and
@@ -42,6 +42,7 @@
 
 - Section 35(1): substituted, on 7 September 2010, by section 182 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 35(2): substituted, on 7 September 2010, by section 182 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 35(2): amended, on 1 July 2025, by section 243 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 35(2)﻿(b): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 35(3): replaced, on 27 August 2019, by section 5(1) of the KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019 (2019 No 45).
 - Section 35(4): added, on 7 September 2010, by section 182 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

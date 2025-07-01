@@ -26,10 +26,10 @@
 
 - Section 6(1)﻿(a): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 6(1)﻿(a): amended, on 1 April 2008, by section 29(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 6(1)﻿(a): amended, on 21 May 2007, by section 59 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 6(1)﻿(a)﻿(i): added, on 21 May 2007, by section 59 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 6(1)﻿(a)﻿(ii): added, on 21 May 2007, by section 59 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 6(1)﻿(a)﻿(iii): added, on 21 May 2007, by section 59 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 6(1)﻿(a): amended, on 21 May 2007, by section 59 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 6(1)﻿(a)﻿(i): added, on 21 May 2007, by section 59 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 6(1)﻿(a)﻿(ii): added, on 21 May 2007, by section 59 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 6(1)﻿(a)﻿(iii): added, on 21 May 2007, by section 59 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 6(1)﻿(b): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 6(2)﻿(a): amended, on 1 May 2011, by section 6 of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 6(2)﻿(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

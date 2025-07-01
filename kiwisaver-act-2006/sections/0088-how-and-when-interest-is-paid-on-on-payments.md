@@ -5,4 +5,4 @@ Interest that is payable under section 84 on an amount of contribution that is o
 ## History
 
 - Section 88: amended, on 1 April 2020, by section 30 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section 88: amended, on 2 November 2012, by section 233 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 88: amended, on 2 November 2012, by section 233 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

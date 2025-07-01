@@ -29,7 +29,7 @@
 ## History
 
 - Section 101B: inserted, on 1 April 2008, by section 65 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 101B(4): substituted, on 15 December 2008, by section 47 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 101B(4A): inserted, on 15 December 2008, by section 47 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 101B(5): substituted, on 10 September 2008, by section 10 of the Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 (2008 No 58).
-- Section 101B(5)﻿(b): repealed, on 16 December 2008, by section 10 of the Employment Relations Amendment Act 2008 (2008 No 106).
+- Section 101B(4): substituted, on 15 December 2008, by section 47 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 101B(4A): inserted, on 15 December 2008, by section 47 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 101B(5): substituted, on 10 September 2008, by section 10 of the Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 (2008 No 58).
+- Section 101B(5)﻿(b): repealed, on 16 December 2008, by section 10 of the Employment Relations Amendment Act 2008 (2008 No 106).

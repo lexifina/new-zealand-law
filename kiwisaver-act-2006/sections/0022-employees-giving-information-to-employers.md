@@ -27,8 +27,8 @@
 - Section 22(1)﻿(ab): inserted, on 1 April 2020, by section 7 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 22(1)﻿(c)﻿(i): replaced, on 1 April 2019, by section 376(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 22(1)﻿(c)﻿(ii): amended, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 22(1)﻿(c)﻿(ii): amended (with effect on 1 July 2012), on 2 November 2012, by section 229 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 22(1)﻿(c)﻿(iii): inserted (with effect on 1 July 2012), on 2 November 2012, by section 229 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 22(1)﻿(c)﻿(ii): amended (with effect on 1 July 2012), on 2 November 2012, by section 229 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 22(1)﻿(c)﻿(iii): inserted (with effect on 1 July 2012), on 2 November 2012, by section 229 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2): amended, on 1 April 2019, by section 376(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 22(3): added, on 7 September 2010, by section 177(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 22(3): amended, on 1 April 2019, by section 376(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

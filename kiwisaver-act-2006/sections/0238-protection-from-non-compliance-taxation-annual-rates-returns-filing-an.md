@@ -8,4 +8,4 @@ If an effect of the enactment of sections 166, 231, and 234 of the Taxation (Ann
 
 ## History
 
-- Section 238: inserted, on 2 November 2012, by section 237 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 238: inserted, on 2 November 2012, by section 237 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

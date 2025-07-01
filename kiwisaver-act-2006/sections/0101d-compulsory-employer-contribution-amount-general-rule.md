@@ -64,7 +64,7 @@
 - Section 101D(5)﻿(b)﻿(i): amended, on 1 May 2011, by section 10 of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 101D(5)﻿(b)﻿(iii)﻿(B): amended (with effect on 1 April 2008), on 6 October 2009, by section 726(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 101D(5)﻿(b)﻿(iii)﻿(C): added (with effect on 1 April 2008), on 6 October 2009, by section 726(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 101D(5)﻿(c)﻿(i): amended, on 1 October 2008, pursuant to section 116(a)﻿(vii) of the Policing Act 2008 (2008 No 72).
+- Section 101D(5)﻿(c)﻿(i): amended, on 1 October 2008, pursuant to section 116(a)﻿(vii) of the Policing Act 2008 (2008 No 72).
 - Section 101D(6): amended, on 1 December 2014, by section 88(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 101D(8)﻿(b): amended, on 1 December 2014, by section 88(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 101D(8)﻿(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 726(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
