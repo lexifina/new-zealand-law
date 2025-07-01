@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Invest New Zealand Act 2025 (2025 No 33): section 18
+
 New Zealand Productivity Commission Act Repeal Act 2024 (2024 No 1): section 12
 
 Integrity Sport and Recreation Act 2023 (2023 No 48): section 71

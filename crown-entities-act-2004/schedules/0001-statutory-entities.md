@@ -109,6 +109,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Government Superannuation Fund Authority |  | ✓ | ✓ | ✓ | ✓ |  | ✓ |
 | Guardians of New Zealand Superannuation |  |  |  |  |  |  |  |
 | Heritage New Zealand Pouhere Taonga |  |  |  |  |  |  | ✓ |
+| Invest New Zealand |  |  |  |  |  |  |  |
 | Museum of New Zealand Te Papa Tongarewa Board |  |  |  |  |  |  |  |
 | New Zealand Artificial Limb Service |  |  |  |  |  |  |  |
 | New Zealand Film Commission |  |  |  |  |  |  | ✓ |
@@ -133,6 +134,8 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 > Schedule 1 Part 2 Families Commission: repealed, on 30 June 2018, by section 11 of the Families Commission Act Repeal Act 2018 (2018 No 10).
 
 > Schedule 1 Part 2 Heritage New Zealand Pouhere Taonga: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+> Schedule 1 Part 2 Invest New Zealand: inserted, on 1 July 2025, by section 18 of the Invest New Zealand Act 2025 (2025 No 33).
 
 > Schedule 1 Part 2 Mental Health Commission: repealed, on 1 July 2012, by section 7(2) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
 
