@@ -30,8 +30,14 @@
 
   - **(n)** a description of how the board has assessed the matter under paragraph (m); and
 
+  - **(na)** the financial statements of the depositor compensation fund, and the statement of responsibility and audit report for those statements, required under subpart 9 of Part 6 of the Deposit Takers Act 2023; and
+
   - **(o)** any matters that relate to or affect the Bank’s operations that the Bank is otherwise required, or has undertaken, or wishes to report on in its annual report.
 
 - **(2)** The annual report must provide the information that is necessary to enable an informed assessment to be made of the Bank’s operations and performance for that financial year, including an assessment of the Bank’s progress in relation to its strategic intentions as set out in the most recent statement of intent.
 
 - **(3)** An annual report must be in writing, be dated, and be signed on behalf of the board by 2 members.
+
+## History
+
+- Section 240(1)﻿(na): inserted, on 1 July 2025, by section 484 of the Deposit Takers Act 2023 (2023 No 35).

@@ -23,7 +23,7 @@ See also PCO editorial conventions for consolidations.
 
 Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023
 
-Deposit Takers Act 2023 (2023 No 35): sections 479(3), 495(1)
+Deposit Takers Act 2023 (2023 No 35): sections 479(3), 484, 495(1)
 
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
 

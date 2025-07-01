@@ -8,6 +8,8 @@
 
   - **(b)** otherwise applies with any necessary modifications.
 
+- **(2A)** This section is subject to section 256 of the Deposit Takers Act 2023, which provides for consolidation of financial information about the Depositor Compensation Fund only if consolidation is required by applicable financial reporting standards.
+
 - **(3)** In this section,—
 
   **relevant time**, in relation to a statement or report, means—
@@ -31,3 +33,7 @@
   - **(f)** annual financial statements (*see* section 244)
 
   **subsidiary** means a subsidiary within the meaning of paragraph (b) or (c) of the definition of Bank group in section 215(1).
+
+## History
+
+- Section 248(2A): inserted, on 1 July 2025, by section 495(1) of the Deposit Takers Act 2023 (2023 No 35).
