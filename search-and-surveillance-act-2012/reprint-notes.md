@@ -28,6 +28,8 @@ Part 2 subpart 2
 
 European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): section 87
 
+Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9): section 14
+
 Water Services Acts Repeal Act 2024 (2024 No 2): section 12(1)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
