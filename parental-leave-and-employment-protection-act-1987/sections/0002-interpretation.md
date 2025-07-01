@@ -124,47 +124,47 @@
 
 ## History
 
-- Section 2(1): substituted, on 15 May 1991, by section 2(1) of the Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28).
+- Section 2(1): substituted, on 15 May 1991, by section 2(1) of the Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28).
 - Section 2(1) *6-month employment test*: inserted, on 1 April 2016, by section 6(9) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 2(1) *12-month employment test*: inserted, on 1 April 2016, by section 6(9) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 2(1) *chief executive*: inserted, on 1 July 2002, by section 7(4) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) *chief executive*: inserted, on 1 July 2002, by section 7(4) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 2(1) *Chief of Defence Force*: inserted, on 1 April 2016, by section 6(9) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 2(1) *company*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
-- Section 2(1) *contract of employment*: repealed, on 1 July 2002, by section 22 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 2(1) *court*: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 2(1) *department*: inserted, on 1 July 2002, by section 7(4) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) *contract of employment*: repealed, on 1 July 2002, by section 22 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) *court*: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 2(1) *department*: inserted, on 1 July 2002, by section 7(4) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 2(1) *employee*: replaced, on 1 April 2016, by section 6(1) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 2(1) *employment agreement*: inserted, on 1 July 2002, by section 22 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 2(1) *Employment Relations Authority*: inserted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 2(1) *Employment Tribunal*: repealed, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 2(1) *expected date of delivery*: substituted, on 1 July 2002, by section 10 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) *employment agreement*: inserted, on 1 July 2002, by section 22 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) *Employment Relations Authority*: inserted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 2(1) *Employment Tribunal*: repealed, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 2(1) *expected date of delivery*: substituted, on 1 July 2002, by section 10 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 2(1) *extended leave* paragraph (b): amended, on 1 April 2016, by section 6(2) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 2(1) *extended leave* paragraph (b): amended, on 1 July 2002, by section 7(5) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 2(1) *extended leave* paragraph (b)﻿(ii): amended, on 1 July 2002, by section 22 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) *extended leave* paragraph (b): amended, on 1 July 2002, by section 7(5) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) *extended leave* paragraph (b)﻿(ii): amended, on 1 July 2002, by section 22 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 2(1) *keeping-in-touch day*: inserted, on 1 April 2016, by section 6(9) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 2(1) *maternity leave*: repealed, on 1 April 2016, by section 6(3) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *member of the Armed Forces*: inserted, on 1 April 2016, by section 6(9) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 2(1) *midwife*: substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2(1) *Minister*: inserted, on 1 July 2002, by section 7(4) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) *midwife*: substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *Minister*: inserted, on 1 July 2002, by section 7(4) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 2(1) *negotiated carer leave*: inserted, on 1 April 2016, by section 6(9) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 2(1) *parental leave* paragraph (a): substituted, on 1 July 2006, by section 8(1) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 2(1) *parental leave* paragraph (a): substituted, on 1 July 2006, by section 8(1) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 2(1) *parental leave* paragraph (a)﻿(i): amended, on 1 April 2016, by section 6(4) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 2(1) *parental leave* paragraph (a)﻿(ii): amended, on 1 April 2016, by section 6(5) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 2(1) *parental leave* paragraph (ab): inserted, on 1 July 2006, by section 8(1) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 2(1) *parental leave* paragraph (ab): inserted, on 1 July 2006, by section 8(1) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 2(1) *parental leave* paragraph (b): replaced, on 1 April 2016, by section 6(6) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 2(1) *parental leave payment threshold test*: inserted, on 1 April 2016, by section 6(9) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 2(1) *partner*: inserted, on 26 April 2005, by section 3(1) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 2(1) *partner*: inserted, on 26 April 2005, by section 3(1) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 2(1) *partner’s leave*: inserted, on 1 April 2016, by section 6(9) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 2(1) *partner’s/paternity leave*: repealed, on 1 April 2016, by section 6(7) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 2(1) *paternity leave*: repealed, on 1 July 2002, by section 21 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) *paternity leave*: repealed, on 1 July 2002, by section 21 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 2(1) *primary carer*: inserted, on 1 April 2016, by section 6(9) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 2(1) *primary carer leave*: inserted, on 1 April 2016, by section 6(9) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 2(1) *self-employed*: inserted, on 1 July 2006, by section 8(2) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 2(1) *self-employed*: inserted, on 1 July 2006, by section 8(2) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 2(1) *self-employed person*: replaced, on 1 April 2016, by section 6(8) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 2(1) *spouse*: substituted, on 26 April 2005, by section 3(2) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 2(1) *State employee*: repealed, on 1 July 2002, by section 14(3) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 2(1) *State services*: repealed, on 1 July 2002, by section 14(3) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 2(1) *union*: substituted, on 1 July 2002, by section 7(3) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) *spouse*: substituted, on 26 April 2005, by section 3(2) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 2(1) *State employee*: repealed, on 1 July 2002, by section 14(3) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) *State services*: repealed, on 1 July 2002, by section 14(3) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) *union*: substituted, on 1 July 2002, by section 7(3) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 2(2): repealed, on 1 April 2016, by section 6(10) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 2(3): repealed, on 1 April 2016, by section 6(10) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).

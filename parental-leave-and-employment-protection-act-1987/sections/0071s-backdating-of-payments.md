@@ -4,4 +4,4 @@ The first payment of a parental leave payment includes an amount in respect of t
 
 ## History
 
-- Section 71S: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71S: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).

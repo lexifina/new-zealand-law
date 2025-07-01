@@ -20,7 +20,7 @@
 
 ## History
 
-- Section 42(2): substituted, on 1 April 2004, by section 91(2) of the Holidays Act 2003 (2003 No 129).
+- Section 42(2): substituted, on 1 April 2004, by section 91(2) of the Holidays Act 2003 (2003 No 129).
 - Section 42(2): amended, on 1 April 2016, by section 40 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 42(2): amended, on 1 April 2011, by section 18 of the Holidays Amendment Act 2010 (2010 No 126).
-- Section 42(3): repealed, on 1 April 2004, by section 91(2) of the Holidays Act 2003 (2003 No 129).
+- Section 42(3): repealed, on 1 April 2004, by section 91(2) of the Holidays Act 2003 (2003 No 129).

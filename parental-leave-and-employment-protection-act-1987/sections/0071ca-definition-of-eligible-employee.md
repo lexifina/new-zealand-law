@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 71CA: inserted, on 1 July 2006, by section 23 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71CA: inserted, on 1 July 2006, by section 23 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71CA(1): replaced, on 1 April 2016, by section 52 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).

@@ -27,11 +27,11 @@
 ## History
 
 - Section 32(1)﻿(a): amended, on 1 April 2016, by section 36(1) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 32(1)﻿(a): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 32(1)﻿(b): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 32(1)﻿(c): amended, on 1 July 2002, by section 22 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 32(1)﻿(c): amended, on 15 May 1991, by section 3 of the Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28).
-- Section 32(1)﻿(c)﻿(ii): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 32(1)﻿(a): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 32(1)﻿(b): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 32(1)﻿(c): amended, on 1 July 2002, by section 22 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 32(1)﻿(c): amended, on 15 May 1991, by section 3 of the Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28).
+- Section 32(1)﻿(c)﻿(ii): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 32(1)﻿(d): replaced, on 1 April 2016, by section 36(2) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 32(2): inserted, on 1 April 2016, by section 36(3) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 32(2)﻿(a): amended, on 1 July 2020, by section 20 of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).

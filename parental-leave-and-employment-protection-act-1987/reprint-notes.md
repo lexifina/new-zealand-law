@@ -21,11 +21,14 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10):
+Part 7
+
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
-Public Service Act 2020 (2020 No 40): section 135
+Public Service Act 2020 (2020 No 40): section 135
 
 Education and Training Act 2020 (2020 No 38): section 668
 
@@ -59,7 +62,7 @@ Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed 
 
 Parental Leave and Employment Protection Amendment Act 2005
 
-State Sector Amendment Act (No 2) 2004 (2004 No 114): section 19(1)
+State Sector Amendment Act (No 2) 2004 (2004 No 114): section 19(1)
 
 Parental Leave and Employment Protection Amendment Act 2004
 

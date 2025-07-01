@@ -4,4 +4,4 @@ Where any parental leave complaint comes before the Employment Relations Authori
 
 ## History
 
-- Section 59: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 59: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).

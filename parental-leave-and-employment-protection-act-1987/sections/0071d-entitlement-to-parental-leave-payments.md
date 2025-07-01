@@ -24,9 +24,12 @@
 
 - **(2A)** Subsection (2) does not apply to a person who is a primary carer under section 7(1)﻿(b)﻿(iii).
 
+- **(2B)** Despite subsection (1), a person who is the primary carer under section 7(1)﻿(c) is entitled to a parental leave payment under this Part if the person stops working as an eligible employee or an eligible self-employed person within a reasonable period after becoming the primary carer.
+
 - **(3)** This section is subject to sections 71F to 71IA (restrictions on parental leave payments and making an application for payment).
 
 ## History
 
 - Section 71D: replaced, on 1 April 2016, by section 58 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71D(2A): inserted, on 13 January 2020, by section 20 of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
+- Section 71D(2B): inserted, on 1 July 2025, by section 51 of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).

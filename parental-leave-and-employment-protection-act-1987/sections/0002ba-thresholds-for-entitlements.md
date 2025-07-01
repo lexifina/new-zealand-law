@@ -40,6 +40,12 @@
 
     - **(ii)** the first date on which the self-employed person, or his or her spouse or partner becomes the primary carer in respect of the child (in any other case).
 
+- **(5)** Section 72A applies to the parental leave payment threshold test if it is necessary to ascertain whether the employee meets the requirements of the duration of employment specified in subsection (4)﻿(a).
+
+- **(6)** Section 71CB applies to the parental leave payment threshold test if it is necessary to ascertain whether the self-employed person meets the requirements of the duration of self-employment specified in subsection (4)﻿(b).
+
 ## History
 
 - Section 2BA: inserted, on 1 April 2016, by section 12 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 2BA(5): inserted, on 1 July 2025, by section 48 of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Section 2BA(6): inserted, on 1 July 2025, by section 48 of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).

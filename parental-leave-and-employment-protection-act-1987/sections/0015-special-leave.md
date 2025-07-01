@@ -8,4 +8,4 @@
 
 - Section 15(1): amended, on 1 April 2016, by section 24 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 15(2): amended, on 1 April 2016, by section 24 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 15(2): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 15(2): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).

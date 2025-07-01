@@ -52,7 +52,7 @@
 
 ### Part 2: Partner’s leave
 
-> Part 2 heading: substituted, on 1 July 2002, by section 21 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+> Part 2 heading: substituted, on 1 July 2002, by section 21 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 > Part 2 heading: amended, on 1 April 2016, by section 25 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 
@@ -207,13 +207,13 @@
 
 ### Part 7: Remedies available to employees
 
-> Heading: inserted, on 1 July 2002, by section 18 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+> Heading: inserted, on 1 July 2002, by section 18 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
-> Heading: amended, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+> Heading: amended, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
-> Heading: inserted, on 1 July 2006, by section 20 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+> Heading: inserted, on 1 July 2006, by section 20 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
-> Heading: inserted, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+> Heading: inserted, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
 - [Section 55: Interim order](sections/0055-interim-order.md)
 - [Section 56: Parental leave complaints](sections/0056-parental-leave-complaints.md)
@@ -251,31 +251,31 @@
 
 ### Part 7A: Payment for parental leave
 
-> Part 7A: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+> Part 7A: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
-> Heading: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+> Heading: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
-> Heading: inserted, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+> Heading: inserted, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
 > Heading: inserted, on 1 April 2016, by section 57 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 
-> Heading: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+> Heading: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 > Heading: inserted, on 1 April 2016, by section 58 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 
-> Heading: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+> Heading: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
-> Heading: amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+> Heading: amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 
-> Heading: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+> Heading: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
-> Heading: inserted, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+> Heading: inserted, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
 > Heading: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 > Heading: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
-> Heading: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+> Heading: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 
 *Preliminary provisions*

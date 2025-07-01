@@ -8,6 +8,6 @@
 
 ## History
 
-- Section 71U: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71U: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 71U(1): replaced, on 1 April 2016, by section 73 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71U(1A): repealed, on 1 April 2016, by section 73 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).

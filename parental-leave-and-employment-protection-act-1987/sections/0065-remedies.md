@@ -10,4 +10,4 @@ In the case of any alleged breach of any of the provisions of this Act, any deci
 
 ## History
 
-- Section 65: amended, on 1 July 2002, by section 16 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 65: amended, on 1 July 2002, by section 16 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).

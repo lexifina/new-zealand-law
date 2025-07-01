@@ -50,5 +50,5 @@
 
 ## History
 
-- Section 71DA: replaced, on 1 April 2016, by section 58 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 71DA: replaced, on 1 April 2016, by section 58 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71DA(5A): inserted, on 1 June 2017, by section 9 of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).

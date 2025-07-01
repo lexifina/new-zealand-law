@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 4: substituted, on 1 July 2002, by section 9 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 4: substituted, on 1 July 2002, by section 9 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 4(4): amended, on 1 April 2016, by section 13 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).

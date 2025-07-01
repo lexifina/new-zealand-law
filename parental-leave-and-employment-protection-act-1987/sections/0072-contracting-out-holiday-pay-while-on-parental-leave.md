@@ -10,6 +10,6 @@
 
 ## History
 
-- Section 72: substituted, on 1 July 2002, by section 19(1) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 72(1)﻿(b): repealed, on 1 April 2004, by section 91(2) of the Holidays Act 2003 (2003 No 129).
-- Section 72(2): repealed, on 1 April 2004, by section 91(2) of the Holidays Act 2003 (2003 No 129).
+- Section 72: substituted, on 1 July 2002, by section 19(1) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 72(1)﻿(b): repealed, on 1 April 2004, by section 91(2) of the Holidays Act 2003 (2003 No 129).
+- Section 72(2): repealed, on 1 April 2004, by section 91(2) of the Holidays Act 2003 (2003 No 129).

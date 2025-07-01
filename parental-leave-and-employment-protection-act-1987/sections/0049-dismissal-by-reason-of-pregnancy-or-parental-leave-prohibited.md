@@ -31,5 +31,5 @@
 ## History
 
 - Section 49(1)﻿(b)﻿(ii): replaced, on 1 April 2016, by section 42(1) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 49(2)﻿(b)﻿(i): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 49(2)﻿(b)﻿(i): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 49(2)﻿(b)﻿(ii): replaced, on 1 April 2016, by section 42(2) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).

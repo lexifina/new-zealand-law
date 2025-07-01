@@ -18,4 +18,4 @@ Where an employee resumes service with the same employer at the end of a period 
 
 ## History
 
-- Section 43(b)﻿(i): amended, on 1 July 2002, by section 22 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 43(b)﻿(i): amended, on 1 July 2002, by section 22 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).

@@ -4,9 +4,9 @@
 
   - **(a)** in the case of a child born to the person or to the person’s spouse or partner,—
 
-    - **(i)** the expected date of delivery of the child is on or after 1 July 2020; or
+    - **(i)** the expected date of delivery of the child is on or after 1 July 2020; or
 
-    - **(ii)** the child is born on or after 1 July 2020; or
+    - **(ii)** the child is born on or after 1 July 2020; or
 
   - **(b)** in any other case, the person or his or her spouse or partner becomes the primary carer in respect of a child on or after 1 July 2020.
 

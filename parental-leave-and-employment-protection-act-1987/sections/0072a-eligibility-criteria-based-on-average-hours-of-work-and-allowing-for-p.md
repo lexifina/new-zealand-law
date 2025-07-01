@@ -26,8 +26,8 @@
 
 ## History
 
-- Section 72A: inserted, on 1 July 2002, by section 20 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 72A: inserted, on 1 July 2002, by section 20 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 72A(1): repealed, on 1 April 2016, by section 77(1) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 72A(2)﻿(c): amended on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Section 72A(2)﻿(d): substituted, on 1 April 2004, by section 15 of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
+- Section 72A(2)﻿(d): substituted, on 1 April 2004, by section 15 of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
 - Section 72A(2)﻿(e): amended, on 1 April 2016, by section 77(2) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).

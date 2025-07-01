@@ -20,6 +20,8 @@
 
 - **(5)** If an employee takes a period of partner’s leave, the period of extended leave to which the employee and his or her spouse or partner are entitled in accordance with this Act is not reduced.
 
+- **(5A)** Any week in relation to which a preterm baby payment is made to a person is in addition to, and must not be counted when determining, the duration of extended leave under this section.
+
 - **(6)** The period of extended leave to which an employee and his or her spouse or partner are entitled is not increased by the number of hours worked by the employee or his or her spouse or partner on a keeping-in-touch day in accordance with section 71CE(2) or 71DB(2).
 
 - **(7)** This section is subject to the other provisions of this Act.
@@ -28,3 +30,4 @@
 
 - Section 26: replaced, on 1 April 2016, by section 33 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 26(3): amended, on 1 July 2020, by section 19 of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 26(5A): inserted, on 1 July 2025, by section 50 of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).

@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 17: replaced, on 1 April 2016, by section 26 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 17: replaced, on 1 April 2016, by section 26 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).

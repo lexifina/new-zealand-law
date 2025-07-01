@@ -20,13 +20,13 @@ In this Part, unless the context otherwise requires,—
 
 ## History
 
-- Section 71C: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 71C *eligible employee*: substituted, on 1 July 2006, by section 22(2) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 71C *eligible self-employed person*: inserted, on 1 July 2006, by section 22(1) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71C: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71C *eligible employee*: substituted, on 1 July 2006, by section 22(2) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71C *eligible self-employed person*: inserted, on 1 July 2006, by section 22(1) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71C *employee’s average weekly earnings*: repealed, on 1 April 2016, by section 51(1) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71C *employee’s average weekly income from work*: inserted, on 1 April 2016, by section 51(1) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 71C *net income*: inserted, on 1 July 2006, by section 22(1) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 71C *net income*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 71C *net income*: inserted, on 1 July 2006, by section 22(1) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71C *net income*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 71C *ordinary weekly pay*: inserted, on 1 July 2006, by section 22(1) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71C *ordinary weekly pay*: amended, on 1 April 2016, by section 51(2) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71C *parental leave*: substituted, on 1 July 2006, by section 22(2) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
