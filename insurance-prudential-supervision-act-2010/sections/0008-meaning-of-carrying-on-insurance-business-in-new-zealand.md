@@ -20,7 +20,9 @@
 
   - **(a)** a Crown entity within the meaning of section 7(1) of the Crown Entities Act 2004 (for example, the Accident Compensation Corporation or Toka Tū Ake – Natural Hazards Commission); or
 
-  - **(b)** an entity named in Part 1 of Schedule 1 of the Ombudsmen Act 1975; or
+  - **(aa)** the Bank or a subsidiary of the Bank; or
+
+  - **(b)** the Crown, or an entity named in Part 1 of Schedule 1 of the Ombudsmen Act 1975; or
 
   - **(c)** the National Provident Fund Board (as continued in existence under section 12 of the National Provident Fund Restructuring Act 1990) or a subsidiary of the Board; or
 
@@ -74,3 +76,5 @@
 
 - Section 8(2)﻿(a): amended, on 1 July 2024, by section 163 of the Natural Hazards Insurance Act 2023 (2023 No 1).
 - Section 8(2)﻿(a): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 8(2)﻿(aa): inserted, on 1 July 2025, by section 494(1) of the Deposit Takers Act 2023 (2023 No 35).
+- Section 8(2)﻿(b): amended, on 1 July 2025, by section 494(2) of the Deposit Takers Act 2023 (2023 No 35).

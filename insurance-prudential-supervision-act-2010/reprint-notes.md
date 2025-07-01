@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Deposit Takers Act 2023 (2023 No 35): section 494
+
 Natural Hazards Insurance Act 2023 (2023 No 1): section 163
 
 Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39): section 55(2)

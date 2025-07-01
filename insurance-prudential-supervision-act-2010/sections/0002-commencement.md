@@ -15,5 +15,5 @@
 ## History
 
 - Section 2(3): section 244 brought into force, on 30 September 2010, by clause 2 of the Insurance (Prudential Supervision) Act Commencement Order 2010 (SR 2010/324).
-- Section 2(3): sections 17–35, 37–54, 59, 73(2), (3), 74, 119, Part 3, Part 4, 201–217, 221–229, 241(2), 243, 245–248, Schedule 2, and Parts 2 and 3 of Schedule 3 brought into force, on 1 February 2011, by clause 2 of the Insurance (Prudential Supervision) Act Commencement Order (No 2) 2010 (SR 2010/446).
+- Section 2(3): sections 17–35, 37–54, 59, 73(2), (3), 74, 119, Part 3, Part 4, 201–217, 221–229, 241(2), 243, 245–248, Schedule 2, and Parts 2 and 3 of Schedule 3 brought into force, on 1 February 2011, by clause 2 of the Insurance (Prudential Supervision) Act Commencement Order (No 2) 2010 (SR 2010/446).
 - Section 2(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

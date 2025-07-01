@@ -64,11 +64,11 @@ Section 162AB(1)﻿(a) and (b): insert and under the Insurance (Prudential Super
 
 ### Part 2: Amendments to other Acts
 
-### Accident Compensation Act 2001 (2001 No 49)
+### Accident Compensation Act 2001 (2001 No 49)
 
 Section 123(2)﻿(b)﻿(ii): repeal.
 
-### Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35)
+### Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35)
 
 Section 5: insert in its appropriate alphabetical order:
 
