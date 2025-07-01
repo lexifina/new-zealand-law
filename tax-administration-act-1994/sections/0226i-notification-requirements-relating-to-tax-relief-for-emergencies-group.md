@@ -6,9 +6,9 @@
 
   - **(a)** that the person has made the election for the income year; and
 
-  - **(b)** a reasonable estimate of the amount of income that would arise under section CH 9 of that Act for the income year in the absence of section FP 19; and
+  - **(b)** a reasonable estimate of the amount of income that would arise under section CH 9 of that Act for the income year in the absence of section FP 19; and
 
-  - **(c)** the amount of income that arises under section CH 9 for the income year after the application of section FP 19; and
+  - **(c)** the amount of income that arises under section CH 9 for the income year after the application of section FP 19; and
 
   - **(d)** any further information required by the Commissioner.
 

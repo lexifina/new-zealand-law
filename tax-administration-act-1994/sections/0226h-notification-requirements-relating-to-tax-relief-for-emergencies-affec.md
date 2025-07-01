@@ -15,7 +15,7 @@
 
 ### Affected depreciable property
 
-- **(2)** A person who chooses to suspend the recognition of suspended recovery income for affected depreciable property for a current year under section FP 8 of the Income Tax Act 2007 must notify the Commissioner.
+- **(2)** A person who chooses to suspend the recognition of suspended recovery income for affected depreciable property for a current year under section FP 8 of the Income Tax Act 2007 must notify the Commissioner.
   The notice must—
 
   - **(a)** describe the items of affected depreciable property; and
@@ -24,13 +24,13 @@
 
   - **(c)** give details of each item of replacement property acquired in the current year and the affected class to which the person is linking the item; and
 
-  - **(d)** provide the amount of the replacement cost of each replacement item and the amount of the replacement reduction under section FP 11 of that Act from that replacement cost for the purposes of determining adjusted tax value or depreciation loss; and
+  - **(d)** provide the amount of the replacement cost of each replacement item and the amount of the replacement reduction under section FP 11 of that Act from that replacement cost for the purposes of determining adjusted tax value or depreciation loss; and
 
   - **(e)** provide the amount, for each affected class, of the suspended recovery income at the end of the current year.
 
 ### Affected improvements to land
 
-- **(3)** A person who chooses to suspend the recognition of suspended recovery income for affected improvements to land for a current year under section FP 12 of the Income Tax Act 2007 must notify the Commissioner.
+- **(3)** A person who chooses to suspend the recognition of suspended recovery income for affected improvements to land for a current year under section FP 12 of the Income Tax Act 2007 must notify the Commissioner.
   The notice must—
 
   - **(a)** describe the affected improvements to land; and
