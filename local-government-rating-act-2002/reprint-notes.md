@@ -23,13 +23,15 @@ See also PCO editorial conventions for consolidations.
 
 Education and Training Amendment Act 2024 (2024 No 40): section 70
 
+Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31): section 117
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 Water Services Entities Amendment Act 2023 (2023 No 44): section 39
 
 Civil Aviation Act 2023 (2023 No 10): section 486
 
-Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 

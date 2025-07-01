@@ -166,4 +166,4 @@
 
 ### Part 2: Regulations revoked
 
-### Rating Regulations 1968 (SR 1968/41)
+### Rating Regulations 1968 (SR 1968/41)

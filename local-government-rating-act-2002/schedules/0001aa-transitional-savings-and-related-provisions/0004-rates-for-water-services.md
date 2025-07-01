@@ -6,7 +6,7 @@
 
   - **(a)** a territorial authority’s district is wholly or partly in the service area of a water services entity with an establishment date (under section 6A(4) or (5) of the Water Services Entities Act 2022) in a financial year; and
 
-  - **(b)** the territorial authority is, under section 6A(2) of the Water Services Entities Act 2022, to provide water services in its district for any part of that financial year.
+  - **(b)** the territorial authority is, under section 6A(2) of the Water Services Entities Act 2022, to provide water services in its district for any part of that financial year.
 
 ### Rates
 

@@ -4,13 +4,13 @@
 
 - **(1)** This clause applies to a local authority that—
 
-  - **(a)** will provide water services after 1 July 2024; and
+  - **(a)** will provide water services after 1 July 2024; and
 
-  - **(b)** will cease to provide water services before or on 1 July 2026.
+  - **(b)** will cease to provide water services before or on 1 July 2026.
 
 - **(2)** This clause does not apply to a local authority that is—
 
-  - **(a)** a local authority whose district is wholly or partly in the service area of a water services entity with an establishment date (under section 6A(4) or (5) of the Water Services Entities Act 2022) of 1 July 2024; or
+  - **(a)** a local authority whose district is wholly or partly in the service area of a water services entity with an establishment date (under section 6A(4) or (5) of the Water Services Entities Act 2022) of 1 July 2024; or
 
   - **(b)** the Chatham Islands Council.
 
