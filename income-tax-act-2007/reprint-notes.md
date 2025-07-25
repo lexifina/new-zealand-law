@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2024–25 Income Year) Order 2025
+
 Taxation (Budget Measures) Act 2025 (2025 No 26):
 Part 1
 
@@ -33,8 +35,6 @@ Taxation (Budget Measures) Act 2024 (2024 No 19):
 Parts 1, 4, sections 9–16, 26–29
 
 New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16): sections 13–17
-
-Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2023–24 Income Year) Order 2024
 
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11):
 Part 2

@@ -707,7 +707,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **business contacts** is defined in section DD 11 (Some definitions) for the purposes of subpart DD (Entertainment expenditure)
 
-**business premises**, for subparts DD (Entertainment expenditure) and DH and sections CB 6 to CB 13 (which relate to disposals of land),—
+**business premises**, for subpart DD (Entertainment expenditure) and sections CB 6 to CB 13 (which relate to disposals of land),—
 
 - **(a)** means the normal business premises or a temporary workplace of the person (or an associate):
 
@@ -8002,6 +8002,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *building*: repealed, on 1 April 2020, by section 29(2) (and see section 29(10) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section YA 1 *bus service*: inserted, on 1 April 2023, by section 114(4) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section YA 1 *business premises*: replaced (with effect on 27 March 2021), on 31 March 2023, by section 114(5) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section YA 1 *business premises*: editorial change made by the PCO, on 30 July 2025 under sections 86(1) and 87(l)﻿(iv) of the Legislation Act 2019 (2019 No 58).
 - Section YA 1 *business premises*: amended, on 30 March 2025, by section 134(16) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 *business premises*: amended, on 1 July 2024, by section 127 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *business use*: amended (with effect on 1 April 2008), on 29 March 2025, by section 134(17) (and see section 134(67) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
