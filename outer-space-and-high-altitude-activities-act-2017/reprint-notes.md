@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Outer Space and High-altitude Activities Amendment Act 2025 (2025 No 38):
+Part 1
+
 Civil Aviation Act 2023 (2023 No 10): section 486
 
 Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72): section 102

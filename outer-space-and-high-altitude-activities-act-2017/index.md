@@ -78,12 +78,24 @@
 - [Section 48: Conditions and insurance relating to high-altitude licence](sections/0048-conditions-and-insurance-relating-to-high-altitude-licence.md)
 - [Section 49: Minister may revoke, vary, or suspend high-altitude licence](sections/0049-minister-may-revoke-vary-or-suspend-high-altitude-licence.md)
 
-#### Subpart 7: General provisions relating to licences and permits under this Part
+#### Subpart 6A: Ground-based space infrastructure
+
+> Subpart 6A: inserted, on 29 July 2025, by section 7 of the Outer Space and High-altitude Activities Amendment Act 2025 (2025 No 38).
+
+- [Section 49A: Requirement for authorisation to operate GBSI](sections/0049a-requirement-for-authorisation-to-operate-gbsi.md)
+- [Section 49B: Application for GBSI activity authorisation](sections/0049b-application-for-gbsi-activity-authorisation.md)
+- [Section 49C: When GBSI activity authorisation may be granted](sections/0049c-when-gbsi-activity-authorisation-may-be-granted.md)
+- [Section 49D: Conditions and obligations relating to GBSI activity authorisation](sections/0049d-conditions-and-obligations-relating-to-gbsi-activity-authorisation.md)
+- [Section 49E: Minister may vary, revoke, or suspend GBSI activity authorisation](sections/0049e-minister-may-vary-revoke-or-suspend-gbsi-activity-authorisation.md)
+
+#### Subpart 7: General provisions relating to licences, permits, and authorisations under this Part
+
+> Subpart 7 heading: amended, on 29 July 2025, by section 8 of the Outer Space and High-altitude Activities Amendment Act 2025 (2025 No 38).
 
 - [Section 50: Request for information](sections/0050-request-for-information.md)
 - [Section 51: Minister may take into account authorisation granted in country other than New Zealand](sections/0051-minister-may-take-into-account-authorisation-granted-in-country-other.md)
 - [Section 52: Criteria for fit and proper person test](sections/0052-criteria-for-fit-and-proper-person-test.md)
-- [Section 53: Change of licensee or permit holder requires approval of Minister](sections/0053-change-of-licensee-or-permit-holder-requires-approval-of-minister.md)
+- [Section 53: Change of licensee, permit holder, or authorisation holder requires approval of Minister](sections/0053-change-of-licensee-permit-holder-or-authorisation-holder-requires-appr.md)
 - [Section 54: Minister may impose further conditions on transfer or change of control](sections/0054-minister-may-impose-further-conditions-on-transfer-or-change-of-contro.md)
 - [Section 55: Minister must consult security Ministers about national security](sections/0055-minister-must-consult-security-ministers-about-national-security.md)
 - [Section 56: Review procedure in relation to certificate of risk to national security](sections/0056-review-procedure-in-relation-to-certificate-of-risk-to-national-securi.md)
@@ -113,15 +125,18 @@
 
 #### Subpart 3: Offences
 
+> Heading: amended, on 29 July 2025, by section 16 of the Outer Space and High-altitude Activities Amendment Act 2025 (2025 No 38).
 
-*Offences relating to licences and permits*
+
+*Offences relating to licences, permits, and authorisations*
 
 - [Section 65: Launching without launch licence or overseas launch licence](sections/0065-launching-without-launch-licence-or-overseas-launch-licence.md)
 - [Section 66: Launching or procuring launch of payload without payload permit or overseas payload permit](sections/0066-launching-or-procuring-launch-of-payload-without-payload-permit-or-ove.md)
 - [Section 67: Operating launch facility without facility licence](sections/0067-operating-launch-facility-without-facility-licence.md)
 - [Section 68: Launching high-altitude vehicle without high-altitude licence](sections/0068-launching-high-altitude-vehicle-without-high-altitude-licence.md)
-- [Section 69: False or misleading information in application for grant or renewal of licence or permit](sections/0069-false-or-misleading-information-in-application-for-grant-or-renewal-of.md)
-- [Section 70: Offence to fail to comply with condition of licence or permit](sections/0070-offence-to-fail-to-comply-with-condition-of-licence-or-permit.md)
+- [Section 68A: Operating ground-based space infrastructure without GBSI activity authorisation](sections/0068a-operating-ground-based-space-infrastructure-without-gbsi-activity-auth.md)
+- [Section 69: Providing false or misleading information to Minister](sections/0069-providing-false-or-misleading-information-to-minister.md)
+- [Section 70: Offence to fail to comply with condition of licence, permit, or authorisation](sections/0070-offence-to-fail-to-comply-with-condition-of-licence-permit-or-authoris.md)
 
 *Providing false or misleading information to enforcement officer*
 
@@ -133,6 +148,7 @@
 - [Section 73: Offences relating to segregated areas and areas set aside](sections/0073-offences-relating-to-segregated-areas-and-areas-set-aside.md)
 - [Section 74: Person in control of segregated area or area specially set aside to ensure identity cards displayed](sections/0074-person-in-control-of-segregated-area-or-area-specially-set-aside-to-en.md)
 - [Section 75: Offences in relation to debris protection area](sections/0075-offences-in-relation-to-debris-protection-area.md)
+- [Section 75A: Failing to comply with direction to stop providing electricity or internet services to GBSI](sections/0075a-failing-to-comply-with-direction-to-stop-providing-electricity-or-inte.md)
 
 *Additional penalty for certain offences*
 
@@ -154,7 +170,17 @@
 - [Section 82: Infringement notices](sections/0082-infringement-notices.md)
 - [Section 83: Payment of infringement fees](sections/0083-payment-of-infringement-fees.md)
 
+#### Subpart 3A: Disposal orders, directions, and forfeiture orders for ground-based space infrastructure
+
+> Subpart 3A: inserted, on 29 July 2025, by section 21 of the Outer Space and High-altitude Activities Amendment Act 2025 (2025 No 38).
+
+- [Section 83A: Disposal order](sections/0083a-disposal-order.md)
+- [Section 83B: Direction to stop providing electricity or internet services to GBSI](sections/0083b-direction-to-stop-providing-electricity-or-internet-services-to-gbsi.md)
+- [Section 83C: Forfeiture order](sections/0083c-forfeiture-order.md)
+
 #### Subpart 4: General provisions
+
+> Heading: amended, on 29 July 2025, by section 22 of the Outer Space and High-altitude Activities Amendment Act 2025 (2025 No 38).
 
 
 *Requirement to notify Minister of intention to develop or acquire missile technology*
@@ -169,9 +195,9 @@
 
 - [Section 86: Review of Act](sections/0086-review-of-act.md)
 
-*Notices*
+*Notices, disposal orders, and directions*
 
-- [Section 87: Giving of notices](sections/0087-giving-of-notices.md)
+- [Section 87: Giving of notices, disposal orders, and directions](sections/0087-giving-of-notices-disposal-orders-and-directions.md)
 
 *Regulations*
 
