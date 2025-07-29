@@ -31,4 +31,8 @@
 
 - **(5)** This clause is subject to clause 7 and does not prevent any applications made under that clause.
 
-- **(6)** This clause is also subject to clause 8.
+- **(6)** This clause is also subject to clauses 8 and 10.
+
+## History
+
+- Schedule 1 clause 1(6): amended, on 29 July 2025, by section 160(2) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).

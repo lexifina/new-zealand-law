@@ -21,4 +21,7 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11):
+Part 19
+
 Plant Variety Rights Act 2022 Commencement Order 2022
