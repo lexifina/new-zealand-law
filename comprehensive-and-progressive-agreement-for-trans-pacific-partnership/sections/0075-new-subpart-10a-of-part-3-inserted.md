@@ -16,7 +16,7 @@ In Part 3, after subpart 10, insert:
 
 > Example
 >
-> A convention application is made on 1 December 2025, the request for examination is made on 1 April 2029, and the patent is granted on 1 October 2031 with a patent date of 1 December 2025.
+> A convention application is made on 1 December 2025, the request for examination is made on 1 April 2029, and the patent is granted on 1 October 2031 with a patent date of 1 December 2025.
 >
 > No request for extension can be made because, although more than 5 years have passed since the patent date, the time between the request for examination and the grant of the patent is less than 3 years.
 
@@ -74,7 +74,7 @@ In Part 3, after subpart 10, insert:
 
 > Example
 >
-> A patent application is made on 1 December 2025, the complete specification is filed on 1 April 2026, the request for examination is made on 1 April 2029, and the patent is granted following opposition proceedings under section 92 on 1 October 2033 with a patent date of 1 April 2026.
+> A patent application is made on 1 December 2025, the complete specification is filed on 1 April 2026, the request for examination is made on 1 April 2029, and the patent is granted following opposition proceedings under section 92 on 1 October 2033 with a patent date of 1 April 2026.
 >
 > A request for extension can be made because the time between the patent date and the grant of the patent is more than 5 years and the time between the request for examination and the grant of the patent is more than 3 years.
 >
@@ -86,9 +86,9 @@ In Part 3, after subpart 10, insert:
 >
 > The term of the extension is 0.5 years, calculated as the shortest of the following periods:
 >
-> 1.5 years, being the period by which 6.5 years (7.5-year interval between 1 April 2026 and 1 October 2033 minus 1 year) exceeds 5 years:
+> 1.5 years, being the period by which 6.5 years (7.5-year interval between 1 April 2026 and 1 October 2033 minus 1 year) exceeds 5 years:
 >
-> 0.5 years, being the period by which 3.5 years (4.5-year interval between 1 April 2029 and 1 October 2033 minus 1 year) exceeds 3 years:
+> 0.5 years, being the period by which 3.5 years (4.5-year interval between 1 April 2029 and 1 October 2033 minus 1 year) exceeds 3 years:
 >
 > 2 years.
 
@@ -179,7 +179,7 @@ The Commissioner must grant an extension of the term of a patent if the Commissi
 
 > Example
 >
-> An application for marketing approval is made in respect of a higher risk medicine on 1 April 2030 and marketing approval is notified 783 days later.
+> An application for marketing approval is made in respect of a higher risk medicine on 1 April 2030 and marketing approval is notified 783 days later.
 > That 783-day period is made up of 280 days taken by the applicant in responding to requests for information by the Regulator plus 503 days taken by the Regulator to process the application.
 > There is no unreasonable curtailment, and a request for extension of patent term cannot be made because, if the application relates to a biologic, 503 days is less than 5 years and, if the application does not relate to a biologic, 503 days is less than 3 years.
 
@@ -195,15 +195,15 @@ The term of an extension granted under section 111E must be equal to the period 
 
 > Example
 >
-> A convention application for a pharmaceutical substance other than a biologic is made on 1 April 2026, the request for examination is made on 1 April 2029, the application for marketing approval is made on 1 April 2030, the patent is granted on 1 October 2030 with a patent date of 1 April 2026 (so the patent term will expire on 1 April 2046), and marketing approval is notified on 1 April 2036.
+> A convention application for a pharmaceutical substance other than a biologic is made on 1 April 2026, the request for examination is made on 1 April 2029, the application for marketing approval is made on 1 April 2030, the patent is granted on 1 October 2030 with a patent date of 1 April 2026 (so the patent term will expire on 1 April 2046), and marketing approval is notified on 1 April 2036.
 >
 > Two years of the marketing approval process is taken by the applicant in responding to requests for information by the Regulator.
 >
 > The term of the extension is 1 year, calculated as the shortest of the following periods:
 >
-> 5.5 years, being 1 October 2030 to 1 April 2036:
+> 5.5 years, being 1 October 2030 to 1 April 2036:
 >
-> 1 year, being the period by which 4 years (6-year interval between 1 April 2030 and 1 April 2036 minus 2 years) exceeds 3 years:
+> 1 year, being the period by which 4 years (6-year interval between 1 April 2030 and 1 April 2036 minus 2 years) exceeds 3 years:
 >
 > 2 years.
 

@@ -48,25 +48,25 @@ In this subpart, unless the context otherwise requires,—
 
 > Example
 >
-> A literary work is created by person A on 1 February 1995, the work is published on 1 February 2000, and person A dies on 1 February 2010.
+> A literary work is created by person A on 1 February 1995, the work is published on 1 February 2000, and person A dies on 1 February 2010.
 >
-> Copyright in the work expires from the end of 31 December 2080 (that is, 70 years from the end of the calendar year in which the author dies). *See* section 22.
+> Copyright in the work expires from the end of 31 December 2080 (that is, 70 years from the end of the calendar year in which the author dies). *See* section 22.
 
 - **(2)** If copyright comes into existence in a work on or after commencement, the duration of copyright in the work is determined in accordance with this Act (as amended by the TPP copyright duration provisions).
 
 > Example
 >
-> A sound recording is made on 1 June 2020 and is first made available to the public by an authorised act on 1 June 2025.
+> A sound recording is made on 1 June 2020 and is first made available to the public by an authorised act on 1 June 2025.
 >
-> Copyright in the work expires from the end of 31 December 2095 (that is, 70 years from the end of the calendar year in which the work is first made available to the public by an authorised act). *See* section 23.
+> Copyright in the work expires from the end of 31 December 2095 (that is, 70 years from the end of the calendar year in which the work is first made available to the public by an authorised act). *See* section 23.
 
 - **(3)** If copyright has expired in a work before commencement, the provisions of this Act (as amended by the TPP copyright duration provisions) do not apply to revive copyright in the work.
 
 > Example
 >
-> A literary work is created by person B on 1 September 1964, the work is published in October 1964, and person B dies in November 1964.
+> A literary work is created by person B on 1 September 1964, the work is published in October 1964, and person B dies in November 1964.
 >
-> Copyright in the work expires from the end of 31 December 2014 (that is, 50 years from the end of the calendar year in which the author dies). *See* section 22 as in force before commencement.
+> Copyright in the work expires from the end of 31 December 2014 (that is, 50 years from the end of the calendar year in which the author dies). *See* section 22 as in force before commencement.
 
 - **(4)** Despite subclause (1), the duration of copyright in a work is determined in accordance with clause 46 if—
 
@@ -100,13 +100,13 @@ The duration of copyright in a work referred to in clause 45(4) is determined in
 
 > Example
 >
-> A literary work is created by person C on 1 May 1961, the work is published on 1 May 1968, and person C dies on 1 May 1970.
+> A literary work is created by person C on 1 May 1961, the work is published on 1 May 1968, and person C dies on 1 May 1970.
 >
-> Copyright in the work expires from the end of 31 December 2030 (that is, 60 years from the end of the calendar year in which the author dies) because—
+> Copyright in the work expires from the end of 31 December 2030 (that is, 60 years from the end of the calendar year in which the author dies) because—
 >
 > copyright exists in the work immediately before commencement; and
 >
-> copyright in the work would, but for the TPP copyright duration provisions, have expired at the end of 31 December 2020 (that is, within 8 years of commencement); and
+> copyright in the work would, but for the TPP copyright duration provisions, have expired at the end of 31 December 2020 (that is, within 8 years of commencement); and
 >
 > the duration of copyright in the work would, immediately before commencement, have been determined in accordance with section 22.
 

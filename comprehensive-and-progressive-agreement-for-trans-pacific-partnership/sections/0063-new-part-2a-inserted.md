@@ -46,13 +46,13 @@ The purpose of this Part is to help New Zealand meet its international transpar
 
   **central government entity** means any of the following (or a decision-making person or body in or related to, or acting through or for, any of the following):
 
-  - **(a)** a government department named in Schedule 1 of the State Sector Act 1988, including any departmental agency that, under section 27A and Schedule 1A of that Act, is part of that department:
+  - **(a)** a government department named in Schedule 1 of the State Sector Act 1988, including any departmental agency that, under section 27A and Schedule 1A of that Act, is part of that department:
 
   - **(b)** a Crown entity (as defined in section 7(1) of the Crown Entities Act 2004, but excluding a school board of trustees and a tertiary education institution):
 
   - **(c)** the Reserve Bank of New Zealand:
 
-  - **(d)** any other instrument of the Crown prescribed, for the purposes of this paragraph, by an order made under subsection (3)
+  - **(d)** any other instrument of the Crown prescribed, for the purposes of this paragraph, by an order made under subsection (3)
 
   **central website** means an Internet site maintained by or on behalf of the New Zealand Government
 
@@ -60,9 +60,9 @@ The purpose of this Part is to help New Zealand meet its international transpar
 
   **international transparency obligations** means obligations—
 
-  - **(a)** under paragraph 5 of Article 26.2 (publication) of Chapter 26 (transparency and anti-corruption) of the Trans-Pacific Partnership Agreement done at Auckland on 4 February 2016; or
+  - **(a)** under paragraph 5 of Article 26.2 (publication) of Chapter 26 (transparency and anti-corruption) of the Trans-Pacific Partnership Agreement done at Auckland on 4 February 2016; or
 
-  - **(b)** under that provision as incorporated into the Comprehensive and Progressive Agreement for Trans-Pacific Partnership, done at Santiago, Chile, on 8 March 2018, by Article 1.1 of that agreement
+  - **(b)** under that provision as incorporated into the Comprehensive and Progressive Agreement for Trans-Pacific Partnership, done at Santiago, Chile, on 8 March 2018, by Article 1.1 of that agreement
 
   **links**, in relation to an instrument at any time, means all information necessary or desirable to enable a user at that time to access, using the central website, the instrument as published and made available on the maker’s website
 
@@ -112,7 +112,7 @@ The purpose of this Part is to help New Zealand meet its international transpar
 
   - **(a)** must as soon as practicable be published and made available on the central website:
 
-  - **(b)** is not a legislative instrument, or a disallowable instrument, for the purposes of this Act, and does not have to be presented to the House of Representatives under section 41.
+  - **(b)** is not a legislative instrument, or a disallowable instrument, for the purposes of this Act, and does not have to be presented to the House of Representatives under section 41.
 
 - **(6)** The maker must, if required to do so by a document given by the Chief Parliamentary Counsel, republish a copy of the instrument promptly on the maker’s website in a form that complies with this section.
 
@@ -134,7 +134,7 @@ The purpose of this Part is to help New Zealand meet its international transpar
 
   - **(a)** must as soon as practicable be published and made available on the central website:
 
-  - **(b)** is not a legislative instrument, or a disallowable instrument, for the purposes of this Act, and does not have to be presented to the House of Representatives under section 41.
+  - **(b)** is not a legislative instrument, or a disallowable instrument, for the purposes of this Act, and does not have to be presented to the House of Representatives under section 41.
 
 ## 36G: Links forwarded and other instruments must be published and made available
 

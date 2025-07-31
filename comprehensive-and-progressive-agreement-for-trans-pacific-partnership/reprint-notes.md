@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39): section 67
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Legislation (Repeals and Amendments) Act 2019 (2019 No 59): section 4

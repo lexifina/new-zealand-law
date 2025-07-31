@@ -174,7 +174,7 @@ The provisions of sections 226E to 226L and 226O, and of any regulations made un
 
 ## 226M: Relationship with Crimes Act 1961
 
-Nothing in sections 226E to 226L or 226O, or in regulations made under section 234(1)﻿(qa) or (qb), confers an authorisation on a person for the purposes of sections 248 to 252 of the Crimes Act 1961.
+Nothing in sections 226E to 226L or 226O, or in regulations made under section 234(1)﻿(qa) or (qb), confers an authorisation on a person for the purposes of sections 248 to 250, 252, and 254 of the Crimes Act 1961.
 
 ## 226N: Sections 226F to 226K apply subject to prescribed modifications
 
@@ -405,3 +405,5 @@ A person (**A**) must not receive and decode, or further distribute, a satellite
 - **(3)** A person who contravenes section 226X commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 ### Fraudulently receiving programmes and unauthorised reception of transmissions
+
+> Section 41: amended, on 31 July 2025, by section 67 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
