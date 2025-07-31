@@ -102,7 +102,7 @@
 #### Subpart 1: Amendments to Search and Surveillance Act 2012
 
 - [Section 62: Principal Act](sections/0062-principal-act.md)
-- [Section 63: Schedule amended](sections/0063-schedule-amended.md)
+- [Section 63: Schedule 2 amended](sections/0063-schedule-2-amended.md)
 
 #### Subpart 2: Amendments to instruments made under Fisheries Act 1996
 
