@@ -54,7 +54,7 @@
 
   - **(a)** a constable; or
 
-  - **(b)** any person authorised by an enactment specified in column 2 of the Schedule, or by any other enactment that expressly applies any provision in Part 4, to exercise a power of entry, search, inspection, examination, or seizure
+  - **(b)** any person authorised by an enactment specified in column 2 of Schedule 2, or by any other enactment that expressly applies any provision in Part 4, to exercise a power of entry, search, inspection, examination, or seizure
 
   **equipment** includes fingerprint powder and any chemical or other substance used for law enforcement purposes
 
@@ -132,9 +132,9 @@
 
   **search power**, in relation to any provision in this Act, means—
 
-  - **(a)** every search warrant issued under this Act or an enactment set out in column 2 of the Schedule to which that provision is applied; and
+  - **(a)** every search warrant issued under this Act or an enactment set out in column 2 of Schedule 2 to which that provision is applied; and
 
-  - **(b)** every power, conferred under this Act or an enactment set out in column 2 of the Schedule to which that provision is applied, to enter and search, or enter and inspect or examine (without warrant) any place, vehicle, or other thing, or to search a person
+  - **(b)** every power, conferred under this Act or an enactment set out in column 2 of Schedule 2 to which that provision is applied, to enter and search, or enter and inspect or examine (without warrant) any place, vehicle, or other thing, or to search a person
 
   **strip search** means a search where the person conducting the search may require the person being searched to undress, or to remove, raise, lower, or open any item or items of clothing so that the genitals, buttocks, or (in the case of a female) breasts are—
 
@@ -209,4 +209,7 @@
 - Section 3(1) *arms*: replaced, on 15 November 2022, by section 18 of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
 - Section 3(1) *Customs officer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 3(1) *District Court Judge*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 3(1) *enforcement officer* paragraph (b): amended, on 31 July 2025, by section 27(1) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Section 3(1) *search power* paragraph (a): amended, on 31 July 2025, by section 27(1) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Section 3(1) *search power* paragraph (b): amended, on 31 July 2025, by section 27(1) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 3(1) *unlawfully at large* paragraph (g): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).

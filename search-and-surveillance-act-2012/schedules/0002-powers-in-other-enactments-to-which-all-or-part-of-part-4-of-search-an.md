@@ -1,4 +1,4 @@
-# Schedule : Powers in other enactments to which all or part of Part 4 of Search and Surveillance Act 2012 applies
+# Schedule 2: Powers in other enactments to which all or part of Part 4 of Search and Surveillance Act 2012 applies
 
 *Made under s 89*
 
@@ -50,7 +50,7 @@
 |  |  | 71 |  | Court may declare nature, extent, and value of person's interest in property specified in instrument forfeiture order, and give directions |  | All (except subpart 6) |
 |  |  | 101(1) |  | Member of Police may obtain and execute warrant to search any place or thing for instrument of crime or evidence of nature of person's interest in or control over instrument of crime |  | Subpart 3 |
 |  |  | 102(1) |  | Commissioner of Police may obtain and execute warrant to search any place or thing for tainted property or evidence of person's interest in tainted property or property that is subject of restraining order |  | Subpart 3 |
-|  |  | 104(1) |  | The Commissioner of Police may apply to a Judge for a production order if the Commissioner has reason to believe that a person has possession or control of documents that are relevant to an investigation by the Commissioner under this Act or to any proceedings under this Act. |  | Sections 99 and 100 |
+|  |  | 104(1) |  | The Commissioner of Police may apply to a Judge for a production order if the Commissioner has reason to believe that a person has possession or control of documents that are relevant to an investigation by the Commissioner under the Criminal Proceeds (Recovery) Act 2009 or to any proceedings under that Act. |  | Sections 99 and 100 |
 |  |  | 106(1) |  | The Commissioner of Police may apply to a Judge for an examination order. |  | Sections 99 and 100 |
 |  |  | 108(1) |  | Commissioner of Police may obtain and execute warrant to search any thing or place for documents or information required to be produced or supplied under Act |  | Subpart 3 |
 |  |  | 110(1) |  | Official Assignee may obtain and execute warrant to search any place or thing for property that is or is likely to be subject of restraining order or that is subject of forfeiture order |  | Subpart 3 |
@@ -253,94 +253,100 @@
 |  |  | 65(1) |  | Wine officer or constable may obtain and execute search warrant at any place if issuing officer is satisfied that there are reasonable grounds for believing that there is at place a thing in respect of which offence under Wine Act 2003 has been, or is being, committed or thing that is being used, or is intended for use, in commission of such offence, or that is evidence of such offence |  | All (except sections 118 and 119) |
 |  |  | 68 |  | Property seized under search warrant issued under section 65 of Wine Act 2003 may be disposed of |  | Subparts 1, 5, 6, 7, 9, and 10 |
 
-> Schedule: amended, on 1 July 2025, by section 14 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
+> Schedule 2: amended, on 31 July 2025, by section 26(2) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 
-> Schedule: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+> Schedule 2: amended, on 1 July 2025, by section 14 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
-> Schedule: amended, on 1 July 2024, by section 163 of the Natural Hazards Insurance Act 2023 (2023 No 1).
+> Schedule 2: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 
-> Schedule: amended, on 1 May 2024, by section 87 of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+> Schedule 2: amended, on 1 July 2024, by section 163 of the Natural Hazards Insurance Act 2023 (2023 No 1).
 
-> Schedule: amended, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+> Schedule 2: amended, on 1 May 2024, by section 87 of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 
-> Schedule: amended, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+> Schedule 2: amended, on 1 March 2024, by section 163(1) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
-> Schedule: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+> Schedule 2: amended, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
-> Schedule: amended, on 5 October 2023, by section 17 of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
+> Schedule 2: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
-> Schedule: amended, on 6 April 2023, by section 165(2) of the Organic Products and Production Act 2023 (2023 No 14).
+> Schedule 2: amended, on 5 October 2023, by section 17 of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
 
-> Schedule: amended, on 7 September 2022, by section 101 of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+> Schedule 2: amended, on 6 April 2023, by section 165(2) of the Organic Products and Production Act 2023 (2023 No 14).
 
-> Schedule: amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
+> Schedule 2: amended, on 7 September 2022, by section 101 of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
-> Schedule: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+> Schedule 2: amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
 
-> Schedule: amended, on 21 May 2022, by section 59 of the Maritime Powers Act 2022 (2022 No 23).
+> Schedule 2: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
-> Schedule: amended, on 2 December 2021, by section 29 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+> Schedule 2: amended, on 21 May 2022, by section 59 of the Maritime Powers Act 2022 (2022 No 23).
 
-> Schedule: amended, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
+> Schedule 2: amended, on 2 December 2021, by section 29 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 
-> Schedule: amended, on 11 November 2020, by section 30 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+> Schedule 2: amended, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 
-> Schedule: amended (with effect on 18 March 2019), on 23 March 2020, by section 276 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+> Schedule 2: amended, on 11 November 2020, by section 30 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 
-> Schedule: amended, on 17 December 2019, by section 34 of the Building Amendment Act 2019 (2019 No 27).
+> Schedule 2: amended (with effect on 18 March 2019), on 23 March 2020, by section 276 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
-> Schedule: amended, on 14 December 2019, by section 27 of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+> Schedule 2: amended, on 17 December 2019, by section 34 of the Building Amendment Act 2019 (2019 No 27).
 
-> Schedule: amended (with effect on 18 March 2019), on 26 June 2019, by section 129(a) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+> Schedule 2: amended, on 14 December 2019, by section 27 of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
 
-> Schedule: amended (with effect on 18 March 2019), on 26 June 2019, by section 129(b) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+> Schedule 2: amended (with effect on 18 March 2019), on 26 June 2019, by section 129(a) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
-> Schedule: amended, on 1 October 2018, by section 18 of the Maritime Powers Extension Act 2018 (2018 No 38).
+> Schedule 2: amended (with effect on 18 March 2019), on 26 June 2019, by section 129(b) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
-> Schedule: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+> Schedule 2: amended, on 1 October 2018, by section 18 of the Maritime Powers Extension Act 2018 (2018 No 38).
 
-> Schedule: amended, on 27 June 2018, by section 11(2) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+> Schedule 2: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 
-> Schedule: amended, on 27 May 2018, by section 24 of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+> Schedule 2: amended, on 27 June 2018, by section 11(2) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
 
-> Schedule: amended, on 14 March 2018, by section 22(2) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+> Schedule 2: amended, on 27 May 2018, by section 24 of the Maritime Crimes Amendment Act 2017 (2017 No 49).
 
-> Schedule: amended, on 2 March 2018, by section 256(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+> Schedule 2: amended, on 14 March 2018, by section 22(2) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
 
-> Schedule: amended, on 21 December 2017, by section 90(2) of the Outer Space and High-altitude Activities Act 2017 (2017 No 29).
+> Schedule 2: amended, on 2 March 2018, by section 256(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
-> Schedule: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+> Schedule 2: amended, on 21 December 2017, by section 90(2) of the Outer Space and High-altitude Activities Act 2017 (2017 No 29).
 
-> Schedule: amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+> Schedule 2: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
-> Schedule: amended, on 1 April 2017, by section 11 of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+> Schedule 2: amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
-> Schedule: amended, on 13 March 2017, by section 13(2) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
+> Schedule 2: amended, on 1 April 2017, by section 11 of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
-> Schedule: amended, on 7 March 2017, by section 99 of the Radiation Safety Act 2016 (2016 No 6).
+> Schedule 2: amended, on 13 March 2017, by section 13(2) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
 
-> Schedule: amended, on 21 July 2016, by section 75 of the Coroners Amendment Act 2016 (2016 No 29).
+> Schedule 2: amended, on 7 March 2017, by section 99 of the Radiation Safety Act 2016 (2016 No 6).
 
-> Schedule: amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
+> Schedule 2: amended, on 21 July 2016, by section 75 of the Coroners Amendment Act 2016 (2016 No 29).
 
-> Schedule: amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+> Schedule 2: amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 
-> Schedule: amended, on 7 May 2015, by section 114(2) of the Immigration Amendment Act 2015 (2015 No 48).
+> Schedule 2: amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 
-> Schedule: amended, on 26 March 2015, by section 8(2) of the Land Transport Amendment Act 2015 (2015 No 17).
+> Schedule 2: amended, on 7 May 2015, by section 114(2) of the Immigration Amendment Act 2015 (2015 No 48).
 
-> Schedule: amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
+> Schedule 2: amended, on 26 March 2015, by section 8(2) of the Land Transport Amendment Act 2015 (2015 No 17).
 
-> Schedule: amended, on 1 May 2014, by section 92(2) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+> Schedule 2: amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
 
-> Schedule: amended, on 23 April 2014, by section 16 of the Road User Charges Amendment Act 2014 (2014 No 23).
+> Schedule 2: amended, on 1 May 2014, by section 92(2) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 
-> Schedule: amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+> Schedule 2: amended, on 23 April 2014, by section 16 of the Road User Charges Amendment Act 2014 (2014 No 23).
 
-> Schedule: amended, on 1 September 2013, by section 164 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+> Schedule 2: amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
-> Schedule: amended, on 18 July 2013, by section 110(1) of the Psychoactive Substances Act 2013 (2013 No 53).
+> Schedule 2: amended, on 1 September 2013, by section 164 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
-> Schedule: amended, on 28 June 2013, by section 177 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+> Schedule 2: amended, on 18 July 2013, by section 110(1) of the Psychoactive Substances Act 2013 (2013 No 53).
 
-> Schedule: amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+> Schedule 2: amended, on 28 June 2013, by section 177 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+
+> Schedule 2: amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+
+## History
+
+- Schedule 2 schedule number: replaced, on 31 July 2025, by section 26(1) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).

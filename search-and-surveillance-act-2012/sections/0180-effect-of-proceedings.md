@@ -2,11 +2,11 @@
 
 - **(1)** This section applies when any proceeding has been commenced in any court in respect of—
 
-  - **(a)** the exercise of any power conferred by this Act or any enactment specified in column 2 of the Schedule; or
+  - **(a)** the exercise of any power conferred by this Act or any enactment specified in column 2 of Schedule 2; or
 
-  - **(b)** the discharge of any duty imposed by this Act or any enactment specified in column 2 of the Schedule; or
+  - **(b)** the discharge of any duty imposed by this Act or any enactment specified in column 2 of Schedule 2; or
 
-  - **(c)** the use for investigative purposes of any evidential material obtained from the execution of a power or discharge of a duty imposed by this Act or any enactment specified in column 2 of the Schedule.
+  - **(c)** the use for investigative purposes of any evidential material obtained from the execution of a power or discharge of a duty imposed by this Act or any enactment specified in column 2 of Schedule 2.
 
 - **(2)** Until a final decision in relation to the proceeding is given, unless an interim order made under subsection (3) is in force,—
 
@@ -41,3 +41,9 @@
     - **(ii)** any date subsequently specified by the High Court on being satisfied that paragraphs (a) to (d) of subsection (3) continue to apply; and
 
   - **(b)** may be extended or renewed (whether before, on, or after its expiry) by the High Court, but only if the High Court is satisfied that paragraphs (a) to (d) of subsection (3) continue to apply.
+
+## History
+
+- Section 180(1)﻿(a): amended, on 31 July 2025, by section 27(1) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Section 180(1)﻿(b): amended, on 31 July 2025, by section 27(1) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Section 180(1)﻿(c): amended, on 31 July 2025, by section 27(1) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).

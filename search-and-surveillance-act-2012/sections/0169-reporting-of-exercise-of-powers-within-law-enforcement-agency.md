@@ -2,7 +2,7 @@
 
 - **(1)** Any constable who exercises a warrantless entry power, search power, or surveillance power conferred by Part 2 or 3 of this Act must provide a written report on the exercise of that power to the Commissioner or a Police employee designated to receive reports of that kind by the Commissioner as soon as practicable after the exercise of the power.
 
-- **(2)** Any person (other than a constable) who exercises a warrantless entry power, search power, or surveillance power conferred by this Act or by an enactment specified in column 2 of the Schedule must provide a written report on the exercise of that power to an employee designated to receive reports of that kind by the chief executive of the law enforcement agency concerned as soon as is practicable after the exercise of the power.
+- **(2)** Any person (other than a constable) who exercises a warrantless entry power, search power, or surveillance power conferred by this Act or by an enactment specified in column 2 of Schedule 2 must provide a written report on the exercise of that power to an employee designated to receive reports of that kind by the chief executive of the law enforcement agency concerned as soon as is practicable after the exercise of the power.
 
 - **(3)** A report referred to in subsection (1) or (2) must—
 
@@ -21,3 +21,7 @@
   - **(c)** the exercise of any power of entry that does not also confer a power of search:
 
   - **(d)** a search undertaken by consent.
+
+## History
+
+- Section 169(2): amended, on 31 July 2025, by section 27(1) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).

@@ -1,6 +1,6 @@
 # Section 171: Annual reporting of search and surveillance powers by agencies other than Police
 
-- **(1)** The chief executive of a law enforcement agency (other than the Police) that employs or engages persons who may exercise an entry power, a search power, or a surveillance power conferred by this Act or by an enactment specified in column 2 of the Schedule must include in every annual report prepared by the chief executive for the purposes of section 43 of the Public Finance Act 1989, or any other applicable enactment requiring an annual report to Parliament,—
+- **(1)** The chief executive of a law enforcement agency (other than the Police) that employs or engages persons who may exercise an entry power, a search power, or a surveillance power conferred by this Act or by an enactment specified in column 2 of Schedule 2 must include in every annual report prepared by the chief executive for the purposes of section 43 of the Public Finance Act 1989, or any other applicable enactment requiring an annual report to Parliament,—
 
   - **(a)** the number of occasions on which entry or search powers were exercised without a warrant in the period covered by the report:
 
@@ -30,4 +30,5 @@
 
 ## History
 
+- Section 171(1): amended, on 31 July 2025, by section 27(1) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 171(1): amended, on 1 July 2014, by section 104 of the Public Finance Amendment Act 2013 (2013 No 50).
