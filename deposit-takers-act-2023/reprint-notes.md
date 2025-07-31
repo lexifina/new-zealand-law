@@ -21,4 +21,6 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39): section 27(1)
+
 Water Services Acts Repeal Act 2024 (2024 No 2): section 12(1)
