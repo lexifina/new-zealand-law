@@ -13,7 +13,7 @@ In Schedule 3 of the Legislation Act 2019, after the item relating to the Fisher
 
 ### Search and Surveillance Act 2012 (2012 No 24)
 
-In the Schedule, after the item relating to section 71B(1) of the Forests Act 1949, insert:
+In Schedule 2, after the item relating to section 71B(1) of the Forests Act 1949, insert:
 
 |  |  | Section 142 |  | Officer may (at a reasonable time) enter certain places without search warrant to determine whether a person is complying with requirements imposed by or under Part 5 of the Forests Act 1949 (which relates to the legal harvest system). |  | Part 4 (other than subparts 2, 3, 6, and 8 and sections 118 and 119) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -24,5 +24,7 @@ In the Schedule, after the item relating to section 71B(1) of the Forests Act 19
 In section 2(1), definition of **infringement notice**, after paragraph (ga), insert:
 
 - **(gb)** section 179 of the Forests Act 1949; or
+
+> Schedule 2: amended, on 31 July 2025, by section 27(2) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 
 > Schedule 2: amended, on 30 June 2024, by section 17 of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
