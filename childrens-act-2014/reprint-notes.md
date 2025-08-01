@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): section 25
+
 Education and Training Amendment Act 2024 (2024 No 40): section 77
 
 Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): section 43
@@ -35,7 +37,7 @@ Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
-Public Service Act 2020 (2020 No 40): section 135
+Public Service Act 2020 (2020 No 40): section 135
 
 Education and Training Act 2020 (2020 No 38): section 668
 
