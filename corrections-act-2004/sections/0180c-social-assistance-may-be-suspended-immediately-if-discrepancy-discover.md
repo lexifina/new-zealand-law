@@ -32,7 +32,7 @@
 
 ## History
 
-- Section 180C: inserted, on 9 April 2008, by section 5 of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+- Section 180C: inserted, on 9 April 2008, by section 5 of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
 - Section 180C(2) *adverse action*: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 180C(2) *allowance*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 180C(2) *benefit*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

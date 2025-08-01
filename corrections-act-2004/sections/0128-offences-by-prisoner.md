@@ -66,7 +66,7 @@
 
 ## History
 
-- Section 128(1)﻿(d): amended, on 3 April 2009, by section 21 of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 128(1)﻿(d): amended, on 3 April 2009, by section 21 of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 128(1)﻿(m): replaced, on 22 August 2017, by section 17 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 128(1)﻿(o): inserted, on 29 October 2019, by section 32 of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 128(1)﻿(p): inserted, on 29 October 2019, by section 32 of the Corrections Amendment Act 2019 (2019 No 57).

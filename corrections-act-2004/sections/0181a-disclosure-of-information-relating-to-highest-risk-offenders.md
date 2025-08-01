@@ -36,6 +36,6 @@
 
 ## History
 
-- Section 181A: inserted, on 3 April 2009, by section 31 of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 181A: inserted, on 3 April 2009, by section 31 of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 181A(2): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 181A(4) *specified agency* paragraph (c): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

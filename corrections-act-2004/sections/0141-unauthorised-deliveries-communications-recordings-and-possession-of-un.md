@@ -46,17 +46,17 @@
 
 ## History
 
-- Section 141 heading: amended, on 3 April 2009, by section 25(1) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 141(1): amended, on 3 April 2009, by section 25(2)﻿(a) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 141(1): amended, on 3 April 2009, by section 25(2)﻿(b) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 141(1)﻿(e): amended, on 3 April 2009, by section 25(3) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 141(1)﻿(f): amended, on 3 April 2009, by section 25(4) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 141(1)﻿(g): replaced, on 3 April 2009, by section 25(5) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 141(1)﻿(h): inserted, on 3 April 2009, by section 25(5) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 141(1A): inserted, on 3 April 2009, by section 25(6) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 141(1B): inserted, on 3 April 2009, by section 25(6) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 141 heading: amended, on 3 April 2009, by section 25(1) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 141(1): amended, on 3 April 2009, by section 25(2)﻿(a) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 141(1): amended, on 3 April 2009, by section 25(2)﻿(b) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 141(1)﻿(e): amended, on 3 April 2009, by section 25(3) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 141(1)﻿(f): amended, on 3 April 2009, by section 25(4) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 141(1)﻿(g): replaced, on 3 April 2009, by section 25(5) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 141(1)﻿(h): inserted, on 3 April 2009, by section 25(5) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 141(1A): inserted, on 3 April 2009, by section 25(6) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 141(1B): inserted, on 3 April 2009, by section 25(6) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 141(1B): amended, on 1 July 2013, by section 6 of the Corrections Amendment Act 2011 (2011 No 84).
-- Section 141(1C): inserted, on 3 April 2009, by section 25(6) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 141(1C): inserted, on 3 April 2009, by section 25(6) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 141(1C): amended, on 1 July 2013, by section 6 of the Corrections Amendment Act 2011 (2011 No 84).
-- Section 141(3): amended, on 3 April 2009, by section 25(7)﻿(a) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 141(3): amended, on 3 April 2009, by section 25(7)﻿(b) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 141(3): amended, on 3 April 2009, by section 25(7)﻿(a) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 141(3): amended, on 3 April 2009, by section 25(7)﻿(b) of the Corrections Amendment Act 2009 (2009 No 3).

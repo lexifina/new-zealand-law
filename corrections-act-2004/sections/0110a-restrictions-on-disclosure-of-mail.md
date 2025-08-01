@@ -24,7 +24,7 @@ An authorised person must not disclose any information obtained from corresponde
 
 ## History
 
-- Section 110A: inserted, on 3 April 2009, by section 19 of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 110A: inserted, on 3 April 2009, by section 19 of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 110A: amended, on 1 October 2024, by section 32 of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 110A: amended, on 4 June 2013, by section 30(1) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 110A(a): amended, on 4 June 2013, by section 30(1) of the Corrections Amendment Act 2013 (2013 No 5).

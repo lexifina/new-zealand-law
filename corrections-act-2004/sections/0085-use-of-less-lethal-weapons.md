@@ -36,20 +36,14 @@
 
 - **(5)** This section does not limit the powers of a constable under any other enactment.
 
-> Section 85 heading: amended, on 1 October 2024, by section 20(1) of the Corrections Amendment Act 2024 (2024 No 41).
+## History
 
-> Section 85(1): amended, on 1 October 2024, by section 20(2) of the Corrections Amendment Act 2024 (2024 No 41).
-
-> Section 85(1A): inserted, on 1 October 2024, by section 20(3) of the Corrections Amendment Act 2024 (2024 No 41).
-
-> Section 85(2): amended, on 1 October 2024, by section 20(2) of the Corrections Amendment Act 2024 (2024 No 41).
-
-> Section 85(3): amended, on 1 October 2024, by section 20(2) of the Corrections Amendment Act 2024 (2024 No 41).
-
-> Section 85(3A): inserted, on 1 October 2024, by section 20(4) of the Corrections Amendment Act 2024 (2024 No 41).
-
-> Section 85(3B): inserted, on 1 October 2024, by section 20(4) of the Corrections Amendment Act 2024 (2024 No 41).
-
-> Section 85(4): amended, on 1 October 2024, by section 20(5) of the Corrections Amendment Act 2024 (2024 No 41).
-
-> Section 85(5): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 85 heading: amended, on 1 October 2024, by section 20(1) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 85(1): amended, on 1 October 2024, by section 20(2) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 85(1A): inserted, on 1 October 2024, by section 20(3) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 85(2): amended, on 1 October 2024, by section 20(2) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 85(3): amended, on 1 October 2024, by section 20(2) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 85(3A): inserted, on 1 October 2024, by section 20(4) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 85(3B): inserted, on 1 October 2024, by section 20(4) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 85(4): amended, on 1 October 2024, by section 20(5) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 85(5): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

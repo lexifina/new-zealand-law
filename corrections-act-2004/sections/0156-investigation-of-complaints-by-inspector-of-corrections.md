@@ -34,6 +34,6 @@
 
 ## History
 
-- Section 156(2)﻿(b)﻿(ii): replaced, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 156(2)﻿(b)﻿(ii): replaced, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 156(2)﻿(b)﻿(ii)﻿(A): repealed, on 17 December 2016, by section 35 of the Statutes Amendment Act 2016 (2016 No 104).
-- Section 156(2)﻿(c): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 156(2)﻿(c): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

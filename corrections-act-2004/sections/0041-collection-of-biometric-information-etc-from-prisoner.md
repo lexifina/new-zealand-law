@@ -32,7 +32,7 @@
 
   - **(b)** must be exercised subject to the provisions of this Act and any other enactment.
 
-- **(4)** If necessary, reasonable force may be used by an officer under subsection (1) to compel the prisoner to submit to the taking of photographs, the collection of biometric information, the taking of measurements, or other prescribed procedures.
+- **(4)** If necessary, reasonable force may be used by an officer under subsection (1) to compel the prisoner to submit to the taking of photographs, the collection of biometric information, the taking of measurements, or other prescribed procedures.
 
 - **(4A)** Information that is collected or taken from a prisoner under subsection (1) or (1A) may be monitored, collected, used, or disclosed under subpart 4A of this Part.
 

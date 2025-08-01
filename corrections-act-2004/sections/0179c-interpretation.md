@@ -30,4 +30,4 @@ In this section and sections 179D and 179E, unless the context otherwise require
 
 ## History
 
-- Section 179C: inserted, on 3 April 2009, by section 30 of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 179C: inserted, on 3 April 2009, by section 30 of the Corrections Amendment Act 2009 (2009 No 3).

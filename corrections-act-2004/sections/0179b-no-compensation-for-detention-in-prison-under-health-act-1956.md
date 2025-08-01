@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 179B: inserted, on 3 April 2009, by section 30 of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 179B: inserted, on 3 April 2009, by section 30 of the Corrections Amendment Act 2009 (2009 No 3).

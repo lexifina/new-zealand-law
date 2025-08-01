@@ -19,10 +19,10 @@
 ## History
 
 - Section 23(1): amended, on 1 October 2012, by section 324(2) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 23(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
-- Section 23(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
-- Section 23(3): replaced, on 3 April 2009, by section 5 of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 23(3): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 23(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 23(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 23(3): replaced, on 3 April 2009, by section 5 of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 23(3): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 23(3)﻿(a): replaced, on 1 October 2012, by section 324(3) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 23(3)﻿(c): repealed, on 18 July 2013, by section 110(1) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 23(3)﻿(d): replaced, on 1 October 2012, by section 324(4) of the Search and Surveillance Act 2012 (2012 No 24).

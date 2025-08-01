@@ -4,4 +4,4 @@ Any constable or officer who has reasonable grounds to believe that any person h
 
 ## History
 
-- Section 149: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 149: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

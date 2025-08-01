@@ -42,6 +42,6 @@
 
 - Section 133(3)﻿(a): amended, on 4 June 2013, by section 36(1) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 133(3A): inserted, on 4 June 2013, by section 36(2) of the Corrections Amendment Act 2013 (2013 No 5).
-- Section 133(4)﻿(a): replaced, on 3 April 2009, by section 23 of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 133(4)﻿(a): replaced, on 3 April 2009, by section 23 of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 133(4A): inserted, on 1 October 2024, by section 38 of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 133(4B): inserted, on 1 October 2024, by section 38 of the Corrections Amendment Act 2024 (2024 No 41).

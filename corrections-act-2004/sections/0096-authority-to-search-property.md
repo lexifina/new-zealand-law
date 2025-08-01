@@ -35,5 +35,5 @@
 - Section 96(1): replaced, on 29 October 2019, by section 23(1) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 96(1): amended, on 1 October 2024, by section 27 of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 96(3): amended, on 29 October 2019, by section 23(2) of the Corrections Amendment Act 2019 (2019 No 57).
-- Section 96(7): inserted, on 3 April 2009, by section 9 of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 96(7): inserted, on 3 April 2009, by section 9 of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 96(7): amended, on 29 October 2019, by section 23(3) of the Corrections Amendment Act 2019 (2019 No 57).

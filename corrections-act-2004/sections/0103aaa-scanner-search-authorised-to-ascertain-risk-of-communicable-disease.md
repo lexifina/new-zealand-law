@@ -10,7 +10,7 @@
 
 - **(2)** The authorisation may apply to 1 or more persons or classes of persons.
 
-- **(3)** The authorisation may apply only for a period of time that is reasonable in the circumstances based on the advice obtained from the registered health professional under subsection (1)﻿(b).
+- **(3)** The authorisation may apply only for a period of time that is reasonable in the circumstances based on the advice obtained from the registered health professional under subsection (1)﻿(b).
 
 - **(4)** The period of time must be specified in the authorisation.
 

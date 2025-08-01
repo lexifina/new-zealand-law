@@ -20,7 +20,7 @@
 
 ## History
 
-- Section 180: replaced, on 9 April 2008, by section 5 of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+- Section 180: replaced, on 9 April 2008, by section 5 of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
 - Section 180(1)﻿(a): replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 180(1)﻿(b): replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 180(1)﻿(c): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).

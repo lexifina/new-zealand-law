@@ -20,7 +20,7 @@
 
 - **(5)** While a direction under this section is in force, the health centre manager must, unless he or she is satisfied that it is not necessary in the circumstances, ensure that a registered health professional visits the prisoner concerned at least once a day.
 
-- **(6)** As part of the visit referred to in subsection (5), the registered health professional must consider and advise the health centre manager of any matters relevant to a review of the continuing justification for a direction under this section.
+- **(6)** As part of the visit referred to in subsection (5), the registered health professional must consider and advise the health centre manager of any matters relevant to a review of the continuing justification for a direction under this section.
 
 - **(6)**
 

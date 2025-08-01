@@ -4,4 +4,4 @@ While any person is detained in a Police station under section 35, the Police st
 
 ## History
 
-- Section 36: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 36: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

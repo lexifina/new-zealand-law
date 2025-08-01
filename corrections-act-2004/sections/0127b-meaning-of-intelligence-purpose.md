@@ -18,7 +18,7 @@
 
     - **(ii)** people who commit offences for the benefit of, or with the help or encouragement of, prisoners:
 
-  - **(d)** to detect and prevent non-compliance with directions given under section 168A (no-contact conditions if family violence offence defendant remanded in custody) of the Criminal Procedure Act 2011:
+  - **(d)** to detect and prevent non-compliance with directions given under section 168A (no-contact conditions if family violence offence defendant remanded in custody) of the Criminal Procedure Act 2011:
 
   - **(e)** to prevent and discourage escapes from prisons.
 

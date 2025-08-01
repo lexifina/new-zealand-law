@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 180A: inserted, on 9 April 2008, by section 5 of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+- Section 180A: inserted, on 9 April 2008, by section 5 of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
 - Section 180A(4): inserted, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).

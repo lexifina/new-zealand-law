@@ -41,4 +41,4 @@
 - Section 44(1): amended, on 4 June 2013, by section 12(1) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 44(2)﻿(a): amended, on 4 June 2013, by section 12(2) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 44(2)﻿(c): amended, on 4 June 2013, by section 12(3) of the Corrections Amendment Act 2013 (2013 No 5).
-- Section 44(3)﻿(g): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 44(3)﻿(g): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

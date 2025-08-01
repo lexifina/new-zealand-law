@@ -22,7 +22,7 @@
 
 - **(4)** A reason must be specified in the order, or in writing by the chief executive, for the exemption.
 
-- **(5)** An order under subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+- **(5)** An order under subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 

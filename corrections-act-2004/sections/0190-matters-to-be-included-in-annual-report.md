@@ -72,8 +72,8 @@
 
 ## History
 
-- Section 190(1): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 190(1)﻿(b)﻿(i): amended, on 15 December 2005, by section 5 of the Corrections Amendment Act 2005 (2005 No 97).
+- Section 190(1): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 190(1)﻿(b)﻿(i): amended, on 15 December 2005, by section 5 of the Corrections Amendment Act 2005 (2005 No 97).
 - Section 190(1)﻿(c): amended, on 1 October 2024, by section 47(1) of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 190(1)﻿(d): amended, on 1 October 2024, by section 47(2) of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 190(1)﻿(e)﻿(i): amended, on 1 October 2024, by section 47(3) of the Corrections Amendment Act 2024 (2024 No 41).

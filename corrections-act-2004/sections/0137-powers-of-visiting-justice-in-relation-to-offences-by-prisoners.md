@@ -48,7 +48,7 @@
 
 - Section 137(3)﻿(a): amended, on 4 June 2013, by section 37(1) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 137(3A): inserted, on 4 June 2013, by section 37(2) of the Corrections Amendment Act 2013 (2013 No 5).
-- Section 137(4)﻿(a): replaced, on 3 April 2009, by section 24 of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 137(4)﻿(a): replaced, on 3 April 2009, by section 24 of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 137(4A): inserted, on 1 October 2024, by section 42(1) of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 137(4B): inserted, on 1 October 2024, by section 42(1) of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 137(5): amended, on 1 October 2024, by section 42(2)﻿(a) of the Corrections Amendment Act 2024 (2024 No 41).

@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 182D: inserted, on 7 July 2004, by section 14(5) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 182D: inserted, on 7 July 2004, by section 14(5) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 182D(2)﻿(c): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

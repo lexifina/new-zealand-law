@@ -5,7 +5,7 @@
 ## Contents
 
 
-### Part 1: Provisions relating to Corrections Amendment Act 2024
+### Part 1: Provisions relating to Corrections Amendment Act 2024
 
 > Schedule 1AA Part 1: inserted, on 1 October 2024, by section 51 of the Corrections Amendment Act 2024 (2024 No 41).
 

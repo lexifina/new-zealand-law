@@ -12,6 +12,6 @@
 
 ## History
 
-- Section 107(1): replaced, on 3 April 2009, by section 15(1) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 107(1): replaced, on 3 April 2009, by section 15(1) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 107(1): amended, on 4 June 2013, by section 27(1) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 107(2): amended, on 4 June 2013, by section 27(2) of the Corrections Amendment Act 2013 (2013 No 5).

@@ -6,7 +6,7 @@
 
   - **(b)** has obtained the manager’s approval for the conduct of a strip search.
 
-- **(2)** The power to conduct a strip search of a prisoner under subsection (1) may only be exercised—
+- **(2)** The power to conduct a strip search of a prisoner under subsection (1) may only be exercised—
 
   - **(a)** for the purpose of detecting any unauthorised item; and
 

@@ -36,5 +36,5 @@
 - Section 94(1)﻿(c): replaced, on 1 October 2024, by section 25 of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 94(1A): inserted, on 29 October 2019, by section 22(1) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 94(2): amended, on 29 October 2019, by section 22(2) of the Corrections Amendment Act 2019 (2019 No 57).
-- Section 94(3)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
-- Section 94(5)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 94(3)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 94(5)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

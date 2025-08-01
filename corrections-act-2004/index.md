@@ -20,7 +20,7 @@
 
 #### Subpart 1: Statutory roles and responsibilities
 
-> Heading: replaced, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+> Heading: replaced, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 
 > Heading: amended, on 17 December 2016, by section 30 of the Statutes Amendment Act 2016 (2016 No 104).
 
@@ -415,19 +415,19 @@
 
 > Heading: inserted, on 5 March 2013, by section 39 of the Corrections Amendment Act 2013 (2013 No 5).
 
-> Heading: inserted, on 3 April 2009, by section 30 of the Corrections Amendment Act 2009 (2009 No 3).
+> Heading: inserted, on 3 April 2009, by section 30 of the Corrections Amendment Act 2009 (2009 No 3).
 
-> Heading: replaced, on 9 April 2008, by section 5 of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+> Heading: replaced, on 9 April 2008, by section 5 of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
 
 > Heading: inserted, on 1 October 2024, by section 46 of the Corrections Amendment Act 2024 (2024 No 41).
 
-> Heading: inserted, on 9 April 2008, by section 6 of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+> Heading: inserted, on 9 April 2008, by section 6 of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
 
-> Heading: inserted, on 3 April 2009, by section 31 of the Corrections Amendment Act 2009 (2009 No 3).
+> Heading: inserted, on 3 April 2009, by section 31 of the Corrections Amendment Act 2009 (2009 No 3).
 
-> Heading: inserted, on 7 July 2004, by section 14(5) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+> Heading: inserted, on 7 July 2004, by section 14(5) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 
-> Heading: inserted, on 3 April 2009, by section 34 of the Corrections Amendment Act 2009 (2009 No 3).
+> Heading: inserted, on 3 April 2009, by section 34 of the Corrections Amendment Act 2009 (2009 No 3).
 
 > Heading: inserted, on 4 June 2013, by section 40 of the Corrections Amendment Act 2013 (2013 No 5).
 

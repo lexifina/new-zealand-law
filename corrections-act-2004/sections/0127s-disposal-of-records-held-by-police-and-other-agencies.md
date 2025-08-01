@@ -12,9 +12,9 @@
 
 - **(6)** For the purpose of subsection (4),—
 
-  - **(a)** **public service agency** has the meaning given to it in section 5 of the Public Service Act 2020:
+  - **(a)** **public service agency** has the meaning given to it in section 5 of the Public Service Act 2020:
 
-  - **(b)** if the information referred to in subsection (4) is held by a departmental agency or an interdepartmental executive board (within the meaning of those terms in section 5 of the Public Service Act 2020), compliance with that subsection is the responsibility of the agency’s host department or the board’s servicing department.
+  - **(b)** if the information referred to in subsection (4) is held by a departmental agency or an interdepartmental executive board (within the meaning of those terms in section 5 of the Public Service Act 2020), compliance with that subsection is the responsibility of the agency’s host department or the board’s servicing department.
 
 ## History
 

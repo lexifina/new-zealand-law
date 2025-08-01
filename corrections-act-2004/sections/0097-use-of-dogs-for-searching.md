@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 97(2)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 97(2)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 97(3): replaced, on 29 October 2019, by section 24 of the Corrections Amendment Act 2019 (2019 No 57).

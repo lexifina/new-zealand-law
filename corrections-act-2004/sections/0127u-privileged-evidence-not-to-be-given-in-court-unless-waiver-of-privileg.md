@@ -6,11 +6,11 @@
 
   - **(b)** but for the monitoring, collecting, using, or disclosing would have been privileged by virtue of—
 
-    - **(i)** subpart 8 of Part 2 of the Evidence Act 2006; or
+    - **(i)** subpart 8 of Part 2 of the Evidence Act 2006; or
 
     - **(ii)** any rule of law conferring privilege on communications of a professional character between a barrister or solicitor and a client.
 
-- **(2)** Evidence to which subsection (1) applies remains privileged, and must not be given in any court except with the consent of the person entitled to waive the privilege.
+- **(2)** Evidence to which subsection (1) applies remains privileged, and must not be given in any court except with the consent of the person entitled to waive the privilege.
 
 ## History
 

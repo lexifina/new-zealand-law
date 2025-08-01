@@ -14,11 +14,11 @@
 
 - **(3)** Subsection (2)﻿(a) does not apply if—
 
-  - **(a)** a strip search has been conducted under subsection (1) or section 98D(1); and
+  - **(a)** a strip search has been conducted under subsection (1) or section 98D(1); and
 
   - **(b)** the prisoner has been supervised by an officer since the strip search was conducted; and
 
-  - **(c)** an officer (who may be the same officer as under paragraph (b) or a different officer) considers a strip search under subsection (2)﻿(a) to be unnecessary.
+  - **(c)** an officer (who may be the same officer as under paragraph (b) or a different officer) considers a strip search under subsection (2)﻿(a) to be unnecessary.
 
 ## History
 

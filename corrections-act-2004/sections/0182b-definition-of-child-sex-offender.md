@@ -16,10 +16,10 @@
 
 ## History
 
-- Section 182B: inserted, on 7 July 2004, by section 14(5) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 182B: inserted, on 7 July 2004, by section 14(5) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 182B(1): amended, on 17 December 2016, by section 37(1) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 182B(1)﻿(a): replaced, on 14 October 2016, by section 58 of the Child Protection (Child Sex Offender Government Agency Registration) Act 2016 (2016 No 42).
 - Section 182B(1)﻿(a): amended, on 17 December 2016, by section 37(2) of the Statutes Amendment Act 2016 (2016 No 104).
-- Section 182B(1)﻿(c): replaced, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 182B(1)﻿(c): replaced, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 182B(1)﻿(c): amended, on 17 December 2016, by section 37(3) of the Statutes Amendment Act 2016 (2016 No 104).
-- Section 182B(2)﻿(a): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 182B(2)﻿(a): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).

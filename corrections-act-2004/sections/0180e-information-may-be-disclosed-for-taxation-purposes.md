@@ -2,7 +2,7 @@
 
 - **(1)** The purpose of this section is to facilitate the disclosure of information, by the department to the Commissioner, for the purposes of the administration or enforcement of the Inland Revenue Acts.
 
-- **(2)** For the purpose of this section, the chief executive may supply to the Commissioner the information specified in subsection (3) in respect of every prisoner who is or was in the legal custody of the chief executive under this Act.
+- **(2)** For the purpose of this section, the chief executive may supply to the Commissioner the information specified in subsection (3) in respect of every prisoner who is or was in the legal custody of the chief executive under this Act.
 
 - **(3)** The information is as follows:
 
@@ -26,7 +26,7 @@
 
   **Inland Revenue Acts** means the Acts listed in Schedule 1 of the Tax Administration Act 1994
 
-  **specified information** means the information specified in subsection (3).
+  **specified information** means the information specified in subsection (3).
 
 ## History
 

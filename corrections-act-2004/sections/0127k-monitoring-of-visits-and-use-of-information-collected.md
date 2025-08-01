@@ -6,7 +6,7 @@
 
   - **(b)** the collection by an authorised intelligence person of information from communications during the visits.
 
-- **(2)** The chief executive must have reasonable grounds, based on information previously collected under section 127I or 127J, to believe that the monitoring and collection of information under subsection (1) is necessary for an intelligence purpose and it is likely that information communicated in the visit may—
+- **(2)** The chief executive must have reasonable grounds, based on information previously collected under section 127I or 127J, to believe that the monitoring and collection of information under subsection (1) is necessary for an intelligence purpose and it is likely that information communicated in the visit may—
 
   - **(a)** threaten the security, good order, and discipline of the prison; or
 

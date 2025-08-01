@@ -29,6 +29,6 @@
 ## History
 
 - Section 90(2)﻿(f): replaced, on 4 June 2013, by section 22(1) of the Corrections Amendment Act 2013 (2013 No 5).
-- Section 90(2)﻿(g): inserted, on 3 April 2009, by section 8(1) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 90(2)﻿(g): inserted, on 3 April 2009, by section 8(1) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 90(3): replaced, on 4 June 2013, by section 22(2) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 90(4): repealed, on 4 June 2013, by section 22(2) of the Corrections Amendment Act 2013 (2013 No 5).

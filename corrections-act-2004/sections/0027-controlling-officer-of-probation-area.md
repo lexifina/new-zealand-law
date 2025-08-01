@@ -15,4 +15,4 @@
 ## History
 
 - Section 27(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
-- Section 27(2): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 27(2): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).

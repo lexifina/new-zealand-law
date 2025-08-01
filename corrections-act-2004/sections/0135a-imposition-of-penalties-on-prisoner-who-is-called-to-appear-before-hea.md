@@ -16,7 +16,7 @@
 
   - **(b)** decide not to impose any penalties on the prisoner if, in the adjudicator’s opinion, it is not in the interests of justice to impose any penalty on the prisoner for the first offence.
 
-- **(3)** If the prisoner is dissatisfied with a decision of the hearing adjudicator under subsection (2)﻿(a),—
+- **(3)** If the prisoner is dissatisfied with a decision of the hearing adjudicator under subsection (2)﻿(a),—
 
   - **(a)** the prisoner may, no later than 14 days after the date of the decision, request that the decision be referred by way of appeal to a Visiting Justice; and
 

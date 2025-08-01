@@ -4,4 +4,4 @@ When specified agencies enter into an information sharing agreement, the agreeme
 
 ## History
 
-- Section 182E: inserted, on 7 July 2004, by section 14(5) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 182E: inserted, on 7 July 2004, by section 14(5) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).

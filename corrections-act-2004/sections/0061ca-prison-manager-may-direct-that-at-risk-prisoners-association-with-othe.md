@@ -24,11 +24,11 @@
 
 - **(6)** More than 1 direction may be given under this section while an at-risk management plan is in effect for the prisoner.
 
-- **(7)** If the direction is not earlier revoked under subsection (4), a prison manager must revoke a direction under this section when an at-risk management plan for the prisoner ends under section 61F(2).
+- **(7)** If the direction is not earlier revoked under subsection (4), a prison manager must revoke a direction under this section when an at-risk management plan for the prisoner ends under section 61F(2).
 
 - **(8)** While a direction under this section is in force, the health centre manager must, unless the health centre manager is satisfied that it is not necessary in the circumstances, ensure that a registered health professional visits the prisoner concerned at least once a day.
 
-- **(9)** As part of the visit referred to in subsection (8), the registered health professional must consider and advise the health centre manager—
+- **(9)** As part of the visit referred to in subsection (8), the registered health professional must consider and advise the health centre manager—
 
   - **(a)** of any matters relevant to the continuing justification for a direction under this section; and
 

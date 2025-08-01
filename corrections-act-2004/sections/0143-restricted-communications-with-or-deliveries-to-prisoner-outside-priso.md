@@ -20,9 +20,9 @@
 
 ## History
 
-- Section 143(1): amended, on 3 April 2009, by section 27(1) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 143(2A): inserted, on 3 April 2009, by section 27(2) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 143(1): amended, on 3 April 2009, by section 27(1) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 143(2A): inserted, on 3 April 2009, by section 27(2) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 143(2A): amended, on 1 July 2013, by section 6 of the Corrections Amendment Act 2011 (2011 No 84).
-- Section 143(2B): inserted, on 3 April 2009, by section 27(2) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 143(2B): inserted, on 3 April 2009, by section 27(2) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 143(2B): amended, on 1 July 2013, by section 6 of the Corrections Amendment Act 2011 (2011 No 84).
-- Section 143(3)﻿(a): amended, on 3 April 2009, by section 27(3) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 143(3)﻿(a): amended, on 3 April 2009, by section 27(3) of the Corrections Amendment Act 2009 (2009 No 3).

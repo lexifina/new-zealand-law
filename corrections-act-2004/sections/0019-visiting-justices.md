@@ -53,5 +53,5 @@
 ## History
 
 - Section 19(4)﻿(f): repealed, on 4 June 2013, by section 6 of the Corrections Amendment Act 2013 (2013 No 5).
-- Section 19(7)﻿(c): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 19(7)﻿(c): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Section 19(7)﻿(e): amended, on 1 July 2013, by section 6 of the Corrections Amendment Act 2011 (2011 No 84).

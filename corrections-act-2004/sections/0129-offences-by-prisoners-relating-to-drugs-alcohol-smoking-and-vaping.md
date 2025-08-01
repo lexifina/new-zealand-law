@@ -23,7 +23,7 @@ Every prisoner commits an offence against discipline who,—
 - Section 129 heading: amended, on 11 November 2020, by section 30 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 129 heading: amended, on 5 March 2013, by section 34(2) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 129(a): amended, on 4 June 2013, by section 34(1) of the Corrections Amendment Act 2013 (2013 No 5).
-- Section 129(a): amended, on 3 April 2009, by section 22 of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 129(a): amended, on 3 April 2009, by section 22 of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 129(aa): inserted, on 5 March 2013, by section 34(3) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 129(aa): amended, on 11 November 2020, by section 30 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 129(c): replaced, on 4 June 2013, by section 34(4) of the Corrections Amendment Act 2013 (2013 No 5).

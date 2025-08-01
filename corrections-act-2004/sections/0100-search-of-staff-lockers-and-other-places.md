@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 100(1): replaced, on 3 April 2009, by section 11 of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 100(1): replaced, on 3 April 2009, by section 11 of the Corrections Amendment Act 2009 (2009 No 3).

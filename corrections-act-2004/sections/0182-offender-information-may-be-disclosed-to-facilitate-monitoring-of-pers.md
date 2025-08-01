@@ -26,10 +26,10 @@
 
 ## History
 
-- Section 182 heading: amended, on 3 April 2009, by section 32(1) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 182(1)﻿(b): repealed, on 3 April 2009, by section 32(2) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 182(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
-- Section 182(3)﻿(b): repealed, on 3 April 2009, by section 32(3) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 182(4): repealed, on 3 April 2009, by section 32(4) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 182(5): amended, on 3 April 2009, by section 32(5) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 182(6): repealed, on 3 April 2009, by section 32(6) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 182 heading: amended, on 3 April 2009, by section 32(1) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 182(1)﻿(b): repealed, on 3 April 2009, by section 32(2) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 182(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 182(3)﻿(b): repealed, on 3 April 2009, by section 32(3) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 182(4): repealed, on 3 April 2009, by section 32(4) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 182(5): amended, on 3 April 2009, by section 32(5) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 182(6): repealed, on 3 April 2009, by section 32(6) of the Corrections Amendment Act 2009 (2009 No 3).

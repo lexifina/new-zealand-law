@@ -16,6 +16,6 @@ The chief executive must take all practicable steps to ensure that when, or reas
 
 ## History
 
-- Section 110B: inserted, on 3 April 2009, by section 19 of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 110B: inserted, on 3 April 2009, by section 19 of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 110B(a): replaced, on 1 October 2024, by section 33 of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 110B(b): replaced, on 1 October 2024, by section 33 of the Corrections Amendment Act 2024 (2024 No 41).

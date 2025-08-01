@@ -32,5 +32,5 @@
 
 ## History
 
-- Section 179E: inserted, on 3 April 2009, by section 30 of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 179E: inserted, on 3 April 2009, by section 30 of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 179E(6)﻿(b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

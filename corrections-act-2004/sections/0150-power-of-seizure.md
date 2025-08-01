@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 150(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
-- Section 150(3): inserted, on 3 April 2009, by section 29 of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 150(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 150(3): inserted, on 3 April 2009, by section 29 of the Corrections Amendment Act 2009 (2009 No 3).

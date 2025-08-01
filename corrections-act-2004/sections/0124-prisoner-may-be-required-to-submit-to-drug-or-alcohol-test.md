@@ -26,5 +26,5 @@
 
 - Section 124(1): amended, on 5 March 2013, by section 32(1) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 124(2)﻿(a): amended, on 5 March 2013, by section 32(2) of the Corrections Amendment Act 2013 (2013 No 5).
-- Section 124(2)﻿(c)﻿(i): amended, on 3 April 2009, by section 20(1) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 124(2)﻿(d): inserted, on 3 April 2009, by section 20(2) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 124(2)﻿(c)﻿(i): amended, on 3 April 2009, by section 20(1) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 124(2)﻿(d): inserted, on 3 April 2009, by section 20(2) of the Corrections Amendment Act 2009 (2009 No 3).

@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): section 25
+
 Corrections (Victim Protection) Amendment Act 2024
 
 Corrections Amendment Act 2024 (2024 No 41):
@@ -92,32 +94,32 @@ Corrections Amendment Act 2009
 
 Corrections (Mothers with Babies) Amendment Act 2008
 
-Policing Act 2008 (2008 No 72): sections 116(a)﻿(ii), 130(1)
+Policing Act 2008 (2008 No 72): sections 116(a)﻿(ii), 130(1)
 
 Corrections (Social Assistance) Amendment Act 2008
 
-Court Martial Act 2007 (2007 No 101): section 87
+Court Martial Act 2007 (2007 No 101): section 87
 
-Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): section 26
+Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): section 26
 
-Sentencing Amendment Act 2007 (2007 No 27): section 58
+Sentencing Amendment Act 2007 (2007 No 27): section 58
 
-Crimes of Torture Amendment Act 2006 (2006 No 68): section 9
+Crimes of Torture Amendment Act 2006 (2006 No 68): section 9
 
-Insolvency Act 2006 (2006 No 55): section 445
+Insolvency Act 2006 (2006 No 55): section 445
 
-Lawyers and Conveyancers Act 2006 (2006 No 1): section 348
+Lawyers and Conveyancers Act 2006 (2006 No 1): section 348
 
 Corrections Amendment Act 2005
 
-Relationships (Statutory References) Act 2005 (2005 No 3): section 7
+Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 
 Corrections Act Commencement Order 2005
 
-Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
+Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
 
-Parole (Extended Supervision) Amendment Act 2004 (2004 No 67): section 14
+Parole (Extended Supervision) Amendment Act 2004 (2004 No 67): section 14
 
 Corrections Act 2004 (2004 No 50): section 139A(5)
 
-Public Finance Act 1989 (1989 No 44): section 65R(3)
+Public Finance Act 1989 (1989 No 44): section 65R(3)

@@ -8,7 +8,7 @@
 
 - **(2)** An officer may conduct a scanner search (as defined in section 92A(1)﻿(b)) of any prisoner for the purpose of measuring the prisoner’s body temperature to ascertain any risk that they may be carrying a communicable disease.
 
-- **(3)** A scanner search under subsection (2) may only be carried out in accordance with an authorisation under section 103AAA.
+- **(3)** A scanner search under subsection (2) may only be carried out in accordance with an authorisation under section 103AAA.
 
 ## History
 
