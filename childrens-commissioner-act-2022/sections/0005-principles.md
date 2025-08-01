@@ -1,6 +1,6 @@
 # Section 5: Principles
 
-The Commission must have regard to the following matters when performing or exercising its functions, duties, or powers under this Act:
+The Commissioner must have regard to the following matters when performing or exercising their functions, duties, or powers under this Act:
 
 - **(a)** the Children’s Convention:
 
@@ -15,3 +15,7 @@ The Commission must have regard to the following matters when performing or exer
 - **(f)** the need to hear from, and be informed by, children and young people:
 
 - **(g)** other international instruments relevant to, and that affect, children and young people.
+
+## History
+
+- Section 5: amended, on 1 August 2025, by section 24 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).

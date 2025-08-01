@@ -1,3 +1,7 @@
 # Section 39: Principal regulations
 
-Section 40 amends the Oranga Tamariki (Residential Care) Regulations 1996.
+*[repealed]*
+
+## History
+
+- Section 39: repealed, on 1 August 2025, by section 24 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).

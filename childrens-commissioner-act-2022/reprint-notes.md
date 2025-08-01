@@ -1,4 +1,4 @@
-# Children and Young People's Commission Act 2022: reprint notes
+# Children’s Commissioner Act 2022: reprint notes
 
 ### Notes
 
@@ -20,5 +20,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
+
+Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): sections 16–24
 
 Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): section 43

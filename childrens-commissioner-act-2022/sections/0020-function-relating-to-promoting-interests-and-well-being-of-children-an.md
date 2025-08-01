@@ -1,6 +1,6 @@
 # Section 20: Function relating to promoting interests and well-being of children and young people
 
-A function of the Commission is to promote the interests and well-being of children and young people by—
+A function of the Commissioner is to promote the interests and well-being of children and young people by—
 
 - **(a)** developing and publishing reports and submissions on issues through a child- and young person-centred lens and, when appropriate, making those reports publicly available:
 
@@ -29,3 +29,7 @@ A function of the Commission is to promote the interests and well-being of child
   - **(iii)** counsel representing any child who is the subject of the proceedings; or
 
   - **(iv)** counsel assisting the court or tribunal.
+
+## History
+
+- Section 20: amended, on 1 August 2025, by section 24 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
