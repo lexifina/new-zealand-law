@@ -20,7 +20,7 @@
 
   - **(a)** the chief executive of Oranga Tamariki:
 
-  - **(b)** the Children and Young People’s Commission:
+  - **(b)** the Children’s Commissioner:
 
   - **(c)** the Monitor:
 
@@ -50,4 +50,5 @@
 
 ## History
 
+- Section 56(5)﻿(b): amended, on 1 August 2025, by section 25 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 56(5)﻿(h): repealed, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).

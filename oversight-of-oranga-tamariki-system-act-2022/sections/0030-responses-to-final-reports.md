@@ -1,6 +1,6 @@
 # Section 30: Responses to final reports
 
-- **(1)** The chief executive of an agency that is the subject of any final report of the Monitor must prepare a response in writing to that report.
+- **(1)** The chief executive of an agency that is the subject of a final report of the Monitor must prepare a response in writing to that report.
 
 - **(2)** In the response, the chief executive must—
 
@@ -21,3 +21,7 @@
   - **(a)** a final report of the Monitor makes findings relevant to multiple agencies; and
 
   - **(b)** the Minister responsible for the Monitor considers that a multi-agency response is desirable.
+
+## History
+
+- Section 30(1): amended, on 1 August 2025, by section 11 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).

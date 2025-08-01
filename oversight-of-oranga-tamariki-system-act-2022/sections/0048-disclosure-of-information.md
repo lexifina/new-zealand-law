@@ -26,7 +26,7 @@
 
     - **(ii)** is otherwise required by or under law:
 
-  - **(i)** the disclosure is permitted by section 33 of the Children and Young People’s Commission Act 2022:
+  - **(i)** the disclosure is permitted by section 33 of the Children’s Commissioner Act 2022:
 
   - **(j)** the disclosure of the information is with the consent of the person—
 
@@ -49,3 +49,7 @@
   - **(c)** the time at which the threat may be realised.
 
 - **(3)** Nothing in this section limits or affects section 15 of the Oranga Tamariki Act 1989 (which provides for reporting concerns to the chief executive of Oranga Tamariki or a constable).
+
+## History
+
+- Section 48(1)﻿(i): amended, on 1 August 2025, by section 25 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).

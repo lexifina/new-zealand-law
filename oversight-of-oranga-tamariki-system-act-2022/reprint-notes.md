@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34):
+Part 1
+
 Oranga Tamariki (Repeal of Section 7AA) Amendment Act 2025 (2025 No 20):
 Part 2 subpart 1
 

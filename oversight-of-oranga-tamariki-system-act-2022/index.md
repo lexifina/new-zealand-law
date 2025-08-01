@@ -28,13 +28,17 @@
 *Independent Monitor of Oranga Tamariki System*
 
 - [Section 12: Independent Monitor of Oranga Tamariki System established](sections/0012-independent-monitor-of-oranga-tamariki-system-established.md)
+- [Section 12A: Monitor’s board](sections/0012a-monitors-board.md)
+- [Section 12B: Experience and knowledge of board members](sections/0012b-experience-and-knowledge-of-board-members.md)
+- [Section 12C: Appointment of Judge as board member](sections/0012c-appointment-of-judge-as-board-member.md)
 
 *Monitor’s objectives, monitoring function, duties, and powers*
 
 - [Section 13: Monitor’s objectives](sections/0013-monitors-objectives.md)
 - [Section 14: Monitoring function](sections/0014-monitoring-function.md)
 - [Section 15: Tools and monitoring approaches](sections/0015-tools-and-monitoring-approaches.md)
-- [Section 16: Duty to act independently](sections/0016-duty-to-act-independently.md)
+- [Section 16: Independence of Monitor](sections/0016-independence-of-monitor.md)
+- [Section 16A: Exemption from income tax](sections/0016a-exemption-from-income-tax.md)
 
 *Māori Advisory Group*
 
@@ -64,7 +68,8 @@
 - [Section 28: Final reports](sections/0028-final-reports.md)
 - [Section 29: Final reports to be presented to House of Representatives](sections/0029-final-reports-to-be-presented-to-house-of-representatives.md)
 - [Section 30: Responses to final reports](sections/0030-responses-to-final-reports.md)
-- [Section 31: Publication of final reports and responses](sections/0031-publication-of-final-reports-and-responses.md)
+- [Section 30A: Progress reports on compliance with national care standards regulations](sections/0030a-progress-reports-on-compliance-with-national-care-standards-regulation.md)
+- [Section 31: Publication of final reports, responses, and progress reports](sections/0031-publication-of-final-reports-responses-and-progress-reports.md)
 - [Section 32: Duty to protect individuals’ privacy in relation to reports](sections/0032-duty-to-protect-individuals-privacy-in-relation-to-reports.md)
 
 *Power of entry for monitoring purposes*
@@ -136,7 +141,7 @@
 *Miscellaneous*
 
 - [Section 57: Regulations](sections/0057-regulations.md)
-- [Section 58: Review of Act](sections/0058-review-of-act.md)
+- [Section 58: Review of Act](sections/0058-review-of-act.md) *(repealed)*
 
 ### Part 4: Amendments to other legislation
 

@@ -10,4 +10,8 @@ The Monitor must provide a copy of a final report prepared under section 22, 23,
 
 - **(d)** Ombudsmen; and
 
-- **(e)** the Children and Young People’s Commission.
+- **(e)** the Children’s Commissioner.
+
+## History
+
+- Section 28(e): amended, on 1 August 2025, by section 25 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).

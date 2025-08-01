@@ -26,4 +26,8 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 - **(j)** section 49(4)﻿(b)﻿(i) requires the Monitor to consult hapū, iwi, and Māori organisations with whom the Monitor has entered into arrangements under section 19 when making information rules relating to the collection, use, and disclosure of information by the Monitor:
 
-- **(k)** section 58(2)﻿(b)﻿(i) requires an independent review of the operation of the Monitor under this Act to consider whether they are working effectively with hapū, iwi, and Māori organisations.
+- **(k)** clause 12(2)﻿(b)﻿(i) of Schedule 1 requires an independent review of this Act to consider whether the Monitor is working effectively with hapū, iwi, and Māori organisations.
+
+## History
+
+- Section 6(k): replaced, on 1 August 2025, by section 11 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).

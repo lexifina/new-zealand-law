@@ -44,6 +44,10 @@
 
   - **(b)** an organisation or a body approved under section 403 of the Oranga Tamariki Act 1989
 
+  **board** means the board of the Monitor
+
+  **board member** means a member of the board
+
   **care or custody provider** means any of the following, in their role as such an organisation or body under the Oranga Tamariki Act 1989:
 
   - **(a)** an organisation into whose care any child or young person is placed under section 362 of that Act:
@@ -64,7 +68,7 @@
 
   **child** has the same meaning as in section 2(1) of the Oranga Tamariki Act 1989
 
-  **Children and Young People’s Commission** means the Children and Young People’s Commission established by section 11 of the Children and Young People’s Commission Act 2022
+  **Children’s Commissioner** means the Commissioner holding that office under section 11 of the Children’s Commissioner Act 2022
 
   **code of ethics** means the code of ethics required by section 21
 
@@ -76,9 +80,7 @@
 
   **in care or custody**, in relation to a child or young person, means being subject to an order for custody or sole guardianship or to a care agreement, in favour of (or naming as the carer) the chief executive of Oranga Tamariki, an iwi social service, a cultural social service, or the director of a child and family support service
 
-  **Independent Monitor of the Oranga Tamariki System** or **Monitor** means the person referred to in section 12(2)
-
-  **Independent Monitoring Agency of the Oranga Tamariki System** or **Monitoring Agency** means the public service agency named in Schedule 2 of the Public Service Act 2020 that supports the Monitor in the performance or exercise of their functions, duties, and powers under this Act
+  **Independent Monitor of the Oranga Tamariki System** or **Monitor** means the Independent Monitor of the Oranga Tamariki System established under section 12
 
   **individual** means a natural person
 
@@ -129,3 +131,12 @@
   **young person** has the same meaning as in section 2(1) of the Oranga Tamariki Act 1989.
 
 - **(2)** In this Act, unless the context otherwise requires, a term or expression that is used but not defined, but that is defined in the Oranga Tamariki Act 1989, has the same meaning as in that Act.
+
+## History
+
+- Section 8(1) *board*: inserted, on 1 August 2025, by section 4(3) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 8(1) *board member*: inserted, on 1 August 2025, by section 4(3) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 8(1) *Children and Young People’s Commission*: repealed, on 1 August 2025, by section 25 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 8(1) *Children’s Commissioner*: inserted, on 1 August 2025, by section 25 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 8(1) *Independent Monitor of the Oranga Tamariki System* or *Monitor*: replaced, on 1 August 2025, by section 4(1) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 8(1) *Independent Monitoring Agency of the Oranga Tamariki System* or *Monitoring Agency*: repealed, on 1 August 2025, by section 4(2) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).

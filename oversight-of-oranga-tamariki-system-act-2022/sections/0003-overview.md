@@ -46,10 +46,14 @@
 
     - **(iv)** allowing the Monitor to refer matters to specified persons:
 
-    - **(v)** providing for the making of regulations under the Act:
+    - **(v)** providing for the making of regulations under the Act.
 
-    - **(vi)** providing for a review of this Act no later than 3 years after its commencement.
+    - **(vi)**
 
 - **(4)** Part 4 makes related amendments to other legislation.
 
 - **(5)** This section is only a guide to the general scheme and effect of this Act.
+
+## History
+
+- Section 3(3)﻿(b)﻿(vi): repealed, on 1 August 2025, by section 11 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
