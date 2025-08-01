@@ -284,14 +284,13 @@ Treasury
 
 | *Departmental agency* |  | *Host department* |
 | --- | --- | --- |
-| Aroturuki Tamariki—Independent Children’s Monitor |  | Education Review Office |
 | Cancer Control Agency |  | Ministry of Health |
 | Charter School Agency |  | Ministry of Education |
 | Ministry for Ethnic Communities |  | Department of Internal Affairs |
 | National Emergency Management Agency |  | Department of the Prime Minister and Cabinet |
 | Office of Treaty Settlements and Takutai Moana—Te Tari Whakatau |  | Ministry of Justice |
 
-> Schedule 1 Part 1A Aroturuki Tamariki—Independent Children’s Monitor: inserted, on 1 May 2023, by clause 4 of the Ombudsmen (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023 (SL 2023/33).
+> Schedule 1 Part 1A Aroturuki Tamariki—Independent Children’s Monitor: repealed, on 1 August 2025, by section 14 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 
 > Schedule 1 Part 1A Charter School Agency: inserted, on 1 July 2024, by clause 4 of the Ombudsmen (Charter School Agency) Order 2024 (SL 2024/72).
 
@@ -384,7 +383,7 @@ Charter Schools Authorisation Board established under section 212A of the Educat
 
 Chartered Professional Engineers Council and every subsidiary of the Chartered Professional Engineers Council
 
-Children and Young People’s Commission
+Children’s Commissioner
 
 Civil Aviation Authority of New Zealand
 
@@ -449,6 +448,8 @@ Health Research Council of New Zealand
 Heritage New Zealand Pouhere Taonga
 
 Human Rights Commission
+
+Independent Monitor of the Oranga Tamariki System
 
 Inspector-General of Defence
 
@@ -736,9 +737,9 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Chartered Professional Engineers Council and every subsidiary of the Chartered Professional Engineers Council: inserted, on 1 July 2002, by section 69(1) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
 
-> Schedule 1 Part 2 Children and Young People’s Commission: inserted, on 1 July 2023, by section 41 of the Children and Young People’s Commission Act 2022 (2022 No 44).
+> Schedule 1 Part 2 Children and Young People’s Commission: repealed, on 1 August 2025, by section 25 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 
-> Schedule 1 Part 2 Children's Commissioner: repealed, on 1 July 2023, by section 41 of the Children and Young People’s Commission Act 2022 (2022 No 44).
+> Schedule 1 Part 2 Children’s Commissioner: inserted, on 1 August 2025, by section 25 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 
 > Schedule 1 Part 2 Children's Health Camps Board: repealed, on 1 April 2000, by section 7 of the Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
 
@@ -909,6 +910,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Human Rights Commission: inserted, on 1 February 1994, by section 145 of the Human Rights Act 1993 (1993 No 82).
 
 > Schedule 1 Part 2 Hydro Energy Limited: repealed, on 16 April 1999, by clause 3 of the State-Owned Enterprises (Meridian Energy Limited) Order 1999 (SR 1999/101).
+
+> Schedule 1 Part 2 Independent Monitor of the Oranga Tamariki System: inserted, on 1 August 2025, by section 14 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 
 > Schedule 1 Part 2 Industry New Zealand: repealed, on 1 July 2003, by section 84 of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
 

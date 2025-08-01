@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): sections 14, 25
+
 Invest New Zealand Act 2025 (2025 No 33): section 18
 
 Ombudsmen (Office of Treaty Settlements and Takutai Moana—Te Tari Whakatau) Order 2025
@@ -59,15 +61,11 @@ Ombudsmen (Spatial Planning Board) Order 2023
 
 Civil Aviation Act 2023 (2023 No 10): section 486
 
-Ombudsmen (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023
-
 Natural Hazards Insurance Act 2023 (2023 No 1): section 163
 
 Ombudsmen (Auckland Light Rail Limited) Order 2022
 
 Electricity Industry Amendment Act 2022 (2022 No 46): section 55
-
-Children and Young People’s Commission Act 2022 (2022 No 44): section 41
 
 Oversight of Oranga Tamariki System Act 2022 (2022 No 43): sections 62, 63
 
