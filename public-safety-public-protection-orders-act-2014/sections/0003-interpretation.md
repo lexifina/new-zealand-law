@@ -60,7 +60,7 @@ In this Act, unless the context otherwise requires,—
 
 **Judge** means a Judge of the High Court
 
-**lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
+**lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
 
 **management plan**, in relation to a resident, means the plan prepared for the resident, under section 42, as varied from time to time under this Act
 

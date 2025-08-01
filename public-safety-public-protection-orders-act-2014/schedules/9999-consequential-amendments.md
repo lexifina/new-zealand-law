@@ -2,7 +2,7 @@
 
 *Made under s 144*
 
-### Corrections Act 2004 (2004 No 50)
+### Corrections Act 2004 (2004 No 50)
 
 After section 25(1)﻿(ad), insert:
 
@@ -12,13 +12,13 @@ After section 65(2)﻿(ab), insert:
 
 - **(ac)** a prisoner is the subject of an application for a public protection order under the Public Safety (Public Protection Orders) Act 2014; or
 
-### Crimes of Torture Act 1989 (1989 No 106)
+### Crimes of Torture Act 1989 (1989 No 106)
 
 In section 16, definition of **place of detention**, after paragraph (f), insert:
 
 - **(fa)** a residence established under section 114 of the Public Safety (Public Protection Orders) Act 2014:
 
-### Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46)
+### Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46)
 
 In section 45(1), definition of **institution**, paragraph (b), after 1966, insert ; and.
 

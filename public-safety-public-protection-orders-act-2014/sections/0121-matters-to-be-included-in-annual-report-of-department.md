@@ -1,6 +1,6 @@
 # Section 121: Matters to be included in annual report of department
 
-- **(1)** The department's annual report under section 43 of the Public Finance Act 1989 must state in respect of the year to which the report relates—
+- **(1)** The department's annual report under section 43 of the Public Finance Act 1989 must state in respect of the year to which the report relates—
 
   - **(a)** the number of persons who, at the end of that year, are detained, under this Act, in residences and state, for each person so detained, the number of months for which the person has been detained in a residence:
 
