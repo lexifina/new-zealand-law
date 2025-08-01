@@ -4,11 +4,13 @@
 
 The adjudicator of the Motor Vehicle Disputes Tribunal appointed under section 83 of the Motor Vehicle Sales Act 2003
 
-The board members of the Children and Young People’s Commission
+The board members of the Independent Monitor of the Oranga Tamariki System
 
 The chair of the tribunal under the Weathertight Homes Resolution Services Act 2006
 
 The Chairperson and Deputy Chairpersons of the Human Rights Review Tribunal
+
+The Children’s Commissioner and the Deputy Children’s Commissioner
 
 The Chief of Air Force
 
@@ -103,6 +105,10 @@ The Registrar of the Summary Appeal Court of New Zealand
 The Retirement Commissioner
 
 The Solicitor-General
+
+> Schedule 4: amended, on 1 August 2025, by section 14 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+> Schedule 4: amended, on 1 August 2025, by section 25 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 
 > Schedule 4: amended, on 26 January 2025, by section 56 of the Inspector-General of Defence Act 2023 (2023 No 42).
 

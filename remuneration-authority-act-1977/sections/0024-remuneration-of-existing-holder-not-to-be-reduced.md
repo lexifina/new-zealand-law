@@ -8,7 +8,7 @@
 
 - Section 24 heading: amended, on 11 November 1982, by section 4 of the Higher Salaries Commission Amendment Act 1982 (1982 No 40).
 - Section 24(1): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 24(1): amended (with effect on 1 April 1985), on 29 October 1985, by section 9(1) of the Higher Salaries Commission Amendment Act (No 2) 1985 (1985 No 135).
+- Section 24(1): amended (with effect on 1 April 1985), on 29 October 1985, by section 9(1) of the Higher Salaries Commission Amendment Act (No 2) 1985 (1985 No 135).
 - Section 24(1): amended, on 11 November 1982, by section 4 of the Higher Salaries Commission Amendment Act 1982 (1982 No 40).
 - Section 24(2): inserted, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 24(2): amended, on 16 December 2013, by section 63 of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
