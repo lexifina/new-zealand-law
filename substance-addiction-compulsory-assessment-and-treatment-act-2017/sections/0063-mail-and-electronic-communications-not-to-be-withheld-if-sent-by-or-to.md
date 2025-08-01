@@ -16,7 +16,7 @@
 
   - **(f)** a Human Rights Commissioner:
 
-  - **(g)** in the case of a patient who is a child or young person, a board member of the Children and Young People’s Commission:
+  - **(g)** in the case of a patient who is a child or young person, the Children’s Commissioner:
 
   - **(h)** the Director-General of Health:
 
@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 63(2)﻿(g): amended, on 1 July 2023, by section 41 of the Children and Young People's Commission Act 2022 (2022 No 44).
+- Section 63(2)﻿(g): amended, on 1 August 2025, by section 25 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).

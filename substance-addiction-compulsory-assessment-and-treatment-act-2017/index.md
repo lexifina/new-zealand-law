@@ -186,7 +186,7 @@
 - [Section 105: Police assistance](sections/0105-police-assistance.md)
 - [Section 106: Apprehension of patients not permitted to be absent from treatment centre](sections/0106-apprehension-of-patients-not-permitted-to-be-absent-from-treatment-cen.md)
 - [Section 107: Judge or Registrar may issue warrant](sections/0107-judge-or-registrar-may-issue-warrant.md)
-- [Section 108: Certain sections of Crimes Act 1961 apply to powers to take and retake](sections/0108-certain-sections-of-crimes-act-1961-apply-to-powers-to-take-and-retake.md)
+- [Section 108: Certain sections of Crimes Act 1961 apply to powers to take and retake](sections/0108-certain-sections-of-crimes-act-1961-apply-to-powers-to-take-and-retake.md)
 - [Section 109: Use of force](sections/0109-use-of-force.md)
 
 *Offences*

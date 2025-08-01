@@ -21,7 +21,7 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Children and Young People’s Commission Act 2022 (2022 No 44): section 41
+Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): section 25
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
