@@ -36,6 +36,6 @@
 
 ## History
 
-- Section 39(1)﻿(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 39(3)﻿(b): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 39(5): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 39(1)﻿(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 39(3)﻿(b): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 39(5): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

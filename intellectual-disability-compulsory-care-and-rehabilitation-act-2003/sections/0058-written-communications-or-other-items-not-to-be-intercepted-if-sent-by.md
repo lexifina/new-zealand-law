@@ -18,7 +18,7 @@
 
   - **(f)** a Human Rights Commissioner:
 
-  - **(g)** in the case of a care recipient who is a child or young person, the Commissioner for Children:
+  - **(g)** in the case of a care recipient who is a child or young person, the Children’s Commissioner:
 
   - **(h)** the Director-General of Health:
 
@@ -29,3 +29,7 @@
   - **(k)** a lawyer:
 
   - **(l)** a specialist assessor from whom the care recipient has sought a second opinion about the care recipient's condition.
+
+## History
+
+- Section 58(3)﻿(g): amended, on 1 August 2025, by section 25 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).

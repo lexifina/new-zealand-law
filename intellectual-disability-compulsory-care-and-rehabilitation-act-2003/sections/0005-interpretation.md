@@ -110,9 +110,9 @@
 
 - Section 5(1) *biometric information*: inserted, on 22 August 2017, by section 32 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 5(1) *child*: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Section 5(1) *inmate*: repealed, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 5(1) *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Section 5(1) *prison*: substituted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 5(1) *prisoner*: inserted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 5(1) *inmate*: repealed, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 5(1) *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 5(1) *prison*: substituted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 5(1) *prisoner*: inserted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 5(1) *victim*: inserted, on 13 December 2022, by section 21 of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 - Section 5(1) *young person*: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).

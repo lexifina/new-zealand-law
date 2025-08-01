@@ -4,4 +4,4 @@ If after examining, under section 41, a proposed care recipient the Judge is sat
 
 ## History
 
-- Section 42: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 42: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

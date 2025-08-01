@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): section 25
+
 Rights for Victims of Insane Offenders Act 2021 (2021 No 55):
 Part 3
 
@@ -37,11 +39,11 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Intellectual Disability (Compulsory Care and Rehabilitation) Amendment Act 2008
 
-Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Crimes of Torture Amendment Act 2006 (2006 No 68): section 11
 
-Lawyers and Conveyancers Act 2006 (2006 No 1): section 348
+Lawyers and Conveyancers Act 2006 (2006 No 1): section 348
 
 Corrections Act 2004 (2004 No 50): section 206
 

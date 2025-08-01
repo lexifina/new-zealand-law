@@ -14,6 +14,6 @@ The fact that a prisoner who is charged with, or convicted of, an offence is als
 
 ## History
 
-- Section 36 heading: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 36: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 36(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 36 heading: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 36: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 36(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

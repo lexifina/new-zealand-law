@@ -51,12 +51,12 @@
 
 ### Part 4: Compulsory care and rehabilitation of prisoners and former special patients
 
-> Part 4 heading: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+> Part 4 heading: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 
 
 #### Subpart 1: Assessment of prisoners and former special patients
 
-> Subpart 1 heading: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+> Subpart 1 heading: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 
 - [Section 29: Application for assessment of prisoner or former special patient](sections/0029-application-for-assessment-of-prisoner-or-former-special-patient.md)
 - [Section 30: Matters to be stated in application](sections/0030-matters-to-be-stated-in-application.md)
@@ -71,7 +71,7 @@
 
 #### Subpart 2: Compulsory care orders for prisoners and former special patients
 
-> Subpart 2 heading: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+> Subpart 2 heading: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 
 
 *Applications for compulsory care orders*

@@ -8,6 +8,6 @@
 
 ## History
 
-- Section 29 heading: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 29(1): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 29(3): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 29 heading: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 29(1): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 29(3): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

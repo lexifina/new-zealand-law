@@ -14,7 +14,7 @@
 
 ## History
 
-- Section 35(1): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 35(1): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 35(1)﻿(c): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
-- Section 35(2): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 35(3): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 35(2): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 35(3): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
