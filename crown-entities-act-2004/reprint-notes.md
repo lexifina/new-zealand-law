@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): sections 14, 25
+
 Invest New Zealand Act 2025 (2025 No 33): section 18
 
 New Zealand Productivity Commission Act Repeal Act 2024 (2024 No 1): section 12
@@ -35,8 +37,6 @@ Statutes Amendment Act 2022 (2022 No 75):
 Part 10
 
 Crown Entities (Auckland Light Rail Limited) Order 2022
-
-Children and Young People's Commission Act 2022 (2022 No 44): section 41
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 

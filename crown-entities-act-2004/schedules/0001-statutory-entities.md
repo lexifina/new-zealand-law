@@ -157,7 +157,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | s 161 | s 162 | s 163 | s 164 |  |  |
 | Broadcasting Standards Authority |  |  |  |  |  |  |  |
-| Children and Young People’s Commission |  |  |  |  |  |  |  |
+| Children’s Commissioner |  |  |  |  |  |  |  |
 | Climate Change Commission |  |  |  |  |  |  |  |
 | Commerce Commission |  |  |  |  |  |  |  |
 | Criminal Cases Review Commission |  |  |  |  |  |  |  |
@@ -167,6 +167,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Financial Markets Authority |  |  |  |  |  |  |  |
 | Health and Disability Commissioner |  |  |  |  |  |  |  |
 | Human Rights Commission |  |  |  |  |  |  |  |
+| Independent Monitor of the Oranga Tamariki System |  |  |  |  |  |  |  |
 | Independent Police Conduct Authority |  |  |  |  |  |  |  |
 | Integrity Sport and Recreation Commission |  |  |  |  |  |  |  |
 | Law Commission |  |  |  |  |  |  |  |
@@ -180,9 +181,9 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 > Schedule 1 Part 3 Accounting Standards Review Board: repealed, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
 
-> Schedule 1 Part 3 Children and Young People’s Commission: inserted, on 1 July 2023, by section 41 of the Children and Young People's Commission Act 2022 (2022 No 44).
+> Schedule 1 Part 3 Children and Young People’s Commission: repealed, on 1 August 2025, by section 25 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 
-> Schedule 1 Part 3 Children’s Commissioner: repealed, on 1 July 2023, by section 41 of the Children and Young People's Commission Act 2022 (2022 No 44).
+> Schedule 1 Part 3 Children’s Commissioner: inserted, on 1 August 2025, by section 25 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 
 > Schedule 1 Part 3 Climate Change Commission: inserted, on 14 November 2019, by section 12 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 
@@ -199,6 +200,8 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 > Schedule 1 Part 3 External Reporting Board: inserted, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
 
 > Schedule 1 Part 3 Financial Markets Authority: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+
+> Schedule 1 Part 3 Independent Monitor of the Oranga Tamariki System: inserted, on 1 August 2025, by section 14 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 
 > Schedule 1 Part 3 Independent Police Conduct Authority: inserted, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 
