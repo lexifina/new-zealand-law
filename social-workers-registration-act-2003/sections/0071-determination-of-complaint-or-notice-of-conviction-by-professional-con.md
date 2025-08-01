@@ -34,7 +34,7 @@
 
   - **(b)** in the case of a complaint, may have regard to—
 
-    - **(i)** any investigations or considerations of the subject matter of the complaint already carried out (whether by the Commissioner for Children, an employer or former employer of the social worker, or any other person, body, court, or tribunal); and
+    - **(i)** any investigations or considerations of the subject matter of the complaint already carried out (whether by the Children’s Commissioner, an employer or former employer of the social worker, or any other person, body, court, or tribunal); and
 
     - **(ii)** the consequences (if any) of any investigation or consideration carried out.
 
@@ -79,6 +79,7 @@
 - Section 71(1)﻿(ab): inserted, on 27 February 2021, by section 97 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 71(1)﻿(b): replaced, on 28 February 2019, by section 96(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 71(2): amended, on 30 March 2025, by section 12(2) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 71(2)﻿(b)﻿(i): amended, on 1 August 2025, by section 25 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 71(3): amended, on 30 March 2025, by section 12(2) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 71(3)﻿(a)﻿(ii): editorial change made by the PCO, on 7 May 2025, under sections 86(1) and 87(l)﻿(ii) and (iv) of the Legislation Act 2019 (2019 No 58).
 - Section 71(3)﻿(a)﻿(ii): amended, on 30 March 2025, by section 23 of the Social Workers Registration Amendment Act 2025 (2025 No 17).

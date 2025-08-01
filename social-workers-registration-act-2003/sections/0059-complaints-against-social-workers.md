@@ -12,7 +12,7 @@
 
   - **(a)** the Minister; or
 
-  - **(b)** the Commissioner for Children; or
+  - **(b)** the Children’s Commissioner; or
 
   - **(c)** any other person in the service of the Crown acting in an official capacity; or
 
@@ -24,3 +24,4 @@
 
 - Section 59 heading: amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 59(1): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 59(3)﻿(b): amended, on 1 August 2025, by section 25 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
