@@ -86,14 +86,13 @@ The Treasury
 
 | *Departmental agency* |  | *Host department* |  | *Chief executive may operate outside strategic and policy framework of host department**(*see* section 24(2)﻿(a))* | *Chief executive may manage assets and liabilities**(*see* section 24(2)﻿(b))* |
 | --- | --- | --- | --- | --- | --- |
-| Aroturuki Tamariki—Independent Children’s Monitor |  | Education Review Office |  | ✓ |  |
 | Cancer Control Agency |  | Ministry of Health |  |  |  |
 | Charter School Agency |  | Ministry of Education |  |  | ✓ |
 | Ministry for Ethnic Communities |  | Department of Internal Affairs |  |  |  |
 | National Emergency Management Agency |  | Department of the Prime Minister and Cabinet |  |  |  |
 | Office of Treaty Settlements and Takutai Moana—Te Tari Whakatau |  | Ministry of Justice |  |  |  |
 
-> Schedule 2 Part 2 Aroturuki Tamariki—Independent Children’s Monitor: inserted, on 1 May 2023, by clause 4 of the Public Service (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023 (SL 2023/32).
+> Schedule 2 Part 2 Aroturuki Tamariki—Independent Children’s Monitor: repealed, on 1 August 2025, by section 14 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 
 > Schedule 2 Part 2 Charter School Agency: inserted, on 1 July 2024, by clause 4 of the Public Service (Charter School Agency) Order 2024 (SL 2024/71).
 
