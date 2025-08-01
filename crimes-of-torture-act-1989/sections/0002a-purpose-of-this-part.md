@@ -4,4 +4,4 @@ The purpose of this Part is to enable New Zealand to meet its international obli
 
 ## History
 
-- Section 2A: inserted, on 5 December 2006, by section 6 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
+- Section 2A: inserted, on 5 December 2006, by section 6 of the Crimes of Torture Amendment Act 2006 (2006 No 68).

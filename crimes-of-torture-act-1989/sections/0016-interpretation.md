@@ -16,7 +16,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(b)** the Independent Police Conduct Authority:
 
-- **(c)** the Children and Young People’s Commission:
+- **(c)** the Children’s Commissioner:
 
 - **(d)** the Registrar of the Court Martial of New Zealand appointed under section 79 of the Court Martial Act 2007:
 
@@ -52,7 +52,7 @@ In this Part, unless the context otherwise requires,—
 
 - Section 16: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
 - Section 16 *National Preventive Mechanism* paragraph (b): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
-- Section 16 *National Preventive Mechanism* paragraph (c): amended, on 1 July 2023, by section 41 of the Children and Young People's Commission Act 2022 (2022 No 44).
+- Section 16 *National Preventive Mechanism* paragraph (c): amended, on 1 August 2025, by section 25 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 16 *National Preventive Mechanism* paragraph (d): substituted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 - Section 16 *place of detention* paragraph (da): inserted, on 21 February 2018, by section 122(1) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
 - Section 16 *place of detention* paragraph (f): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
