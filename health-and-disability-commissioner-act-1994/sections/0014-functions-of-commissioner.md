@@ -50,7 +50,7 @@
 
     - **(ii)** other bodies and organisations (including community groups) concerned with health matters or matters relating to disabilities:
 
-  - **(b)** consult and co-operate with other agencies concerned with personal rights, including the Ombudsmen, the Human Rights Commission, the Children and Young People’s Commission, the Privacy Commissioner, and the Director of Mental Health.
+  - **(b)** consult and co-operate with other agencies concerned with personal rights, including the Ombudsmen, the Human Rights Commission, the Children’s Commissioner, the Privacy Commissioner, and the Director of Mental Health.
 
 - **(2A)** Except as expressly provided otherwise in this or another Act, the Commissioner must act independently in performing his or her statutory functions and duties, and exercising his or her statutory powers, under—
 
@@ -69,7 +69,7 @@
 - Section 14(1)﻿(ma): repealed, on 9 February 2021, by section 18 of the Mental Health and Wellbeing Commission Act 2020 (2020 No 32).
 - Section 14(1)﻿(n): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 14(1)﻿(o): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 14(2)﻿(b): amended, on 1 July 2023, by section 41 of the Children and Young People’s Commission Act 2022 (2022 No 44).
+- Section 14(2)﻿(b): amended, on 1 August 2025, by section 25 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 14(2)﻿(b): amended, on 26 November 2003, by section 37 of the Children’s Commissioner Act 2003 (2003 No 121).
 - Section 14(2)﻿(b): amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 14(2A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

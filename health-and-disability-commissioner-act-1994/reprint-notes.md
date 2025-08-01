@@ -21,9 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): section 43
+Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): section 25
 
-Children and Young People's Commission Act 2022 (2022 No 44): section 41
+Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): section 43
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
