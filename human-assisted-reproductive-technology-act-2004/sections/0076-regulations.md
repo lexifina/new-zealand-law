@@ -34,6 +34,6 @@
 
 ## History
 
-- Section 76(1A): inserted, on 1 November 2008, by section 91(2) of the Human Tissue Act 2008 (2008 No 28).
-- Section 76(1B): inserted, on 1 November 2008, by section 91(2) of the Human Tissue Act 2008 (2008 No 28).
+- Section 76(1A): inserted, on 1 November 2008, by section 91(2) of the Human Tissue Act 2008 (2008 No 28).
+- Section 76(1B): inserted, on 1 November 2008, by section 91(2) of the Human Tissue Act 2008 (2008 No 28).
 - Section 76(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -22,7 +22,7 @@
 
   - **(g)** 1 or more members with the ability to articulate the interests of children.
 
-- **(5)** Any person appointed by virtue of subsection (4)﻿(g) must at the time of his or her appointment be a board member, representative, or employee of the Children and Young People’s Commission.
+- **(5)** Any person appointed by virtue of subsection (4)﻿(g) must at the time of his or her appointment hold the office of Children’s Commissioner or be a representative or employee of the person who holds that office.
 
 - **(6)** At least half the members of the advisory committee must be laypersons.
 
@@ -36,4 +36,4 @@
 
 ## History
 
-- Section 34(5): amended, on 1 July 2023, by section 41 of the Children and Young People's Commission Act 2022 (2022 No 44).
+- Section 34(5): amended, on 1 August 2025, by section 25 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).

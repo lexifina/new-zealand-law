@@ -28,5 +28,5 @@
 
 ## History
 
-- Section 10: substituted (with effect on 22 November 2004), on 16 October 2010, by section 5 of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
+- Section 10: substituted (with effect on 22 November 2004), on 16 October 2010, by section 5 of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
 - Section 10(9): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

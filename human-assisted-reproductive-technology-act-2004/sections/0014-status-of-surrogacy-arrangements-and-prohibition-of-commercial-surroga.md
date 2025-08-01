@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 14(2): amended, on 20 September 2007, by section 4 of the Human Assisted Reproductive Technology Amendment Act 2007 (2007 No 63).
+- Section 14(2): amended, on 20 September 2007, by section 4 of the Human Assisted Reproductive Technology Amendment Act 2007 (2007 No 63).
 - Section 14(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
