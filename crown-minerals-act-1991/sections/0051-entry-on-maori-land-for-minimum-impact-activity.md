@@ -44,10 +44,10 @@
 
 ## History
 
-- Section 51(3): added, on 15 November 1995, by section 35 of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
-- Section 51(4): added, on 15 November 1995, by section 35 of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
-- Section 51(5): added, on 25 March 2005, by section 160 of the Ngāti Awa Claims Settlement Act 2005 (2005 No 28).
-- Section 51(6): added, on 25 March 2005, by section 160 of the Ngāti Awa Claims Settlement Act 2005 (2005 No 28).
+- Section 51(3): added, on 15 November 1995, by section 35 of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
+- Section 51(4): added, on 15 November 1995, by section 35 of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
+- Section 51(5): added, on 25 March 2005, by section 160 of the Ngāti Awa Claims Settlement Act 2005 (2005 No 28).
+- Section 51(6): added, on 25 March 2005, by section 160 of the Ngāti Awa Claims Settlement Act 2005 (2005 No 28).
 - Section 51(7): inserted, on 6 April 2012, by section 90(5) of the Ngāti Whare Claims Settlement Act 2012 (2012 No 28).
 - Section 51(8): inserted, on 6 April 2012, by section 90(5) of the Ngāti Whare Claims Settlement Act 2012 (2012 No 28).
 - Section 51(9): inserted, on 6 April 2012, by section 105(6) of the Ngāti Whare Claims Settlement Act 2012 (2012 No 28).

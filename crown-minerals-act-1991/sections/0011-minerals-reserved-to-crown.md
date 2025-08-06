@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 11(1A): inserted, on 29 October 1997, by section 2 of the Crown Minerals Amendment Act 1997 (1997 No 82).
+- Section 11(1A): inserted, on 29 October 1997, by section 2 of the Crown Minerals Amendment Act 1997 (1997 No 82).

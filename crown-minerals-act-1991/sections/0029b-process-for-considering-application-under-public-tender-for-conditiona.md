@@ -4,21 +4,15 @@
 
   - **(a)** a Tier 1 permit for exploration is offered for allocation by public tender under section 24(1); and
 
+  - **(ab)** the offer specifies a date that is the latest acceptable reassessment date; and
+
   - **(b)** a tender made in response to the offer under section 24(1) states that it is to be considered in accordance with this section; and
 
-  - **(c)** the proposed work programme provided with the tender contains an exploration drilling committal date.
+  - **(c)** the proposed work programme provided with the tender contains a reassessment date.
 
-- **(2)** If this section applies, the Minister must, when considering whether to grant the permit to the tenderer, be satisfied of the matters set out in section 29A(2)﻿(b) and (d) only in relation to work that will be undertaken before the exploration drilling committal date.
+- **(2)** If this section applies, the Minister must, when considering whether to grant the permit to the tenderer, be satisfied of the matters set out in section 29A(2)﻿(b) and (d) only in relation to work that will be undertaken before the reassessment date.
 
-- **(3)** If a permit is granted in accordance with this section,—
-
-  - **(a)** work cannot be undertaken after the exploration drilling committal date unless, before that date,—
-
-    - **(i)** the Minister has, upon application by the permit holder, satisfied himself or herself of the matters set out in section 29A(2)﻿(b) and (d) in relation to that work; and
-
-    - **(ii)** the permit holder has committed, in accordance with the permit, to drilling for exploration purposes; and
-
-  - **(b)** the requirements of paragraph (a) are a condition of the permit.
+- **(3)** If a permit is granted in accordance with this section, work cannot be undertaken after the reassessment date unless, before that date, the Minister has, on application by the permit holder, satisfied themselves of the matters set out in section 29A(2)﻿(b) and (d) in relation to that work.
 
 - **(4)** For the purposes of subsection (3),—
 
@@ -28,10 +22,13 @@
 
 - **(5)** In this section,—
 
-  **exploration drilling committal date** means the point in a work programme at which a permit holder must commit to drilling for exploration purposes or surrender the permit
-
   **work** means work to be undertaken under a work programme for a permit.
 
 ## History
 
 - Section 29B: inserted, on 24 May 2013, by section 24 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 29B(1)﻿(ab): inserted, on 6 August 2025, by section 20(1) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 29B(1)﻿(c): replaced, on 6 August 2025, by section 20(2) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 29B(2): amended, on 6 August 2025, by section 20(3) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 29B(3): replaced, on 6 August 2025, by section 20(4) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 29B(5) *exploration drilling committal date*: repealed, on 6 August 2025, by section 20(5) of the Crown Minerals Amendment Act 2025 (2025 No 40).

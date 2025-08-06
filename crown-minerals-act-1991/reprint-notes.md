@@ -21,19 +21,21 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Crown Minerals Amendment Act 2025
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 Crown Minerals Amendment Act 2023
 
-Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
 
 Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulation 45
 
-Secondary Legislation Act 2021 (2021 No 7): section 3
+Secondary Legislation Act 2021 (2021 No 7): section 3
 
-Public Service Act 2020 (2020 No 40): section 135
+Public Service Act 2020 (2020 No 40): section 135
 
 Crown Minerals Amendment Act 2019
 

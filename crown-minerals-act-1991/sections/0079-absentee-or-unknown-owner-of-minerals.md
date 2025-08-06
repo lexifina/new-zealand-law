@@ -20,8 +20,8 @@
 
 ## History
 
-- Section 79(1): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 79(2): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 79(3): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 79(4): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 79(5): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 79(1): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 79(2): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 79(3): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 79(4): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 79(5): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

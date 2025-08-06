@@ -87,6 +87,32 @@
 - [Clause 40: New section 33CA applies to existing privileges](0040-new-section-33ca-applies-to-existing-privileges.md)
 - [Clause 41: Existing applications determined in accordance with this Act as amended](0041-existing-applications-determined-in-accordance-with-this-act-as-amende.md)
 
+### Part 6: Provisions relating to Crown Minerals Amendment Act 2025
+
+> Schedule 1 Part 6: inserted, on 6 August 2025, by section 66(a) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+> Heading: inserted, on 6 August 2025, by section 66(a) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+> Heading: inserted, on 6 August 2025, by section 66(a) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+- [Clause 42: Transitional application of term Minister](0042-transitional-application-of-term-minister.md)
+- [Clause 43: Information provided to chief executive by certain speculative prospectors](0043-information-provided-to-chief-executive-by-certain-speculative-prospec.md)
+
+*Financial securities*
+
+- [Clause 46: Financial securities entered into before commencement](0046-financial-securities-entered-into-before-commencement.md)
+
+*Ministerial consent required for certain transactions*
+
+- [Clause 47: Requirement for ministerial consent for certain transactions relating to existing privileges: petroleum](0047-requirement-for-ministerial-consent-for-certain-transactions-relating.md)
+- [Clause 48: Certain applications for ministerial consent to transfer](0048-certain-applications-for-ministerial-consent-to-transfer.md)
+- [Clause 49: Certain undetermined applications](0049-certain-undetermined-applications.md)
+- [Clause 50: Change of control before commencement](0050-change-of-control-before-commencement.md)
+
+*Regulations providing for transitional matters*
+
+- [Clause 51: Regulations providing for transitional matters](0051-regulations-providing-for-transitional-matters.md)
+
 ## History
 
 - Schedule 1: replaced, on 24 May 2013, by section 60 of the Crown Minerals Amendment Act 2013 (2013 No 14).

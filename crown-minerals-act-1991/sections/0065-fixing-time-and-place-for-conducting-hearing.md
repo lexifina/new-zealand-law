@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 65(1)﻿(b): amended, on 28 September 1993, by section 13 of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 65(1)﻿(b): amended, on 28 September 1993, by section 13 of the Crown Minerals Amendment Act 1993 (1993 No 139).

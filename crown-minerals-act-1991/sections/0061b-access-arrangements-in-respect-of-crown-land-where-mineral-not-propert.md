@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 61B: inserted, on 29 October 1997, by section 3 of the Crown Minerals Amendment Act 1997 (1997 No 82).
+- Section 61B: inserted, on 29 October 1997, by section 3 of the Crown Minerals Amendment Act 1997 (1997 No 82).
 - Section 61B(3): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

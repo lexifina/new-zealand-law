@@ -8,4 +8,4 @@ No person may enter into a contract of insurance that indemnifies or purports to
 
 ## History
 
-- Section 89ZZZB: inserted, on 2 December 2021, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89ZZZB: inserted, on 2 December 2021, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).

@@ -1,6 +1,6 @@
 # Section 89ZZA: Exemption powers of Minister
 
-- **(1)** The Minister may, if they consider it appropriate and if satisfied that the criteria in section 89ZZB(1)﻿(a) or (b) are satisfied, exempt a permit holder or a licence holder from the obligation to pay all or part of any amount the person would otherwise be required to pay under section 89ZV(1)﻿(a) or from the obligation to obtain and maintain a financial security under section 89ZV(1)﻿(b).
+- **(1)** The Minister may, if they consider it appropriate and if satisfied that the criteria in section 89ZZB(1) are satisfied, exempt a permit holder or a licence holder from the obligation to carry out and meet the costs of any post-decommissioning work.
 
 - **(2)** The Minister—
 
@@ -19,3 +19,4 @@
 ## History
 
 - Section 89ZZA: inserted, on 1 December 2023, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89ZZA(1): replaced, on 6 August 2025, by section 57 of the Crown Minerals Amendment Act 2025 (2025 No 40).

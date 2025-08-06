@@ -110,6 +110,8 @@
 
   **good industry practice**, in relation to an activity, means acting in a manner that is technically competent and at a level of diligence and prudence reasonably and ordinarily exercised by experienced operators engaged in a similar activity and under similar circumstances, but (for the purposes of this Act) does not include any aspect of the activity regulated under environmental legislation
 
+  **Government policy statement** or **GPS** means a Government policy statement issued under section 12
+
   **health and safety regulator** has the same meaning as regulator in section 16 of the Health and Safety at Work Act 2015
 
   **in**, in relation to land, means on or under the surface of land
@@ -210,13 +212,11 @@
 
   - **(a)** a holder of an exploration permit or mining permit who has a right of access in respect of the land for the purpose of carrying out an activity under the permit or mining operations; and
 
-  - **(b)** a person in actual occupation of the land by virtue of being the holder of an existing privilege (other than an authorisation granted under Part 2 of the Petroleum Act 1937); and
+  - **(b)** a person in actual occupation of the land by virtue of being the holder of an existing privilege (other than an authorisation granted under Part 2 of the Petroleum Act 1937); and
 
   - **(c)** a controlling authority in respect of the land
 
   **offshore** means anywhere that is the seaward side of the mean high-water mark
-
-  **onshore Taranaki region** means the Taranaki Region as constituted by clause 4 of the Local Government (Taranaki Region) Reorganisation Order 1989, but excludes any part of that region that is offshore
 
   **owner** means—
 
@@ -328,7 +328,7 @@
 
   **sand** does not include ironsand
 
-  **serve** means serve in accordance with section 352 or 353 of the Resource Management Act 1991
+  **serve** means serve in accordance with sections 96 to 96C
 
   **ship** has the same meaning as in section 2(1) of the Maritime Transport Act 1994
 
@@ -388,6 +388,8 @@
 
   - **(d)** a reference in a section to a paragraph is a reference to a paragraph of that section.
 
+- **(5)** For the purposes of this Act, a transfer of a participating interest in a permit or the transfer of a licence or a participating interest in a licence is effective on and after the date of the Minister’s consent to that transfer.
+
 ## History
 
 - Section 2(1) *access arrangement* and *arrangement*: substituted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -407,26 +409,27 @@
 - Section 2(1) *decommissioning*: inserted, on 2 December 2021, by section 4(1) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 2(1) **enforcement officer**: replaced, on 24 May 2013, by section 9(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *existing privilege*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 2(1) *exploration permit*: amended, on 28 September 1993, by section 2(2)﻿(a) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 2(1) *exploration permit*: amended, on 28 September 1993, by section 2(2)﻿(a) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) *gold fossicking area*: amended, on 24 May 2013, by section 9(4) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *good industry practice* inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 2(1) *Government policy statement* or *GPS*: inserted, on 6 August 2025, by section 5(1) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 2(1) *health and safety regulator*: replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
-- Section 2(1) *industrial rocks and building stones*: amended, on 28 September 1993, by section 2(2)﻿(b) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 2(1) *industrial rocks and building stones*: amended, on 28 September 1993, by section 2(2)﻿(b) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) *internal waters*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *local authority*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 2(1) *Maori land*: amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
-- Section 2(1) *metallic minerals*: amended, on 28 September 1993, by section 2(2)﻿(c) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 2(1) *Maori land*: amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 2(1) *metallic minerals*: amended, on 28 September 1993, by section 2(2)﻿(c) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) *minerals programme*: amended, on 24 May 2013, by section 9(5) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *minimum impact activity* paragraph (ba): inserted, on 24 May 2013, by section 9(6) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *mining*: replaced, on 24 May 2013, by section 9(7) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *mining operations*: replaced, on 24 May 2013, by section 9(8) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 2(1) *mining permit*: amended, on 28 September 1993, by section 2(2)﻿(d) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 2(1) *mining permit*: amended, on 28 September 1993, by section 2(2)﻿(d) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) *Minister*: replaced, on 24 May 2013, by section 9(9) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 2(1) *occupier* paragraph (a): amended, on 21 August 2003, by section 3 of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 2(1) *occupier* paragraph (a): amended, on 21 August 2003, by section 3 of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 2(1) *occupier* paragraph (b): amended, on 24 May 2013, by section 9(10) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *offshore*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 2(1) *onshore Taranaki region*: inserted, on 13 November 2018, by section 4 of the Crown Minerals (Petroleum) Amendment Act 2018 (2018 No 49).
-- Section 2(1) *owner* paragraph (b): amended, on 28 September 1993, by section 2(2)﻿(e) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 2(1) *onshore Taranaki region*: repealed, on 6 August 2025, by section 5(2) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 2(1) *owner* paragraph (b): amended, on 28 September 1993, by section 2(2)﻿(e) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) *participating interest*: replaced, on 2 December 2021, by section 4(2) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 2(1) *permit*: amended, on 2 December 2021, by section 4(3) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 2(1) *permit holder*: replaced, on 24 May 2013, by section 9(11) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -436,27 +439,28 @@
 - Section 2(1) *petroleum*: amended, on 24 May 2013, by section 9(12) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *petroleum infrastructure*: inserted, on 2 December 2021, by section 4(1) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 2(1) *prospecting*: replaced, on 24 May 2013, by section 9(13) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 2(1) *prospecting permit*: amended, on 28 September 1993, by section 2(2)﻿(f) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 2(1) *prospecting permit*: amended, on 28 September 1993, by section 2(2)﻿(f) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) *public foreshore and seabed*: repealed, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) *regulatory agency*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *regulatory agency* paragraph (d): replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 2(1) *relevant minerals programme*: replaced, on 24 May 2013, by section 9(14) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *royalties*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *Secretary*: repealed, on 24 May 2013, by section 9(15) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 2(1) *serve*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 2(1) *serve*: amended, on 6 August 2025, by section 5(3) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 2(1) *ship*: inserted, on 2 December 2021, by section 4(1) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 2(1) *special purpose mining activity*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *specified Act*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *specified Act* paragraph (a): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) *specified Act* paragraph (c): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2(1) *speculative prospector*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 2(1) *territorial sea*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Section 2(1) *territorial sea*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) *Tier 1 permit*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *Tier 2 permit*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *underground gas storage facility*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *work programme*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 2(1) *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
+- Section 2(1) *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) *WorkSafe*: repealed, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(2): repealed, on 24 May 2013, by section 9(16) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(3): repealed, on 24 May 2013, by section 9(16) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 2(5): inserted, on 6 August 2025, by section 5(4) of the Crown Minerals Amendment Act 2025 (2025 No 40).

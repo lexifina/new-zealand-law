@@ -28,17 +28,17 @@
 
 ## History
 
-- Section 46(1): substituted, on 28 September 1993, by section 9(1) of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 46(1): amended, on 21 August 2003, by section 9(1)﻿(d) of the Crown Minerals Amendment Act 2003 (2003 No 45).
-- Section 46(1): amended, on 21 August 2003, by section 9(1)﻿(e) of the Crown Minerals Amendment Act 2003 (2003 No 45).
-- Section 46(1): amended, on 21 August 2003, by section 9(1)﻿(f) of the Crown Minerals Amendment Act 2003 (2003 No 45).
-- Section 46(1)﻿(a): amended, on 21 August 2003, by section 9(1)﻿(a) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 46(1): substituted, on 28 September 1993, by section 9(1) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 46(1): amended, on 21 August 2003, by section 9(1)﻿(d) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 46(1): amended, on 21 August 2003, by section 9(1)﻿(e) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 46(1): amended, on 21 August 2003, by section 9(1)﻿(f) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 46(1)﻿(a): amended, on 21 August 2003, by section 9(1)﻿(a) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 46(1)﻿(b): amended, on 24 May 2013, by section 37(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 46(1)﻿(b): amended, on 21 August 2003, by section 9(1)﻿(b) of the Crown Minerals Amendment Act 2003 (2003 No 45).
-- Section 46(1)﻿(b): amended, on 21 August 2003, by section 9(1)﻿(c) of the Crown Minerals Amendment Act 2003 (2003 No 45).
-- Section 46(3): amended, on 21 August 2003, by section 9(2) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 46(1)﻿(b): amended, on 21 August 2003, by section 9(1)﻿(b) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 46(1)﻿(b): amended, on 21 August 2003, by section 9(1)﻿(c) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 46(3): amended, on 21 August 2003, by section 9(2) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 46(4): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 46(4): amended, on 21 August 2003, by section 9(3) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 46(4): amended, on 21 August 2003, by section 9(3) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 46(5): replaced, on 24 May 2013, by section 37(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 46(6): inserted, on 24 May 2013, by section 37(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 46(7): inserted, on 24 May 2013, by section 37(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).

@@ -1,6 +1,6 @@
-# Section 89V: When decommissioning obligations of permit holders, licence holders, and other persons under section 89R, 89S, or 89T arise
+# Section 89V: When decommissioning obligations of permit holders, licence holders, and other persons under section 89R or 89S arise
 
-- **(1)** A person liable to carry out, or meet costs of, plugging and abandoning wells, or both, under section 89R, 89S, or 89T must carry out their obligations before the earliest of the following:
+- **(1)** A person liable to carry out, or meet costs of, plugging and abandoning wells, or both, under section 89R or 89S must carry out their obligations before the earliest of the following:
 
   - **(a)** in a case where production permanently ceases in the area of the current permit or licence before the permit or licence expires,—
 
@@ -35,3 +35,5 @@
 ## History
 
 - Section 89V: inserted, on 2 December 2021, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89V heading: amended, on 6 August 2025, by section 52(1) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89V(1): amended, on 6 August 2025, by section 52(2) of the Crown Minerals Amendment Act 2025 (2025 No 40).

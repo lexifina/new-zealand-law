@@ -1,6 +1,6 @@
 # Section 1A: Purpose
 
-- **(1)** The purpose of this Act is to manage prospecting for, exploration for, and mining of Crown owned minerals for the benefit of New Zealand.
+- **(1)** The purpose of this Act is to promote prospecting for, exploration for, and mining of Crown owned minerals for the benefit of New Zealand.
 
 - **(2)** To this end, this Act provides for—
 
@@ -15,4 +15,4 @@
 ## History
 
 - Section 1A: inserted, on 24 May 2013, by section 6 of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 1A(1): amended, on 31 August 2023, by section 4 of the Crown Minerals Amendment Act 2023 (2023 No 53).
+- Section 1A(1): amended, on 6 August 2025, by section 4 of the Crown Minerals Amendment Act 2025 (2025 No 40).

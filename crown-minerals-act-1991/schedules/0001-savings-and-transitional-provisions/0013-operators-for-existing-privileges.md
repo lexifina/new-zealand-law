@@ -2,7 +2,7 @@
 
 - **(1)** New section 27 applies to each existing privilege as if the existing privilege were a permit and the holder or holders of the privilege were permit participants, except that the person designated by the existing privilege holder as the permit operator under that section may be someone other than a holder of the existing privilege.
 
-- **(2)** No later than 5 December 2013, the existing privilege holder must—
+- **(2)** No later than 5 December 2013, the existing privilege holder must—
 
   - **(a)** notify the Minister of which person is responsible, on behalf of the privilege holder, for the day-to-day management of activities under the privilege; and
 

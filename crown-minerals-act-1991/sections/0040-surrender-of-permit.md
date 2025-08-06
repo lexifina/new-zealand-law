@@ -46,9 +46,17 @@
 
 - **(8)** The surrender of only part of a permit shall, on acceptance, be endorsed on the permit by the chief executive.
 
-- **(9)** The chief executive shall, on acceptance, lodge every surrender of a permit (other than a permit in respect of petroleum), whether in whole or in part, with the Registrar-General of Land.
+- **(9)** On acceptance, the chief executive must lodge a surrender of a permit, whether in whole or in part, with—
 
-- **(9A)** Subsection (9) applies only to permits granted before 21 August 2003.
+  - **(a)** the Registrar-General of Land, if the permit was granted before 21 August 2003 and was a permit other than in respect of petroleum:
+
+  - **(b)** the Registrar of the Māori Land Court, if the permit was granted in respect of Māori land and—
+
+    - **(i)** the permit was granted before 21 August 2003 and was a permit other than in respect of petroleum; or
+
+    - **(ii)** the permit was granted on or after 21 August 2003.
+
+- **(9A)**
 
 - **(10)** Every right, title, and interest held under a permit that has been surrendered under this section shall end in respect of the land to which the permit related, or in respect of that part of the land in relation to which the permit is surrendered, as the case may be, on the date on which the chief executive accepts the surrender.
 
@@ -60,7 +68,6 @@
 - Section 40(3): replaced, on 24 May 2013, by section 32(4) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 40(7A): inserted, on 24 May 2013, by section 32(5) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 40(8): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 40(9): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 40(9A): inserted, on 21 August 2003, by section 7 of the Crown Minerals Amendment Act 2003 (2003 No 45).
-- Section 40(9A): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 40(9): replaced, on 6 August 2025, by section 27(1) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 40(9A): repealed, on 6 August 2025, by section 27(2) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 40(10): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).

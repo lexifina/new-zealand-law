@@ -14,13 +14,13 @@
 
   - **(e)** section 99F, which relates to providing certain information to the Minister, the chief executive, or an enforcement officer.
 
-- **(2A)** Every person commits an offence against this Act who contravenes, or permits a contravention of,—
+- **(2A)** Every incoming person commits an offence against this Act who contravenes, or permits a contravention of, section 41AB(2) (which relates to obtaining prior consent for a change of control) if, before the power referred to in the definition of controlling interest in section 41AA(2) is obtained, the incoming person knows or ought reasonably to know, that the incoming person will obtain the power.
 
-  - **(a)** section 41AB(2) (which relates to obtaining prior consent for a change of control of a permit operator of a Tier 1 permit) if, before the power referred to in section 41AA(1) is obtained, the person knows, or ought reasonably to know, that the person will obtain the power; or
+- **(2B)** Every person commits an offence against this Act who contravenes, or permits a contravention of,—
 
-  - **(b)** section 41AB(4) (which relates to notifying the Minister of a change of control of a permit operator of a Tier 1 permit); or
+  - **(a)** section 41AB(3) (which relates to notifying the Minister of a change of control); or
 
-  - **(c)** section 41A(2) (which relates to notifying the Minister of a change of control of certain permit participants).
+  - **(b)** section 41AG(1) or 41A(1) (which also relates to notifying the Minister of a change of control).
 
 - **(3)** Every person commits an offence against this Act who wilfully obstructs, hinders, resists, or deceives any person in the execution of any powers conferred on that person by or under this Act.
 
@@ -36,11 +36,15 @@
 
   - **(c)** the chief executive agreed to the withdrawal of the enforceable undertaking.
 
+- **(6)** In this section, **incoming person** has the same meaning as in section 41AA(1).
+
 ## History
 
 - Section 100(2)﻿(a): amended, on 24 May 2013, by section 53(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 100(2)﻿(e): inserted, on 2 December 2021, by section 24(1) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
-- Section 100(2A): inserted, on 19 February 2019, by section 18 of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 100(2A): replaced, on 6 August 2025, by section 62(1) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 100(2B): inserted, on 6 August 2025, by section 62(1) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 100(3A): inserted, on 24 May 2013, by section 53(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 100(4): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 100(5): inserted, on 2 December 2021, by section 24(2) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 100(6): inserted, on 6 August 2025, by section 62(2) of the Crown Minerals Amendment Act 2025 (2025 No 40).

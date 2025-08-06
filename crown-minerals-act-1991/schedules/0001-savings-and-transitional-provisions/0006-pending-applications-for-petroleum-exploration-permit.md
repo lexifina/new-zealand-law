@@ -2,7 +2,7 @@
 
 - **(1)** This clause applies to every application for a petroleum exploration permit under the principal Act—
 
-  - **(a)** that was made before 30 August 2011 under the Minerals Programme for Petroleum (2005); and
+  - **(a)** that was made before 30 August 2011 under the Minerals Programme for Petroleum (2005); and
 
   - **(b)** for which a final decision has not been made before the commencement of the Amendment Act.
 

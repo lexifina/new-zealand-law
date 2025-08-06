@@ -35,7 +35,7 @@
 ## History
 
 - Section 66(1): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 66(1)﻿(b): amended, on 15 November 1995, by section 36 of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
+- Section 66(1)﻿(b): amended, on 15 November 1995, by section 36 of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
 - Section 66(2): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 66(3): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 66(5): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).

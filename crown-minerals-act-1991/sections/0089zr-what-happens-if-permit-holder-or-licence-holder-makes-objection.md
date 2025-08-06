@@ -16,10 +16,11 @@
 
   - **(a)** a copy of the decision, which must include the reasons for the decision; and
 
-  - **(b)** written notice of any required or permitted changes to the kind of security to be obtained and maintained or the amount secured, as the case requires; and
+  - **(b)** written notice of any required or permitted changes to the financial security arrangement to be put in place and maintained or the amount secured, as the case requires; and
 
   - **(c)** if paragraph (b) applies, and the changes are required changes, the time by which the permit holder or licence holder must comply with the changes referred to in paragraph (b).
 
 ## History
 
 - Section 89ZR: inserted, on 2 December 2021, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89ZR(3)﻿(b): amended, on 6 August 2025, by section 55 of the Crown Minerals Amendment Act 2025 (2025 No 40).

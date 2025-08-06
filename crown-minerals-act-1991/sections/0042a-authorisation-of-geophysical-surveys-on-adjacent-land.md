@@ -1,6 +1,8 @@
 # Section 42A: Authorisation of geophysical surveys on adjacent land
 
-- **(1)** The Minister may, subject to such conditions as the Minister thinks fit to impose, grant written authorisation to a permit holder to carry out geophysical surveys on land adjacent to the land to which the permit relates if another permit is not in force in relation to that adjacent land.
+- **(1)** The Minister may, subject to such conditions as the Minister thinks fit to impose, grant written authorisation to a permit holder to carry out geophysical surveys on land adjacent to the land to which the permit (**permit A**) relates.
+
+- **(1A)** Subsection (1) does not apply if another permit or existing privilege (**permit B**) gives the holder of permit B the exclusive right to prospect for the same mineral in the adjacent land.
 
 - **(2)** An authorisation granted under this section—
 
@@ -10,5 +12,7 @@
 
 ## History
 
-- Section 42A: inserted, on 28 September 1993, by section 8 of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 42A: inserted, on 28 September 1993, by section 8 of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 42A(1): replaced, on 6 August 2025, by section 35 of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 42A(1A): inserted, on 6 August 2025, by section 35 of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 42A(2): replaced, on 19 February 2019, by section 11 of the Crown Minerals Amendment Act 2019 (2019 No 2).

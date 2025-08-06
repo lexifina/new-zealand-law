@@ -23,7 +23,7 @@
 ## History
 
 - Section 55(1): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 55(1): amended, on 28 September 1993, by section 11(a) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 55(1): amended, on 28 September 1993, by section 11(a) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 55(2): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 55(2): amended, on 28 September 1993, by section 11(b) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 55(2): amended, on 28 September 1993, by section 11(b) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 55(3): added, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).

@@ -16,6 +16,8 @@
 
 > Heading: amended, on 24 May 2013, by section 11 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 
+> Heading: inserted, on 6 August 2025, by section 12 of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
 > Heading: repealed, on 24 May 2013, by section 16 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 
 
@@ -44,6 +46,12 @@
 
 - [Section 10: Petroleum, gold, silver, and uranium](sections/0010-petroleum-gold-silver-and-uranium.md)
 - [Section 11: Minerals reserved to Crown](sections/0011-minerals-reserved-to-crown.md)
+
+*Government policy statements*
+
+- [Section 12: Minister may issue GPS](sections/0012-minister-may-issue-gps.md)
+- [Section 12A: Content of GPS](sections/0012a-content-of-gps.md)
+- [Section 12B: Issuing and changing GPS](sections/0012b-issuing-and-changing-gps.md)
 
 *Minerals programmes*
 
@@ -77,6 +85,8 @@
 
 > Heading: inserted, on 24 May 2013, by section 28 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 
+> Heading: inserted, on 6 August 2025, by section 34 of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
 > Heading: inserted, on 2 December 2021, by section 16 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 
 > Heading: inserted, on 2 December 2021, by section 17 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
@@ -91,7 +101,7 @@
 - [Section 26: Priority of applications if more than 1 made and no minerals programme](sections/0026-priority-of-applications-if-more-than-1-made-and-no-minerals-programme.md)
 - [Section 27: Permit holder must have permit operator](sections/0027-permit-holder-must-have-permit-operator.md)
 - [Section 28: Restriction on granting of prospecting permits](sections/0028-restriction-on-granting-of-prospecting-permits.md)
-- [Section 28A: Declaration that permits not to be issued or extended for specified land for specified period](sections/0028a-declaration-that-permits-not-to-be-issued-or-extended-for-specified-la.md)
+- [Section 28A: Declaration in relation to specified land for specified period](sections/0028a-declaration-in-relation-to-specified-land-for-specified-period.md)
 - [Section 29: Minister may require survey to be done](sections/0029-minister-may-require-survey-to-be-done.md)
 
 *Process for dealing with applications for permits*
@@ -125,16 +135,25 @@
 - [Section 39: Revocation or transfer of permit](sections/0039-revocation-or-transfer-of-permit.md)
 - [Section 40: Surrender of permit](sections/0040-surrender-of-permit.md)
 - [Section 41: Transfer of interest in permit](sections/0041-transfer-of-interest-in-permit.md)
-- [Section 41AA: Meaning of change of control of permit participant or guarantor](sections/0041aa-meaning-of-change-of-control-of-permit-participant-or-guarantor.md)
-- [Section 41AB: Change of control of permit operator of Tier 1 permit](sections/0041ab-change-of-control-of-permit-operator-of-tier-1-permit.md)
+- [Section 41AA: Interpretation for change of control and transfer provisions](sections/0041aa-interpretation-for-change-of-control-and-transfer-provisions.md)
+- [Section 41AB: Change of control: certain permit operators and permit and licence participants](sections/0041ab-change-of-control-certain-permit-operators-and-permit-and-licence-part.md)
 - [Section 41AC: Application for consent for change of control](sections/0041ac-application-for-consent-for-change-of-control.md)
 - [Section 41AD: Minister may require information or documents to be supplied](sections/0041ad-minister-may-require-information-or-documents-to-be-supplied.md)
-- [Section 41AE: When Minister may consent to change of control of permit operator](sections/0041ae-when-minister-may-consent-to-change-of-control-of-permit-operator.md)
+- [Section 41AE: When Minister may consent to change of control](sections/0041ae-when-minister-may-consent-to-change-of-control.md)
 - [Section 41AF: Revocation of permit if change of control made without consent](sections/0041af-revocation-of-permit-if-change-of-control-made-without-consent.md)
-- [Section 41A: Change of control of permit participants (other than operators of Tier 1 permits)](sections/0041a-change-of-control-of-permit-participants-other-than-operators-of-tier.md)
+- [Section 41AG: Notification of change of control: certain permit participants](sections/0041ag-notification-of-change-of-control-certain-permit-participants.md)
+- [Section 41A: Notification of change of control: guarantors](sections/0041a-notification-of-change-of-control-guarantors.md)
 - [Section 41B: Dealings](sections/0041b-dealings.md)
 - [Section 41C: Change of permit operator](sections/0041c-change-of-permit-operator.md)
 - [Section 41D: General provisions relating to transfers, dealings, and changes of permit operator](sections/0041d-general-provisions-relating-to-transfers-dealings-and-changes-of-permi.md)
+
+*Outgoing guarantees: permits and licences for petroleum*
+
+- [Section 41E: Application of outgoing guarantee provisions: permits and licences for petroleum](sections/0041e-application-of-outgoing-guarantee-provisions-permits-and-licences-for.md)
+- [Section 41F: Ministers must consider outgoing guarantee: permits and licences for petroleum](sections/0041f-ministers-must-consider-outgoing-guarantee-permits-and-licences-for-pe.md)
+- [Section 41G: Considerations for deciding on outgoing guarantee](sections/0041g-considerations-for-deciding-on-outgoing-guarantee.md)
+- [Section 41H: Information for deciding on outgoing guarantee](sections/0041h-information-for-deciding-on-outgoing-guarantee.md)
+- [Section 41I: Requirement to provide outgoing guarantee](sections/0041i-requirement-to-provide-outgoing-guarantee.md)
 
 *Surveys*
 
@@ -165,7 +184,7 @@
 
 - [Section 49: Entry on land for minimum impact activity](sections/0049-entry-on-land-for-minimum-impact-activity.md)
 - [Section 50: Entry on special classes of land for minimum impact activity](sections/0050-entry-on-special-classes-of-land-for-minimum-impact-activity.md)
-- [Section 50A: Restricted access to Taranaki conservation land](sections/0050a-restricted-access-to-taranaki-conservation-land.md)
+- [Section 50A: Restricted access to Taranaki conservation land](sections/0050a-restricted-access-to-taranaki-conservation-land.md) *(repealed)*
 - [Section 51: Entry on Maori land for minimum impact activity](sections/0051-entry-on-maori-land-for-minimum-impact-activity.md)
 - [Section 52: Permit holder may obtain order](sections/0052-permit-holder-may-obtain-order.md)
 
@@ -213,6 +232,7 @@
 - [Section 85: Land Transfer Act 2017 not to limit or affect rights under permits or rights of access](sections/0085-land-transfer-act-2017-not-to-limit-or-affect-rights-under-permits-or.md)
 - [Section 86: Notation of mineral ownership on land titles](sections/0086-notation-of-mineral-ownership-on-land-titles.md)
 - [Section 87: Certified copies of documents to be evidence](sections/0087-certified-copies-of-documents-to-be-evidence.md)
+- [Section 88: Notification of expiry of permit](sections/0088-notification-of-expiry-of-permit.md)
 - [Section 88: Recorded documents to be open for search](sections/0088-recorded-documents-to-be-open-for-search.md) *(repealed)*
 - [Section 89: Revision of records](sections/0089-revision-of-records.md)
 
@@ -248,11 +268,11 @@
 
 *Decommissioning obligations for petroleum infrastructure*
 
-- [Section 89J: Obligations of permit holders, transferors, and transferees: decommissioning of petroleum infrastructure](sections/0089j-obligations-of-permit-holders-transferors-and-transferees-decommission.md)
-- [Section 89K: Obligations of licence holders, transferors, and transferees: decommissioning of petroleum infrastructure](sections/0089k-obligations-of-licence-holders-transferors-and-transferees-decommissio.md)
-- [Section 89L: Further obligations on transferors and transferees and Minister](sections/0089l-further-obligations-on-transferors-and-transferees-and-minister.md)
-- [Section 89M: Extent of liability of former permit and licence holders under sections 89J(2) and 89K(2)](sections/0089m-extent-of-liability-of-former-permit-and-licence-holders-under-section.md)
-- [Section 89N: When decommissioning obligations of persons under section 89J, 89K, or 89L arise](sections/0089n-when-decommissioning-obligations-of-persons-under-section-89j-89k-or-8.md)
+- [Section 89J: Obligations of permit holders: decommissioning of petroleum infrastructure](sections/0089j-obligations-of-permit-holders-decommissioning-of-petroleum-infrastruct.md)
+- [Section 89K: Obligations of licence holders: decommissioning of petroleum infrastructure](sections/0089k-obligations-of-licence-holders-decommissioning-of-petroleum-infrastruc.md)
+- [Section 89L: Further obligations on transferees and Minister](sections/0089l-further-obligations-on-transferees-and-minister.md)
+- [Section 89M: Extent of liability of former permit and licence holders under sections 89J(2) and 89K(2)](sections/0089m-extent-of-liability-of-former-permit-and-licence-holders-under-section.md) *(repealed)*
+- [Section 89N: When decommissioning obligations of persons under section 89J or 89K arise](sections/0089n-when-decommissioning-obligations-of-persons-under-section-89j-or-89k-a.md)
 - [Section 89O: Criteria for agreeing or setting time frames for decommissioning](sections/0089o-criteria-for-agreeing-or-setting-time-frames-for-decommissioning.md)
 - [Section 89P: Joint and several liability](sections/0089p-joint-and-several-liability.md)
 
@@ -262,11 +282,11 @@
 
 *Decommissioning obligations in relation to wells*
 
-- [Section 89R: Obligations of permit holders, transferors, and transferees: decommissioning of wells](sections/0089r-obligations-of-permit-holders-transferors-and-transferees-decommission.md)
-- [Section 89S: Obligations of licence holders, transferors, and transferees: decommissioning of wells](sections/0089s-obligations-of-licence-holders-transferors-and-transferees-decommissio.md)
-- [Section 89T: Further obligations on transferors and transferees and Minister](sections/0089t-further-obligations-on-transferors-and-transferees-and-minister.md)
-- [Section 89U: Extent of liability of former permit and licence holders under sections 89R and 89S](sections/0089u-extent-of-liability-of-former-permit-and-licence-holders-under-section.md)
-- [Section 89V: When decommissioning obligations of permit holders, licence holders, and other persons under section 89R, 89S, or 89T arise](sections/0089v-when-decommissioning-obligations-of-permit-holders-licence-holders-and.md)
+- [Section 89R: Obligations of permit holders: decommissioning of wells](sections/0089r-obligations-of-permit-holders-decommissioning-of-wells.md)
+- [Section 89S: Obligations of licence holders: decommissioning of wells](sections/0089s-obligations-of-licence-holders-decommissioning-of-wells.md)
+- [Section 89T: Further obligations on transferees and Minister](sections/0089t-further-obligations-on-transferees-and-minister.md)
+- [Section 89U: Extent of liability of former permit and licence holders under sections 89R and 89S](sections/0089u-extent-of-liability-of-former-permit-and-licence-holders-under-section.md) *(repealed)*
+- [Section 89V: When decommissioning obligations of permit holders, licence holders, and other persons under section 89R or 89S arise](sections/0089v-when-decommissioning-obligations-of-permit-holders-licence-holders-and.md)
 - [Section 89W: Criteria for agreeing or setting time frames for decommissioning of wells](sections/0089w-criteria-for-agreeing-or-setting-time-frames-for-decommissioning-of-we.md)
 - [Section 89X: Joint and several liability](sections/0089x-joint-and-several-liability.md)
 
@@ -297,12 +317,12 @@
 
 *Financial securities*
 
-- [Section 89ZL: Permit and licence holders must hold 1 or more financial securities](sections/0089zl-permit-and-licence-holders-must-hold-1-or-more-financial-securities.md)
-- [Section 89ZM: Matters to which Minister must have regard in setting kind and amount of security](sections/0089zm-matters-to-which-minister-must-have-regard-in-setting-kind-and-amount.md)
+- [Section 89ZL: Permit and licence holders must put in place and maintain acceptable financial security arrangement](sections/0089zl-permit-and-licence-holders-must-put-in-place-and-maintain-acceptable-f.md)
+- [Section 89ZM: Matters Minister must take into account in determining acceptable financial security arrangement](sections/0089zm-matters-minister-must-take-into-account-in-determining-acceptable-fina.md)
 - [Section 89ZN: Decision of Minister](sections/0089zn-decision-of-minister.md)
-- [Section 89ZO: Alteration of amount secured or kind of security required](sections/0089zo-alteration-of-amount-secured-or-kind-of-security-required.md)
-- [Section 89ZP: Minister must notify required changes in kind of security or amount secured](sections/0089zp-minister-must-notify-required-changes-in-kind-of-security-or-amount-se.md)
-- [Section 89ZQ: Permit holder or licence holder may object to kind of security or amount set or required change to those matters](sections/0089zq-permit-holder-or-licence-holder-may-object-to-kind-of-security-or-amou.md)
+- [Section 89ZO: Alteration of 1 or more elements of financial security arrangement](sections/0089zo-alteration-of-1-or-more-elements-of-financial-security-arrangement.md)
+- [Section 89ZP: Minister must notify required or permitted changes to financial security arrangement](sections/0089zp-minister-must-notify-required-or-permitted-changes-to-financial-securi.md)
+- [Section 89ZQ: Permit holder or licence holder may object to required financial security arrangement or required change to that arrangement](sections/0089zq-permit-holder-or-licence-holder-may-object-to-required-financial-secur.md)
 - [Section 89ZR: What happens if permit holder or licence holder makes objection](sections/0089zr-what-happens-if-permit-holder-or-licence-holder-makes-objection.md)
 
 #### Subpart 3: Post-decommissioning obligations
@@ -315,10 +335,10 @@
 - [Section 89ZT: Relationship between this subpart and other enactments and permit or licence conditions](sections/0089zt-relationship-between-this-subpart-and-other-enactments-and-permit-or-l.md)
 - [Section 89ZU: Interpretation](sections/0089zu-interpretation.md)
 - [Section 89ZV: Post-decommissioning obligations](sections/0089zv-post-decommissioning-obligations.md)
-- [Section 89ZW: Matters for Minister to consider](sections/0089zw-matters-for-minister-to-consider.md)
-- [Section 89ZX: Details of payment or financial security](sections/0089zx-details-of-payment-or-financial-security.md)
-- [Section 89ZY: Other duties of chief executive](sections/0089zy-other-duties-of-chief-executive.md)
-- [Section 89ZZ: Other duties of Minister](sections/0089zz-other-duties-of-minister.md)
+- [Section 89ZW: Matters for Minister to consider](sections/0089zw-matters-for-minister-to-consider.md) *(repealed)*
+- [Section 89ZX: Details of payment or financial security](sections/0089zx-details-of-payment-or-financial-security.md) *(repealed)*
+- [Section 89ZY: Other duties of chief executive](sections/0089zy-other-duties-of-chief-executive.md) *(repealed)*
+- [Section 89ZZ: Other duties of Minister](sections/0089zz-other-duties-of-minister.md) *(repealed)*
 
 *Exemptions*
 
@@ -428,7 +448,10 @@
 - [Section 93: Access arrangement does not confer interest](sections/0093-access-arrangement-does-not-confer-interest.md)
 - [Section 94: Officers not to have personal interest](sections/0094-officers-not-to-have-personal-interest.md)
 - [Section 95: Address for service](sections/0095-address-for-service.md)
-- [Section 96: Service of documents, etc](sections/0096-service-of-documents-etc.md)
+- [Section 96: Service of documents](sections/0096-service-of-documents.md)
+- [Section 96A: Service of documents on particular persons](sections/0096a-service-of-documents-on-particular-persons.md)
+- [Section 96B: Service in court or other proceedings](sections/0096b-service-in-court-or-other-proceedings.md)
+- [Section 96C: Service on owners of Māori land](sections/0096c-service-on-owners-of-maori-land.md)
 - [Section 97: Application of monetary deposits](sections/0097-application-of-monetary-deposits.md)
 - [Section 97A: Chief executive may prescribe form of certain documents](sections/0097a-chief-executive-may-prescribe-form-of-certain-documents.md)
 - [Section 98: Gold fossicking areas (Crown land)](sections/0098-gold-fossicking-areas-crown-land.md)

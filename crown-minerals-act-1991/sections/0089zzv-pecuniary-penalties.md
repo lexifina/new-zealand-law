@@ -8,9 +8,9 @@
 
     - **(ii)** sections 89R and 89S (which require the plugging and abandoning of wells):
 
-    - **(iii)** section 89ZL (which requires the establishment and maintenance of an adequate financial security):
+    - **(iii)** section 89ZL (which requires the establishment and maintenance of an acceptable financial security arrangement):
 
-    - **(iv)** section 89ZV (which requires the making of post-decommissioning payments or the taking out of a financial security):
+    - **(iv)**
 
   - **(b)** has attempted to contravene such a provision; or
 
@@ -21,6 +21,8 @@
   - **(e)** has been in any way, directly or indirectly, knowingly concerned in, or party to, the contravention by any other person of such a provision; or
 
   - **(f)** has conspired with any other person to contravene such a provision.
+
+- **(1A)** A court of competent jurisdiction may, on the application of the chief executive, order an outgoing person to pay to the Crown the pecuniary penalty the court considers appropriate if the court is satisfied that the outgoing person has contravened section 41AB (which contains requirements relating to certain changes of controls).
 
 - **(2)** In determining an appropriate penalty under this section, the court must have regard to all relevant matters, in particular,—
 
@@ -38,7 +40,7 @@
 
   - **(b)** in the case of a body corporate, the greater of—
 
-    - **(i)** $10 million (or, in the case of a contravention referred to in subsection (1)﻿(a)﻿(iv), $5 million); or
+    - **(i)** $10 million; or
 
     - **(ii)** either—
 
@@ -50,6 +52,13 @@
 
 - **(5)** Where conduct by any person constitutes a contravention of 2 or more provisions referred to in subsection (1)﻿(a), proceedings may be instituted under this Act against that person in relation to the contravention of any 1 or more of the provisions; but no person is liable to more than 1 pecuniary penalty under this section in respect of the same conduct.
 
+- **(6)** In this section, **outgoing person** has the same meaning as in section 41AA(1).
+
 ## History
 
 - Section 89ZZV: inserted, on 2 December 2021, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89ZZV(1)﻿(a)﻿(iii): amended, on 6 August 2025, by section 58(1) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89ZZV(1)﻿(a)﻿(iv): repealed, on 6 August 2025, by section 58(2) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89ZZV(1A): inserted, on 6 August 2025, by section 58(3) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89ZZV(3)﻿(b)﻿(i): amended, on 6 August 2025, by section 58(4) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89ZZV(6): inserted, on 6 August 2025, by section 58(5) of the Crown Minerals Amendment Act 2025 (2025 No 40).

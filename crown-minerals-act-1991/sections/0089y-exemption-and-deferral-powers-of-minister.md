@@ -2,9 +2,9 @@
 
 - **(1)** The Minister may, on application or on their own initiative, and if they consider it appropriate,—
 
-  - **(a)** exempt a permit holder or licence holder from the requirements of this subpart to decommission a particular item of petroleum infrastructure or to plug and abandon a particular well; or
+  - **(a)** exempt a permit holder or licence holder from the requirements of this subpart to decommission a particular item of petroleum infrastructure (in whole or in part) or to plug and abandon a particular well; or
 
-  - **(b)** defer the time for complying with an obligation to decommission a particular item of petroleum infrastructure or to plug and abandon a particular well.
+  - **(b)** defer the time for complying with an obligation to decommission a particular item of petroleum infrastructure (in whole or in part) or to plug and abandon a particular well.
 
 - **(2)** The Minister may—
 
@@ -25,3 +25,5 @@
 ## History
 
 - Section 89Y: inserted, on 2 December 2021, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89Y(1)﻿(a): amended, on 6 August 2025, by section 53 of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89Y(1)﻿(b): amended, on 6 August 2025, by section 53 of the Crown Minerals Amendment Act 2025 (2025 No 40).

@@ -28,7 +28,7 @@
 
 ## History
 
-- Section 30(1): amended, on 28 September 1993, by section 5 of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 30(1): amended, on 28 September 1993, by section 5 of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 30(2): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 30(3): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 30(5): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).

@@ -1,6 +1,6 @@
-# Section 89N: When decommissioning obligations of persons under section 89J, 89K, or 89L arise
+# Section 89N: When decommissioning obligations of persons under section 89J or 89K arise
 
-- **(1)** Any person liable to carry out, or meet the costs of, decommissioning petroleum infrastructure, or both, under section 89J, 89K, or 89L, must carry out their obligations before the earliest of the following:
+- **(1)** Any person liable to carry out, or meet the costs of, decommissioning petroleum infrastructure, or both, under section 89J or 89K, must carry out their obligations before the earliest of the following:
 
   - **(a)** in a case where production permanently ceases in the area of the current permit or licence before the permit or licence expires,—
 
@@ -39,3 +39,5 @@
 ## History
 
 - Section 89N: inserted, on 2 December 2021, by section 18 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89N heading: amended, on 6 August 2025, by section 47(1) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89N(1): amended, on 6 August 2025, by section 47(2) of the Crown Minerals Amendment Act 2025 (2025 No 40).

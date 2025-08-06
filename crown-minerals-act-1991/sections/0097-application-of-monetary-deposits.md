@@ -27,5 +27,5 @@
 - Section 97(4): amended, on 2 December 2021, by section 22(2) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 97(4): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 97(4)﻿(b): amended, on 24 May 2013, by section 48 of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 97(4)﻿(b): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
+- Section 97(4)﻿(b): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
 - Section 97(5): inserted, on 2 December 2021, by section 22(3) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).

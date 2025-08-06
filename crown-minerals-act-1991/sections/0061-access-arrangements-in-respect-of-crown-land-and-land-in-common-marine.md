@@ -104,7 +104,7 @@
 - Section 61(1AA): inserted, on 24 May 2013, by section 41(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 61(1AA): amended, on 19 February 2019, by section 17(1) of the Crown Minerals Amendment Act 2019 (2019 No 2).
 - Section 61(1AAB): inserted, on 24 May 2013, by section 41(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 61(1A): inserted, on 26 November 1997, by section 2(1) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
+- Section 61(1A): inserted, on 26 November 1997, by section 2(1) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
 - Section 61(1A): amended, on 19 February 2019, by section 17(2) of the Crown Minerals Amendment Act 2019 (2019 No 2).
 - Section 61(1A): amended, on 24 May 2013, by section 41(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 61(1A): amended, on 24 May 2013, by section 41(4) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -116,16 +116,16 @@
 - Section 61(2)﻿(da): inserted, on 24 May 2013, by section 41(9) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 61(2)﻿(db): inserted, on 24 May 2013, by section 41(9) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 61(2)﻿(e): replaced, on 19 February 2019, by section 17(4) of the Crown Minerals Amendment Act 2019 (2019 No 2).
-- Section 61(3): added, on 28 September 1993, by section 12 of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 61(3): added, on 28 September 1993, by section 12 of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 61(3): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 61(4): added, on 26 November 1997, by section 2(2) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
+- Section 61(4): added, on 26 November 1997, by section 2(2) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
 - Section 61(4): amended, on 24 May 2013, by section 41(11) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 61(5): added, on 26 November 1997, by section 2(2) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
-- Section 61(6): added, on 26 November 1997, by section 2(2) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
+- Section 61(5): added, on 26 November 1997, by section 2(2) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
+- Section 61(6): added, on 26 November 1997, by section 2(2) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
 - Section 61(6)﻿(b): amended, on 24 May 2013, by section 41(12) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 61(7): added, on 26 November 1997, by section 2(2) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
-- Section 61(7): amended, on 21 October 2000, by section 22 of the Forests (West Coast Accord) Act 2000 (2000 No 45).
-- Section 61(8): added, on 26 November 1997, by section 2(2) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
+- Section 61(7): added, on 26 November 1997, by section 2(2) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
+- Section 61(7): amended, on 21 October 2000, by section 22 of the Forests (West Coast Accord) Act 2000 (2000 No 45).
+- Section 61(8): added, on 26 November 1997, by section 2(2) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
 - Section 61(9): inserted, on 24 May 2013, by section 41(13) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 61(10): inserted, on 24 May 2013, by section 41(13) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 61(11): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -1,18 +1,14 @@
 # Section 39: Revocation or transfer of permit
 
-- **(1)** The Minister may revoke a permit or transfer a permit to the Minister (in replacement for the permit holder)—
+- **(1)** The Minister may revoke a permit or transfer a permit to the Minister (in replacement for the permit holder) if the Minister is satisfied that the permit holder has contravened—
 
-  - **(a)** if the Minister is satisfied that a permit holder has contravened—
+  - **(a)** a condition of the permit; or
 
-    - **(i)** a condition of the permit; or
-
-    - **(ii)** this Act or the regulations; or
-
-  - **(b)** in any case where a condition relates to payment of money to the Crown under the permit, this Act, or the regulations, payment has not been made within 90 days after the due date for the payment.
+  - **(b)** this Act or the regulations.
 
 - **(1A)** The Minister may also revoke a permit—
 
-  - **(a)** as referred to in section 41A(7); or
+  - **(a)** as referred to in section 41AG(8) or 41A(6); or
 
   - **(b)** in accordance with section 41AF (but, in this case, subsections (2) to (4) of this section do not apply).
 
@@ -26,11 +22,11 @@
 
     - **(ii)** provide reasons why the permit should not be revoked or transferred.
 
-- **(2A)** In the case of an intention to revoke a permit under section 41A(7)﻿(b) where the change of control has been notified in accordance with section 41A(2), the Minister may only serve a notice under subsection (2) within 3 months after the later of the following:
+- **(2A)** In the case of an intention to revoke a permit under section 41AG(8)﻿(b) or (c) or 41A(6)﻿(b) where the change of control has been notified in accordance with section 41AG(1) or 41A(1), the Minister may only serve a notice under subsection (2) within 3 months after the later of the following:
 
-  - **(a)** the date on which the permit participant notifies the Minister of the change of control in accordance with section 41A(2):
+  - **(a)** the date on which the permit participant notifies the Minister of the change of control in accordance with section 41AG(1) or 41A(1):
 
-  - **(b)** the date by which the permit participant provides to the Minister all of the information and documents requested under section 41A(5) (if any).
+  - **(b)** the date by which the permit participant provides to the Minister all of the information and documents requested under section 41AG(5) or (6) or 41A(4), as applicable.
 
 - **(3)** The Minister may, by serving written notice on the permit holder, revoke or transfer the permit with effect on the date that is specified in the notice if—
 
@@ -38,11 +34,11 @@
 
   - **(b)** after having considered reasons provided in accordance with subsection (2)﻿(b)﻿(ii), the Minister still considers there are grounds for revoking or transferring the permit.
 
-- **(3A)** In the case of section 41A(7)﻿(a), the following applies:
+- **(3A)** In the case of section 41AG(8)﻿(a) or 41A(6)﻿(a), the following applies:
 
   - **(a)** the Minister may, by serving written notice on the permit holder, revoke the permit with effect on the date specified in the notice if the Minister is satisfied that the permit should be revoked:
 
-  - **(b)** the Minister may be so satisfied even if the Minister becomes satisfied of the matter set out in section 41A(7)﻿(b) (for example, the Minister may be satisfied that the permit should be revoked because there is no good reason to excuse the contravention of section 41A(2)).
+  - **(b)** the Minister may be so satisfied even if the Minister becomes satisfied of the matter set out in section 41AG(8)﻿(b) or (c) or 41A(6)﻿(b), as applicable (for example, the Minister may be satisfied that the permit should be revoked because there is no good reason to excuse the contravention of section 41AG(1) or 41A(1)).
 
 - **(3B)** The notice under subsection (3) or (3A) may be served only on or after the date that is 40 working days after the date on which the notice under subsection (2) is served.
 
@@ -66,26 +62,41 @@
 
   - **(b)** any act under the permit up to the date of revocation or transfer giving rise to a cause of action.
 
-- **(8)** As soon as practicable after a permit (other than a permit in respect of petroleum) is revoked, the chief executive shall lodge a copy of the notice served on the permit holder under subsection (2) with the Registrar-General of Land.
+- **(8)** As soon as practicable after a permit is revoked, the chief executive must lodge a copy of the notice served on the permit holder under subsection (3) or (3A) with—
 
-- **(9)** Subsection (8) applies only to permits granted before 21 August 2003.
+  - **(a)** the Registrar-General of Land, if the permit was granted before 21 August 2003 and was a permit other than in respect of petroleum:
+
+  - **(b)** the Registrar of the Māori Land Court, if the permit was granted in respect of Māori land and—
+
+    - **(i)** the permit was granted before 21 August 2003 and was a permit other than in respect of petroleum; or
+
+    - **(ii)** the permit was granted on or after 21 August 2003.
+
+- **(9)**
 
 ## History
 
 - Section 39 heading: replaced, on 24 May 2013, by section 31(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 39(1): replaced, on 24 May 2013, by section 31(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 39(1): replaced, on 6 August 2025, by section 26(1) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 39(1A): inserted, on 19 February 2019, by section 7(1) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 39(1A)﻿(a): amended, on 6 August 2025, by section 26(2) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 39(2): replaced, on 24 May 2013, by section 31(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 39(2A): inserted, on 19 February 2019, by section 7(2) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 39(2A): amended, on 6 August 2025, by section 26(3)﻿(a) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 39(2A): amended, on 6 August 2025, by section 26(3)﻿(b) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 39(2A)﻿(a): amended, on 6 August 2025, by section 26(4) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 39(2A)﻿(b): amended, on 6 August 2025, by section 26(5) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 39(3): replaced, on 24 May 2013, by section 31(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 39(3): amended, on 19 February 2019, by section 7(3) of the Crown Minerals Amendment Act 2019 (2019 No 2).
 - Section 39(3A): inserted, on 19 February 2019, by section 7(4) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 39(3A): amended, on 6 August 2025, by section 26(6) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 39(3A)﻿(b): amended, on 6 August 2025, by section 26(7) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 39(3A)﻿(b): amended, on 6 August 2025, by section 26(8) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 39(3B): inserted, on 19 February 2019, by section 7(4) of the Crown Minerals Amendment Act 2019 (2019 No 2).
 - Section 39(4): replaced, on 24 May 2013, by section 31(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 39(5): replaced, on 24 May 2013, by section 31(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 39(5): amended, on 19 February 2019, by section 7(5) of the Crown Minerals Amendment Act 2019 (2019 No 2).
 - Section 39(6): replaced, on 24 May 2013, by section 31(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 39(6A): inserted, on 24 May 2013, by section 31(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 39(8): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 39(9): added, on 21 August 2003, by section 6 of the Crown Minerals Amendment Act 2003 (2003 No 45).
-- Section 39(9): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 39(8): replaced, on 6 August 2025, by section 26(9) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 39(9): repealed, on 6 August 2025, by section 26(10) of the Crown Minerals Amendment Act 2025 (2025 No 40).

@@ -34,7 +34,11 @@
 
 - **(9)** The Minister may, on the application of a permit holder, amend the commencement date of a permit, and subsection (1), (3), (5), or (7) applies accordingly, if the Minister is satisfied that—
 
-  - **(a)** the permit holder has been prevented from commencing activities under the permit by delays in obtaining consents under any Act; and
+  - **(a)** the permit holder has been prevented from commencing activities under the permit by—
+
+    - **(i)** delays in obtaining consents under any Act; or
+
+    - **(ii)** delays in obtaining access to land under this Act; and
 
   - **(b)** those delays have not been caused or contributed to by default on the part of the permit holder.
 
@@ -43,3 +47,4 @@
 ## History
 
 - Section 35: replaced, on 24 May 2013, by section 27 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 35(9)﻿(a): replaced, on 6 August 2025, by section 23(5) of the Crown Minerals Amendment Act 2025 (2025 No 40).

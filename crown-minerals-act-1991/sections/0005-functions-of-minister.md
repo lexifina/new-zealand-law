@@ -2,13 +2,17 @@
 
 The Minister has the following functions under this Act:
 
-- **(a)** to from time to time offer permits for application by public tender:
+- **(a)** to attract permit applications, including by way of public tender:
 
 - **(b)** to grant permits, grant changes to permits, and revoke permits:
 
+- **(ba)** to prepare Government policy statements:
+
 - **(c)** to prepare minerals programmes:
 
-- **(ca)** to make decisions on decommissioning petroleum infrastructure and wells, requirements for financial securities, payments for post-decommissioning work, and related matters:
+- **(caa)** to make decisions (with others) on whether to require outgoing guarantees and, if so, to determine what outgoing guarantees are appropriate:
+
+- **(ca)** to make decisions on decommissioning petroleum infrastructure and wells and impose requirements for acceptable financial security arrangements to secure the performance of decommissioning obligations under subpart 2 of Part 1B and related matters:
 
 - **(d)** to co-operate with regulatory agencies that perform functions in relation to Crown owned minerals (including under section 90E):
 
@@ -23,5 +27,7 @@ The Minister has the following functions under this Act:
 ## History
 
 - Section 5: replaced, on 24 May 2013, by section 12 of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 5(a): amended, on 31 August 2023, by section 5 of the Crown Minerals Amendment Act 2023 (2023 No 53).
-- Section 5(ca): inserted, on 2 December 2021, by section 7 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 5(a): amended, on 6 August 2025, by section 10(1) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 5(ba): inserted, on 6 August 2025, by section 10(2) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 5(caa): inserted, on 6 August 2025, by section 10(3) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 5(ca): replaced, on 6 August 2025, by section 10(4) of the Crown Minerals Amendment Act 2025 (2025 No 40).
