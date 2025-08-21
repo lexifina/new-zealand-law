@@ -34,9 +34,19 @@
 
 - **(5)** For the purposes of this section, a person shall be deemed to allow a contaminant or water containing a contaminant to enter into water if that person places or discharges or causes or permits to be placed or discharged any contaminant or water containing any contaminant, in a position where that contaminant or any other contaminant emanating as a result of a natural process from that contaminant is liable to flow, fall, or descend into, or to be washed or percolate into, or to be carried by wind, tide, or current into, any water.
 
-- **(6)** Where any person is convicted of an offence under subsection (4) that person shall be liable to imprisonment for a term not exceeding 2 years or a fine not exceeding $100,000, or both, and to a further fine of $10,000 per day if the offence is a continuing one; but it is a defence to the charge if the defendant can show that the contaminant was discharged in terms of the conditions of a current discharge permit granted under the Resource Management Act 1991 or was a permitted activity in the relevant regional plan under that Act, and for this purpose it is a sufficient defence to produce a certificate to that effect from the regional council in the area for which the permit was purported to be granted or activity otherwise permitted.
+- **(6)** A person who is convicted of an offence under subsection (4) is liable to imprisonment for a term not exceeding 2 years or a fine not exceeding $100,000, or both, and to a further fine of $10,000 per day if the offence is a continuing one, unless a defence listed in subsection (6A) applies.
 
-- **(6A)**
+- **(6A)** It is a defence to a charge under subsection (4) if the defendant can show that the discharge of the contaminant was—
+
+  - **(a)** done in accordance with the conditions of a current discharge permit granted under the Resource Management Act 1991; or
+
+  - **(b)** allowed by a national environmental standard as defined in section 2(1) of the Resource Management Act 1991; or
+
+  - **(c)** authorised by any secondary legislation (including by way of an exemption) made under the Resource Management Act 1991; or
+
+  - **(d)** a permitted activity in the relevant regional plan and any proposed regional plan, if there is one, under the Resource Management Act 1991.
+
+- **(6B)** For the purpose of a defence under subsection (6A), it is sufficient for the defendant to produce a certificate from the regional council in the area for which the permit was purported to be granted or the activity was otherwise permitted to the effect that a defence listed in subsection (6A) applies.
 
 - **(7)** Subsection (4) shall apply in respect of any marine and coastal area administered or managed by the Department, and all freshwater in New Zealand.
 
@@ -54,9 +64,8 @@
 - Section 39(4): added, on 10 April 1990, by section 22 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 39(4): amended, on 13 March 1996, by section 34(7) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(5): substituted, on 13 March 1996, by section 34(8) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 39(6): added, on 10 April 1990, by section 22 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 39(6): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 39(6): amended, on 25 October 2013, by section 5(3) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
-- Section 39(6A): repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 39(6): replaced, on 21 August 2025, by section 92 of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 39(6A): inserted, on 21 August 2025, by section 92 of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 39(6B): inserted, on 21 August 2025, by section 92 of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 39(7): added, on 10 April 1990, by section 22 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 39(7): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
