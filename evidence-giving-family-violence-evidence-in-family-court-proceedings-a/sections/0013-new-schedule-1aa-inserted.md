@@ -1,0 +1,3 @@
+# Section 13: New Schedule 1AA inserted
+
+Insert the Schedule 1AA set out in Schedule 2 of this Act as the first schedule to appear after the last rule of the principal rules.
