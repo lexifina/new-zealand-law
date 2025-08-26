@@ -104,7 +104,7 @@ Replace section 123(a) with:
 
 Repeal section 123(b).
 
-In Part 7, in the subpart 2 heading, replace obligations to make assessments of drinking water, wastewater, and sanitary services and to ensure communities have access to safe drinking water with obligation to assess certain sanitary services.
+In Part 7, in the subpart 1 heading, replace obligations to make assessments of drinking water, wastewater, and sanitary services and to ensure communities have access to safe drinking water with obligation to assess certain sanitary services.
 
 Repeal sections 124 to 127.
 
@@ -459,6 +459,8 @@ In section 4, insert in its appropriate alphabetical order:
 In section 4, definition of **utility operator**, after paragraph (d)﻿(ii), insert:
 
 - **(iia)** a water service provider as defined in section 4 of the Local Government (Water Services) Act 2025; or
+
+> Schedule 8: editorial change made by the PCO, on 2 October 2025, under sections 86(1) and 87(l)﻿(iii) of the Legislation Act 2019 (2019 No 58).
 
 ### Part 2: Amendments to secondary legislation
 

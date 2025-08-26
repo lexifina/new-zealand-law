@@ -30,10 +30,14 @@
 
 ### Meaning of territorial authority
 
-- **(4)** In this section, **territorial authority** has the same meaning as in section 2 of the Local Government Act 2002.
+- **(4)** In this section, **territorial authority** has the same meaning as in section 5(1) of the Local Government Act 2002.
 
 ### Meaning of consumer trust
 
 - **(5)** In this section, **consumer trust** has the same meaning as in section 4 of the Local Government (Water Services) Act 2025.
 
 - **(2)** Subsection (1) applies for the 2025–26 and later income years.
+
+## History
+
+- Section 36(1): editorial change made by the PCO, on 2 October 2025, under sections 86(1) and 87(l)﻿(iii) of the Legislation Act 2019 (2019 No 58).

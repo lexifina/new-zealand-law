@@ -94,7 +94,7 @@
 ### Part 7: Amendments to Receiverships Act 1993
 
 - [Section 60: Principal Act](sections/0060-principal-act.md)
-- [Section 61: Cross-heading above section 40A replaced](sections/0061-cross-heading-above-section-40a-replaced.md)
+- [Section 61: Cross-heading above section 40AAA replaced](sections/0061-cross-heading-above-section-40aaa-replaced.md)
 - [Section 62: Section 40AAA replaced (Meaning of Watercare)](sections/0062-section-40aaa-replaced-meaning-of-watercare.md)
 - [Section 63: Section 40A amended (Instrument may provide for appointment of receiver)](sections/0063-section-40a-amended-instrument-may-provide-for-appointment-of-receiver.md)
 - [Section 64: Section 40B amended (Power of court to appoint receiver)](sections/0064-section-40b-amended-power-of-court-to-appoint-receiver.md)
@@ -112,7 +112,7 @@
 - [Section 73: Section 14 amended (Restrictions relating to water)](sections/0073-section-14-amended-restrictions-relating-to-water.md)
 - [Section 74: Section 15 amended (Discharges of contaminants into environment)](sections/0074-section-15-amended-discharges-of-contaminants-into-environment.md)
 - [Section 75: New section 44B and cross-heading inserted](sections/0075-new-section-44b-and-cross-heading-inserted.md)
-- [Section 76: New sections 58JA to 58JE and cross-headings inserted](sections/0076-new-sections-58ja-to-58je-and-cross-headings-inserted.md)
+- [Section 76: New sections 58JB to 58JF and cross-headings inserted](sections/0076-new-sections-58jb-to-58jf-and-cross-headings-inserted.md)
 - [Section 77: Section 87A amended (Classes of activities)](sections/0077-section-87a-amended-classes-of-activities.md)
 - [Section 78: Section 95A amended (Public notification of consent applications)](sections/0078-section-95a-amended-public-notification-of-consent-applications.md)
 - [Section 79: Section 95B amended (Limited notification of consent applications)](sections/0079-section-95b-amended-limited-notification-of-consent-applications.md)

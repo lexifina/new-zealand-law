@@ -1,6 +1,6 @@
 # Section 161: New subpart 7B of Part 3 inserted
 
-After section 139A, insert:
+After Subpart 7A, insert:
 
 ### 7B: Infrastructure design solutions
 
@@ -49,3 +49,7 @@ After section 139A, insert:
   - **(c)** section 10B:
 
   - **(d)** section 20A(2).
+
+## History
+
+- Section 161: editorial change made by the PCO, on 2 October 2025, under sections 86(1) and 87(l)﻿(iii) of the Legislation Act 2019 (2019 No 58).

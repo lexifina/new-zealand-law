@@ -1,10 +1,10 @@
-# Section 76: New sections 58JA to 58JE and cross-headings inserted
+# Section 76: New sections 58JB to 58JF and cross-headings inserted
 
-After section 58J, insert:
+After section 58JA, insert:
 
 ### Wastewater and stormwater environmental performance standards
 
-## 58JA: Relationship between wastewater and stormwater environmental performance standards and other instruments
+## 58JB: Relationship between wastewater and stormwater environmental performance standards and other instruments
 
 - **(1)** A wastewater environmental performance standard or a stormwater environmental performance standard prevails over a rule.
 
@@ -54,7 +54,7 @@ After section 58J, insert:
 
   - **(b)** the rule is more stringent than the wastewater environmental performance standard or the stormwater environmental performance standard.
 
-## 58JB: Plan may permit effects that wastewater or stormwater environmental performance standard does not deal with
+## 58JC: Plan may permit effects that wastewater or stormwater environmental performance standard does not deal with
 
 - **(1)** Subsection (2) applies if a wastewater environmental performance standard or a stormwater environmental performance standard provides that—
 
@@ -68,7 +68,7 @@ After section 58J, insert:
 
 ### Infrastructure design solutions
 
-## 58JC: Relationship between infrastructure design solutions and other instruments
+## 58JD: Relationship between infrastructure design solutions and other instruments
 
 - **(1)** An infrastructure design solution prevails over a rule.
 
@@ -114,7 +114,7 @@ After section 58J, insert:
 
   - **(b)** the rule is more stringent than the infrastructure design solution.
 
-## 58JD: Plan may permit effects that infrastructure design solution does not deal with
+## 58JE: Plan may permit effects that infrastructure design solution does not deal with
 
 - **(1)** Subsection (2) applies if an infrastructure design solution provides that—
 
@@ -126,6 +126,11 @@ After section 58J, insert:
 
 - **(3)** However, subsection (2) does not apply if the infrastructure design solution provides otherwise.
 
-## 58JE: References to infrastructure design solutions
+## 58JF: References to infrastructure design solutions
 
 In this Act, each reference to an infrastructure design solution must be read, unless the context otherwise requires, as referring only to an infrastructure design solution that the relevant person has decided to rely on.
+
+## History
+
+- Section 76 heading: editorial change made by the PCO, on 2 October 2025, under sections 86(1) and 87(l)﻿(iii) and (q) of the Legislation Act 2019 (2019 No 58).
+- Section 76: editorial change made by the PCO, on 2 October 2025, under sections 86(1) and 87(l)﻿(iii) of the Legislation Act 2019 (2019 No 58).
