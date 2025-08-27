@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): sections 4, 111(2)
+
 Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31): section 117
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
@@ -32,8 +34,6 @@ Natural Hazards Insurance Act 2023 (2023 No 1): section 163
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
-
-Water Services Act 2021 (2021 No 36): section 206(1)
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
