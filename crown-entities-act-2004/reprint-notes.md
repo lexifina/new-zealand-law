@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): section 111(2)
+
 Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): sections 14, 25
 
 Invest New Zealand Act 2025 (2025 No 33): section 18
@@ -45,8 +47,6 @@ Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Education (Name Change for NZIST) Order 2020 (LI 2020/260): clause 4(2)
-
-Taumata Arowai–the Water Services Regulator Act 2020 (2020 No 52): section 21
 
 Public Service Act 2020 (2020 No 40): section 135
 

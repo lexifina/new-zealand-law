@@ -33,9 +33,9 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Real Estate Agents Authority |  |  |  |  |  |  |  |
 | Social Workers Registration Board |  |  |  |  |  |  |  |
 | Sport and Recreation New Zealand |  |  |  |  |  |  | ✓ |
-| Taumata Arowai–the Water Services Regulator |  |  |  |  |  |  |  |
 | Tertiary Education Commission |  |  |  |  |  |  |  |
 | Toka Tū Ake – Natural Hazards Commission |  | ✓ | ✓ | ✓ | ✓ |  | ✓ |
+| Water Services Authority—Taumata Arowai |  |  |  |  |  |  |  |
 | WorkSafe New Zealand |  |  |  |  |  |  | ✓ |
 
 > Schedule 1 Part 1 table heading: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -90,11 +90,13 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 > Schedule 1 Part 1 Residual Health Management Unit: repealed, on 17 May 2005, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 
-> Schedule 1 Part 1 Taumata Arowai–the Water Services Regulator: inserted, on 1 March 2021, by section 21 of the Taumata Arowai–the Water Services Regulator Act 2020 (2020 No 52).
+> Schedule 1 Part 1 Taumata Arowai–the Water Services Regulator: repealed, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 > Schedule 1 Part 1 Toka Tū Ake – Natural Hazards Commission: inserted, on 1 July 2024, by section 163 of the Natural Hazards Insurance Act 2023 (2023 No 1).
 
 > Schedule 1 Part 1 Transit New Zealand: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+> Schedule 1 Part 1 Water Services Authority—Taumata Arowai: inserted, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 > Schedule 1 Part 1 WorkSafe New Zealand: inserted, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
