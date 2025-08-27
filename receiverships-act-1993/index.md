@@ -54,8 +54,9 @@
 - [Section 39: Orders protecting property in receivership](sections/0039-orders-protecting-property-in-receivership.md)
 - [Section 40: Refusal to supply essential services prohibited](sections/0040-refusal-to-supply-essential-services-prohibited.md)
 
-*Local authorities*
+*Local authorities and water organisations*
 
+- [Section 40AAA: Meaning of water organisation and Watercare](sections/0040aaa-meaning-of-water-organisation-and-watercare.md)
 - [Section 40A: Instrument may provide for appointment of receiver](sections/0040a-instrument-may-provide-for-appointment-of-receiver.md)
 - [Section 40B: Power of court to appoint receiver](sections/0040b-power-of-court-to-appoint-receiver.md)
 - [Section 40C: Powers and duties of receivers](sections/0040c-powers-and-duties-of-receivers.md)

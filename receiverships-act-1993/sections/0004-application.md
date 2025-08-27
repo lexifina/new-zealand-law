@@ -14,7 +14,7 @@
 
   - **(c)** section 24(1)﻿(a) does not require a receiver to prepare a report in relation to the period of 12 months specified in section 348(2) of the Companies Act 1955 that expires before the coming into force of this Act or that first expires after the commencement of this Act and the provisions of section 348(2) of that Act continue in force in relation to that period notwithstanding the repeal of Part 7 of that Act:
 
-  - **(d)** section 24(1)﻿(b) does not require a receiver to give a report in respect of a receivership that ended before the commencement of this Act and the provisions of section 348(2) of the Companies Act 1955 shall continue in force notwithstanding the repeal of Part 7 of that Act:
+  - **(d)** section 24(1)﻿(b) does not require a receiver to give a report in respect of a receivership that ended before the commencement of this Act and the provisions of section 348(2) of the Companies Act 1955 shall continue in force notwithstanding the repeal of Part 7 of that Act:
 
   - **(e)** section 29 does not apply in respect of a receivership that ended before the commencement of this Act:
 

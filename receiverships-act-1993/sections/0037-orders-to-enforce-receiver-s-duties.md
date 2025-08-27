@@ -70,7 +70,7 @@
 
 ## History
 
-- Section 37(1)﻿(i): replaced, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 37(1)﻿(i): replaced, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 37(4): replaced, on 1 September 2020, by section 74(1) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 37(5): replaced, on 1 September 2020, by section 74(1) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 37(6): replaced, on 1 September 2020, by section 74(1) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
