@@ -162,15 +162,15 @@
 
 > Heading: inserted, on 1 July 2025, by section 109 of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 
-> Heading: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+> Heading: repealed, on 27 August 2025, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+> Heading: repealed, on 27 August 2025, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 > Heading: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 
 > Heading: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 
-> Heading: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-
-> Heading: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+> Heading: repealed, on 27 August 2025, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 > Heading: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 
@@ -191,20 +191,20 @@
 
 *Auckland water organisation may propose bylaws*
 
-- [Section 61: Auckland water organisation may propose bylaw](sections/0061-auckland-water-organisation-may-propose-bylaw.md)
-- [Section 62: Auckland water organisation must consult on proposed bylaw](sections/0062-auckland-water-organisation-must-consult-on-proposed-bylaw.md)
+- [Section 61: Auckland water organisation may propose bylaw](sections/0061-auckland-water-organisation-may-propose-bylaw.md) *(repealed)*
+- [Section 62: Auckland water organisation must consult on proposed bylaw](sections/0062-auckland-water-organisation-must-consult-on-proposed-bylaw.md) *(repealed)*
 
 *Powers of Auckland water organisation*
 
 - [Section 63: Powers of Auckland water organisation under Local Government Act 1974](sections/0063-powers-of-auckland-water-organisation-under-local-government-act-1974.md)
-- [Section 64: Powers of Auckland water organisation under Local Government Act 2002](sections/0064-powers-of-auckland-water-organisation-under-local-government-act-2002.md)
-- [Section 65: Construction of works on roads and public land by Auckland water organisation](sections/0065-construction-of-works-on-roads-and-public-land-by-auckland-water-organ.md)
-- [Section 66: Notice requirement](sections/0066-notice-requirement.md)
-- [Section 67: Auckland water organisation to be notified of conditions](sections/0067-auckland-water-organisation-to-be-notified-of-conditions.md)
-- [Section 68: Failure to notify conditions](sections/0068-failure-to-notify-conditions.md)
-- [Section 69: Urgency](sections/0069-urgency.md)
-- [Section 70: Appeals by Auckland water organisation to District Court](sections/0070-appeals-by-auckland-water-organisation-to-district-court.md)
-- [Section 71: Council to appoint enforcement officers](sections/0071-council-to-appoint-enforcement-officers.md)
+- [Section 64: Powers of Auckland water organisation under Local Government Act 2002](sections/0064-powers-of-auckland-water-organisation-under-local-government-act-2002.md) *(repealed)*
+- [Section 65: Construction of works on roads and public land by Auckland water organisation](sections/0065-construction-of-works-on-roads-and-public-land-by-auckland-water-organ.md) *(repealed)*
+- [Section 66: Notice requirement](sections/0066-notice-requirement.md) *(repealed)*
+- [Section 67: Auckland water organisation to be notified of conditions](sections/0067-auckland-water-organisation-to-be-notified-of-conditions.md) *(repealed)*
+- [Section 68: Failure to notify conditions](sections/0068-failure-to-notify-conditions.md) *(repealed)*
+- [Section 69: Urgency](sections/0069-urgency.md) *(repealed)*
+- [Section 70: Appeals by Auckland water organisation to District Court](sections/0070-appeals-by-auckland-water-organisation-to-district-court.md) *(repealed)*
+- [Section 71: Council to appoint enforcement officers](sections/0071-council-to-appoint-enforcement-officers.md) *(repealed)*
 
 *Nuisances created by Auckland water organisation*
 
@@ -216,14 +216,14 @@
 
 *Offences and liability for damage*
 
-- [Section 74: Offence not to comply with any of sections 65, 66, and 69](sections/0074-offence-not-to-comply-with-any-of-sections-65-66-and-69.md)
-- [Section 75: Offences relating to carrying out work on water supply or wastewater assets of Auckland water organisation without notice](sections/0075-offences-relating-to-carrying-out-work-on-water-supply-or-wastewater-a.md)
-- [Section 76: Offences relating to damage to water supply or wastewater assets of Auckland water organisation](sections/0076-offences-relating-to-damage-to-water-supply-or-wastewater-assets-of-au.md)
-- [Section 77: Liability for damage by wilful or negligent behaviour towards water supply or wastewater work](sections/0077-liability-for-damage-by-wilful-or-negligent-behaviour-towards-water-su.md)
+- [Section 74: Offence not to comply with any of sections 65, 66, and 69](sections/0074-offence-not-to-comply-with-any-of-sections-65-66-and-69.md) *(repealed)*
+- [Section 75: Offences relating to carrying out work on water supply or wastewater assets of Auckland water organisation without notice](sections/0075-offences-relating-to-carrying-out-work-on-water-supply-or-wastewater-a.md) *(repealed)*
+- [Section 76: Offences relating to damage to water supply or wastewater assets of Auckland water organisation](sections/0076-offences-relating-to-damage-to-water-supply-or-wastewater-assets-of-au.md) *(repealed)*
+- [Section 77: Liability for damage by wilful or negligent behaviour towards water supply or wastewater work](sections/0077-liability-for-damage-by-wilful-or-negligent-behaviour-towards-water-su.md) *(repealed)*
 
 *Council must consult other Auckland water organisations when assessing water and other sanitary services*
 
-- [Section 78: Council must consult other Auckland water organisations when assessing water and other sanitary services](sections/0078-council-must-consult-other-auckland-water-organisations-when-assessing.md)
+- [Section 78: Council must consult Auckland water organisations when assessing water services](sections/0078-council-must-consult-auckland-water-organisations-when-assessing-water.md)
 
 ### Part 6: Spatial planning for Auckland
 

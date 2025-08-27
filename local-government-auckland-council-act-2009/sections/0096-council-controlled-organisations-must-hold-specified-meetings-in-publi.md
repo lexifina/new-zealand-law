@@ -1,6 +1,6 @@
 # Section 96: Council-controlled organisations must hold specified meetings in public
 
-- **(1)** The board of each council-controlled organisation of the Auckland Council must nominate, in its statement of intent for each financial year, 2 of its meetings during that year to be open to members of the public.
+- **(1)** The board of each council-controlled organisation of the Auckland Council (except Watercare Services Limited) must nominate, in its statement of intent for each financial year, 2 of its meetings during that year to be open to members of the public.
 
 - **(2)** For the purpose of subsection (1),—
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 96: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 96(1): amended, on 27 August 2025, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

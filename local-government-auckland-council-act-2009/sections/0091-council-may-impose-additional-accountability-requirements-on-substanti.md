@@ -1,6 +1,6 @@
 # Section 91: Council may impose additional accountability requirements on substantive council-controlled organisations
 
-- **(1)** The Council may require a substantive council-controlled organisation to—
+- **(1)** The Council may require a substantive council-controlled organisation (except Watercare Services Limited) to—
 
   - **(a)** include in its statement of intent a narrative on how the organisation will contribute to the Council's and, where appropriate, the Government's objectives and priorities for Auckland:
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 91: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 91(1): amended, on 27 August 2025, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
