@@ -44,7 +44,7 @@
 
   - **(j)** a person in an accounting year who reasonably believes their annual gross income for the tax year that corresponds to the next accounting year will be more than $2,000,000:
 
-  - **(k)** a person who derives in a tax year an amount that is exempt income under sections CW 38(2), CW 38B(2), CW 39(2), CW 40 to CW 52, and CW 64 of the Income Tax Act 2007 in relation to their activities in the capacity in which they derive the exempt income:
+  - **(k)** a person who derives in a tax year an amount that is exempt income under sections CW 38(2), CW 38B(2), CW 39(2), CW 40 to CW 52, CW 55BC, and CW 64 of the Income Tax Act 2007 in relation to their activities in the capacity in which they derive the exempt income:
 
   - **(kb)** a board that is constituted under subpart 5 of Part 3 of the Education and Training Act 2020 and is not carried on for the private pecuniary profit of any individual:
 
@@ -74,6 +74,7 @@
 - Section 32E(2)﻿(ec): inserted, on 6 October 2009, by section 616(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 32E(2)﻿(ed): inserted, on 6 October 2009, by section 616(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 32E(2)﻿(i)﻿(ii): replaced (with effect on 1 April 2008), on 6 October 2009, by section 616(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 32E(2)﻿(k): amended, on 27 August 2025, by section 113(1) (and see section 113(2) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 32E(2)﻿(k): amended, on 18 March 2019, by section 30 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 32E(2)﻿(k): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 29 March 2018, by section 293(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 32E(2)﻿(kb): inserted, on 1 July 2008, by section 55 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
