@@ -112,7 +112,7 @@
 
   **smoke** includes any fumes, gases, dust, soot, grit, or other matters produced in the process of combustion
 
-  **Taumata Arowai** means Taumata Arowai–the Water Services Regulator established by section 8 of the Taumata Arowai–the Water Services Regulator Act 2020.
+  **Water Services Authority** means the Water Services Authority—Taumata Arowai established by section 8 of the Water Services Authority—Taumata Arowai Act 2020.
 
 - **(2)** If, in any proceedings for an offence against this Act or against any regulations thereunder, a question arises as to whether or not any person is a contact, as defined in subsection (1), the question shall be determined in accordance with the opinion of the medical officer of health.
 
@@ -174,8 +174,9 @@
 - Section 2(1) *public health risk*: inserted, on 4 January 2017, by section 4(4) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) *public health services*: replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(1) *quarantinable disease*: replaced, on 19 December 2006, by section 4(1) of the Health Amendment Act 2006 (2006 No 86).
-- Section 2(1) *Taumata Arowai*: inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 2(1) *Taumata Arowai*: repealed, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 2(1) *venereal disease*: repealed, on 4 January 2017, by section 4(5) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 2(1) *Water Services Authority*: inserted, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 2(3): inserted, on 19 December 2006, by section 4(2) of the Health Amendment Act 2006 (2006 No 86).
 - Section 2(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(4): inserted, on 4 January 2017, by section 4(6) of the Health (Protection) Amendment Act 2016 (2016 No 35).

@@ -46,7 +46,7 @@
 - **(6)** Any local authority to which a requisition is issued shall within the time specified in the requisition submit to the Director-General proposals for the provision, alteration, or extension of sanitary works in accordance with the requisition.
   The proposals shall include plans and specifications of the works and all other particulars of the work to be carried out, and an estimate of its cost.
 
-- **(6A)** Before approving a proposal under subsection (6), the Director-General must consult Taumata Arowai.
+- **(6A)** Before approving a proposal under subsection (6), the Director-General must consult the Water Services Authority.
 
 - **(7)** The Director-General may approve the proposals with or without modifications, which may include conditions subject to which the work is to be carried out, and the local authority shall carry out the work in accordance with the proposals as approved.
 
@@ -81,6 +81,7 @@
 - Section 25(5)﻿(b): amended, on 7 July 2004, by section 21 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
 - Section 25(6): amended, on 23 March 1987, by section 7(2) of the Health Amendment Act 1987 (1987 No 10).
 - Section 25(6A): inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 25(6A): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 25(7): amended, on 23 March 1987, by section 7(2) of the Health Amendment Act 1987 (1987 No 10).
 - Section 25(8): amended, on 23 March 1987, by section 7(2) of the Health Amendment Act 1987 (1987 No 10).
 - Section 25(9): amended, on 23 March 1987, by section 7(2) of the Health Amendment Act 1987 (1987 No 10).
