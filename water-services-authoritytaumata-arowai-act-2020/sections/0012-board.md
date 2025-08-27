@@ -2,14 +2,8 @@
 
 - **(1)** The board consists of not fewer than 5, and not more than 7, members.
 
-- **(2)** The responsible Minister must appoint members to the board who, collectively, have knowledge and experience of, and capability in,—
+- **(2)** The responsible Minister must appoint only people who, in the Minister’s opinion, have the appropriate knowledge, skills, and experience to assist the board to perform its role.
 
-  - **(a)** the compliance, monitoring, and enforcement activities of regulatory agencies; and
+## History
 
-  - **(b)** public health, particularly in relation to the objectives and functions of Taumata Arowai; and
-
-  - **(c)** the Treaty of Waitangi (Te Tiriti o Waitangi) and its principles; and
-
-  - **(d)** perspectives of Māori and tikanga Māori; and
-
-  - **(e)** performance monitoring and governance.
+- Section 12(2): replaced, on 27 August 2025, by section 107 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

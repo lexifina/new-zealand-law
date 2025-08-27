@@ -1,28 +1,20 @@
 # Section 17: Role of Māori Advisory Group
 
-- **(1)** The role of the Māori Advisory Group is to advise the board and Taumata Arowai on Māori interests and knowledge, as they relate to the objectives, functions, and operating principles of Taumata Arowai and the collective duties of the board.
+- **(1)** The role of the Māori Advisory Group is to advise the board and the Water Services Authority on Māori interests and knowledge, as they relate to the objectives, functions, and operating principles of the Water Services Authority and the collective duties of the board.
 
-- **(2)** That role includes—
+- **(2)** The Māori Advisory Group must provide advice under subsection (1)—
 
-  - **(a)** developing and maintaining a framework that provides advice and guidance for Taumata Arowai on how to interpret and give effect to Te Mana o te Wai; and
+  - **(a)** from a Māori perspective; and
 
-  - **(b)** providing advice on how to enable mātauranga Māori, tikanga Māori, and kaitiakitanga to be exercised; and
-
-  - **(c)** any other matters requested by the board.
+  - **(b)** within the terms of reference prepared and agreed under subsection (4)﻿(b).
 
 - **(3)** The board must—
 
-  - **(a)** have regard to the advice of the Māori Advisory Group; and
+  - **(a)** take into account the advice of the Māori Advisory Group; and
 
-  - **(b)** demonstrate how it has had regard to that advice in Taumata Arowai’s annual report (prepared under section 150 of the Crown Entities Act 2004), which must include—
+  - **(b)**
 
-    - **(i)** information on the situations in which it did not act on the advice; and
-
-    - **(ii)** the reasons for that; and
-
-    - **(iii)** the alternative actions that were taken, if any; and
-
-  - **(c)** provide the Māori Advisory Group with an opportunity to include commentary in Taumata Arowai’s annual report on the Māori Advisory Group’s role and the advice it provided to Taumata Arowai over the period covered by the annual report.
+  - **(c)** provide the Māori Advisory Group with an opportunity to include commentary in the Water Services Authority’s annual report on the Māori Advisory Group’s role and the advice it provided to the Water Services Authority over the period covered by the annual report.
 
 - **(4)** The board and the Māori Advisory Group, acting jointly, must—
 
@@ -30,6 +22,15 @@
 
   - **(b)** prepare and agree the terms of reference for the Māori Advisory Group.
 
-- **(5)** Taumata Arowai must publish the memorandum of understanding and the terms of reference on Taumata Arowai’s website.
+- **(5)** The Water Services Authority must publish the memorandum of understanding and the terms of reference on its internet site.
 
 - **(6)** The board and the Māori Advisory Group, acting jointly, must review both the memorandum of understanding and the terms of reference at intervals of not more than 3 years.
+
+## History
+
+- Section 17(1): amended, on 27 August 2025, by section 111(1) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 17(2): replaced, on 27 August 2025, by section 109(1) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 17(3)﻿(a): amended, on 27 August 2025, by section 109(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 17(3)﻿(b): repealed, on 27 August 2025, by section 109(3) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 17(3)﻿(c): amended, on 27 August 2025, by section 111(1) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 17(5): replaced, on 27 August 2025, by section 111(1) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

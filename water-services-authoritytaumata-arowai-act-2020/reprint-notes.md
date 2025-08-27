@@ -1,10 +1,10 @@
-# Taumata Arowai–the Water Services Regulator Act 2020: reprint notes
+# Water Services Authority—Taumata Arowai Act 2020: reprint notes
 
 ### Notes
 
 ### 1: General
 
-This is a consolidation of the Taumata Arowai–the Water Services Regulator Act 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+This is a consolidation of the Water Services Authority—Taumata Arowai that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2: Legal status
 
@@ -21,9 +21,10 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Water Services Acts Repeal Act 2024 (2024 No 2): section 12(1)
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43):
+Part 9, section 172
 
-Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
+Water Services Acts Repeal Act 2024 (2024 No 2): section 12(1)
 
 Water Services Entities Amendment Act 2023 (2023 No 44): section 46
 
