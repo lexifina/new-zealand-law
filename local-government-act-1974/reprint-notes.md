@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): section 172
+
 Water Services Acts Repeal Act 2024 (2024 No 2): section 12(1)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
@@ -47,8 +49,6 @@ Customs and Excise Act 2018 (2018 No 4): section 443(3)
 Land Transport Amendment Act 2017 (2017 No 34): section 110(3)
 
 Land Transfer Act 2017 (2017 No 30): section 250
-
-Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
 
 District Court Act 2016 (2016 No 49): section 261
 
@@ -107,8 +107,6 @@ Resource Management Amendment Act 2003 (2003 No 23): section 98
 Local Electoral Amendment Act 2002 (2002 No 85): section 53(d)
 
 Local Government Act 2002 (2002 No 84): sections 262, 266, 267(a), 270
-
-Civil Defence Emergency Management Act 2002 (2002 No 33): section 117
 
 Local Government (Rating) Act 2002 (2002 No 6): sections 137(1), 138(1), 143(1)﻿(c)
 

@@ -2252,8 +2252,8 @@
 
 - [Section 645: Council defined](sections/0645-council-defined.md) *(repealed)*
 - [Section 646: Fire prevention](sections/0646-fire-prevention.md) *(repealed)*
-- [Section 647: Fire hydrants](sections/0647-fire-hydrants.md)
-- [Section 648: Pipes to be kept charged with water](sections/0648-pipes-to-be-kept-charged-with-water.md)
+- [Section 647: Fire hydrants](sections/0647-fire-hydrants.md) *(repealed)*
+- [Section 648: Pipes to be kept charged with water](sections/0648-pipes-to-be-kept-charged-with-water.md) *(repealed)*
 - [Section 649: Council to make bylaws in respect of prevention of spread of fires involving vegetation](sections/0649-council-to-make-bylaws-in-respect-of-prevention-of-spread-of-fires-inv.md) *(repealed)*
 - [Section 650: Removal of scrub, etc, likely to constitute a fire hazard](sections/0650-removal-of-scrub-etc-likely-to-constitute-a-fire-hazard.md) *(repealed)*
 
