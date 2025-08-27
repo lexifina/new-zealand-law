@@ -46,13 +46,15 @@ Section 15(2) applies to the following Acts:
 
 - **(u)** Soil Conservation and Rivers Control Act 1941:
 
-- **(ua)** Taumata Arowai–the Water Services Regulator Act 2020:
+- **(ua)**
 
 - **(v)** Trade in Endangered Species Act 1989:
 
 - **(w)** Walking Access Act 2008:
 
 - **(wa)** Water Services Act 2021:
+
+- **(wb)** Water Services Authority—Taumata Arowai Act 2020:
 
 - **(x)** Wild Animal Control Act 1977:
 
@@ -61,5 +63,6 @@ Section 15(2) applies to the following Acts:
 ## History
 
 - Schedule 2 clause 1(ba): inserted, on 24 December 2024, by section 121 of the Fast-track Approvals Act 2024 (2024 No 56).
-- Schedule 2 clause 1(ua): inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Schedule 2 clause 1(ua): repealed, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Schedule 2 clause 1(wa): inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Schedule 2 clause 1(wb): inserted, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
