@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): section 172
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Infrastructure Funding and Financing Act 2020 (2020 No 47): section 161

@@ -44,6 +44,8 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** a person acting on behalf of a local authority in relation to that infrastructure; or
 
+  - **(iia)** a water service provider as defined in section 4 of the Local Government (Water Services) Act 2025; or
+
   - **(iii)** a responsible SPV that is responsible for the construction of eligible infrastructure under the Infrastructure Funding and Financing Act 2020:
 
 - **(e)** in relation to public letterboxes, a postal operator as defined in section 2(1) of the Postal Services Act 1998.
@@ -53,3 +55,4 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *eligible infrastructure*: inserted, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 4 *SPV*: inserted, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 4 *utility operator* paragraph (d): replaced, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 4 *utility operator* paragraph (d)﻿(iia): inserted, on 27 August 2025, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
