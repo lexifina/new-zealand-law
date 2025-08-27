@@ -20,5 +20,9 @@
 
 - **(4)** Part 4 sets out specific requirements for Watercare to be financially separate from Auckland Council, including the requirement for the Minister to appoint a Crown monitor and the requirement to have a Watercare charter.
 
-- **(5)** Part 5 amends section 138 of the Water Services Act 2021 by removing the requirement for Taumata Arowai to have regard to the hierarchy of obligations contained in the National Policy Statement for Freshwater Management when making wastewater environmental performance standards.
+- **(5)** Part 5 amends section 138 of the Water Services Act 2021 by removing the requirement for the Water Services Authority to have regard to the hierarchy of obligations contained in the National Policy Statement for Freshwater Management when making wastewater environmental performance standards.
   It also authorises, in certain circumstances, the amendment to be reversed by the Governor-General making an Order in Council.
+
+## History
+
+- Section 4(5): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

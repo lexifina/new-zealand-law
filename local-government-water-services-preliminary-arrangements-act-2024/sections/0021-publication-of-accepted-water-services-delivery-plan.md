@@ -12,4 +12,8 @@ If the Secretary notifies a territorial authority or group of 2 or more territor
 
   - **(i)** the Commission; and
 
-  - **(ii)** Taumata Arowai.
+  - **(ii)** the Water Services Authority.
+
+## History
+
+- Section 21(b)﻿(ii): replaced, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

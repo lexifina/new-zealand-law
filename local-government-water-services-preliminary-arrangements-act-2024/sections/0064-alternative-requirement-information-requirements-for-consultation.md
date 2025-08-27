@@ -6,7 +6,7 @@
 
     - **(i)** a water services council-controlled organisation; or
 
-    - **(ii)** a joint local government arrangement under section 137 of the LGA2002; or
+    - **(ii)** a joint water service provider arrangement under section 26 of the Local Government (Water Services) Act 2025; or
 
   - **(b)** before adopting its water services delivery plan, in relation to an anticipated or proposed model or arrangement for delivering water services in its water services delivery plan (*see* section 13(1)﻿(k)); or
 
@@ -51,3 +51,7 @@
   - **(b)** publicise, in a manner appropriate to the purpose and significance of the information, both the fact that the information (or a copy of it) is available and the manner in which the information (or the copy) may be accessed
 
   **strategic asset** has the meaning set out in section 5(1) of the LGA2002.
+
+## History
+
+- Section 64(1)﻿(a)﻿(ii): replaced, on 27 August 2025, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

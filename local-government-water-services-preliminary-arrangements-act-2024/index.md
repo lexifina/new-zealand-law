@@ -241,5 +241,5 @@
 
 ### Schedules
 
-- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions.md)
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
 - [Schedule 2: Consequential amendments](schedules/0002-consequential-amendments.md)

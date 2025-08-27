@@ -12,9 +12,9 @@
 
   - **(b)** the Commission:
 
-  - **(c)** Taumata Arowai:
+  - **(c)** the Water Services Authority:
 
-  - **(d)** Crown Infrastructure Partners Limited:
+  - **(d)** National Infrastructure Funding and Financing Limited:
 
   - **(e)** any other person the Secretary considers relevant.
 
@@ -31,3 +31,8 @@
   - **(a)** whether the Secretary has accepted the plan; and
 
   - **(b)** if the Secretary has decided not to accept the plan, the reason for that decision.
+
+## History
+
+- Section 20(2)﻿(c): replaced, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 20(2)﻿(d): editorial change made by the PCO, on 11 March 2026, under sections 86(1) and 87(c) of the Legislation Act 2019 (2019 No 58).

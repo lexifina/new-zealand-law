@@ -18,7 +18,7 @@
 
     - **(i)** a joint WSCCO; or
 
-    - **(ii)** an arrangement described in section 137 of the LGA2002; or
+    - **(ii)** a joint water service provider arrangement under section 26 of the Local Government (Water Services) Act 2025; or
 
     - **(iii)** another organisation or arrangement that the territorial authorities are considering.
 
@@ -39,3 +39,7 @@
 - **(4)** Subsection (1)﻿(c) applies to a territorial authority’s delivery of water services relating to its stormwater network even if the delivery of those services is not part of the joint arrangement.
 
 - **(5)** A joint plan must also comply with any requirements prescribed in rules made by the Secretary under section 16.
+
+## History
+
+- Section 14(1)﻿(d)﻿(ii): replaced, on 27 August 2025, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

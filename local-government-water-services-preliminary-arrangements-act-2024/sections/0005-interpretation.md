@@ -100,8 +100,6 @@ In this Act, unless the context otherwise requires,—
 
   - **(iii)** watercourses that are part of, or related to, the infrastructure described in paragraph (a)
 
-**Taumata Arowai** means Taumata Arowai–the Water Services Regulator established by section 8 of the Taumata Arowai–the Water Services Regulator Act 2020
-
 **territorial authority** has the meaning set out in section 5(1) of the LGA2002
 
 **urban area**—
@@ -125,6 +123,8 @@ In this Act, unless the context otherwise requires,—
 - **(b)** stormwater network:
 
 - **(c)** wastewater network
+
+**Water Services Authority** means the Water Services Authority—Taumata Arowai established by section 8 of the Water Services Authority—Taumata Arowai Act 2020
 
 **water services council-controlled organisation** or **WSCCO**—
 
@@ -157,3 +157,8 @@ In this Act, unless the context otherwise requires,—
 **Watercare** means Watercare Services Limited and includes any subsidiary of Watercare Services Limited
 
 **watercourse** means a watercourse that is part of, or related to, the drainage or discharge of stormwater in an urban area.
+
+## History
+
+- Section 5 *Taumata Arowai*: repealed, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 5 *Water Services Authority*: inserted, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

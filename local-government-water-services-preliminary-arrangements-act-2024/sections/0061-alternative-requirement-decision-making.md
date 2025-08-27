@@ -6,7 +6,7 @@
 
     - **(i)** a water services council-controlled organisation; or
 
-    - **(ii)** a joint local government arrangement under section 137 of the LGA2002; or
+    - **(ii)** a joint water service provider arrangement under section 26 of the Local Government (Water Services) Act 2025; or
 
   - **(b)** before adopting its water services delivery plan, is making decisions in relation to an anticipated or proposed model or arrangement for delivering water services in its water services delivery plan (*see* section 13(1)﻿(k)).
 
@@ -23,3 +23,7 @@
   - **(c)** must assess the advantages and disadvantages of all options identified.
 
 - **(3)** For the purpose of section 60(1), the corresponding requirement for this section is in section 77(1)﻿(a) and (b) of the LGA2002.
+
+## History
+
+- Section 61(1)﻿(a)﻿(ii): replaced, on 27 August 2025, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

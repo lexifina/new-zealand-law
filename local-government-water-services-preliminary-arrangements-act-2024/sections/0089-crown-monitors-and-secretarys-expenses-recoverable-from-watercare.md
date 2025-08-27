@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to the following (the **expenses**):
 
-  - **(a)** expenses incurred by the Crown monitor in relation to monitoring Watercare; and
+  - **(a)** expenses incurred by the Crown monitor in relation to performing or exercising its functions, duties, or powers under this Act; and
 
   - **(b)** the remuneration of the Crown monitor; and
 
@@ -27,3 +27,7 @@
 - **(5)** The duty to reimburse the expenses is not the Crown lending money for the purposes of the Public Finance Act 1989.
 
 - **(6)** The Crown may recover the expenses as a debt to the Crown.
+
+## History
+
+- Section 89(1)﻿(a): replaced, on 27 August 2025, by section 58 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

@@ -12,7 +12,7 @@
 
 - **(3)** As part of its functions, duties, and powers under this Act, the Commission may—
 
-  - **(a)** engage with any party it considers practicable (for example, Taumata Arowai); and
+  - **(a)** engage with any party it considers practicable (for example, the Water Services Authority); and
 
   - **(b)** unless it is appointed to be the Crown monitor, provide services to the Crown monitor or the Secretary (for example, under a service-level agreement).
 
@@ -21,3 +21,7 @@
   - **(a)** the Commission has the functions, duties, and powers required to perform that role; but
 
   - **(b)** this section and the obligation under section 76(2)﻿(a) for the Secretary to consult the Commission do not apply.
+
+## History
+
+- Section 90(3)﻿(a): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
