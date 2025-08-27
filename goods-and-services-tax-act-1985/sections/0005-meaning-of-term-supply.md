@@ -121,17 +121,21 @@
 
   - **(b)** the Chatham Islands Council is treated as supplying goods and services to a person if an amount of council dues, as defined in section 2 of the Chatham Islands Council Act 1995, is payable by the person to the Chatham Islands Council.
 
-- **(7B)** For the purposes of this Act, a local authority is treated as supplying goods and services to a person if the local authority requires a contribution from the person as—
+- **(7B)** For the purposes of this Act, a local authority or a water organisation is treated as supplying goods and services to a person if the local authority or the water organisation requires a contribution from the person as—
 
   - **(a)** a financial contribution that is a condition of a resource consent under the Resource Management Act 1991:
 
-  - **(b)** a development contribution under the Local Government Act 2002.
+  - **(b)** a development contribution under the Local Government Act 2002:
 
-- **(7C)** For the purposes of this Act, a person who makes a contribution to a local authority is treated as supplying goods and services to the local authority to the extent that the contribution consists of land and is—
+  - **(c)** a development contribution under the Local Government (Water Services) Act 2025.
+
+- **(7C)** For the purposes of this Act, a person who makes a contribution to a local authority or a water organisation is treated as supplying goods and services to the local authority or the water organisation to the extent that the contribution consists of land and is—
 
   - **(a)** a financial contribution that is a condition of a resource consent under the Resource Management Act 1991:
 
-  - **(b)** a development contribution under the Local Government Act 2002.
+  - **(b)** a development contribution under the Local Government Act 2002:
+
+  - **(c)** a development contribution under the Local Government (Water Services) Act 2025.
 
 - **(7D)**
 
@@ -420,9 +424,15 @@
 - Section 5(7)﻿(a) proviso: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 5(7)﻿(b): substituted, on 10 October 2000 (applying on and after 1 November 1995), by section 86(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 5(7B): inserted, on 25 November 2003, by section 144(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 5(7B): amended, on 27 August 2025, by section 29(1) (and see section 29(7) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 5(7B): amended, on 27 August 2025, by section 29(2) (and see section 29(7) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 5(7B)﻿(a): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 5(7B)﻿(c): inserted, on 27 August 2025, by section 29(3) (and see section 29(7) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 5(7C): inserted, on 25 November 2003, by section 144(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 5(7C): amended, on 27 August 2025, by section 29(4) (and see section 29(7) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 5(7C): amended, on 27 August 2025, by section 29(5) (and see section 29(7) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 5(7C)﻿(a): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 5(7C)﻿(c): inserted, on 27 August 2025, by section 29(6) (and see section 29(7) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 5(7D): repealed, on 6 August 2010, by section 5(2) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
 - Section 5(7E): repealed, on 6 August 2010, by section 5(2) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
 - Section 5(7F): inserted, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).

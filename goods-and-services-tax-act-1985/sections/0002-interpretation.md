@@ -524,6 +524,10 @@
 
   **warranty**, in respect of goods supplied, means an undertaking given under the supply agreement to remedy any defect in the goods that appears during a certain period of time after the goods are supplied or before a certain level of usage is reached
 
+  **water organisation** has the meaning set out in section 4 of the Local Government (Water Services) Act 2025
+
+  **water services** has the meaning set out in section 4 of the Local Government (Water Services) Act 2025
+
   **working day** means any day of the week other than—
 
   - **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
@@ -715,6 +719,8 @@
 - Section 2(1) *unit title body corporate*: inserted (with effect on 1 October 1986), on 24 February 2016, by section 273(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 2(1) *unit title body corporate*: replaced (with effect on 20 June 2011), on 24 February 2016, by section 273(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 2(1) *warranty*: inserted, on 17 October 2002 (applying on and after 1 August 2002), by section 96(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 2(1) *water organisation*: inserted, on 27 August 2025, by section 28(1) (and see section 28(2) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 2(1) *water services*: inserted, on 27 August 2025, by section 28(1) (and see section 28(2) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 2(1) *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) *zero-rating of land rules*: inserted (with effect on 1 April 2011), on 2 November 2012, by section 207(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

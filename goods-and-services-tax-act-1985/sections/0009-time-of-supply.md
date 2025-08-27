@@ -72,7 +72,7 @@
 
 - **(7)** Notwithstanding anything in this section, where any public authority is deemed to have supplied goods and services pursuant to section 5(6), the supply shall, to the extent that the supply is brought to charge as revenue from the Crown, be deemed to take place in the taxable period in which the bringing to charge applies.
 
-- **(8)** Despite subsection (1), if a local authority makes a supply to which section 5(7)﻿(a) applies, the supply is treated as taking place on the earlier of the following dates:
+- **(8)** Despite subsection (1), if a local authority makes a supply to which section 5(7)﻿(a) applies, or if a water organisation supplies water services, the supply is treated as taking place on the earlier of the following dates:
 
   - **(a)** the date on which an instalment notice is issued if the instalment notice requires payment of an instalment by a particular date:
 
@@ -121,5 +121,6 @@
 - Section 9(7): added (with effect on 1 July 1989), on 26 July 1989 (applying to supplies made on or after 1 July 1989), by section 86(1) of the Public Finance Act 1989 (1989 No 44).
 - Section 9(7): amended, on 10 April 1995, by section 4 of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Section 9(8): added, on 10 October 2000 (applying on and after 10 October 2000), by section 88(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 9(8): amended, on 27 August 2025, by section 31(1) (and see section 31(2) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 9(9): added, on 6 October 2009, by section 707 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 9(10): added, on 6 October 2009, by section 707 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

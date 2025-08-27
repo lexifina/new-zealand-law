@@ -4,7 +4,15 @@
 
   - **(a)** any activity which is carried on continuously or regularly by any person, whether or not for a pecuniary profit, and involves or is intended to involve, in whole or in part, the supply of goods and services to any other person for a consideration; and includes any such activity carried on in the form of a business, trade, manufacture, profession, vocation, association, or club:
 
-  - **(b)** without limiting the generality of paragraph (a), the activities of any public authority or any local authority or public purpose Crown-controlled company.
+  - **(b)** without limiting the generality of paragraph (a), the activities of any—
+
+    - **(i)** local authority; or
+
+    - **(ii)** public authority; or
+
+    - **(iii)** public purpose Crown-controlled company; or
+
+    - **(iv)** water organisation under the Local Government (Water Services) Act 2025.
 
 - **(2)** Anything done in connection with the beginning or ending, including a premature ending, of a taxable activity is treated as being carried out in the course or furtherance of the taxable activity.
 
@@ -44,8 +52,7 @@
 
 ## History
 
-- Section 6(1)﻿(b): amended, on 18 March 2019, by section 298 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 6(1)﻿(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 6 of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 6(1)﻿(b): replaced, on 27 August 2025, by section 30(1) (and see section 30(2) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 6(2): substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 87(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 6(3)﻿(a): amended (with effect on 3 December 1985), on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 5(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
 - Section 6(3)﻿(aa): inserted (with effect on 3 December 1985), on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 5(2) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
