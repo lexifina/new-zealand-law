@@ -82,6 +82,57 @@
 - [Section 38: Middle line notice to lapse after certain period](sections/0038-middle-line-notice-to-lapse-after-certain-period.md) *(repealed)*
 - [Section 39: Registration of middle line notice may be cancelled](sections/0039-registration-of-middle-line-notice-may-be-cancelled.md) *(repealed)*
 
+### Part 2A: Acquisition or taking of land for critical infrastructure projects
+
+> Part 2A: inserted, on 27 August 2025, by section 5 of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+
+> Heading: inserted, on 27 August 2025, by section 5 of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+
+> Heading: inserted, on 27 August 2025, by section 5 of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+
+> Heading: inserted, on 27 August 2025, by section 5 of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+
+> Heading: inserted, on 27 August 2025, by section 5 of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+
+> Heading: inserted, on 27 August 2025, by section 5 of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+
+> Heading: inserted, on 27 August 2025, by section 5 of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+
+- [Section 39AA: How this Part works](sections/0039aa-how-this-part-works.md)
+- [Section 39AAB: Interpretation](sections/0039aab-interpretation.md)
+
+*When this Part applies*
+
+- [Section 39AAC: When this Part applies](sections/0039aac-when-this-part-applies.md)
+
+*Exceptions to when this Part applies*
+
+- [Section 39AAD: Exception for protected Māori land](sections/0039aad-exception-for-protected-maori-land.md)
+- [Section 39AAE: Exception if Part 2 process preferable in circumstances](sections/0039aae-exception-if-part-2-process-preferable-in-circumstances.md)
+
+*Acquisition by agreement*
+
+- [Section 39AAF: Minister or local authority must attempt to acquire land by agreement](sections/0039aaf-minister-or-local-authority-must-attempt-to-acquire-land-by-agreement.md)
+
+*Compulsory acquisition*
+
+- [Section 39AAG: Minister or local authority may proceed to take land if negotiations unsuccessful](sections/0039aag-minister-or-local-authority-may-proceed-to-take-land-if-negotiations-u.md)
+- [Section 39AAH: Notice of intention to take land](sections/0039aah-notice-of-intention-to-take-land.md)
+- [Section 39AAI: Submission process](sections/0039aai-submission-process.md)
+- [Section 39AAJ: When Proclamation may issue](sections/0039aaj-when-proclamation-may-issue.md)
+
+*Compensation payable under this Part*
+
+- [Section 39AAK: Compensation payable under this Part](sections/0039aak-compensation-payable-under-this-part.md)
+- [Section 39AAL: Circumstances in which compensation must not be paid under section 39AAK(2)﻿(b) and (c)](sections/0039aal-circumstances-in-which-compensation-must-not-be-paid-under-section-39a.md)
+- [Section 39AAM: Adjustment of compensation payable under this Part](sections/0039aam-adjustment-of-compensation-payable-under-this-part.md)
+
+*Other matters*
+
+- [Section 39AAN: Adjustment to critical infrastructure project descriptions](sections/0039aan-adjustment-to-critical-infrastructure-project-descriptions.md)
+- [Section 39AAO: Modifications to this Act for purposes of this Part](sections/0039aao-modifications-to-this-act-for-purposes-of-this-part.md)
+- [Section 39AAP: Review of this Part and sections 72F and 72G](sections/0039aap-review-of-this-part-and-sections-72f-and-72g.md)
+
 ### Part 3: Dealing with land held for public works
 
 - [Section 39A: Interpretation](sections/0039a-interpretation.md)
@@ -141,6 +192,8 @@
 - [Section 72C: Additional compensation for acquisition of notified land](sections/0072c-additional-compensation-for-acquisition-of-notified-land.md)
 - [Section 72D: Circumstances in which compensation must not be paid under section 72C](sections/0072d-circumstances-in-which-compensation-must-not-be-paid-under-section-72c.md)
 - [Section 72E: Adjustment of compensation payable under section 72 or 72C](sections/0072e-adjustment-of-compensation-payable-under-section-72-or-72c.md)
+- [Section 72F: Additional compensation for protected Māori land acquired or taken for critical infrastructure project](sections/0072f-additional-compensation-for-protected-maori-land-acquired-or-taken-for.md)
+- [Section 72G: Circumstances in which compensation must not be paid under section 72F(2) or (7)](sections/0072g-circumstances-in-which-compensation-must-not-be-paid-under-section-72f.md)
 - [Section 73: Assistance to purchase dwelling](sections/0073-assistance-to-purchase-dwelling.md)
 - [Section 74: Assistance to purchase farm, commercial, or industrial property](sections/0074-assistance-to-purchase-farm-commercial-or-industrial-property.md)
 - [Section 75: Compensation for tenants of residential and business premises](sections/0075-compensation-for-tenants-of-residential-and-business-premises.md)
@@ -420,6 +473,8 @@
 - [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Notice of intention to take land for [*description of* *public* *work*] in [*name of district*]](schedules/0001-notice-of-intention-to-take-land-for-description-of-public-work-in-nam.md)
 - [Schedule 2: Statutory declaration](schedules/0002-statutory-declaration.md)
+- [Schedule 2A: Critical infrastructure projects](schedules/0002a-critical-infrastructure-projects.md)
+- [Schedule 2B: Notice of intention to take land for critical infrastructure project](schedules/0002b-notice-of-intention-to-take-land-for-critical-infrastructure-project.md)
 - [Schedule 3](schedules/0003.md)
 - [Schedule 4: Notice requiring claim to be heard by Land Valuation Tribunal](schedules/0004-notice-requiring-claim-to-be-heard-by-land-valuation-tribunal.md)
 - [Schedule 5: Certificate under section 107(7) of the Public Works Act 1981 for grant of land under section 105 or section 106 of that Act](schedules/0005-certificate-under-section-107-7-of-the-public-works-act-1981-for-grant.md)

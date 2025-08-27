@@ -21,6 +21,10 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Public Works (Critical Infrastructure) Amendment Act 2025
+
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): section 172
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 Civil Aviation Act 2023 (2023 No 10): section 483

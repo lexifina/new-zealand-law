@@ -22,6 +22,13 @@
 
   - **(b)** the date on which the notifying authority serves notice in relation to land in accordance with section 18(1)﻿(a).
 
+- **(3)** The amount of compensation determined under subsection (1) is subject to—
+
+  - **(a)** section 39AAK(2)﻿(a) in relation to a person described in section 39AAK(1):
+
+  - **(b)** section 72F(10) in relation to a person described in section 72F(1) or (6).
+
 ## History
 
 - Section 72A: inserted, on 19 April 2017, by section 195 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 72A(3): inserted, on 27 August 2025, by section 6 of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
