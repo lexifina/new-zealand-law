@@ -12,6 +12,8 @@ Section 109(2) applies to the following Acts:
 
 - **(d)** Local Government Act 2002:
 
+- **(da)** Local Government (Water Services) Act 2025:
+
 - **(e)** Marine Mammals Protection Act 1978 (in relation to the declaration of a marine mammal sanctuary, and in relation to the approval of a population management plan):
 
 - **(f)** Marine Reserves Act 1971 (in relation to decisions establishing a marine reserve):
@@ -24,8 +26,15 @@ Section 109(2) applies to the following Acts:
 
 - **(j)** Resource Management Act 1991 (in relation to preparing, varying, changing, or approving a regional policy statement, regional plan, or district plan):
 
-- **(k)** Walking Access Act 2008 (in relation to functions performed by the New Zealand Walking Access Commission).
+- **(k)** Walking Access Act 2008 (in relation to functions performed by the New Zealand Walking Access Commission):
+
+- **(l)** Water Services Act 2021:
+
+- **(m)** Water Services Authority—Taumata Arowai Act 2020.
 
 ## History
 
 - Schedule 5 clause 1(ba): inserted, on 24 December 2024, by section 121 of the Fast-track Approvals Act 2024 (2024 No 56).
+- Schedule 5 clause 1(da): inserted, on 27 August 2025, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Schedule 5 clause 1(l): inserted, on 27 August 2025, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Schedule 5 clause 1(m): inserted, on 27 August 2025, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
