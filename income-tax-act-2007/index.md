@@ -762,6 +762,7 @@
 - [Section CW 55BA: Tertiary education institutions and subsidiaries](sections/cw-0055ba-tertiary-education-institutions-and-subsidiaries.md)
 - [Section CW 55BAB: Rebate of fees paid by FIF](sections/cw-0055bab-rebate-of-fees-paid-by-fif.md)
 - [Section CW 55BB: Minors' income, to limited extent](sections/cw-0055bb-minors-income-to-limited-extent.md)
+- [Section CW 55BC: Water organisations](sections/cw-0055bc-water-organisations.md)
 
 *Partners and partnerships*
 
@@ -1600,7 +1601,6 @@
 *Partners and partnerships*
 
 - [Section DV 20: Partners](sections/dv-0020-partners.md)
-- [Section DZ 20B: Expenditure incurred while income-earning activity interrupted by North Island flooding event](sections/dz-0020b-expenditure-incurred-while-income-earning-activity-interrupted-by-nort.md)
 - [Section DV 21: Losses for QCs entering partnership regime](sections/dv-0021-losses-for-qcs-entering-partnership-regime.md)
 
 *Look-through companies*
@@ -1660,6 +1660,7 @@
 - [Section DZ 18: Expenditure on improvements to forestry land before 1995–96 income year](sections/dz-0018-expenditure-on-improvements-to-forestry-land-before-199596-income-year.md)
 - [Section DZ 19: Attributed CFC loss carried back under section EZ 32C](sections/dz-0019-attributed-cfc-loss-carried-back-under-section-ez-32c.md) *(repealed)*
 - [Section DZ 20: Expenditure incurred while income-earning activity interrupted by Canterbury earthquake](sections/dz-0020-expenditure-incurred-while-income-earning-activity-interrupted-by-cant.md)
+- [Section DZ 20B: Expenditure incurred while income-earning activity interrupted by North Island flooding event](sections/dz-0020b-expenditure-incurred-while-income-earning-activity-interrupted-by-nort.md)
 - [Section DZ 21: Transfer in 2013–14 income year of assets to which subpart DG applies](sections/dz-0021-transfer-in-201314-income-year-of-assets-to-which-subpart-dg-applies.md)
 - [Section DZ 22: Aircraft maintenance: aircraft engines acquired before 2017–18 income year](sections/dz-0022-aircraft-maintenance-aircraft-engines-acquired-before-201718-income-ye.md)
 - [Section DZ 23: Aircraft maintenance: tax accounting provisions for expenditure incurred after 2016–17 income year](sections/dz-0023-aircraft-maintenance-tax-accounting-provisions-for-expenditure-incurre.md)

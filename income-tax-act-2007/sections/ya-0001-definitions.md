@@ -1120,6 +1120,8 @@ Canterbury earthquake relief) for the purposes of that section
 
 **consolidation rules** means the provisions listed in section FM 2(2) (Consolidation rules)
 
+**consumer trust** is defined in section CW 55BC (Water organisations) for the purposes of that section
+
 **contaminant** means a contaminant as defined in section 2(1) of the Resource Management Act 1991
 
 **continental shelf** is defined in the Continental Shelf Act 1964
@@ -7401,6 +7403,8 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 - **(b)** on the attainment of a result specified on the issue of the shares
 
+**territorial authority** is defined in section CW 55BC (Water organisations) for the purposes of that section
+
 **tertiary education institution** means an institution that is—
 
 - **(a)** established or continued under subpart 3 or 4 of Part 4 or Part 4A of the Education and Training Act 2020 and has not been disestablished under that Act; and
@@ -7769,6 +7773,10 @@ and **trustee** has a corresponding meaning and includes—
 
 - **(c)** in section YC 13(4) and (5) (Corporate spin-outs), means, for a person and a company and a time, the percentage voting interest that the person is treated as holding in the company under section YC 2 (Voting interests), as modified by section YC 13(7)
 
+**water organisation** is defined in section CW 55BC (Water organisations) for the purposes of that section and section CW 39 (Local authorities)
+
+**water services** is defined in section CW 55BC (Water organisations) for the purposes of that section
+
 **WFF tax credit** means Working for Families tax credit and is defined in section MA 8 (Some definitions for family scheme)
 
 **wholly-owned group** has the same meaning as **wholly-owned group of companies**
@@ -8083,6 +8091,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *consideration* paragraph (b)﻿(ii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 132(11) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 *consolidated BETA group*: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by section 132(12) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 *consolidated FDP group*: repealed, on 1 April 2017, by section 288(15) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 *consumer trust*: inserted, on 27 August 2025, by section 37(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section YA 1 *contaminant*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section YA 1 *continuity period* paragraph (a): amended (with effect on 1 April 2020), on 30 March 2021, by section 135(12) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 *continuity period* paragraph (c): inserted, on 1 April 2019, by section 21(4) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
@@ -9347,6 +9356,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *Te Kōwhatu Tū Moana*: inserted (with effect on 17 March 2019), on 23 March 2020, by section 185(25) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 *telecommunications service*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 557(211) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *temporary building* paragraph (a): repealed, on 1 April 2011 (applying for the 2011–12 and later income years), by section 96(9) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section YA 1 *territorial authority*: inserted, on 27 August 2025, by section 37(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section YA 1 *tertiary education institution*: inserted (with effect on 1 July 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 235(63) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *tertiary education institution* paragraph (a): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section YA 1 *tertiary education institution* paragraph (a): amended, on 23 August 2023, by section 43 of the Education and Training Amendment Act 2023 (2023 No 45).
@@ -9426,6 +9436,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *voting interest* paragraph (b): amended, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 *voting interest* paragraph (bb): inserted (with effect on 1 April 2010), on 29 March 2025, by section 134(64) (and see section 134(68) and (71) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 *voting interest* paragraph (bc): inserted (with effect on 26 August 2024), on 29 March 2025, by section 134(65) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YA 1 *water organisation*: inserted, on 27 August 2025, by section 37(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section YA 1 *water services*: inserted, on 27 August 2025, by section 37(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section YA 1 *WFF tax credit*: inserted, on 1 April 2008, by section 550(68) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *wholly-owned large multinational group*: inserted, on 1 July 2018, by section 49(30) (and see section 49(31) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 *widely-held GIF*: substituted, on 1 April 2010, by section 557(220) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
