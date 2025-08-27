@@ -14,6 +14,8 @@ Community trusts established or amalgamated under Part 3 of the Sale and Supply 
 
 Companies named in Schedule 4A of the Public Finance Act 1989
 
+Consumer trusts as defined in section 4 of the Local Government (Water Services) Act 2025.
+
 Council-controlled organisations means council-controlled organisations as defined in section 5(1) of the Local Government Act 2002.
 
 Crown entities as defined in section 7 of the Crown Entities Act 2004.
@@ -48,6 +50,8 @@ Trustees as defined in section 2 of the Burial and Cremation Act 1964
 
 Wānanga that are not Crown entities.
 
+Water organisations as defined in section 4 of the Local Government (Water Services) Act 2025.
+
 > Schedule 1 Airport companies authorised by the Airport Authorities Act 1966: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 
 > Schedule 1 Charter Schools Authorisation Board established under section 212A of the Education and Training Act 2020: inserted, on 1 October 2024, by section 74 of the Education and Training Amendment Act 2024 (2024 No 40).
@@ -59,6 +63,8 @@ Wānanga that are not Crown entities.
 > Schedule 1 Community trusts established or amalgamated under Part 9A of the Sale of Liquor Act 1989: repealed, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 > Schedule 1 Companies named in Schedule 4A of the Public Finance Act 1989: inserted, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50)
+
+> Schedule 1 Consumer trusts as defined in section 4 of the Local Government (Water Services) Act 2025: inserted, on 27 August 2025, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 > Schedule 1 Council-controlled organisations: inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 
@@ -95,3 +101,5 @@ Wānanga that are not Crown entities.
 > Schedule 1 Security and intelligence departments: repealed, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 > Schedule 1 Wānanga that are not Crown entities: inserted, on 23 August 2023, by section 49 of the Education and Training Amendment Act 2023 (2023 No 45).
+
+> Schedule 1 Water organisations as defined in section 4 of the Local Government (Water Services) Act 2025: inserted, on 27 August 2025, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
