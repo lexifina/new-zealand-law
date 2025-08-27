@@ -10,7 +10,7 @@ Regulations made under section 200 may prescribe matters relating to authorisati
 
 - **(d)** exemptions from a requirement to be authorised:
 
-- **(e)** variations of authorisations by Taumata Arowai, whether on application or otherwise:
+- **(e)** variations of authorisations by the Water Services Authority, whether on application or otherwise:
 
 - **(f)** the authorisation of persons who are to be involved in the authorisation of other persons (for example, as trainers, assessors, auditors, reviewers, or compliance certifiers):
 
@@ -35,3 +35,7 @@ Regulations made under section 200 may prescribe matters relating to authorisati
 - **(p)** the recognition of authorisations granted under other enactments or by other jurisdictions, and any exceptions to such recognition:
 
 - **(q)** time frames within which persons must obtain authorisations.
+
+## History
+
+- Section 72(e): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

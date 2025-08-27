@@ -28,3 +28,21 @@
 - [Clause 16: Direction by Taumata Arowai](0016-direction-by-taumata-arowai.md)
 - [Clause 17: Notices relating to laboratories](0017-notices-relating-to-laboratories.md)
 - [Clause 18: Notice of prescribed agency](0018-notice-of-prescribed-agency.md)
+
+### Part 3: Provisions relating to Local Government (Water Services) Act 2025
+
+> Schedule 1 Part 3: inserted, on 27 August 2025, by section 171(10)﻿(a) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+> Heading: inserted, on 27 August 2025, by section 171(10)﻿(a) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+> Heading: inserted, on 27 August 2025, by section 171(10)﻿(a) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+- [Clause 19: Interpretation](0019-interpretation.md)
+
+*National Engineering Design Standards (NEDS)*
+
+- [Clause 20: Infrastructure that is compliant before NEDS in force](0020-infrastructure-that-is-compliant-before-neds-in-force.md)
+
+*Consultation under section 138 or 139A*
+
+- [Clause 21: Consultation undertaken before commencement date](0021-consultation-undertaken-before-commencement-date.md)

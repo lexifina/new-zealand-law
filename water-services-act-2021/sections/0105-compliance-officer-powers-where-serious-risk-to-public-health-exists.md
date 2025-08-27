@@ -12,7 +12,7 @@
 
   - **(a)** take immediate action, or direct any person to take immediate action, to prevent, reduce, or eliminate the serious risk to public health:
 
-  - **(b)** direct any person to stop, or prohibit any person from starting, anything that Taumata Arowai believes, on reasonable grounds, is a cause of, or contributes to, the serious risk to public health:
+  - **(b)** direct any person to stop, or prohibit any person from starting, anything that the Water Services Authority believes, on reasonable grounds, is a cause of, or contributes to, the serious risk to public health:
 
   - **(c)** direct all persons within a specific area to use an alternative drinking water supply:
 
@@ -23,3 +23,7 @@
 - **(5)** A compliance officer must issue a direction under this section in accordance with the requirements in section 125.
 
 - **(6)** To avoid doubt, a direction issued under this section may require the treatment of drinking water.
+
+## History
+
+- Section 105(3)﻿(b): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

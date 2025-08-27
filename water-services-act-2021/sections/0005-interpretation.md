@@ -8,7 +8,7 @@ In this Act, unless the context otherwise requires,—
 
 **agent** includes a contractor
 
-**approved form** means a form provided by Taumata Arowai
+**approved form** means a form provided by the Water Services Authority
 
 **associate coroner** means a person who holds office as an associate coroner under the Coroners Act 2006
 
@@ -16,7 +16,7 @@ In this Act, unless the context otherwise requires,—
 
 **backflow prevention device** means a device that prevents backflow
 
-**chief executive** means the chief executive of Taumata Arowai
+**chief executive** means the chief executive of the Water Services Authority
 
 **compliance, monitoring, and enforcement strategy** means the compliance, monitoring, and enforcement strategy developed under section 136
 
@@ -28,9 +28,7 @@ In this Act, unless the context otherwise requires,—
 
 **coroner** includes an associate coroner to the extent that they have the jurisdiction of a coroner under the Coroners Act 2006
 
-**council-controlled organisation** has the meaning given to it by section 6 of the Local Government Act 2002
-
-**Crown organisation**has the same meaning as in section 4 of the Crown Organisations (Criminal Liability) Act 2002
+**Crown organisation** has the same meaning as in section 4 of the Crown Organisations (Criminal Liability) Act 2002
 
 **department** means a department listed in Part 1 of Schedule 2 of the Public Service Act 2020
 
@@ -86,6 +84,10 @@ In this Act, unless the context otherwise requires,—
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
+**mixed-use rural water scheme** has the meaning set out in section 13A
+
+**National Engineering Design Standards** and **NEDS** means the National Engineering Design Standards set out in regulations
+
 **National Policy Statement for Freshwater Management** means the National Policy Statement for Freshwater Management issued in 2020 under section 52 of the Resource Management Act 1991 and any statement issued under that section that amends or replaces the 2020 statement
 
 **New Zealand Defence Force**has the same meaning as the term Defence Force in section 2(1) of the Defence Act 1990
@@ -126,9 +128,13 @@ In this Act, unless the context otherwise requires,—
 
 **safe**, in relation to drinking water, has the meaning set out in section 7
 
+**shared domestic supplier** has the meaning set out in section 10
+
 **source**, **source water**, and **source of a drinking water supply** mean—
 
 - **(a)** the water body from which water is abstracted for use in a drinking water supply (for example, a river, stream, lake, or aquifer); and
+
+- **(aa)** an open-air artificial watercourse from which water is abstracted for use in a drinking water supply (for example, an open-air irrigation canal, water supply race, canal for the supply of water for electricity generation, or farm drainage channel); and
 
 - **(b)** rainwater
 
@@ -142,7 +148,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** are owned or operated by, for, or on behalf of one of the following:
 
-    - **(A)** a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
+    - **(A)** a local authority, water organisation, or subsidiary of a water organisation:
 
     - **(B)** a department:
 
@@ -160,7 +166,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** each of the following entities (to the extent that a stormwater network is operated, or its operation or aspects of its operation are supervised, by, for, or on behalf of the entity):
 
-  - **(i)** a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
+  - **(i)** a local authority, water organisation, or subsidiary of a water organisation:
 
   - **(ii)** a department:
 
@@ -170,7 +176,7 @@ In this Act, unless the context otherwise requires,—
 
 **sufficient quantity**, in relation to the drinking water supplied to a point of supply, has the meaning set out in section 25(2)
 
-**Taumata Arowai** means Taumata Arowai–the Water Services Regulator established by section 8 of the Taumata Arowai–the Water Services Regulator Act 2020
+**territorial authority** has the same meaning as in section 5(1) of the Local Government Act 2002
 
 **trade waste** means any waste that is—
 
@@ -192,7 +198,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** are operated by, for, or on behalf of one of the following:
 
-  - **(i)** a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
+  - **(i)** a local authority, water organisation, or subsidiary of a water organisation:
 
   - **(ii)** a department:
 
@@ -202,7 +208,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** each of the following entities (to the extent that a wastewater network is operated, or its operation or aspects of its operation are supervised, by, for, or on behalf of the entity):
 
-  - **(i)** a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
+  - **(i)** a local authority, water organisation, or subsidiary of a water organisation:
 
   - **(ii)** a department:
 
@@ -220,24 +226,49 @@ In this Act, unless the context otherwise requires,—
 
 **water carrier** means a drinking water supplier that transports drinking water (other than by reticulation) for the purpose of supplying it to consumers or another drinking water supplier.
 
+**water organisation** has the same meaning as in section 4 of the Local Government (Water Services) Act 2025
+
+**water service provider** has the same meaning as in section 4 of the Local Government (Water Services) Act 2025
+
 **water services** means services relating to water supply, wastewater, and stormwater
+
+**Water Services Authority** means the Water Services Authority—Taumata Arowai established by section 8 of the Water Services Authority—Taumata Arowai Act 2020
+
+**water services bylaw** has the same meaning as in section 4 of the Local Government (Water Services) Act 2025
 
 **watercourse** means a watercourse that is part of, or related to, the drainage or discharge of stormwater in an urban area
 
 ## History
 
 - Section 5 *associate coroner*: inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 5 *approved form*: amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 5 *chief executive*: amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 5 *coroner*: inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 5 *council-controlled organisation*: repealed, on 27 August 2025, by section 121(1) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 5 *green water services infrastructure*: inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 5 *marae*: inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 5 *mixed-use rural water scheme*: inserted, on 27 August 2025, by section 121(7) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 5 *National Engineering Design Standards*: inserted, on 27 August 2025, by section 121(7) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 5 *National Policy Statement for Freshwater Management*: inserted, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 5 *National Policy Statement for Freshwater Management*: repealed, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 5 *NPF freshwater provisions*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 5 *overland flow path*: inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 5 *shared domestic supplier*: inserted, on 27 August 2025, by section 121(7) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 5 *source*, *source water*, and *source of a drinking supply* paragraph (aa): inserted, on 27 August 2025, by section 121(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 5 *stormwater network*: replaced, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 5 *stormwater network* paragraph (a)﻿(ii)﻿(A): amended, on 27 August 2025, by section 121(3) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 5 *stormwater network operator* paragraph (a): amended, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 5 *stormwater network operator* paragraph (a)﻿(i): amended, on 27 August 2025, by section 121(4) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 5 *Taumata Arowai*: repealed, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 5 *territorial authority*: inserted, on 27 August 2025, by section 121(7) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 5 *trade waste*: inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 5 *wastewater network* paragraph (b)﻿(i): amended, on 27 August 2025, by section 121(5) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 5 *wastewater network operator* paragraph (a): amended, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 5 *wastewater network operator* paragraph (a)﻿(i): amended, on 27 August 2025, by section 121(6) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 5 *water*: inserted, on 23 August 2023, by section 48 of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section 5 *water organisation*: inserted, on 27 August 2025, by section 121(7) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 5 *water service provider*: inserted, on 27 August 2025, by section 121(7) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 5 *water services*: inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 5 *Water Services Authority*: inserted, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 5 *water services bylaw*: inserted, on 27 August 2025, by section 121(7) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 5 *watercourse*: inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).

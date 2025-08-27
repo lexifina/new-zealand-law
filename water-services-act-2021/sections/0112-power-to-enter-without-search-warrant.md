@@ -24,4 +24,8 @@
 
 - **(6)** A compliance officer must not enter a home or a marae under this section, except with the consent of an occupier.
 
-- **(7)** A compliance officer must not enter a defence area (within the meaning of section 2(1) of the Defence Act 1990) under this section, except in accordance with a written agreement between Taumata Arowai and the Chief of Defence Force.
+- **(7)** A compliance officer must not enter a defence area (within the meaning of section 2(1) of the Defence Act 1990) under this section, except in accordance with a written agreement between the Water Services Authority and the Chief of Defence Force.
+
+## History
+
+- Section 112(7): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

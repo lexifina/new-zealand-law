@@ -8,4 +8,8 @@ In this subpart,—
 
 - **(a)** an offence against a provision in subpart 11 of this Part, other than an offence against section 171, 173, or 174:
 
-- **(b)** an offence against regulations made under this Act.
+- **(b)** an offence against secondary legislation made under this Act.
+
+## History
+
+- Section 149 *infringement offence* paragraph (b): amended, on 27 August 2025, by section 167 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

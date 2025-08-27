@@ -10,4 +10,8 @@
 
   - **(c)** specify the supplier’s functions and duties under this Act that the appointed person is required to perform; and
 
-  - **(d)** contain the contact information for the chief executive of Taumata Arowai described in section 125(2).
+  - **(d)** contain the contact information for the chief executive of the Water Services Authority described in section 125(2).
+
+## History
+
+- Section 88(2)﻿(d): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

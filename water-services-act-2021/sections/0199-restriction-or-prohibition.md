@@ -12,7 +12,7 @@
 
   - **(b)** the application must be served on the chief executive:
 
-  - **(c)** an employee or agent of Taumata Arowai may appear and be heard to help the court to determine whether to grant the application.
+  - **(c)** an employee or agent of the Water Services Authority may appear and be heard to help the court to determine whether to grant the application.
 
 - **(3)** The court may—
 
@@ -41,3 +41,7 @@
   - **(a)** once the date that the court specified under subsection (3)﻿(d) has passed; or
 
   - **(b)** once there has been a material change in the person’s circumstances.
+
+## History
+
+- Section 199(2)﻿(c): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

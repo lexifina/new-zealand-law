@@ -19,3 +19,9 @@
 - **(3)** Subpart 5 of Part 4 of the Search and Surveillance Act 2012 (privilege and confidentiality) applies to anything done under this section.
 
 - **(4)** Nothing in this section limits any enactment that imposes a prohibition or restriction on the availability of any information.
+
+- **(5)** A compliance officer may use their power of entry and inspection under section 111 to obtain information under this section.
+
+## History
+
+- Section 108(5): inserted, on 27 August 2025, by section 149 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

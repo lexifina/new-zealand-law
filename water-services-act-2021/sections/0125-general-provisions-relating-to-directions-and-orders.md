@@ -4,7 +4,7 @@
 
   - **(a)** must be in writing; and
 
-  - **(b)** must contain contact information for Taumata Arowai and the compliance officer (if applicable); and
+  - **(b)** must contain contact information for the Water Services Authority and the compliance officer (if applicable); and
 
   - **(c)** must state that a person has a right of review under section 89 or a right of appeal under section 93; and
 
@@ -21,3 +21,7 @@
     - **(ii)** email address:
 
     - **(iii)** physical or postal address.
+
+## History
+
+- Section 125(1)﻿(b): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

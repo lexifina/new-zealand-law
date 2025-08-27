@@ -28,7 +28,7 @@
 
   - **(m)** comply with any requirements set out in compliance rules.
 
-- **(2)** A **multi-barrier approach to drinking water safety** is one that Taumata Arowai considers will—
+- **(2)** A **multi-barrier approach to drinking water safety** is one that the Water Services Authority considers will—
 
   - **(a)** prevent hazards from entering the raw water; and
 
@@ -37,3 +37,7 @@
   - **(c)** kill or inactivate pathogens in the water; and
 
   - **(d)** maintain the quality of water in the reticulation system.
+
+## History
+
+- Section 31(2): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

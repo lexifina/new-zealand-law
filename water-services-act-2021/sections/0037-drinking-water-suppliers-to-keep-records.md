@@ -10,10 +10,14 @@
 
   - **(d)** any other matter specified in compliance rules.
 
-- **(2)** Taumata Arowai may require, on request, records under subsection (1) to be made available to Taumata Arowai—
+- **(2)** The Water Services Authority may require, on request, records under subsection (1) to be made available to the Water Services Authority—
 
   - **(a)** as soon as is reasonably practicable; or
 
   - **(b)** at particular times (for example, according to a schedule); or
 
   - **(c)** continuously.
+
+## History
+
+- Section 37(2): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

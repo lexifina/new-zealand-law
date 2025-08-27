@@ -24,9 +24,19 @@
 >
 > A person who supplies drinking water at backcountry huts or isolated campsites in a district, where it is impractical to provide safe drinking water and water may have to be boiled, could be exempted from requirements under a class exemption.
 
-- **(2)** An exemption must exempt a drinking water supplier, or class of supplier, from all the requirements described in subsection (1).
+- **(2)** An exemption must exempt a drinking water supplier, or class of supplier, from 1 or more of the requirements described in subsection (1).
 
-- **(3)** An application for an exemption under this section must be accompanied by the prescribed fee (if any).
+- **(3)** The chief executive may grant an exemption under this section—
+
+  - **(a)** on the chief executive’s own volition; or
+
+  - **(b)** after receiving an application for the exemption (which application must be accompanied by the prescribed fee, if any).
+
+- **(3A)** However,—
+
+  - **(a)** the scope of the exemption must be no broader than is reasonably necessary in the circumstances; and
+
+  - **(b)** the chief executive must not grant an exemption on their own volition unless satisfied that the exemption is consistent with the purpose of exemptions (*see* section 58A).
 
 - **(4)** The chief executive must not grant an exemption unless—
 
@@ -46,9 +56,9 @@
 
   - **(d)** to monitor the quality of the drinking water; and
 
-  - **(e)** that, where land is supplied with drinking water, the exemption and any conditions will be notified by Taumata Arowai to the relevant territorial authority for inclusion on the land information memorandum.
+  - **(e)** that, where land is supplied with drinking water, the exemption and any conditions will be notified by the Water Services Authority to the relevant territorial authority for inclusion on the land information memorandum.
 
-- **(7)** An exemption may continue in force for not more than 5 years (and at the close of the date that is 5 years after the exemption first comes into force, the exemption must be treated as having been revoked unless it is sooner revoked or expires).
+- **(7)** An exemption may continue in force for not more than 15 years (and at the close of the date that is 15 years after the exemption first comes into force, the exemption must be treated as having been revoked unless it is sooner revoked or expires).
 
 - **(8)** An exemption granted under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
@@ -57,3 +67,8 @@
 ## History
 
 - Section 57(1)﻿(i): amended, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 57(2): amended, on 27 August 2025, by section 139(1) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 57(3): replaced, on 27 August 2025, by section 139(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 57(3A): inserted, on 27 August 2025, by section 139(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 57(6)﻿(e): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 57(7): amended, on 27 August 2025, by section 139(3) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

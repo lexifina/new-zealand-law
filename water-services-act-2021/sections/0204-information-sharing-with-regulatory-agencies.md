@@ -2,19 +2,19 @@
 
 - **(1)** Subject to any enactment,—
 
-  - **(a)** Taumata Arowai may provide a regulatory agency with any information, or a copy of any document, that it—
+  - **(a)** the Water Services Authority may provide a regulatory agency with any information, or a copy of any document, that it—
 
     - **(i)** holds in relation to the performance or exercise of its functions, duties, or powers; and
 
     - **(ii)** considers may assist the regulatory agency in the performance or exercise of the regulatory agency’s functions, duties, or powers; and
 
-  - **(b)** a regulatory agency may provide Taumata Arowai with any information, or a copy of any document, that it—
+  - **(b)** a regulatory agency may provide the Water Services Authority with any information, or a copy of any document, that it—
 
     - **(i)** holds in relation to the performance or exercise of its functions, duties, or powers under or in relation to any enactment; and
 
-    - **(ii)** considers may assist Taumata Arowai in the performance or exercise of its functions, duties, or powers.
+    - **(ii)** considers may assist the Water Services Authority in the performance or exercise of its functions, duties, or powers.
 
-- **(2)** If subsection (1)﻿(a) or (b) applies, Taumata Arowai or the regulatory agency (as the case may be) may impose conditions that it thinks fit relating to the provision of the information or document, including conditions relating to—
+- **(2)** If subsection (1)﻿(a) or (b) applies, the Water Services Authority or the regulatory agency (as the case may be) may impose conditions that it thinks fit relating to the provision of the information or document, including conditions relating to—
 
   - **(a)** the storage and use of, or access to, anything provided:
 
@@ -58,6 +58,17 @@
 
   - **(l)** a local authority:
 
-  - **(m)** an agency prescribed by Taumata Arowai by notice.
+  - **(la)** a water service provider:
+
+  - **(m)** an agency prescribed by the Water Services Authority by notice.
 
 - **(6)** A notice made under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 204(1)﻿(a): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 204(1)﻿(b): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 204(1)﻿(b)﻿(ii): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 204(2): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 204(5) *regulatory agency* paragraph (la): inserted, on 27 August 2025, by section 170 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 204(5) *regulatory agency* paragraph (m): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

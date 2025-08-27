@@ -16,4 +16,8 @@
 
 - **(5)** If the court is satisfied at the time to which a further hearing of a proceeding is adjourned that the offender has observed the conditions of the court-ordered enforceable undertaking, it must discharge the offender without any further hearing of the proceeding.
 
-- **(6)** Taumata Arowai must make available to the public, on an Internet site maintained by or on behalf of Taumata Arowai, notice of a court-ordered enforceable undertaking made in accordance with subsection (1), unless the court orders otherwise.
+- **(6)** The Water Services Authority must make available to the public, on an Internet site maintained by or on behalf of the Water Services Authority, notice of a court-ordered enforceable undertaking made in accordance with subsection (1), unless the court orders otherwise.
+
+## History
+
+- Section 196(6): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

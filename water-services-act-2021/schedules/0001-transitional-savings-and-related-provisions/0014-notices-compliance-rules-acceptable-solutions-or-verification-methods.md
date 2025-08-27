@@ -8,7 +8,7 @@
 
   - **(c)** an acceptable solution or verification method issued under section 50; and
 
-  - **(d)** wastewater environmental performance standards made under section 138; and
+  - **(d)**
 
   - **(e)** a notice in respect of record-keeping requirements made under section 146.
 
@@ -19,3 +19,7 @@
   - **(b)** notified in the *Gazette*.
 
 - **(3)** An instrument to which this clause applies is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
+## History
+
+- Schedule 1 clause 14(1)﻿(d): repealed, on 27 August 2025, by section 171(9) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

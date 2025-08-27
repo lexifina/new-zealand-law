@@ -7,7 +7,7 @@
 | 172 |  | Negligence in supply of unsafe drinking water |
 | 173 |  | Offence involving contamination of raw water or drinking water |
 | 175 |  | Negligence in failure to take immediate action when drinking water unsafe |
-| 176 |  | Failure to notify Taumata Arowai of notifiable risk or hazard |
+| 176 |  | Failure to notify Water Services Authority of notifiable risk or hazard |
 | 177 |  | Failure to provide sufficient quantity of drinking water |
 | 178 |  | Supplying drinking water from unregistered supply |
 | 179 |  | Providing false or misleading information |
@@ -50,4 +50,5 @@
 
 ## History
 
+- Section 165(1): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 165(1): amended, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).

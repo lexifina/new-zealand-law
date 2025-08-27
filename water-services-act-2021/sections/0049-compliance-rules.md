@@ -1,6 +1,6 @@
 # Section 49: Compliance rules
 
-- **(1)** Taumata Arowai may make compliance rules setting out requirements relating to the performance of functions or duties under this Part by—
+- **(1)** The Water Services Authority may make compliance rules setting out requirements relating to the performance of functions or duties under this Part by—
 
   - **(a)** drinking water suppliers; and
 
@@ -25,3 +25,7 @@
   - **(b)** must not apply in respect of an individual water supply or local authority.
 
 - **(5)** Compliance rules made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 49(1): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

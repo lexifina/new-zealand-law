@@ -1,8 +1,8 @@
 # Section 63: Exemption during drinking water emergency
 
-- **(1)** If a drinking water emergency declaration is in force, Taumata Arowai may exempt any drinking water supplier, or class of drinking water supplier, from compliance with any or all of the requirements in sections 21, 22, 24, 25, 27, 28, 30, 37, and 38.
+- **(1)** If a drinking water emergency declaration is in force, the Water Services Authority may exempt any drinking water supplier, or class of drinking water supplier, from compliance with any or all of the requirements in sections 21, 22, 24, 25, 27, 28, 30, 37, and 38.
 
-- **(2)** Taumata Arowai may grant an exemption from the requirements on any conditions that Taumata Arowai thinks fit.
+- **(2)** The Water Services Authority may grant an exemption from the requirements on any conditions that the Water Services Authority thinks fit.
 
 - **(3)** Without limiting the power in subsection (2), the conditions may include a requirement—
 
@@ -19,3 +19,8 @@
 - **(5)** An exemption expires when the drinking water emergency to which it relates is no longer in force, unless earlier revoked.
 
 - **(6)** An exemption granted under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 63(1): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 63(2): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

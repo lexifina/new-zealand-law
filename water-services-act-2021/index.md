@@ -28,14 +28,15 @@
 - [Section 7: Meaning of safe in relation to drinking water](sections/0007-meaning-of-safe-in-relation-to-drinking-water.md)
 - [Section 8: Meaning of drinking water supplier](sections/0008-meaning-of-drinking-water-supplier.md)
 - [Section 9: Meaning of drinking water supply](sections/0009-meaning-of-drinking-water-supply.md)
-- [Section 10: Meaning of domestic self-supply and domestic dwelling](sections/0010-meaning-of-domestic-self-supply-and-domestic-dwelling.md)
+- [Section 10: Meaning of domestic self-supply and shared domestic supplier](sections/0010-meaning-of-domestic-self-supply-and-shared-domestic-supplier.md)
 - [Section 11: Meaning of operator](sections/0011-meaning-of-operator.md)
 - [Section 12: Meaning of owner](sections/0012-meaning-of-owner.md)
 - [Section 13: Meaning of point of supply](sections/0013-meaning-of-point-of-supply.md)
+- [Section 13A: Meaning of mixed-use rural water scheme](sections/0013a-meaning-of-mixed-use-rural-water-scheme.md)
 
 #### Subpart 3: Key principles relating to functions, powers, and duties
 
-- [Section 14: Te Mana o te Wai: meaning, application, effect](sections/0014-te-mana-o-te-wai-meaning-application-effect.md)
+- [Section 14: Te Mana o te Wai: meaning, application, effect](sections/0014-te-mana-o-te-wai-meaning-application-effect.md) *(repealed)*
 - [Section 15: Duties not transferable](sections/0015-duties-not-transferable.md)
 - [Section 16: Person may have more than 1 duty](sections/0016-person-may-have-more-than-1-duty.md)
 - [Section 17: More than 1 person may have same duty](sections/0017-more-than-1-person-may-have-same-duty.md)
@@ -44,6 +45,7 @@
 
 - [Section 18: Transitional, savings, and related provisions](sections/0018-transitional-savings-and-related-provisions.md)
 - [Section 19: Act binds the Crown](sections/0019-act-binds-the-crown.md)
+- [Section 19A: Application to New Zealand Defence Force](sections/0019a-application-to-new-zealand-defence-force.md)
 - [Section 20: Enforcement of Act against the Crown](sections/0020-enforcement-of-act-against-the-crown.md)
 
 ### Part 2: Provisions relating to supply of drinking water
@@ -65,14 +67,14 @@
 
 - [Section 30: Owner must have drinking water safety plan](sections/0030-owner-must-have-drinking-water-safety-plan.md)
 - [Section 31: Drinking water safety plans](sections/0031-drinking-water-safety-plans.md)
-- [Section 32: Taumata Arowai to review drinking water safety plans and monitor compliance](sections/0032-taumata-arowai-to-review-drinking-water-safety-plans-and-monitor-compl.md)
+- [Section 32: Water Services Authority to review drinking water safety plans and monitor compliance](sections/0032-water-services-authority-to-review-drinking-water-safety-plans-and-mon.md)
 - [Section 33: Planned events](sections/0033-planned-events.md)
 - [Section 34: Unplanned supply of drinking water](sections/0034-unplanned-supply-of-drinking-water.md)
 
 #### Subpart 3: Requirements relating to notifications and record keeping
 
-- [Section 35: Duty to notify Taumata Arowai of notifiable risk or hazard](sections/0035-duty-to-notify-taumata-arowai-of-notifiable-risk-or-hazard.md)
-- [Section 35A: Notice to warn users of domestic self-supply about contamination](sections/0035a-notice-to-warn-users-of-domestic-self-supply-about-contamination.md)
+- [Section 35: Duty to notify Water Services Authority of notifiable risk or hazard](sections/0035-duty-to-notify-water-services-authority-of-notifiable-risk-or-hazard.md)
+- [Section 35A: Notice to warn users of domestic self-supply or shared domestic supply about contamination](sections/0035a-notice-to-warn-users-of-domestic-self-supply-or-shared-domestic-supply.md)
 - [Section 36: Notification duties of drinking water supplier](sections/0036-notification-duties-of-drinking-water-supplier.md)
 - [Section 37: Drinking water suppliers to keep records](sections/0037-drinking-water-suppliers-to-keep-records.md)
 
@@ -81,16 +83,17 @@
 > Subpart 4 heading: amended, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 - [Section 38: Requirement for supplier to provide information to consumers and have complaints process](sections/0038-requirement-for-supplier-to-provide-information-to-consumers-and-have.md)
-- [Section 39: Review by Taumata Arowai](sections/0039-review-by-taumata-arowai.md)
-- [Section 40: Taumata Arowai to monitor compliance with complaints process](sections/0040-taumata-arowai-to-monitor-compliance-with-complaints-process.md)
+- [Section 39: Review by Taumata Arowai](sections/0039-review-by-taumata-arowai.md) *(repealed)*
+- [Section 40: Water Services Authority to monitor compliance with complaints process](sections/0040-water-services-authority-to-monitor-compliance-with-complaints-process.md)
 - [Section 39: Review by Taumata Arowai](sections/0039-review-by-taumata-arowai-part-0002.md) *(repealed)*
-- [Section 40: Taumata Arowai to monitor compliance with complaints process](sections/0040-taumata-arowai-to-monitor-compliance-with-complaints-process-part-0002.md) *(repealed)*
+- [Section 40: Taumata Arowai to monitor compliance with complaints process](sections/0040-taumata-arowai-to-monitor-compliance-with-complaints-process.md) *(repealed)*
 
 #### Subpart 5: Source water
 
 - [Section 41: Purpose of subpart](sections/0041-purpose-of-subpart.md)
 - [Section 42: Application](sections/0042-application.md)
 - [Section 43: Source water risk management plans](sections/0043-source-water-risk-management-plans.md)
+- [Section 43A: Source water risk management plans: additional provisions for water service providers](sections/0043a-source-water-risk-management-plans-additional-provisions-for-water-ser.md)
 - [Section 44: Suppliers to monitor source water quality](sections/0044-suppliers-to-monitor-source-water-quality.md)
 - [Section 45: Information sharing with local authorities](sections/0045-information-sharing-with-local-authorities.md)
 - [Section 46: Regional councils to publish information about source water](sections/0046-regional-councils-to-publish-information-about-source-water.md)
@@ -103,25 +106,26 @@
 - [Section 50: Acceptable solutions or verification methods for drinking water](sections/0050-acceptable-solutions-or-verification-methods-for-drinking-water.md)
 - [Section 51: Compliance with acceptable solution or verification method for drinking water](sections/0051-compliance-with-acceptable-solution-or-verification-method-for-drinkin.md)
 - [Section 52: Templates and models](sections/0052-templates-and-models.md)
-- [Section 53: Taumata Arowai consultation requirements](sections/0053-taumata-arowai-consultation-requirements.md)
+- [Section 53: Water Services Authority consultation requirements](sections/0053-water-services-authority-consultation-requirements.md)
 
 #### Subpart 7: Drinking water supply register
 
 - [Section 54: Application to register drinking water supply](sections/0054-application-to-register-drinking-water-supply.md)
 - [Section 55: Register of drinking water supplies](sections/0055-register-of-drinking-water-supplies.md)
-- [Section 56: Duty to renew annual registration and notify changes](sections/0056-duty-to-renew-annual-registration-and-notify-changes.md)
+- [Section 56: Duty to renew registration and notify changes](sections/0056-duty-to-renew-registration-and-notify-changes.md)
 
 #### Subpart 8: Exemptions to requirements on drinking water suppliers
 
 - [Section 57: General exemptions](sections/0057-general-exemptions.md)
 - [Section 58: Exemption: residual disinfection](sections/0058-exemption-residual-disinfection.md)
+- [Section 58A: Purpose of exemptions](sections/0058a-purpose-of-exemptions.md)
 
 #### Subpart 9: Emergency powers
 
-- [Section 59: Taumata Arowai may declare drinking water emergency](sections/0059-taumata-arowai-may-declare-drinking-water-emergency.md)
+- [Section 59: Water Services Authority may declare drinking water emergency](sections/0059-water-services-authority-may-declare-drinking-water-emergency.md)
 - [Section 60: Maximum duration of drinking water emergency declaration](sections/0060-maximum-duration-of-drinking-water-emergency-declaration.md)
 - [Section 61: Drinking water emergency may be declared or continued even if other emergency declared](sections/0061-drinking-water-emergency-may-be-declared-or-continued-even-if-other-em.md)
-- [Section 62: Special powers of Taumata Arowai during drinking water emergency](sections/0062-special-powers-of-taumata-arowai-during-drinking-water-emergency.md)
+- [Section 62: Special powers of Water Services Authority during drinking water emergency](sections/0062-special-powers-of-water-services-authority-during-drinking-water-emerg.md)
 - [Section 63: Exemption during drinking water emergency](sections/0063-exemption-during-drinking-water-emergency.md)
 - [Section 64: Compensation for property requisitioned or destroyed](sections/0064-compensation-for-property-requisitioned-or-destroyed.md)
 - [Section 65: Actions taken under emergency powers may be exempted from requirements of Part 3 of Resource Management Act 1991](sections/0065-actions-taken-under-emergency-powers-may-be-exempted-from-requirements.md)
@@ -139,14 +143,14 @@
 #### Subpart 11: Laboratory accreditation and testing
 
 - [Section 73: Duty to use accredited laboratory to analyse water](sections/0073-duty-to-use-accredited-laboratory-to-analyse-water.md)
-- [Section 74: Taumata Arowai may appoint accreditation body](sections/0074-taumata-arowai-may-appoint-accreditation-body.md)
+- [Section 74: Water Services Authority may appoint accreditation body](sections/0074-water-services-authority-may-appoint-accreditation-body.md)
 - [Section 75: Requirements relating to laboratories](sections/0075-requirements-relating-to-laboratories.md)
 - [Section 76: Charges](sections/0076-charges.md)
 - [Section 77: Accreditation](sections/0077-accreditation.md)
 - [Section 78: Criteria for accreditation](sections/0078-criteria-for-accreditation.md)
 - [Section 79: Application for accreditation](sections/0079-application-for-accreditation.md)
 - [Section 80: Suspension or revocation of accreditation](sections/0080-suspension-or-revocation-of-accreditation.md)
-- [Section 81: Laboratory accreditation body must notify Taumata Arowai of grant of, or change to, accreditation](sections/0081-laboratory-accreditation-body-must-notify-taumata-arowai-of-grant-of-o.md)
+- [Section 81: Laboratory accreditation body must notify Water Services Authority of grant of, or change to, accreditation](sections/0081-laboratory-accreditation-body-must-notify-water-services-authority-of.md)
 - [Section 82: Register of accredited laboratories](sections/0082-register-of-accredited-laboratories.md)
 
 #### Subpart 12: Statutory management and transfer of operations
@@ -164,7 +168,7 @@
 *Internal review*
 
 - [Section 89: Application for internal review](sections/0089-application-for-internal-review.md)
-- [Section 90: Decision of Taumata Arowai](sections/0090-decision-of-taumata-arowai.md)
+- [Section 90: Decision of Water Services Authority](sections/0090-decision-of-water-services-authority.md)
 - [Section 91: Notice of decision on internal review](sections/0091-notice-of-decision-on-internal-review.md)
 - [Section 92: Stay of reviewable decision on internal review](sections/0092-stay-of-reviewable-decision-on-internal-review.md)
 
@@ -176,18 +180,77 @@
 - [Section 96: Appeals to Court of Appeal or Supreme Court](sections/0096-appeals-to-court-of-appeal-or-supreme-court.md)
 - [Section 97: Effect of appeal against compliance order](sections/0097-effect-of-appeal-against-compliance-order.md)
 
-### Part 3: Enforcement and other matters
+### Part 3: Standards, enforcement, and other matters
 
+> Part 3 heading: amended, on 27 August 2025, by section 145 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+
+#### Subpart 1AA: National Engineering Design Standards (NEDS) for water services networks
+
+> Subpart 1AA: inserted, on 27 August 2025, by section 146 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+> Heading: inserted, on 27 August 2025, by section 146 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+> Heading: inserted, on 27 August 2025, by section 146 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+> Heading: inserted, on 27 August 2025, by section 146 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+> Heading: inserted, on 27 August 2025, by section 146 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+> Heading: inserted, on 27 August 2025, by section 146 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+> Heading: inserted, on 27 August 2025, by section 146 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+
+*Preliminary*
+
+- [Section 97A: Outline of this subpart](sections/0097a-outline-of-this-subpart.md)
+- [Section 97B: Purpose of NEDS](sections/0097b-purpose-of-neds.md)
+- [Section 97C: Interpretation](sections/0097c-interpretation.md)
+
+*Development and making of NEDS*
+
+- [Section 97D: Water Services Authority to develop NEDS](sections/0097d-water-services-authority-to-develop-neds.md)
+- [Section 97E: Draft NEDS: consultation](sections/0097e-draft-neds-consultation.md)
+- [Section 97F: Water Services Authority recommends NEDS to Minister](sections/0097f-water-services-authority-recommends-neds-to-minister.md)
+- [Section 97G: Ongoing review of NEDS](sections/0097g-ongoing-review-of-neds.md)
+
+*National codes of practice*
+
+- [Section 97H: Effect of national codes of practice](sections/0097h-effect-of-national-codes-of-practice.md)
+- [Section 97I: National codes of practice](sections/0097i-national-codes-of-practice.md)
+- [Section 97J: Preparation of national codes of practice](sections/0097j-preparation-of-national-codes-of-practice.md)
+
+*Water service providers ensure compliance with NEDS*
+
+- [Section 97K: Vesting in water service providers](sections/0097k-vesting-in-water-service-providers.md)
+- [Section 97L: Connecting infrastructure to network](sections/0097l-connecting-infrastructure-to-network.md)
+- [Section 97M: Construction of infrastructure](sections/0097m-construction-of-infrastructure.md)
+- [Section 97N: Repair, replacement, maintenance, decommissioning, etc, of infrastructure](sections/0097n-repair-replacement-maintenance-decommissioning-etc-of-infrastructure.md)
+- [Section 97O: Information requirements](sections/0097o-information-requirements.md)
+
+*Alternative solutions*
+
+- [Section 97P: Water service provider may approve alternative solution](sections/0097p-water-service-provider-may-approve-alternative-solution.md)
+
+*Warnings*
+
+- [Section 97Q: Chief executive may issue warnings](sections/0097q-chief-executive-may-issue-warnings.md)
+- [Section 97R: Process for proposed warning](sections/0097r-process-for-proposed-warning.md)
+- [Section 97S: How warning is issued](sections/0097s-how-warning-is-issued.md)
+- [Section 97T: Effect of warning](sections/0097t-effect-of-warning.md)
 
 #### Subpart 1: Provisions relating to appointment of compliance officers
 
 - [Section 98: Appointment of compliance officers](sections/0098-appointment-of-compliance-officers.md)
 - [Section 99: Identity cards](sections/0099-identity-cards.md)
 - [Section 100: Suspension and ending of appointment of compliance officers](sections/0100-suspension-and-ending-of-appointment-of-compliance-officers.md)
-- [Section 101: Compliance officers subject to Taumata Arowai's directions](sections/0101-compliance-officers-subject-to-taumata-arowai-s-directions.md)
+- [Section 101: Compliance officers subject to Water Services Authority’s directions](sections/0101-compliance-officers-subject-to-water-services-authoritys-directions.md)
 - [Section 102: Chief executive has powers of compliance officer](sections/0102-chief-executive-has-powers-of-compliance-officer.md)
 
 #### Subpart 2: Powers of compliance officers
+
+> Heading: amended, on 27 August 2025, by section 147 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 
 *Purpose*
@@ -203,9 +266,9 @@
 - [Section 105: Compliance officer powers where serious risk to public health exists](sections/0105-compliance-officer-powers-where-serious-risk-to-public-health-exists.md)
 - [Section 106: Requirements relating to exercise of section 105 powers](sections/0106-requirements-relating-to-exercise-of-section-105-powers.md)
 
-*Power to take samples*
+*Power to take samples and to conduct inquiries or inspections*
 
-- [Section 107: Power to take and test samples](sections/0107-power-to-take-and-test-samples.md)
+- [Section 107: Power to take and test samples and to conduct inquiries or inspections](sections/0107-power-to-take-and-test-samples-and-to-conduct-inquiries-or-inspections.md)
 
 *Power to obtain information*
 
@@ -215,7 +278,7 @@
 - [Section 111: Powers of entry and inspection](sections/0111-powers-of-entry-and-inspection.md)
 - [Section 112: Power to enter without search warrant](sections/0112-power-to-enter-without-search-warrant.md)
 - [Section 113: Notice of entry](sections/0113-notice-of-entry.md)
-- [Section 114: Power of Taumata Arowai to authorise making of applications for search warrants](sections/0114-power-of-taumata-arowai-to-authorise-making-of-applications-for-search.md)
+- [Section 114: Power of Water Services Authority to authorise making of applications for search warrants](sections/0114-power-of-water-services-authority-to-authorise-making-of-applications.md)
 - [Section 115: Continuation of powers of entry and inspection without search warrants](sections/0115-continuation-of-powers-of-entry-and-inspection-without-search-warrants.md)
 - [Section 116: Conditions of entry, search, and seizure](sections/0116-conditions-of-entry-search-and-seizure.md)
 - [Section 117: Building Act 2004](sections/0117-building-act-2004.md)
@@ -238,6 +301,12 @@
 - [Section 128: Costs of remedial or other action](sections/0128-costs-of-remedial-or-other-action.md)
 - [Section 129: Civil proceedings relating to non-compliance with compliance order](sections/0129-civil-proceedings-relating-to-non-compliance-with-compliance-order.md)
 
+#### Subpart 4A: Chief executive statements
+
+> Subpart 4A: inserted, on 27 August 2025, by section 152 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+- [Section 129A: Chief executive statement relating to drinking water supply](sections/0129a-chief-executive-statement-relating-to-drinking-water-supply.md)
+
 #### Subpart 5: Enforceable undertakings
 
 - [Section 130: Chief executive may accept enforceable undertakings](sections/0130-chief-executive-may-accept-enforceable-undertakings.md)
@@ -247,15 +316,18 @@
 - [Section 134: Withdrawal or variation of enforceable undertaking](sections/0134-withdrawal-or-variation-of-enforceable-undertaking.md)
 - [Section 135: Proceedings for alleged contravention](sections/0135-proceedings-for-alleged-contravention.md)
 
-#### Subpart 6: Planning and reporting requirements of Taumata Arowai
+#### Subpart 6: Planning and reporting requirements of Water Services Authority
+
+> Subpart 6 heading: amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 - [Section 136: Drinking water compliance, monitoring, and enforcement strategy](sections/0136-drinking-water-compliance-monitoring-and-enforcement-strategy.md)
-- [Section 137: Taumata Arowai to publish annual drinking water regulation report](sections/0137-taumata-arowai-to-publish-annual-drinking-water-regulation-report.md)
+- [Section 137: Water Services Authority to publish annual drinking water regulation report](sections/0137-water-services-authority-to-publish-annual-drinking-water-regulation-r.md)
 
 #### Subpart 7: Provisions relating to wastewater networks
 
 - [Section 138: Wastewater environmental performance standards](sections/0138-wastewater-environmental-performance-standards.md)
-- [Section 138A: Repeal of provisions relating to National Policy Statement for Freshwater Management](sections/0138a-repeal-of-provisions-relating-to-national-policy-statement-for-freshwa.md)
+- [Section 138A: Repeal of provisions relating to National Policy Statement for Freshwater Management](sections/0138a-repeal-of-provisions-relating-to-national-policy-statement-for-freshwa.md) *(repealed)*
+- [Section 138B: Wastewater environmental performance standards: application of certain provisions of Resource Management Act 1991](sections/0138b-wastewater-environmental-performance-standards-application-of-certain.md)
 - [Section 139: Wastewater network risk management plans](sections/0139-wastewater-network-risk-management-plans.md)
 
 #### Subpart 7A: Provisions relating to stormwater networks
@@ -263,6 +335,14 @@
 > Subpart 7A: inserted, on 4 October 2023, by section 245 of the Water Services Legislation Act 2023 (2023 No 52).
 
 - [Section 139A: Stormwater environmental performance standards](sections/0139a-stormwater-environmental-performance-standards.md)
+- [Section 139B: Stormwater environmental performance standards: application of certain provisions of Resource Management Act 1991](sections/0139b-stormwater-environmental-performance-standards-application-of-certain.md)
+
+#### Subpart 7B: Infrastructure design solutions
+
+> Subpart 7B: inserted, on 27 August 2025, by section 161 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+- [Section 139C: Infrastructure design solutions](sections/0139c-infrastructure-design-solutions.md)
+- [Section 139D: Infrastructure design solutions: application of certain provisions of Resource Management Act 1991](sections/0139d-infrastructure-design-solutions-application-of-certain-provisions-of-r.md)
 
 #### Subpart 8: Monitoring and reporting on environmental performance of networks
 
@@ -331,7 +411,7 @@
 
 *Offence relating to duty to notify notifiable risk or hazard*
 
-- [Section 176: Offence involving failure to notify Taumata Arowai of notifiable risk or hazard](sections/0176-offence-involving-failure-to-notify-taumata-arowai-of-notifiable-risk.md)
+- [Section 176: Offence involving failure to notify Water Services Authority of notifiable risk or hazard](sections/0176-offence-involving-failure-to-notify-water-services-authority-of-notifi.md)
 
 *Offence relating to duty to provide sufficient quantity of drinking water*
 
@@ -374,9 +454,9 @@
 
 *Offences relating to duties associated with administration of Act*
 
-- [Section 189: Offence involving hindering or obstructing Taumata Arowai](sections/0189-offence-involving-hindering-or-obstructing-taumata-arowai.md)
-- [Section 190: Offence involving threatening or assaulting employee or agent of Taumata Arowai](sections/0190-offence-involving-threatening-or-assaulting-employee-or-agent-of-tauma.md)
-- [Section 191: Offence involving deception by pretending to be employee or agent of Taumata Arowai, or authorised person](sections/0191-offence-involving-deception-by-pretending-to-be-employee-or-agent-of-t.md)
+- [Section 189: Offence involving hindering or obstructing Water Services Authority](sections/0189-offence-involving-hindering-or-obstructing-water-services-authority.md)
+- [Section 190: Offence involving threatening or assaulting employee or agent of Water Services Authority](sections/0190-offence-involving-threatening-or-assaulting-employee-or-agent-of-water.md)
+- [Section 191: Offence involving deception by pretending to be employee or agent of Water Services Authority, or authorised person](sections/0191-offence-involving-deception-by-pretending-to-be-employee-or-agent-of-w.md)
 - [Section 192: Offence for failing to comply with duty of due diligence](sections/0192-offence-for-failing-to-comply-with-duty-of-due-diligence.md)
 
 #### Subpart 12: Sentencing for offences

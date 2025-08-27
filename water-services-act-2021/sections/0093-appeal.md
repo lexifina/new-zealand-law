@@ -4,7 +4,7 @@
 
   - **(a)** a decision or determination specified in section 64(5):
 
-  - **(b)** Taumata Arowai’s decision under section 90 on an internal review:
+  - **(b)** the Water Services Authority’s decision under section 90 on an internal review:
 
   - **(c)** the whole or any part of a compliance order issued under section 120.
 
@@ -21,3 +21,7 @@
   - **(d)** cancel the compliance order and substitute another compliance order that the court considers appropriate; or
 
   - **(e)** refer the decision, determination, or compliance order back to the decision maker with the court’s opinion, together with any directions as to how the matter should be dealt with.
+
+## History
+
+- Section 93(1)﻿(b): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

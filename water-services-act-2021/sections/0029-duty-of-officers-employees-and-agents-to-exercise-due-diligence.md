@@ -8,7 +8,7 @@
 
   - **(b)** the position of the officer, employee, or agent and the nature of the responsibilities they undertake.
 
-- **(3)** Despite subsection (1), a member of the governing body of a local authority elected in accordance with the Local Electoral Act 2001 does not have a duty to exercise due diligence to ensure that any council-controlled organisation complies with its duties under legislative requirements, unless that member is also an officer of that council-controlled organisation.
+- **(3)** Despite subsection (1), a member of the governing body of a local authority elected in accordance with the Local Electoral Act 2001 does not have a duty to exercise due diligence to ensure that any water organisation complies with its duties under legislative requirements, unless that member is also an officer of that water organisation.
 
 - **(4)** In this section, **due diligence** includes taking reasonable steps—
 
@@ -29,3 +29,7 @@
     - **(ii)** has appropriate processes for identifying and considering information regarding hazards and risk, and for responding to them; and
 
     - **(iii)** has, and implements, processes for complying with any duty of the supplier under any legislative requirement.
+
+## History
+
+- Section 29(3): amended, on 27 August 2025, by section 128 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

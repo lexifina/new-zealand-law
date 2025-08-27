@@ -36,7 +36,7 @@
 
   - **(a)** the supplier—
 
-    - **(i)** has obtained the prior approval of Taumata Arowai; or
+    - **(i)** has obtained the prior approval of the Water Services Authority; or
 
     - **(ii)** complies with a compliance rule that relates to the restriction or interruption of supply for more than 8 hours and that applies to the supplier; and
 
@@ -44,7 +44,7 @@
 
 - **(5)** A restriction or interruption of the supply of drinking water that is unforeseen or due to an emergency must not exceed 8 hours on any 1 occasion unless the drinking water supplier—
 
-  - **(a)** has notified Taumata Arowai of the reasons for the interruption or restriction as soon as practicable and, in any event, no later than 24 hours after the commencement of the interruption or restriction; and
+  - **(a)** has notified the Water Services Authority of the reasons for the interruption or restriction as soon as practicable and, in any event, no later than 24 hours after the commencement of the interruption or restriction; and
 
   - **(b)** has taken, and continues to take, all practicable steps to advise affected consumers of the interruption or restriction.
 
@@ -63,4 +63,6 @@
 ## History
 
 - Section 25(2)﻿(a): amended, on 31 August 2023, by section 236(1) of the Water Services Legislation Act 2023 (2023 No 52).
+- Section 25(4)﻿(a)﻿(i): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 25(5)﻿(a): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 25(9): repealed, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).

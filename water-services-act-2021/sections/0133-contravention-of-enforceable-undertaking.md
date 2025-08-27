@@ -10,10 +10,15 @@
 
   - **(c)** an order discharging the undertaking.
 
-- **(3)** In addition to the orders referred to in subsection (2), the court may make any other order that the court considers appropriate in the circumstances, including orders directing the person to pay to Taumata Arowai—
+- **(3)** In addition to the orders referred to in subsection (2), the court may make any other order that the court considers appropriate in the circumstances, including orders directing the person to pay to the Water Services Authority—
 
   - **(a)** the reasonable costs of the proceedings; and
 
-  - **(b)** the reasonable costs of Taumata Arowai in monitoring compliance with the enforceable undertaking in the future.
+  - **(b)** the reasonable costs of the Water Services Authority in monitoring compliance with the enforceable undertaking in the future.
 
 - **(4)** This section does not prevent proceedings being brought for the contravention or alleged contravention of this Act or regulations made under this Act to which the enforceable undertaking relates.
+
+## History
+
+- Section 133(3): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 133(3)﻿(b): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

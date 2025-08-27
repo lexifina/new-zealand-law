@@ -8,7 +8,7 @@
 
   - **(c)** a person called to assist a compliance officer:
 
-  - **(d)** Taumata Arowai:
+  - **(d)** the Water Services Authority:
 
   - **(e)** an operator appointed under section 83(2):
 
@@ -21,3 +21,7 @@
   - **(b)** with reasonable cause.
 
 - **(3)** *See* *also* section 6 of the Crown Proceedings Act 1950.
+
+## History
+
+- Section 119(1)﻿(d): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
