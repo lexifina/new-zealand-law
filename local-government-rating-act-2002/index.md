@@ -46,6 +46,7 @@
 - [Section 17: Categories of rateable land for setting targeted rate](sections/0017-categories-of-rateable-land-for-setting-targeted-rate.md)
 - [Section 18: Calculating liability for targeted rate](sections/0018-calculating-liability-for-targeted-rate.md)
 - [Section 19: Targeted rate for water supply](sections/0019-targeted-rate-for-water-supply.md)
+- [Section 19AA: Targeted rate for wastewater](sections/0019aa-targeted-rate-for-wastewater.md)
 - [Section 19A: Rates not to overlap with targeted rates under Urban Development Act 2020](sections/0019a-rates-not-to-overlap-with-targeted-rates-under-urban-development-act-2.md)
 - [Section 20: Rating units in common ownership](sections/0020-rating-units-in-common-ownership.md)
 - [Section 20A: Rating units of Māori freehold land used as a single unit](sections/0020a-rating-units-of-maori-freehold-land-used-as-a-single-unit.md)
