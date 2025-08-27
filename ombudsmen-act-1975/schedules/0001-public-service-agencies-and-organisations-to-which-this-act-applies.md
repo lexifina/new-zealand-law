@@ -605,8 +605,6 @@ Takeovers Panel
 
 Tāmaki Redevelopment Company Limited
 
-Taumata Arowai–the Water Services Regulator
-
 Te Mātāwai
 
 Te Pūkenga—New Zealand Institute of Skills and Technology
@@ -638,6 +636,8 @@ Veterans' Affairs New Zealand
 Vice-Chancellors Committee
 
 Wānanga established under Part 4A of the Education and Training Act 2020
+
+Water Services Authority—Taumata Arowai
 
 Workforce development councils established under section 363 of the Education and Training Act 2020
 
@@ -1251,7 +1251,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Tāmaki Redevelopment Company Limited: inserted, on 31 August 2012, by clause 3 of the Ombudsmen Act (Schedule 1—Tāmaki Redevelopment Company Limited) Order 2012 (SR 2012/251).
 
-> Schedule 1 Part 2 Taumata Arowai–the Water Services Regulator: inserted, on 1 March 2021, by section 21 of the Taumata Arowai–the Water Services Regulator Act 2020 (2020 No 52).
+> Schedule 1 Part 2 Taumata Arowai–the Water Services Regulator: repealed, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 > Schedule 1 Part 2 Te Komihana Mo Te Reo Maori: repealed, on 20 June 1991, by section 2(6)﻿(b) of the Maori Language Amendment Act 1991 (1991 No 40).
 
@@ -1328,6 +1328,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Wānanga established under Part 4A of the Education and Training Act 2020: inserted, on 23 August 2023, by section 47 of the Education and Training Amendment Act 2023 (2023 No 45).
 
 > Schedule 1 Part 2 Water Resources Council: repealed, on 1 April 1984, by section 2(4) of the Water and Soil Conservation Amendment Act 1983 (1983 No 151).
+
+> Schedule 1 Part 2 Water Services Authority—Taumata Arowai: inserted, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 > Schedule 1 Part 2 Waterfront Industry Restructuring Authority: repealed, on 1 October 1992, by section 51(d) of the Waterfront Industry Restructuring Act 1989 (1989 No 66).
 
@@ -1436,6 +1438,8 @@ Transitional Fish and Game Councils
 Waimakariri-Ashley Water Supply Board
 
 Wairarapa Cadet Training Farm Trust Board
+
+Water organisations within the meaning of the Local Government (Water Services) Act 2025
 
 Wellington Regional Water Board
 
@@ -1562,6 +1566,8 @@ Wellington Regional Water Board
 > Schedule 1 Part 3 Waikato Electricity Authority and any electricity company as defined in section 2 of the Waikato Electricity Authority Act 1988: repealed, on 26 October 1993, by section 79(2) of the Energy Companies Act 1992 (1992 No 56).
 
 > Schedule 1 Part 3 Waikato Valley Authority: repealed, on 1 April 1988, by section 2(c) of the Ombudsmen Amendment Act 1988 (1988 No 77).
+
+> Schedule 1 Part 3 Water organisations within the meaning of the Local Government (Water Services) Act 2025: inserted, on 27 August 2025, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 ## History
 
