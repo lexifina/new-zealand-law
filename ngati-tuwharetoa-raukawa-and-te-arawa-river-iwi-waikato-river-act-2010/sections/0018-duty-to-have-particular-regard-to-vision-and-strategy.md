@@ -78,7 +78,9 @@
 
 - **(10)** The enactments are—
 
-  - **(a)** the Taumata Arowai–the Water Services Regulator Act 2020; and
+  - **(aaa)** the Local Government (Water Services) Act 2025; and
+
+  - **(a)** the Water Services Authority—Taumata Arowai Act 2020; and
 
   - **(b)** the Water Services Act 2021.
 
@@ -90,3 +92,5 @@
 - Section 18(8): inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 18(9): inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 18(10): inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 18(10)﻿(aaa): inserted, on 27 August 2025, by section 119 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 18(10)﻿(a): replaced, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
