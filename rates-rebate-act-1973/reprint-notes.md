@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): section 172
+
 Rates Rebate Amendment Act 2025
 
 Rates Rebate (Specified Amounts) Order 2025
@@ -51,8 +53,6 @@ Rates Rebate Amendment Act 2010
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): section 299
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
-
-Rates Rebate Amendment Act 2006
 
 Rates Rebate Order 2006 (SR 2006/60)
 

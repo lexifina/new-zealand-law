@@ -74,15 +74,19 @@
 
   **ratepayer** has the meaning given to that term in section 10 of the Local Government (Rating) Act 2002
 
-  **rates**, in relation to a residential property, means a general rate or targeted rate or uniform annual general charge that is assessed on the property, but does not include—
+  **rates**, in relation to a residential property, means—
 
-  - **(a)**
+  - **(a)** a general rate or targeted rate or uniform annual general charge that is assessed on the property, but does not include—
 
-  - **(b)** the amount of a discount that is allowed under section 55(3) or section 56(4) of the Local Government (Rating) Act 2002, whether or not the discount has been allowed to the ratepayer in question; or
+    - **(i)** the amount of a discount that is allowed under section 55(3) or 56(4) of the Local Government (Rating) Act 2002, whether or not the discount has been allowed to the ratepayer in question; or
 
-  - **(c)** the amount of a penalty added under section 57 of the Local Government (Rating) Act 2002; or
+    - **(ii)** the amount of a penalty added under section 57 of the Local Government (Rating) Act 2002; or
 
-  - **(d)** rates for which judgment has been entered in a court
+    - **(iii)** rates for which judgment has been entered in a court; and
+
+  - **(b)** charges set and collected under section 86, 87, or 88 of the Local Government (Water Services) Act 2025; and
+
+  - **(c)** charges set and collected by Watercare Services Limited for providing water supply services and wastewater services under the Local Government (Water Services) Act 2025
 
   **rates rebate** or **rebate** includes a refund of rates under section 6
 
@@ -151,9 +155,7 @@
 - Section 2(1) *preceding tax year*: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 2(1) *property*: replaced, on 1 July 2021, by section 83(1) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 2(1) *ratepayer*: replaced, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2(1) *rates*: replaced, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2(1) *rates*: amended, on 1 July 2006, by section 4(1)﻿(a) of the Rates Rebate Amendment Act 2006 (2006 No 29).
-- Section 2(1) *rates* paragraph (a): repealed, on 1 July 2006, by section 4(1)﻿(b) of the Rates Rebate Amendment Act 2006 (2006 No 29).
+- Section 2(1) *rates*: replaced, on 27 August 2025, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 2(1) *rating year*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *resident*: inserted (with effect from 1 July 2018), on 3 February 2018, by section 4(2) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
 - Section 2(1) *residential property*: replaced (with effect from 1 July 2018), on 3 February 2018, by section 4(1) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
