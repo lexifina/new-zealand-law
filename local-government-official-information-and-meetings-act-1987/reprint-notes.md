@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): sections 111(2), 172
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 Natural and Built Environment Act 2023 (2023 No 46): section 805(1)

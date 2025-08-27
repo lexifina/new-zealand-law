@@ -26,6 +26,10 @@ Regional councils
 
 Territorial authorities
 
+Water organisations within the meaning of the Local Government (Water Services) Act 2025
+
+> Schedule 1 Part 1: amended, on 27 August 2025, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
 > Schedule 1 Part 1: amended, on 1 July 2025, by section 10 of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
 
 > Schedule 1 Part 1: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).

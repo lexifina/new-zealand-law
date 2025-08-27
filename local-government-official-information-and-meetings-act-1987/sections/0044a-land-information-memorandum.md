@@ -24,7 +24,7 @@
 
     - **(iii)** if the land is supplied with water by the owner of the land, any information the territorial authority has about the supply:
 
-    - **(iv)** any exemption that has been notified by Taumata Arowai to the territorial authority under section 57 of the Water Services Act 2021:
+    - **(iv)** any exemption that has been notified by the Water Services Authority to the territorial authority under section 57 of the Water Services Act 2021:
 
   - **(c)** information relating to any rates owing in relation to the land:
 
@@ -76,6 +76,7 @@
 - Section 44A(2)﻿(bb)﻿(i): amended, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 - Section 44A(2)﻿(bb)﻿(ii): amended, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 - Section 44A(2)﻿(bb)﻿(iv): inserted, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
+- Section 44A(2)﻿(bb)﻿(iv): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 44A(2)﻿(ca): inserted, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 44A(2)﻿(cb): inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).
 - Section 44A(2)﻿(d): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).

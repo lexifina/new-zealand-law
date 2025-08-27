@@ -26,6 +26,8 @@
 
   - **(b)** the freshwater hearings panel holds under clause 39 of Schedule 1 of that Act.
 
+- **(1B)** Despite paragraph (b) of the definition of meeting in subsection (1), **meeting**, in relation to a water organisation within the meaning of the Local Government (Water Services) Act 2025, means a meeting of the board of the organisation and does not include a meeting of a committee or subcommittee of the board.
+
 - **(2)** For the avoidance of doubt, it is hereby declared that any meeting of a local authority or of any committee or subcommittee of a local authority, at which no resolutions or decisions are made is not a meeting for the purposes of this Part.
 
 ## History
@@ -33,4 +35,5 @@
 - Section 45(1) *meeting*: amended, on 1 October 1991, by section 3(1) of the Local Government Official Information and Meetings Amendment Act 1991 (1991 No 54).
 - Section 45(1) *meeting* paragraph (a): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 45(1A): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 45(1B): inserted, on 27 August 2025, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 45(2): added, on 1 October 1991, by section 3(2) of the Local Government Official Information and Meetings Amendment Act 1991 (1991 No 54).

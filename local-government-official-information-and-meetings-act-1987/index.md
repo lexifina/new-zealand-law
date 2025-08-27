@@ -92,7 +92,7 @@
 - [Section 44A: Land information memorandum](sections/0044a-land-information-memorandum.md)
 - [Section 44B: Natural hazard information to be included in land information memoranda](sections/0044b-natural-hazard-information-to-be-included-in-land-information-memorand.md)
 - [Section 44C: Regional council must provide territorial authority with natural hazard information](sections/0044c-regional-council-must-provide-territorial-authority-with-natural-hazar.md)
-- [Section 44D: Territorial authority and regional council protected against certain actions when providing information in good faith](sections/0044d-territorial-authority-and-regional-council-protected-against-certain-a.md)
+- [Section 44D: Territorial authority, regional council, and water organisation protected against certain actions when providing information in good faith](sections/0044d-territorial-authority-regional-council-and-water-organisation-protecte.md)
 
 ### Part 7: Local authority meetings
 
