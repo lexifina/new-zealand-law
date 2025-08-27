@@ -158,6 +158,8 @@
 
   - **(jl)** section 122 of the Geographical Indications Registration Act 2006; or
 
+  - **(jm)** section 272 of the Local Government (Water Services) Act 2025; or
+
   - **(k)** any provision of any other Act providing for the use of the infringement notice procedure under section 21
 
   **infringement offence** means any offence under any Act in respect of which a person may be issued with an infringement notice
@@ -231,6 +233,7 @@
 - Section 2(1) *infringement notice* paragraph (jk): inserted, on 6 January 2024, by section 15 of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 - Section 2(1) *infringement notice* paragraph (jk): repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2(1) *infringement notice* paragraph (jl): inserted, on 1 May 2024, by section 87 of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Section 2(1) *infringement notice* paragraph (jm): inserted, on 27 August 2025, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 2(1) *infringement notice* paragraph (k): inserted, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) *infringement offence*: inserted, on 1 November 1987, by section 2(3) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 2(1) *medical practitioner*: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

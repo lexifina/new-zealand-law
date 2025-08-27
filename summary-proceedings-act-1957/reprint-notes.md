@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): section 172
+
 Customer and Product Data Act 2025 (2025 No 14): section 153
 
 European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): section 87
