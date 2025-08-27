@@ -33,7 +33,7 @@
 
 - [Section 10: Relationship of sections 11 to 15 with Resource Management Act 1991](sections/0010-relationship-of-sections-11-to-15-with-resource-management-act-1991.md)
 - [Section 11: Vision and strategy is part of Waikato Regional Policy Statement](sections/0011-vision-and-strategy-is-part-of-waikato-regional-policy-statement.md)
-- [Section 12: Effect of vision and strategy on Resource Management Act 1991 planning documents](sections/0012-effect-of-vision-and-strategy-on-resource-management-act-1991-planning.md)
+- [Section 12: Effect of vision and strategy on planning documents, environmental performance standards, and infrastructure design solutions](sections/0012-effect-of-vision-and-strategy-on-planning-documents-environmental-perf.md)
 - [Section 13: Updating Resource Management Act 1991 planning documents to conform with reviewed vision and strategy](sections/0013-updating-resource-management-act-1991-planning-documents-to-conform-wi.md)
 - [Section 14: Effect of vision and strategy on resource consent conditions and designations](sections/0014-effect-of-vision-and-strategy-on-resource-consent-conditions-and-desig.md)
 - [Section 15: Statement about vision and strategy in Conservation Act 1987 documents and Resource Management Act 1991 planning documents](sections/0015-statement-about-vision-and-strategy-in-conservation-act-1987-documents.md)
