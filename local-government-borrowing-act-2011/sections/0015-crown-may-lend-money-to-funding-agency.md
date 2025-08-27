@@ -10,4 +10,8 @@
 
   - **(b)** the money is lent on commercial terms.
 
-- **(2)** The Minister may lend money under subsection (1) without further appropriation than this section as long as the lending occurs not later than 10 years after the commencement of this Act.
+- **(2)** The Minister may lend money under subsection (1) without further appropriation than this section.
+
+## History
+
+- Section 15(2): amended, on 27 August 2025, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
