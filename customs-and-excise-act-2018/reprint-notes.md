@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37):
+Part 2 subpart 1
+
 Customs and Excise (Arrival Information) Amendment Act 2023
 
 Civil Aviation Act 2023 (2023 No 10): section 486

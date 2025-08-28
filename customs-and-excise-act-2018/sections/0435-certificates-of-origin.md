@@ -40,7 +40,9 @@
 
   - **(b)** the Agreement Establishing the ASEAN–Australia–New Zealand Free Trade Area done at Cha-am, Phetchaburi, Thailand on 27 February 2009 (**AANZFTA**); or
 
-  - **(c)** the Regional Comprehensive Economic Partnership done at Hanoi, Vietnam, on 15 November 2020 (the **RCEP**).
+  - **(c)** the Regional Comprehensive Economic Partnership done at Hanoi, Vietnam, on 15 November 2020 (the **RCEP**); or
+
+  - **(d)** the New Zealand–United Arab Emirates Comprehensive Economic Partnership Agreement done at Abu Dhabi on 14 January 2025 (the **UAE CEPA**).
 
 - **(7)** In this section, **party to a free trade agreement** means—
 
@@ -48,7 +50,9 @@
 
   - **(b)** in relation to AANZFTA, a specified AANZFTA party (*see* subsection (8)):
 
-  - **(c)** in relation to the RCEP, a specified RCEP party (*see* subsection (8)).
+  - **(c)** in relation to the RCEP, a specified RCEP party (*see* subsection (8)):
+
+  - **(d)** in relation to the UAE CEPA, the United Arab Emirates.
 
 - **(8)** For the purposes of this section, the Governor-General may, by Order in Council, declare—
 
@@ -61,6 +65,8 @@
 ## History
 
 - Section 435(6)﻿(c): inserted, on 1 January 2022, by section 4(1) of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40).
+- Section 435(6)﻿(d): inserted, on 28 August 2025, by section 14(1) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
 - Section 435(7)﻿(c): inserted, on 1 January 2022, by section 4(2) of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40).
+- Section 435(7)﻿(d): inserted, on 28 August 2025, by section 14(2) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
 - Section 435(8): replaced, on 1 January 2022, by section 4(3) of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40).
 - Section 435(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
