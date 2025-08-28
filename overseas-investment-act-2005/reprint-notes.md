@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37):
+Part 1 subpart 1
+
 Invest New Zealand Act 2025 (2025 No 33): section 18
 
 Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4):
