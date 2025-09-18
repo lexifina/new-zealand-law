@@ -6,6 +6,7 @@
 
 - [Section 1: Short Title](sections/0001-short-title.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Transitional, savings, and related provisions](sections/0002a-transitional-savings-and-related-provisions.md)
 
 *Making of adoption orders*
 
@@ -27,7 +28,7 @@
 
 - [Section 15: Effect of interim order](sections/0015-effect-of-interim-order.md)
 - [Section 16: Effect of adoption order](sections/0016-effect-of-adoption-order.md)
-- [Section 17: Effect of overseas adoption](sections/0017-effect-of-overseas-adoption.md)
+- [Section 17: Effect of overseas adoptions](sections/0017-effect-of-overseas-adoptions.md)
 
 *Maori adoptions*
 
@@ -50,6 +51,7 @@
 - [Section 27B: Safety of child where offence committed](sections/0027b-safety-of-child-where-offence-committed.md)
 - [Section 27C: Extraterritorial jurisdiction in respect of offence under section 27A as required by Optional Protocol](sections/0027c-extraterritorial-jurisdiction-in-respect-of-offence-under-section-27a.md)
 - [Section 27D: Attorney-General's consent required where jurisdiction claimed under section 27C](sections/0027d-attorney-general-s-consent-required-where-jurisdiction-claimed-under-s.md)
+- [Section 27E: Power to amend Schedule 1AAB by Order in Council](sections/0027e-power-to-amend-schedule-1aab-by-order-in-council.md)
 - [Section 28: Regulations](sections/0028-regulations.md)
 - [Section 28A: Rules](sections/0028a-rules.md)
 - [Section 29: Consequential amendments](sections/0029-consequential-amendments.md)
@@ -58,5 +60,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
+- [Schedule 1AAB: Exempt countries](schedules/0001aab-exempt-countries.md)
 - [Schedule 1: Consequential amendments](schedules/0001-consequential-amendments.md)
 - [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)

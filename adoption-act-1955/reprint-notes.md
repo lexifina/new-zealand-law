@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Adoption Amendment Act 2025 (2025 No 49):
+Part 1
+
 Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25):
 Part 2 subpart 1
 
