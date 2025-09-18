@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Adoption Amendment Act 2025 (2025 No 49): sections 16–17
+
 Citizenship (Western Samoa) (Restoration) Amendment Act 2024 (2024 No 48): section 8
 
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
