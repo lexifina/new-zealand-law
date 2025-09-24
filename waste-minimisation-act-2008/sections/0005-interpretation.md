@@ -46,8 +46,6 @@
 
   **infringement offence** means an offence prescribed as an infringement offence under section 59(a)
 
-  **judicial officer** means a District Court Judge, a Justice of the Peace, a Community Magistrate, or a Registrar (not being a constable)
-
   **levy** means the levy imposed by section 26
 
   **levy collector**, in relation to a disposal facility, means—
@@ -161,8 +159,8 @@
 - Section 5(1) *emergency*: inserted, on 1 July 2024, by section 5 of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
 - Section 5(1) *emergency waste*: inserted, on 1 July 2024, by section 5 of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
 - Section 5(1) *environment*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 5(1) *judicial officer*: editorial change made by the PCO, on 29 April 2026, under sections 86(1) and 87(o) of the Legislation Act 2019 (2019 No 58).
 - Section 5(1) *hazardous substance*: inserted, on 1 July 2024, by section 5 of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
-- Section 5(1) *judicial officer*: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 5(1) *local authority*: inserted, on 1 July 2024, by section 5 of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
 - Section 5(1) *remediate*: inserted, on 1 July 2024, by section 5 of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
 - Section 5(1) *waste management and minimisation infrastructure*: inserted, on 1 July 2024, by section 5 of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).

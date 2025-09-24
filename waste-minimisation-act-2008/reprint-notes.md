@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51):
+Part 2
+
 Waste Minimisation (Waste Disposal Levy) Amendment Act 2024
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
@@ -39,4 +42,4 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Waste Minimisation Act 2008 (2008 No 89): section 58A(3)
 
-Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)

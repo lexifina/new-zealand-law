@@ -18,6 +18,8 @@
 
 ### Part 2: Product stewardship
 
+> Heading: replaced, on 24 September 2025, by section 14 of the Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51).
+
 - [Section 8: Purpose of Part](sections/0008-purpose-of-part.md)
 
 *Priority products*
@@ -50,9 +52,10 @@
 - [Section 22: Regulations in relation to priority products and accredited schemes](sections/0022-regulations-in-relation-to-priority-products-and-accredited-schemes.md)
 - [Section 23: Regulations in relation to products (whether or not priority products), materials, and waste](sections/0023-regulations-in-relation-to-products-whether-or-not-priority-products-m.md)
 
-*New Zealand Customs Service to provide information about priority products*
+*Role of New Zealand Customs Service*
 
 - [Section 24: New Zealand Customs Service to provide information about priority products](sections/0024-new-zealand-customs-service-to-provide-information-about-priority-prod.md)
+- [Section 24A: Application of provisions of Customs and Excise Act 2018](sections/0024a-application-of-provisions-of-customs-and-excise-act-2018.md)
 
 ### Part 3: Waste disposal levy
 

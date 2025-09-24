@@ -8,7 +8,7 @@
 
 - **(2)** A territorial authority must review a bylaw to which section 64 applies—
 
-  - **(a)** not later than 1 July 2012; and
+  - **(a)** not later than 1 July 2012; and
 
   - **(b)** then at intervals of not more than 10 years after the last review.
 

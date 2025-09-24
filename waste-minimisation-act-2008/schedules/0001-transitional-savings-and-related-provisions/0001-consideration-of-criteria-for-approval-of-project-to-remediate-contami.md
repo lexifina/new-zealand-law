@@ -4,7 +4,7 @@ The requirement in section 38(3)﻿(a) does not apply in respect of a decision t
 
 - **(a)** the date on which the Minister notifies criteria under section 38(4) for the approval of funding of remediation projects:
 
-- **(b)** 1 January 2025.
+- **(b)** 1 January 2025.
 
 ## History
 

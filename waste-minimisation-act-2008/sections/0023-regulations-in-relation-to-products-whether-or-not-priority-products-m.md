@@ -22,7 +22,9 @@
 
     - **(ii)** the stages in the life of the product where the fee must be paid; and
 
-    - **(iii)** the purposes to which the fee must be applied:
+    - **(iii)** the purposes to which the fee must be applied; and
+
+    - **(iv)** the persons responsible for collecting the fees:
 
   - **(e)** requiring specified classes of person to charge a deposit on the sale of a product, requiring the deposits to be refunded in specified circumstances, and prescribing requirements for the application of any deposits not refunded:
 
@@ -66,4 +68,5 @@
 
 ## History
 
+- Section 23(1)﻿(d)﻿(iv): inserted, on 24 September 2025, by section 13 of the Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51).
 - Section 23(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

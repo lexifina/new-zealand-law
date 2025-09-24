@@ -2,7 +2,7 @@
 
 - **(1)** A territorial authority must review its waste management and minimisation plan—
 
-  - **(a)** not later than 1 July 2012; and
+  - **(a)** not later than 1 July 2012; and
 
   - **(b)** then at intervals of not more than 6 years after the last review.
 

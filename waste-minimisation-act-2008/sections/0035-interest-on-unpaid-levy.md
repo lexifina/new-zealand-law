@@ -7,7 +7,7 @@
 |  | where— |  |  |
 | --- | --- | --- | --- |
 |  | unpaid amount |  | is any part of the original amount that remains unpaid on the day of calculation |
-|  | prescribed rate |  | is the business lending rate published by the Reserve Bank of New Zealand on the most recent 1 July before the day of calculation. |
+|  | prescribed rate |  | is the business lending rate published by the Reserve Bank of New Zealand on the most recent 1 July before the day of calculation. |
 
 - **(2)** Any amount of increase calculated under subsection (1) is not itself subject to an increase under that subsection.
 
