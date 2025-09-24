@@ -28,7 +28,7 @@
 
 - **(7)** In this section,—
 
-  **levy order** means an order under section 413
+  **levy order** means an order under section 413 or 414A
 
   **registered bank** has the meaning given to that term in section 2(1) of the Banking (Prudential Supervision) Act 1989
 
@@ -36,4 +36,5 @@
 
 ## History
 
+- Section 415(7) *levy order*: amended, on 24 September 2025, by section 7 of the Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51).
 - Section 415(7) *registered bank*: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

@@ -470,7 +470,7 @@
 
   - **(a)** where it is stated that a matter is to be prescribed by the chief executive’s rules; and
 
-  - **(b)** in sections 413, 414, and 421
+  - **(b)** in sections 413, 414, 414A, 414B, and 421
 
   **prohibited exports** means goods whose exportation is prohibited under section 95, 96, or 97 (whether conditionally or unconditionally)
 
@@ -564,6 +564,7 @@
 
 ## History
 
+- Section 5(1) *prescribed* paragraph (b): amended, on 24 September 2025, by section 4 of the Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51).
 - Section 5(1) *prohibited imports* paragraph (a): amended, on 1 July 2020, by section 5(2) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
 - Section 5(1) *public service*: replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 5(1) *tobacco refuse*: inserted, on 1 July 2020, by section 5(1) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).

@@ -699,6 +699,8 @@
 
 #### Subpart 3: Regulations, orders, rules, etc
 
+> Heading: replaced, on 24 September 2025, by section 5 of the Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51).
+
 
 *Regulations*
 
@@ -713,10 +715,12 @@
 - [Section 411: Regulations in relation to activities of Customs officers outside New Zealand](sections/0411-regulations-in-relation-to-activities-of-customs-officers-outside-new.md)
 - [Section 412: Incorporation of provisions of international agreements by reference in regulations](sections/0412-incorporation-of-provisions-of-international-agreements-by-reference-i.md)
 
-*Border processing levy orders*
+*Levy orders*
 
 - [Section 413: Levies for recovering border processing costs](sections/0413-levies-for-recovering-border-processing-costs.md)
 - [Section 414: Contents of border processing levy order](sections/0414-contents-of-border-processing-levy-order.md)
+- [Section 414A: Levies for recovering costs relating to goods management](sections/0414a-levies-for-recovering-costs-relating-to-goods-management.md)
+- [Section 414B: Contents of goods management levy order](sections/0414b-contents-of-goods-management-levy-order.md)
 - [Section 415: Trust accounts for levy money payable to chief executive](sections/0415-trust-accounts-for-levy-money-payable-to-chief-executive.md)
 - [Section 416: Effect of levy order](sections/0416-effect-of-levy-order.md)
 - [Section 417: Compliance audits](sections/0417-compliance-audits.md)

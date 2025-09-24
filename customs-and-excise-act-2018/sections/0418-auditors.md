@@ -18,7 +18,7 @@
 
   - **(a)** require any specified person to produce, and the person must produce, for inspection within a reasonable period specified by the auditor any statements, accounts, or records—
 
-    - **(i)** that are required to be kept under section 414(2); and
+    - **(i)** that are required to be kept under section 414(2) or 414B(2); and
 
     - **(ii)** that are in that person’s possession or under that person’s control:
 
@@ -47,3 +47,7 @@
   - **(b)** an action for the recovery of any amount due under this Act.
 
 - **(7)** To avoid doubt, the Official Information Act 1982 applies in respect of any information held by a Minister that was obtained under subsection (6).
+
+## History
+
+- Section 418(3)﻿(a)﻿(i): amended, on 24 September 2025, by section 10 of the Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51).
