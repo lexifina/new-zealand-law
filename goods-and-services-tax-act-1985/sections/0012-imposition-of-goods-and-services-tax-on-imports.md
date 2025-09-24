@@ -16,6 +16,14 @@
 
   - **(b)** the goods are intended solely for the use of a person temporarily resident in New Zealand for the purpose of serving as a member of any approved organisation, visiting force, expedition, or other body.
 
+- **(1AB)** Goods and services tax is not payable under subsection (1) for any goods if the chief executive of the New Zealand Customs Service is satisfied that, at the time of importation or entry for home consumption under the Customs and Excise Act 2018 (the **current importation**),—
+
+  - **(a)** goods and services tax has been paid on the importation or entry for home consumption of the goods or substantially the same goods on another occasion (the **original importation**) before the current importation; and
+
+  - **(b)** the goods and services tax paid on the original importation goods has not been refunded, drawnback, or otherwise remitted; and
+
+  - **(c)** the goods of the current importation are goods that are the replacement, repair, or refurbishment of the original importation goods under a written warranty or a written returns policy.
+
 - **(1B)** For the purposes of subsection (1), the value of distantly taxable goods does not include the amounts referred to in subsection (2)﻿(a) and (c) if a registered person before the importation includes tax under section 8 at a rate of more than zero in the price of a supply of the goods.
 
 - **(1C)** For the purposes of determining whether an item of goods in a consignment is goods to which subsection (1B) applies, the price, before the importation, of the supply of the item is treated as not including tax under section 8 at a rate of more than zero unless the information available to the New Zealand Customs Service at the time of the importation of the item—
@@ -56,17 +64,11 @@
 
     provided that this paragraph shall not apply to any registered person in respect of goods imported for the purpose of carrying on that person's taxable activity if the person is entitled to make an input tax deduction under section 20(3) in respect of the goods; and
 
-  - **(d)** section 147 of the Customs and Excise Act 2018, where—
+  - **(d)** section 147 of the Customs and Excise Act 2018, where a person imports goods and the person is either not a registered person or the person is a registered person but not entitled to make an input tax deduction under section 20(3) in respect of the imported goods, if—
 
-    - **(i)** the specifications of the imported goods are not in accordance with the specifications of the goods ordered, or the imported goods are faulty; and
+    - **(i)** the imported goods or substantially the same goods are exported by the person within 12 months of the goods’ importation:
 
-    - **(ii)** the recipient is either not a registered person, or is a registered person but is not entitled to make an input tax deduction under section 20(3) in respect of the imported goods; and
-
-    - **(iii)** the person who imported the goods exports the goods—
-
-      - **(A)** in the case of goods with the wrong specifications, within 2 months after their importation, or such longer period not exceeding 12 months after their importation as may be approved by the Customs; or
-
-      - **(B)** in the case of faulty goods, within 12 months after their importation; and
+    - **(ii)** the imported goods or substantially the same goods are exported by the person as a return under a written warranty or a written returns policy in effect at the time of the export; and
 
   - **(e)** reference numbers 40, 45, 70, 75, 80, 81, and 82 of Part 2 of the Tariff (as defined in section 2(1) of the Tariff Act 1988) if—
 
@@ -93,6 +95,7 @@
 - Section 12(1)﻿(c): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 12(1A): inserted, on 27 September 2001, by section 3 of the Goods and Services Tax Amendment Act 2001 (2001 No 68).
 - Section 12(1A): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 12(1AB): inserted, on 24 September 2025, by section 17(1) of the Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51).
 - Section 12(1B): inserted, on 1 December 2019, by section 17 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 12(1B): amended, on 23 March 2020, by section 246 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 12(1C): inserted, on 1 December 2019, by section 17 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
@@ -105,8 +108,7 @@
 - Section 12(4)﻿(b): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 12(4)﻿(c): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 12(4)﻿(c) proviso: amended, on 10 October 2000 (applying on and after 10 October 2000), by section 91(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 12(4)﻿(d): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
-- Section 12(4)﻿(d)﻿(ii): amended, on 21 June 2005, by section 156 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 12(4)﻿(d): replaced, on 24 September 2025, by section 17(2) of the Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51).
 - Section 12(4)﻿(e): substituted, on 1 January 2010, by section 9(6) of the Tariff Amendment Act 2009 (2009 No 62).
 - Section 12(4)﻿(f): repealed, on 10 October 2000 (applying on and after 10 October 2000), by section 91(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 12(5): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
