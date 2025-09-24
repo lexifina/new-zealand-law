@@ -4,7 +4,7 @@
 
   - **(a)** prescribing infringement offences by—
 
-    - **(i)** prescribing a duty, restriction, or prohibition for conduct that is similar to conduct, or similar to an element of conduct, for which there is a duty, restriction, or prohibition under any of sections 30J, 30K(1), 46, 47, 48, 129, 131, 132(1)﻿(a), (b), and (f) to (i), 259, 260, 261(1)﻿(a), (b), (d), and (e), and 264; and
+    - **(i)** prescribing a duty, restriction, or prohibition for conduct that is similar to conduct, or similar to an element of conduct, for which there is a duty, restriction, or prohibition under any of sections 30J, 30K(1), 46, 47, 48, 129, 131, 132(1)﻿(a), (b), (ea), and (f) to (i), 133(1)﻿(ca), 259, 260, 261(1)﻿(a), (b), (d), and (e), and 264; and
 
     - **(ii)** providing that a contravention of the duty, restriction, or prohibition is an infringement offence:
 
@@ -35,4 +35,5 @@
 ## History
 
 - Section 30M: inserted, on 23 June 2020, by section 54 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 30M(1)﻿(a)﻿(i): amended, on 24 September 2025, by section 7 of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
 - Section 30M(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

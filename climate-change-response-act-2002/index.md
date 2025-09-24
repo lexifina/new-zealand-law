@@ -560,6 +560,8 @@
 - [Section 165: Regulations relating to offsetting of pre-1990 forest land](sections/0165-regulations-relating-to-offsetting-of-pre-1990-forest-land.md) *(repealed)*
 - [Section 166: Consultation and commencement for regulations about methodologies, verifiers, and unique emissions factors](sections/0166-consultation-and-commencement-for-regulations-about-methodologies-veri.md)
 - [Section 167: Regulations relating to fees and charges](sections/0167-regulations-relating-to-fees-and-charges.md)
+- [Section 167A: Regulations relating to methodologies and mapping standards](sections/0167a-regulations-relating-to-methodologies-and-mapping-standards.md)
+- [Section 167B: Regulations relating to LUC class 6 land permits](sections/0167b-regulations-relating-to-luc-class-6-land-permits.md)
 - [Section 168: Other regulations](sections/0168-other-regulations.md)
 - [Section 169: Incorporation by reference in certain regulations](sections/0169-incorporation-by-reference-in-certain-regulations.md)
 - [Section 170: Effect of amendments to, or replacement of, material incorporated by reference in regulations](sections/0170-effect-of-amendments-to-or-replacement-of-material-incorporated-by-ref.md)

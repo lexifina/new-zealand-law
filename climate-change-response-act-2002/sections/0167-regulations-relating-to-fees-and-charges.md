@@ -20,6 +20,8 @@
 
     - **(iv)** doing anything else authorised or required under the ETS participant provisions; or
 
+  - **(ba)** who enters an application into a ballot for a LUC class 6 land permit; or
+
   - **(c)** who submits an input return under section 194, to enable the recovery of all or part of the direct and indirect costs of the EPA in doing calculations and giving notice under section 194A.
 
 - **(3)** Examples of the costs that may be recovered under subsection (2) include (but are not limited to)—
@@ -75,6 +77,7 @@
 - Section 167(2): substituted, on 8 December 2009, by section 58(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 167(2)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 167(2)﻿(b): replaced, on 23 June 2020, by section 145(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 167(2)﻿(ba): inserted, on 24 September 2025, by section 10 of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
 - Section 167(2)﻿(c): inserted, on 23 June 2020, by section 145(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 167(2)﻿(c): amended, on 1 January 2023, by section 267(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 167(2)﻿(c): amended, on 1 January 2023, by section 267(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
