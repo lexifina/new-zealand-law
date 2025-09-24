@@ -12,7 +12,7 @@
 
 ### Amount of credit
 
-- **(2)** Subject to subsection (3), the FamilyBoost tax credit for a tax credit quarter is equal to 25% of the licensed early childhood service fees payable by the person for that quarter up to a maximum credit amount of $975.
+- **(2)** Subject to subsection (3), the FamilyBoost tax credit for a tax credit quarter is equal to 40% of the licensed early childhood service fees payable by the person for that quarter up to a maximum credit amount of $1,560.
 
 ### Abatement of credit
 
@@ -20,7 +20,7 @@
 
   - **(a)** the amount of the FamilyBoost tax credit determined under subsection (2); and
 
-  - **(b)** $975 less the abatement amount.
+  - **(b)** $1,560 less the abatement amount.
 
 ### Person may apply for refund
 
@@ -51,3 +51,5 @@
 ## History
 
 - Section MH 3: replaced (with effect on 1 July 2024), on 29 March 2025, by section 111 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section MH 3(2): amended (with effect on 1 July 2025), on 24 September 2025, by section 4(1) (and see section 4(3) for application) of the Income Tax (FamilyBoost) Amendment Act 2025 (2025 No 50).
+- Section MH 3(3)﻿(b): amended (with effect on 1 July 2025), on 24 September 2025, by section 4(1) (and see section 4(3) for application) of the Income Tax (FamilyBoost) Amendment Act 2025 (2025 No 50).
