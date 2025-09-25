@@ -23,6 +23,8 @@ See also PCO editorial conventions for consolidations.
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): sections 111(2), 172
 
+Ombudsmen (National Emergency Management Agency) Order 2025
+
 Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): sections 14, 25
 
 Invest New Zealand Act 2025 (2025 No 33): section 18
