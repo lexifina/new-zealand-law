@@ -1,6 +1,6 @@
-# Section 29A: Process for considering application
+# Section 29A: Process for considering application for Tier 1 or Tier 2 permit
 
-- **(1)** An applicant for a permit must provide to the Minister—
+- **(1)** An applicant for a Tier 1 permit or a Tier 2 permit must provide to the Minister—
 
   - **(a)** the name and contact details of the proposed permit participants and the proposed permit operator; and
 
@@ -10,7 +10,7 @@
 
   - **(d)** any other information prescribed in the regulations.
 
-- **(2)** Before granting a permit, the Minister must be satisfied—
+- **(2)** Before granting a Tier 1 permit or a Tier 2 permit, the Minister must be satisfied—
 
   - **(a)** that the proposed work programme provided by the applicant is consistent with—
 
@@ -55,6 +55,9 @@
 ## History
 
 - Section 29A: inserted, on 24 May 2013, by section 24 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 29A heading: amended, on 25 September 2025, by section 18(1) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 29A(1): amended, on 25 September 2025, by section 18(2) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 29A(2): amended, on 25 September 2025, by section 18(3) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 29A(2)﻿(b): amended, on 2 December 2021, by section 8(1) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 29A(2)﻿(c): amended, on 2 December 2021, by section 8(1) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 29A(2)﻿(d): amended, on 2 December 2021, by section 8(2) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).

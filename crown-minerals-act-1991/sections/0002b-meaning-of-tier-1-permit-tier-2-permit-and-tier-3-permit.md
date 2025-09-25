@@ -1,4 +1,4 @@
-# Section 2B: Meaning of Tier 1 permit and Tier 2 permit
+# Section 2B: Meaning of Tier 1 permit, Tier 2 permit, and Tier 3 permit
 
 - **(1)** In this Act, **Tier 1 permit** means the following permits:
 
@@ -16,12 +16,30 @@
 
     - **(ii)** is not for a special purpose mining activity.
 
-- **(2)** In this Act, **Tier 2 permit** means a permit that is not a Tier 1 permit.
+- **(2)** In this Act, **Tier 2 permit** means a permit that is not a Tier 1 permit or a Tier 3 permit.
+
+- **(2A)** In this Act, **Tier 3 permit** means a permit that—
+
+  - **(a)** authorises mining for gold in the bed of a river, on a beach, or both; and
+
+  - **(b)** does not authorise mining for any other mineral; and
+
+  - **(c)** applies to an area not exceeding 50 continuous hectares; and
+
+  - **(d)** authorises work in accordance with the work programme set out in section 2BA; and
+
+  - **(e)** is not a Tier 1 permit.
 
 - **(3)** For the purposes of the Minister making an estimate for the purposes of subsection (1)﻿(c) or (d), the life of a permit includes any extensions of duration to the permit granted under this Act.
+
+- **(4)** In this section and sections 2BA and 29AB, **river** includes a stream or creek.
 
 ## History
 
 - Section 2B: inserted, on 24 May 2013, by section 10 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 2B heading: amended, on 25 September 2025, by section 6(1) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 2B(1)﻿(b): repealed, on 2 December 2021, by section 5(1) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 2B(1)﻿(e): amended, on 2 December 2021, by section 5(2) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 2B(2): amended, on 25 September 2025, by section 6(2) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 2B(2A): inserted, on 25 September 2025, by section 6(3) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 2B(4): inserted, on 25 September 2025, by section 6(4) of the Crown Minerals Amendment Act 2025 (2025 No 40).

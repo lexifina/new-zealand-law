@@ -32,7 +32,7 @@
 
   - **(d)** the name of the permit operator; and
 
-  - **(e)** if any of the minerals to which the permit applies are minerals listed in the first column of Schedule 5, whether the permit in respect of those minerals is a Tier 1 or a Tier 2 permit.
+  - **(e)** if any of the minerals to which the permit applies are minerals listed in the first column of Schedule 5, whether the permit in respect of those minerals is a Tier 1, a Tier 2, or a Tier 3 permit.
 
 - **(4)** A permit may also specify the date on which the permit expires if the permit is to expire on a date earlier than the default expiry date set out in section 35.
 
@@ -48,3 +48,4 @@
 
 - Section 25: replaced, on 24 May 2013, by section 21 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 25(2A): repealed, on 6 August 2025, by section 16(1) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 25(3)﻿(e): amended, on 25 September 2025, by section 16(2) of the Crown Minerals Amendment Act 2025 (2025 No 40).

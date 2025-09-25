@@ -358,6 +358,8 @@
 
   **Tier 2 permit** has the meaning given by section 2B(2)
 
+  **Tier 3 permit** has the meaning given by section 2B(2A)
+
   **Treaty of Waitangi (Te Tiriti o Waitangi)** has the same meaning as the word Treaty as defined in section 2 of the Treaty of Waitangi Act 1975
 
   **underground gas storage facility** means a natural reservoir into which petroleum is injected in a gaseous state for subsequent extraction
@@ -456,6 +458,7 @@
 - Section 2(1) *territorial sea*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) *Tier 1 permit*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *Tier 2 permit*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 2(1) *Tier 3 permit*: inserted, on 25 September 2025, by section 5(1) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 2(1) *underground gas storage facility*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *work programme*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).

@@ -2,9 +2,9 @@
 
 - **(1)** The appropriate Minister may, by agreement with the permit holder concerned, enter into the following arrangements in respect of Crown land or, subject to section 54A, the common marine and coastal area:
 
-  - **(a)** an initial access arrangement in relation to a Tier 2 permit:
+  - **(a)** an initial access arrangement in relation to a Tier 2 permit or a Tier 3 permit:
 
-  - **(b)** a variation to an existing access arrangement in relation to a Tier 2 permit:
+  - **(b)** a variation to an existing access arrangement in relation to a Tier 2 permit or a Tier 3 permit:
 
   - **(c)** a variation to an existing access arrangement in relation to a Tier 1 permit, except if the variation is to allow access for the purpose of significant exploration or mining activities.
 
@@ -101,6 +101,8 @@
 - Section 61 heading: amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 61(1): replaced, on 24 May 2013, by section 41(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 61(1): amended, on 19 February 2019, by section 17(1) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 61(1)﻿(a): amended, on 25 September 2025, by section 37 of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 61(1)﻿(b): amended, on 25 September 2025, by section 37 of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 61(1AA): inserted, on 24 May 2013, by section 41(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 61(1AA): amended, on 19 February 2019, by section 17(1) of the Crown Minerals Amendment Act 2019 (2019 No 2).
 - Section 61(1AAB): inserted, on 24 May 2013, by section 41(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).

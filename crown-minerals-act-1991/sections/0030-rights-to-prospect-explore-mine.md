@@ -18,7 +18,7 @@
 
   - **(a)** the carrying out of the necessary appraisal work in respect of the discovery; and
 
-  - **(b)** the preparation of a work programme for the mining of the discovery; and
+  - **(b)** the preparation of a work programme for the mining of the discovery (unless the permit is a Tier 3 permit); and
 
   - **(c)** the consideration and granting of an application for a permit to mine the discovery.
 
@@ -32,4 +32,5 @@
 - Section 30(2): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 30(3): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 30(5): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 30(6)﻿(b): amended, on 25 September 2025, by section 21 of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 30(8): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).

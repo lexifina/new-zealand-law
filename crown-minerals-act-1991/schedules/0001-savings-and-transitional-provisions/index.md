@@ -91,12 +91,19 @@
 
 > Schedule 1 Part 6: inserted, on 6 August 2025, by section 66(a) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
+> Heading: inserted, on 25 September 2025, by section 66(a) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
 > Heading: inserted, on 6 August 2025, by section 66(a) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 > Heading: inserted, on 6 August 2025, by section 66(a) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 - [Clause 42: Transitional application of term Minister](0042-transitional-application-of-term-minister.md)
 - [Clause 43: Information provided to chief executive by certain speculative prospectors](0043-information-provided-to-chief-executive-by-certain-speculative-prospec.md)
+
+*Tier 3 permits*
+
+- [Clause 44: Pre-existing applications](0044-pre-existing-applications.md)
+- [Clause 45: Existing Tier 2 permits may become Tier 3 permits](0045-existing-tier-2-permits-may-become-tier-3-permits.md)
 
 *Financial securities*
 

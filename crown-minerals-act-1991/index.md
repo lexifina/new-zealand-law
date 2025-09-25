@@ -25,7 +25,8 @@
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 2A: Meaning of appropriate Minister](sections/0002a-meaning-of-appropriate-minister.md)
-- [Section 2B: Meaning of Tier 1 permit and Tier 2 permit](sections/0002b-meaning-of-tier-1-permit-and-tier-2-permit.md)
+- [Section 2B: Meaning of Tier 1 permit, Tier 2 permit, and Tier 3 permit](sections/0002b-meaning-of-tier-1-permit-tier-2-permit-and-tier-3-permit.md)
+- [Section 2BA: Work programme for Tier 3 permits](sections/0002ba-work-programme-for-tier-3-permits.md)
 - [Section 2C: Determination of permit tier status](sections/0002c-determination-of-permit-tier-status.md)
 - [Section 2D: Consequences of change in status of permit](sections/0002d-consequences-of-change-in-status-of-permit.md)
 - [Section 3: Act to bind Crown](sections/0003-act-to-bind-crown.md)
@@ -106,7 +107,8 @@
 
 *Process for dealing with applications for permits*
 
-- [Section 29A: Process for considering application](sections/0029a-process-for-considering-application.md)
+- [Section 29A: Process for considering application for Tier 1 or Tier 2 permit](sections/0029a-process-for-considering-application-for-tier-1-or-tier-2-permit.md)
+- [Section 29AB: Process for considering application for Tier 3 permit](sections/0029ab-process-for-considering-application-for-tier-3-permit.md)
 - [Section 29B: Process for considering application under public tender for conditional exploration permit](sections/0029b-process-for-considering-application-under-public-tender-for-conditiona.md)
 - [Section 29C: Minister’s functions in relation to feedback from iwi or hapū when considering application](sections/0029c-ministers-functions-in-relation-to-feedback-from-iwi-or-hapu-when-cons.md)
 
@@ -130,6 +132,7 @@
 *Changes to permits*
 
 - [Section 36: Change to permit](sections/0036-change-to-permit.md)
+- [Section 36A: Limits on change to Tier 3 permit](sections/0036a-limits-on-change-to-tier-3-permit.md)
 - [Section 37: Process for Minister's proposal to change work programme for petroleum mining permit](sections/0037-process-for-minister-s-proposal-to-change-work-programme-for-petroleum.md)
 - [Section 38: Determination by independent expert](sections/0038-determination-by-independent-expert.md)
 - [Section 39: Revocation or transfer of permit](sections/0039-revocation-or-transfer-of-permit.md)

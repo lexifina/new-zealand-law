@@ -22,6 +22,8 @@
 
   - **(e)** prescribing the manner in which persons wishing to apply for permits in respect of any land are to mark out or identify the land and prescribing a graticular system for the purpose of defining areas or parts of areas comprised in permits, applications for permits, or extensions of permits:
 
+  - **(ea)** specifying requirements for the work programme for Tier 3 permits under section 2BA, including permitting or prohibiting the use of specific equipment by permit holders:
+
   - **(f)** prescribing registers to be kept under this Act, the form of such registers, the matters to be entered therein, and the means by which entries shall be verified:
 
   - **(g)** providing for the keeping and provision of records, reports, information, and returns by permit holders for any purpose under this Act, and prescribing the nature of the records, reports, information, and returns, and the form, manner, and times in or at which they shall be kept or provided:
@@ -129,6 +131,7 @@
 - Section 105(1)﻿(a): amended, on 2 December 2021, by section 27(1) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 105(1)﻿(ca): inserted, on 24 May 2013, by section 57(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 105(1)﻿(cb): replaced, on 31 August 2023, by section 19 of the Crown Minerals Amendment Act 2023 (2023 No 53).
+- Section 105(1)﻿(ea): inserted, on 25 September 2025, by section 65(1) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 105(1)﻿(f): amended, on 24 May 2013, by section 57(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 105(1)﻿(g): amended, on 24 May 2013, by section 57(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 105(1)﻿(gaa): inserted, on 2 December 2021, by section 27(2) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
