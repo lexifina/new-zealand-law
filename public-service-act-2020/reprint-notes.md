@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Public Service (National Emergency Management Agency) Order 2025
+
 Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): section 14
 
 Equal Pay Amendment Act 2025 (2025 No 21): sections 54, 55
