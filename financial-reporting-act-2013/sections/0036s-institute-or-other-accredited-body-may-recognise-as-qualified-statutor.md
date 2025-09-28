@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 36S: inserted, on 1 July 2015, by section 8 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 36S: inserted, on 1 July 2015, by section 8 of the Financial Reporting Amendment Act 2014 (2014 No 64).

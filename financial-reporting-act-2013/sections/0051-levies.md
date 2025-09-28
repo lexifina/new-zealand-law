@@ -22,7 +22,7 @@
 
   - **(g)** every person who is a member, a fellow, or an associate of an association of accountants that is specified in the regulations and that is in the business of offering accounting or auditing services to the public in New Zealand, or who applies to become such a member, fellow, or associate; and
 
-  - **(h)** public entities (within the meaning of section 5(1) of the Public Audit Act 2001); and
+  - **(h)** public entities (within the meaning of section 5(1) of the Public Audit Act 2001); and
 
   - **(i)** every other person that is registered or incorporated, or who makes an application for registration or incorporation of a person, under any of the following Acts:
 

@@ -25,6 +25,12 @@
 - [Clause 6: Climate standards and authoritative notices may apply to accounting periods that commence before clause commences](0006-climate-standards-and-authoritative-notices-may-apply-to-accounting-pe.md)
 - [Clause 7: Transitional provisions relating to review of monetary amounts in sections 461Q and 461S of Financial Markets Conduct Act 2013](0007-transitional-provisions-relating-to-review-of-monetary-amounts-in-sect.md)
 
+### Part 3: Provision relating to Regulatory Systems (Economic Development) Amendment Act 2025
+
+> Schedule Part 3: inserted, on 29 September 2025, by section 111(a) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+- [Clause 8: Application of change to definitions of large and specified not-for-profit entity](0008-application-of-change-to-definitions-of-large-and-specified-not-for-pr.md)
+
 ## History
 
 - Schedule: inserted, on 1 July 2015, by section 16 of the Financial Reporting Amendment Act 2014 (2014 No 64).

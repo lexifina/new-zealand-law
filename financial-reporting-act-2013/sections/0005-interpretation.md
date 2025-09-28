@@ -74,7 +74,7 @@
 
   - **(g)** the Crown, a department, or an office of Parliament (within the meaning of those terms in section 2(1) of the Public Finance Act 1989) or an organisation named or described in Schedule 4 of that Act:
 
-  - **(h)** a Crown entity (within the meaning of section 7 of the Crown Entities Act 2004):
+  - **(h)** a Crown entity (within the meaning of section 7 of the Crown Entities Act 2004):
 
   - **(i)** a local authority (within the meaning of section 5(1) of the Local Government Act 2002)
 
@@ -134,7 +134,7 @@
 
   - **(b)** an auditing and assurance standard
 
-  **subsidiary** means a subsidiary within the meaning of sections 5 to 8 of the Companies Act 1993; and includes any entity that is classified as a subsidiary in any applicable financial reporting standard.
+  **subsidiary** means a subsidiary within the meaning of sections 5 to 8 of the Companies Act 1993; and includes any entity that is classified as a subsidiary in any applicable financial reporting standard.
 
 - **(2)** An example used in this Act is only illustrative of the provisions to which it relates.
   It does not limit those provisions.
@@ -149,7 +149,7 @@
 - Section 5(1) *approved association*: inserted, on 1 July 2015, by section 4 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 5(1) *climate-related disclosure framework*: inserted, on 28 October 2021, by section 35(2) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 5(1) *climate reporting entity*: inserted, on 28 October 2021, by section 35(2) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
-- Section 5(1) *climate standard*: inserted, on 28 October 2021, by section 35(2) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 5(1) *climate standard*: inserted, on 28 October 2021, by section 35(2) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 5(1) *climate statements*: inserted, on 28 October 2021, by section 35(2) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 5(1) *entity* paragraph (f): amended, on 1 April 2019, by section 57(2) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 5(1) *group climate statements*: inserted, on 28 October 2021, by section 35(2) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).

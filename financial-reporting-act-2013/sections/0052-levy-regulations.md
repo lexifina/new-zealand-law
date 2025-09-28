@@ -26,7 +26,7 @@
 
   - **(g)** specify the financial year or part financial year to which those levies apply, and apply those levies to that financial year or part financial year and each subsequent financial year until revoked or replaced:
 
-  - **(h)** for the first financial year to which a levy applies, include in the levy amount or method costs incurred by the Board, on or after 1 July 2012, in connection with preparing itself to perform and exercise, and performing and exercising, its functions, duties, and powers under this Act, irrespective of the fact that the regulations are made and come into effect after that year:
+  - **(h)** for the first financial year to which a levy applies, include in the levy amount or method costs incurred by the Board, on or after 1 July 2012, in connection with preparing itself to perform and exercise, and performing and exercising, its functions, duties, and powers under this Act, irrespective of the fact that the regulations are made and come into effect after that year:
 
   - **(i)** require payment of a levy for a financial year or part financial year, irrespective of the fact that the regulations may be made after that financial year has commenced:
 

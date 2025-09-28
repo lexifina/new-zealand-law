@@ -4,7 +4,7 @@
 
 - **(2)** Section 59 comes into force on the day after the date on which this Act receives the Royal assent.
 
-- **(3)** To the extent that it is not previously brought into force under subsection (1) or (2), the rest of this Act comes into force on 1 April 2017.
+- **(3)** To the extent that it is not previously brought into force under subsection (1) or (2), the rest of this Act comes into force on 1 April 2017.
 
 - **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
