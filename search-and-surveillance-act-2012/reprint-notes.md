@@ -24,6 +24,8 @@ See also PCO editorial conventions for consolidations.
 Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39):
 Part 1 subpart 1
 
+Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18): section 63
+
 Gangs Act 2024 (2024 No 36): section 39
 
 Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34):

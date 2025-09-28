@@ -97,7 +97,10 @@
 |  |  | 172(2) |  | FENZ inspector who has entered land or a building may seize, destroy, suppress, or take a sample of a material, substance, structure, or thing that the inspector reasonably believes is likely to imminently cause an emergency |  | All (except subpart 3 and sections 118 and 119) |
 |  |  | 173(1) |  | FENZ inspector who has entered land or a building may, if the inspector believes on reasonable grounds that it is necessary, take or remove a sample of any material, substance, or thing for analysis, or seize and retain any material, substance, or thing for the purpose of assessing compliance with the requirements under fire safety legislation |  | All (except subpart 3 and sections 118 and 119) |
 |  |  | 174(1) |  | FENZ may authorise a specified person to enter and search any land, building, vehicle, or other thing, with consent or pursuant to a warrant, if FENZ is satisfied that there are reasonable grounds to believe an offence has been committed under fire safety legislation and that the search will find evidential material |  | All (except sections 118 and 119) |
-| Fisheries Act 1996 |  | 199(1) |  | Fishery officer may examine any vessel, vehicle, premises, or other place in the course of enforcement and administration of Fisheries Act 1996 |  | All (except subparts 2, 3, and 8 and section 119) |
+| Fisheries Act 1996 |  | 113UB |  | High seas fishery inspector may inspect vessel that is detained at a port under section 113UA(2) of Fisheries Act 1996 |  | All (except subparts 2 and 3 and sections 118 to 120, 173, and 174) |
+|  |  | 113UC |  | High seas fishery inspector may enter living quarters or conduct remote access search under power conferred by section 113UB of Fisheries Act 1996 if authorised to do so by issuing officer |  | Subparts 1, 3, 7, 9, and 10 |
+|  |  | 113UD |  | High seas fishery inspector may question and require documents from master and crew members of vessel detained at a port under section 113UA(2) of Fisheries Act 1996 |  | Subpart 5 |
+|  |  | 199(1) |  | Fishery officer may examine any vessel, vehicle, premises, or other place in the course of enforcement and administration of Fisheries Act 1996 |  | All (except subparts 2, 3, and 8 and section 119) |
 |  |  | 199A |  | Fishery officer may enter, examine, and search any thing that relates to suspected offence against Fisheries Act 1996 |  | All (except subparts 3 and 8) |
 |  |  | 200(1) |  | Fishery officer may enter dwellinghouse or surrounds or Māori reservation (under power conferred elsewhere in Fisheries Act 1996) if authorised to do so by issuing officer |  | Subparts 1, 3, 7, 9, and 10 |
 |  |  | 207(1) |  | Property seized by fishery officer in relation to suspected offence against Fisheries Act 1996 may be held |  | Subparts 1, 5, 6, 7, 9, and 10 |
@@ -252,6 +255,8 @@
 |  |  | 63(1)﻿(a) and (b) |  | Wine officer may exercise range of examination and inquiry powers at any place he or she may enter under section 62 of Wine Act 2003 |  | All (except subparts 2, 3, and 8 and sections 118 and 119) |
 |  |  | 65(1) |  | Wine officer or constable may obtain and execute search warrant at any place if issuing officer is satisfied that there are reasonable grounds for believing that there is at place a thing in respect of which offence under Wine Act 2003 has been, or is being, committed or thing that is being used, or is intended for use, in commission of such offence, or that is evidence of such offence |  | All (except sections 118 and 119) |
 |  |  | 68 |  | Property seized under search warrant issued under section 65 of Wine Act 2003 may be disposed of |  | Subparts 1, 5, 6, 7, 9, and 10 |
+
+> Schedule 2: amended, on 29 September 2025, by section 63 of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 > Schedule 2: amended, on 31 July 2025, by section 26(2) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 
