@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 100(2): amended, on 15 October 1999, by section 13 of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 100(2): amended, on 15 October 1999, by section 13 of the Medicines Amendment Act 1999 (1999 No 117).

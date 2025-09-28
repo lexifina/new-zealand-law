@@ -37,13 +37,13 @@
 
 ### Part 2: Dealings with medicines and medical devices
 
-> Heading: inserted, on 30 October 2003, by section 5 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
+> Heading: inserted, on 30 October 2003, by section 5 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
 
-> Heading: inserted, on 30 October 2003, by section 5 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
+> Heading: inserted, on 30 October 2003, by section 5 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
 
 > Heading: inserted, on 23 June 2022, by section 4 of the Medicines Amendment Act 2022 (2022 No 31).
 
-> Heading: inserted, on 18 September 2004, by section 11 of the Medicines Amendment Act 2003 (2003 No 50).
+> Heading: inserted, on 18 September 2004, by section 11 of the Medicines Amendment Act 2003 (2003 No 50).
 
 - [Section 17: Manufacturers, wholesalers, packers of medicines, and operators of pharmacies to be licensed](sections/0017-manufacturers-wholesalers-packers-of-medicines-and-operators-of-pharma.md)
 - [Section 18: Sale of medicines by retail](sections/0018-sale-of-medicines-by-retail.md)
@@ -120,7 +120,7 @@
 
 ### Part 3: Provisions relating to licences
 
-> Heading: inserted, on 18 September 2004, by section 17 of the Medicines Amendment Act 2003 (2003 No 50).
+> Heading: inserted, on 18 September 2004, by section 17 of the Medicines Amendment Act 2003 (2003 No 50).
 
 - [Section 50: Applications for licences](sections/0050-applications-for-licences.md)
 - [Section 51: Grant of licences](sections/0051-grant-of-licences.md)
@@ -195,7 +195,7 @@
 
 ### Part 7A: Restrictions on specified biotechnical procedures
 
-> Part 7A: inserted, on 28 May 2002, by section 6 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
+> Part 7A: inserted, on 28 May 2002, by section 6 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
 
 - [Section 96A: Interpretation](sections/0096a-interpretation.md)
 - [Section 96B: Restrictions on specified biotechnical procedures](sections/0096b-restrictions-on-specified-biotechnical-procedures.md)

@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 48A: inserted, on 15 October 1999, by section 9 of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 48A: inserted, on 15 October 1999, by section 9 of the Medicines Amendment Act 1999 (1999 No 117).

@@ -14,9 +14,9 @@ Notwithstanding anything in section 17 or section 18, but subject to the other p
 
 ## History
 
-- Section 27 heading: amended, on 18 September 2004, by section 9(1) of the Medicines Amendment Act 2003 (2003 No 50).
-- Section 27 heading: amended, on 15 October 1999, by section 7 of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 27(a): amended, on 15 October 1999, by section 7 of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 27 heading: amended, on 18 September 2004, by section 9(1) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 27 heading: amended, on 15 October 1999, by section 7 of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 27(a): amended, on 15 October 1999, by section 7 of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 27(b): repealed, on 1 July 2014, by section 16(1) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 27(c)﻿(i): amended, on 15 October 1999, by section 7 of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 27(c)﻿(i): amended, on 15 October 1999, by section 7 of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 27(c)﻿(ii): repealed, on 1 July 2014, by section 16(2) of the Medicines Amendment Act 2013 (2013 No 141).

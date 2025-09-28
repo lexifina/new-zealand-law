@@ -20,7 +20,7 @@
 
 ## History
 
-- Section 105C: inserted, on 18 September 2004, by section 21 of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 105C: inserted, on 18 September 2004, by section 21 of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 105C(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 105C(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 105C(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

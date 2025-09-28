@@ -30,7 +30,7 @@
 
 ## History
 
-- Section 72(1)﻿(b): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 72(1)﻿(b): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 72(1)﻿(g): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
-- Section 72(2): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 72(2): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 72(4): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

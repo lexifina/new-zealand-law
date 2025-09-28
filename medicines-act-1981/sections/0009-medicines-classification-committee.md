@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 9(3)﻿(c): amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 9(3)﻿(c): amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).

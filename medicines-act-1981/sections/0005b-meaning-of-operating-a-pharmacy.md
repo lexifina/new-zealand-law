@@ -10,4 +10,4 @@ For the purposes of this Act, a person operates a pharmacy if the person—
 
 ## History
 
-- Section 5B: inserted, on 18 September 2004, by section 4 of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 5B: inserted, on 18 September 2004, by section 4 of the Medicines Amendment Act 2003 (2003 No 50).

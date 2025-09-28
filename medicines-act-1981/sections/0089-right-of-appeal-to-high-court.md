@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 89(4): repealed, on 15 August 1991, by section 3(4) of the Judicature Amendment Act 1991 (1991 No 60).
+- Section 89(4): repealed, on 15 August 1991, by section 3(4) of the Judicature Amendment Act 1991 (1991 No 60).

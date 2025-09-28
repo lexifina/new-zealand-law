@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 105B: inserted, on 15 October 1999, by section 15 of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 105B(1)﻿(c): amended, on 17 May 2005, by section 4 of the Medicines Amendment Act 2005 (2005 No 60).
+- Section 105B: inserted, on 15 October 1999, by section 15 of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 105B(1)﻿(c): amended, on 17 May 2005, by section 4 of the Medicines Amendment Act 2005 (2005 No 60).
 - Section 105B(1)﻿(d): replaced, on 31 January 2018, by section 5 of the Medicines Amendment Act 2016 (2016 No 78).
-- Section 105B(2): amended, on 18 September 2004, by section 20 of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 105B(2): amended, on 18 September 2004, by section 20 of the Medicines Amendment Act 2003 (2003 No 50).

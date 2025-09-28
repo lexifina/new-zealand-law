@@ -284,62 +284,62 @@
 
 ## History
 
-- Section 2(1) *analyst*: substituted, on 1 July 1992, by section 2(1) of the Medicines Amendment Act 1992 (1992 No 50).
+- Section 2(1) *analyst*: substituted, on 1 July 1992, by section 2(1) of the Medicines Amendment Act 1992 (1992 No 50).
 - Section 2(1) *analyst*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 2(1) *animal*: amended, on 28 May 2002, by section 5 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
-- Section 2(1) *animal remedy*: substituted, on 2 July 2001, by section 85 of the Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87).
-- Section 2(1) *approved laboratory*: inserted, on 1 July 1992, by section 2(2) of the Medicines Amendment Act 1992 (1992 No 50).
+- Section 2(1) *animal*: amended, on 28 May 2002, by section 5 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
+- Section 2(1) *animal remedy*: substituted, on 2 July 2001, by section 85 of the Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87).
+- Section 2(1) *approved laboratory*: inserted, on 1 July 1992, by section 2(2) of the Medicines Amendment Act 1992 (1992 No 50).
 - Section 2(1) *approved laboratory*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *associate coroner*: inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 2(1) *authorised prescriber*: replaced, on 1 July 2014, by section 4(1) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 2(1) *controlled drug*: inserted, on 22 October 2003, by section 3(1) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
+- Section 2(1) *controlled drug*: inserted, on 22 October 2003, by section 3(1) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
 - Section 2(1) *Coroner*: inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
-- Section 2(1) *Customs* or *the Customs*: inserted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *Customs* or *the Customs*: inserted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) *Customs* or *the Customs*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) *delegated prescriber*: inserted, on 1 July 2014, by section 4(6) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) *delegated prescribing order*: inserted, on 1 July 2014, by section 4(6) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) *delegated prescribing rights*: inserted, on 1 July 2014, by section 4(6) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 2(1) *dentist*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
-- Section 2(1) *designated prescriber*: inserted, on 15 October 1999, by section 2(3) of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 2(1) *dentist*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 2(1) *designated prescriber*: inserted, on 15 October 1999, by section 2(3) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 2(1) *designated prescriber*: amended, on 1 July 2014, by section 4(2)﻿(a) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) *designated prescriber* paragraph (a): amended, on 1 July 2014, by section 4(2)﻿(b) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 2(1) *Director-General*: substituted, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 2(1) *dispensing*: inserted, on 18 September 2004, by section 3(2) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 2(1) *Director-General*: substituted, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 2(1) *dispensing*: inserted, on 18 September 2004, by section 3(2) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 2(1) *EPA*: inserted, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Section 2(1) *ERMA*: repealed, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
-- Section 2(1) *health services*: inserted, on 15 October 1999, by section 2(3) of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 2(1) *hospital*: substituted, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 2(1) *health services*: inserted, on 15 October 1999, by section 2(3) of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 2(1) *hospital*: substituted, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2(1) *importer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
-- Section 2(1) *licensing authority*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 2(1) *licensing authority*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 2(1) *licensing authority* paragraph (b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) *medical device*: replaced, on 1 July 2014, by section 4(3) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 2(1) *Medical Officer of Health*: amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 2(1) *medical practitioner*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
-- Section 2(1) *new organism*: inserted, on 30 October 2003, by section 3 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
+- Section 2(1) *Medical Officer of Health*: amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 2(1) *medical practitioner*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 2(1) *new organism*: inserted, on 30 October 2003, by section 3 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
 - Section 2(1) *nurse practitioner*: replaced, on 31 January 2018, by section 4 of the Medicines Amendment Act 2016 (2016 No 78).
 - Section 2(1) *Nursing Council*: inserted, on 1 July 2014, by section 4(6) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 2(1) *officer*: substituted, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 2(1) *optician*: repealed, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 2(1) *officer*: substituted, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 2(1) *optician*: repealed, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 2(1) *optometrist*: inserted, on 1 July 2014, by section 4(6) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) *Optometrists and Dispensing Opticians Board*: inserted, on 1 July 2014, by section 4(6) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 2(1) *pharmacist*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
-- Section 2(1) *pharmacy*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
-- Section 2(1) *pharmacy practice*: inserted, on 18 September 2004, by section 3(4) of the Medicines Amendment Act 2003 (2003 No 50).
-- Section 2(1) *qualifying new medicine*: inserted, on 30 October 2003, by section 3 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
-- Section 2(1) *qualifying organism*: inserted, on 30 October 2003, by section 3 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
-- Section 2(1) *registered health professional*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
-- Section 2(1) *registered midwife*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 2(1) *pharmacist*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 2(1) *pharmacy*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 2(1) *pharmacy practice*: inserted, on 18 September 2004, by section 3(4) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 2(1) *qualifying new medicine*: inserted, on 30 October 2003, by section 3 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
+- Section 2(1) *qualifying organism*: inserted, on 30 October 2003, by section 3 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
+- Section 2(1) *registered health professional*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 2(1) *registered midwife*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 2(1) *regulations*: inserted, on 1 July 2014, by section 4(6) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) *responsible authority*: inserted, on 1 July 2014, by section 4(6) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 2(1) *standing order*: inserted, on 15 October 1999, by section 2(3) of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 2(1) *standing order*: inserted, on 15 October 1999, by section 2(3) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 2(1) *standing order* paragraph (a): amended, on 1 July 2014, by section 4(4) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 2(1) *standing order* paragraph (a): amended, on 22 October 2003, by section 3(2) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
-- Section 2(1) *standing order* paragraph (b): amended, on 22 October 2003, by section 3(2) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
-- Section 2(1) *standing order* paragraph (c): added, on 22 October 2003, by section 3(3) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
+- Section 2(1) *standing order* paragraph (a): amended, on 22 October 2003, by section 3(2) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
+- Section 2(1) *standing order* paragraph (b): amended, on 22 October 2003, by section 3(2) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
+- Section 2(1) *standing order* paragraph (c): added, on 22 October 2003, by section 3(3) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
 - Section 2(1) *standing order* paragraph (c): amended, on 1 July 2014, by section 4(5) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 2(1) *standing order* paragraph (d): added, on 22 October 2003, by section 3(3) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
-- Section 2(1) *veterinarian*: added, on 15 October 1999, by section 2(2) of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 2(1) *veterinarian*: amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
-- Section 2(1) *veterinary surgeon*: repealed, on 15 October 1999, by section 2(2) of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 2(2): added, on 1 July 1992, by section 2(3) of the Medicines Amendment Act 1992 (1992 No 50).
+- Section 2(1) *standing order* paragraph (d): added, on 22 October 2003, by section 3(3) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
+- Section 2(1) *veterinarian*: added, on 15 October 1999, by section 2(2) of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 2(1) *veterinarian*: amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
+- Section 2(1) *veterinary surgeon*: repealed, on 15 October 1999, by section 2(2) of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 2(2): added, on 1 July 1992, by section 2(3) of the Medicines Amendment Act 1992 (1992 No 50).
 - Section 2(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

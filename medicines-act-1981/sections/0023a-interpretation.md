@@ -70,7 +70,7 @@ In this section, and in sections 23B and 23C, unless the context otherwise requi
 
 ## History
 
-- Section 23A: inserted, on 1 January 1995, by section 2 of the Medicines Amendment Act 1994 (1994 No 128).
+- Section 23A: inserted, on 1 January 1995, by section 2 of the Medicines Amendment Act 1994 (1994 No 128).
 - Section 23A *confidential information*: replaced, on 8 November 2016, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 23A(a)﻿(i)﻿(A) *protected period*: replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 23A(a)﻿(i)﻿(B) *protected period*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

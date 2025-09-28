@@ -12,7 +12,7 @@ If the Director-General declines to grant an approval because the new organism i
 
 ## History
 
-- Section 24B: inserted, on 30 October 2003, by section 5 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
+- Section 24B: inserted, on 30 October 2003, by section 5 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
 - Section 24B(a)﻿(i): amended, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Section 24B(a)﻿(ii): amended, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Section 24B(b): amended, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).

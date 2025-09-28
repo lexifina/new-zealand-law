@@ -38,5 +38,5 @@
 
 ## History
 
-- Section 55E: inserted, on 18 September 2004, by section 17 of the Medicines Amendment Act 2003 (2003 No 50).
-- Section 55E(3) *pharmacist* paragraph (b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 55E: inserted, on 18 September 2004, by section 17 of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 55E(3) *pharmacist* paragraph (b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

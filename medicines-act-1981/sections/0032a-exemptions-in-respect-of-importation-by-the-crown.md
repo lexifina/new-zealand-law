@@ -28,5 +28,5 @@
 
 ## History
 
-- Section 32A: substituted, on 1 August 1990, by section 2(1) of the Medicines Amendment Act 1990 (1990 No 69).
+- Section 32A: substituted, on 1 August 1990, by section 2(1) of the Medicines Amendment Act 1990 (1990 No 69).
 - Section 32A(6): repealed, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

@@ -47,11 +47,11 @@
 - Section 18(1)﻿(a): substituted, on 18 September 2004, by section 6(1) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 18(1)﻿(aa): repealed, on 18 September 2004, by section 6(1) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 18(1)﻿(b): substituted, on 18 September 2004, by section 6(1) of the Medicines Amendment Act 2003 (2003 No 50).
-- Section 18(1)﻿(c): substituted, on 18 September 2004, by section 6(1) of the Medicines Amendment Act 2003 (2003 No 50).
-- Section 18(2): substituted, on 15 October 1999, by section 4(2) of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 18(1)﻿(c): substituted, on 18 September 2004, by section 6(1) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 18(2): substituted, on 15 October 1999, by section 4(2) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 18(2): amended, on 1 July 2014, by section 9 of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 18(2A): inserted, on 15 October 1999, by section 4(2) of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 18(2A): inserted, on 15 October 1999, by section 4(2) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 18(2A)﻿(a): amended, on 1 July 2014, by section 9 of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 18(2B): inserted, on 15 October 1999, by section 4(2) of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 18(3)﻿(b): substituted, on 15 October 1999, by section 4(3) of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 18(5): amended, on 18 September 2004, by section 6(2) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 18(2B): inserted, on 15 October 1999, by section 4(2) of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 18(3)﻿(b): substituted, on 15 October 1999, by section 4(3) of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 18(5): amended, on 18 September 2004, by section 6(2) of the Medicines Amendment Act 2003 (2003 No 50).

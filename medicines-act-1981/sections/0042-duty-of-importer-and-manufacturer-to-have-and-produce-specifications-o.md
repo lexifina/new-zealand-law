@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 42(3): substituted, on 19 May 1998, by section 13 of the Copyright (Removal of Prohibition on Parallel Importing) Amendment Act 1998 (1998 No 20).
+- Section 42(3): substituted, on 19 May 1998, by section 13 of the Copyright (Removal of Prohibition on Parallel Importing) Amendment Act 1998 (1998 No 20).

@@ -34,14 +34,14 @@
 
 ## History
 
-- Section 49A: inserted, on 23 February 1987, by section 4 of the Medicines Amendment Act 1987 (1987 No 9).
-- Section 49A(3)﻿(a): substituted, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 49A: inserted, on 23 February 1987, by section 4 of the Medicines Amendment Act 1987 (1987 No 9).
+- Section 49A(3)﻿(a): substituted, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 49A(3)﻿(b): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
-- Section 49A(3)﻿(c): substituted, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
-- Section 49A(3)﻿(d): substituted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 49A(3)﻿(c): substituted, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 49A(3)﻿(d): substituted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 49A(3)﻿(e): replaced, on 21 February 2018, by section 122(1) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
 - Section 49A(3)﻿(f): replaced, on 1 July 2014, by section 27 of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 49A(3)﻿(g): replaced, on 1 July 2014, by section 27 of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 49A(3)﻿(ga): repealed, on 1 July 2014, by section 27 of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 49A(3)﻿(gb): repealed, on 1 July 2014, by section 27 of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 49A(3)﻿(h): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 49A(3)﻿(h): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

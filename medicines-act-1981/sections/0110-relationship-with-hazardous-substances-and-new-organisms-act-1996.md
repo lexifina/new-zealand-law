@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 110: substituted, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 110: substituted, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Section 110(2): amended, on 1 December 2017, by section 55 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).

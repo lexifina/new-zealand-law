@@ -44,7 +44,7 @@
 
 ## History
 
-- Section 43(2): substituted, on 15 October 1999, by section 8(1) of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 43(2): substituted, on 15 October 1999, by section 8(1) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 43(2)﻿(c)﻿(i): amended, on 1 July 2014, by section 23(1)﻿(a) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 43(2)﻿(c)﻿(i): amended, on 1 July 2014, by section 23(1)﻿(b) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 43(6): repealed, on 1 July 2014, by section 23(2) of the Medicines Amendment Act 2013 (2013 No 141).

@@ -56,5 +56,5 @@
 
 ## History
 
-- Section 24(1A): inserted, on 8 August 1990, by section 4 of the Medicines Amendment Act (No 2) 1990 (1990 No 97).
-- Section 24(7): added, on 19 May 1998, by section 12 of the Copyright (Removal of Prohibition on Parallel Importing) Amendment Act 1998 (1998 No 20).
+- Section 24(1A): inserted, on 8 August 1990, by section 4 of the Medicines Amendment Act (No 2) 1990 (1990 No 97).
+- Section 24(7): added, on 19 May 1998, by section 12 of the Copyright (Removal of Prohibition on Parallel Importing) Amendment Act 1998 (1998 No 20).

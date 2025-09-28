@@ -10,6 +10,6 @@
 
 ## History
 
-- Section 16(2): amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 16(2): amended, on 1 April 1984, by section 98 of the Area Health Boards 1983 (1983 No 134).
-- Section 16(1A): repealed, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 16(2): amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 16(2): amended, on 1 April 1984, by section 98 of the Area Health Boards 1983 (1983 No 134).
+- Section 16(1A): repealed, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).

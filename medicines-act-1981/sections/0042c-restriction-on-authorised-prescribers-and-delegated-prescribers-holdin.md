@@ -8,7 +8,7 @@
 
 ## History
 
-- Section 42C: inserted, on 18 September 2004, by section 11 of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 42C: inserted, on 18 September 2004, by section 11 of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 42C heading: amended, on 1 July 2014, by section 22(1) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 42C(1): amended, on 1 July 2014, by section 22(2) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 42C(2): amended, on 1 July 2014, by section 22(3) of the Medicines Amendment Act 2013 (2013 No 141).

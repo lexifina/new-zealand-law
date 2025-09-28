@@ -26,12 +26,12 @@
 
 ## History
 
-- Section 105A: inserted, on 15 October 1999, by section 15 of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 105A: inserted, on 15 October 1999, by section 15 of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 105A heading: replaced, on 1 July 2014, by section 36(1) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 105A(1)﻿(a): amended, on 1 July 2014, by section 36(2) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 105A(1)﻿(b): amended, on 1 July 2014, by section 36(2) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 105A(1)﻿(c): amended, on 1 July 2014, by section 36(2) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 105A(1)﻿(c): amended, on 17 May 2005, by section 3 of the Medicines Amendment Act 2005 (2005 No 60).
+- Section 105A(1)﻿(c): amended, on 17 May 2005, by section 3 of the Medicines Amendment Act 2005 (2005 No 60).
 - Section 105A(1)﻿(d): amended, on 1 July 2014, by section 36(2) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 105A(1)﻿(e): amended, on 1 July 2014, by section 36(2) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 105A(2)﻿(a): replaced, on 1 July 2014, by section 36(3) of the Medicines Amendment Act 2013 (2013 No 141).

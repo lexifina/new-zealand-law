@@ -42,4 +42,4 @@
 
 ## History
 
-- Section 23C: inserted, on 1 January 1995, by section 2 of the Medicines Amendment Act 1994 (1994 No 128).
+- Section 23C: inserted, on 1 January 1995, by section 2 of the Medicines Amendment Act 1994 (1994 No 128).

@@ -4,4 +4,4 @@ No person may operate any pharmacy that is not for the time being under the imme
 
 ## History
 
-- Section 42A: inserted, on 18 September 2004, by section 11 of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 42A: inserted, on 18 September 2004, by section 11 of the Medicines Amendment Act 2003 (2003 No 50).

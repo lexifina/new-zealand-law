@@ -64,17 +64,17 @@
 
 ## History
 
-- Section 51(1): amended, on 18 September 2004, by section 14(1) of the Medicines Amendment Act 2003 (2003 No 50).
-- Section 51(1)﻿(f): amended, on 18 September 2004, by section 14(2) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 51(1): amended, on 18 September 2004, by section 14(1) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 51(1)﻿(f): amended, on 18 September 2004, by section 14(2) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 51(1A): inserted, on 1 July 2014, by section 28(1) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 51(2): amended, on 18 September 2004, by section 14(3) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 51(2): amended, on 18 September 2004, by section 14(3) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 51(4): replaced, on 1 July 2014, by section 28(2) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 51(4A): inserted, on 1 July 2014, by section 28(2) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 51(6): replaced, on 1 July 2014, by section 28(3) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 51(6AA): inserted, on 1 July 2014, by section 28(3) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 51(6AAB): inserted, on 1 July 2014, by section 28(3) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 51(6A): inserted, on 18 September 2004, by section 14(4) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 51(6A): inserted, on 18 September 2004, by section 14(4) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 51(6A): amended, on 1 July 2014, by section 28(4) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 51(6B): inserted, on 18 September 2004, by section 14(4) of the Medicines Amendment Act 2003 (2003 No 50).
-- Section 51(7): amended, on 18 September 2004, by section 14(5) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 51(6B): inserted, on 18 September 2004, by section 14(4) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 51(7): amended, on 18 September 2004, by section 14(5) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 51(8): inserted, on 1 July 2014, by section 28(5) of the Medicines Amendment Act 2013 (2013 No 141).

@@ -26,5 +26,5 @@
 
 ## History
 
-- Section 25: substituted, on 15 October 1999, by section 6 of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 25(4): repealed, on 18 September 2004, by section 8 of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 25: substituted, on 15 October 1999, by section 6 of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 25(4): repealed, on 18 September 2004, by section 8 of the Medicines Amendment Act 2003 (2003 No 50).

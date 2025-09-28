@@ -26,9 +26,9 @@
 
 ## History
 
-- Section 48: substituted, on 15 October 1999, by section 9 of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 48: substituted, on 15 October 1999, by section 9 of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 48(1)﻿(a): amended, on 1 July 2014, by section 25(1) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 48(2)﻿(c): amended, on 18 September 2004, by section 12(1) of the Medicines Amendment Act 2003 (2003 No 50).
-- Section 48(2)﻿(d): amended, on 18 September 2004, by section 12(2) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 48(2)﻿(c): amended, on 18 September 2004, by section 12(1) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 48(2)﻿(d): amended, on 18 September 2004, by section 12(2) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 48(2)﻿(ea): inserted, on 1 July 2014, by section 25(2) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 48(2)﻿(f): replaced, on 1 July 2014, by section 25(3) of the Medicines Amendment Act 2013 (2013 No 141).

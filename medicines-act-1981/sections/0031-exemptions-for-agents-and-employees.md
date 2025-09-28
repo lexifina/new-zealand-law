@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 31(4): added, on 18 September 2004, by section 10 of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 31(4): added, on 18 September 2004, by section 10 of the Medicines Amendment Act 2003 (2003 No 50).

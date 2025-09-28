@@ -4,4 +4,4 @@ The approval of an application under section 24D must be notified in the *Gazett
 
 ## History
 
-- Section 24E: inserted, on 30 October 2003, by section 5 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
+- Section 24E: inserted, on 30 October 2003, by section 5 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).

@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 55G: inserted, on 18 September 2004, by section 17 of the Medicines Amendment Act 2003 (2003 No 50).
-- Section 55G(2): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 55G: inserted, on 18 September 2004, by section 17 of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 55G(2): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).

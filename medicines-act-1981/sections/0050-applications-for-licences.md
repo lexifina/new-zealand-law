@@ -12,6 +12,6 @@
 
 ## History
 
-- Section 50(1): substituted, on 18 September 2004, by section 13(1) of the Medicines Amendment Act 2003 (2003 No 50).
-- Section 50(4): substituted, on 18 September 2004, by section 13(2) of the Medicines Amendment Act 2003 (2003 No 50).
-- Section 50(5): substituted, on 18 September 2004, by section 13(2) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 50(1): substituted, on 18 September 2004, by section 13(1) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 50(4): substituted, on 18 September 2004, by section 13(2) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 50(5): substituted, on 18 September 2004, by section 13(2) of the Medicines Amendment Act 2003 (2003 No 50).

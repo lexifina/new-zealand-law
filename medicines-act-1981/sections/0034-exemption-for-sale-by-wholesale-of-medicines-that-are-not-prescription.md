@@ -4,4 +4,4 @@ Section 17 does not apply in respect of the sale by wholesale of a medicine that
 
 ## History
 
-- Section 34: substituted, on 23 February 1987, by section 3 of the Medicines Amendment Act 1987 (1987 No 9).
+- Section 34: substituted, on 23 February 1987, by section 3 of the Medicines Amendment Act 1987 (1987 No 9).

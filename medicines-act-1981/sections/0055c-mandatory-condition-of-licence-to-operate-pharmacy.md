@@ -4,4 +4,4 @@ It is a condition of every licence to operate a pharmacy that the holder of the 
 
 ## History
 
-- Section 55C: inserted, on 18 September 2004, by section 17 of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 55C: inserted, on 18 September 2004, by section 17 of the Medicines Amendment Act 2003 (2003 No 50).

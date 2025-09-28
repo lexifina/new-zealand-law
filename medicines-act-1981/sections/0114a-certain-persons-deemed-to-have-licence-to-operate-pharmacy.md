@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 114A: expired, on 18 September 2005, by section 114B.
+- Section 114A: expired, on 18 September 2005, by section 114B.

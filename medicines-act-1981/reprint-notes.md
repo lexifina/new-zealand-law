@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Medicines (Deferral of Expiry of Part 7A) Order 2025
+
 Coroners Amendment Act 2023 (2023 No 8): section 36
 
 Medicines Amendment Act 2022
@@ -32,8 +34,6 @@ Drug and Substance Checking Legislation Act 2021 (2021 No 50): section 19
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Medicines Amendment Act 2021
-
-Medicines (Deferral of Expiry of Part 7A) Order 2020 (LI 2020/243): clause 3
 
 Public Service Act 2020 (2020 No 40): section 135
 
@@ -83,7 +83,7 @@ Medicines Amendment Act (No 2) 2003
 
 Medicines Amendment Act 2003
 
-Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14)
+Medicines (Restricted Biotechnical Procedures) Amendment Act 2002
 
 Health and Disability Services (Safety) Act 2001 (2001 No 93): section 58(1)
 
@@ -113,7 +113,7 @@ Health Research Council Act 1990 (1990 No 68): section 57
 
 Broadcasting Act 1989 (1989 No 25): section 89(1)
 
-Medicines Amendment Act 1987 (1987 No 9)
+Medicines Amendment Act 1987 (1987 No 9)
 
 Official Information Amendment Act 1987 (1987 No 8): section 25(1)
 
