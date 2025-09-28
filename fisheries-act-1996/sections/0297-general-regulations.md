@@ -154,7 +154,7 @@
 
   - **(r)**
 
-  - **(s)** prescribing such particulars and matters as are required to be shown in the Permit Register, the High Seas Permit Register, the Fishing Vessel Register, a Quota Register, and an Annual Catch Entitlement Register:
+  - **(s)** prescribing such particulars and matters as are required to be shown in the Permit Register, the International Fishing Permit Register, the Fishing Vessel Register, a Quota Register, and an Annual Catch Entitlement Register:
 
   - **(sa)** specifying the order in which the chief executive is to action transactions specified in the regulations for the purposes of section 63:
 
@@ -242,6 +242,7 @@
 - Section 297(1)﻿(q): amended, on 1 January 2005, by section 17 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 297(1)﻿(qa): inserted, on 26 May 2001, by section 25 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
 - Section 297(1)﻿(r): repealed, on 9 September 1999, by section 66(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 297(1)﻿(s): amended, on 29 September 2025, by section 59 of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 297(1)﻿(s): amended, on 1 May 2001, by section 26(3) of the Fisheries Act 1996 Amendment Act (No 2) Act 1999 (1999 No 103).
 - Section 297(1)﻿(sa): inserted, on 9 September 1999, by section 66(6) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)﻿(t): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

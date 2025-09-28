@@ -18,7 +18,7 @@ The following persons shall keep such accounts and records, and provide to the c
 
 - **(h)** persons who take fish, aquatic life, or seaweed otherwise than for the purpose of sale.
 
-- **(i)** holders of high seas fishing permits issued under section 113H:
+- **(i)** holders of international fishing permits issued under section 113H:
 
 - **(j)** holders of exemptions granted under section 113F.
 
@@ -26,4 +26,5 @@ The following persons shall keep such accounts and records, and provide to the c
 
 - Section 189(b): substituted, on 26 May 2001, by section 21 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
 - Section 189(i): added, on 1 May 2001, by section 17 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 189(i): amended, on 29 September 2025, by section 53 of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 189(j): added, on 1 May 2001, by section 17 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).

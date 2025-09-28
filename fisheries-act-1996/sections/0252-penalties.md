@@ -42,9 +42,9 @@
 
   - **(h)** section 113(4) (possession of fish by vessels other than New Zealand ships):
 
-  - **(ha)** section 113A(2) (unlawfully taking fish in foreign fishing jurisdiction):
+  - **(ha)** section 113DAAA(2) (unlawfully taking fish in foreign fishing jurisdiction):
 
-  - **(hb)** section 113D(5) (unlawfully taking fish on high seas):
+  - **(hb)** section 113D(5) (unlawfully taking fish outside New Zealand fisheries waters):
 
   - **(hc)** section 113E(3) (unlawful use of foreign vessel on high seas by New Zealand national):
 
@@ -65,6 +65,10 @@
   - **(m)** section 230(1) (neglecting or refusing to supply particulars or improperly disclosing information):
 
   - **(n)** section 232(1) and (2) (buying, selling, or possessing fish contrary to this Act):
+
+  - **(na)** section 235A(2) (New Zealand fishing vessel assisting or transhipping with IUU-listed vessel):
+
+  - **(nb)** section 235A(3) (New Zealand national assisting, transhipping with, being crew of, etc, IUU-listed vessel):
 
   - **(o)** section 271(2) (failure to keep or provide records or returns):
 
@@ -100,9 +104,9 @@
 
   - **(ha)** section 186A(8) or section 186B(7) (contravention, other than by individual for purposes other than sale, of notice closing area or prohibiting or restricting fishing methods):
 
-  - **(hb)** section 113J(2) (breach of condition on high seas fishing permit):
+  - **(hb)** section 113J(2) (breach of condition on international fishing permit):
 
-  - **(hc)** section 113L(2) (failing to carry high seas fishing permit on vessel):
+  - **(hc)** section 113L(2) (failing to carry international fishing permit on vessel):
 
   - **(hd)** section 113ZD(4) (bringing a foreign ship into internal waters of New Zealand when prohibited):
 
@@ -126,7 +130,7 @@
 
 - **(6)** Every person convicted of an offence against any of the following provisions is liable to a fine not exceeding $5,000:
 
-  - **(a)** section 113M(2) (failure by holder of high seas fishing permit to notify chief executive of change of vessel's ownership or operator):
+  - **(a)** section 113M(2) (failure by holder of international fishing permit to notify chief executive of change of vessel's ownership or operator):
 
   - **(b)** section 121(3) (unlawfully releasing sensitive information):
 
@@ -153,12 +157,16 @@
 - Section 252(3)﻿(cc): inserted, on 1 October 2001, by section 23(1) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 252(3)﻿(cd): inserted, on 1 October 2001, by section 23(1) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 252(3)﻿(ha): inserted, on 1 October 2001, by section 25(1) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 252(3)﻿(ha): amended, on 29 September 2025, by section 57(1) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 252(3)﻿(hb): inserted, on 1 October 2001, by section 25(1) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 252(3)﻿(hb): amended, on 29 September 2025, by section 57(2) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 252(3)﻿(hc): inserted, on 1 October 2001, by section 25(1) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 252(3)﻿(hd): inserted, on 1 October 2001, by section 25(1) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 252(3)﻿(he): inserted as (ha), on 23 June 1998, by section 21(1) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 252(3)﻿(he) number: substituted, on 1 October 2001, by section 23(2) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 252(3)﻿(ja): inserted, on 1 January 2005, by section 11(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 252(3)﻿(na): inserted, on 29 September 2025, by section 57(3) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 252(3)﻿(nb): inserted, on 29 September 2025, by section 57(3) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 252(3)﻿(o): added on 1 October 2001, by section 58(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(3)﻿(p): added on 1 October 2001, by section 58(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(3)﻿(q): added on 1 October 2001, by section 58(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -169,7 +177,9 @@
 - Section 252(5)﻿(ha): inserted, on 1 October 2001, by section 21(2) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 252(5)﻿(ha): amended, on 1 October 2004, by section 47(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 252(5)﻿(hb): inserted, on 1 October 2001, by section 25(2) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 252(5)﻿(hb): amended, on 29 September 2025, by section 57(4) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 252(5)﻿(hc): inserted, on 1 October 2001, by section 25(2) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 252(5)﻿(hc): amended, on 29 September 2025, by section 57(4) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 252(5)﻿(hd): inserted, on 1 October 2001, by section 25(2) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 252(5)﻿(he): inserted, on 1 January 2005, by section 11(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 252(5)﻿(j): amended, on 1 October 2001, by section 58(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -178,6 +188,7 @@
 - Section 252(5)﻿(o): added, on 1 October 2001, by section 21(4) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 252(5A): inserted, on 1 November 2022, by section 11(4) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 252(6): substituted, on 1 October 2001, by section 23(3) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 252(6)﻿(a): amended, on 29 September 2025, by section 57(4) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 252(6)﻿(c): amended, on 1 October 2004, by section 47(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 252(6)﻿(ca): inserted, on 1 January 2005, by section 11(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 252(7): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).

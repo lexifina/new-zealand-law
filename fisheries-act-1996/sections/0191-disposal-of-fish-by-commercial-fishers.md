@@ -1,6 +1,6 @@
 # Section 191: Disposal of fish by commercial fishers
 
-- **(1A)** In this section and section 192, **commercial fisher** includes a person who holds a high seas fishing permit issued under section 113H.
+- **(1A)** In this section and section 192, **commercial fisher** includes a person who holds an international fishing permit issued under section 113H.
 
 - **(1)** No commercial fisher may sell or otherwise dispose of fish, aquatic life, or seaweed, taken by the commercial fisher in that capacity, except—
 
@@ -38,7 +38,7 @@
 
   - **(d)** lawfully taken on the high seas and landed in any country other than New Zealand; or
 
-  - **(e)** lawfully taken on the high seas and transhipped in accordance with a high seas fishing permit issued under section 113H.
+  - **(e)** lawfully taken on the high seas and transhipped in accordance with an international fishing permit issued under section 113H.
 
 - **(6)** Every commercial fisher commits an offence and is liable to the penalty set out in section 252(3) who contravenes any provision of this section.
 
@@ -51,6 +51,7 @@
 ## History
 
 - Section 191(1A): inserted, on 1 October 2001, by section 18(1) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 191(1A): amended, on 29 September 2025, by section 54 of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 191(1): replaced, on 1 November 2022, by section 8 of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 191(2)﻿(b): substituted, on 1 April 1998, by section 8 of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 191(2)﻿(ba): inserted, on 1 April 1998, by section 8 of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
@@ -58,4 +59,5 @@
 - Section 191(5)﻿(d): added, on 1 October 2001, by section 18(3) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 191(5)﻿(d): amended, on 1 October 2001, by section 22 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
 - Section 191(5)﻿(e): added, on 1 October 2001, by section 18(3) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 191(5)﻿(e): amended, on 29 September 2025, by section 54 of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 191(7): inserted, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

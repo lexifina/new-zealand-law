@@ -4,15 +4,11 @@
 
   - **(a)** decide whether, in the chief executive's opinion, a person is eligible to be allocated provisional catch history in accordance with this Act; and
 
-  - **(b)** if the person is eligible to be allocated provisional catch history, determine whether, in the chief executive's opinion, the person is eligible to be allocated quota under section 47 because,—
+  - **(b)** if the person is eligible to be allocated provisional catch history, determine whether, in the chief executive’s opinion, the person is eligible to be allocated quota under section 47 because—
 
-    - **(i)** in the case of a stock that was a controlled fishery as at the date of the publication of the notice declaring the stock to be subject to the quota management system, the person was a holder of both a controlled fishery licence for that stock and a current fishing permit; or
+    - **(i)** the person was a holder of a fishing permit as at the date of the publication of the notice declaring the stock to be subject to the quota management system; and
 
-    - **(ii)** in any other case,—
-
-      - **(A)** the person was a holder of a fishing permit as at the date of the publication of the notice declaring the stock to be subject to the quota management system; and
-
-      - **(B)** the person is not an overseas person or, if an overseas person, either has obtained consent under the overseas investment fishing provisions to acquire provisional catch history or quota or is exempt from the requirement for that consent; and
+    - **(ii)** the person is not an overseas person or, if an overseas person, either has obtained consent under the overseas investment fishing provisions to acquire provisional catch history or quota or is exempt from the requirement for that consent; and
 
   - **(c)** if section 33(a)﻿(i) applies, determine both the relevant period of 12 consecutive months that is to be the person's qualifying year and the quantum of the person's eligible catch during that period; and
 
@@ -72,7 +68,7 @@
 
 ## History
 
-- Section 35(1)﻿(b)﻿(ii)﻿(B): substituted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 35(1)﻿(b): replaced, on 29 September 2025, by section 7 of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 35(1)﻿(c): amended, on 1 October 2004, by section 14(1)﻿(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 35(1)﻿(d): amended, on 1 October 2004, by section 14(1)﻿(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 35(2)﻿(e): substituted, on 23 June 1998, by section 10(1) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).

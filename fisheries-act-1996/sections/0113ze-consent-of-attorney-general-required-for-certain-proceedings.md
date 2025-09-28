@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to proceedings for offences under the following sections:
 
-  - **(a)** section 113A (illegal fishing or transportation in the fisheries jurisdiction of a foreign country):
+  - **(a)** section 113DAAA (illegal fishing or transportation in the fisheries jurisdiction of a foreign country):
 
   - **(b)** section 113E (unlawful use of foreign vessel on high seas by New Zealand national).
 
@@ -11,3 +11,4 @@
 ## History
 
 - Section 113ZE: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113ZE(1)﻿(a): amended, on 29 September 2025, by section 51 of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).

@@ -2,9 +2,13 @@
 
 - **(1)** In this section and sections 76A, 78, 79, and 80, unless the context otherwise requires, **commercial fisher** means any person who, at any time during the relevant fishing year,—
 
-  - **(a)** held a fishing permit or a high seas fishing permit; or
+  - **(a)** held a fishing permit or an international fishing permit for the high seas; or
 
-  - **(b)** was a person using a New Zealand ship who, in the judgment of the chief executive, held a valid authority to fish against New Zealand's national allocation of highly migratory species in the national fisheries jurisdiction of a foreign country.
+  - **(b)** was a person using a New Zealand ship who—
+
+    - **(i)** held an international fishing permit for taking highly migratory species in the national fisheries jurisdiction of a foreign country; and
+
+    - **(ii)** in the judgement of the chief executive, held a valid authority from the foreign country to fish against New Zealand’s national allocation of highly migratory species in that national fisheries jurisdiction.
 
 - **(1A)** As soon as practicable after the 15th day of each month (other than the first month) of every fishing year, the chief executive must, in accordance with regulations made for that purpose under section 297, in respect of every commercial fisher,—
 
@@ -64,6 +68,8 @@
 
 - Section 76(1): substituted, on 1 October 2004, by section 30 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 76(1): amended, on 20 April 2010, by section 4(1) of the Fisheries Amendment Act 2010 (2010 No 16).
+- Section 76(1)﻿(a): amended, on 29 September 2025, by section 12(1) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 76(1)﻿(b): replaced, on 29 September 2025, by section 12(2) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 76(1A): inserted, on 1 October 2001, by section 27(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 76(1B): inserted, on 1 October 2001, by section 27(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 76(2): amended, on 1 October 2001, by section 27(2)﻿(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

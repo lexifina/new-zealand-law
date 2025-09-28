@@ -155,11 +155,7 @@
 
 ### Part D: Controlled fishery licence levy
 
-| *Fishery* | *Levy**($ per boat authority)* |
-| --- | --- |
-| Foveaux Strait dredge oyster | 485.70 |
-| Lake Ellesmere eels | 31.38 |
-| Coromandel scallops | 31.38 |
+> Schedule 10 Part D: repealed, on 29 September 2025, by section 61 of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 ### Part E: Levies on permits
 

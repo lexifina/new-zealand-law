@@ -1,4 +1,4 @@
-# Section 113U: Investigation of serious violations
+# Section 113U: Investigation of serious violations: powers to remain on and direct vessel to port
 
 - **(1)** If, as a result of a boarding and inspection under section 113S(1), a high seas fishery inspector believes that the vessel has been used to commit a serious violation,—
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 113U: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113U heading: replaced, on 29 September 2025, by section 41 of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).

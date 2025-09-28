@@ -8,6 +8,8 @@
 
     - **(ii)** the person has, before the entry into New Zealand fisheries waters, obtained the approval of the chief executive to possess that fish, aquatic life or seaweed, and acted in accordance with such conditions as the chief executive may think fit to impose; or
 
+    - **(iii)** the vessel entered New Zealand fisheries waters to comply with a direction under section 113U(3) to bring the vessel to a port; or
+
   - **(b)** the fish, aquatic life, or seaweed were lawfully taken by that vessel within New Zealand fisheries waters; or
 
   - **(c)** the fish, aquatic life, or seaweed were lawfully received by that vessel within New Zealand or New Zealand fisheries waters.
@@ -26,4 +28,5 @@
 
 ## History
 
+- Section 113(1)﻿(a)﻿(iii): inserted, on 29 September 2025, by section 17 of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 113(5): inserted, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

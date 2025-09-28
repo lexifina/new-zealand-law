@@ -254,7 +254,7 @@
 - [Section 99: Appointment of Registrars](sections/0099-appointment-of-registrars.md) *(repealed)*
 - [Section 100: Matters to be shown in Permit Register and Fishing Vessel Register](sections/0100-matters-to-be-shown-in-permit-register-and-fishing-vessel-register.md)
 - [Section 101: Matters to be shown in Fishing Vessel Register](sections/0101-matters-to-be-shown-in-fishing-vessel-register.md) *(repealed)*
-- [Section 101A: Matters to be shown in High Seas Permit Register](sections/0101a-matters-to-be-shown-in-high-seas-permit-register.md)
+- [Section 101A: Matters to be shown in International Fishing Permit Register](sections/0101a-matters-to-be-shown-in-international-fishing-permit-register.md)
 - [Section 102: Access to registers](sections/0102-access-to-registers.md)
 
 *Fishing vessel registration*
@@ -273,19 +273,21 @@
 - [Section 111: Fish on registered vessel deemed to have been taken for purpose of sale](sections/0111-fish-on-registered-vessel-deemed-to-have-been-taken-for-purpose-of-sal.md)
 - [Section 112: Taking of fish, etc, by other than New Zealand ships](sections/0112-taking-of-fish-etc-by-other-than-new-zealand-ships.md)
 - [Section 113: Possession of fish, etc, by vessels that are not New Zealand ships](sections/0113-possession-of-fish-etc-by-vessels-that-are-not-new-zealand-ships.md)
-- [Section 113A: All fishing within foreign fishing jurisdiction to be authorised](sections/0113a-all-fishing-within-foreign-fishing-jurisdiction-to-be-authorised.md)
+- [Section 113A: All fishing within foreign fishing jurisdiction to be authorised](sections/0113a-all-fishing-within-foreign-fishing-jurisdiction-to-be-authorised.md) *(repealed)*
 
-### Part 6A: High seas fishing
+### Part 6A: International fishing
 
 > Part 6A: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 
-> Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+> Part 6A heading: replaced, on 29 September 2025, by section 19 of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+
+> Heading: replaced, on 29 September 2025, by section 23 of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+
+> Heading: replaced, on 29 September 2025, by section 27 of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 > Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 
-> Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-
-> Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+> Heading: replaced, on 29 September 2025, by section 35 of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 > Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 
@@ -294,30 +296,36 @@
 > Heading: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 
 - [Section 113B: Interpretation](sections/0113b-interpretation.md)
+- [Section 113BA: Meaning of beneficial owner](sections/0113ba-meaning-of-beneficial-owner.md)
+- [Section 113BB: Meaning of IUU fishing](sections/0113bb-meaning-of-iuu-fishing.md)
+- [Section 113BC: Meaning of undermine effectiveness of international conservation and management measures](sections/0113bc-meaning-of-undermine-effectiveness-of-international-conservation-and-m.md)
 - [Section 113C: Notification and certification by Secretary of Foreign Affairs and Trade](sections/0113c-notification-and-certification-by-secretary-of-foreign-affairs-and-tra.md)
 
-*Requirements as to taking of fish on high seas*
+*Requirements relating to international fishing*
 
-- [Section 113D: Taking and transportation of fish, etc, on high seas using New Zealand ships](sections/0113d-taking-and-transportation-of-fish-etc-on-high-seas-using-new-zealand-s.md)
+- [Section 113DAAA: All fishing within foreign jurisdiction to be in accordance with local law](sections/0113daaa-all-fishing-within-foreign-jurisdiction-to-be-in-accordance-with-local.md)
+- [Section 113D: Taking and transportation of fish, etc, outside New Zealand fisheries waters using New Zealand ships](sections/0113d-taking-and-transportation-of-fish-etc-outside-new-zealand-fisheries-wa.md)
 - [Section 113E: Use of foreign vessels on high seas by New Zealand nationals](sections/0113e-use-of-foreign-vessels-on-high-seas-by-new-zealand-nationals.md)
 - [Section 113F: Exemption from section 113E](sections/0113f-exemption-from-section-113e.md)
 
-*Issue of high seas fishing permits*
+*Issue of international fishing permits*
 
-- [Section 113G: Application for high seas fishing permit](sections/0113g-application-for-high-seas-fishing-permit.md)
-- [Section 113H: Issue of high seas fishing permit](sections/0113h-issue-of-high-seas-fishing-permit.md)
-- [Section 113I: Term and content of high seas fishing permit](sections/0113i-term-and-content-of-high-seas-fishing-permit.md)
+- [Section 113G: Application for international fishing permit](sections/0113g-application-for-international-fishing-permit.md)
+- [Section 113H: Chief executive may issue international fishing permit for high seas or national fisheries jurisdiction](sections/0113h-chief-executive-may-issue-international-fishing-permit-for-high-seas-o.md)
+- [Section 113HA: Criteria that must be met before international fishing permit is issued](sections/0113ha-criteria-that-must-be-met-before-international-fishing-permit-is-issue.md)
+- [Section 113HB: Other considerations before international fishing permit is issued](sections/0113hb-other-considerations-before-international-fishing-permit-is-issued.md)
+- [Section 113I: Term and content of international fishing permit](sections/0113i-term-and-content-of-international-fishing-permit.md)
 
 *Compliance with conditions and regulations*
 
 - [Section 113J: Compliance with conditions and regulations](sections/0113j-compliance-with-conditions-and-regulations.md)
-- [Section 113K: Conditions of high seas fishing permit](sections/0113k-conditions-of-high-seas-fishing-permit.md)
-- [Section 113L: High seas fishing permit to be carried on vessel](sections/0113l-high-seas-fishing-permit-to-be-carried-on-vessel.md)
+- [Section 113K: Conditions of international fishing permit](sections/0113k-conditions-of-international-fishing-permit.md)
+- [Section 113L: International fishing permit to be carried on vessel](sections/0113l-international-fishing-permit-to-be-carried-on-vessel.md)
 - [Section 113M: Notification of change of ownership of vessel](sections/0113m-notification-of-change-of-ownership-of-vessel.md)
 
-*Suspension and revocation of high seas fishing permits*
+*Suspension and revocation of international fishing permits*
 
-- [Section 113N: Chief executive may suspend or revoke high seas fishing permit](sections/0113n-chief-executive-may-suspend-or-revoke-high-seas-fishing-permit.md)
+- [Section 113N: Chief executive may suspend or revoke international fishing permit](sections/0113n-chief-executive-may-suspend-or-revoke-international-fishing-permit.md)
 - [Section 113O: Procedure to be followed before suspending or revoking permit](sections/0113o-procedure-to-be-followed-before-suspending-or-revoking-permit.md)
 - [Section 113P: Effect of suspension or revocation of permit](sections/0113p-effect-of-suspension-or-revocation-of-permit.md)
 
@@ -326,19 +334,25 @@
 - [Section 113Q: High seas fishery inspectors](sections/0113q-high-seas-fishery-inspectors.md)
 - [Section 113R: Powers of high seas fishery inspectors in relation to New Zealand vessels](sections/0113r-powers-of-high-seas-fishery-inspectors-in-relation-to-new-zealand-vess.md)
 - [Section 113S: Powers of high seas fishery inspectors in relation to foreign vessels](sections/0113s-powers-of-high-seas-fishery-inspectors-in-relation-to-foreign-vessels.md)
+- [Section 113SA: Powers of high seas fishery inspectors to verify nationality of vessels](sections/0113sa-powers-of-high-seas-fishery-inspectors-to-verify-nationality-of-vessel.md)
 - [Section 113T: Boarding and inspection procedures relating to foreign vessels](sections/0113t-boarding-and-inspection-procedures-relating-to-foreign-vessels.md)
-- [Section 113U: Investigation of serious violations](sections/0113u-investigation-of-serious-violations.md)
-- [Section 113V: Boarding and inspection procedures modified by global, regional, or subregional fisheries organisation or arrangement](sections/0113v-boarding-and-inspection-procedures-modified-by-global-regional-or-subr.md)
+- [Section 113U: Investigation of serious violations: powers to remain on and direct vessel to port](sections/0113u-investigation-of-serious-violations-powers-to-remain-on-and-direct-ves.md)
+- [Section 113UA: Investigation of serious violations: power to detain vessel at port](sections/0113ua-investigation-of-serious-violations-power-to-detain-vessel-at-port.md)
+- [Section 113UB: Investigation of serious violations: search powers while vessel at port](sections/0113ub-investigation-of-serious-violations-search-powers-while-vessel-at-port.md)
+- [Section 113UC: Investigation of serious violations: search warrant required to enter living quarters or conduct remote access search](sections/0113uc-investigation-of-serious-violations-search-warrant-required-to-enter-l.md)
+- [Section 113UD: Investigation of serious violations: powers to detain, question, etc, master and crew](sections/0113ud-investigation-of-serious-violations-powers-to-detain-question-etc-mast.md)
+- [Section 113V: Boarding and inspection procedures modified by notified global, regional, or subregional fisheries organisation or arrangement](sections/0113v-boarding-and-inspection-procedures-modified-by-notified-global-regiona.md)
 - [Section 113W: Persons on New Zealand ships to co-operate with foreign high seas inspectors](sections/0113w-persons-on-new-zealand-ships-to-co-operate-with-foreign-high-seas-insp.md)
 - [Section 113X: Powers of foreign high seas inspector when requested to investigate](sections/0113x-powers-of-foreign-high-seas-inspector-when-requested-to-investigate.md)
-- [Section 113Y: Chief executive may withdraw authorisation to fish under high seas fishing permit](sections/0113y-chief-executive-may-withdraw-authorisation-to-fish-under-high-seas-fis.md)
+- [Section 113Y: Chief executive may withdraw authorisation to fish under international fishing permit](sections/0113y-chief-executive-may-withdraw-authorisation-to-fish-under-international.md)
 
 *Administrative penalties*
 
-- [Section 113Z: Administrative penalties for high seas fisheries offences](sections/0113z-administrative-penalties-for-high-seas-fisheries-offences.md)
+- [Section 113Z: Administrative penalties for offences outside New Zealand fisheries waters](sections/0113z-administrative-penalties-for-offences-outside-new-zealand-fisheries-wa.md)
 - [Section 113ZA: Right to require that offence be dealt with by court](sections/0113za-right-to-require-that-offence-be-dealt-with-by-court.md)
 - [Section 113ZB: Admission of offence](sections/0113zb-admission-of-offence.md)
 - [Section 113ZC: Amount of administrative penalty](sections/0113zc-amount-of-administrative-penalty.md)
+- [Section 113ZCA: Publication of decisions on administrative penalties](sections/0113zca-publication-of-decisions-on-administrative-penalties.md)
 
 *Other matters*
 
@@ -693,13 +707,14 @@
 > Heading: inserted, on 1 October 2001, by section 62 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 - [Section 228: Breach of conditions or requirements](sections/0228-breach-of-conditions-or-requirements.md)
-- [Section 229: Obstructing fishery officers](sections/0229-obstructing-fishery-officers.md)
+- [Section 229: Obstructing fishery officers or high seas fishery inspectors](sections/0229-obstructing-fishery-officers-or-high-seas-fishery-inspectors.md)
 - [Section 230: Neglect or refusal to supply particulars, and improper divulging of information](sections/0230-neglect-or-refusal-to-supply-particulars-and-improper-divulging-of-inf.md)
 - [Section 231: Knowingly making false statement or using false document to obtain benefit](sections/0231-knowingly-making-false-statement-or-using-false-document-to-obtain-ben.md)
 - [Section 232: Buying, selling, or possessing fish contrary to Act](sections/0232-buying-selling-or-possessing-fish-contrary-to-act.md)
 - [Section 233: Knowingly acting in contravention of Act to obtain a benefit](sections/0233-knowingly-acting-in-contravention-of-act-to-obtain-a-benefit.md)
 - [Section 234: Using hazardous substance to catch or destroy fish](sections/0234-using-hazardous-substance-to-catch-or-destroy-fish.md)
 - [Section 235: Knowingly permitting premises to be used for offence against Act](sections/0235-knowingly-permitting-premises-to-be-used-for-offence-against-act.md)
+- [Section 235A: Assisting, etc, IUU-listed vessel](sections/0235a-assisting-etc-iuu-listed-vessel.md)
 
 *Proceedings, defences, etc*
 

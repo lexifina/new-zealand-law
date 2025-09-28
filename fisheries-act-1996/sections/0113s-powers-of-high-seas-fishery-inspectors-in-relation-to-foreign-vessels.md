@@ -1,6 +1,6 @@
 # Section 113S: Powers of high seas fishery inspectors in relation to foreign vessels
 
-- **(1)** A high seas fishery inspector may, for the purpose of ensuring compliance with international conservation and management measures adopted by a global, regional, or subregional fisheries organisation or arrangement of which New Zealand is a member or in which New Zealand is a participant, board and inspect a vessel in an area of the high seas that is covered by that organisation or arrangement, or in New Zealand fisheries waters, if—
+- **(1)** A high seas fishery inspector may, for the purpose of ensuring compliance with international conservation and management measures adopted by a notified global, regional, or subregional fisheries organisation or arrangement of which New Zealand is a member or in which New Zealand is a participant, board and inspect a vessel in an area of the high seas that is covered by that organisation or arrangement, or in New Zealand fisheries waters, if—
 
   - **(a)** the vessel is not registered under the Ship Registration Act 1992; and
 
@@ -19,4 +19,5 @@
 ## History
 
 - Section 113S: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113S(1): amended, on 29 September 2025, by section 39 of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 113S(1)﻿(b)﻿(ii): substituted, on 1 October 2004, by section 39 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

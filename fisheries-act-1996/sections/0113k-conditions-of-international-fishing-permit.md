@@ -1,6 +1,6 @@
-# Section 113K: Conditions of high seas fishing permit
+# Section 113K: Conditions of international fishing permit
 
-- **(1)** A high seas fishing permit may be subject to such conditions as the chief executive considers appropriate, including conditions relating to the following matters:
+- **(1)** An international fishing permit may be subject to such conditions as the chief executive considers appropriate, including conditions relating to the following matters:
 
   - **(a)** the areas in which fishing or transportation is authorised:
 
@@ -36,19 +36,25 @@
 
   - **(q)** the disposal of fish, aquatic life, and seaweed:
 
-  - **(r)** measures to give effect to international conservation and management measures.
+  - **(r)** measures to give effect to international conservation and management measures that have been adopted by a notified global, regional, or subregional fisheries organisation or arrangement.
 
-- **(2)** The chief executive may from time to time, by written notice to the holder of a high seas fishing permit, amend, add to, or revoke any conditions of the permit with effect from the date specified in the notice.
+- **(2)** The chief executive may from time to time, by written notice to the holder of an international fishing permit, amend, add to, or revoke any conditions of the permit with effect from the date specified in the notice.
 
 - **(3)** If the chief executive considers it expedient to do so, the chief executive may—
 
-  - **(a)** require the high seas fishing permit holder to surrender the permit; and
+  - **(a)** require the international fishing permit holder to surrender the permit; and
 
   - **(b)** replace that permit with a new permit containing new conditions.
 
-- **(4)** A condition imposed on a high seas fishing permit under this section is not invalid merely because the condition is more restrictive or more onerous than any conditions that are or may be imposed on fishing by any regulations made under this Act.
+- **(4)** A condition imposed on an international fishing permit under this section is not invalid merely because the condition is more restrictive or more onerous than any conditions that are or may be imposed on fishing by any regulations made under this Act.
 
 ## History
 
 - Section 113K: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113K heading: amended, on 29 September 2025, by section 32(1) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113K(1): amended, on 29 September 2025, by section 32(2) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 113K(1)﻿(n): replaced, on 1 November 2022, by section 7 of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 113K(1)﻿(r): amended, on 29 September 2025, by section 32(3) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113K(2): amended, on 29 September 2025, by section 32(4) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113K(3)﻿(a): amended, on 29 September 2025, by section 32(5) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113K(4): amended, on 29 September 2025, by section 32(4) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).

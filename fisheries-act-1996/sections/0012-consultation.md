@@ -1,6 +1,6 @@
 # Section 12: Consultation
 
-- **(1)** Before doing anything under any of sections 11(1), 11(4), 11A(1), 13(1), 13(4), 13(7) , 14(1), 14(3), 14(6), 14B(1), 15(1), and 15(2) or recommending the making of an Order in Council under section 13(9) or section 14(8) or section 14A(1), the Minister shall—
+- **(1)** Before doing anything under any of sections 11(1), 11(4), 11A(1), 13(1), 13(4), 13(7), 14(1), 14(3), 14(6), 14B(1), 15(1), and 15(2) or recommending the making of an Order in Council under section 13(9) or section 14(8) or section 14A(1), the Minister shall—
 
   - **(a)** consult with such persons or organisations as the Minister considers are representative of those classes of persons having an interest in the stock or the effects of fishing on the aquatic environment in the area concerned, including Maori, environmental, commercial, and recreational interests; and
 

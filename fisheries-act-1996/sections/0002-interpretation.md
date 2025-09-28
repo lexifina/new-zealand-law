@@ -40,6 +40,8 @@
 
   **beach cast seaweed** means seaweed of any species that is unattached and cast ashore
 
+  **beneficial owner** has the meaning set out in section 113BA
+
   **best available information** means the best information that, in the particular circumstances, is available without unreasonable cost, effort, or time
 
   **biological diversity** means the variability among living organisms, including diversity within species, between species, and of ecosystems
@@ -58,9 +60,13 @@
 
   - **(b)** for the purposes of sections 72 and 75, includes—
 
-    - **(i)** a person who holds a high seas fishing permit; and
+    - **(i)** a person who holds an international fishing permit for the high seas; and
 
-    - **(ii)** a person using a New Zealand ship who, in the judgment of the chief executive, holds a valid authority from a foreign country to take highly migratory species in the national fisheries jurisdiction of that foreign country
+    - **(ii)** a person using a New Zealand ship who—
+
+      - **(A)** holds an international fishing permit for taking a highly migratory species in the national fisheries jurisdiction of a foreign country; and
+
+      - **(B)** in the judgement of the chief executive, holds a valid authority from the foreign country to take the highly migratory species in that national fisheries jurisdiction
 
   **commercial fishing** means taking fish, aquatic life, or seaweed in circumstances where a fishing permit is required by section 89
 
@@ -139,6 +145,8 @@
   - **(a)** of a species specified in the fish farmer's registration or licence under the Freshwater Fish Farming Regulations 1983 for the site concerned; and
 
   - **(b)** that was not acquired in breach of section 192A
+
+  **final IUU vessel list** has the meaning set out in section 113B
 
   **financial year** means a period of 12 months commencing on 1 July and ending with 30 June
 
@@ -270,10 +278,6 @@
 
   **high seas fishery inspector** means a person who is a high seas fishery inspector under section 113Q
 
-  **high seas fishing permit** means a permit issued under section 113H
-
-  **High Seas Permit Register** means the High Seas Permit Register kept under section 98(1)﻿(c)
-
   **highly migratory species** means a species or stock listed in Schedule 4B
 
   **holder**, in relation to any permit, authority, approval, permission, licence, or certificate, means the person to whom the permit, authority, approval, permission, licence, or certificate has been issued, granted, or given; and **holds** and **held** have corresponding meanings
@@ -309,6 +313,10 @@
   **international fisheries organisation** means an organisation or arrangement that is defined as a global, regional, or sub-regional fisheries organisation or arrangement under section 113B
 
   **international fisheries organisation management measure** means a measure that is within the definition of international conservation and management measures in section 113B
+
+  **international fishing permit** means a permit issued under section 113H
+
+  **International Fishing Permit Register** means the International Fishing Permit Register kept under section 98(1)﻿(c)
 
   **kaitiakitanga** means the exercise of guardianship; and, in relation to any fisheries resources, includes the ethic of stewardship based on the nature of the resources, as exercised by the appropriate tangata whenua in accordance with tikanga Maori
 
@@ -639,9 +647,11 @@
 - Section 2(1) *asset-holding company*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 2(1) *authorised stock*: repealed, on 1 October 2004, by section 3(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) *beach cast seaweed*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *beneficial owner*: inserted, on 29 September 2025, by section 4(1) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 2(1) *chief executive*: amended, on 9 September 1999, by section 2(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *coastal marine area* and *coastal permit*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2(1) *commercial fisher*: substituted, on 1 October 2004, by section 3(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 2(1) *commercial fisher* paragraph (b): replaced, on 29 September 2025, by section 4(2) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 2(1) *conservation services*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *court*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2(1) *customary marine title group*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -652,6 +662,7 @@
 - Section 2(1) *dredge oyster*: inserted, on 1 April 1998, by section 3(1) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1) *exclusive economic zone of New Zealand* or *exclusive economic zone*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) *farmed fish*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 2(1) *final IUU vessel list*: inserted, on 29 September 2025, by section 4(1) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 2(1) *financial year*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *fish farm*: substituted, on 1 January 2005, by section 4(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 2(1) *fish farmer*: substituted, on 1 January 2005, by section 4(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
@@ -675,8 +686,8 @@
 - Section 2(1) *harvestable spat*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 2(1) *high seas*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 2(1) *high seas fishery inspector*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 2(1) *high seas fishing permit*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 2(1) *High Seas Permit Register*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 2(1) *high seas fishing permit*: repealed, on 29 September 2025, by section 4(3)﻿(a) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 2(1) *High Seas Permit Register*: repealed, on 29 September 2025, by section 4(3)﻿(b) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 2(1) *highly migratory species*: inserted, on 1 October 2004, by section 3(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) *individual catch entitlement*: repealed, on 1 October 2004, by section 3(5) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) *individual transferable quota* paragraph (b): substituted, on 9 September 1999, by section 2(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -687,6 +698,8 @@
 - Section 2(1) *internal waters of New Zealand*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) *international fisheries organisation*: inserted, on 1 October 2004, by section 3(6) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) *international fisheries organisation management measure*: inserted, on 1 October 2004, by section 3(6) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 2(1) *international fishing permit*: inserted, on 29 September 2025, by section 4(1) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 2(1) *International Fishing Permit Register*: inserted, on 29 September 2025, by section 4(1) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 2(1) *long-term viability*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *mandated iwi organisation*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 2(1) *multi-species stock*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

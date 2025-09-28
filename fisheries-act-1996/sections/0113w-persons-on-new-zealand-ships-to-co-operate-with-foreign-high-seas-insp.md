@@ -1,6 +1,6 @@
 # Section 113W: Persons on New Zealand ships to co-operate with foreign high seas inspectors
 
-- **(1)** The master of a ship must co-operate with a foreign high seas inspector appointed by a participating State that is a member of or participant in a global, regional, or subregional fisheries organisation or arrangement where—
+- **(1)** The master of a ship must co-operate with a foreign high seas inspector appointed by a participating State that is a member of or participant in a notified global, regional, or subregional fisheries organisation or arrangement where—
 
   - **(a)** the ship—
 
@@ -12,7 +12,7 @@
 
   - **(c)**
 
-- **(2)** The master of a ship must co-operate with a foreign high seas inspector appointed in relation to an area covered by a global, regional, or subregional fisheries organisation or arrangement where—
+- **(2)** The master of a ship must co-operate with a foreign high seas inspector appointed in relation to an area covered by a notified global, regional, or subregional fisheries organisation or arrangement where—
 
   - **(a)** the ship—
 
@@ -45,6 +45,8 @@
 ## History
 
 - Section 113W: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113W(1): amended, on 29 September 2025, by section 44 of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 113W(1)﻿(b): amended, on 1 October 2004, by section 40(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 113W(1)﻿(c): repealed, on 1 October 2004, by section 40(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 113W(2): amended, on 29 September 2025, by section 44 of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 113W(2)﻿(ba): inserted, on 1 October 2004, by section 40(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

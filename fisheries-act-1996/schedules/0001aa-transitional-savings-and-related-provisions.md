@@ -200,6 +200,44 @@ The repeal of the Fisheries Act 1983 does not affect the operation of provisions
 
 > Schedule 1AA clause 8: inserted, on 1 November 2022, by section 20(a) of the Fisheries Amendment Act 2022 (2022 No 56).
 
+### Part 4: Provisions relating to Fisheries (International Fishing and Other Matters) Amendment Act 2025
+
+> Schedule 1AA Part 4: inserted, on 29 September 2025, by section 60(a) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+
+## 9: Meaning of commencement
+
+In this Part, **commencement** means the date on which this Part comes into force.
+
+> Schedule 1AA clause 9: inserted, on 29 September 2025, by section 60(a) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+
+## 10: Existing high seas fishing permits continue as international fishing permits
+
+- **(1)** An existing high seas fishing permit continues as an international fishing permit for the high seas.
+
+- **(2)** The permit is subject to the same terms and conditions, and the same expiry date, as applied immediately before commencement.
+
+- **(3)** In this clause, **existing high seas fishing permit** means a high seas fishing permit that was in effect immediately before commencement.
+
+> Schedule 1AA clause 10: inserted, on 29 September 2025, by section 60(a) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+
+## 11: Review against decisions made under delegated authority
+
+Section 94(2) to (4) does not apply to a review that is started before commencement in relation to a high seas fishing permit.
+
+> Schedule 1AA clause 11: inserted, on 29 September 2025, by section 60(a) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+
+## 12: Applications for high seas fishing permits
+
+This Act as in force immediately before commencement continues to apply to an application for a high seas fishing permit that is made before commencement.
+
+> Schedule 1AA clause 12: inserted, on 29 September 2025, by section 60(a) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+
+## 13: High Seas Permit Register continues as International Fishing Permit Register
+
+The High Seas Permit Register, as it is immediately before commencement, continues as the International Fishing Permit Register.
+
+> Schedule 1AA clause 13: inserted, on 29 September 2025, by section 60(a) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+
 ## History
 
 - Schedule 1AA: inserted, on 17 December 2016, by section 50 of the Statutes Amendment Act 2016 (2016 No 104).

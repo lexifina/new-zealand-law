@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18):
+Part 1
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 Natural and Built Environment Act 2023 (2023 No 46): section 805(2)
@@ -40,7 +43,7 @@ Part 1
 
 Overseas Investment Amendment Act 2021 (2021 No 17): section 38
 
-Secondary Legislation Act 2021 (2021 No 7): section 3
+Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Public Service Act 2020 (2020 No 40): section 135
 
@@ -120,7 +123,7 @@ Fisheries Act 1996 Amendment Act 2008
 
 Fisheries Amendment Act (No 2) 2008
 
-Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Fisheries (Schedule 6) Order (No 2) 2008
 
@@ -128,17 +131,17 @@ Fisheries Amendment Act 2008
 
 Fisheries (Schedule 6) Order 2008
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Fisheries (Amalgamation of Quota Management Areas) Order 2007
 
 Fisheries (Schedules 2, 5, 6, and 8) Order 2007
 
-Insolvency Act 2006 (2006 No 55): section 445
+Insolvency Act 2006 (2006 No 55): section 445
 
 Fisheries (Schedule 6) Order 2006
 
-Summary Proceedings Amendment Act 2006 (2006 No 13): section 33
+Summary Proceedings Amendment Act 2006 (2006 No 13): section 33
 
 Fisheries (Stocks Determined Not to be Subject to Quota Management System) Notice 2005 (SR 2005/349): clause 5
 
@@ -146,7 +149,7 @@ Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 
 
 Fisheries (Schedules 2 and 6) Order 2005
 
-Overseas Investment Act 2005 (2005 No 82): sections 73, 75
+Overseas Investment Act 2005 (2005 No 82): sections 73, 75
 
 Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2005 (SR 2005/15): clause 7(1)﻿(b)
 
@@ -158,7 +161,7 @@ Fisheries (Schedule 9A) Order 2004
 
 Fisheries Amendment Act (No 3) 2004
 
-Maori Fisheries Act 2004 (2004 No 78): section 214
+Maori Fisheries Act 2004 (2004 No 78): section 214
 
 Fisheries Amendment Act (No 3) 2004
 
@@ -168,7 +171,7 @@ Fisheries Amendment Act 2004
 
 Fisheries (Schedule 6) Order 2004
 
-Gambling Act 2003 (2003 No 51): section 374
+Gambling Act 2003 (2003 No 51): section 374
 
 Fisheries (Schedules 5A and 6) Order 2003
 
@@ -184,9 +187,9 @@ Fisheries Act Commencement Order 2002
 
 Fisheries (Schedules 2, 5A, and 6) Order 2002
 
-Sentencing Act 2002 (2002 No 9): section 186
+Sentencing Act 2002 (2002 No 9): section 186
 
-Human Rights Amendment Act 2001 (2001 No 96): section 70(1)
+Human Rights Amendment Act 2001 (2001 No 96): section 70(1)
 
 Fisheries (Schedule 5A) Order 2001
 
@@ -194,7 +197,7 @@ Fisheries Act Commencement Order (No 2) 2001
 
 Fisheries Amendment Act 2001
 
-Fishing Industry Board Repeal Act 2001 (2001 No 34): section 5(2)
+Fishing Industry Board Repeal Act 2001 (2001 No 34): section 5(2)
 
 Fisheries (Remedial Issues) Amendment Act 2001
 
@@ -202,11 +205,11 @@ Fisheries Act Commencement Order 2001
 
 Fisheries Act Commencement Order 2000
 
-Employment Relations Act 2000 (2000 No 24): section 240
+Employment Relations Act 2000 (2000 No 24): section 240
 
 Fisheries Amendment Act 2000
 
-Hauraki Gulf Marine Park Act 2000 (2000 No 1): section 12
+Hauraki Gulf Marine Park Act 2000 (2000 No 1): section 12
 
 Fisheries Act 1996 Commencement Order 1999
 
@@ -216,9 +219,9 @@ Fisheries Act 1996 Amendment Act 1999
 
 Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94): section 8(1)
 
-Interpretation Act 1999 (1999 No 85): section 38(1)
+Interpretation Act 1999 (1999 No 85): section 38(1)
 
-Ngāi Tahu Claims Settlement Act 1998 (1998 No 97): sections 310, 311
+Ngāi Tahu Claims Settlement Act 1998 (1998 No 97): sections 310, 311
 
 Fisheries Act Commencement Order 1998
 
@@ -232,12 +235,12 @@ Fisheries Act Commencement Order 1997
 
 Fisheries Act Commencement Order (No 2) 1996
 
-Resource Management Amendment Act 1996 (1996 No 160): section 6(2)﻿(a)
+Resource Management Amendment Act 1996 (1996 No 160): section 6(2)﻿(a)
 
 Fisheries Act Commencement Order 1996
 
 Fisheries Act 1996 (1996 No 88): section 79(7), 79A(10)
 
-Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): section 5(4)
+Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): section 5(4)
 
-Public Finance Act 1989 (1989 No 44): section 65R(3)
+Public Finance Act 1989 (1989 No 44): section 65R(3)

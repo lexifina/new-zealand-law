@@ -8,7 +8,7 @@
 
     - **(ii)** boarding and inspection procedures established as provided in Article 21.2 of the Agreement; and
 
-  - **(b)** the chief executive receives a report from the inspector stating that there is evidence that the ship has taken or transported fish, aquatic life, or seaweed in contravention of international conservation and management measures.
+  - **(b)** the chief executive receives a report from the inspector stating that there is evidence that the ship has taken or transported fish, aquatic life, or seaweed in contravention of international conservation and management measures that have been adopted by a notified global, regional, or subregional fisheries organisation or arrangement.
 
 - **(2)** If the chief executive authorises the foreign high seas inspector to investigate under Article 21.6(b) of the Fish Stocks Agreement,—
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 113X: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113X(1)﻿(b): amended, on 29 September 2025, by section 45 of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
