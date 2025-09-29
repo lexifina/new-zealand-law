@@ -22,10 +22,11 @@ A parenting agreement to which section 81A(2)﻿(c) relates must include, withou
 
   - **(iii)** participate in any treatment or counselling required to address any mental health or substance abuse issues identified; and
 
-  - **(iv)** attend any programmes identified in her management plan; and
+  - **(iv)** attend any programmes identified in her case management plan; and
 
   - **(v)** co-operate in a planned separation from the child when the placement ends.
 
 ## History
 
 - Section 81B: inserted, on 19 September 2011, by section 5 of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+- Section 81B(d)﻿(iv): amended, on 30 September 2025, by section 19 of the Corrections Amendment Act 2024 (2024 No 41).

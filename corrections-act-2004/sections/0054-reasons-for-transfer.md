@@ -12,7 +12,7 @@
 
   - **(c)** to place that prisoner in a prison closer to his or her family:
 
-  - **(d)** to respond to the needs of that prisoner, as identified in the management plan:
+  - **(d)** to respond to the needs of that prisoner, as identified in the case management plan:
 
   - **(e)** to ensure the safety of that prisoner or any other person:
 
@@ -51,3 +51,7 @@
   - **(c)** the desirability of ensuring that the prisoner is detained at a location as close as is practicable to his or her family.
 
 - **(5)** A decision by the chief executive to transfer a prisoner must be made in the prescribed manner.
+
+## History
+
+- Section 54(1)﻿(d): amended, on 30 September 2025, by section 13 of the Corrections Amendment Act 2024 (2024 No 41).

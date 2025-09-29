@@ -109,7 +109,7 @@
 
 - [Section 49: Prisoners must be assessed on reception and have needs addressed](sections/0049-prisoners-must-be-assessed-on-reception-and-have-needs-addressed.md)
 - [Section 50: Prisoners' use of time](sections/0050-prisoners-use-of-time.md)
-- [Section 51: Management plans](sections/0051-management-plans.md)
+- [Section 51: Case management plans](sections/0051-case-management-plans.md)
 - [Section 52: Rehabilitative programmes](sections/0052-rehabilitative-programmes.md)
 
 *Transfer of prisoners*
