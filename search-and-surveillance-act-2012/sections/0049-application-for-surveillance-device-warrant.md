@@ -4,7 +4,7 @@
 
   - **(a)** the name of the applicant:
 
-  - **(b)** the provision authorising the making of an application for a search warrant in respect of the suspected offence:
+  - **(b)** the provision authorising the making of an application for a search warrant in respect of the suspected offence (*see* section 51(a)﻿(i)):
 
   - **(c)** the grounds on which the application is made:
 
@@ -33,3 +33,7 @@
   - **(a)** a constable; or
 
   - **(b)** an enforcement officer employed or engaged by a law enforcement agency that has been approved by an Order in Council made under section 50.
+
+## History
+
+- Section 49(1)﻿(b): amended, on 1 October 2025, by section 7 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).

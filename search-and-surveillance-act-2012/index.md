@@ -200,16 +200,107 @@
 
 #### Subpart 2: Production orders
 
-- [Section 70: Interpretation](sections/0070-interpretation.md)
+- [Section 70: Meaning of document](sections/0070-meaning-of-document.md)
 - [Section 71: Enforcement officer may apply for production order](sections/0071-enforcement-officer-may-apply-for-production-order.md)
 - [Section 72: Conditions for making production order](sections/0072-conditions-for-making-production-order.md)
 - [Section 73: Other provisions that apply to production order applications](sections/0073-other-provisions-that-apply-to-production-order-applications.md)
 - [Section 74: Issuing officer may make production order](sections/0074-issuing-officer-may-make-production-order.md)
 - [Section 75: Form and content of production order](sections/0075-form-and-content-of-production-order.md)
+- [Section 75A: Production orders against network operators relating to traffic data, etc](sections/0075a-production-orders-against-network-operators-relating-to-traffic-data-e.md)
 - [Section 76: Duration of production order](sections/0076-duration-of-production-order.md)
-- [Section 77: Other provisions applying to production orders](sections/0077-other-provisions-applying-to-production-orders.md)
+- [Section 77: Other provisions that apply to production orders](sections/0077-other-provisions-that-apply-to-production-orders.md)
 - [Section 78: Documents produced under production order](sections/0078-documents-produced-under-production-order.md)
 - [Section 79: Copy of retained document to be given](sections/0079-copy-of-retained-document-to-be-given.md)
+
+#### Subpart 2A: Preservation directions
+
+> Subpart 2A: inserted, on 1 October 2025, by section 19 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+> Heading: inserted, on 1 October 2025, by section 19 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+> Heading: inserted, on 1 October 2025, by section 19 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+> Heading: inserted, on 1 October 2025, by section 19 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+> Heading: inserted, on 1 October 2025, by section 19 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+> Heading: inserted, on 1 October 2025, by section 19 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+> Heading: inserted, on 1 October 2025, by section 19 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+> Heading: inserted, on 1 October 2025, by section 19 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+> Heading: inserted, on 1 October 2025, by section 19 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+> Heading: inserted, on 1 October 2025, by section 19 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+> Heading: inserted, on 1 October 2025, by section 19 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+> Heading: inserted, on 1 October 2025, by section 19 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+> Heading: inserted, on 1 October 2025, by section 19 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+
+*Interpretation*
+
+- [Section 79A: Interpretation](sections/0079a-interpretation.md)
+
+*Applications for preservation directions*
+
+- [Section 79B: Enforcement officer may apply for preservation direction](sections/0079b-enforcement-officer-may-apply-for-preservation-direction.md)
+- [Section 79C: Form and content of application](sections/0079c-form-and-content-of-application.md)
+- [Section 79D: Applications made orally](sections/0079d-applications-made-orally.md)
+
+*Preservation directions: making, duration, and other matters*
+
+- [Section 79E: Conditions for making preservation direction](sections/0079e-conditions-for-making-preservation-direction.md)
+- [Section 79F: Commissioner may make preservation direction](sections/0079f-commissioner-may-make-preservation-direction.md)
+- [Section 79G: Form and content of preservation direction](sections/0079g-form-and-content-of-preservation-direction.md)
+- [Section 79H: Preservation directions against network operators relating to traffic data, etc](sections/0079h-preservation-directions-against-network-operators-relating-to-traffic.md)
+- [Section 79I: Duration of preservation direction](sections/0079i-duration-of-preservation-direction.md)
+
+*Reviews*
+
+- [Section 79J: Right of review](sections/0079j-right-of-review.md)
+- [Section 79K: How review must be conducted](sections/0079k-how-review-must-be-conducted.md)
+- [Section 79L: Notice, etc, to be given after review is completed](sections/0079l-notice-etc-to-be-given-after-review-is-completed.md)
+
+*Invalidity*
+
+- [Section 79M: When preservation direction is invalid](sections/0079m-when-preservation-direction-is-invalid.md)
+
+*Retention, copying, etc, of produced record of pathway information*
+
+- [Section 79N: Record of pathway information produced under preservation direction](sections/0079n-record-of-pathway-information-produced-under-preservation-direction.md)
+
+*Offences*
+
+- [Section 79O: Failing to comply with preservation direction](sections/0079o-failing-to-comply-with-preservation-direction.md)
+- [Section 79P: False application for preservation direction](sections/0079p-false-application-for-preservation-direction.md)
+- [Section 79Q: Disclosing matters relating to preservation direction](sections/0079q-disclosing-matters-relating-to-preservation-direction.md)
+- [Section 79R: Chief executive to give written notice for section 79Q(4)﻿(g)](sections/0079r-chief-executive-to-give-written-notice-for-section-79q-4-g.md)
+
+*Immunities*
+
+- [Section 79S: Immunities relating to functions of Commissioner and reviewers](sections/0079s-immunities-relating-to-functions-of-commissioner-and-reviewers.md)
+- [Section 79T: Immunities relating to obtaining or executing preservation directions](sections/0079t-immunities-relating-to-obtaining-or-executing-preservation-directions.md)
+
+*Effect of court proceedings*
+
+- [Section 79U: Effect of court proceedings](sections/0079u-effect-of-court-proceedings.md)
+
+*Service of documents*
+
+- [Section 79V: Service of preservation directions and notices](sections/0079v-service-of-preservation-directions-and-notices.md)
+
+*Retention of documents*
+
+- [Section 79W: New Zealand Police to retain applications and related documents](sections/0079w-new-zealand-police-to-retain-applications-and-related-documents.md)
+- [Section 79X: Documents to be retained by other applicants to whom preservation direction is issued](sections/0079x-documents-to-be-retained-by-other-applicants-to-whom-preservation-dire.md)
+
+*Annual reporting*
+
+- [Section 79Y: Annual reporting by Commissioner](sections/0079y-annual-reporting-by-commissioner.md)
 
 #### Subpart 3: Police and Customs officer powers to search in relation to delivery under section 12 of Misuse of Drugs Amendment Act 1978
 
@@ -225,6 +316,127 @@
 - [Section 86: Things that can be done to facilitate rub-down search](sections/0086-things-that-can-be-done-to-facilitate-rub-down-search.md)
 - [Section 87: Rub-down search may include visual examination](sections/0087-rub-down-search-may-include-visual-examination.md)
 - [Section 88: Warrantless search of arrested or detained person](sections/0088-warrantless-search-of-arrested-or-detained-person.md)
+
+### Part 3A: Preservation directions relating to foreign investigations or proceedings
+
+> Part 3A: inserted, on 1 October 2025, by section 20 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+
+#### Subpart 1: Interpretation
+
+> Subpart 1: inserted, on 1 October 2025, by section 20 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+- [Section 88A: Interpretation](sections/0088a-interpretation.md)
+
+#### Subpart 2: Applications for preservation directions
+
+> Subpart 2: inserted, on 1 October 2025, by section 20 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+- [Section 88B: Constable to apply for preservation direction requested by foreign enforcement authority](sections/0088b-constable-to-apply-for-preservation-direction-requested-by-foreign-enf.md)
+- [Section 88C: Form and content of application](sections/0088c-form-and-content-of-application.md)
+
+#### Subpart 3: Preservation directions: making, initial duration, and other matters
+
+> Subpart 3: inserted, on 1 October 2025, by section 20 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+- [Section 88D: Commissioner to make preservation direction](sections/0088d-commissioner-to-make-preservation-direction.md)
+- [Section 88E: Form and content](sections/0088e-form-and-content.md)
+- [Section 88F: Preservation directions against network operators relating to traffic data, etc](sections/0088f-preservation-directions-against-network-operators-relating-to-traffic.md)
+- [Section 88G: Initial duration of preservation direction](sections/0088g-initial-duration-of-preservation-direction.md)
+
+#### Subpart 4: Consequences if responsible constable believes that requested preservation direction would prejudice investigation, etc
+
+> Subpart 4: inserted, on 1 October 2025, by section 20 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+- [Section 88H: Foreign enforcement authority to be informed and other consequences of belief](sections/0088h-foreign-enforcement-authority-to-be-informed-and-other-consequences-of.md)
+
+#### Subpart 5: Renewal of preservation directions
+
+> Subpart 5: inserted, on 1 October 2025, by section 20 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+- [Section 88I: Application for renewal](sections/0088i-application-for-renewal.md)
+- [Section 88J: Granting of application](sections/0088j-granting-of-application.md)
+- [Section 88K: Period for which preservation direction continues in force](sections/0088k-period-for-which-preservation-direction-continues-in-force.md)
+- [Section 88L: Updated version of preservation direction must be issued](sections/0088l-updated-version-of-preservation-direction-must-be-issued.md)
+
+#### Subpart 6: Continuation and revocation: effect of requests and applications under Mutual Assistance in Criminal Matters Act 1992
+
+> Subpart 6: inserted, on 1 October 2025, by section 20 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+- [Section 88M: Preservation direction to continue: request for assistance by production order](sections/0088m-preservation-direction-to-continue-request-for-assistance-by-productio.md)
+- [Section 88N: Whole or partial revocation of preservation direction](sections/0088n-whole-or-partial-revocation-of-preservation-direction.md)
+
+#### Subpart 7: Reviews
+
+> Subpart 7: inserted, on 1 October 2025, by section 20 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+- [Section 88O: Right of review](sections/0088o-right-of-review.md)
+- [Section 88P: How review must be conducted](sections/0088p-how-review-must-be-conducted.md)
+- [Section 88Q: Notice, etc, to be given after review is completed](sections/0088q-notice-etc-to-be-given-after-review-is-completed.md)
+
+#### Subpart 8: Invalidity, offences, and immunities, etc
+
+> Subpart 8: inserted, on 1 October 2025, by section 20 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+> Heading: inserted, on 1 October 2025, by section 20 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+> Heading: inserted, on 1 October 2025, by section 20 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+> Heading: inserted, on 1 October 2025, by section 20 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+> Heading: inserted, on 1 October 2025, by section 20 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+> Heading: inserted, on 1 October 2025, by section 20 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+> Heading: inserted, on 1 October 2025, by section 20 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+> Heading: inserted, on 1 October 2025, by section 20 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+> Heading: inserted, on 1 October 2025, by section 20 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+> Heading: inserted, on 1 October 2025, by section 20 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+
+*Invalidity*
+
+- [Section 88R: When preservation direction is invalid](sections/0088r-when-preservation-direction-is-invalid.md)
+
+*Copying, etc, of produced record of pathway information*
+
+- [Section 88S: Pathway information produced under preservation direction](sections/0088s-pathway-information-produced-under-preservation-direction.md)
+
+*Offences relating to disclosure*
+
+- [Section 88T: Definitions for sections 88U to 88W](sections/0088t-definitions-for-sections-88u-to-88w.md)
+- [Section 88U: Offences](sections/0088u-offences.md)
+- [Section 88V: When section 88U ceases to apply to affected person](sections/0088v-when-section-88u-ceases-to-apply-to-affected-person.md)
+- [Section 88W: Notice for section 88U(5): when section 88U(2) partially lifted](sections/0088w-notice-for-section-88u-5-when-section-88u-2-partially-lifted.md)
+
+*Other offences*
+
+- [Section 88X: Failing to comply with preservation direction](sections/0088x-failing-to-comply-with-preservation-direction.md)
+- [Section 88Y: False application for preservation direction or renewal](sections/0088y-false-application-for-preservation-direction-or-renewal.md)
+
+*Immunities*
+
+- [Section 88Z: Immunities relating to functions of Commissioner and reviewers](sections/0088z-immunities-relating-to-functions-of-commissioner-and-reviewers.md)
+- [Section 88ZA: Immunities relating to obtaining, renewing, or executing preservation direction](sections/0088za-immunities-relating-to-obtaining-renewing-or-executing-preservation-di.md)
+
+*Effect of court proceedings*
+
+- [Section 88ZB: Effect of court proceedings](sections/0088zb-effect-of-court-proceedings.md)
+
+*Service of documents*
+
+- [Section 88ZC: Service of preservation directions, notices, etc](sections/0088zc-service-of-preservation-directions-notices-etc.md)
+
+*Retention of documents*
+
+- [Section 88ZD: New Zealand Police to retain applications and related documents](sections/0088zd-new-zealand-police-to-retain-applications-and-related-documents.md)
+
+*Annual reporting*
+
+- [Section 88ZE: Annual reporting by Commissioner](sections/0088ze-annual-reporting-by-commissioner.md)
 
 ### Part 4: General provisions in relation to search, surveillance, and inspection powers
 
@@ -424,6 +636,8 @@
 - [Section 177: Offences relating to stopping vehicles](sections/0177-offences-relating-to-stopping-vehicles.md)
 - [Section 178: Offence of failing to carry out obligations in relation to computer system search](sections/0178-offence-of-failing-to-carry-out-obligations-in-relation-to-computer-sy.md)
 - [Section 179: Offence to disclose information acquired through search or surveillance](sections/0179-offence-to-disclose-information-acquired-through-search-or-surveillanc.md)
+- [Section 179A: Disclosing that surveillance device warrant has been issued](sections/0179a-disclosing-that-surveillance-device-warrant-has-been-issued.md)
+- [Section 179B: Application for prohibition on disclosure to be lifted](sections/0179b-application-for-prohibition-on-disclosure-to-be-lifted.md)
 
 #### Subpart 10: Miscellaneous
 

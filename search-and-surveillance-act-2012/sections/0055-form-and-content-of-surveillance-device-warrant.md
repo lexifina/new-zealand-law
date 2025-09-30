@@ -18,7 +18,7 @@
 
   - **(a)** the name of the Judge issuing the warrant and the date of issue:
 
-  - **(b)** the provision authorising the making of an application for a search warrant in respect of the suspected offence:
+  - **(b)** the provision authorising the making of an application for a search warrant in respect of the suspected offence (*see* section 51(a)﻿(i)):
 
   - **(c)** the type of surveillance device the use of which the warrant authorises:
 
@@ -28,11 +28,7 @@
 
   - **(f)** that an enforcement officer carrying out the activities authorised by the warrant may use any assistance that is reasonable in the circumstances:
 
-  - **(g)** that an enforcement officer who, while carrying out the activities authorised by the warrant, obtains the content of a telecommunication may direct the relevant network operator to provide call associated data (as defined in section 3 of the Telecommunications (Interception Capability and Security) Act 2013) that is—
-
-    - **(i)** a document within the meaning of section 70; and
-
-    - **(ii)** related to that telecommunication:
+  - **(g)** that an enforcement officer who, while carrying out the activities authorised by the warrant, obtains the content of a telecommunication may direct the relevant network operator to provide traffic data that is related to that telecommunication and stored in the ordinary course of business:
 
   - **(h)** that, subject to section 45, an enforcement officer carrying out the activities authorised by the warrant may do any or all of the following, using any force that is reasonable in the circumstances to do so, in order to install, maintain, or remove the surveillance device, or to access and use electricity to power the surveillance device:
 
@@ -48,5 +44,5 @@
 
 ## History
 
-- Section 55(3)﻿(g): amended, on 13 November 2018, by section 40 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
-- Section 55(3)﻿(g): amended, on 11 May 2014, by section 123 of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
+- Section 55(3)﻿(b): amended, on 1 October 2025, by section 8(1) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Section 55(3)﻿(g): replaced, on 1 October 2025, by section 8(2) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).

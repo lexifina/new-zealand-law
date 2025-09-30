@@ -86,8 +86,6 @@ Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Re
 
 Building Amendment Act 2019 (2019 No 27): section 34
 
-Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48): section 40
-
 Family Violence Act 2018 (2018 No 46): section 259(1)
 
 Maritime Powers Extension Act 2018 (2018 No 38):
@@ -134,8 +132,6 @@ Road User Charges Amendment Act 2014 (2014 No 23): section 16
 Fair Trading Amendment Act 2013 (2013 No 143): section 41(2)
 
 Non-bank Deposit Takers Act 2013 (2013 No 104): section 92(2)
-
-Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): section 123
 
 Psychoactive Substances Act 2013 (2013 No 53): sections 108, 110(1)
 

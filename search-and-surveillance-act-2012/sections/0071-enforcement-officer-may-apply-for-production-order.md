@@ -14,10 +14,24 @@
 
   - **(e)** a description of the documents for which production is sought:
 
-  - **(f)** the facts relied on to show reasonable grounds to believe the documents sought are in the possession or under the control of the person against whom the order is sought:
+  - **(f)**
 
   - **(g)** whether the person against whom the order is made should be required to produce,—
 
     - **(i)** on 1 occasion only, those documents for which production is sought that are in his or her possession or under his or her control when the order is made; or
 
-    - **(ii)** on an ongoing basis, those documents for which production is sought that are in his or her possession or under his or her control at the time the order is made, and those documents for which production is sought and that come into his or her possession or come under his or her control at any time while the order is in force.
+    - **(ii)** on an ongoing basis, those documents for which production is sought that are in his or her possession or under his or her control at the time the order is made, and those documents for which production is sought and that come into his or her possession or come under his or her control at any time while the order is in force:
+
+  - **(h)** if the documents are sought to be produced on 1 occasion only, the facts relied on to show reasonable grounds to believe that those documents are in the possession or under the control of the person against whom the order is sought:
+
+  - **(i)** if the documents are sought to be produced on an ongoing basis, the facts relied on to show reasonable grounds to believe that those documents—
+
+    - **(i)** are in the possession or under the control of the person against whom the order is sought; or
+
+    - **(ii)** will come into that person’s possession or under their control while the order is in force (if made and in force for the period sought).
+
+## History
+
+- Section 71(2)﻿(f): repealed, on 1 October 2025, by section 12(1) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Section 71(2)﻿(h): inserted, on 1 October 2025, by section 12(2) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Section 71(2)﻿(i): inserted, on 1 October 2025, by section 12(2) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
