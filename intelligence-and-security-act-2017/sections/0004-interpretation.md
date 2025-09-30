@@ -34,7 +34,7 @@ In this Act, unless the context otherwise requires,—
 
 **employee**, in relation to an intelligence and security agency, means a person employed in any capacity in that agency
 
-**financial year** means a period of 12 months commencing on 1 July and ending with 30 June
+**financial year** means a period of 12 months commencing on 1 July and ending with 30 June
 
 **foreign organisation** means—
 

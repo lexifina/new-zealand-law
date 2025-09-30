@@ -2,7 +2,7 @@
 
 A review of the intelligence and security agencies and this Act must, in accordance with the terms of reference specified under section 236(3)﻿(a), be—
 
-- **(a)** commenced as soon as practicable on or after 1 July 2021; and
+- **(a)** commenced as soon as practicable on or after 1 July 2021; and
 
 - **(b)** afterwards, held at intervals not shorter than 5 years and not longer than 7 years.
 

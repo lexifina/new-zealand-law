@@ -28,7 +28,7 @@ In this subpart, unless the context otherwise requires,—
 
     - **(F)** billing information and records:
 
-    - **(G)** call associated data (within the meaning of section 3 of the Telecommunications (Interception Capability and Security) Act 2013):
+    - **(G)** traffic data (within the meaning of section 3AB of the Telecommunications (Interception Capability and Security) Act 2013):
 
     - **(H)** device-related information:
 
@@ -84,6 +84,6 @@ In this subpart, unless the context otherwise requires,—
 
 ## History
 
-- Section 144 *business records* paragraph (a)﻿(i)﻿(G): amended, on 13 November 2018, by section 40 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 144 *business records* paragraph (a)﻿(i)﻿(G): amended, on 1 October 2025, by section 57 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 144 *telecommunication*: replaced, on 13 November 2018, by section 40 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 144 *telecommunications network operator*: amended, on 13 November 2018, by section 40 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).

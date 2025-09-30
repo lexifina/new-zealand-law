@@ -1,6 +1,6 @@
 # Section 2: Commencement
 
-- **(1)** The following provisions come into force on 1 April 2017:
+- **(1)** The following provisions come into force on 1 April 2017:
 
   - **(a)** section 4, in relation to the definition of **intelligence and security agency**:
 
