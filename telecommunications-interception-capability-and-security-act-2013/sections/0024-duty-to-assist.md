@@ -20,9 +20,9 @@
 
     - **(i)** identify and intercept telecommunications without intercepting telecommunications that are not authorised to be intercepted under the warrant or lawful authority; and
 
-    - **(ii)** obtain call associated data relating to telecommunications (other than telecommunications that are not authorised to be intercepted under the warrant or lawful authority); and
+    - **(ii)** obtain traffic data relating to telecommunications (other than telecommunications that are not authorised to be intercepted under the warrant or lawful authority); and
 
-    - **(iii)** obtain call associated data and the content of telecommunications (other than telecommunications that are not authorised to be intercepted under the warrant or lawful authority) in a useable format; and
+    - **(iii)** obtain traffic data and the content of telecommunications (other than telecommunications that are not authorised to be intercepted under the warrant or lawful authority) in a useable format; and
 
     - **(iv)** carry out the interception of telecommunications unobtrusively, without unduly interfering with any telecommunications, and in a manner that protects the privacy of telecommunications that are not authorised to be intercepted under the warrant or lawful authority; and
 
@@ -59,3 +59,8 @@
     - **(ii)** the surveillance agency executing the warrant or lawful authority.
 
 - **(8)** Nothing in this section affects the application of the common law defence of foreign state compulsion to a service provider outside New Zealand.
+
+## History
+
+- Section 24(3)﻿(b)﻿(ii): amended, on 1 October 2025, by section 53 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Section 24(3)﻿(b)﻿(iii): amended, on 1 October 2025, by section 53 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).

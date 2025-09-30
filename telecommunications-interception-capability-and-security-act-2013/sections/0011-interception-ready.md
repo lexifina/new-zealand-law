@@ -6,7 +6,7 @@
 
   - **(b)** must reserve 1 or more network interfaces (that is, delivery ports) to which interception equipment can connect in order to deliver intercepted telecommunications to the surveillance agency; and
 
-  - **(c)** must reserve, for each reserved interface referred to in paragraph (b), sufficient bandwidth to deliver intercepted telecommunications content and call associated data to the relevant surveillance agency; and
+  - **(c)** must reserve, for each reserved interface referred to in paragraph (b), sufficient bandwidth to deliver intercepted telecommunications content and traffic data to the relevant surveillance agency; and
 
   - **(d)** when presented with an interception warrant or any other lawful interception authority must, free of charge,—
 
@@ -19,3 +19,7 @@
   - **(e)** must, when compliance with the Act is required to be tested, comply with paragraphs (a) to (d).
 
 - **(2)** A network operator referred to in section 13 or 14 is not eligible for reimbursement under section 115 if the network operator's network or service was intercept ready only.
+
+## History
+
+- Section 11(1)﻿(c): amended, on 1 October 2025, by section 52 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).

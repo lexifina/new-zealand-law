@@ -8,30 +8,6 @@
 
   **authorised person** means any person authorised to execute or assist in the execution of an interception warrant or other lawful interception authority
 
-  **call associated data**, in relation to a telecommunication,—
-
-  - **(a)** means information—
-
-    - **(i)** that is generated as a result of the making of the telecommunication (whether or not the telecommunication is sent or received successfully); and
-
-    - **(ii)** that identifies the origin, direction, destination, or termination of the telecommunication; and
-
-  - **(b)** includes, without limitation, any of the following information:
-
-    - **(i)** the number from which the telecommunication originates:
-
-    - **(ii)** the number to which the telecommunication is sent:
-
-    - **(iii)** if the telecommunication is diverted from one number to another number, those numbers:
-
-    - **(iv)** the time at which the telecommunication is sent:
-
-    - **(v)** the duration of the telecommunication:
-
-    - **(vi)** if the telecommunication is generated from a mobile telephone, the point at which the telecommunication first enters a network; but
-
-  - **(c)** does not include the content of the telecommunication
-
   **chief executive** means a person occupying the position of chief executive, by whatever name called, or the person who performs substantially the same function
 
   **classified security information** has the meaning given by section 3A
@@ -74,7 +50,7 @@
 
   **interception warrant** means—
 
-  - **(a)** a warrant issued under section 53 of the Search and Surveillance Act 2012:
+  - **(a)** a surveillance device warrant issued under section 53 of the Search and Surveillance Act 2012 or subpart 6 of Part 3 of the Mutual Assistance in Criminal Matters Act 1992; or
 
   - **(b)** an intelligence warrant issued under Part 4 of the Intelligence and Security Act 2017
 
@@ -109,28 +85,6 @@
   - **(a)** the design, build, or operation of a public telecommunications network; or
 
   - **(b)** any interconnection to or between public telecommunications networks in New Zealand or with telecommunications networks overseas
-
-  **number**—
-
-  - **(a)** means the address used by a network operator or a telecommunications service for the purposes of—
-
-    - **(i)** directing a telecommunication to its intended destination; and
-
-    - **(ii)** identifying the origin of a telecommunication; and
-
-  - **(b)** includes, without limitation, any of the following:
-
-    - **(i)** a telephone number:
-
-    - **(ii)** a mobile telephone number:
-
-    - **(iii)** a unique identifier for a telecommunication device (for example, an electronic serial number or a Media Access Control address):
-
-    - **(iv)** a user account identifier:
-
-    - **(v)** an Internet Protocol address:
-
-    - **(vi)** an email address
 
   **other lawful interception authority**—
 
@@ -210,6 +164,8 @@
 
   **telephone device** means any terminal device capable of being used for transmitting or receiving any communications over a network designed for the transmission of voice frequency communication
 
+  **traffic data** has the meaning given in section 3AB
+
   **wholesale network service** means a service, other than an infrastructure-level service or a purely resold telecommunications service, that—
 
   - **(a)** is provided by a network operator (**network operator A**) only to 1 or more other network operators; and
@@ -220,15 +176,19 @@
 
 ## History
 
+- Section 3(1) *call associated data*: repealed, on 1 October 2025, by section 49(1) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 3(1) *classified information*: repealed, on 28 November 2023, by section 47 of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 3(1) *classified security information*: inserted, on 28 November 2023, by section 47 of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 3(1) *Director*: replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 3(1) *interception warrant*: replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 3(1) *interception warrant* paragraph (a): replaced, on 1 October 2025, by section 49(3) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 3(1) *Minister responsible for the Government Communications Security Bureau*: amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 3(1) *network*: inserted, on 13 November 2018, by section 40 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 3(1) *number*: repealed, on 1 October 2025, by section 49(1) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 3(1) *other lawful interception authority*: replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 3(1) *telecommunication*: inserted, on 13 November 2018, by section 40 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 3(1) *telecommunication link*: inserted, on 13 November 2018, by section 40 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 3(1) *telecommunications service*: inserted, on 13 November 2018, by section 40 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 3(1) *telephone device*: inserted, on 13 November 2018, by section 40 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 3(1) *traffic data*: inserted, on 1 October 2025, by section 49(2) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 3(2): repealed, on 13 November 2018, by section 40 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).

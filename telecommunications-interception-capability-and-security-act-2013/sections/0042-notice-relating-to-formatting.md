@@ -1,6 +1,6 @@
 # Section 42: Notice relating to formatting
 
-- **(1)** The Minister may determine the format in which call associated data and the content of a telecommunication must be able to be obtained under an interception warrant or any other lawful interception authority.
+- **(1)** The Minister may determine the format in which traffic data and the content of a telecommunication must be able to be obtained under an interception warrant or any other lawful interception authority.
 
 - **(2)** Before making a determination under subsection (1), the Minister must consult the telecommunications industry by—
 
@@ -20,6 +20,7 @@
 
 ## History
 
+- Section 42(1): amended, on 1 October 2025, by section 54 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 42(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 42(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 42(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

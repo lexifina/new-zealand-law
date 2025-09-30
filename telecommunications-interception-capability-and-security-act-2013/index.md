@@ -14,6 +14,7 @@
 
 - [Section 3: Interpretation](sections/0003-interpretation.md)
 - [Section 3A: Meaning of classified security information](sections/0003a-meaning-of-classified-security-information.md)
+- [Section 3AB: Meaning of traffic data](sections/0003ab-meaning-of-traffic-data.md)
 - [Section 3B: Transitional, savings, and related provisions](sections/0003b-transitional-savings-and-related-provisions.md)
 - [Section 4: Act binds the Crown](sections/0004-act-binds-the-crown.md)
 
