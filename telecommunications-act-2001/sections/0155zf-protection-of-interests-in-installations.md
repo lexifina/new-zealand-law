@@ -4,7 +4,7 @@
 
   - **(a)** it is fixed to, or installed under or over, land that is not owned by the FTTP service provider or network operator; and
 
-  - **(b)** the service provider or network operator carried out the installation after 1 July 2012; and
+  - **(b)** the service provider or network operator carried out the installation after 1 July 2012; and
 
   - **(c)** the FTTP service provider or network operator entered the property and carried out the installation after obtaining the required consents or entered the property under this subpart; and
 

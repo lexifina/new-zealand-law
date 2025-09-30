@@ -18,11 +18,11 @@
 
   - **(b)** do not apply to any contract arrangement or understanding in respect of UFB 2 that is entered into more than 2 years after the date on which this subsection comes into force.
 
-- **(3)** The authorisations must be treated as if they were authorisations granted by the Commerce Commission under section 58(1), (2), (5), and (6) of the Commerce Act 1986.
+- **(3)** The authorisations must be treated as if they were authorisations granted by the Commerce Commission under section 58(1), (2), (5), and (6) of the Commerce Act 1986.
 
-- **(4)** Sections 65 and 91 to 97 of the Commerce Act 1986 do not apply to the authorisations.
+- **(4)** Sections 65 and 91 to 97 of the Commerce Act 1986 do not apply to the authorisations.
 
-- **(5)** The effect of the authorisations is the same as that stated in section 58A(1) and (2) of the Commerce Act 1986.
+- **(5)** The effect of the authorisations is the same as that stated in section 58A(1) and (2) of the Commerce Act 1986.
 
 ## History
 

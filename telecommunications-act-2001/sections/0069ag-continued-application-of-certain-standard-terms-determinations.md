@@ -36,7 +36,7 @@
 
   - **(a)** the prices that apply are the year 5 prices specified in the determination; and
 
-  - **(b)** those prices increase or decrease (as appropriate) by an annual CPI adjustment on 16 December in each year (starting on 16 December 2020).
+  - **(b)** those prices increase or decrease (as appropriate) by an annual CPI adjustment on 16 December in each year (starting on 16 December 2020).
 
 - **(7)** On and after the copper review date for a service referred to in subsection (1) or (4),—
 

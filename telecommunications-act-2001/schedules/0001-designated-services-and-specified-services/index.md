@@ -35,7 +35,7 @@
 | *Initial pricing principle applicable before 1 January 2020*: |  | Benchmarking against prices for similar services in comparable countries that use a forward-looking cost-based pricing method |
 | *Final pricing principle applicable before 1 January 2020*: |  | TSLRIC |
 | *Initial pricing principle applicable on and after 1 January 2020* |  | The prices that applied as at 1 January 2020 under Schedule 2 of the Commission’s standard terms determination for Chorus’s unbundled bitstream access backhaul service, with an annual CPI adjustment applied on 1 January in each year |
-| *Final pricing principle applicable on and after 1 January 2020* |  | The prices that applied as at 1 January 2020 under Schedule 2 of the Commission’s standard terms determination for Chorus’s unbundled bitstream access backhaul service, with an annual CPI adjustment applied on 1 January in each year |
+| *Final pricing principle applicable on and after 1 January 2020* |  | The prices that applied as at 1 January 2020 under Schedule 2 of the Commission’s standard terms determination for Chorus’s unbundled bitstream access backhaul service, with an annual CPI adjustment applied on 1 January in each year |
 | *Requirement referred to in section 45 or final pricing principle*: |  | Nil |
 | *Additional matters that must be considered regarding application of section 18*: |  | Nil |
 | *Chorus's unbundled copper local loop network co-location* |  |  |
@@ -47,8 +47,8 @@
 | *Limits on access principles*: |  | The limits set out in clause 6 and the additional limit of the interests of other service providers who are co-located in the relevant facilities |
 | *Initial pricing principle applicable before 1 January 2020*: |  | Benchmarking against prices for similar services in comparable countries that use a forward-looking cost-based pricing method |
 | *Final pricing principle applicable before 1 January 2020*: |  | TSLRIC |
-| *Initial pricing principle applicable on and after 1 January 2020* |  | The prices that applied as at 1 January 2020 under Schedule 2 of the Commission’s standard terms determination for Chorus’s unbundled copper local loop network co-location service, with an annual CPI adjustment applied on 1 January in each year |
-| *Final pricing principle applicable on and after 1 January 2020* |  | The prices that applied as at 1 January 2020 under Schedule 2 of the Commission’s standard terms determination for Chorus’s unbundled copper local loop network co-location service, with an annual CPI adjustment applied on 1 January in each year |
+| *Initial pricing principle applicable on and after 1 January 2020* |  | The prices that applied as at 1 January 2020 under Schedule 2 of the Commission’s standard terms determination for Chorus’s unbundled copper local loop network co-location service, with an annual CPI adjustment applied on 1 January in each year |
+| *Final pricing principle applicable on and after 1 January 2020* |  | The prices that applied as at 1 January 2020 under Schedule 2 of the Commission’s standard terms determination for Chorus’s unbundled copper local loop network co-location service, with an annual CPI adjustment applied on 1 January in each year |
 | *Requirement referred to in section 45 or final pricing principle*: |  | Nil |
 | *Additional matters that must be considered regarding application of section 18*: |  | Nil |
 | *Chorus's unbundled copper local loop network backhaul (telephone exchange to interconnect point)* |  |  |
@@ -60,8 +60,8 @@
 | *Limits on access principles*: |  | The limits set out in clause 6 |
 | *Initial pricing principle applicable before 1 January 2020*: |  | Benchmarking against prices for similar services in comparable countries that use a forward-looking cost-based pricing method |
 | *Final pricing principle applicable before 1 January 2020*: |  | TSLRIC |
-| *Initial pricing principle applicable on and after 1 January 2020* |  | The prices that applied as at 1 January 2020 under Schedule 2 of the Commission’s standard terms determination for Chorus’s unbundled copper local loop network backhaul (telephone exchange to interconnect point) service, with an annual CPI adjustment applied on 1 January in each year |
-| *Final pricing principle applicable on and after 1 January 2020* |  | The prices that applied as at 1 January 2020 under Schedule 2 of the Commission’s standard terms determination for Chorus’s unbundled copper local loop network backhaul (telephone exchange to interconnect point) service, with an annual CPI adjustment applied on 1 January in each year |
+| *Initial pricing principle applicable on and after 1 January 2020* |  | The prices that applied as at 1 January 2020 under Schedule 2 of the Commission’s standard terms determination for Chorus’s unbundled copper local loop network backhaul (telephone exchange to interconnect point) service, with an annual CPI adjustment applied on 1 January in each year |
+| *Final pricing principle applicable on and after 1 January 2020* |  | The prices that applied as at 1 January 2020 under Schedule 2 of the Commission’s standard terms determination for Chorus’s unbundled copper local loop network backhaul (telephone exchange to interconnect point) service, with an annual CPI adjustment applied on 1 January in each year |
 | *Requirement referred to in section 45 or final pricing principle*: |  | Nil |
 | *Additional matters that must be considered regarding application of section 18*: |  | Nil |
 | *Chorus's unbundled copper low frequency service* |  |  |

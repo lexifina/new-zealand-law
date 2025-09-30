@@ -22,7 +22,7 @@
 
   - **(d)** reporting obligations of a UFB partner or an LFC that relate to the matters specified in paragraphs (a) to (c).
 
-- **(6)** A UFB partner or an LFC may, on 1 July of each year (starting on 1 July 2020), apply an annual CPI adjustment to a maximum price continued by subclause (5)﻿(b).
+- **(6)** A UFB partner or an LFC may, on 1 July of each year (starting on 1 July 2020), apply an annual CPI adjustment to a maximum price continued by subclause (5)﻿(b).
 
 - **(7)** In this clause,—
 

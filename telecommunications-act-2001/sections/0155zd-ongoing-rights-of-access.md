@@ -2,7 +2,7 @@
 
 - **(1)** The rights of access given by this section are for an FTTP service provider or a network operator to,—
 
-  - **(a)** for an indefinite period, re-enter property to perform any act or operation necessary for the purpose of inspecting, maintaining, repairing, or upgrading all or any part of a fibre-to-the-premises access network that the service provider or network operator owns and that was installed (whether by the service provider or network operator who owns the fibre-to-the-premises network at the time of the re-entry or a previous owner) at any time after 1 July 2012; and
+  - **(a)** for an indefinite period, re-enter property to perform any act or operation necessary for the purpose of inspecting, maintaining, repairing, or upgrading all or any part of a fibre-to-the-premises access network that the service provider or network operator owns and that was installed (whether by the service provider or network operator who owns the fibre-to-the-premises network at the time of the re-entry or a previous owner) at any time after 1 July 2012; and
 
   - **(b)** for the period described in subsection (1A), re-enter property to—
 

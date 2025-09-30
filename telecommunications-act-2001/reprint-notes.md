@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39): section 57
+
 Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11):
 Part 22
 
@@ -86,4 +88,4 @@ Crimes Amendment Act 2003 (2003 No 39): section 35
 
 Local Government Act 2002 (2002 No 84): section 262
 
-Telecommunications Act 2001 (2001 No 103): section 65(1)﻿(a)
+Telecommunications Act 2001 (2001 No 103): section 65(1)﻿(a)

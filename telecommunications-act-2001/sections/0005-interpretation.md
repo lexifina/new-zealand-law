@@ -116,7 +116,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** means a Telecom residential line (other than a party line or a second line) that was an active connection on 20 December 2001; and
 
-- **(b)** to avoid doubt, includes any such line that has been replaced or altered since 20 December 2001
+- **(b)** to avoid doubt, includes any such line that has been replaced or altered since 20 December 2001
 
 **existing works**—
 
@@ -166,7 +166,7 @@ In this Act, unless the context otherwise requires,—
 
 **implementation date** means the later of—
 
-- **(a)** 1 January 2020; and
+- **(a)** 1 January 2020; and
 
 - **(b)** any date specified by the Minister in accordance with clause 9 of Part 2 of Schedule 1AA
 
@@ -366,7 +366,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(d)** if 1 January in any year falls on a Friday, the following Monday; and
 
-- **(e)** if 1 January in any year falls on a Saturday or a Sunday, the following Monday and Tuesday; and
+- **(e)** if 1 January in any year falls on a Saturday or a Sunday, the following Monday and Tuesday; and
 
 - **(f)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday
 

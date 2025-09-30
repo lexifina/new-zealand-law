@@ -6,7 +6,7 @@ The following standard access principles apply to designated access services and
 
 - **(b)** *principle 2*: the service must be supplied to a standard that is consistent with international best practice:
 
-- **(c)** *principle 3:* the access provider must provide the service on terms and conditions (excluding price) that are consistent with those terms and conditions on which the access provider provides the service to itself:
+- **(c)** *principle 3*: the access provider must provide the service on terms and conditions (excluding price) that are consistent with those terms and conditions on which the access provider provides the service to itself:
 
 - **(d)** *principle 4*: the access provider must, if requested, provide an access seeker with information about a designated access service or specified service at the same level of detail, and within the same time frame, that the access provider would provide that information had it been requested by one of its own business units.
 

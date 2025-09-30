@@ -42,15 +42,15 @@
 
   **specified date** means,—
 
-  - **(a)** in relation to UFB 1 LFCs, 1 January 2020, unless paragraph (c) applies; and
+  - **(a)** in relation to UFB 1 LFCs, 1 January 2020, unless paragraph (c) applies; and
 
-  - **(b)** in relation to UFB 2 LFCs, 1 January 2026; and
+  - **(b)** in relation to UFB 2 LFCs, 1 January 2026; and
 
   - **(c)** in relation to UFB 1 LFCs that win contracts for UFB 2,—
 
-    - **(i)** 1 January 2020 for the UFB 1 part of the relevant network; and
+    - **(i)** 1 January 2020 for the UFB 1 part of the relevant network; and
 
-    - **(ii)** 1 January 2026 for the UFB 2 part of the relevant network
+    - **(ii)** 1 January 2026 for the UFB 2 part of the relevant network
 
   **UFB 1** has the same meaning as in paragraph (a) of the definition of UFB initiative.
 

@@ -12,7 +12,7 @@
 
     - **(i)** the financial year as defined in section 5; or
 
-    - **(ii)** if the person has a different accounting period, the relevant period for that person, provided that the financial statements are for a period of 12 consecutive months ending not more than 6 months before 30 June in the year preceding financial year A; and
+    - **(ii)** if the person has a different accounting period, the relevant period for that person, provided that the financial statements are for a period of 12 consecutive months ending not more than 6 months before 30 June in the year preceding financial year A; and
 
   - **(b)** any further information specified by the Commission for the purpose of enabling it to verify the telecommunications revenue of that person for the year preceding financial year A; and
 

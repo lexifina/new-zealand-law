@@ -1,6 +1,6 @@
 # Section 69AB: Specified fibre areas
 
-- **(1)** The Commission must, before 1 January 2020 and at least annually thereafter, carry out an assessment to determine the geographic areas in which a specified fibre service is available to end-users.
+- **(1)** The Commission must, before 1 January 2020 and at least annually thereafter, carry out an assessment to determine the geographic areas in which a specified fibre service is available to end-users.
 
 - **(2)** The Commission must, by public notice, declare an area to be a specified fibre area if the Commission determines in an assessment under subsection (1) that a specified fibre service is available to end-users in the area.
 

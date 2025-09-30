@@ -10,7 +10,7 @@ In this subpart, unless the context otherwise requires,—
 
 - **(a)** has the same meaning as in section 2(1) of the Electricity Act 1992; and
 
-- **(b)** includes works comprising fibre optic cable installed on existing works before 1 December 2016 and used or intended to be used in connection with the conveyance of electricity (for example, fibre optic cable installed for the purposes of monitoring and ensuring control of the electricity network)
+- **(b)** includes works comprising fibre optic cable installed on existing works before 1 December 2016 and used or intended to be used in connection with the conveyance of electricity (for example, fibre optic cable installed for the purposes of monitoring and ensuring control of the electricity network)
 
 **fibre optic works**—
 

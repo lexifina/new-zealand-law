@@ -28,4 +28,4 @@
 - Section 69XJ(2)﻿(a): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 69XJ(3): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 69XJ(4): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 69XJ(4): editorial change made by the PCO, on 29 October 2024, under sections 86(1) and 87(l)﻿(i) of the Legislation Act 2019 (2019 No 58).
+- Section 69XJ(4): editorial change made by the PCO, on 29 October 2024, under sections 86(1) and 87(l)﻿(i) of the Legislation Act 2019 (2019 No 58).
