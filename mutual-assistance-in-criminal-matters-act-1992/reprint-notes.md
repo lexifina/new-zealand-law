@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39):
+Part 1 subpart 2
+
 Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6):
 Part 2 subpart 2
 

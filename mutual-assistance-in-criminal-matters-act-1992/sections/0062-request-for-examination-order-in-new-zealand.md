@@ -2,7 +2,7 @@
 
 - **(1)** A foreign country may request the Attorney-General to make an application for the issue of an examination order in New Zealand.
 
-- **(2)** After a request is made, the Attorney-General may authorise the Commissioner to make an application under section 106 of the Criminal Proceeds (Recovery) Act 2009 if the Attorney-General is satisfied—
+- **(2)** After a request is made, the Attorney-General may authorise the Commissioner to make an application under section 106 of the Criminal Proceeds (Recovery) Act 2009 for an examination order under section 107 of that Act if the Attorney-General is satisfied—
 
   - **(a)** that the request relates to a criminal investigation that relates to—
 
@@ -19,3 +19,4 @@
 ## History
 
 - Section 62: substituted, on 1 December 2009, by section 10 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 62(2): amended, on 1 October 2025, by section 45 of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).

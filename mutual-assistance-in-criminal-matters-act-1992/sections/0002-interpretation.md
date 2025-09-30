@@ -8,6 +8,8 @@
 
   **Commissioner** means the Commissioner of Police
 
+  **constable** has the same meaning as in section 4 of the Policing Act 2008
+
   **convention country** means any foreign country that is a party to a convention referred to in column 1 of the table in the Schedule
 
   **criminal investigation** means,—
@@ -26,7 +28,7 @@
 
   **document** has the same meaning as in section 5(1) of the Criminal Proceeds (Recovery) Act 2009
 
-  **examination order** means an order issued under section 107 of the Criminal Proceeds (Recovery) Act 2009
+  **evidential material** has the same meaning as in section 3(1) of the Search and Surveillance Act 2012
 
   **financial institution** has the same meaning as in section 3 of the Financial Transactions Reporting Act 1996
 
@@ -88,6 +90,12 @@
 
   **forfeiture order** has the same meaning as in section 5(1) of the Criminal Proceeds (Recovery) Act 2009
 
+  **highly restricted surveillance** means—
+
+  - **(a)** surveillance by means of an interception device; or
+
+  - **(b)** trespass surveillance other than by means of a tracking device
+
   **instrument forfeiture order** has the same meaning as in section 5(1) of the Criminal Proceeds (Recovery) Act 2009
 
   **instrument of crime**,—
@@ -95,6 +103,8 @@
   - **(a)** in relation to Part 2, has the same meaning as in section 5(1) of the Criminal Proceeds (Recovery) Act 2009; and
 
   - **(b)** in relation to Part 3, means any property used, wholly or in part, to commit or facilitate the commission of a foreign qualifying forfeiture offence
+
+  **interception device** has the same meaning as in section 3(1) of the Search and Surveillance Act 2012
 
   **Judge** means a Judge of the High Court
 
@@ -111,8 +121,6 @@
   **prisoner** means a person who is for the time being in the legal custody of any person under the Corrections Act 2004
 
   **process** means any summons, warrant, order, or other document issued out of any court, or by any Judge, Master, District Court Judge, Justice, Community Magistrate, or Registrar
-
-  **production order** means an order made under section 105 of the Criminal Proceeds (Recovery) Act 2009
 
   **profit forfeiture order** has the same meaning as in section 5(1) of the Criminal Proceeds (Recovery) Act 2009
 
@@ -150,6 +158,8 @@
 
     - **(ii)** there are reasonable grounds to suspect that it is transnational in nature (as defined in articles 3(2) and 18(1) of that convention) and involves an organised criminal group (as defined in article 2(a) of that convention)
 
+  **surveillance device** has the same meaning as in section 3(1) of the Search and Surveillance Act 2012
+
   **tainted property**,—
 
   - **(a)** in relation to Part 2, has the same meaning as in section 5(1) of the Criminal Proceeds (Recovery) Act 2009; and
@@ -168,7 +178,13 @@
 
       - **(B)** directly or indirectly derived from more than 1 activity if at least 1 of those activities is a significant foreign criminal activity
 
-  **unlawfully benefited from significant foreign criminal activity** means a person has knowingly, directly or indirectly, derived a benefit from significant foreign criminal activity (whether or not the person deriving the benefit undertook or was involved in the significant foreign criminal activity).
+  **tracking device** has the same meaning as in section 3(1) of the Search and Surveillance Act 2012
+
+  **trespass surveillance** has the same meaning as in section 3(1) of the Search and Surveillance Act 2012
+
+  **unlawfully benefited from significant foreign criminal activity** means a person has knowingly, directly or indirectly, derived a benefit from significant foreign criminal activity (whether or not the person deriving the benefit undertook or was involved in the significant foreign criminal activity)
+
+  **visual surveillance device** has the same meaning as in section 3(1) of the Search and Surveillance Act 2012.
 
 - **(2)** A reference in this Act to criminal proceedings or a criminal investigation includes proceedings or investigations into the following matters:
 
@@ -212,10 +228,12 @@
 
 - Section 2(1) *assets forfeiture order*: inserted, on 1 December 2009, by section 5(1) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(1) *Commissioner*: inserted, on 1 December 2009, by section 5(2) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) *constable*: inserted, on 1 October 2025, by section 29(1) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 2(1) *convention country*: inserted, on 1 March 1999, by section 2 of the Mutual Assistance in Criminal Matters Amendment Act 1998 (1998 No 15).
 - Section 2(1) *convention country*: amended, on 18 June 2002, by section 3(1) of the Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
 - Section 2(1) *document*: substituted, on 1 December 2009, by section 5(2) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
-- Section 2(1) *examination order*: inserted, on 1 December 2009, by section 5(2) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) *evidential material*: inserted, on 1 October 2025, by section 29(1) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Section 2(1) *examination order*: repealed, on 1 October 2025, by section 29(2) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 2(1) *financial institution*: substituted, on 1 December 2009, by section 5(2) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(1) *foreign drug-dealing offence*: repealed, on 1 December 2009, by section 5(3) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(1) *foreign forfeiture order*: substituted, on 1 December 2009, by section 5(4) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
@@ -225,8 +243,10 @@
 - Section 2(1) *foreign restraining order*: substituted, on 1 December 2009, by section 5(6) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(1) *foreign serious offence*: repealed, on 1 December 2009, by section 5(7) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(1) *forfeiture order*: substituted, on 1 December 2009, by section 5(9) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) *highly restricted surveillance*: inserted, on 1 October 2025, by section 29(1) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 2(1) *instrument forfeiture order*: inserted, on 1 December 2009, by section 5(9) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(1) *instrument of crime*: inserted, on 1 December 2009, by section 5(9) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) *interception device*: inserted, on 1 October 2025, by section 29(1) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 2(1) *monitoring order*: repealed, on 1 December 2009, by section 5(10) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(1) *pecuniary penalty order*: repealed, on 1 December 2009, by section 5(11) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(1) *penal institution*: repealed, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
@@ -234,7 +254,7 @@
 - Section 2(1) *prisoner*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 2(1) *Proceeds of Crime Act*: repealed, on 1 December 2009, by section 5(12) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(1) *process*: amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 2(1) *production order*: substituted, on 1 December 2009, by section 5(13) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) *production order*: repealed, on 1 October 2025, by section 29(2) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 2(1) *profit forfeiture order*: inserted, on 1 December 2009, by section 5(13) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(1) *property*: substituted, on 1 December 2009, by section 5(14) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(1) *property-tracking document*: repealed, on 1 December 2009, by section 5(14) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
@@ -243,7 +263,11 @@
 - Section 2(1) *serious offence*: repealed, on 1 December 2009, by section 5(15) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(1) *significant criminal activity*: inserted, on 1 December 2009, by section 5(15) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(1) *significant foreign criminal activity*: inserted, on 1 December 2009, by section 5(15) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) *surveillance device*: inserted, on 1 October 2025, by section 29(1) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 2(1) *tainted property*: substituted, on 1 December 2009, by section 5(15) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) *tracking device*: inserted, on 1 October 2025, by section 29(1) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Section 2(1) *trespass surveillance*: inserted, on 1 October 2025, by section 29(1) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 2(1) *unlawfully benefited from significant foreign criminal activity*: added, on 1 December 2009, by section 5(15) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) *visual surveillance device*: inserted, on 1 October 2025, by section 29(1) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 2(2): substituted, on 1 December 2009, by section 5(16) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(6): added, on 18 June 2002, by section 3(3) of the Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
