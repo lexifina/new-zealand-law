@@ -89,13 +89,20 @@
 *Māori wards and Māori constituencies*
 
 - [Section 19Z: Territorial authority or regional council may resolve to establish Māori wards or Māori constituencies](sections/0019z-territorial-authority-or-regional-council-may-resolve-to-establish-mao.md)
-- [Section 19ZA: Public notice of right to demand poll](sections/0019za-public-notice-of-right-to-demand-poll.md) *(repealed)*
-- [Section 19ZB: Electors may demand poll](sections/0019zb-electors-may-demand-poll.md) *(repealed)*
-- [Section 19ZC: Requirements for valid demand](sections/0019zc-requirements-for-valid-demand.md) *(repealed)*
-- [Section 19ZD: Territorial authority or regional council may resolve to hold poll](sections/0019zd-territorial-authority-or-regional-council-may-resolve-to-hold-poll.md) *(repealed)*
-- [Section 19ZE: Limitation on division into Māori wards or Māori constituencies](sections/0019ze-limitation-on-division-into-maori-wards-or-maori-constituencies.md) *(repealed)*
-- [Section 19ZF: Poll of electors](sections/0019zf-poll-of-electors.md) *(repealed)*
-- [Section 19ZG: Effect of poll](sections/0019zg-effect-of-poll.md) *(repealed)*
+- [Section 19ZA: Public notice of right to demand poll](sections/0019za-public-notice-of-right-to-demand-poll.md)
+- [Section 19ZA: Public notice of right to demand poll](sections/0019za-public-notice-of-right-to-demand-poll-part-0001a.md) *(repealed)*
+- [Section 19ZB: Electors may demand poll](sections/0019zb-electors-may-demand-poll.md)
+- [Section 19ZB: Electors may demand poll](sections/0019zb-electors-may-demand-poll-part-0001a.md) *(repealed)*
+- [Section 19ZC: Requirements for valid demand](sections/0019zc-requirements-for-valid-demand.md)
+- [Section 19ZC: Requirements for valid demand](sections/0019zc-requirements-for-valid-demand-part-0001a.md) *(repealed)*
+- [Section 19ZD: Territorial authority or regional council may resolve to hold poll](sections/0019zd-territorial-authority-or-regional-council-may-resolve-to-hold-poll.md)
+- [Section 19ZD: Territorial authority or regional council may resolve to hold poll](sections/0019zd-territorial-authority-or-regional-council-may-resolve-to-hold-poll-part-0001a.md) *(repealed)*
+- [Section 19ZE: Limitation on division into Māori wards or Māori constituencies](sections/0019ze-limitation-on-division-into-maori-wards-or-maori-constituencies.md)
+- [Section 19ZE: Limitation on division into Māori wards or Māori constituencies](sections/0019ze-limitation-on-division-into-maori-wards-or-maori-constituencies-part-0001a.md) *(repealed)*
+- [Section 19ZF: Poll of electors](sections/0019zf-poll-of-electors.md)
+- [Section 19ZF: Poll of electors](sections/0019zf-poll-of-electors-part-0001a.md) *(repealed)*
+- [Section 19ZG: Effect of poll](sections/0019zg-effect-of-poll.md)
+- [Section 19ZG: Effect of poll](sections/0019zg-effect-of-poll-part-0001a.md) *(repealed)*
 - [Section 19ZH: Basis of election of territorial authority and regional council](sections/0019zh-basis-of-election-of-territorial-authority-and-regional-council.md)
 
 *Guidelines*

@@ -28,12 +28,8 @@
 
 - **(6)** This section does not prevent a local authority from directing the conduct of a referendum otherwise than under this section on a matter or proposal referred to in subsection (1), if that referendum is conducted separately from any election or poll.
 
-- **(7)** The result of a referendum conducted as a consequence of a direction under this section is not binding on a local authority—
-
-  - **(a)** in the case of any matter or proposal relating to the division of any district or region into 1 or more Māori wards or Māori constituencies; or
-
-  - **(b)** in any other case, unless the local authority resolves otherwise or an enactment provides otherwise.
+- **(7)** The result of any referendum conducted as a consequence of a direction under this section is not binding on the local authority unless it resolves otherwise or any enactment provides otherwise.
 
 ## History
 
-- Section 9(7): replaced, on 2 March 2021, by section 5 of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
+- Section 9(7): replaced, on 12 October 2025, by section 5 of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
