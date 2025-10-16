@@ -198,7 +198,7 @@
 
 ### Part 7: Miscellaneous provisions
 
-- [Section 81: Advertising hours](sections/0081-advertising-hours.md)
+- [Section 81: Advertising hours](sections/0081-advertising-hours.md) *(repealed)*
 - [Section 82: Regulations](sections/0082-regulations.md) *(repealed)*
 - [Section 83: Amendment to Commerce Act 1986](sections/0083-amendment-to-commerce-act-1986.md) *(repealed)*
 - [Section 84: Amendment to State-Owned Enterprises Amendment Act 1987](sections/0084-amendment-to-state-owned-enterprises-amendment-act-1987.md)
