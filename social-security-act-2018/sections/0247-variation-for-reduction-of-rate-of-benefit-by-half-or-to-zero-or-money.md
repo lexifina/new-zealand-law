@@ -8,7 +8,7 @@
 
   - **(b)** either—
 
-    - **(i)** the benefit or the rate of the benefit is, under any 1 or more of sections 227, 232, 233A, 236, 236A, 236C, and 236D, subject to a reduction (by half or to zero), money management, a suspension, or cancellation (**sanction A**) because of—
+    - **(i)** the benefit or the rate of the benefit is, under any 1 or more of sections 227, 232, 233A, 236, 236A, 236C, 236D, 236F, 236G, 236I, and 236J, subject to a reduction (by half or to zero), money management, a suspension, or cancellation (**sanction A**) because of—
 
       - **(A)** the failure of one spouse or partner (**P**) to comply with 1 or more specified obligations under this Act; or
 
@@ -22,7 +22,7 @@
 
   - **(c)** either—
 
-    - **(i)** the benefit or the rate of the benefit is, under any 1 or more of sections 227, 232, 233A, 236, 236A, 236C, and 236D, subject to a reduction (by half or to zero), money management, a suspension, or cancellation (**sanction B**) because of—
+    - **(i)** the benefit or the rate of the benefit is, under any 1 or more of sections 227, 232, 233A, 236, 236A, 236C, 236D, 236F, 236G, 236I, and 236J, subject to a reduction (by half or to zero), money management, a suspension, or cancellation (**sanction B**) because of—
 
       - **(A)** the failure of the other spouse or partner to comply with 1 or more specified obligations under this Act; or
 
@@ -57,3 +57,5 @@
 ## History
 
 - Section 247: replaced, on 26 May 2025, by section 24(1) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 247(1)﻿(b)﻿(i): amended, on 20 October 2025, by section 24(2) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 247(1)﻿(c)﻿(i): amended, on 20 October 2025, by section 24(2) of the Social Security Amendment Act 2025 (2025 No 25).

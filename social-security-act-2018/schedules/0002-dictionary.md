@@ -336,7 +336,7 @@ In this Act, unless the context otherwise requires,—
 
 **drug test failure** is defined in section 263(1) for the purposes of section 263
 
-**drug-testing obligation**, in sections 236B, 250, 261, 261A, 263, and 418(1)﻿(j), means an obligation under section 146(1)﻿(e) (*see also* sections 265 and 411)
+**drug-testing obligation**, in sections 236B, 236E, 236H, 250, 261, 261A, 263, and 418(1)﻿(j), means an obligation under section 146(1)﻿(e) (*see also* sections 265 and 411)
 
 **employee** is defined in clause 20(5) of Schedule 6 for the purposes of clause 20 of Schedule 6
 
@@ -602,7 +602,11 @@ In this Act, unless the context otherwise requires,—
 
 **institutional care** is defined in section 40(3) for the purposes of subpart 4 of Part 2 (supported living payment)
 
-**job-search activity** means an activity undertaken by a work-tested beneficiary for the purpose of seeking or obtaining employment
+**job-search activity**, for a person (**P**), means an activity undertaken by P—
+
+- **(a)** as a work-tested beneficiary, or under section 261, 261C, or 324; and
+
+- **(b)** to seek or obtain employment (including, without limitation, to help to comply with P’s work-test obligation under section 144(a) to be available for, and take reasonable steps to obtain, suitable employment)
 
 **jobseeker profile** is defined in section 183A(4) for the purposes of sections 183A to 183D
 
@@ -708,11 +712,15 @@ In this Act, unless the context otherwise requires,—
 
 - **(e)** failed to comply with an obligation under section 164 (obligations of young person granted young parent payment)
 
-**non-financial sanction** means a sanction that is either of the following:
+**non-financial sanction** means a sanction that is any of the following:
 
 - **(a)** money management:
 
-- **(b)** community work experience
+- **(b)** community work experience:
+
+- **(c)** report job search:
+
+- **(d)** upskilling
 
 **nurse** is defined in clause 1(4) of Schedule 9 for the purposes of clause 1(3)﻿(b) of Schedule 9
 
@@ -912,6 +920,8 @@ In this Act, unless the context otherwise requires,—
 
 **relevant payment date** is defined in section 71 for the purposes of subpart 11 of Part 2 (winter energy payment), section 220, and Part 8 of Schedule 4
 
+**report job search** means the non-financial sanction with that name imposed under sections 232(2)﻿(a) and 236E
+
 **requested institution** is defined in section 382 for the purposes of subpart 7 of Part 6
 
 **requesting institution** is defined in section 382 for the purposes of subpart 7 of Part 6
@@ -1094,6 +1104,8 @@ In this Act, unless the context otherwise requires,—
 
 **unresolved warrant notice** is defined in section 211 for the purposes of sections 209 and 212
 
+**upskilling** means the non-financial sanction with that name imposed under sections 232(2)﻿(a) and 236H
+
 **veteran’s pension** means a veteran’s pension payable under Part 6 of the Veterans’ Support Act 2014
 
 **violence** is defined in section 193(2) for the purposes of section 193(1)﻿(c)
@@ -1266,6 +1278,8 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *disruption*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
+> Schedule 2 *drug-testing obligation*: amended, on 20 October 2025, by section 63(3) of the Social Security Amendment Act 2025 (2025 No 25).
+
 > Schedule 2 *drug-testing obligation*: amended, on 26 May 2025, by section 63(2)﻿(a) of the Social Security Amendment Act 2025 (2025 No 25).
 
 > Schedule 2 *drug-testing obligation*: amended, on 26 May 2025, by section 63(2)﻿(b) of the Social Security Amendment Act 2025 (2025 No 25).
@@ -1310,6 +1324,8 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *information share child support payment*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
+> Schedule 2 *job-search activity*: replaced, on 20 October 2025, by section 63(4) of the Social Security Amendment Act 2025 (2025 No 25).
+
 > Schedule 2 *jobseeker profile*: inserted, on 26 May 2025, by section 63(1) of the Social Security Amendment Act 2025 (2025 No 25).
 
 > Schedule 2 *liable parent*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
@@ -1326,7 +1342,7 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *NCEA level 2*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
-> Schedule 2 *non-financial sanction*: inserted, on 26 May 2025, by section 63(1) of the Social Security Amendment Act 2025 (2025 No 25).
+> Schedule 2 *non-financial sanction*: replaced, on 20 October 2025, by section 63(5) of the Social Security Amendment Act 2025 (2025 No 25).
 
 > Schedule 2 *offset child support payment*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
@@ -1339,6 +1355,8 @@ In this Act, unless the context otherwise requires,—
 > Schedule 2 *residential care services* paragraph (g): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 > Schedule 2 *responsible department* paragraph (b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+
+> Schedule 2 *report job search*: inserted, on 20 October 2025, by section 63(6) of the Social Security Amendment Act 2025 (2025 No 25).
 
 > Schedule 2 *section 252A notice*: inserted, on 26 May 2025, by section 63(1) of the Social Security Amendment Act 2025 (2025 No 25).
 
@@ -1361,6 +1379,8 @@ In this Act, unless the context otherwise requires,—
 > Schedule 2 *temporary OB or UCB caregiver*: inserted, on 1 July 2021, by section 6 of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 
 > Schedule 2 *UCB beneficiary*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+> Schedule 2 *upskilling*: inserted, on 20 October 2025, by section 63(6) of the Social Security Amendment Act 2025 (2025 No 25).
 
 > Schedule 2 *working day* paragraph (a)﻿(i): amended, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 

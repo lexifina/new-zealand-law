@@ -4,7 +4,7 @@
 
 - **(1)** This section applies if,—
 
-  - **(a)** under any 1 or more of sections 227, 232, 233A, 236, 236A, 236C, and 236D, for a main benefit of a person (**P**) who is a sole parent, the rate of the benefit is reduced to zero, or the benefit is suspended or cancelled; or
+  - **(a)** under any 1 or more of sections 227, 232, 233A, 236, 236A, 236C, 236D, 236F, 236G, 236I, and 236J, for a main benefit of a person (**P**) who is a sole parent, the rate of the benefit is reduced to zero, or the benefit is suspended or cancelled; or
 
   - **(b)** under sections 225 and 227, a sole parent (**P**)—
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 248: replaced, on 26 May 2025, by section 24(1) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 248(1)﻿(a): amended, on 20 October 2025, by section 24(2) of the Social Security Amendment Act 2025 (2025 No 25).

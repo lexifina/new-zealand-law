@@ -1,6 +1,6 @@
 # Section 320: Effect of no longer being subject to work-test or young person obligations
 
-- **(1)** This section applies to a person whose benefit has been suspended, or whose rate of benefit has been reduced (by half or to zero), or who is subject to a non-financial sanction, or who is subject to a 13-week period of non-entitlement to a main benefit, under section 225, 236, 236A, 236B, 237, 270, or 280, if the person—
+- **(1)** This section applies to a person whose benefit has been suspended, or whose rate of benefit has been reduced (by half or to zero), or who is subject to a non-financial sanction, or who is subject to a 13-week period of non-entitlement to a main benefit, under section 225, 236, 236A, 236B, 236E, 236H, 237, 270, or 280, if the person—
 
   - **(a)** ceases to be a work-tested beneficiary (other than because of the imposition of that suspension, reduction, non-financial sanction, or 13-week period); or
 
@@ -22,6 +22,7 @@
 
 ## History
 
+- Section 320(1): amended, on 20 October 2025, by section 46(3) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 320(1): amended, on 26 May 2025, by section 46(1) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 320(1): amended, on 26 May 2025, by section 46(2) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 320(1)﻿(a): amended, on 26 May 2025, by section 46(4) of the Social Security Amendment Act 2025 (2025 No 25).

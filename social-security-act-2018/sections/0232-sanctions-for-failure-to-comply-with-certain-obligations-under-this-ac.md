@@ -4,7 +4,7 @@
 
 - **(2)** The sanction is 1 of the following (in accordance with section 234):
 
-  - **(a)** reduction of the rate of a main benefit or imposition of a non-financial sanction in accordance with sections 236, 236A, and 236B:
+  - **(a)** reduction of the rate of a main benefit or imposition of a non-financial sanction in accordance with sections 236, 236A, 236B, 236E, and 236H:
 
   - **(b)** suspension of a main benefit:
 
@@ -17,5 +17,6 @@
 ## History
 
 - Section 232(2)﻿(a): replaced, on 26 May 2025, by section 13(1) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 232(2)﻿(a): amended, on 20 October 2025, by section 13(2) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 232(3): inserted, on 26 May 2025, by section 13(3) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 232(4): inserted, on 26 May 2025, by section 13(3) of the Social Security Amendment Act 2025 (2025 No 25).

@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to a sanction imposed on a person—
 
-  - **(a)** under section 236, 236A, 236B, 237, or 238 (as applied by section 126); and
+  - **(a)** under section 236, 236A, 236B, 236E, 236H, 237, or 238 (as applied by section 126); and
 
   - **(b)** in respect of—
 
@@ -14,4 +14,5 @@
 
 ## History
 
+- Section 322(1)﻿(a): amended, on 20 October 2025, by section 48(2) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 322(1)﻿(a): amended, on 26 May 2025, by section 48(1) of the Social Security Amendment Act 2025 (2025 No 25).

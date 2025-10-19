@@ -10,6 +10,10 @@
 
     - **(iii)** community work experience imposed on P has effect (*see* section 236B); or
 
+    - **(iiia)** report job search imposed on P has effect (*see* section 236E); or
+
+    - **(iiib)** upskilling imposed on P has effect (*see* section 236H); or
+
     - **(iv)** P’s specified benefit is suspended under section 237; and
 
   - **(b)** P is regranted a specified benefit under section 336.
@@ -23,3 +27,5 @@
 ## History
 
 - Section 239: replaced, on 26 May 2025, by section 21(1) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 239(1)﻿(a)﻿(iiia): inserted, on 20 October 2025, by section 21(2) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 239(1)﻿(a)﻿(iiib): inserted, on 20 October 2025, by section 21(2) of the Social Security Amendment Act 2025 (2025 No 25).

@@ -4,13 +4,17 @@
 
 - **(1)** This section applies to a person (**P**) if P has a first failure, and either—
 
-  - **(a)** P does not meet the eligibility requirements in sections 236A(1)﻿(b) and 236B(1)﻿(b) because—
+  - **(a)** P is ineligible for a non-financial sanction because P does not meet the eligibility requirements in any of the following provisions:
 
-    - **(i)** P is not subject to active case management by MSD; and
+    - **(i)** section 236A(1)﻿(b):
 
-    - **(ii)** P does not have 1 or more dependent children; or
+    - **(ii)** section 236B(1)﻿(b) to (e):
 
-  - **(b)** P does meet the eligibility requirements in sections 236A(1)﻿(b) and 236B(1)﻿(b), and MSD does not impose a non-financial sanction for P’s first failure.
+    - **(iii)** section 236E(1)﻿(b) to (e):
+
+    - **(iv)** section 236H(1)﻿(b) to (d); or
+
+  - **(b)** P is eligible for a non-financial sanction because P meets the eligibility requirements in all or any of the provisions specified in paragraph (a)﻿(i) to (iv), and MSD does not impose a non-financial sanction for P’s first failure.
 
 ### Imposition
 
@@ -18,11 +22,7 @@
 
 ### Effect
 
-- **(3)** If the rate of P’s main benefit is reduced by half under this section, MSD must not, for the first failure of P, do the following:
-
-  - **(a)** impose money management; or
-
-  - **(b)** impose community work experience.
+- **(3)** If the rate of P’s main benefit is reduced by half under this section, MSD must not, for the first failure of P, impose a non-financial sanction.
 
 - **(4)** If P fails to recomply within 4 weeks after the initial reduction under this section takes effect, MSD must reduce the rate of P’s main benefit to zero until the earlier of the following events:
 
@@ -37,3 +37,6 @@
 ## History
 
 - Section 236: replaced, on 26 May 2025, by section 17 of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 236(1)﻿(a): replaced, on 20 October 2025, by section 18(1) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 236(1)﻿(b): replaced, on 20 October 2025, by section 18(1) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 236(3): replaced, on 20 October 2025, by section 18(2) of the Social Security Amendment Act 2025 (2025 No 25).

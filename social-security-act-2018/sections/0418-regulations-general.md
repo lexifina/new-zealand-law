@@ -34,6 +34,10 @@
 
   - **(id)** sections 236B(4) and 236C (community work experience: prescribed minimum number of hours per week for prescribed minimum number of weeks (that start as specified in section 236B(4)﻿(b)﻿(ii))):
 
+  - **(ie)** sections 236E(4) and 236F(2) and (4) (report job search: prescribed period starting when the sanction takes effect under section 236E(5)﻿(a) and prescribed minimum number of job-search activities per week):
+
+  - **(if)** sections 236H(4) and 236I(2) and (4) (upskilling: prescribed period starting when the sanction takes effect under section 236H(5)﻿(a) and prescribed minimum number of hours per week of attendance at and participation in 1 or more employment-related training programmes or courses):
+
 ### Part 5—Enforcement: sanctions and offences
 
   - **(j)** section 250(1)﻿(e) (excuse of good and sufficient reason: failure to comply with drug-testing obligation):
@@ -75,6 +79,8 @@
 - Section 418(1)﻿(ib): inserted, on 26 May 2025, by section 59(1) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 418(1)﻿(ic): inserted, on 26 May 2025, by section 59(1) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 418(1)﻿(id): inserted, on 26 May 2025, by section 59(1) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 418(1)﻿(ie): inserted, on 20 October 2025, by section 59(2) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 418(1)﻿(if): inserted, on 20 October 2025, by section 59(2) of the Social Security Amendment Act 2025 (2025 No 25).
 - Subpart 418(1)﻿(ja): inserted, on 1 July 2023, by section 35(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 418(1)﻿(jb): inserted, on 26 May 2025, by section 59(3) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 418(1)﻿(l): amended, on 26 May 2025, by section 61 of the Social Security Amendment Act 2025 (2025 No 25).

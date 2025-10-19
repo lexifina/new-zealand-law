@@ -24,13 +24,13 @@
 
   - **(ga)** advise P that MSD may, instead of reducing the rate of the benefit, impose a non-financial sanction on P, but only if—
 
-    - **(i)** P is eligible for a non-financial sanction (*see* sections 236A(1) and 236B(1)); and
+    - **(i)** P is eligible for a non-financial sanction (*see* sections 236A(1), 236B(1), 236E(1), and 236H(1)); and
 
     - **(ii)** in the 5 working days from the giving of the notice, P discusses with MSD, in an appointment with MSD, P’s failure to comply; and
 
   - **(h)** contain a clear statement of P's right, under section 391, to apply for a review of the decision, and of the procedure for applying for a review.
 
-- **(3)** No section 252 notice is required for a replacement sanction imposed under section 236D.
+- **(3)** No section 252 notice is required for a replacement sanction imposed under section 236D, 236G, or 236J.
 
 ## History
 
@@ -38,4 +38,6 @@
 - Section 252(2)﻿(c): replaced, on 26 May 2025, by section 25(2) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 252(2)﻿(g): amended, on 26 May 2025, by section 25(3) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 252(2)﻿(ga): inserted, on 26 May 2025, by section 25(4) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 252(2)﻿(ga)﻿(i): amended, on 20 October 2025, by section 25(5) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 252(3): inserted, on 26 May 2025, by section 25(6) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 252(3): amended, on 20 October 2025, by section 25(7) of the Social Security Amendment Act 2025 (2025 No 25).

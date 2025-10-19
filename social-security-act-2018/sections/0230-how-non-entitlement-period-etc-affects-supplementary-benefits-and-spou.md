@@ -6,7 +6,7 @@
 
   - **(b)** a stand down under section 316 (start and calculation of stand-down period); or
 
-  - **(ba)** a reduction of the rate of a main benefit to zero under section 236, 236A, or 236C; or
+  - **(ba)** a reduction of the rate of a main benefit to zero under section 236, 236A, 236C, 236F, or 236I; or
 
   - **(c)** a sanction of suspension of 100% of a benefit under section 237, 270, or 280.
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 230(1)﻿(ba): inserted, on 26 May 2025, by section 12(1) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 230(1)﻿(ba): amended, on 20 October 2025, by section 12(2) of the Social Security Amendment Act 2025 (2025 No 25).
