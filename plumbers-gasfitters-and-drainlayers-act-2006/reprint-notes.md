@@ -21,16 +21,14 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): section 51
+
 Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24):
 Part 2
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
-Education and Training Act 2020 (2020 No 38): section 668
-
 Privacy Act 2020 (2020 No 31): section 217
-
-Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): section 78(1)
 
 Statutes Amendment Act 2019 (2019 No 56):
 Part 31
