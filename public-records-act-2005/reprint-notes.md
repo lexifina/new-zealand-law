@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): section 50
+
 Education and Training Amendment Act 2024 (2024 No 40): section 76
 
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
