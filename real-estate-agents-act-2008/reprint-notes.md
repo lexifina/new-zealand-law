@@ -21,11 +21,11 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): section 51
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Public Service Act 2020 (2020 No 40): section 135
-
-Education and Training Act 2020 (2020 No 38): section 668
 
 Privacy Act 2020 (2020 No 31): section 217
 
