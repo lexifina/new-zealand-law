@@ -236,7 +236,7 @@ Treasury
 
 > Schedule 1 Part 1 New Zealand Electricity Department: repealed, on 1 April 1978, by section 26 of the Ministry of Energy Act 1977 (1977 No 33).
 
-> Schedule 1 Part 1 New Zealand Food Safety Authority: repealed, on 1 July 2010, by clause 3 of the Ombudsmen Act (Schedule 1—New Zealand Food Safety Authority) Order 2010 (SR 2010/92).
+> Schedule 1 Part 1 New Zealand Food Safety Authority: repealed, on 1 July 2010, by clause 3 of the Ombudsmen Act (Schedule 1—New Zealand Food Safety Authority) Order 2010 (SR 2010/92).
 
 > Schedule 1 Part 1 New Zealand Forest Service: repealed, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
 
@@ -425,6 +425,8 @@ Environmental Protection Authority
 
 External Reporting Board
 
+Federation of Polytechnics Committee established under section 325 of the Education and Training Act 2020
+
 Financial Markets Authority
 
 Fire and Emergency New Zealand
@@ -453,9 +455,11 @@ Human Rights Commission
 
 Independent Monitor of the Oranga Tamariki System
 
+Industry skills boards established under section 362 of the Education and Training Act 2020
+
 Inspector-General of Defence
 
-Institutions established under subpart 3 of Part 4 of the Education and Training Act 2020
+Institutions established under subpart 3 or subpart 4 of Part 4 of the Education and Training Act 2020
 
 Integrity Sport and Recreation Commission
 
@@ -837,6 +841,8 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Families Commission: repealed, on 30 June 2018, by section 11 of the Families Commission Act Repeal Act 2018 (2018 No 10).
 
+> Schedule 1 Part 2 Federation of Polytechnics Committee established under section 325 of the Education and Training Act 2020: inserted, on 22 October 2025, by section 45(2) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
+
 > Schedule 1 Part 2 Financial Markets Authority: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 
 > Schedule 1 Part 2 Fire and Emergency New Zealand: inserted, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
@@ -917,11 +923,15 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Industry New Zealand: repealed, on 1 July 2003, by section 84 of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
 
+> Schedule 1 Part 2 Industry skills boards established under section 362 of the Education and Training Act 2020: inserted, on 22 October 2025, by section 45(2) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
+
 > Schedule 1 Part 2 Inspector-General of Defence: inserted, on 26 January 2025, by section 56 of the Inspector-General of Defence Act 2023 (2023 No 42).
 
 > Schedule 1 Part 2 Institutions established under Part 14 of the Education Act 1989: repealed, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
-> Schedule 1 Part 2 Institutions established under subpart 3 of Part 4 of the Education and Training Act 2020: inserted, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+> Schedule 1 Part 2 Institutions established under subpart 3 or subpart 4 of Part 4 of the Education and Training Act 2020: inserted, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+
+> Schedule 1 Part 2 Institutions established under subpart 3 or subpart 4 of Part 4 of the Education and Training Act 2020: amended, on 22 October 2025, by section 45(1) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 
 > Schedule 1 Part 2 Integrity Sport and Recreation Commission: inserted, on 1 July 2024, by section 71 of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 

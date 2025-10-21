@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): section 45
+
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): sections 111(2), 172
 
 Ombudsmen (National Emergency Management Agency) Order 2025
@@ -314,7 +316,7 @@ Gambling Act 2003 (2003 No 51): section 374
 
 State Sector Amendment Act 2003 (2003 No 41): section 12(1), (2)
 
-New Zealand Trade and Enterprises Act 2003 (2003 No 27): section 84
+New Zealand Trade and Enterprise Act 2003 (2003 No 27): section 84
 
 Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003 (2003 No 21): section 57
 
@@ -396,7 +398,7 @@ State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/2
 
 Ombudsmen Amendment Act 1997
 
-Ombudsmen Amendment Act 1996 (1996 No 137)
+Ombudsmen Amendment Act 1996
 
 Auckland War Memorial Museum Act 1996 (1996 No 4 (L)): section 32(1)
 
@@ -438,8 +440,6 @@ Finance Act 1994 (1994 No 73): section 6(1)
 
 Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19): section 34(1)
 
-Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): section 2
-
 Ombudsmen Act First Schedule Order 1993
 
 Retirement Income Act 1993 (1993 No 148): section 20
@@ -466,7 +466,7 @@ Wildlife Amendment Act 1993 (1993 No 39): section 6
 
 Historic Places Act 1993 (1993 No 38): section 118(2)
 
-Ombudsmen Amendment Act 1993 (1993 No 34)
+Ombudsmen Amendment Act 1993
 
 Health Sector (Transfers) Act 1993 (1993 No 23): section 30(2), (4)
 
@@ -476,7 +476,7 @@ Defamation Act 1992 (1992 No 105): section 56(1)
 
 Union Representatives Education Leave Act Repeal Act 1992 (1992 No 102): section 12
 
-Selwyn Plantation Board Empowering Act 1992 (1992 No 4 (L)): section 20(2), (5)
+Selwyn Plantation Board Empowering Act 1992 (1992 No 4 (L)): section 20(2)
 
 Civil Aviation Amendment Act 1992 (1992 No 75): section 39
 
@@ -490,7 +490,7 @@ Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46): sect
 
 Transport Services Licensing Amendment Act 1992 (1992 No 28): section 2(3)
 
-Ombudsmen Amendment Act 1992 (1992 No 25)
+Ombudsmen Amendment Act 1992
 
 Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19): section 36
 
@@ -516,7 +516,7 @@ America's Cup (Planning) Act Repeal Act 1990 (1990 No 76): section 2(2)
 
 Education Amendment Act 1990 (1990 No 60): section 50(1), (4)
 
-State-Owned Enterprises Amendment Act (No 2) 1990 (1990 No 49): section 4(1)
+State-Owned Enterprises Amendment Act (No 2) 1990 (1990 No 49): section 4(1)
 
 State Insurance Act 1990 (1990 No 36): section 21(2)
 
@@ -568,7 +568,7 @@ Trade and Industry Act Repeal Act 1988 (1988 No 156): section 4(1)
 
 Finance Act (No 2) 1988 (1988 No 128): sections 16, 19(2), 22
 
-Ombudsmen Amendment Act 1988 (1988 No 77)
+Ombudsmen Amendment Act 1988
 
 State Sector Act 1988 (1988 No 20): section 90(a), (d)
 
@@ -592,7 +592,7 @@ State-Owned Enterprises Act 1986 (1986 No 124): section 32(1)
 
 Constitution Act 1986 (1986 No 114): section 27
 
-State Services Amendment Act (No 2) 1985 (1985 No 197): section 7(1), (3), (4)
+State Services Amendment Act (No 2) 1985 (1985 No 197): section 7(1), (3)
 
 Auckland Aotea Centre Empowering Act 1985 (1985 No 9 (L)): section 19(7)
 
@@ -612,9 +612,9 @@ Government Life Insurance Corporation Act 1983 (1983 No 15): section 32(4)﻿(a
 
 Accident Compensation Act 1982 (1982 No 181): section 122(8)
 
-Ombudsmen Amendment Act (No 2) 1982 (1982 No 164)
+Ombudsmen Amendment Act (No 2) 1982
 
-Ombudsmen Amendment Act 1982 (1982 No 89)
+Ombudsmen Amendment Act 1982
 
 New Zealand Railways Corporation Act 1981 (1981 No 119): section 120(3)
 
