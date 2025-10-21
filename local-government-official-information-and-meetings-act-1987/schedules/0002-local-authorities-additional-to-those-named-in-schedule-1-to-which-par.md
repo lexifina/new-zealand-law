@@ -10,11 +10,15 @@ Conservation boards
 
 Councils of institutions established under subpart 3 of Part 4 of the Education and Training Act 2020
 
+Councils of polytechnics established under subpart 4 of Part 4 of the Education and Training Act 2020
+
 Fish and game councils
 
 Provincial Patriotic Councils
 
 Regional Co-ordinating Committees established under section 22 of the Noxious Plants Act 1978
+
+> Schedule 2 Part 1: amended, on 22 October 2025, by section 43 of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 
 > Schedule 2 Part 1: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
