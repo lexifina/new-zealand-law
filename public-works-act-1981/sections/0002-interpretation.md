@@ -42,6 +42,8 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** the council of a university:
 
+  - **(iia)** a polytechnic:
+
   - **(iii)** a wānanga:
 
   - **(iv)** Te Pūkenga—New Zealand Institute of Skills and Technology or any of its subsidiaries that provide education or training (or both):
@@ -80,7 +82,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** any Government work or local work that is, or is required, for—
 
-  - **(i)** a university or wānanga as defined in section 10(1) of the Education and Training Act 2020; or
+  - **(i)** a university, polytechnic, or wānanga as defined in section 10(1) of the Education and Training Act 2020; or
 
   - **(ii)** the New Zealand Institute of Skills and Technology (as continued by that Act) or any of its subsidiaries that provide education or training (or both)
 
@@ -139,6 +141,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *intellectual property*: amended, on 1 January 1995, by section 236(1) of the Copyright Act 1994 (1994 No 143).
 - Section 2 *local authority*: replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2 *local authority* paragraph (a): amended, on 27 August 2025, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 2 *local authority* paragraph (b)﻿(iia): inserted, on 22 October 2025, by section 51 of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Section 2 *local authority* paragraph (b)﻿(iv): amended, on 25 September 2020, by clause 4(2) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Section 2 *local authority* paragraph (c): repealed, on 5 April 2025, by section 483(3) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2 *local SPV work*: inserted, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
@@ -152,6 +155,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *public work* and *work*: substituted, on 31 March 1987, by section 2(5) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 *public work* and *work* paragraph (b): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2 *public work* and *work* paragraph (c): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 2 *public work* and *work* paragraph (c)﻿(i): amended, on 22 October 2025, by section 51 of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Section 2 *railway* paragraph (b): substituted, on 31 March 1987, by section 2(6) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 *Registrar-General of Land*: inserted, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 2 *responsible infrastructure authority*: inserted, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
