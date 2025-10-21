@@ -22,6 +22,6 @@
 
 ## History
 
-- Schedule 1 clause 14(1)﻿(b): substituted, on 1 October 2010, by section 24(4) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
-- Schedule 1 clause 14(2)﻿(a): amended, on 1 October 2010, by section 24(5) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
-- Schedule 1 clause 14(2)﻿(b): amended, on 1 October 2010, by section 24(6) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Schedule 1 clause 14(1)﻿(b): substituted, on 1 October 2010, by section 24(4) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Schedule 1 clause 14(2)﻿(a): amended, on 1 October 2010, by section 24(5) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Schedule 1 clause 14(2)﻿(b): amended, on 1 October 2010, by section 24(6) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).

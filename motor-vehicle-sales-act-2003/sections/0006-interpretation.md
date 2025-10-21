@@ -268,26 +268,26 @@
 
 - Section 6(1) *auction*: inserted, on 18 December 2013, by section 28(3) of the Auctioneers Act 2013 (2013 No 148).
 - Section 6(1) *existing licence application*: repealed, on 24 October 2019, by section 81 of the Statutes Amendment Act 2019 (2019 No 56).
-- Section 6(1) *hire purchase agreement*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 6(1) *invalid carriage*: repealed, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 6(1) *licensed car wrecker*: inserted, on 1 October 2010, by section 4 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
-- Section 6(1) *mobility device*: inserted, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 6(1) *hire purchase agreement*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 6(1) *invalid carriage*: repealed, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 6(1) *licensed car wrecker*: inserted, on 1 October 2010, by section 4 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 6(1) *mobility device*: inserted, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) *moped*: substituted, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 6(1) *motor cycle* paragraph (b): amended, on 1 April 2021, by section 175(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 6(1) *motor vehicle* paragraph (a)﻿(ii): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 6(1) *motor vehicle* paragraph (b)﻿(i): repealed, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 6(1) *motor vehicle* paragraph (b)﻿(i): repealed, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) *motor vehicle* paragraph (b)﻿(vi): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 6(1) *motor vehicle* paragraph (b)﻿(vi): amended, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 6(1) *motor vehicle* paragraph (b)﻿(vii): added, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 6(1) *motor vehicle* paragraph (b)﻿(viii): added, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 6(1) *motor vehicle* paragraph (b)﻿(vi): amended, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 6(1) *motor vehicle* paragraph (b)﻿(vii): added, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 6(1) *motor vehicle* paragraph (b)﻿(viii): added, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) *partnership*: amended, on 21 April 2020, by section 86 of the Partnership Law Act 2019 (2019 No 53).
 - Section 6(1) *sales by auction*: repealed, on 18 December 2013, by section 28(3) of the Auctioneers Act 2013 (2013 No 148).
 - Section 6(1) *specified offence* paragraph (a)﻿(iii): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 6(1) *transitional period*: repealed, on 24 October 2019, by section 81 of the Statutes Amendment Act 2019 (2019 No 56).
-- Section 6(1) *used motor vehicle* paragraph (a): amended, on 17 May 2005, by section 3(1) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
+- Section 6(1) *used motor vehicle* paragraph (a): amended, on 17 May 2005, by section 3(1) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
 - Section 6(1) *used motor vehicle* paragraph (a)﻿(i)﻿(B): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 6(1) *used motor vehicle* paragraph (b): amended, on 17 May 2005, by section 3(2)﻿(a) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
-- Section 6(1) *used motor vehicle* paragraph (b): amended, on 17 May 2005, by section 3(2)﻿(b) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
+- Section 6(1) *used motor vehicle* paragraph (b): amended, on 17 May 2005, by section 3(2)﻿(a) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
+- Section 6(1) *used motor vehicle* paragraph (b): amended, on 17 May 2005, by section 3(2)﻿(b) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
 - Section 6(1) *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 6(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 6(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

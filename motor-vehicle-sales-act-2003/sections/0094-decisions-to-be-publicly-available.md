@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 94: substituted, on 1 October 2010, by section 18 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 94: substituted, on 1 October 2010, by section 18 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 - Section 94(1): amended, on 14 November 2018, by section 168 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

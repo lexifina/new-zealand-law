@@ -36,15 +36,15 @@
 
 - **(4)** This section is subject to section 90.
 
-- **(5)** The Limitation Act 2010 prescribes defences in respect of claims based on an act or omission after 31 December 2010.
+- **(5)** The Limitation Act 2010 prescribes defences in respect of claims based on an act or omission after 31 December 2010.
 
 ## History
 
 - Section 89(1)﻿(a): replaced, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
-- Section 89(1)﻿(a)﻿(iii): substituted, on 1 October 2010, by section 16(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
-- Section 89(1)﻿(a)﻿(iv): added, on 1 October 2010, by section 16(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 89(1)﻿(a)﻿(iii): substituted, on 1 October 2010, by section 16(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 89(1)﻿(a)﻿(iv): added, on 1 October 2010, by section 16(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 - Section 89(1)﻿(b): amended, on 14 November 2018, by section 167 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 89(1)﻿(b)﻿(i): repealed, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
-- Section 89(1)﻿(b)﻿(iii): substituted, on 1 October 2010, by section 16(2) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 89(1)﻿(b)﻿(iii): substituted, on 1 October 2010, by section 16(2) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 - Section 89(1)﻿(b)﻿(iv): replaced, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 89(5): added, on 1 January 2011, by section 58 of the Limitation Act 2010 (2010 No 110).

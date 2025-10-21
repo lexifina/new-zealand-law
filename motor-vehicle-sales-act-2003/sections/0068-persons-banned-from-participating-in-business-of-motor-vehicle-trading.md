@@ -48,8 +48,8 @@
 
 ## History
 
-- Section 68(1)﻿(a)﻿(vi): substituted, on 1 October 2010, by section 14(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
-- Section 68(1)﻿(a)﻿(vii): added, on 1 October 2010, by section 14(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
-- Section 68(1)﻿(c): amended, on 1 October 2010, by section 14(2) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
-- Section 68(1)﻿(c)﻿(i): substituted, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
+- Section 68(1)﻿(a)﻿(vi): substituted, on 1 October 2010, by section 14(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 68(1)﻿(a)﻿(vii): added, on 1 October 2010, by section 14(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 68(1)﻿(c): amended, on 1 October 2010, by section 14(2) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 68(1)﻿(c)﻿(i): substituted, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
 - Section 68(1)﻿(c)﻿(i): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

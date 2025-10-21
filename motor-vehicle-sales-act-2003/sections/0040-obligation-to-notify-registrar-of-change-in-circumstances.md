@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 40(2)﻿(a)﻿(i): amended, on 1 October 2010, by section 11 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 40(2)﻿(a)﻿(i): amended, on 1 October 2010, by section 11 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).

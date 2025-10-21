@@ -32,5 +32,5 @@
 - Section 88(1A): inserted, on 14 November 2018, by section 166(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 88(1B): inserted, on 14 November 2018, by section 166(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 88(3): repealed, on 14 November 2018, by section 166(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 88(4)﻿(a): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 88(4)﻿(a): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Section 88(5): replaced, on 14 November 2018, by section 166(3) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

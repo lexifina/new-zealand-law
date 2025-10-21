@@ -10,8 +10,8 @@
 
 - **(3)** The office of secretary may be held either separately or in conjunction with any other office in the public service.
 
-> Schedule 1 clause 3(1): amended, on 15 December 2003, pursuant to section 14(2) of the State Sector Amendment Act 2003 (2003 No 41).
+## History
 
-> Schedule 1 clause 3(1)﻿(b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
-
-> Schedule 1 clause 3(3): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Schedule 1 clause 3(1): amended, on 15 December 2003, pursuant to section 14(2) of the State Sector Amendment Act 2003 (2003 No 41).
+- Schedule 1 clause 3(1)﻿(b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Schedule 1 clause 3(3): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

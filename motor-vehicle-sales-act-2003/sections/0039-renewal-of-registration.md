@@ -10,6 +10,8 @@
 
   - **(c)** be accompanied by the levy imposed under section 143 (if any); and
 
+  - **(ca)** include the applicant’s New Zealand Transport Agency customer number; and
+
   - **(d)** include a certificate that confirms the matters identified in subsection (1B) and is signed by,—
 
     - **(i)** if the application is made by an individual, that person; or
@@ -32,9 +34,13 @@
 
 - **(3)** If an application for renewal of registration has been made but not determined before the date on which the registration would otherwise expire, the registration continues in force until the application is determined.
 
+- **(4)** In this section, **New Zealand Transport Agency customer number** means the number assigned to an individual or a company making an application for registration by the New Zealand Transport Agency established by section 93 of the Land Transport Management Act 2003.
+
 ## History
 
-- Section 39(1A): inserted, on 1 October 2010, by section 9 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
-- Section 39(1B): inserted, on 1 October 2010, by section 9 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
-- Section 39(1C): inserted, on 1 October 2010, by section 9 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
-- Section 39(2): substituted, on 1 October 2010, by section 9 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 39(1A): inserted, on 1 October 2010, by section 9 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 39(1A)﻿(ca): inserted, on 22 October 2025, by section 142(1) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 39(1B): inserted, on 1 October 2010, by section 9 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 39(1C): inserted, on 1 October 2010, by section 9 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 39(2): substituted, on 1 October 2010, by section 9 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 39(4): inserted, on 22 October 2025, by section 142(2) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).

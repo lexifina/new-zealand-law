@@ -18,4 +18,4 @@ In this Act, **motor vehicle trader**—
 
 ## History
 
-- Section 7(b)﻿(i): repealed, on 1 October 2010, by section 5 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 7(b)﻿(i): repealed, on 1 October 2010, by section 5 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).

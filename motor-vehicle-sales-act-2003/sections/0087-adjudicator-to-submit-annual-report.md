@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 87(1): amended, on 1 October 2010, by section 15(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
-- Section 87(3): substituted, on 1 October 2010, by section 15(2) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 87(1): amended, on 1 October 2010, by section 15(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 87(3): substituted, on 1 October 2010, by section 15(2) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).

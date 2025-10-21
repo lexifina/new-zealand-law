@@ -4,7 +4,7 @@
 
 - **(2)** On receiving information from the Registrar of Motor Vehicles under this section, the Registrar may cause a comparison of that information to be made with the information held in the register.
 
-- **(3)** On or after 1 December 2020, no information may be supplied under this section except under—
+- **(3)** On or after 1 December 2020, no information may be supplied under this section except under—
 
   - **(a)** an information matching agreement entered into under Part 10 of the Privacy Act 1993 and continued by clause 11 of Schedule 1 of the Privacy Act 2020; or
 

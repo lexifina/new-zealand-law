@@ -16,4 +16,6 @@
 
   - **(d)** may be kept in electronic form so long as it is readily retrievable.
 
-> Section 21(2)﻿(c)﻿(ii): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+## History
+
+- Section 21(2)﻿(c)﻿(ii): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

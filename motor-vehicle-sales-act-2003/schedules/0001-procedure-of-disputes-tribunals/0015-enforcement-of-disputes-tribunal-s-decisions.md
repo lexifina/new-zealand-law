@@ -10,5 +10,5 @@
 
 ## History
 
-- Schedule 1 clause 15(1): amended, on 1 October 2010, by section 24(7) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Schedule 1 clause 15(1): amended, on 1 October 2010, by section 24(7) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 - Schedule 1 clause 15(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

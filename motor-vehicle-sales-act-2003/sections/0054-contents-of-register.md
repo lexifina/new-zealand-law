@@ -2,7 +2,7 @@
 
 The register must contain all of the following information:
 
-- **(a)** in the case of a motor vehicle trader who applied for registration as an individual, the full name, residential address, date of birth, and occupation of that person:
+- **(a)** in the case of a motor vehicle trader who applied for registration as an individual, the full name, residential address, and occupation of that person:
 
 - **(b)** in the case of a motor vehicle trader who applied for registration as a company,—
 
@@ -12,7 +12,7 @@ The register must contain all of the following information:
 
   - **(iii)** the unique number assigned to the company on its incorporation; and
 
-  - **(iv)** the full name, residential address, date of birth, and occupation of each person concerned in the management of the company:
+  - **(iv)** the full name, residential address, and occupation of each person concerned in the management of the company:
 
 - **(c)** the registration number or other unique identifier provided to the motor vehicle trader on registration under section 36:
 
@@ -25,3 +25,8 @@ The register must contain all of the following information:
 - **(g)** if applicable, the date on which the cancellation or surrender of the motor vehicle trader's registration took effect:
 
 - **(h)** any other particulars that may be prescribed.
+
+## History
+
+- Section 54(a): amended, on 22 October 2025, by section 144 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 54(b)﻿(iv): amended, on 22 October 2025, by section 144 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).

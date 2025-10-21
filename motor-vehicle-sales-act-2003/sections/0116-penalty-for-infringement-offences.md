@@ -28,5 +28,5 @@
 
 ## History
 
-- Section 116(2)﻿(a): amended, on 1 October 2010, by section 22(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
-- Section 116(2)﻿(fa): inserted, on 1 October 2010, by section 22(2) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 116(2)﻿(a): amended, on 1 October 2010, by section 22(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 116(2)﻿(fa): inserted, on 1 October 2010, by section 22(2) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).

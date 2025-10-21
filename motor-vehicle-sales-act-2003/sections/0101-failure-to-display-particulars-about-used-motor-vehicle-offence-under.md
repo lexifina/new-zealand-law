@@ -4,4 +4,4 @@ A person who fails to comply with section 14(1) must be taken to have contravene
 
 ## History
 
-- Section 101: substituted, on 17 May 2005, by section 4 of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
+- Section 101: substituted, on 17 May 2005, by section 4 of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).

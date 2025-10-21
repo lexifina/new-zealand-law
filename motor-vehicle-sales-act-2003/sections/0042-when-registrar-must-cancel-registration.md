@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 42(1A): inserted, on 10 September 2008, by section 10(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
-- Section 42(1B): inserted, on 1 October 2010, by section 13 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 42(1A): inserted, on 10 September 2008, by section 10(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 42(1B): inserted, on 1 October 2010, by section 13 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).

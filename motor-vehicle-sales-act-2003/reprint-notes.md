@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11):
+Part 15
+
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
@@ -69,17 +72,17 @@ Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): section 10
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
-Insolvency Act 2006 (2006 No 55): section 445
+Insolvency Act 2006 (2006 No 55): section 445
 
-Securities Amendment Act 2006 (2006 No 46): section 25
+Securities Amendment Act 2006 (2006 No 46): section 25
 
 Land Transport Amendment Act 2005 (2005 No 77): section 95(5)
 
 Motor Vehicle Sales Amendment Act 2005
 
-Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70): section 89
+Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70): section 89
 
 Motor Vehicle Sales Act Commencement Order 2003
 

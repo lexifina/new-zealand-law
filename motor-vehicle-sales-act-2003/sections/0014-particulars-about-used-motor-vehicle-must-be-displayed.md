@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 14: substituted, on 1 October 2010, by section 7 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 14: substituted, on 1 October 2010, by section 7 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).

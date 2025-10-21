@@ -15,6 +15,7 @@
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Overview](sections/0004-overview.md)
 - [Section 5: Act binds the Crown](sections/0005-act-binds-the-crown.md)
+- [Section 5A: Transitional, savings, and related provisions](sections/0005a-transitional-savings-and-related-provisions.md)
 
 #### Subpart 2: Interpretation
 
@@ -85,7 +86,7 @@
 
 #### Subpart 1: Procedure for registration of motor vehicle traders
 
-> Heading: inserted, on 1 October 2010, by section 10 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+> Heading: inserted, on 1 October 2010, by section 10 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 
 
 *Application*
@@ -205,7 +206,7 @@
 
 #### Subpart 2: Motor Vehicle Disputes Tribunals
 
-> Heading: substituted, on 1 October 2010, by section 18 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+> Heading: substituted, on 1 October 2010, by section 18 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 
 
 *Constitution*
@@ -239,7 +240,7 @@
 
 #### Subpart 3: Offences
 
-> Heading: substituted, on 1 October 2010, by section 20 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+> Heading: substituted, on 1 October 2010, by section 20 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 
 > Heading: inserted, on 14 November 2018, by section 169 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
@@ -420,5 +421,6 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Procedure of Disputes Tribunals](schedules/0001-procedure-of-disputes-tribunals/index.md)
 - [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)

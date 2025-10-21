@@ -36,6 +36,6 @@
 
 ## History
 
-- Section 9(1)﻿(ea): inserted, on 1 October 2010, by section 6(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
-- Section 9(1)﻿(f): substituted, on 1 October 2010, by section 6(2) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
-- Section 9(2): amended, on 1 October 2010, by section 6(3) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 9(1)﻿(ea): inserted, on 1 October 2010, by section 6(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 9(1)﻿(f): substituted, on 1 October 2010, by section 6(2) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 9(2): amended, on 1 October 2010, by section 6(3) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).

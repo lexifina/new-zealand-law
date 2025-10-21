@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 90(1)﻿(b): amended, on 1 October 2010, by section 17 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 90(1)﻿(b): amended, on 1 October 2010, by section 17 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).

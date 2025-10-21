@@ -18,6 +18,6 @@
 
 ## History
 
-- Schedule 1 clause 7(1): amended, on 1 October 2010, by section 24(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
-- Schedule 1 clause 7(2)﻿(aa): inserted, on 1 October 2010, by section 24(2) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
-- Schedule 1 clause 7(4): added, on 1 October 2010, by section 24(3) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Schedule 1 clause 7(1): amended, on 1 October 2010, by section 24(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Schedule 1 clause 7(2)﻿(aa): inserted, on 1 October 2010, by section 24(2) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Schedule 1 clause 7(4): added, on 1 October 2010, by section 24(3) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).

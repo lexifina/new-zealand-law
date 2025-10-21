@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 118(2)﻿(f): substituted, on 1 October 2010, by section 23 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
-- Section 118(2)﻿(g): repealed, on 1 October 2010, by section 23 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 118(2)﻿(f): substituted, on 1 October 2010, by section 23 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 118(2)﻿(g): repealed, on 1 October 2010, by section 23 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).

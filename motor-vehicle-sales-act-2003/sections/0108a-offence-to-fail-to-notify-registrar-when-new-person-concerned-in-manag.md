@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 108A: inserted, on 1 October 2010, by section 21 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 108A: inserted, on 1 October 2010, by section 21 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
