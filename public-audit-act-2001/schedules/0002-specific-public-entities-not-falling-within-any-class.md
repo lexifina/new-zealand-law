@@ -24,6 +24,8 @@ Engineering Associates Registration Board
 
 Export Guarantee Office
 
+Federation of Polytechnics Committee established under section 325 of the Education and Training Act 2020
+
 Fishing Industry Board
 
 Game Animal Council
@@ -108,7 +110,7 @@ West Coast Development Trust
 
 Winston Churchill Memorial Trust
 
-Workforce development councils established under section 363 of the Education and Training Act 2020
+Workforce development councils continued for the time being under clause 170 of Schedule 1 of the Education and Training Act 2020
 
 > Schedule 2 A workforce development council established under section 479 of the Education Act 1989: repealed, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
@@ -125,6 +127,8 @@ Workforce development councils established under section 363 of the Education an
 > Schedule 2 Electricity Ashburton Limited: repealed, on 8 August 2001, by section 22(2)﻿(a) of the Electricity Amendment Act 2001 (2001 No 40).
 
 > Schedule 2 Engineers Registration Board: repealed, on 1 January 2004, by section 75(4) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
+
+> Schedule 2 Federation of Polytechnics Committee established under section 325 of the Education and Training Act 2020: inserted, on 22 October 2025, by section 48 of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 
 > Schedule 2 Game Animal Council: inserted, on 28 November 2013, by section 41(2) of the Game Animal Council Act 2013 (2013 No 98).
 
@@ -176,4 +180,6 @@ Workforce development councils established under section 363 of the Education an
 
 > Schedule 2 West Coast Development Trust: inserted, on 21 March 2002, by clause 3 of the Public Audit (West Coast Development Trust) Order 2002 (SR 2002/17).
 
-> Schedule 2 Workforce development councils established under section 363 of the Education and Training Act 2020: inserted, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+> Schedule 2 Workforce development councils continued for the time being under clause 170 of Schedule 1 of the Education and Training Act 2020: inserted, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+
+> Schedule 2 Workforce development councils continued for the time being under clause 170 of Schedule 1 of the Education and Training Act 2020: amended, on 22 October 2025, by section 51 of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).

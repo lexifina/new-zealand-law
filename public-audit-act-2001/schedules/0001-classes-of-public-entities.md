@@ -26,6 +26,8 @@ Educational bodies funded under the Education and Training Act 2020 in respect o
 
 Energy companies which are public entities under section 45(1) of the Energy Companies Act 1992.
 
+Industry skills boards established under section 362 of the Education and Training Act 2020
+
 Intelligence and security departments as defined by section 2(1) of the Public Finance Act 1989.
 
 Licensing trusts constituted by section 234 of the Sale and Supply of Alcohol Act 2012 or specified in Schedule 1 of that Act.
@@ -79,6 +81,8 @@ Water organisations as defined in section 4 of the Local Government (Water Servi
 > Schedule 1 Educational bodies: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 1 Electricity trusts: repealed, on 8 August 2001, by section 22(1) of the Electricity Amendment Act 2001 (2001 No 40).
+
+> Schedule 1 Industry skills boards established under section 362 of the Education and Training Act 2020: inserted, on 22 October 2025, by section 47 of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 
 > Schedule 1 Intelligence and security departments: inserted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
 
