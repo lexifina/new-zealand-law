@@ -26,6 +26,6 @@
 
 ## History
 
-- Section 28(3)﻿(b): amended, on 7 July 2010, by section 4(1) of the Crown Entities Amendment Act 2010 (2010 No 60).
-- Section 28(3)﻿(c): repealed, on 7 July 2010, by section 4(1) of the Crown Entities Amendment Act 2010 (2010 No 60).
-- Section 28(4): added, on 7 July 2010, by section 4(2) of the Crown Entities Amendment Act 2010 (2010 No 60).
+- Section 28(3)﻿(b): amended, on 7 July 2010, by section 4(1) of the Crown Entities Amendment Act 2010 (2010 No 60).
+- Section 28(3)﻿(c): repealed, on 7 July 2010, by section 4(1) of the Crown Entities Amendment Act 2010 (2010 No 60).
+- Section 28(4): added, on 7 July 2010, by section 4(2) of the Crown Entities Amendment Act 2010 (2010 No 60).

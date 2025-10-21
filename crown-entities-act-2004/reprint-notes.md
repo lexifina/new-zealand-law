@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): section 51
+
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): section 111(2)
 
 Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): sections 14, 25
@@ -40,9 +42,9 @@ Part 10
 
 Crown Entities (Auckland Light Rail Limited) Order 2022
 
-Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
-Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
+Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 

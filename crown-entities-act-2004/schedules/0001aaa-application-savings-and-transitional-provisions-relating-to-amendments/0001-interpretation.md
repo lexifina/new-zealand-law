@@ -2,9 +2,9 @@
 
 In this schedule,—
 
-**2013/14 financial year**, in relation to a Crown entity, means the entity's financial year that includes 30 June 2014
+**2013/14 financial year**, in relation to a Crown entity, means the entity's financial year that includes 30 June 2014
 
-**2014/15 financial year**, in relation to a Crown entity, means the entity's financial year that includes 30 June 2015
+**2014/15 financial year**, in relation to a Crown entity, means the entity's financial year that includes 30 June 2015
 
 **amendment Act** means the Crown Entities Amendment Act 2013
 

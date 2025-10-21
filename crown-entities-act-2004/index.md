@@ -411,7 +411,7 @@
 
 ### Schedules
 
-- [Schedule 1AAA: Application, savings, and transitional provisions relating to amendments made to Act after 1 January 2013](schedules/0001aaa-application-savings-and-transitional-provisions-relating-to-amendments/index.md)
+- [Schedule 1AAA: Application, savings, and transitional provisions relating to amendments made to Act after 1 January 2013](schedules/0001aaa-application-savings-and-transitional-provisions-relating-to-amendments/index.md)
 - [Schedule 1: Statutory entities](schedules/0001-statutory-entities.md)
 - [Schedule 2: Crown entity companies](schedules/0002-crown-entity-companies.md)
 - [Schedule 3: Application of Crown Entities Act 2004 to school boards](schedules/0003-application-of-crown-entities-act-2004-to-school-boards.md)

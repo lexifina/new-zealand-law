@@ -10,7 +10,7 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Broadcasting Act 1989 (1989 No 25)
+### Broadcasting Act 1989 (1989 No 25)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -22,7 +22,7 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Children, Young Persons, and Their Families Act 1989 (1989 No 24)
+### Children, Young Persons, and Their Families Act 1989 (1989 No 24)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -46,15 +46,15 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Earthquake Commission Act 1993 (1993 No 84)
+### Earthquake Commission Act 1993 (1993 No 84)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Education Act 1989 (1989 No 80)
+### Education Act 1989 (1989 No 80)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Electoral Act 1993 (1993 No 87)
+### Electoral Act 1993 (1993 No 87)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -62,11 +62,11 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Electricity Amendment Act 2004 (2004 No 80)
+### Electricity Amendment Act 2004 (2004 No 80)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Electricity Industry Reform Act 1998 (1998 No 88)
+### Electricity Industry Reform Act 1998 (1998 No 88)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -98,7 +98,7 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Foundation for Research, Science, and Technology Act 1990 (1990 No 72)
+### Foundation for Research, Science, and Technology Act 1990 (1990 No 72)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -118,7 +118,7 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Health and Disability Commissioner Act 1994 (1994 No 88)
+### Health and Disability Commissioner Act 1994 (1994 No 88)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -138,11 +138,11 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Housing Restructuring Act 1992 (1992 No 76)
+### Housing Restructuring Act 1992 (1992 No 76)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Human Rights Act 1993 (1993 No 82)
+### Human Rights Act 1993 (1993 No 82)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -198,15 +198,15 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### New Zealand Sports Drug Agency Act 1994 (1994 No 75)
+### New Zealand Sports Drug Agency Act 1994 (1994 No 75)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### New Zealand Superannuation Act 2001 (2001 No 84)
+### New Zealand Superannuation Act 2001 (2001 No 84)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### New Zealand Symphony Orchestra Act 2004 (2004 No 20)
+### New Zealand Symphony Orchestra Act 2004 (2004 No 20)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -214,7 +214,7 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### New Zealand Trade and Enterprise Act 2003 (2003 No 27)
+### New Zealand Trade and Enterprise Act 2003 (2003 No 27)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -222,11 +222,11 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Police Complaints Authority Act 1988 (1988 No 2)
+### Police Complaints Authority Act 1988 (1988 No 2)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Privacy Act 1993 (1993 No 28)
+### Privacy Act 1993 (1993 No 28)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -258,7 +258,7 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Social Welfare (Transitional Provisions) Act 1990 (1990 No 26)
+### Social Welfare (Transitional Provisions) Act 1990 (1990 No 26)
 
 *Amendment(s) incorporated in the Act(s)*.
 
