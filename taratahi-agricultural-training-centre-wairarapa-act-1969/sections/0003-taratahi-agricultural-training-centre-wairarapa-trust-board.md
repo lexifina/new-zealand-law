@@ -10,7 +10,7 @@
 
   - **(c)** 1 member to be appointed on the nomination of the Federated Farmers of New Zealand Wairarapa Provincial District Incorporated:
 
-  - **(d)** 1 member appointed on the nomination of the workforce development council whose specified industry coverage includes agriculture:
+  - **(d)** 1 member appointed on the nomination of the industry skills board or workforce development council (as applicable) whose specified industry coverage includes agriculture:
 
   - **(e)**
 
@@ -38,6 +38,7 @@
 - Section 3(1): amended, on 22 October 1981, pursuant to section 3(2)﻿(b) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981 (1981 No 97).
 - Section 3(2): substituted, on 8 March 1985, by section 2 of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1985 (1985 No 39).
 - Section 3(2)﻿(d): replaced, on 1 April 2020, by section 78(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 3(2)﻿(d): amended, on 22 October 2025, by section 51 of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Section 3(2)﻿(e): repealed, on 2 September 1996, by section 2(1)﻿(b) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1996 (1996 No 148).
 - Section 3(2)﻿(g): amended, on 1 March 1998, pursuant to section 5(1)﻿(a) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Section 3(2)﻿(h): substituted, on 2 September 1996, by section 2(1)﻿(c) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1996 (1996 No 148).

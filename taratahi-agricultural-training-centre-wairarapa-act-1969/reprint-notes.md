@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): section 51
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): section 78(1)
