@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): section 41
+
 Income Tax (FamilyBoost) Amendment Act 2025
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): sections 35–37

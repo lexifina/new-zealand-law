@@ -20,7 +20,7 @@
 
 - **(4)** In this section, underwriters of Lloyd’s of London has the same meaning as Lloyd’s of London.
 
-*Defined in this Act: income, income tax liability, income year, New Zealand, return of income, tax year, taxable income*
+*Defined in this Act: income, income tax liability, income year, Lloyd’s of London, New Zealand, return of income, tax year, taxable income*
 
 ## History
 

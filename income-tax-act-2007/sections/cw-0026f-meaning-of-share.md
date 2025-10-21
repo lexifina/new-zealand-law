@@ -2,7 +2,7 @@
 
 For the purposes of section CW 26C, *share* means, for a company whose shares are made available under an exempt ESS, a fully paid ordinary share that ranks equally with, and has the same designation as, an existing ordinary voting share in the company.
 
-*Defined in this Act: company, share*
+*Defined in this Act: company, exempt ESS, share*
 
 ## History
 

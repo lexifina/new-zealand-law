@@ -2,7 +2,7 @@
 
 For the purposes of section CW 26C, *trustee* means a group of persons appointed to administer an exempt ESS of a company that employs an employee, and to hold shares under that scheme on trust for the employee during any period of restriction described in section CW 26C(7).
 
-*Defined in this Act: company, employee, group of persons, share, trustee*
+*Defined in this Act: company, employee, exempt ESS, group of persons, share, trustee*
 
 ## History
 
