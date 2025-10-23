@@ -1,6 +1,6 @@
 # Section 20: Section 216 amended (Territorial authority must keep information about buildings)
 
-- **(1)** In section 216(2)﻿(b)﻿(iva), replace section 88(1)﻿(a) with section 88.
+- **(1)** In section 216(2)﻿(b)﻿(iva), replace 88(1)﻿(a) with 88.
 
 - **(2)** After section 216(2)﻿(b), insert:
 
@@ -17,3 +17,7 @@
     - **(v)** any certificate of work provided under section 45AA; and
 
     - **(vi)** the project information memorandum issued in respect of the building work to be carried out on the dwelling; and
+
+## History
+
+- Section 20(1): editorial changes made by the PCO, on 3 February 2026, under sections 86(1) and 87(l)﻿(i) and (iv) of the Legislation Act 2019 (2019 No 58).
