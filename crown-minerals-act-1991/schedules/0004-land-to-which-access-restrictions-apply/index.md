@@ -18,6 +18,8 @@
 - [Clause 12](0012.md)
 - [Clause 13](0013.md)
 - [Clause 14](0014.md)
+- [Clause 15](0015.md)
+- [Clause 16](0016.md)
 
 ## History
 

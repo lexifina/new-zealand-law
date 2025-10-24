@@ -2,7 +2,7 @@
 
 - **(1)** This clause applies to a permit that is a Tier 2 permit immediately before the Tier 3 commencement date.
 
-- **(2)** The permit holder may, by the close of 11 December 2026, make a proposal to the Minister that the permit be changed to a Tier 3 permit, including making any proposed changes to the permit necessary to meet the requirements of a Tier 3 permit.
+- **(2)** The permit holder may, by the close of 11 December 2026, make a proposal to the Minister that the permit be changed to a Tier 3 permit, including making any proposed changes to the permit necessary to meet the requirements of a Tier 3 permit.
 
 - **(3)** The Minister must—
 
