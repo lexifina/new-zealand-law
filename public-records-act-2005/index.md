@@ -87,6 +87,8 @@
 - [Section 33: Independent audits of public offices](sections/0033-independent-audits-of-public-offices.md)
 - [Section 34: Audit of recordkeeping practices of Chief Archivist](sections/0034-audit-of-recordkeeping-practices-of-chief-archivist.md)
 - [Section 35: Audit reports](sections/0035-audit-reports.md)
+- [Section 35A: Action plans](sections/0035a-action-plans.md)
+- [Section 35B: Performance notice](sections/0035b-performance-notice.md)
 
 #### Subpart 4: Estray records, prescribed records, protected records, Ministers’ papers, and private records
 

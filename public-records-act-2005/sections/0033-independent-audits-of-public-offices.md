@@ -8,4 +8,11 @@
 
   - **(b)** be based on criteria developed by the Chief Archivist.
 
-- **(3)** Further audits must be conducted at intervals of not less than 5 years and not more than 10 years after the date of the previous audit (but it is not necessary to conduct an audit of all public offices in the same year).
+- **(3)** Further audits must be conducted at intervals as directed by the Chief Archivist and not more than 10 years after the date of the previous audit (but it is not necessary to conduct an audit of all public offices in the same year).
+
+- **(4)** An audit under this section may be carried out by an employee of the department or another person engaged by the Chief Archivist.
+
+## History
+
+- Section 33(3): amended, on 25 October 2025, by section 35(1) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 33(4): inserted, on 25 October 2025, by section 35(2) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).

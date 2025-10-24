@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57):
+Part 4
+
 Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): section 50
 
 Education and Training Amendment Act 2024 (2024 No 40): section 76
