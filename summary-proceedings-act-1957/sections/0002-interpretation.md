@@ -120,6 +120,8 @@
 
   - **(ih)** section 70W of the Wildlife Act 1953; or
 
+  - **(ii)** section 58 of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025; or
+
   - **(j)** section 357 of the Gambling Act 2003; or
 
   - **(jaa)** section 235A of the Employment Relations Act 2000; or
@@ -213,6 +215,7 @@
 - Section 2(1) *infringement notice* paragraph (if): inserted, on 21 December 2018, by section 72 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 2(1) *infringement notice* paragraph (ig): inserted, on 21 December 2018, by section 72 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 2(1) *infringement notice* paragraph (ih): inserted, on 21 December 2018, by section 72 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2(1) *infringement notice* paragraph (ii): inserted, on 25 October 2025, by section 78 of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54).
 - Section 2(1) *infringement notice* paragraph (j): inserted, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) *infringement notice* paragraph (jaa): inserted (as paragraph (ja)), on 1 April 2016, by section 39 of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 2(1) *infringement notice* paragraph (ja): inserted, on 18 July 2013, by section 110(1) of the Psychoactive Substances Act 2013 (2013 No 53).
