@@ -4,7 +4,7 @@
 
 ### Part 1: Acts amended
 
-### Conservation Act 1987 (1987 No 65)
+### Conservation Act 1987 (1987 No 65)
 
 Section 2(1): insert in their appropriate alphabetical order:
 
@@ -32,7 +32,7 @@ Section 26ZS(1)﻿(ab): repeal and substitute:
 
 Section 39(7): omit all foreshore and seabed and substitute any marine and coastal area.
 
-### Crown Minerals Act 1991 (1991 No 70)
+### Crown Minerals Act 1991 (1991 No 70)
 
 Section 2(1): definition of **access arrangement**: repeal and substitute:
 
@@ -110,7 +110,7 @@ Section 61(1): add or the common marine and coastal area.
 
 Section 61(1A): insert or land of the common marine and coastal area after 1977).
 
-### Fisheries Act 1996 (1996 No 88)
+### Fisheries Act 1996 (1996 No 88)
 
 Section 2(1): insert the following definitions in their appropriate alphabetical order:
 
@@ -140,7 +140,7 @@ Section 186ZB: repeal and substitute:
 
 This subpart does not apply to fish farming undertaken in accordance with a protected customary rights order or an agreement.
 
-### Forest and Rural Fires Act 1977 (1977 No 52)
+### Forest and Rural Fires Act 1977 (1977 No 52)
 
 Definition of **fire safety margin** in section 2(1): omit (other than land administered by the Minister of Conservation pursuant to section 9A of the Foreshore and Seabed Endowment Revesting Act 1991) and substitute other than the common marine and coastal area or any reclaimed land that is subject to subpart 3 of Part 2 of the Marine and Coastal Area (Takutai Moana) Act 2011 (as defined in section 29(1) of that Act).
 
@@ -150,7 +150,7 @@ Paragraph (a)﻿(v) and (va) of the definition of **state area** in section 2(1)
 
 - **(va)** reclaimed land vested in the Crown under section 30 or 31 of that Act; and
 
-### Hauraki Gulf Marine Park Act 2000 (2000 No 1)
+### Hauraki Gulf Marine Park Act 2000 (2000 No 1)
 
 Section 33(2)﻿(c): omit foreshore and seabed that is land owned by the Crown and substitute the common marine and coastal area.
 
@@ -163,7 +163,7 @@ Schedule 1: omit Foreshore and Seabed Act 2004.
 Schedule 1: insert in its appropriate alphabetical order:
 Marine and Coastal Area (Takutai Moana) Act 2011.
 
-### Historic Places Act 1993 (1993 No 38)
+### Historic Places Act 1993 (1993 No 38)
 
 Section 2: insert in their appropriate alphabetical order:
 
@@ -179,13 +179,13 @@ Section 20: insert after subsection (6A):
 
 - **(6B)** In determining an appeal in respect of a decision made under section 14(1)﻿(a) or (b) that relates to a customary marine title area, the Court must have particular regard to any planning documents lodged with the New Zealand Historic Places Trust under section 89 of the Marine and Coastal Area (Takutai Moana) Act 2011 that are relevant to an archaeological site within the customary marine title area.
 
-### Local Government Act 1974 (1974 No 66)
+### Local Government Act 1974 (1974 No 66)
 
 Section 345(1A): repeal and substitute:
 
 - **(1A)** To avoid doubt, this section does not apply to the common marine and coastal area within the meaning of the Marine and Coastal Area (Takutai Moana) Act 2011.
 
-### Local Government (Rating) Act 2002 (2002 No 6)
+### Local Government (Rating) Act 2002 (2002 No 6)
 
 Section 5: insert in their appropriate alphabetical order:
 
@@ -217,7 +217,7 @@ Structures that are—
 
 - **(b)** owned, or deemed to be owned, by the Crown under section 18 or 19 of the Marine and Coastal Area (Takutai Moana) Act 2011.
 
-### New Zealand Railways Corporation Act 1981 (1981 No 119)
+### New Zealand Railways Corporation Act 1981 (1981 No 119)
 
 Section 2(1): insert in its appropriate alphabetical order:
 
@@ -231,7 +231,7 @@ Section 24: insert after paragraph (a):
 
 Section 117(1): insert or of the common marine and coastal area after a public reserve.
 
-### Protected Objects Act 1975 (1975 No 41)
+### Protected Objects Act 1975 (1975 No 41)
 
 New section 11A: insert after section 11:
 
@@ -239,7 +239,7 @@ New section 11A: insert after section 11:
 
 If taonga tūturu are found in a part of the common marine and coastal area for which a customary marine title order has been awarded under the Marine and Coastal Area (Takutai Moana) Act 2011, section 82 of that Act applies to that finding instead of section 11 of this Act, except to the extent that section 11 is expressly applied by section 82 of that Act.
 
-### Public Works Act 1981 (1981 No 35)
+### Public Works Act 1981 (1981 No 35)
 
 Section 2: insert in its appropriate alphabetical order:
 
@@ -255,7 +255,7 @@ Section 52(3)﻿(b): omit public foreshore and seabed and substitute common mari
 
 Section 165(1): insert: or any land situated in the common marine and coastal area after Crown land or public reserve.
 
-### Resource Management Act 1991 (1991 No 69)
+### Resource Management Act 1991 (1991 No 69)
 
 Definitions of **access rights**, **board**, **customary rights order**, **foreshore and seabed reserve**, **holder**, **management plan**, **public foreshore and seabed**, and **recognised customary activity** in section 2(1): repeal.
 
@@ -588,7 +588,7 @@ An assessment of effects on the environment for the purposes of section 88 must 
 
 Schedule 12: repeal.
 
-### Te Ture Whenua Maori Act 1993 (1993 No 4)
+### Te Ture Whenua Maori Act 1993 (1993 No 4)
 
 Section 4: insert in its appropriate alphabetical order:
 

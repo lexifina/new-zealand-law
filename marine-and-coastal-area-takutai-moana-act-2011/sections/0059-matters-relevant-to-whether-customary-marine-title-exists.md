@@ -1,20 +1,22 @@
 # Section 59: Matters relevant to whether customary marine title exists
 
-- **(1)** Matters that may be taken into account in determining whether customary marine title exists in a specified area of the common marine and coastal area include—
+- **(1)** Matters to which a decision maker (including the Court) must have particular regard in determining whether customary marine title exists in a specified area of the common marine and coastal area include whether the applicant group or any of its members—
 
-  - **(a)** whether the applicant group or any of its members—
+  - **(a)** own land abutting all or part of the specified area and have done so, without substantial interruption, for all of the applicable period:
 
-    - **(i)** own land abutting all or part of the specified area and have done so, without substantial interruption, from 1840 to the present day:
+  - **(b)** exercise non-commercial customary fishing rights in all or part of the specified area, and have done so for all of the applicable period:
 
-    - **(ii)** exercise non-commercial customary fishing rights in the specified area, and have done so from 1840 to the present day; and
+  - **(c)** exercise non-commercial customary fishing rights in named fishing grounds in all or part of the specified area, and have done so for all of the applicable period:
 
-  - **(b)** if paragraph (a) applies, the extent to which there has been such ownership or exercise of fishing rights in the specified area.
+  - **(d)** have marae near all or part of the specified area.
 
-- **(2)** To avoid doubt, section 10 of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992 does not limit subsection (1)﻿(a)﻿(ii).
+- **(2)** To avoid doubt, section 10 of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992 does not limit subsection (1)﻿(b).
 
-- **(3)** The use at any time, by persons who are not members of an applicant group, of a specified area of the common marine and coastal area for fishing or navigation does not, of itself, preclude the applicant group from establishing the existence of customary marine title.
+- **(2A)** In complying with subsection (1)﻿(a), (b), or (c), the decision maker must also have particular regard to the extent to which there has been such ownership, or such exercise of fishing rights in the specified area, for all of the applicable period.
 
-- **(4)** For the purpose of subsection (1)﻿(a)﻿(i), **land abutting all or part of the specified area** means—
+- **(3)** The use at any time, by persons who are not members of an applicant group, of a specified area of the common marine and coastal area for fishing or navigation does not, of itself, preclude the applicant group from establishing the existence of customary marine title, unless that use causes or contributes to substantial interruption under section 57B.
+
+- **(4)** For the purpose of subsection (1)﻿(a), **land abutting all or part of the specified area** means—
 
   - **(a)** land that directly abuts the specified area; or
 
@@ -34,4 +36,9 @@
 
 ## History
 
+- Section 59(1): replaced, on 25 October 2025, by section 10(1) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+- Section 59(2): replaced, on 25 October 2025, by section 10(1) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+- Section 59(2A): inserted, on 25 October 2025, by section 10(1) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+- Section 59(3): amended, on 25 October 2025, by section 10(2) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+- Section 59(4): amended, on 25 October 2025, by section 10(3) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
 - Section 59(4)﻿(b)﻿(ii): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

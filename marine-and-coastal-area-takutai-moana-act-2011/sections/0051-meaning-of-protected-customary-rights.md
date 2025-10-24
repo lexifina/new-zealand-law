@@ -6,7 +6,7 @@
 
   - **(b)** continues to be exercised in a particular part of the common marine and coastal area in accordance with tikanga by the applicant group, whether it continues to be exercised in exactly the same or a similar way, or evolves over time; and
 
-  - **(c)** is not extinguished as a matter of law.
+  - **(c)** has not been extinguished as a matter of law.
 
 - **(2)** A **protected customary right** does not include an activity—
 
@@ -32,4 +32,5 @@
 
 ## History
 
+- Section 51(1)﻿(c): amended, on 25 October 2025, by section 7 of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
 - Section 51(2)﻿(e): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

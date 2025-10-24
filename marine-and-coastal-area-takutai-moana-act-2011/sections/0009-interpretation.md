@@ -16,6 +16,14 @@
 
   - **(b)** brought into effect under section 96
 
+  **applicable period**, for a determination of whether customary marine title exists in a specified area of the common marine and coastal area (*see* sections 57A, 57B, 58, 59, 95, 98, and 106), means the period specified (as applicable)—
+
+  - **(a)** in section 58(1)﻿(b)﻿(i) (from 1840 to the present day); or
+
+  - **(b)** in section 58(3)﻿(c)﻿(ii) and for the purposes of section 58(1)﻿(b)﻿(ii) (from 1840 to the time of a customary transfer); or
+
+  - **(c)** in section 58(3)﻿(d)﻿(ii) and for the purposes of section 58(1)﻿(b)﻿(ii) (from the time of a customary transfer to the present day)
+
   **applicant group**—
 
   - **(a)** means 1 or more iwi, hapū, or whānau groups that seek recognition under Part 4 of their protected customary rights or customary marine title by—
@@ -29,6 +37,10 @@
   **aquaculture activities** has the meaning given in section 2(1) of the Resource Management Act 1991
 
   **chief executive** means the chief executive of Land Information New Zealand
+
+  **CMT Amendment Act** means the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025
+
+  **CMT amendments** means this Act’s provisions as amended, inserted, or replaced by the CMT Amendment Act
 
   **coastal permit** has the meaning given in section 2(1) of the Resource Management Act 1991
 
@@ -121,6 +133,8 @@
   - **(b)** in the case of an agreement entered into under section 95, the date on which the agreement is brought into effect under section 96(1)
 
   **environment** has the meaning given in section 2(1) of the Resource Management Act 1991
+
+  **exclusive use and occupation** has the meaning given in section 57A
 
   **infrastructure** has the meaning given in section 2(1) of the Resource Management Act 1991
 
@@ -230,6 +244,8 @@
 
   - **(b)** includes any breakwater, groyne, mole, or other such structure that is made by people and fixed to land
 
+  **substantial interruption** has the meaning given in section 57B
+
   **taonga tūturu** has the meaning given in section 2(1) of the Protected Objects Act 1975
 
   **territorial authority** has the meaning given in section 5(1) of the Local Government Act 2002
@@ -246,11 +262,15 @@
 
 ## History
 
+- Section 9(1) *applicable period*: inserted, on 25 October 2025, by section 5 of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
 - Section 9(1) *aquaculture activities*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) *CMT Amendment Act*: inserted, on 25 October 2025, by section 5 of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+- Section 9(1) *CMT amendments*: inserted, on 25 October 2025, by section 5 of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
 - Section 9(1) *coastal permit*: replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) *consent authority*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) *environment*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) *environmental limit*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) *exclusive use and occupation*: inserted, on 25 October 2025, by section 5 of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
 - Section 9(1) *High Court Rules*: repealed, on 18 October 2016, by section 183(c) of the Senior Courts Act 2016 (2016 No 48).
 - Section 9(1) *infrastructure*: replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) *kaitiakitanga*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
@@ -274,6 +294,7 @@
 - Section 9(1) *RMA permission right*: repealed, on 24 August 2023, by section 805(3) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 9(1) *specified freehold land* paragraph (c): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 9(1) *structure* paragraph (a): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) *substantial interruption*: inserted, on 25 October 2025, by section 5 of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
 - Section 9(1) *target*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) *te Oranga o te Taiao*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) *wāhi tapu* and *wāhi tapu area*: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

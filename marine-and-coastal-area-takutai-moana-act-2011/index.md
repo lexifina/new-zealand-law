@@ -23,6 +23,9 @@
 - [Section 8: Rights and obligations under international law not affected](sections/0008-rights-and-obligations-under-international-law-not-affected.md)
 - [Section 9: Interpretation](sections/0009-interpretation.md)
 - [Section 9A: Transitional, savings, and related provisions](sections/0009a-transitional-savings-and-related-provisions.md) *(repealed)*
+- [Section 9A: Customary marine title amendments: purposes and application](sections/0009a-customary-marine-title-amendments-purposes-and-application.md)
+- [Section 9B: Customary marine title amendments: interpretation and overriding effect](sections/0009b-customary-marine-title-amendments-interpretation-and-overriding-effect.md)
+- [Section 9C: Transitional, savings, and related provisions](sections/0009c-transitional-savings-and-related-provisions.md)
 - [Section 10: Act binds the Crown](sections/0010-act-binds-the-crown.md)
 
 ### Part 2: Common marine and coastal area
@@ -110,15 +113,24 @@
 
 #### Subpart 3: Customary marine title
 
+> Heading: inserted, on 25 October 2025, by section 8 of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+
 > Heading: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 > Heading: replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 
+*Interpretation matters*
+
+- [Section 57A: Meaning of exclusive use and occupation](sections/0057a-meaning-of-exclusive-use-and-occupation.md)
+- [Section 57B: Meaning of substantial interruption](sections/0057b-meaning-of-substantial-interruption.md)
+
 *Determination of whether customary marine title exists*
 
 - [Section 58: Customary marine title](sections/0058-customary-marine-title.md)
 - [Section 59: Matters relevant to whether customary marine title exists](sections/0059-matters-relevant-to-whether-customary-marine-title-exists.md)
+- [Section 59A: Outline of aspects of law altered by CMT Amendment Act](sections/0059a-outline-of-aspects-of-law-altered-by-cmt-amendment-act.md)
+- [Section 59B: Judgments given under this Act referred to in sections 9A and 9B](sections/0059b-judgments-given-under-this-act-referred-to-in-sections-9a-and-9b.md)
 
 *Rights under customary marine title*
 
@@ -278,6 +290,7 @@
 ### Schedules
 
 - [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md) *(repealed)*
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index-2.md)
 - [Schedule 1: Resource consents and controls in protected customary rights area](schedules/0001-resource-consents-and-controls-in-protected-customary-rights-area/index.md)
 - [Schedule 2: Process by which certain new activities in customary marine title area become deemed accommodated activities](schedules/0002-process-by-which-certain-new-activities-in-customary-marine-title-area/index.md)
 - [Schedule 3: Enactments consequentially amended](schedules/0003-enactments-consequentially-amended.md)
