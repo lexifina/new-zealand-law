@@ -24,6 +24,8 @@
 
   - **(g)** Hauraki Gulf Marine Park Act 2000:
 
+  - **(gaaa)** Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025:
+
   - **(ga)** Kaikōura (Te Tai o Marokura) Marine Management Act 2014:
 
   - **(h)** Marine and Coastal Area (Takutai Moana) Act 2011:
@@ -47,6 +49,7 @@
 ## History
 
 - Section 7(1): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 7(2)﻿(gaaa): inserted, on 25 October 2025, by section 78 of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54).
 - Section 7(2)﻿(ga): inserted, on 8 August 2014, by section 30 of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
 - Section 7(2)﻿(l): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 7(2)﻿(la): repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
