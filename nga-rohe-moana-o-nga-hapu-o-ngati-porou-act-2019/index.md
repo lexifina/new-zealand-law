@@ -222,6 +222,7 @@
 
 #### Subpart 3: Recognition of customary marine title
 
+- [Section 110A: Subpart unaffected by CMT amendments and later amendments to 2011 Act](sections/0110a-subpart-unaffected-by-cmt-amendments-and-later-amendments-to-2011-act.md)
 - [Section 111: Recognition of customary marine title by the Crown](sections/0111-recognition-of-customary-marine-title-by-the-crown.md)
 - [Section 112: Order in Council for customary marine title](sections/0112-order-in-council-for-customary-marine-title.md)
 - [Section 113: Recognition of customary marine title by court order](sections/0113-recognition-of-customary-marine-title-by-court-order.md)

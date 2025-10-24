@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58): section 14
+
 Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43): section 32
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulation 109
