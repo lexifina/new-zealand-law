@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54): section 78
+
 Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39):
 Part 1 subpart 1
 

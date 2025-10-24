@@ -8,6 +8,6 @@
 
   - **(a)** section 53 of the Search and Surveillance Act 2012:
 
-  - **(b)** section 4A(1) or (2) of the New Zealand Security Intelligence Service Act 1969:
+  - **(b)** section 4A(1) or (2) of the New Zealand Security Intelligence Service Act 1969:
 
-  - **(c)** section 17 of the Government Communications Security Bureau Act 2003
+  - **(c)** section 17 of the Government Communications Security Bureau Act 2003
