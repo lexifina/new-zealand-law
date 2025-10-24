@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59): sections 40–45
+
 Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): section 51
 
 Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24):

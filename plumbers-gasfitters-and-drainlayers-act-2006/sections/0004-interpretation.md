@@ -104,11 +104,15 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** used for camping whether or not it is loaded onto a vehicle
 
+**non-consented small stand-alone dwelling** has the same meaning as in section 7(1) of the Building Act 2004
+
 **owner**, in relation to a motor vehicle, has the same meaning as in section 2(1) of the Land Transport Act 1998
 
 **pipe** includes tubes, hoses, and associated fittings
 
 **practising licence** means a practising licence issued under subpart 1 of Part 2
+
+**prescribed sanitary plumbing or drainlaying** means sanitary plumbing or drainlaying for which a registered person or a provisional licence holder must provide a record of work under section 27A
 
 **provisional licence** means a provisional licence issued under section 38
 
@@ -170,7 +174,9 @@ In this Act, unless the context otherwise requires,—
 
 - Section 4 *Minister*: replaced, on 6 December 2023, by section 45(2) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 4 *motor vehicle*: inserted, on 6 December 2023, by section 45(1) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 4 *non-consented small stand-alone dwelling*: inserted, on 25 October 2025, by section 40 of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 4 *owner*: inserted, on 6 December 2023, by section 45(1) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 4 *prescribed sanitary plumbing or drainlaying*: inserted, on 25 October 2025, by section 40 of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 4 *register*: replaced, on 6 December 2023, by section 45(3) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 4 *self-containment certification authority*: inserted, on 6 December 2023, by section 45(1) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 4 *serious harm* paragraph (d): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).

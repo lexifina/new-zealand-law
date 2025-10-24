@@ -28,6 +28,10 @@
 
   - **(g)** prohibiting or restricting persons (whether or not they are registered persons), or any specified class of persons, or persons not possessing specified qualifications or not belonging to a specified class, from performing any specified kinds of sanitary plumbing, gasfitting, or drainlaying work:
 
+  - **(ga)** prescribing sanitary plumbing and drainlaying for which a registered person or provisional licence holder must provide a record of work under section 27A:
+
+  - **(gb)** prescribing 1 or more forms for a record of work under section 27A:
+
   - **(h)** regulating the procedure of the Board:
 
   - **(i)** prescribing infringement offences:
@@ -56,6 +60,8 @@
 
 ## History
 
+- Section 172(1)﻿(ga): inserted, on 25 October 2025, by section 45 of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+- Section 172(1)﻿(gb): inserted, on 25 October 2025, by section 45 of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 172(1)﻿(m): replaced, on 7 June 2023, by section 52(1) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 172(1A): inserted, on 7 June 2023, by section 52(2) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 172(2): amended, on 7 June 2023, by section 52(3) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).

@@ -21,6 +21,8 @@
 
 #### Subpart 2: Key provisions
 
+> Heading: inserted, on 25 October 2025, by section 43 of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+
 
 *Restrictions on doing or assisting with sanitary plumbing, gasfitting, and drainlaying*
 
@@ -59,6 +61,10 @@
 
 - [Section 26: Board may cancel application of exemption to any person](sections/0026-board-may-cancel-application-of-exemption-to-any-person.md)
 - [Section 27: Work done under exemptions must be done in accordance with regulations](sections/0027-work-done-under-exemptions-must-be-done-in-accordance-with-regulations.md)
+
+*Each registered person and provisional licence holder to provide record of work in respect of prescribed sanitary plumbing or drainlaying*
+
+- [Section 27A: Each registered person and provisional licence holder to provide record of work in respect of prescribed sanitary plumbing or drainlaying](sections/0027a-each-registered-person-and-provisional-licence-holder-to-provide-recor.md)
 
 ### Part 2: Registration and licensing of plumbers, gasfitters, and drainlayers
 
