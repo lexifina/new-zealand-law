@@ -42,6 +42,8 @@ Hauraki Gulf Maritime Park Act 1967
 
 Hauraki Gulf Marine Park Act 2000
 
+Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025
+
 Hazardous Substances and New Organisms Act 1996
 
 Health Act 1956
@@ -113,6 +115,8 @@ Wildlife Act 1953
 > Schedule Government Roading Powers Act 1989: inserted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 > Schedule Hauraki Gulf Marine Park Act 2000: inserted, on 27 February 2000, by section 49 of the Hauraki Gulf Marine Park Act 2000 (2000 No 1).
+
+> Schedule Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025: inserted, on 25 October 2025, by section 78 of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54).
 
 > Schedule Hazardous Substances and New Organisms Act 1996: inserted, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 
