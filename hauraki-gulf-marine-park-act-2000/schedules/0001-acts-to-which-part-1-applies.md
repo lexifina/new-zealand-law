@@ -12,6 +12,8 @@ Fisheries Act 1996
 
 Harbour Boards Dry Land Endowment Revesting Act 1991
 
+Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025
+
 Heritage New Zealand Pouhere Taonga Act 2014
 
 Local Government Act 1974
@@ -45,6 +47,8 @@ Walking Access Act 2008
 Wild Animal Control Act 1977
 
 Wildlife Act 1953
+
+> Schedule 1: amended, on 25 October 2025, by section 78 of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54).
 
 > Schedule 1: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 

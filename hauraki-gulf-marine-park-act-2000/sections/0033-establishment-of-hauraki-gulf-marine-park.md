@@ -22,7 +22,11 @@
 
     - **(i)** included in the Park to give effect to legislation settling historical claims of iwi and hapū under the Treaty of Waitangi (being claims relating to acts or omissions of the Crown before 21 September 1992); and
 
-    - **(ii)** described in Schedule 5.
+    - **(ii)** described in Schedule 5:
+
+  - **(i)** all high protection areas declared by section 20 of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025:
+
+  - **(j)** all seafloor protection areas declared by section 16 of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025.
 
 - **(3)** The inclusion of seawater in the Hauraki Gulf Marine Park is to give effect to the purposes of the Park and does not—
 
@@ -52,3 +56,5 @@
 
 - Section 33(2)﻿(c): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 33(2)﻿(h): inserted, on 1 August 2014, by section 164(2) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
+- Section 33(2)﻿(i): inserted, on 25 October 2025, by section 78 of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54).
+- Section 33(2)﻿(j): inserted, on 25 October 2025, by section 78 of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54).

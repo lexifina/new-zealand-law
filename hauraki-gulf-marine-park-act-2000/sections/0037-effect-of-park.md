@@ -1,6 +1,6 @@
 # Section 37: Effect of Park
 
-- **(1)** Any person holding, controlling, or administering land, foreshore, seabed, marine reserve, a taiapure-local fishery, or a mataitai reserve in the Hauraki Gulf Marine Park must recognise and give effect to the purpose of the Park.
+- **(1)** Any person holding, controlling, or administering land, foreshore, seabed, a marine reserve, a high protection area, a seafloor protection area, a taiapure-local fishery, or a mataitai reserve in the Hauraki Gulf Marine Park must recognise and give effect to the purpose of the Park.
 
 - **(2)** Nothing in this Part—
 
@@ -13,3 +13,7 @@
   - **(d)** limits the powers and functions of a regional council in the coastal marine area.
 
 - **(3)** Despite subsection (1), land included in the Park in accordance with section 33(2)﻿(a), (b), (c), or (e) continues to be held, managed, or administered in accordance with the Conservation Act 1987, or any Act in Schedule 1 of that Act, if any of those Acts applies to that land.
+
+## History
+
+- Section 37(1): amended, on 25 October 2025, by section 78 of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54).
