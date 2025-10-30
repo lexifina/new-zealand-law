@@ -145,6 +145,14 @@
 - [Clause 44: Existing obligations on agriculture participants](0044-existing-obligations-on-agriculture-participants.md)
 - [Clause 45: Removal of agriculture participants from register](0045-removal-of-agriculture-participants-from-register.md)
 
+### Part 5: Provisions relating to Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025
+
+> Schedule 1AA Part 5: inserted, on 31 October 2025, by section 19(a) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+- [Clause 46: Interpretation](0046-interpretation.md)
+- [Clause 47: Amendment Act does not apply to ETS applications received before commencement date](0047-amendment-act-does-not-apply-to-ets-applications-received-before-comme.md)
+- [Clause 48: Transitional exemptions for LUC class 1–6 land](0048-transitional-exemptions-for-luc-class-16-land.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 14 November 2019, by section 9 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).

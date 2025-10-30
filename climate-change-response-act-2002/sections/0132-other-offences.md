@@ -20,6 +20,8 @@
 
     - **(iii)** by the pre-1990 forest land allocation plan; or
 
+  - **(ea)** knowingly fails to keep records as required by section 182CD or 190KP; or
+
   - **(f)** knowingly provides altered, false, incomplete, or misleading information (including emissions returns) to the Minister or the EPA or any other person in respect of any matter in the ETS participant provisions; or
 
   - **(g)** wilfully obstructs, hinders, resists, or deceives a person exercising a power conferred on that person under the ETS participant provisions; or
@@ -44,6 +46,7 @@
 - Section 132(1)﻿(e): substituted, on 8 December 2009, by section 43(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 132(1)﻿(e)﻿(ii): repealed, on 23 June 2020, by section 117(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 132(1)﻿(e)﻿(iii): amended, on 23 June 2020, by section 117(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 132(1)﻿(ea): inserted (except to the extent that it relates to LUC class 6 land permits), on 31 October 2025, by section 8 (and see section 2(3) for exceptions) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
 - Section 132(1)﻿(f): amended, on 23 June 2020, by section 117(4) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 132(1)﻿(f): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 132(1)﻿(f): amended, on 8 December 2009, by section 43(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

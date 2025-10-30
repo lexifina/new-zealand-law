@@ -48,7 +48,7 @@
 
 ### Participant criteria
 
-  - **(f)** each person who will be a participant in respect of land in area 2 would be eligible to be a participant under section 57 if the person were carrying out an activity listed in Part 1 of Schedule 4 on that land; and
+  - **(f)** each person who will be a participant in respect of land in area 2 would be eligible to be a participant under section 57 (but need not comply with the restriction under section 182AB) if the person were carrying out an activity listed in Part 1 of Schedule 4 on that land; and
 
 ### P90 offset release criteria
 
@@ -61,3 +61,4 @@
 ## History
 
 - Section 181B: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 181B(2)﻿(f): amended, on 31 October 2025, by section 12 of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).

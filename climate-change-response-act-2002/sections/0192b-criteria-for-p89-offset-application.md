@@ -48,7 +48,7 @@
 
     - **(i)** if they are not already registered as a participant in the activity, qualify to be registered under section 57; and
 
-    - **(ii)** qualify under section 182A to be registered as a participant in respect of the CAA2; and
+    - **(ii)** qualify under sections 182A and 182AB to be registered as a participant in respect of the CAA2; and
 
 ### P89 offset release criteria
 
@@ -61,3 +61,4 @@
 ## History
 
 - Section 192B: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 192B(2)﻿(f)﻿(ii): amended, on 31 October 2025, by section 18 of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).

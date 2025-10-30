@@ -685,8 +685,13 @@
 
 - [Section 182: Standard and permanent forestry on post-1989 forest land](sections/0182-standard-and-permanent-forestry-on-post-1989-forest-land.md)
 - [Section 182A: Conditions on registration as participant in certain activities of standard or permanent forestry in respect of post-1989 forest land](sections/0182a-conditions-on-registration-as-participant-in-certain-activities-of-sta.md)
+- [Section 182AB: Restriction on registration as participant in relation to restricted forest land](sections/0182ab-restriction-on-registration-as-participant-in-relation-to-restricted-f.md)
 - [Section 182B: EPA to give public notice of criteria for assessing risk of tree weed spread](sections/0182b-epa-to-give-public-notice-of-criteria-for-assessing-risk-of-tree-weed.md)
 - [Section 182C: Registration as participant in standard or permanent forestry](sections/0182c-registration-as-participant-in-standard-or-permanent-forestry.md)
+- [Section 182CA: Further requirements for ETS application in respect of LUC class 1–6 unfarmed land](sections/0182ca-further-requirements-for-ets-application-in-respect-of-luc-class-16-un.md)
+- [Section 182CB: Further requirements for ETS application in respect of mapped land other than LUC class 1–6 land](sections/0182cb-further-requirements-for-ets-application-in-respect-of-mapped-land-oth.md)
+- [Section 182CC: Further requirements for ETS application if property-scale assessment of land used](sections/0182cc-further-requirements-for-ets-application-if-property-scale-assessment.md)
+- [Section 182CD: Retention of property-scale assessment records](sections/0182cd-retention-of-property-scale-assessment-records.md)
 - [Section 182D: Notice to forestry participant if their registration added or removed](sections/0182d-notice-to-forestry-participant-if-their-registration-added-or-removed.md)
 - [Section 182E: Notice to interested party if forestry participant’s registration added or removed](sections/0182e-notice-to-interested-party-if-forestry-participants-registration-added.md)
 - [Section 182F: Removing registration as participant in standard or permanent forestry](sections/0182f-removing-registration-as-participant-in-standard-or-permanent-forestry.md)
@@ -775,6 +780,16 @@
 - [Section 190I: Due dates for payment of penalties and recovery of EPA’s costs](sections/0190i-due-dates-for-payment-of-penalties-and-recovery-of-epas-costs.md)
 - [Section 190J: Option must be chosen at end of permanent forestry period](sections/0190j-option-must-be-chosen-at-end-of-permanent-forestry-period.md)
 - [Section 190K: Removal of carbon accounting area from permanent forestry](sections/0190k-removal-of-carbon-accounting-area-from-permanent-forestry.md)
+
+#### Subpart 4A: The 25% allowance for restricted forest land
+
+> Subpart 4A: inserted, on 31 October 2025, by section 17 of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+- [Section 190KA: Further requirements for registration as participant in relation to restricted forest land](sections/0190ka-further-requirements-for-registration-as-participant-in-relation-to-re.md)
+- [Section 190KB: More than one 25% allowance application permitted](sections/0190kb-more-than-one-25-allowance-application-permitted.md)
+- [Section 190KC: Notification of 25% allowance to be recorded against record of title](sections/0190kc-notification-of-25-allowance-to-be-recorded-against-record-of-title.md)
+- [Section 190KD: The 25% allowance is in addition to LUC class 6 land permit](sections/0190kd-the-25-allowance-is-in-addition-to-luc-class-6-land-permit.md)
+- [Section 190KE: The 25% allowance is not increased if LUC class 1–6 land area increases](sections/0190ke-the-25-allowance-is-not-increased-if-luc-class-16-land-area-increases.md)
 
 #### Subpart 5: Averaging accounting methodology
 
