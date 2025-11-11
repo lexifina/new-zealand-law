@@ -70,7 +70,7 @@
 
 *House of Representatives cannot expel member*
 
-- [Section 31: House cannot expel member](sections/0031-house-cannot-expel-member.md)
+- [Section 31: House of Representatives cannot expel member](sections/0031-house-of-representatives-cannot-expel-member.md)
 
 *Parliamentary witnesses*
 

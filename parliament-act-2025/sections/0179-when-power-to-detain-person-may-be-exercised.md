@@ -22,7 +22,7 @@
 
 ### Instead of detaining person, parliamentary security officer may refer person to Police
 
-- **(3)** However, if the parliamentary security officer considers that the person’s conduct would more appropriately be referred to a Police officer, the officer may—
+- **(3)** However, if the parliamentary security officer considers that the person’s conduct would more appropriately be referred to a Police officer, the parliamentary security officer may—
 
   - **(a)** ask the person to give the parliamentary security officer the person’s full name, address, and date of birth (the **requested information**); and
 
@@ -33,3 +33,7 @@
   - **(a)** warn the person that, if the person fails to give the officer the requested information, the officer may exercise the powers in sections 180 (which relates to the officer’s power to detain a person) and 181 (which relates to the officer’s power to use handcuffs); and
 
   - **(b)** if the person still does not give the officer the requested information, exercise the powers in sections 180 and 181.
+
+## History
+
+- Section 179(3): editorial change made by the PCO, on 12 March 2026, under sections 86(1) and 87(l)﻿(i) of the Legislation Act 2019 (2019 No 58).
