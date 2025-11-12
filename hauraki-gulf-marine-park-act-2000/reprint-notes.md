@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61): section 68
+
 Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54): section 78
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
