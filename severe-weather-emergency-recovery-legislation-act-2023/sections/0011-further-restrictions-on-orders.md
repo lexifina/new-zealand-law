@@ -10,8 +10,12 @@
 
   - **(b)** grant an exemption from or modify a restriction on keeping a person in custody or detention; or
 
-  - **(c)** grant an exemption from or modify a requirement or restriction imposed by the Bill of Rights 1688, the Constitution Act 1986, the Electoral Act 1993, the Judicial Review Procedure Act 2016, the New Zealand Bill of Rights Act 1990, or the Parliamentary Privilege Act 2014; or
+  - **(c)** grant an exemption from or modify a requirement or restriction imposed by the Bill of Rights 1688, the Constitution Act 1986, the Electoral Act 1993, the Judicial Review Procedure Act 2016, the New Zealand Bill of Rights Act 1990, or Part 2 of the Parliament Act 2025; or
 
   - **(d)** contain any provision that has the effect of amending a provision of this Act.
 
 - **(2)** Subsection (1)﻿(d) does not limit section 19.
+
+## History
+
+- Section 11(1)﻿(c): amended, on 13 November 2025, by section 51 of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
