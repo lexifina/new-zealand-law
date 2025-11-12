@@ -14,6 +14,10 @@ Where the Chatham Islands Council adopts a report under section 10 or section 11
 
   - **(i)** the Secretary for Local Government; and
 
-  - **(ii)** the Controller and Auditor-General; and
+  - **(ii)** the Controller and Auditor-General.
 
-  - **(iii)** the Parliamentary Library.
+  - **(iii)**
+
+## History
+
+- Section 12(c)﻿(iii): repealed, on 13 November 2025, by section 51 of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
