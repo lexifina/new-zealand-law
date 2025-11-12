@@ -2,7 +2,7 @@
 
 *Made under s 66*
 
-### Electoral Act 1993 (1993 No 87)
+### Electoral Act 1993 (1993 No 87)
 
 Paragraph (d)﻿(i) of the definition of **public servant** in section 3(1): omit Civil List Act 1979 and substitute Members of Parliament (Remuneration and Services) Act 2013.
 

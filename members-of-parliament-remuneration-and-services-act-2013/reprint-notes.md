@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): section 52(d)
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83):
