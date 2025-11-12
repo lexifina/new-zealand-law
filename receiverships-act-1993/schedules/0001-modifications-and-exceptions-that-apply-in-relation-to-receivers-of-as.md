@@ -56,7 +56,9 @@ The general duties imposed on receivers by section 18 are subject to the constra
 
 - **(2)** If the receiver prepares a report under section 23 or section 24, the receiver must make that report available for public inspection at the offices and libraries of the relevant local authority and must make copies of any such report available to the public free of charge or at a reasonable charge.
 
-- **(3)** Section 26(1) applies as if it required the receiver to send a copy of every report prepared under section 23 or section 24 to the Secretary for Local Government, the Controller and Auditor-General, and the Parliamentary Library.
+- **(3)** Section 26(1) applies as if it required the receiver to send a copy of every report prepared under section 23 or section 24 to the Secretary for Local Government and the Controller and Auditor-General.
+
+> Schedule 1 clause 11(3): amended, on 13 November 2025, by section 51 of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 
 ## 12: Reporting of offences
 
