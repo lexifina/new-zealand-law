@@ -18,7 +18,13 @@
 
   - **(b)** a mining permit shall be deemed to be a mining permit and an exploration permit and a prospecting permit.
 
-- **(7)** The Minister may not grant an exploration permit or a mining permit under this section in respect of minerals that are privately owned except in the case of minerals owned by customary marine title groups, as provided for in section 83(2) of the Marine and Coastal Area (Takutai Moana) Act 2011 and subject to section 84 of that Act.
+- **(7)** The Minister may not grant an exploration permit or a mining permit under this section in respect of minerals that are privately owned except in the case of minerals owned by—
+
+  - **(a)** customary marine title groups, as provided for in section 83(2) of the Marine and Coastal Area (Takutai Moana) Act 2011 and subject to section 84 of that Act:
+
+  - **(b)** the persons or body referred to in section 129(1)﻿(a) to (d) of the Ngāti Pāoa Claims Settlement Act 2025, subject to section 130 of that Act:
+
+  - **(c)** in relation to Ruamāhua, the registered owners, subject to section 130 of the Ngāti Pāoa Claims Settlement Act 2025, if section 136 of that Act applies.
 
 - **(8)** A permit that is the subject of an application for a subsequent permit under this section continues in force until the Minister determines the application.
 
@@ -37,7 +43,6 @@
 - Section 32(5): replaced, on 24 May 2013, by section 25(4) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 32(5A): inserted, on 24 May 2013, by section 25(4) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 32(5A): amended, on 2 December 2021, by section 9 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
-- Section 32(7): added, on 28 September 1993, by section 6(4) of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 32(7): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 32(7): replaced, on 13 November 2025, by section 169(3) of the Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61).
 - Section 32(8): inserted, on 24 May 2013, by section 25(5) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 32(9): inserted, on 6 August 2025, by section 22(2) of the Crown Minerals Amendment Act 2025 (2025 No 40).

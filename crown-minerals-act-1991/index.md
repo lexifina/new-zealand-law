@@ -186,6 +186,7 @@
 *Access to land for minimum impact activity*
 
 - [Section 49: Entry on land for minimum impact activity](sections/0049-entry-on-land-for-minimum-impact-activity.md)
+- [Section 49A: Entry on to Schedule 6 land for minimum impact activity](sections/0049a-entry-on-to-schedule-6-land-for-minimum-impact-activity.md)
 - [Section 50: Entry on special classes of land for minimum impact activity](sections/0050-entry-on-special-classes-of-land-for-minimum-impact-activity.md)
 - [Section 50A: Restricted access to Taranaki conservation land](sections/0050a-restricted-access-to-taranaki-conservation-land.md) *(repealed)*
 - [Section 51: Entry on Maori land for minimum impact activity](sections/0051-entry-on-maori-land-for-minimum-impact-activity.md)
@@ -565,3 +566,4 @@
 - [Schedule 3: Enactments amended](schedules/0003-enactments-amended.md)
 - [Schedule 4: Land to which access restrictions apply](schedules/0004-land-to-which-access-restrictions-apply/index.md)
 - [Schedule 5: Thresholds for Tier 1 and Tier 2 activities](schedules/0005-thresholds-for-tier-1-and-tier-2-activities.md)
+- [Schedule 6: Schedule 6 land](schedules/0006-schedule-6-land.md)

@@ -38,7 +38,11 @@
 
 - **(5)** A permit must not be granted under this Part if a monetary deposit or bond that is required by the Minister as security for compliance with the conditions of the permit has not been deposited with the chief executive.
 
-- **(6)** The Minister must not grant an exploration permit or a mining permit in respect of privately owned minerals, except as provided for by section 84 of the Marine and Coastal Area (Takutai Moana) Act 2011.
+- **(6)** The Minister must not grant an exploration permit or a mining permit in respect of privately owned minerals, except as provided for by—
+
+  - **(a)** section 84 of the Marine and Coastal Area (Takutai Moana) Act 2011:
+
+  - **(b)** section 130 of the Ngāti Pāoa Claims Settlement Act 2025.
 
 - **(7)** If an existing privilege exists, the Minister must not grant a permit in respect of all or part of the land and the mineral to which the privilege relates without the consent of the current holder of the privilege.
 
@@ -49,3 +53,4 @@
 - Section 25: replaced, on 24 May 2013, by section 21 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 25(2A): repealed, on 6 August 2025, by section 16(1) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 25(3)﻿(e): amended, on 25 September 2025, by section 16(2) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 25(6): replaced, on 13 November 2025, by section 169(2) of the Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61).
