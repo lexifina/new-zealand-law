@@ -52,7 +52,7 @@
 
   - **(a)** any premises that are, or any part of any premises that is, used solely as a private dwellinghouse; or
 
-  - **(b)** any premises within the parliamentary precincts (within the meaning of section 3 of the Parliamentary Service Act 2000); or
+  - **(b)** any premises within the parliamentary precincts (within the meaning of section 5 of the Parliament Act 2025); or
 
   - **(c)** any premises whose principal or only use is as a courtroom or judge's chambers, or a court registry; or
 
@@ -98,6 +98,7 @@
 - Section 70(1)﻿(p): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 70(1A): inserted, on 19 December 2006, by section 5(8) of the Health Amendment Act 2006 (2006 No 86).
 - Section 70(1A): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 70(1A)﻿(b): amended, on 13 November 2025, by section 51 of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 70(1B): inserted, on 19 December 2006, by section 5(8) of the Health Amendment Act 2006 (2006 No 86).
 - Section 70(1B): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 70(1C): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
