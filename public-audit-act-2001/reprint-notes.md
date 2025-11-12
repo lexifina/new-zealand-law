@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63):
+Part 3 subpart 2
+
 Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): sections 47, 48, 51
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): section 172

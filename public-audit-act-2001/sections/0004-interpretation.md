@@ -22,6 +22,8 @@ In this Act, unless the context otherwise requires,—
 
   - **(i)** an Office of Parliament; or
 
+  - **(ia)** a parliamentary agency; or
+
   - **(ii)** a Crown entity; or
 
   - **(iii)** a State enterprise named in Schedule 1 of the State-Owned Enterprises Act 1986
@@ -52,6 +54,8 @@ In this Act, unless the context otherwise requires,—
 
 **office of Parliament** has the same meaning as in section 2(1) of the Public Finance Act 1989
 
+**parliamentary agency** has the meaning given to it by section 5 of the Parliament Act 2025
+
 **public entity** has the meaning set out in section 5
 
 **State enterprise** means an entity that is a State enterprise within the meaning of section 2 of the State-Owned Enterprises Act 1986
@@ -70,9 +74,11 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *Auditor-General*: amended, on 27 October 2024, by section 49(2) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 4 *climate reporting entity*: inserted, on 27 October 2024, by section 49(1) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 4 *Crown*: editorial change made by the PCO, on 15 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
+- Section 4 *Crown* paragraph (c)﻿(ia): inserted, on 13 November 2025, by section 47(1) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 4 *department*: inserted, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 4 ***financial reporting standard***: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 ***FMC reporting entity***: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 ***issuer***: repealed, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 4 *parliamentary agency*: inserted, on 13 November 2025, by section 47(2) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 4 *subsidiary* paragraph (b): amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).

@@ -6,6 +6,8 @@
 
   - **(b)** each office of Parliament, except where another auditor has been appointed for that office under section 45F(1)﻿(b) of the Public Finance Act 1989:
 
+  - **(ba)** each parliamentary agency:
+
   - **(c)** an entity of a class described in Schedule 1:
 
   - **(d)** an entity listed in Schedule 2:
@@ -33,4 +35,5 @@
 ## History
 
 - Section 5(1)﻿(b): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 5(1)﻿(ba): inserted, on 13 November 2025, by section 48 of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 5(2)﻿(b): amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).

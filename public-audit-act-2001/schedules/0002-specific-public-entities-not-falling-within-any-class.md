@@ -60,15 +60,11 @@ Ngāti Whakaue Education Endowment Trust Board
 
 Nursing Council of New Zealand
 
-Office of the Clerk of the House of Representatives
-
 Otago Museum Trust Board
 
 Pacific Islands Polynesian Education Foundation
 
 Parliamentary Counsel Office
-
-Parliamentary Service
 
 Plumbers, Gasfitters, and Drainlayers Board
 
@@ -150,9 +146,13 @@ Workforce development councils continued for the time being under clause 170 of 
 
 > Schedule 2 New Zealand Registered Architects’ Board: inserted, on 1 July 2005, by section 82(2) of the Registered Architects Act 2005 (2005 No 38).
 
+> Schedule 2 Office of the Clerk of the House of Representatives: repealed, on 13 November 2025, by section 50(a) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
 > Schedule 2 Otago Power Limited: repealed, on 8 August 2001, by section 22(2)﻿(b) of the Electricity Amendment Act 2001 (2001 No 40).
 
 > Schedule 2 Overseas Investment Commission: repealed, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+
+> Schedule 2 Parliamentary Service: repealed, on 13 November 2025, by section 50(b) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 
 > Schedule 2 Patriotic and Canteen Funds Board: repealed, on 17 May 2005, by section 22 of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 
