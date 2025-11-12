@@ -72,7 +72,7 @@
 
   - **(f)** a society or a branch of a society registered or deemed to be registered under the Friendly Societies and Credit Unions Act 1982:
 
-  - **(g)** the Crown, a department, or an office of Parliament (within the meaning of those terms in section 2(1) of the Public Finance Act 1989) or an organisation named or described in Schedule 4 of that Act:
+  - **(g)** the Crown, a department, an office of Parliament, or a parliamentary agency (within the meaning of those terms in section 2(1) of the Public Finance Act 1989) or an organisation named or described in Schedule 4 of that Act:
 
   - **(h)** a Crown entity (within the meaning of section 7 of the Crown Entities Act 2004):
 
@@ -152,6 +152,7 @@
 - Section 5(1) *climate standard*: inserted, on 28 October 2021, by section 35(2) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 5(1) *climate statements*: inserted, on 28 October 2021, by section 35(2) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 5(1) *entity* paragraph (f): amended, on 1 April 2019, by section 57(2) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 5(1) *entity* paragraph (g): amended, on 13 November 2025, by section 51 of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 5(1) *group climate statements*: inserted, on 28 October 2021, by section 35(2) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 5(1) *Institute*: inserted, on 1 July 2015, by section 4 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 5(1) *qualified statutory accountant*: inserted, on 1 July 2015, by section 4 of the Financial Reporting Amendment Act 2014 (2014 No 64).
