@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): section 51
+
 Coroners Amendment Act 2023 (2023 No 8): section 36
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
@@ -59,8 +61,6 @@ Films, Videos, and Publications Classification Amendment Act 2012
 Search and Surveillance Act 2012 (2012 No 24): sections 242–244
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
-
-National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132): section 18
 
 Policing Act 2008 (2008 No 72): sections 116(a)﻿(ii)
 

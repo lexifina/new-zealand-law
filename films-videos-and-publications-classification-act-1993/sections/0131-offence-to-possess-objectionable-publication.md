@@ -40,7 +40,7 @@
 
   - **(j)** any Judge of the High Court, or District Court Judge, Coroner, associate coroner, Justice, or Community Magistrate:
 
-  - **(k)** in relation to any publication delivered to the National Librarian pursuant to Part 4 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003, the National Librarian, any other employee in the department responsible for the administration of that Act, or any person employed in the Parliamentary Library:
+  - **(k)** in relation to any publication delivered to the National Librarian pursuant to Part 4 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003, the National Librarian or any other employee in the department responsible for the administration of that Act:
 
   - **(l)** any other person in the service of the Crown.
 
@@ -82,7 +82,7 @@
 - Section 131(4)﻿(h): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 131(4)﻿(j): amended, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 131(4)﻿(j): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 131(4)﻿(k): amended, on 1 February 2011, by section 18 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 131(4)﻿(k): amended, on 13 November 2025, by section 51 of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 131(4)﻿(k): amended, on 6 May 2003, by section 47 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 No 19).
 - Section 131(5)﻿(e): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 131(5)﻿(f): amended, on 6 May 2003, by section 47 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 No 19).
