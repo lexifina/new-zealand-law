@@ -78,7 +78,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** any publicly accessible online place (for example, an internet site or an online application or similar):
 
-- **(b)** for the purposes of Part 2 or subpart 1 of Part 3, the parliamentary precincts (within the meaning of section 3 of the Parliamentary Service Act 2000)
+- **(b)** for the purposes of Part 2 or subpart 1 of Part 3, the parliamentary precincts (within the meaning of section 5 of the Parliament Act 2025)
 
 **qualified constable** means a constable who is of or above the level of position of sergeant
 
@@ -107,3 +107,7 @@ In this Act, unless the context otherwise requires,—
     - **(A)** a serious offence; or
 
     - **(B)** an offence under the law of another jurisdiction that, if committed in New Zealand, would be a serious offence.
+
+## History
+
+- Section 4 *public place* paragraph (b): amended, on 13 November 2025, by section 51 of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
