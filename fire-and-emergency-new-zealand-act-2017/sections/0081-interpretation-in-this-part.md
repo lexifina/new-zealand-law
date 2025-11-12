@@ -191,7 +191,7 @@
 
   - **(b)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 
-  - **(c)** a day in the period commencing on 25 December in any year and ending on 15 January in the following year.
+  - **(c)** a day in the period commencing on 25 December in any year and ending on 15 January in the following year.
 
 - **(2)** The provisions of this Part must be interpreted in a manner that best gives effect to the purpose set out in section 80.
 

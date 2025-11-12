@@ -40,6 +40,8 @@ In this Act, unless the context otherwise requires,—
 
   - **(i)** an Office of Parliament; or
 
+  - **(ia)** a parliamentary agency within the meaning of section 5 of the Parliament Act 2025; or
+
   - **(ii)** a Crown entity; or
 
   - **(iii)** a State enterprise named in Schedule 1 of the State-Owned Enterprises Act 1986; or
@@ -301,6 +303,7 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 6 *contract of fire insurance*: replaced, on 6 April 2023, by section 5 of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 6 *Crown* paragraph (c)﻿(ia): inserted, on 13 November 2025, by section 51 of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 6 *fire in open air* paragraph (a): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6 *relevant fire safety legislation* paragraph (a) replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 6 *relevant fire safety legislation* paragraph (b) amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

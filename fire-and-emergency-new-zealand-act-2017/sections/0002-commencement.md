@@ -20,7 +20,7 @@
 
 - **(3)** To the extent that a provision specified in subsection (2) is not previously brought into force under that subsection, that provision comes into force on 1 July 2018.
 
-- **(4)** The following provisions come into force on 1 July 2018:
+- **(4)** The following provisions come into force on 1 July 2018:
 
   - **(a)** sections 65 to 68 (which relate to the removal of things that increase fire risk):
 
@@ -32,7 +32,7 @@
 
 - **(6)**
 
-- **(7)** The rest of this Act comes into force on 1 July 2017.
+- **(7)** The rest of this Act comes into force on 1 July 2017.
 
 - **(8)** An order under subsection (2) or (5) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 

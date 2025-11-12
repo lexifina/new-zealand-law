@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): section 51
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 Fire and Emergency New Zealand (Levy) Amendment Act 2023
@@ -35,7 +37,7 @@ Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Public Service Act 2020 (2020 No 40): section 135
 
-Education and Training Act 2020 (2020 No 38): section 668
+Education and Training Act 2020 (2020 No 38): section 668
 
 Privacy Act 2020 (2020 No 31): section 217
 

@@ -12,7 +12,7 @@
 
 - **(4)** The Minister must then recommend the making of regulations under clause 27 to recover, in the 2017/18 financial year, the portion of FENZ’s net costs for the 2017/18 financial year that the Minister has determined are to be met by levies.
 
-- **(5)** If the transitional period continues beyond the close of 30 June 2018 (because sections 80 to 140 commence later than 1 July 2018), the levy rate or rates prescribed in regulations made under clause 27 in accordance with a recommendation made under subclause (4) continue to apply until the end of the transitional period.
+- **(5)** If the transitional period continues beyond the close of 30 June 2018 (because sections 80 to 140 commence later than 1 July 2018), the levy rate or rates prescribed in regulations made under clause 27 in accordance with a recommendation made under subclause (4) continue to apply until the end of the transitional period.
 
 - **(6)** However, the Minister may, at any time during the transitional period, recommend the amendment of the regulations if the Minister is satisfied that—
 

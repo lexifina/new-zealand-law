@@ -4,7 +4,7 @@
 
 ### Part 1: Amendments to Acts
 
-### Biosecurity Act 1993 (1993 No 95)
+### Biosecurity Act 1993 (1993 No 95)
 
 Replace section 87(1)﻿(d) to (f) with:
 
@@ -14,7 +14,7 @@ Replace section 98(1)﻿(d) to (f) with:
 
 - **(d)** Fire and Emergency New Zealand:
 
-### Building Act 2004 (2004 No 72)
+### Building Act 2004 (2004 No 72)
 
 In section 11(c), replace the New Zealand Fire Service Commission with Fire and Emergency New Zealand.
 
@@ -42,7 +42,7 @@ In section 212(3), replace the New Zealand Fire Service Commission with Fire and
 
 In section 238(1)﻿(b), replace the New Zealand Fire Service Commission with Fire and Emergency New Zealand.
 
-### Civil Defence Emergency Management Act 2002 (2002 No 33)
+### Civil Defence Emergency Management Act 2002 (2002 No 33)
 
 In section 4, definition of **emergency services**, replace New Zealand Fire Service, National Rural Fire Authority, rural fire authorities with Fire and Emergency New Zealand.
 
@@ -54,7 +54,7 @@ Replace section 20(1)﻿(c) with:
 
 - **(c)** a senior employee, volunteer, or contractor of Fire and Emergency New Zealand who is assigned for the purpose by the board of Fire and Emergency New Zealand; and
 
-### Crown Entities Act 2004 (2004 No 115)
+### Crown Entities Act 2004 (2004 No 115)
 
 In Schedule 1, Part 1, repeal the item relating to the New Zealand Fire Service Commission.
 
@@ -65,7 +65,7 @@ In Schedule 1, Part 1, insert in its appropriate alphabetical order:
 |  |  | s 161 | s 162 | s 163 | s 164 |  |  |
 | Fire and Emergency New Zealand |  |  |  |  |  |  | ✓ |
 
-### Electricity Act 1992 (1992 No 122)
+### Electricity Act 1992 (1992 No 122)
 
 In section 2, repeal the definition of **fire brigade**.
 
@@ -75,7 +75,7 @@ After section 17(3), insert:
 
 - **(4)** In subsection (1), **designated services** has the same meaning as in section 6 of the Fire and Emergency New Zealand Act 2017.
 
-### Employment Relations Act 2000 (2000 No 24)
+### Employment Relations Act 2000 (2000 No 24)
 
 In Schedule 1, Part A, replace clause 6 with:
 
@@ -83,7 +83,7 @@ In Schedule 1, Part A, replace clause 6 with:
 
 The delivery of designated services (within the meaning of section 6 of the Fire and Emergency New Zealand Act 2017) by employees of Fire and Emergency New Zealand.
 
-### Gas Act 1992 (1992 No 124)
+### Gas Act 1992 (1992 No 124)
 
 In section 2, repeal the definition of **fire brigade**.
 
@@ -93,7 +93,7 @@ After section 18(3), insert:
 
 - **(4)** In subsection (1), **designated services** has the same meaning as in section 6 of the Fire and Emergency New Zealand Act 2017.
 
-### Goods and Services Tax Act 1985 (1985 No 141)
+### Goods and Services Tax Act 1985 (1985 No 141)
 
 In section 5(6AB), replace the New Zealand Fire Service Commission under section 48 of the Fire Service Act 1975 with Fire and Emergency New Zealand under subpart 2 of Part 3 of the Fire and Emergency New Zealand Act 2017.
 
@@ -103,7 +103,7 @@ In section 5(6AB), replace insured person with levy payer or policyholder.
 
 In section 26(1A)﻿(a), after 1975, insert or to Fire and Emergency New Zealand pursuant to the Fire and Emergency New Zealand Act 2017.
 
-### Hazardous Substances and New Organisms Act 1996 (1996 No 30)
+### Hazardous Substances and New Organisms Act 1996 (1996 No 30)
 
 In section 46(1)﻿(c), replace section 2 of the Fire Service Act 1975 with section 6 of the Fire and Emergency New Zealand Act 2017.
 
@@ -121,7 +121,7 @@ In section 136(4)﻿(c), replace a Chief Fire Officer with Fire and Emergency Ne
 
 In section 136(4)﻿(c), replace Fire Service Act 1975 with Fire and Emergency New Zealand Act 2017.
 
-### Health Act 1956 (1956 No 65)
+### Health Act 1956 (1956 No 65)
 
 In section 69T(a), replace the New Zealand Fire Service with Fire and Emergency New Zealand.
 
@@ -129,7 +129,7 @@ Replace section 69ZZR(4)﻿(a) to (c) with:
 
 - **(a)** that person is an employee, volunteer, or contractor of Fire and Emergency New Zealand and is carrying out an operational activity; or
 
-### Health and Safety at Work Act 2015 (2015 No 70)
+### Health and Safety at Work Act 2015 (2015 No 70)
 
 In section 16, repeal the definition of **New Zealand Fire Service**.
 
@@ -139,13 +139,13 @@ In section 92(4), definition of **emergency services worker**, replace paragraph
 
 - **(b)** designated services (as defined in section 6 of the Fire and Emergency New Zealand Act 2017)
 
-### Inquiries Act 2013 (2013 No 60)
+### Inquiries Act 2013 (2013 No 60)
 
 In Schedule 1, repeal the item relating to the Fire Service Act 1975.
 
 In Schedule 1, repeal the item relating to the Forest and Rural Fires Act 1977.
 
-### Land Transport Act 1998 (1998 No 110)
+### Land Transport Act 1998 (1998 No 110)
 
 In section 2(1), replace the definition of **fire brigade** with:
 
@@ -163,17 +163,17 @@ Replace section 30O(4)﻿(b) with:
 
 In section 30ZC(5), replace , a fire brigade, or a rural fire party with or a fire brigade.
 
-### Land Transport Management Act 2003 (2003 No 118)
+### Land Transport Management Act 2003 (2003 No 118)
 
 Replace section 52(6)﻿(c) with:
 
 - **(c)** as a vehicle for the delivery of designated services (as defined in section 6 of the Fire and Emergency New Zealand Act 2017) by an employee, volunteer, or contractor of Fire and Emergency New Zealand.
 
-### Local Authorities (Members’ Interests) Act 1968 (1968 No 147)
+### Local Authorities (Members’ Interests) Act 1968 (1968 No 147)
 
 Repeal section 6(6)﻿(i), (j) and (k).
 
-### Local Government Act 1974 (1974 No 66)
+### Local Government Act 1974 (1974 No 66)
 
 In section 647(1), replace , or, in any part of the district that is included in a fire district under section 26 of the Fire Service Act 1975, as the New Zealand Fire Service Commission approves with with the approval of Fire and Emergency New Zealand.
 
@@ -185,7 +185,7 @@ In section 647(4), delete , in the case of a hydrant fixed in any part of the di
 
 In section 647(6), replace the New Zealand Fire Service Commission with Fire and Emergency New Zealand.
 
-### Local Government Act 2002 (2002 No 84)
+### Local Government Act 2002 (2002 No 84)
 
 Repeal section 146(c).
 
@@ -193,11 +193,11 @@ Repeal section 153(1)﻿(e).
 
 Repeal section 229(a)﻿(ii).
 
-### Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3)
+### Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3)
 
 In section 63, definition of **emergency activity**, paragraph (c)﻿(v), replace section 2(1) of the Fire Service Act 1975 with section 6 of the Fire and Emergency New Zealand Act 2017.
 
-### Ombudsmen Act 1975 (1975 No 9)
+### Ombudsmen Act 1975 (1975 No 9)
 
 In Schedule 1, Part 2, repeal the item relating to the New Zealand Fire Service Commission.
 
@@ -207,7 +207,7 @@ Fire and Emergency New Zealand
 
 In Schedule 1, Part 3, repeal the item relating to fire boards.
 
-### Radiation Safety Act 2016 (2016 No 6)
+### Radiation Safety Act 2016 (2016 No 6)
 
 Replace section 34(2)﻿(c) with:
 
@@ -229,11 +229,11 @@ In section 55(5)﻿(c), replace Fire Service Act 1975 with Fire and Emergency Ne
 
 In section 57(6), replace New Zealand Fire Service with Fire and Emergency New Zealand.
 
-### Resource Management Act 1991 (1991 No 69)
+### Resource Management Act 1991 (1991 No 69)
 
 In section 14(3)﻿(e), replace firefighting purposes with emergency or training purposes in accordance with section 48 of the Fire and Emergency New Zealand Act 2017.
 
-### Sale and Supply of Alcohol Act 2012 (2012 No 120)
+### Sale and Supply of Alcohol Act 2012 (2012 No 120)
 
 In section 5, repeal the definition of **fire service**.
 
@@ -253,7 +253,7 @@ In section 286(1), replace any member of the fire service authorised to enter bu
 
 In section 286(2), replace section 21B of the Fire Service Act 1975 with section 76 of the Fire and Emergency New Zealand Act 2017.
 
-### Search and Surveillance Act 2012 (2012 No 24)
+### Search and Surveillance Act 2012 (2012 No 24)
 
 In the Schedule, insert in its appropriate alphabetical order:
 
@@ -264,13 +264,13 @@ In the Schedule, insert in its appropriate alphabetical order:
 |  |  | 173(1) | FENZ inspector who has entered land or a building may, if the inspector believes on reasonable grounds that it is necessary, take or remove a sample of any material, substance, or thing for analysis, or seize and retain any material, substance, or thing for the purpose of assessing compliance with the requirements under fire safety legislation |  | All (except subpart 3 and sections 118 and 119) |
 |  |  | 174(1) | FENZ may authorise a specified person to enter and search any land, building, vehicle, or other thing, with consent or pursuant to a warrant, if FENZ is satisfied that there are reasonable grounds to believe an offence has been committed under fire safety legislation and that the search will find evidential material |  | All (except sections 118 and 119) |
 
-### Sentencing Act 2002 (2002 No 9)
+### Sentencing Act 2002 (2002 No 9)
 
 Replace section 9(4A)﻿(b) with:
 
 - **(b)** services provided by or on behalf of Fire and Emergency New Zealand to save life, prevent serious injury, or avoid damage to property.
 
-### Summary Proceedings Act 1957 (1957 No 87)
+### Summary Proceedings Act 1957 (1957 No 87)
 
 In section 2(1), definition of **infringement notice**, after paragraph (jb), insert:
 

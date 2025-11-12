@@ -2,7 +2,7 @@
 
 - **(1)** In this subpart, unless the context otherwise requires,—
 
-  **2017/18 financial year** means the period beginning on 1 July 2017 and ending on 30 June 2018
+  **2017/18 financial year** means the period beginning on 1 July 2017 and ending on 30 June 2018
 
   **archive** has the meaning given in clause 25A(2)
 
@@ -14,7 +14,7 @@
 
   **residential building** has the meaning given in section 2(1) of the Earthquake Commission Act 1993
 
-  **transitional period** means the period beginning on 1 July 2017 and ending with the close of the day before the date on which sections 80 to 140 commence (in accordance with section 2).
+  **transitional period** means the period beginning on 1 July 2017 and ending with the close of the day before the date on which sections 80 to 140 commence (in accordance with section 2).
 
 - **(2)** In this subpart, unless the context otherwise requires,—
 
