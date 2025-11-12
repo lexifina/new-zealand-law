@@ -14,7 +14,7 @@
 
   - **(d)** the publication of a correct copy of any document or record to which paragraph (a) or paragraph (c) applies.
 
-- **(4)** **Proceedings in Parliament**, in this section, has the same meaning as in section 10 of the Parliamentary Privilege Act 2014.
+- **(4)** **Proceedings in Parliament**, in this section, has the same meaning as in section 13 of the Parliament Act 2025.
 
 ## History
 
@@ -23,3 +23,4 @@
 - Section 13(2): amended, on 8 August 2014, by section 34(3) of the Parliamentary Privilege Act 2014 (2014 No 58).
 - Section 13(3)﻿(c): amended, on 8 August 2014, by section 34(4) of the Parliamentary Privilege Act 2014 (2014 No 58).
 - Section 13(4): inserted, on 8 August 2014, by section 34(5) of the Parliamentary Privilege Act 2014 (2014 No 58).
+- Section 13(4): amended, on 13 November 2025, by section 51 of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
